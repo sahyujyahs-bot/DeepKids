@@ -1,0 +1,3066 @@
+{
+ "id": "badminton",
+ "name": "Badminton",
+ "for": [
+  "Sports & Movement"
+ ],
+ "match": [
+  "badminton",
+  "shuttle"
+ ],
+ "about": "Twelve sittings that take a child who loves badminton through everything inside the game: why a shuttle flies as it does, the geometry of the court, levers and strings, grip, the working body, reaction time, the maths of scoring and chance, materials, and the game's history and people in India and beyond. Each sitting has something real to try and measure with things found at home, and adds pages to a book the child keeps.",
+ "sessions": [
+  {
+   "id": "drag",
+   "n": 1,
+   "title": "Why a shuttle slows down so fast",
+   "question": "A hard hit leaves the racket very fast. Why is the shuttle so slow by the time it reaches the other side?",
+   "minutes": 25,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Watch any hard hit. The shuttle leaves the racket faster than your eyes can follow, and a moment later it is floating down, slow enough to hit back. A cricket ball or a tennis ball does not do this. Something is taking the shuttle's speed away. Today you find out what.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M78 35.2L60.4 28L60.4 52L78 44.8Z"
+       ],
+       [
+        "thin",
+        "M78 37.6L60.4 33.6M78 40L60.4 40M78 42.4L60.4 46.4M71.6 32.6L71.6 47.4"
+       ],
+       [
+        "dark",
+        "M78 35.2A4.8 4.8 0 0 1 78 44.8Z"
+       ],
+       [
+        "cut",
+        "M22 12L50 12M47.4 10.5L50 12L47.4 13.5"
+       ],
+       [
+        "red",
+        "M112 30L92 30M94.6 31.5L92 30L94.6 28.5"
+       ],
+       [
+        "red",
+        "M112 40L92 40M94.6 41.5L92 40L94.6 38.5"
+       ],
+       [
+        "red",
+        "M112 50L92 50M94.6 51.5L92 50L94.6 48.5"
+       ]
+      ],
+      "text": [
+       [
+        36,
+        8,
+        "the shuttle goes this way"
+       ],
+       [
+        98,
+        22,
+        "air pushes back"
+       ],
+       [
+        60,
+        72,
+        "feathers: wide and light"
+       ]
+      ],
+      "caption": "A shuttle flying to the right, cork first. Three arrows show the air pushing back against it."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The drop race and the throw race",
+     "need": "Two sheets of paper the same size, a shuttle if you have one, a small ball or an eraser, and a clear bit of floor.",
+     "steps": [
+      {
+       "t": "Scrunch one sheet of paper into a tight ball. Leave the other sheet flat. They still weigh the same, because nothing was added or taken away."
+      },
+      {
+       "t": "Hold one in each hand, as high as you can reach. Let go of both at the same moment. Do this five times and watch which lands first.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M12 22L52 16L56 24L16 30Z"
+         ],
+         [
+          "paper",
+          "M84 18L90 14L97 16L100 23L96 30L88 31L82 26Z"
+         ],
+         [
+          "cut",
+          "M34 34L34 46M35.5 43.4L34 46L32.5 43.4"
+         ],
+         [
+          "cut",
+          "M91 35L91 62M92.5 59.4L91 62L89.5 59.4"
+         ],
+         [
+          "thin",
+          "M6 72H114"
+         ]
+        ],
+        "text": [
+         [
+          34,
+          10,
+          "flat sheet"
+         ],
+         [
+          91,
+          9,
+          "scrunched sheet"
+         ],
+         [
+          34,
+          54,
+          "slow"
+         ],
+         [
+          103,
+          50,
+          "fast"
+         ],
+         [
+          60,
+          78,
+          "floor"
+         ]
+        ],
+        "caption": "Two sheets of paper dropped together. The flat sheet falls slowly. The scrunched sheet falls fast."
+       }
+      },
+      {
+       "t": "Now the throw race. Throw the shuttle (or a loosely scrunched paper with a twisted tail) as hard as you can. Walk to where it landed, counting your steps."
+      },
+      {
+       "t": "From the same spot, throw the ball or eraser just as hard, away from people and windows. Count your steps to where it first landed."
+      }
+     ],
+     "record": [
+      {
+       "k": "dropFirst",
+       "label": "Which paper landed first (flat or scrunched)",
+       "unit": ""
+      },
+      {
+       "k": "throwShuttle",
+       "label": "Steps to where the shuttle landed",
+       "unit": "steps"
+      },
+      {
+       "k": "throwBall",
+       "label": "Steps to where the ball landed",
+       "unit": "steps"
+      }
+     ],
+     "safety": "Throw outdoors or down an empty corridor, never towards a person, a window or a road."
+    },
+    {
+     "type": "predict",
+     "q": "The flat sheet and the scrunched sheet weigh the same. Earth pulls on both equally hard. So why did one win?",
+     "options": [
+      "The scrunched one became heavier",
+      "The flat one has to push much more air out of its way",
+      "Earth pulls round things harder"
+     ],
+     "answer": 1,
+     "why": "Scrunching adds no weight, and Earth's pull on the two sheets is the same. The only thing that changed is the shape. The flat sheet is wide, so it has to shove a lot of air aside as it falls, and the air shoves back. If you guessed the weight changed, you are in good company: for about two thousand years most scholars thought heavy things simply fall faster."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "throw",
+      "angle": [
+       10,
+       80,
+       45
+      ],
+      "speed": [
+       5,
+       40,
+       25
+      ],
+      "drag": true
+     },
+     "do": "Set the drag slider to nothing and throw. Keep the trail. Now push the drag up a little at a time, throwing again each time with the same angle and speed.",
+     "see": "With no drag the path is an even arch and the throw goes far. As drag grows, the thing falls shorter and shorter, and the far side of its path gets steeper. Your ball was close to the first path. Your shuttle was close to the last one."
+    },
+    {
+     "type": "know",
+     "title": "Air is stuff, and it pushes back",
+     "text": "Air looks like nothing, but it is made of an enormous number of tiny molecules, and they have weight. Anything that moves through air has to push those molecules out of the way. They push back. That backward push is called air resistance, or drag.\n\nTwo things make drag bigger: a wide shape and a high speed. A shuttle has both. Its skirt of feathers is wide, and it leaves the racket very fast. It is also very light, about 5 grams, the weight of one sheet of printer paper. So the drag is large and there is very little shuttle to keep going against it.\n\nSpeed matters most. For a shuttle, when the speed doubles, the drag becomes about four times as big. So the air brakes hardest just after the hit, when the shuttle is fastest, and gently later on. That is why a smash loses most of its speed in the first part of its flight.\n\nHere is what we know so far: 'double the speed, four times the drag' fits a shuttle well, but it is a rule found by measuring, and it does not fit every shape at every speed. Very slow, very small things, such as a dust speck drifting down, follow a different rule.",
+     "unit": "sci.forces.air-water-resistance"
+    },
+    {
+     "type": "math",
+     "title": "How many times as far?",
+     "text": "To compare two distances, divide the bigger by the smaller. The answer tells you how many times as far one went.",
+     "worked": [
+      {
+       "t": "Thenmozhi's ball landed 12 steps away and her shuttle 4 steps away.",
+       "eq": "12 ÷ 4 = 3"
+      },
+      {
+       "t": "So the ball went 3 times as far as the shuttle, with the same throw."
+      },
+      {
+       "t": "Drag and speed: at 2 times the speed, drag is about 2 × 2 times as big.",
+       "eq": "2 × 2 = 4"
+      },
+      {
+       "t": "At 3 times the speed, drag is about 3 × 3 times as big.",
+       "eq": "3 × 3 = 9"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your ball went {throwBall} steps and your shuttle {throwShuttle} steps. How many times as far did the ball go?",
+       "a": "Divide the ball's steps by the shuttle's steps. If it does not divide exactly, say 'a bit more than 2 times' or 'nearly 3 times'.",
+       "hint": "Bigger number ÷ smaller number."
+      },
+      {
+       "q": "A shuttle moves at 10 times the speed of another. About how many times as big is the drag on it?",
+       "a": "About 10 × 10 = 100 times.",
+       "hint": "Multiply the number by itself."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "John Philoponus, and later Galileo Galilei",
+     "when": "Philoponus lived about 490 to 570; Galileo 1564 to 1642",
+     "where": "Alexandria in Egypt; Pisa and Florence in Italy",
+     "text": "For a very long time, students were taught Aristotle's idea that a thing ten times as heavy falls ten times as fast. Philoponus, a scholar in Alexandria, wrote that he had tried it: drop two weights, one many times heavier, and they land at almost the same moment. More than a thousand years later Galileo studied falling carefully with balls rolling down slopes, and worked out that without air everything would fall together. In 1971 the astronaut David Scott dropped a hammer and a falcon's feather on the Moon, where there is no air. They landed together.",
+     "credit": "The discovery is usually told as Galileo's alone, with a story of him dropping balls from the tower of Pisa. That story comes from a student of his, written years later, and historians are not sure it happened. Philoponus wrote about the test about a thousand years earlier and is rarely named."
+    },
+    {
+     "type": "open",
+     "q": "Can anyone work out exactly how the air swirls behind a shuttle?",
+     "views": [
+      {
+       "who": "Engineers who test shuttles in wind tunnels",
+       "view": "We do not need the exact answer. We blow air past a real shuttle, measure the drag, and use the measurements."
+      },
+      {
+       "who": "Mathematicians (the Clay Mathematics Institute has offered a million-dollar prize since 2000)",
+       "view": "The equations for moving air and water, called the Navier-Stokes equations, are about 200 years old. Nobody has yet proved that they always have smooth, sensible solutions. Swirling, tumbling flow, called turbulence, is still not fully understood."
+      },
+      {
+       "who": "People who use computers to model flow",
+       "view": "We can get very close by cutting the air into millions of tiny boxes and calculating each one, but it takes huge computers and it is still an estimate."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Page 1 of your badminton book. Draw your drop race and your throw race. Write your three results. Then finish this sentence in your own words: 'The shuttle slows down because…'",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "flip",
+   "n": 2,
+   "title": "Why the shuttle always flips cork first",
+   "question": "However I hit a shuttle, it turns round and flies cork first. Why, and what is a shuttle made of?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look closely at a shuttle. One end is a small, round, solid cork. The other end is a wide, open cone of feathers or plastic that weighs almost nothing. Balance the shuttle on one finger, lying on its side. The spot where it balances is not in the middle. Where is it?",
+     "pic": {
+      "k": "draw",
+      "w": 140,
+      "h": 90,
+      "items": [
+       [
+        "paper",
+        "M72.6 66L91.5 19.8L28.5 19.8L47.4 66Z"
+       ],
+       [
+        "thin",
+        "M66.3 66L76.8 19.8M60 66L60 19.8M53.7 66L43.2 19.8M79.3 49.2L40.7 49.2"
+       ],
+       [
+        "dark",
+        "M72.6 66A12.6 12.6 0 0 1 47.4 66Z"
+       ],
+       [
+        "red",
+        "M58.4 60A1.6 1.6 0 1 0 61.6 60A1.6 1.6 0 1 0 58.4 60Z"
+       ],
+       [
+        "thin",
+        "M92 20H78M92 49H74M98 60H63M92 74H68"
+       ]
+      ],
+      "text": [
+       [
+        108,
+        21,
+        "16 feathers"
+       ],
+       [
+        103,
+        50,
+        "thread"
+       ],
+       [
+        116,
+        61,
+        "balance point"
+       ],
+       [
+        101,
+        75,
+        "cork"
+       ],
+       [
+        60,
+        10,
+        "about 5 grams in all"
+       ]
+      ],
+      "caption": "A shuttle standing on its cork. Sixteen feathers make a wide cone, tied with thread. The round cork is at the bottom. A dot near the cork marks the balance point."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Try to make it fly backwards",
+     "need": "A shuttle. If you have none: a paper napkin or a square of thin cloth, and a coin or a small ball of clay or atta dough.",
+     "steps": [
+      {
+       "t": "No shuttle? Make one. Put the coin or dough ball in the middle of the napkin, gather the napkin round it, and twist once just above the weight so a loose tail stands up."
+      },
+      {
+       "t": "Hold the shuttle upside down, feathers pointing at the floor, as high as you can reach. Let go. Watch what it does before it lands."
+      },
+      {
+       "t": "Now throw it feathers first, like a dart thrown the wrong way round. Throw it sideways. Throw it spinning. Try ten different ways to make it land feathers first."
+      },
+      {
+       "t": "Last test, with the home-made one: take the weight out and throw just the scrunched napkin. Does it still pick one end to lead?"
+      }
+     ],
+     "record": [
+      {
+       "k": "corkFirst",
+       "label": "Out of 10 throws, how many landed cork first",
+       "unit": "of 10"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "A player hits the shuttle on its cork, so for an instant it leaves the strings feathers first. What happens next?",
+     "options": [
+      "It flies feathers first the whole way",
+      "It turns round almost at once and flies cork first",
+      "It tumbles over and over until it lands"
+     ],
+     "answer": 1,
+     "why": "It turns round almost at once. High-speed cameras show the flip takes only a few hundredths of a second, far too quick to see. The shuttle wobbles a little and then settles, cork leading. If you guessed tumbling, that is what your napkin did once the weight was taken out: a thing with no heavy end has no reason to choose a front."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M4 74H116"
+       ],
+       [
+        "fill",
+        "M14 65.6L27.2 71L27.2 53L14 58.4ZM14 65.6A3.6 3.6 0 0 1 14 58.4Z"
+       ]
+      ],
+      "moves": [
+       {
+        "item": 1,
+        "path": "M14 62Q60 -10 106 62",
+        "dur": 3,
+        "loop": true
+       }
+      ],
+      "spins": [
+       {
+        "item": 1,
+        "deg": 180,
+        "dur": 0.6
+       }
+      ],
+      "caption": "A shuttle is hit feathers first. Almost at once it turns round, and then flies the rest of the way cork first."
+     },
+     "do": "Press play and watch the start of the flight. Play it again and say 'now' when the shuttle has finished turning.",
+     "see": "The shuttle starts feathers first, swings round near the very beginning, and stays cork first all the way down. The turn uses only a tiny part of the flight.",
+     "wish": "Show the flip in slow motion at the start (a half turn, then two small wobbles that die away), then normal speed for the rest of the flight. A button to start it feathers first, sideways or cork first, to show that every start ends cork first."
+    },
+    {
+     "type": "know",
+     "title": "The heavy end leads, the wide end follows",
+     "text": "The spot where the shuttle balanced on your finger is its balance point. Scientists call it the centre of mass. It sits close to the cork, because the cork holds most of the shuttle's weight.\n\nThe air pushes back on every part of a moving shuttle, but it pushes most on the wide skirt, which catches the most air. So the air's push acts well behind the balance point.\n\nNow picture the shuttle moving feathers first. The air shoves the skirt backwards while the heavy cork keeps going. The shuttle swings round its balance point, like a door swinging on its hinge, until the skirt trails behind. If it swings too far, the air pushes it back again. That is why it settles and stays cork first.\n\nAn arrow with feathers at the back, a dart, a kite with a tail and a weathervane on a roof all work the same way: weight in front, something wide behind.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M67.5 35.4L83.6 52.9L96.3 25.7L72.5 24.6Z"
+       ],
+       [
+        "thin",
+        "M68.7 32.7L86.6 46.5M70 30L89.9 39.3M71.3 27.3L93.3 32M73.4 41.7L81.1 25"
+       ],
+       [
+        "dark",
+        "M67.5 35.4A6 6 0 0 1 72.5 24.6Z"
+       ],
+       [
+        "red",
+        "M65.4 31A1.6 1.6 0 1 0 68.6 31A1.6 1.6 0 1 0 65.4 31Z"
+       ],
+       [
+        "red",
+        "M112 20L94 22M96.8 23.2L94 22L96.4 20.2"
+       ],
+       [
+        "red",
+        "M112 44L96 42M98.4 43.8L96 42L98.8 40.8"
+       ],
+       [
+        "cut",
+        "M20 66L48 66M45.4 64.5L48 66L45.4 67.5"
+       ],
+       [
+        "cut",
+        "M92 52A26 26 0 0 1 70 60M70 60L75 55M70 60L76 63"
+       ]
+      ],
+      "text": [
+       [
+        34,
+        74,
+        "moving this way"
+       ],
+       [
+        90,
+        12,
+        "air pushes the skirt"
+       ],
+       [
+        58,
+        22,
+        "balance point"
+       ],
+       [
+        98,
+        66,
+        "so it swings round"
+       ]
+      ],
+      "caption": "A shuttle moving feathers first. Air pushes on the wide skirt, which is far from the balance point near the cork, so the shuttle swings round."
+     },
+     "unit": "sci.forces.flight"
+    },
+    {
+     "type": "know",
+     "title": "What a shuttle is made of",
+     "text": "The rules of badminton say what a feather shuttle must be: 16 feathers, each the same length (between 62 and 70 millimetres), fixed in a rounded cork base 25 to 28 millimetres across, weighing between 4.74 and 5.50 grams. The cork is usually covered in thin leather. The feathers are tied with thread and glued.\n\nThe feathers come from the wings of geese or ducks. All 16 in one shuttle are taken from the same side wing, left or right, because the two wings curve opposite ways. Feathers that all lean the same way make the shuttle spin as it flies, and the spin keeps its flight steady.\n\nMost shuttles used for practice have a skirt of nylon, a plastic, instead of feathers. A nylon shuttle lasts much longer and no bird is needed. Players find the two fly differently: after a hard hit a feather shuttle slows more sharply and drops more steeply. One reason researchers give is that a plastic skirt squashes inwards a little at high speed, so it catches less air.\n\nWhere do the feathers come from? From birds who are raised on farms, mostly for meat. Some feathers are collected after a bird is killed. Some reports say feathers are also pulled from living birds, which hurts them. How often each happens is hard to find out, and people who care about the birds and people who make shuttles do not tell the same story. You will meet this again in the open question below.",
+     "unit": "sci.materials.using-materials"
+    },
+    {
+     "type": "people",
+     "who": "Caroline Cohen, Baptiste Darbois Texier, David Quéré and Christophe Clanet; Aekaansh Verma, Ajinkya Desai and Sanjay Mittal; the shuttle makers of Uluberia",
+     "when": "2015; 2013; from the 1920s to today",
+     "where": "Near Paris, France; IIT Kanpur, India; Howrah district, West Bengal, India",
+     "text": "In 2015 Caroline Cohen and three colleagues filmed shuttles with very fast cameras and published 'The physics of badminton'. They timed the flip, measured how the shuttle slows, and compared feather and plastic shuttles. Two years earlier, at IIT Kanpur, Aekaansh Verma, Ajinkya Desai and Sanjay Mittal had used computers to work out how air flows through and round a shuttle's skirt. The Kanpur group found that the gaps between the feather stems matter: air passing through them changes the drag.",
+     "credit": "In and around Uluberia in West Bengal, families have made feather shuttles by hand for about a hundred years: sorting, washing, trimming to one length, and fixing 16 feathers into each cork. The craft is traced to the 1920s. Their names almost never appear in print, and their work is shrinking as machine-made shuttles are imported."
+    },
+    {
+     "type": "open",
+     "q": "Should shuttles still be made from birds' feathers?",
+     "views": [
+      {
+       "who": "Many top players and coaches",
+       "view": "A feather shuttle slows and drops in a way plastic has not fully matched, and the top level of the game is built around that flight."
+      },
+      {
+       "who": "Animal welfare groups",
+       "view": "Geese and ducks feel pain. A game does not need their feathers, and taking feathers from living birds should stop."
+      },
+      {
+       "who": "The Badminton World Federation",
+       "view": "It approved shuttles made with synthetic feathers for international tournaments from 2021, saying they last longer and use fewer natural feathers. Feather shuttles are still what most top tournaments use."
+      },
+      {
+       "who": "Shuttle makers, such as the families of Uluberia",
+       "view": "Hand-made feather shuttles are our living. If the game changes, the people who made its shuttles for a century should not be forgotten."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw a shuttle and label the cork, the skirt and the balance point. Mark with an arrow where the air pushes hardest. Then write what you think about feather shuttles, and one thing you would want to find out before deciding.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "path",
+   "n": 3,
+   "title": "The path of a clear and a smash",
+   "question": "Why does a high clear climb, slow down and then fall almost straight down? And what angle sends a shuttle farthest?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Stand to the side while two people play, or watch a match on a screen from a side view. Follow one high clear with your finger in the air. The way up is a long slope. The way down is nearly a straight drop. A ball thrown the same way would make an even arch, the same shape going up and coming down.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M6 70H124"
+       ],
+       [
+        "fold",
+        "M10 70Q65 -30 120 70"
+       ],
+       [
+        "red",
+        "M10 70C40 10 70 8 84 30C88 40 90 56 91 70"
+       ]
+      ],
+      "text": [
+       [
+        104,
+        24,
+        "ball: even arch"
+       ],
+       [
+        58,
+        40,
+        "shuttle: steep drop"
+       ],
+       [
+        65,
+        78,
+        "ground"
+       ]
+      ],
+      "caption": "Two paths from the same throw. The ball makes an even arch. The shuttle rises, slows, and then drops almost straight down."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Three angles, one throw",
+     "need": "A shuttle (or the napkin shuttle from last time), a square of paper, and open space.",
+     "steps": [
+      {
+       "t": "Make an angle card. The corner of a paper square is a right angle: 90 degrees. Fold the square corner to corner and the folded corner is half of that: 45 degrees. Fold once more and you have 22 and a half degrees.",
+       "pic": {
+        "k": "draw",
+        "w": 100,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M20 10H80V70H20Z"
+         ],
+         [
+          "fold",
+          "M20 70L80 10"
+         ],
+         [
+          "fold",
+          "M20 70L80 45.1"
+         ],
+         [
+          "cut",
+          "M20 62H28V70"
+         ]
+        ],
+        "text": [
+         [
+          88,
+          12,
+          "45"
+         ],
+         [
+          62,
+          62,
+          "22 and a half"
+         ],
+         [
+          20,
+          77,
+          "corner: 90"
+         ],
+         [
+          50,
+          6,
+          "a paper square"
+         ]
+        ],
+        "caption": "A paper square. Its corner is a right angle, 90 degrees. A fold from corner to corner gives 45 degrees. Folding again gives 22 and a half."
+       }
+      },
+      {
+       "t": "Ask a helper to hold the card beside your throwing arm so you can see the slope. Throw the shuttle underarm along the low fold, about 22 degrees. Count your steps to where it lands."
+      },
+      {
+       "t": "Throw just as hard along the 45 degree fold. Count the steps."
+      },
+      {
+       "t": "Throw just as hard steeply upwards, about 70 degrees, which is most of the way to straight up. Count the steps."
+      },
+      {
+       "t": "Do each angle three times and keep the middle result of the three, so one odd throw does not fool you."
+      }
+     ],
+     "record": [
+      {
+       "k": "stepsLow",
+       "label": "Low throw (about 22 degrees)",
+       "unit": "steps"
+      },
+      {
+       "k": "stepsMid",
+       "label": "Middle throw (45 degrees)",
+       "unit": "steps"
+      },
+      {
+       "k": "stepsHigh",
+       "label": "High throw (about 70 degrees)",
+       "unit": "steps"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "With no air at all, a throw at 45 degrees goes farthest. For a shuttle in real air, thrown hard, which angle goes farthest?",
+     "options": [
+      "Steeper than 45 degrees",
+      "Exactly 45 degrees still",
+      "Lower than 45 degrees"
+     ],
+     "answer": 2,
+     "why": "Lower than 45 degrees, for a hard throw. The air takes away the shuttle's forward speed so fast that time spent climbing high is mostly wasted. A flatter throw uses the speed while it is still there. Look at your own three numbers: which won? A gentle throw is slow, the air matters less, and the best angle moves back up towards 45."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "throw",
+      "angle": [
+       10,
+       80,
+       45
+      ],
+      "speed": [
+       5,
+       40,
+       30
+      ],
+      "drag": true
+     },
+     "do": "First set drag to nothing. Try 30, 45 and 60 degrees and keep the trails. Then turn the drag up high and try the same three angles again. Last, keep the drag high and hunt for the angle that goes farthest.",
+     "see": "With no drag, 45 wins, and 30 and 60 land in the same place as each other. With high drag every path leans over: a long way up and a steep way down. The best angle is now lower than 45. With high drag and a flat, fast throw you get the path of a smash. With high drag and a steep throw you get a clear."
+    },
+    {
+     "type": "know",
+     "title": "Two pushes in the air, and only two",
+     "text": "Once the shuttle has left the strings, the racket cannot push it any more. Only two things act on it. Earth pulls it down, all the time, equally hard at every moment. The air pushes against its motion, hard when it is fast and gently when it is slow.\n\nAt the start of a clear the shuttle is very fast, so the air brakes it hard. By the top of its path most of its forward speed is gone. What is left is Earth's pull, so it falls.\n\nIt does not keep falling faster and faster. As it speeds up, the drag grows, until the upward push of the air matches Earth's pull. From then on it falls at a steady speed, called its terminal speed. For a feather shuttle that is roughly 6 to 7 metres each second. A cricket ball's terminal speed is many times higher, which is why you never see a ball reach it on a playground.\n\nThis is what makes badminton the game it is. A clear to the back of the court drops nearly straight down, so there is time to get under it. A smash leaves the racket faster than the ball in any other racket sport and still arrives slow enough for a human to return.\n\nOne honest note: science describes very exactly how Earth's pull, gravity, acts. Why masses pull on each other at all is still not fully explained, and physicists have more than one way of picturing it.",
+     "unit": "sci.gravity.falling"
+    },
+    {
+     "type": "math",
+     "title": "Angles and a falling shuttle",
+     "text": "An angle measures how far something has turned. A full turn is 360 degrees, so a quarter turn, the corner of a square, is 90. Each fold of your card halved the angle.",
+     "worked": [
+      {
+       "t": "A square corner.",
+       "eq": "360 ÷ 4 = 90"
+      },
+      {
+       "t": "One fold halves it.",
+       "eq": "90 ÷ 2 = 45"
+      },
+      {
+       "t": "A second fold halves it again.",
+       "eq": "45 ÷ 2 = 22½"
+      },
+      {
+       "t": "A shuttle falling steadily at 6.7 metres each second, for 2 seconds.",
+       "eq": "6.7 × 2 = 13.4 metres"
+      },
+      {
+       "t": "13.4 metres is the length of a badminton court. So a shuttle dropped from very high would take about 2 seconds to fall one court length."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Fold the card a third time. What angle do you get?",
+       "a": "22½ ÷ 2 = 11¼ degrees.",
+       "hint": "Half of 22 is 11, and half of a half is a quarter."
+      },
+      {
+       "q": "Your three throws went {stepsLow}, {stepsMid} and {stepsHigh} steps. Put them in order. Which angle won, and by how many steps?",
+       "a": "Take the smallest from the biggest to find the gap. For most hard throws the low or middle angle wins and the steep one comes last.",
+       "hint": "Biggest − smallest."
+      },
+      {
+       "q": "At 6.7 metres each second, how far does a shuttle fall in half a second?",
+       "a": "About 3.35 metres, a bit more than the height of a room.",
+       "hint": "Half of 6.7."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Tan Pearly; Satwiksairaj Rankireddy; Mads Pieler Kolding",
+     "when": "14 April 2023 (the first two); 2017 (Kolding)",
+     "where": "Soka, Japan, in a test hall; Kolding's was in a league match in India",
+     "text": "How fast can a shuttle leave a racket? In a measured test in Japan, Tan Pearly of Malaysia hit 438 kilometres an hour, the fastest recorded hit by a woman. On the same day Satwiksairaj Rankireddy, a doubles player from Amalapuram in Andhra Pradesh, hit 565 kilometres an hour, the fastest recorded by a man. Guinness World Records confirmed both. The fastest smash measured during a real match is 426 kilometres an hour, by Mads Pieler Kolding of Denmark. All of these are speeds at the racket. Because of drag, the shuttle is far slower by the time it crosses the net.",
+     "credit": "The test records were set with a maker's equipment in a hall with no opponent, so they tell us what is possible, not what happens in a game. The people who built and ran the speed-measuring cameras are not named in the reports."
+    },
+    {
+     "type": "history",
+     "title": "The gunner's drawing that looks like a shuttle",
+     "text": "In 1537 Niccolò Tartaglia, a mathematics teacher in Venice, drew the path of a cannonball in three parts: a straight line going up, a curve, and a straight drop. About a hundred years later Galileo showed that without air the true path is one smooth, even curve called a parabola, and Tartaglia's picture came to be seen as a mistake.\n\nFor a cannonball it mostly was. But look at Tartaglia's drawing beside the path of a clear. For something light with a great deal of drag, a long rise, a short curve and a near-straight drop is close to the truth. An idea that was wrong for one thing can be nearly right for another.",
+     "when": "1537 and 1638"
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw two paths side by side: a clear and a smash. On each, draw an arrow down for Earth's pull and an arrow for the air's push at the start and near the end (make the air arrow long where the shuttle is fast and short where it is slow). Write your three step counts underneath.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "court",
+   "n": 4,
+   "title": "The court is a maths drawing",
+   "question": "How could I mark out a perfect court with only a rope, and how would I check it?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A badminton court is a rectangle 13.40 metres long and 6.10 metres wide. Every corner must be a true right angle, or the court leans like a pushed-over box and some shots that should be in will land out. The inner side lines mark the narrower singles court, 5.18 metres wide. The net crosses the middle, 1.55 metres high at the posts and 1.524 metres at the centre, where it sags a little. Count the rectangles you can find in the picture.",
+     "pic": {
+      "k": "draw",
+      "w": 150,
+      "h": 92,
+      "items": [
+       [
+        "paper",
+        "M8 14H142V75H8Z"
+       ],
+       [
+        "cut",
+        "M8 18.6H142M8 70.4H142"
+       ],
+       [
+        "cut",
+        "M15.6 14V75M134.4 14V75"
+       ],
+       [
+        "cut",
+        "M55.2 14V75M94.8 14V75"
+       ],
+       [
+        "cut",
+        "M8 44.5H55.2M94.8 44.5H142"
+       ],
+       [
+        "red",
+        "M75 11V78"
+       ],
+       [
+        "fold",
+        "M8 75L142 14"
+       ]
+      ],
+      "text": [
+       [
+        75,
+        8,
+        "13.40 m long"
+       ],
+       [
+        75,
+        88,
+        "6.10 m wide (singles 5.18 m)"
+       ],
+       [
+        84,
+        82,
+        "net"
+       ],
+       [
+        85,
+        30,
+        "1.98 m"
+       ],
+       [
+        35,
+        33,
+        "service court"
+       ],
+       [
+        116,
+        62,
+        "diagonal"
+       ],
+       [
+        116,
+        68,
+        "14.723 m"
+       ]
+      ],
+      "caption": "A badminton court seen from above: a rectangle 13.40 metres long and 6.10 metres wide, with the net across the middle, a short service line 1.98 metres from the net on each side, a centre line, inner side lines for singles, and a dashed diagonal from corner to corner."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A right angle from a rope, then a mini court",
+     "need": "A piece of string about 2 metres long, a pen, a ruler or measuring tape, chalk or paper tape, and a clear floor about 1.5 metres long.",
+     "steps": [
+      {
+       "t": "Mark the string with the pen into 12 equal spaces. One hand-width for each space works well. Tie or hold the two ends together to make a loop of exactly 12 spaces."
+      },
+      {
+       "t": "With a helper, pull the loop into a triangle with 3 spaces on one side, 4 on the next and 5 on the last. Pull it tight. Hold a book against the corner between the 3 side and the 4 side. What do you find?",
+       "pic": {
+        "k": "draw",
+        "w": 110,
+        "h": 80,
+        "items": [
+         [
+          "red",
+          "M20 62H84L20 14Z"
+         ],
+         [
+          "dark",
+          "M18.7 62A1.3 1.3 0 1 0 21.3 62A1.3 1.3 0 1 0 18.7 62ZM34.7 62A1.3 1.3 0 1 0 37.3 62A1.3 1.3 0 1 0 34.7 62ZM50.7 62A1.3 1.3 0 1 0 53.3 62A1.3 1.3 0 1 0 50.7 62ZM66.7 62A1.3 1.3 0 1 0 69.3 62A1.3 1.3 0 1 0 66.7 62ZM82.7 62A1.3 1.3 0 1 0 85.3 62A1.3 1.3 0 1 0 82.7 62ZM18.7 46A1.3 1.3 0 1 0 21.3 46A1.3 1.3 0 1 0 18.7 46ZM18.7 30A1.3 1.3 0 1 0 21.3 30A1.3 1.3 0 1 0 18.7 30ZM18.7 14A1.3 1.3 0 1 0 21.3 14A1.3 1.3 0 1 0 18.7 14ZM31.5 23.6A1.3 1.3 0 1 0 34.1 23.6A1.3 1.3 0 1 0 31.5 23.6ZM44.3 33.2A1.3 1.3 0 1 0 46.9 33.2A1.3 1.3 0 1 0 44.3 33.2ZM57.1 42.8A1.3 1.3 0 1 0 59.7 42.8A1.3 1.3 0 1 0 57.1 42.8ZM69.9 52.4A1.3 1.3 0 1 0 72.5 52.4A1.3 1.3 0 1 0 69.9 52.4Z"
+         ],
+         [
+          "cut",
+          "M20 55H27V62"
+         ]
+        ],
+        "text": [
+         [
+          52,
+          72,
+          "4 spaces"
+         ],
+         [
+          10,
+          40,
+          "3"
+         ],
+         [
+          62,
+          30,
+          "5 spaces"
+         ],
+         [
+          36,
+          52,
+          "square corner"
+         ]
+        ],
+        "caption": "A loop of rope with 12 equal spaces pulled into a triangle with sides of 3, 4 and 5 spaces. The corner between the 3 side and the 4 side is a right angle."
+       }
+      },
+      {
+       "t": "Now mark a mini court on the floor, ten times smaller than a real one: 134 centimetres long and 61 centimetres wide. Use your rope triangle or the book to make each corner square."
+      },
+      {
+       "t": "Before you measure: guess how long the line from one corner to the opposite corner will be. Then measure both diagonals with the tape or with string and a ruler."
+      }
+     ],
+     "record": [
+      {
+       "k": "diag1",
+       "label": "First diagonal of your mini court",
+       "unit": "cm"
+      },
+      {
+       "k": "diag2",
+       "label": "Second diagonal of your mini court",
+       "unit": "cm"
+      }
+     ],
+     "safety": "Use chalk or paper tape that comes off the floor cleanly, and ask before marking."
+    },
+    {
+     "type": "predict",
+     "q": "If all four corners of your mini court are true right angles, the two diagonals will be…",
+     "options": [
+      "Exactly the same length",
+      "Different, because the court is longer than it is wide",
+      "It depends where the net is"
+     ],
+     "answer": 0,
+     "why": "The same. A rectangle has two equal diagonals. If yours came out different, the shape is leaning, and you can nudge a corner until they match. This is exactly how people who mark real courts check their work: the rules give the diagonal of a full court so that it can be measured."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "1 centimetre in your drawing stands for this many centimetres of real court",
+      "min": 10,
+      "max": 200,
+      "start": 100,
+      "unit": "cm",
+      "show": [
+       {
+        "at": [
+         10,
+         39
+        ],
+        "say": "A big floor drawing. At 10, the court is 134 cm by 61 cm: your mini court."
+       },
+       {
+        "at": [
+         40,
+         69
+        ],
+        "say": "A poster. At 50, the court is 26.8 cm by 12.2 cm, which just fits on a sheet of printer paper."
+       },
+       {
+        "at": [
+         70,
+         129
+        ],
+        "say": "A notebook drawing. At 100, the court is 13.4 cm by 6.1 cm: one centimetre for every metre."
+       },
+       {
+        "at": [
+         130,
+         200
+        ],
+        "say": "A small card. At 200, the court is 6.7 cm by 3.05 cm, and the lines are getting hard to draw."
+       }
+      ]
+     },
+     "do": "Slide to choose a scale. Work out the length and width of the drawing before you read the words.",
+     "see": "The shape never changes, only its size. A scale drawing keeps every angle and keeps the long side the same number of times the short side.",
+     "wish": "A rope triangle the child can drag: three sides whose lengths change in whole spaces, with the angle at one corner shown in degrees. The corner mark turns into a square when the sides reach 3, 4, 5 (or 6, 8, 10; or 5, 12, 13)."
+    },
+    {
+     "type": "know",
+     "title": "The rule of the diagonal",
+     "text": "Your rope made a square corner because 3, 4 and 5 are special. Build a square on each side of that triangle and count the small squares inside: 9, 16 and 25. The two smaller ones add up to the biggest: 9 + 16 = 25.\n\nThis is true for every triangle with a right angle, whatever its size. The square on the long slanting side is equal to the squares on the other two sides added together. It also works backwards: if the three squares add up like this, the corner must be a right angle. That is why the rope trick works.\n\nA badminton court cut along its diagonal is two right-angled triangles. So if you know the length and the width, the rule tells you the diagonal without measuring it.\n\nMost books call this the Pythagoras theorem. As you will see below, people in several lands knew it, and it is not certain who found it first.",
+     "pic": {
+      "k": "draw",
+      "w": 112,
+      "h": 98,
+      "items": [
+       [
+        "soft",
+        "M40 60H72V92H40Z"
+       ],
+       [
+        "soft",
+        "M40 36H16V60H40Z"
+       ],
+       [
+        "fill",
+        "M40 36L64 4L96 28L72 60Z"
+       ],
+       [
+        "paper",
+        "M40 60H72L40 36Z"
+       ]
+      ],
+      "text": [
+       [
+        56,
+        79,
+        "16"
+       ],
+       [
+        28,
+        51,
+        "9"
+       ],
+       [
+        68,
+        35,
+        "25"
+       ],
+       [
+        90,
+        84,
+        "9 + 16 = 25"
+       ]
+      ],
+      "caption": "A right-angled triangle with sides 3, 4 and 5. A square is drawn on each side. The squares hold 9, 16 and 25 small squares, and 9 plus 16 makes 25."
+     },
+     "unit": "math.shapes-2d.recognising-shapes"
+    },
+    {
+     "type": "math",
+     "title": "The court's diagonal and its area",
+     "text": "Multiply a number by itself to 'square' it. To go backwards, find the number that multiplied by itself gives your total. That is the square root, and a calculator has a √ key for it.",
+     "worked": [
+      {
+       "t": "Square the length of the court.",
+       "eq": "13.4 × 13.4 = 179.56"
+      },
+      {
+       "t": "Square the width.",
+       "eq": "6.1 × 6.1 = 37.21"
+      },
+      {
+       "t": "Add them.",
+       "eq": "179.56 + 37.21 = 216.77"
+      },
+      {
+       "t": "Find the square root.",
+       "eq": "√216.77 ≈ 14.723"
+      },
+      {
+       "t": "The diagonal is 14.723 metres. That is the very number printed in the Laws of Badminton for checking a court."
+      },
+      {
+       "t": "Area of the doubles court: length × width.",
+       "eq": "13.4 × 6.1 = 81.74 square metres"
+      },
+      {
+       "t": "Area of the singles court.",
+       "eq": "13.4 × 5.18 = 69.412 square metres"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your mini court is 134 cm by 61 cm. What should its diagonal be? You measured {diag1} and {diag2}. How close were you?",
+       "a": "About 147.2 cm, ten times smaller than the real 14.723 m. A centimetre or two away is good marking.",
+       "hint": "Everything in the mini court is the real court divided by 10."
+      },
+      {
+       "q": "The doubles court is 6.10 m wide and the singles court 5.18 m. How wide is each strip between the two side lines?",
+       "a": "6.10 − 5.18 = 0.92 m for both strips together, so 0.46 m each: 46 centimetres.",
+       "hint": "There is one strip on each side."
+      },
+      {
+       "q": "One half of the court, from the net to the back line, is 6.7 m by 6.1 m. Is it a square? What is its diagonal?",
+       "a": "Not quite a square: it is 60 cm longer than it is wide. 6.7 × 6.7 = 44.89, 6.1 × 6.1 = 37.21, together 82.10, and √82.10 ≈ 9.06 m.",
+       "hint": "Use the rule of the diagonal again."
+      },
+      {
+       "q": "How much more floor does a doubles pair have to cover than a singles player?",
+       "a": "81.74 − 69.412 = 12.328 square metres more, shared between two people.",
+       "hint": "Subtract the two areas."
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "title": "Rope-stretchers, altars and a famous name",
+     "text": "A clay tablet from Mesopotamia (today's Iraq), written about 3,800 years ago and now called Plimpton 322, lists sets of whole numbers that fit the rule of the diagonal. Its scribes knew far more such sets than 3, 4, 5.\n\nIn India, the Sulbasutras are texts of rules for building brick fire altars with stretched cords. 'Sulba' means cord. The oldest, linked with the name Baudhayana, says that the cord stretched across the diagonal of a rectangle makes an area equal to the areas made by its length and its width together. That is the rule, stated in full. Scholars date it to roughly 800 to 500 BCE, and the dating is not exact.\n\nPythagoras lived in Greece and southern Italy about 570 to 495 BCE. None of his own writing survives. Chinese mathematicians knew the rule too, as the 'gougu' rule, in the old text Zhoubi Suanjing.\n\nNotice who is missing from all these accounts: the builders and rope-stretchers who used the rule with their hands every working day.",
+     "when": "About 1800 BCE to 300 BCE"
+    },
+    {
+     "type": "open",
+     "q": "Was the rule of the diagonal found once and passed along, or found separately in many places? And who first proved it?",
+     "views": [
+      {
+       "who": "Kim Plofker, historian of Indian mathematics ('Mathematics in India', 2009)",
+       "view": "The Sulbasutras state the rule clearly and use it, but they give no proof that has survived, and their dates are uncertain. We should be careful about claiming who was first."
+      },
+      {
+       "who": "Abraham Seidenberg, mathematician and historian (writing in the 1960s and 1970s)",
+       "view": "The geometry of India, Greece and Mesopotamia may all go back to one older source, perhaps connected with building altars. Many historians do not accept this."
+      },
+      {
+       "who": "Many historians of mathematics today",
+       "view": "The rule is so useful to anyone laying out fields and buildings that several peoples very likely found it for themselves. The earliest full proofs we still have are Greek and Chinese."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw the court to scale in your book: 1 centimetre for each metre, so 13.4 cm by 6.1 cm. Add the net, the short service lines (1.98 cm from the net), the singles side lines (0.46 cm in from each side) and the centre line. Draw one diagonal and write its length. Underneath, write the two areas.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "racket",
+   "n": 5,
+   "title": "Strings that give and a very long arm",
+   "question": "Where does the shuttle's speed come from, when my arm does not move nearly that fast?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Your hand cannot move at hundreds of kilometres an hour. Nobody's can. Yet the shuttle leaves the racket that fast. Two things help: the racket makes your arm longer, and the strings act like a tiny trampoline. Press your thumb into the strings and feel them give and push back. Then pluck one string and listen.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 60,
+      "items": [
+       [
+        "paper",
+        "M90 30A19 14 0 1 0 128 30A19 14 0 1 0 90 30Z"
+       ],
+       [
+        "thin",
+        "M97 20V40M104 17V43M111 16V44M118 18V42M92 25H126M90 30H128M92 35H126"
+       ],
+       [
+        "cut",
+        "M90 30H40"
+       ],
+       [
+        "dark",
+        "M8 27.5H40V32.5H8Z"
+       ]
+      ],
+      "text": [
+       [
+        104,
+        10,
+        "head and strings"
+       ],
+       [
+        64,
+        24,
+        "shaft"
+       ],
+       [
+        24,
+        42,
+        "handle"
+       ],
+       [
+        52,
+        55,
+        "no longer than 68 cm"
+       ]
+      ],
+      "caption": "A badminton racket lying on its side: the handle, a thin shaft, and an oval head crossed with strings."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Short arm, long arm",
+     "need": "A racket, a shuttle, open space, and a ruler or measuring tape. No racket? Use a rolled newspaper taped tight, and a scrunched paper ball.",
+     "steps": [
+      {
+       "t": "Hold the racket high up the shaft, with your hand almost touching the head. Drop the shuttle and hit it underarm with a medium swing. Count the steps to where it lands. Do it three times and keep the middle result."
+      },
+      {
+       "t": "Now hold the very end of the handle. Swing your arm at the same speed as before. Count the steps. Again, three goes and keep the middle one."
+      },
+      {
+       "t": "Measure your arm from the bony point of your shoulder to the middle of your closed fist."
+      },
+      {
+       "t": "Measure the racket from the end of the handle to the top of the head."
+      }
+     ],
+     "record": [
+      {
+       "k": "hitShort",
+       "label": "Hit while holding near the head",
+       "unit": "steps"
+      },
+      {
+       "k": "hitLong",
+       "label": "Hit while holding the end of the handle",
+       "unit": "steps"
+      },
+      {
+       "k": "armLen",
+       "label": "Shoulder to fist",
+       "unit": "cm"
+      },
+      {
+       "k": "racketLen",
+       "label": "Length of the racket",
+       "unit": "cm"
+      }
+     ],
+     "safety": "Check behind and beside you before each swing. A racket head moves much faster than it looks."
+    },
+    {
+     "type": "predict",
+     "q": "Same arm, same swing. Which grip sends the shuttle farther?",
+     "options": [
+      "Holding near the head: the hand is closer, so the hit is stronger",
+      "Holding the end of the handle",
+      "No difference: it is the same racket"
+     ],
+     "answer": 1,
+     "why": "Holding the end of the handle. The head is then much farther from your shoulder, so in one swing it sweeps along a much longer curve in the same time. Longer path in the same time means faster. The first answer is not silly, though: holding short does give more control and an easier, firmer push, which is why players slide their hand up for quick shots at the net."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "lever",
+      "load": [
+       1,
+       10,
+       2
+      ],
+      "pivot": [
+       0.1,
+       0.9,
+       0.2
+      ]
+     },
+     "do": "Move the pivot close to the end where you push, so the other arm of the lever is long. Push. Then move the pivot to the middle, and then close to the load.",
+     "see": "When your side is short and the far side is long, you must push hard, but the far end moves a long way, fast. When your side is long, a small push lifts a big load slowly. A lever never gives something for nothing: it trades force for distance. Your arm and racket are set up to give away force and win speed."
+    },
+    {
+     "type": "know",
+     "title": "A lever built for speed",
+     "text": "A lever is anything stiff that turns about a point. In a swing your shoulder is the turning point, your muscles pull close to it, and the racket head is far away at the other end. Every part of the lever turns through the same angle in the same time, so the far end has the longest way to go and moves fastest.\n\nYour body is really several levers joined end to end: upper arm, forearm, hand, racket. Good players start the swing from the ground. The legs push, the hips and trunk turn, then the shoulder, the elbow, the forearm and last the racket. Each part adds its speed to the part before, like a whip.\n\nA lighter thing is easier to speed up, which is why racket makers took weight out. The first rackets were wood, with strings made of gut, which is the dried and twisted lining of sheep's or cattle's intestines. Then came steel and aluminium frames. Today's frames are carbon fibre: thousands of thin black threads of carbon set in hard glue. They are very strong along the thread, so the frame can be thin, stiff and light. Most adult rackets weigh less than 100 grams. Strings today are nearly always nylon or a similar plastic.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 90,
+      "items": [
+       [
+        "dark",
+        "M21.8 80A2.2 2.2 0 1 0 26.2 80A2.2 2.2 0 1 0 21.8 80Z"
+       ],
+       [
+        "cut",
+        "M24 80L48 56"
+       ],
+       [
+        "red",
+        "M48 56L80 24"
+       ],
+       [
+        "fold",
+        "M58 80A34 34 0 0 0 24 46"
+       ],
+       [
+        "fold",
+        "M103 80A79 79 0 0 0 24 1"
+       ]
+      ],
+      "text": [
+       [
+        24,
+        88,
+        "shoulder"
+       ],
+       [
+        30,
+        64,
+        "arm"
+       ],
+       [
+        58,
+        36,
+        "racket"
+       ],
+       [
+        62,
+        88,
+        "hand's path"
+       ],
+       [
+        100,
+        40,
+        "head's path"
+       ]
+      ],
+      "caption": "An arm and a racket swinging about the shoulder. In the same time the hand moves along a small curve and the racket head along a much longer curve."
+     },
+     "unit": "sci.forces.simple-machines"
+    },
+    {
+     "type": "math",
+     "title": "How much faster is the racket head than your hand?",
+     "text": "If two points turn about the same centre, the one twice as far out travels twice as far in the same time. So divide the two distances from the shoulder.",
+     "worked": [
+      {
+       "t": "Kavya's arm is 50 cm from shoulder to fist. Her racket is 65 cm long. The head is this far from her shoulder:",
+       "eq": "50 + 65 = 115 cm"
+      },
+      {
+       "t": "Compare with her hand.",
+       "eq": "115 ÷ 50 = 2.3"
+      },
+      {
+       "t": "With a straight arm, the top of the racket moves 2.3 times as fast as her hand."
+      },
+      {
+       "t": "Holding the racket near the head instead, the middle of the strings is only about 15 cm past her fist.",
+       "eq": "65 ÷ 50 = 1.3"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your arm is {armLen} cm and your racket {racketLen} cm. How many times as fast as your hand does the top of your racket move?",
+       "a": "Add the two lengths, then divide by your arm length. Most children get an answer between 2 and 2.5.",
+       "hint": "(arm + racket) ÷ arm."
+      },
+      {
+       "q": "The rules say a racket may be no longer than 68 cm. Why might the rule-makers have set a limit?",
+       "a": "A longer racket gives a faster head and a longer reach. Without a limit the game would favour whoever could swing the longest racket. This is a question of fairness, so there is no single right answer.",
+       "hint": "Think about what a 2 metre racket would do."
+      },
+      {
+       "q": "Your long-grip hit went {hitLong} steps and your short-grip hit {hitShort} steps. How many times as far?",
+       "a": "Divide the bigger by the smaller. It will not match your speed answer exactly, because drag takes more from the faster shuttle (session 1).",
+       "hint": "Bigger ÷ smaller."
+      }
+     ]
+    },
+    {
+     "type": "know",
+     "title": "What the strings do",
+     "text": "When the shuttle meets the strings, the strings stretch and the cork squashes. For a few thousandths of a second the energy of the moving racket is stored in that stretch and squash, the way it is in a pulled rubber band. Then the strings spring back and the cork springs back, and the stored energy becomes the speed of the shuttle.\n\nNot all of it comes back. Some turns into sound, which is the 'pock' of a clean hit, and some into a little warmth in the strings and cork. A hit off the frame gives a dull clack because the frame hardly stretches at all.\n\nThe pitch you heard when you plucked a string tells you how tight it is: tighter strings give a higher note. Players really do check their strings by ear. Many players feel that slightly looser strings fling the shuttle more, and tighter strings give more control. Measurements agree in part, but the size of the effect is small and people still argue about it.\n\nAnd one word here needs care. We said energy is 'stored' and 'becomes' speed. Scientists can measure energy and track it exactly, and it is never lost, only passed on. What energy actually is, nobody can say in a simple sentence. It is a number that stays the same while everything else changes.",
+     "unit": "sci.energy.stored-energy"
+    },
+    {
+     "type": "people",
+     "who": "Barbara Gowitzke and David Waddell",
+     "when": "1970s and 1980s",
+     "where": "Canada",
+     "text": "For decades coaches told players that the power of a smash comes from a 'snap of the wrist'. Barbara Gowitzke, a scientist of body movement, and David Waddell, a badminton coach, filmed some of Canada's top players with high-speed cameras and looked at the pictures frame by frame. The wrist added only a small part. The speed came mostly from the upper arm and forearm twisting, the way you turn a door handle or a screwdriver, at the end of the whip of the whole body.",
+     "credit": "'Snap your wrist' is still heard on courts today, long after the films showed otherwise. A coach named James Poole had argued the same in 1969. Careful looking by a few people overturned what almost everyone believed, and most players have never heard their names. Other researchers at the time disagreed, and later measurements with motion sensors support the twisting arm, with the wrist adding a little."
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw yourself swinging, as a stick figure with a racket. Mark the turning point at the shoulder. Draw the curve your hand follows and the curve the racket head follows. Write your own number: 'The top of my racket moves about … times as fast as my hand.'",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "grip",
+   "n": 6,
+   "title": "Feet that grip",
+   "question": "Why can I stop and turn in one step on a clean court, but slide on a dusty or wet one?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Watch a player's feet, not the shuttle. Lunge, stop, push back, all in under a second. To move forwards you push the floor backwards with your foot, and the floor pushes you forwards. That only works if the shoe does not slip. Turn a badminton shoe over. The sole is soft rubber with a pattern, nothing like the hard smooth sole of a formal shoe.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 70,
+      "items": [
+       [
+        "thin",
+        "M6 50H114"
+       ],
+       [
+        "paper",
+        "M38 49V34C38 28 50 28 52 34L56 40L78 43C84 44 86 49 84 49Z"
+       ],
+       [
+        "red",
+        "M60 58L34 58M36.6 59.5L34 58L36.6 56.5"
+       ],
+       [
+        "cut",
+        "M60 22L88 22M85.4 20.5L88 22L85.4 23.5"
+       ]
+      ],
+      "text": [
+       [
+        36,
+        66,
+        "shoe pushes the floor back"
+       ],
+       [
+        78,
+        14,
+        "floor pushes you forward"
+       ]
+      ],
+      "caption": "A shoe on the floor. The shoe pushes backwards on the floor, and the floor pushes the player forwards."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The shoe pull",
+     "need": "A sports shoe, a rubber band (a thin one stretches more and is easier to read), a ruler, a 1 kilogram packet of rice or dal, a spoon of rice flour or talcum powder, a smooth floor and a mat or rug.",
+     "steps": [
+      {
+       "t": "Loop the rubber band through the front of the shoe. Lay the shoe on a clean, dry tiled floor. Pull the band slowly and steadily along the floor. Watch the band, and measure how long it is at the moment the shoe starts to slide.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 60,
+        "items": [
+         [
+          "thin",
+          "M6 44H114"
+         ],
+         [
+          "paper",
+          "M18 43V28C18 22 30 22 32 28L36 34L58 37C64 38 66 43 64 43Z"
+         ],
+         [
+          "red",
+          "M64 40C72 36 80 44 90 40"
+         ],
+         [
+          "cut",
+          "M90 40L108 40M105.4 38.5L108 40L105.4 41.5"
+         ],
+         [
+          "thin",
+          "M64 50V56M90 50V56M64 53H90"
+         ]
+        ],
+        "text": [
+         [
+          77,
+          30,
+          "rubber band"
+         ],
+         [
+          77,
+          59,
+          "measure this stretch"
+         ],
+         [
+          104,
+          32,
+          "pull slowly"
+         ]
+        ],
+        "caption": "A shoe on the floor with a rubber band tied to the front. A hand pulls the band slowly, and a ruler measures how far the band stretches before the shoe slides."
+       }
+      },
+      {
+       "t": "Do the same on a mat or rug."
+      },
+      {
+       "t": "Go back to the tiles. Sprinkle a little rice flour or powder on the floor and under the sole. Pull again."
+      },
+      {
+       "t": "Wipe the floor and the sole clean. Put the 1 kilogram packet inside the shoe. Pull again on the clean tiles."
+      },
+      {
+       "t": "One more thing to feel, with no measuring: keep pulling after the shoe has started to move. Does the band stay as long as it was at the start, or get shorter?"
+      }
+     ],
+     "record": [
+      {
+       "k": "stretchTile",
+       "label": "Band length, clean tiles",
+       "unit": "cm"
+      },
+      {
+       "k": "stretchMat",
+       "label": "Band length, mat or rug",
+       "unit": "cm"
+      },
+      {
+       "k": "stretchDust",
+       "label": "Band length, dusty tiles",
+       "unit": "cm"
+      },
+      {
+       "k": "stretchHeavy",
+       "label": "Band length, clean tiles with 1 kg inside",
+       "unit": "cm"
+      }
+     ],
+     "safety": "Powder on tiles is very slippery. Wipe it up with a damp cloth before anyone walks there."
+    },
+    {
+     "type": "predict",
+     "q": "With the 1 kilogram packet inside the shoe, the band will stretch…",
+     "options": [
+      "Less, because a heavy shoe sits more firmly",
+      "The same, because the sole and floor have not changed",
+      "More, because the sole is pressed harder onto the floor"
+     ],
+     "answer": 2,
+     "why": "More. The grip between two surfaces grows when they are pressed together harder. The sole and the floor are the same as before, but the packet presses them together with more force, so it takes a bigger pull to start the slide. This is why a player bends low and plants the foot hard just before pushing off."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Grip between shoe and floor",
+      "min": 0,
+      "max": 100,
+      "start": 60,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         0,
+         15
+        ],
+        "say": "Like wet ice. Your foot pushes back and simply slides. You cannot start, stop or turn."
+       },
+       {
+        "at": [
+         16,
+         40
+        ],
+        "say": "A dusty or damp court. You can move, but a hard lunge skids. This is when players wipe their soles with a hand or a damp cloth."
+       },
+       {
+        "at": [
+         41,
+         80
+        ],
+        "say": "A clean wooden or mat court with rubber soles. You can push off hard and stop in one step, and the foot can still turn a little on the floor."
+       },
+       {
+        "at": [
+         81,
+         100
+        ],
+        "say": "Very sticky. The foot stops dead, but the body above it keeps moving, so the ankle and knee have to take the twist."
+       }
+      ]
+     },
+     "do": "Slide from no grip to the most grip. At each stop, act it out: could you lunge and get back?",
+     "see": "Too little grip and you cannot push. More is better up to a point. At the very top, the shoe holds so hard that your joints take the strain instead. The best floor is not the stickiest one."
+    },
+    {
+     "type": "know",
+     "title": "What grip is",
+     "text": "The push between two surfaces that stops them sliding is called friction. It always acts along the surface, against the slide.\n\nEven a floor that looks smooth is bumpy when seen under a strong microscope, and so is a sole. The two touch only at the tips of their bumps. At those tiny spots the materials press into each other and cling. Soft rubber is good at this because it squashes into the floor's bumps and touches in many more places.\n\nDust spoils the grip because the sole now rests on loose grains that roll and slide. Water can do the same by getting between the two surfaces.\n\nYou felt one more thing: the band was longest just before the shoe moved, and went a little slack once it was sliding. It takes more force to start a slide than to keep one going. So a foot that has not slipped grips better than one that has begun to. Once you skid, you keep skidding.\n\nHere is what we know so far. The rules of friction you just found (more press gives more grip, and starting is harder than sliding) come from measuring, and they work well. But nobody can yet take two materials and calculate their friction from their atoms alone. What happens at those tiny touching spots is still being worked out.",
+     "unit": "sci.forces.friction"
+    },
+    {
+     "type": "math",
+     "title": "A fair comparison",
+     "text": "A rubber band is longer when it is pulled harder, so the length is your measure of pull. To see what the pull did, take away the band's resting length first. And change only one thing between two tests, or you cannot tell what caused the difference.",
+     "worked": [
+      {
+       "t": "Fathima's band is 6 cm long when nothing pulls it."
+      },
+      {
+       "t": "On clean tiles it reached 9 cm before the shoe slid. The stretch is:",
+       "eq": "9 − 6 = 3 cm"
+      },
+      {
+       "t": "With 1 kg in the shoe it reached 13 cm. The stretch is:",
+       "eq": "13 − 6 = 7 cm"
+      },
+      {
+       "t": "The loaded shoe needed a bit more than twice the stretch.",
+       "eq": "7 ÷ 3 ≈ 2.3"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Put your four results in order from least grip to most: {stretchDust}, {stretchTile}, {stretchMat}, {stretchHeavy}. Which change made the biggest difference?",
+       "a": "For most homes the dusty floor is lowest and the loaded shoe highest. Your order is the right answer for your floor and your shoe.",
+       "hint": "Smallest number first."
+      },
+      {
+       "q": "Fathima tested the mat with the packet still in the shoe, and the tiles without it. Why can she not say which floor grips better?",
+       "a": "She changed two things at once, the floor and the weight. A fair test changes one thing only.",
+       "hint": "Count the things that were different."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Leonardo da Vinci, then Guillaume Amontons and Charles-Augustin de Coulomb",
+     "when": "About 1493; 1699; 1785",
+     "where": "Italy; France",
+     "text": "Leonardo da Vinci, the painter, also filled notebooks with experiments. Around 1493 he dragged blocks across tables with weights on strings and wrote down the two rules you found today: friction grows in step with how hard the surfaces are pressed together, and it does not depend on how big the touching area looks. He never published them. Two hundred years later Guillaume Amontons found the same rules again, and Coulomb later added that starting a slide takes more force than keeping it going.",
+     "credit": "The rules are named after Amontons and Coulomb. Leonardo's pages lay unread for centuries, so his work changed nothing at the time. A discovery that is not shared has to be made again."
+    },
+    {
+     "type": "open",
+     "q": "Should a badminton shoe grip as hard as it possibly can?",
+     "views": [
+      {
+       "who": "Many coaches and players",
+       "view": "Grip is speed. The harder the shoe holds, the faster you can push off and change direction."
+      },
+      {
+       "who": "Researchers who study knee and ankle injuries in indoor court sports",
+       "view": "Several studies of floors and shoes, mostly in handball and similar sports, have linked very high grip with more serious knee injuries, because the foot stays stuck while the body twists. There is much less research on badminton itself."
+      },
+      {
+       "who": "Shoe designers",
+       "view": "The aim is grip for pushing straight and a little give for turning, and no one has a perfect sole for both."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make a table of your four pulls with the stretch for each. Draw the pattern on the sole of your shoe. Then write one rule for yourself before a game, starting: 'Before I play I will check…'",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "body",
+   "n": 7,
+   "title": "Your body in a long rally",
+   "question": "Why do I breathe hard, feel my heart thump and get hot after a long rally?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Sit quietly for a minute. Put two fingers on the inside of your wrist, below the thumb, or gently on the side of your neck beside the windpipe. That small steady tap is your pulse: each tap is one beat of your heart, pushing blood out to your whole body. Notice your breathing too. You have not been telling either of them what to do.",
+     "pic": {
+      "k": "draw",
+      "w": 110,
+      "h": 100,
+      "items": [
+       [
+        "paper",
+        "M38 20C38 8 72 8 72 20C72 28 64 30 64 34L90 40V94H20V40L46 34C46 30 38 28 38 20Z"
+       ],
+       [
+        "soft",
+        "M48 44C36 46 30 60 30 80C40 84 48 80 50 72Z"
+       ],
+       [
+        "soft",
+        "M62 44C74 46 80 60 80 80C70 84 62 80 60 72Z"
+       ],
+       [
+        "fill",
+        "M52 56C52 50 62 50 62 58C62 66 56 70 54 72C50 68 50 62 52 56Z"
+       ],
+       [
+        "cut",
+        "M55 34V46M55 46L50 50M55 46L60 50"
+       ]
+      ],
+      "text": [
+       [
+        14,
+        62,
+        "lung"
+       ],
+       [
+        96,
+        62,
+        "lung"
+       ],
+       [
+        56,
+        90,
+        "heart"
+       ],
+       [
+        86,
+        30,
+        "air in and out"
+       ]
+      ],
+      "caption": "The chest from the front. Two lungs fill most of it, with the heart between them, a little to the left side of the body. The windpipe brings air down from the nose and mouth."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Before, after, and coming back",
+     "need": "A clock or phone that shows seconds, and a helper to time you. Room to move.",
+     "steps": [
+      {
+       "t": "Sit still for two minutes. Then count your pulse for 15 seconds while your helper watches the clock. Multiply by 4 to get beats in a minute."
+      },
+      {
+       "t": "Still sitting, count your breaths for one full minute. One breath is in and out together."
+      },
+      {
+       "t": "Now play one minute of 'shadow badminton': no shuttle, just move as if in a fast rally. Lunge to the front, skip back, jump and swing, again and again."
+      },
+      {
+       "t": "Stop, and at once count your pulse for 15 seconds. Multiply by 4. Then count breaths for a minute."
+      },
+      {
+       "t": "Sit down. Two minutes after you stopped, count your pulse for 15 seconds once more and multiply by 4."
+      }
+     ],
+     "record": [
+      {
+       "k": "pulseRest",
+       "label": "Pulse at rest",
+       "unit": "beats a minute"
+      },
+      {
+       "k": "breathRest",
+       "label": "Breaths at rest",
+       "unit": "a minute"
+      },
+      {
+       "k": "pulseAfter",
+       "label": "Pulse straight after",
+       "unit": "beats a minute"
+      },
+      {
+       "k": "breathAfter",
+       "label": "Breaths straight after",
+       "unit": "a minute"
+      },
+      {
+       "k": "pulse2min",
+       "label": "Pulse two minutes later",
+       "unit": "beats a minute"
+      }
+     ],
+     "safety": "Stop if you feel dizzy, sick or have pain in your chest. A child with a heart or breathing condition should follow their own doctor's advice about hard exercise."
+    },
+    {
+     "type": "predict",
+     "q": "To bend your elbow, a muscle on the front of your upper arm pulls. To straighten it again, what happens?",
+     "options": [
+      "The same muscle pushes the arm straight",
+      "A different muscle, on the back of the arm, pulls it straight",
+      "The arm falls straight by itself"
+     ],
+     "answer": 1,
+     "why": "A different muscle pulls. A muscle can only pull, by getting shorter. It can never push. So muscles work in pairs on opposite sides of a joint: the biceps bends your elbow and the triceps on the back straightens it. Feel each one go hard in turn as you bend and straighten against your other hand. Your arm can fall straight when it hangs down, but in an overhead smash the triceps has to do the work.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M20 60H70M70 60L104 22"
+       ],
+       [
+        "fill",
+        "M26 54C40 44 56 44 68 56Z"
+       ],
+       [
+        "soft",
+        "M26 64C40 72 56 72 68 64Z"
+       ],
+       [
+        "dark",
+        "M67.8 60A2.2 2.2 0 1 0 72.2 60A2.2 2.2 0 1 0 67.8 60Z"
+       ],
+       [
+        "cut",
+        "M96 50L104 34M101.5 35.7L104 34L104.2 37"
+       ]
+      ],
+      "text": [
+       [
+        46,
+        40,
+        "biceps pulls: arm bends"
+       ],
+       [
+        46,
+        78,
+        "triceps pulls: arm straightens"
+       ],
+       [
+        82,
+        66,
+        "elbow"
+       ]
+      ],
+      "caption": "An arm bent at the elbow. The biceps on top pulls to bend the arm. The triceps underneath pulls to straighten it. Each muscle can only pull."
+     }
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How hard you are playing",
+      "min": 0,
+      "max": 100,
+      "start": 10,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         0,
+         20
+        ],
+        "say": "Resting. Slow pulse, quiet breathing through the nose. You could sing a whole song."
+       },
+       {
+        "at": [
+         21,
+         50
+        ],
+        "say": "An easy knock-about. Pulse and breathing are up a little. You can talk in full sentences but singing is hard."
+       },
+       {
+        "at": [
+         51,
+         80
+        ],
+        "say": "A real rally. Fast pulse, breathing through the mouth, skin warm and starting to sweat. You can say a few words at a time."
+       },
+       {
+        "at": [
+         81,
+         100
+        ],
+        "say": "Flat out. Pulse near its fastest, gasping, hot. You cannot talk. Nobody can keep this up for long, and that is normal."
+       }
+      ]
+     },
+     "do": "Slide up slowly. At each level, try to remember a time you felt like that. Next time you play, use the talk test: can you sing, talk, or only gasp?",
+     "see": "Your body does not have an on and off switch. Heart, lungs and skin turn up smoothly to match what your muscles are asking for. How easily you can talk is a real measure that coaches and doctors use."
+    },
+    {
+     "type": "know",
+     "title": "What a rally asks of your body",
+     "text": "Your muscles are made of millions of muscle cells. To pull, they need energy, and they get it by breaking down fuel from your food, mostly sugars and fats. For a short burst they can do this without oxygen. To keep going, they need oxygen, and a lot of it.\n\nSo the message goes out. You breathe faster and deeper, and in your lungs oxygen passes from the air into your blood. Red blood cells carry the oxygen. Your heart beats faster and harder to send that blood to the working muscles. On the way back the blood carries away carbon dioxide, which the cells give off as they use the fuel, and you breathe it out. Your own numbers show this: {pulseRest} beats a minute resting, {pulseAfter} after one minute of hard movement.\n\nOnly part of the fuel's energy becomes movement. Most of the rest becomes heat, which is why you get hot. Your skin lets out sweat, and as sweat dries off it carries heat away. That is also why you need water after a long game.\n\nWhen you stop, the pulse does not drop at once. Your cells are still restocking. How quickly your pulse comes back down is one of the things that changes most as you get fitter.\n\nMany people say sore legs the next day are caused by 'lactic acid'. That idea is about a hundred years old and the evidence does not support it. Lactate is made during hard work, but muscle cells use lactate as fuel, and the extra is gone within an hour or so. Next-day soreness seems to come from tiny strains inside the muscle and the repair that follows, and researchers are still working out the details.",
+     "unit": "sci.body.heart-blood-breath"
+    },
+    {
+     "type": "math",
+     "title": "Your heart in numbers",
+     "text": "A count for 15 seconds becomes a count for a minute when you multiply by 4, because four lots of 15 seconds make 60.",
+     "worked": [
+      {
+       "t": "Ammu counted 21 beats in 15 seconds at rest.",
+       "eq": "21 × 4 = 84 beats a minute"
+      },
+      {
+       "t": "Straight after shadow badminton she counted 38.",
+       "eq": "38 × 4 = 152 beats a minute"
+      },
+      {
+       "t": "The rise.",
+       "eq": "152 − 84 = 68 beats a minute more"
+      },
+      {
+       "t": "At 84 beats a minute, in one hour her heart beats:",
+       "eq": "84 × 60 = 5,040 times"
+      },
+      {
+       "t": "And in one day, if it stayed at that rate:",
+       "eq": "5,040 × 24 = 120,960 times"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your pulse went from {pulseRest} to {pulseAfter}. How many more beats a minute is that?",
+       "a": "Take your resting pulse away from your pulse straight after.",
+       "hint": "Bigger − smaller."
+      },
+      {
+       "q": "Two minutes later it was {pulse2min}. How far had it come back down, and how far is it still above rest?",
+       "a": "{pulseAfter} − {pulse2min} is how far it came down. {pulse2min} − {pulseRest} is how far it still has to go.",
+       "hint": "Two subtractions."
+      },
+      {
+       "q": "About how many times does your heart beat in an hour at your resting pulse?",
+       "a": "Your resting pulse × 60. For most children that is between 4,000 and 6,500.",
+       "hint": "60 minutes in an hour."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Marie Krogh",
+     "when": "1874 to 1943; her key paper was published in 1915",
+     "where": "Copenhagen, Denmark",
+     "text": "How does oxygen get from the air in your lungs into your blood? Around 1900 many scientists believed the lungs must actively pump it across. Marie Krogh, a Danish doctor, designed a test in which a person breathes in a tiny, measured amount of a tracer gas, holds it for a few seconds and breathes out. From how much had vanished she worked out how quickly gases cross the lung wall. Her results showed that oxygen simply spreads across by itself, from where there is more to where there is less. No pump is needed. Hospitals still use a version of her test.",
+     "credit": "Her husband and research partner, August Krogh, won a Nobel Prize in 1920 for related work on tiny blood vessels in muscle. Marie Krogh's name is on the lung paper, but she is much less often remembered."
+    },
+    {
+     "type": "open",
+     "q": "Does stretching before you play stop you getting hurt or sore?",
+     "views": [
+      {
+       "who": "Long-standing coaching habit, in many sports",
+       "view": "Always stretch and hold each muscle before playing. It loosens the muscles and protects them."
+      },
+      {
+       "who": "Robert Herbert and colleagues (a Cochrane review of many studies, 2011)",
+       "view": "Putting the trials together, stretching before or after exercise made little or no difference to soreness in the following days."
+      },
+      {
+       "who": "Many sports doctors and physiotherapists today",
+       "view": "Warm up by moving: a few minutes of easy jogging, skipping, arm circles and gentle lunges, building up to game speed. Whether any kind of stretching lowers injuries is still not settled, and it may differ from sport to sport."
+      },
+      {
+       "who": "Teachers of yoga",
+       "view": "Slow stretching with attention to the breath is a practice for the whole person, not only a way to prepare for sport. This is a tradition's teaching, and it is a different claim from the one the trials tested."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw a simple graph of your pulse: three dots for at rest, straight after, and two minutes later, joined with lines. Underneath, write what each part of you was doing in that hard minute: muscles, lungs, heart, skin.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "react",
+   "n": 8,
+   "title": "Faster than thinking",
+   "question": "A smash gives me almost no time. How long do I really take to react, and how do top players manage?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A smash crosses the court in well under half a second. In that time you must see the shuttle, work out where it is going, choose a shot and move your racket there. Today you measure how long the very first part takes: seeing something and starting to move. All you need is a ruler, because of something you learned in session 3. A falling thing is a clock.",
+     "pic": {
+      "k": "draw",
+      "w": 100,
+      "h": 90,
+      "items": [
+       [
+        "paper",
+        "M44 6H54V76H44Z"
+       ],
+       [
+        "thin",
+        "M44 16H49M44 26H49M44 36H49M44 46H49M44 56H49M44 66H49"
+       ],
+       [
+        "soft",
+        "M20 70C30 66 38 68 42 72C38 76 30 78 20 78Z"
+       ],
+       [
+        "soft",
+        "M80 70C70 66 62 68 56 72C62 76 70 78 80 78Z"
+       ],
+       [
+        "cut",
+        "M70 20L70 44M71.5 41.4L70 44L68.5 41.4"
+       ]
+      ],
+      "text": [
+       [
+        49,
+        86,
+        "0 at your fingers"
+       ],
+       [
+        82,
+        32,
+        "it falls"
+       ],
+       [
+        26,
+        62,
+        "finger"
+       ],
+       [
+        76,
+        62,
+        "thumb"
+       ]
+      ],
+      "caption": "A ruler held upright with its zero mark between an open finger and thumb. When the ruler is let go it falls, and the mark where you catch it shows how long you took."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Catch the ruler",
+     "need": "A 30 centimetre ruler and a friend.",
+     "steps": [
+      {
+       "t": "Your friend holds the ruler by its top end so it hangs straight down. Put your finger and thumb on either side of the 0 mark at the bottom, open about a thumb's width, not touching the ruler."
+      },
+      {
+       "t": "Your friend lets go without any warning. Catch the ruler as fast as you can. Read the mark just above your thumb. That is how far it fell."
+      },
+      {
+       "t": "Do it five times with the hand you play with. Write down all five. Put them in order and keep the middle one."
+      },
+      {
+       "t": "Five times with your other hand. Keep the middle one."
+      },
+      {
+       "t": "Now close your eyes. Your friend says 'go' at the very moment of letting go. Five tries, keep the middle one. This time you are reacting to a sound."
+      },
+      {
+       "t": "Swap over so your friend has a turn. If the ruler falls right through, write 'more than 30'."
+      }
+     ],
+     "record": [
+      {
+       "k": "rulerMiddle",
+       "label": "Playing hand, middle of five",
+       "unit": "cm"
+      },
+      {
+       "k": "rulerOther",
+       "label": "Other hand, middle of five",
+       "unit": "cm"
+      },
+      {
+       "k": "rulerSound",
+       "label": "Eyes closed, by sound, middle of five",
+       "unit": "cm"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "The best players in the world return smashes that arrive too fast for anyone to react to. How?",
+     "options": [
+      "Their nerves carry signals much faster than other people's",
+      "They start moving before the shuttle is hit, by reading the other player's body",
+      "They guess, and are lucky about half the time"
+     ],
+     "answer": 1,
+     "why": "They read the other player. In tests, experts and beginners watch film of a stroke that is stopped before the racket meets the shuttle, and say where the shuttle will go. Experts get it right far more often, from the arm and the racket alone. On a plain test like your ruler drop, top players are usually no quicker than anyone else. What they have built over years is knowing where to look."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How far the ruler fell before you caught it",
+      "min": 1,
+      "max": 30,
+      "start": 20,
+      "unit": "cm",
+      "show": [
+       {
+        "at": [
+         1,
+         4
+        ],
+        "say": "Under 0.10 seconds. Almost nobody can do this by reacting. You probably moved before the ruler did. Try again with no rhythm to the drops."
+       },
+       {
+        "at": [
+         5,
+         9
+        ],
+        "say": "About 0.10 to 0.14 seconds. Very quick indeed."
+       },
+       {
+        "at": [
+         10,
+         14
+        ],
+        "say": "About 0.14 to 0.17 seconds. Quick."
+       },
+       {
+        "at": [
+         15,
+         19
+        ],
+        "say": "About 0.17 to 0.20 seconds. Around what many alert people manage."
+       },
+       {
+        "at": [
+         20,
+         24
+        ],
+        "say": "About 0.20 to 0.22 seconds. Very common for a first try."
+       },
+       {
+        "at": [
+         25,
+         30
+        ],
+        "say": "About 0.23 to 0.25 seconds. A quarter of a second. Common when you are tired, new to it, or thinking of something else."
+       }
+      ]
+     },
+     "do": "Slide to your own three results, one at a time: {rulerMiddle}, {rulerOther} and {rulerSound} centimetres.",
+     "see": "Centimetres turn into time. Notice that the time does not double when the distance doubles: 5 centimetres is about 0.10 seconds, but 20 centimetres is only about 0.20. A falling ruler speeds up, so each extra centimetre takes less time than the one before."
+    },
+    {
+     "type": "know",
+     "title": "The journey of a signal",
+     "text": "When the ruler starts to fall, light from it enters your eye. Cells at the back of your eye, in the retina, catch the light and turn it into nerve signals. The signals travel along the nerve from the eye to the back of your brain.\n\nYour brain works out what it is seeing ('the ruler is moving'), decides ('close the fingers') and sends signals down your spinal cord and out along the nerves of your arm. The muscle cells of your hand receive the signal and pull.\n\nEvery step takes time. The fastest nerve fibres in your body carry signals at around 100 metres each second, which is fast, but not instant. The steps inside the brain take longest of all. All together, a simple see-and-grab takes most people about a fifth to a quarter of a second. Many people react a little quicker to a sound than to a sight. Did you?\n\nBadminton asks for more than seeing. You know where your racket hand is behind your head without looking, because sensors in your muscles and joints report their position all the time. You stay upright in a lunge because of balance organs deep inside your ears. You may have been told that sight, hearing, smell, taste and touch are all the senses there are. They are five of the best known, but your body has many more kinds of sensor than that, and a rally uses a great many of them at once.\n\nHere is what we know so far: the path of the signal is well mapped. How the brain turns signals into the experience of seeing a shuttle, and into a decision, is one of the biggest unsolved questions in science.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 90,
+      "items": [
+       [
+        "paper",
+        "M22 26A18 18 0 1 0 58 26A18 18 0 1 0 22 26Z"
+       ],
+       [
+        "soft",
+        "M34 14C44 8 54 16 52 26C48 34 36 32 32 26Z"
+       ],
+       [
+        "dark",
+        "M23 28A2 2 0 1 0 27 28A2 2 0 1 0 23 28Z"
+       ],
+       [
+        "red",
+        "M6 28H22"
+       ],
+       [
+        "cut",
+        "M27 28L36 24"
+       ],
+       [
+        "cut",
+        "M44 30V70M44 70H80"
+       ],
+       [
+        "cut",
+        "M80 70L104 58M101 57.8L104 58L102.3 60.5"
+       ]
+      ],
+      "text": [
+       [
+        10,
+        22,
+        "light"
+       ],
+       [
+        70,
+        14,
+        "brain decides"
+       ],
+       [
+        28,
+        60,
+        "spinal cord"
+       ],
+       [
+        96,
+        80,
+        "arm muscles pull"
+       ]
+      ],
+      "caption": "A head seen from the side. Light enters the eye, a signal goes to the brain, the brain decides, and a signal runs down the spinal cord to the arm muscles."
+     },
+     "unit": "sci.mind.brain-and-nerves"
+    },
+    {
+     "type": "math",
+     "title": "Why a ruler can be a clock",
+     "text": "Near the ground, everything falls in the same way if the air hardly matters, and for a ruler falling a few centimetres it hardly does. The distance fallen is very close to 4.9 × the time × the time, with distance in metres and time in seconds. So if you know the distance, you can work back to the time.",
+     "worked": [
+      {
+       "t": "How far does a thing fall in 0.2 seconds?",
+       "eq": "4.9 × 0.2 × 0.2 = 0.196 metres"
+      },
+      {
+       "t": "0.196 metres is very nearly 20 centimetres. So a catch at 20 cm means about 0.2 seconds."
+      },
+      {
+       "t": "And in 0.1 seconds?",
+       "eq": "4.9 × 0.1 × 0.1 = 0.049 metres"
+      },
+      {
+       "t": "That is about 5 centimetres. Half the time gives a quarter of the distance, because the time is multiplied by itself."
+      },
+      {
+       "t": "The middle of five tries: Zoya caught at 22, 17, 25, 18 and 19 cm. In order:",
+       "eq": "17, 18, 19, 22, 25"
+      },
+      {
+       "t": "The middle one is 19 cm. Using the middle means one slow catch or one lucky catch does not change her result."
+      }
+     ],
+     "ask": [
+      {
+       "q": "How far would the ruler fall in 0.3 seconds? Would a 30 cm ruler be long enough to measure that?",
+       "a": "4.9 × 0.3 × 0.3 = 0.441 metres, about 44 cm. No. You would need a metre stick.",
+       "hint": "Multiply 0.3 by 0.3 first."
+      },
+      {
+       "q": "Your playing hand caught at {rulerMiddle} cm and your other hand at {rulerOther} cm. Which was quicker, and by how many centimetres?",
+       "a": "The smaller number is the quicker hand. Subtract to find the gap. For many people the gap is small, which surprises them.",
+       "hint": "A shorter fall means less time."
+      },
+      {
+       "q": "In session 1, doubling the speed gave four times the drag. Here, doubling the time gives four times the fall. What do the two have in common?",
+       "a": "In both, one number is multiplied by itself: 2 × 2 = 4. Many rules in nature have this 'squared' shape.",
+       "hint": "Look at the sums 2 × 2 and 3 × 3 in both sessions."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Jerlin Anika; Bruce Abernethy and David Russell",
+     "when": "2022; 1987",
+     "where": "Madurai, Tamil Nadu, and Caxias do Sul, Brazil; Australia",
+     "text": "Jerlin Anika, from Madurai, is deaf. She does not hear the 'pock' of the hit that tells most players how hard and how cleanly the shuttle was struck. She reads the game with her eyes. At the Deaflympics held in Brazil in 2022, aged 18, she won three gold medals for India in badminton. Bruce Abernethy and David Russell, two Australian researchers, are the ones who in 1987 showed badminton players film of strokes that stopped early, and found that experts can tell where a shuttle will go from the arm and racket before it is hit.",
+     "credit": "The Deaflympics have been held since 1924 and get very little attention compared with the Olympics. Many families who follow badminton closely have never heard Jerlin Anika's name."
+    },
+    {
+     "type": "open",
+     "q": "Can you train yourself to react faster, or only to read the game better?",
+     "views": [
+      {
+       "who": "Researchers who study sporting skill, following work like Abernethy's",
+       "view": "Plain reaction time changes very little with practice and is not what separates experts from beginners. Reading the opponent is, and that comes from thousands of hours of real play."
+      },
+      {
+       "who": "Makers of reaction-training lights and vision-training programmes",
+       "view": "Drills with flashing lights and special glasses sharpen the eyes and speed up reactions on court."
+      },
+      {
+       "who": "Scientists who have reviewed the evidence for such training",
+       "view": "People do get better at the drill itself. Whether that carries over to a real game is not well shown, and the studies so far are small."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write your three ruler results and the time for each. Draw the journey of the signal from the ruler to your fingers, with a label at each stop. Then watch someone serve to you five times and write down one thing about their body that told you where the shuttle would go.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "count",
+   "n": 9,
+   "title": "Counting a game",
+   "question": "How long is a rally, how do the points add up, and how much of winning is skill and how much is chance?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A rally starts with a serve and ends when the shuttle touches the floor or someone makes a fault. Every rally gives one point to whoever won it. Some rallies last one hit. A few go on for dozens. If you had to guess the most common number of hits in a rally between two children, what would you say? Hold that guess. Today you collect real numbers.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M16 8V64H114"
+       ],
+       [
+        "fill",
+        "M24 16H40V64H24Z"
+       ],
+       [
+        "fill",
+        "M48 34H64V64H48Z"
+       ],
+       [
+        "fill",
+        "M72 49H88V64H72Z"
+       ],
+       [
+        "fill",
+        "M96 58H112V64H96Z"
+       ]
+      ],
+      "text": [
+       [
+        32,
+        74,
+        "1 to 3"
+       ],
+       [
+        56,
+        74,
+        "4 to 6"
+       ],
+       [
+        80,
+        74,
+        "7 to 9"
+       ],
+       [
+        104,
+        74,
+        "10 +"
+       ],
+       [
+        32,
+        12,
+        "8"
+       ],
+       [
+        56,
+        30,
+        "5"
+       ],
+       [
+        80,
+        45,
+        "3"
+       ],
+       [
+        104,
+        54,
+        "1"
+       ]
+      ],
+      "caption": "A bar graph of 17 rallies. Eight rallies had 1 to 3 hits, five had 4 to 6 hits, three had 7 to 9 hits, and one had 10 or more."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Tally twenty rallies",
+     "need": "Paper and pencil. A friend and a shuttle, or a recording of any badminton match, or just yourself and a wall or a keep-it-up game.",
+     "steps": [
+      {
+       "t": "Draw four boxes on your paper and label them: 1 to 3 hits, 4 to 6 hits, 7 to 9 hits, 10 or more."
+      },
+      {
+       "t": "Play or watch 20 rallies. For each one, count every hit by both players, from the serve until the rally ends. (Alone? Count how many times you keep the shuttle up before it drops.)"
+      },
+      {
+       "t": "After each rally, put one tally mark in the right box, and write the exact number of hits in a list beside it. Make every fifth tally mark a stroke across the other four, so you can count in fives."
+      },
+      {
+       "t": "After 20 rallies, find the shortest, the longest, and add up all the hits."
+      }
+     ],
+     "record": [
+      {
+       "k": "rallyShort",
+       "label": "Shortest rally",
+       "unit": "hits"
+      },
+      {
+       "k": "rallyLong",
+       "label": "Longest rally",
+       "unit": "hits"
+      },
+      {
+       "k": "rallyTotal",
+       "label": "All the hits in 20 rallies, added up",
+       "unit": "hits"
+      },
+      {
+       "k": "rallyCommon",
+       "label": "The box with the most tally marks",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Meenakshi wins 6 out of every 10 rallies against her cousin Arun. They play ten full games. About how many games will Meenakshi win?",
+     "options": [
+      "About 6, the same as with rallies",
+      "About 7",
+      "About 9"
+     ],
+     "answer": 2,
+     "why": "About 9. A small edge in each rally becomes a big edge over a whole game. In one rally Arun wins 4 times in 10. But to win a game he needs to be lucky again and again, many more times than Meenakshi, and long runs of luck are rare. If you said 6, you were thinking sensibly about single rallies. The surprise is what happens when many of them are added together."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "🏸",
+      "total": 21,
+      "pick": "Out of 21 rallies, how many do you think the 6-in-10 player will win?"
+     },
+     "do": "Make your guess, then play the 21 rallies. Do it five times over and write down the five results.",
+     "see": "The results jump about: perhaps 11, then 15, then 12. That jumping about is chance. But the stronger player's count is above half nearly every time. The more rallies there are in a game, the less often chance can hide who is better.",
+     "wish": "Each shuttle is one rally, won by player A with a chance the child sets (5, 6 or 7 in 10). The shuttles fall one by one into A's pile or B's pile. A 'play a whole game' button repeats until someone wins, and a running tally shows how many games each has won."
+    },
+    {
+     "type": "know",
+     "title": "How the scoring works, and how it is changing",
+     "text": "A match is the best of three games: the first side to win two games wins the match.\n\nFrom 2006 until the end of 2026, a game was played to 21 points. You had to win by two, so at 20-all play went on, and if it reached 29-all the next point won the game, 30-29.\n\nIn April 2026 the countries in the Badminton World Federation voted to change this. From 4 January 2027 a game is played to 15 points. As the Federation describes the new system, at 14-all play goes on until one side leads by two, and if the score reaches 20-all the next point wins, 21-20. The 21-point system is still allowed as a choice, so your club or school may go on using it for some time. This change is very new, so check the Federation's website for the exact wording.\n\nThe score also tells the server where to stand. If the server's score is an even number (0, 2, 4…), the serve is from the right-hand service court. If it is odd, from the left. A serve always goes diagonally, to the service court opposite.",
+     "unit": "math.data.sorting-and-tallies"
+    },
+    {
+     "type": "math",
+     "title": "Reading your tally",
+     "text": "A list of twenty numbers is hard to take in. Three small sums turn it into something you can say in a sentence: the range (shortest to longest), the most common, and the average.",
+     "worked": [
+      {
+       "t": "Anjali's 20 rallies had 96 hits altogether. The average rally:",
+       "eq": "96 ÷ 20 = 4.8 hits"
+      },
+      {
+       "t": "Her shortest was 1 hit and her longest 17. The range:",
+       "eq": "17 − 1 = 16"
+      },
+      {
+       "t": "Her fullest box was '1 to 3 hits', with 9 tally marks. So short rallies were most common, even though the average was nearly 5. A few long rallies pull an average up."
+      },
+      {
+       "t": "The shortest possible game to 15 is 15-0.",
+       "eq": "15 rallies"
+      },
+      {
+       "t": "The longest possible game to 15, with the 21 cap, ends 21-20.",
+       "eq": "21 + 20 = 41 rallies"
+      },
+      {
+       "t": "The longest possible game under the 21-point system ended 30-29.",
+       "eq": "30 + 29 = 59 rallies"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You counted {rallyTotal} hits in 20 rallies. What is your average rally?",
+       "a": "Divide your total by 20. An easy way: divide by 10, then halve the answer.",
+       "hint": "Total ÷ 20."
+      },
+      {
+       "q": "Draw a bar graph of your four boxes, like the picture at the top. Is your graph tall on the left, tall in the middle, or tall on the right? What does that say about your rallies?",
+       "a": "Tall on the left means most rallies end quickly, which is usual. As players get steadier, the tall bars move to the right.",
+       "hint": "One bar for each box, as tall as its tally."
+      },
+      {
+       "q": "A match is best of three games to 15. What is the smallest number of rallies a match can have? And the largest?",
+       "a": "Smallest: two games of 15-0, so 30 rallies. Largest: three games of 21-20, so 3 × 41 = 123 rallies.",
+       "hint": "Shortest match: two games. Longest: three."
+      },
+      {
+       "q": "The score is 7-4 and the side with 7 is serving. Which service court does the server stand in?",
+       "a": "The left one, because 7 is odd.",
+       "hint": "Even is right, odd is left."
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "title": "The score has changed before",
+     "text": "For most of the game's history, only the side that was serving could score. If the receiver won the rally, no point was given. The receiver just won the right to serve. Games were played to 15 points, and to 11 in women's singles. Matches could go on for a very long time with the score hardly moving.\n\nIn 2006 the world federation changed to the system in which every rally scores, with games to 21, and the same number for women and men. Matches became shorter and easier to follow.\n\nSince then the federation has tried several times to shorten games further. Proposals for five short games to 11 were voted on and did not pass. In April 2026 the proposal for three games to 15 did pass, to begin in January 2027.",
+     "when": "Before 2006; 2006; 2026 to 2027"
+    },
+    {
+     "type": "open",
+     "q": "Are games to 15 better for badminton than games to 21?",
+     "views": [
+      {
+       "who": "The Badminton World Federation, which proposed the change",
+       "view": "Shorter games are more exciting from the first point, easier to fit into a broadcast, and put less strain on players' bodies over a long season."
+      },
+      {
+       "who": "Players and coaches who opposed it (reports at the time said players were divided)",
+       "view": "Stamina and the long comeback are part of what badminton is. With fewer points, there is less time to recover from a slow start, and a patient style of play loses value."
+      },
+      {
+       "who": "Anyone who has done today's chance game",
+       "view": "Fewer rallies means chance has more say and the stronger player wins a little less often. Whether that is a good thing or a bad thing depends on what you think a game is for."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Paste or copy in your tally and draw its bar graph. Under it write one sentence that starts 'Most of my rallies…' and one that starts 'My average rally…'. Keep this page: in the last session you will count again and compare.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "n": 10,
+   "title": "Where the game came from",
+   "question": "Who invented badminton, and is it true that it began in India?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Hitting a feathered thing into the air and keeping it there is one of the oldest games people play, and it has no single inventor. For hundreds of years children and grown-ups in Europe played 'battledore and shuttlecock' with small bats. There was no net and no opponent. The aim was to keep it up together for as many hits as you could.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M20 30A14 18 0 1 1 48 30A14 18 0 1 1 20 30Z"
+       ],
+       [
+        "dark",
+        "M32 48H36V72H32Z"
+       ],
+       [
+        "paper",
+        "M88.8 50L96 32.4L72 32.4L79.2 50Z"
+       ],
+       [
+        "thin",
+        "M86.4 50L90.4 32.4M84 50L84 32.4M81.6 50L77.6 32.4M91.4 43.6L76.6 43.6"
+       ],
+       [
+        "dark",
+        "M88.8 50A4.8 4.8 0 0 1 79.2 50Z"
+       ]
+      ],
+      "text": [
+       [
+        34,
+        8,
+        "battledore: a small bat"
+       ],
+       [
+        88,
+        22,
+        "shuttlecock"
+       ]
+      ],
+      "caption": "An old battledore, which is a small bat with a solid or skin-covered head, and beside it a shuttlecock of feathers in a cork."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Play the two old games",
+     "need": "A shuttle and two rackets, or two stiff books or pieces of cardboard as bats. A small ball of wool: wind knitting wool tightly until it is about as wide as a lemon.",
+     "steps": [
+      {
+       "t": "Battledore: with a partner and no net, hit the shuttle to and fro. You are on the same side. Count the hits out loud. When it drops, start again from 1. Take the best of five tries."
+      },
+      {
+       "t": "Ball badminton: now do the same with the ball of wool instead of the shuttle. Best of five tries."
+      },
+      {
+       "t": "Talk about it: which was easier to keep up? Which flew farther? Which would be harder to play outdoors in a breeze?"
+      }
+     ],
+     "record": [
+      {
+       "k": "keepUps",
+       "label": "Best count with the shuttle",
+       "unit": "hits"
+      },
+      {
+       "k": "woolUps",
+       "label": "Best count with the wool ball",
+       "unit": "hits"
+      }
+     ],
+     "safety": "Play away from lamps, fans and glass."
+    },
+    {
+     "type": "predict",
+     "q": "Where does the word 'badminton' come from?",
+     "options": [
+      "From a British officer named Badminton",
+      "From a large house in England",
+      "From a word in Marathi or Hindi"
+     ],
+     "answer": 1,
+     "why": "From Badminton House, the country home of the Dukes of Beaufort in Gloucestershire, England. The game was played there in the 1860s or 1870s and took the house's name. But exactly when and how the name stuck is not clearly recorded. The often-told story of a party there in 1873 is not well documented. If you guessed an Indian word, you were close to something true: for a time the game was called 'Poona', after Pune."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Year",
+      "min": 1850,
+      "max": 2027,
+      "start": 1873,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         1850,
+         1869
+        ],
+        "say": "Battledore and shuttlecock is a common pastime in Europe. In Thanjavur, a game with a ball of wool is recorded by 1856. A London toy seller prints a booklet called 'Badminton Battledore' in 1860; no copy is known to survive."
+       },
+       {
+        "at": [
+         1870,
+         1886
+        ],
+        "say": "British army officers in India play a version with a net. It is known as 'Poona'. Rules are said to have been drawn up in Pune in 1873. The game travels to England with returning officers."
+       },
+       {
+        "at": [
+         1887,
+         1933
+        ],
+        "say": "1887: J. H. E. Hart of the Bath Badminton Club rewrites the rules. 1893: the Badminton Association of England is formed. 1899: the first All England Championships."
+       },
+       {
+        "at": [
+         1934,
+         1956
+        ],
+        "say": "1934: the world federation is founded by nine countries, and the Badminton Association of India is formed the same year; India joins the world body in 1936. 1948 to 1949: the first Thomas Cup for men's teams. 1956 to 1957: the first Uber Cup for women's teams, proposed by the English player Betty Uber."
+       },
+       {
+        "at": [
+         1957,
+         1991
+        ],
+        "say": "Asia leads the world game. Wooden rackets give way to steel and aluminium, then to carbon fibre. 1980: Prakash Padukone wins the All England."
+       },
+       {
+        "at": [
+         1992,
+         2005
+        ],
+        "say": "1992: badminton becomes an Olympic sport at Barcelona. 2001: Pullela Gopichand wins the All England."
+       },
+       {
+        "at": [
+         2006,
+         2020
+        ],
+        "say": "2006: every rally now scores, with games to 21. 2012: Saina Nehwal wins India's first Olympic badminton medal. 2019: P. V. Sindhu and Manasi Joshi become world champions in the same week."
+       },
+       {
+        "at": [
+         2021,
+         2027
+        ],
+        "say": "2021: badminton is played at the Paralympics for the first time, in Tokyo. 2022: India's men win the Thomas Cup for the first time. 2027: games to 15 begin."
+       }
+      ]
+     },
+     "do": "Slide slowly from 1850 to today. Stop where your grandparents were born, and where you were born.",
+     "see": "The game was not invented in one year. It was shaped a little at a time, in several countries, by many people. Most of them are not named in any record."
+    },
+    {
+     "type": "know",
+     "title": "Why rackets changed: one material at a time",
+     "text": "Every racket is an answer to the same question: how do you make something stiff, strong and as light as possible?\n\nWood was the first answer. A wooden frame is strong but heavy, and it warps in damp weather, so players kept wooden rackets clamped in a square press. Steel and aluminium shafts and frames came next: thinner and not bothered by damp.\n\nCarbon fibre, from the 1970s and 1980s onwards, changed the game most. It is a 'composite': strong threads held in a glue that keeps them in place. The threads carry the pull, and the glue stops them buckling. People have used the same idea for thousands of years in mud bricks mixed with straw. A carbon frame can be half the weight of a wooden one and stiffer, which is a large part of why smashes are faster now than fifty years ago.\n\nEach change also changed who could play. A carbon racket and feather shuttles cost money, and a great many children in India learn the game outdoors with a cheap racket and a plastic shuttle.",
+     "unit": "sci.materials.using-materials"
+    },
+    {
+     "type": "history",
+     "title": "Shuttle games in many lands",
+     "text": "In China, people have kicked a weighted, feathered shuttle called a jianzi for a very long time. Many accounts say about two thousand years, though early records are thin. It is still played in parks today, with the feet and no bat at all.\n\nIn Japan, hanetsuki is a New Year game played with painted wooden paddles and a small feathered shuttle.\n\nIn Europe, battledore and shuttlecock was played for centuries.\n\nSo when someone says a country 'invented' badminton, ask what they mean. The net, the court and the written rules are one thing. Hitting a feathered shuttle for the joy of it belongs to a great many peoples.",
+     "when": "From ancient times"
+    },
+    {
+     "type": "history",
+     "title": "What happened in India",
+     "text": "Two things are recorded. First, in Thanjavur in Tamil Nadu, a game played with rackets and a ball of wool was being played by the 1850s. It is linked with the royal household there. This is ball badminton. It suits the outdoors, because a wool ball is not blown about as a shuttle is, and it is still played, mostly in South India, with its own national federation since 1954.\n\nSecond, in the 1860s and 1870s British army officers posted in India played a shuttle game with a net. It was called 'Poona' or 'Poonah' after the army town of Pune. Many sources say the first written rules were drawn up in Pune in 1873. At least one historian of the game gives Karachi in 1877 instead. Until 1887, clubs in England played by the rules brought back from India.\n\nNow the honest gaps. We do not have the 1873 rules in front of us. We do not know how much the officers took from games already played in India, such as the one in Thanjavur. And the records name officers. They do not name the Indian players, the people who strung rackets and made shuttles, or the women who played, although all of them were there.",
+     "when": "1850s to 1887"
+    },
+    {
+     "type": "open",
+     "q": "Was badminton invented in India?",
+     "views": [
+      {
+       "who": "Many Indian writers and sports bodies",
+       "view": "Yes. The modern game with a net began as 'Poona' in Pune, and its first rules were written there in 1873."
+      },
+      {
+       "who": "The traditional English account",
+       "view": "The game got its name and its lasting form at Badminton House and in English clubs, which wrote the rules that the world took up."
+      },
+      {
+       "who": "Historians who have looked for the documents",
+       "view": "The early evidence is thin on every side. The name's origin 'remains unclear', the date and place of the first rules are disputed, and the game grew step by step out of battledore. 'Invented' may be the wrong word."
+      },
+      {
+       "who": "Players of ball badminton in South India",
+       "view": "A racket-and-net game was being played in Thanjavur before any of this, and it is usually left out of the story."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw a timeline across two pages from 1850 to this year. Mark six events you think matter most, and add the year you were born. Then write two short lists: 'What is recorded' and 'What nobody knows' about how badminton began.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "people",
+   "n": 11,
+   "title": "The people who built Indian badminton",
+   "question": "Who are the players everyone knows, and who are the ones almost nobody remembers?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Say the first badminton player's name that comes into your head. Now ask a parent and a grandparent to do the same. Did you all say the same name? Each generation remembers its own champions and forgets the ones who came before. Today you meet about twenty people. Notice which names are new to everybody in your home.",
+     "pic": {
+      "k": "draw",
+      "w": 146,
+      "h": 50,
+      "items": [
+       [
+        "cut",
+        "M6 26H140"
+       ],
+       [
+        "dark",
+        "M10.2 26A1.8 1.8 0 1 0 13.8 26A1.8 1.8 0 1 0 10.2 26ZM28.2 26A1.8 1.8 0 1 0 31.8 26A1.8 1.8 0 1 0 28.2 26ZM42.2 26A1.8 1.8 0 1 0 45.8 26A1.8 1.8 0 1 0 42.2 26ZM62.2 26A1.8 1.8 0 1 0 65.8 26A1.8 1.8 0 1 0 62.2 26ZM78.2 26A1.8 1.8 0 1 0 81.8 26A1.8 1.8 0 1 0 78.2 26ZM90.2 26A1.8 1.8 0 1 0 93.8 26A1.8 1.8 0 1 0 90.2 26ZM102.2 26A1.8 1.8 0 1 0 105.8 26A1.8 1.8 0 1 0 102.2 26ZM116.2 26A1.8 1.8 0 1 0 119.8 26A1.8 1.8 0 1 0 116.2 26ZM132.2 26A1.8 1.8 0 1 0 135.8 26A1.8 1.8 0 1 0 132.2 26Z"
+       ]
+      ],
+      "text": [
+       [
+        12,
+        18,
+        "1965"
+       ],
+       [
+        30,
+        40,
+        "1978"
+       ],
+       [
+        44,
+        18,
+        "1980"
+       ],
+       [
+        64,
+        40,
+        "2001"
+       ],
+       [
+        80,
+        18,
+        "2012"
+       ],
+       [
+        92,
+        40,
+        "2016"
+       ],
+       [
+        104,
+        18,
+        "2019"
+       ],
+       [
+        118,
+        40,
+        "2021"
+       ],
+       [
+        134,
+        18,
+        "2024"
+       ]
+      ],
+      "caption": "A line of years with a dot at each: 1965, 1978, 1980, 2001, 2012, 2016, 2019, 2021 and 2024. Each is a year in this session's stories."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Make the player cards",
+     "need": "A sheet of paper or card cut into 12 or more pieces, a pencil, and a long piece of string or a line of chalk.",
+     "steps": [
+      {
+       "t": "As you read the four stories below, make one card for each person: name, where they are from, and the year of the thing they are remembered for."
+      },
+      {
+       "t": "Lay the string along the floor as a timeline, with 1950 at one end and this year at the other. Put each card where its year belongs."
+      },
+      {
+       "t": "Look for the gaps and the crowds. Where are the cards packed close together? Is there a long stretch with only one or two?"
+      },
+      {
+       "t": "Ask the oldest person you can reach, at home or on the phone: 'Which badminton player do you remember watching or reading about?' Make a card for their answer too."
+      }
+     ],
+     "record": [
+      {
+       "k": "cardsMade",
+       "label": "How many cards you made",
+       "unit": "cards"
+      },
+      {
+       "k": "elderName",
+       "label": "The player your elder remembered",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Who won India's first Olympic medal in badminton?",
+     "options": [
+      "Prakash Padukone",
+      "Saina Nehwal",
+      "P. V. Sindhu"
+     ],
+     "answer": 1,
+     "why": "Saina Nehwal, with a bronze medal in London in 2012. Prakash Padukone was the best player in the world in 1980, but badminton only became an Olympic sport in 1992, after he had stopped playing. P. V. Sindhu's medals came next, in 2016 and 2021. A 'first' depends on what was possible at the time, as well as on who was best."
+    },
+    {
+     "type": "people",
+     "who": "Saina Nehwal and P. V. Sindhu",
+     "when": "Saina Nehwal born 1990; P. V. Sindhu born 1995",
+     "where": "Both trained in Hyderabad, Telangana",
+     "text": "Saina Nehwal was born in Hisar in Haryana and grew up in Hyderabad. In 2012 she won bronze at the London Olympics, the first Olympic badminton medal for India. In 2015 she became the first Indian woman to be ranked number one in the world.\n\nPusarla Venkata Sindhu was born in Hyderabad to two volleyball players. She won silver at the Rio Olympics in 2016, and bronze at the Tokyo Olympics, held in 2021. In 2019, in Basel in Switzerland, she became the first Indian of any gender to win the World Championships. For about ten years, India's best results in the sport were won by these two women.",
+     "credit": "Both trained for years with the coach Pullela Gopichand, and Saina Nehwal also with Vimal Kumar. Behind each of them are sparring partners, physiotherapists and parents who drove to practice before dawn, whose names are not on any medal."
+    },
+    {
+     "type": "people",
+     "who": "Meena Shah; Ami Ghia and Kanwal Thakar Singh; Aparna Popat; Jwala Gutta and Ashwini Ponnappa",
+     "when": "1959 to 2011",
+     "where": "Uttar Pradesh, Maharashtra, Punjab, Telangana, Karnataka",
+     "text": "Long before those medals, women were winning with very little notice. Meena Shah won the national women's singles title seven years in a row, from 1959 to 1965.\n\nIn 1978 Ami Ghia and Kanwal Thakar Singh won bronze in women's doubles at the Commonwealth Games in Edmonton, Canada. They were the first Indian women to win a Commonwealth Games medal in badminton.\n\nAparna Popat, born in Mumbai in 1978, won silver at the World Junior Championships in 1996, and then the senior national title nine times in a row, from 1997 to 2006, which equalled the record. She played at two Olympics and won Commonwealth Games silver in 1998. She was the best woman player in India through years when the sport had little money or television time.\n\nIn 2011 Jwala Gutta and Ashwini Ponnappa won bronze in women's doubles at the World Championships, the first World Championships medal won by Indian women.",
+     "credit": "These players are the bridge between the early years and the famous medals, and they are the ones most often left out. Doubles players in particular get less attention than singles players, in India and elsewhere."
+    },
+    {
+     "type": "people",
+     "who": "Nandu Natekar, Dinesh Khanna, Prakash Padukone and Pullela Gopichand",
+     "when": "1956 to 2001, and 2022",
+     "where": "Maharashtra, Punjab, Karnataka, Andhra Pradesh",
+     "text": "Nandu Natekar won a tournament in Malaysia in 1956, which is counted as the first international title won by an Indian player.\n\nDinesh Khanna, born in Punjab in 1943, won the Asian Championships in Lucknow in 1965, the first Indian to do so, and reached the semi-finals of the All England in 1966. He is far less known today than those who came after him.\n\nPrakash Padukone, born in Bengaluru in 1955, won the All England Championships in 1980, the first Indian to win what was then the most important tournament in the world, and was ranked world number one that year.\n\nPullela Gopichand, born in Andhra Pradesh in 1973, came back from serious knee injuries to win the All England in 2001. He then started an academy in Hyderabad, where many of India's later champions trained. In 2022 India's men's team won the Thomas Cup, the world team championship, for the first time.",
+     "credit": "Notice the gaps: 15 years from 1965 to 1980, then 21 years from 1980 to 2001. For long stretches there was talent but few courts, coaches or funds. Champions come from systems as well as from individuals."
+    },
+    {
+     "type": "people",
+     "who": "Manasi Joshi, Thulasimathi Murugesan, Manisha Ramadass, Nithya Sre Sivan, Pramod Bhagat and Nitesh Kumar",
+     "when": "2019 to 2024",
+     "where": "Maharashtra and Gujarat, Tamil Nadu, Odisha, Haryana",
+     "text": "Para-badminton is badminton for players with physical disabilities. Players are grouped into classes so that matches are fair: for example, classes for players who use wheelchairs, for standing players whose legs or arms are affected, and for players of short stature. Some classes use half the width of the court. It was played at the Paralympics for the first time at the Tokyo Games, held in 2021.\n\nManasi Joshi, an engineer, lost a leg after a road accident in 2011. She took up competitive badminton with a prosthetic leg and in 2019 became world champion in her class.\n\nAt the Paris Paralympics in 2024, three young women from Tamil Nadu won medals: Thulasimathi Murugesan took silver and Manisha Ramadass bronze in the same event, and Nithya Sre Sivan won bronze in the short-stature class. Nitesh Kumar won gold.\n\nPramod Bhagat had polio as a small child, which affected his left leg. He grew up in Odisha playing against able-bodied neighbours, and won gold in Tokyo, one of the sport's first Paralympic champions. In 2024 he was suspended for 18 months for three times failing to record where he could be found for drug testing, as the rules require, and so he missed the Paris Games. He said the last miss was caused by a technical problem.",
+     "credit": "Para-badminton players have won India more Paralympic medals than Olympic badminton has won Olympic ones, with a small fraction of the prize money, sponsorship and news coverage."
+    },
+    {
+     "type": "open",
+     "q": "What makes a champion?",
+     "views": [
+      {
+       "who": "K. Anders Ericsson, psychologist (a well-known study in 1993)",
+       "view": "Mostly practice of a particular kind: many years of hard, focused work on exactly what you cannot yet do, guided by a teacher."
+      },
+      {
+       "who": "Brooke Macnamara, David Hambrick and Frederick Oswald (who combined many studies in 2014)",
+       "view": "Practice matters, but across many studies it explained only part of the difference between people, and less in sport than Ericsson's work suggested. Bodies, starting age and other things matter too."
+      },
+      {
+       "who": "Coaches and writers on Indian sport",
+       "view": "Access decides who even gets to try: a court nearby, a coach, shuttles that cost money, a family who can spare the time. Most children with the talent never find out they have it."
+      },
+      {
+       "who": "Many players themselves",
+       "view": "Luck: staying free of injury, meeting the right coach at the right age, and being born in a year when the sport was ready for you."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Choose one person from today whose name was new to everyone in your home. Give them a full page in your book: who they are, what they did and when. Then write three questions you would ask if you could meet them.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "book",
+   "n": 12,
+   "title": "One rally, everything at once",
+   "question": "What can I do with everything I have found out?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Open your book at the first page and turn through it. You dropped paper, timed a flip you could not see, threw at three angles, marked a court with a rope, measured your arm, pulled a shoe, counted your pulse, caught a ruler, tallied rallies, drew a timeline and met about twenty players. Every one of those pages is in a single rally. Look at the picture and find as many as you can.",
+     "pic": {
+      "k": "draw",
+      "w": 140,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M6 70H134"
+       ],
+       [
+        "red",
+        "M70 70V46"
+       ],
+       [
+        "fold",
+        "M22 52C50 -6 86 0 100 36"
+       ],
+       [
+        "paper",
+        "M98.6 28.5L97 16.7L84 24.2L93.4 31.5Z"
+       ],
+       [
+        "dark",
+        "M98.6 28.5A3 3 0 0 1 93.4 31.5Z"
+       ],
+       [
+        "dark",
+        "M15 44A3 3 0 1 0 21 44A3 3 0 1 0 15 44ZM115 44A3 3 0 1 0 121 44A3 3 0 1 0 115 44Z"
+       ],
+       [
+        "cut",
+        "M18 47V62M18 62L12 70M18 62L24 70M18 52L26 50M118 47V62M118 62L112 70M118 62L124 70M118 52L110 48"
+       ]
+      ],
+      "text": [
+       [
+        70,
+        78,
+        "net 1.55 m at the posts"
+       ],
+       [
+        22,
+        34,
+        "you"
+       ],
+       [
+        118,
+        34,
+        "friend"
+       ]
+      ],
+      "caption": "Two players and a net. A shuttle flies in a lopsided curve from one to the other."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Measure again",
+     "need": "Your book, a ruler, a clock that shows seconds, a friend, and whatever you used for your rally tally.",
+     "steps": [
+      {
+       "t": "Catch the ruler five times with your playing hand, exactly as in session 8. Keep the middle result."
+      },
+      {
+       "t": "Do one minute of shadow badminton as in session 7, wait two minutes sitting down, then count your pulse for 15 seconds and multiply by 4."
+      },
+      {
+       "t": "Tally 20 rallies or keep-ups the same way as in session 9, and find the longest."
+      },
+      {
+       "t": "Write each new number beside the old one in your book."
+      }
+     ],
+     "record": [
+      {
+       "k": "ruler2",
+       "label": "Ruler catch now, middle of five",
+       "unit": "cm"
+      },
+      {
+       "k": "pulseBack2",
+       "label": "Pulse two minutes after, now",
+       "unit": "beats a minute"
+      },
+      {
+       "k": "rally2",
+       "label": "Longest rally now",
+       "unit": "hits"
+      }
+     ],
+     "safety": "The same care as before: stop if you feel dizzy or unwell."
+    },
+    {
+     "type": "predict",
+     "q": "A shuttle is in the air, halfway across the net. Which of these is NOT acting on it?",
+     "options": [
+      "Earth's pull",
+      "The push of the air",
+      "The push of the racket"
+     ],
+     "answer": 2,
+     "why": "The racket. It can only push while it is touching the shuttle, for a few thousandths of a second. After that the shuttle carries the speed it was given, and only Earth and the air act on it. This is one of the most common mix-ups in all of physics. It took people about two thousand years to get it straight, so if you chose another answer you are in very large company."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "throw",
+      "angle": [
+       10,
+       80,
+       60
+      ],
+      "speed": [
+       5,
+       40,
+       30
+      ],
+      "drag": true
+     },
+     "do": "With drag turned up high, make four shots. A clear: high and deep. A smash: fast and flat. A drop: slow and short. A lift from low down: steep and high. Keep all four trails on the screen.",
+     "see": "Four shots, four shapes, and only three things you changed: the angle, the speed and where the air's push matters most. Every stroke in badminton is a choice of those three."
+    },
+    {
+     "type": "know",
+     "title": "One rally",
+     "text": "You stand on a rectangle whose corners were checked with a rule known for thousands of years. You serve diagonally, from the right if your score is even.\n\nYour friend lifts the shuttle high. From the first moment only Earth and the air act on it. The air brakes it hard, it flips cork first, climbs, runs out of forward speed and drops steeply. You saw where it would go from the swing of your friend's arm, a little before it was hit.\n\nYour shoes grip, so the floor can push you back. Your legs push, your trunk turns, your arm and racket whip round as one long lever, and the strings stretch and spring. Your heart is already beating faster to bring oxygen to the muscle cells doing the work.\n\nNone of these are separate subjects when you play. Physics, maths, your body, the materials and the history are different ways of looking at one thing.\n\nAnd under every answer in this book there is a question nobody has finished answering: why masses pull on each other, what energy is, how swirling air behaves, how a brain decides, what really happens where a sole meets a floor. You can play badminton very well without knowing any of it. Wanting to know anyway is how science started.",
+     "unit": "sci.motion.physics-of-sport"
+    },
+    {
+     "type": "math",
+     "title": "Did I change?",
+     "text": "To see change, subtract the old number from the new one. Then ask whether the difference is bigger than the wobble you get between one try and the next. One measurement cannot tell you much. A middle-of-five can tell you more.",
+     "worked": [
+      {
+       "t": "Thenmozhi's ruler catch was 21 cm in session 8 and is 17 cm now.",
+       "eq": "21 − 17 = 4 cm shorter"
+      },
+      {
+       "t": "But her five catches today were 14, 16, 17, 19 and 22 cm. They wobble across 8 cm.",
+       "eq": "22 − 14 = 8"
+      },
+      {
+       "t": "A change of 4 cm is smaller than the wobble of 8 cm. So she writes: 'Maybe a little faster. I need more tries to be sure.' That is an honest result."
+      },
+      {
+       "t": "Her pulse two minutes after exercise was 118 and is now 104.",
+       "eq": "118 − 104 = 14 beats a minute lower"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your ruler catch was {rulerMiddle} cm and is now {ruler2} cm. What is the difference? Is it bigger than the wobble between your five catches today?",
+       "a": "Subtract. Then find the gap between your shortest and longest catch today. If the change is smaller than that gap, you cannot be sure yet.",
+       "hint": "Compare two differences."
+      },
+      {
+       "q": "Your pulse two minutes after exercise was {pulse2min} and is now {pulseBack2}. Has it changed?",
+       "a": "A lower number means your pulse is coming down faster. Time of day, sleep, a meal and the weather also change it, so measure on several days before you decide.",
+       "hint": "New − old."
+      },
+      {
+       "q": "Your longest rally was {rallyLong} hits and is now {rally2}. Is 'longest rally' a good measure of how much you have improved? What would be better?",
+       "a": "The longest of 20 depends a lot on one lucky rally. The average of all 20, or how many rallies reached 7 hits or more, is steadier.",
+       "hint": "Think about which number one lucky rally can change most."
+      }
+     ]
+    },
+    {
+     "type": "open",
+     "q": "Why do we play at all?",
+     "views": [
+      {
+       "who": "Karl Groos, a German thinker (writing in the 1890s)",
+       "view": "Play is practice. Young animals, including human children, play to rehearse the skills they will need as adults."
+      },
+      {
+       "who": "Gordon Burghardt, who studies animal behaviour ('The Genesis of Animal Play', 2005)",
+       "view": "Play has been seen in mammals, birds, and also in some reptiles, fishes and octopuses. It is far wider than anyone thought, and no single reason explains all of it. Why animals play is still an open question."
+      },
+      {
+       "who": "Many players, of every age",
+       "view": "We play because a long rally with a friend is a joy in itself. It does not have to be for anything."
+      },
+      {
+       "who": "Several Indian traditions, which use the word 'lila'",
+       "view": "The whole world can be understood as play: something done for its own sake and not to reach a goal. This is a tradition's teaching, a different kind of statement from a scientific finding."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make one real thing. Choose the one that pulls you.\n\n1. My training plan. Pick two of your own numbers you want to change (ruler catch, pulse after two minutes, average rally, longest keep-up). For four weeks, write what you will practise on which days, and measure again on the same day each week at the same time. Draw the table now.\n\n2. A rule change. The world's players have just argued over 15 points or 21. Propose your own change to any rule: the scoring, the court for small children, the shuttle. Write what the rule is now, what you would change, who it would help, who might lose out, and how you would test it fairly with your friends.\n\n3. Teach a friend. Make one page that teaches someone your age the idea from this book that surprised you most, with a thing for them to try and a guess for them to make first. Then really teach it, and write down what they asked.",
+     "kind": "write"
+    },
+    {
+     "type": "notebook",
+     "prompt": "The last page. Write three things: the one idea you will remember, the one question you still have that nobody could answer, and the name of one person in this book you want others to know about. Sign and date your book. It is finished, and it is yours.",
+     "kind": "write"
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Badminton Book",
+  "closing": "By the end your child has a book of about twenty-five pages in their own hand: drop and throw results, a labelled shuttle, the paths of a clear and a smash, a court drawn to scale with its diagonal worked out, their own arm-and-racket speed number, a friction table, a pulse graph, reaction times measured with a ruler, a tally and bar graph of their rallies, a timeline of the game, a page for a player who is seldom remembered, and one real thing they made at the end: a four-week training plan built on their own measurements, a rule-change proposal, or a lesson they taught to a friend. They also have a list of questions that science has not yet answered."
+ }
+}

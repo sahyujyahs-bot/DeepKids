@@ -280,6 +280,7 @@ function renderSheet(top) {
   renderSheetBody(top);
   scrollBack(body, place);
   applyAll();
+  motionStart(body);
   editBtn();
 }
 // every sheet by its mode: the screen it shows
@@ -397,6 +398,7 @@ function drawAll() {
   scrollBack(main, place);
   segIntoView();
   applyAll();
+  motionStart(main);
   editBtn();
   try {
     if (ACC) fxFab();
