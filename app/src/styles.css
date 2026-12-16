@@ -9159,9 +9159,13 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
     transform: scale(1.35);
   }
 }
-.fxhd .fxlike {
+.fxhd .fxlike,
+.fxhd .fxshare {
   top: calc(env(safe-area-inset-top, 0) + 24px);
   right: 82px;
+}
+.fxhd .fxshare {
+  right: 128px;
 }
 /* beside the read-aloud button in a sheet's header: on plain paper, so ink, not white */
 .uwtools .likebtn.inkheart {
