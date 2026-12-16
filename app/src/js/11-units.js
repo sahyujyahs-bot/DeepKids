@@ -1096,6 +1096,7 @@ async function fxOpen(id, straightIn, from, part) {
   }
   FXSI = -1;
   fxMap();
+  d.querySelector(".fxpage").scrollTop = 0; // another unit starts at its top, not where the last one was scrolled to
   const at = part ? FXALL.findIndex((c) => c.key === part) : -1;
   if (at >= 0) {
     // straight to one part (a game from Today), not the front of the unit
@@ -1715,7 +1716,7 @@ function fxNote(q, ok, key) {
 // under the title: a way back to the unit the family came from, or the earlier class's unit this one builds on
 function fxBuildsOn(u) {
   if (FXFROM && DATA.units?.[FXFROM])
-    return `<p class="fxsm"><button class="link" data-fx="backunit" data-u="${esc(FXFROM)}">← Back to ${esc(DATA.units[FXFROM].title)}</button></p>`;
+    return `<p class="fxsm fxbuilds"><button class="link" data-fx="backunit" data-u="${esc(FXFROM)}">← Back to ${esc(DATA.units[FXFROM].title)}</button></p>`;
   const id = fxEarlier(u),
     e = id && rank[fxUnitSt("unit|" + id)] < 2 ? DATA.units[id] : null;
   return e
