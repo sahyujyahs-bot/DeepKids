@@ -91,6 +91,10 @@
   "src": "media/img/sci.energy.energy-in-living-things.L4/flow.p1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.energy.energy-in-living-things.L4/intro.webp",
+  "credit": "swanand kesari, CC BY, via iNaturalist"
+ },
  "setup.e1.0": {
   "src": "media/img/sci.energy.energy-in-living-things.L4/setup.e1.0.webp",
   "drawn": true

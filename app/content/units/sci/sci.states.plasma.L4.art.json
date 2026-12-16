@@ -11,6 +11,10 @@
   "src": "media/img/sci.states.plasma.L4/expl.3.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.states.plasma.L4/intro.webp",
+  "credit": "Juan David Osorio B. from Bogotá, Colombia, CC BY 2.0, via Wikimedia Commons"
+ },
  "setup.e2.0": {
   "src": "media/img/sci.states.plasma.L4/setup.e2.0.webp",
   "drawn": true

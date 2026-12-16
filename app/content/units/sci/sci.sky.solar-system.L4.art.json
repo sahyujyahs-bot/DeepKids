@@ -31,6 +31,10 @@
   "src": "media/img/sci.sky.solar-system.L4/flow.p1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.sky.solar-system.L4/intro.webp",
+  "credit": "NASA/JPL, public domain"
+ },
  "setup.a1.0": {
   "src": "media/img/sci.sky.solar-system.L4/setup.a1.0.webp",
   "drawn": true

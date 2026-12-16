@@ -31,6 +31,10 @@
   "src": "media/img/sci.plants.new-plants-without-seeds.L5/flow.p1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.plants.new-plants-without-seeds.L5/intro.webp",
+  "credit": "ritirene, CC BY, via iNaturalist"
+ },
  "setup.e1.0": {
   "src": "media/img/sci.plants.new-plants-without-seeds.L5/setup.e1.0.webp",
   "drawn": true

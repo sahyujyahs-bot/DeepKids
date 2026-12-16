@@ -51,6 +51,10 @@
   "src": "media/img/sci.evolution.population-change.L5/flow.p1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.evolution.population-change.L5/intro.webp",
+  "credit": "Morten Ross, CC BY, via iNaturalist"
+ },
  "setup.e1.3": {
   "src": "media/img/sci.evolution.population-change.L5/setup.e1.3.webp",
   "drawn": true

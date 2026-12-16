@@ -19,6 +19,10 @@
   "src": "media/img/sci.sky.birth-of-solar-system.L4/flow.e1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.sky.birth-of-solar-system.L4/intro.webp",
+  "credit": "NASA/JPL-Caltech, public domain"
+ },
  "summary": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/summary.webp",
   "credit": "NASA/JPL-Caltech · Public domain · Wikimedia Commons"

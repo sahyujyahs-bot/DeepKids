@@ -47,6 +47,10 @@
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/flow.p1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.ecology.cycles-and-decomposers.L4/intro.webp",
+  "credit": "R K, CC BY, via iNaturalist"
+ },
  "setup.a1.0": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/setup.a1.0.webp",
   "drawn": true

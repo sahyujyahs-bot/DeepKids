@@ -39,6 +39,10 @@
   "src": "media/img/sci.animal-behaviour.born-knowing.L4/flow.a3.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.animal-behaviour.born-knowing.L4/intro.webp",
+  "credit": "Parth Kansara, CC BY, via iNaturalist"
+ },
  "setup.a1.0": {
   "src": "media/img/sci.animal-behaviour.born-knowing.L4/setup.a1.0.webp",
   "drawn": true

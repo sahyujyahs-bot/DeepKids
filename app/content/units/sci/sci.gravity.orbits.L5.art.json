@@ -35,6 +35,10 @@
   "src": "media/img/sci.gravity.orbits.L5/flow.p1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.gravity.orbits.L5/intro.webp",
+  "credit": "NASA, public domain"
+ },
  "summary": {
   "src": "media/img/sci.gravity.orbits.L5/summary.webp",
   "credit": "NASA · Public domain · Wikimedia Commons"

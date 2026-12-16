@@ -47,6 +47,10 @@
   "src": "media/img/sci.ecology.food-chains.L5/flow.e3.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.ecology.food-chains.L5/intro.webp",
+  "credit": "benjchristensen, CC BY, via iNaturalist"
+ },
  "setup.a1.0": {
   "src": "media/img/sci.ecology.food-chains.L5/setup.a1.0.webp",
   "drawn": true

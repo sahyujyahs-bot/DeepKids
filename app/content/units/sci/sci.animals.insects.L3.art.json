@@ -59,6 +59,10 @@
   "src": "media/img/sci.animals.insects.L3/expl.9.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.animals.insects.L3/intro.webp",
+  "credit": "Devin, CC BY, via iNaturalist"
+ },
  "setup.e1.1": {
   "src": "media/img/sci.animals.insects.L3/setup.e1.1.webp",
   "drawn": true

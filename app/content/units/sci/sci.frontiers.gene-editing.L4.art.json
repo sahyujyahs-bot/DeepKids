@@ -35,6 +35,10 @@
   "src": "media/img/sci.frontiers.gene-editing.L4/flow.p1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.frontiers.gene-editing.L4/intro.webp",
+  "credit": "Daderot, Public domain, via Wikimedia Commons"
+ },
  "setup.e1.0": {
   "src": "media/img/sci.frontiers.gene-editing.L4/setup.e1.0.webp",
   "drawn": true
