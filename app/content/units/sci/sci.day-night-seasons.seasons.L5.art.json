@@ -35,6 +35,10 @@
   "src": "media/img/sci.day-night-seasons.seasons.L5/flow.p1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.day-night-seasons.seasons.L5/intro.webp",
+  "credit": "NASA, public domain"
+ },
  "summary": {
   "src": "media/img/sci.day-night-seasons.seasons.L5/summary.webp",
   "credit": "NOAA Office of Education · Public domain · Wikimedia Commons"

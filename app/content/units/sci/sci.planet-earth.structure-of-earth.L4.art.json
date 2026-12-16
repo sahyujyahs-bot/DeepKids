@@ -23,6 +23,10 @@
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/flow.p1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.planet-earth.structure-of-earth.L4/intro.webp",
+  "credit": "NASA/JPL-Caltech, public domain"
+ },
  "summary": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/summary.webp",
   "credit": "Cyrus Read\nGeophysicist\nUSGS, Alaska Volcano Observatory\n… · Public domain · Wikimedia Commons"

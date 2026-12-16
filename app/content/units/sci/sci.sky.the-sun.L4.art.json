@@ -31,6 +31,10 @@
   "src": "media/img/sci.sky.the-sun.L4/flow.p1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.sky.the-sun.L4/intro.webp",
+  "credit": "NASA, public domain"
+ },
  "setup.a1.0": {
   "src": "media/img/sci.sky.the-sun.L4/setup.a1.0.webp",
   "drawn": true

@@ -1,4 +1,8 @@
 {
+ "intro": {
+  "src": "media/img/sci.weather.natural-events.L4/intro.webp",
+  "credit": "NASA, public domain"
+ },
  "setup.e1.0": {
   "src": "media/img/sci.weather.natural-events.L4/setup.e1.0.webp",
   "drawn": true

@@ -43,6 +43,10 @@
   "src": "media/img/sci.ecology.populations.L4/flow.e2.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.ecology.populations.L4/intro.webp",
+  "credit": "Alexis Lours, CC BY, via iNaturalist"
+ },
  "setup.e1.0": {
   "src": "media/img/sci.ecology.populations.L4/setup.e1.0.webp",
   "drawn": true

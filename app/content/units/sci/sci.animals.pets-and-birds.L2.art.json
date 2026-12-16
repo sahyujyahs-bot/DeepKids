@@ -1,4 +1,8 @@
 {
+ "intro": {
+  "src": "media/img/sci.animals.pets-and-birds.L2/intro.webp",
+  "credit": "Afsar Nayakkan, CC BY, via iNaturalist"
+ },
  "setup.e1.0": {
   "src": "media/img/sci.animals.pets-and-birds.L2/setup.e1.0.webp",
   "drawn": true

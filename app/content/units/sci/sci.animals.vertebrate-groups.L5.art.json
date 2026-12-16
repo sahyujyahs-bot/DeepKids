@@ -27,6 +27,10 @@
   "src": "media/img/sci.animals.vertebrate-groups.L5/flow.p1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.animals.vertebrate-groups.L5/intro.webp",
+  "credit": "neotrigonia, CC0, via iNaturalist"
+ },
  "setup.e1.0": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/setup.e1.0.webp",
   "drawn": true

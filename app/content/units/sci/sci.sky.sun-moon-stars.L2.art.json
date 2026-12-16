@@ -15,6 +15,10 @@
   "src": "media/img/sci.sky.sun-moon-stars.L2/expl.7.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.sky.sun-moon-stars.L2/intro.webp",
+  "credit": "NASA, public domain"
+ },
  "setup.e1.0": {
   "src": "media/img/sci.sky.sun-moon-stars.L2/setup.e1.0.webp",
   "drawn": true

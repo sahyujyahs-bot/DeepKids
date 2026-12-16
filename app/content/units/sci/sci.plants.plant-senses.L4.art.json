@@ -19,6 +19,10 @@
   "src": "media/img/sci.plants.plant-senses.L4/flow.p1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.plants.plant-senses.L4/intro.webp",
+  "credit": "Parvathy G, CC BY, via iNaturalist"
+ },
  "summary": {
   "src": "media/img/sci.plants.plant-senses.L4/summary.webp",
   "drawn": true

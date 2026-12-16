@@ -79,6 +79,10 @@
   "src": "media/img/sci.light.light-in-space.L4/flow.p1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.light.light-in-space.L4/intro.webp",
+  "credit": "NASA, public domain"
+ },
  "setup.e1.2": {
   "src": "media/img/sci.light.light-in-space.L4/setup.e1.2.webp",
   "drawn": true

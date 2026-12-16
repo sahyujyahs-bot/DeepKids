@@ -55,6 +55,10 @@
   "src": "media/img/sci.evolution.natural-selection.L4/flow.p1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.evolution.natural-selection.L4/intro.webp",
+  "credit": "charlietallis, CC0, via iNaturalist"
+ },
  "setup.e1.0": {
   "src": "media/img/sci.evolution.natural-selection.L4/setup.e1.0.webp",
   "drawn": true

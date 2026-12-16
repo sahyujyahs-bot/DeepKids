@@ -35,6 +35,10 @@
   "src": "media/img/sci.animals.vertebrate-groups.L4/flow.e3.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.animals.vertebrate-groups.L4/intro.webp",
+  "credit": "Chandu Bandi, CC BY, via iNaturalist"
+ },
  "setup.a1.0": {
   "src": "media/img/sci.animals.vertebrate-groups.L4/setup.a1.0.webp",
   "drawn": true

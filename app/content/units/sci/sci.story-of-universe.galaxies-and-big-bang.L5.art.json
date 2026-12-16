@@ -87,6 +87,10 @@
   "src": "media/img/sci.story-of-universe.galaxies-and-big-bang.L5/flow.p1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.story-of-universe.galaxies-and-big-bang.L5/intro.webp",
+  "credit": "NASA/JPL/California Institute of Technology, public domain"
+ },
  "setup.a1.0": {
   "src": "media/img/sci.story-of-universe.galaxies-and-big-bang.L5/setup.a1.0.webp",
   "drawn": true

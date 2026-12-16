@@ -67,6 +67,10 @@
   "src": "media/img/sci.animals.animal-bodies.L4/flow.p1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.animals.animal-bodies.L4/intro.webp",
+  "credit": "Tejas M, CC BY, via iNaturalist"
+ },
  "setup.a1.0": {
   "src": "media/img/sci.animals.animal-bodies.L4/setup.a1.0.webp",
   "drawn": true
