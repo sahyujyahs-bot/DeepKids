@@ -19,6 +19,10 @@
   "src": "media/img/sci.classification.sorting-living-things.L4/flow.e3.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.classification.sorting-living-things.L4/intro.webp",
+  "credit": "sam-rajnikant, CC BY, via iNaturalist"
+ },
  "setup.a1.0": {
   "src": "media/img/sci.classification.sorting-living-things.L4/setup.a1.0.webp",
   "drawn": true
