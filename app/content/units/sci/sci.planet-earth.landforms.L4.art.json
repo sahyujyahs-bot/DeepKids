@@ -19,6 +19,10 @@
   "src": "media/img/sci.planet-earth.landforms.L4/flow.e1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.planet-earth.landforms.L4/intro.webp",
+  "credit": "NASA, public domain"
+ },
  "summary": {
   "src": "media/img/sci.planet-earth.landforms.L4/summary.webp",
   "credit": "NASA Landsat image · Public domain · Wikimedia Commons"

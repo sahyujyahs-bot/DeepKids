@@ -27,6 +27,10 @@
   "src": "media/img/sci.evolution.closest-cousins.L5/flow.e1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.evolution.closest-cousins.L5/intro.webp",
+  "credit": "Wairambar Rainforest, CC BY, via iNaturalist"
+ },
  "setup.e1.0": {
   "src": "media/img/sci.evolution.closest-cousins.L5/setup.e1.0.webp",
   "drawn": true

@@ -27,6 +27,10 @@
   "src": "media/img/sci.animal-behaviour.animal-learning.L5/flow.p1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.animal-behaviour.animal-learning.L5/intro.webp",
+  "credit": "avocat, CC BY, via iNaturalist"
+ },
  "setup.e1.2": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L5/setup.e1.2.webp",
   "drawn": true

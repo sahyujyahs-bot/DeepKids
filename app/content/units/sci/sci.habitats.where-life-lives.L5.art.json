@@ -15,6 +15,10 @@
   "src": "media/img/sci.habitats.where-life-lives.L5/flow.e2.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.habitats.where-life-lives.L5/intro.webp",
+  "credit": "Seig, CC BY, via iNaturalist"
+ },
  "summary": {
   "src": "media/img/sci.habitats.where-life-lives.L5/summary.webp",
   "drawn": true

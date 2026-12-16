@@ -67,6 +67,10 @@
   "src": "media/img/sci.light.living-light.L4/flow.p1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.light.living-light.L4/intro.webp",
+  "credit": "Boson, CC BY, via iNaturalist"
+ },
  "roots.0": {
   "src": "media/img/sci.light.living-light.L4/roots.0.webp",
   "drawn": true
