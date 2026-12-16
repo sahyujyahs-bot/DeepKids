@@ -365,6 +365,15 @@ for J in data['journeys']:
             assert not b.get('unit') or any(i.startswith(b['unit'] + '.L') for i in data['units']), f"journey {J['id']}: no unit {b['unit']}"
 # Interest lenses (app/content/lenses.json): things a child notices in badminton, cooking, music…, each with the unit that explains it
 data['lenses'] = json.load(open(os.path.join(APP, 'content', 'lenses.json')))
+# a journey with no lens of its own (football, chess…) becomes a lens for the app: its sessions are the moments, each with the first unit it links to
+for J in data['journeys']:
+    if any(L['k'] == J['id'] for L in data['lenses']): continue
+    seen, moments = set(), []
+    for ses in J['sessions']:
+        u = next((b['unit'] for b in ses['blocks'] if b.get('unit')), None)
+        if u and u not in seen: seen.add(u); moments.append({'t': ses['title'], 'see': ses['question'], 'why': '', 'try': '', 'unit': u})
+    assert moments, f"journey {J['id']} links to no unit"
+    data['lenses'].append({'k': J['id'], 'name': J['name'], 'about': J['about'], 'for': J['for'], 'match': J['match'], 'moments': moments})
 # the "How and why" questions of the public pages (app/content/seo/howandwhy.json): each is answered by one explanation of one unit
 data['why'] = [{'n': x['n'], 'q': x['q'], 'u': x['unit'], 'c': x['concept']} for x in json.load(open(os.path.join(APP, 'content', 'seo', 'howandwhy.json')))]
 # good pages on other websites (app/content/web_picks.json), matched to lesson lines; a pick with no lesson in the app is dropped
