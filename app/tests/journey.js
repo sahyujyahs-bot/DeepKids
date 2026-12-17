@@ -76,6 +76,21 @@ const JOURNEY = {
         do: "Slide.",
         see: "x",
       },
+      ...[
+        { k: "wheel", a: [3, 16, 8], b: [3, 16, 10] },
+        { k: "spin", reach: [0, 10, 10] },
+        { k: "balance" },
+        { k: "joint", label: "Elbow" },
+        { k: "pacer", inn: [2, 8, 4], out: [2, 10, 6] },
+        {
+          k: "triangle",
+          sides: [
+            [1, 20, 3],
+            [1, 20, 4],
+            [1, 20, 5],
+          ],
+        },
+      ].map((pic) => ({ type: "play", pic, do: "Slide.", see: "x" })),
       { type: "play", pic: { k: "toss", sides: ["Heads", "Tails"], pick: "Toss." }, do: "Toss.", see: "x" },
       {
         type: "know",
@@ -179,7 +194,7 @@ const JOURNEY = {
   await shot("1-home");
   await p.click('[data-act="jnygo"][data-s="one"]');
   await p.waitForTimeout(300);
-  check("session draws all block types", (await p.$$eval(".jnyb", (L) => L.length)) === 17);
+  check("session draws all block types", (await p.$$eval(".jnyb", (L) => L.length)) === 23);
   check("the moving drawing has a motion", (await p.$$("animateMotion")).length >= 2);
   check(
     "every slider picture is painted",
@@ -202,6 +217,12 @@ const JOURNEY = {
   check(
     "a morph picture changes shape with its slider",
     (await p.$eval('.mosim[data-p*="morph"] path', (e) => e.getAttribute("d"))) !== d0,
+  );
+  check(
+    "every moving picture draws something and says something",
+    await p.$$eval(".mosim[data-p]:not(.mototss)", (L) =>
+      L.every((e) => e.querySelector("svg").children.length && e.querySelector(".mosay").textContent.length > 8),
+    ),
   );
   await p.click('[data-act="motoss"][data-n="100"]');
   check("a hundred tosses are counted", /100 tosses/.test(await p.$eval(".mototss .mosay", (e) => e.textContent)));

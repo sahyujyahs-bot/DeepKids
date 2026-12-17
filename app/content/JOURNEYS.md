@@ -56,6 +56,12 @@ All drawn by code in a viewbox, never uploaded images. Use these (the app is bei
 - `{ "k":"wave", "freq":[1,10,3], "amp":[1,10,5] }`: a wave on a string, with sliders.
 - `{ "k":"lever", "load":[1,10,5], "pivot":[0.1,0.9,0.5] }`: a lever and how hard to push.
 - `{ "k":"slider", "label":"what the slider changes", "min":0, "max":100, "start":50, "unit":"cm", "show":[{"at":[0,30],"say":"words shown while the slider is in this range"}] }`: for anything else; the child slides and the words and a bar change.
+- `{ "k":"wheel", "a":[3,16,8], "b":[3,16,10], "beat":0.4 }`: rhythm wheels. One ring of beats with a hand going round; give `b` for a second, inner ring, and the words say when both are on beat one together. Use it for any tala, bar or cycle.
+- `{ "k":"spin", "reach":[0,10,10] }`: a dancer or skater seen from above; a slider for how far the arms reach, and the turn speeds up when they come in.
+- `{ "k":"balance", "lean":[-30,30,0] }`: standing on one foot; the lean slider moves the line from the middle of the weight, which turns red when it falls outside the foot.
+- `{ "k":"joint", "label":"Elbow", "deg":[0,180,90] }`: a joint opening and closing, the angle shown as a wedge and in degrees.
+- `{ "k":"pacer", "inn":[2,8,4], "out":[2,10,6] }`: a ring that grows while the child breathes in and shrinks while breathing out; never a hold.
+- `{ "k":"triangle", "sides":[[1,20,3],[1,20,4],[1,20,5]], "unit":"cm" }`: three side sliders; says if they make a square corner (3-4-5), or the biggest angle, or that they cannot meet.
 - `{ "k":"count", "items":"🏸", "total":20, "pick":"the thing to count" }`: `total` small pictures the child taps to cross off as they count, with a running total.
 
 Write each picture's `aria` text in `caption`/`text`; it is read aloud to children who cannot see it.
