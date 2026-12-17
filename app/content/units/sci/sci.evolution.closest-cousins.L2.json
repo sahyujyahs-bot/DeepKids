@@ -95,7 +95,8 @@
     "You have no tail either. Humans are great apes."
    ],
    "perspectives": [],
-   "art": "A langur with a long curving tail beside a hoolock gibbon with none, both hanging from the same branch."
+   "art": "A langur with a long curving tail beside a hoolock gibbon with none, both hanging from the same branch.",
+   "tier": "req"
   },
   {
    "concept": "Why your laugh and a chimpanzee's laugh sound different",
@@ -109,7 +110,8 @@
     "Young gorillas laugh when they wrestle and chase each other."
    ],
    "perspectives": [],
-   "art": "Two tissue flags: one in front of a laughing girl, blown straight out, and one in front of a laughing chimpanzee, drawn swinging out and back."
+   "art": "Two tissue flags: one in front of a laughing girl, blown straight out, and one in front of a laughing chimpanzee, drawn swinging out and back.",
+   "tier": "rec"
   },
   {
    "concept": "How chimpanzees live",
@@ -123,7 +125,8 @@
     "A chimpanzee pokes a stem into a termite mound and pulls it out covered in termites."
    ],
    "perspectives": [],
-   "art": "A chimpanzee mother cracking a nut with a stone on a tree root, her young daughter leaning in to watch."
+   "art": "A chimpanzee mother cracking a nut with a stone on a tree root, her young daughter leaning in to watch.",
+   "tier": "req"
   },
   {
    "concept": "How bonobos live",
@@ -145,7 +148,8 @@
      "explanation": "They counted fights in wild bonobos and wild chimpanzees. Bonobo males got into small fights more often than chimpanzee males did. But bonobo fights were far less dangerous. So 'peaceful' depends on what you count."
     }
    ],
-   "art": "Two female bonobos sitting side by side in a forest, one handing a big fruit to the other, while a young bonobo hangs upside down above them."
+   "art": "Two female bonobos sitting side by side in a forest, one handing a big fruit to the other, while a young bonobo hangs upside down above them.",
+   "tier": "req"
   },
   {
    "concept": "How gorillas live",
@@ -159,7 +163,8 @@
     "A gorilla mother carries her baby on her back as she walks on her knuckles."
    ],
    "perspectives": [],
-   "art": "A gorilla family in a misty forest: a silverback chewing a stem, two mothers resting, a baby riding on one mother's back."
+   "art": "A gorilla family in a misty forest: a silverback chewing a stem, two mothers resting, a baby riding on one mother's back.",
+   "tier": "opt"
   },
   {
    "concept": "How orangutans live",
@@ -173,7 +178,8 @@
     "A young orangutan clings to the long hair on her mother's side as she climbs."
    ],
    "perspectives": [],
-   "art": "An orangutan mother high in a tree, bending a branch into a nest, her young daughter holding a twig and copying her."
+   "art": "An orangutan mother high in a tree, bending a branch into a nest, her young daughter holding a twig and copying her.",
+   "tier": "opt"
   },
   {
    "concept": "How ape mothers care for their babies",
@@ -187,7 +193,8 @@
     "A mother in Odisha carries her baby in a cloth sling while she works."
    ],
    "perspectives": [],
-   "art": "A baby chimpanzee clinging to the hair on their mother's belly as she climbs a tree with both hands free."
+   "art": "A baby chimpanzee clinging to the hair on their mother's belly as she climbs a tree with both hands free.",
+   "tier": "opt"
   },
   {
    "concept": "Why apes groom each other",
@@ -201,7 +208,8 @@
     "A gorilla mother picks bits out of her baby's fur."
    ],
    "perspectives": [],
-   "art": "Two pictures side by side: a chimpanzee grooming a friend's back, and a grandmother parting a girl's hair to oil it."
+   "art": "Two pictures side by side: a chimpanzee grooming a friend's back, and a grandmother parting a girl's hair to oil it.",
+   "tier": "opt"
   },
   {
    "concept": "Apes think and feel",
@@ -227,7 +235,8 @@
      "explanation": "In 2003 Brosnan and de Waal trained capuchin monkeys to hand back a small stone in return for food. When one monkey got a grape and her neighbour got cucumber for the same job, the neighbour often refused the cucumber or threw it away. Scientists still argue about this. Some say the monkeys really react to unfairness, and others say they may just be upset that a better food was there and they did not get it."
     }
    ],
-   "art": "Jane Goodall sitting quietly in a forest with a notebook, a chimpanzee sitting near her and looking back."
+   "art": "Jane Goodall sitting quietly in a forest with a notebook, a chimpanzee sitting near her and looking back.",
+   "tier": "rec"
   }
  ],
  "agreed": [

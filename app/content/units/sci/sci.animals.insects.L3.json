@@ -36,7 +36,8 @@
    "perspectives": [],
    "one_view": "This is the definition scientists use to sort insects from other animals. The other ways of sorting small animals come in the third card.",
    "art": "A large side view of an ant with the head, thorax and abdomen in three colours, the six legs all joining the thorax, and the two antennae labelled.",
-   "context": "This card gives the test for an insect: six legs and three body parts."
+   "context": "This card gives the test for an insect: six legs and three body parts.",
+   "tier": "req"
   },
   {
    "concept": "An insect wears the skeleton on the outside, and must shed it to grow",
@@ -52,7 +53,8 @@
    "perspectives": [],
    "one_view": "The exoskeleton and moulting can be watched directly, and scientists agree on them.",
    "art": "A cicada climbing out of a split brown shell on tree bark, the new body pale green and soft, the old shell empty behind.",
-   "context": "This card explains the insect's outside skeleton, and why a growing insect has to change skins."
+   "context": "This card explains the insect's outside skeleton, and why a growing insect has to change skins.",
+   "tier": "req"
   },
   {
    "concept": "Not every small crawling animal is an insect",
@@ -81,7 +83,8 @@
     }
    ],
    "art": "Four animals side by side with their legs numbered: an ant (6), a spider (8), a woodlouse (14) and a centipede (many), with a tick beside the ant only.",
-   "context": "This card shows how to tell insects from spiders, centipedes and other small animals, and three different ways people sort them."
+   "context": "This card shows how to tell insects from spiders, centipedes and other small animals, and three different ways people sort them.",
+   "tier": "opt"
   },
   {
    "concept": "Six legs walk as two tripods, so a walking insect never tips over",
@@ -105,7 +108,8 @@
     }
    ],
    "art": "An ant seen from above with three legs coloured blue (down) forming a triangle and three coloured orange (lifted), and beside it a three-legged stool.",
-   "context": "This card explains how six legs give an insect a steady walk on any surface, and how robots copy it."
+   "context": "This card explains how six legs give an insect a steady walk on any surface, and how robots copy it.",
+   "tier": "req"
   },
   {
    "concept": "Antennae smell, taste, touch and feel the air",
@@ -121,7 +125,8 @@
    "perspectives": [],
    "one_view": "What antennae sense has been measured sensor by sensor, and scientists agree on it.",
    "art": "A close view of an ant's head with one antenna tapping a dotted smell trail on the ground, and, next to the ant, a male moth with wide feathery antennae.",
-   "context": "This card explains what an insect's feelers do, and how ants and moths use smell to find food and each other."
+   "context": "This card explains what an insect's feelers do, and how ants and moths use smell to find food and each other.",
+   "tier": "req"
   },
   {
    "concept": "Compound eyes: thousands of small eyes, and colours we cannot see",
@@ -149,7 +154,8 @@
     }
    ],
    "art": "The same yellow flower shown twice: as a child sees the flower, plain yellow, and as a bee sees the same flower, with dark ultraviolet lines pointing to the centre. A close-up of a compound eye sits between them.",
-   "context": "This card explains how insect eyes are built, and shows that a bee and a child looking at one flower see different things."
+   "context": "This card explains how insect eyes are built, and shows that a bee and a child looking at one flower see different things.",
+   "tier": "req"
   },
   {
    "concept": "Insects breathe through holes along their sides, with no lungs",
@@ -165,7 +171,8 @@
    "perspectives": [],
    "one_view": "Spiracles and air tubes can be seen under a microscope, and scientists agree on how they work.",
    "art": "A cut-away side view of a caterpillar showing a row of dots along the body, each leading to a branching white tube that reaches the muscles.",
-   "context": "This card explains how an insect gets air without lungs."
+   "context": "This card explains how an insect gets air without lungs.",
+   "tier": "req"
   },
   {
    "concept": "Why is no insect as big as a dog? Scientists give three answers",
@@ -192,7 +199,8 @@
     }
    ],
    "art": "A fossil dragonfly-like insect with a 70-centimetre ruler along the wings, a child's arm beside it for size, and a modern dragonfly drawn small in the corner.",
-   "context": "This card asks why today's insects are small, and gives three explanations scientists still weigh against each other."
+   "context": "This card asks why today's insects are small, and gives three explanations scientists still weigh against each other.",
+   "tier": "opt"
   },
   {
    "concept": "Insects were the first animals to fly, and nobody is sure where wings came from",
@@ -220,7 +228,8 @@
     }
    ],
    "art": "A timeline with small pictures: a winged insect at more than 30 crore years ago, a flying reptile later, a bird later still, and a bat most recent.",
-   "context": "This card says how old insect flight is and gives the three main ideas about how wings began."
+   "context": "This card says how old insect flight is and gives the three main ideas about how wings began.",
+   "tier": "opt"
   },
   {
    "concept": "Growing up in four stages: the silk moth",
@@ -244,7 +253,8 @@
     }
    ],
    "art": "A circle of four pictures joined by arrows: tiny eggs on a mulberry leaf, a pale silkworm eating, a golden cocoon cut open to show the pupa, and a cream-coloured moth.",
-   "context": "This card follows a silk moth through four stages and says what each stage is for."
+   "context": "This card follows a silk moth through four stages and says what each stage is for.",
+   "tier": "req"
   },
   {
    "concept": "Growing up in three stages, and young who live in water",
@@ -260,7 +270,8 @@
    "perspectives": [],
    "one_view": "The stages can be watched by keeping the insects, and scientists agree on them.",
    "art": "Top row: a grasshopper egg, three nymphs of growing size with growing wing buds, and an adult. Bottom row: a dragonfly nymph under water, the nymph on a reed splitting open, and an adult dragonfly in the air.",
-   "context": "This card shows the second way insects grow up, and how some insects spend their youth in water."
+   "context": "This card shows the second way insects grow up, and how some insects spend their youth in water.",
+   "tier": "opt"
   },
   {
    "concept": "Bees and other insects carry pollen, and much of our food depends on them",
@@ -289,7 +300,8 @@
     }
    ],
    "art": "A honeybee inside a pumpkin flower covered in yellow pollen grains, with an arrow to a second flower and then to a small pumpkin beginning to swell.",
-   "context": "This card explains pollination and shows how many foods depend on bees and other insects."
+   "context": "This card explains pollination and shows how many foods depend on bees and other insects.",
+   "tier": "rec"
   },
   {
    "concept": "A beehive is a family of sisters, and for two thousand years people thought a king ruled it",
@@ -321,7 +333,8 @@
     }
    ],
    "art": "A cut-away honeycomb with a large queen in the centre surrounded by workers, a few larger-eyed drones at the side, and workers at the edge fanning their wings over cells of nectar.",
-   "context": "This card describes who lives in a hive, and tells how an assumption about leaders kept scholars from seeing a queen."
+   "context": "This card describes who lives in a hive, and tells how an assumption about leaders kept scholars from seeing a queen.",
+   "tier": "opt"
   },
   {
    "concept": "The waggle dance: how a bee tells her sisters where the flowers are",
@@ -349,7 +362,8 @@
     }
    ],
    "art": "A honeycomb with a bee running a figure-of-eight, the straight middle part tilted to the left of straight up, and outside the hive the Sun with a flower field the same angle to its left.",
-   "context": "This card explains the bee's dance and tells how scientists argued about it for forty years before it was settled."
+   "context": "This card explains the bee's dance and tells how scientists argued about it for forty years before it was settled.",
+   "tier": "rec"
   },
   {
    "concept": "Silk is a thread spun by a caterpillar, and making silk raises a hard question",
@@ -381,7 +395,8 @@
     }
    ],
    "art": "A golden muga cocoon, a white mulberry cocoon and an open-ended eri cocoon in a row, with a single thread being unwound from the white one onto a reel.",
-   "context": "This card explains where silk comes from, credits the Indian communities who make it, and sets out the disagreement about whether making it is right."
+   "context": "This card explains where silk comes from, credits the Indian communities who make it, and sets out the disagreement about whether making it is right.",
+   "tier": "opt"
   },
   {
    "concept": "Insects who hunt other insects: ladybirds, dragonflies and tiny wasps",
@@ -405,7 +420,8 @@
     }
    ],
    "art": "A rose stem crowded with green aphids, a red ladybird eating one, and a spiky dark ladybird larva eating another.",
-   "context": "This card shows how hunting insects protect plants, with one success in India and one warning."
+   "context": "This card shows how hunting insects protect plants, with one success in India and one warning.",
+   "tier": "opt"
   },
   {
    "concept": "Insects who clean up: dung beetles, termites, ants and maggots",
@@ -421,7 +437,8 @@
    "perspectives": [],
    "one_view": "The work of decomposers is measured in fields and forests, and scientists agree on it.",
    "art": "A dung beetle standing on a ball of dung under a night sky with the Milky Way, and beside it a fallen log being hollowed by termites.",
-   "context": "This card shows the insects who clear away dung and dead things, and what happens where they are missing."
+   "context": "This card shows the insects who clear away dung and dead things, and what happens where they are missing.",
+   "tier": "opt"
   },
   {
    "concept": "Some insects carry illness: the mosquito, and how the proof was found in India",
@@ -449,7 +466,8 @@
     }
    ],
    "art": "A flowerpot tray, an old tyre and a coconut shell each holding a little water with small wrigglers in it, and a hand tipping the tray out.",
-   "context": "This card explains how mosquitoes spread illness, credits the people behind the discovery, and gives protection that uses no poison."
+   "context": "This card explains how mosquitoes spread illness, credits the people behind the discovery, and gives protection that uses no poison.",
+   "tier": "rec"
   },
   {
    "concept": "'Pest' describes what an insect is doing in one place, and the same insect may help elsewhere",
@@ -481,7 +499,8 @@
     }
    ],
    "art": "One caterpillar drawn twice: on a chewed curry-leaf plant with a frowning gardener, and as a butterfly on a flower with pollen on the legs.",
-   "context": "This card looks hard at the word 'pest' and shows that the same insect can harm in one place and help in another."
+   "context": "This card looks hard at the word 'pest' and shows that the same insect can harm in one place and help in another.",
+   "tier": "opt"
   },
   {
    "concept": "Sprays that kill insects also reach bees, and there are bee-safe ways",
@@ -509,7 +528,8 @@
     }
    ],
    "art": "A vegetable patch with marigolds between the rows, a net over seedlings, a yellow sticky card on a stick and a ladybird on a leaf, with bees on the flowers.",
-   "context": "This card explains why sprays harm helpful insects too, lists bee-safe ways, and gives the argument over pesticides fairly."
+   "context": "This card explains why sprays harm helpful insects too, lists bee-safe ways, and gives the argument over pesticides fairly.",
+   "tier": "opt"
   },
   {
    "concept": "Are insects disappearing? The counts disagree",
@@ -537,7 +557,8 @@
     }
    ],
    "art": "A tent-shaped insect trap in a meadow with two jars beside the trap, one marked 1989 and nearly full, one marked 2016 and one-quarter full.",
-   "context": "This card asks if insects are vanishing, shows how the question is measured, and says honestly that India has too few counts."
+   "context": "This card asks if insects are vanishing, shows how the question is measured, and says honestly that India has too few counts.",
+   "tier": "opt"
   },
   {
    "concept": "Do insects feel? The evidence is growing, and scientists are divided",
@@ -569,7 +590,8 @@
     }
    ],
    "art": "A bumblebee with her front legs on a small coloured wooden ball, rolling it across a table, with other balls scattered behind.",
-   "context": "This card sets out what experiments show about insect minds, and gives the views of scientists and traditions who read the evidence differently."
+   "context": "This card sets out what experiments show about insect minds, and gives the views of scientists and traditions who read the evidence differently.",
+   "tier": "opt"
   }
  ],
  "agreed": [

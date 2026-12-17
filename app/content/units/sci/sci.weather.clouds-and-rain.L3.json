@@ -35,7 +35,8 @@
    "one_view": "Evaporation is measured and agreed, so one view is given here.",
    "art": "A puddle seen close up, with small dots leaving its surface into the air, and clothes on a line in sun and wind.",
    "context": "This card says how water leaves a wet surface, and corrects the idea that water must boil to go into the air.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Water vapour is a gas you cannot see, and the white 'steam' you see is tiny drops",
@@ -50,7 +51,8 @@
    "one_view": "The difference between invisible vapour and visible drops is measured and agreed.",
    "art": "A pressure cooker spout with a clear gap, then a white puff, labelled 'vapour: invisible' and 'tiny drops: visible'.",
    "context": "This card separates invisible water vapour from the visible drops that people often call steam.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Only the water rises, and the salt and mud stay behind",
@@ -65,7 +67,8 @@
    "one_view": "That evaporation leaves salt behind is measured and agreed.",
    "art": "A salt pan with white heaps of salt beside it, the Sun above, and plain blue dots rising while white salt squares stay on the ground.",
    "context": "This card explains why rain is fresh though the sea is salty, and links to the salt pans of India's coast.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Most of the lifting is done by the Sun over the sea",
@@ -80,7 +83,8 @@
    "one_view": "The share of evaporation from the oceans is an estimate from measurements, and scientists broadly agree on it.",
    "art": "A globe showing India and the seas around it, with many arrows rising from the sea and a few from the land.",
    "context": "This card shows that the sea is the main source of the vapour that later falls as rain.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Plants lift water from the soil into the air",
@@ -103,7 +107,8 @@
     }
    ],
    "art": "A tree with blue arrows going from roots up the trunk and out of the leaves, and an inset of a leaf's tiny openings.",
-   "context": "This card adds plants to the story of rising water, and shows that scientists disagree about how large their share is."
+   "context": "This card adds plants to the story of rising water, and shows that scientists disagree about how large their share is.",
+   "tier": "opt"
   },
   {
    "concept": "Rising air cools because it spreads out",
@@ -118,7 +123,8 @@
    "one_view": "Why rising air cools is measured and agreed.",
    "art": "A balloon of air drawn small near the ground and larger and bluer high up, beside a mountain with a thermometer at the bottom and the top.",
    "context": "This card explains the cooling that turns vapour into cloud, and corrects the idea that high places are cold for no reason.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Cooled vapour turns back into liquid: condensation",
@@ -142,7 +148,8 @@
      "who": "Villagers who use fog nets in parts of Chile and Morocco",
      "explanation": "Fine mesh nets are hung on hills where fog blows in. Fog drops gather on the mesh, run into a gutter and fill a tank. People use the same change that makes dew, on purpose, to get water in dry places."
     }
-   ]
+   ],
+   "tier": "req"
   },
   {
    "concept": "Each cloud drop forms on a speck: dust, salt, smoke, pollen or a bacterium",
@@ -165,7 +172,8 @@
     }
    ],
    "art": "A greatly enlarged speck of dust with water gathering round it into a drop, and smaller pictures of sea spray, smoke and a leaf with bacteria.",
-   "context": "This card adds the third thing a cloud needs, after water and cooling: tiny specks for the drops to form on."
+   "context": "This card adds the third thing a cloud needs, after water and cooling: tiny specks for the drops to form on.",
+   "tier": "rec"
   },
   {
    "concept": "A cloud is a crowd of tiny drops or ice crystals, and fog is a cloud on the ground",
@@ -180,7 +188,8 @@
    "one_view": "What clouds are made of is measured and agreed.",
    "art": "A walker on a misty hill road in Munnar, with an inset circle showing tiny drops floating with air between them.",
    "context": "This card says what a cloud is, and corrects two common pictures: a cloud of vapour and a cloud as a bag.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "A cloud is heavy, and it stays up because its drops fall very slowly while air rises",
@@ -203,7 +212,8 @@
     }
    ],
    "art": "A small white cloud with a row of 100 tiny elephants beside it for scale, small down arrows on the drops and larger up arrows of air beneath.",
-   "context": "This card answers how something so heavy can float, and shows that a cloud is a changing process."
+   "context": "This card answers how something so heavy can float, and shows that a cloud is a changing process.",
+   "tier": "opt"
   },
   {
    "concept": "Clouds are named by shape and height: heaps, sheets and wisps",
@@ -230,7 +240,8 @@
     }
    ],
    "art": "A sky chart with a ground line and a height scale: flat stratus low down, heaped cumulus, a tall cumulonimbus tower with an anvil top, and cirrus wisps highest.",
-   "context": "This card names the main kinds of clouds, says which bring rain, and shows that the naming was a human choice."
+   "context": "This card names the main kinds of clouds, says which bring rain, and shows that the naming was a human choice.",
+   "tier": "opt"
   },
   {
    "concept": "In tall clouds, most rain begins as ice, even over hot land",
@@ -253,7 +264,8 @@
     }
    ],
    "art": "A tall cloud cut open: ice crystals and small drops at the top, growing crystals falling, and a melting line below which they become raindrops.",
-   "context": "This card gives the second way rain begins, through ice, and shows how scientists corrected an idea that went too far."
+   "context": "This card gives the second way rain begins, through ice, and shows how scientists corrected an idea that went too far.",
+   "tier": "rec"
   },
   {
    "concept": "A raindrop is shaped like a bun, and some rain dries up before it lands",
@@ -268,7 +280,8 @@
    "one_view": "The shape and fall of raindrops have been photographed and measured.",
    "art": "Three raindrops side by side: a small ball, a medium bun shape, and a large drop breaking apart, next to a crossed-out teardrop.",
    "context": "This card corrects the teardrop picture of rain, and shows that rain keeps evaporating as it falls.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Falling rain gathers dust, smoke and smell on the way down",
@@ -291,7 +304,8 @@
     }
    ],
    "art": "A raindrop falling past specks of dust and smoke and collecting them, and drops hitting dry soil with tiny bubbles rising.",
-   "context": "This card completes the journey down: rain leaves the cloud clean and gathers things as it falls."
+   "context": "This card completes the journey down: rain leaves the cloud clean and gathers things as it falls.",
+   "tier": "opt"
   },
   {
    "concept": "Rain is measured as a depth, and one millimetre means one litre on every square metre",
@@ -318,7 +332,8 @@
     }
    ],
    "art": "A wide bucket and a narrow straight tumbler in the rain, both showing the same water depth against a ruler, and a square metre tile holding a one-litre bottle of water.",
-   "context": "This card says what a rainfall number means, and turns millimetres into litres a family can picture."
+   "context": "This card says what a rainfall number means, and turns millimetres into litres a family can picture.",
+   "tier": "opt"
   },
   {
    "concept": "Rain falls very unevenly across India, and mountains are one reason",
@@ -333,7 +348,8 @@
    "one_view": "Rainfall at these places is measured every year, and the effect of mountains is agreed.",
    "art": "A side view of the Western Ghats with wet wind rising from the Arabian Sea, heavy rain on the sea side, and a dry plateau behind.",
    "context": "This card shows how unevenly rain falls in India, and uses rising air to explain wet and dry sides of a mountain.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "The monsoon is a yearly change of winds that brings most of India's rain in four months",
@@ -348,7 +364,8 @@
    "one_view": "The dates and amounts of the monsoon are measured each year by the India Meteorological Department.",
    "art": "Two small maps of India: one for January with arrows blowing from land to sea, one for July with arrows from the sea, split into an Arabian Sea arm and a Bay of Bengal arm.",
    "context": "This card says what the monsoon is, when it comes, and why Tamil Nadu's main rains come later than the rest of India's.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Why does the monsoon come? Scientists give more than one picture",
@@ -373,7 +390,8 @@
     }
    ],
    "art": "Three small panels: land and sea with a breeze arrow, a globe with a rain band shifted north over India, and the Himalaya drawn as a wall between cold dry air and moist air.",
-   "context": "This card gives the honest state of the science: the monsoon's rain is understood, and its cause is still argued over."
+   "context": "This card gives the honest state of the science: the monsoon's rain is understood, and its cause is still argued over.",
+   "tier": "opt"
   },
   {
    "concept": "Farmers, families and other beings wait for the rain and read its signs",
@@ -400,7 +418,8 @@
     }
    ],
    "art": "A farmer looking at a dark sky over a dry ploughed field, a pied cuckoo on a branch, and a purple frog coming out of wet soil.",
-   "context": "This card shows why the monsoon matters so much to people and to other beings, and how its coming is read."
+   "context": "This card shows why the monsoon matters so much to people and to other beings, and how its coming is read.",
+   "tier": "opt"
   },
   {
    "concept": "The monsoon differs from year to year, and it is changing",
@@ -422,7 +441,8 @@
     }
    ],
    "art": "A see-saw with the Pacific Ocean on one end and the Indian Ocean on the other, and beside it a bar chart of uneven monsoon rain over many years.",
-   "context": "This card explains why the monsoon cannot be forecast with certainty, and what is and is not known about how it is changing."
+   "context": "This card explains why the monsoon cannot be forecast with certainty, and what is and is not known about how it is changing.",
+   "tier": "rec"
   },
   {
    "concept": "People catch rain where it falls: tanks, stepwells and rooftops",
@@ -445,7 +465,8 @@
     }
    ],
    "art": "A chain of three eri tanks down a gentle slope with paddy fields below, and a house roof with a pipe leading rain into a pit in the ground.",
-   "context": "This card shows the engineering that rain has called for in India, old and new, and the trade-offs between large and small works."
+   "context": "This card shows the engineering that rain has called for in India, old and new, and the trade-offs between large and small works.",
+   "tier": "opt"
   },
   {
    "concept": "The water cycle is many paths with very different waiting times, and people are part of it",
@@ -468,7 +489,8 @@
     }
    ],
    "art": "A water cycle picture with many arrows of different thickness, each labelled with a waiting time (9 days, weeks, 3,000 years), and including a tree, a cow, a child, a borewell and a dam.",
-   "context": "This card replaces the neat circle with the honest picture: many paths, very different waiting times, and people inside the cycle."
+   "context": "This card replaces the neat circle with the honest picture: many paths, very different waiting times, and people inside the cycle.",
+   "tier": "req"
   },
   {
    "concept": "Where did Earth's water come from? Nobody is sure",
@@ -489,7 +511,8 @@
     }
    ],
    "art": "The young Earth glowing, with icy rocks falling towards it on one side and a cut-away showing water locked in its own rock on the other.",
-   "context": "This card takes the water cycle back to its beginning, where the science has ideas and no settled answer."
+   "context": "This card takes the water cycle back to its beginning, where the science has ideas and no settled answer.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -229,7 +229,8 @@
    ],
    "perspectives": [],
    "art": "A planning board with three columns, drawn as pictures: a hand swapping cloths (change), a padlock over a cup, spoon and timer (keep the same), and a measuring cup with a number (measure).",
-   "context": "This card explains the main idea of the whole unit: how to make a test of materials fair, so you can trust what it tells you."
+   "context": "This card explains the main idea of the whole unit: how to make a test of materials fair, so you can trust what it tells you.",
+   "tier": "req"
   },
   {
    "concept": "Writing results in a table",
@@ -284,7 +285,8 @@
      ]
     ]
    },
-   "how": "e1"
+   "how": "e1",
+   "tier": "req"
   },
   {
    "concept": "Why we repeat a test three times",
@@ -322,7 +324,8 @@
      }
     ]
    },
-   "how": "e2"
+   "how": "e2",
+   "tier": "req"
   },
   {
    "concept": "Measuring, not just saying",
@@ -336,7 +339,8 @@
    ],
    "perspectives": [],
    "art": "A ruler, a medicine cup with millilitre lines, and a neat stack of identical one-rupee coins, beside an old Indus Valley brick and a little cube-shaped stone weight.",
-   "context": "Words like 'strong' and 'quite wet' mean different things to different people. This card explains why scientists turn them into numbers."
+   "context": "Words like 'strong' and 'quite wet' mean different things to different people. This card explains why scientists turn them into numbers.",
+   "tier": "req"
   },
   {
    "concept": "Why we need units, and why hand spans are not enough",
@@ -349,7 +353,8 @@
     "A tailor in a village shop uses a measuring tape in centimetres, so the cloth is the same length for every customer."
    ],
    "perspectives": [],
-   "art": "A child and a grown-up each measuring the same table with their hand spans and getting different numbers, then a ruler showing the same number of centimetres for both."
+   "art": "A child and a grown-up each measuring the same table with their hand spans and getting different numbers, then a ruler showing the same number of centimetres for both.",
+   "tier": "rec"
   },
   {
    "concept": "Why some materials keep water out",
@@ -364,7 +369,8 @@
    "perspectives": [],
    "art": "A magnified view of three cloths side by side: a loose knitted sweater with big holes, a tight jeans weave with tiny gaps, and a smooth umbrella cloth with one pinhole and a drop under it.",
    "context": "In the umbrella patch test, some cloths let rain through and some keep it out, and thickness is not what matters. This card explains why, down to the tiniest bits of water.",
-   "how": "e1"
+   "how": "e1",
+   "tier": "req"
   },
   {
    "concept": "Why some materials soak up water",
@@ -378,7 +384,8 @@
    ],
    "perspectives": [],
    "art": "A paper towel strip hanging in coloured water, the colour climbing up it, with a magnified circle of water creeping between fibres.",
-   "context": "In the climbing water test, water creeps up some materials faster than others. This card explains the pull behind it."
+   "context": "In the climbing water test, water creeps up some materials faster than others. This card explains the pull behind it.",
+   "tier": "req"
   },
   {
    "concept": "Three more properties: floating, bending and seeing through",
@@ -392,7 +399,8 @@
     "You can see your hand through a clear plastic bottle, only a blur through butter paper, and nothing through a steel plate."
    ],
    "perspectives": [],
-   "art": "Three small scenes: a wooden stick floating beside a sunk pebble in a tub, a cane strip bending under a coin, and a glass, a butter paper and a card held over a black dot."
+   "art": "Three small scenes: a wooden stick floating beside a sunk pebble in a tub, a cane strip bending under a coin, and a glass, a butter paper and a card held over a black dot.",
+   "tier": "opt"
   },
   {
    "concept": "Why strips of the same paper tear at different numbers",
@@ -407,7 +415,8 @@
    "perspectives": [],
    "art": "A paper napkin held up to the light, its thin bright patches and thick dark patches showing, with three torn strips below it, each torn at a different thin patch.",
    "context": "In the width test, strips cut from the same napkin held different numbers of coins. This card explains why pieces of the same material are not all equally strong.",
-   "how": "e3"
+   "how": "e3",
+   "tier": "opt"
   },
   {
    "concept": "Why things tear where there is a crack",
@@ -422,7 +431,8 @@
    "perspectives": [],
    "art": "A milk packet with a 'tear here' notch, and a magnified view of a crack tip with many arrows crowding into its sharp point.",
    "context": "Why does a packet tear easily at its notch but not anywhere else? This card explains what cracks do to the strength of a material.",
-   "how": "a7"
+   "how": "a7",
+   "tier": "rec"
   },
   {
    "concept": "Hard is not the same as strong",
@@ -436,7 +446,8 @@
    ],
    "perspectives": [],
    "art": "A ladder with ten rungs, from a soft chalky lump of talc at the bottom to a sparkling diamond at the top, and a fingernail, a key and a glass bangle placed beside the rungs they reach.",
-   "context": "Is the hardest material also the strongest? This card explains the scratch test, and why hard and strong are different properties."
+   "context": "Is the hardest material also the strongest? This card explains the scratch test, and why hard and strong are different properties.",
+   "tier": "rec"
   },
   {
    "concept": "Why things break after bending again and again",
@@ -461,7 +472,8 @@
     }
    ],
    "art": "A paper clip being bent back and forth by two fingers, with a magnified view of a tiny crack growing a little at each bend.",
-   "context": "A paper clip does not break on the first bend, but it does on the twentieth. This card is about why, and about what scientists still argue over."
+   "context": "A paper clip does not break on the first bend, but it does on the twentieth. This card is about why, and about what scientists still argue over.",
+   "tier": "opt"
   },
   {
    "concept": "Testing without breaking: the tap test",
@@ -475,7 +487,8 @@
    ],
    "perspectives": [],
    "art": "An old railway platform with a wheel tapper in uniform tapping a train wheel with a long hammer, and sound waves drawn coming from the wheel.",
-   "context": "Some tests break the thing being tested. This card is about tests that check materials without harming them, from potters to railways."
+   "context": "Some tests break the thing being tested. This card is about tests that check materials without harming them, from potters to railways.",
+   "tier": "opt"
   },
   {
    "concept": "Why materials hold together at all",
@@ -488,7 +501,8 @@
    ],
    "perspectives": [],
    "art": "A zoom in four steps, from a paper strip holding coins, to tangled fibres, to one fibre made of long chains, to chains holding hands with little electric sparks between them.",
-   "context": "Why does a paper strip hold coins at all, instead of falling apart? This card zooms deep inside a material to find out."
+   "context": "Why does a paper strip hold coins at all, instead of falling apart? This card zooms deep inside a material to find out.",
+   "tier": "opt"
   },
   {
    "concept": "Nature's long test: living materials",
@@ -502,7 +516,8 @@
    ],
    "perspectives": [],
    "art": "A spider's web with dew drops, a seashell open to show its rainbow mother-of-pearl, and a close-up of the shell like a brick wall with a crack winding around the bricks.",
-   "context": "People test materials in labs. This card is about materials that nature has been testing for millions of years, inside living things."
+   "context": "People test materials in labs. This card is about materials that nature has been testing for millions of years, inside living things.",
+   "tier": "opt"
   },
   {
    "concept": "The strongest material in the universe?",
@@ -523,7 +538,8 @@
     }
    ],
    "art": "A tiny glowing neutron star beside a city skyline for size, with a magnified circle showing its crust shaped like lasagne sheets and spaghetti tubes.",
-   "context": "This card follows the question 'what is strongest?' out into space, to a material nobody can ever test by hand."
+   "context": "This card follows the question 'what is strongest?' out into space, to a material nobody can ever test by hand.",
+   "tier": "opt"
   }
  ],
  "agreed": [

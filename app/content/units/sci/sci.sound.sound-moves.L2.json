@@ -33,7 +33,8 @@
    "one_view": "That sounds begin with vibrations is measured and agreed.",
    "art": "A drum with grains of rice jumping on the skin, and a blurred rubber band stretched over a box.",
    "context": "This card says what a vibration is, so that the next cards can follow the vibration on its journey.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The shake is passed along by the air, and the air stays where it is",
@@ -56,7 +57,8 @@
     }
    ],
    "art": "A row of children holding hands with a squeeze marked travelling along the row, above a drum, a line of air dots and an ear.",
-   "context": "This card explains how a vibration gets from a drum to an ear, and why sound needs air or some other matter."
+   "context": "This card explains how a vibration gets from a drum to an ear, and why sound needs air or some other matter.",
+   "tier": "req"
   },
   {
    "concept": "Sound takes time to travel: about 340 metres each second in air",
@@ -71,7 +73,8 @@
    "one_view": "The speed of sound in air has been measured many times, and scientists agree on it.",
    "art": "A lightning flash far away, a child counting 'one, two, three' on her fingers, and the word 'thunder' arriving after.",
    "context": "This card gives the speed of sound in air and shows how to use it to judge how far away lightning is.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Sound travels through solid things, often better than through air",
@@ -94,7 +97,8 @@
     }
    ],
    "art": "Two paper cups joined by a tight string between two children, and below it a child with an ear on a table.",
-   "context": "This card shows that solids carry sound, and explains how a string telephone works."
+   "context": "This card shows that solids carry sound, and explains how a string telephone works.",
+   "tier": "req"
   },
   {
    "concept": "Sound travels through water, faster than through air",
@@ -110,7 +114,8 @@
    "one_view": "The speed of sound in water is measured and agreed.",
    "art": "A river dolphin in brown water sending out curved lines of clicks, with a boat on the surface above.",
    "context": "This card shows that water carries sound well, and why many water animals rely on sound.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Sound gets fainter as it spreads, and soft things soak it up",
@@ -125,7 +130,8 @@
    "one_view": "How sound spreads and is absorbed is measured and agreed.",
    "art": "Two rooms side by side: a bare room with sound lines bouncing everywhere, and a furnished room with sound lines sinking into curtains and cushions.",
    "context": "This card explains the two reasons a sound gets fainter: spreading out and being absorbed.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "An echo is a sound that has bounced back",
@@ -148,7 +154,8 @@
     }
    ],
    "art": "A child clapping inside a huge dome with curved arrows going to the wall and coming back, and a bat with curved lines bouncing off a moth.",
-   "context": "This card explains what an echo is, how far the wall must be, and how bats and people use echoes."
+   "context": "This card explains what an echo is, how far the wall must be, and how bats and people use echoes.",
+   "tier": "req"
   },
   {
    "concept": "A bigger shake makes a louder sound",
@@ -163,7 +170,8 @@
    "one_view": "Loudness and how to measure it are agreed among scientists.",
    "art": "A steel plate tapped gently with small waves, and the same plate struck hard with large waves, with a simple decibel scale beside them.",
    "context": "This card says what makes a sound loud or soft, and names the unit for loudness.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "A faster shake makes a higher sound",
@@ -186,7 +194,8 @@
     }
    ],
    "art": "A mosquito with tight, close waves beside a big drum with wide, slow waves.",
-   "context": "This card says what makes a sound high or low, and shows that pitch and loudness are different."
+   "context": "This card says what makes a sound high or low, and shows that pitch and loudness are different.",
+   "tier": "rec"
   },
   {
    "concept": "The same sound is heard differently in different places",
@@ -209,7 +218,8 @@
     }
    ],
    "art": "The same child singing in a tiled bathroom with many bouncing lines, and in an open field with lines fading away.",
-   "context": "This card explains why one sound is heard differently in different places: the path changes it."
+   "context": "This card explains why one sound is heard differently in different places: the path changes it.",
+   "tier": "opt"
   },
   {
    "concept": "Different beings hear different parts of the same sound",
@@ -232,7 +242,8 @@
     }
    ],
    "art": "One drum in the middle with a child, a bat, an elephant and a snake around the drum, each with a different-sized slice of the sound waves reaching them.",
-   "context": "This card shows that each being senses only part of a sound, and that ears are not the only way to sense it."
+   "context": "This card shows that each being senses only part of a sound, and that ears are not the only way to sense it.",
+   "tier": "opt"
   },
   {
    "concept": "Very loud sound can harm ears, and distance is the best protection",
@@ -247,7 +258,8 @@
    "one_view": "That very loud sound damages the hair cells of the ear is measured and agreed.",
    "art": "A child stepping back from a loudspeaker with palms over both ears, and a small inset of tiny hairs inside an ear.",
    "context": "This card explains how loud sound harms ears and gives the habits that protect them.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Is sound the shake, or the hearing of it? People use the word both ways",
@@ -272,7 +284,8 @@
     }
    ],
    "art": "A tree falling in an empty forest with wavy lines spreading out, and a large question mark where a listener would stand.",
-   "context": "This card shows that the word 'sound' is used in two ways, and that people have argued about it for a very long time."
+   "context": "This card shows that the word 'sound' is used in two ways, and that people have argued about it for a very long time.",
+   "tier": "opt"
   }
  ],
  "agreed": [

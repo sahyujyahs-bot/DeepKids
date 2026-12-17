@@ -47,7 +47,8 @@
     }
    ],
    "art": "The Sun drawn large on the left with a row of tiny Earths across it, and an arrow leading far to the right where the same Sun is drawn as one point among other stars.",
-   "context": "This card gives the main idea: every star is a sun, and distance makes the difference in how they look."
+   "context": "This card gives the main idea: every star is a sun, and distance makes the difference in how they look.",
+   "tier": "req"
   },
   {
    "concept": "A light-year is a distance: how far light travels in one year",
@@ -61,7 +62,8 @@
    "perspectives": [],
    "one_view": "The light-year is a defined unit, and the distances to nearby stars have been measured by more than one method that agree.",
    "art": "A long ruler marked in light-years with the Sun at zero, a mark at 4.2 for the nearest star and a mark at 8.6 for Sirius, and a tiny inset showing a grain of rava and a 30 kilometre road.",
-   "context": "This card gives the unit astronomers use for star distances and helps you picture how empty space is."
+   "context": "This card gives the unit astronomers use for star distances and helps you picture how empty space is.",
+   "tier": "req"
   },
   {
    "concept": "Looking far away is looking at the past",
@@ -75,7 +77,8 @@
    "perspectives": [],
    "one_view": "This follows directly from the measured speed of light and the measured distances, and astronomers agree on it.",
    "art": "A child looking up at three stars, each joined to the child's eye by a beam labelled with a different travel time: 8 years, 500 years, 2,000 years.",
-   "context": "This card shows that starlight is old, so the sky you see is made of many different times."
+   "context": "This card shows that starlight is old, so the sky you see is made of many different times.",
+   "tier": "req"
   },
   {
    "concept": "Brightness falls off fast with distance: twice as far means one quarter as bright",
@@ -89,7 +92,8 @@
    "perspectives": [],
    "one_view": "This rule of spreading light is geometry and has been confirmed by measurement. How astronomers get round the problem and find real distances is described in a later card.",
    "art": "A torch on the left with its beam widening to cover one square at one step, four squares at two steps and nine squares at three steps.",
-   "context": "This card explains the result of the torch test and why a star's brightness cannot tell you its distance."
+   "context": "This card explains the result of the torch test and why a star's brightness cannot tell you its distance.",
+   "tier": "opt"
   },
   {
    "concept": "A star's colour tells its temperature",
@@ -104,7 +108,8 @@
    "perspectives": [],
    "one_view": "The link between colour and temperature has been measured in laboratories and applies to all glowing hot objects.",
    "art": "Three stars in a row coloured red, yellow-white and blue-white with thermometers beside them reading 3,000, 5,500 and above 10,000 degrees Celsius, and a small picture of Orion with its two coloured corner stars marked.",
-   "context": "This card shows how to tell a hot star from a cooler one just by colour."
+   "context": "This card shows how to tell a hot star from a cooler one just by colour.",
+   "tier": "req"
   },
   {
    "concept": "What stars are made of: Meghnad Saha and Cecilia Payne read the starlight",
@@ -126,7 +131,8 @@
     }
    ],
    "art": "A band of rainbow colours crossed by thin dark lines, with a young woman and a young man at desks on either side, one labelled Kolkata 1920 and one labelled 1925.",
-   "context": "This card tells how people found out what stars are made of without ever going to one, with an Indian equation at the centre of it."
+   "context": "This card tells how people found out what stars are made of without ever going to one, with an Indian equation at the centre of it.",
+   "tier": "rec"
   },
   {
    "concept": "Stars shine by joining small atoms into bigger ones",
@@ -148,7 +154,8 @@
     }
    ],
    "art": "A cut-away Sun with a bright core where four small balls join into one larger ball, releasing a flash, and rays working slowly outward to the surface.",
-   "context": "This card explains what makes a star shine, and how long the Sun can keep doing it."
+   "context": "This card explains what makes a star shine, and how long the Sun can keep doing it.",
+   "tier": "req"
   },
   {
    "concept": "A star is a balance between gravity pulling in and hot gas pushing out",
@@ -162,7 +169,8 @@
    "perspectives": [],
    "one_view": "This balance is the basis of every working model of stars, and the models match what is observed.",
    "art": "A star in cross-section with blue arrows pointing inward from every side labelled gravity and orange arrows pointing outward labelled pressure, equal in size.",
-   "context": "This card shows why a star neither collapses nor flies apart for crores of years."
+   "context": "This card shows why a star neither collapses nor flies apart for crores of years.",
+   "tier": "req"
   },
   {
    "concept": "Stars are born in clouds of gas and dust",
@@ -176,7 +184,8 @@
    "perspectives": [],
    "one_view": "Telescopes that detect infrared light can see new stars inside these clouds at every stage of forming, and astronomers agree on the outline. Details, such as what first makes a cloud start to collapse, are still studied.",
    "art": "A dark cloud of gas with several bright knots glowing inside it, one knot shown in close-up with a disc of dust around a new star.",
-   "context": "This card describes how stars begin, and points to a star nursery you can see in Orion."
+   "context": "This card describes how stars begin, and points to a star nursery you can see in Orion.",
+   "tier": "req"
   },
   {
    "concept": "Stars end, and Chandrasekhar found the rule that decides how",
@@ -198,7 +207,8 @@
     }
    ],
    "art": "Two paths drawn from left to right: a Sun-like star swelling to a red giant and shrinking to a small white dot, and a large blue star exploding and leaving a tiny dense ball.",
-   "context": "This card tells how stars end, and how a nineteen-year-old from India found the limit that decides it."
+   "context": "This card tells how stars end, and how a nineteen-year-old from India found the limit that decides it.",
+   "tier": "opt"
   },
   {
    "concept": "The atoms in your body were made in stars",
@@ -212,7 +222,8 @@
    "perspectives": [],
    "one_view": "The amounts of each kind of atom seen in stars match what the theory predicts, and astronomers agree on the outline. Exactly which events make the heaviest atoms is still being worked out.",
    "art": "An old star throwing off a glowing shell of gas, with arrows leading from the gas to a new star, a planet, a tree and a child's hand.",
-   "context": "This card connects stars to your own body: nearly every atom in you was made in a star."
+   "context": "This card connects stars to your own body: nearly every atom in you was made in a star.",
+   "tier": "rec"
   },
   {
    "concept": "A constellation is a pattern people draw, and its stars are usually not neighbours",
@@ -234,7 +245,8 @@
     }
    ],
    "art": "Orion as seen from Earth on the left, and on the right a side view showing the same stars strung out at very different distances along the line of sight.",
-   "context": "This card shows that star patterns depend on where you stand, and that most are chance line-ups."
+   "context": "This card shows that star patterns depend on where you stand, and that most are chance line-ups.",
+   "tier": "opt"
   },
   {
    "concept": "The same stars carry different stories in different places",
@@ -257,7 +269,8 @@
     }
    ],
    "art": "The same seven stars drawn three times: as seven seated sages, as a ladle and as a plough, and below them the Pleiades drawn as six women with a baby and as a group of sisters.",
-   "context": "This card gives sky stories from India and around the world for the same stars, and shows that none is the one right picture."
+   "context": "This card gives sky stories from India and around the world for the same stars, and shows that none is the one right picture.",
+   "tier": "opt"
   },
   {
    "concept": "People used the stars as a calendar and a compass",
@@ -271,7 +284,8 @@
    "perspectives": [],
    "one_view": "The way the evening stars shift with the seasons is a plain result of the Earth's yearly path. Historians, and the communities themselves, have recorded the uses described here.",
    "art": "A double-hulled sailing canoe at night steering towards a star rising on the horizon, and beside it a farmer looking at a small star cluster low in a dawn sky.",
-   "context": "This card shows what star patterns were for: keeping track of the year and finding the way."
+   "context": "This card shows what star patterns were for: keeping track of the year and finding the way.",
+   "tier": "opt"
   },
   {
    "concept": "Astronomy and astrology are two different things",
@@ -297,7 +311,8 @@
     }
    ],
    "art": "Two tables side by side: on one a telescope, a notebook of measurements and a predicted eclipse time, and on the other a birth chart, with a clear line between the two tables.",
-   "context": "This card says plainly what astronomy and astrology each are, and why only the first is a science."
+   "context": "This card says plainly what astronomy and astrology each are, and why only the first is a science.",
+   "tier": "opt"
   },
   {
    "concept": "The Milky Way is our galaxy, seen from the inside",
@@ -319,7 +334,8 @@
     }
    ],
    "art": "A night sky over a dark hillside with the pale band of the Milky Way crossing it, and an inset of a flat spiral disc seen from above with a small dot marked 'Sun' well away from the centre.",
-   "context": "This card explains the pale band across a dark sky: it is our own galaxy, seen from within."
+   "context": "This card explains the pale band across a dark sky: it is our own galaxy, seen from within.",
+   "tier": "rec"
   },
   {
    "concept": "A giant black hole sits at the centre of the Milky Way",
@@ -333,7 +349,8 @@
    "perspectives": [],
    "one_view": "The orbits of the stars and the radio picture are independent lines of evidence, and astronomers agree a black hole is there. What happens inside a black hole is not known.",
    "art": "Several stars on tight looping paths round a small dark point, with a ring of glowing orange gas around the point.",
-   "context": "This card tells what lies at the centre of our galaxy and how astronomers found it by watching stars for years."
+   "context": "This card tells what lies at the centre of our galaxy and how astronomers found it by watching stars for years.",
+   "tier": "opt"
   },
   {
    "concept": "The Milky Way is one galaxy among a vast number: Henrietta Leavitt's ruler",
@@ -355,7 +372,8 @@
     }
    ],
    "art": "A woman at a desk examining a glass photographic plate with a magnifier, and above her a spiral galaxy with one pulsing star marked.",
-   "context": "This card tells how people learnt that our galaxy is not the whole universe, using a rule found by Henrietta Leavitt."
+   "context": "This card tells how people learnt that our galaxy is not the whole universe, using a rule found by Henrietta Leavitt.",
+   "tier": "rec"
   },
   {
    "concept": "The galaxies are moving apart, because space itself is stretching",
@@ -377,7 +395,8 @@
     }
    ],
    "art": "A balloon with dots drawn on it shown small and then blown up large, the dots farther apart, beside a row of galaxies with arrows that grow longer for the more distant ones.",
-   "context": "This card shows that the universe is not standing still: galaxies are moving apart as space stretches."
+   "context": "This card shows that the universe is not standing still: galaxies are moving apart as space stretches.",
+   "tier": "opt"
   },
   {
    "concept": "Galaxies spin too fast for the matter we can see: the puzzle of dark matter",
@@ -403,7 +422,8 @@
     }
    ],
    "art": "A spiral galaxy with speed arrows on its stars, all the same length from the middle to the edge, surrounded by a faint dotted halo with a question mark.",
-   "context": "This card says where the science runs out: most of what holds a galaxy together has never been seen, and nobody knows what it is."
+   "context": "This card says where the science runs out: most of what holds a galaxy together has never been seen, and nobody knows what it is.",
+   "tier": "opt"
   },
   {
    "concept": "We are losing the night sky to light, and India has set aside a place to keep it",
@@ -417,7 +437,8 @@
    "perspectives": [],
    "one_view": "The brightening of the night sky has been measured from the ground and from satellites. Field biologists have recorded its effects on turtles and birds.",
    "art": "A split picture: on the left a city street with an orange sky and five stars, and on the right a mountain village with shielded lamps under a sky full of stars and the Milky Way.",
-   "context": "This card explains why city skies show so few stars, and what is being done about it in India."
+   "context": "This card explains why city skies show so few stars, and what is being done about it in India.",
+   "tier": "opt"
   }
  ],
  "agreed": [

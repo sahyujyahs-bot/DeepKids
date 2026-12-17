@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "That three measurements fix a place is everyday practice and is agreed. What space is comes next, and that is not agreed.",
    "art": "A room corner with three arrows along the floor edge, the other floor edge and the wall edge, and a fly whose place is marked by three dotted lines.",
-   "context": "This card says how we measure where things are, before asking what space is."
+   "context": "This card says how we measure where things are, before asking what space is.",
+   "tier": "req"
   },
   {
    "concept": "What is space? A stage, a set of relations, or a thing that can bend",
@@ -65,7 +66,8 @@
     }
    ],
    "art": "Three small panels: an empty stage with curtains, a web of threads joining a few balls with nothing else drawn, and a soft grid that dips under a heavy ball.",
-   "context": "This card gives the main rival ideas of what space is and says honestly that the question is open."
+   "context": "This card gives the main rival ideas of what space is and says honestly that the question is open.",
+   "tier": "req"
   },
   {
    "concept": "On a flat surface, three rules about straight lines always hold",
@@ -80,7 +82,8 @@
    "perspectives": [],
    "one_view": "On a truly flat surface these rules have been proved and no one disputes them. The surprise is that not every surface is flat, as the next card shows.",
    "art": "A paper triangle with its three corners torn off and placed point to point along a ruler, making a straight edge.",
-   "context": "This card states the flat-paper rules, so that the next card can break them."
+   "context": "This card states the flat-paper rules, so that the next card can break them.",
+   "tier": "req"
   },
   {
    "concept": "On a ball, straight lines meet and triangles have corners that add up to more than 180 degrees",
@@ -95,7 +98,8 @@
    "perspectives": [],
    "one_view": "The geometry of a ball's surface has been used by sailors and astronomers for more than a thousand years, and no one disputes it.",
    "art": "A globe with a large triangle drawn from the North Pole to two points on the Equator, each corner marked with a small square-corner sign, and the total '270 degrees'.",
-   "context": "This card shows that the rules of straight lines depend on the shape of the surface."
+   "context": "This card shows that the rules of straight lines depend on the shape of the surface.",
+   "tier": "req"
   },
   {
    "concept": "A creature on a surface can discover its curve without ever leaving it",
@@ -117,7 +121,8 @@
     }
    ],
    "art": "An ant on a giant ball laying out a triangle with thread and holding a paper square-corner against one corner of it.",
-   "context": "This card explains how a curve can be measured from the inside, which is the only way we can ever measure our own space."
+   "context": "This card explains how a curve can be measured from the inside, which is the only way we can ever measure our own space.",
+   "tier": "req"
   },
   {
    "concept": "Surveyors' triangles on the curved Earth measured India and its highest mountain",
@@ -132,7 +137,8 @@
    "perspectives": [],
    "one_view": "That large survey triangles on the Earth exceed 180 degrees is measured fact. Exactly how much of the Everest calculation was Sikdar's is argued by historians, so the card says 'by the usual account'.",
    "art": "A map of India with a chain of triangles running from Chennai up to the Himalayas, and a small figure at a desk covered in sums.",
-   "context": "This card shows curved-surface geometry at work in India, and credits the people who did it."
+   "context": "This card shows curved-surface geometry at work in India, and credits the people who did it.",
+   "tier": "opt"
   },
   {
    "concept": "There is a third kind of surface, curved like a saddle, where triangles add up to less than 180 degrees",
@@ -147,7 +153,8 @@
    "perspectives": [],
    "one_view": "That these three geometries are all free of contradiction is proved mathematics. Which one fits our space is a question of measurement, taken up in a later card.",
    "art": "Three surfaces in a row, a flat sheet, a ball and a saddle, each with a triangle drawn on it and the labels 'exactly 180', 'more than 180' and 'less than 180'.",
-   "context": "This card completes the set of possible shapes and credits the people who found the third one."
+   "context": "This card completes the set of possible shapes and credits the people who found the third one.",
+   "tier": "opt"
   },
   {
    "concept": "Einstein's idea: gravity is the bending of space and time",
@@ -174,7 +181,8 @@
     }
    ],
    "art": "The Sun sitting in a gently dipped grid, with a planet following a curved path round it and a small label on the planet: 'I am going straight'.",
-   "context": "This card gives Einstein's explanation of gravity, built on the curved-surface ideas from the earlier cards."
+   "context": "This card gives Einstein's explanation of gravity, built on the curved-surface ideas from the earlier cards.",
+   "tier": "req"
   },
   {
    "concept": "The rubber-sheet picture of bent space helps, and it also misleads",
@@ -188,7 +196,8 @@
    "perspectives": [],
    "one_view": "Physicists agree about the faults of the rubber-sheet picture. It is still used because nobody has found a simple picture that is right in every way.",
    "art": "A rubber sheet with a heavy ball and a circling marble, with three small warning tags: 'what pulls the marble down?', 'bent into what?' and 'where is time?'.",
-   "context": "This card checks a famous picture for errors, so that you do not learn a false simplification."
+   "context": "This card checks a famous picture for errors, so that you do not learn a false simplification.",
+   "tier": "req"
   },
   {
    "concept": "Test one: starlight bends as it passes the Sun",
@@ -211,7 +220,8 @@
     }
    ],
    "art": "The dark disc of an eclipsed Sun with a star beside it, a solid line showing the star's light bending past the Sun to a telescope, and a dotted line to where the star seems to be.",
-   "context": "This card gives the first famous test of bent space, with its real doubts."
+   "context": "This card gives the first famous test of bent space, with its real doubts.",
+   "tier": "rec"
   },
   {
    "concept": "Test two: space can ripple, and the ripples have been caught",
@@ -226,7 +236,8 @@
    "perspectives": [],
    "one_view": "Hundreds of such ripples have now been recorded by detectors in three countries, and their shapes match Einstein's theory. No rival explanation is held by working physicists.",
    "art": "Two black holes spiralling together with ripples spreading out, and far away an L-shaped building with a laser beam in each arm.",
-   "context": "This card gives the most direct evidence that space is a thing that can move, and names the Indian scientists who made it possible."
+   "context": "This card gives the most direct evidence that space is a thing that can move, and names the Indian scientists who made it possible.",
+   "tier": "rec"
   },
   {
    "concept": "The universe is stretching: far galaxies are getting farther apart",
@@ -241,7 +252,8 @@
    "perspectives": [],
    "one_view": "That far galaxies are moving apart has been measured in several separate ways and is agreed. How best to describe it is argued in the next card.",
    "art": "A row of galaxies at increasing distances, each with a longer arrow pointing away, and a light wave below that is drawn tighter at the near end and stretched at the far end.",
-   "context": "This card tells what was found about far galaxies and who found it."
+   "context": "This card tells what was found about far galaxies and who found it.",
+   "tier": "rec"
   },
   {
    "concept": "Is space itself stretching, or are galaxies simply moving apart? And why you are not stretching",
@@ -263,7 +275,8 @@
     }
    ],
    "art": "A loaf of raisin bread rising, with the raisins the same size before and after and only the gaps between them larger.",
-   "context": "This card says exactly what grows in an expanding universe, and shows that scientists argue about the best words for it."
+   "context": "This card says exactly what grows in an expanding universe, and shows that scientists argue about the best words for it.",
+   "tier": "opt"
   },
   {
    "concept": "The universe is not expanding into anything that we know of",
@@ -285,7 +298,8 @@
     }
    ],
    "art": "A number line with dots at 1, 2, 3, 4 and below it the same dots moved to 2, 4, 6, 8, both lines running off the page at each end.",
-   "context": "This card answers the question every child asks about expansion, and says what is unknown."
+   "context": "This card answers the question every child asks about expansion, and says what is unknown.",
+   "tier": "opt"
   },
   {
    "concept": "We can see things that are now about 4,600 crore light-years away, in a universe 1,380 crore years old",
@@ -299,7 +313,8 @@
    "perspectives": [],
    "one_view": "The size of the observable universe follows from the measured expansion and is agreed to within a few parts in a hundred. What lies beyond it cannot be observed.",
    "art": "A circle with the Earth at its centre labelled 'what we can see', a small ant on a stretching rubber band below, and beyond the circle a faded continuation marked 'light not yet arrived'.",
-   "context": "This card deals with a number that looks like a mistake and shows why it is right."
+   "context": "This card deals with a number that looks like a mistake and shows why it is right.",
+   "tier": "opt"
   },
   {
    "concept": "The overall shape of space: flat as far as anyone can measure, and nobody knows the whole",
@@ -325,7 +340,8 @@
     }
    ],
    "art": "Three views of the same spotted sky with spots drawn big, medium and small, labelled 'ball-shaped', 'flat' and 'saddle-shaped', with a tick on the middle one and a question mark above all three.",
-   "context": "This card tells how the shape of our space was measured and where the measuring runs out."
+   "context": "This card tells how the shape of our space was measured and where the measuring runs out.",
+   "tier": "opt"
   },
   {
    "concept": "What is space made of? Three untested ideas",
@@ -352,7 +368,8 @@
     }
    ],
    "art": "A magnifying glass over a smooth grid of space, showing inside the glass a woven mesh of tiny linked loops with a question mark.",
-   "context": "This card takes the question 'what is space?' to the edge of today's physics and says plainly that nothing here is tested."
+   "context": "This card takes the question 'what is space?' to the edge of today's physics and says plainly that nothing here is tested.",
+   "tier": "opt"
   },
   {
    "concept": "Old Indian thinkers disagreed about space, as physicists do now",
@@ -378,7 +395,8 @@
     }
    ],
    "art": "Three clay pots in a row: one with the space inside coloured as a substance, one with the inside left as blank paper, and one broken, with the same sky colour inside and outside.",
-   "context": "This card sets India's old debates about space beside the modern ones and shows that they ask the same question."
+   "context": "This card sets India's old debates about space beside the modern ones and shows that they ask the same question.",
+   "tier": "opt"
   },
   {
    "concept": "Living beings build their own maps of space",
@@ -400,7 +418,8 @@
     }
    ],
    "art": "A desert ant on tiny stilts running past a nest hole, a honeybee dancing in a figure of eight, and a rat walking over a floor marked with a honeycomb pattern of dots.",
-   "context": "This card turns from the space of physics to the space that living beings map for themselves."
+   "context": "This card turns from the space of physics to the space that living beings map for themselves.",
+   "tier": "opt"
   }
  ],
  "agreed": [

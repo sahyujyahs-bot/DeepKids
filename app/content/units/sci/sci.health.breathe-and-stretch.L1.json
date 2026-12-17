@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "That air goes in and out of the lungs is seen and measured in every breathing person. What breath means to people comes in later cards.",
    "art": "A side view of a child with the nose, the throat tube and two lungs drawn in soft colour, and arrows for air going in and out.",
-   "context": "This card says what a breath is, so every later card can use the word."
+   "context": "This card says what a breath is, so every later card can use the word.",
+   "tier": "req"
   },
   {
    "concept": "You take about 20 breaths every minute, which adds up to over 20,000 every day",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "These are counts that anyone can repeat with a clock, so there is only one honest view of them.",
    "art": "A row of four beings, a mouse, a baby, a child and an elephant, each with a number of breaths per minute above the head.",
-   "context": "This card puts a number on breathing, and shows that small bodies breathe faster than big ones."
+   "context": "This card puts a number on breathing, and shows that small bodies breathe faster than big ones.",
+   "tier": "rec"
   },
   {
    "concept": "Your body breathes by itself, and you can also breathe on purpose",
@@ -76,7 +78,8 @@
     }
    ],
    "art": "A sleeping child with a small glowing dot low in the brain and a wavy line of breath, beside the same child awake and puffing the cheeks.",
-   "context": "This card shows that breathing is both something your body does and something you do."
+   "context": "This card shows that breathing is both something your body does and something you do.",
+   "tier": "req"
   },
   {
    "concept": "A flat muscle under your lungs does most of the work of breathing",
@@ -91,7 +94,8 @@
    "perspectives": [],
    "one_view": "The diaphragm and its movement can be seen on scans of a breathing person, so there is one agreed view.",
    "art": "A cut-away drawing of a chest showing the lungs and the bowl-shaped diaphragm below them, in two positions, up and down.",
-   "context": "This card explains why the tummy rises when you breathe in."
+   "context": "This card explains why the tummy rises when you breathe in.",
+   "tier": "req"
   },
   {
    "concept": "Your nose warms, wets and cleans the air before it reaches your lungs",
@@ -106,7 +110,8 @@
    "perspectives": [],
    "one_view": "What the nose does to air has been measured, and doctors agree on it.",
    "art": "A zoom-in on the inside of a nose with small hairs catching dust specks, and blue cold air turning orange as it passes.",
-   "context": "This card says why slow breathing is usually done through the nose."
+   "context": "This card says why slow breathing is usually done through the nose.",
+   "tier": "req"
   },
   {
    "concept": "Your heart beats a little faster as you breathe in, and a little slower as you breathe out",
@@ -121,7 +126,8 @@
    "perspectives": [],
    "one_view": "The link between breath and heartbeat is measured every day in hospitals. Why it helps the body is still studied, and the next card takes that up.",
    "art": "A wavy line for breath with heart shapes along it, close together on the rising part and spread apart on the falling part.",
-   "context": "This card shows that breath and heartbeat are joined, which is the first clue to why slow breathing feels different."
+   "context": "This card shows that breath and heartbeat are joined, which is the first clue to why slow breathing feels different.",
+   "tier": "opt"
   },
   {
    "concept": "Slow breathing often makes people feel calmer, and scientists are still working out why",
@@ -155,7 +161,8 @@
     }
    ],
    "art": "A child blowing gently over a spoon of steaming kanji, with a small heart and a small brain joined by a dotted line.",
-   "context": "This card gives the main ideas about why slow breathing calms many people, and says plainly that the question is open."
+   "context": "This card gives the main ideas about why slow breathing calms many people, and says plainly that the question is open.",
+   "tier": "opt"
   },
   {
    "concept": "A stretch gently pulls a muscle longer for a little while",
@@ -170,7 +177,8 @@
    "perspectives": [],
    "one_view": "That a stretch lengthens a muscle for the moment can be seen and measured. What changes after weeks of stretching is debated, and has its own card.",
    "art": "An arm drawn twice, bent with a short fat muscle and stretched overhead with a long thin muscle.",
-   "context": "This card says what a stretch is and what a muscle does."
+   "context": "This card says what a stretch is and what a muscle does.",
+   "tier": "req"
   },
   {
    "concept": "Sensors inside your muscles tell you where your body is, even with your eyes shut",
@@ -193,7 +201,8 @@
     }
    ],
    "art": "A child with eyes closed touching the nose, with small glowing dots along the arm muscles and thin lines going up to the brain.",
-   "context": "This card explains how you can feel a stretch, and adds body position to the senses a child already knows."
+   "context": "This card explains how you can feel a stretch, and adds body position to the senses a child already knows.",
+   "tier": "rec"
   },
   {
    "concept": "A good stretch feels like a gentle pull, and pain means stop",
@@ -216,7 +225,8 @@
     }
    ],
    "art": "Two drawings of a child reaching for the toes, one with a calm face and a green tick near the back of the legs, one with a wince and a red mark.",
-   "context": "This card says how to stretch without getting hurt."
+   "context": "This card says how to stretch without getting hurt.",
+   "tier": "req"
   },
   {
    "concept": "If you stretch every day you can reach further, and scientists argue about why",
@@ -242,7 +252,8 @@
     }
    ],
    "art": "A child sitting with legs straight reaching along a ruler on two different days, with a question mark over the back of the leg.",
-   "context": "This card takes a thing everyone believes, that stretching lengthens muscles, and shows what scientists found when they measured."
+   "context": "This card takes a thing everyone believes, that stretching lengthens muscles, and shows what scientists found when they measured.",
+   "tier": "opt"
   },
   {
    "concept": "Dogs, cats and many other animals stretch after resting, and nobody taught them",
@@ -265,7 +276,8 @@
     }
    ],
    "art": "A street dog, a cat, a hen and a child, each in a waking stretch, side by side in morning light.",
-   "context": "This card shows that stretching is something bodies know before anyone teaches it."
+   "context": "This card shows that stretching is something bodies know before anyone teaches it.",
+   "tier": "opt"
   },
   {
    "concept": "Why do we yawn? Nobody is sure",
@@ -292,7 +304,8 @@
     }
    ],
    "art": "A child, a dog and a fish all yawning in a row, with a thought bubble holding a question mark.",
-   "context": "This card shows a common belief about yawning that failed a test, and the ideas that scientists now compare."
+   "context": "This card shows a common belief about yawning that failed a test, and the ideas that scientists now compare.",
+   "tier": "opt"
   },
   {
    "concept": "Yoga began in India, and its poses are named after trees, animals and mountains",
@@ -319,7 +332,8 @@
     }
    ],
    "art": "Four children in tree, cobra, cat and mountain poses, each beside a small drawing of the tree, cobra, cat and mountain.",
-   "context": "This card introduces yoga, names four poses a child can try, and shows that historians debate how old the poses are."
+   "context": "This card introduces yoga, names four poses a child can try, and shows that historians debate how old the poses are.",
+   "tier": "rec"
   },
   {
    "concept": "Kabaddi is a game played on one breath, and India has many games that stretch and bend the body",
@@ -336,7 +350,8 @@
    "perspectives": [],
    "one_view": "These are games and practices as people play them today. Their rules differ from place to place, and that is variety, not disagreement about facts.",
    "art": "A sandy kabaddi ground with a raider mid-chant, a speech ribbon of 'kabaddi kabaddi kabaddi' trailing behind like a streamer.",
-   "context": "This card shows breath and stretching inside the games children already play."
+   "context": "This card shows breath and stretching inside the games children already play.",
+   "tier": "opt"
   },
   {
    "concept": "Your body needs both moving and resting, and rest is not the same as doing nothing",
@@ -359,7 +374,8 @@
     }
    ],
    "art": "A see-saw with a running child on one side and a child lying in rest on the other, balanced level.",
-   "context": "This card says why a day needs both lively play and quiet, and where breathing and stretching fit."
+   "context": "This card says why a day needs both lively play and quiet, and where breathing and stretching fit.",
+   "tier": "opt"
   },
   {
    "concept": "The air you breathe out is used by plants, and the air you breathe in was made by them",
@@ -382,7 +398,8 @@
     }
    ],
    "art": "A child and a neem tree facing each other, with a blue arrow of oxygen from leaf to nose and a grey arrow of carbon dioxide from mouth to leaf.",
-   "context": "This card follows the breath outside the body and shows that breathing joins you to plants and the sea."
+   "context": "This card follows the breath outside the body and shows that breathing joins you to plants and the sea.",
+   "tier": "opt"
   },
   {
    "concept": "Some animals hold their breath for hours, and some never breathe with lungs at all",
@@ -397,7 +414,8 @@
    "perspectives": [],
    "one_view": "These are measured facts about different bodies. They are here to show that your way of breathing is one way among many.",
    "art": "A whale, a turtle, an ant, a frog and a goose, each with a small label showing how that animal takes in air.",
-   "context": "This card compares your breath with the breathing of other animals, so that human breathing is not taken as the only kind."
+   "context": "This card compares your breath with the breathing of other animals, so that human breathing is not taken as the only kind.",
+   "tier": "opt"
   },
   {
    "concept": "Prana: the old Indian idea that breath carries life",
@@ -423,7 +441,8 @@
     }
    ],
    "art": "An old palm-leaf manuscript beside a child breathing out on a cold morning, the breath showing as a small cloud.",
-   "context": "This card gives the ancient Indian view of breath as life, what science says about it, and what neither can yet answer."
+   "context": "This card gives the ancient Indian view of breath as life, what science says about it, and what neither can yet answer.",
+   "tier": "opt"
   }
  ],
  "agreed": [

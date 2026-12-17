@@ -83,7 +83,8 @@
    ],
    "perspectives": [],
    "context": "This card says what everything is made of.",
-   "art": "A gold sheet being cut in half again and again, each piece smaller, ending in one tiny ball labelled atom."
+   "art": "A gold sheet being cut in half again and again, each piece smaller, ending in one tiny ball labelled atom.",
+   "tier": "req"
   },
   {
    "concept": "One kind of atom",
@@ -97,7 +98,8 @@
    ],
    "perspectives": [],
    "context": "This card says what an element is.",
-   "art": "Three boxes side by side: gold balls only, grey iron balls only, and small blue oxygen balls only, each labelled with its element name."
+   "art": "Three boxes side by side: gold balls only, grey iron balls only, and small blue oxygen balls only, each labelled with its element name.",
+   "tier": "req"
   },
   {
    "concept": "Elements joined together",
@@ -111,7 +113,8 @@
    ],
    "perspectives": [],
    "context": "This card says why most things are not elements.",
-   "art": "A glass of water, a heap of salt and a heap of sugar, each with a zoomed-in circle showing two or three kinds of balls joined in small groups."
+   "art": "A glass of water, a heap of salt and a heap of sugar, each with a zoomed-in circle showing two or three kinds of balls joined in small groups.",
+   "tier": "rec"
   },
   {
    "concept": "Silver dark, gold bright",
@@ -125,7 +128,8 @@
    ],
    "perspectives": [],
    "context": "This card says why some metals change colour and gold does not.",
-   "art": "Three ornaments in a row: a black silver anklet, a rusty iron key and a shiny gold bangle."
+   "art": "Three ornaments in a row: a black silver anklet, a rusty iron key and a shiny gold bangle.",
+   "tier": "opt"
   },
   {
    "concept": "Alloys: mixed metals",
@@ -139,7 +143,8 @@
    ],
    "perspectives": [],
    "context": "This card says why a steel tumbler is not one element.",
-   "art": "A steel tumbler, a brass lamp and a gold chain, each with a small pie of coloured parts showing what it is made of."
+   "art": "A steel tumbler, a brass lamp and a gold chain, each with a small pie of coloured parts showing what it is made of.",
+   "tier": "opt"
   },
   {
    "concept": "Where elements came from",
@@ -161,7 +166,8 @@
     }
    ],
    "context": "This card says where the atoms in gold, iron and oxygen first came from.",
-   "art": "Two glowing stars crashing together in space, with tiny gold sparks flying out."
+   "art": "Two glowing stars crashing together in space, with tiny gold sparks flying out.",
+   "tier": "opt"
   }
  ],
  "agreed": [

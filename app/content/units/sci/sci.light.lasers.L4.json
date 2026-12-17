@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "How a beam spreads and dims with distance is measured with a ruler and agreed.",
    "art": "A torch at three distances from a wall, with the patch of light drawn twice and three times as wide and fainter each time.",
-   "context": "This card shows the problem a laser solves: ordinary light spreads out and grows dim as it travels."
+   "context": "This card shows the problem a laser solves: ordinary light spreads out and grows dim as it travels.",
+   "tier": "req"
   },
   {
    "concept": "Light is a wave, and the length of the wave is its colour",
@@ -56,7 +57,8 @@
     }
    ],
    "art": "A red wave with long gaps between crests above a violet wave with short gaps, a ruler below marked in nanometres, and a single hair drawn to the same scale.",
-   "context": "This card says that light is a wave and that each colour has its own wavelength, which the idea of 'one colour' depends on."
+   "context": "This card says that light is a wave and that each colour has its own wavelength, which the idea of 'one colour' depends on.",
+   "tier": "req"
   },
   {
    "concept": "White light is many colours mixed, and a filter gives one colour only by throwing the rest away",
@@ -70,7 +72,8 @@
    "perspectives": [],
    "one_view": "That white light is a mix and that filters work by absorbing is measured and agreed.",
    "art": "A white torch beam passing through a red wrapper, with green and blue arrows stopping inside the wrapper and a thinner red arrow coming out.",
-   "context": "This card explains what 'one colour' means and why ordinary light can be made one colour only by wasting most of it."
+   "context": "This card explains what 'one colour' means and why ordinary light can be made one colour only by wasting most of it.",
+   "tier": "opt"
   },
   {
    "concept": "Two waves can add up or cancel out",
@@ -84,7 +87,8 @@
    "perspectives": [],
    "one_view": "Interference of light has been measured since Thomas Young's tests of 1801 and is agreed.",
    "art": "Two rings of ripples spreading from two fingertips in a tray and crossing, with high points and flat points marked, beside a soap bubble with bands of colour.",
-   "context": "This card shows that waves can add up or cancel, which explains soap-bubble colours and is used later to read a music disc."
+   "context": "This card shows that waves can add up or cancel, which explains soap-bubble colours and is used later to read a music disc.",
+   "tier": "opt"
   },
   {
    "concept": "Waves that keep in step are called coherent, and ordinary light is not",
@@ -98,7 +102,8 @@
    "perspectives": [],
    "one_view": "The difference between coherent and jumbled light is measured in every optics laboratory and agreed.",
    "art": "A top row of mixed-colour waves of different lengths starting at different places, and a bottom row of identical red waves stacked with every crest lined up.",
-   "context": "This card explains 'marching in step': in coherent light every wave has the same wavelength and their crests rise together."
+   "context": "This card explains 'marching in step': in coherent light every wave has the same wavelength and their crests rise together.",
+   "tier": "req"
   },
   {
    "concept": "Atoms give out light in small bursts when they drop from a higher energy to a lower one",
@@ -112,7 +117,8 @@
    "perspectives": [],
    "one_view": "That atoms give out light of fixed wavelengths when they drop between energy steps was shown by Niels Bohr in 1913 and has been confirmed since.",
    "art": "An atom drawn beside a short ladder, with a dot falling from the second rung to the first and a small wavy arrow of light leaving.",
-   "context": "This card explains where light comes from: excited atoms dropping to a lower energy, each at its own moment."
+   "context": "This card explains where light comes from: excited atoms dropping to a lower energy, each at its own moment.",
+   "tier": "req"
   },
   {
    "concept": "A passing light wave can make an excited atom give out an exact copy of itself",
@@ -131,7 +137,8 @@
    ],
    "art": "One wave arriving at an excited atom from the left and two identical waves, crest above crest, leaving on the right, with the atom's dot now on the lower rung.",
    "context": "This card explains stimulated emission: light of the right wavelength makes an excited atom add an exact copy to the passing wave.",
-   "one_view": "Stimulated emission is a measured and tested effect, and no rival explanation of how a laser works is in use."
+   "one_view": "Stimulated emission is a measured and tested effect, and no rival explanation of how a laser works is in use.",
+   "tier": "req"
   },
   {
    "concept": "Copying wins only when more atoms are excited than not, so a laser must be pumped",
@@ -145,7 +152,8 @@
    "perspectives": [],
    "one_view": "The need for pumping follows from measured facts about how atoms absorb and give out light, and is agreed.",
    "art": "Two rows of atoms on ladders: in the first row most dots are on the bottom rung and a wave shrinks as it passes, in the second most are on the top rung and the wave grows.",
-   "context": "This card explains why a laser needs a constant supply of energy: most of its atoms must be kept excited for copying to beat absorbing."
+   "context": "This card explains why a laser needs a constant supply of energy: most of its atoms must be kept excited for copying to beat absorbing.",
+   "tier": "req"
   },
   {
    "concept": "Two mirrors turn the copying into a beam",
@@ -159,7 +167,8 @@
    "perspectives": [],
    "one_view": "How the two mirrors select and build up the light is the working design of every laser and is agreed.",
    "art": "A cut-away laser: a rod of glowing atoms between a full mirror and a part-mirror, arrows bouncing back and forth along the rod, slanted arrows escaping through the sides, and a thin beam leaving through the part-mirror.",
-   "context": "This card completes the working of a laser: pumped atoms between two mirrors build up one wave and let a part of it out as a beam."
+   "context": "This card completes the working of a laser: pumped atoms between two mirrors build up one wave and let a part of it out as a beam.",
+   "tier": "req"
   },
   {
    "concept": "Laser light differs from torchlight in three ways: one colour, in step, one direction",
@@ -173,7 +182,8 @@
    "perspectives": [],
    "one_view": "The three properties of laser light are measured and agreed.",
    "art": "A torch beam shown as a widening fan of mixed-colour, out-of-step waves, beside a laser beam shown as a thin straight bundle of identical red waves with crests lined up.",
-   "context": "This card gathers the three things that make laser light special, each of which a later card puts to use."
+   "context": "This card gathers the three things that make laser light special, each of which a later card puts to use.",
+   "tier": "req"
   },
   {
    "concept": "A weak laser can still harm an eye, because its light stays together",
@@ -187,7 +197,8 @@
    "perspectives": [],
    "one_view": "Eye injury from laser beams is recorded by eye doctors and the cause is agreed.",
    "art": "Two cut-away eyes: torchlight entering and spreading over a wide area of the retina, and a laser beam entering and meeting at one tiny point, marked with a warning sign.",
-   "context": "This card explains why even a small laser is dangerous to eyes, and gives the safety rules."
+   "context": "This card explains why even a small laser is dangerous to eyes, and gives the safety rules.",
+   "tier": "opt"
   },
   {
    "concept": "Timing the echo of a laser flash measures distance",
@@ -201,7 +212,8 @@
    "perspectives": [],
    "one_view": "Measuring distance by timing light is a direct use of the measured speed of light and is agreed.",
    "art": "A laser on Earth sending a dotted flash to a small mirror panel on the Moon and the flash returning, with a stopwatch reading two and a half seconds.",
-   "context": "This card shows how a laser's narrow beam measures distance, from a room to the Moon."
+   "context": "This card shows how a laser's narrow beam measures distance, from a room to the Moon.",
+   "tier": "rec"
   },
   {
    "concept": "In shops, a laser reads the bars of a barcode",
@@ -215,7 +227,8 @@
    "perspectives": [],
    "one_view": "How a barcode scanner works is an engineering design and is not in dispute.",
    "art": "A red line of laser light crossing the barcode on a biscuit packet, and below it a graph of high and low reflected light matching the white and black bars.",
-   "context": "This card explains how the scanner at a shop counter uses a small, steady laser spot to read a barcode."
+   "context": "This card explains how the scanner at a shop counter uses a small, steady laser spot to read a barcode.",
+   "tier": "rec"
   },
   {
    "concept": "In a music disc, a laser reads tiny pits by making its own waves cancel",
@@ -229,7 +242,8 @@
    "perspectives": [],
    "one_view": "The way optical discs store and read data is an engineering design and is not in dispute.",
    "art": "A greatly enlarged strip of disc showing a row of pits, a laser spot crossing a pit edge, and two reflected waves drawn exactly out of step.",
-   "context": "This card explains how a disc player reads music with a laser, using waves that cancel at the edge of each pit."
+   "context": "This card explains how a disc player reads music with a laser, using waves that cancel at the edge of each pit.",
+   "tier": "opt"
   },
   {
    "concept": "In surgery, a laser cuts and seals with light",
@@ -243,7 +257,8 @@
    "perspectives": [],
    "one_view": "The medical uses named here are standard treatments, tested in many trials.",
    "art": "An eye surgeon, a woman, looking through an instrument at a patient's eye, with a thin beam drawn passing through the front of the eye to a point on the retina.",
-   "context": "This card explains how surgeons use a laser's exact colour and tiny spot to cut and seal, especially in the eye."
+   "context": "This card explains how surgeons use a laser's exact colour and tiny spot to cut and seal, especially in the eye.",
+   "tier": "rec"
   },
   {
    "concept": "Squeezing laser light into a very short flash makes it strong enough to cut steel",
@@ -257,7 +272,8 @@
    "perspectives": [],
    "one_view": "The link between energy, time and power is a definition, and short-pulse lasers are working machines.",
    "art": "Two blocks of the same area on a graph, one long and low, one very narrow and very tall, labelled 'same energy', beside a laser head cutting a curve in a steel sheet.",
-   "context": "This card explains how the same light energy becomes far more powerful when it is packed into a shorter flash, and what factories and printers do with it."
+   "context": "This card explains how the same light energy becomes far more powerful when it is packed into a shorter flash, and what factories and printers do with it.",
+   "tier": "opt"
   },
   {
    "concept": "A laser can also cool atoms, and hold a living cell",
@@ -271,7 +287,8 @@
    "perspectives": [],
    "one_view": "Laser cooling and trapping are measured results used in atomic clocks and biology laboratories.",
    "art": "A small cloud of atoms at the meeting point of six laser beams with a thermometer reading close to the lowest mark, and beside it a single bacterium held in the bright centre of a beam.",
-   "context": "This card shows that laser light can push gently enough to cool atoms and to hold a living cell, which pushes against the idea that lasers only heat."
+   "context": "This card shows that laser light can push gently enough to cool atoms and to hold a living cell, which pushes against the idea that lasers only heat.",
+   "tier": "opt"
   },
   {
    "concept": "Lasers were in the sky before people built one",
@@ -293,7 +310,8 @@
     }
    ],
    "art": "A glowing gas cloud with a young star inside and a single wave growing as it crosses the cloud towards a radio dish on Earth, with Mars shown small in a corner giving off a faint infrared glow.",
-   "context": "This card shows that the copying of light happens naturally in space, and asks if the laser was invented or discovered."
+   "context": "This card shows that the copying of light happens naturally in space, and asks if the laser was invented or discovered.",
+   "tier": "opt"
   },
   {
    "concept": "Who invented the laser? Three answers, and a fight that lasted thirty years",
@@ -319,7 +337,8 @@
     }
    ],
    "art": "Three desks side by side: a notebook page with the word LASER and a stamp, a printed physics paper, and a small ruby rod inside a coiled flash lamp.",
-   "context": "This card tells the argument over who invented the laser, which shows that a discovery often has several makers."
+   "context": "This card tells the argument over who invented the laser, which shows that a discovery often has several makers.",
+   "tier": "opt"
   },
   {
    "concept": "Can lasers start the reaction that powers the Sun? It has been done once, and its future is argued over",
@@ -340,7 +359,8 @@
     }
    ],
    "art": "A tiny pellet at the centre of a large round chamber with many laser beams meeting on it from all sides, and beside it a small Sun for comparison.",
-   "context": "This card describes the use of giant lasers to start fusion, and gives both sides of the argument about its future."
+   "context": "This card describes the use of giant lasers to start fusion, and gives both sides of the argument about its future.",
+   "tier": "opt"
   },
   {
    "concept": "Light is a wave, and light also arrives in separate portions. Nobody has a final picture of both together",
@@ -366,7 +386,8 @@
     }
    ],
    "art": "A screen on which single dots of light have built up into bright and dark bands, with a wave drawn faintly behind the bands.",
-   "context": "This card says honestly that light behaves as a wave and as separate portions, and that science has no agreed picture of what lies underneath."
+   "context": "This card says honestly that light behaves as a wave and as separate portions, and that science has no agreed picture of what lies underneath.",
+   "tier": "opt"
   }
  ],
  "agreed": [

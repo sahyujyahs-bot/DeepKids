@@ -180,7 +180,8 @@
    ],
    "perspectives": [],
    "art": "A rubber ball dropped ten times, with ten different bounce marks on a wall ruler and a few of the tiny causes drawn as little labels: finger, dust, spin, spot on the floor.",
-   "context": "In the Class 3 unit you repeated a test three times and took the middle value. This card explains why three was only a start, and why the numbers are never the same."
+   "context": "In the Class 3 unit you repeated a test three times and took the middle value. This card explains why three was only a start, and why the numbers are never the same.",
+   "tier": "req"
   },
   {
    "concept": "Spread, range and the dot plot",
@@ -221,7 +222,8 @@
      ]
     ]
    },
-   "how": "e1"
+   "how": "e1",
+   "tier": "req"
   },
   {
    "concept": "Is the difference real? Compare the gap with the wobble",
@@ -260,7 +262,8 @@
      }
     ]
    },
-   "how": "e1"
+   "how": "e1",
+   "tier": "req"
   },
   {
    "concept": "How many tries are enough?",
@@ -274,7 +277,8 @@
    ],
    "perspectives": [],
    "art": "A scale balancing three tries on one side and ten tries on the other, with a thumb pressing the scale down on a side marked 'ruler with a chipped end'.",
-   "context": "A test with ten tries is better than one with three. This card explains how many tries are enough and what repeating cannot fix."
+   "context": "A test with ten tries is better than one with three. This card explains how many tries are enough and what repeating cannot fix.",
+   "tier": "req"
   },
   {
    "concept": "Measuring is rough: error, zero error and resolution",
@@ -288,7 +292,8 @@
    ],
    "perspectives": [],
    "art": "Two targets drawn side by side: one with arrows tightly grouped near the edge, and one with arrows scattered around the centre, each labelled with its word.",
-   "context": "Two people read the same bounce and wrote different numbers. This card explains rough measuring, a chipped ruler and why we check our tools."
+   "context": "Two people read the same bounce and wrote different numbers. This card explains rough measuring, a chipped ruler and why we check our tools.",
+   "tier": "opt"
   },
   {
    "concept": "Hopes fool us: bias and the blind test",
@@ -302,7 +307,8 @@
    ],
    "perspectives": [],
    "art": "A horse in a courtyard tapping his hoof while a man in a long coat stands very still, with a small arrow showing a tiny nod of the man's head.",
-   "context": "You may think your own eyes would never be unfair. This card shows how hopes get into a test, and how scientists keep the tester from knowing which sample is which."
+   "context": "You may think your own eyes would never be unfair. This card shows how hopes get into a test, and how scientists keep the tester from knowing which sample is which.",
+   "tier": "req"
   },
   {
    "concept": "A fair order: why we draw lots",
@@ -316,7 +322,8 @@
    ],
    "perspectives": [],
    "art": "Four folded chits in a steel bowl, a hand drawing one, and four cloths in a row with the numbers 1 to 4 written beside them in the order drawn.",
-   "context": "The order you test things in can quietly change the results. This card explains how a random draw protects a test."
+   "context": "The order you test things in can quietly change the results. This card explains how a random draw protects a test.",
+   "tier": "rec"
   },
   {
    "concept": "A test must match the job: wear tests and valid tests",
@@ -330,7 +337,8 @@
    ],
    "perspectives": [],
    "art": "A cloth stretched over a weighted katori being slid along sandpaper, next to a school bag being rubbed on a bench by a child.",
-   "context": "A test can be fair and repeated but still not tell you what you wanted. This card is about tests that copy real life, and what they miss."
+   "context": "A test can be fair and repeated but still not tell you what you wanted. This card is about tests that copy real life, and what they miss.",
+   "tier": "opt"
   },
   {
    "concept": "A control: do nothing, and watch",
@@ -344,7 +352,8 @@
    ],
    "perspectives": [],
    "art": "Two identical cloth squares on a table, one rubbed on sandpaper and one lying untouched under a small card labelled control.",
-   "context": "After a test, how do you know your test caused the change? This card explains the sample that does nothing, called a control."
+   "context": "After a test, how do you know your test caused the change? This card explains the sample that does nothing, called a control.",
+   "tier": "rec"
   },
   {
    "concept": "Why a ball bounces, and why no two bounces are equal",
@@ -359,7 +368,8 @@
    "perspectives": [],
    "art": "A rubber ball squashing flat against the floor, with a tiny spring drawn inside it, then jumping up, with small labels for sound and warmth leaving the ball.",
    "context": "In the Bounce Test, you drop balls and see a different height each time. This card explains why a ball bounces at all and why no two bounces are the same.",
-   "how": "e1"
+   "how": "e1",
+   "tier": "opt"
   },
   {
    "concept": "Standard tests: so that labs can agree",
@@ -373,7 +383,8 @@
    ],
    "perspectives": [],
    "art": "Three different labs in three countries, each pulling a steel bar of the same size, with the same speed written on each test machine.",
-   "context": "Two labs can test the same thing and get different numbers. This card explains how standards let people agree."
+   "context": "Two labs can test the same thing and get different numbers. This card explains how standards let people agree.",
+   "tier": "rec"
   },
   {
    "concept": "Design for the weakest piece, not the average",
@@ -387,7 +398,8 @@
    ],
    "perspectives": [],
    "art": "A bridge with a tiny car on it and a ghostly row of many heavier lorries drawn faintly on top, showing how much more it could hold.",
-   "context": "The weakest piece sets how safe a thing is. This card explains why engineers look at the spread and not just the middle."
+   "context": "The weakest piece sets how safe a thing is. This card explains why engineers look at the spread and not just the middle.",
+   "tier": "opt"
   },
   {
    "concept": "Can a test ever prove that a material is safe?",
@@ -413,7 +425,8 @@
     }
    ],
    "art": "A row of white swans with one black swan swimming at the edge of the picture, and a question mark above the row.",
-   "context": "We keep saying a test makes us more sure. This card asks whether any test can ever make us completely sure."
+   "context": "We keep saying a test makes us more sure. This card asks whether any test can ever make us completely sure.",
+   "tier": "opt"
   }
  ],
  "agreed": [

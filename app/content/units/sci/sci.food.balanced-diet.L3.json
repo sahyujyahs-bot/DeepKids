@@ -181,7 +181,8 @@
    ],
    "perspectives": [],
    "art": "A week drawn as seven small thalis in a row, each slightly different, with a big rainbow arching over all seven.",
-   "context": "This card explains the main idea of the whole unit: what a balanced diet is, and what it is not."
+   "context": "This card explains the main idea of the whole unit: what a balanced diet is, and what it is not.",
+   "tier": "req"
   },
   {
    "concept": "Go, grow and glow: three jobs food does",
@@ -195,7 +196,8 @@
    ],
    "perspectives": [],
    "art": "Three friendly signposts: a golden one with a running shoe, a red-brown one with a measuring tape, and a green one with a shining shield.",
-   "context": "This card explains a simple way of sorting food into three jobs, so you can plan a balanced plate."
+   "context": "This card explains a simple way of sorting food into three jobs, so you can plan a balanced plate.",
+   "tier": "req"
   },
   {
    "concept": "The balanced plate: how much of each",
@@ -209,7 +211,8 @@
    ],
    "perspectives": [],
    "art": "A round steel thali divided into a big green half, a golden quarter and a red-brown quarter, with a glass of water at the side.",
-   "context": "This card shows how much of each kind of food a balanced plate usually has."
+   "context": "This card shows how much of each kind of food a balanced plate usually has.",
+   "tier": "req"
   },
   {
    "concept": "What happens to food inside you: digestion",
@@ -223,7 +226,8 @@
    ],
    "perspectives": [],
    "art": "A simple gut drawn as a winding road from mouth to large intestine, with a chapati, an egg and a dal bowl at the start, and small coloured beads at the end flowing into a red river.",
-   "context": "This card explains how the body breaks food into tiny building blocks, step by step."
+   "context": "This card explains how the body breaks food into tiny building blocks, step by step.",
+   "tier": "req"
   },
   {
    "concept": "Your food travels to 30 trillion cells",
@@ -237,7 +241,8 @@
    ],
    "perspectives": [],
    "art": "A red river of blood flowing past a row of different cells, each reaching out to take a different coloured bead: a muscle cell taking red beads, a bone cell white, a brain cell gold.",
-   "context": "This card follows food after digestion: how the blood carries it to every cell in the body."
+   "context": "This card follows food after digestion: how the blood carries it to every cell in the body.",
+   "tier": "opt"
   },
   {
    "concept": "Inside the cell: food plus oxygen gives energy",
@@ -251,7 +256,8 @@
    ],
    "perspectives": [],
    "art": "A cell cut open, their bean-shaped mitochondria glowing, a glucose bead and two oxygen bubbles going in, a little carbon dioxide puff and a water drop coming out.",
-   "context": "This card goes inside a single cell, to see how food becomes energy."
+   "context": "This card goes inside a single cell, to see how food becomes energy.",
+   "tier": "rec"
   },
   {
    "concept": "Why the body needs carbohydrates",
@@ -265,7 +271,8 @@
    ],
    "perspectives": [],
    "art": "A slow, steady stream of golden beads flowing from a plate of chapati, dal and poriyal, beside a sudden splash of beads from a glass of sharbat.",
-   "context": "This card explains why we need energy foods like rice, chapati and millets."
+   "context": "This card explains why we need energy foods like rice, chapati and millets.",
+   "tier": "opt"
   },
   {
    "concept": "Why the body needs protein, and why dal and rice go together",
@@ -279,7 +286,8 @@
    ],
    "perspectives": [],
    "art": "A bowl of rice and a bowl of dal, each with a bead chain missing one colour, and the two chains together showing every colour.",
-   "context": "This card explains why the body needs protein, and why pulses and grains eaten together give the body a better mix."
+   "context": "This card explains why the body needs protein, and why pulses and grains eaten together give the body a better mix.",
+   "tier": "opt"
   },
   {
    "concept": "Why the body needs fat",
@@ -293,7 +301,8 @@
    ],
    "perspectives": [],
    "art": "A cell membrane drawn as two rows of tiny beads with tails, all lined up like a fence, next to a spoon of ghee and a handful of peanuts.",
-   "context": "This card explains why the body needs fat, even though people often talk about fat as a problem."
+   "context": "This card explains why the body needs fat, even though people often talk about fat as a problem.",
+   "tier": "opt"
   },
   {
    "concept": "Vitamins and minerals: tiny amounts, big jobs",
@@ -307,7 +316,8 @@
    ],
    "perspectives": [],
    "art": "A row of tiny jars labelled with letters and names, each with a small picture of its job: a mended cut, a red blood cell, a strong bone, a growing child, a sun on skin.",
-   "context": "This card explains vitamins and minerals, which the body needs in tiny amounts."
+   "context": "This card explains vitamins and minerals, which the body needs in tiny amounts.",
+   "tier": "rec"
   },
   {
    "concept": "Fibre and the trillions of microbes in your gut",
@@ -321,7 +331,8 @@
    ],
    "perspectives": [],
    "art": "A cosy curved tunnel full of many differently shaped and coloured bacteria eating threads of fibre, with small bubbles of gas and tiny gift parcels passing to the tunnel wall.",
-   "context": "This card is about the fibre in food and the microbes in your gut that eat it."
+   "context": "This card is about the fibre in food and the microbes in your gut that eat it.",
+   "tier": "opt"
   },
   {
    "concept": "Water: the nutrient we forget",
@@ -335,7 +346,8 @@
    ],
    "perspectives": [],
    "art": "A clay matka with a steel tumbler, a slice of watermelon and a glass of chaas, beside a child's outline filled more than halfway with blue.",
-   "context": "This card explains why water is part of a balanced diet."
+   "context": "This card explains why water is part of a balanced diet.",
+   "tier": "opt"
   },
   {
    "concept": "A healthy diet and a less healthy diet",
@@ -361,7 +373,8 @@
     }
    ],
    "art": "Two long ribbons of a year of meals: one with many colours mixed through it, and one mostly one colour with a few sparks of other colours.",
-   "context": "This card compares healthy and less healthy diets, and says where scientists still disagree."
+   "context": "This card compares healthy and less healthy diets, and says where scientists still disagree.",
+   "tier": "opt"
   },
   {
    "concept": "Different bodies, different plates",
@@ -383,7 +396,8 @@
     }
    ],
    "art": "A big family table with plates of different shapes and sizes: a baby's small bowl, a child's thali, a grandfather's plate, all with a bit of each colour.",
-   "context": "This card is about how different people need different plates, and what scientists are still finding out."
+   "context": "This card is about how different people need different plates, and what scientists are still finding out.",
+   "tier": "opt"
   }
  ],
  "agreed": [

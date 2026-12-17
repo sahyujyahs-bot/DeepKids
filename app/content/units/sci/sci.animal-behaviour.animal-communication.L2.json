@@ -83,7 +83,8 @@
     "A baby cries, and her mother picks her up."
    ],
    "perspectives": [],
-   "art": "Two crows on a wire: one cawing with an open beak at a cat below, the other already lifting off, with an arrow from the first crow to the second."
+   "art": "Two crows on a wire: one cawing with an open beak at a cat below, the other already lifting off, with an arrow from the first crow to the second.",
+   "tier": "req"
   },
   {
    "concept": "How birds talk: songs and calls",
@@ -97,7 +98,8 @@
     "A bulbul gives a sharp alarm call when a cat comes near the nest."
    ],
    "perspectives": [],
-   "art": "Two panels: a magpie robin singing a long wavy line of notes on a rooftop, and a bulbul giving one short sharp spike of sound at a cat."
+   "art": "Two panels: a magpie robin singing a long wavy line of notes on a rooftop, and a bulbul giving one short sharp spike of sound at a cat.",
+   "tier": "req"
   },
   {
    "concept": "What a dog's bark says",
@@ -111,7 +113,8 @@
     "A growl over a bowl of food: 'This is mine. Do not come closer.'"
    ],
    "perspectives": [],
-   "art": "Three small pictures of the same brown dog: barking hard at a gate, doing a play bow with a ball, and growling over a food bowl."
+   "art": "Three small pictures of the same brown dog: barking hard at a gate, doing a play bow with a ball, and growling over a food bowl.",
+   "tier": "opt"
   },
   {
    "concept": "Why cats purr",
@@ -138,7 +141,8 @@
      "explanation": "A cat may purr when hurt to calm herself. Some think the buzz may even help the body heal. This idea has not been shown yet."
     }
    ],
-   "art": "A grey cat purring on a lap, a mother cat purring with three kittens drinking milk, and a cat with a bandaged paw purring on a vet's table."
+   "art": "A grey cat purring on a lap, a mother cat purring with three kittens drinking milk, and a cat with a bandaged paw purring on a vet's table.",
+   "tier": "opt"
   },
   {
    "concept": "The tune carries the message",
@@ -152,7 +156,8 @@
     "People speak low and rough when they are angry, and high and soft to a baby."
    ],
    "perspectives": [],
-   "art": "A row of animals, a dog, a cat, a crow and a girl, each shown twice: once with a thick low jagged sound line and a cross face, once with a thin high smooth line and a soft face."
+   "art": "A row of animals, a dog, a cat, a crow and a girl, each shown twice: once with a thick low jagged sound line and a cross face, once with a thin high smooth line and a soft face.",
+   "tier": "rec"
   },
   {
    "concept": "Messages without a voice",
@@ -166,7 +171,8 @@
     "A cat slowly closing and opening her eyes at you from across the room."
    ],
    "perspectives": [],
-   "art": "A dog in a play bow, a cat with tail straight up, and a cricket on a leaf with wings lifted, each with a small label of their message."
+   "art": "A dog in a play bow, a cat with tail straight up, and a cricket on a leaf with wings lifted, each with a small label of their message.",
+   "tier": "opt"
   }
  ],
  "agreed": [

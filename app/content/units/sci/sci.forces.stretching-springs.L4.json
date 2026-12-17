@@ -175,7 +175,8 @@
       "2"
      ]
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Two springs in a row, and two side by side",
@@ -215,7 +216,8 @@
       "5"
      ]
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "What a bounce is, and how to time it",
@@ -229,7 +231,8 @@
    ],
    "perspectives": [],
    "art": "A bottle on a band shown at the start, lowest point, middle and highest point, joined by an arrow loop, with a stopwatch counting ten bounces.",
-   "context": "In the Bounce Time test, you time bounces carefully. This card explains what a bounce is and how to time it so the number is trustworthy."
+   "context": "In the Bounce Time test, you time bounces carefully. This card explains what a bounce is and how to time it so the number is trustworthy.",
+   "tier": "req"
   },
   {
    "concept": "What sets the bounce time: the load and the stiffness",
@@ -269,7 +272,8 @@
       "1.26"
      ]
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Why a bigger bounce does not take longer",
@@ -283,7 +287,8 @@
    ],
    "perspectives": [],
    "art": "Two bottles on bands, one with a small bounce and one with a big bounce, each with a clock showing the same time for one bounce, and arrows showing the big one going faster.",
-   "context": "In the Bounce Time test, you may find that a big bounce and a small bounce take the same time. This card explains why."
+   "context": "In the Bounce Time test, you may find that a big bounce and a small bounce take the same time. This card explains why.",
+   "tier": "rec"
   },
   {
    "concept": "The favourite beat: resonance",
@@ -319,7 +324,8 @@
       "Very small. The bottle hardly moves"
      ]
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Why bounces die away: damping",
@@ -333,7 +339,8 @@
    ],
    "perspectives": [],
    "art": "A wavy line that gets smaller from left to right, with a shock absorber drawn beside it as a piston in an oil tube.",
-   "context": "In the Bounce Time test, the bag's bounces get smaller and smaller. This card explains where the movement goes."
+   "context": "In the Bounce Time test, the bag's bounces get smaller and smaller. This card explains where the movement goes.",
+   "tier": "req"
   },
   {
    "concept": "A rubber band warms up when you stretch it",
@@ -347,7 +354,8 @@
    ],
    "perspectives": [],
    "art": "A tangled mass of long chains inside a relaxed band, and a straightened set of lined-up chains inside a stretched band with small waves of heat leaving it.",
-   "context": "In the Hot Lip activity, you feel a stretched band warm up. This card explains why it happens."
+   "context": "In the Hot Lip activity, you feel a stretched band warm up. This card explains why it happens.",
+   "tier": "rec"
   },
   {
    "concept": "Tired metal: fatigue",
@@ -361,7 +369,8 @@
    ],
    "perspectives": [],
    "art": "A paper clip bent back and forth at its bend, with a tiny crack growing in three drawings, ending in a break.",
-   "context": "In the Tired Clip activity, you bend a clip again and again. This card explains what happens to the metal."
+   "context": "In the Tired Clip activity, you bend a clip again and again. This card explains what happens to the metal.",
+   "tier": "opt"
   },
   {
    "concept": "Snap-through: how a flytrap closes",
@@ -375,7 +384,8 @@
    ],
    "perspectives": [],
    "art": "A flytrap leaf open with a curved shape, and the same leaf closed, with an arrow between them and two small hairs touched in turn.",
-   "context": "In the Tape Measure Snap activity, you see a long thin thing fold suddenly. This card explains why, and shows a plant that uses the same trick."
+   "context": "In the Tape Measure Snap activity, you see a long thin thing fold suddenly. This card explains why, and shows a plant that uses the same trick.",
+   "tier": "opt"
   },
   {
    "concept": "Springs that keep time",
@@ -415,7 +425,8 @@
       "9,192,631,770"
      ]
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Weighing without gravity",
@@ -429,7 +440,8 @@
    ],
    "perspectives": [],
    "art": "An astronaut strapped into a spring seat floating in a space station, with a stopwatch beside her, and a ruler with a lump of clay wobbling on a table below.",
-   "context": "In the Wobble Scale project, you find the mass of a lump of clay by timing a wobble. This card explains why that works, even in space."
+   "context": "In the Wobble Scale project, you find the mass of a lump of clay by timing a wobble. This card explains why that works, even in space.",
+   "tier": "opt"
   },
   {
    "concept": "Springs in atoms and in the Sun",
@@ -473,7 +485,8 @@
       "about a hundredth of a millionth of a millionth of a second"
      ]
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Singing plates and Sophie Germain",
@@ -487,7 +500,8 @@
    ],
    "perspectives": [],
    "art": "A thin metal plate with sand arranged in a pattern of lines, and a bow drawn along its edge, with a woman in an old library at a desk working on equations.",
-   "context": "A plate, like a spring, has natural beats. This card is about the woman who explained the patterns made by a singing plate."
+   "context": "A plate, like a spring, has natural beats. This card is about the woman who explained the patterns made by a singing plate.",
+   "tier": "opt"
   },
   {
    "concept": "Are the smallest things tiny vibrating strings?",
@@ -513,7 +527,8 @@
     }
    ],
    "art": "A guitar string vibrating in three different patterns, and beside it a zoom-in of a particle drawn as a tiny vibrating loop.",
-   "context": "A spring or a string can have many different beats. This card asks a bold question: could the smallest things in the universe be tiny strings, each with its own beat?"
+   "context": "A spring or a string can have many different beats. This card asks a bold question: could the smallest things in the universe be tiny strings, each with its own beat?",
+   "tier": "opt"
   }
  ],
  "agreed": [

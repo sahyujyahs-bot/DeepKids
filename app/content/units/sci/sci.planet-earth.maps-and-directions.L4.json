@@ -150,7 +150,8 @@
    ],
    "perspectives": [],
    "art": "Three maps of the same place at three scales: a room, a street and a town, each with its own scale bar and a ruler laid beside it.",
-   "context": "A map is smaller than the place. How do you know how far apart two places really are? This card explains scale."
+   "context": "A map is smaller than the place. How do you know how far apart two places really are? This card explains scale.",
+   "tier": "req"
   },
   {
    "concept": "Models: small stand-ins for big things",
@@ -164,7 +165,8 @@
     "A labelled drawing of rain running from a hill into a pond, with arrows for the water."
    ],
    "perspectives": [],
-   "art": "A real room on the left and a small cardboard model of the same room on the right, with a ruler beside each and the words 1 cm for 20 cm."
+   "art": "A real room on the left and a small cardboard model of the same room on the right, with a ruler beside each and the words 1 cm for 20 cm.",
+   "tier": "req"
   },
   {
    "concept": "Grid references: naming a square",
@@ -178,7 +180,8 @@
    ],
    "perspectives": [],
    "art": "A neighbourhood map with letters A to F along the top and numbers 1 to 6 down the side, with a finger on column D and another on row 3 meeting at the post office.",
-   "context": "How do you tell someone which part of a map to look at? This card explains grid references."
+   "context": "How do you tell someone which part of a map to look at? This card explains grid references.",
+   "tier": "req"
   },
   {
    "concept": "The neighbourhood and its services",
@@ -192,7 +195,8 @@
    ],
    "perspectives": [],
    "art": "A bird's-eye drawing of a small neighbourhood with a post office, a clinic, a school, a bus stop and a market, each with a person standing at the door and a small symbol beside it.",
-   "context": "What belongs on a map of the place where you live? This card explains the neighbourhood and its services."
+   "context": "What belongs on a map of the place where you live? This card explains the neighbourhood and its services.",
+   "tier": "opt"
   },
   {
    "concept": "Height on a flat map: contour lines",
@@ -206,7 +210,8 @@
    ],
    "perspectives": [],
    "art": "A hill drawn from the side, sliced into layers, and the same hill from above as rings inside rings with the numbers 100, 200 and 300 on them.",
-   "context": "How can a flat paper show a hill? This card explains contour lines."
+   "context": "How can a flat paper show a hill? This card explains contour lines.",
+   "tier": "req"
   },
   {
    "concept": "Mapping what you cannot see: measure a few places, reason about the rest",
@@ -220,7 +225,8 @@
    ],
    "perspectives": [],
    "art": "A ship sailing in straight lines above a sea floor, with dots at each sounding along the lines, and a narrow ridge drawn between two lines with a question mark above it.",
-   "context": "How can you draw something you cannot see? This card explains soundings and interpolation."
+   "context": "How can you draw something you cannot see? This card explains soundings and interpolation.",
+   "tier": "opt"
   },
   {
    "concept": "Finding a place from distances: trilateration and GPS",
@@ -234,7 +240,8 @@
    ],
    "perspectives": [],
    "art": "Three satellites with dotted circles reaching down to the Earth, all meeting at a single dot on a field, and a phone at the dot listening.",
-   "context": "How does a phone know where you are? This card explains trilateration and GPS."
+   "context": "How does a phone know where you are? This card explains trilateration and GPS.",
+   "tier": "rec"
   },
   {
    "concept": "Latitude and longitude: a grid for the whole Earth",
@@ -248,7 +255,8 @@
    ],
    "perspectives": [],
    "art": "A globe with Chennai marked and two arrows from it, one to the equator for latitude and one to Greenwich for longitude, both measured in degrees.",
-   "context": "How can you name a place anywhere on Earth? This card explains latitude and longitude."
+   "context": "How can you name a place anywhere on Earth? This card explains latitude and longitude.",
+   "tier": "rec"
   },
   {
    "concept": "Triangulation: measuring far places from a short line",
@@ -262,7 +270,8 @@
    ],
    "perspectives": [],
    "art": "A triangle on a landscape: a baseline on flat ground, two dotted lines of sight to a far mountain, and angles marked at both ends of the line.",
-   "context": "How were mountains measured without anyone climbing them? This card explains triangulation."
+   "context": "How were mountains measured without anyone climbing them? This card explains triangulation.",
+   "tier": "opt"
   },
   {
    "concept": "A round Earth on a flat sheet",
@@ -276,7 +285,8 @@
    ],
    "perspectives": [],
    "art": "An orange peel torn and pressed flat on a table, and next to it a world map with stretched shapes near the top.",
-   "context": "Why does Greenland look so big on a school map? This card explains why a flat map has to stretch something."
+   "context": "Why does Greenland look so big on a school map? This card explains why a flat map has to stretch something.",
+   "tier": "rec"
   },
   {
    "concept": "Maps that do not look like pictures",
@@ -290,7 +300,8 @@
    ],
    "perspectives": [],
    "art": "On the left, a metro line map of straight lines and dots. On the right, a stick chart of crossed sticks and a few shells in a frame.",
-   "context": "Can a map look nothing like the place and still be a good map? This card explains maps that do not look like pictures."
+   "context": "Can a map look nothing like the place and still be a good map? This card explains maps that do not look like pictures.",
+   "tier": "opt"
   },
   {
    "concept": "Do bees carry a map in their heads?",
@@ -316,7 +327,8 @@
     }
    ],
    "art": "A honeybee above a landscape with a hive, a tree and a river, a dotted path home, and a thought bubble showing a small map with a question mark.",
-   "context": "How does a bee find her way home? Scientists disagree. This card gives their views."
+   "context": "How does a bee find her way home? Scientists disagree. This card gives their views.",
+   "tier": "opt"
   },
   {
    "concept": "Maps of places nobody can reach",
@@ -330,7 +342,8 @@
    ],
    "perspectives": [],
    "art": "A research ship on the sea, with sonar fans pointing down and a map of the sea floor half-drawn, with blank patches marked with a question mark.",
-   "context": "How much of our own planet has been mapped? This card is about the places that have not been mapped yet."
+   "context": "How much of our own planet has been mapped? This card is about the places that have not been mapped yet.",
+   "tier": "opt"
   }
  ],
  "agreed": [

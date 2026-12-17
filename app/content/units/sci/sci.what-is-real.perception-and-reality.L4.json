@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "That these appearances differ from what careful measurement finds is agreed. What the word 'reality' finally means is argued over, and later cards take that up.",
    "art": "Three small pictures: a spoon bent in water, railway tracks meeting at the horizon, and a shining patch on a hot road.",
-   "context": "This card introduces the two words the lesson turns on: appearance and reality."
+   "context": "This card introduces the two words the lesson turns on: appearance and reality.",
+   "tier": "req"
   },
   {
    "concept": "Plato's cave: prisoners who have only ever seen shadows take the shadows for the world",
@@ -60,7 +61,8 @@
     }
    ],
    "art": "A cave in cross-section: prisoners facing a wall of shadows, a low wall behind them with figures carrying objects, a fire behind that, and a steep path up to a sunlit opening.",
-   "context": "This card tells Plato's story of the cave, which gives the lesson its main question."
+   "context": "This card tells Plato's story of the cave, which gives the lesson its main question.",
+   "tier": "req"
   },
   {
    "concept": "A shadow is real, and it holds less than the thing that throws it",
@@ -75,7 +77,8 @@
    "perspectives": [],
    "one_view": "That an outline on a flat surface loses one direction of a solid object is geometry.",
    "art": "A ball, a tumbler held end-on and a plate, each in a torch beam, all casting the same round shadow, and below them the three different shadows after a quarter turn.",
-   "context": "This card finds out what a prisoner in the cave could and could not learn from shadows."
+   "context": "This card finds out what a prisoner in the cave could and could not learn from shadows.",
+   "tier": "opt"
   },
   {
    "concept": "Your eye receives a flat picture too, and seeing is working back from it",
@@ -90,7 +93,8 @@
    "perspectives": [],
    "one_view": "That the eye forms a flat, upside-down picture on the retina was shown by Johannes Kepler's sums in 1604 and by direct observation soon after.",
    "art": "A cross-section of an eye with a tree outside and a small upside-down tree on the retina, drawn beside a cave prisoner looking at a shadow.",
-   "context": "This card shows that the human eye is in a position like the prisoners': it gets a flat picture and must work back to the world."
+   "context": "This card shows that the human eye is in a position like the prisoners': it gets a flat picture and must work back to the world.",
+   "tier": "req"
   },
   {
    "concept": "Human senses pick up only a narrow part of what is there",
@@ -105,7 +109,8 @@
    "perspectives": [],
    "one_view": "The ranges of human sight and hearing are measured and agreed.",
    "art": "A long strip of waves from radio to X-rays, with one thin slice coloured as a rainbow and labelled 'what human eyes sense'.",
-   "context": "This card shows a second limit on perception: human senses cover only a small range."
+   "context": "This card shows a second limit on perception: human senses cover only a small range.",
+   "tier": "req"
   },
   {
    "concept": "Every kind of living being senses a different part of the world",
@@ -128,7 +133,8 @@
     }
    ],
    "art": "One flower drawn three times: as a person sees it in plain yellow, as a bee senses the flower with dark ultraviolet lines pointing to the centre, and as a heat-sensing snake might detect a warm mouse beside the flower.",
-   "context": "This card shows that other living beings sense parts of the world that people miss, and asks if there is one world or many."
+   "context": "This card shows that other living beings sense parts of the world that people miss, and asks if there is one world or many.",
+   "tier": "req"
   },
   {
    "concept": "Where is the colour red: in the tomato, in the light, or in the one who sees?",
@@ -155,7 +161,8 @@
     }
    ],
    "art": "A tomato with a wavy line of light going to a human eye and a thought bubble coloured red, and the same wavy line going to a bee with an empty grey bubble.",
-   "context": "This card asks where colour is, and gives three answers that thinkers still hold."
+   "context": "This card asks where colour is, and gives three answers that thinkers still hold.",
+   "tier": "req"
   },
   {
    "concept": "Instruments let us turn round in the cave and sense what no body can",
@@ -170,7 +177,8 @@
    "perspectives": [],
    "one_view": "That instruments detect things beyond the human senses is shown every time two different instruments agree with each other.",
    "art": "A child looking through a simple microscope at a water drop, with a circle beside her showing tiny swimming beings.",
-   "context": "This card shows how instruments extend perception, and that they too give partial views."
+   "context": "This card shows how instruments extend perception, and that they too give partial views.",
+   "tier": "rec"
   },
   {
    "concept": "The solid table and the mostly empty table are the same table at two sizes",
@@ -196,7 +204,8 @@
     }
    ],
    "art": "A hand pressing on a table, with a magnified circle at the contact point showing two fuzzy clouds of electrons pushing apart, and a tiny dot far inside each atom.",
-   "context": "This card uses the atom to show that one thing can have two true descriptions at two sizes. It also gives views on which one is 'the real one'."
+   "context": "This card uses the atom to show that one thing can have two true descriptions at two sizes. It also gives views on which one is 'the real one'.",
+   "tier": "rec"
   },
   {
    "concept": "A model is a picture that explains, and it is never the thing itself",
@@ -211,7 +220,8 @@
    "perspectives": [],
    "one_view": "That science works through models that are revised as evidence comes in is agreed among scientists. Whether the things in models are real is the debate on the next card.",
    "art": "Five small drawings of the atom in a row, from a solid ball to a fuzzy cloud around a dot, each labelled with a name and year.",
-   "context": "This card explains what a model is, so that the child can tell a description of the world from the world."
+   "context": "This card explains what a model is, so that the child can tell a description of the world from the world.",
+   "tier": "opt"
   },
   {
    "concept": "Are the unseen things in our models real, or only useful? Atoms were once doubted",
@@ -233,7 +243,8 @@
     }
    ],
    "art": "A microscope view of specks in water with zigzag paths, and beside it a grainy image of dots arranged in rings labelled 'single atoms, 1955'.",
-   "context": "This card gives the debate over whether unseen things in science exist, using the history of the atom."
+   "context": "This card gives the debate over whether unseen things in science exist, using the history of the atom.",
+   "tier": "opt"
   },
   {
    "concept": "How we check what is real: independent views that agree, and predictions that come true",
@@ -256,7 +267,8 @@
     }
    ],
    "art": "A circle of people and instruments, including a child, a camera, a ruler and a microscope, all pointing at one object in the middle and comparing notes.",
-   "context": "This card gives the working method for telling real from apparent, and says plainly that the word 'real' is not finally defined."
+   "context": "This card gives the working method for telling real from apparent, and says plainly that the word 'real' is not finally defined.",
+   "tier": "rec"
   },
   {
    "concept": "A dream seems real from inside, so how sure can anyone be of being awake?",
@@ -278,7 +290,8 @@
     }
    ],
    "art": "A sleeping figure with a butterfly rising from his head, and a butterfly on a flower with a tiny sleeping man in a thought bubble.",
-   "context": "This card tests the checking method against dreams, with views from China and India."
+   "context": "This card tests the checking method against dreams, with views from China and India.",
+   "tier": "opt"
   },
   {
    "concept": "Could everything we perceive be a trick? The idea cannot be ruled out from inside",
@@ -304,7 +317,8 @@
     }
    ],
    "art": "A brain floating in a jar wired to a computer, with a thought bubble showing a child flying a kite on a beach.",
-   "context": "This card gives the strongest form of doubt about perception and the main replies to it."
+   "context": "This card gives the strongest form of doubt about perception and the main replies to it.",
+   "tier": "opt"
   },
   {
    "concept": "India's philosophers argued for a thousand years over whether the world is as we perceive it",
@@ -334,7 +348,8 @@
     }
    ],
    "art": "A coiled rope on a dim path with a faint snake's head imagined above the rope, and four small figures looking at the rope from four sides.",
-   "context": "This card brings in four Indian schools and their different answers to the lesson's question."
+   "context": "This card brings in four Indian schools and their different answers to the lesson's question.",
+   "tier": "opt"
   },
   {
    "concept": "Perhaps our senses were shaped to keep us alive, and not to show the truth",
@@ -360,7 +375,8 @@
     }
    ],
    "art": "A phone screen with simple round icons, and beside it the phone opened up to show its crowded circuit board.",
-   "context": "This card asks if evolution gives senses that show the truth or senses that are merely useful, and gives the disagreement."
+   "context": "This card asks if evolution gives senses that show the truth or senses that are merely useful, and gives the disagreement.",
+   "tier": "opt"
   },
   {
    "concept": "At the smallest sizes, what is found depends on how you measure",
@@ -382,7 +398,8 @@
     }
    ],
    "art": "A plate with two slits and a screen showing striped bands, and below it the same plate with a small detector at the slits and a screen showing only two heaps.",
-   "context": "This card adds the puzzle from quantum physics, and guards against the common mistake of reading 'observer' as 'mind'."
+   "context": "This card adds the puzzle from quantum physics, and guards against the common mistake of reading 'observer' as 'mind'.",
+   "tier": "opt"
   },
   {
    "concept": "Engineers and artists use the gap between appearance and reality on purpose",
@@ -398,7 +415,8 @@
    "perspectives": [],
    "one_view": "How screens, films and stereo sound produce their effects is well understood engineering.",
    "art": "A strip of film frames showing a running deer in slightly different poses, and a magnified phone screen showing red, green and blue dots.",
-   "context": "This card shows where the difference between appearance and reality is put to use, from cinema to shadow puppets."
+   "context": "This card shows where the difference between appearance and reality is put to use, from cinema to shadow puppets.",
+   "tier": "opt"
   }
  ],
  "agreed": [

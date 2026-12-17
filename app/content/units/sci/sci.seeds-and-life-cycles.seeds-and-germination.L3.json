@@ -144,7 +144,8 @@
    ],
    "perspectives": [],
    "art": "A big labelled drawing of a split bean: the seed coat peeling away, the two fat halves of the food store, and the tiny baby plant with their root and two small folded leaves.",
-   "context": "This card explains the main idea of the first half of the unit: what a seed is, and their three parts."
+   "context": "This card explains the main idea of the first half of the unit: what a seed is, and their three parts.",
+   "tier": "req"
   },
   {
    "concept": "Two kinds of food store: beans and grains",
@@ -159,7 +160,8 @@
    ],
    "perspectives": [],
    "art": "Side by side: a split chana showing two halves with the baby plant between, and a maize kernel cut open showing one pale baby plant beside a big white food store.",
-   "context": "Not every seed is built the same way. This card compares the seeds of beans with the seeds of grains like rice and maize."
+   "context": "Not every seed is built the same way. This card compares the seeds of beans with the seeds of grains like rice and maize.",
+   "tier": "req"
   },
   {
    "concept": "What wakes a seed: water, warmth and air",
@@ -208,7 +210,8 @@
       "emoji": "☀️"
      }
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Most seeds do not need light or soil to start",
@@ -222,7 +225,8 @@
    ],
    "perspectives": [],
    "art": "Moong sprouting happily inside a closed dark tiffin, beside a tiny lettuce seed with a beam of red light shining on them.",
-   "context": "Many people think seeds need sunlight and soil to sprout. This card explains why most of them do not."
+   "context": "Many people think seeds need sunlight and soil to sprout. This card explains why most of them do not.",
+   "tier": "opt"
   },
   {
    "concept": "First the seed drinks: swelling",
@@ -236,7 +240,8 @@
    ],
    "perspectives": [],
    "art": "A bean seed in close-up with a pale oval scar on one side, little arrows of water flowing in through a tiny hole beside it, and the bean drawn twice: small and dry, then big and swollen.",
-   "context": "What is the very first thing that happens when a seed starts to sprout? This card explains how they drink and swell."
+   "context": "What is the very first thing that happens when a seed starts to sprout? This card explains how they drink and swell.",
+   "tier": "req"
   },
   {
    "concept": "A waking seed breathes and makes warmth",
@@ -251,7 +256,8 @@
    "perspectives": [],
    "art": "Two steel flasks with thermometers, the one with live sprouts showing a higher red line and soft warm squiggles, the one with boiled seeds showing a lower line.",
    "context": "Does a seed breathe? This card explains how a sprouting seed uses air, and why a heap of sprouts gets warm.",
-   "how": "e2"
+   "how": "e2",
+   "tier": "rec"
   },
   {
    "concept": "The food store turns sweet",
@@ -265,7 +271,8 @@
    ],
    "perspectives": [],
    "art": "Inside a sprouting grain: the baby plant sending a little envelope labelled 'message' to the food store, where tiny scissors cut long chains of starch beads into single sugar beads.",
-   "context": "A seed carries a store of food. This card explains how the baby plant starts using that food, and why sprouts can taste a little sweet."
+   "context": "A seed carries a store of food. This card explains how the baby plant starts using that food, and why sprouts can taste a little sweet.",
+   "tier": "rec"
   },
   {
    "concept": "Root first, then shoot",
@@ -280,7 +287,8 @@
    "perspectives": [],
    "art": "A clear jar lined with wet paper, three chana seeds lying different ways, every root curving down and every shoot curving up, with a small zoom showing tiny grains settled at the bottom of root-tip cells.",
    "context": "When a seed sprouts, which part comes out first, and how does the root know which way to grow? This card explains.",
-   "how": "a4"
+   "how": "a4",
+   "tier": "req"
   },
   {
    "concept": "Rice: the seed that can start under water",
@@ -293,7 +301,8 @@
    ],
    "perspectives": [],
    "art": "A rice grain at the bottom of a glass of water, a thin pale shoot rising like a snorkel to the surface, beside a moong seed lying still.",
-   "context": "Seeds need air to sprout. This card is about one famous exception, rice, and the snorkel trick they use."
+   "context": "Seeds need air to sprout. This card is about one famous exception, rice, and the snorkel trick they use.",
+   "tier": "opt"
   },
   {
    "concept": "How long can a seed wait?",
@@ -314,7 +323,8 @@
     }
    ],
    "art": "A young date palm in a pot, beside a glass bottle of old seeds dug out of sand and a lotus flower, with a timeline showing 140 years, 1,300 years and 2,000 years.",
-   "context": "A dry seed is asleep. This card asks how long they can sleep and still wake up."
+   "context": "A dry seed is asleep. This card asks how long they can sleep and still wake up.",
+   "tier": "opt"
   },
   {
    "concept": "Is a dry seed alive?",
@@ -339,7 +349,8 @@
     }
    ],
    "art": "A dry moong seed drawn half as a pebble and half as a sleeping baby plant, with a question mark between them.",
-   "context": "Is a seed in a jar alive or not? This card is about a question that scientists and thinkers still answer in different ways."
+   "context": "Is a seed in a jar alive or not? This card is about a question that scientists and thinkers still answer in different ways.",
+   "tier": "opt"
   },
   {
    "concept": "Deep down: a seed is stored sunlight",
@@ -352,7 +363,8 @@
    ],
    "perspectives": [],
    "art": "A chain of pictures: the Sun shining on a chana plant's leaves, the plant packing tiny glowing parcels into their seeds, and a sprouting seed releasing the glow and little bubbles back into the air.",
-   "context": "This card follows the energy in a seed's food store all the way back to the Sun."
+   "context": "This card follows the energy in a seed's food store all the way back to the Sun.",
+   "tier": "opt"
   },
   {
    "concept": "How a seed knows when to wake",
@@ -376,7 +388,8 @@
     }
    ],
    "art": "Three seeds waiting for different signals: one under snow, one in ash after a fire with a wisp of smoke, one with a hard coat being scratched by sand.",
-   "context": "Water, warmth and air wake most seeds. This card is about seeds that wait for a special sign first."
+   "context": "Water, warmth and air wake most seeds. This card is about seeds that wait for a special sign first.",
+   "tier": "opt"
   },
   {
    "concept": "Seeds in space and on the Moon",
@@ -389,7 +402,8 @@
    ],
    "perspectives": [],
    "art": "A small sealed canister on the grey surface of the Moon, a tiny cotton sprout inside, with the Earth far away in the black sky.",
-   "context": "Could seeds sprout away from Earth? This card is about seeds that went to the Moon."
+   "context": "Could seeds sprout away from Earth? This card is about seeds that went to the Moon.",
+   "tier": "opt"
   }
  ],
  "agreed": [

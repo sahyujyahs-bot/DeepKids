@@ -119,7 +119,8 @@
    ],
    "art": "A torch with arrows from the cell (stored), the wire (electrical), the bulb (light) and the warm glass (heat).",
    "perspectives": [],
-   "definition": "Energy is what is needed to make anything happen. Its forms are the different ways we notice it: movement, heat, light, sound, electrical and stored."
+   "definition": "Energy is what is needed to make anything happen. Its forms are the different ways we notice it: movement, heat, light, sound, electrical and stored.",
+   "tier": "req"
   },
   {
    "concept": "The joule: one unit for every form",
@@ -132,7 +133,8 @@
    ],
    "art": "A bottle being lifted one metre on a ruler, with 10 J written, and a chapati with 420 kJ written.",
    "perspectives": [],
-   "definition": "The joule is the unit scientists use for counting energy in every form. One joule is about the energy needed to lift a 100 gram apple up by 1 metre."
+   "definition": "The joule is the unit scientists use for counting energy in every form. One joule is about the energy needed to lift a 100 gram apple up by 1 metre.",
+   "tier": "req"
   },
   {
    "concept": "A ladder of amounts: how much is that?",
@@ -145,7 +147,8 @@
    ],
    "art": "A ladder standing against a wall with rungs labelled with an apple, a bottle, a cell, a phone, a chapati, an electricity unit and a petrol can.",
    "perspectives": [],
-   "definition": "Everyday things hold very different amounts of energy, from one joule to millions of joules. If you line them up like the rungs of a ladder, each rung is about ten times the one below."
+   "definition": "Everyday things hold very different amounts of energy, from one joule to millions of joules. If you line them up like the rungs of a ladder, each rung is about ten times the one below.",
+   "tier": "opt"
   },
   {
    "concept": "Power: how fast energy moves",
@@ -158,7 +161,8 @@
    ],
    "art": "A bucket filling under a drip and under a gushing tap, with the words amount and rate.",
    "perspectives": [],
-   "definition": "Power is how fast energy moves or changes form. Its unit is the watt. One watt means 1 joule of energy every second."
+   "definition": "Power is how fast energy moves or changes form. Its unit is the watt. One watt means 1 joule of energy every second.",
+   "tier": "req"
   },
   {
    "concept": "Energy = power × time",
@@ -171,7 +175,8 @@
    ],
    "art": "A fan with a long clock bar of ten hours beside a kettle with a very short clock bar of four minutes, and the two energy totals drawn as boxes.",
    "perspectives": [],
-   "definition": "The energy an appliance uses is its power multiplied by the time it runs. A bigger power or a longer time both mean more energy."
+   "definition": "The energy an appliance uses is its power multiplied by the time it runs. A bigger power or a longer time both mean more energy.",
+   "tier": "rec"
   },
   {
    "concept": "You are a machine of about 100 watts",
@@ -184,7 +189,8 @@
    ],
    "art": "A child sitting on a stool with a faint orange glow around them like a bulb, and a thermal camera style picture beside it.",
    "perspectives": [],
-   "definition": "A resting grown-up uses food energy at about 80 to 100 watts all day, and a child a little less. Hard work makes it more."
+   "definition": "A resting grown-up uses food energy at about 80 to 100 watts all day, and a child a little less. Hard work makes it more.",
+   "tier": "opt"
   },
   {
    "concept": "Useful energy and spread-out energy",
@@ -197,7 +203,8 @@
    ],
    "art": "Two bulbs, a filament one with a thin yellow light arrow and a big red heat arrow, and an LED with a big yellow light arrow and a small red heat arrow.",
    "perspectives": [],
-   "definition": "In every change, some energy does the job you wanted and the rest spreads out as warmth. The useful share is called the efficiency."
+   "definition": "In every change, some energy does the job you wanted and the rest spreads out as warmth. The useful share is called the efficiency.",
+   "tier": "opt"
   },
   {
    "concept": "Energy is never used up",
@@ -210,7 +217,8 @@
    ],
    "art": "A ball bouncing three times, with a bar under each bounce showing the energy split into movement, sound and warmth, always the same total length.",
    "perspectives": [],
-   "definition": "Energy is never made and never destroyed. It moves from one place to another and changes form, and the total stays the same."
+   "definition": "Energy is never made and never destroyed. It moves from one place to another and changes form, and the total stays the same.",
+   "tier": "req"
   },
   {
    "concept": "Almost all the energy we use comes from the Sun",
@@ -223,7 +231,8 @@
    ],
    "art": "The Sun with long rays reaching a flat roof with a square metre marked on it and the number 1,000 W.",
    "perspectives": [],
-   "definition": "The Sun sends out about 380 trillion trillion watts. At noon on a clear day, about 1,000 watts of its light reaches each square metre of the ground."
+   "definition": "The Sun sends out about 380 trillion trillion watts. At noon on a clear day, about 1,000 watts of its light reaches each square metre of the ground.",
+   "tier": "rec"
   },
   {
    "concept": "What is energy, really?",
@@ -245,7 +254,8 @@
      "explanation": "Energy is a real property of matter and fields, like how fast something moves. Mass itself is a store of energy, as E = mc² says."
     }
    ],
-   "definition": "Physicists can count energy exactly and it always adds up. Nobody has a final answer to what energy is underneath."
+   "definition": "Physicists can count energy exactly and it always adds up. Nobody has a final answer to what energy is underneath.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -138,7 +138,8 @@
     "A seed lab tests 400 seeds, in four lots of 100, so that one odd lot does not fool them."
    ],
    "art": "A seed test tray with four lots of 100 seeds, a count written under each lot, and a percentage on a label.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Seeds in one packet do not wake together",
@@ -151,7 +152,8 @@
     "Two plates of seeds from the same packet give similar curves, but never exactly the same numbers."
    ],
    "art": "A line graph shaped like a lazy S, with hours along the bottom and the running total of sprouted seeds up the side, and the middle point marked.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Why it helps seeds to wake at different times",
@@ -172,7 +174,8 @@
      "who": "Some seed scientists",
      "explanation": "A part of the spread is just the small, unplanned differences between seeds, and has no job to do. It is hard to tell which part is a plan and which part is chance."
     }
-   ]
+   ],
+   "tier": "rec"
   },
   {
    "concept": "Dormancy: alive, wet, warm, and still asleep",
@@ -185,7 +188,8 @@
     "Moong, chana and rajma have very little dormancy. They wake within a day or two of getting wet."
    ],
    "art": "A seed in damp soil with a closed padlock on the seed coat, beside a seed with an open padlock and a root coming out.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The keys that unlock a sleeping seed",
@@ -198,7 +202,8 @@
     "Some desert wildflowers: a big rain washes away the sleep chemical."
    ],
    "art": "Six keys on a ring, each labelled with a sign: rub, cold, light, smoke, big rain and bird gut, next to six different seeds.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Two messengers inside a seed: sleep and wake",
@@ -219,7 +224,8 @@
      "who": "Some plant biologists",
      "explanation": "The seed is deciding. The seed senses many signs, remembers the cold, and acts at the right time. these biologists say this counts as a kind of thinking. Brains are one kind of hardware for thinking, and a seed uses chemical signals."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "How deep can a seed be sown? The food store sets the limit",
@@ -232,7 +238,8 @@
     "A coconut, one of the biggest seeds, is often planted lying half-buried because the seed has so much food."
    ],
    "art": "A cutaway of soil with a tiny mustard seed sown deep with a thin pale shoot that stops, and a large chana sown deep whose shoot reaches the light.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Big food store or tiny food store: two ways to bet",
@@ -245,7 +252,8 @@
     "Orchids: dust-like seeds with almost no food, fed by a fungus in the soil."
    ],
    "art": "A mango stone at the front of a tray, a small pile of banyan seeds, and a pinch of orchid dust, with a note on food stores.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Two ways a seedling comes up",
@@ -258,7 +266,8 @@
     "Rice, wheat and maize: a pointed sheath pushes up, and the first leaf follows inside it."
    ],
    "art": "Three seedlings in cutaway soil: moong with seed leaves in the air, chana with seed leaves buried, and rice with a pointed sheath.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "The pale search: a seedling that cannot find light",
@@ -271,7 +280,8 @@
     "A potato in a dark cupboard sends out long, pale shoots that search for light."
    ],
    "art": "Two rows of moong seedlings: a dark box with tall pale thin ones, and a window with short green sturdy ones.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Light flips the switch: how a seedling knows she has reached the sun",
@@ -292,7 +302,8 @@
      "who": "Some plant scientists",
      "explanation": "A seedling senses shade, light and direction, and then changes how they grow. These scientists say that this is making a choice. They call it a kind of thinking, done by cells with chemical signals, not a brain."
     }
-   ]
+   ],
+   "tier": "rec"
   },
   {
    "concept": "How seeds keep for years: dry and cold slow the ageing",
@@ -305,7 +316,8 @@
     "Seed banks freeze seeds because every drop of 5 degrees Celsius roughly doubles the time that the seed stays alive."
    ],
    "art": "A jar of seeds on a kitchen shelf in the monsoon with damp air, next to a sealed jar in a cold seed bank room with frost on the shelf.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Seeds that cannot wait: mango, jackfruit and cocoa",
@@ -318,7 +330,8 @@
     "Cocoa seeds begin to sprout inside the pod if the pod is left too long."
    ],
    "art": "A mango stone in damp soil with a sprout, and next to the stone a dried-out stone in a drawer with a cross.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Do seeds remember? Seed priming and the mother's weather",
@@ -338,7 +351,8 @@
      "who": "Some plant scientists",
      "explanation": "Any living thing that keeps a trace of the past and uses it later is remembering. A seed that is primed or marked by their mother plant's weather remembers in their own way."
     }
-   ]
+   ],
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -41,7 +41,8 @@
     }
    ],
    "art": "A circle of different hands, big and small, old and young, each holding the wrist of the next.",
-   "context": "This card says what a family is, in the plainest way, before we look at the many kinds."
+   "context": "This card says what a family is, in the plainest way, before we look at the many kinds.",
+   "tier": "req"
   },
   {
    "concept": "Families come in many shapes, and every shape is a real family",
@@ -56,7 +57,8 @@
    "perspectives": [],
    "one_view": "That children grow up well in many shapes of family is seen all over the world and is agreed.",
    "art": "Six small houses in a row, each with a different family at the door: one parent and a child, grandparents and two children, two mothers and a baby, a big joint family, an older sister with a small brother, a father with twins.",
-   "context": "This card shows the many shapes a family can have, so every child can find their own."
+   "context": "This card shows the many shapes a family can have, so every child can find their own.",
+   "tier": "req"
   },
   {
    "concept": "A human child needs care for many years",
@@ -70,7 +72,8 @@
    "perspectives": [],
    "one_view": "How slowly human children grow compared with other animals has been measured and is agreed.",
    "art": "A newborn calf standing on shaky legs beside their mother, next to a human baby of the same age lying on a mat and looking up.",
-   "context": "This card explains why human children need a family at all: we grow slowly."
+   "context": "This card explains why human children need a family at all: we grow slowly.",
+   "tier": "req"
   },
   {
    "concept": "A child is raised by many carers, not by one",
@@ -96,7 +99,8 @@
     }
    ],
    "art": "A baby in the middle with five pairs of hands around: one feeding, one bathing, one rocking, one holding a picture book, one waving a rattle.",
-   "context": "This card shows that raising a child is shared by many carers of every age, women and men, girls and boys."
+   "context": "This card shows that raising a child is shared by many carers of every age, women and men, girls and boys.",
+   "tier": "rec"
   },
   {
    "concept": "Care goes both ways: I am cared for, and I care",
@@ -110,7 +114,8 @@
    "perspectives": [],
    "one_view": "Children can check this for themselves on their own family map.",
    "art": "A small girl holding an umbrella over a tall grandfather, who is carrying her school bag.",
-   "context": "This card shows that even a six-year-old is a carer in the family, and not only someone who is cared for."
+   "context": "This card shows that even a six-year-old is a carer in the family, and not only someone who is cared for.",
+   "tier": "req"
   },
   {
    "concept": "Each person in a family has a word, and every language has its own words",
@@ -125,7 +130,8 @@
    "perspectives": [],
    "one_view": "These are the everyday words of each language. Families may use others, and all are correct.",
    "art": "A mother figure in the centre with speech bubbles around her from children in different clothes: Amma, Aai, Ma.",
-   "context": "This card gives the words for mother, father and grandparents in several Indian languages."
+   "context": "This card gives the words for mother, father and grandparents in several Indian languages.",
+   "tier": "opt"
   },
   {
    "concept": "Some languages have separate words for older and younger, and for the mother's side and the father's side",
@@ -148,7 +154,8 @@
     }
    ],
    "art": "Two grandmothers on either side of a child, one labelled Nani and Ammamma, the other labelled Dadi and Nanamma, with the English word 'grandmother' under both.",
-   "context": "This card shows how languages sort family members in different ways, with words a child can try."
+   "context": "This card shows how languages sort family members in different ways, with words a child can try.",
+   "tier": "opt"
   },
   {
    "concept": "What is the same in every family, and what is different",
@@ -162,7 +169,8 @@
    "perspectives": [],
    "one_view": "These are things a child can see by visiting a friend's home.",
    "art": "Two homes side by side at dinner time: a family of three eating idli at a table, and a family of ten eating rice and fish on the floor, both with someone serving and someone laughing.",
-   "context": "This card helps a child sort what all families share from what makes each family its own."
+   "context": "This card helps a child sort what all families share from what makes each family its own.",
+   "tier": "opt"
   },
   {
    "concept": "A family is made by caring, and not only by birth",
@@ -176,7 +184,8 @@
    "perspectives": [],
    "one_view": "That adopted, step and foster families are real families is agreed by those who study children.",
    "art": "A neighbour grandmother at her doorway handing a plate of murukku to a child from the next house, both smiling.",
-   "context": "This card shows that family can be chosen and grown, and not only given at birth."
+   "context": "This card shows that family can be chosen and grown, and not only given at birth.",
+   "tier": "rec"
   },
   {
    "concept": "An animal or a plant at home can be family too",
@@ -198,7 +207,8 @@
     }
    ],
    "art": "A family sitting on a doorstep in the evening: a child leaning on a brown dog, a cat on the wall, and a tulsi plant in a pot beside them.",
-   "context": "This card asks if family stops at people, and lets the child decide."
+   "context": "This card asks if family stops at people, and lets the child decide.",
+   "tier": "opt"
   },
   {
    "concept": "Other animals have families too",
@@ -212,7 +222,8 @@
    "perspectives": [],
    "one_view": "These family lives of animals have been watched for many years by field scientists and are agreed.",
    "art": "An elephant herd walking in a line with a calf in the middle, an old female in front, and a hornbill passing a fruit into a slit in a tree trunk above them.",
-   "context": "This card shows that families are found among many animals, and not only among people."
+   "context": "This card shows that families are found among many animals, and not only among people.",
+   "tier": "opt"
   },
   {
    "concept": "Families change, and they go on",
@@ -226,7 +237,8 @@
    "perspectives": [],
    "one_view": "Every family goes through changes like these, and a child can see it in their own.",
    "art": "The same family doorway drawn three times over the years: first with a baby, then with a schoolchild and a new aunt, then with a framed photo of a grandfather on the wall.",
-   "context": "This card helps a child understand that changes in a family are part of every family's life."
+   "context": "This card helps a child understand that changes in a family are part of every family's life.",
+   "tier": "opt"
   },
   {
    "concept": "I belong to bigger families too",
@@ -248,7 +260,8 @@
     }
    ],
    "art": "Rings like a ripple in a pond: a child at the centre, then a home, a street, a school, a map of India, the Earth, and a ring of animals and trees.",
-   "context": "This card widens the idea of family from the home to all living beings, and leaves the child to think how far it goes."
+   "context": "This card widens the idea of family from the home to all living beings, and leaves the child to think how far it goes.",
+   "tier": "opt"
   }
  ],
  "agreed": [

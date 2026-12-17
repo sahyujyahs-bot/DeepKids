@@ -120,7 +120,8 @@
    ],
    "perspectives": [],
    "art": "The view from the rocky surface of Mars at dusk, with a tiny blue dot shining low in the sky and a label 'Earth'.",
-   "context": "This card explains the main idea of the unit: the ground under your feet is part of a planet."
+   "context": "This card explains the main idea of the unit: the ground under your feet is part of a planet.",
+   "tier": "req"
   },
   {
    "concept": "The eight planets in order",
@@ -135,7 +136,8 @@
    ],
    "perspectives": [],
    "art": "A long strip with the Sun at one end and the eight planets marked at their real spacing, the first four bunched up near the Sun.",
-   "context": "This card lists the eight planets in order and shows how far apart they are."
+   "context": "This card lists the eight planets in order and shows how far apart they are.",
+   "tier": "req"
   },
   {
    "concept": "Rocky planets and giant planets",
@@ -149,7 +151,8 @@
    ],
    "perspectives": [],
    "art": "The four rocky planets on one side, small and solid, and the four giants on the other side, huge, striped and ringed.",
-   "context": "This card sorts the planets into two families: the small rocky ones and the giants."
+   "context": "This card sorts the planets into two families: the small rocky ones and the giants.",
+   "tier": "req"
   },
   {
    "concept": "Light spreads out as it travels",
@@ -163,7 +166,8 @@
    ],
    "perspectives": [],
    "art": "Beams from the Sun spreading out like a widening cone, falling on one square near the Sun, four squares further out and nine squares further still.",
-   "context": "This card explains what the torch test showed, and what it means for planets far from the Sun."
+   "context": "This card explains what the torch test showed, and what it means for planets far from the Sun.",
+   "tier": "req"
   },
   {
    "concept": "Why the Earth has liquid water",
@@ -177,7 +181,8 @@
    ],
    "perspectives": [],
    "art": "Three bowls of water: one near a fierce Sun boiling, one far away frozen, and one in the middle, labelled Earth, with fish swimming.",
-   "context": "This card explains why the Earth can have rivers, rain and oceans, and why other planets mostly cannot."
+   "context": "This card explains why the Earth can have rivers, rain and oceans, and why other planets mostly cannot.",
+   "tier": "rec"
   },
   {
    "concept": "Why the planets keep going round the Sun",
@@ -191,7 +196,8 @@
    ],
    "perspectives": [],
    "art": "A planet moving along its curved path, with an arrow pointing straight ahead for its motion and an arrow pointing to the Sun for gravity.",
-   "context": "This card explains what keeps the planets on their paths. The marble-and-plate test shows the same idea."
+   "context": "This card explains what keeps the planets on their paths. The marble-and-plate test shows the same idea.",
+   "tier": "rec"
   },
   {
    "concept": "Planets further out take longer to go round",
@@ -205,7 +211,8 @@
    ],
    "perspectives": [],
    "art": "Eight planets on their orbits, with small numbers beside each: 88 days, 225 days, 365 days, 687 days, 12 years, 29 years, 84 years, 165 years.",
-   "context": "This card explains why a year is a different length on each planet."
+   "context": "This card explains why a year is a different length on each planet.",
+   "tier": "opt"
   },
   {
    "concept": "How the solar system was born",
@@ -218,7 +225,8 @@
    ],
    "perspectives": [],
    "art": "A flat, spinning disc of glowing dust round a bright young Sun, with small lumps clumping together in it.",
-   "context": "This card tells the best idea scientists have for how the Sun and planets began. It is well supported, but not every part is settled."
+   "context": "This card tells the best idea scientists have for how the Sun and planets began. It is well supported, but not every part is settled.",
+   "tier": "opt"
   },
   {
    "concept": "Is Pluto a planet?",
@@ -240,7 +248,8 @@
     }
    ],
    "art": "Small icy Pluto with its heart-shaped plain, and two speech bubbles from two astronomers: 'dwarf planet' and 'planet'.",
-   "context": "Pluto used to be called the ninth planet. This card is about a real argument among astronomers about what a planet is."
+   "context": "Pluto used to be called the ninth planet. This card is about a real argument among astronomers about what a planet is.",
+   "tier": "opt"
   },
   {
    "concept": "Is there a hidden ninth planet?",
@@ -262,7 +271,8 @@
     }
    ],
    "art": "A dark, faint planet drawn with a dotted outline far beyond Neptune, with a few small icy worlds on long stretched paths round it.",
-   "context": "This card is about an open question: could there be a planet in our solar system that nobody has seen yet?"
+   "context": "This card is about an open question: could there be a planet in our solar system that nobody has seen yet?",
+   "tier": "opt"
   }
  ],
  "agreed": [

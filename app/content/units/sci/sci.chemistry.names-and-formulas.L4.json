@@ -144,7 +144,8 @@
     "No element's symbol uses the letter J or the letter Q."
    ],
    "perspectives": [],
-   "art": "A row of element cards reading H, O, C, Na, Fe and Au, each with its English name and its old Latin name underneath."
+   "art": "A row of element cards reading H, O, C, Na, Fe and Au, each with its English name and its old Latin name underneath.",
+   "tier": "req"
   },
   {
    "concept": "What a formula tells you",
@@ -157,7 +158,8 @@
     "CH₄ is methane, the main gas in CNG: 1 carbon atom and 4 hydrogen atoms. It burns like this: CH₄ + 2 O₂ → CO₂ + 2 H₂O. One methane molecule and two oxygen molecules make one carbon dioxide and two water molecules."
    ],
    "perspectives": [],
-   "art": "The formula H₂O with a line from the H and the small 2 to two small white balls, and a line from the O to one red ball."
+   "art": "The formula H₂O with a line from the H and the small 2 to two small white balls, and a line from the O to one red ball.",
+   "tier": "req"
   },
   {
    "concept": "Elements have formulas too",
@@ -170,7 +172,8 @@
     "Fe is iron and Au is gold. A metal is written with its symbol alone."
    ],
    "perspectives": [],
-   "art": "A room with a child in it, and three kinds of small molecule floating: many blue pairs, fewer red pairs, and one black ball with two red balls."
+   "art": "A room with a child in it, and three kinds of small molecule floating: many blue pairs, fewer red pairs, and one black ball with two red balls.",
+   "tier": "req"
   },
   {
    "concept": "One number changes the substance",
@@ -183,7 +186,8 @@
     "O₂ is the oxygen in air. O₃ is ozone, which blocks harmful rays high above the Earth."
    ],
    "perspectives": [],
-   "art": "Two pairs of molecule drawings side by side: water beside hydrogen peroxide, and carbon dioxide beside carbon monoxide, with the extra atom in each pair circled."
+   "art": "Two pairs of molecule drawings side by side: water beside hydrogen peroxide, and carbon dioxide beside carbon monoxide, with the extra atom in each pair circled.",
+   "tier": "req"
   },
   {
    "concept": "The formula of salt",
@@ -196,7 +200,8 @@
     "SiO₂ is quartz, the main part of most sand: 1 silicon for every 2 oxygen."
    ],
    "perspectives": [],
-   "art": "A cube-shaped salt grain, and beside it an enlarged corner showing two colours of balls alternating in rows."
+   "art": "A cube-shaped salt grain, and beside it an enlarged corner showing two colours of balls alternating in rows.",
+   "tier": "rec"
   },
   {
    "concept": "Why the numbers in a formula are fixed",
@@ -209,7 +214,8 @@
     "A cook can change the amounts in a recipe and still make a dish. A pure compound has only one set of amounts."
    ],
    "perspectives": [],
-   "art": "Two glasses of pale liquid, the second holding twice as much lemon juice, with eight drops falling into the first and sixteen into the second."
+   "art": "Two glasses of pale liquid, the second holding twice as much lemon juice, with eight drops falling into the first and sixteen into the second.",
+   "tier": "opt"
   },
   {
    "concept": "Everyday names, chemical names and formulas",
@@ -222,7 +228,8 @@
     "Everyday name: chalk. Chemical name: calcium carbonate. Formula: CaCO₃."
    ],
    "perspectives": [],
-   "art": "A packet of baking soda with three labels beside it: an everyday name, a chemical name and a formula."
+   "art": "A packet of baking soda with three labels beside it: an everyday name, a chemical name and a formula.",
+   "tier": "rec"
   },
   {
    "concept": "What a formula rules out",
@@ -235,7 +242,8 @@
     "No amount of heating turns iron atoms into gold atoms."
    ],
    "perspectives": [],
-   "art": "Two small pans on a stove, one with a cold steel plate above it covered in tiny drops, and the other with a plate that is dry."
+   "art": "Two small pans on a stove, one with a cold steel plate above it covered in tiny drops, and the other with a plate that is dry.",
+   "tier": "opt"
   },
   {
    "concept": "What a formula leaves out",
@@ -248,7 +256,8 @@
     "The formula of vitamin B12 is C₆₃H₈₈CoN₁₄O₁₄P. It took years of work to find how those atoms are joined."
    ],
    "perspectives": [],
-   "art": "Two different ball-and-stick shapes built from the same set of balls, with the same formula written under each."
+   "art": "Two different ball-and-stick shapes built from the same set of balls, with the same formula written under each.",
+   "tier": "opt"
   },
   {
    "concept": "Formulas in living bodies, on the Earth and in space",
@@ -261,7 +270,8 @@
     "Water in a comet has the same formula as water in a coconut: H₂O."
    ],
    "perspectives": [],
-   "art": "A child, a mango tree, the Moon and a distant planet in one picture, each tagged with a small label reading H₂O or CO₂."
+   "art": "A child, a mango tree, the Moon and a distant planet in one picture, each tagged with a small label reading H₂O or CO₂.",
+   "tier": "opt"
   },
   {
    "concept": "Fact of nature or human tool?",
@@ -286,7 +296,8 @@
      "explanation": "Both are partly right. A formula is a human way of writing, and what it writes down is real. It also leaves out a great deal, such as the arrangement of the atoms."
     }
    ],
-   "art": "The formula H₂O drawn twice: once carved into a rock, and once written on a slate held by a person."
+   "art": "The formula H₂O drawn twice: once carved into a rock, and once written on a slate held by a person.",
+   "tier": "opt"
   }
  ],
  "agreed": [

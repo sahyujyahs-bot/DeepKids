@@ -89,7 +89,8 @@
    ],
    "perspectives": [],
    "art": "A staircase of numbers going up, 1, 10, 100, 1,000, with a child standing on the top step and another step always appearing above her.",
-   "context": "This card explains why the counting numbers never stop. It is the main idea of the unit."
+   "context": "This card explains why the counting numbers never stop. It is the main idea of the unit.",
+   "tier": "req"
   },
   {
    "concept": "Infinity is not a number you can count to",
@@ -103,7 +104,8 @@
    ],
    "perspectives": [],
    "art": "A long number line with numbers getting smaller and smaller as they run into the distance, and the infinity sign floating above the whole line, not sitting on it.",
-   "context": "This card explains why infinity is not a number at the end of the counting. Many grown-ups find this surprising too."
+   "context": "This card explains why infinity is not a number at the end of the counting. Many grown-ups find this surprising too.",
+   "tier": "req"
   },
   {
    "concept": "Very many is still finite",
@@ -117,7 +119,8 @@
    ],
    "perspectives": [],
    "art": "A heap of rice on a steel plate being split into small groups, with a big number written on a slate beside it.",
-   "context": "This card is about the difference between a very big number and infinity. It goes with the experiment 'How Many Grains of Rice in a Cup?'."
+   "context": "This card is about the difference between a very big number and infinity. It goes with the experiment 'How Many Grains of Rice in a Cup?'.",
+   "tier": "rec"
   },
   {
    "concept": "Is anything in the real world infinite?",
@@ -144,7 +147,8 @@
     }
    ],
    "art": "An ant walking on a football that has no edge, next to a picture of stars fading into darkness, with a question mark between them.",
-   "context": "This card is about a question nobody can answer yet: is space itself endless?"
+   "context": "This card is about a question nobody can answer yet: is space itself endless?",
+   "tier": "opt"
   },
   {
    "concept": "How can we be sure of something we can never finish?",
@@ -167,7 +171,8 @@
     }
    ],
    "art": "A child holding up one finger, with a line of numbers flowing out from it into the distance.",
-   "context": "This card asks how anyone can know the numbers never end, since nobody can count them all."
+   "context": "This card asks how anyone can know the numbers never end, since nobody can count them all.",
+   "tier": "opt"
   }
  ],
  "agreed": [

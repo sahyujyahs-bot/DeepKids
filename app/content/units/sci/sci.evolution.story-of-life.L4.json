@@ -34,7 +34,8 @@
    "one_view": "That cells come only from cells has been observed in every living being studied since the 1850s. How the very first cells arose is a separate question, and it comes in later cards.",
    "art": "A sparrow at the right end of a long line of smaller and smaller sparrow outlines that fades into the distance without a break.",
    "context": "This card gives the starting idea: life's story is one unbroken chain of copies from parent to child.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The line is at least 350 crore years long, and a rope can show it",
@@ -49,7 +50,8 @@
    "one_view": "The ages come from measuring how much of certain atoms in rock have slowly changed into other atoms, and many laboratories agree on them. Which of the very oldest marks were made by life is argued.",
    "art": "A 4.5-metre rope along a corridor with a ruler beside it, a peg labelled 'Earth forms' at one end, a peg labelled 'first traces of life' one metre along and a child standing at 'today'.",
    "context": "This card gives the length of life's story and a rope model that the later cards use to place each event.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "What counts as alive? Science has no final definition",
@@ -76,7 +78,8 @@
     }
    ],
    "art": "A sorting table with a flame, a seed, a salt crystal, a virus and a mule, and a child holding two labels, 'alive' and 'not alive', unsure where to put them.",
-   "context": "This card says plainly that 'life' has no final scientific definition, which matters when we ask how life began."
+   "context": "This card says plainly that 'life' has no final scientific definition, which matters when we ask how life began.",
+   "tier": "opt"
   },
   {
    "concept": "Before cells there may have been RNA, a molecule who can both carry instructions and do work",
@@ -102,7 +105,8 @@
     }
    ],
    "art": "A single wavy strand of RNA folded into a knot shape, with one end holding a row of four-coloured letters and the other end snipping a smaller strand.",
-   "context": "This card gives the leading idea about what came before cells, and says what is still missing from it."
+   "context": "This card gives the leading idea about what came before cells, and says what is still missing from it.",
+   "tier": "req"
   },
   {
    "concept": "The first great invention was the cell: a thin skin that keeps a working team together",
@@ -117,7 +121,8 @@
    "one_view": "That all cells have membranes and share one code is observed in every living being studied. The steps from loose molecules to the first cell are still hypotheses.",
    "art": "A cut-away bubble with a double-layered skin, a few RNA strands inside, and beside it the same bubble pinching into two.",
    "context": "This card explains why a simple bag was the first big step: it keeps a team of molecules and their work together.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "For roughly 200 crore years every living being was a single cell, and those cells invented most of life's chemistry",
@@ -132,7 +137,8 @@
    "one_view": "The long age of single cells is read from fossils and from chemical traces in rock, and scientists agree on it. The exact dates of each chemical invention are estimates.",
    "art": "A shallow sea with rounded layered stone mounds, and a zoom circle showing threads of bacteria trapping sand grains in layers.",
    "context": "This card covers the longest part of the story, when single cells worked out the chemistry all later life depends on.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Catching sunlight filled the air with oxygen, and the iron in your kitchen records it",
@@ -147,7 +153,8 @@
    "one_view": "The rise of oxygen is recorded in rocks on every continent and is agreed. When cyanobacteria first appeared, and how much of the iron they rusted, are still being worked out.",
    "art": "A cut block of red and grey striped rock beside a steel tawa, with an arrow from tiny green cells in a sea to bubbles of oxygen to the red stripes.",
    "context": "This card tells how sunlight-catching bacteria changed the air, and links that to iron ore and steel in India.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Oxygen was life's first great loss as well as a gain",
@@ -170,7 +177,8 @@
     }
    ],
    "art": "A split picture: on the left, pale cells shrinking away from bubbles of oxygen and sinking into dark mud. On the right, a bright cell taking in oxygen with energy sparks around.",
-   "context": "This card shows that one invention can be a gain for some living beings and a loss for others."
+   "context": "This card shows that one invention can be a gain for some living beings and a loss for others.",
+   "tier": "opt"
   },
   {
    "concept": "Cells moved in with each other: Lynn Margulis and the cells inside your cells",
@@ -197,7 +205,8 @@
     }
    ],
    "art": "A large cell with a sausage-shaped bacterium slipping inside, then the same cell later with several mitochondria, each showing a tiny loop of DNA.",
-   "context": "This card tells how two kinds of cells merged into one, and how a scientist who was first rejected turned out to be right."
+   "context": "This card tells how two kinds of cells merged into one, and how a scientist who was first rejected turned out to be right.",
+   "tier": "req"
   },
   {
    "concept": "Many cells became one body, many separate times, and each cell gave something up",
@@ -220,7 +229,8 @@
     }
    ],
    "art": "A single round cell, then a clump of eight alike cells, then a small body with three differently coloured kinds of cells labelled 'feed', 'hold' and 'make young'.",
-   "context": "This card explains how many-celled bodies arose and names what each cell in a body gives up."
+   "context": "This card explains how many-celled bodies arose and names what each cell in a body gives up.",
+   "tier": "rec"
   },
   {
    "concept": "Animals appear in the last 60 centimetres of the rope, and scientists argue about how sudden that was",
@@ -247,7 +257,8 @@
     }
    ],
    "art": "The last 60 centimetres of the rope drawn large, with flat quilted shapes at 57, then a burst of small armoured and many-legged sea animals at 54 to 52.",
-   "context": "This card places the first animals on the rope and gives the argument about why so many appear at once."
+   "context": "This card places the first animals on the rope and gives the argument about why so many appear at once.",
+   "tier": "opt"
   },
   {
    "concept": "Life moved onto land: plants went first, with fungi as partners",
@@ -262,7 +273,8 @@
    "one_view": "The order of these steps is read from fossils and from plant DNA, and scientists agree on the outline. The exact dates are estimates and may move earlier as new fossils are found.",
    "art": "A bare rocky shore with small flat green plants at the water's edge, then short forked stems, then a tree, with pale fungal threads joining all their bases underground.",
    "context": "This card tells how life first managed to live in dry air, and that plants did it together with fungi.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Animals followed the plants onto land, and your arm still has the bones of a fin",
@@ -277,7 +289,8 @@
    "one_view": "Tiktaalik and several related fossils show the fin-to-limb steps clearly, and scientists agree on the outline. Fossil footprints in Poland that seem older than Tiktaalik show that the timing is still being worked out.",
    "art": "A flat-headed fish-like animal propped up on bony front fins at a muddy water's edge, with a zoom showing the fin bones beside the bones of a child's arm.",
    "context": "This card tells how backboned animals reached land, with evidence the child can feel in their own arm.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Land life carried the water along inside, and some land animals went back to the sea",
@@ -292,7 +305,8 @@
    "one_view": "The whale fossils from India and Pakistan form one of the clearest series known, and scientists agree on the outline.",
    "art": "A small deer-like animal wading in a stream, then three steps to a whale, with the back legs shrinking at each step and tiny hip bones marked inside the last one.",
    "context": "This card shows that the move to land was not a one-way step, using whale ancestors found in Kashmir.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Seeds came late and flowers later still: the first dinosaurs never saw a flower",
@@ -315,7 +329,8 @@
     }
    ],
    "art": "The last 40 centimetres of the rope with a seed at 36, a long-necked dinosaur at 23 among ferns and cone trees, and the first small flower at 13.",
-   "context": "This card places seeds and flowers on the rope and shows how late in the story flowers arrived."
+   "context": "This card places seeds and flowers on the rope and shows how late in the story flowers arrived.",
+   "tier": "opt"
   },
   {
    "concept": "Most of the kinds of living beings that ever lived are gone",
@@ -330,7 +345,8 @@
    "one_view": "The figure of more than 99 in 100 is an estimate from the fossil record, and most scientists accept it as roughly right. The great extinctions, and what caused them, are taught in the lessons on fossils and extinction.",
    "art": "A large bush drawn with grey leafless branches for extinct groups and a few green tips at the outer edge for the kinds alive today.",
    "context": "This card counts what was lost: nearly every kind of living being that ever existed.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Living lines also lose parts and abilities, and a loss is not a failure",
@@ -353,7 +369,8 @@
     }
    ],
    "art": "Four small pictures: a python's tiny spur, a hen's toothless beak, an eyeless pale catfish in a well, and a child holding an amla.",
-   "context": "This card shows that losing a part can help a living being, and that the child's own body has such losses."
+   "context": "This card shows that losing a part can help a living being, and that the child's own body has such losses.",
+   "tier": "opt"
   },
   {
    "concept": "The story is a bush and not a ladder: bacteria were never left behind",
@@ -380,7 +397,8 @@
     }
    ],
    "art": "On the left a ladder with a human on the top rung, crossed out. On the right a round bush with a bacterium, a moss, a whale, a mushroom and a child all at the same outer edge.",
-   "context": "This card corrects the picture of life as a ladder leading up to humans."
+   "context": "This card corrects the picture of life as a ladder leading up to humans.",
+   "tier": "rec"
   },
   {
    "concept": "If life's story ran again from the start, would it come out the same?",
@@ -407,7 +425,8 @@
     }
    ],
    "art": "A cassette tape being rewound, with two different bushes of life growing out of it, one with familiar animals and one with strange unknown shapes.",
-   "context": "This card gives a real debate among scientists about how much of life's story was chance."
+   "context": "This card gives a real debate among scientists about how much of life's story was chance.",
+   "tier": "opt"
   },
   {
    "concept": "Sensing, deciding and remembering began with single cells",
@@ -434,7 +453,8 @@
     }
    ],
    "art": "A zig-zag path of a single bacterium swimming towards a cloud of sugar, with small marks where they tumbled and turned.",
-   "context": "This card asks where minds enter the story of life, and gives the views of scientists and of an old Indian tradition."
+   "context": "This card asks where minds enter the story of life, and gives the views of scientists and of an old Indian tradition.",
+   "tier": "opt"
   },
   {
    "concept": "Old accounts of beginnings: water first, an ordered unfolding, and an honest 'who knows?'",
@@ -460,7 +480,8 @@
     }
    ],
    "art": "A row of five simple signs, space, air, fire, water and earth, leading to a plant, a bowl of food and a person, with a large open question mark above the first sign.",
-   "context": "This card gives what old texts said about beginnings, with their exact places, beside what science adds."
+   "context": "This card gives what old texts said about beginnings, with their exact places, beside what science adds.",
+   "tier": "opt"
   },
   {
    "concept": "Engineers now use life's method of copy, change and choose to invent new things",
@@ -475,7 +496,8 @@
    "one_view": "Directed evolution is a working method used in laboratories and factories around the world, and its results are measured.",
    "art": "A circle of three steps drawn as arrows, 'copy with small changes', 'test', 'keep the best', with a washing powder box and a medicine bottle beside it.",
    "context": "This card shows a use of the lesson's idea: engineers invent new molecules the way life does.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   }
  ],
  "agreed": [

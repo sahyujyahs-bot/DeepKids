@@ -47,7 +47,8 @@
     }
    ],
    "art": "Two children side by side: tiny dots pass from one child's cough to the other, while a plaster cast on an arm has a cross through the passing arrow.",
-   "context": "This card says what a catching illness is, and separates germs from the many microbes who do no harm."
+   "context": "This card says what a catching illness is, and separates germs from the many microbes who do no harm.",
+   "tier": "req"
   },
   {
    "concept": "A germ needs three things: a way out, a path across and a way in",
@@ -62,7 +63,8 @@
    "one_view": "The need for a way out, a path and a way in follows from what a germ is. Health workers of every school use this chain.",
    "art": "Three links of a chain labelled 'way out', 'path across' and 'way in', drawn between two outline figures.",
    "context": "This card gives the three steps every germ must complete, which the rest of the lesson uses.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Route one is the air: drops and tiny specks from breathing, talking, coughing and sneezing",
@@ -77,7 +79,8 @@
    "one_view": "That drops leave the mouth and carry germs is measured with cameras and air samplers. How far the small ones matter was argued over, and that argument has its own card below.",
    "art": "A side view of a sneeze: large drops curving down to the floor within two metres, and a mist of tiny specks drifting across the whole room.",
    "context": "This card describes the air route and the difference between heavy drops that fall and tiny specks that float.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Route two is touch: germs carried on hands and on the things hands touch",
@@ -100,7 +103,8 @@
     }
    ],
    "art": "A hand, a tap, a second hand and a face in a row, with small dots growing fewer at each step.",
-   "context": "This card describes the touch route and why touching your own face is the last step."
+   "context": "This card describes the touch route and why touching your own face is the last step.",
+   "tier": "req"
   },
   {
    "concept": "Route three is water and food that carry germs from the gut",
@@ -123,7 +127,8 @@
     }
    ],
    "art": "A village well beside a leaking drain, with an arrow from drain to well to a water pot, and beside it a pot of water boiling on a stove.",
-   "context": "This card describes how gut germs reach many people at once through water and food."
+   "context": "This card describes how gut germs reach many people at once through water and food.",
+   "tier": "req"
   },
   {
    "concept": "Route four is another animal who carries the germs: mosquitoes, ticks, fleas and dogs",
@@ -146,7 +151,8 @@
     }
    ],
    "art": "A female mosquito feeding on an arm, with a small inset showing tiny parasites inside her body and a dotted line to a second arm.",
-   "context": "This card describes germs who travel inside another animal, and credits the people who found the mosquito's part."
+   "context": "This card describes germs who travel inside another animal, and credits the people who found the mosquito's part.",
+   "tier": "req"
   },
   {
    "concept": "Germs differ in the routes they use, so the right protection depends on the germ",
@@ -161,7 +167,8 @@
    "one_view": "Which route each well-studied germ uses has been worked out by tracing cases, and is not in dispute for the examples here.",
    "art": "A table of four germs against four protections, with one tick in each row: net for malaria, boiled water for cholera, mask for flu, soap for stomach germs.",
    "context": "This card shows that no single protection fits every illness, and that knowing the route removes needless fear.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Germs can leave a body before the person feels ill",
@@ -176,7 +183,8 @@
    "one_view": "Incubation periods are measured by recording when people met and when they fell ill, and the figures here are the usual ranges.",
    "art": "A calendar strip of seven days: the first three days show a smiling child with a faint dotted cloud, the fourth day shows the same child in bed.",
    "context": "This card explains the quiet days between catching germs and feeling ill, when spreading can already happen.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "One ill person can lead to many, because the numbers double",
@@ -199,7 +207,8 @@
     }
    ],
    "art": "A branching tree of dots: 1, 2, 4, 8, 16, beside a second short tree that shrinks from 8 to 4 to 2 to 1.",
-   "context": "This card shows with numbers why an illness can grow very fast, and why a small cut in spreading is enough to end it."
+   "context": "This card shows with numbers why an illness can grow very fast, and why a small cut in spreading is enough to end it.",
+   "tier": "opt"
   },
   {
    "concept": "Break any one link and that chain stops, and several weak barriers add up",
@@ -214,7 +223,8 @@
    "one_view": "That imperfect barriers multiply their effect is plain arithmetic and is used in every field of safety.",
    "art": "Four slices of holed cheese in a row labelled soap, mask, fresh air and vaccine, with dots stopped at different slices and only one dot passing all four.",
    "context": "This card joins each protection to the link it blocks and explains why several partial protections are used together.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Washing hands with soap: what the evidence shows",
@@ -241,7 +251,8 @@
     }
    ],
    "art": "Two rows of houses, one with a bar of soap at each door and one without, with fewer children shown ill in the soap row.",
-   "context": "This card gives the trials that showed handwashing works, and the reasons some families cannot do it easily."
+   "context": "This card gives the trials that showed handwashing works, and the reasons some families cannot do it easily.",
+   "tier": "rec"
   },
   {
    "concept": "A mask is a filter: a mesh of fibres that catches drops",
@@ -256,7 +267,8 @@
    "one_view": "That fibre filters catch drops is measured in laboratories and is not disputed. How much masks help a whole town is disputed, and the next card gives that argument.",
    "art": "A magnified view of crossing cloth fibres with drops stuck on them, beside a face with one well-fitted mask and one mask gaping at the sides.",
    "context": "This card explains how a mask works as a filter, and why material and fit matter.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "How much do masks help a whole town? Scientists still argue",
@@ -282,7 +294,8 @@
     }
    ],
    "art": "A laboratory machine blowing mist through a mask on one side, and a busy market with masks worn well, worn loosely and not worn on the other side.",
-   "context": "This card gives the open argument about masks in real communities, with the evidence each side uses."
+   "context": "This card gives the open argument about masks in real communities, with the evidence each side uses.",
+   "tier": "opt"
   },
   {
    "concept": "Big drops or floating specks? The argument about how far breath carries germs",
@@ -308,7 +321,8 @@
     }
    ],
    "art": "One room drawn twice: in the first, drops fall in a small circle round a speaker, and in the second a faint haze fills the whole closed room.",
-   "context": "This card describes a recent argument among scientists about the air route, and how the official view changed."
+   "context": "This card describes a recent argument among scientists about the air route, and how the official view changed.",
+   "tier": "opt"
   },
   {
    "concept": "Fresh air thins out germs: windows, fans and the outdoors",
@@ -323,7 +337,8 @@
    "one_view": "That outside air dilutes whatever floats in a room is basic physics, and the tuberculosis studies showed that germs are among the things diluted.",
    "art": "Two rooms: one sealed with a thick haze of specks round the people, one with windows open on both sides and arrows of air carrying the specks out.",
    "context": "This card explains why open windows and outdoor space lower the chance of breathing in germs.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "A vaccine protects one person and also slows the chain for everyone",
@@ -354,7 +369,8 @@
     }
    ],
    "art": "A crowd of figures, most carrying a small shield, with a germ's path bouncing off the shields and failing to reach an unshielded baby in the middle.",
-   "context": "This card explains how vaccines slow spread for a whole community, with the benefits, the side effects and the fairness questions."
+   "context": "This card explains how vaccines slow spread for a whole community, with the benefits, the side effects and the fairness questions.",
+   "tier": "rec"
   },
   {
    "concept": "The germ is only part of the story: food, housing and health decide who falls ill",
@@ -377,7 +393,8 @@
     }
    ],
    "art": "A balance scale with a pile of germs on one side and, on the other side, a plate of food, a window and a tap.",
-   "context": "This card shows that the same germ makes some people ill and not others, and why food and housing are part of prevention."
+   "context": "This card shows that the same germ makes some people ill and not others, and why food and housing are part of prevention.",
+   "tier": "opt"
   },
   {
    "concept": "Other animals and plants also act to slow the spread of illness",
@@ -400,7 +417,8 @@
     }
    ],
    "art": "A cut-away ant nest with two ants grooming a third, a honeybee carrying a pale grub out of a hive, and a leaf with a ringed brown spot.",
-   "context": "This card shows that ants, bees, monkeys and plants also break chains of infection."
+   "context": "This card shows that ants, bees, monkeys and plants also break chains of infection.",
+   "tier": "opt"
   },
   {
    "concept": "Catching an illness is nobody's fault, and blame helps germs spread",
@@ -423,7 +441,8 @@
     }
    ],
    "art": "A health worker sitting beside a patient at the same height, sharing a bench, with a clinic door open behind them.",
-   "context": "This card explains why blame is both unfair and harmful, and raises the hard question of keeping people apart."
+   "context": "This card explains why blame is both unfair and harmful, and raises the hard question of keeping people apart.",
+   "tier": "opt"
   },
   {
    "concept": "Why do colds and flu come in seasons? Nobody is sure",
@@ -449,7 +468,8 @@
     }
    ],
    "art": "A map of India with a rain cloud over the south marked 'flu peak' and a snowflake over the north marked 'second peak', and a question mark between.",
-   "context": "This card gives an everyday pattern that science has not yet fully explained, with the main ideas."
+   "context": "This card gives an everyday pattern that science has not yet fully explained, with the main ideas.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -71,7 +71,8 @@
    ],
    "perspectives": [],
    "context": "This card says what every bird has, and no other animal alive today has.",
-   "art": "A hen with feathers on one side, and a bat with furry body and thin skin wings on the other."
+   "art": "A hen with feathers on one side, and a bat with furry body and thin skin wings on the other.",
+   "tier": "req"
   },
   {
    "concept": "Feathers do many jobs",
@@ -85,7 +86,8 @@
    ],
    "perspectives": [],
    "context": "This card says what feathers do for a bird.",
-   "art": "A pigeon fluffed up round on a cold ledge, next to the same pigeon thin and sleek on a hot day."
+   "art": "A pigeon fluffed up round on a cold ledge, next to the same pigeon thin and sleek on a hot day.",
+   "tier": "rec"
   },
   {
    "concept": "A beak is a tool for the food",
@@ -99,7 +101,8 @@
    ],
    "perspectives": [],
    "context": "This card says how a bird's beak fits the bird's food.",
-   "art": "Four bird heads side by side: a sparrow, a sunbird, a kingfisher and a crow, each with their food beside them."
+   "art": "Four bird heads side by side: a sparrow, a sunbird, a kingfisher and a crow, each with their food beside them.",
+   "tier": "req"
   },
   {
    "concept": "Nests are for eggs and chicks",
@@ -115,7 +118,8 @@
    ],
    "perspectives": [],
    "context": "This card says why birds build nests, and how different birds build them.",
-   "art": "Five nests: a crow's stick nest in a tree, a tailorbird's leaf cone, a pigeon's few twigs on a window ledge, a baya weaver's hanging grass bag, and a woodpecker's round hole in a tree trunk."
+   "art": "Five nests: a crow's stick nest in a tree, a tailorbird's leaf cone, a pigeon's few twigs on a window ledge, a baya weaver's hanging grass bag, and a woodpecker's round hole in a tree trunk.",
+   "tier": "opt"
   },
   {
    "concept": "Bird calls are messages",
@@ -137,7 +141,8 @@
     }
    ],
    "context": "This card asks what birds are saying when they call.",
-   "art": "Three crows on a wire calling loudly at a cat on a wall below, with sound lines from their beaks."
+   "art": "Three crows on a wire calling loudly at a cat on a wall below, with sound lines from their beaks.",
+   "tier": "opt"
   },
   {
    "concept": "Feeding birds safely",
@@ -151,7 +156,8 @@
    ],
    "perspectives": [],
    "context": "This card says how to help birds near your home without harming them.",
-   "art": "A shallow clay bowl of water on a balcony floor with a myna drinking, and a small plate of grains beside it."
+   "art": "A shallow clay bowl of water on a balcony floor with a myna drinking, and a small plate of grains beside it.",
+   "tier": "opt"
   }
  ],
  "agreed": [

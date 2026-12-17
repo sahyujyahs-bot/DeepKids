@@ -180,7 +180,8 @@
    ],
    "perspectives": [],
    "art": "A pressure cooker with three labels: metal body, rubber ring, plastic handle.",
-   "context": "This card explains the first idea of the unit: the difference between an object and the material it is made of."
+   "context": "This card explains the first idea of the unit: the difference between an object and the material it is made of.",
+   "tier": "req"
   },
   {
    "concept": "Where materials come from",
@@ -236,7 +237,8 @@
       "Sea water dried by the sun"
      ]
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Natural, and made by people",
@@ -250,7 +252,8 @@
    ],
    "perspectives": [],
    "art": "Two columns of pictures: a mango tree, a crow and a pebble on one side, a bicycle, a brick and a plastic bottle on the other, a wooden chair standing on the line between them.",
-   "context": "This card explains the two big groups of things in the world: natural things, and things made by people."
+   "context": "This card explains the two big groups of things in the world: natural things, and things made by people.",
+   "tier": "req"
   },
   {
    "concept": "How people change natural materials",
@@ -264,7 +267,8 @@
    ],
    "perspectives": [],
    "art": "Three journey chains drawn as arrows: cotton plant to shirt, clay to pot, sand to glass bangle.",
-   "context": "Made things start as natural things. This card shows the main ways people change them."
+   "context": "Made things start as natural things. This card shows the main ways people change them.",
+   "tier": "req"
   },
   {
    "concept": "Is anything really unnatural?",
@@ -289,7 +293,8 @@
     }
    ],
    "art": "An anthill, a bird's nest and a city skyline side by side, with a question mark above them.",
-   "context": "This card is about a puzzle with no single answer: where nature stops and people begin."
+   "context": "This card is about a puzzle with no single answer: where nature stops and people begin.",
+   "tier": "opt"
   },
   {
    "concept": "Animals make materials too",
@@ -303,7 +308,8 @@
    ],
    "perspectives": [],
    "art": "A paper wasp nest hanging from a branch, a silkworm cocoon, and a lac insect crust on a twig.",
-   "context": "People are not the only makers. This card is about materials that animals make."
+   "context": "People are not the only makers. This card is about materials that animals make.",
+   "tier": "req"
   },
   {
    "concept": "Plants are built of a material called cellulose",
@@ -317,7 +323,8 @@
    ],
    "perspectives": [],
    "art": "A zoom from a leaf, to rows of box-shaped plant cells, to a long chain of sugar beads in one wall.",
-   "context": "Many of our materials come from plants. This card zooms in to find what plants are made of."
+   "context": "Many of our materials come from plants. This card zooms in to find what plants are made of.",
+   "tier": "rec"
   },
   {
    "concept": "Materials from deep in the ground: metals, sand, clay and oil",
@@ -334,7 +341,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away picture of the ground: a mine with iron ore near the top, a layer of clay, and deep down a layer of dark oil, with tiny ancient sea creatures drawn in the rock.",
-   "context": "Many materials come from under our feet. This card follows four of them up out of the ground."
+   "context": "Many materials come from under our feet. This card follows four of them up out of the ground.",
+   "tier": "rec"
   },
   {
    "concept": "The first made materials that copied nature",
@@ -348,7 +356,8 @@
    ],
    "perspectives": [],
    "art": "A timeline with four pictures: a Parkesine comb in 1862, a Bakelite telephone in 1907, a nylon rope in 1935, and a purple cloth dyed with Perkin's colour in 1856 at the start.",
-   "context": "Some made materials copy natural ones. This card tells how a few of them were first made."
+   "context": "Some made materials copy natural ones. This card tells how a few of them were first made.",
+   "tier": "opt"
   },
   {
    "concept": "Blue from a plant, blue from a factory: the story of indigo",
@@ -361,7 +370,8 @@
    ],
    "perspectives": [],
    "art": "Split picture: on the left, women steeping green indigo leaves in a tank of blue water, on the right, a factory pouring the same blue into a vat, a pair of blue jeans in the middle.",
-   "context": "Can a made material be exactly the same as a natural one? This card tells the true story of a blue dye."
+   "context": "Can a made material be exactly the same as a natural one? This card tells the true story of a blue dye.",
+   "tier": "opt"
   },
   {
    "concept": "Zoom in: the same tiny bricks build everything",
@@ -375,7 +385,8 @@
    ],
    "perspectives": [],
    "art": "Two piles of the same coloured beads: one built into a wooden spoon shape, one built into a plastic bottle shape.",
-   "context": "This card zooms in, far past anything a microscope can show. It finds out what all materials are made of deep down."
+   "context": "This card zooms in, far past anything a microscope can show. It finds out what all materials are made of deep down.",
+   "tier": "opt"
   },
   {
    "concept": "Where atoms come from: made in stars",
@@ -400,7 +411,8 @@
     }
    ],
    "art": "A big star exploding, spraying coloured sparks labelled carbon, oxygen and iron, two small bright stars crashing in a corner, spraying gold sparks.",
-   "context": "If everything is made of atoms, where did the atoms come from? This card follows them back to the stars."
+   "context": "If everything is made of atoms, where did the atoms come from? This card follows them back to the stars.",
+   "tier": "opt"
   },
   {
    "concept": "Hidden hands: the people inside our things",
@@ -413,7 +425,8 @@
    ],
    "perspectives": [],
    "art": "A cotton shirt in the middle, ringed by small portraits: a farmer, a picker, a spinner, a weaver, a tailor and a truck driver.",
-   "context": "A made thing is more than its material. This card is about the people whose work is hidden inside it."
+   "context": "A made thing is more than its material. This card is about the people whose work is hidden inside it.",
+   "tier": "opt"
   },
   {
    "concept": "People are now changing the Earth's materials",
@@ -453,7 +466,8 @@
      }
     ],
     "note": "From Elhacham and others, Nature, 2020. By 2020, made things weighed about as much as all living things."
-   }
+   },
+   "tier": "opt"
   }
  ],
  "agreed": [

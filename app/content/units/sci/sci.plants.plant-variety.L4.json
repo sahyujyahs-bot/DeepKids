@@ -149,7 +149,8 @@
     "Crushed garlic makes allicin in a few seconds. It smells sharp and harms many germs."
    ],
    "art": "A tomato leaf being chewed by a caterpillar, with arrows showing signals running to the plant's other leaves.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "A plant's shield, borrowed by us",
@@ -163,7 +164,8 @@
     "In many villages, grain is kept in earthen pots lined with dry neem leaves, or in bamboo baskets coated with cow dung. The bitter neem leaves stop weevils from feeding. The dung dries into a hard skin that closes the gaps, so insects and damp find it harder to get in."
    ],
    "art": "A neem tree, a clove bud, a chilli and a turmeric root in a row, each with an arrow to what people make from them: a crop spray, a dentist's tooth filling, a pain cream and a yellow dye.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Not every shield is a chemical",
@@ -176,7 +178,8 @@
     "The touch-me-not folds their leaves when a finger, or an insect, touches them."
    ],
    "art": "A bael branch with thorns, a bhindi leaf with tiny hairs, and a touch-me-not folding up under a fingertip.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The chilli and the birds",
@@ -189,7 +192,8 @@
     "Capsaicin creams for some kinds of pain use the same chemical that burns your tongue."
    ],
    "art": "A bulbul eating a red chilli on a plant, while a mouse at the bottom sniffs a chilli and backs away.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Shaped for the place they live",
@@ -203,7 +207,8 @@
    ],
    "perspectives": [],
    "art": "Three plants side by side: a cactus with waxy skin in sand, mangrove trees in the Sundarbans with pencil-like roots above the mud, and a lotus with its hollow stalk cut open to show air tubes.",
-   "context": "Plants make shields, and they also have bodies shaped for where they live. This card shows how a plant's parts suit dry land, salty mud and ponds."
+   "context": "Plants make shields, and they also have bodies shaped for where they live. This card shows how a plant's parts suit dry land, salty mud and ponds.",
+   "tier": "opt"
   },
   {
    "concept": "More things we make from plants",
@@ -217,7 +222,8 @@
    ],
    "perspectives": [],
    "art": "A row of five things: a wooden door, a coil of brown coir rope, a cotton shirt, a jute sack and a rubber tyre, each with an arrow to the plant part it comes from.",
-   "context": "Many things at home start as plant parts. This card shows how wood, coir, cotton, jute and rubber come from plants."
+   "context": "Many things at home start as plant parts. This card shows how wood, coir, cotton, jute and rubber come from plants.",
+   "tier": "opt"
   },
   {
    "concept": "Medicines that came from Indian plants",
@@ -230,7 +236,8 @@
     "The Kani people received a share of the money from Jeevani. This was one of the first times a company paid a forest community for their knowledge."
    ],
    "art": "Asima Chatterjee in a 1950s laboratory, holding a flask, with a drawing of the small four-leafed water fern beside her.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "How scientists test an old remedy",
@@ -243,7 +250,8 @@
     "James Lind's trial had only 12 sailors. Today a good trial may have hundreds or thousands of people."
    ],
    "art": "Two groups of people sitting on two sides of a table, each with an identical cup, and a doctor holding a clipboard with two columns.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The dose decides: help or harm",
@@ -257,7 +265,8 @@
     "A scraped knee can be washed, dabbed with antiseptic and covered with a bandage from the first-aid box. A cut that bleeds on after ten minutes of firm pressing needs a doctor."
    ],
    "art": "A tiny dropper with one drop next to a large crossed-out bottle, showing a small dose and a dangerous amount.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Does haldi work as a medicine?",
@@ -282,7 +291,8 @@
      "who": "Many Indian grandmothers",
      "explanation": "Our families have used haldi for generations. It is safe in food, and it makes people feel cared for. Even if science has not proved it yet, it does no harm in the kitchen."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "Who owns traditional knowledge?",
@@ -307,7 +317,8 @@
      "who": "People who want knowledge to be free",
      "explanation": "Knowledge about plants should belong to everyone, like a public library. No company and no community should be able to lock it away."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "Plants found only in India",
@@ -320,7 +331,8 @@
     "Neelakurinji turned the hills of Munnar blue in 2018. The next big bloom there is expected in 2030."
    ],
    "art": "A map of India with three small pictures: red sanders in Andhra Pradesh, a pitcher plant in Meghalaya and blue neelakurinji hills in Kerala and Tamil Nadu.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Plants that wait years to flower",
@@ -333,7 +345,8 @@
     "Strobilanthes kunthiana is the scientific name of neelakurinji."
    ],
    "art": "A hillside of blue neelakurinji flowers beside a tall talipot palm with a giant cream-coloured flower cluster on top.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Native plants and visitors",
@@ -347,7 +360,8 @@
     "Palash is native to India. In February and March it drops its leaves and fills with orange-red flowers, so people call it the flame of the forest. In north India it is also called dhak or tesu, and families have made Holi colour from its flowers."
    ],
    "art": "A street with two trees: a native amaltas with yellow flowers and a gulmohar with red flowers, each with a small flag showing where they came from.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Caring for a pot plant",
@@ -360,7 +374,8 @@
     "In the monsoon, many balcony plants need much less water than in May."
    ],
    "art": "A cut-away drawing of a pot showing soil grains with water and air between them, roots reaching into the gaps, and a drainage hole at the bottom.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "A new plant from a node",
@@ -373,7 +388,8 @@
     "Tulsi and hibiscus can also grow from cuttings with nodes."
    ],
    "art": "A money plant cutting in a glass of water, with a magnifying circle showing white roots growing out of the node.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Sacred groves: caring for a forest together",
@@ -386,7 +402,8 @@
     "In Mawphlang, people say that nothing may be taken out of the forest, not even a fallen leaf."
    ],
    "art": "Tall old trees around a small stone shrine, with a woman pointing out a rare plant to a girl.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Medicine plants in danger",
@@ -398,7 +415,8 @@
     "Seed banks and medicine plant gardens keep seeds safe for the future."
    ],
    "art": "A forest floor with a few wild sarpagandha plants, and a farm next to it with neat rows of the same plant.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   }
  ],
  "agreed": [

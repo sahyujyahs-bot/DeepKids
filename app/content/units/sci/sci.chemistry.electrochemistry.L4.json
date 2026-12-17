@@ -114,7 +114,8 @@
     "A gold ring stays bright for centuries, because gold atoms hold their electrons strongly."
    ],
    "perspectives": [],
-   "art": "A zoomed-in piece of metal drawn as rows of balls with small dots moving freely between them, and one ball at the edge drifting away into a liquid."
+   "art": "A zoomed-in piece of metal drawn as rows of balls with small dots moving freely between them, and one ball at the edge drifting away into a liquid.",
+   "tier": "req"
   },
   {
    "concept": "The lemon cell",
@@ -127,7 +128,8 @@
     "The same two metals work in a potato, in vinegar or in salt water."
    ],
    "perspectives": [],
-   "art": "A cut-away lemon with a zinc nail on the left and a copper wire on the right, arrows showing electrons going from the nail through an outside wire to the copper, and small grey ions drifting from the nail into the juice."
+   "art": "A cut-away lemon with a zinc nail on the left and a copper wire on the right, arrows showing electrons going from the nail through an outside wire to the copper, and small grey ions drifting from the nail into the juice.",
+   "tier": "req"
   },
   {
    "concept": "The metal ladder",
@@ -140,7 +142,8 @@
     "Gold is found as nuggets. Iron is found only as ore."
    ],
    "perspectives": [],
-   "art": "A ladder with eight metals written on its rungs, an arrow pointing down beside it labelled 'electrons go this way', and a zinc nail and a copper wire drawn at their rungs."
+   "art": "A ladder with eight metals written on its rungs, an arrow pointing down beside it labelled 'electrons go this way', and a zinc nail and a copper wire drawn at their rungs.",
+   "tier": "req"
   },
   {
    "concept": "Volts and current",
@@ -153,7 +156,8 @@
     "A torch bulb needs many electrons each second, so lemons cannot light it."
    ],
    "perspectives": [],
-   "art": "Four lemon halves in a row lighting a tiny red LED faintly, and beside them one AA cell lighting a torch bulb brightly."
+   "art": "Four lemon halves in a row lighting a tiny red LED faintly, and beside them one AA cell lighting a torch bulb brightly.",
+   "tier": "req"
   },
   {
    "concept": "Inside the cells you buy",
@@ -166,7 +170,8 @@
     "A phone battery can be charged, because the change inside it can be pushed backwards."
    ],
    "perspectives": [],
-   "art": "An AA cell cut in half lengthwise, showing a thin zinc can on the outside, black paste inside and a dark carbon rod down the middle."
+   "art": "An AA cell cut in half lengthwise, showing a thin zinc can on the outside, black paste inside and a dark carbon rod down the middle.",
+   "tier": "rec"
   },
   {
    "concept": "Electrolysis splits water",
@@ -179,7 +184,8 @@
     "A phone charger pushes the change inside the phone's battery backwards."
    ],
    "perspectives": [],
-   "art": "A glass of water with two pencil leads joined to a pack of cells, many bubbles labelled hydrogen at the minus lead and half as many labelled oxygen at the plus lead."
+   "art": "A glass of water with two pencil leads joined to a pack of cells, many bubbles labelled hydrogen at the minus lead and half as many labelled oxygen at the plus lead.",
+   "tier": "opt"
   },
   {
    "concept": "Why iron rusts",
@@ -192,7 +198,8 @@
     "An iron nail kept in a dry tin stays grey for years."
    ],
    "perspectives": [],
-   "art": "A water drop on a steel plate seen from the side, with a small pit under the middle of the drop, arrows through the metal to the edge of the drop, and a ring of orange rust near the edge."
+   "art": "A water drop on a steel plate seen from the side, with a small pit under the middle of the drop, arrows through the metal to the edge of the drop, and a ring of orange rust near the edge.",
+   "tier": "rec"
   },
   {
    "concept": "Four ways to stop rust",
@@ -205,7 +212,8 @@
     "A stainless steel tumbler holds water every day and does not rust."
    ],
    "perspectives": [],
-   "art": "Four small pictures: a painted gate, a galvanised bucket, a buried pipe joined by a wire to a box, and a shiny steel tumbler."
+   "art": "Four small pictures: a painted gate, a galvanised bucket, a buried pipe joined by a wire to a box, and a shiny steel tumbler.",
+   "tier": "opt"
   },
   {
    "concept": "Bodies move ions and electrons",
@@ -218,7 +226,8 @@
     "Bacteria called Geobacter pass electrons to rust in mud where there is no air."
    ],
    "perspectives": [],
-   "art": "An electric eel in brown river water, with a small inset showing rows of flat cells stacked like coins along the eel's body."
+   "art": "An electric eel in brown river water, with a small inset showing rows of flat cells stacked like coins along the eel's body.",
+   "tier": "opt"
   },
   {
    "concept": "Rust and water in the world and in space",
@@ -231,7 +240,8 @@
     "The space station makes oxygen for breathing by splitting water."
    ],
    "perspectives": [],
-   "art": "A red hill of iron ore on the left, a rusty gate in the middle and the red planet Mars on the right, joined by a thin orange line."
+   "art": "A red hill of iron ore on the left, a rusty gate in the middle and the red planet Mars on the right, joined by a thin orange line.",
+   "tier": "opt"
   },
   {
    "concept": "What will store the world's electricity?",
@@ -256,7 +266,8 @@
      "explanation": "Hydrogen made by splitting water can be stored for months and can run ships and steel plants. But more than half the energy is lost on the way there and back."
     }
    ],
-   "art": "A solar panel at midday with three arrows leading to a battery, a pile of salt and a tank marked H2."
+   "art": "A solar panel at midday with three arrows leading to a battery, a pile of salt and a tank marked H2.",
+   "tier": "opt"
   },
   {
    "concept": "Did life begin at a natural battery?",
@@ -276,7 +287,8 @@
      "explanation": "The building blocks of life join up best when they dry out and get wet again. That happens in ponds on land, and it does not happen on the sea floor."
     }
    ],
-   "art": "A pale chimney of rock on the dark sea floor with warm water rising from it, and a zoomed-in circle showing a thin mineral wall with plus signs on one side."
+   "art": "A pale chimney of rock on the dark sea floor with warm water rising from it, and a zoomed-in circle showing a thin mineral wall with plus signs on one side.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -113,7 +113,8 @@
     "'Do crows like our balcony?' becomes 'How many times does a crow land on our railing between 7 and 8 in the morning?'"
    ],
    "perspectives": [],
-   "art": "A child's notebook with a big cloud of wonderings at the top, and arrows down to three small, clear questions, each with a tiny picture of what to look at."
+   "art": "A child's notebook with a big cloud of wonderings at the top, and arrows down to three small, clear questions, each with a tiny picture of what to look at.",
+   "tier": "req"
   },
   {
    "concept": "Five ways to find out",
@@ -129,7 +130,8 @@
    ],
    "perspectives": [],
    "context": "This card names the five ways to find out, so a child can choose one for a question.",
-   "art": "Five small pictures in a row: a bird book, two bean pots in sun and shade, a tulsi bud drawn each morning, leaves sorted into two piles, and a calendar with rain clouds on some days."
+   "art": "Five small pictures in a row: a bird book, two bean pots in sun and shade, a tulsi bud drawn each morning, leaves sorted into two piles, and a calendar with rain clouds on some days.",
+   "tier": "req"
   },
   {
    "concept": "Making a plan before you start",
@@ -143,7 +145,8 @@
     "Before the apple test, a child writes, 'I think the water slice will brown fastest, because water makes things go soggy.' The guess turns out to be wrong, and that is useful."
    ],
    "perspectives": [],
-   "art": "A card titled My Plan with seven short lines and small icons: a question mark, a thought bubble, an eye, a balance, a clock, a pencil and a pair of safety gloves."
+   "art": "A card titled My Plan with seven short lines and small icons: a question mark, a thought bubble, an eye, a balance, a clock, a pencil and a pair of safety gloves.",
+   "tier": "req"
   },
   {
    "concept": "Observing over time",
@@ -157,7 +160,8 @@
     "India's weather scientists have written down the day the monsoon reaches Kerala every year for more than a hundred years. That long record shows how much the date changes from year to year."
    ],
    "perspectives": [],
-   "art": "A strip of six photos of the same apple slice, taken from the same spot, getting browner, with times from 0 to 50 minutes underneath."
+   "art": "A strip of six photos of the same apple slice, taken from the same spot, getting browner, with times from 0 to 50 minutes underneath.",
+   "tier": "rec"
   },
   {
    "concept": "How often to look",
@@ -171,7 +175,8 @@
     "The Moon's shape: every evening for a month."
    ],
    "perspectives": [],
-   "art": "A row of three clocks with different gaps marked: a short gap beside an apple slice, a one-day gap beside a banana, a one-week gap beside a growing plant."
+   "art": "A row of three clocks with different gaps marked: a short gap beside an apple slice, a one-day gap beside a banana, a one-week gap beside a growing plant.",
+   "tier": "opt"
   },
   {
    "concept": "Why we write it down at the time",
@@ -185,7 +190,8 @@
     "A doctor writes your temperature on a chart each time, rather than trusting how hot your forehead felt yesterday."
    ],
    "perspectives": [],
-   "art": "Two children arguing with different-coloured thought bubbles about an apple slice, and a notebook between them showing the real colour."
+   "art": "Two children arguing with different-coloured thought bubbles about an apple slice, and a notebook between them showing the real colour.",
+   "tier": "rec"
   },
   {
    "concept": "Why a cut apple turns brown",
@@ -199,7 +205,8 @@
     "A bitten apple browns around the tooth marks first, where the cells were broken."
    ],
    "perspectives": [],
-   "art": "A zoomed-in view of an apple's cut face: whole cells inside, and broken cells at the surface where colourless dots, enzyme dots and oxygen from the air meet and form brown."
+   "art": "A zoomed-in view of an apple's cut face: whole cells inside, and broken cells at the surface where colourless dots, enzyme dots and oxygen from the air meet and form brown.",
+   "tier": "opt"
   },
   {
    "concept": "How might browning help the apple?",
@@ -220,7 +227,8 @@
      "explanation": "Defence is one job, but the enzyme probably has other jobs inside the healthy plant that we don't fully understand yet."
     }
    ],
-   "art": "An apple hanging from a tree branch, with a small bite taken out of the fruit, the bite edge gone brown, and a fly and a speck of mould shown backing away."
+   "art": "An apple hanging from a tree branch, with a small bite taken out of the fruit, the bite edge gone brown, and a fly and a speck of mould shown backing away.",
+   "tier": "opt"
   },
   {
    "concept": "Tycho Brahe's plan: is the new star near or far?",
@@ -233,7 +241,8 @@
     "From a moving train, nearby trees rush past, but a far hill seems to move slowly."
    ],
    "perspectives": [],
-   "art": "A night sky with a W-shaped group of stars and a bright new star beside it, a man measuring with a large wooden instrument, and an inset of a pencil jumping against a wall."
+   "art": "A night sky with a W-shaped group of stars and a bright new star beside it, a man measuring with a large wooden instrument, and an inset of a pencil jumping against a wall.",
+   "tier": "opt"
   }
  ],
  "agreed": [

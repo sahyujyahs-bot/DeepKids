@@ -42,7 +42,8 @@
     }
    ],
    "art": "A pond drawn as a cut-away, with arrows joining sunlight, algae, a snail, a frog, mud and bacteria in a web, and a dotted outline that fades at the edges.",
-   "context": "This card says what an ecosystem is, and that every ecosystem carries a history."
+   "context": "This card says what an ecosystem is, and that every ecosystem carries a history.",
+   "tier": "req"
   },
   {
    "concept": "Succession: bare ground fills with life in a rough order, as the island of Krakatau showed",
@@ -59,7 +60,8 @@
    "perspectives": [],
    "one_view": "The record of who arrived on Krakatau was kept by visiting scientists over many decades, and nobody disputes the main outline.",
    "art": "An island shown four times in a row with dates: grey ash with one spider, ash with ferns, grassland with young trees, and dense forest.",
-   "context": "This card introduces succession through a real island where the change was recorded from the first year."
+   "context": "This card introduces succession through a real island where the change was recorded from the first year.",
+   "tier": "req"
   },
   {
    "concept": "On bare rock the first arrivals make the first soil, and this takes centuries",
@@ -75,7 +77,8 @@
    "perspectives": [],
    "one_view": "That lichens, mosses and bacteria settle bare rock first and build soil is measured on lava flows of known age, and is not disputed.",
    "art": "A close view of a rock face with an orange lichen crust, a cushion of moss in a crack, a thin dark layer of new soil and a tiny fern.",
-   "context": "This card explains how life starts on ground with no soil, and how slow that start is."
+   "context": "This card explains how life starts on ground with no soil, and how slow that start is.",
+   "tier": "req"
   },
   {
    "concept": "Where soil remains, recovery is much faster, because seeds and roots are already waiting",
@@ -99,7 +102,8 @@
     }
    ],
    "art": "A cut-away of soil under an abandoned field showing buried seeds, a resprouting stump and a bird on a post dropping a seed, with young shrubs above.",
-   "context": "This card explains why an abandoned field recovers in decades while bare rock takes centuries."
+   "context": "This card explains why an abandoned field recovers in decades while bare rock takes centuries.",
+   "tier": "req"
   },
   {
    "concept": "Each stage changes the place, and so helps or blocks whoever comes next",
@@ -123,7 +127,8 @@
     }
    ],
    "art": "Three side-by-side sketches: a seedling sheltered under a shrub, a seedling blocked by a thick mat of grass, and a slow seedling growing beside a fast one.",
-   "context": "This card explains what drives succession forward, and shows that helping is only one of three patterns."
+   "context": "This card explains what drives succession forward, and shows that helping is only one of three patterns.",
+   "tier": "req"
   },
   {
    "concept": "Who arrives is partly chance, and the order of arrival can change what the place becomes",
@@ -139,7 +144,8 @@
    "perspectives": [],
    "one_view": "The ways seeds travel have been counted in seed traps and droppings for a century. The effect of arrival order has been shown in planted test plots.",
    "art": "Four seeds travelling to an empty island: one on fluff in the wind, one floating on the sea, one in a bird's dropping, one stuck to a goat's fur.",
-   "context": "This card shows that chance and distance decide who starts a new community, so succession is never fully predictable."
+   "context": "This card shows that chance and distance decide who starts a new community, so succession is never fully predictable.",
+   "tier": "opt"
   },
   {
    "concept": "Does succession have a final stage? Scientists argued for fifty years",
@@ -166,7 +172,8 @@
     }
    ],
    "art": "On the left a neat staircase of stages ending in one tall forest, on the right a patchwork of young and old patches all mixed together, with a question mark between.",
-   "context": "This card presents the long argument about whether succession has a fixed end, with the best evidence for each side."
+   "context": "This card presents the long argument about whether succession has a fixed end, with the best evidence for each side.",
+   "tier": "opt"
   },
   {
    "concept": "Not every place becomes a forest: grasslands, scrub and deserts are full, ancient ecosystems",
@@ -190,7 +197,8 @@
     }
    ],
    "art": "A Nilgiri hillside with dark shola forest in the valleys and golden grassland on the rounded tops, a Nilgiri tahr on a rock, and frost drawn on the grass.",
-   "context": "This card corrects the idea that every place is trying to become a forest."
+   "context": "This card corrects the idea that every place is trying to become a forest.",
+   "tier": "opt"
   },
   {
    "concept": "Animals carry the forest: most rainforest trees travel as seeds inside those who eat their fruit",
@@ -206,7 +214,8 @@
    "perspectives": [],
    "one_view": "The share of trees dispersed by animals has been counted in forest plots across the tropics. The loss of large-seeded trees where large animals are gone has been measured.",
    "art": "A great hornbill flying over a cleared plot with a fruit in her beak, and a dotted line of seedlings on the ground beneath her flight path.",
-   "context": "This card shows how a forest moves into new ground, and leads to the idea that some beings matter far more than their numbers suggest."
+   "context": "This card shows how a forest moves into new ground, and leads to the idea that some beings matter far more than their numbers suggest.",
+   "tier": "rec"
   },
   {
    "concept": "A keystone species holds a community together: the starfish experiment",
@@ -230,7 +239,8 @@
     }
    ],
    "art": "Two stretches of rocky shore side by side: one with a purple starfish and many kinds of small animals, the other with no starfish and a solid carpet of dark mussels.",
-   "context": "This card explains what a keystone species is, using the first experiment that showed one."
+   "context": "This card explains what a keystone species is, using the first experiment that showed one.",
+   "tier": "req"
   },
   {
    "concept": "Is the tiger a keystone species? The claim is common, and the direct evidence is thin",
@@ -258,7 +268,8 @@
     }
    ],
    "art": "A tiger walking through sal forest with a large faint umbrella shape above her that also covers deer, a hornbill, a frog, a stream and a termite mound.",
-   "context": "This card tests the common claim that tigers are keystone species against the evidence, and gives three views."
+   "context": "This card tests the common claim that tigers are keystone species against the evidence, and gives three views.",
+   "tier": "opt"
   },
   {
    "concept": "Elephants reshape the land they live on: paths, clearings, water holes and seeds",
@@ -286,7 +297,8 @@
     }
    ],
    "art": "An elephant on a forest path with four labelled circles around her: a clearing with seedlings, a water hole dug in sand, a dung pile with beetles and a sprouting seed, and a trail used by deer.",
-   "context": "This card shows how elephants act as ecosystem engineers, and why their effect depends on numbers and space."
+   "context": "This card shows how elephants act as ecosystem engineers, and why their effect depends on numbers and space.",
+   "tier": "rec"
   },
   {
    "concept": "Many keystone beings are small or little loved: fig trees, termites and vultures",
@@ -302,7 +314,8 @@
    "perspectives": [],
    "one_view": "The roles of figs, termites and vultures have each been measured in the field. The size of the harm to people from losing vultures is argued about, and the collapse and its cause are not.",
    "art": "Three circles: a fig tree full of birds and bats, a termite mound cut open with a monitor lizard beside the mound, and vultures at a carcass.",
-   "context": "This card shows that the beings who hold a community together are often small, plain or disliked."
+   "context": "This card shows that the beings who hold a community together are often small, plain or disliked.",
+   "tier": "opt"
   },
   {
    "concept": "People have shaped ecosystems for thousands of years, and scientists argue about fire in the forest",
@@ -330,7 +343,8 @@
     }
    ],
    "art": "A dry-season forest floor with a low line of small flames tended by a woman and a man with green branches, and in the background a dense thicket of lantana.",
-   "context": "This card shows that people have long been part of ecosystems, through one South Indian argument that is still open."
+   "context": "This card shows that people have long been part of ecosystems, through one South Indian argument that is still open.",
+   "tier": "opt"
   },
   {
    "concept": "A newcomer from another land can take over and hold succession in place",
@@ -358,7 +372,8 @@
     }
    ],
    "art": "A forest floor covered by a dense lantana thicket with small orange flowers, a bulbul eating the berries, and a pale tree seedling struggling in the shade below.",
-   "context": "This card explains how an introduced plant can stall succession, and gives the real argument about what to do."
+   "context": "This card explains how an introduced plant can stall succession, and gives the real argument about what to do.",
+   "tier": "req"
   },
   {
    "concept": "A damaged ecosystem can recover, but past a certain point may settle into a different state",
@@ -382,7 +397,8 @@
     }
    ],
    "art": "The same lake twice: on the left clear water with rooted plants, small animals and fish, on the right thick green water with bare mud below, and a curved arrow between that is easy one way and hard the other.",
-   "context": "This card explains that recovery has limits, and that a badly damaged place may not return the way it went."
+   "context": "This card explains that recovery has limits, and that a badly damaged place may not return the way it went.",
+   "tier": "rec"
   },
   {
    "concept": "Should people plant a forest, or let one grow back? Both are tried in India",
@@ -410,7 +426,8 @@
     }
    ],
    "art": "Two plots side by side under a sign reading 'year 10': one with planted saplings of many kinds and a worker, the other left alone with shrubs, a few young trees and a perching bird.",
-   "context": "This card sets out the argument between planting and waiting, with Indian examples of each."
+   "context": "This card sets out the argument between planting and waiting, with Indian examples of each.",
+   "tier": "opt"
   },
   {
    "concept": "How long does healing take? Tree cover returns in decades, and an old forest takes centuries",
@@ -426,7 +443,8 @@
    "perspectives": [],
    "one_view": "The recovery times come from measured plots of known ages. Scientists argue about single numbers, and agree that different parts recover at very different speeds.",
    "art": "A timeline from year 0 to year 200 with markers: rich soil by 25 years, many kinds of trees at 50, heavy wood at 120, and a giant hollow tree with a hornbill at 200.",
-   "context": "This card gives real recovery times, and shows why a regrown forest is not yet an old one."
+   "context": "This card gives real recovery times, and shows why a regrown forest is not yet an old one.",
+   "tier": "opt"
   },
   {
    "concept": "'Healed', 'damaged' and 'balance of nature' are human words, and science cannot say what a place should be",
@@ -450,7 +468,8 @@
     }
    ],
    "art": "Three framed pictures of the same valley hanging in a row, labelled 'before farms', '100 years ago' and 'when I was small', with a child looking up at all three.",
-   "context": "This card shows where the science ends: it can describe change, and it cannot say which state of a place is the right one."
+   "context": "This card shows where the science ends: it can describe change, and it cannot say which state of a place is the right one.",
+   "tier": "opt"
   },
   {
    "concept": "The Sangam poets of Tamil country named a landscape that appears when two others dry out",
@@ -473,7 +492,8 @@
     }
    ],
    "art": "Five small landscapes in a ring: blue-flowered hills, forest with deer, paddy fields by a river, a seashore with boats, and a dry cracked land joined by arrows to the hills and the forest.",
-   "context": "This card gives an old South Indian way of seeing landscapes as changing states, and says honestly how scholars read it."
+   "context": "This card gives an old South Indian way of seeing landscapes as changing states, and says honestly how scholars read it.",
+   "tier": "opt"
   }
  ],
  "agreed": [

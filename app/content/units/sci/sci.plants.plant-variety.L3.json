@@ -162,7 +162,8 @@
    ],
    "perspectives": [],
    "art": "A simple sorting chart drawn as three questions with arrows: hard or soft stem? one trunk or many? stands, climbs or spreads? leading to five small plant pictures.",
-   "context": "This card explains the main idea of the unit: we sort plants into kinds mostly by looking at their stems."
+   "context": "This card explains the main idea of the unit: we sort plants into kinds mostly by looking at their stems.",
+   "tier": "req"
   },
   {
    "concept": "Trees",
@@ -176,7 +177,8 @@
    ],
    "perspectives": [],
    "art": "A mango tree with a child standing beneath, arrows showing the trunk, the bark and the high branches.",
-   "context": "This card is about trees, the biggest kind of plant."
+   "context": "This card is about trees, the biggest kind of plant.",
+   "tier": "req"
   },
   {
    "concept": "Shrubs",
@@ -190,7 +192,8 @@
    ],
    "perspectives": [],
    "art": "A rose bush and a hibiscus bush, with their many woody stems coming up from the soil highlighted.",
-   "context": "This card is about shrubs, the bushy plants with many woody stems."
+   "context": "This card is about shrubs, the bushy plants with many woody stems.",
+   "tier": "req"
   },
   {
    "concept": "Herbs and grasses",
@@ -204,7 +207,8 @@
    ],
    "perspectives": [],
    "art": "A mint plant, a tomato plant and a rice plant in a row, each with a soft green stem bending under a finger.",
-   "context": "This card is about herbs, the plants with soft green stems, and grasses, which are a special group of herbs."
+   "context": "This card is about herbs, the plants with soft green stems, and grasses, which are a special group of herbs.",
+   "tier": "req"
   },
   {
    "concept": "Pulses and grains: shrubs, herbs and grasses",
@@ -217,7 +221,8 @@
    ],
    "perspectives": [],
    "art": "A toor shrub with pods, a moong plant with pods and a rice plant with heads of grain, side by side.",
-   "context": "This card links the kind of plant to the pulses and grains that we eat."
+   "context": "This card links the kind of plant to the pulses and grains that we eat.",
+   "tier": "opt"
   },
   {
    "concept": "Climbers",
@@ -231,7 +236,8 @@
    ],
    "perspectives": [],
    "art": "Four small panels: a bean twisting up a stick, a tendril curled on a string, money plant roots gripping a pole, and bougainvillea thorns hooked on a wall.",
-   "context": "This card is about climbers: plants that hold on to something to grow upward."
+   "context": "This card is about climbers: plants that hold on to something to grow upward.",
+   "tier": "req"
   },
   {
    "concept": "Creepers",
@@ -245,7 +251,8 @@
    ],
    "perspectives": [],
    "art": "A watermelon creeper spreading across sandy ground, with a big striped watermelon resting on the soil and small roots where the stem touches the ground.",
-   "context": "This card is about creepers: plants that spread along the ground."
+   "context": "This card is about creepers: plants that spread along the ground.",
+   "tier": "req"
   },
   {
    "concept": "Land plants and water plants",
@@ -258,7 +265,8 @@
    ],
    "perspectives": [],
    "art": "A pond with a lotus: roots in mud, a long stem, a floating leaf and a flower above water, next to a tree on land and a climber on a wall.",
-   "context": "This card tells apart plants that grow on land and in water."
+   "context": "This card tells apart plants that grow on land and in water.",
+   "tier": "req"
   },
   {
    "concept": "Plants that differ: size, leaves and smell",
@@ -271,7 +279,8 @@
    ],
    "perspectives": [],
    "art": "A line from a tiny duckweed to a tall bamboo, with three leaves showing rough, smooth and hairy textures.",
-   "context": "This card shows how much plants differ and how to describe the differences."
+   "context": "This card shows how much plants differ and how to describe the differences.",
+   "tier": "opt"
   },
   {
    "concept": "Why climb? Why creep? Getting leaves into the light",
@@ -285,7 +294,8 @@
    ],
    "perspectives": [],
    "art": "A forest edge: a tall tree, a vine climbing their trunk, a shrub halfway up, and a creeper spread over a sunny clearing, with sunlight falling on all their leaves.",
-   "context": "This card explains why plants grow in such different ways: they are all reaching for sunlight."
+   "context": "This card explains why plants grow in such different ways: they are all reaching for sunlight.",
+   "tier": "rec"
   },
   {
    "concept": "Plants that do not fit the five kinds",
@@ -307,7 +317,8 @@
     }
    ],
    "art": "A banana plant cut open, showing rolled leaf layers inside their stem, next to a bamboo taller than a house, both with question marks.",
-   "context": "This card is about plants that do not fit neatly into tree, shrub, herb, climber or creeper."
+   "context": "This card is about plants that do not fit neatly into tree, shrub, herb, climber or creeper.",
+   "tier": "opt"
   },
   {
    "concept": "What is wood?",
@@ -321,7 +332,8 @@
    ],
    "perspectives": [],
    "art": "A zoom in three steps: a log, the rings, then a bundle of tiny tube-shaped cells with thick walls.",
-   "context": "This card zooms into a tree trunk to find out what wood really is."
+   "context": "This card zooms into a tree trunk to find out what wood really is.",
+   "tier": "req"
   },
   {
    "concept": "Wood took millions of years to appear",
@@ -335,7 +347,8 @@
    ],
    "perspectives": [],
    "art": "An ancient landscape with fern-topped early trees, and a small modern child standing in a corner for size.",
-   "context": "This card goes back in time, to when the first trees grew on Earth."
+   "context": "This card goes back in time, to when the first trees grew on Earth.",
+   "tier": "opt"
   },
   {
    "concept": "There is no single 'tree family'",
@@ -349,7 +362,8 @@
    ],
    "perspectives": [],
    "art": "A big family tree of plants where the 'tree' shape pops up in many separate branches, each marked with a little tree icon.",
-   "context": "This card is about a surprising fact: trees are not one family. Many kinds of plants became trees separately."
+   "context": "This card is about a surprising fact: trees are not one family. Many kinds of plants became trees separately.",
+   "tier": "opt"
   },
   {
    "concept": "One plant or a whole forest?",
@@ -371,7 +385,8 @@
     }
    ],
    "art": "The Great Banyan seen from above, with hundreds of prop roots like pillars, and a tiny person walking between them.",
-   "context": "This card asks a puzzling question: when many trunks share one root, is that one plant or many?"
+   "context": "This card asks a puzzling question: when many trunks share one root, is that one plant or many?",
+   "tier": "opt"
   },
   {
    "concept": "How people use plants",
@@ -385,7 +400,8 @@
    ],
    "perspectives": [],
    "art": "A plate, a T-shirt, a chair, a rubber chappal and a notebook, each with a dotted line leading back to the plant it came from.",
-   "context": "This card is about all the ways people use plants, every single day."
+   "context": "This card is about all the ways people use plants, every single day.",
+   "tier": "rec"
   },
   {
    "concept": "Which part of the plant gives each thing",
@@ -398,7 +414,8 @@
    ],
    "perspectives": [],
    "art": "A table with a mustard flower and a bottle of oil, a clove, a pod of toor, a coir mat, a cotton boll and a piece of sugarcane.",
-   "context": "This card tells which part of the plant each everyday product comes from."
+   "context": "This card tells which part of the plant each everyday product comes from.",
+   "tier": "opt"
   },
   {
    "concept": "Medicines from plants",
@@ -413,7 +430,8 @@
    ],
    "perspectives": [],
    "art": "A garden sadabahar plant with pink flowers, linked by an arrow to a small medicine bottle, and a scientist with a notebook beside it.",
-   "context": "This card is about medicines that people first found in plants. Never eat or taste a plant to test them."
+   "context": "This card is about medicines that people first found in plants. Never eat or taste a plant to test them.",
+   "tier": "rec"
   },
   {
    "concept": "Some plants are poisonous",
@@ -427,7 +445,8 @@
    ],
    "perspectives": [],
    "art": "A kaner shrub with pink flowers and a clear 'do not eat' sign drawn as a crossed-out mouth, no words.",
-   "context": "This card is a safety card. It is about plants that are poisonous."
+   "context": "This card is a safety card. It is about plants that are poisonous.",
+   "tier": "opt"
   },
   {
    "concept": "Shade: how trees cool a street",
@@ -441,7 +460,8 @@
    ],
    "perspectives": [],
    "art": "A hot road with a thermometer in the sun showing a high red level, and a second thermometer in a tree's shade showing a lower level.",
-   "context": "This card explains how a tree keeps their own leaves cool in the sun, and why that makes it cooler under a tree."
+   "context": "This card explains how a tree keeps their own leaves cool in the sun, and why that makes it cooler under a tree.",
+   "tier": "opt"
   },
   {
    "concept": "People who stood up for trees",
@@ -455,7 +475,8 @@
    ],
    "perspectives": [],
    "art": "Village women in the Himalayas hugging tree trunks in a circle, with mountains behind them.",
-   "context": "This card is about people who protected trees, and why they did it."
+   "context": "This card is about people who protected trees, and why they did it.",
+   "tier": "opt"
   },
   {
    "concept": "How many kinds of plants are there?",
@@ -468,7 +489,8 @@
    ],
    "perspectives": [],
    "art": "A botanist with a hand lens in a misty forest, looking at a small unknown flower, with a notebook marked with a big question mark.",
-   "context": "This card is about something nobody knows yet: how many kinds of plants there really are."
+   "context": "This card is about something nobody knows yet: how many kinds of plants there really are.",
+   "tier": "opt"
   }
  ],
  "agreed": [

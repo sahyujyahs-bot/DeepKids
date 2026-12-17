@@ -150,7 +150,8 @@
    ],
    "perspectives": [],
    "art": "A crow on a wire above a town street, with small labels pointing to a dustbin (food), a water tank (water), a tree with a nest (shelter) and the open sky (space).",
-   "context": "This card explains the main idea of the whole unit: what a habitat is."
+   "context": "This card explains the main idea of the whole unit: what a habitat is.",
+   "tier": "req"
   },
   {
    "concept": "Living and non-living parts work together",
@@ -164,7 +165,8 @@
    ],
    "perspectives": [],
    "art": "A pond drawn as a circle of arrows: rain fills the pond, the lotus grows, a fish breathes, a leaf falls and rots into mud, the mud feeds the lotus.",
-   "context": "A habitat has living parts and non-living parts. This card shows how they work together."
+   "context": "A habitat has living parts and non-living parts. This card shows how they work together.",
+   "tier": "req"
   },
   {
    "concept": "The pond: a home made of fresh water",
@@ -178,7 +180,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away pond showing three levels: a water strider and duckweed on top, fish and tadpoles in the middle, snails and worms in the mud at the bottom.",
-   "context": "This card is about the pond, one of the four big habitats in this lesson, and what it gives the living things there."
+   "context": "This card is about the pond, one of the four big habitats in this lesson, and what it gives the living things there.",
+   "tier": "req"
   },
   {
    "concept": "The forest: homes at every level",
@@ -198,7 +201,8 @@
     }
    ],
    "art": "A tall forest drawn like a building with floors: hornbills and monkeys in the canopy, a tailorbird's leaf nest in the middle, a frog, beetle and mushrooms on the dark floor.",
-   "context": "This card is about the forest, one of the four big habitats in this lesson, and the homes it has at every level."
+   "context": "This card is about the forest, one of the four big habitats in this lesson, and the homes it has at every level.",
+   "tier": "req"
   },
   {
    "concept": "The desert: little water, lots of life",
@@ -212,7 +216,8 @@
    ],
    "perspectives": [],
    "art": "A desert at noon and the same desert at night: empty-looking sand by day with a burrow entrance; at night, a fox, a lizard, beetles and a desert gerbil out under the stars.",
-   "context": "This card is about the desert, one of the four big habitats in this lesson. It explains why a desert is not empty."
+   "context": "This card is about the desert, one of the four big habitats in this lesson. It explains why a desert is not empty.",
+   "tier": "req"
   },
   {
    "concept": "The sea: the biggest habitat on Earth",
@@ -226,7 +231,8 @@
    ],
    "perspectives": [],
    "art": "A tall cut-away of the sea: a turtle and fish in the bright top, a dolphin lower down, a glowing fish in the dark middle and crabs and worms on the black bottom.",
-   "context": "This card is about the sea, the biggest of the four habitats in this lesson, and the different places to live inside it."
+   "context": "This card is about the sea, the biggest of the four habitats in this lesson, and the different places to live inside it.",
+   "tier": "opt"
   },
   {
    "concept": "Comparing the four habitats",
@@ -276,7 +282,8 @@
       "Fish, turtles, corals, crabs, whales"
      ]
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Microhabitats: small worlds in small places",
@@ -291,7 +298,8 @@
    ],
    "perspectives": [],
    "art": "A garden drawn with circles zooming into five small places: under a stone, a crack in a wall, the back of a leaf, a puddle and a rotting log, each with its tiny residents.",
-   "context": "A habitat can be as small as the space under a stone or under a kitchen sink. This card explains microhabitats."
+   "context": "A habitat can be as small as the space under a stone or under a kitchen sink. This card explains microhabitats.",
+   "tier": "opt"
   },
   {
    "concept": "Living things change their habitats",
@@ -306,7 +314,8 @@
    ],
    "perspectives": [],
    "art": "A bare sandbar turning, in four small pictures, into a forest: grass, then bamboo, then trees with birds, then a forest with a rain cloud above it.",
-   "context": "This card explains that living things are not just inside their habitats. They change and even make them."
+   "context": "This card explains that living things are not just inside their habitats. They change and even make them.",
+   "tier": "rec"
   },
   {
    "concept": "People destroy habitats, and people make them",
@@ -320,7 +329,8 @@
    ],
    "perspectives": [],
    "art": "Two halves: on the left a forest being cut for a road; on the right women standing between the trees and the loggers, and a young man planting bamboo on a sandbar.",
-   "context": "This card is about how people harm habitats, and how people have protected and even made them."
+   "context": "This card is about how people harm habitats, and how people have protected and even made them.",
+   "tier": "rec"
   },
   {
    "concept": "Your body is a habitat",
@@ -334,7 +344,8 @@
    ],
    "perspectives": [],
    "art": "A child's outline with zoom-in circles on the skin, the mouth and the tummy, each showing friendly round and rod-shaped microbes.",
-   "context": "We usually think of habitats as places like ponds and forests. This card explains that your own body is a habitat too."
+   "context": "We usually think of habitats as places like ponds and forests. This card explains that your own body is a habitat too.",
+   "tier": "opt"
   },
   {
    "concept": "Habitats at the edge: is there anywhere life cannot live?",
@@ -347,7 +358,8 @@
    ],
    "perspectives": [],
    "art": "A strip of extreme homes: a tube worm at a black smoker, a steaming hot spring, a deep mine tunnel with glowing microbes, a tardigrade in moss and an icy Antarctic lake.",
-   "context": "Life lives in ponds, forests, deserts and seas. This card is about stranger places, and the idea that life can live almost anywhere with water and energy."
+   "context": "Life lives in ponds, forests, deserts and seas. This card is about stranger places, and the idea that life can live almost anywhere with water and energy.",
+   "tier": "opt"
   },
   {
    "concept": "Habitats beyond the Earth",
@@ -360,7 +372,8 @@
    ],
    "perspectives": [],
    "art": "The Earth, Mars, the icy moon Enceladus with water jets spraying into space, and a far-off planet circling another star, each with a question mark.",
-   "context": "We have looked at habitats on Earth. This card asks whether there are any habitats for life on other worlds, which nobody knows yet."
+   "context": "We have looked at habitats on Earth. This card asks whether there are any habitats for life on other worlds, which nobody knows yet.",
+   "tier": "opt"
   },
   {
    "concept": "Where does a habitat end?",
@@ -385,7 +398,8 @@
     }
    ],
    "art": "A pond edge drawn as a smooth fade from deep water to shallow, to mud, to wet grass, to dry ground, with a question mark where the line should be.",
-   "context": "We draw neat lines between habitats on maps. This card is about a real argument among scientists: do habitats really have edges?"
+   "context": "We draw neat lines between habitats on maps. This card is about a real argument among scientists: do habitats really have edges?",
+   "tier": "opt"
   },
   {
    "concept": "Should people live inside wild habitats?",
@@ -410,7 +424,8 @@
     }
    ],
    "art": "A forest with a fence around it on one side, and on the other side a village family walking a path inside a forest, collecting fallen leaves.",
-   "context": "This card is about a real argument: is it better to protect wild places by keeping people out, or by letting local people care for them?"
+   "context": "This card is about a real argument: is it better to protect wild places by keeping people out, or by letting local people care for them?",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -105,7 +105,8 @@
     }
    ],
    "art": "A tall thermometer with labels beside it: a freezer at minus 18, ice at 0, a fridge at 4, a room at 30, a child at 37, tea at 60, boiling water at 100.",
-   "context": "This card explains what a temperature number means."
+   "context": "This card explains what a temperature number means.",
+   "tier": "req"
   },
   {
    "concept": "How a liquid thermometer works",
@@ -128,7 +129,8 @@
     }
    ],
    "art": "A thermometer bulb in hot water, with a zoomed-in picture of the narrow tube and the red liquid creeping up it.",
-   "context": "This card explains why the red line moves, and why you must wait before reading it."
+   "context": "This card explains why the red line moves, and why you must wait before reading it.",
+   "tier": "opt"
   },
   {
    "concept": "Two kinds of thermometer",
@@ -151,7 +153,8 @@
     }
    ],
    "art": "A short white digital fever thermometer and a long glass laboratory thermometer lying side by side, with their ranges written underneath.",
-   "context": "This card explains why a fever thermometer will not work for the experiments in this lesson."
+   "context": "This card explains why a fever thermometer will not work for the experiments in this lesson.",
+   "tier": "opt"
   },
   {
    "concept": "Heat moves from warmer to cooler",
@@ -174,7 +177,8 @@
     }
    ],
    "art": "A table with a hot tumbler and a cold tumbler, red arrows going out of the hot one into the air and from the air into the cold one, and a thermometer on the wall.",
-   "context": "This card explains the hot and cold tumbler test: why both tumblers end up at room temperature."
+   "context": "This card explains the hot and cold tumbler test: why both tumblers end up at room temperature.",
+   "tier": "req"
   },
   {
    "concept": "Cold is less heat",
@@ -197,7 +201,8 @@
     }
    ],
    "art": "A child holding an ice cube, with red arrows going from the palm into the ice, and a drop running down the wrist.",
-   "context": "This card explains why there is no such thing as cold flowing into something."
+   "context": "This card explains why there is no such thing as cold flowing into something.",
+   "tier": "rec"
   },
   {
    "concept": "What heat really is: jiggling particles",
@@ -220,7 +225,8 @@
     }
    ],
    "art": "A zoomed-in circle where a hot water particle with long wiggle lines bumps a steel particle with short wiggle lines, and the steel particle starts to wiggle more.",
-   "context": "This card explains what is happening inside a thing when it gets hotter, and when heat moves."
+   "context": "This card explains what is happening inside a thing when it gets hotter, and when heat moves.",
+   "tier": "req"
   },
   {
    "concept": "Heat and temperature are not the same",
@@ -243,7 +249,8 @@
     }
    ],
    "art": "A small katori of hot water with a big ice cube still mostly there, next to a big bucket of warm water where the same ice cube has melted away.",
-   "context": "This card explains why 'hot' and 'a lot of heat' are different."
+   "context": "This card explains why 'hot' and 'a lot of heat' are different.",
+   "tier": "rec"
   },
   {
    "concept": "Why your hand is not a thermometer",
@@ -266,7 +273,8 @@
     }
    ],
    "art": "Two hands in the same middle bowl, one with a little blue 'cold?' bubble and one with a little red 'warm?' bubble, and a thermometer in the bowl showing one number.",
-   "context": "This card explains the two-hands bowl test, and why we need a thermometer."
+   "context": "This card explains the two-hands bowl test, and why we need a thermometer.",
+   "tier": "opt"
   }
  ],
  "agreed": [

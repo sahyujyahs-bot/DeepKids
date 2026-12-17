@@ -83,7 +83,8 @@
     "In the strength test, every strip is the same size, and water is added to the bottle one cup at a time."
    ],
    "perspectives": [],
-   "art": "A child looking at a thick wool square and a thin polythene square, with a thinking bubble asking which one keeps water out."
+   "art": "A child looking at a thick wool square and a thin polythene square, with a thinking bubble asking which one keeps water out.",
+   "tier": "req"
   },
   {
    "concept": "Stretchy and elastic: why a rubber band springs back",
@@ -97,7 +98,8 @@
     "A strip of newspaper hardly stretches at all. Pull hard, and it tears."
    ],
    "perspectives": [],
-   "art": "A zoom-in picture: a rubber band with a circle showing tangled, curled chains inside, and beside it the same band stretched, with the chains pulled straight."
+   "art": "A zoom-in picture: a rubber band with a circle showing tangled, curled chains inside, and beside it the same band stretched, with the chains pulled straight.",
+   "tier": "req"
   },
   {
    "concept": "Waterproof and absorbent",
@@ -111,7 +113,8 @@
     "A raincoat must be waterproof. A towel must be absorbent. Each one is right for its own job."
    ],
    "perspectives": [],
-   "art": "Two zoom-in circles: one showing water creeping between paper fibres, one showing a round drop sitting on a smooth polythene surface."
+   "art": "Two zoom-in circles: one showing water creeping between paper fibres, one showing a round drop sitting on a smooth polythene surface.",
+   "tier": "opt"
   },
   {
    "concept": "Strong and weak",
@@ -125,7 +128,8 @@
     "Wet paper is weaker than dry paper, because water loosens its fibres."
    ],
    "perspectives": [],
-   "art": "A zoom-in of woven cotton threads crossing over and under each other, next to a zoom-in of loose, short paper fibres."
+   "art": "A zoom-in of woven cotton threads crossing over and under each other, next to a zoom-in of loose, short paper fibres.",
+   "tier": "opt"
   },
   {
    "concept": "Is the best material always the strongest one?",
@@ -150,7 +154,8 @@
      "explanation": "First say exactly what the job needs: how much weight, how wet, how long. Then test, and pick the material that passes."
     }
    ],
-   "art": "A cloth bag, a paper bag and a polythene bag in a row, each with a question mark above."
+   "art": "A cloth bag, a paper bag and a polythene bag in a row, each with a question mark above.",
+   "tier": "rec"
   }
  ],
  "agreed": [

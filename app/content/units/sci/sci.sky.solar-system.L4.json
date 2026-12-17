@@ -132,7 +132,8 @@
    ],
    "perspectives": [],
    "art": "The four rocky planets drawn as small solid balls beside Jupiter, Saturn, Uranus and Neptune, with a dotted line showing the depth where a giant's gas turns to hot fluid.",
-   "context": "This card explains the biggest split among the planets: four rocky ones with ground, and four giants without."
+   "context": "This card explains the biggest split among the planets: four rocky ones with ground, and four giants without.",
+   "tier": "req"
   },
   {
    "concept": "Density: how heavy a planet is for its size",
@@ -146,7 +147,8 @@
    ],
    "perspectives": [],
    "art": "A bar chart of the eight planets' densities with a thick line at 1 for water, the four rocky planets high above the line and Saturn's bar below it.",
-   "context": "This card explains how the planets are told apart by density, which shows what they are made of."
+   "context": "This card explains how the planets are told apart by density, which shows what they are made of.",
+   "tier": "req"
   },
   {
    "concept": "Why the planets are two kinds: the frost line and the growth of the giants",
@@ -168,7 +170,8 @@
     }
    ],
    "art": "A young Sun in the middle of a flat disc, a dotted circle marking the frost line, small rocky lumps inside it and bigger icy lumps with gas swirling in outside it.",
-   "context": "This card gives the best ideas for why our solar system has two kinds of planets. It is a good place to see that scientists agree on part of a story and argue about the rest."
+   "context": "This card gives the best ideas for why our solar system has two kinds of planets. It is a good place to see that scientists agree on part of a story and argue about the rest.",
+   "tier": "req"
   },
   {
    "concept": "Inside a rocky planet: a core, a mantle and a crust",
@@ -182,7 +185,8 @@
    ],
    "perspectives": [],
    "art": "The Earth cut open, with its solid inner core, liquid outer core, mantle and thin crust labelled, and a drill hole that reaches only the very top.",
-   "context": "This card explains what is under our feet and how scientists found out without digging."
+   "context": "This card explains what is under our feet and how scientists found out without digging.",
+   "tier": "rec"
   },
   {
    "concept": "Craters work as a clock for the age of a surface",
@@ -196,7 +200,8 @@
    ],
    "perspectives": [],
    "art": "A cratered Moon highland next to a smooth dark Moon plain with few craters, and a magnifying glass over a big old crater cut across by a smaller newer one.",
-   "context": "This card explains why craters are used as a clock, which is the idea behind the Crater Tray experiment."
+   "context": "This card explains why craters are used as a clock, which is the idea behind the Crater Tray experiment.",
+   "tier": "opt"
   },
   {
    "concept": "How old is Lonar Lake, the crater in Maharashtra?",
@@ -218,7 +223,8 @@
     }
    ],
    "art": "A round green lake inside a crater with a low forested rim, small temples on the shore, and a map of India with a dot on Maharashtra.",
-   "context": "This card is about a real crater in India and a real disagreement about how old it is."
+   "context": "This card is about a real crater in India and a real disagreement about how old it is.",
+   "tier": "opt"
   },
   {
    "concept": "Atmospheres: the blanket that sets a planet's heat",
@@ -232,7 +238,8 @@
    ],
    "perspectives": [],
    "art": "Four planets in a row with thermometers beside them showing their average temperatures: Mercury very hot and cold, Venus very hot, the Earth mild, Mars cold, and a blanket of air of different thickness round each.",
-   "context": "This card explains why distance from the Sun is not the only thing that decides a planet's temperature."
+   "context": "This card explains why distance from the Sun is not the only thing that decides a planet's temperature.",
+   "tier": "rec"
   },
   {
    "concept": "Why Mars lost its air and water",
@@ -245,7 +252,8 @@
    ],
    "perspectives": [],
    "art": "Mars long ago with blue water and a thick air, and Mars today dry and red with thin streams of gas drifting off into space on the solar wind.",
-   "context": "This card gives the best idea for why Mars changed from a wet world to a dry one. It is an idea that is well supported but not settled."
+   "context": "This card gives the best idea for why Mars changed from a wet world to a dry one. It is an idea that is well supported but not settled.",
+   "tier": "opt"
   },
   {
    "concept": "Orbits are ellipses, and a planet's year follows a rule",
@@ -259,7 +267,8 @@
    ],
    "perspectives": [],
    "art": "The Sun at one focus of an oval path with a planet moving fast near the Sun and slow far from it, and a small table showing distance cubed matching year squared.",
-   "context": "This card explains the shape of the planets' paths and the rule found by Kepler that links distance and year."
+   "context": "This card explains the shape of the planets' paths and the rule found by Kepler that links distance and year.",
+   "tier": "opt"
   },
   {
    "concept": "How big the solar system is: light-minutes and empty space",
@@ -273,7 +282,8 @@
    ],
    "perspectives": [],
    "art": "The Sun at the left with clocks marking the light travel time at each planet, from 3 minutes at Mercury to 4 hours at Neptune, and a tiny spacecraft far to the right.",
-   "context": "This card explains how large the solar system is and why signals take so long to cross it."
+   "context": "This card explains how large the solar system is and why signals take so long to cross it.",
+   "tier": "opt"
   }
  ],
  "agreed": [

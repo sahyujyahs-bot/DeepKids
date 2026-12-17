@@ -126,7 +126,8 @@
    ],
    "perspectives": [],
    "art": "A curry leaf plant in a pot with a few sprigs picked and new leaves sprouting, beside a small fishing boat pulled up on a beach.",
-   "context": "This card says what conservation means, with examples from Indian homes and coasts."
+   "context": "This card says what conservation means, with examples from Indian homes and coasts.",
+   "tier": "req"
   },
   {
    "concept": "Why grass grows back after grazing",
@@ -140,7 +141,8 @@
    ],
    "perspectives": [],
    "art": "Two drawings side by side: a cut wheat leaf pushing up from the bottom with an arrow, and a cut moong stem with no tip left.",
-   "context": "This card explains the cutting test, where you cut wheat and moong at the same height and watched what grew back."
+   "context": "This card explains the cutting test, where you cut wheat and moong at the same height and watched what grew back.",
+   "tier": "req"
   },
   {
    "concept": "Overgrazing: when the field cannot grow back",
@@ -154,7 +156,8 @@
    ],
    "perspectives": [],
    "art": "A field split in two: one half green with a few cows, the other half bare and dusty with many animals crowded together.",
-   "context": "This card says what happens when a field is eaten faster than the grass can grow back."
+   "context": "This card says what happens when a field is eaten faster than the grass can grow back.",
+   "tier": "req"
   },
   {
    "concept": "Animals who help us, and what they need",
@@ -169,7 +172,8 @@
    ],
    "perspectives": [],
    "art": "A row of animals with what they give: a buffalo and a steel can of milk, a hen and eggs, a bee and honey, a silkworm and a silk thread, a sheep and wool.",
-   "context": "This card lists animals that help people and what each one needs in return."
+   "context": "This card lists animals that help people and what each one needs in return.",
+   "tier": "opt"
   },
   {
    "concept": "Caring for animals is also the law",
@@ -183,7 +187,8 @@
    ],
    "perspectives": [],
    "art": "A family in a Tamil Nadu village on Mattu Pongal, bathing a cow with painted blue and red horns and a flower garland.",
-   "context": "This card says what good care for animals looks like, and what the law in India says."
+   "context": "This card says what good care for animals looks like, and what the law in India says.",
+   "tier": "opt"
   },
   {
    "concept": "Soil needs a cover",
@@ -197,7 +202,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away of a grassy slope with roots holding the soil, next to a bare slope with muddy water running off.",
-   "context": "This card explains why soil washes away when there are no plants on it."
+   "context": "This card explains why soil washes away when there are no plants on it.",
+   "tier": "req"
   },
   {
    "concept": "What soil erosion does",
@@ -210,7 +216,8 @@
     "A river that floods in September because its bed is full of silt."
    ],
    "art": "A river bed half full of brown silt with water spilling over, and a gully cut into a bare field.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "How to stop soil erosion",
@@ -223,7 +230,8 @@
     "Rows of trees at the edge of fields in Gujarat, to slow the wind."
    ],
    "art": "A hillside with terraces and grass, and a row of trees at a field's edge with arrows showing the wind slowed.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Why forests matter",
@@ -236,7 +244,8 @@
     "Adivasi families gather honey, amla and bamboo from the forest, and they know it well."
    ],
    "art": "A forest on a hill with rain soaking in and a full stream below, next to a bare hill with muddy water rushing off.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "People who stood up for forests",
@@ -250,7 +259,8 @@
    ],
    "perspectives": [],
    "art": "Villagers in a Western Ghats forest with their arms round tall trees, and a lion-tailed macaque with a grey mane watching from a branch.",
-   "context": "This card tells how people in India protected their forests."
+   "context": "This card tells how people in India protected their forests.",
+   "tier": "opt"
   },
   {
    "concept": "Saving water, and putting it back in the ground",
@@ -264,7 +274,8 @@
    ],
    "perspectives": [],
    "art": "A city building in the rain, with a pipe from the terrace into a pit, and blue arrows going down into the ground to a borewell.",
-   "context": "This card explains how water is saved at home and how cities put rain back into the ground."
+   "context": "This card explains how water is saved at home and how cities put rain back into the ground.",
+   "tier": "rec"
   },
   {
    "concept": "Everyday habits that protect the environment",
@@ -277,7 +288,8 @@
     "A farmer sprays neem leaf water instead of a chemical spray on her brinjal plants."
    ],
    "art": "A child planting a sapling, a compost pit, and a farmer spreading cow dung on a field.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Is it fair to use animals at all?",
@@ -303,7 +315,8 @@
     }
    ],
    "art": "A woman milking a cow in a Kerala shed, a calf beside them, and a silkworm cocoon on a mulberry leaf.",
-   "context": "This card is about a real disagreement: whether people should keep animals for what they give."
+   "context": "This card is about a real disagreement: whether people should keep animals for what they give.",
+   "tier": "opt"
   },
   {
    "concept": "Do grazing animals help or harm a wild place?",
@@ -325,7 +338,8 @@
     }
    ],
    "art": "A wetland with herons and storks on trees, and a mat of tall grass covering the shallow water where buffaloes used to graze.",
-   "context": "This card is about whether grazing animals belong in protected places."
+   "context": "This card is about whether grazing animals belong in protected places.",
+   "tier": "opt"
   }
  ],
  "agreed": [

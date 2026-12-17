@@ -45,7 +45,8 @@
     }
    ],
    "art": "A torch, a hand and a wall with a clear hand-shaped shadow, and straight dotted lines running from the torch past the fingers to the wall.",
-   "context": "This card gives the first evidence in the argument: straight lines and shadows, which fit a stream of tiny balls."
+   "context": "This card gives the first evidence in the argument: straight lines and shadows, which fit a stream of tiny balls.",
+   "tier": "req"
   },
   {
    "concept": "Newton's strongest reason: sound bends round a wall, and light seems not to",
@@ -59,7 +60,8 @@
    "perspectives": [],
    "one_view": "That sound spreads round obstacles much more than light does is agreed. The dispute was about what follows from it, and that comes in the next cards.",
    "art": "A wall seen from above with a girl speaking on one side and a boy listening on the other, curved sound lines bending round the wall end and straight light lines stopping at it.",
-   "context": "This card gives the reason Newton rejected waves, so the reader can later see exactly where the reason failed."
+   "context": "This card gives the reason Newton rejected waves, so the reader can later see exactly where the reason failed.",
+   "tier": "req"
   },
   {
    "concept": "Huygens' reason for waves: two beams of light cross without bumping",
@@ -81,7 +83,8 @@
     }
    ],
    "art": "Two ripples crossing on a pond on the left, and on the right two streams of marbles colliding where they cross.",
-   "context": "This card gives the first evidence for the wave side: beams of light cross each other untouched."
+   "context": "This card gives the first evidence for the wave side: beams of light cross each other untouched.",
+   "tier": "req"
   },
   {
    "concept": "Look closely at a shadow's edge: light does bend, by a very small amount",
@@ -96,7 +99,8 @@
    "perspectives": [],
    "one_view": "Diffraction of light has been measured exactly since the early 1800s and there is no dispute about it.",
    "art": "A close-up of the edge of a rod's shadow in a thin sunbeam, with narrow light and dark bands running along the edge.",
-   "context": "This card answers Newton's reason: light does spread into shadows, but so little that everyday looking misses it."
+   "context": "This card answers Newton's reason: light does spread into shadows, but so little that everyday looking misses it.",
+   "tier": "req"
   },
   {
    "concept": "A far lamp seen through fine cloth becomes many lamps, which straight-line balls cannot do",
@@ -111,7 +115,8 @@
    "perspectives": [],
    "one_view": "The pattern from a fine grid is worked out from wave rules and matches what is seen. No explanation using straight-flying balls has been found.",
    "art": "A view through a thin cloth held near the eye: a small bright lamp in the centre with a cross of smaller coloured spots to the left, right, above and below.",
-   "context": "This card gives wave evidence a family can see for themselves: extra spots where straight lines could never send light."
+   "context": "This card gives wave evidence a family can see for themselves: extra spots where straight lines could never send light.",
+   "tier": "opt"
   },
   {
    "concept": "Young's two-slit test: light added to light can make darkness",
@@ -133,7 +138,8 @@
     }
    ],
    "art": "A card with two thin slits, light fanning out from each, and a screen showing alternating bright and dark stripes, with one small label where crest meets crest and one where crest meets trough.",
-   "context": "This card gives the strongest wave evidence: only waves can cancel, and light cancels."
+   "context": "This card gives the strongest wave evidence: only waves can cancel, and light cancels.",
+   "tier": "req"
   },
   {
    "concept": "Each colour of light has its own wavelength",
@@ -148,7 +154,8 @@
    "perspectives": [],
    "one_view": "The wavelengths of the colours have been measured for 200 years by many methods that agree.",
    "art": "A soap bubble in cross-section with a red wave and a blue wave bouncing from its front and back surfaces, the red pair cancelling and the blue pair adding.",
-   "context": "This card shows that the wave picture explains colour and gives each colour a measured number."
+   "context": "This card shows that the wave picture explains colour and gives each colour a measured number.",
+   "tier": "req"
   },
   {
    "concept": "The bright spot in the middle of a shadow: a prediction meant to sink the wave idea",
@@ -162,7 +169,8 @@
    "perspectives": [],
    "one_view": "The bright spot has been seen and photographed many times, and all physicists explain it by waves.",
    "art": "A small round disc in a thin beam of light and its round shadow on a screen, with a tiny bright dot at the exact centre of the shadow.",
-   "context": "This card tells how the wave side won: an opponent's 'absurd' prediction was tested and found true."
+   "context": "This card tells how the wave side won: an opponent's 'absurd' prediction was tested and found true.",
+   "tier": "opt"
   },
   {
    "concept": "Maxwell's answer to 'a wave of what?': electricity and magnetism",
@@ -185,7 +193,8 @@
     }
    ],
    "art": "A wavy line with small arrows for electric effects pointing up and down and arrows for magnetic effects pointing in and out, travelling from a spark on one side of a room to a wire loop on the other.",
-   "context": "This card says what kind of wave light is, and why scientists of the 1890s believed the argument was over."
+   "context": "This card says what kind of wave light is, and why scientists of the 1890s believed the argument was over.",
+   "tier": "rec"
   },
   {
    "concept": "The trouble: light knocks electrons out of metal in a way a wave cannot explain",
@@ -199,7 +208,8 @@
    "perspectives": [],
    "one_view": "Lenard's measurements have been repeated many times and are not disputed.",
    "art": "A metal plate with dim violet light knocking out a few electrons on the left, and very bright red light on the right with no electrons leaving.",
-   "context": "This card shows the first evidence that broke the wave picture: colour, not brightness, decides if electrons come out."
+   "context": "This card shows the first evidence that broke the wave picture: colour, not brightness, decides if electrons come out.",
+   "tier": "rec"
   },
   {
    "concept": "Einstein's packets: the energy of light comes in whole lumps set by its colour",
@@ -221,7 +231,8 @@
     }
    ],
    "art": "A violet packet drawn as a short thick squiggle freeing an electron from a metal, and a row of thinner red squiggles arriving at the metal and freeing none.",
-   "context": "This card gives the packet idea and shows that even the scientists who confirmed it found it hard to accept."
+   "context": "This card gives the packet idea and shows that even the scientists who confirmed it found it hard to accept.",
+   "tier": "req"
   },
   {
    "concept": "Why a wave's energy would pile up, and why the glow star shows that light's energy does not",
@@ -235,7 +246,8 @@
    "perspectives": [],
    "one_view": "That such jobs need packets above a certain size, however bright the light, is measured and agreed.",
    "art": "A bucket filling from a thin trickle on the left, and on the right a glow star under bright red light staying dark beside one under dim blue light glowing.",
-   "context": "This card explains why the glow star is evidence for packets: a smooth wave would add up, and this does not."
+   "context": "This card explains why the glow star is evidence for packets: a smooth wave would add up, and this does not.",
+   "tier": "opt"
   },
   {
    "concept": "A phone camera and a solar panel work by counting packets",
@@ -250,7 +262,8 @@
    "perspectives": [],
    "one_view": "How silicon chips turn light into freed electrons is well measured and is the basis of a large industry.",
    "art": "A grid of small squares with single packets of light dropping into them and one small electron popping up in each square that was hit, with a counter beside the grid.",
-   "context": "This card shows packet evidence in the child's own hand: the phone camera is a packet counter."
+   "context": "This card shows packet evidence in the child's own hand: the phone camera is a packet counter.",
+   "tier": "rec"
   },
   {
    "concept": "Raman's evidence from Calcutta: light trades energy with a molecule in exact steps",
@@ -273,7 +286,8 @@
     }
    ],
    "art": "A beam of green light entering a small bottle of clear liquid, with most scattered light shown green and a few faint rays shown in a slightly different colour, and a shaking molecule in a zoom-in circle.",
-   "context": "This card gives Indian evidence for packets: light and molecules trade energy in whole steps."
+   "context": "This card gives Indian evidence for packets: light and molecules trade energy in whole steps.",
+   "tier": "opt"
   },
   {
    "concept": "The twist: light sent one packet at a time still builds wave stripes",
@@ -287,7 +301,8 @@
    "perspectives": [],
    "one_view": "The dot-by-dot building of stripes has been recorded many times and is not disputed. What it means is taken up in the lesson 'Particles that behave like waves'.",
    "art": "Three panels of one screen behind two slits: a few scattered dots, many dots, and finally clear stripes made entirely of dots.",
-   "context": "This card shows why neither side could win: one experiment shows dots and stripes together."
+   "context": "This card shows why neither side could win: one experiment shows dots and stripes together.",
+   "tier": "rec"
   },
   {
    "concept": "The score: what each picture explains and where each fails",
@@ -301,7 +316,8 @@
    "perspectives": [],
    "one_view": "This sorting of the evidence is a summary of measurements and is agreed. How to read it is debated, and the next card gives the views.",
    "art": "A two-column chart with a wave at the top of one column and a dot at the top of the other, and small pictures under each: stripes, bubble and shadow spot on one side, and metal plate, glow star and camera chip on the other.",
-   "context": "This card sorts all the evidence so far and notices which kind belongs to travelling and which to catching."
+   "context": "This card sorts all the evidence so far and notices which kind belongs to travelling and which to catching.",
+   "tier": "opt"
   },
   {
    "concept": "So which is it? 'Both, and neither exactly'",
@@ -331,7 +347,8 @@
     }
    ],
    "art": "A child standing between a pond with ripples and a heap of pebbles, looking at a beam of light that passes between the two without belonging to either.",
-   "context": "This card gives the honest answer to the lesson's question and the main ways physicists think about it."
+   "context": "This card gives the honest answer to the lesson's question and the main ways physicists think about it.",
+   "tier": "opt"
   },
   {
    "concept": "Eyes, leaves and feathers met both sides of light long before people did",
@@ -346,7 +363,8 @@
    "perspectives": [],
    "one_view": "These are measured facts of biology, and there is no second view about them.",
    "art": "A leaf with single packets of light landing on a small green molecule in a zoom-in circle, next to a peacock feather with a zoom-in showing fine even layers and light waves adding.",
-   "context": "This card shows that packets and waves are part of the daily life of plants and animals, including us."
+   "context": "This card shows that packets and waves are part of the daily life of plants and animals, including us.",
+   "tier": "opt"
   },
   {
    "concept": "Engineers use both sets of rules in a single device",
@@ -360,7 +378,8 @@
    "perspectives": [],
    "one_view": "These are working designs that follow the agreed rules for waves and for packets.",
    "art": "A cut-away phone camera with wave lines passing through a coated lens at the top and single packets landing on a grid chip at the bottom.",
-   "context": "This card shows that both pictures are used together every day, even while the deeper question stays open."
+   "context": "This card shows that both pictures are used together every day, even while the deeper question stays open.",
+   "tier": "opt"
   }
  ],
  "agreed": [

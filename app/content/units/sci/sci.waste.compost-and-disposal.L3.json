@@ -118,7 +118,8 @@
     "Farmers in India have spread rotted cow dung and leaves on their fields for thousands of years. That is a kind of compost."
    ],
    "perspectives": [],
-   "art": "A peel, an arrow, a crumbly pile of compost, an arrow, and a green plant growing in a pot of the compost."
+   "art": "A peel, an arrow, a crumbly pile of compost, an arrow, and a green plant growing in a pot of the compost.",
+   "tier": "req"
   },
   {
    "concept": "Who does the work: bacteria, fungi and worms",
@@ -131,7 +132,8 @@
     "Tiny white mites and springtails often appear in a healthy compost pot. They are helpers, not pests."
    ],
    "perspectives": [],
-   "art": "A cut-away compost pot showing a worm, white fungus threads, a mite, and a magnified circle of bacteria on a peel."
+   "art": "A cut-away compost pot showing a worm, white fungus threads, a mite, and a magnified circle of bacteria on a peel.",
+   "tier": "req"
   },
   {
    "concept": "With air and without air",
@@ -144,7 +146,8 @@
     "The same peels mixed with torn paper, with holes for air, smell much milder."
    ],
    "perspectives": [],
-   "art": "Two magnified scenes: loose peels with air bubbles and busy microbes, and tightly packed wet peels with a different kind of microbe and a sour smell line."
+   "art": "Two magnified scenes: loose peels with air bubbles and busy microbes, and tightly packed wet peels with a different kind of microbe and a sour smell line.",
+   "tier": "rec"
   },
   {
    "concept": "Greens and browns: why the mix matters",
@@ -157,7 +160,8 @@
     "Dry leaves swept from the building compound, kept in a sack beside the compost pot."
    ],
    "perspectives": [],
-   "art": "Layers in a pot: peels, then torn newspaper, then peels, then dry leaves, with arrows showing air moving in through holes."
+   "art": "Layers in a pot: peels, then torn newspaper, then peels, then dry leaves, with arrows showing air moving in through holes.",
+   "tier": "req"
   },
   {
    "concept": "Why good compost smells like the first rain",
@@ -170,7 +174,8 @@
     "The smell of a handful of good compost from a nursery."
    ],
    "perspectives": [],
-   "art": "Rain falling on dry red earth, with a magnified circle showing thread-like Streptomyces bacteria and a tiny springtail."
+   "art": "Rain falling on dry red earth, with a magnified circle showing thread-like Streptomyces bacteria and a tiny springtail.",
+   "tier": "opt"
   },
   {
    "concept": "Why big heaps get hot",
@@ -183,7 +188,8 @@
     "A small balcony pot may feel slightly warm in the middle, or just cool and damp."
    ],
    "perspectives": [],
-   "art": "A big compost heap on a farm with steam rising on a misty morning, and a thermometer pushed into it."
+   "art": "A big compost heap on a farm with steam rising on a misty morning, and a thermometer pushed into it.",
+   "tier": "rec"
   },
   {
    "concept": "How an earthworm eats",
@@ -196,7 +202,8 @@
     "Red worms in a vermicompost bin crowd under the peels, away from the light."
    ],
    "perspectives": [],
-   "art": "A cut-away drawing of an earthworm showing the mouth, the gizzard with sand grains, and a little worm cast at the tail end."
+   "art": "A cut-away drawing of an earthworm showing the mouth, the gizzard with sand grains, and a little worm cast at the tail end.",
+   "tier": "opt"
   },
   {
    "concept": "What happens to garbage in a dump",
@@ -209,7 +216,8 @@
     "Mysuru and Alappuzha are known for helping homes keep wet waste separate and compost it."
    ],
    "perspectives": [],
-   "art": "A huge garbage hill with smoke rising from one side, trucks on the road, and a dark trickle at the bottom."
+   "art": "A huge garbage hill with smoke rising from one side, trucks on the road, and a dark trickle at the bottom.",
+   "tier": "opt"
   },
   {
    "concept": "Compost at home, or in a big city plant?",
@@ -234,7 +242,8 @@
      "explanation": "Sorting at home is what matters most. When homes keep wet and dry waste apart, both compost plants and the people who sort dry waste can do their work safely."
     }
    ],
-   "art": "A split picture: a family with clay pots on a balcony, and a big city compost plant with trucks and long rows of steaming compost."
+   "art": "A split picture: a family with clay pots on a balcony, and a big city compost plant with trucks and long rows of steaming compost.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -132,7 +132,8 @@
     "A red blood cell has lost her nucleus and most of her rooms so she can carry more oxygen."
    ],
    "art": "A cut-open cell drawn like a bird's-eye map of a city, with each room as a small building.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The nucleus: a library, not a boss",
@@ -145,7 +146,8 @@
     "In Acetabularia, a stalk with no nucleus can still grow one cap, from messages already sent out."
    ],
    "art": "A nucleus with a double skin and pores, DNA threads inside, and arrows showing copies of single genes going out and signals coming in.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "From recipe to protein: copy, carry, build",
@@ -158,7 +160,8 @@
     "Some antibiotics work by blocking bacterial ribosomes and leaving ours alone."
    ],
    "art": "A DNA strand, a short messenger copy, and a ribosome building a chain of coloured beads, in three panels.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Folding, labelling and posting: rough ER and Golgi",
@@ -171,7 +174,8 @@
     "A cell can move a bubble along a track to the very edge of her membrane and release it."
    ],
    "art": "A ribosome-covered folded bag next to a stack of flat bags, with small bubbles carrying proteins between them.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Mitochondria: where food and oxygen become usable energy",
@@ -184,7 +188,8 @@
     "The poison cyanide stops a mitochondrion from using oxygen, and the cell runs out of energy quickly."
    ],
    "art": "A bean-shaped mitochondrion cut open to show the folded inner wall, with sugar and oxygen going in and ATP, carbon dioxide and water coming out.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Chloroplasts: the sun-catching rooms, and why plants need mitochondria too",
@@ -197,7 +202,8 @@
     "Some single-celled algae have one huge chloroplast shaped like a spiral ribbon."
    ],
    "art": "A leaf cell with green chloroplasts and small bean-shaped mitochondria between them, and a big water vacuole to one side.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Recycling, storage and the moving cell",
@@ -210,7 +216,8 @@
     "A nerve cell can send bubbles along a track a metre long."
    ],
    "art": "A cell with a lysosome digesting an old part, a big vacuole, and small walkers carrying bubbles along thin tracks.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Two of the rooms were once bacteria",
@@ -223,7 +230,8 @@
     "Antibiotics that hurt bacteria can also harm mitochondria in rare cases, as the two are alike."
    ],
    "art": "A large cell with two smaller rooms drawn as bacteria that have settled inside, with dotted lines to free-living bacteria outside.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "How did the first complex cell begin?",
@@ -249,7 +257,8 @@
      "who": "Asgard archaea view",
      "explanation": "The host was a close cousin of today's Asgard archaea, and she already had some genes that eukaryotes use."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "How does a cell choose which pages to read?",
@@ -262,7 +271,8 @@
     "Adult cells can be pushed back to an early state in a laboratory, and this is used to study disease."
    ],
    "art": "Three cells with the same big book in the nucleus, each with a different page lit up in a different colour.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   }
  ],
  "agreed": [

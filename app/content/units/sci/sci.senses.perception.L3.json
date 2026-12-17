@@ -119,7 +119,8 @@
    ],
    "perspectives": [],
    "art": "A ruler held against two equal lines with different fins, and a girl's surprised face.",
-   "context": "This card says what an illusion is, and where the mistake really happens."
+   "context": "This card says what an illusion is, and where the mistake really happens.",
+   "tier": "req"
   },
   {
    "concept": "The eyes and the brain see together",
@@ -132,7 +133,8 @@
    ],
    "perspectives": [],
    "art": "Light rays from a mango entering an eye, a nerve running to the brain, and the brain's thought bubble showing a whole mango on a table.",
-   "context": "This card explains that seeing is done by the eyes and the brain together. The eyes collect light, and the brain decides what it means."
+   "context": "This card explains that seeing is done by the eyes and the brain together. The eyes collect light, and the brain decides what it means.",
+   "tier": "req"
   },
   {
    "concept": "The brain judges size from distance clues",
@@ -145,7 +147,8 @@
    ],
    "perspectives": [],
    "art": "A drawing of railway tracks meeting in the distance, with two equal yellow strips across them, the top one looking longer.",
-   "context": "This card explains how the brain uses distance to judge size, and how that can fool it."
+   "context": "This card explains how the brain uses distance to judge size, and how that can fool it.",
+   "tier": "req"
   },
   {
    "concept": "Why the arrow lines fool us",
@@ -170,7 +173,8 @@
     }
    ],
    "art": "Two equal lines with fins beside the corner of a room seen from inside and the corner of a building seen from outside.",
-   "context": "This card is about why the arrow lines fool us. Scientists agree that they do, but they argue about the reason."
+   "context": "This card is about why the arrow lines fool us. Scientists agree that they do, but they argue about the reason.",
+   "tier": "rec"
   },
   {
    "concept": "Light from above: bumps and dents",
@@ -183,7 +187,8 @@
    ],
    "perspectives": [],
    "art": "Six shaded circles on a page: three light at the top looking like bumps, three light at the bottom looking like dents, with a small sun drawn above.",
-   "context": "This card explains how the brain uses shading, and its habit of expecting light from above."
+   "context": "This card explains how the brain uses shading, and its habit of expecting light from above.",
+   "tier": "opt"
   },
   {
    "concept": "Still pictures that seem to move",
@@ -197,7 +202,8 @@
    ],
    "perspectives": [],
    "art": "A flip book in a child's hand, the pages fanning, with a ball seeming to bounce across them.",
-   "context": "This card explains why still pictures, shown quickly, look like movement."
+   "context": "This card explains why still pictures, shown quickly, look like movement.",
+   "tier": "opt"
   },
   {
    "concept": "Knowing the answer does not switch off the illusion",
@@ -210,7 +216,8 @@
    ],
    "perspectives": [],
    "art": "A girl holding a ruler showing both lines are 10 cm, with a thought bubble saying '10 = 10' and her eyes still seeing one line longer.",
-   "context": "This card is about something you can test yourself: whether knowing the answer stops an illusion."
+   "context": "This card is about something you can test yourself: whether knowing the answer stops an illusion.",
+   "tier": "rec"
   },
   {
    "concept": "Touch can be fooled too",
@@ -223,7 +230,8 @@
    ],
    "perspectives": [],
    "art": "A child's hand with the middle finger crossed over the first finger, a green pea between the fingertips, and a thought bubble showing two peas.",
-   "context": "This card shows that touch can be fooled, just like seeing."
+   "context": "This card shows that touch can be fooled, just like seeing.",
+   "tier": "opt"
   },
   {
    "concept": "Animals that use illusions",
@@ -236,7 +244,8 @@
    ],
    "perspectives": [],
    "art": "A great bowerbird beside a stick shelter, with a fan of grey stones on the ground that get bigger further from the shelter, and a peacock pansy butterfly with eyespots in the corner.",
-   "context": "This card is about animals whose bodies or habits create illusions for other animals' eyes."
+   "context": "This card is about animals whose bodies or habits create illusions for other animals' eyes.",
+   "tier": "opt"
   }
  ],
  "agreed": [

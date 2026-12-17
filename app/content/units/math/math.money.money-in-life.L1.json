@@ -130,7 +130,8 @@
       "n": 10
      }
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "The coins of India",
@@ -180,7 +181,8 @@
       "12 sides"
      ]
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "The notes of India",
@@ -235,7 +237,8 @@
       "Red Fort"
      ]
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Counting a heap of coins",
@@ -257,7 +260,8 @@
     "step": 1,
     "value": 10,
     "title": "₹5, then ₹2, ₹2, ₹1: hop to 5, 7, 9, 10"
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "The same amount, many ways",
@@ -293,7 +297,8 @@
       "n": 10
      }
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Do I have enough?",
@@ -315,7 +320,8 @@
     "step": 1,
     "value": 7,
     "title": "You have ₹7. Is the price before 7 or after 7?"
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Why can a coin buy things?",
@@ -372,7 +378,8 @@
       "only numbers"
      ]
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "What a price counts, and what it leaves out",
@@ -420,7 +427,8 @@
       "yes"
      ]
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Other living beings trade too",
@@ -474,7 +482,8 @@
       "nectar"
      ]
     ]
-   }
+   },
+   "tier": "opt"
   }
  ],
  "agreed": [

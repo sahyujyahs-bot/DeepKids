@@ -89,7 +89,8 @@
    ],
    "perspectives": [],
    "context": "This card says what food does for your body.",
-   "art": "A child-sized thali divided into three coloured parts: rice and chapati in yellow, dal and curd in red, greens and fruit in green."
+   "art": "A child-sized thali divided into three coloured parts: rice and chapati in yellow, dal and curd in red, greens and fruit in green.",
+   "tier": "req"
   },
   {
    "concept": "Food families, and food that mends",
@@ -102,7 +103,8 @@
    ],
    "perspectives": [],
    "context": "This card names the food families and says how food repairs the body.",
-   "art": "A table with piles of rice, wheat, dal, a guava, a bowl of vegetables and a glass of milk, each with a name card."
+   "art": "A table with piles of rice, wheat, dal, a guava, a bowl of vegetables and a glass of milk, each with a name card.",
+   "tier": "req"
   },
   {
    "concept": "How energy foods give us energy",
@@ -116,7 +118,8 @@
    ],
    "perspectives": [],
    "context": "This card says how rice and chapati turn into energy. It goes with the Spit Test experiment.",
-   "art": "A long chain of round beads in a mouth, being snipped into short pieces by small scissors labelled amylase."
+   "art": "A long chain of round beads in a mouth, being snipped into short pieces by small scissors labelled amylase.",
+   "tier": "req"
   },
   {
    "concept": "Treats in small amounts",
@@ -130,7 +133,8 @@
    ],
    "perspectives": [],
    "context": "This card says why some foods are treats.",
-   "art": "A banana leaf at an Onam feast, with rice, vegetables and dal, and one small cup of payasam at the edge."
+   "art": "A banana leaf at an Onam feast, with rice, vegetables and dal, and one small cup of payasam at the edge.",
+   "tier": "opt"
   },
   {
    "concept": "One food can do more than one job",
@@ -152,7 +156,8 @@
     }
    ],
    "context": "This card is about foods that do more than one job.",
-   "art": "A glass of milk in the middle, with three arrows to a growing child, a running child and a strong white tooth."
+   "art": "A glass of milk in the middle, with three arrows to a growing child, a running child and a strong white tooth.",
+   "tier": "opt"
   },
   {
    "concept": "Water, the drink your body needs",
@@ -165,7 +170,8 @@
    ],
    "perspectives": [],
    "context": "This card says what water does, which no food group does.",
-   "art": "A child drinking from a steel glass after play, with arrows showing water going into the blood and out as sweat."
+   "art": "A child drinking from a steel glass after play, with arrows showing water going into the blood and out as sweat.",
+   "tier": "rec"
   },
   {
    "concept": "Different ages need different food",
@@ -178,7 +184,8 @@
    ],
    "perspectives": [],
    "context": "This card says why a baby, a child and a grandparent do not eat the same things.",
-   "art": "Three bowls on a table: mashed banana for a baby, a full thali for a child, and soft khichdi for a grandmother."
+   "art": "Three bowls on a table: mashed banana for a baby, a full thali for a child, and soft khichdi for a grandmother.",
+   "tier": "opt"
   }
  ],
  "agreed": [

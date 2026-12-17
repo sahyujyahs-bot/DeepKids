@@ -84,7 +84,8 @@
     "A rubber band stretched long"
    ],
    "perspectives": [],
-   "art": "Four small pictures in a row: a palm squashing dough, hands bending a ruler, hands twisting a towel and fingers stretching a rubber band."
+   "art": "Four small pictures in a row: a palm squashing dough, hands bending a ruler, hands twisting a towel and fingers stretching a rubber band.",
+   "tier": "req"
   },
   {
    "concept": "Reversible changes: changes we can undo",
@@ -99,7 +100,8 @@
     "Ice melting into water, then freezing again"
    ],
    "perspectives": [],
-   "art": "A ball of dough, an arrow to a flat disc, and an arrow back to a ball."
+   "art": "A ball of dough, an arrow to a flat disc, and an arrow back to a ball.",
+   "tier": "req"
   },
   {
    "concept": "Irreversible changes: changes we cannot undo",
@@ -119,7 +121,8 @@
      "explanation": "Faraday gave Christmas lectures for young people at the Royal Institution in London called 'The Chemical History of a Candle', in 1848 and 1860, and they were published as a book in 1861. He showed that a burning candle melts, draws liquid wax up its wick, turns it to gas and burns it, making water and carbon dioxide. Faraday had almost no schooling. He was a blacksmith's son who worked as a bookbinder's apprentice and read the science books he bound, and his explanation of the candle is still correct."
     }
    ],
-   "art": "A soft dough ball, an arrow to a cooked roti, and a crossed-out arrow going back."
+   "art": "A soft dough ball, an arrow to a cooked roti, and a crossed-out arrow going back.",
+   "tier": "rec"
   },
   {
    "concept": "Why some things spring back and others stay bent",
@@ -134,7 +137,8 @@
     "A toothpick snaps when bent too far."
    ],
    "perspectives": [],
-   "art": "A zoom-in drawing: rows of tiny round particles in a ruler pushed slightly apart, and in a paper clip slid into a new pattern."
+   "art": "A zoom-in drawing: rows of tiny round particles in a ruler pushed slightly apart, and in a paper clip slid into a new pattern.",
+   "tier": "opt"
   },
   {
    "concept": "Can every change be undone, if we find the right way?",
@@ -156,7 +160,8 @@
      "explanation": "Some changes are for ever. A cooked dosa or a fired clay pot cannot go back, so you get the shape right before the heat."
     }
    ],
-   "art": "A boiled egg cut in half on one side, and on the other side a small spinning glass tube in a laboratory."
+   "art": "A boiled egg cut in half on one side, and on the other side a small spinning glass tube in a laboratory.",
+   "tier": "opt"
   }
  ],
  "agreed": [

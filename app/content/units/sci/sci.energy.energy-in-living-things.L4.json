@@ -36,7 +36,8 @@
    "perspectives": [],
    "one_view": "That living beings need a constant supply of energy is measured in every kind of life studied, and no scientist disputes it.",
    "art": "A sleeping child, a still tree and a tin of dry moong seeds, each with a small glowing dot to show energy being used.",
-   "context": "This card says why a living being needs energy even when nothing seems to be happening."
+   "context": "This card says why a living being needs energy even when nothing seems to be happening.",
+   "tier": "req"
   },
   {
    "concept": "Energy is something science can count, but nobody can say what energy is",
@@ -62,7 +63,8 @@
     }
    ],
    "art": "A balance with a banana on one side and a running child on the other, with an equals sign above and a large question mark behind.",
-   "context": "This card says honestly that energy can be counted but has no final definition."
+   "context": "This card says honestly that energy can be counted but has no final definition.",
+   "tier": "opt"
   },
   {
    "concept": "Food is stored energy, and food is also what a body is built from",
@@ -77,7 +79,8 @@
    "perspectives": [],
    "one_view": "The energy in a food can be measured by burning a sample in a closed chamber, and different laboratories get the same numbers.",
    "art": "A banana beside a one-litre steel vessel of water with a thermometer, and the label '100 kcal'.",
-   "context": "This card says what it means for food to hold energy, with a number you can picture."
+   "context": "This card says what it means for food to hold energy, with a number you can picture.",
+   "tier": "req"
   },
   {
    "concept": "Plants make food from sunlight, air and water, and this is called photosynthesis",
@@ -93,7 +96,8 @@
    "perspectives": [],
    "one_view": "The raw materials and products of photosynthesis have been measured for more than two hundred years, and the main account is agreed.",
    "art": "A leaf cut open to show sunlight arriving, carbon dioxide entering from below, water rising from the stem, and sugar and oxygen leaving.",
-   "context": "This card explains how the Sun's energy first gets into food."
+   "context": "This card explains how the Sun's energy first gets into food.",
+   "tier": "req"
   },
   {
    "concept": "A plant's body is built mostly from air and water, and very little from soil",
@@ -120,7 +124,8 @@
     }
    ],
    "art": "A small willow in a tub on a balance, and beside it the grown tree on a far bigger balance, with the same tub of soil below.",
-   "context": "This card shows, with a famous five-year test, that plants do not grow by eating soil."
+   "context": "This card shows, with a famous five-year test, that plants do not grow by eating soil.",
+   "tier": "req"
   },
   {
    "concept": "Chlorophyll catches the light, and a plant catches only a small share of the sunlight that falls on them",
@@ -143,7 +148,8 @@
     }
    ],
    "art": "White sunlight falling on a leaf, with red and blue rays going in, green rays bouncing off to an eye, and a small '1 or 2 in 100' marked on a bar.",
-   "context": "This card explains why leaves are green and how much of the Sun's energy plants store."
+   "context": "This card explains why leaves are green and how much of the Sun's energy plants store.",
+   "tier": "opt"
   },
   {
    "concept": "Plants use their own sugar for energy, day and night",
@@ -159,7 +165,8 @@
    "perspectives": [],
    "one_view": "Gas measurements on plants in light and in darkness have shown this for over two hundred years, and no scientist disputes it.",
    "art": "The same plant by day and by night: by day large oxygen arrows out and small ones in, by night only small oxygen arrows in and carbon dioxide out.",
-   "context": "This card corrects the common idea that plants only take in carbon dioxide and only give out oxygen."
+   "context": "This card corrects the common idea that plants only take in carbon dioxide and only give out oxygen.",
+   "tier": "req"
   },
   {
    "concept": "Respiration is how a cell gets energy out of food, and respiration is not the same as breathing",
@@ -183,7 +190,8 @@
     }
    ],
    "art": "A child's body with lungs marked 'breathing: air in and out', and a zoomed-in cell from a leg muscle marked 'respiration: energy out of food'.",
-   "context": "This card separates two things that share a word: breathing, and the release of energy inside cells."
+   "context": "This card separates two things that share a word: breathing, and the release of energy inside cells.",
+   "tier": "req"
   },
   {
    "concept": "Respiration ends where burning ends, but goes there in many small steps with no flame",
@@ -206,7 +214,8 @@
     }
    ],
    "art": "On the left a spoon of sugar burning with one big flame arrow. On the right a staircase of many small steps inside a cell, with a small spark of energy at each step.",
-   "context": "This card compares the release of energy in a cell with burning, and says where the likeness ends."
+   "context": "This card compares the release of energy in a cell with burning, and says where the likeness ends.",
+   "tier": "opt"
   },
   {
    "concept": "Cells carry energy about in small molecules called ATP",
@@ -221,7 +230,8 @@
    "perspectives": [],
    "one_view": "ATP has been found doing this job in every kind of cell studied since the 1940s, and the account is agreed.",
    "art": "A sugar molecule drawn as a large note being changed at a counter into a pile of small coins marked ATP, which roll off to a muscle, a root and a firefly.",
-   "context": "This card explains how a cell passes energy around in small amounts it can use."
+   "context": "This card explains how a cell passes energy around in small amounts it can use.",
+   "tier": "req"
   },
   {
    "concept": "Mitochondria release most of a cell's energy, and their ancestors were free-living bacteria",
@@ -244,7 +254,8 @@
     }
    ],
    "art": "A large cell with several bean-shaped mitochondria inside, and beside them a free bacterium of the same shape, with a dotted line joining the two.",
-   "context": "This card says where in the cell the energy is released, and tells the surprising history of that part."
+   "context": "This card says where in the cell the energy is released, and tells the surprising history of that part.",
+   "tier": "rec"
   },
   {
    "concept": "Without oxygen, some cells still get energy by fermentation, but they get far less",
@@ -268,7 +279,8 @@
     }
    ],
    "art": "A vessel of idli batter at night and the same vessel in the morning risen to the brim, with a zoom-in of bacteria and yeasts giving off bubbles.",
-   "context": "This card shows that life has a way to get energy without oxygen, and what that way costs."
+   "context": "This card shows that life has a way to get energy without oxygen, and what that way costs.",
+   "tier": "opt"
   },
   {
    "concept": "Most of the energy from food ends up as heat",
@@ -284,7 +296,8 @@
    "perspectives": [],
    "one_view": "Heat given off by people, other animals, seeds and flowers has been measured directly, and matches the energy of the food used.",
    "art": "A heat-camera style picture of a child after running, glowing brightest at the head and chest, with a lotus flower glowing beside a cool pond.",
-   "context": "This card answers the opening question: why your cheek is warm."
+   "context": "This card answers the opening question: why your cheek is warm.",
+   "tier": "opt"
   },
   {
    "concept": "Living beings store energy for later, in seeds, roots and fat",
@@ -300,7 +313,8 @@
    "perspectives": [],
    "one_view": "Stored starch, oil and fat can be weighed and measured before and after use, and the account is agreed.",
    "art": "A moong seed split open to show the tiny baby plant between two thick halves, and the same seed five days later with a long shoot and shrunken halves.",
-   "context": "This card explains how a seed can grow with no sunlight, which the main test shows."
+   "context": "This card explains how a seed can grow with no sunlight, which the main test shows.",
+   "tier": "opt"
   },
   {
    "concept": "A food chain shows who gets energy from whom, and each chain starts with a being who makes food",
@@ -324,7 +338,8 @@
     }
    ],
    "art": "A paddy field scene with arrows from paddy to grasshopper to frog to snake to eagle, and fainter side arrows hinting at a wider web.",
-   "context": "This card shows how energy passes from one living being to another, and which way to draw the arrows."
+   "context": "This card shows how energy passes from one living being to another, and which way to draw the arrows.",
+   "tier": "rec"
   },
   {
    "concept": "Only about a tenth of the energy passes on at each step of a food chain",
@@ -347,7 +362,8 @@
     }
    ],
    "art": "A pyramid of three layers: a very wide layer of grass marked 10,000, a narrower layer of chital marked 1,000 and a small top layer with one tiger marked 100.",
-   "context": "This card explains why there are always fewer hunters than plant-eaters, with a sum."
+   "context": "This card explains why there are always fewer hunters than plant-eaters, with a sum.",
+   "tier": "rec"
   },
   {
    "concept": "Decomposers get their energy from dead bodies and waste, and give the materials back",
@@ -362,7 +378,8 @@
    "perspectives": [],
    "one_view": "The return of materials by decomposers and the one-way loss of energy as heat are measured and agreed.",
    "art": "A forest floor with a rotting log, fungi, an earthworm and a termite, a round arrow for materials going back to a tree, and a straight wavy arrow for heat leaving.",
-   "context": "This card shows what happens to energy and to materials at the end of every food chain."
+   "context": "This card shows what happens to energy and to materials at the end of every food chain.",
+   "tier": "opt"
   },
   {
    "concept": "Some living communities run on chemicals from inside the Earth, with no sunlight",
@@ -385,7 +402,8 @@
     }
    ],
    "art": "A dark sea floor with a chimney of hot cloudy water, tall tube worms with red tips, white clams and crabs, lit by a small submarine's lamps.",
-   "context": "This card gives the one known exception to 'all food comes from sunlight', and says how complete the exception is."
+   "context": "This card gives the one known exception to 'all food comes from sunlight', and says how complete the exception is.",
+   "tier": "opt"
   },
   {
    "concept": "Different kinds of bodies spend energy at very different speeds",
@@ -409,7 +427,8 @@
     }
    ],
    "art": "A balance comparing one day's food beside a shrew, a sunbird, a garden lizard and an elephant, each pile drawn in proportion to the animal's body.",
-   "context": "This card shows that the cost of living depends on the kind of body and its size."
+   "context": "This card shows that the cost of living depends on the kind of body and its size.",
+   "tier": "opt"
   },
   {
    "concept": "A field feeds more people when they eat the plants than when animals eat the plants first",
@@ -439,7 +458,8 @@
     }
    ],
    "art": "One field drawn twice: on the left the grain goes straight to ten plates, on the right the grain goes to chickens and then to a single plate, with a dry hillside and a goat herder at the edge.",
-   "context": "This card takes the one-tenth sum to the dinner plate and gives four honest views on what it means."
+   "context": "This card takes the one-tenth sum to the dinner plate and gives four honest views on what it means.",
+   "tier": "opt"
   },
   {
    "concept": "Plants sense light and choose how to grow towards it",
@@ -466,7 +486,8 @@
     }
    ],
    "art": "A seedling on a windowsill bending to the light, and beside it a cupboard seedling with a long pale stem and tiny folded yellow leaves.",
-   "context": "This card explains why the moong in the cupboard grows long and pale, and gives the debate about plant choices."
+   "context": "This card explains why the moong in the cupboard grows long and pale, and gives the debate about plant choices.",
+   "tier": "opt"
   },
   {
    "concept": "What is life? Science has no agreed definition, and the flow of energy is one of the best clues",
@@ -497,7 +518,8 @@
     }
    ],
    "art": "A candle flame and a mouse side by side, each with arrows for fuel and oxygen going in and heat coming out, and a question mark between them.",
-   "context": "This card says honestly that 'life' has no final definition, and shows what the flow of energy adds to the question."
+   "context": "This card says honestly that 'life' has no final definition, and shows what the flow of energy adds to the question.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -123,7 +123,8 @@
     },
     "tilt": "left",
     "title": "The spoon is heavier"
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "How to read a balance",
@@ -159,7 +160,8 @@
     },
     "tilt": "left",
     "title": "Down means heavier"
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "As heavy as: a level balance",
@@ -195,7 +197,8 @@
     },
     "tilt": "level",
     "title": "Level means as heavy as"
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Bigger is not always heavier",
@@ -231,7 +234,8 @@
     },
     "tilt": "right",
     "title": "The small one is heavier"
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "More things is not always heavier",
@@ -268,7 +272,8 @@
       "n": 10
      }
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "A new shape, the same weight",
@@ -304,7 +309,8 @@
     },
     "tilt": "level",
     "title": "The same dough, two shapes"
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Your hands can be fooled",
@@ -340,7 +346,8 @@
     },
     "tilt": "level",
     "title": "Level on the hanger"
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Squirrels and crows judge weight too",
@@ -363,7 +370,8 @@
      "explanation": "Say we should check whether the animal is using a simpler cue, like how hard the lift felt. Both agree that the animal pays careful attention to weight."
     }
    ],
-   "art": "A squirrel sitting upright with a nut in her mouth, and beside her a crow watching two small objects swinging on strings."
+   "art": "A squirrel sitting upright with a nut in her mouth, and beside her a crow watching two small objects swinging on strings.",
+   "tier": "opt"
   },
   {
    "concept": "On the Moon, a level balance stays level",
@@ -399,7 +407,8 @@
     },
     "tilt": "level",
     "title": "Level here, level on the Moon"
-   }
+   },
+   "tier": "opt"
   }
  ],
  "agreed": [

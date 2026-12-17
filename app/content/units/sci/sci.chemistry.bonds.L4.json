@@ -132,7 +132,8 @@
     "Copper, aluminium and steel are held by metallic bonds."
    ],
    "perspectives": [],
-   "art": "Three small panels: one atom handing a dot to another, two atoms with two dots between them, and a row of atoms with many dots loose among them."
+   "art": "Three small panels: one atom handing a dot to another, two atoms with two dots between them, and a row of atoms with many dots loose among them.",
+   "tier": "req"
   },
   {
    "concept": "Ionic bonds: one atom gives, another takes",
@@ -145,7 +146,8 @@
     "A sea shell is mostly calcium carbonate, which is held together by ionic bonds."
    ],
    "perspectives": [],
-   "art": "A cube of small and large balls placed in turns, with one small ball in the middle picked out and lines drawn to its six nearest large neighbours."
+   "art": "A cube of small and large balls placed in turns, with one small ball in the middle picked out and lines drawn to its six nearest large neighbours.",
+   "tier": "req"
   },
   {
    "concept": "Why salt is hard, brittle and hard to melt",
@@ -159,7 +161,8 @@
     "Factories melt salt and pass electricity through it to make sodium metal.: 2 NaCl → 2 Na + Cl2."
    ],
    "perspectives": [],
-   "art": "Two drawings of a checkerboard of plus and minus circles: one in order, and one with the top half slid one place so that like signs face each other along a crack."
+   "art": "Two drawings of a checkerboard of plus and minus circles: one in order, and one with the top half slid one place so that like signs face each other along a crack.",
+   "tier": "rec"
   },
   {
    "concept": "Covalent bonds: two atoms share",
@@ -172,7 +175,8 @@
     "Diamond and the quartz in sand are covalent all the way through."
    ],
    "perspectives": [],
-   "art": "A water molecule drawn as one large ball and two small balls, with two dots in each place where the balls overlap, beside a candle with a magnified circle showing long chain molecules lying side by side."
+   "art": "A water molecule drawn as one large ball and two small balls, with two dots in each place where the balls overlap, beside a candle with a magnified circle showing long chain molecules lying side by side.",
+   "tier": "req"
   },
   {
    "concept": "Metallic bonds: all the atoms share",
@@ -185,7 +189,8 @@
     "Bronze idols and bell-metal urulis are alloys of copper and tin."
    ],
    "perspectives": [],
-   "art": "Rows of identical plus circles with many small dots between them, drawn twice: once in a straight block and once with the top rows slid sideways, with the dots still filling every gap."
+   "art": "Rows of identical plus circles with many small dots between them, drawn twice: once in a straight block and once with the top rows slid sideways, with the dots still filling every gap.",
+   "tier": "req"
   },
   {
    "concept": "When salt carries electricity, and when it does not",
@@ -199,7 +204,8 @@
     "The liquid inside a phone battery carries lithium ions from one side to the other."
    ],
    "perspectives": [],
-   "art": "Two plates side by side: a dry heap of salt with two wires in it and no arrows, and a wet heap with plus and minus dots drifting in opposite directions between the wires."
+   "art": "Two plates side by side: a dry heap of salt with two wires in it and no arrows, and a wet heap with plus and minus dots drifting in opposite directions between the wires.",
+   "tier": "opt"
   },
   {
    "concept": "Which bond is it? The kinds of atoms, and four tests",
@@ -212,7 +218,8 @@
     "Brass is copper and zinc, two metals, so it is metallic."
    ],
    "perspectives": [],
-   "art": "A table with three rows labelled ionic, covalent molecules and metallic, and four columns of small pictures: a spoon pressing, a candle, a glass of water and a battery."
+   "art": "A table with three rows labelled ionic, covalent molecules and metallic, and four columns of small pictures: a spoon pressing, a candle, a glass of water and a battery.",
+   "tier": "opt"
   },
   {
    "concept": "Why water dissolves salt but not wax",
@@ -225,7 +232,8 @@
     "Water runs off a waxy lotus leaf in round drops."
    ],
    "perspectives": [],
-   "art": "A sodium ion surrounded by water molecules with their oxygen ends turned towards it, and a chloride ion surrounded by water molecules with their hydrogen ends turned towards it."
+   "art": "A sodium ion surrounded by water molecules with their oxygen ends turned towards it, and a chloride ion surrounded by water molecules with their hydrogen ends turned towards it.",
+   "tier": "rec"
   },
   {
    "concept": "Most real bonds are a mixture",
@@ -238,7 +246,8 @@
     "In salt, the sodium atom gives its electron almost completely to the chlorine atom."
    ],
    "perspectives": [],
-   "art": "A triangle with the words ionic, covalent and metallic at its corners, and dots labelled salt, water, oxygen gas, copper and graphite placed at different spots inside it."
+   "art": "A triangle with the words ionic, covalent and metallic at its corners, and dots labelled salt, water, oxygen gas, copper and graphite placed at different spots inside it.",
+   "tier": "opt"
   },
   {
    "concept": "Bonds can change under pressure: hydrogen inside Jupiter",
@@ -251,7 +260,8 @@
     "Earth's own magnetism comes from liquid iron moving in its core."
    ],
    "perspectives": [],
-   "art": "A cutaway of Jupiter showing a thin outer layer of gas and a deep inner layer drawn as a sea of dots, with a small diagram of two-atom molecules above and a pool of shared electrons below."
+   "art": "A cutaway of Jupiter showing a thin outer layer of gas and a deep inner layer drawn as a sea of dots, with a small diagram of two-atom molecules above and a pool of shared electrons below.",
+   "tier": "opt"
   },
   {
    "concept": "Is a bond a thing?",
@@ -272,7 +282,8 @@
      "explanation": "Only nuclei and electrons are real. The electrons spread through the whole molecule as a cloud. A bond is our name for one part of that cloud. The lines in the picture show where electrons are thick, which fits both views."
     }
    ],
-   "art": "A chemist's stick drawing of a molecule beside a blurry microscope picture of the same molecule with faint lines in the same places."
+   "art": "A chemist's stick drawing of a molecule beside a blurry microscope picture of the same molecule with faint lines in the same places.",
+   "tier": "opt"
   }
  ],
  "agreed": [

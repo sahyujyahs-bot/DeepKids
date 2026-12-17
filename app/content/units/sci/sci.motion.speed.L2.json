@@ -83,7 +83,8 @@
     "Rain falls faster than a feather floats down."
    ],
    "perspectives": [],
-   "art": "A snail and a child's cycle side by side at a start line drawn with chalk, both facing a finish line 1 metre away."
+   "art": "A snail and a child's cycle side by side at a start line drawn with chalk, both facing a finish line 1 metre away.",
+   "tier": "req"
   },
   {
    "concept": "Two fair ways to find the faster one",
@@ -97,7 +98,8 @@
     "A school sports day race is judged by who reaches the finish ribbon first."
    ],
    "perspectives": [],
-   "art": "Two pictures side by side: on the left, two children crossing the same finish line one after the other; on the right, two children frozen after 4 claps, one further from the start line."
+   "art": "Two pictures side by side: on the left, two children crossing the same finish line one after the other; on the right, two children frozen after 4 claps, one further from the start line.",
+   "tier": "req"
   },
   {
    "concept": "How fast you walk: step length and how often you step",
@@ -111,7 +113,8 @@
     "A paddler in a boat race pulls long strokes in time with the others. Short, splashy strokes push the boat a shorter way."
    ],
    "perspectives": [],
-   "art": "Two footprint trails of the same length: one with 16 tiny footprints and one with 6 ordinary footprints, with a clap count written beside each."
+   "art": "Two footprint trails of the same length: one with 16 tiny footprints and one with 6 ordinary footprints, with a clap count written beside each.",
+   "tier": "rec"
   },
   {
    "concept": "A head start, and how long the race is",
@@ -125,7 +128,8 @@
     "In a relay race, a team with a slow runner can still win if the others make up the gap."
    ],
    "perspectives": [],
-   "art": "A hallway seen from above, with a slow walker ahead and a child behind, a near finish line marked by a slipper and a far one marked by a cushion."
+   "art": "A hallway seen from above, with a slow walker ahead and a child behind, a near finish line marked by a slipper and a far one marked by a cushion.",
+   "tier": "opt"
   },
   {
    "concept": "Speed is always compared with something",
@@ -139,7 +143,8 @@
     "Two cars driving side by side at the same speed look still to each other."
    ],
    "perspectives": [],
-   "art": "A girl sitting in a train looking at her sister beside her, while outside the window a platform rushes past."
+   "art": "A girl sitting in a train looking at her sister beside her, while outside the window a platform rushes past.",
+   "tier": "opt"
   },
   {
    "concept": "Living beings choose their speed",
@@ -161,7 +166,8 @@
      "explanation": "For an ant or a plant, a change of speed happens by itself, without any deciding. Warmth makes the chemistry in their bodies run faster, the way warm honey runs faster than cold honey."
     }
    ],
-   "art": "A crow gliding slowly over a rooftop, and the same crow speeding away from a cat on a wall."
+   "art": "A crow gliding slowly over a rooftop, and the same crow speeding away from a cat on a wall.",
+   "tier": "opt"
   }
  ],
  "agreed": [

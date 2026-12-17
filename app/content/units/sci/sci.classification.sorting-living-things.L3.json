@@ -156,7 +156,8 @@
     "A bird book sorts birds by family, so you can find a new bird by their shape."
    ],
    "perspectives": [],
-   "art": "A vegetable stall in a Chennai market, with baskets of greens, roots, gourds and chillies, and a seller pointing to each."
+   "art": "A vegetable stall in a Chennai market, with baskets of greens, roots, gourds and chillies, and a seller pointing to each.",
+   "tier": "req"
   },
   {
    "concept": "More than one right way to sort",
@@ -170,7 +171,8 @@
     "A cook sorts a banana with the fruits. A botanist sorts the banana plant with ginger and turmeric plants, because they are relatives."
    ],
    "perspectives": [],
-   "art": "Three people looking at the same pile of vegetables: a cook with a timer, a shopkeeper with a price list and a farmer with a magnifying glass looking at a caterpillar."
+   "art": "Three people looking at the same pile of vegetables: a cook with a timer, a shopkeeper with a price list and a farmer with a magnifying glass looking at a caterpillar.",
+   "tier": "req"
   },
   {
    "concept": "People: similar and different",
@@ -184,7 +186,8 @@
     "Two sisters can share a birthday month and still be in different groups for height."
    ],
    "perspectives": [],
-   "art": "A family of five of different ages standing in a row against a wall with height marks, all holding up one hand with five fingers."
+   "art": "A family of five of different ages standing in a row against a wall with height marks, all holding up one hand with five fingers.",
+   "tier": "opt"
   },
   {
    "concept": "Groups inside groups",
@@ -199,7 +202,8 @@
     "The biggest boxes are plants, animals, fungi and bacteria. A neem tree makes food from sunlight, through green leaves. A crow eats seeds and insects. A mushroom feeds on dead leaves and wood."
    ],
    "perspectives": [],
-   "art": "A set of round steel tiffin boxes nested inside each other, each labelled: living thing, animal, backbone animal, mammal, primate, ape, with a child's face in the smallest."
+   "art": "A set of round steel tiffin boxes nested inside each other, each labelled: living thing, animal, backbone animal, mammal, primate, ape, with a child's face in the smallest.",
+   "tier": "req"
   },
   {
    "concept": "Why relatives look alike",
@@ -213,7 +217,8 @@
     "Rice, wheat, ragi, maize, sugarcane and bamboo are all in the grass family. Their leaves are long and narrow, with veins running side by side."
    ],
    "perspectives": [],
-   "art": "A family tree drawn as a branching neem tree, with a long-ago cat at the trunk and a tiger, a leopard and a house cat on the branch tips."
+   "art": "A family tree drawn as a branching neem tree, with a long-ago cat at the trunk and a tiger, a leopard and a house cat on the branch tips.",
+   "tier": "req"
   },
   {
    "concept": "Family clues in the kitchen",
@@ -227,7 +232,8 @@
     "Watermelon seeds are flat and oval, like cucumber seeds, though the fruits look very different."
    ],
    "perspectives": [],
-   "art": "Four kitchen baskets labelled tomato family, gourd family, bean family and grass family, each holding their vegetables or grains."
+   "art": "Four kitchen baskets labelled tomato family, gourd family, bean family and grass family, each holding their vegetables or grains.",
+   "tier": "opt"
   },
   {
    "concept": "Looks can mislead",
@@ -241,7 +247,8 @@
     "A green chilli and a cucumber are both green, but they are in different families."
    ],
    "perspectives": [],
-   "art": "A crow wing, a bat wing and a butterfly wing drawn side by side, with the bones of the crow and bat wings shown faintly inside."
+   "art": "A crow wing, a bat wing and a butterfly wing drawn side by side, with the bones of the crow and bat wings shown faintly inside.",
+   "tier": "rec"
   },
   {
    "concept": "Neither plant nor animal: fungi",
@@ -255,7 +262,8 @@
     "The white fluff on an old orange is a mould, which is a fungus."
    ],
    "perspectives": [],
-   "art": "A mushroom cut away to show the web of white threads underneath in the soil, spreading far beyond the cap."
+   "art": "A mushroom cut away to show the web of white threads underneath in the soil, spreading far beyond the cap.",
+   "tier": "rec"
   },
   {
    "concept": "The biggest groups have changed",
@@ -282,7 +290,8 @@
      "explanation": "Sorting should also count how different living things look and live, not only their family tree. Mayr argued in 1998 that all one-celled living things without a nucleus belong together."
     }
    ],
-   "art": "Three big branches of a tree labelled bacteria, archaea, and living things with a nucleus, with a mushroom, a neem tree and a child on the last branch."
+   "art": "Three big branches of a tree labelled bacteria, archaea, and living things with a nucleus, with a mushroom, a neem tree and a child on the last branch.",
+   "tier": "opt"
   },
   {
    "concept": "What counts as one kind?",
@@ -305,7 +314,8 @@
      "explanation": "That rule fails for living things that do not mate, and for plants that mix easily. A species is better defined by shared DNA and shared features."
     }
    ],
-   "art": "A lion, a tiger and a liger cub in a row, with a big question mark above the cub."
+   "art": "A lion, a tiger and a liger cub in a row, with a big question mark above the cub.",
+   "tier": "opt"
   },
   {
    "concept": "Every living thing senses and decides",
@@ -319,7 +329,8 @@
     "A money plant on a windowsill grows towards the light."
    ],
    "perspectives": [],
-   "art": "A ring of living things around a child: a crow, a tulsi plant leaning to the light, a mushroom, a touch-me-not folding, and a tiny bacterium, each with small wavy lines showing they are sensing."
+   "art": "A ring of living things around a child: a crow, a tulsi plant leaning to the light, a mushroom, a touch-me-not folding, and a tiny bacterium, each with small wavy lines showing they are sensing.",
+   "tier": "opt"
   }
  ],
  "agreed": [

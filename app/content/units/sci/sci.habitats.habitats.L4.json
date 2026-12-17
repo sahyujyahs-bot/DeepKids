@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "This card gives the working meaning of the word habitat, which ecologists share.",
    "art": "A frog at a pond edge and a camel on dry sand, each with three small dials beside them for heat, light and water.",
-   "context": "This card says what a habitat is and why it is described by its conditions."
+   "context": "This card says what a habitat is and why it is described by its conditions.",
+   "tier": "req"
   },
   {
    "concept": "Three conditions shape a habitat most: temperature, light and water",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "These are measured quantities, and ecologists agree that these three explain most of where land plants grow.",
    "art": "Two rain gauges side by side, one nearly 12 metres tall beside a small house and one the height of a small bucket, with place names below.",
-   "context": "This card names the three conditions and gives real numbers for each from places in India."
+   "context": "This card names the three conditions and gives real numbers for each from places in India.",
+   "tier": "req"
   },
   {
    "concept": "Temperature and water together sort the world's land into a few big habitats, called biomes",
@@ -72,7 +74,8 @@
     }
    ],
    "art": "A chart with temperature along the bottom and rainfall up the side, with small pictures of rainforest, savanna, desert, leaf-dropping forest, taiga and tundra placed in their regions.",
-   "context": "This card shows how heat and rain together produce the world's large land habitats."
+   "context": "This card shows how heat and rain together produce the world's large land habitats.",
+   "tier": "req"
   },
   {
    "concept": "A desert is a dry place, which may be hot or cold",
@@ -87,7 +90,8 @@
    "perspectives": [],
    "one_view": "The dryness definition of a desert is the standard one in geography and ecology.",
    "art": "Two dry landscapes side by side, one of hot sand dunes with a khejri tree and one of cold bare mountains with snow on the peaks, each with a nearly empty rain gauge.",
-   "context": "This card corrects the common idea that desert means hot, using Ladakh and Antarctica."
+   "context": "This card corrects the common idea that desert means hot, using Ladakh and Antarctica.",
+   "tier": "rec"
   },
   {
    "concept": "Water habitats cover most of the Earth, and light and salt divide them",
@@ -102,7 +106,8 @@
    "perspectives": [],
    "one_view": "The depths that light reaches and the share of the Earth under sea are measured values.",
    "art": "A cross-section of the sea with a bright top layer, a dim middle layer and a black deep layer, with depths marked at 200 and 1,000 metres.",
-   "context": "This card shows which conditions shape habitats in water, where light and salt matter more than rain."
+   "context": "This card shows which conditions shape habitats in water, where light and salt matter more than rain.",
+   "tier": "opt"
   },
   {
    "concept": "Tamil poets sorted the land into five landscapes long ago",
@@ -124,7 +129,8 @@
     }
    ],
    "art": "Five panels in a row: a hillside of blue flowers, a jasmine-covered forest edge, a paddy field by a river, a shore with a water lily lagoon and a cracked dry plain.",
-   "context": "This card gives the Tamil scheme of five landscapes, an early way of tying living beings to the conditions of a place."
+   "context": "This card gives the Tamil scheme of five landscapes, an early way of tying living beings to the conditions of a place.",
+   "tier": "opt"
   },
   {
    "concept": "Inside every habitat are microhabitats, small places with their own temperature, light and water",
@@ -139,7 +145,8 @@
    "perspectives": [],
    "one_view": "That conditions differ over short distances can be measured by anyone, as the test shows.",
    "art": "A flowerpot cut in half to show cool dark damp soil beneath and a hot bright dry rim above, with a small snail under the pot and an ant on the rim.",
-   "context": "This card names the small places you measured in the Four Corners Test and shows the same thing outdoors."
+   "context": "This card names the small places you measured in the Four Corners Test and shows the same thing outdoors.",
+   "tier": "req"
   },
   {
    "concept": "A small living being meets the conditions of her own spot, not the weather report's",
@@ -154,7 +161,8 @@
    "perspectives": [],
    "one_view": "These are measured differences, and ecologists agree that small beings meet microclimates and not the regional average.",
    "art": "A person standing beside a weather box at head height reading 34, and at ground level an ant between a patch of hot bare ground and the shade of a leaf.",
-   "context": "This card explains why the conditions that matter to a small animal or plant are those of their own small spot."
+   "context": "This card explains why the conditions that matter to a small animal or plant are those of their own small spot.",
+   "tier": "opt"
   },
   {
    "concept": "Each kind of living being has limits of temperature, light and water",
@@ -169,7 +177,8 @@
    "perspectives": [],
    "one_view": "Tolerance ranges are measured in laboratories and in the field, and the idea is not disputed.",
    "art": "A horizontal bar for temperature with a green middle zone, yellow edges and red ends, and a coral shown healthy in the green zone and white near the red.",
-   "context": "This card introduces the limits within which each kind of living being can live, with coral as a narrow case."
+   "context": "This card introduces the limits within which each kind of living being can live, with coral as a narrow case.",
+   "tier": "req"
   },
   {
    "concept": "Living beings make and change habitats for others",
@@ -184,7 +193,8 @@
    "perspectives": [],
    "one_view": "That living beings alter conditions for others is well documented. Ecologists differ only on how widely to use the word engineer.",
    "art": "A banyan tree with a thermometer in the sun reading higher than one in the shade below, and birds, a bat, a squirrel and ferns on the tree.",
-   "context": "This card shows that habitats are partly made by the living beings in them."
+   "context": "This card shows that habitats are partly made by the living beings in them.",
+   "tier": "rec"
   },
   {
    "concept": "A habitat changes with the hour and the season, and living beings move, wait or change with it",
@@ -199,7 +209,8 @@
    "perspectives": [],
    "one_view": "Daily and seasonal change in habitats is plainly observed and measured.",
    "art": "The same pond drawn twice: full of water with a heron in November, and as cracked mud with a few grass tufts in May.",
-   "context": "This card describes the regular changes of a habitat through a day and a year, and the three ways living beings respond."
+   "context": "This card describes the regular changes of a habitat through a day and a year, and the three ways living beings respond.",
+   "tier": "req"
   },
   {
    "concept": "Left alone, a bare place changes step by step as living beings arrive: this is succession",
@@ -222,7 +233,8 @@
     }
    ],
    "art": "Four panels of the same rock over time: bare, with lichen patches, with moss and grass, and with a shrub and small tree.",
-   "context": "This card explains how a bare place fills with life in a rough order, using the island of Krakatau."
+   "context": "This card explains how a bare place fills with life in a rough order, using the island of Krakatau.",
+   "tier": "rec"
   },
   {
    "concept": "Does succession lead to one final, stable community?",
@@ -244,7 +256,8 @@
     }
    ],
    "art": "On the left a staircase of plant stages ending in a single grand forest, on the right a patchwork quilt of forest pieces at different ages.",
-   "context": "This card gives a real debate among ecologists about where succession ends, or if it ends at all."
+   "context": "This card gives a real debate among ecologists about where succession ends, or if it ends at all.",
+   "tier": "opt"
   },
   {
    "concept": "Sudden events such as floods and fires destroy parts of a habitat, and some habitats depend on them",
@@ -266,7 +279,8 @@
     }
    ],
    "art": "A flooded grassland with rhinos standing on a raised mound, and an inset of the same grassland green and tall some months later.",
-   "context": "This card shows that sudden events both damage and renew habitats, with Kaziranga's floods and a debate about forest fire."
+   "context": "This card shows that sudden events both damage and renew habitats, with Kaziranga's floods and a debate about forest fire.",
+   "tier": "opt"
   },
   {
    "concept": "People now change habitats faster and over wider areas than any other living being",
@@ -289,7 +303,8 @@
     }
    ],
    "art": "A map-like view of a large green marsh shrinking over three panels as grey buildings, roads and a dump spread across it.",
-   "context": "This card describes how people change habitats, with a Chennai marsh as the example, and introduces fragmentation."
+   "context": "This card describes how people change habitats, with a Chennai marsh as the example, and introduces fragmentation.",
+   "tier": "opt"
   },
   {
    "concept": "Grassland and scrub are old habitats, though government maps long called them wasteland",
@@ -311,7 +326,8 @@
     }
    ],
    "art": "A wide dry grassland with a great Indian bustard and blackbuck in front, and in the distance neat rows of planted saplings advancing.",
-   "context": "This card presents the argument over India's grasslands: old habitat to protect, or wasteland to plant."
+   "context": "This card presents the argument over India's grasslands: old habitat to protect, or wasteland to plant.",
+   "tier": "opt"
   },
   {
    "concept": "As the Earth heats up, habitats are shifting towards the poles and up the mountains",
@@ -326,7 +342,8 @@
    "perspectives": [],
    "one_view": "That the Earth has heated and that ranges of many living kinds are shifting are measured findings, accepted by nearly all scientists who study them.",
    "art": "A mountain with coloured bands of habitat, each band shown moving upward with arrows, and the top band squeezed against the peak.",
-   "context": "This card explains how a hotter Earth moves habitats, and why some living beings cannot follow."
+   "context": "This card explains how a hotter Earth moves habitats, and why some living beings cannot follow.",
+   "tier": "opt"
   },
   {
    "concept": "A damaged habitat can be partly repaired, by bringing back its conditions",
@@ -348,7 +365,8 @@
     }
    ],
    "art": "A lake with a narrow new channel to the sea, fishing boats on the water and dolphins near the mouth.",
-   "context": "This card shows that returning the right conditions can bring a habitat back in part, and gives the doubts about restoration."
+   "context": "This card shows that returning the right conditions can bring a habitat back in part, and gives the doubts about restoration.",
+   "tier": "opt"
   },
   {
    "concept": "Is a habitat a place on a map, or the world as one living being senses it?",
@@ -374,7 +392,8 @@
     }
    ],
    "art": "One tree drawn three times: as a person sees the tree, as a bee might see the flowers with ultraviolet patterns, and as a blur of heat and scent for a tick.",
-   "context": "This card asks if a habitat is only a measured place or also a sensed world, and leaves the question open."
+   "context": "This card asks if a habitat is only a measured place or also a sensed world, and leaves the question open.",
+   "tier": "opt"
   }
  ],
  "agreed": [

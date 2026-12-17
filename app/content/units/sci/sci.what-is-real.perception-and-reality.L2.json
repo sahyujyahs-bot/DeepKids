@@ -113,7 +113,8 @@
     "A phone plays a recording of a crow. The phone's speaker is vibrating, and no crow is there."
    ],
    "perspectives": [],
-   "art": "A row of tiny air particles drawn between a tapping tumbler and a child's ear, each one nudging the next."
+   "art": "A row of tiny air particles drawn between a tapping tumbler and a child's ear, each one nudging the next.",
+   "tier": "req"
   },
   {
    "concept": "We know unseen things by what they do",
@@ -128,7 +129,8 @@
     "A stick insect on a twig is really there, but a hungry bird cannot find her, because her body looks like the twig. The bird only learns she is there when she moves."
    ],
    "perspectives": [],
-   "art": "A balcony with clothes flapping on a line and a curved arrow showing the unseen wind."
+   "art": "A balcony with clothes flapping on a line and a curved arrow showing the unseen wind.",
+   "tier": "req"
   },
   {
    "concept": "Air is real, though we cannot see it",
@@ -142,7 +144,8 @@
     "Bubbles come out of a dry sponge when you squeeze it under water."
    ],
    "perspectives": [],
-   "art": "A plastic bottle pushed upside down into a bucket of water, then tipped, with a big bubble escaping from the mouth."
+   "art": "A plastic bottle pushed upside down into a bucket of water, then tipped, with a big bubble escaping from the mouth.",
+   "tier": "rec"
   },
   {
    "concept": "A dream feels real while we are in it",
@@ -156,7 +159,8 @@
     "A pet cat or dog twitches their paws and whiskers while fast asleep."
    ],
    "perspectives": [],
-   "art": "A sleeping girl with a small window above her head showing a dream of her school building inside her own kitchen."
+   "art": "A sleeping girl with a small window above her head showing a dream of her school building inside her own kitchen.",
+   "tier": "opt"
   },
   {
    "concept": "Why do we dream?",
@@ -182,7 +186,8 @@
      "explanation": "In 1977 they said that dreams begin as signals that fire in the sleeping brain. The rest of the brain then makes a story out of them."
     }
    ],
-   "art": "Three thought bubbles over a sleeping boy: a filing cabinet of memories, a girl practising running from a tiger, and sparks turning into a story."
+   "art": "Three thought bubbles over a sleeping boy: a filing cabinet of memories, a girl practising running from a tiger, and sparks turning into a story.",
+   "tier": "opt"
   }
  ],
  "agreed": [

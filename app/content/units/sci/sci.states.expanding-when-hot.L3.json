@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "That most materials expand when heated has been measured for hundreds of materials, and scientists do not disagree about it. The exceptions come in later cards.",
    "art": "A steel spoon drawn twice, cold and hot, with the hot one a hair longer and a tiny arrow marking the extra length.",
-   "context": "This card gives the two main words of the lesson, expand and contract, and says what they mean."
+   "context": "This card gives the two main words of the lesson, expand and contract, and says what they mean.",
+   "tier": "req"
   },
   {
    "concept": "The change is small, but it adds up over a long length",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "These are measured numbers that engineers use every day, so there is one view.",
    "art": "A 13-metre rail drawn at dawn and at noon, with a magnifying circle on the end showing 8 millimetres of extra length beside a fingernail for scale.",
-   "context": "This card puts a number on expanding, and shows why it matters for long things such as rails and bridges."
+   "context": "This card puts a number on expanding, and shows why it matters for long things such as rails and bridges.",
+   "tier": "req"
   },
   {
    "concept": "A solid expands in every direction, so a hole in it grows too",
@@ -64,7 +66,8 @@
    "perspectives": [],
    "one_view": "The ball and ring test gives the same answer every time it is done, so scientists hold one view here.",
    "art": "A metal ring on a handle and a metal ball on a chain, drawn twice: the ball resting on the cold ring, and the ball falling through the heated ring.",
-   "context": "This card corrects a common guess: heating makes a hole bigger, and never smaller."
+   "context": "This card corrects a common guess: heating makes a hole bigger, and never smaller.",
+   "tier": "opt"
   },
   {
    "concept": "Why things expand: their particles move harder and keep further apart",
@@ -90,7 +93,8 @@
     }
    ],
    "art": "A zoom-in circle on a spoon showing rows of dots with short shake lines, and beside it the same rows with longer shake lines and slightly wider spacing.",
-   "context": "This card looks inside a heated thing and explains expanding by the motion of particles."
+   "context": "This card looks inside a heated thing and explains expanding by the motion of particles.",
+   "tier": "req"
   },
   {
    "concept": "Harder jiggling needs more room because particles resist a squeeze more than a stretch",
@@ -104,7 +108,8 @@
    "perspectives": [],
    "one_view": "Physicists agree on this picture for ordinary solids. It also helps to explain why a few odd materials behave differently, as a later card shows.",
    "art": "Two dots joined by a spring that is drawn stiff and tight on the inner side and long and loose on the outer side, with a short arrow in and a long arrow out.",
-   "context": "This card answers a deeper why: the reason that harder-moving particles end up further apart."
+   "context": "This card answers a deeper why: the reason that harder-moving particles end up further apart.",
+   "tier": "opt"
   },
   {
    "concept": "Heat is the right word here, and nobody can yet say fully what energy is",
@@ -126,7 +131,8 @@
     }
    ],
    "art": "A hot bowl of water and a cool lid with small arrows marked 'heat' going from the water into the lid, and a question mark above the word 'energy'.",
-   "context": "This card explains why the lesson says heat and not warmth, and where science's knowledge of energy stops."
+   "context": "This card explains why the lesson says heat and not warmth, and where science's knowledge of energy stops.",
+   "tier": "opt"
   },
   {
    "concept": "Different materials expand by different amounts",
@@ -141,7 +147,8 @@
    "perspectives": [],
    "one_view": "These amounts are measured in laboratories and printed in engineers' tables, so there is one view.",
    "art": "Four bars of equal length labelled aluminium, brass, steel and glass, each with a different small coloured tip showing its extra length after heating.",
-   "context": "This card shows that each material has its own amount of expanding, and gives the reason."
+   "context": "This card shows that each material has its own amount of expanding, and gives the reason.",
+   "tier": "req"
   },
   {
    "concept": "A tight steel lid opens in hot water because steel expands more than glass",
@@ -163,7 +170,8 @@
     }
    ],
    "art": "A cut-through drawing of a jar neck and lid, cold and hot, with the hot lid showing a hair-thin gap all round the glass thread.",
-   "context": "This card explains the stuck lid from the start of the lesson, and says how hot water is handled safely."
+   "context": "This card explains the stuck lid from the start of the lesson, and says how hot water is handled safely.",
+   "tier": "rec"
   },
   {
    "concept": "Two metals joined together bend when they are heated",
@@ -178,7 +186,8 @@
    "perspectives": [],
    "one_view": "The bending follows directly from the two different amounts of expanding, so there is one view.",
    "art": "A two-coloured strip drawn straight when cold and curved when hot, with the brass side marked on the outside of the curve.",
-   "context": "This card shows what happens when two materials that expand differently are forced to stay together."
+   "context": "This card shows what happens when two materials that expand differently are forced to stay together.",
+   "tier": "opt"
   },
   {
    "concept": "Liquids expand more than solids, and a liquid thermometer uses this",
@@ -193,7 +202,8 @@
    "perspectives": [],
    "one_view": "How a liquid thermometer works is settled and agreed.",
    "art": "A thermometer with a fat bulb and a hair-thin tube, with a magnifying circle showing the liquid level rising between two marks.",
-   "context": "This card moves from solids to liquids, and shows how a thermometer makes a tiny expansion readable."
+   "context": "This card moves from solids to liquids, and shows how a thermometer makes a tiny expansion readable.",
+   "tier": "req"
   },
   {
    "concept": "Gases expand most of all, and every gas expands by the same share",
@@ -216,7 +226,8 @@
     }
    ],
    "art": "A plastic bottle with a balloon on its mouth drawn twice: standing in a bowl of steaming water with the balloon upright, and in a bowl of ice water with the balloon hanging limp.",
-   "context": "This card shows expanding in a gas, where it is big enough to see, and gives the rule that all gases follow."
+   "context": "This card shows expanding in a gas, where it is big enough to see, and gives the rule that all gases follow.",
+   "tier": "req"
   },
   {
    "concept": "When expanding is blocked, the push is very strong",
@@ -230,7 +241,8 @@
    "perspectives": [],
    "one_view": "The forces are measured by engineers and there is no disagreement about them.",
    "art": "A railway track bent sideways into a snake-like curve on a hot day, with a worker in an orange vest measuring the rail's temperature.",
-   "context": "This card shows why expanding cannot simply be stopped, and what happens when it has no room."
+   "context": "This card shows why expanding cannot simply be stopped, and what happens when it has no room.",
+   "tier": "req"
   },
   {
    "concept": "A thick glass can crack with boiling water because one side expands before the other",
@@ -252,7 +264,8 @@
     }
    ],
    "art": "A cut-through of a thick glass wall with the inside layer coloured red and marked 'expanding' and the outside layer coloured blue and marked 'still cold', with a crack starting between them.",
-   "context": "This card explains cracking: what happens when one part of a thing expands and another part does not."
+   "context": "This card explains cracking: what happens when one part of a thing expands and another part does not.",
+   "tier": "rec"
   },
   {
    "concept": "Builders leave room: gaps in bridges and railway lines",
@@ -274,7 +287,8 @@
     }
    ],
    "art": "A close view of a toothed expansion gap in a flyover road, and beside it two rail ends joined by a fishplate with a narrow gap between them.",
-   "context": "This card shows two ways that engineers deal with expanding in bridges and railway lines."
+   "context": "This card shows two ways that engineers deal with expanding in bridges and railway lines.",
+   "tier": "req"
   },
   {
    "concept": "Wires sag in summer and pull tight in winter",
@@ -288,7 +302,8 @@
    "perspectives": [],
    "one_view": "Line engineers work out the sag for each temperature from measured tables, so there is one view.",
    "art": "Two poles with one wire drawn twice, a shallow blue curve marked 'winter morning' and a deeper red curve marked 'summer afternoon'.",
-   "context": "This card explains why overhead wires hang loose, and why the looseness changes with the season."
+   "context": "This card explains why overhead wires hang loose, and why the looseness changes with the season.",
+   "tier": "opt"
   },
   {
    "concept": "Expanding as a tool: the iron tyre that grips a wooden wheel",
@@ -310,7 +325,8 @@
     }
    ],
    "art": "A hot iron hoop being lowered by three people with long tongs onto a wooden cart wheel lying flat, with pots of water standing ready.",
-   "context": "This card shows people using expansion on purpose, to make a grip stronger than nails."
+   "context": "This card shows people using expansion on purpose, to make a grip stronger than nails.",
+   "tier": "opt"
   },
   {
    "concept": "Water breaks the rule near freezing",
@@ -324,7 +340,8 @@
    "perspectives": [],
    "one_view": "That water behaves this way is measured and agreed. Why it does so in full detail is still studied, and one disputed idea is given under the challenging views.",
    "art": "A cut-through of a frozen mountain lake: a layer of ice on top, liquid water marked 4 degrees Celsius at the bottom, and fish swimming below the ice.",
-   "context": "This card gives the best-known exception to the rule of the lesson, and what it means for life in cold lakes."
+   "context": "This card gives the best-known exception to the rule of the lesson, and what it means for life in cold lakes.",
+   "tier": "rec"
   },
   {
    "concept": "A few solids shrink when they are heated",
@@ -338,7 +355,8 @@
    "perspectives": [],
    "one_view": "These exceptions are measured and agreed, so there is one view.",
    "art": "A stretched rubber band holding up a small weight, drawn cold and hot, with the hot band shorter and the weight lifted slightly.",
-   "context": "This card shows that the rule of expanding has exceptions besides water."
+   "context": "This card shows that the rule of expanding has exceptions besides water.",
+   "tier": "opt"
   },
   {
    "concept": "Does the Sun's daily heat crack rocks? Scientists have argued about it",
@@ -360,7 +378,8 @@
     }
    ],
    "art": "A desert boulder with a thin crack, a low Sun on one side, and a small sensor box taped to the rock with a wire to a recorder.",
-   "context": "This card shows a real argument among scientists about expanding and shrinking in nature."
+   "context": "This card shows a real argument among scientists about expanding and shrinking in nature.",
+   "tier": "opt"
   },
   {
    "concept": "The same rule at the size of the Earth: a hotter sea stands higher",
@@ -374,7 +393,8 @@
    "perspectives": [],
    "one_view": "The rise is measured in several separate ways that agree. How fast it will go on rising is less certain.",
    "art": "A harbour wall with a tide gauge post showing two water marks, an older lower one and a newer higher one, with a small ship behind.",
-   "context": "This card follows expanding outwards, from a jar lid to the oceans of the Earth."
+   "context": "This card follows expanding outwards, from a jar lid to the oceans of the Earth.",
+   "tier": "rec"
   },
   {
    "concept": "What does heat do to the smallest parts? An old debate between two Indian schools",
@@ -400,7 +420,8 @@
     }
    ],
    "art": "A village kiln with a dark raw pot going in on one side and a red fired pot coming out on the other, and two thinkers seated in discussion beside it.",
-   "context": "This card gives an old Indian argument about how heat changes matter, set beside what chemists say now."
+   "context": "This card gives an old Indian argument about how heat changes matter, set beside what chemists say now.",
+   "tier": "opt"
   },
   {
    "concept": "No thing has just one size: even the world's master metre bar had its own temperature",
@@ -414,7 +435,8 @@
    "perspectives": [],
    "one_view": "The history of the metre and the reference temperature of measuring tools are matters of record, so there is one view.",
    "art": "A metal bar with an X-shaped end resting in a tray of melting ice, with a label reading '1 metre at 0 degrees Celsius'.",
-   "context": "This card shows that even the tool we measure with expands, so every size goes with a temperature."
+   "context": "This card shows that even the tool we measure with expands, so every size goes with a temperature.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -84,7 +84,8 @@
    ],
    "perspectives": [],
    "context": "This card is about what a fossil is and how a body or a mark can turn into one.",
-   "art": "Three small scenes in order: a fish lying on the sea floor, mud covering the fish, and the fish's bones turned to stone inside a layer of rock."
+   "art": "Three small scenes in order: a fish lying on the sea floor, mud covering the fish, and the fish's bones turned to stone inside a layer of rock.",
+   "tier": "req"
   },
   {
    "concept": "Why hard parts make most fossils",
@@ -98,7 +99,8 @@
    ],
    "perspectives": [],
    "context": "This card explains your Print Test: why bones and shells become fossils, and soft bodies hardly ever do.",
-   "art": "A round of dough with a sharp key print and a sharp spoon print beside a blurry, squashed banana mark."
+   "art": "A round of dough with a sharp key print and a sharp spoon print beside a blurry, squashed banana mark.",
+   "tier": "rec"
   },
   {
    "concept": "Deeper layers are older",
@@ -112,7 +114,8 @@
    ],
    "perspectives": [],
    "context": "This card is about rock layers, and why the deeper fossils are usually older.",
-   "art": "A cut-away hill with four stripes of rock. A shell fossil sits in the bottom stripe, a dinosaur bone in the middle, and a mammal's tooth near the top."
+   "art": "A cut-away hill with four stripes of rock. A shell fossil sits in the bottom stripe, a dinosaur bone in the middle, and a mammal's tooth near the top.",
+   "tier": "req"
   },
   {
    "concept": "Dinosaurs",
@@ -126,7 +129,8 @@
    ],
    "perspectives": [],
    "context": "This card is about the dinosaurs: who they were, and where in India their fossils are found.",
-   "art": "A map of India with small drawings of a dinosaur egg in Gujarat, a bone in Madhya Pradesh and a coiled shell in Tamil Nadu."
+   "art": "A map of India with small drawings of a dinosaur egg in Gujarat, a bone in Madhya Pradesh and a coiled shell in Tamil Nadu.",
+   "tier": "rec"
   },
   {
    "concept": "What made the big dinosaurs die out",
@@ -153,7 +157,8 @@
     }
    ],
    "context": "This card is about a real argument: was it an asteroid, volcanoes in India, or both, that ended the big dinosaurs?",
-   "art": "Two scenes side by side: a fiery rock falling from the sky into the sea, and red lava pouring out of the ground in hills."
+   "art": "Two scenes side by side: a fiery rock falling from the sky into the sea, and red lava pouring out of the ground in hills.",
+   "tier": "opt"
   },
   {
    "concept": "The animals that came after",
@@ -167,7 +172,8 @@
    ],
    "perspectives": [],
    "context": "This card is about the animals who came after the big dinosaurs, including us.",
-   "art": "A short timeline from left to right: a big dinosaur, then a tiny furry mammal, then an elephant, a whale, a crow and a girl."
+   "art": "A short timeline from left to right: a big dinosaur, then a tiny furry mammal, then an elephant, a whale, a crow and a girl.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -143,7 +143,8 @@
     "An open umbrella pulls hard against the wind, and a closed one hardly does."
    ],
    "art": "A cyclist leaning forward with arrows showing air pushing back on her body and an equal arrow forward from the pedals.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Speed matters a lot: twice as fast, about four times the drag",
@@ -156,7 +157,8 @@
     "A jet in level flight has thrust equal to drag and lift equal to weight."
    ],
    "art": "A bar chart of drag at speeds 10, 20 and 30 kilometres an hour, with bars of height 1, 4 and 9.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Why a falling thing stops speeding up: terminal speed",
@@ -169,7 +171,8 @@
     "A skydiver tucked head-down falls faster than one with her arms spread out."
    ],
    "art": "A falling raindrop at three heights, with a down arrow for weight that stays the same and an up arrow for drag that grows until the two arrows are equal.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Shape and streamlining: where drag comes from",
@@ -182,7 +185,8 @@
     "A cyclist crouched low, in a smooth helmet, has less drag than one sitting upright."
    ],
    "art": "A flat plate and a teardrop of the same width in a stream of air, with the plate leaving a big swirling wake and the teardrop leaving a thin one.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Thin air: why jets fly high",
@@ -195,7 +199,8 @@
     "Baumgartner fell faster than sound because the air at 39 kilometres up is so thin."
    ],
    "art": "A tall column of air from the ground to the sky, with many dots at the bottom and fewer dots higher up, and a jet at the height where the dots are few.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Why a flyer flies straight: the balance point and the tail",
@@ -208,7 +213,8 @@
     "A kite with no tail twirls and dives, and a longer tail steadies it."
    ],
    "art": "Side view of a paper plane with its nose tipped up, a small arrow pushing the tail up, and a curved arrow showing the nose coming back down.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "How a flyer turns: pitch, roll and yaw",
@@ -221,7 +227,8 @@
     "A cyclist leans into a bend, and a plane banks into a turn."
    ],
    "art": "Three small planes: one with its nose pitching up, one rolling with its wings tilted, and one yawing with its nose turned to the side, each with a curved arrow.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Flying in each other's air: wakes and the V",
@@ -243,7 +250,8 @@
      "who": "Scientists who study flock behaviour",
      "explanation": "A V also lets every bird see the others and keep in touch, so the shape may be partly about seeing and keeping together. How much is energy and how much is seeing may be different for each kind of bird."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "Small things fall gently: size and surface",
@@ -256,7 +264,8 @@
     "Tiny wasps have bristly wings that push through air which feels thick to them."
    ],
    "art": "A mouse and an elephant falling side by side, the mouse landing gently and the elephant landing hard, with small arrows showing air pushing against each.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Where flight ends: no air, no drag and no wings",
@@ -269,7 +278,8 @@
     "On the Moon, a feather and a hammer fall together, because there is no air."
    ],
    "art": "A space capsule returning to Earth with a glowing heat shield, a trail of hot air behind it, and a small streak of a shooting star in the sky.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   }
  ],
  "agreed": [

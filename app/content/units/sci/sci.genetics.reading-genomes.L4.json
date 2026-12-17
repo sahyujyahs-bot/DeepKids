@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "These are measured sizes and agreed definitions.",
    "art": "A twisted ladder of DNA unrolling into a long ribbon of the letters A, T, G and C that runs off the edge of the page.",
-   "context": "This card says what a genome is and what scientists mean by reading one."
+   "context": "This card says what a genome is and what scientists mean by reading one.",
+   "tier": "req"
   },
   {
    "concept": "Any two people match in about 999 letters of every 1,000, and the few differences still add up to lakhs",
@@ -48,7 +49,8 @@
    "perspectives": [],
    "one_view": "The share has been measured by comparing many thousands of complete human genomes from around the world.",
    "art": "Two long strips of letters, one above the other, with one single letter in a thousand marked in a different colour.",
-   "context": "This card shows how alike all human genomes are, and that the small differences are still many."
+   "context": "This card shows how alike all human genomes are, and that the small differences are still many.",
+   "tier": "req"
   },
   {
    "concept": "In some places the DNA stutters: a short word repeats, and the number of repeats differs between people",
@@ -62,7 +64,8 @@
    "perspectives": [],
    "one_view": "Short tandem repeats are observed directly, and their use for identification is agreed worldwide.",
    "art": "Two strips of DNA letters with the group GATA boxed 8 times on the first strip and 11 times on the second.",
-   "context": "This card introduces repeated stretches of DNA, whose lengths differ between people."
+   "context": "This card introduces repeated stretches of DNA, whose lengths differ between people.",
+   "tier": "opt"
   },
   {
    "concept": "You carry two copies of every such place, so each place gives two numbers",
@@ -76,7 +79,8 @@
    "perspectives": [],
    "one_view": "That body cells carry two copies of the genome is settled biology.",
    "art": "Two short ladders side by side labelled 'from the egg' and 'from the sperm', one with 8 boxed repeats and one with 11.",
-   "context": "This card explains why each place in a DNA test gives a pair of numbers."
+   "context": "This card explains why each place in a DNA test gives a pair of numbers.",
+   "tier": "opt"
   },
   {
    "concept": "A DNA profile is the list of number pairs at about 20 places, and it is not a reading of the genome",
@@ -91,7 +95,8 @@
    "perspectives": [],
    "one_view": "What a standard profile contains is fixed by published laboratory standards.",
    "art": "A printed slip of paper with twenty rows, each holding a place number and a pair of numbers, beside a huge shelf of books labelled 'whole genome'.",
-   "context": "This card defines a DNA profile and shows how little of the genome a profile uses."
+   "context": "This card defines a DNA profile and shows how little of the genome a profile uses.",
+   "tier": "req"
   },
   {
    "concept": "Common numbers become a one-of-a-kind list, because the chances multiply",
@@ -106,7 +111,8 @@
    "perspectives": [],
    "one_view": "The arithmetic is not disputed. How to adjust it for relatives and for small communities, where people share more ancestors, is worked out case by case by statisticians.",
    "art": "A crowd of 1,000 dots shrinking to 100, then 10, then 1 as three sieves labelled place 1, place 2 and place 3 are passed.",
-   "context": "This card uses multiplication to show how a list of ordinary numbers can point to a single person."
+   "context": "This card uses multiplication to show how a list of ordinary numbers can point to a single person.",
+   "tier": "req"
   },
   {
    "concept": "How a laboratory makes a profile: collect cells, copy the chosen places, sort the copies by length",
@@ -121,7 +127,8 @@
    "perspectives": [],
    "one_view": "These are standard laboratory methods, used the same way in thousands of laboratories.",
    "art": "Three panels: a cotton swab touching the inside of a cheek, a tube in which one DNA piece becomes two, four and eight, and a graph with peaks at different positions.",
-   "context": "This card follows the steps a laboratory takes to turn a few cells into a DNA profile."
+   "context": "This card follows the steps a laboratory takes to turn a few cells into a DNA profile.",
+   "tier": "req"
   },
   {
    "concept": "DNA shows who is biologically related, because half of each profile comes from each biological parent",
@@ -136,7 +143,8 @@
    "perspectives": [],
    "one_view": "The inheritance of repeat counts follows the settled rules of heredity. What makes a family is a human question that this card leaves to families.",
    "art": "Three slips of numbers in a row labelled 'woman', 'child' and 'man', with lines joining one number in each of the child's pairs to each adult.",
-   "context": "This card explains how DNA profiles reveal biological relatives, with two true histories."
+   "context": "This card explains how DNA profiles reveal biological relatives, with two true histories.",
+   "tier": "req"
   },
   {
    "concept": "The first time DNA was used in a crime case, the result cleared an innocent person",
@@ -151,7 +159,8 @@
    "perspectives": [],
    "one_view": "These are documented cases. That a non-matching profile excludes a person is accepted by every court that uses DNA.",
    "art": "A young man walking out of an open door into daylight, and behind him two slips of numbers on a desk that plainly do not match.",
-   "context": "This card shows how DNA is used in crime investigation, beginning with a case in which an innocent person was cleared."
+   "context": "This card shows how DNA is used in crime investigation, beginning with a case in which an innocent person was cleared.",
+   "tier": "rec"
   },
   {
    "concept": "A match shows whose cells were there. It does not show how, when or why they got there",
@@ -174,7 +183,8 @@
     }
    ],
    "art": "A cotton swab in a sealed packet, with a tiny cell drawn on its tip and a faint outline of a factory worker's gloved hand behind.",
-   "context": "This card explains the limits of a DNA match: transfer, contamination, mixtures and error."
+   "context": "This card explains the limits of a DNA match: transfer, contamination, mixtures and error.",
+   "tier": "rec"
   },
   {
    "concept": "India built its own DNA fingerprinting within a few years, starting in Hyderabad",
@@ -188,7 +198,8 @@
    "perspectives": [],
    "one_view": "This is recorded history. The exact year of the first court case is given as a range because sources differ.",
    "art": "A black and yellow banded krait coiled beside an old X-ray film showing a column of dark bands.",
-   "context": "This card tells how DNA fingerprinting was developed in India, from a study of snake DNA."
+   "context": "This card tells how DNA fingerprinting was developed in India, from a study of snake DNA.",
+   "tier": "rec"
   },
   {
    "concept": "Two special pieces of DNA trace a single line of ancestors far back in time",
@@ -203,7 +214,8 @@
    "perspectives": [],
    "one_view": "How these two pieces are inherited is settled. Each follows only one line among a person's thousands of ancestors, so neither sums up anyone's whole ancestry.",
    "art": "A family tree of many generations with one line of women picked out in red from the bottom to the top, and a small ring of DNA beside the line.",
-   "context": "This card introduces mitochondrial DNA and the Y chromosome, which let scientists follow one line of ancestors."
+   "context": "This card introduces mitochondrial DNA and the Y chromosome, which let scientists follow one line of ancestors.",
+   "tier": "opt"
   },
   {
    "concept": "DNA detectives also work for tigers, elephants, rice and rivers",
@@ -218,7 +230,8 @@
    "perspectives": [],
    "one_view": "These are working methods in conservation. How well a single barcode separates closely related species is still being refined.",
    "art": "A forest path with a tiger's paw print and droppings in the foreground, a researcher's gloved hand holding a sample tube, and striped fur caught on tree bark.",
-   "context": "This card shows DNA identification used for non-human animals and plants."
+   "context": "This card shows DNA identification used for non-human animals and plants.",
+   "tier": "opt"
   },
   {
    "concept": "Reading a whole human genome took 13 years the first time, and now takes about a day",
@@ -233,7 +246,8 @@
    "perspectives": [],
    "one_view": "The dates and costs are on record. What 'finished' meant in 2003 is explained in the card.",
    "art": "A calendar showing 13 years on the left with a long row of old machines, and a single day on the right with one small machine.",
-   "context": "This card moves from profiles to whole genomes: how they are read, and how the cost and time have fallen."
+   "context": "This card moves from profiles to whole genomes: how they are read, and how the cost and time have fallen.",
+   "tier": "opt"
   },
   {
    "concept": "DNA can be read from people and other beings who died thousands of years ago",
@@ -256,7 +270,8 @@
     }
    ],
    "art": "A small finger bone on a gloved palm, with a faint outline of a cave mouth and snowy hills behind.",
-   "context": "This card shows how genomes of the long dead are read, and what they revealed about human ancestry."
+   "context": "This card shows how genomes of the long dead are read, and what they revealed about human ancestry.",
+   "tier": "opt"
   },
   {
    "concept": "A genome does not spell out who a person will be",
@@ -279,7 +294,8 @@
     }
    ],
    "art": "Two identical twin girls, one holding a cricket bat and one holding a paintbrush, with the same small DNA ladder drawn above each.",
-   "context": "This card states what a genome cannot tell: a genome does not fix a person's body, abilities, character or group."
+   "context": "This card states what a genome cannot tell: a genome does not fix a person's body, abilities, character or group.",
+   "tier": "opt"
   },
   {
    "concept": "One body can hold more than one genome, which upsets the idea of 'one person, one DNA'",
@@ -294,7 +310,8 @@
    "perspectives": [],
    "one_view": "Chimeras are documented by genetic testing. How common they are in humans is not known, because most would never have a reason to find out.",
    "art": "An outline of a woman's body shaded in two soft colours in patches, with a small DNA ladder of each colour beside her.",
-   "context": "This card describes people and other animals who carry two genomes, and what that means for DNA identification."
+   "context": "This card describes people and other animals who carry two genomes, and what that means for DNA identification.",
+   "tier": "opt"
   },
   {
    "concept": "Who should be allowed to keep your DNA? The world has not agreed",
@@ -321,7 +338,8 @@
     }
    ],
    "art": "A large cabinet of small labelled drawers, with a family tree drawn across the front of the drawers so that pulling one drawer tugs on the others.",
-   "context": "This card sets out the argument over DNA databases and privacy, including how relatives' DNA can identify a person."
+   "context": "This card sets out the argument over DNA databases and privacy, including how relatives' DNA can identify a person.",
+   "tier": "opt"
   }
  ],
  "agreed": [

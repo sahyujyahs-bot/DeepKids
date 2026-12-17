@@ -139,7 +139,8 @@
       ]
      }
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Top, bottom, above, below, on, under",
@@ -186,7 +187,8 @@
      }
     ],
     "title": "Three shelves"
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Inside and outside",
@@ -229,7 +231,8 @@
       ]
      }
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Near and far",
@@ -260,7 +263,8 @@
     "step": 1,
     "title": "Steps from the door. The mat is at 2.",
     "value": 2
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Left and right go with you",
@@ -303,7 +307,8 @@
      }
     ],
     "title": "Same two shapes, seen from two sides"
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "In front, behind, between, next to",
@@ -340,7 +345,8 @@
       ]
      }
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Which words change when you move?",
@@ -393,7 +399,8 @@
      ]
     ],
     "title": "What the test showed"
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Down is toward the middle of the Earth",
@@ -420,7 +427,8 @@
      "explanation": "Newton said the Earth pulls everything toward its centre. Einstein described gravity as the bending of space and time by mass."
     }
    ],
-   "art": "A round Earth with four small children standing on it at different places, each with feet toward the centre and an arrow labelled 'down' pointing to the centre."
+   "art": "A round Earth with four small children standing on it at different places, each with feet toward the centre and an arrow labelled 'down' pointing to the centre.",
+   "tier": "opt"
   },
   {
    "concept": "Everyone does maths: the bee's dance and the root",
@@ -465,7 +473,8 @@
      ]
     ],
     "title": "A honeybee's dance"
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "People agree on left and right, and some do without them",
@@ -506,7 +515,8 @@
      ]
     ],
     "title": "Two ways to say where"
-   }
+   },
+   "tier": "opt"
   }
  ],
  "agreed": [

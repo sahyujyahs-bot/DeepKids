@@ -162,7 +162,8 @@
     "Diabetes is not infectious. No germ causes diabetes, so nobody catches the illness from a friend."
    ],
    "perspectives": [],
-   "art": "A table with five columns headed bacteria, virus, fungus, parasite and no germ, with a small picture of an illness in each."
+   "art": "A table with five columns headed bacteria, virus, fungus, parasite and no germ, with a small picture of an illness in each.",
+   "tier": "req"
   },
   {
    "concept": "Inside you: from the germ getting in to feeling ill",
@@ -176,7 +177,8 @@
     "Feeling very tired during an infection is the body slowing you down while it uses energy for the fight."
    ],
    "perspectives": [],
-   "art": "A calendar strip, five days wide: germs landing on Monday, a quiet crowd growing on Tuesday and Wednesday, alarm signals on Thursday and a child in bed with a thermometer on Friday."
+   "art": "A calendar strip, five days wide: germs landing on Monday, a quiet crowd growing on Tuesday and Wednesday, alarm signals on Thursday and a child in bed with a thermometer on Friday.",
+   "tier": "req"
   },
   {
    "concept": "The body's defenders: walls, patrols and memory",
@@ -190,7 +192,8 @@
     "An antibody for the measles virus does nothing against the mumps virus, because the shape does not fit."
    ],
    "perspectives": [],
-   "art": "Three panels: walls at skin and nose, patrol cells swallowing a germ, and Y-shaped antibodies fitting the knobs of a germ like keys, with memory cells waiting at the side."
+   "art": "Three panels: walls at skin and nose, patrol cells swallowing a germ, and Y-shaped antibodies fitting the knobs of a germ like keys, with memory cells waiting at the side.",
+   "tier": "req"
   },
   {
    "concept": "What medicines do, and what they do not do",
@@ -204,7 +207,8 @@
     "ORS does not kill the germ that caused the loose motions. It keeps the body from drying out until the body clears the germ."
    ],
    "perspectives": [],
-   "art": "Four small pictures in a row: a tablet hitting a germ, a thermometer going down, a glass of ORS refilling a tired child, and a vaccine in an arm."
+   "art": "Four small pictures in a row: a tablet hitting a germ, a thermometer going down, a glass of ORS refilling a tired child, and a vaccine in an arm.",
+   "tier": "req"
   },
   {
    "concept": "Why an antibiotic hits bacteria and leaves you alone",
@@ -218,7 +222,8 @@
     "Taking an antibiotic can cause loose motions because helpful gut bacteria are killed along with the harmful ones."
    ],
    "perspectives": [],
-   "art": "A bacterium with a thick wall bursting after a tablet, beside a human cell with no wall untouched and a virus with no wall either."
+   "art": "A bacterium with a thick wall bursting after a tablet, beside a human cell with no wall untouched and a virus with no wall either.",
+   "tier": "opt"
   },
   {
    "concept": "Where medicines come from",
@@ -232,7 +237,8 @@
     "Artemisinin comes from sweet wormwood, a plant used in China for fever for many centuries."
    ],
    "perspectives": [],
-   "art": "Four small pictures: a dish with a clear ring around a green mould, a cinchona branch, a sweet wormwood plant, and a mouldy cantaloupe on a lab bench."
+   "art": "Four small pictures: a dish with a clear ring around a green mould, a cinchona branch, a sweet wormwood plant, and a mouldy cantaloupe on a lab bench.",
+   "tier": "opt"
   },
   {
    "concept": "How germs become resistant",
@@ -246,7 +252,8 @@
     "A bacterium can pass a tough gene to a different kind of bacterium, so resistance can jump between kinds."
    ],
    "perspectives": [],
-   "art": "Four panels: a mixed crowd of bacteria, a tablet removing most of them, a few tough ones left, and the same few multiplied into a new crowd."
+   "art": "Four panels: a mixed crowd of bacteria, a tablet removing most of them, a few tough ones left, and the same few multiplied into a new crowd.",
+   "tier": "rec"
   },
   {
    "concept": "When to use a medicine, and when not",
@@ -260,7 +267,8 @@
     "Left-over tablets from last month's illness should not be given for a new illness without asking a doctor."
    ],
    "perspectives": [],
-   "art": "A kitchen shelf with a medicine box on a high shelf, a label showing a dose, a calendar showing the expiry date and a phone with a doctor's number."
+   "art": "A kitchen shelf with a medicine box on a high shelf, a label showing a dose, a calendar showing the expiry date and a phone with a doctor's number.",
+   "tier": "rec"
   },
   {
    "concept": "Who helps at a hospital or health centre",
@@ -275,7 +283,8 @@
    "perspectives": [],
    "one_view": "Every health centre has jobs like these, so there is one view here. The number of staff and their names change from place to place.",
    "context": "This card says who does what when a family goes to a health centre or a health camp.",
-   "art": "A health centre with a doctor at a desk, a nurse weighing a baby, a chemist behind a counter and an ASHA worker walking up a village path."
+   "art": "A health centre with a doctor at a desk, a nurse weighing a baby, a chemist behind a counter and an ASHA worker walking up a village path.",
+   "tier": "opt"
   },
   {
    "concept": "Vaccines in simple words",
@@ -289,7 +298,8 @@
     "A person bitten by a dog that might have rabies is given the vaccine at once, because the virus is still on the way to the brain."
    ],
    "perspectives": [],
-   "art": "A vaccine vial with four small labelled pictures floating out of it: a killed germ, a weakened germ, a piece of the coat and a harmless form of a poison."
+   "art": "A vaccine vial with four small labelled pictures floating out of it: a killed germ, a weakened germ, a piece of the coat and a harmless form of a poison.",
+   "tier": "req"
   },
   {
    "concept": "Herd protection: how vaccinated people protect others",
@@ -303,7 +313,8 @@
     "A health worker who finds one case vaccinates the people around the ill person, which cuts the chain."
    ],
    "perspectives": [],
-   "art": "A square of houses where most are shaded as vaccinated and a few are not, and a germ arrow from one ill house stopped by the shaded houses around."
+   "art": "A square of houses where most are shaded as vaccinated and a few are not, and a germ arrow from one ill house stopped by the shaded houses around.",
+   "tier": "rec"
   },
   {
    "concept": "A short history of vaccines",
@@ -317,7 +328,8 @@
     "The smallpox vaccine protected people so well that smallpox is the only human disease the world has wiped out."
    ],
    "perspectives": [],
-   "art": "A row of five small pictures: a healer scratching an arm, a milkmaid with a cow, a doctor holding up a vial, a lab flask and a health worker with a bicycle and a cloth bag."
+   "art": "A row of five small pictures: a healer scratching an arm, a milkmaid with a cow, a doctor holding up a vial, a lab flask and a health worker with a bicycle and a cloth bag.",
+   "tier": "opt"
   },
   {
    "concept": "Boosters and yearly shots: why some protection fades",
@@ -331,7 +343,8 @@
     "There is no single vaccine for the common cold, because hundreds of different viruses can cause one."
    ],
    "perspectives": [],
-   "art": "A falling line labelled protection with arrows lifting it back up at the booster points, beside a key that no longer fits a changed lock."
+   "art": "A falling line labelled protection with arrows lifting it back up at the booster points, beside a key that no longer fits a changed lock.",
+   "tier": "opt"
   },
   {
    "concept": "How long should a course of antibiotics be?",
@@ -356,7 +369,8 @@
      "explanation": "Follow the doctor's advice exactly, and ask when to stop. Never keep tablets for next time and never stop or extend a course on your own."
     }
    ],
-   "art": "A strip of tablets with a calendar behind it, a question mark above, and two doctors on either side pointing to different numbers of days."
+   "art": "A strip of tablets with a calendar behind it, a question mark above, and two doctors on either side pointing to different numbers of days.",
+   "tier": "opt"
   },
   {
    "concept": "Germs that eat germs: bacteriophages",
@@ -369,7 +383,8 @@
     "Phage treatment is already used in some hospitals for infections that no antibiotic can cure, under special rules."
    ],
    "perspectives": [],
-   "art": "A phage like a tiny landing craft on a bacterium, a second picture showing new phages inside, a third showing the bacterium burst open."
+   "art": "A phage like a tiny landing craft on a bacterium, a second picture showing new phages inside, a third showing the bacterium burst open.",
+   "tier": "opt"
   }
  ],
  "agreed": [

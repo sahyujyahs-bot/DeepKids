@@ -113,7 +113,8 @@
    ],
    "perspectives": [],
    "art": "A map of India with tiny people in different clothes in each state, all looking at one flag in the middle.",
-   "context": "This card says what a national symbol is, and why a country with many languages chooses a few shared things."
+   "context": "This card says what a national symbol is, and why a country with many languages chooses a few shared things.",
+   "tier": "req"
   },
   {
    "concept": "The national flag",
@@ -128,7 +129,8 @@
    ],
    "perspectives": [],
    "art": "India's flag with arrows pointing to each band and the wheel, and the numbers 3 along the length and 2 along the height.",
-   "context": "This card describes India's flag exactly, what each part stands for, and how its design changed from 1921 to 1947."
+   "context": "This card describes India's flag exactly, what each part stands for, and how its design changed from 1921 to 1947.",
+   "tier": "req"
   },
   {
    "concept": "The emblem and the rupee symbol",
@@ -142,7 +144,8 @@
    ],
    "perspectives": [],
    "art": "The Lion Capital beside a large ₹ symbol, with the letters र and R drawn faintly inside the ₹.",
-   "context": "This card is about India's emblem from Sarnath and the story of the ₹ symbol."
+   "context": "This card is about India's emblem from Sarnath and the story of the ₹ symbol.",
+   "tier": "req"
   },
   {
    "concept": "The national anthem and the national song",
@@ -156,7 +159,8 @@
    ],
    "perspectives": [],
    "art": "Rabindranath Tagore, an old man with a long white beard, writing at a desk by a window.",
-   "context": "This card is about who wrote India's anthem and national song, what the anthem names, and how we stand for it."
+   "context": "This card is about who wrote India's anthem and national song, what the anthem names, and how we stand for it.",
+   "tier": "rec"
   },
   {
    "concept": "The national days",
@@ -170,7 +174,8 @@
    ],
    "perspectives": [],
    "art": "Three calendar pages side by side: 15 August with a rising flag, 26 January with a parade, 2 October with a pair of round glasses and a spinning wheel.",
-   "context": "This card says what India's three national days remember, and why the Constitution started on 26 January."
+   "context": "This card says what India's three national days remember, and why the Constitution started on 26 January.",
+   "tier": "rec"
   },
   {
    "concept": "The tiger, the peacock and the lotus in their own lives",
@@ -184,7 +189,8 @@
    ],
    "perspectives": [],
    "art": "Three panels: a tiger crouched low in tall golden grass while a deer grazes nearby, a peacock spreading his train in the rain in front of a peahen, a lotus leaf with round water drops on it.",
-   "context": "This card says how the national animal, bird and flower each solve a problem in their own lives, before they are symbols for us."
+   "context": "This card says how the national animal, bird and flower each solve a problem in their own lives, before they are symbols for us.",
+   "tier": "opt"
   },
   {
    "concept": "How India counts its tigers",
@@ -198,7 +204,8 @@
    ],
    "perspectives": [],
    "art": "Two camera-trap photos of the same tiger's side, taken on different nights, with the same stripe pattern circled on both.",
-   "context": "This card explains why one footprint cannot tell you which tiger walked there, and how stripes and camera traps solved the problem."
+   "context": "This card explains why one footprint cannot tell you which tiger walked there, and how stripes and camera traps solved the problem.",
+   "tier": "opt"
   },
   {
    "concept": "Does India have a national game?",
@@ -229,7 +236,8 @@
     }
    ],
    "art": "A hockey stick, a cricket bat and a kabaddi court drawn in chalk, with a question mark over them.",
-   "context": "This card checks a common claim: that hockey is India's official national game."
+   "context": "This card checks a common claim: that hockey is India's official national game.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -33,7 +33,8 @@
    "perspectives": [],
    "one_view": "That a shock is a current through the body is measured and agreed. The lesson on conductors and insulators shows why salty water carries current.",
    "art": "A side view of a hand and arm drawn as a pale outline, with a dotted line of small arrows passing in at one fingertip and out at the feet.",
-   "context": "This card says what a shock is, so that every later card can ask where the current goes."
+   "context": "This card says what a shock is, so that every later card can ask where the current goes.",
+   "tier": "req"
   },
   {
    "concept": "A current needs a way in and a way out: why a bird on one wire is safe",
@@ -56,7 +57,8 @@
     }
    ],
    "art": "Two panels: a mynah with both feet on one wire and a tick, and a large fruit bat hanging from one wire with a wing tip touching a second wire and a small spark.",
-   "context": "This card shows that touching a live wire is not enough for a shock. The body must join two points."
+   "context": "This card shows that touching a live wire is not enough for a shock. The body must join two points.",
+   "tier": "req"
   },
   {
    "concept": "The ground is part of the circuit, so a person rarely needs a second wire",
@@ -70,7 +72,8 @@
    "perspectives": [],
    "one_view": "How the supply is joined to the Earth is a matter of how electricity boards build the system, and they publish it. There is no second view of the fact.",
    "art": "A street cut-away: a transformer on poles with a wire going down into a rod in the soil, a house, a person touching a wire, and a dotted loop running through the person and back through the soil to the rod.",
-   "context": "This card explains why the floor under your feet counts as a wire, which the bird card left open."
+   "context": "This card explains why the floor under your feet counts as a wire, which the bird card left open.",
+   "tier": "opt"
   },
   {
    "concept": "The push behind a current is measured in volts: 1.5 for a cell, 230 for the mains",
@@ -84,7 +87,8 @@
    "perspectives": [],
    "one_view": "These voltages are set by the makers and the electricity boards, and are printed on the cells and the meters. The volt is named after Alessandro Volta, who made the first battery in 1800.",
    "art": "Three bars of very different heights labelled 1.5 volts (a cell), 230 volts (a wall socket) and 11000 volts (a pole with a danger board).",
-   "context": "This card gives the first of three numbers that decide a shock: the push."
+   "context": "This card gives the first of three numbers that decide a shock: the push.",
+   "tier": "req"
   },
   {
    "concept": "Resistance is how strongly a path holds a current back, and wet skin has far less of it",
@@ -98,7 +102,8 @@
    "perspectives": [],
    "one_view": "Skin resistance has been measured many times. It varies from person to person and moment to moment, which is why the numbers here say 'about'. The ohm is named after Georg Ohm.",
    "art": "A zoomed-in slice of skin shown twice: dry, with a thick pale outer layer marked 'about 1,00,000 ohms', and wet, with water filling the layer marked 'about 1,000 ohms'.",
-   "context": "This card gives the second number that decides a shock: the resistance of the path, and what water does to it."
+   "context": "This card gives the second number that decides a shock: the resistance of the path, and what water does to it.",
+   "tier": "req"
   },
   {
    "concept": "Current is the push divided by the resistance, so the same socket can give a tingle or stop a heart",
@@ -112,7 +117,8 @@
    "perspectives": [],
    "one_view": "Ohm's rule has been tested for almost two hundred years. A body is not a simple wire, so doctors and engineers treat these sums as rough guides.",
    "art": "Two sums drawn as fractions side by side: 230 over 1,00,000 with a dry hand and '2 mA', and 230 over 1,000 with a wet hand and '230 mA'.",
-   "context": "This card joins push and resistance into the number that matters for a body: the current. With real sums, the same 230 volts gives about 2 milliamperes through dry skin and roughly 230 through wet skin."
+   "context": "This card joins push and resistance into the number that matters for a body: the current. With real sums, the same 230 volts gives about 2 milliamperes through dry skin and roughly 230 through wet skin.",
+   "tier": "req"
   },
   {
    "concept": "A very small current is enough to harm: the numbers a body can bear",
@@ -134,7 +140,8 @@
     }
    ],
    "art": "A ladder of currents from bottom to top: 1 mA 'tingle', 10 to 20 mA 'cannot let go', 100 mA 'heart loses its rhythm', 4,000 mA 'an electric iron runs'.",
-   "context": "This card says how little current harms a body, and sets it beside the currents that everyday appliances use."
+   "context": "This card says how little current harms a body, and sets it beside the currents that everyday appliances use.",
+   "tier": "opt"
   },
   {
    "concept": "So little is enough because a body runs on tiny electric signals of its own",
@@ -156,7 +163,8 @@
     }
    ],
    "art": "A child's outline with thin yellow lines for nerves and a small glowing dot in the heart sending out ripples, beside a strip of ECG paper with regular peaks.",
-   "context": "This card explains why a body is so easily upset by electricity: the body is already using it."
+   "context": "This card explains why a body is so easily upset by electricity: the body is already using it.",
+   "tier": "opt"
   },
   {
    "concept": "Why water near electricity is dangerous: it lowers resistance and builds new paths",
@@ -171,7 +179,8 @@
    "perspectives": [],
    "one_view": "That water with salts in it conducts is measured, and the lesson on conductors and insulators tests it with a cell. No scientist holds another view.",
    "art": "A bathroom scene with three numbered labels: 1 on a wet hand, 2 on a wet floor joined by a dotted line to a pipe and the ground, 3 on drops running into a wall socket.",
-   "context": "This card answers the question in the lesson's first lines: what exactly water does that makes electricity near it so dangerous."
+   "context": "This card answers the question in the lesson's first lines: what exactly water does that makes electricity near it so dangerous.",
+   "tier": "req"
   },
   {
    "concept": "Insulation keeps current in its path, and it can fail",
@@ -186,7 +195,8 @@
    "perspectives": [],
    "one_view": "The resistance of plastics and rubber is measured by their makers, and every cable carries a printed limit. The belief that rubber chappals make a person safe is weighed under the debated ideas of this lesson.",
    "art": "A cut cable end showing copper strands inside coloured plastic, beside a second cable with a crack near the plug and a tiny red warning mark at the bare copper.",
-   "context": "This card shows how homes keep current away from bodies, and why a damaged wire is treated as a live one."
+   "context": "This card shows how homes keep current away from bodies, and why a damaged wire is treated as a live one.",
+   "tier": "rec"
   },
   {
    "concept": "A short circuit is a path that skips the appliance, and it makes wires dangerously hot",
@@ -200,7 +210,8 @@
    "perspectives": [],
    "one_view": "The heating of a wire by a current was measured by James Joule in the 1840s and is used in every heater and iron. There is no second view.",
    "art": "Two drawings of the same lamp circuit: in the first the current goes round through the lamp, in the second two bare spots on the wires touch before the lamp and glow red.",
-   "context": "This card moves from danger to a body to danger from fire, and sets up why fuses exist."
+   "context": "This card moves from danger to a body to danger from fire, and sets up why fuses exist.",
+   "tier": "rec"
   },
   {
    "concept": "Too many appliances on one socket overheat the wire, even with no fault",
@@ -214,7 +225,8 @@
    "perspectives": [],
    "one_view": "The currents are printed on each appliance and each socket, so this is a matter of adding numbers.",
    "art": "An extension board with four plugs, each labelled with its current in amperes, a sum at the side, and the wall socket marked '6 A' glowing orange.",
-   "context": "This card shows that currents add, which is the second reason a home needs something that cuts the supply."
+   "context": "This card shows that currents add, which is the second reason a home needs something that cuts the supply.",
+   "tier": "opt"
   },
   {
    "concept": "A fuse is a thin wire made to melt first, and an MCB is a switch that turns itself off",
@@ -236,7 +248,8 @@
     }
    ],
    "art": "A glass fuse with its thin wire whole, the same fuse with the wire melted through, and beside them an MCB switch with its lever down and the number 16 on it.",
-   "context": "This card shows the first safety devices in a home, which protect the wires from too much current."
+   "context": "This card shows the first safety devices in a home, which protect the wires from too much current.",
+   "tier": "opt"
   },
   {
    "concept": "The third pin: an earth wire gives stray current an easier path than your body",
@@ -251,7 +264,8 @@
    "perspectives": [],
    "one_view": "How earthing works follows from Ohm's rule, and it is required by the wiring rules of India and of most countries.",
    "art": "A cut-away iron with a loose red wire touching the metal body, a green wire running from the body through the long plug pin down to a plate in the soil, and thick arrows following the green wire.",
-   "context": "This card answers the hook: the third pin carries nothing until the day a fault makes the metal body live."
+   "context": "This card answers the hook: the third pin carries nothing until the day a fault makes the metal body live.",
+   "tier": "rec"
   },
   {
    "concept": "A fuse or an MCB will not save a person, and the RCCB was invented to do that",
@@ -273,7 +287,8 @@
     }
    ],
    "art": "A balance scale with 'current out' on one pan and 'current back' on the other, tipping slightly, and a small figure below with a dotted arrow of leaking current going into the ground.",
-   "context": "This card corrects a common belief and shows the one device built around the numbers for a body."
+   "context": "This card corrects a common belief and shows the one device built around the numbers for a body.",
+   "tier": "opt"
   },
   {
    "concept": "The safety rules at home, each with its reason",
@@ -287,7 +302,8 @@
    "perspectives": [],
    "one_view": "These rules follow directly from the earlier cards and are the same in the safety guides of electricity boards across India.",
    "art": "Six small pictures in two rows, each a rule with a one-word reason under it: dry hands (resistance), nothing in sockets (way in), hold the plug (insulation), away from water (paths), one heavy load (currents add), switch off first (no push).",
-   "context": "This card gathers the rules for inside the home and ties each one to an idea from an earlier card."
+   "context": "This card gathers the rules for inside the home and ties each one to an idea from an earlier card.",
+   "tier": "req"
   },
   {
    "concept": "Outdoors the ground itself can carry a shock: fallen wires and flooded streets",
@@ -302,7 +318,8 @@
    "perspectives": [],
    "one_view": "The spreading of current through the ground is measured by power engineers, who call the danger step voltage. There is no second view of it.",
    "art": "A flooded lane seen from above with a fallen wire at the centre, rings spreading outwards coloured from red to pale yellow, and a child standing well outside the last ring.",
-   "context": "This card carries the idea that the ground is part of the circuit out to the street and the monsoon."
+   "context": "This card carries the idea that the ground is part of the circuit out to the street and the monsoon.",
+   "tier": "opt"
   },
   {
    "concept": "Lightning is a giant current finding a path to the ground",
@@ -329,7 +346,8 @@
     }
    ],
    "art": "A lone tree in a field struck by a branching flash, rings of current spreading in the ground, and at a distance a low building with a metal rod on the roof and a strip running down to the soil.",
-   "context": "This card applies the same ideas of path, ground and current to the largest electric event in everyday life."
+   "context": "This card applies the same ideas of path, ground and current to the largest electric event in everyday life.",
+   "tier": "opt"
   },
   {
    "concept": "If someone is getting a shock: do not touch them, cut the supply, call 112",
@@ -343,7 +361,8 @@
    "perspectives": [],
    "one_view": "First-aid bodies such as the Indian Red Cross Society and St John Ambulance give the same order: do not touch, cut the supply, call for help.",
    "art": "Three numbered panels: a child shouting for help with hands held back, a grown-up's hand on a large main switch, and a phone showing 112.",
-   "context": "This card turns the idea of the loop into the one emergency rule a child must know by heart."
+   "context": "This card turns the idea of the loop into the one emergency rule a child must know by heart.",
+   "tier": "rec"
   },
   {
    "concept": "Other living beings make, sense and use electricity",
@@ -366,7 +385,8 @@
     }
    ],
    "art": "A river scene with an electric eel whose body shows a row of small stacked cells like torch cells, and in a corner a bumblebee approaching a flower with faint rings round it.",
-   "context": "This card widens the picture: the same electricity that is dangerous in a wire is part of how living beings work."
+   "context": "This card widens the picture: the same electricity that is dangerous in a wire is part of how living beings work.",
+   "tier": "opt"
   }
  ],
  "agreed": [

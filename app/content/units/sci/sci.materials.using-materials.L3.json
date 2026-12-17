@@ -182,7 +182,8 @@
    ],
    "perspectives": [],
    "art": "A raincoat and a towel side by side, with raindrops bouncing off one and soaking into the other.",
-   "context": "This card explains the main idea of the whole unit: we pick a material because of what it is like."
+   "context": "This card explains the main idea of the whole unit: we pick a material because of what it is like.",
+   "tier": "req"
   },
   {
    "concept": "One job, many materials. One material, many jobs.",
@@ -196,7 +197,8 @@
    ],
    "perspectives": [],
    "art": "A fan of spoons made of steel, wood, plastic, coconut shell and bamboo, and beside it a steel spoon, a steel almirah and a steel bridge.",
-   "context": "This card shows two surprises: many materials can do the same job, and one material can do many jobs."
+   "context": "This card shows two surprises: many materials can do the same job, and one material can do many jobs.",
+   "tier": "req"
   },
   {
    "concept": "There is no best material, only the best for this job",
@@ -210,7 +212,8 @@
    ],
    "perspectives": [],
    "art": "A balance scale with 'strong' on one side and 'light' on the other, a steel bar and an aluminium bar on the pans.",
-   "context": "Is steel the best material? Is plastic? This card explains why the answer is always: best for what?"
+   "context": "Is steel the best material? Is plastic? This card explains why the answer is always: best for what?",
+   "tier": "req"
   },
   {
    "concept": "Silly materials, and what goes wrong",
@@ -224,7 +227,8 @@
    ],
    "perspectives": [],
    "art": "A funny cartoon of a chocolate teapot melting, a paper umbrella flopping, and a glass chappal cracked.",
-   "context": "This card uses funny made-up objects to show how one wrong property can ruin a design."
+   "context": "This card uses funny made-up objects to show how one wrong property can ruin a design.",
+   "tier": "opt"
   },
   {
    "concept": "Pans and handles: conductors and insulators",
@@ -239,7 +243,8 @@
    "perspectives": [],
    "art": "A pressure cooker cut in half: red heat arrows rushing through the metal pot, blue arrows stopping at the plastic handle.",
    "context": "Why is a pan metal but its handle wood or plastic? This card explains, using the Hot Spoon Race.",
-   "how": "e1"
+   "how": "e1",
+   "tier": "req"
   },
   {
    "concept": "A sweater does not make heat",
@@ -254,7 +259,8 @@
    "perspectives": [],
    "art": "A zoom into a woollen sweater showing curly fibres with little pockets of air, and an ice cube peeping out of a woollen sock.",
    "context": "Many people think a sweater makes you warm by itself. This card explains what it really does, using the sweater and ice cube test.",
-   "how": "e2"
+   "how": "e2",
+   "tier": "opt"
   },
   {
    "concept": "Clothes for hot, cold and windy days",
@@ -268,7 +274,8 @@
     "A tightly woven jacket helps on a windy day on the hill."
    ],
    "perspectives": [],
-   "art": "Three children: one in a cotton kurta in the sun, one in a woollen cap and shawl, and one in a tight jacket on a windy hill."
+   "art": "Three children: one in a cotton kurta in the sun, one in a woollen cap and shawl, and one in a tight jacket on a windy hill.",
+   "tier": "req"
   },
   {
    "concept": "Silk and polyester: two very different threads",
@@ -281,7 +288,8 @@
     "A polyester rain jacket sheds water and dries on the line in an hour."
    ],
    "perspectives": [],
-   "art": "A silkworm cocoon unwinding into a fine shiny thread, beside a factory pulling plastic threads from a nozzle, and a small sari and a rain jacket below."
+   "art": "A silkworm cocoon unwinding into a fine shiny thread, beside a factory pulling plastic threads from a nozzle, and a small sari and a rain jacket below.",
+   "tier": "opt"
   },
   {
    "concept": "Why a clay pot keeps water cool",
@@ -296,7 +304,8 @@
    "perspectives": [],
    "art": "A clay pot sweating tiny droplets on its outside, with wavy lines rising into the air and a blue cool glow inside.",
    "context": "A clay pot can keep water cooler than the air around it. This card explains how, using the Matka Mystery test.",
-   "how": "e3"
+   "how": "e3",
+   "tier": "rec"
   },
   {
    "concept": "How a potter makes a pot",
@@ -309,7 +318,8 @@
     "A child's mud model dries and cracks in the sun, because it was too dry when it was shaped and was never kneaded."
    ],
    "perspectives": [],
-   "art": "A potter's hands shaping a wet pot on a spinning wheel, with a bowl of water beside her and a kiln glowing behind."
+   "art": "A potter's hands shaping a wet pot on a spinning wheel, with a bowl of water beside her and a kiln glowing behind.",
+   "tier": "opt"
   },
   {
    "concept": "Water vessels: clay, brass, copper, steel and glass",
@@ -323,7 +333,8 @@
     "A steel water bottle in a school bag does not break when it falls."
    ],
    "perspectives": [],
-   "art": "A row of four vessels on a shelf: a clay matka, a brass lota, a steel bottle and a glass jug, each with a small label of what it is good at."
+   "art": "A row of four vessels on a shelf: a clay matka, a brass lota, a steel bottle and a glass jug, each with a small label of what it is good at.",
+   "tier": "opt"
   },
   {
    "concept": "Most objects are made of several materials",
@@ -337,7 +348,8 @@
    ],
    "perspectives": [],
    "art": "An open umbrella with labelled arrows: waterproof cloth, springy steel ribs, plastic handle.",
-   "context": "Look around: almost nothing is made of just one material. This card explains why, with umbrellas, pencils and the first raincoat."
+   "context": "Look around: almost nothing is made of just one material. This card explains why, with umbrellas, pencils and the first raincoat.",
+   "tier": "opt"
   },
   {
    "concept": "Deep down, properties come from atoms",
@@ -351,7 +363,8 @@
    ],
    "perspectives": [],
    "art": "A zoom in four steps: a steel spoon, a shiny surface, rows of atoms, tiny electrons zipping freely between them.",
-   "context": "This card zooms in far past what any eye can see, to find out where a material's properties really come from."
+   "context": "This card zooms in far past what any eye can see, to find out where a material's properties really come from.",
+   "tier": "req"
   },
   {
    "concept": "Nature's clever materials",
@@ -365,7 +378,8 @@
    ],
    "perspectives": [],
    "art": "A lotus leaf with water rolling off as balls, a spider web with dew, and a bone cut in half showing its inside.",
-   "context": "People are not the only inventors of materials. This card shows how living things make clever materials, and how we copy them."
+   "context": "People are not the only inventors of materials. This card shows how living things make clever materials, and how we copy them.",
+   "tier": "rec"
   },
   {
    "concept": "Materials for space",
@@ -384,7 +398,8 @@
     }
    ],
    "art": "A Moon lander wrapped in a crinkly gold blanket, and a giant telescope with gold hexagon mirrors floating in space.",
-   "context": "In space, a wrong material can end a mission. This card shows how engineers choose materials for the hardest jobs of all."
+   "context": "In space, a wrong material can end a mission. This card shows how engineers choose materials for the hardest jobs of all.",
+   "tier": "opt"
   },
   {
    "concept": "Plastic: wonder material or problem?",
@@ -409,7 +424,8 @@
     }
    ],
    "art": "A balance with a hospital drip and a raincoat on one side and a plastic-choked drain on the other.",
-   "context": "Plastic does many jobs well, and it also causes a big problem. This card gives the main views on what to do."
+   "context": "Plastic does many jobs well, and it also causes a big problem. This card gives the main views on what to do.",
+   "tier": "rec"
   },
   {
    "concept": "The iron in your spoon was made in stars",
@@ -434,7 +450,8 @@
     }
    ],
    "art": "A steel spoon in the foreground, and behind it a giant star exploding and scattering glowing dust that becomes a little Earth.",
-   "context": "This card follows the materials in your kitchen all the way back to the stars, and to a question scientists still argue about."
+   "context": "This card follows the materials in your kitchen all the way back to the stars, and to a question scientists still argue about.",
+   "tier": "opt"
   },
   {
    "concept": "Materials that are still being invented",
@@ -456,7 +473,8 @@
     }
    ],
    "art": "A crack in a concrete wall being filled by tiny glowing bacteria, and a tiny folded DNA machine glowing inside a cell.",
-   "context": "This card is about materials that scientists are still trying to invent, for jobs no ordinary material can do."
+   "context": "This card is about materials that scientists are still trying to invent, for jobs no ordinary material can do.",
+   "tier": "opt"
   }
  ],
  "agreed": [

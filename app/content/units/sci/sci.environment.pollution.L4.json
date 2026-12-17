@@ -126,7 +126,8 @@
     "Germs from sewage are living. Chlorine or boiling kills them."
    ],
    "perspectives": [],
-   "art": "Three tumblers in a row: one with a floating plastic bag, one with mud settling at the bottom, and one clear with a few dots labelled dissolved, beside a tiny drawing of germs."
+   "art": "Three tumblers in a row: one with a floating plastic bag, one with mud settling at the bottom, and one clear with a few dots labelled dissolved, beside a tiny drawing of germs.",
+   "tier": "req"
   },
   {
    "concept": "Where dirty water comes from: one pipe or the whole land",
@@ -139,7 +140,8 @@
     "Thousands of idols dipped in a lake after a festival add paint and clay to the water at one time of year."
    ],
    "perspectives": [],
-   "art": "A river seen from above, with one pipe from a factory on one bank, and many thin brown streams of runoff from fields and roads on the other bank."
+   "art": "A river seen from above, with one pipe from a factory on one bank, and many thin brown streams of runoff from fields and roads on the other bank.",
+   "tier": "req"
   },
   {
    "concept": "Dilution: the amount stays, the strength falls",
@@ -152,7 +154,8 @@
     "A chemist's instrument can find some chemicals at less than one part in a billion."
    ],
    "perspectives": [],
-   "art": "A row of four tumblers, each one paler than the one before, with arrows showing one spoonful going from each tumbler into the next."
+   "art": "A row of four tumblers, each one paler than the one before, with arrows showing one spoonful going from each tumbler into the next.",
+   "tier": "req"
   },
   {
    "concept": "Is the sea big enough to take our waste?",
@@ -178,7 +181,8 @@
      "explanation": "Mixing is still part of safe design. A treated stream is let into a river at a rate that the river can mix and clean. The key is to measure, and not to guess from how the water looks."
     }
    ],
-   "art": "A big river seen from above with a thin line of brown water from a pipe mixing into the blue, and downstream a fish with dark dots in the body."
+   "art": "A big river seen from above with a thin line of brown water from a pipe mixing into the blue, and downstream a fish with dark dots in the body.",
+   "tier": "opt"
   },
   {
    "concept": "Dissolved things: too small for any cloth",
@@ -191,7 +195,8 @@
     "A reverse osmosis purifier removes most dissolved salts, but also wastes a lot of water."
    ],
    "perspectives": [],
-   "art": "A zoomed-in drawing of a cloth with gaps, mud grains stuck on top, and tiny dots labelled ions passing through the gaps with the water."
+   "art": "A zoomed-in drawing of a cloth with gaps, mud grains stuck on top, and tiny dots labelled ions passing through the gaps with the water.",
+   "tier": "opt"
   },
   {
    "concept": "Food in the water uses up the oxygen",
@@ -204,7 +209,8 @@
     "A scientist's meter that shows 2 milligrams of oxygen in a litre, too low for most fish."
    ],
    "perspectives": [],
-   "art": "A pond at dawn with fish gasping at the surface, and a magnified circle showing bacteria crowding around floating waste, each with a small bubble of oxygen being pulled in."
+   "art": "A pond at dawn with fish gasping at the surface, and a magnified circle showing bacteria crowding around floating waste, each with a small bubble of oxygen being pulled in.",
+   "tier": "req"
   },
   {
    "concept": "Too much plant food: algal blooms",
@@ -217,7 +223,8 @@
     "Lilies or water hyacinth covering a lake so thickly that boats cannot pass."
    ],
    "perspectives": [],
-   "art": "A lake with a thick green bloom on top, fertiliser sacks on the bank, and below the surface bare dying plants and a few fish at the bottom."
+   "art": "A lake with a thick green bloom on top, fertiliser sacks on the bank, and below the surface bare dying plants and a few fish at the bottom.",
+   "tier": "req"
   },
   {
    "concept": "Building up in bodies: from plankton to people",
@@ -230,7 +237,8 @@
     "At Minamata in Japan, cats and then people fell ill from eating fish that held mercury."
    ],
    "perspectives": [],
-   "art": "A food chain drawn left to right: plankton, a small fish, a big fish, a heron and a person, each with a bigger pile of dark dots drawn in the body."
+   "art": "A food chain drawn left to right: plankton, a small fish, a big fish, a heron and a person, each with a bigger pile of dark dots drawn in the body.",
+   "tier": "rec"
   },
   {
    "concept": "Why some pollution goes away and some does not",
@@ -243,7 +251,8 @@
     "Most plastic bags last for many years, breaking into smaller pieces and not into soil."
    ],
    "perspectives": [],
-   "art": "Two paths from a cluster of atoms: on the left, microbes eating a peel and leaving soil and gas, on the right, a mercury atom going from mud to a fish and staying whole."
+   "art": "Two paths from a cluster of atoms: on the left, microbes eating a peel and leaving soil and gas, on the right, a mercury atom going from mud to a fish and staying whole.",
+   "tier": "opt"
   },
   {
    "concept": "Oil on water: contain it, soak it, skim it",
@@ -256,7 +265,8 @@
     "Mats of hair or sponge-like material used to soak up a spill."
    ],
    "perspectives": [],
-   "art": "A ship with a leaking hull, a floating orange boom curved around the black slick, and a small boat skimming oil from the surface."
+   "art": "A ship with a leaking hull, a floating orange boom curved around the black slick, and a small boat skimming oil from the surface.",
+   "tier": "opt"
   },
   {
    "concept": "How a sewage treatment plant cleans water",
@@ -269,7 +279,8 @@
     "Reed beds, which are shallow ponds planted with reeds, clean small amounts of water in some villages and schools."
    ],
    "perspectives": [],
-   "art": "A row of four tanks: a screen catching rags, a settling tank with sludge at the bottom, a tank with air bubbles and microbes, and a tank with a chlorine pipe, water getting clearer."
+   "art": "A row of four tanks: a screen catching rags, a settling tank with sludge at the bottom, a tank with air bubbles and microbes, and a tank with a chlorine pipe, water getting clearer.",
+   "tier": "rec"
   },
   {
    "concept": "How we check water: tests and living signs",
@@ -282,7 +293,8 @@
     "A village well can be tested for coliform bacteria after a flood."
    ],
    "perspectives": [],
-   "art": "A scientist with four test strips and a meter at a stream edge, and a small drawing of a mayfly nymph on a stone."
+   "art": "A scientist with four test strips and a meter at a stream edge, and a small drawing of a mayfly nymph on a stone.",
+   "tier": "opt"
   },
   {
    "concept": "Microplastics: tiny bits, everywhere",
@@ -295,7 +307,8 @@
     "Microplastics have been found in sea salt, in some bottled water and in fish."
    ],
    "perspectives": [],
-   "art": "A plastic bottle on the left breaking into smaller and smaller pieces moving right across the page, ending as dots in a drop of water under a lens."
+   "art": "A plastic bottle on the left breaking into smaller and smaller pieces moving right across the page, ending as dots in a drop of water under a lens.",
+   "tier": "opt"
   }
  ],
  "agreed": [

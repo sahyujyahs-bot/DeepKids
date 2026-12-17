@@ -115,7 +115,8 @@
     }
    ],
    "art": "Two thought bubbles over a child: one with six neat faces in boxes, one with many blended colours swirling together.",
-   "context": "This card is about what a feeling is. Scientists agree on a lot, but they still argue about this."
+   "context": "This card is about what a feeling is. Scientists agree on a lot, but they still argue about this.",
+   "tier": "req"
   },
   {
    "concept": "A feeling happens in your whole body",
@@ -129,7 +130,8 @@
    ],
    "perspectives": [],
    "art": "A child jumping at a pressure cooker whistle, with small labels: heart beats faster, breath quickens, muscles ready.",
-   "context": "This card explains what happens in your body when you feel a strong feeling."
+   "context": "This card explains what happens in your body when you feel a strong feeling.",
+   "tier": "req"
   },
   {
    "concept": "How a face shows a feeling",
@@ -143,7 +145,8 @@
    ],
    "perspectives": [],
    "art": "A face drawn three times with arrows: surprise (eyebrows up, eyes wide), fear (eyebrows up and pulled together, lips stretched), anger (eyebrows down and together).",
-   "context": "This card explains how the muscles of the face make the shapes we read as feelings."
+   "context": "This card explains how the muscles of the face make the shapes we read as feelings.",
+   "tier": "rec"
   },
   {
    "concept": "Reading feelings is a guess, so we ask",
@@ -157,7 +160,8 @@
    ],
    "perspectives": [],
    "art": "A girl with a frowning face sitting alone on a school bench, and another girl walking up to her with a speech bubble: 'Are you all right?'",
-   "context": "This card explains why a face is only a clue, and what to do about it."
+   "context": "This card explains why a face is only a clue, and what to do about it.",
+   "tier": "opt"
   },
   {
    "concept": "What keeps you well",
@@ -171,7 +175,8 @@
    ],
    "perspectives": [],
    "art": "A 24-hour circle divided into coloured parts: sleep, school, play, meals, family time.",
-   "context": "This card is about well-being: what your body and your feelings need to stay well."
+   "context": "This card is about well-being: what your body and your feelings need to stay well.",
+   "tier": "req"
   },
   {
    "concept": "Kindness, respect and friendship",
@@ -185,7 +190,8 @@
    ],
    "perspectives": [],
    "art": "A small toddler handing a dropped clothes peg back to a grown-up who is smiling.",
-   "context": "This card is about kindness, respect and friendship, and what scientists have found about them."
+   "context": "This card is about kindness, respect and friendship, and what scientists have found about them.",
+   "tier": "rec"
   },
   {
    "concept": "Do animals have feelings?",
@@ -207,7 +213,8 @@
     }
    ],
    "art": "A happy dog wriggling at a front door as a girl comes home with a school bag.",
-   "context": "This card is about whether other animals have feelings like ours."
+   "context": "This card is about whether other animals have feelings like ours.",
+   "tier": "opt"
   }
  ],
  "agreed": [

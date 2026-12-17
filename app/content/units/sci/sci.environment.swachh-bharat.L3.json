@@ -47,7 +47,8 @@
     }
    ],
    "art": "Two pictures: a neat lane with an open drain running beside a hand pump, marked with a cross, and a leafy, muddy garden with a covered compost pit far from a covered water pot, marked with a tick.",
-   "context": "This card says what 'clean' means in science and why looking neat is not the test."
+   "context": "This card says what 'clean' means in science and why looking neat is not the test.",
+   "tier": "req"
   },
   {
    "concept": "What is in India's dustbins: about half is food and plant waste",
@@ -63,7 +64,8 @@
    "perspectives": [],
    "one_view": "These amounts come from counts by India's Central Pollution Control Board and city surveys. The exact shares differ from town to town.",
    "art": "A large dustbin drawn as a bar split into three bands: a wide green band of peels and food, a blue band of paper, plastic, glass and metal, and a thin red band with a battery and a bandage.",
-   "context": "This card gives the size and the make-up of India's waste, so the later cards on sorting make sense."
+   "context": "This card gives the size and the make-up of India's waste, so the later cards on sorting make sense.",
+   "tier": "req"
   },
   {
    "concept": "Three bins: wet, dry and harmful. Mixing them spoils all three",
@@ -87,7 +89,8 @@
     }
    ],
    "art": "A green bin with peels, a blue bin with a rinsed bottle and folded paper, and a small red bin with a wrapped packet marked with a cross, and beside them one bin with everything mixed and dripping.",
-   "context": "This card explains the three-bin rule and the reason for it."
+   "context": "This card explains the three-bin rule and the reason for it.",
+   "tier": "req"
   },
   {
    "concept": "Wet waste becomes compost, with the help of countless small living beings",
@@ -115,7 +118,8 @@
     }
    ],
    "art": "A cut-away clay pot composter in three layers: fresh peels on top, half-broken brown matter with earthworms in the middle, and dark crumbly compost at the bottom, with a magnified circle showing fungi threads and tiny bacteria.",
-   "context": "This card explains what compost is and who makes it."
+   "context": "This card explains what compost is and who makes it.",
+   "tier": "req"
   },
   {
    "concept": "The same peel in a dump, with no air, makes a gas that burns and warms the Earth",
@@ -131,7 +135,8 @@
    "perspectives": [],
    "one_view": "What rots with air and without air has been measured many times, and scientists agree on it.",
    "art": "One banana peel at the top with two arrows: one to a compost pot with a small plant growing, one to the inside of a huge rubbish mountain with bubbles of gas rising and a thin line of smoke.",
-   "context": "This card shows why sending wet waste to a dump is harmful, by following one peel down two paths."
+   "context": "This card shows why sending wet waste to a dump is harmful, by following one peel down two paths.",
+   "tier": "rec"
   },
   {
    "concept": "Dry waste is recycled by people: India's waste pickers",
@@ -155,7 +160,8 @@
     }
    ],
    "art": "A woman in gloves and an apron at a sorting table with separate sacks for clear bottles, milk packets, cardboard, white paper and metal, and one small heap of shiny wrappers set aside.",
-   "context": "This card shows that recycling in India depends on waste pickers, and what they ask for."
+   "context": "This card shows that recycling in India depends on waste pickers, and what they ask for.",
+   "tier": "req"
   },
   {
    "concept": "Germs from toilet waste reach mouths by a few known paths",
@@ -171,7 +177,8 @@
    "perspectives": [],
    "one_view": "These paths have been traced by many studies of outbreaks, and scientists agree on them.",
    "art": "A diagram with faeces on the left and a child's mouth on the right, joined by five arrows labelled fingers, flies, fields, water and food, with a toilet, soap, a food cover and a covered water pot each blocking an arrow.",
-   "context": "This card explains how illness travels from toilet waste to people, which is the reason toilets and handwashing matter."
+   "context": "This card explains how illness travels from toilet waste to people, which is the reason toilets and handwashing matter.",
+   "tier": "req"
   },
   {
    "concept": "How a twin-pit toilet makes waste safe without a sewer",
@@ -195,7 +202,8 @@
     }
    ],
    "art": "A cut-away side view of a toilet pan with a water-filled bend, a pipe leading to a Y-junction, one brick-lined pit in use with water soaking outward, and a second pit closed and marked 'resting'.",
-   "context": "This card explains the design of the toilet most used in Swachh Bharat, and why owning one is not the same as using it."
+   "context": "This card explains the design of the toilet most used in Swachh Bharat, and why owning one is not the same as using it.",
+   "tier": "req"
   },
   {
    "concept": "Covered drains and home toilets were built in the Harappan cities over 4,000 years ago",
@@ -219,7 +227,8 @@
     }
    ],
    "art": "A Harappan street seen from above with brick houses, a small pipe from each house wall, and a brick drain along the street covered with stone slabs, one slab lifted to show water flowing.",
-   "context": "This card shows that planned drains and toilets are an ancient achievement of this land, and says what we do not know about them."
+   "context": "This card shows that planned drains and toilets are an ancient achievement of this land, and says what we do not know about them.",
+   "tier": "rec"
   },
   {
    "concept": "Spitting sends germs and stains into shared places",
@@ -247,7 +256,8 @@
     }
    ],
    "art": "A railway platform with a clean wall and a wash basin, a person bending to spit into the basin, and in a faded inset the same wall streaked red with a child's hand reaching towards it.",
-   "context": "This card explains what is in spit, how it harms people and structures, and what helps people stop."
+   "context": "This card explains what is in spit, how it harms people and structures, and what helps people stop.",
+   "tier": "opt"
   },
   {
    "concept": "Litter invites more litter, and one person's small act becomes everyone's problem",
@@ -271,7 +281,8 @@
     }
    ],
    "art": "Two views of the same street corner: one clean with a single person holding a wrapper and looking for a bin, one already littered with the same person dropping the wrapper.",
-   "context": "This card explains why people litter in shared places, with the experiments that tested it and two views on the cure."
+   "context": "This card explains why people litter in shared places, with the experiments that tested it and two views on the cure.",
+   "tier": "opt"
   },
   {
    "concept": "Street drains lead to rivers, and most of India's waste water reaches them untreated",
@@ -303,7 +314,8 @@
     }
    ],
    "art": "A side view following water from a house drain to a street gutter with a floating wrapper, to a stream, to a wide river with a dolphin and a bathing ghat, to the sea.",
-   "context": "This card follows waste water from the home to the river, and asks whether a river is a thing or a someone."
+   "context": "This card follows waste water from the home to the river, and asks whether a river is a thing or a someone.",
+   "tier": "opt"
   },
   {
    "concept": "The Swachh Bharat Mission: toilets for every home, and cleaner towns",
@@ -319,7 +331,8 @@
    "perspectives": [],
    "one_view": "These are the stated aims and dates of the programme. What it achieved is argued over, and that argument is in the next card.",
    "art": "A village lane with small new toilets beside each house, a painted wall showing Gandhi's round spectacles, and a woman with a mug walking to her toilet door.",
-   "context": "This card says what the Swachh Bharat Mission is, when it began and what it set out to do."
+   "context": "This card says what the Swachh Bharat Mission is, when it began and what it set out to do.",
+   "tier": "rec"
   },
   {
    "concept": "Did Swachh Bharat work? The counts disagree",
@@ -347,7 +360,8 @@
     }
    ],
    "art": "A balance with two pans: on one, a tall stack of small toilet models with a tick, and on the other a clipboard with a tally of people, some ticked and some not.",
-   "context": "This card gives the evidence on both sides of a real argument about how much the mission achieved."
+   "context": "This card gives the evidence on both sides of a real argument about how much the mission achieved.",
+   "tier": "opt"
   },
   {
    "concept": "Who cleans India? Sanitation workers, an old injustice, and two views of it",
@@ -375,7 +389,8 @@
     }
    ],
    "art": "A sanitation worker in a helmet, gloves and boots operating a robot arm that reaches down an open manhole, with a cleared drain running behind.",
-   "context": "This card names the people who do India's cleaning, tells the truth about caste and danger in that work, and gives Gandhi's and Ambedkar's differing views."
+   "context": "This card names the people who do India's cleaning, tells the truth about caste and danger in that work, and gives Gandhi's and Ambedkar's differing views.",
+   "tier": "opt"
   },
   {
    "concept": "Places that did it: Indore, Ambikapur, Alappuzha and Mawlynnong",
@@ -399,7 +414,8 @@
     }
    ],
    "art": "A map of India with four pins and small pictures: a collection truck with separate compartments in Indore, women at a sorting shed in Ambikapur, a row of compost bins in Alappuzha, and a cone-shaped bamboo dustbin on a village path in Mawlynnong.",
-   "context": "This card gives four real Indian examples of clean places and shows there is more than one way to get there."
+   "context": "This card gives four real Indian examples of clean places and shows there is more than one way to get there.",
+   "tier": "opt"
   },
   {
    "concept": "Other living beings clean India too, and losing them costs lives",
@@ -423,7 +439,8 @@
     }
    ],
    "art": "A sky with circling vultures and kites above a field, a crow and a line of ants on the ground, and in a faded inset the same field with no birds, a carcass and several stray dogs.",
-   "context": "This card shows that other animals do much of India's cleaning, and what happened when vultures were lost."
+   "context": "This card shows that other animals do much of India's cleaning, and what happened when vultures were lost.",
+   "tier": "opt"
   },
   {
    "concept": "The cleanest waste is the waste never made: refuse and reuse come before recycle",
@@ -451,7 +468,8 @@
     }
    ],
    "art": "A banana leaf with a meal, a clay kulhad of tea, a steel tiffin and a cloth bag on one side, and on the other a pile of plastic plates, cups, spoons and bags.",
-   "context": "This card explains why making less waste beats recycling, shows Indian ways of doing it, and gives the argument about bans."
+   "context": "This card explains why making less waste beats recycling, shows Indian ways of doing it, and gives the argument about bans.",
+   "tier": "opt"
   },
   {
    "concept": "Small actions and big systems: a clean-up helps, and it is not enough alone",
@@ -479,7 +497,8 @@
     }
    ],
    "art": "A beach with a line of volunteers of all ages passing buckets of rubbish hand to hand, a tiny turtle hatchling crawling to the sea, and a drain pipe at the edge still carrying wrappers onto the sand.",
-   "context": "This card shows what small actions achieved on one Mumbai beach, and gives the argument about whether individuals or systems matter more."
+   "context": "This card shows what small actions achieved on one Mumbai beach, and gives the argument about whether individuals or systems matter more.",
+   "tier": "opt"
   }
  ],
  "agreed": [

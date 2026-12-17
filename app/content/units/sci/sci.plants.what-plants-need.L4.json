@@ -169,7 +169,8 @@
    ],
    "perspectives": [],
    "art": "A magnified cutaway of soil showing round grains in brown, white gaps between them, and a root hair with a tiny oxygen arrow going in.",
-   "context": "Roots are alive and need to breathe. This card shows where the roots find air in the soil."
+   "context": "Roots are alive and need to breathe. This card shows where the roots find air in the soil.",
+   "tier": "req"
   },
   {
    "concept": "Drowning roots: why too much water kills",
@@ -183,7 +184,8 @@
    ],
    "perspectives": [],
    "art": "Two pots side by side. One pot drains freely and has white healthy roots. The other stands in a saucer of water and has brown roots and a drooping plant.",
-   "context": "A drooping plant is often thought to be thirsty. This card shows how too much water can kill a plant from below."
+   "context": "A drooping plant is often thought to be thirsty. This card shows how too much water can kill a plant from below.",
+   "tier": "req"
   },
   {
    "concept": "More than water and light: the mineral nutrients",
@@ -197,7 +199,8 @@
    ],
    "perspectives": [],
    "art": "A plant with arrows from the roots to the leaves labelled with N, P, K, Mg and Fe, and a small picture of what each one is used for.",
-   "context": "Plants need light, water and warmth. This card adds the things the roots take from the soil."
+   "context": "Plants need light, water and warmth. This card adds the things the roots take from the soil.",
+   "tier": "req"
   },
   {
    "concept": "Reading the leaves: clues to what is missing",
@@ -211,7 +214,8 @@
    ],
    "perspectives": [],
    "art": "A tomato plant with pale yellow lower leaves and green top leaves, and a lemon plant with its top leaves yellow and the veins green.",
-   "context": "A plant cannot tell you what is wrong, but their leaves can. This card shows how to read the clues."
+   "context": "A plant cannot tell you what is wrong, but their leaves can. This card shows how to read the clues.",
+   "tier": "req"
   },
   {
    "concept": "The shortest plank: the limiting nutrient",
@@ -224,7 +228,8 @@
    ],
    "perspectives": [],
    "art": "A barrel with five planks of different heights labelled N, P, K, Ca and Fe, with water filling to the shortest plank, N.",
-   "context": "Some minerals can be plentiful while one is short. This card shows why the shortest one decides how well a plant grows."
+   "context": "Some minerals can be plentiful while one is short. This card shows why the shortest one decides how well a plant grows.",
+   "tier": "req"
   },
   {
    "concept": "Growing without soil: the water culture test",
@@ -237,7 +242,8 @@
    ],
    "perspectives": [],
    "art": "A glass jar with a plant held over water by a collar, white roots hanging in the water, with a small bubble stone adding air.",
-   "context": "If the soil only gives minerals and support, a plant should grow without soil. This card shows that it can."
+   "context": "If the soil only gives minerals and support, a plant should grow without soil. This card shows that it can.",
+   "tier": "opt"
   },
   {
    "concept": "Nitrogen: plenty in the air, but hard to use",
@@ -251,7 +257,8 @@
    ],
    "perspectives": [],
    "art": "A bottle of air full of nitrogen dots, with three arrows pointing to a lightning bolt, a bean root with nodules and a fertiliser factory.",
-   "context": "The air is mostly nitrogen, yet plants run short of it. This card explains why, and how nitrogen gets to roots."
+   "context": "The air is mostly nitrogen, yet plants run short of it. This card explains why, and how nitrogen gets to roots.",
+   "tier": "rec"
   },
   {
    "concept": "Beans and their bacteria: root nodules",
@@ -265,7 +272,8 @@
    ],
    "perspectives": [],
    "art": "A groundnut plant pulled from the soil with round nodules on the roots, and one nodule cut in half to show a pink inside and tiny bacteria.",
-   "context": "Some plants make their own nitrogen fertiliser with help. This card shows the trade inside a bean's roots."
+   "context": "Some plants make their own nitrogen fertiliser with help. This card shows the trade inside a bean's roots.",
+   "tier": "rec"
   },
   {
    "concept": "Fungus roots: the underground trade",
@@ -278,7 +286,8 @@
    ],
    "perspectives": [],
    "art": "A tree root wrapped in a white web of fungus threads that spread far out between soil grains, with sugar arrows going down and mineral arrows coming up.",
-   "context": "Roots do not work alone. This card shows the fungus partners that help most plants to feed."
+   "context": "Roots do not work alone. This card shows the fungus partners that help most plants to feed.",
+   "tier": "opt"
   },
   {
    "concept": "Compost and humus: dead things feed the living",
@@ -292,7 +301,8 @@
    ],
    "perspectives": [],
    "art": "A heap of dry leaves and peels on the left, earthworms and fungus threads in the middle, and dark crumbly compost in a plant pot on the right.",
-   "context": "Where do the minerals in soil come from? This card shows how dead leaves and dung return to plants."
+   "context": "Where do the minerals in soil come from? This card shows how dead leaves and dung return to plants.",
+   "tier": "opt"
   },
   {
    "concept": "Too much of a good thing: when fertiliser harms",
@@ -305,7 +315,8 @@
    ],
    "perspectives": [],
    "art": "A pot plant with brown crispy leaf edges beside a bottle of fertiliser with a large dose spilling, and a green pond downstream.",
-   "context": "If a little fertiliser helps, more may seem better. This card shows why it is not."
+   "context": "If a little fertiliser helps, more may seem better. This card shows why it is not.",
+   "tier": "opt"
   },
   {
    "concept": "A handful of soil is alive",
@@ -318,7 +329,8 @@
    ],
    "perspectives": [],
    "art": "A cutaway of soil showing an earthworm, fungus threads, beetles, ants, mites and a root, each labelled.",
-   "context": "Soil is more than grains. This card shows the living things that make it work."
+   "context": "Soil is more than grains. This card shows the living things that make it work.",
+   "tier": "rec"
   },
   {
    "concept": "Do roots decide where to grow?",
@@ -339,7 +351,8 @@
     }
    ],
    "art": "A root tip approaching a rock and a patch of rich soil, bending away from the rock and branching into the rich patch.",
-   "context": "A root has no eyes and no brain, and she finds her way with sensors, chemical signals and ion flow. This card shows how scientists describe what a root does, and where they disagree."
+   "context": "A root has no eyes and no brain, and she finds her way with sensors, chemical signals and ion flow. This card shows how scientists describe what a root does, and where they disagree.",
+   "tier": "opt"
   },
   {
    "concept": "Do trees share food through fungus networks?",
@@ -360,7 +373,8 @@
     }
    ],
    "art": "A forest with trees whose roots are joined by white thread-like fungi, with glowing dots moving along the threads, and a question mark above.",
-   "context": "A forest is often described as a connected community. This card shows what has been found and what is still argued."
+   "context": "A forest is often described as a connected community. This card shows what has been found and what is still argued.",
+   "tier": "opt"
   },
   {
    "concept": "The Green Revolution: more food, and new costs",
@@ -381,7 +395,8 @@
     }
    ],
    "art": "Two fields side by side: a tall thin traditional wheat plant bending over, and a short strong modern wheat plant carrying heavy grain, with a fertiliser bag and a water pump in the corner.",
-   "context": "Fertiliser changed how India feeds itself. This card shows what it gave, what it cost and why people still argue about it."
+   "context": "Fertiliser changed how India feeds itself. This card shows what it gave, what it cost and why people still argue about it.",
+   "tier": "opt"
   }
  ],
  "agreed": [

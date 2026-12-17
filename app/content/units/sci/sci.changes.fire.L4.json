@@ -132,7 +132,8 @@
     "Rusting is also a reaction with oxygen, only very slow."
    ],
    "art": "Wax atoms and oxygen atoms on the left, drawn as coloured balls, rearranging into carbon dioxide and water on the right, with a flame between them.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "What a flame makes: water, carbon dioxide and soot",
@@ -145,7 +146,8 @@
     "The carbon dioxide from a flame is invisible, but it is in the air above it."
    ],
    "art": "A candle flame with a cold plate above it, and arrows showing water drops and soot collecting, and an invisible gas drifting up and spreading out.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Nothing is lost: burning swaps partners",
@@ -158,7 +160,8 @@
     "A sealed jar with a burning candle weighs the same before and after."
    ],
    "art": "A balance with a log and a jar of air on one side and ash, water and carbon dioxide in jars on the other side, both pans level.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "How fast something burns depends on how fast oxygen reaches it",
@@ -171,7 +174,8 @@
     "Flour dust in a mill burns far faster than a heap of flour."
    ],
    "art": "A thick log and a pile of thin twigs on a fire, with arrows of air reaching many more places on the twigs.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Complete and incomplete burning: blue flames and yellow flames",
@@ -184,7 +188,8 @@
     "A coal fire in a shut room can make carbon monoxide."
    ],
    "art": "A blue stove flame with air arrows at the base next to a yellow candle flame with black soot specks glowing in the middle.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Where the heat and light of a fire come from, and how your body does the same thing slowly",
@@ -197,7 +202,8 @@
     "Breathing makes carbon dioxide and water, as burning does."
    ],
    "art": "A sun, a tree, a log on a fire and a child breathing out, joined by arrows that show the same energy passing along.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "A flame's colour tells which atoms are burning",
@@ -210,7 +216,8 @@
     "Light from a star shows which elements are in it."
    ],
    "art": "Four flames in a row coloured yellow, green, red and blue, each labelled with a metal, and a spectrum band below.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Carbon dioxide puts fires out, and water can make some fires worse",
@@ -223,7 +230,8 @@
     "Water cools a burning wood fire."
    ],
    "art": "A child tilting a jar to pour an invisible gas over a candle flame in a bowl, and the flame going out, with a lid on a pan beside them.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "The Sun is not burning",
@@ -236,7 +244,8 @@
     "Nearly all the fuel on Earth is stored sunlight."
    ],
    "art": "The Sun with a cut-away showing hydrogen atoms joining into helium in the centre, and a small candle beside it for comparison.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Fire in space: flames that are round and blue",
@@ -249,7 +258,8 @@
     "Cool flames burn fuel without a visible flame."
    ],
    "art": "An astronaut inside a space station looking at a small round blue flame floating in the air, next to an Earth candle with a teardrop flame.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "What is a flame made of?",
@@ -271,7 +281,8 @@
      "who": "Many physicists",
      "explanation": "Any gas with charged particles that respond to electric fields is a plasma. A flame has them, so it counts as a weakly charged plasma, although a very cool one."
     }
-   ]
+   ],
+   "tier": "opt"
   }
  ],
  "agreed": [

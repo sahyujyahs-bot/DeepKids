@@ -132,7 +132,8 @@
     "Factories get oxygen for hospitals by cooling air until it turns to liquid, and then separating it."
    ],
    "perspectives": [],
-   "art": "A square of 100 dots: 78 pale dots, 21 red dots and 1 black dot, with a child breathing in beside it."
+   "art": "A square of 100 dots: 78 pale dots, 21 red dots and 1 black dot, with a child breathing in beside it.",
+   "tier": "req"
   },
   {
    "concept": "The small parts of air that matter",
@@ -145,7 +146,8 @@
     "A mango tree builds wood and leaves from the carbon dioxide in air."
    ],
    "perspectives": [],
-   "art": "A sunbeam crossing a dim room with specks of dust shining in it, and a misted steel tumbler on the table."
+   "art": "A sunbeam crossing a dim room with specks of dust shining in it, and a misted steel tumbler on the table.",
+   "tier": "opt"
   },
   {
    "concept": "Sea water: water with salts in it",
@@ -158,7 +160,8 @@
     "Your tears and your blood hold about 9 grams of salt in a litre, a quarter of the sea's share."
    ],
    "perspectives": [],
-   "art": "A one-litre bottle of sea water beside a small heap of salt on a kitchen scale reading 35 grams."
+   "art": "A one-litre bottle of sea water beside a small heap of salt on a kitchen scale reading 35 grams.",
+   "tier": "req"
   },
   {
    "concept": "Why the sea is salty and rivers are not",
@@ -171,7 +174,8 @@
     "Pink rock salt is called induppu or sendha namak. A sea that dried up over 500 million years ago left it behind."
    ],
    "perspectives": [],
-   "art": "A river running from hills to the sea with small dots in the river, wavy arrows of vapour rising from the sea without dots, and a cloud raining on the hills."
+   "art": "A river running from hills to the sea with small dots in the river, wavy arrows of vapour rising from the sea without dots, and a cloud raining on the hills.",
+   "tier": "req"
   },
   {
    "concept": "Soil: four parts, full of life",
@@ -184,7 +188,8 @@
     "Farmers spread lime on sour soil to raise its pH."
    ],
    "perspectives": [],
-   "art": "A magnified view of soil showing grains of three sizes, dark crumbs of humus, a film of water around the grains, air gaps and a root hair."
+   "art": "A magnified view of soil showing grains of three sizes, dark crumbs of humus, a film of water around the grains, air gaps and a root hair.",
+   "tier": "opt"
   },
   {
    "concept": "Clean rain is a weak acid",
@@ -197,7 +202,8 @@
     "Lightning makes a little nitric acid in rain. It reaches the soil as food for plants."
    ],
    "perspectives": [],
-   "art": "A raindrop falling through air with small dots entering it, landing on a rock whose surface is crumbling into grains."
+   "art": "A raindrop falling through air with small dots entering it, landing on a rock whose surface is crumbling into grains.",
+   "tier": "req"
   },
   {
    "concept": "How smoke makes acid rain",
@@ -210,7 +216,8 @@
     "The clouds of the planet Venus are made of drops of sulfuric acid."
    ],
    "perspectives": [],
-   "art": "A power station chimney on the left, an arrow of wind carrying its smoke across a border to a cloud on the right, and rain falling on a forest lake."
+   "art": "A power station chimney on the left, an arrow of wind carrying its smoke across a border to a cloud on the right, and rain falling on a forest lake.",
+   "tier": "rec"
   },
   {
    "concept": "What acid rain harms",
@@ -223,7 +230,8 @@
     "The granite carvings of the Brihadisvara temple at Thanjavur are over 1,000 years old and still sharp."
    ],
    "perspectives": [],
-   "art": "Two lakes side by side in the rain: one on pale limestone with fish and water plants, and one on grey granite with clear, empty water."
+   "art": "Two lakes side by side in the rain: one on pale limestone with fish and water plants, and one on grey granite with clear, empty water.",
+   "tier": "opt"
   },
   {
    "concept": "How acid rain was cut",
@@ -236,7 +244,8 @@
     "Some of India's coal power stations have been fitted with scrubbers."
    ],
    "perspectives": [],
-   "art": "A power station with a tall chimney and a box-shaped scrubber beside it, with pale powder being sprayed inside and a lorry carrying away white boards."
+   "art": "A power station with a tall chimney and a box-shaped scrubber beside it, with pale powder being sprayed inside and a lorry carrying away white boards.",
+   "tier": "rec"
   },
   {
    "concept": "The sea takes in carbon dioxide too",
@@ -249,7 +258,8 @@
     "A station near Hawaii has measured the sea's pH falling every year since 1988."
    ],
    "perspectives": [],
-   "art": "A coral reef under water with small dots of gas passing from the air down through the surface of the sea."
+   "art": "A coral reef under water with small dots of gas passing from the air down through the surface of the sea.",
+   "tier": "opt"
   },
   {
    "concept": "Air, seas and soils on other worlds",
@@ -262,7 +272,8 @@
     "Moon soil has no humus, no water between its grains and no air."
    ],
    "perspectives": [],
-   "art": "Four circles in a row showing Venus with thick yellow clouds, the Earth with blue sea, Mars with a thin haze and the icy moon Enceladus with a jet of spray."
+   "art": "Four circles in a row showing Venus with thick yellow clouds, the Earth with blue sea, Mars with a thin haze and the icy moon Enceladus with a jet of spray.",
+   "tier": "opt"
   },
   {
    "concept": "Where did the Earth's water come from?",
@@ -288,7 +299,8 @@
      "explanation": "Icy comets brought the water. But in 2014 the Rosetta spacecraft found that one comet's water held three times too much heavy hydrogen. So comets were probably a small part."
     }
    ],
-   "art": "The young Earth glowing red, with a rocky asteroid and an icy comet both heading towards it."
+   "art": "The young Earth glowing red, with a rocky asteroid and an icy comet both heading towards it.",
+   "tier": "opt"
   }
  ],
  "agreed": [

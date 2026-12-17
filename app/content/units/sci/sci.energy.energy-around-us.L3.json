@@ -125,7 +125,8 @@
    ],
    "perspectives": [],
    "art": "A row of four pictures: a marble falling, a bulb glowing, a tumbler of water being warmed by the Sun, a bell ringing.",
-   "context": "This card says what energy is. You will see the same idea in every other card of this lesson."
+   "context": "This card says what energy is. You will see the same idea in every other card of this lesson.",
+   "tier": "req"
   },
   {
    "concept": "Energy shows up in different forms",
@@ -139,7 +140,8 @@
    ],
    "perspectives": [],
    "art": "A torch drawn open, with labels: cells (stored energy), wire (electricity), bulb (light and a little heat).",
-   "context": "This card is about the different forms energy can take, and how it changes from one to another."
+   "context": "This card is about the different forms energy can take, and how it changes from one to another.",
+   "tier": "req"
   },
   {
    "concept": "Energy passes from one thing to another",
@@ -153,7 +155,8 @@
    ],
    "perspectives": [],
    "art": "A chain of three pictures linked by arrows: a hand spinning a top, a top spinning on the floor, the top slowing and stopping.",
-   "context": "This card is about energy moving from one thing to another every time something happens."
+   "context": "This card is about energy moving from one thing to another every time something happens.",
+   "tier": "req"
   },
   {
    "concept": "Why a higher drop digs a bigger crater",
@@ -167,7 +170,8 @@
    ],
    "perspectives": [],
    "art": "Three marbles held at 20, 40 and 80 centimetres above a tray of atta, with three craters below getting wider from left to right.",
-   "context": "This card explains what you saw in the Atta Crater Test, where you dropped a marble from three heights."
+   "context": "This card explains what you saw in the Atta Crater Test, where you dropped a marble from three heights.",
+   "tier": "rec"
   },
   {
    "concept": "Energy is never used up",
@@ -181,7 +185,8 @@
    ],
    "perspectives": [],
    "art": "A top spinning, then slowing, then lying still, with tiny wavy heat lines spreading into the floor and the air.",
-   "context": "This card is about a surprising rule: energy is never used up, even when it seems to be."
+   "context": "This card is about a surprising rule: energy is never used up, even when it seems to be.",
+   "tier": "rec"
   },
   {
    "concept": "Where our energy comes from",
@@ -195,7 +200,8 @@
    ],
    "perspectives": [],
    "art": "The Sun at the top, with arrows down to a rice plant, a wind turbine, a solar panel, a dam and a gas cylinder, and from each one an arrow to a home.",
-   "context": "This card follows energy back to where it came from. Most of the time, the trail ends at the Sun."
+   "context": "This card follows energy back to where it came from. Most of the time, the trail ends at the Sun.",
+   "tier": "opt"
   },
   {
    "concept": "Energy in living things",
@@ -209,7 +215,8 @@
    ],
    "perspectives": [],
    "art": "A green plant in sunlight, a crow flying with a piece of chapati, and a child eating idli, linked by arrows.",
-   "context": "This card is about how plants, animals and you get and spend energy."
+   "context": "This card is about how plants, animals and you get and spend energy.",
+   "tier": "opt"
   },
   {
    "concept": "What is energy, really?",
@@ -230,7 +237,8 @@
     }
    ],
    "art": "A child holding up a glowing question mark between a bulb, a falling marble and a warm cup of tea.",
-   "context": "This card is about a question that scientists still cannot answer: what energy really is."
+   "context": "This card is about a question that scientists still cannot answer: what energy really is.",
+   "tier": "opt"
   }
  ],
  "agreed": [

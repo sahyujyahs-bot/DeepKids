@@ -174,7 +174,8 @@
    ],
    "perspectives": [],
    "art": "A magnet surrounded by everyday things: a nail, a pin and a steel key stuck to it; a brass diya, a copper vessel, an aluminium foil ball and a plastic spoon left behind.",
-   "context": "This card says which materials a magnet attracts and which it does not. Many people are surprised that most metals are not attracted."
+   "context": "This card says which materials a magnet attracts and which it does not. Many people are surprised that most metals are not attracted.",
+   "tier": "req"
   },
   {
    "concept": "Every electron is a tiny magnet",
@@ -187,7 +188,8 @@
    ],
    "perspectives": [],
    "art": "Two atoms side by side: on the left, pairs of up and down arrows cancelling; on the right, an iron atom with four lonely arrows all pointing up.",
-   "context": "This card looks inside atoms, to find where a magnet's force comes from."
+   "context": "This card looks inside atoms, to find where a magnet's force comes from.",
+   "tier": "req"
   },
   {
    "concept": "Domains: where iron's tiny magnets line up",
@@ -200,7 +202,8 @@
    ],
    "perspectives": [],
    "art": "Two squares of iron: on the left, patches of arrows pointing every which way, labelled 'nail'; on the right, nearly all the patches pointing the same way, labelled 'magnet'.",
-   "context": "Every iron atom is a tiny magnet. So why is a plain nail not a magnet? This card explains the domains inside iron."
+   "context": "Every iron atom is a tiny magnet. So why is a plain nail not a magnet? This card explains the domains inside iron.",
+   "tier": "req"
   },
   {
    "concept": "Making a magnet, and breaking one",
@@ -213,7 +216,8 @@
    ],
    "perspectives": [],
    "art": "Three panels: a needle being stroked by a magnet with its arrows lining up; the needle picking up a pin; the needle red-hot in a flame with its arrows scattered.",
-   "context": "Can you turn a needle into a magnet? Can you turn a magnet back into plain iron? This card explains how, and why."
+   "context": "Can you turn a needle into a magnet? Can you turn a magnet back into plain iron? This card explains how, and why.",
+   "tier": "req"
   },
   {
    "concept": "What is an electron's spin, really?",
@@ -238,7 +242,8 @@
     }
    ],
    "art": "A tiny glowing dot with a question mark, and two thought bubbles: one showing a spinning top, one showing just an arrow.",
-   "context": "Every electron is a tiny magnet. This card asks a question scientists still argue about: what is that tiny magnet, underneath?"
+   "context": "Every electron is a tiny magnet. This card asks a question scientists still argue about: what is that tiny magnet, underneath?",
+   "tier": "opt"
   },
   {
    "concept": "Magnetism and electricity are one force",
@@ -252,7 +257,8 @@
    ],
    "perspectives": [],
    "art": "A compass needle turning next to a wire connected to a battery, and beside it a sunbeam drawn as a wavy line labelled 'electric and magnetic'.",
-   "context": "This card links magnets to electricity and to light. They turn out to be one force."
+   "context": "This card links magnets to electricity and to light. They turn out to be one force.",
+   "tier": "req"
   },
   {
    "concept": "Lodestone: the stone that finds iron",
@@ -265,7 +271,8 @@
    ],
    "perspectives": [],
    "art": "A world map with little pictures: a lodestone in Greece, a floating iron fish in China, a surgeon with a magnet in India, a ship with a bowl of water in the Arabian Sea.",
-   "context": "Who first found magnets, and what did they do with them? This card tells the story of the lodestone across the world."
+   "context": "Who first found magnets, and what did they do with them? This card tells the story of the lodestone across the world.",
+   "tier": "opt"
   },
   {
    "concept": "How did lodestones become magnets?",
@@ -286,7 +293,8 @@
     }
    ],
    "art": "A lightning bolt striking a rocky hillside, with a glowing patch of black stone where it hit.",
-   "context": "Lodestones are natural magnets. This card asks how they became magnets, which scientists are still working out."
+   "context": "Lodestones are natural magnets. This card asks how they became magnets, which scientists are still working out.",
+   "tier": "opt"
   },
   {
    "concept": "The Earth is a giant magnet",
@@ -299,7 +307,8 @@
    ],
    "perspectives": [],
    "art": "The Earth cut open, its glowing liquid outer core swirling, with curved magnetic field lines looping out of the southern half and back in at the northern half, and a tiny compass on the surface.",
-   "context": "Why does a compass point north? This card explains that the whole Earth is a magnet, and what makes it one."
+   "context": "Why does a compass point north? This card explains that the whole Earth is a magnet, and what makes it one.",
+   "tier": "rec"
   },
   {
    "concept": "The Earth's magnetic field moves and flips",
@@ -353,7 +362,8 @@
       "The Earth's very centre is solid metal."
      ]
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "The Earth's magnetic field shields us, and makes auroras",
@@ -366,7 +376,8 @@
    ],
    "perspectives": [],
    "art": "The Earth with its magnetic field drawn as a bubble, the solar wind streaming from the Sun and bending around it, and small green auroras at the poles.",
-   "context": "What does the Earth's magnetic field do for our planet? This card explains the shield it makes, and the lights in the sky."
+   "context": "What does the Earth's magnetic field do for our planet? This card explains the shield it makes, and the lights in the sky.",
+   "tier": "rec"
   },
   {
    "concept": "Living things that sense the Earth's magnetic field",
@@ -392,7 +403,8 @@
     }
    ],
    "art": "A night scene: a robin in a cage looking up, a turtle hatchling heading into the sea, and a magnified bacterium with a chain of tiny black crystals inside.",
-   "context": "Can living things sense the Earth's magnetic field? This card is about those that do, and the open question of how."
+   "context": "Can living things sense the Earth's magnetic field? This card is about those that do, and the open question of how.",
+   "tier": "opt"
   },
   {
    "concept": "Every material responds to a magnet, a little",
@@ -405,7 +417,8 @@
    ],
    "perspectives": [],
    "art": "A small green frog floating calmly in the air inside a tall magnet tube, with lines of the magnetic field around them.",
-   "context": "We call many materials 'non-magnetic'. This card shows that every material responds a little to a strong enough magnet."
+   "context": "We call many materials 'non-magnetic'. This card shows that every material responds a little to a strong enough magnet.",
+   "tier": "opt"
   }
  ],
  "agreed": [

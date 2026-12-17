@@ -151,7 +151,8 @@
    ],
    "perspectives": [],
    "art": "A school bag with two arrows drawn on it, a long one pointing down labelled weight, and an equal one pointing up labelled hand, with a ruler showing 1 centimetre for each newton.",
-   "context": "You will draw many forces in this lesson. This card explains why every force needs an arrow, and how to draw one."
+   "context": "You will draw many forces in this lesson. This card explains why every force needs an arrow, and how to draw one.",
+   "tier": "req"
   },
   {
    "concept": "Forces on one line: add, take away or balance",
@@ -165,7 +166,8 @@
    ],
    "perspectives": [],
    "art": "A tug of war with 400 newton and 350 newton arrows, and a small arrow in the middle of the rope showing the 50 newton difference. Below it, a book on a table with two equal arrows.",
-   "context": "A force can be drawn as an arrow. This card shows what happens when several arrows act on one thing along a line."
+   "context": "A force can be drawn as an arrow. This card shows what happens when several arrows act on one thing along a line.",
+   "tier": "req"
   },
   {
    "concept": "Why a line can never be pulled straight",
@@ -209,7 +211,8 @@
       "125 newtons"
      ]
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "How sure is a number? Reading error and spread",
@@ -273,7 +276,8 @@
       "5.3"
      ]
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Accurate and precise are not the same",
@@ -287,7 +291,8 @@
    ],
    "perspectives": [],
    "art": "Three targets side by side: darts spread around the bullseye, darts bunched in the outer ring, and darts bunched on the bullseye, labelled accurate only, precise only, and both.",
-   "context": "A scale can give the same number every time and still be wrong. This card explains the two different kinds of mistake in a measurement."
+   "context": "A scale can give the same number every time and still be wrong. This card explains the two different kinds of mistake in a measurement.",
+   "tier": "req"
   },
   {
    "concept": "A calibration graph: reading between the points",
@@ -325,7 +330,8 @@
       "value": 20.5
      }
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Forces change when things move",
@@ -339,7 +345,8 @@
    ],
    "perspectives": [],
    "art": "A bottle hanging still from a gauge reading 5 newtons, and the same bottle swinging past the bottom with the gauge reading about 10 newtons.",
-   "context": "In the Swinging Bottle activity, a moving bottle stretches the band further than a still one. This card explains why."
+   "context": "In the Swinging Bottle activity, a moving bottle stretches the band further than a still one. This card explains why.",
+   "tier": "rec"
   },
   {
    "concept": "Inside a digital scale: how bending becomes a number",
@@ -379,7 +386,8 @@
       "Sugar mill, port, mandi"
      ]
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "A water surface pulls: surface tension and a button on a balance",
@@ -393,7 +401,8 @@
    ],
    "perspectives": [],
    "art": "A button resting on the surface of water in a bowl, with tiny arrows pulling outwards along the surface, hanging from the arm of a small balance with weights in the other pan.",
-   "context": "The pull of a water surface is over a hundred times smaller than an apple's weight. This card explains where the pull comes from and how it was measured with a simple balance."
+   "context": "The pull of a water surface is over a hundred times smaller than an apple's weight. This card explains where the pull comes from and how it was measured with a simple balance.",
+   "tier": "opt"
   },
   {
    "concept": "Light pushes",
@@ -407,7 +416,8 @@
    ],
    "perspectives": [],
    "art": "A thin square shiny sail with sunlight arriving from the left and a small arrow showing the sail being pushed to the right, with a comet tail in the background.",
-   "context": "In the Button and the Water test, you measure a water surface's hold, which is only a few thousandths of a newton. This card goes to an even smaller force, one that comes from sunshine."
+   "context": "In the Button and the Water test, you measure a water surface's hold, which is only a few thousandths of a newton. This card goes to an even smaller force, one that comes from sunshine.",
+   "tier": "opt"
   },
   {
    "concept": "A small magnet beats the whole Earth",
@@ -421,7 +431,8 @@
    ],
    "perspectives": [],
    "art": "A small fridge magnet holding a paper clip upwards, with a huge Earth drawn below it and a small arrow downwards labelled gravity of the whole Earth.",
-   "context": "You compare a magnet's hold with the Earth's pull in the Magnet Against the Earth activity. This card explains why the small magnet wins."
+   "context": "You compare a magnet's hold with the Earth's pull in the Magnet Against the Earth activity. This card explains why the small magnet wins.",
+   "tier": "opt"
   },
   {
    "concept": "Instruments made in India: Anna Mani and checking every copy",
@@ -435,7 +446,8 @@
    ],
    "perspectives": [],
    "art": "A woman scientist in a workshop checking a cup-type wind meter beside a row of identical instruments waiting to be tested.",
-   "context": "Who makes sure instruments agree with each other? This card tells about an Indian scientist who worked on this, and the lesson behind it."
+   "context": "Who makes sure instruments agree with each other? This card tells about an Indian scientist who worked on this, and the lesson behind it.",
+   "tier": "rec"
   },
   {
    "concept": "Is there one true value behind all the readings?",
@@ -461,7 +473,8 @@
     }
    ],
    "art": "Ten dots scattered around a small cross on a number line, and beside it a fuzzy cloud with no sharp edge around a tiny particle.",
-   "context": "Every set of readings has a spread. This card asks a deeper question: is there one true value hiding behind the spread, or not?"
+   "context": "Every set of readings has a spread. This card asks a deeper question: is there one true value hiding behind the spread, or not?",
+   "tier": "opt"
   }
  ],
  "agreed": [

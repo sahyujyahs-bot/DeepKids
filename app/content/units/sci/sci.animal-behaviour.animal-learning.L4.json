@@ -107,7 +107,8 @@
     "A young songbird sings the song she heard from adults."
    ],
    "perspectives": [],
-   "art": "A sparrow, a bee and a young songbird, each with a thought bubble showing what they have learned."
+   "art": "A sparrow, a bee and a young songbird, each with a thought bubble showing what they have learned.",
+   "tier": "req"
   },
   {
    "concept": "Getting used to it: habituation",
@@ -120,7 +121,8 @@
     "A sea slug stops pulling in the gill when touched gently again and again."
    ],
    "perspectives": [],
-   "art": "A line of ten spoon rings with the jump of a person drawn smaller each time."
+   "art": "A line of ten spoon rings with the jump of a person drawn smaller each time.",
+   "tier": "req"
   },
   {
    "concept": "Learned, or just tired? How scientists tell",
@@ -133,7 +135,8 @@
     "A person who stopped hearing the fridge hears it again when it stops."
    ],
    "perspectives": [],
-   "art": "Two graphs side by side: tiredness falling for all sounds, and habituation falling for one sound with a spike for a new one."
+   "art": "Two graphs side by side: tiredness falling for all sounds, and habituation falling for one sound with a spike for a new one.",
+   "tier": "rec"
   },
   {
    "concept": "Getting more alert: sensitisation",
@@ -146,7 +149,8 @@
     "You jump at the next creak after a scary film."
    ],
    "perspectives": [],
-   "art": "A sea slug with a strong gill pull after a tail shock, beside one with a weak pull after gentle touches."
+   "art": "A sea slug with a strong gill pull after a tail shock, beside one with a weak pull after gentle touches.",
+   "tier": "opt"
   },
   {
    "concept": "Linking things: association",
@@ -159,7 +163,8 @@
     "A bee returns to blue flowers that gave nectar."
    ],
    "perspectives": [],
-   "art": "A rat with a taste cup and a flashing light, linked by an arrow to feeling ill only from the taste cup."
+   "art": "A rat with a taste cup and a flashing light, linked by an arrow to feeling ill only from the taste cup.",
+   "tier": "req"
   },
   {
    "concept": "Bees: small bodies that learn",
@@ -172,7 +177,8 @@
     "A bee switches to a new flower colour when the old one stops giving nectar."
    ],
    "perspectives": [],
-   "art": "A bumblebee rolling a small ball towards a circle marked with sugar, while another bee watches."
+   "art": "A bumblebee rolling a small ball towards a circle marked with sugar, while another bee watches.",
+   "tier": "rec"
   },
   {
    "concept": "Learning without a brain",
@@ -197,7 +203,8 @@
      "explanation": "The Mimosa result is striking. Other laboratories want to repeat it, and to make sure that the cells that move the leaf were not simply tired."
     }
    ],
-   "art": "A slime mould spreading over a bridge of oats, a trumpet-shaped Stentor in pond water, and a touch-me-not plant with open leaves."
+   "art": "A slime mould spreading over a bridge of oats, a trumpet-shaped Stentor in pond water, and a touch-me-not plant with open leaves.",
+   "tier": "opt"
   },
   {
    "concept": "Where the learning is kept: connections between nerve cells",
@@ -210,7 +217,8 @@
     "A path in grass gets clearer each time someone walks on it. In the same way, a connection between nerve cells gets stronger with use."
    ],
    "perspectives": [],
-   "art": "Two nerve cells with a gap between them, with fewer chemical dots crossing on one side and more on the other."
+   "art": "Two nerve cells with a gap between them, with fewer chemical dots crossing on one side and more on the other.",
+   "tier": "req"
   },
   {
    "concept": "Learning to sing: young songbirds",
@@ -223,7 +231,8 @@
     "A young white-crowned sparrow raised alone sings a rough song."
    ],
    "perspectives": [],
-   "art": "A young bird listening to an adult bird sing, with notes drifting between them."
+   "art": "A young bird listening to an adult bird sing, with notes drifting between them.",
+   "tier": "opt"
   },
   {
    "concept": "Showing and teaching",
@@ -244,7 +253,8 @@
      "explanation": "In people, a teacher knows what the learner does not know. We cannot tell whether a meerkat or an ant knows this, so some scientists prefer to call it 'helping to learn'."
     }
    ],
-   "art": "A meerkat helper offering a crippled scorpion to a pup, and a leader ant waiting for a follower who is touching her back."
+   "art": "A meerkat helper offering a crippled scorpion to a pup, and a leader ant waiting for a follower who is touching her back.",
+   "tier": "opt"
   },
   {
    "concept": "Spacing it out",
@@ -257,7 +267,8 @@
     "Honeybees remember a flower better after spaced visits."
    ],
    "perspectives": [],
-   "art": "Two bars on a graph: a short bar labelled all at once and a tall bar labelled spread out, with a sea slug beside them."
+   "art": "Two bars on a graph: a short bar labelled all at once and a tall bar labelled spread out, with a sea slug beside them.",
+   "tier": "opt"
   }
  ],
  "agreed": [

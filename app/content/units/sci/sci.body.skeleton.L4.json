@@ -132,7 +132,8 @@
     "Sushruta, a surgeon of ancient India, counted 300 bones. His list included teeth and pieces of cartilage, which doctors today do not count as bones."
    ],
    "perspectives": [],
-   "art": "A front view of a human skeleton with twelve labels: skull, lower jaw, collarbone, shoulder blade, breastbone, ribs, backbone, humerus, radius and ulna, pelvis, femur, tibia."
+   "art": "A front view of a human skeleton with twelve labels: skull, lower jaw, collarbone, shoulder blade, breastbone, ribs, backbone, humerus, radius and ulna, pelvis, femur, tibia.",
+   "tier": "req"
   },
   {
    "concept": "What a skeleton is for",
@@ -145,7 +146,8 @@
     "Movement: you can throw a ball because stiff arm bones turn at the shoulder and elbow."
    ],
    "perspectives": [],
-   "art": "Three small pictures in a row: a child standing straight, a rib cage around a heart and lungs, and an arm throwing a ball."
+   "art": "Three small pictures in a row: a child standing straight, a rib cage around a heart and lungs, and an arm throwing a ball.",
+   "tier": "req"
   },
   {
    "concept": "Bone is alive, and it is made of two materials",
@@ -158,7 +160,8 @@
     "A broken arm in a plaster cast mends because bone cells build new bone across the break."
    ],
    "perspectives": [],
-   "art": "A long bone cut open to show the hard outer wall, the spongy bone at the ends and the marrow in the middle, with a small circle zooming in on fibres and crystals."
+   "art": "A long bone cut open to show the hard outer wall, the spongy bone at the ends and the marrow in the middle, with a small circle zooming in on fibres and crystals.",
+   "tier": "req"
   },
   {
    "concept": "How bones grow, and how they change with use",
@@ -171,7 +174,8 @@
     "Mae Jemison, a doctor and astronaut, worked on a study of bone cells in space on her flight in 1992."
    ],
    "perspectives": [],
-   "art": "A child's thigh bone with a thin coloured band near each end marked as the growth plate, and small arrows showing the bone growing longer there."
+   "art": "A child's thigh bone with a thin coloured band near each end marked as the growth plate, and small arrows showing the bone growing longer there.",
+   "tier": "opt"
   },
   {
    "concept": "Muscles pull, and they never push",
@@ -184,7 +188,8 @@
     "Shivering is many muscles contracting quickly, and the heat warms you."
    ],
    "perspectives": [],
-   "art": "An arm shown twice: bent, with the front muscle short and an arrow pulling up, and straight, with the back muscle short and an arrow pulling the other way."
+   "art": "An arm shown twice: bent, with the front muscle short and an arrow pulling up, and straight, with the back muscle short and an arrow pulling the other way.",
+   "tier": "req"
   },
   {
    "concept": "What happens inside a muscle when it contracts",
@@ -197,7 +202,8 @@
     "The meat of a chicken leg pulls apart into strings. Each string is a bundle of muscle fibres."
    ],
    "perspectives": [],
-   "art": "Two rows of thick and thin threads, first only partly overlapping and then slid far together, with the whole length shorter in the second row."
+   "art": "Two rows of thick and thin threads, first only partly overlapping and then slid far together, with the whole length shorter in the second row.",
+   "tier": "opt"
   },
   {
    "concept": "Bones are levers, and muscles pull close to the joint",
@@ -210,7 +216,8 @@
     "A jaw closes hardest at the back teeth, which are nearest the jaw joint. That is why you crack a nut at the back of your mouth."
    ],
    "perspectives": [],
-   "art": "A side view of a bent arm holding a bag, with a short arrow at the muscle's tendon near the elbow and a long line from the elbow to the hand, marked 4 centimetres and 32 centimetres."
+   "art": "A side view of a bent arm holding a bag, with a short arrow at the muscle's tendon near the elbow and a long line from the elbow to the hand, marked 4 centimetres and 32 centimetres.",
+   "tier": "rec"
   },
   {
    "concept": "Three kinds of skeleton: inside, outside and none that is hard",
@@ -223,7 +230,8 @@
     "No hard skeleton: an earthworm, a jellyfish, a slug, an octopus."
    ],
    "perspectives": [],
-   "art": "Three animals side by side, each cut through to show the plan: a fish with bones inside, a crab with a hard coat outside and muscles within, and an earthworm with liquid-filled rings."
+   "art": "Three animals side by side, each cut through to show the plan: a fish with bones inside, a crab with a hard coat outside and muscles within, and an earthworm with liquid-filled rings.",
+   "tier": "rec"
   },
   {
    "concept": "Each kind of skeleton has gains and costs",
@@ -236,7 +244,8 @@
     "An octopus can pass through any hole that is bigger than her beak."
    ],
    "perspectives": [],
-   "art": "A table with three rows for inside skeleton, outside skeleton and no hard skeleton, and columns headed Grows with the body, Protects the outside, Can be very large and Can squeeze through gaps, filled with ticks and crosses."
+   "art": "A table with three rows for inside skeleton, outside skeleton and no hard skeleton, and columns headed Grows with the body, Protects the outside, Can be very large and Can squeeze through gaps, filled with ticks and crosses.",
+   "tier": "opt"
   },
   {
    "concept": "Tricky cases: a tortoise, a shark and a starfish",
@@ -249,7 +258,8 @@
     "A dried starfish on a beach is stiff because of the small plates under the skin."
    ],
    "perspectives": [],
-   "art": "A tortoise skeleton seen from below, showing the backbone and ribs spreading out to form the inside of the shell."
+   "art": "A tortoise skeleton seen from below, showing the backbone and ribs spreading out to form the inside of the shell.",
+   "tier": "opt"
   },
   {
    "concept": "The same bones in an arm, a wing and a flipper",
@@ -262,7 +272,8 @@
     "A giraffe and a mouse each have seven bones in the neck, as you do."
    ],
    "perspectives": [],
-   "art": "Four front limbs drawn side by side with matching bones in matching colours: a human arm, a bat's wing, a whale's flipper and a crow's wing."
+   "art": "Four front limbs drawn side by side with matching bones in matching colours: a human arm, a bat's wing, a whale's flipper and a crow's wing.",
+   "tier": "opt"
   },
   {
    "concept": "Why did animals first make bone?",
@@ -287,7 +298,8 @@
      "explanation": "The first bony plates lay around organs that sense tiny electric signals in the water. Hard mineral may have shielded those organs and helped them work. So on this idea, bone began as a part of an animal's sense of the world around her."
     }
    ],
-   "art": "An early jawless fish with a wide bony head shield and a soft tail, swimming near the sea floor while a large sea scorpion approaches."
+   "art": "An early jawless fish with a wide bony head shield and a soft tail, swimming near the sea floor while a large sea scorpion approaches.",
+   "tier": "opt"
   }
  ],
  "agreed": [

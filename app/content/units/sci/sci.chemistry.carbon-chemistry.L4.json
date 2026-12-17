@@ -125,7 +125,8 @@
     "A child who weighs 30 kilograms holds more than 5 kilograms of carbon."
    ],
    "perspectives": [],
-   "art": "A pencil, a lump of charcoal and a diamond ring, each with a zoom circle showing black balls joined in a different pattern: flat sheets, a jumble and a tight network."
+   "art": "A pencil, a lump of charcoal and a diamond ring, each with a zoom circle showing black balls joined in a different pattern: flat sheets, a jumble and a tight network.",
+   "tier": "req"
   },
   {
    "concept": "Each carbon atom makes four bonds",
@@ -138,7 +139,8 @@
     "In the gas propane, three carbon atoms in a row hold eight hydrogen atoms."
    ],
    "perspectives": [],
-   "art": "Three balls in a row: a small white one with one stick, a red one with two sticks and a black one with four sticks pointing in four directions."
+   "art": "Three balls in a row: a small white one with one stick, a red one with two sticks and a black one with four sticks pointing in four directions.",
+   "tier": "req"
   },
   {
    "concept": "Chains, branches and rings",
@@ -151,7 +153,8 @@
     "A glucose molecule holds a ring. So does the molecule that gives camphor its smell."
    ],
    "perspectives": [],
-   "art": "Three skeletons drawn with black balls and sticks: a straight zigzag chain, a chain with a branch and a six-sided ring."
+   "art": "Three skeletons drawn with black balls and sticks: a straight zigzag chain, a chain with a branch and a six-sided ring.",
+   "tier": "req"
   },
   {
    "concept": "Why things turn black when heated",
@@ -164,7 +167,8 @@
     "Salt heated on a tawa stays white, however long you wait."
    ],
    "perspectives": [],
-   "art": "A sugar molecule drawn as rings of black, white and red balls over a flame, with the white and red balls rising as steam and the black balls staying joined below."
+   "art": "A sugar molecule drawn as rings of black, white and red balls over a flame, with the white and red balls rising as steam and the black balls staying joined below.",
+   "tier": "req"
   },
   {
    "concept": "Fuels are carbon chains",
@@ -177,7 +181,8 @@
     "Candle wax, with about 25 carbon atoms in a chain, is a solid in the room."
    ],
    "perspectives": [],
-   "art": "A row from left to right: a blue gas flame, an LPG cylinder, a petrol pump, a diesel lorry and a candle, with a carbon chain above each one that gets longer along the row."
+   "art": "A row from left to right: a blue gas flame, an LPG cylinder, a petrol pump, a diesel lorry and a candle, with a carbon chain above each one that gets longer along the row.",
+   "tier": "rec"
   },
   {
    "concept": "Sugars are rings that join into chains",
@@ -190,7 +195,8 @@
     "A cotton shirt is mostly cellulose, a straight chain of thousands of glucose rings."
    ],
    "perspectives": [],
-   "art": "One small hexagon on the left, a coiled chain of hexagons in the middle and several straight chains of hexagons lying side by side on the right, labelled glucose, starch and cellulose."
+   "art": "One small hexagon on the left, a coiled chain of hexagons in the middle and several straight chains of hexagons lying side by side on the right, labelled glucose, starch and cellulose.",
+   "tier": "opt"
   },
   {
    "concept": "Plastics are long chains made by people",
@@ -203,7 +209,8 @@
     "A nylon rope is a carbon chain with nitrogen atoms in it."
    ],
    "perspectives": [],
-   "art": "A milk packet with a zoom circle showing very long tangled chains of black balls, beside a candle with a zoom circle showing short chains of the same kind."
+   "art": "A milk packet with a zoom circle showing very long tangled chains of black balls, beside a candle with a zoom circle showing short chains of the same kind.",
+   "tier": "opt"
   },
   {
    "concept": "Living bodies are built on carbon",
@@ -216,7 +223,8 @@
     "A banyan tree built their trunk from carbon dioxide taken out of the air."
    ],
    "perspectives": [],
-   "art": "A mango tree, a crow, a mushroom and a child standing together, each with a small chain of black balls drawn inside the outline of the body."
+   "art": "A mango tree, a crow, a mushroom and a child standing together, each with a small chain of black balls drawn inside the outline of the body.",
+   "tier": "rec"
   },
   {
    "concept": "Carbon atoms were made in stars",
@@ -229,7 +237,8 @@
     "In 2010, astronomers found balls of 60 carbon atoms in the gas around a dying star."
    ],
    "perspectives": [],
-   "art": "A large red star throwing off shells of glowing gas, with small black balls drifting outward towards a new blue planet."
+   "art": "A large red star throwing off shells of glowing gas, with small black balls drifting outward towards a new blue planet.",
+   "tier": "opt"
   },
   {
    "concept": "Could life use another element?",
@@ -255,7 +264,8 @@
      "explanation": "People already make silicon chains with oxygen between the silicon atoms. These are the silicones in bathroom sealant and baking moulds. They are stable, but they form far fewer shapes than carbon does."
     }
    ],
-   "art": "Two imagined creatures side by side under a strange sky, one drawn with black chains inside the body and one with grey crystal shapes, and a large question mark between them."
+   "art": "Two imagined creatures side by side under a strange sky, one drawn with black chains inside the body and one with grey crystal shapes, and a large question mark between them.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -34,7 +34,8 @@
    "one_view": "That saliva turns starch into sugar has been measured since 1831, and scientists agree on it.",
    "art": "A mouth in cut-away with a long bead chain labelled 'starch: not sweet' going in, and short pairs of beads labelled 'sugar: sweet' touching the tongue.",
    "context": "This card starts from something the child can taste, and says what is happening: starch is being cut into sugar.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The worker in saliva is amylase, a protein who cuts starch chains into pairs of sugar units",
@@ -49,7 +50,8 @@
    "one_view": "Amylase has been purified, weighed and had their shape mapped, and scientists agree on what they do.",
    "art": "A zoom into a drop of saliva showing a folded blob labelled 'amylase' sitting on a bead chain and snipping off a pair of beads.",
    "context": "This card names the worker in saliva and says exactly what the worker does to starch.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "An enzyme is a molecule made by living cells who speeds up one chemical change and is not used up",
@@ -64,7 +66,8 @@
    "one_view": "This meaning of enzyme is used by scientists everywhere. What enzymes are made of, and whether they need living cells, was once argued, and those arguments come in later cards.",
    "art": "Three frames: an enzyme blob with an empty pocket, the same blob holding a chain in the pocket, and the blob empty again with two cut pieces floating away.",
    "context": "This card gives the main definition of the lesson, using amylase as the example.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Enzymes make changes happen thousands to crores of times faster",
@@ -79,7 +82,8 @@
    "one_view": "These speeds are measured in laboratories. The figures differ from enzyme to enzyme, and scientists agree on the method.",
    "art": "Two clocks side by side: one labelled 'without the enzyme' showing a calendar of crores of years, one labelled 'with the enzyme' showing a stopwatch at less than a second.",
    "context": "This card gives real numbers for how much an enzyme speeds up a change.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Each enzyme has a pocket whose shape fits one kind of molecule, so each enzyme does one job",
@@ -94,7 +98,8 @@
    "one_view": "That enzymes work at a pocket fitted to their substrate is seen directly in X-ray pictures of thousands of enzymes. The next card gives a better picture of the fit than the lock and key.",
    "art": "An enzyme with a notched pocket, a starch piece that slots in neatly, and a protein piece and a fat piece with the wrong outlines bouncing off.",
    "context": "This card explains with shape why amylase cuts starch and leaves everything else in the mouth alone.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The fit is more like a hand in a glove than a key in a lock",
@@ -120,7 +125,8 @@
     }
    ],
    "art": "On the left, a rigid lock with a key. On the right, an open hand-shaped enzyme closing gently around a molecule like a glove on a hand.",
-   "context": "This card shows how a scientific picture was improved, from a stiff lock to a flexible glove."
+   "context": "This card shows how a scientific picture was improved, from a stiff lock to a flexible glove.",
+   "tier": "opt"
   },
   {
    "concept": "An enzyme is used again and again, but each one can only work so fast",
@@ -135,7 +141,8 @@
    "one_view": "The Michaelis and Menten equation has been tested on thousands of enzymes and is used daily. Some enzymes with several working parts follow more complicated rules.",
    "art": "A tea stall with two tea makers and a long queue, beside a small graph whose line rises and then goes flat, labelled 'all enzymes busy'.",
    "context": "This card explains why a little saliva does a lot of work, and why there is still a top speed.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Heat speeds an enzyme up, until too much heat unfolds the enzyme and the work stops",
@@ -150,7 +157,8 @@
    "one_view": "The effect of temperature on enzymes is measured in every school and university laboratory, and scientists agree on it.",
    "art": "A hill-shaped graph of 'work done' against temperature, with a snowflake at the low end, a body outline at the peak near 37, and an unravelled chain at the far right.",
    "context": "This card explains what cold and heat do to enzymes, and why the porridge must be cool before saliva is added.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Acid changes an enzyme's shape too, and each part of the gut has enzymes suited to it",
@@ -165,7 +173,8 @@
    "one_view": "The effect of acid on amylase and pepsin is measured and agreed. How fairly St. Martin was treated is judged more harshly by historians today than it was in the 1800s.",
    "art": "A simple gut map with the mouth marked 'amylase works', the stomach marked 'strong acid: amylase stops, pepsin works' and the small intestine marked 'acid cancelled: new amylase'.",
    "context": "This card shows that acid switches enzymes off and on, and credits the man whose stomach taught doctors how.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "A team of different enzymes cuts each family of food molecules",
@@ -180,7 +189,8 @@
    "one_view": "The digestive enzymes and where they act are well mapped and agreed. The full journey of food is taught in the digestion lessons.",
    "art": "A plate of curd rice with four arrows to four small scissor-like enzymes, each cutting a different shape: a bead chain, a folded ribbon, a three-tailed blob and a pair of rings.",
    "context": "This card places amylase in the team of digestive enzymes, each with one job.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Enzymes are not only for digestion: every living cell runs on thousands of kinds",
@@ -195,7 +205,8 @@
    "one_view": "That cells run on enzymes is the base of the science called biochemistry, and scientists agree on it.",
    "art": "A cell drawn as a busy workshop with many tiny different workers at benches: one copying a ladder-shaped DNA, one cutting a sugar, one stitching a chain.",
    "context": "This card widens the idea from digestion to all of life: enzymes do nearly every job in every cell.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "A sprouting seed and a ripening banana use amylase too",
@@ -210,7 +221,8 @@
    "one_view": "Plant amylases have been purified and studied since 1833, and scientists agree on what they do.",
    "art": "A sprouting ragi seed in cut-away with small amylase blobs moving into the white starch store and a stream of sugar flowing to the shoot, beside a green and a yellow banana.",
    "context": "This card shows the same enzyme at work in seeds and fruits, and an Indian use of that enzyme for feeding small children.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "The enzymes of microbes do the cooking in idli batter, curd and rice beer",
@@ -233,7 +245,8 @@
     }
    ],
    "art": "A vessel of risen idli batter with bubbles, a bowl of curd and a round starter cake on a leaf, each with a zoom circle showing tiny microbes releasing enzymes.",
-   "context": "This card shows that kitchens across India and Asia have used microbes' enzymes for a very long time."
+   "context": "This card shows that kitchens across India and Asia have used microbes' enzymes for a very long time.",
+   "tier": "rec"
   },
   {
    "concept": "Do enzymes need a living cell around them? Pasteur and Liebig argued, and Buchner's yeast juice settled it",
@@ -260,7 +273,8 @@
     }
    ],
    "art": "A mortar with yeast and sand being ground, a cloth press dripping clear juice into a flask, and the flask bubbling after sugar is added.",
-   "context": "This card tells a famous argument between scientists and the experiment that ended it, which the Katori Test repeats in a small way."
+   "context": "This card tells a famous argument between scientists and the experiment that ended it, which the Katori Test repeats in a small way.",
+   "tier": "opt"
   },
   {
    "concept": "What is an enzyme made of? Mostly protein, as James Sumner showed, but a few are made of RNA",
@@ -287,7 +301,8 @@
     }
    ],
    "art": "A one-armed scientist holding up a flask of tiny crystals, and beside him a folded RNA strand with a pocket, labelled 'an enzyme made of RNA'.",
-   "context": "This card says what enzymes are made of, through a scientist who was doubted and a later surprise."
+   "context": "This card says what enzymes are made of, through a scientist who was doubted and a later surprise.",
+   "tier": "opt"
   },
   {
    "concept": "People make different amounts of amylase, and scientists argue about what that means",
@@ -314,7 +329,8 @@
     }
    ],
    "art": "Three children chewing rice, with small labels above them showing 2, 6 and 12 copies and different numbers of amylase blobs in each mouth.",
-   "context": "This card explains why the chewing test differs between people, and gives an open argument about what the difference means."
+   "context": "This card explains why the chewing test differs between people, and gives an open argument about what the difference means.",
+   "tier": "opt"
   },
   {
    "concept": "Many medicines work by blocking one enzyme",
@@ -329,7 +345,8 @@
    "one_view": "How these medicines block their enzymes has been seen in X-ray pictures of the enzyme with the medicine in the pocket, and scientists agree on it.",
    "art": "An enzyme with a medicine molecule stuck in the pocket like a plug, and the usual substrate bouncing off outside.",
    "context": "This card shows a use of the shape idea: medicines that fit an enzyme's pocket and block it.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Engineers put enzymes to work in washing powder, food factories and plastic recycling",
@@ -344,7 +361,8 @@
    "one_view": "These uses are working industries and their results are measured. How well plastic-cutting enzymes will work on a large scale is not yet known.",
    "art": "A washing powder box with a zoom showing tiny enzymes nibbling a food stain on cloth, a papaya with drops of milky sap, and a plastic bottle being cut into small units.",
    "context": "This card shows how the idea of the lesson is used in homes, factories and recycling.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "How do enzymes manage to be so fast? Scientists do not fully agree, and cannot yet design one as good",
@@ -371,7 +389,8 @@
     }
    ],
    "art": "A hill with a ball rolling over the top labelled 'the usual way' and a dotted line passing straight through the hill labelled 'tunnelling', with an enzyme pocket drawn around it.",
-   "context": "This card says where the science of enzymes runs out: nobody can yet fully explain or match their speed."
+   "context": "This card says where the science of enzymes runs out: nobody can yet fully explain or match their speed.",
+   "tier": "opt"
   },
   {
    "concept": "Ayurveda speaks of agni, a fire in the body that transforms food",
@@ -397,7 +416,8 @@
     }
    ],
    "art": "A palm-leaf manuscript page with a small flame drawn inside the outline of a seated person, beside a modern drawing of an enzyme with a pocket.",
-   "context": "This card gives an old Indian account of how food is transformed, with its source, and says honestly how it differs from the enzyme idea."
+   "context": "This card gives an old Indian account of how food is transformed, with its source, and says honestly how it differs from the enzyme idea.",
+   "tier": "opt"
   }
  ],
  "agreed": [

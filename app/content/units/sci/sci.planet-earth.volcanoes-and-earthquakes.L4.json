@@ -151,7 +151,8 @@
      "who": "Scientists who study what the core is made of",
      "explanation": "The core is lighter than pure iron and nickel would be. Something else is mixed in. It may be sulphur, oxygen, silicon or hydrogen. Nobody has a sample, so this is still argued."
     }
-   ]
+   ],
+   "tier": "req"
   },
   {
    "concept": "Plates: the broken shell that moves",
@@ -179,7 +180,8 @@
      "who": "Scientists who say the creeping mantle does the carrying",
      "explanation": "Hot mantle rock rises, spreads sideways and sinks again, very slowly. In this view the plates are carried along on top. Most scientists now think both things happen, and they still argue about how much each one does."
     }
-   ]
+   ],
+   "tier": "req"
   },
   {
    "concept": "Three things plates do at their edges",
@@ -203,7 +205,8 @@
      "who": "Geologists who measure the ground with satellites, such as Richard Gordon and Seth Stein",
      "explanation": "Many edges are not lines. They are belts hundreds of kilometres wide. The squeeze between India and Asia is spread from the Himalaya across Tibet and far into China. The Indian plate itself is slowly breaking under the Indian Ocean, and no single line marks the break."
     }
-   ]
+   ],
+   "tier": "req"
   },
   {
    "concept": "Why the ground shakes: stick, stretch and slip",
@@ -230,7 +233,8 @@
      "who": "Peoples who live with earthquakes",
      "explanation": "In Japan, stories tell of a giant catfish named Namazu who thrashes under the land. The Maori of New Zealand speak of Ruaumoko, the unborn child of the Earth mother, turning over. These stories kept the memory of past earthquakes alive for the people who came later."
     }
-   ]
+   ],
+   "tier": "req"
   },
   {
    "concept": "Seismic waves, and two ways to measure an earthquake",
@@ -253,7 +257,8 @@
      "who": "Engineers and the people who lived through it",
      "explanation": "For them the number that matters is how hard their own ground shook. A middle-sized earthquake under a city on soft soil can do more harm than a huge one far out at sea. The Latur earthquake of 1993 was only magnitude 6.2, and nearly 8,000 people died, because stone houses fell on sleeping families."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "Volcanoes: where melted rock reaches the top",
@@ -280,7 +285,8 @@
      "who": "Scientists who study the early Earth",
      "explanation": "They see volcanoes as makers. Over billions of years, volcanoes brought up gases that helped to build the air, and rock that became the land. Where the Earth's first water came from is still argued."
     }
-   ]
+   ],
+   "tier": "rec"
   },
   {
    "concept": "Why they happen where they do: lines on the map, and places that break the rule",
@@ -306,7 +312,8 @@
      "who": "Seismologists who study earthquakes inside plates, such as Harsh Gupta in India",
      "explanation": "Places like Kutch are old tears in the plate from the time India broke away from other lands. They are weak places. The steady squeeze from the north loads them slowly, perhaps over thousands of years, and then one slips."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "India's journey: from Gondwana to the Himalaya",
@@ -333,7 +340,8 @@
      "who": "People who keep shaligram stones",
      "explanation": "Black stones with a spiral inside are found in the Kali Gandaki river in Nepal. Many Hindus have kept them for centuries as a form of Vishnu. Geologists read the same stones as ammonites, sea animals who lived in the Tethys Sea more than 100 million years ago. One stone carries both meanings."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "The Deccan Traps: a flood of lava",
@@ -356,7 +364,8 @@
      "who": "Farmers of the Deccan",
      "explanation": "For them the Traps are not a disaster of the past. They are regur, the black cotton soil. Farmers know how it swells when wet and cracks when dry, and which crops it suits. The lava is the ground of their living."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "Tsunami: when the sea floor moves the sea",
@@ -379,7 +388,8 @@
      "who": "Scientists at warning centres, such as the one at INCOIS in Hyderabad",
      "explanation": "Seismographs find the earthquake within minutes. Pressure sensors on the deep sea floor feel the wave pass over them. Computers work out when it will reach each coast. In 2004 the Indian Ocean had no such system. People near the earthquake still have only minutes, so the old knowledge and the new system are both needed."
     }
-   ]
+   ],
+   "tier": "rec"
   },
   {
    "concept": "What can we know before the ground shakes?",
@@ -405,7 +415,8 @@
      "who": "Scientists who track animals, such as Martin Wikelski",
      "explanation": "In 2020 his team reported that cows, sheep and dogs on a farm in Italy moved about more in the hours before nearby earthquakes. Other scientists say the study was small and the pattern must be tested in many more places."
     }
-   ]
+   ],
+   "tier": "opt"
   }
  ],
  "agreed": [

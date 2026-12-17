@@ -41,7 +41,8 @@
     }
    ],
    "art": "A small house in heavy rain with a hot Sun drawn on one side and wind lines on the other, and a child dry and calm inside.",
-   "context": "This card says what a house is for, before we look at its rooms and windows."
+   "context": "This card says what a house is for, before we look at its rooms and windows.",
+   "tier": "req"
   },
   {
    "concept": "Each part of a home has a job",
@@ -64,7 +65,8 @@
     }
    ],
    "art": "A one-room home drawn three times, as morning kitchen, afternoon study and night bedroom, with the same window in each.",
-   "context": "This card looks at rooms and shows that the jobs of a home matter more than the number of walls."
+   "context": "This card looks at rooms and shows that the jobs of a home matter more than the number of walls.",
+   "tier": "opt"
   },
   {
    "concept": "Light comes in through openings, and it travels in straight lines",
@@ -79,7 +81,8 @@
    "perspectives": [],
    "one_view": "That light travels in straight lines and enters through openings is measured and agreed. What light is, deep down, is a harder question that scientists still study.",
    "art": "A room seen from the side with straight yellow rays coming through a window, a bright floor near the window and a dim far corner.",
-   "context": "This card explains why some parts of a room are bright and others are dim."
+   "context": "This card explains why some parts of a room are bright and others are dim.",
+   "tier": "req"
   },
   {
    "concept": "Air comes in only if air can also go out",
@@ -102,7 +105,8 @@
     }
    ],
    "art": "Two box houses side by side: one with a single window and still air inside, one with two windows and an arrow of air passing through.",
-   "context": "This card explains what you saw in the Two Windows Test: one opening is not enough for a breeze."
+   "context": "This card explains what you saw in the Two Windows Test: one opening is not enough for a breeze.",
+   "tier": "req"
   },
   {
    "concept": "Why a house needs fresh air",
@@ -117,7 +121,8 @@
    "perspectives": [],
    "one_view": "That smoke, damp and breathed-out air build up in a closed room has been measured many times and is agreed.",
    "art": "A closed room with grey smoke, steam and a patch of mould on the wall, beside the same room with windows open and the air clear.",
-   "context": "This card says what is in stale air and why a house must let it out."
+   "context": "This card says what is in stale air and why a house must let it out.",
+   "tier": "rec"
   },
   {
    "concept": "Houses are built from what is near",
@@ -132,7 +137,8 @@
    "perspectives": [],
    "one_view": "That people built with nearby materials is plain from old houses in every region. The debate about which material is better comes in a later card.",
    "art": "Four small houses in a row, of bamboo, of stone, of mud with a thatch roof and of red laterite blocks, each with the material lying beside it.",
-   "context": "This card explains why old houses in different parts of India are made of different things."
+   "context": "This card explains why old houses in different parts of India are made of different things.",
+   "tier": "opt"
   },
   {
    "concept": "Houses are shaped for the weather of their place",
@@ -155,7 +161,8 @@
     }
    ],
    "art": "A steep tiled roof under heavy rain, a flat desert roof with a cot on top, and a bamboo stilt house above floodwater.",
-   "context": "This card shows how rain, heat, cold and floods decide the shape of a house."
+   "context": "This card shows how rain, heat, cold and floods decide the shape of a house.",
+   "tier": "req"
   },
   {
    "concept": "Some houses move: tents and houseboats",
@@ -174,7 +181,8 @@
    ],
    "art": "A dark yak-hair tent on a high plain with yaks nearby, and a wooden houseboat on a calm lake.",
    "context": "This card shows that a house can travel, on land or on water.",
-   "one_view": "That a tent and a houseboat are houses that can move is plain from the families who live in them today, and it is agreed."
+   "one_view": "That a tent and a houseboat are houses that can move is plain from the families who live in them today, and it is agreed.",
+   "tier": "opt"
   },
   {
    "concept": "An igloo is a house of snow, and snow keeps warmth in",
@@ -188,7 +196,8 @@
    "perspectives": [],
    "one_view": "How an igloo keeps warmth in has been measured and is agreed.",
    "art": "A cut-open igloo with people sitting inside near a small lamp, and blowing snow outside.",
-   "context": "This card looks at a house from far outside India, built from the one material that the place has."
+   "context": "This card looks at a house from far outside India, built from the one material that the place has.",
+   "tier": "opt"
   },
   {
    "concept": "Other beings build houses too: the nest, the burrow and the hive",
@@ -211,7 +220,8 @@
     }
    ],
    "art": "A hanging baya weaver nest with a bird at the door tube, a honeycomb with bees, and a burrow in the ground with a mongoose looking out.",
-   "context": "This card shows that people are one of many animals who build a home."
+   "context": "This card shows that people are one of many animals who build a home.",
+   "tier": "rec"
   },
   {
    "concept": "Your house is also home to other beings",
@@ -233,7 +243,8 @@
     }
    ],
    "art": "A room at night with a gecko near a tube light, a spider web in a corner, a line of ants and a sparrow's nest in a roof hole, each circled.",
-   "context": "This card asks you to count everyone who lives in your house, and people are only some of them."
+   "context": "This card asks you to count everyone who lives in your house, and people are only some of them.",
+   "tier": "opt"
   },
   {
    "concept": "Mud house or cement house: which is better?",
@@ -259,7 +270,8 @@
     }
    ],
    "art": "A mud house and a cement house side by side at noon, with a thermometer in each and a child thinking between them.",
-   "context": "This card gives both sides of a question that builders and families in India still argue about."
+   "context": "This card gives both sides of a question that builders and families in India still argue about.",
+   "tier": "opt"
   },
   {
    "concept": "A house and a home are not the same thing",
@@ -284,7 +296,8 @@
     }
    ],
    "art": "A child holding two drawings, one of a city flat and one of a village house, with a dotted line joining them.",
-   "context": "This card asks what makes a house a home, a question with no single answer."
+   "context": "This card asks what makes a house a home, a question with no single answer.",
+   "tier": "opt"
   }
  ],
  "agreed": [

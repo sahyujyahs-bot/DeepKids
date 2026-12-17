@@ -162,7 +162,8 @@
    ],
    "perspectives": [],
    "art": "A leaf with sunlight shining on it, an arrow of air going in through its underside, water rising up its stalk, a sugar cube inside it and oxygen bubbles leaving.",
-   "context": "This card explains the main idea of the whole unit: how a leaf makes food from light."
+   "context": "This card explains the main idea of the whole unit: how a leaf makes food from light.",
+   "tier": "req"
   },
   {
    "concept": "Why leaves are green: chlorophyll catches light",
@@ -176,7 +177,8 @@
    ],
    "perspectives": [],
    "art": "A sunbeam split into rainbow colours falling on a leaf. Red and blue arrows go into the leaf, and a green arrow bounces off to a child's eye.",
-   "context": "Why are leaves green, and not red or black? This card explains the green colouring that catches sunlight."
+   "context": "Why are leaves green, and not red or black? This card explains the green colouring that catches sunlight.",
+   "tier": "req"
   },
   {
    "concept": "Stomata: how the air gets into a leaf",
@@ -189,7 +191,8 @@
    ],
    "perspectives": [],
    "art": "A zoomed-in leaf underside with rows of bean-shaped guard cells around open stomata, carbon dioxide arrows going in and oxygen arrows coming out.",
-   "context": "A leaf needs carbon dioxide from the air. This card shows how the air gets inside a leaf."
+   "context": "A leaf needs carbon dioxide from the air. This card shows how the air gets inside a leaf.",
+   "tier": "req"
   },
   {
    "concept": "From sugar to everything: starch, wood, fruit and you",
@@ -203,7 +206,8 @@
    ],
    "perspectives": [],
    "art": "A sugar cube in the middle with arrows out to a grain of rice, a wooden plank, a cotton boll, a bottle of oil and a bowl of dal.",
-   "context": "A leaf makes sugar. This card shows how a plant turns that sugar into their whole body, and into most of what we eat and use."
+   "context": "A leaf makes sugar. This card shows how a plant turns that sugar into their whole body, and into most of what we eat and use.",
+   "tier": "req"
   },
   {
    "concept": "A tree is built mostly out of air",
@@ -236,7 +240,8 @@
       "value": 1
      }
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Where the oxygen comes from",
@@ -249,7 +254,8 @@
    ],
    "perspectives": [],
    "art": "A water molecule being split by a flash of sunlight, the two small hydrogen balls going into a sugar and the oxygen ball floating away as a bubble.",
-   "context": "Leaves give out oxygen. This card answers a tricky question: which ingredient does the oxygen come from?"
+   "context": "Leaves give out oxygen. This card answers a tricky question: which ingredient does the oxygen come from?",
+   "tier": "req"
   },
   {
    "concept": "Light is energy that comes in packets",
@@ -277,7 +283,8 @@
       "value": 98
      }
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Plants respire too, all day and all night",
@@ -290,7 +297,8 @@
    ],
    "perspectives": [],
    "art": "A plant and a child under a day sky and a night sky. By day the plant breathes out big oxygen bubbles, by night both take in a little oxygen and give out a little carbon dioxide.",
-   "context": "People often say plants 'breathe in carbon dioxide'. This card shows the fuller story: plants also use oxygen, all the time."
+   "context": "People often say plants 'breathe in carbon dioxide'. This card shows the fuller story: plants also use oxygen, all the time.",
+   "tier": "rec"
   },
   {
    "concept": "Nearly every food chain starts with a leaf",
@@ -304,7 +312,8 @@
    ],
    "perspectives": [],
    "art": "A circle: sunlight on a leaf, the leaf eaten by a caterpillar, the caterpillar eaten by a bird, a dead leaf rotting on soil, and atoms drifting back to the plant.",
-   "context": "Do animals need photosynthesis? This card shows that almost every meal on Earth began with a leaf in the sun."
+   "context": "Do animals need photosynthesis? This card shows that almost every meal on Earth began with a leaf in the sun.",
+   "tier": "rec"
   },
   {
    "concept": "Who made the air we breathe",
@@ -317,7 +326,8 @@
    ],
    "perspectives": [],
    "art": "A timeline: a reddish young Earth with no oxygen in its air, a blue sea with green threads of cyanobacteria giving off bubbles, then a green land with trees and a child breathing.",
-   "context": "This card goes back billions of years. It explains where the oxygen in the air first came from."
+   "context": "This card goes back billions of years. It explains where the oxygen in the air first came from.",
+   "tier": "opt"
   },
   {
    "concept": "Half of the photosynthesis happens in the sea",
@@ -345,7 +355,8 @@
       "value": 50
      }
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Is there a quantum trick inside a leaf?",
@@ -370,7 +381,8 @@
     }
    ],
    "art": "A crowd of green chlorophyll balls with a glowing energy wave spreading through all of them at once towards a bright centre.",
-   "context": "This card follows the energy of light deep inside a leaf, into the strange world of quantum physics, where scientists still disagree."
+   "context": "This card follows the energy of light deep inside a leaf, into the strange world of quantum physics, where scientists still disagree.",
+   "tier": "opt"
   },
   {
    "concept": "Why green? Nobody is quite sure",
@@ -395,7 +407,8 @@
     }
    ],
    "art": "A green leaf next to an imagined black leaf and a purple microbe, with a big question mark between them.",
-   "context": "Leaves are green because chlorophyll bounces green light away. This card asks a harder question: why did plants end up green at all?"
+   "context": "Leaves are green because chlorophyll bounces green light away. This card asks a harder question: why did plants end up green at all?",
+   "tier": "opt"
   },
   {
    "concept": "Life without sunlight",
@@ -408,7 +421,8 @@
    ],
    "perspectives": [],
    "art": "A dark sea floor with a smoking chimney of rock, red-tipped tube worms around it, and a small submarine's lights shining in.",
-   "context": "Does all life need sunlight? This card visits a dark place on the sea floor where life found another way."
+   "context": "Does all life need sunlight? This card visits a dark place on the sea floor where life found another way.",
+   "tier": "opt"
   },
   {
    "concept": "Can we copy a leaf?",
@@ -420,7 +434,8 @@
    ],
    "perspectives": [],
    "art": "A shiny artificial leaf made of glass and wire floating in water in sunlight, next to a real green leaf, both with bubbles rising.",
-   "context": "Leaves are very good at what they do. This card is about scientists trying to copy them, and to make crops better at it."
+   "context": "Leaves are very good at what they do. This card is about scientists trying to copy them, and to make crops better at it.",
+   "tier": "opt"
   },
   {
    "concept": "Who worked out photosynthesis",
@@ -433,7 +448,8 @@
    ],
    "perspectives": [],
    "art": "A row of portraits on a timeline: a man weighing a willow, a mint sprig in a jar with a candle, a doctor watching bubbles on leaves in sunlight, and a lab with glowing flasks.",
-   "context": "Who discovered photosynthesis? This card shows that the answer is a long line of people, each adding one piece."
+   "context": "Who discovered photosynthesis? This card shows that the answer is a long line of people, each adding one piece.",
+   "tier": "rec"
   }
  ],
  "agreed": [

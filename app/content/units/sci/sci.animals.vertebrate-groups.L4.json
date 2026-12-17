@@ -131,7 +131,8 @@
     "A fish's lateral line reacts to moving water."
    ],
    "art": "Five small panels showing a signal, a receptor and a brain for light, sound, smell, heat and water movement.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Fish: feeling water move with the lateral line",
@@ -144,7 +145,8 @@
     "A shark can find a fish hidden in sand by the electricity of that fish's muscles."
    ],
    "art": "A cutaway of a fish with the lateral line highlighted along her side and arrows of water movement reaching it.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Amphibians: eardrums, thin skin and eyes for movement",
@@ -157,7 +159,8 @@
     "Tadpoles feel ripples with a lateral line, and then lose it as they leave the water."
    ],
    "art": "A frog at the edge of a monsoon puddle with only her eyes above the water, a round eardrum circled behind each eye, and a fly moving in front of her.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Reptiles: scent from the tongue, feeling the ground and sensing heat",
@@ -170,7 +173,8 @@
     "A mugger crocodile floats with her jaws just under the water, ready to feel a ripple."
    ],
    "art": "A python's head from the side, with heat pits along the lip, forked tongue out, and a warm rat shown as an orange glow in the dark.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Birds: sharp eyes, extra colours and hearing",
@@ -183,7 +187,8 @@
     "A crow notices a small movement on the road from far away."
    ],
    "art": "A male and a female bird that look alike, shown twice: plain as people see them, and with different glowing patterns as other birds of their kind see them in ultraviolet.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Mammals: smell, ears and whiskers, and sounds we cannot hear",
@@ -196,7 +201,8 @@
     "An elephant listens to a far-off call through her feet and trunk."
    ],
    "art": "A dog sniffing a trail, a fox with turned ear flaps, a bat sending sound and hearing an echo, and an elephant with her foot on the ground and long slow sound waves.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Wide view or deep view: where the eyes sit",
@@ -209,7 +215,8 @@
     "A person catching a ball with one eye closed finds it much harder."
    ],
    "art": "Top view of a pigeon with a very wide coloured wedge and a small overlap, beside a barn owl with a narrow wedge and a big overlap.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Colour: who sees more, and who sees less",
@@ -222,7 +229,8 @@
     "A gecko hunts at night, so she needs eyes that work in very dim light."
    ],
    "art": "The same garden scene drawn three ways: as a person sees it, as a dog sees it with blue and yellow only, and as a bird sees it with extra bright patterns.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Senses people do not have: electric, heat and magnetic",
@@ -248,7 +256,8 @@
      "who": "Both together",
      "explanation": "Some scientists think an animal might use one method for the compass direction and another for a map of where she is. Nobody knows yet."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "Why no animal senses everything",
@@ -261,7 +270,8 @@
     "A deer in the dark who hears and smells more than she sees."
    ],
    "art": "A blind cave fish with a strongly marked lateral line, beside a Ganges river dolphin sending clicks in brown water.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "One pond, many worlds",
@@ -283,7 +293,8 @@
      "who": "Many physicists and biologists today",
      "explanation": "There is one real world. Every animal senses a part of it, like different windows onto one room. We can learn the rest of the room by using instruments, and by comparing what different animals notice."
     }
-   ]
+   ],
+   "tier": "opt"
   }
  ],
  "agreed": [

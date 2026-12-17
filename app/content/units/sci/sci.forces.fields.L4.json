@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "That a magnet acts across a gap is something anyone can see. What carries the pull is the question of the later cards.",
    "art": "A clip on a taut thread rising towards a magnet held 2 cm above, with a finger passing through the gap.",
-   "context": "This card names the puzzle of the whole lesson: a pull that needs no touch."
+   "context": "This card names the puzzle of the whole lesson: a pull that needs no touch.",
+   "tier": "req"
   },
   {
    "concept": "Three forces work across a gap: magnetic, electric and gravity",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "These three non-contact forces are measured and agreed. How each one crosses the gap is taken up in the cards that follow.",
    "art": "Three small pictures in a row: a magnet lifting a clip, a comb lifting paper scraps, and a lime falling towards the ground.",
-   "context": "This card shows that the magnet's trick is shared by electricity and by gravity."
+   "context": "This card shows that the magnet's trick is shared by electricity and by gravity.",
+   "tier": "req"
   },
   {
    "concept": "The pull grows weaker as the gap grows",
@@ -64,7 +66,8 @@
    "perspectives": [],
    "one_view": "These are measurements, repeated many times, and scientists agree on them.",
    "art": "A magnet at three heights above a clip, with a thick arrow at the nearest height, a thin arrow at the middle and a faint arrow at the top.",
-   "context": "This card gives the first rule about pulls across a gap: distance weakens them."
+   "context": "This card gives the first rule about pulls across a gap: distance weakens them.",
+   "tier": "req"
   },
   {
    "concept": "Paper, water and your finger do not stop a magnet, and nothing known stops gravity",
@@ -79,7 +82,8 @@
    "perspectives": [],
    "one_view": "Many careful tests agree. One claim that gravity was shielded, made in 1992, is listed with the challenging ideas.",
    "art": "A magnet above a clip with a sheet of paper between them, and beside it the same set-up with a steel lid between them and the clip fallen.",
-   "context": "This card tests which things can get in the way of a pull. What does and does not get in the way hints at what carries the pull."
+   "context": "This card tests which things can get in the way of a pull. What does and does not get in the way hints at what carries the pull.",
+   "tier": "rec"
   },
   {
    "concept": "Many languages named the magnet 'the stone that loves'",
@@ -105,7 +109,8 @@
     }
    ],
    "art": "A rough black lodestone with iron nails clinging to it, and around it the words for magnet in Sanskrit, Tamil, Chinese and French script.",
-   "context": "This card shows how people in India, China and Greece first explained a pull with no touch."
+   "context": "This card shows how people in India, China and Greece first explained a pull with no touch.",
+   "tier": "opt"
   },
   {
    "concept": "Before Newton, Brahmagupta and Bhaskara said that the Earth attracts",
@@ -126,7 +131,8 @@
     }
    ],
    "art": "A palm-leaf page with a drawing of a round Earth and arrows pointing in towards it from all sides.",
-   "context": "This card credits early Indian statements that the Earth attracts, and says exactly how far they went."
+   "context": "This card credits early Indian statements that the Earth attracts, and says exactly how far they went.",
+   "tier": "opt"
   },
   {
    "concept": "Newton gave the rule for gravity and admitted he could not say how it crosses space",
@@ -151,7 +157,8 @@
     }
    ],
    "art": "A Sun and an Earth far apart with a pull-arrow between them and a large question mark sitting on the arrow.",
-   "context": "This card shows that the puzzle of a pull across nothing troubled even the person whose rule made it famous."
+   "context": "This card shows that the puzzle of a pull across nothing troubled even the person whose rule made it famous.",
+   "tier": "opt"
   },
   {
    "concept": "A field is a map of the pull at every point in space",
@@ -173,7 +180,8 @@
     }
    ],
    "art": "A bar magnet with small arrows drawn at many points around it, long arrows near the ends and short arrows far away.",
-   "context": "This card gives the central idea of the lesson: the space around a magnet is described point by point."
+   "context": "This card gives the central idea of the lesson: the space around a magnet is described point by point.",
+   "tier": "req"
   },
   {
    "concept": "Field lines are a drawing of the field, and the drawing has limits",
@@ -187,7 +195,8 @@
    "perspectives": [],
    "one_view": "Scientists agree on how field lines are drawn and read. The deeper argument, about what the field is, comes in a later card.",
    "art": "Iron filings in curves around a bar magnet on a white card, with a few of the curves traced in pencil.",
-   "context": "This card shows how to see a magnetic field, and warns that the picture is not the thing."
+   "context": "This card shows how to see a magnetic field, and warns that the picture is not the thing.",
+   "tier": "opt"
   },
   {
    "concept": "The Earth has a magnetic field, made deep inside, and it slowly moves",
@@ -202,7 +211,8 @@
    "perspectives": [],
    "one_view": "The field, its drift and its flips are measured. Why and when the next flip will come is not known, and is listed with the open questions.",
    "art": "The Earth cut open to show a glowing liquid outer core, with curved field lines looping out from near the south pole and back in near the north pole.",
-   "context": "This card moves from a magnet in the hand to the planet as a magnet."
+   "context": "This card moves from a magnet in the hand to the planet as a magnet.",
+   "tier": "req"
   },
   {
    "concept": "Turtles, birds and bacteria sense the Earth's magnetic field",
@@ -228,7 +238,8 @@
     }
    ],
    "art": "A sea turtle hatchling swimming in the ocean with faint field lines drawn through the water and through the turtle's body.",
-   "context": "This card shows that fields are part of the world many living beings sense directly."
+   "context": "This card shows that fields are part of the world many living beings sense directly.",
+   "tier": "rec"
   },
   {
    "concept": "The Earth's gravity field has a strength at every point, and it is not the same everywhere",
@@ -243,7 +254,8 @@
    "perspectives": [],
    "one_view": "The strength of the gravity field is measured everywhere satellites fly. The cause of the Indian Ocean dip is a recent proposal and is still being tested.",
    "art": "A globe with the gravity dips and bumps exaggerated like a lumpy potato, with a deep blue hollow marked south of India.",
-   "context": "This card treats gravity as a field with a number at each point, and shows that the numbers have a map."
+   "context": "This card treats gravity as a field with a number at each point, and shows that the numbers have a map.",
+   "tier": "opt"
   },
   {
    "concept": "A moving electric charge makes a magnetic field, so the two fields are linked",
@@ -257,7 +269,8 @@
    "perspectives": [],
    "one_view": "The link between the electric and magnetic fields has been tested for two hundred years and runs every motor and generator.",
    "art": "A wire carrying current from a battery, with a compass beside it and the needle turned across the wire.",
-   "context": "This card joins two of the three non-contact forces into one field."
+   "context": "This card joins two of the three non-contact forces into one field.",
+   "tier": "req"
   },
   {
    "concept": "Light is a ripple in the electric and magnetic fields",
@@ -271,7 +284,8 @@
    "perspectives": [],
    "one_view": "That light is an electromagnetic wave is among the best tested results in physics.",
    "art": "A wave drawn with two sets of arrows at right angles, one set marked electric and one magnetic, travelling from a small lamp to an eye.",
-   "context": "This card shows the field doing something on its own: carrying light."
+   "context": "This card shows the field doing something on its own: carrying light.",
+   "tier": "req"
   },
   {
    "concept": "A change in a field takes time to arrive",
@@ -285,7 +299,8 @@
    "perspectives": [],
    "one_view": "The 2017 measurement showed that gravity's ripples and light travel at the same speed to within a tiny fraction. Physicists accept this.",
    "art": "A dimming Sun at the left, the Earth at the right, and between them a wavefront marked '8 minutes 20 seconds' still on its way.",
-   "context": "This card gives the strongest sign that something really is in the gap: news of a change has to travel."
+   "context": "This card gives the strongest sign that something really is in the gap: news of a change has to travel.",
+   "tier": "opt"
   },
   {
    "concept": "Is a field a real thing, or a way of doing sums?",
@@ -311,7 +326,8 @@
     }
    ],
    "art": "A balance with a glowing field around a magnet on one pan and a page of equations on the other pan.",
-   "context": "This card gives the main argument about fields, with the best case on each side."
+   "context": "This card gives the main argument about fields, with the best case on each side.",
+   "tier": "opt"
   },
   {
    "concept": "Einstein described gravity as the shape of space and time",
@@ -337,7 +353,8 @@
     }
    ],
    "art": "A grid of lines drawn in space that curves inward around a Sun, with the Earth following a curved grid line.",
-   "context": "This card gives the deepest picture of the gravity field so far, and says plainly where it stops."
+   "context": "This card gives the deepest picture of the gravity field so far, and says plainly where it stops.",
+   "tier": "opt"
   },
   {
    "concept": "In modern physics, particles themselves are ripples in fields",
@@ -359,7 +376,8 @@
     }
    ],
    "art": "A calm sheet of water filling the whole picture with a few small sharp ripples on it, each ripple labelled 'electron'.",
-   "context": "This card follows the field idea to where physics now stands, and marks what is unknown."
+   "context": "This card follows the field idea to where physics now stands, and marks what is unknown.",
+   "tier": "opt"
   },
   {
    "concept": "Living bodies make fields, and some animals hunt by them",
@@ -374,7 +392,8 @@
    "perspectives": [],
    "one_view": "These fields are measured. What sensing an electric field is like for a shark or a bee, nobody knows.",
    "art": "A shark swimming over sand with faint rings of an electric field around a flatfish hidden under the sand.",
-   "context": "This card brings fields back to living beings, including the reader's own body."
+   "context": "This card brings fields back to living beings, including the reader's own body.",
+   "tier": "opt"
   },
   {
    "concept": "Engineers use fields to lift trains, look inside bodies and find the way",
@@ -388,7 +407,8 @@
    "perspectives": [],
    "one_view": "These are working machines, and how they work is agreed.",
    "art": "A maglev train floating a finger-width above its track with small field arrows in the gap.",
-   "context": "This card shows where the field idea is used every day."
+   "context": "This card shows where the field idea is used every day.",
+   "tier": "rec"
   }
  ],
  "agreed": [

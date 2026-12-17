@@ -132,7 +132,8 @@
    ],
    "perspectives": [],
    "art": "A bedroom with a dotted outline of all the air in it, and a weighing scale beside it showing about 43 kilograms.",
-   "context": "What is wind made of? This card explains that air is real stuff with weight, and that wind is that stuff moving."
+   "context": "What is wind made of? This card explains that air is real stuff with weight, and that wind is that stuff moving.",
+   "tier": "req"
   },
   {
    "concept": "Why warm air rises and cool air sinks",
@@ -146,7 +147,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away room with warm orange air near the ceiling and cool blue air near the floor, and an open fridge pouring blue air out at the bottom.",
-   "context": "Why does warm air go up? This card explains it, using the cold air that pours out of an open fridge."
+   "context": "Why does warm air go up? This card explains it, using the cold air that pours out of an open fridge.",
+   "tier": "req"
   },
   {
    "concept": "What makes the wind blow",
@@ -160,7 +162,8 @@
    ],
    "perspectives": [],
    "art": "A cross-section of land and sea in sunshine: warm air rising over the land, and arrows of cooler air sliding in from the sea, then flowing back high up to make a loop.",
-   "context": "Outdoors, nobody is pushing the air. So what moves it? This card explains."
+   "context": "Outdoors, nobody is pushing the air. So what moves it? This card explains.",
+   "tier": "req"
   },
   {
    "concept": "Sea breeze by day, land breeze by night",
@@ -174,7 +177,8 @@
    ],
    "perspectives": [],
    "art": "Two pictures of the same beach: by day, with the Sun, arrows from sea to land, and by night, with the Moon, arrows from land to sea.",
-   "context": "Why does the breeze on a coast come from the sea in the afternoon, and from the land at night? This card explains."
+   "context": "Why does the breeze on a coast come from the sea in the afternoon, and from the land at night? This card explains.",
+   "tier": "rec"
   },
   {
    "concept": "The monsoon: the biggest wind in India's year",
@@ -197,7 +201,8 @@
     }
    ],
    "art": "A map of India in two halves: in summer, big arrows from the southwest sea bringing rain, and in winter, arrows from the northeast.",
-   "context": "This card is about the monsoon, and the two main ways scientists explain why it blows."
+   "context": "This card is about the monsoon, and the two main ways scientists explain why it blows.",
+   "tier": "rec"
   },
   {
    "concept": "How moving air pushes",
@@ -211,7 +216,8 @@
    ],
    "perspectives": [],
    "art": "A child holding an open umbrella that is being pulled back by the wind, beside a closed umbrella that hangs still.",
-   "context": "Why does a strong wind push so much harder than a gentle one? This card explains."
+   "context": "Why does a strong wind push so much harder than a gentle one? This card explains.",
+   "tier": "opt"
   },
   {
    "concept": "How a kite flies",
@@ -225,7 +231,8 @@
    ],
    "perspectives": [],
    "art": "A kite tilted on its string, with arrows showing the wind hitting its face and turning down, and a big arrow showing the push up and back on the kite.",
-   "context": "How does a kite stay up when it is heavier than air? This card explains."
+   "context": "How does a kite stay up when it is heavier than air? This card explains.",
+   "tier": "opt"
   },
   {
    "concept": "Windmills and wind turbines",
@@ -239,7 +246,8 @@
    ],
    "perspectives": [],
    "art": "A paper windmill next to a tall wind turbine, with arrows showing the wind hitting the tilted blades and pushing them round.",
-   "context": "How does wind turn a windmill, and how does a wind turbine make electricity? This card explains."
+   "context": "How does wind turn a windmill, and how does a wind turbine make electricity? This card explains.",
+   "tier": "opt"
   },
   {
    "concept": "How living things use the wind",
@@ -253,7 +261,8 @@
    ],
    "perspectives": [],
    "art": "A black kite bird circling high on still wings over rooftops, and below, silky erukku seeds floating out of an open pod.",
-   "context": "This card is about how birds, plants and spiders use the wind, starting with the problem each one has."
+   "context": "This card is about how birds, plants and spiders use the wind, starting with the problem each one has.",
+   "tier": "opt"
   },
   {
    "concept": "Staying safe with wind and kites",
@@ -267,7 +276,8 @@
    ],
    "perspectives": [],
    "art": "A child flying a kite with plain cotton thread from a terrace with a railing, far from electric wires, with a happy pigeon on the railing.",
-   "context": "This card gives the safety rules for wind and kites, and the reason for each."
+   "context": "This card gives the safety rules for wind and kites, and the reason for each.",
+   "tier": "opt"
   }
  ],
  "agreed": [

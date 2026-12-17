@@ -47,7 +47,8 @@
     }
    ],
    "art": "Four small pictures in a row: a plate of idlis beside a running child, a gas cylinder beside a stove, a diesel pump beside a bus, and the Sun above a neem tree.",
-   "context": "This card says what an energy source is, and admits that science cannot yet say what energy itself is."
+   "context": "This card says what an energy source is, and admits that science cannot yet say what energy itself is.",
+   "tier": "req"
   },
   {
    "concept": "A fuel is a store of energy that we burn",
@@ -63,7 +64,8 @@
    "perspectives": [],
    "one_view": "What a fuel is and what burning does to it are agreed by everyone who has measured them.",
    "art": "A candle drawn three times, tall, half and a stub, with wavy lines of warmth spreading away from the flame.",
-   "context": "This card explains the word fuel, which the next cards use many times."
+   "context": "This card explains the word fuel, which the next cards use many times.",
+   "tier": "req"
   },
   {
    "concept": "A renewable source comes back about as fast as we use it",
@@ -79,7 +81,8 @@
    "perspectives": [],
    "one_view": "This is the meaning of the word that scientists, governments and school boards share. The next cards show where the simple meaning gets harder.",
    "art": "A calendar page with a sunrise, a filling river, a growing bamboo shoot and a turning wind turbine, each with a small arrow curving back to its start.",
-   "context": "This card gives the plain meaning of renewable: the source comes back in a time people can wait for."
+   "context": "This card gives the plain meaning of renewable: the source comes back in a time people can wait for.",
+   "tier": "req"
   },
   {
    "concept": "A non-renewable source takes millions of years to form",
@@ -95,7 +98,8 @@
    "perspectives": [],
    "one_view": "The ages of coal and oil are measured from the rocks around them, and geologists agree on them.",
    "art": "A long timeline with a tiny slice at the right end labelled 'people burning coal' and a huge stretch on the left labelled 'coal forming'.",
-   "context": "This card gives the plain meaning of non-renewable and the numbers behind it."
+   "context": "This card gives the plain meaning of non-renewable and the numbers behind it.",
+   "tier": "req"
   },
   {
    "concept": "Coal, oil and gas are the remains of ancient living beings",
@@ -118,7 +122,8 @@
     }
    ],
    "art": "Three layers stacked like a sandwich: a green swamp forest on top, the same plants buried under mud in the middle, and a black coal seam with a leaf print at the bottom.",
-   "context": "This card explains what a fossil fuel is and where coal, oil and gas really came from."
+   "context": "This card explains what a fossil fuel is and where coal, oil and gas really came from.",
+   "tier": "rec"
   },
   {
    "concept": "Renewable is about speed: a forest can run out too",
@@ -145,7 +150,8 @@
     }
    ],
    "art": "Two pictures of the same hillside: in one, a few stumps among many trees with saplings growing, and in the other, many stumps and no saplings.",
-   "context": "This card pushes against the two-box idea: whether a source lasts depends on how fast we take."
+   "context": "This card pushes against the two-box idea: whether a source lasts depends on how fast we take.",
+   "tier": "req"
   },
   {
    "concept": "Nearly all our energy is sunlight, fresh or stored",
@@ -172,7 +178,8 @@
     }
    ],
    "art": "The Sun at the centre with arrows going out to a rice plant, a windy sea, a rain cloud over hills and a buried coal seam, and three small boxes to one side for a hot spring, the Moon over a tide and a star.",
-   "context": "This card traces each source back to where its energy first came from."
+   "context": "This card traces each source back to where its energy first came from.",
+   "tier": "req"
   },
   {
    "concept": "How much sunlight reaches us: about 1,000 watts on each square metre",
@@ -187,7 +194,8 @@
    "perspectives": [],
    "one_view": "These amounts are measured by instruments on the ground and on satellites, and scientists agree on them.",
    "art": "A one-metre square chalked on a terrace in bright sun, with 100 small bulbs drawn inside the square.",
-   "context": "This card puts a number on sunlight, so you can see how much there is to catch."
+   "context": "This card puts a number on sunlight, so you can see how much there is to catch.",
+   "tier": "opt"
   },
   {
    "concept": "Electricity is counted in units: one unit is 1,000 watt-hours",
@@ -202,7 +210,8 @@
    "perspectives": [],
    "one_view": "A unit is an agreed way to count, so that a bill means the same thing in every home. Its other name is the kilowatt-hour, and electricity bills around the world use it.",
    "art": "A home electricity meter with a small iron on one side and a clock at one hour on the other.",
-   "context": "This card gives the unit that the bill uses, so that the later numbers about India and about saving make sense."
+   "context": "This card gives the unit that the bill uses, so that the later numbers about India and about saving make sense.",
+   "tier": "opt"
   },
   {
    "concept": "Two ways to catch sunlight: as heat and as electricity",
@@ -230,7 +239,8 @@
     }
    ],
    "art": "A cardboard solar cooker with a black pot inside on the left, and a solar panel on a roof with a wire going to a bulb on the right.",
-   "context": "This card shows the two ways people catch sunlight, and who worked them out."
+   "context": "This card shows the two ways people catch sunlight, and who worked them out.",
+   "tier": "rec"
   },
   {
    "concept": "Wind and falling water turn machines that make electricity",
@@ -246,7 +256,8 @@
    "perspectives": [],
    "one_view": "How turbines and generators work is engineering that has been built and measured for more than a hundred years. The arguments about dams and wind farms come in a later card.",
    "art": "A cut-away drawing of a dam with water falling through a pipe onto a turbine wheel, beside a wind turbine with a small generator box behind its blades.",
-   "context": "This card explains how wind and water become electricity, and shows that the idea is old."
+   "context": "This card explains how wind and water become electricity, and shows that the idea is old.",
+   "tier": "opt"
   },
   {
    "concept": "Biomass and biogas: energy from beings that lived recently",
@@ -269,7 +280,8 @@
     }
    ],
    "art": "A dome-shaped gobar gas tank beside a cowshed, with a pipe running to a kitchen stove showing a blue flame.",
-   "context": "This card covers fuels from recently living beings, and shows that microbes do the work in a gobar gas tank."
+   "context": "This card covers fuels from recently living beings, and shows that microbes do the work in a gobar gas tank.",
+   "tier": "opt"
   },
   {
    "concept": "Burning fossil fuels adds carbon dioxide to the air, and that warms the Earth",
@@ -296,7 +308,8 @@
     }
    ],
    "art": "A cut-away of the Earth's air with yellow arrows of sunlight coming down and red arrows of heat going up, some of them turned back by small dots labelled carbon dioxide.",
-   "context": "This card explains the main reason people want to burn less coal, oil and gas."
+   "context": "This card explains the main reason people want to burn less coal, oil and gas.",
+   "tier": "req"
   },
   {
    "concept": "Renewable does not mean harmless",
@@ -323,7 +336,8 @@
     }
    ],
    "art": "A dam with a bright town below it on one side and, on the other side, the tops of trees and a hut roof showing above the water of the reservoir.",
-   "context": "This card looks at who pays for renewable energy, so that the word 'clean' is not taken to mean 'free of harm'."
+   "context": "This card looks at who pays for renewable energy, so that the word 'clean' is not taken to mean 'free of harm'.",
+   "tier": "opt"
   },
   {
    "concept": "Nuclear energy: non-renewable, but it adds almost no carbon dioxide",
@@ -346,7 +360,8 @@
     }
    ],
    "art": "A simple diagram of a nuclear power station: a fuel rod heating water, steam turning a turbine, and a sealed cask labelled 'used fuel' standing apart.",
-   "context": "This card places nuclear energy, which fits neither box neatly, and gives both sides of the argument about it."
+   "context": "This card places nuclear energy, which fits neither box neatly, and gives both sides of the argument about it.",
+   "tier": "opt"
   },
   {
    "concept": "When will coal and oil run out? Nobody can give a date",
@@ -372,7 +387,8 @@
     }
    ],
    "art": "A graph shaped like a hill labelled 'oil pumped each year', with a second, later hump drawn in dotted line and a question mark above it.",
-   "context": "This card shows why 'running out' is harder to pin down than it sounds, and what scientists disagree about."
+   "context": "This card shows why 'running out' is harder to pin down than it sounds, and what scientists disagree about.",
+   "tier": "opt"
   },
   {
    "concept": "Where India's electricity comes from today",
@@ -388,7 +404,8 @@
    "perspectives": [],
    "one_view": "These shares are counted every year by India's Central Electricity Authority. The numbers change each year, so check the latest ones.",
    "art": "A row of ten bulbs, seven coloured grey for coal and three coloured blue, yellow and green for water, Sun and wind.",
-   "context": "This card gives the picture for India, so the lesson is about your own switchboard and not a faraway country."
+   "context": "This card gives the picture for India, so the lesson is about your own switchboard and not a faraway country.",
+   "tier": "rec"
   },
   {
    "concept": "The Sun sets and the wind drops, so energy must be stored",
@@ -404,7 +421,8 @@
    "perspectives": [],
    "one_view": "That sunlight and wind vary, and that electricity must be made at the moment it is used unless it is stored, are plain facts of engineering. How to store it best is an open problem, listed among the open questions.",
    "art": "Two lakes on a hillside joined by a pipe, with a sun and an arrow going up on the left half and a moon and an arrow going down on the right half.",
-   "context": "This card explains the main difficulty with Sun and wind, and how people get round it."
+   "context": "This card explains the main difficulty with Sun and wind, and how people get round it.",
+   "tier": "opt"
   },
   {
    "concept": "Using less is the quickest way to make a source last",
@@ -428,7 +446,8 @@
     }
    ],
    "art": "One old glass bulb on the left and six LED bulbs on the right, joined by an equals sign, with '60 watts' under each side.",
-   "context": "This card shows what a family can do today, and one honest reason why saving does not always lower the total."
+   "context": "This card shows what a family can do today, and one honest reason why saving does not always lower the total.",
+   "tier": "rec"
   },
   {
    "concept": "Who used the old sunlight, and who should stop first?",
@@ -454,7 +473,8 @@
     }
    ],
    "art": "Three bars of different heights labelled India, world average and United States, each with a small figure of one person standing on top.",
-   "context": "This card raises the fairness question that sits behind every argument about fossil fuels."
+   "context": "This card raises the fairness question that sits behind every argument about fossil fuels.",
+   "tier": "opt"
   },
   {
    "concept": "Old teachings on taking from the Earth: take what can grow back",
@@ -480,7 +500,8 @@
     }
    ],
    "art": "A small dense grove of old trees with a stone at its edge, surrounded by open fields, and a hand planting a sapling at the border.",
-   "context": "This card shows that taking only what grows back is an old idea in India and elsewhere, and sets a newer view beside it."
+   "context": "This card shows that taking only what grows back is an old idea in India and elsewhere, and sets a newer view beside it.",
+   "tier": "opt"
   },
   {
    "concept": "Even the Sun will end: renewable means renewable for us",
@@ -494,7 +515,8 @@
    "perspectives": [],
    "one_view": "Astronomers work out the Sun's age in two ways: from its light, and from the ages of old meteorites. The two ways give almost the same answer, within a few parts in every hundred.",
    "art": "A long ribbon timeline with the Sun drawn small at the start, large and steady in the middle with a 'you are here' pin, and swollen and red at the far end.",
-   "context": "This card stretches the clock to show that 'renewable' depends on whose lifetime we measure by."
+   "context": "This card stretches the clock to show that 'renewable' depends on whose lifetime we measure by.",
+   "tier": "opt"
   }
  ],
  "agreed": [

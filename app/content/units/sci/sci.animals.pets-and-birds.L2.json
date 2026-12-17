@@ -41,7 +41,8 @@
     }
    ],
    "art": "An open hand with a small picture on each finger: a food bowl, a water bowl, a roof, a running dog and two animals side by side.",
-   "context": "This card says what a pet is and names the five needs that the other cards explain one by one."
+   "context": "This card says what a pet is and names the five needs that the other cards explain one by one.",
+   "tier": "req"
   },
   {
    "concept": "Each animal needs their own kind of food",
@@ -56,7 +57,8 @@
    "perspectives": [],
    "one_view": "Which foods harm which animals has been found by vets through many cases, and is agreed.",
    "art": "A dog looking at a bar of chocolate with a red cross over it, beside a bowl of proper dog food with a green tick.",
-   "context": "This card looks at the first need, food, and warns that human food can harm a pet."
+   "context": "This card looks at the first need, food, and warns that human food can harm a pet.",
+   "tier": "req"
   },
   {
    "concept": "Water is for drinking and also for cooling",
@@ -71,7 +73,8 @@
    "perspectives": [],
    "one_view": "Cooling by evaporation, and how dogs and birds use it, has been measured and is agreed.",
    "art": "A child with drops of sweat, a dog panting with tongue out and a crow with an open beak, each with small wavy lines of warmth leaving.",
-   "context": "This card explains the Wet Cloth Test: water cools as it evaporates, and that is what panting is for."
+   "context": "This card explains the Wet Cloth Test: water cools as it evaporates, and that is what panting is for.",
+   "tier": "req"
   },
   {
    "concept": "Shelter and space: a dry place to rest and room to move",
@@ -86,7 +89,8 @@
    "perspectives": [],
    "one_view": "That animals need both protection and room to move in their natural ways is agreed by vets and by people who study animals.",
    "art": "A hen taking a dust bath in loose soil with wings fluffed, and a dog running in an open yard with a shaded bed in the corner.",
-   "context": "This card looks at the needs for shelter and space, and shows that one without the other is not enough."
+   "context": "This card looks at the needs for shelter and space, and shows that one without the other is not enough.",
+   "tier": "req"
   },
   {
    "concept": "Company: most pets need others around them",
@@ -108,7 +112,8 @@
     }
    ],
    "art": "Two cows standing close with their heads together in a field, and a single parrot in a cage looking out at a flock flying past.",
-   "context": "This card looks at the fifth need, company, which is the one most often forgotten."
+   "context": "This card looks at the fifth need, company, which is the one most often forgotten.",
+   "tier": "req"
   },
   {
    "concept": "Animals speak with their bodies, and we can learn to read them",
@@ -123,7 +128,8 @@
    "perspectives": [],
    "one_view": "These signs have been described by vets and animal trainers from watching very many animals. Single animals can differ, so always watch the whole body.",
    "art": "Three dogs in a row: one loose and wagging, one stiff with tail high and teeth showing, one crouched with tail tucked, each with a one-word label.",
-   "context": "This card teaches how to read a dog and a cat, and how to meet an unknown dog safely."
+   "context": "This card teaches how to read a dog and a cat, and how to meet an unknown dog safely.",
+   "tier": "rec"
   },
   {
    "concept": "Street animals: be kind, and be careful",
@@ -145,7 +151,8 @@
     }
    ],
    "art": "A street dog with a notched ear drinking from a bowl outside a gate, and a child watching from a few steps away without touching.",
-   "context": "This card says how to be kind and safe with street animals, and what to do after a bite or scratch."
+   "context": "This card says how to be kind and safe with street animals, and what to do after a bite or scratch.",
+   "tier": "opt"
   },
   {
    "concept": "Hens and cows: pet, farm animal or worker is a line that people draw",
@@ -167,7 +174,8 @@
     }
    ],
    "art": "A backyard with a hen following a child, and a cow being fed by hand while her calf drinks milk beside her.",
-   "context": "This card looks at animals who live with families for eggs and milk, and asks what makes an animal a pet."
+   "context": "This card looks at animals who live with families for eggs and milk, and asks what makes an animal a pet.",
+   "tier": "opt"
   },
   {
    "concept": "Wild birds do not belong in cages",
@@ -189,7 +197,8 @@
     }
    ],
    "art": "A flock of green parakeets flying over a town at sunset, and below them an empty cage with its door open.",
-   "context": "This card explains why keeping wild birds is against the law, and gives the view of people whose work depends on it."
+   "context": "This card explains why keeping wild birds is against the law, and gives the view of people whose work depends on it.",
+   "tier": "opt"
   },
   {
    "concept": "Helping visiting birds: water first, and think before feeding",
@@ -215,7 +224,8 @@
     }
    ],
    "art": "A shallow clay dish with a flat stone and a sparrow standing on it, on a shaded wall, with a hibiscus plant beside it.",
-   "context": "This card says how to help free birds, and gives both sides of the argument about feeding them."
+   "context": "This card says how to help free birds, and gives both sides of the argument about feeding them.",
+   "tier": "opt"
   },
   {
    "concept": "When an animal needs a vet",
@@ -234,7 +244,8 @@
    ],
    "art": "A vet in a white coat gently examining a dog's paw on a table while a child holds the dog's lead.",
    "context": "This card lists the signs that an animal needs a doctor, and what to do for a hurt bird.",
-   "one_view": "Vets agree on these warning signs, because each one is easy to see and has been seen in many ill animals."
+   "one_view": "Vets agree on these warning signs, because each one is easy to see and has been seen in many ill animals.",
+   "tier": "rec"
   },
   {
    "concept": "How dogs and cats came to live with people",
@@ -256,7 +267,8 @@
     }
    ],
    "art": "A camp fire at night with people sitting round it, and at the edge of the firelight a wolf watching, half in shadow.",
-   "context": "This card tells what is known, and what is still argued, about how dogs and cats joined human homes."
+   "context": "This card tells what is known, and what is still argued, about how dogs and cats joined human homes.",
+   "tier": "opt"
   },
   {
    "concept": "Why there are fewer sparrows in some big cities",
@@ -281,7 +293,8 @@
     }
    ],
    "art": "An old tiled-roof house with sparrows going in and out of gaps, beside a smooth glass building with one sparrow looking for a place to land.",
-   "context": "This card shows a puzzle about a bird everyone knows, where scientists have ideas and no final answer."
+   "context": "This card shows a puzzle about a bird everyone knows, where scientists have ideas and no final answer.",
+   "tier": "opt"
   }
  ],
  "agreed": [

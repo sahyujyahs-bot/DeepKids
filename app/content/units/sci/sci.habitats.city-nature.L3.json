@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "That cities hold wild life who feed, drink, shelter and breed there can be seen on any street, and is agreed. Whether a city counts as 'nature' is argued, and that question has a card of its own.",
    "art": "A street scene with four labels pointing to real things: food at a bin, water at a leaking tap, shelter on a ledge, space in a tree.",
-   "context": "This card says what a habitat is and shows that a city gives food, water, shelter and space."
+   "context": "This card says what a habitat is and shows that a city gives food, water, shelter and space.",
+   "tier": "req"
   },
   {
    "concept": "Some living beings thrive in a city, some manage, and some leave",
@@ -58,7 +59,8 @@
     }
    ],
    "art": "Three columns headed thrive, manage and leave, with a crow, pigeon and myna in the first, a sparrow, squirrel and gecko in the second, and a hornbill and a forest frog walking away in the third.",
-   "context": "This card sorts city wild life by how well each kind does among people, and gives the reason."
+   "context": "This card sorts city wild life by how well each kind does among people, and gives the reason.",
+   "tier": "req"
   },
   {
    "concept": "Food: what people throw away feeds crows and kites",
@@ -81,7 +83,8 @@
     }
    ],
    "art": "A fish market at closing time with crows on the ground among scraps and black kites circling above.",
-   "context": "This card shows how city waste becomes food for crows, kites and other scavengers, and what work they do."
+   "context": "This card shows how city waste becomes food for crows, kites and other scavengers, and what work they do.",
+   "tier": "req"
   },
   {
    "concept": "Shelter: to a pigeon, a building is a cliff",
@@ -96,7 +99,8 @@
    "perspectives": [],
    "one_view": "The descent of city pigeons from tamed rock doves is well supported by history and by studies of their genes.",
    "art": "A sea cliff with rock doves on its ledges drawn beside a block of flats with pigeons on its ledges, the two shapes matching.",
-   "context": "This card explains why pigeons fit so well into buildings."
+   "context": "This card explains why pigeons fit so well into buildings.",
+   "tier": "req"
   },
   {
    "concept": "House sparrows need holes and insects, and nobody is sure why they became fewer",
@@ -123,7 +127,8 @@
     }
    ],
    "art": "A sparrow pair at a hole under a roof tile, one carrying a caterpillar, with a small diagram linking three needs: a hole, grain and insects.",
-   "context": "This card shows what a sparrow family needs and gives the competing explanations for their fall in numbers."
+   "context": "This card shows what a sparrow family needs and gives the competing explanations for their fall in numbers.",
+   "tier": "rec"
   },
   {
    "concept": "Geckos hunt where our lamps gather insects",
@@ -146,7 +151,8 @@
     }
    ],
    "art": "A wall lamp at night with moths around it, a gecko waiting below on the wall, and a zoom-in circle showing the ridged pads under one toe.",
-   "context": "This card shows how a gecko uses a human lamp as a hunting place, and how gecko feet hold on."
+   "context": "This card shows how a gecko uses a human lamp as a hunting place, and how gecko feet hold on.",
+   "tier": "opt"
   },
   {
    "concept": "Ants under the pavement clear the city's crumbs",
@@ -161,7 +167,8 @@
    "perspectives": [],
    "one_view": "How ants find, signal and carry food has been observed and measured many times, and is agreed.",
    "art": "A cut-away drawing of a pavement showing an ant nest below the slabs and a line of ants carrying rice grains home.",
-   "context": "This card shows how ants live under a city's surface and what their work does for the street."
+   "context": "This card shows how ants live under a city's surface and what their work does for the street.",
+   "tier": "opt"
   },
   {
    "concept": "Bats work the night shift",
@@ -188,7 +195,8 @@
     }
    ],
    "art": "A tall tree at dusk with flying foxes leaving from the branches, and below, a small bat near a street lamp with curved lines showing squeaks going out and echoes returning from a moth.",
-   "context": "This card introduces the two kinds of bats in Indian towns, what each eats, and why we never touch a bat."
+   "context": "This card introduces the two kinds of bats in Indian towns, what each eats, and why we never touch a bat.",
+   "tier": "opt"
   },
   {
    "concept": "A street tree is a home, a food shop and a cooler",
@@ -215,7 +223,8 @@
     }
    ],
    "art": "One large banyan beside a road with labels on a parakeet in a hollow, a squirrel eating a fig, a bee at a flower, ants on the bark, and two thermometers showing a lower reading in the shade than in the sun.",
-   "context": "This card shows how much life one street tree supports, and how trees lower a street's heat."
+   "context": "This card shows how much life one street tree supports, and how trees lower a street's heat.",
+   "tier": "req"
   },
   {
    "concept": "Plants find a foothold in cracks and on empty land",
@@ -239,7 +248,8 @@
     }
    ],
    "art": "A peepal seedling growing from a crack in a second-floor wall beside a drainpipe, and below, an empty plot with wild grasses, tridax flowers and butterflies.",
-   "context": "This card explains how plants take hold in a city with no gardener, and questions the word 'weed'."
+   "context": "This card explains how plants take hold in a city with no gardener, and questions the word 'weed'.",
+   "tier": "opt"
   },
   {
    "concept": "Lakes, tanks and wetlands are the richest wild places in a city",
@@ -262,7 +272,8 @@
     }
    ],
    "art": "A city lake with a heron in the shallows, a kingfisher on a post, ducks on the water, a dragonfly, and blocks of flats behind.",
-   "context": "This card shows what city lakes and wetlands hold, and how one wetland in Kolkata cleans a city's water."
+   "context": "This card shows what city lakes and wetlands hold, and how one wetland in Kolkata cleans a city's water.",
+   "tier": "req"
   },
   {
    "concept": "Water and shelter are found in small places",
@@ -277,7 +288,8 @@
    "perspectives": [],
    "one_view": "These uses of small water and small shelter have been recorded by bird-watchers and scientists in many Indian cities, and are agreed.",
    "art": "Six small pictures in a grid: a myna at a dripping tap, a wasp at a puddle, a crow bathing at a tank, a parakeet in a tree hollow, a myna behind a signboard and a toad under tiles.",
-   "context": "This card shows where city animals find water and shelter when there is no pond or forest."
+   "context": "This card shows where city animals find water and shelter when there is no pond or forest.",
+   "tier": "opt"
   },
   {
    "concept": "How a city helps: heat, food all year and fewer hunters",
@@ -292,7 +304,8 @@
    "perspectives": [],
    "one_view": "That cities are hotter and have steadier food than their surroundings has been measured in many countries, and is agreed.",
    "art": "A side view from village to city centre and out again, with a line above showing air heat rising over the city like a hill.",
-   "context": "This card lists what a city gives to the animals who can use it, starting with the city's extra heat."
+   "context": "This card lists what a city gives to the animals who can use it, starting with the city's extra heat.",
+   "tier": "req"
   },
   {
    "concept": "How a city harms: traffic, glass, lamps, kite string and lost lakes",
@@ -315,7 +328,8 @@
     }
    ],
    "art": "A night street with moths circling a lamp, a bird about to strike a glass tower reflecting clouds, and a kite string across the sky, each marked with a small warning triangle.",
-   "context": "This card lists the main dangers a city holds for wild animals, and what reduces each."
+   "context": "This card lists the main dangers a city holds for wild animals, and what reduces each.",
+   "tier": "req"
   },
   {
    "concept": "Large wild animals live at the city's edge",
@@ -338,7 +352,8 @@
     }
    ],
    "art": "A night scene at a forest edge with flats behind, a leopard walking along a wall in the shadows, and people asleep inside lit homes.",
-   "context": "This card shows that large wild animals also share Indian cities, and how people keep safe beside them."
+   "context": "This card shows that large wild animals also share Indian cities, and how people keep safe beside them.",
+   "tier": "opt"
   },
   {
    "concept": "Do cities change the animals and plants who live in them?",
@@ -365,7 +380,8 @@
     }
    ],
    "art": "A crow standing at a zebra crossing beside a cracked walnut while cars wait at a red signal, and a small inset of a pavement plant dropping heavy seeds straight down.",
-   "context": "This card asks whether city life is changing living beings, and gives the evidence for learning and for inherited change."
+   "context": "This card asks whether city life is changing living beings, and gives the evidence for learning and for inherited change.",
+   "tier": "opt"
   },
   {
    "concept": "We never touch or feed a wild animal",
@@ -380,7 +396,8 @@
    "perspectives": [],
    "one_view": "Wildlife scientists, vets and doctors agree on this rule for children. Whether adults should put out food for birds and street animals is argued, and that is the next card.",
    "art": "A child with binoculars and a notebook sitting several steps from a myna at a puddle, with a dotted line on the ground marking the distance.",
-   "context": "This card gives the rule for meeting wild animals and the four reasons for it."
+   "context": "This card gives the rule for meeting wild animals and the four reasons for it.",
+   "tier": "opt"
   },
   {
    "concept": "If an animal is hurt or a person is bitten, a grown-up takes charge",
@@ -395,7 +412,8 @@
    "perspectives": [],
    "one_view": "Wildlife rescuers, vets and doctors agree on these steps for children.",
    "art": "A child standing well back and pointing a grown-up towards a small bird on the ground, with a dotted line marking the distance.",
-   "context": "This card says what to do when a wild animal is hurt or lost, and when a person is bitten or scratched."
+   "context": "This card says what to do when a wild animal is hurt or lost, and when a person is bitten or scratched.",
+   "tier": "opt"
   },
   {
    "concept": "Is feeding birds and street animals a kindness? People disagree",
@@ -422,7 +440,8 @@
     }
    ],
    "art": "A city square with a large flock of pigeons around scattered grain, a woman scattering it with care, and in the background a doctor and a bird-counter each looking on thoughtfully.",
-   "context": "This card gives three honest views on feeding birds and street animals, and keeps the safe rule for children."
+   "context": "This card gives three honest views on feeding birds and street animals, and keeps the safe rule for children.",
+   "tier": "opt"
   },
   {
    "concept": "What helps: water, native plants, balcony and rooftop gardens, and parks",
@@ -446,7 +465,8 @@
     }
    ],
    "art": "A balcony with pots of curry leaf, lemon and tulsi, a shallow water dish with a stone and a bee on the stone, and a common Mormon butterfly laying an egg on a curry leaf.",
-   "context": "This card gives safe, practical ways to make a home or a neighbourhood better for wild life."
+   "context": "This card gives safe, practical ways to make a home or a neighbourhood better for wild life.",
+   "tier": "rec"
   },
   {
    "concept": "Children's records are real science",
@@ -461,7 +481,8 @@
    "perspectives": [],
    "one_view": "That shared records from many watchers give scientists knowledge they could not gather alone is shown by the published results of these projects.",
    "art": "A child's notebook page with columns for what, how many, where and when, a few entries filled in, and a small pencil drawing of a myna.",
-   "context": "This card shows how a child's careful notes add to what scientists know about city nature."
+   "context": "This card shows how a child's careful notes add to what scientists know about city nature.",
+   "tier": "rec"
   },
   {
    "concept": "Is a city part of nature? There is no agreed answer",
@@ -488,7 +509,8 @@
     }
    ],
    "art": "A termite mound, a weaver ant nest and a city skyline drawn in a row at the same height, with a question mark above the city.",
-   "context": "This card asks what we mean by 'nature', and says honestly that science has no single answer."
+   "context": "This card asks what we mean by 'nature', and says honestly that science has no single answer.",
+   "tier": "opt"
   }
  ],
  "agreed": [

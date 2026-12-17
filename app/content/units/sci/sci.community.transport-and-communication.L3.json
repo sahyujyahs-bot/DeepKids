@@ -185,7 +185,8 @@
    ],
    "perspectives": [],
    "art": "A dark road at night with a car's headlights shining on two walkers: one in white, clearly lit, and one in black, almost invisible.",
-   "context": "This card explains what the Seen in the Dark test showed: why a driver can see some clothes from much further away than others."
+   "context": "This card explains what the Seen in the Dark test showed: why a driver can see some clothes from much further away than others.",
+   "tier": "opt"
   },
   {
    "concept": "How transport grew",
@@ -199,7 +200,8 @@
    ],
    "perspectives": [],
    "art": "A time-line strip from left to right: a person carrying a basket on a footpath, a log boat, a bullock cart, a steam train, a bus, an aeroplane and a metro train.",
-   "context": "This card tells the story of how people learned to move themselves and their goods further and faster."
+   "context": "This card tells the story of how people learned to move themselves and their goods further and faster.",
+   "tier": "req"
   },
   {
    "concept": "Fuels that run vehicles",
@@ -212,7 +214,8 @@
    ],
    "perspectives": [],
    "art": "A petrol pump, a CNG tank on an auto, and an e-rickshaw plugged in to charge.",
-   "context": "This card names the fuels that vehicles use."
+   "context": "This card names the fuels that vehicles use.",
+   "tier": "req"
   },
   {
    "concept": "The kinds of transport",
@@ -228,7 +231,8 @@
    ],
    "perspectives": [],
    "art": "Five panels: a truck on a ghat road, a goods train, a cargo ship at a port, an aeroplane, and a pipeline crossing a field.",
-   "context": "This card names the five kinds of transport and what each one is best at."
+   "context": "This card names the five kinds of transport and what each one is best at.",
+   "tier": "req"
   },
   {
    "concept": "Roads, rivers and skies",
@@ -241,7 +245,8 @@
    ],
    "perspectives": [],
    "art": "A map of India with the Grand Trunk Road, the Ganga and the Hooghly, and a helicopter over the hills.",
-   "context": "This card tells about old roads, rivers and air routes in India."
+   "context": "This card tells about old roads, rivers and air routes in India.",
+   "tier": "opt"
   },
   {
    "concept": "How communication grew",
@@ -255,7 +260,8 @@
    ],
    "perspectives": [],
    "art": "A time-line strip: a person waving, a drum, a pigeon with a note, a letter and post box, a telegraph key, an old telephone, a radio, a TV and a mobile phone.",
-   "context": "This card tells the story of how people learned to send messages further and faster."
+   "context": "This card tells the story of how people learned to send messages further and faster.",
+   "tier": "req"
   },
   {
    "concept": "Printing helped messages travel",
@@ -267,7 +273,8 @@
    ],
    "perspectives": [],
    "art": "A carved wooden block with ink, a tray of metal letters, and a computer screen with a page.",
-   "context": "This card shows how printing helped messages reach many people."
+   "context": "This card shows how printing helped messages reach many people.",
+   "tier": "opt"
   },
   {
    "concept": "The post office and a letter's journey",
@@ -280,7 +287,8 @@
    ],
    "perspectives": [],
    "art": "A red postbox, a postman on a bicycle, a sorting table with pigeon-holes, a train, and a house with a postman at the door.",
-   "context": "This card follows one letter from the postbox to the door."
+   "context": "This card follows one letter from the postbox to the door.",
+   "tier": "req"
   },
   {
    "concept": "Telephone, teleprinter, radio and television",
@@ -293,7 +301,8 @@
    ],
    "perspectives": [],
    "art": "An old teleprinter printing a strip of paper, a radio, a TV showing a text page and a TV showing a picture.",
-   "context": "This card explains four tools that carry messages, and when they came to India."
+   "context": "This card explains four tools that carry messages, and when they came to India.",
+   "tier": "rec"
   },
   {
    "concept": "SMS, email, fax and the internet",
@@ -307,7 +316,8 @@
    ],
    "perspectives": [],
    "art": "A phone showing an SMS bubble, a laptop with an email, a fax machine and a globe joined by lines.",
-   "context": "This card tells how SMS, email, fax and the internet are used, and why to check what we read."
+   "context": "This card tells how SMS, email, fax and the internet are used, and why to check what we read.",
+   "tier": "rec"
   },
   {
    "concept": "Good and bad uses of messages",
@@ -320,7 +330,8 @@
    ],
    "perspectives": [],
    "art": "A child on a phone call with a grandmother on the screen, a letter in a box, a TV, and a warning sign on a phone message.",
-   "context": "This card tells how to use messages well, and why to check them."
+   "context": "This card tells how to use messages well, and why to check them.",
+   "tier": "opt"
   },
   {
    "concept": "One-way and two-way communication",
@@ -334,7 +345,8 @@
    ],
    "perspectives": [],
    "art": "On the left, a radio sending arrows one way to a listener. On the right, two children on phones with arrows going both ways.",
-   "context": "This card explains the difference you tested in the Words Only test: one-way and two-way messages."
+   "context": "This card explains the difference you tested in the Words Only test: one-way and two-way messages.",
+   "tier": "req"
   },
   {
    "concept": "Road signs and traffic lights",
@@ -348,7 +360,8 @@
    ],
    "perspectives": [],
    "art": "Three road signs side by side: a red-bordered circle with a crossed-out horn, a red-bordered triangle with two children, and a blue rectangle with a fuel pump.",
-   "context": "This card explains how to read a road sign by its shape and colour, even before you see the picture."
+   "context": "This card explains how to read a road sign by its shape and colour, even before you see the picture.",
+   "tier": "rec"
   },
   {
    "concept": "Staying safe on the road and in a bus",
@@ -361,7 +374,8 @@
    ],
    "perspectives": [],
    "art": "A hill bus going round a hairpin bend past tall pine trees, with children seated inside and their hands in; a girl waits at a zebra crossing nearby.",
-   "context": "This card gives simple safety rules for roads, buses and play places."
+   "context": "This card gives simple safety rules for roads, buses and play places.",
+   "tier": "opt"
   },
   {
    "concept": "Who keeps the roads running and safe",
@@ -374,7 +388,8 @@
    ],
    "perspectives": [],
    "art": "A busy crossing: a traffic policewoman with raised hand, a mechanic at a garage, a bus conductor, and an ambulance with its light flashing as cars make way.",
-   "context": "This card tells who works on the roads and how emergency vehicles are given the way."
+   "context": "This card tells who works on the roads and how emergency vehicles are given the way.",
+   "tier": "opt"
   },
   {
    "concept": "How transport affects the air and our health",
@@ -390,7 +405,8 @@
    ],
    "perspectives": [],
    "art": "A road split in two: on one side a traffic jam with smoke, on the other a metro train, cyclists and walkers under trees.",
-   "context": "This card explains how the way we travel changes the air we breathe."
+   "context": "This card explains how the way we travel changes the air we breathe.",
+   "tier": "opt"
   },
   {
    "concept": "Traffic jams and how to ease them",
@@ -403,7 +419,8 @@
    ],
    "perspectives": [],
    "art": "A busy crossing with a flyover: vehicles stuck below, a bus and cars flowing smoothly on the bridge above, and a metro on a higher bridge.",
-   "context": "This card explains why roads get jammed and what helps."
+   "context": "This card explains why roads get jammed and what helps.",
+   "tier": "opt"
   },
   {
    "concept": "How a radio message gets past the curve of the Earth",
@@ -417,7 +434,8 @@
    ],
    "perspectives": [],
    "art": "The curved Earth with a radio tower on one side, a zigzag path of radio waves bouncing between the ground and a glowing layer high in the sky, and a satellite further out.",
-   "context": "This card explains how radio messages reach places beyond the curve of the Earth."
+   "context": "This card explains how radio messages reach places beyond the curve of the Earth.",
+   "tier": "opt"
   },
   {
    "concept": "How other living beings send messages",
@@ -439,7 +457,8 @@
     }
    ],
    "art": "A honeybee dancing on a comb with other bees around her, an ant trail to a sugar grain, and a tomato plant with faint smell lines reaching a neighbour plant.",
-   "context": "This card is about how bees, ants, crows and plants share messages without words."
+   "context": "This card is about how bees, ants, crows and plants share messages without words.",
+   "tier": "opt"
   }
  ],
  "agreed": [

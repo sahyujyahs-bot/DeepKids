@@ -123,7 +123,8 @@
      "explanation": "Said they are truly very long molecules. Many chemists opposed him for years until the evidence won."
     }
    ],
-   "art": "A short water molecule of three balls beside a very long chain of balls that winds right across the page."
+   "art": "A short water molecule of three balls beside a very long chain of balls that winds right across the page.",
+   "tier": "req"
   },
   {
    "concept": "Why long chains tangle",
@@ -145,7 +146,8 @@
      "explanation": "In the 1920s he argued that they are truly giant molecules with strong bonds along the whole chain. He was doubted at first and won the Nobel Prize in 1953."
     }
    ],
-   "art": "Two bowls: a fork lifting a hanging clump of noodles from one, and a spoon of loose rice grains from the other."
+   "art": "Two bowls: a fork lifting a hanging clump of noodles from one, and a spoon of loose rice grains from the other.",
+   "tier": "req"
   },
   {
    "concept": "How borax turns glue into slime",
@@ -167,7 +169,8 @@
      "explanation": "In 1839 he found that heating rubber with sulphur makes strong, lasting links between chains. His rubber does not flow, unlike slime."
     }
    ],
-   "art": "Three zoom-in circles: loose tangled chains, chains with a few dots tying them, and chains with many dots tying them into a tight net."
+   "art": "Three zoom-in circles: loose tangled chains, chains with a few dots tying them, and chains with many dots tying them into a tight net.",
+   "tier": "rec"
   },
   {
    "concept": "Polymers that living beings make",
@@ -190,7 +193,8 @@
      "explanation": "Find that proteins, cellulose, starch and DNA are all polymers. Life is built from chains, and the order of links carries the information."
     }
    ],
-   "art": "A silkworm spinning a white cocoon on a mulberry leaf, beside a rubber tree trunk with white latex running down a cut."
+   "art": "A silkworm spinning a white cocoon on a mulberry leaf, beside a rubber tree trunk with white latex running down a cut.",
+   "tier": "opt"
   },
   {
    "concept": "Plastics: polymers people make",
@@ -212,7 +216,8 @@
      "explanation": "Today find plastic waste in oceans and even tiny bits of plastic inside living beings. The same long chains that make plastic strong make it slow to break down."
     }
    ],
-   "art": "A milk packet, a water bottle and a bucket, each with a small triangle and a number on it, and a zoom-in showing long chains."
+   "art": "A milk packet, a water bottle and a bucket, each with a small triangle and a number on it, and a zoom-in showing long chains.",
+   "tier": "opt"
   },
   {
    "concept": "Tying rubber's chains: vulcanised rubber",
@@ -234,7 +239,8 @@
      "explanation": "Mixed rubber latex with the juice of morning glory vines centuries earlier to make strong rubber for balls and shoes."
     }
    ],
-   "art": "A rubber band and a flattened blob of slime side by side, each with a zoom-in of its tied chains."
+   "art": "A rubber band and a flattened blob of slime side by side, each with a zoom-in of its tied chains.",
+   "tier": "opt"
   }
  ],
  "agreed": [

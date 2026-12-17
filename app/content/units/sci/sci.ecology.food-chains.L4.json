@@ -131,7 +131,8 @@
     "In the sea off Kerala: tiny algae (level 1), sardines or mathi (level 2 or 3), tuna (level 4)."
    ],
    "art": "A staircase going up from a rice plant to a snake, with the level number on each step and an arrow from each step to the next.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "How little of the Sun a plant catches",
@@ -144,7 +145,8 @@
     "Coal is plant energy stored for about 300 million years. When coal burns, it gives back sunlight that fell on forests long before dinosaurs."
    ],
    "art": "Sunlight arrows falling on a rice field, with most arrows bouncing away or turning into heat, and only a few thin arrows ending in grains of rice.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Three exits: where the energy of a meal goes",
@@ -157,7 +159,8 @@
     "A child grows only a little each month. Most of the food she eats goes to run her body and to keep her warm."
    ],
    "art": "A grasshopper on a leaf with three arrows leaving her: a pile of dung, red heat waves, and a thin arrow into a small egg.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Respiration: why every living body gives off heat",
@@ -170,7 +173,8 @@
     "A crowd of children in a small room warms the room, because each child is making heat."
    ],
    "art": "A cell as a round room, with sugar and oxygen coming in on the left, and carbon dioxide, water and red heat waves going out on the right.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Why 'about a tenth', and why it changes",
@@ -183,7 +187,8 @@
     "Plankton in the sea pass on a bigger share than a cow does, because plankton are not warm-blooded."
    ],
    "art": "Two food bowls with arrows: a hen with a thin arrow going to a small egg and thick red heat waves, and a fish with a thicker arrow going to a larger body.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Three pyramids: numbers, biomass and energy",
@@ -196,7 +201,8 @@
     "Any place: the energy bars always shrink upwards, because heat leaves at every step."
    ],
    "art": "Three side-by-side pyramids for the same grass field, labelled numbers, biomass and energy, each drawn from bars of different widths.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Upside-down pyramids",
@@ -209,7 +215,8 @@
     "In many open seas, the weight of tiny animals at one moment is more than the weight of the algae."
    ],
    "art": "Two pyramids side by side: a spindle-shaped banyan numbers pyramid, and an upside-down biomass pyramid for the open sea with tiny algae at the thin bottom.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Food webs and levels that are not whole numbers",
@@ -222,7 +229,8 @@
     "A person who eats mostly rice, dal and vegetables, with a little curd, is a little above 2."
    ],
    "art": "A crow in the middle of a web with a number 2.5 above her head, and arrows from grain, fruit and insects joining at her.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "The dead-leaf chain",
@@ -235,7 +243,8 @@
     "Cow dung, then dung beetle, then mynah, then a cat."
    ],
    "art": "A mangrove leaf falling into the mud, with arrows to a crab, a tiny worm, a prawn, a fish and a heron.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Atoms go round, energy goes through",
@@ -248,7 +257,8 @@
     "Satellites measure the light the Earth receives and the heat it gives out, and the two nearly match."
    ],
    "art": "A circle of arrows for atoms going round between air, a leaf, a deer and soil, and a straight arrow of energy going from the Sun through them and out to space.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Who runs a food web: the plants below or the hunters above?",
@@ -274,7 +284,8 @@
      "who": "Both views together",
      "explanation": "Many ecologists today say both are true. Which one is stronger depends on the place. Hunters seem to matter more in lakes and seas, and plants set the limits more on dry land."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "The hidden eaters: parasites, microbes and viruses",
@@ -287,7 +298,8 @@
     "A virus that bursts a sea alga lets bacteria feed on the alga's insides."
    ],
    "art": "A zoom-in circle of seawater with bacteria, viruses and a burst alga, beside a normal food chain of algae, tiny animals and fish.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   }
  ],
  "agreed": [

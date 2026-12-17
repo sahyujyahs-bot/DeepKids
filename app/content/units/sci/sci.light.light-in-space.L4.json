@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "That the Sun is a star and the source of the solar system's light is measured and agreed. Small exceptions, where planets make a little light of their own, come in a later card.",
    "art": "The Sun on the left with rays going out to eight small planets in a row, each lit on the side facing the Sun.",
-   "context": "This card names the source of light in the solar system, which every later card follows outwards."
+   "context": "This card names the source of light in the solar system, which every later card follows outwards.",
+   "tier": "req"
   },
   {
    "concept": "Planets and moons shine by sending sunlight back, which is called reflecting",
@@ -62,7 +63,8 @@
     }
    ],
    "art": "The Sun, the Moon and a child on the Earth, with one ray going from the Sun to the Moon and a second, thinner ray turning from the Moon to the child's eye.",
-   "context": "This card explains how planets and moons can be seen when they make no visible light themselves."
+   "context": "This card explains how planets and moons can be seen when they make no visible light themselves.",
+   "tier": "req"
   },
   {
    "concept": "Sunlight leaves in every direction, and each planet catches only a tiny share",
@@ -76,7 +78,8 @@
    "perspectives": [],
    "one_view": "This is geometry applied to measured distances and sizes, and there is no other account of it.",
    "art": "The Sun with rays going out all round like a dandelion head, and one tiny dot, the Earth, catching a single ray.",
-   "context": "This card shows how small a share of the Sun's light any planet receives."
+   "context": "This card shows how small a share of the Sun's light any planet receives.",
+   "tier": "req"
   },
   {
    "concept": "Light thins as it spreads: twice as far from the Sun, a quarter as bright",
@@ -96,7 +99,8 @@
    ],
    "art": "A torch throwing light through one square at one step, four squares at two steps and nine squares at three steps, each set of squares dimmer than the last.",
    "context": "This card gives the rule for how light weakens with distance, which the next card applies to the planets.",
-   "one_view": "This rule is geometry, and light meters confirm it at different distances. It is exact only for a small source in clear space. A long tube light close up, or a laser beam, does not follow it."
+   "one_view": "This rule is geometry, and light meters confirm it at different distances. It is exact only for a small source in clear space. A long tube light close up, or a laser beam, does not follow it.",
+   "tier": "req"
   },
   {
    "concept": "Each planet lives in a different sunlight, from nearly seven times ours to a nine-hundredth",
@@ -111,7 +115,8 @@
    "perspectives": [],
    "one_view": "These figures come from measured distances and the spreading rule, and spacecraft at each planet have confirmed them.",
    "art": "The eight planets in a row from the Sun, each with a small sun-shaped symbol above it sized to show how strong sunlight is there.",
-   "context": "This card gives real numbers for how strong sunlight is at each planet."
+   "context": "This card gives real numbers for how strong sunlight is at each planet.",
+   "tier": "opt"
   },
   {
    "concept": "Sunlight takes minutes to hours to cross the solar system",
@@ -126,7 +131,8 @@
    "perspectives": [],
    "one_view": "The speed of light and these distances are measured to great accuracy.",
    "art": "A line from the Sun to Neptune with a small clock at each planet showing how long sunlight took to arrive.",
-   "context": "This card adds time to the picture: sunlight reaches each planet after a delay."
+   "context": "This card adds time to the picture: sunlight reaches each planet after a delay.",
+   "tier": "req"
   },
   {
    "concept": "Half of every planet and moon is lit and half is dark, all the time",
@@ -141,7 +147,8 @@
    "perspectives": [],
    "one_view": "This follows from light travelling in straight lines and can be checked with a ball and a torch.",
    "art": "Four balls of different sizes at different distances from a Sun at the left, each one bright on its left half and dark on its right half.",
-   "context": "This card shows that every world lit by the Sun has a day side and a night side."
+   "context": "This card shows that every world lit by the Sun has a day side and a night side.",
+   "tier": "req"
   },
   {
    "concept": "From the Earth we often see only part of a planet's lit half, so Venus shows phases",
@@ -163,7 +170,8 @@
     }
    ],
    "art": "The Sun in the middle, the Earth at the bottom, and Venus drawn at four places round its path, with a small inset beside each showing the shape seen from the Earth.",
-   "context": "This card explains why some planets show Moon-like phases and others do not."
+   "context": "This card explains why some planets show Moon-like phases and others do not.",
+   "tier": "req"
   },
   {
    "concept": "Each world sends back a different share of the light, and the Moon sends back only about an eighth",
@@ -179,7 +187,8 @@
    "perspectives": [],
    "one_view": "Albedo is measured from Earth and by spacecraft. The numbers differ a little depending on how the measuring is done, and the order of the worlds does not.",
    "art": "A row of five discs lit from the same lamp: snow, Venus, the Earth, the Moon and a lump of coal, each with a bar showing the share of light sent back.",
-   "context": "This card introduces albedo and corrects the idea that the Moon is white."
+   "context": "This card introduces albedo and corrects the idea that the Moon is white.",
+   "tier": "rec"
   },
   {
    "concept": "How bright a planet looks from Earth depends on four things together",
@@ -194,7 +203,8 @@
    "perspectives": [],
    "one_view": "The four factors are agreed and are used to predict each planet's brightness years ahead.",
    "art": "Venus and Jupiter side by side, each with four small icons beneath: a sun for light arriving, a cloud for albedo, a ruler for size and an arrow for distance to Earth, with ticks showing which planet does better on each.",
-   "context": "This card combines the earlier ideas to explain why Venus is the brightest planet."
+   "context": "This card combines the earlier ideas to explain why Venus is the brightest planet.",
+   "tier": "opt"
   },
   {
    "concept": "Reflected sunlight makes two journeys, so a far world fades very fast",
@@ -209,7 +219,8 @@
    "perspectives": [],
    "one_view": "The two-journey rule is plain geometry. Whether any large unseen planet exists is a separate question, given under the debates in this lesson.",
    "art": "The Sun, the Earth and a far small world, with an outgoing ray that fans out and a returning ray that fans out again, and a label 'thinned twice'.",
-   "context": "This card shows why bodies far from the Sun are so faint, since their light is thinned on two journeys."
+   "context": "This card shows why bodies far from the Sun are so faint, since their light is thinned on two journeys.",
+   "tier": "opt"
   },
   {
    "concept": "Space is full of sunlight and still looks black, because light passing by cannot be seen",
@@ -224,7 +235,8 @@
    "perspectives": [],
    "one_view": "That light must enter the eye to be seen is agreed. The astronauts who went to the Moon photographed its black daytime sky.",
    "art": "Two panels: an astronaut on the Moon under a black sky with a bright Sun, and a child on the Earth under a blue sky with the same Sun, with small arrows showing air turning sunlight in the second panel only.",
-   "context": "This card answers the opening puzzle: why the space sunlight travels through looks black."
+   "context": "This card answers the opening puzzle: why the space sunlight travels through looks black.",
+   "tier": "rec"
   },
   {
    "concept": "Light can bounce twice: the Earth lights the dark part of the Moon",
@@ -246,7 +258,8 @@
     }
    ],
    "art": "The Sun, the Earth and a crescent Moon, with one ray going Sun to Earth, then Earth to the dark part of the Moon, then back to an eye on the Earth's night side.",
-   "context": "This card shows sunlight bouncing twice, from the Earth to the Moon and back."
+   "context": "This card shows sunlight bouncing twice, from the Earth to the Moon and back.",
+   "tier": "opt"
   },
   {
    "concept": "Every lit world throws a long shadow away from the Sun",
@@ -269,7 +282,8 @@
     }
    ],
    "art": "The Sun at the left, then the Earth and Jupiter each trailing a long dark cone to the right, with the Moon inside the Earth's cone and a small moon inside Jupiter's.",
-   "context": "This card shows that shadows in space are long cones, and that a world in one loses its light."
+   "context": "This card shows that shadows in space are long cones, and that a world in one loses its light.",
+   "tier": "opt"
   },
   {
    "concept": "Sunlight carries energy and heats each world, but the nearest planet is not the hottest",
@@ -284,7 +298,8 @@
    "perspectives": [],
    "one_view": "The temperatures were measured by spacecraft and the role of carbon dioxide in holding heat is agreed.",
    "art": "Mercury with a glowing day side and a frozen night side, and Venus beside it glowing evenly all round under a thick layer of cloud, with a thermometer by each.",
-   "context": "This card shows sunlight heating the planets, and why distance alone does not decide temperature."
+   "context": "This card shows sunlight heating the planets, and why distance alone does not decide temperature.",
+   "tier": "rec"
   },
   {
    "concept": "Spacecraft run on sunlight, until they go too far or night falls",
@@ -299,7 +314,8 @@
    "perspectives": [],
    "one_view": "These are records of real missions, published by the space agencies that flew them.",
    "art": "Three spacecraft at increasing distance from the Sun: a small lander on the Moon with one panel, Juno with three very long panels, and Voyager with no panels and a small power unit on an arm.",
-   "context": "This card shows how spacecraft use sunlight for power and where that stops working."
+   "context": "This card shows how spacecraft use sunlight for power and where that stops working.",
+   "tier": "rec"
   },
   {
    "concept": "Sunlight pushes, very gently, and a big enough sail can ride on it",
@@ -322,7 +338,8 @@
     }
    ],
    "art": "A square silver sail far larger than the small spacecraft at its centre, with sunlight arrows striking it and a comet behind with two tails pointing away from the Sun.",
-   "context": "This card adds that sunlight gives a small push, which solar sails and comet tails show."
+   "context": "This card adds that sunlight gives a small push, which solar sails and comet tails show.",
+   "tier": "opt"
   },
   {
    "concept": "Reflected sunlight carries news of what a world is made of",
@@ -337,7 +354,8 @@
    "perspectives": [],
    "one_view": "Reading materials from their spectra has been checked against samples in laboratories for more than 150 years, and against Moon rock brought back to Earth.",
    "art": "A ray of white sunlight striking grey Moon soil and bouncing up to a spacecraft, where it is spread into a band of colours with two dark gaps marked 'water'.",
-   "context": "This card explains how scientists learn what a far world is made of from the sunlight it reflects."
+   "context": "This card explains how scientists learn what a far world is made of from the sunlight it reflects.",
+   "tier": "opt"
   },
   {
    "concept": "Planets make a little light of their own, mostly of kinds our eyes cannot see",
@@ -360,7 +378,8 @@
     }
    ],
    "art": "The Earth's night side with city lights and a lightning flash, and Jupiter beside it drawn as a dull red glowing ball in an 'infrared view' frame.",
-   "context": "This card qualifies the main idea: planets do make some light, mostly infrared."
+   "context": "This card qualifies the main idea: planets do make some light, mostly infrared.",
+   "tier": "opt"
   },
   {
    "concept": "Many living beings steer and keep time by the Sun's second-hand light",
@@ -383,7 +402,8 @@
     }
    ],
    "art": "A dung beetle on top of a ball under a night sky with the Moon and the Milky Way, and in a side panel a coral reef releasing a cloud of tiny eggs under a full Moon.",
-   "context": "This card shows other living beings who use reflected sunlight to steer and to keep time."
+   "context": "This card shows other living beings who use reflected sunlight to steer and to keep time.",
+   "tier": "opt"
   },
   {
    "concept": "Sunlight has no edge: far enough away, the Sun is one more star",
@@ -397,7 +417,8 @@
    "perspectives": [],
    "one_view": "This follows from the spreading rule and from measured distances to the stars.",
    "art": "A series of views of the Sun from further and further away: a disc, a dazzling point, a bright star, and at last one small star among many.",
-   "context": "This card follows sunlight beyond the planets and shows that it never ends, only thins."
+   "context": "This card follows sunlight beyond the planets and shows that it never ends, only thins.",
+   "tier": "opt"
   }
  ],
  "agreed": [

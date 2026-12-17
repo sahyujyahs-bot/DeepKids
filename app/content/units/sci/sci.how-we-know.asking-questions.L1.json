@@ -70,7 +70,8 @@
    ],
    "perspectives": [],
    "context": "This card is about how all science starts: with noticing and asking.",
-   "art": "A man in a suit and turban leaning on the rail of a ship, looking down at deep blue water, with a thought bubble showing a question mark."
+   "art": "A man in a suit and turban leaning on the rail of a ship, looking down at deep blue water, with a thought bubble showing a question mark.",
+   "tier": "req"
   },
   {
    "concept": "Observing means using all your senses carefully",
@@ -84,7 +85,8 @@
    ],
    "perspectives": [],
    "context": "This card is about how scientists look closely, using more than their eyes.",
-   "art": "A girl holding one green elaichi pod very close to her eye, with a cracked-open pod and tiny black seeds on her other palm."
+   "art": "A girl holding one green elaichi pod very close to her eye, with a cracked-open pod and tiny black seeds on her other palm.",
+   "tier": "req"
   },
   {
    "concept": "Staying safe while we find out",
@@ -98,7 +100,8 @@
    ],
    "perspectives": [],
    "context": "This card is about the safe way to do any practical work.",
-   "art": "A girl waving her hand over a bowl to bring the smell to her nose, while a grown-up cuts a lemon at the counter behind her."
+   "art": "A girl waving her hand over a bowl to bring the smell to her nose, while a grown-up cuts a lemon at the counter behind her.",
+   "tier": "rec"
   },
   {
    "concept": "Measuring with hands, blocks and cups",
@@ -112,7 +115,8 @@
    ],
    "perspectives": [],
    "context": "This card is about measuring with simple things.",
-   "art": "A child laying a hand down again and again along the edge of a table, with a tick on paper for each hand."
+   "art": "A child laying a hand down again and again along the edge of a table, with a tick on paper for each hand.",
+   "tier": "req"
   },
   {
    "concept": "Writing down what we find",
@@ -126,7 +130,8 @@
    ],
    "perspectives": [],
    "context": "This card is about how to keep what you found out.",
-   "art": "A notebook page with a drawn elaichi pod with three labels, and a small table beside it with two columns and three rows."
+   "art": "A notebook page with a drawn elaichi pod with three labels, and a small table beside it with two columns and three rows.",
+   "tier": "opt"
   },
   {
    "concept": "Clues tell us about things we cannot see",
@@ -140,7 +145,8 @@
    ],
    "perspectives": [],
    "context": "This card is about finding out with clues, like in the Mystery Dabbas experiment.",
-   "art": "Three closed steel dabbas in a row, each with a small drawing above: rain lines over the first, one round lemon over the second, and a soft cloud over the third."
+   "art": "Three closed steel dabbas in a row, each with a small drawing above: rain lines over the first, one round lemon over the second, and a soft cloud over the third.",
+   "tier": "opt"
   },
   {
    "concept": "Other living beings find out about the world too",
@@ -163,7 +169,8 @@
     }
    ],
    "context": "This card is about whether other animals and plants are curious too.",
-   "art": "A crow on a balcony railing tilting their head to look at a steel spoon, while a line of ants below taps a biscuit crumb with their feelers."
+   "art": "A crow on a balcony railing tilting their head to look at a steel spoon, while a line of ants below taps a biscuit crumb with their feelers.",
+   "tier": "opt"
   }
  ],
  "agreed": [

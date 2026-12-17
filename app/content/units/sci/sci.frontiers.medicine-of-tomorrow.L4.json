@@ -33,7 +33,8 @@
    "perspectives": [],
    "one_view": "The turnover of skin, gut lining and blood cells has been measured directly.",
    "art": "A cut on a knee shown in four small pictures over a week: bleeding, a scab, a smaller scab and new pink skin.",
-   "context": "This card shows that the body is always repairing itself, which is the starting point for all medicine."
+   "context": "This card shows that the body is always repairing itself, which is the starting point for all medicine.",
+   "tier": "req"
   },
   {
    "concept": "Some animals regrow whole limbs and hearts, and people regrow only a little",
@@ -56,7 +57,8 @@
     }
    ],
    "art": "An axolotl with feathery gills, one front leg shown as a small regrowing bud, beside a zebrafish and a flatworm cut into three pieces that are each regrowing.",
-   "context": "This card compares regrowth in axolotls, flatworms, fish and people, and marks the limits of human repair."
+   "context": "This card compares regrowth in axolotls, flatworms, fish and people, and marks the limits of human repair.",
+   "tier": "rec"
   },
   {
    "concept": "The body's defence system remembers every germ it has beaten",
@@ -71,7 +73,8 @@
    "perspectives": [],
    "one_view": "Memory cells have been seen, counted and followed for decades in people. How some of them last a lifetime is still being worked out.",
    "art": "A round white blood cell holding a small badge shaped like a spiky germ, with a calendar behind showing many years passing.",
-   "context": "This card explains immune memory, which is what a vaccine makes use of."
+   "context": "This card explains immune memory, which is what a vaccine makes use of.",
+   "tier": "req"
   },
   {
    "concept": "A vaccine gives the immune system the memory without the illness",
@@ -86,7 +89,8 @@
    "perspectives": [],
    "one_view": "How vaccines work, and the ending of smallpox, are settled. Each new vaccine must still be tested for safety and benefit before use.",
    "art": "A training ground where round immune cells practise on a cardboard cut-out of a spiky germ.",
-   "context": "This card defines a vaccine as training for the immune system, with smallpox and polio as examples."
+   "context": "This card defines a vaccine as training for the immune system, with smallpox and polio as examples.",
+   "tier": "req"
   },
   {
    "concept": "There are several ways to show the body a germ, and the newest sends only a message",
@@ -101,7 +105,8 @@
    "perspectives": [],
    "one_view": "The four kinds are all in use. Which kind works best differs from one disease to another and is found by trials.",
    "art": "Four small boxes: a drowsy-looking weakened virus, a crossed-out killed virus, a single spike protein, and a strand of RNA inside a bubble of fat.",
-   "context": "This card lists the kinds of vaccine, ending with messenger RNA vaccines and the scientist who made them possible."
+   "context": "This card lists the kinds of vaccine, ending with messenger RNA vaccines and the scientist who made them possible.",
+   "tier": "req"
   },
   {
    "concept": "A vaccinated group shields the people in it who cannot be vaccinated",
@@ -116,7 +121,8 @@
    "perspectives": [],
    "one_view": "The arithmetic of community protection is well tested against real outbreaks.",
    "art": "A grid of people in which most are coloured blue for immune, with a red germ blocked at every turn and one small uncoloured baby safe in the middle.",
-   "context": "This card shows that vaccination protects a community as well as each person."
+   "context": "This card shows that vaccination protects a community as well as each person.",
+   "tier": "req"
   },
   {
    "concept": "New vaccines are arriving for diseases that had none, and India makes many of them",
@@ -131,7 +137,8 @@
    "perspectives": [],
    "one_view": "These vaccines are approved and in use. The personal cancer vaccines are marked in the card as still in trials.",
    "art": "A mosquito in the foreground and, in the background, a line of small children in a village clinic with a health worker holding a vaccine box.",
-   "context": "This card describes vaccines that have arrived recently and others still being tested, with India's part in them."
+   "context": "This card describes vaccines that have arrived recently and others still being tested, with India's part in them.",
+   "tier": "opt"
   },
   {
    "concept": "When a part is lost, a surgeon can rebuild it from the person's own tissue, as Sushruta described",
@@ -154,7 +161,8 @@
     }
    ],
    "art": "An old-style drawing of a face in profile with a leaf-shaped flap of forehead skin turned down onto the nose, and a real leaf of the same shape beside it.",
-   "context": "This card moves from preventing illness to rebuilding a lost part, using India's ancient nose repair as the example."
+   "context": "This card moves from preventing illness to rebuilding a lost part, using India's ancient nose repair as the example.",
+   "tier": "req"
   },
   {
    "concept": "Engineers build replacement parts, and the best ones are designed for the life the person leads",
@@ -170,7 +178,8 @@
    "perspectives": [],
    "one_view": "These are working devices used by lakhs of people. The credit for the Jaipur Foot is shared here between the craftsman and the surgeon, as most accounts now give it.",
    "art": "A rubber Jaipur Foot shown bending as a farmer squats in a paddy field, beside a small clear plastic lens held on a fingertip.",
-   "context": "This card shows parts made by engineers and craftspeople, with Indian examples that put the user's way of life first."
+   "context": "This card shows parts made by engineers and craftspeople, with Indian examples that put the user's way of life first.",
+   "tier": "opt"
   },
   {
    "concept": "A transplant moves a living organ from one person to another",
@@ -185,7 +194,8 @@
    "perspectives": [],
    "one_view": "Transplant surgery is established medicine. The questions it raises about fairness and about death come up in later cards.",
    "art": "Two hospital beds side by side with a pair of gloved hands carrying a kidney-shaped organ between them.",
-   "context": "This card explains organ transplants: what is moved, who can give and how the practice began."
+   "context": "This card explains organ transplants: what is moved, who can give and how the practice began.",
+   "tier": "req"
   },
   {
    "concept": "The immune system attacks a new organ, and there are far fewer organs than people who need one",
@@ -200,7 +210,8 @@
    "perspectives": [],
    "one_view": "The cause of rejection is settled science. How to share scarce organs fairly is an ethical question that each country answers with its own rules.",
    "art": "A kidney with small flag-shaped markers of one colour on its surface, approached by immune cells carrying flags of a different colour.",
-   "context": "This card explains rejection and the shortage of organs, the two limits on transplants."
+   "context": "This card explains rejection and the shortage of organs, the two limits on transplants.",
+   "tier": "rec"
   },
   {
    "concept": "Can a pig's organ work in a person? It has been tried, and the questions are large",
@@ -227,7 +238,8 @@
     }
    ],
    "art": "A pig standing in a clean, bare indoor pen looking towards the viewer, with a faint outline of a human heart drawn in the corner.",
-   "context": "This card describes the trials of pig organs in people and sets out the medical and ethical arguments."
+   "context": "This card describes the trials of pig organs in people and sets out the medical and ethical arguments.",
+   "tier": "opt"
   },
   {
    "concept": "A stem cell is a cell who can still become other kinds of cell",
@@ -242,7 +254,8 @@
    "perspectives": [],
    "one_view": "Stem cells and Yamanaka's method are established and have been repeated in thousands of laboratories.",
    "art": "One round cell in the centre with arrows leading out to a red blood cell, a skin cell, a nerve cell and a muscle cell, and a curved arrow looping back to the same round cell.",
-   "context": "This card defines stem cells and tells how ordinary cells can be turned back into them."
+   "context": "This card defines stem cells and tells how ordinary cells can be turned back into them.",
+   "tier": "opt"
   },
   {
    "concept": "Skin and the surface of the eye can already be grown from a few of a person's own cells",
@@ -256,7 +269,8 @@
    "perspectives": [],
    "one_view": "These treatments are in regular use for the conditions described. Growing thicker tissues with their own blood vessels is harder and is still being worked on.",
    "art": "A shallow laboratory dish holding a thin, glistening sheet of skin being lifted with tweezers, beside a close view of an eye with a clear cornea.",
-   "context": "This card gives two real uses of laboratory-grown tissue: skin for burns and a new surface for the eye."
+   "context": "This card gives two real uses of laboratory-grown tissue: skin for burns and a new surface for the eye.",
+   "tier": "rec"
   },
   {
    "concept": "Tiny organ-like clumps and printed tissues exist, and a whole grown organ does not yet",
@@ -279,7 +293,8 @@
     }
    ],
    "art": "A laboratory dish with several pale dots a few millimetres wide, one magnified to show folded tissue, and beside it a printer nozzle laying down a lattice of cells.",
-   "context": "This card separates what has been grown so far, tiny organoids and thin tissues, from the unreached goal of a whole organ."
+   "context": "This card separates what has been grown so far, tiny organoids and thin tissues, from the unreached goal of a whole organ.",
+   "tier": "opt"
   },
   {
    "concept": "Some treatments now repair a person's own cells: mending a gene, or retraining immune cells",
@@ -295,7 +310,8 @@
    "perspectives": [],
    "one_view": "These treatments are approved for particular conditions. Which patient should have which treatment is decided by that person and their doctors.",
    "art": "A drip bag of cells flowing back into a patient's arm, with a magnified view of one T cell carrying a new hook-shaped receptor.",
-   "context": "This card describes treatments that repair or re-equip a person's own cells, with patients who went first."
+   "context": "This card describes treatments that repair or re-equip a person's own cells, with patients who went first.",
+   "tier": "opt"
   },
   {
    "concept": "Viruses who hunt bacteria may help where antibiotics have stopped working",
@@ -318,7 +334,8 @@
     }
    ],
    "art": "A bacterium shaped like a rod with several phages, each like a tiny lunar lander with legs, standing on the bacterium's surface.",
-   "context": "This card introduces phages, viruses who attack bacteria, and the argument over using them as medicine."
+   "context": "This card introduces phages, viruses who attack bacteria, and the argument over using them as medicine.",
+   "tier": "opt"
   },
   {
    "concept": "Machines can now be joined to nerves, to bring back some hearing and movement",
@@ -333,7 +350,8 @@
    "perspectives": [],
    "one_view": "Cochlear implants and pacemakers are established. Brain-to-spine links have been shown in a few people and are still experimental.",
    "art": "A cut-away view of an ear with a thin coiled wire inside the snail-shaped inner ear and a small device behind the ear.",
-   "context": "This card shows how devices are connected to nerves to restore some hearing or movement."
+   "context": "This card shows how devices are connected to nerves to restore some hearing or movement.",
+   "tier": "opt"
   },
   {
    "concept": "Who will get tomorrow's medicine? A treatment helps only the people it reaches",
@@ -356,7 +374,8 @@
     }
    ],
    "art": "A vaccine vial at the centre of a world map, with thick arrows going out from India to Africa, Asia and South America.",
-   "context": "This card asks who will be able to get new treatments, and gives the two sides of the argument over prices and patents."
+   "context": "This card asks who will be able to get new treatments, and gives the two sides of the argument over prices and patents.",
+   "tier": "opt"
   },
   {
    "concept": "How far should repair go? Healing, improving, and where life ends are questions without agreed answers",
@@ -383,7 +402,8 @@
     }
    ],
    "art": "A road that forks into three paths labelled 'heal', 'improve' and 'live longer', with a child standing at the fork holding a pair of spectacles.",
-   "context": "This card raises the questions that new medicine cannot answer by experiment: what counts as healing, and how life and death are defined."
+   "context": "This card raises the questions that new medicine cannot answer by experiment: what counts as healing, and how life and death are defined.",
+   "tier": "opt"
   }
  ],
  "agreed": [

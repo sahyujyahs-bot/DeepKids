@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "This is a working method used by every physics student and engineer, and it carries no dispute.",
    "art": "A school bag on a wall hook, circled, with two question bubbles: 'What touches it?' pointing to the hook and 'What pulls from far?' pointing down to the ground.",
-   "context": "This card gives the two questions that the rest of the lesson uses to find forces."
+   "context": "This card gives the two questions that the rest of the lesson uses to find forces.",
+   "tier": "req"
   },
   {
    "concept": "Gravity pulls on everything, all the time, towards the centre of the Earth",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "How strongly gravity pulls, and in which direction, is measured and agreed. What gravity is and why it pulls is a different matter, taken up in a later card.",
    "art": "A round Earth with small figures standing in India, Mexico and at the South Pole, each with an arrow from their feet pointing to the centre.",
-   "context": "This card treats gravity as the one everyday force that is always present, and gives its size in newtons."
+   "context": "This card treats gravity as the one everyday force that is always present, and gives its size in newtons.",
+   "tier": "req"
   },
   {
    "concept": "Astronauts float because they are falling, and gravity is still pulling them",
@@ -64,7 +66,8 @@
    "perspectives": [],
    "one_view": "The strength of gravity at that height and the speed of the station are measured, and every space agency flies by them.",
    "art": "The Earth with a space station on a circular path, a dotted line showing it falling and the ground curving away, and an astronaut floating inside.",
-   "context": "This card corrects the common idea that there is no gravity in space."
+   "context": "This card corrects the common idea that there is no gravity in space.",
+   "tier": "rec"
   },
   {
    "concept": "A table pushes up: the support force",
@@ -79,7 +82,8 @@
    "perspectives": [],
    "one_view": "The tiny bending of a loaded surface has been measured with fine instruments, and the support force is part of every engineer's sums.",
    "art": "A book on a table with the table top shown dented by an exaggerated amount under the book, like a mattress, and an arrow pushing up.",
-   "context": "This card pushes against the idea that only living or moving things can push."
+   "context": "This card pushes against the idea that only living or moving things can push.",
+   "tier": "req"
   },
   {
    "concept": "A thing at rest has balanced forces, not zero forces",
@@ -94,7 +98,8 @@
    "perspectives": [],
    "one_view": "That balanced forces leave a resting object at rest is measured every time a scale is used. The older and wider views about motion come in the next card.",
    "art": "A tug of war with two teams leaning back hard, the rope straight and the centre flag exactly over the line.",
-   "context": "This card shows that stillness is a balance of forces, with the numbers for a book on a table."
+   "context": "This card shows that stillness is a balance of forces, with the numbers for a book on a table.",
+   "tier": "req"
   },
   {
    "concept": "A thing moving at a steady speed also has balanced forces",
@@ -121,7 +126,8 @@
     }
    ],
    "art": "A cyclist on a flat road with a forward arrow at the back wheel and an equal backward arrow from the air and road, and a speedometer needle steady.",
-   "context": "This card pushes against the belief that motion needs a force, and tells who first doubted it."
+   "context": "This card pushes against the belief that motion needs a force, and tells who first doubted it.",
+   "tier": "req"
   },
   {
    "concept": "The force diagram: draw one thing alone, with an arrow for each force on it",
@@ -136,7 +142,8 @@
    "perspectives": [],
    "one_view": "The force diagram is a drawing method that scientists and engineers share. It is a model, and like every model it leaves things out on purpose.",
    "art": "A kite in the sky on the left, and on the right the same kite drawn as a small diamond alone with four labelled arrows: weight, string, wind up and wind back.",
-   "context": "This card teaches the drawing that lets you read the forces on any one thing."
+   "context": "This card teaches the drawing that lets you read the forces on any one thing.",
+   "tier": "req"
   },
   {
    "concept": "Friction points against sliding, and that is how it pushes you forward",
@@ -151,7 +158,8 @@
    "perspectives": [],
    "one_view": "The direction of friction is settled and measured. What causes the grip is covered in the lessons on friction.",
    "art": "A side view of a walking foot with an arrow on the ground pointing backward labelled 'foot pushes ground' and an arrow on the shoe pointing forward labelled 'friction pushes foot'.",
-   "context": "This card shows how to find the direction of friction, using walking as the example."
+   "context": "This card shows how to find the direction of friction, using walking as the example.",
+   "tier": "req"
   },
   {
    "concept": "Tension is the pull that runs along a tight rope, thread or chain",
@@ -167,7 +175,8 @@
    "perspectives": [],
    "one_view": "Tension is measured in every crane and bridge cable, and there is nothing in this description for scientists to dispute.",
    "art": "A well with a pulley, a rope going over it, a full bucket on one side and a pair of hands pulling down on the other, with arrows along the rope.",
-   "context": "This card names the force in ropes and strings, which appears in many everyday force diagrams."
+   "context": "This card names the force in ropes and strings, which appears in many everyday force diagrams.",
+   "tier": "rec"
   },
   {
    "concept": "Air and water push back on anything moving through them",
@@ -183,7 +192,8 @@
    "perspectives": [],
    "one_view": "These speeds are measured, and the way air resistance grows with speed is used in designing every car and aeroplane.",
    "art": "Three drawings of one falling paper cone: at the start with a long weight arrow and a short air arrow, later with the air arrow longer, and last with the two arrows equal.",
-   "context": "This card explains the force you test in the falling cones investigation."
+   "context": "This card explains the force you test in the falling cones investigation.",
+   "tier": "req"
   },
   {
    "concept": "Upthrust: water and air push upward on things in them",
@@ -199,7 +209,8 @@
    "perspectives": [],
    "one_view": "Archimedes' rule has been tested for more than two thousand years, and ships are built by it.",
    "art": "A steel katori floating in a bucket with water-pressure arrows all round it, longer underneath, and a second katori full of water sitting on the bottom.",
-   "context": "This card adds the upward push of water and air, the force that holds up boats and fish."
+   "context": "This card adds the upward push of water and air, the force that holds up boats and fish.",
+   "tier": "rec"
   },
   {
    "concept": "Magnetic force in a home: it acts across a gap and fades quickly with distance",
@@ -227,7 +238,8 @@
     }
    ],
    "art": "A fridge door cut away to show the magnetic strip in its rubber edge, with a compass on a nearby shelf whose needle points north.",
-   "context": "This card places magnetic force in the home and tells how people came to know the Earth is a magnet."
+   "context": "This card places magnetic force in the home and tells how people came to know the Earth is a magnet.",
+   "tier": "opt"
   },
   {
    "concept": "The static electric force: a rubbed comb pulls paper without touching",
@@ -243,7 +255,8 @@
    "perspectives": [],
    "one_view": "The electric force between charged objects was measured by Charles-Augustin de Coulomb in 1785 and is agreed. This test works best on a dry day and poorly in monsoon damp.",
    "art": "A plastic comb held just above scraps of paper, with several scraps in mid-air jumping up towards its teeth.",
-   "context": "This card adds the second everyday force that acts without touching."
+   "context": "This card adds the second everyday force that acts without touching.",
+   "tier": "opt"
   },
   {
    "concept": "How a muscle makes a pull",
@@ -266,7 +279,8 @@
     }
    ],
    "art": "A zoom-in from an arm to a muscle, to one fibre, to two kinds of thread with tiny heads on one thread gripping the other.",
-   "context": "This card looks inside the body to show where muscle force comes from, and who found out."
+   "context": "This card looks inside the body to show where muscle force comes from, and who found out.",
+   "tier": "opt"
   },
   {
    "concept": "Your bones are levers, so a muscle often pulls much harder than the load weighs",
@@ -281,7 +295,8 @@
    "perspectives": [],
    "one_view": "The lever rule goes back to Archimedes and has been checked on arms with instruments. The exact numbers differ from one person's arm to another's.",
    "art": "A bent arm drawn as a simple lever: the elbow as a pivot, the biceps attached 4 centimetres along with a long up arrow, and a bottle in the hand 32 centimetres along with a short down arrow.",
-   "context": "This card gives the surprising numbers for muscle force in your own arm."
+   "context": "This card gives the surprising numbers for muscle force in your own arm.",
+   "tier": "rec"
   },
   {
    "concept": "Every living being meets the same forces, each in their own way",
@@ -304,7 +319,8 @@
     }
    ],
    "art": "Four small panels: a bean root curving downward from a sideways seed, a gecko upside down on a ceiling, a fish with a small gas bag shown inside, and a robin beside a compass.",
-   "context": "This card shows how other beings sense and use the forces in this lesson."
+   "context": "This card shows how other beings sense and use the forces in this lesson.",
+   "tier": "opt"
   },
   {
    "concept": "Underneath, only four kinds of force are known, and most everyday forces are one of them",
@@ -327,7 +343,8 @@
     }
    ],
    "art": "A zoom-in on a fingertip pressing a table: at the largest zoom, fuzzy clouds of electrons from the finger and from the wood facing each other across a small gap.",
-   "context": "This card shows that the long list of everyday forces is really two forces, and that you never quite touch anything."
+   "context": "This card shows that the long list of everyday forces is really two forces, and that you never quite touch anything.",
+   "tier": "opt"
   },
   {
    "concept": "What is gravity? We know how it acts, and nobody knows what it finally is",
@@ -361,7 +378,8 @@
     }
    ],
    "art": "A stretched cloth with a heavy ball in the middle making a dip and a marble circling the dip, beside a plain drawing of two balls joined by a pulling arrow, with a question mark between the two drawings.",
-   "context": "This card says plainly where science runs out on gravity, with Indian and European views side by side."
+   "context": "This card says plainly where science runs out on gravity, with Indian and European views side by side.",
+   "tier": "opt"
   },
   {
    "concept": "What is a force, really? A useful idea that may not be basic",
@@ -387,7 +405,8 @@
     }
    ],
    "art": "A spring balance stretched by a hanging mango, with a faint, dotted arrow beside it and a small question mark on the arrow.",
-   "context": "This card admits that the main word of the lesson has no final definition, and invites the child's own thinking."
+   "context": "This card admits that the main word of the lesson has no final definition, and invites the child's own thinking.",
+   "tier": "opt"
   },
   {
    "concept": "Engineers arrange forces so that they balance: dams, bridges and nets",
@@ -403,7 +422,8 @@
    "perspectives": [],
    "one_view": "This is how structures are designed everywhere. The builders of Kallanai knew it by experience long before force diagrams existed.",
    "art": "A cable-stayed bridge with arrows showing the bus's weight going down, along the cables as tension, down the tower and into the ground, where an arrow pushes back up.",
-   "context": "This card shows how reading forces is used to build things that stand for centuries."
+   "context": "This card shows how reading forces is used to build things that stand for centuries.",
+   "tier": "opt"
   }
  ],
  "agreed": [

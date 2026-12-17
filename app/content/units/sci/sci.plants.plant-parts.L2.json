@@ -86,7 +86,8 @@
     "Seed: rice, wheat, toor dal, chana, peanuts."
    ],
    "perspectives": [],
-   "art": "A thali with six small heaps: a carrot, a piece of sugarcane, palak leaves, a cauliflower floret, a tomato and some rice, each with a label for its plant part."
+   "art": "A thali with six small heaps: a carrot, a piece of sugarcane, palak leaves, a cauliflower floret, a tomato and some rice, each with a label for its plant part.",
+   "tier": "req"
   },
   {
    "concept": "Why some plant parts float and others sink",
@@ -101,7 +102,8 @@
     "Palak leaf: floats. It has air spaces inside."
    ],
    "perspectives": [],
-   "art": "Two zoomed-in circles: one showing a potato packed tight with tiny grains of food, one showing a brinjal with many small air gaps."
+   "art": "Two zoomed-in circles: one showing a potato packed tight with tiny grains of food, one showing a brinjal with many small air gaps.",
+   "tier": "req"
   },
   {
    "concept": "A cactus, a lotus and a banyan: same parts, different homes",
@@ -115,7 +117,8 @@
     "Banyan: prop roots that hang from the branches and become new trunks."
    ],
    "perspectives": [],
-   "art": "Three panels side by side: a cactus in dry sand, a lotus in a pond with her stalks going down into the mud, and a banyan tree with roots hanging from her branches."
+   "art": "Three panels side by side: a cactus in dry sand, a lotus in a pond with her stalks going down into the mud, and a banyan tree with roots hanging from her branches.",
+   "tier": "rec"
   },
   {
    "concept": "Does a plant feel what each part is doing?",
@@ -137,7 +140,8 @@
      "explanation": "These are automatic responses to gravity, water and light. They call them 'responses' and do not use the words 'feel' or 'decide'."
     }
    ],
-   "art": "A banyan branch with a thin new root hanging down, and a small arrow showing it growing towards the soil below."
+   "art": "A banyan branch with a thin new root hanging down, and a small arrow showing it growing towards the soil below.",
+   "tier": "opt"
   }
  ],
  "agreed": [

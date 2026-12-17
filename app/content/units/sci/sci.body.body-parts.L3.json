@@ -181,7 +181,8 @@
    "perspectives": [],
    "art": "A child in front of a mirror, with the outside parts labelled, and a faint outline of the heart and lungs inside.",
    "context": "This card explains the main idea of the unit: the parts of the body we can see, and how they differ from the parts inside.",
-   "definition": "An organ is a body part with its own job. External organs are on the outside of the body, where we can see them. Internal organs are inside."
+   "definition": "An organ is a body part with its own job. External organs are on the outside of the body, where we can see them. Internal organs are inside.",
+   "tier": "req"
   },
   {
    "concept": "Skin: the biggest organ",
@@ -195,7 +196,8 @@
    "perspectives": [],
    "art": "A child's skin in a zoom-in circle, with labels: keeps water in, keeps germs out, feels, sweats.",
    "context": "Your skin covers all of you. This card explains its many jobs, and how to look after it.",
-   "definition": "Skin is the stretchy covering of the whole body. It is the biggest organ of the body."
+   "definition": "Skin is the stretchy covering of the whole body. It is the biggest organ of the body.",
+   "tier": "req"
   },
   {
    "concept": "Your outer skin keeps renewing itself",
@@ -209,7 +211,8 @@
    "perspectives": [],
    "art": "A cut-away drawing of skin like layers of a cake: new cells at the bottom, flat old cells at the top flaking off.",
    "context": "This card is about how your skin replaces itself. You can see it in the sticky tape test.",
-   "definition": "The top layer of skin is made of flat, dead cells. New cells are always being made underneath. They push up, and the old ones flake off."
+   "definition": "The top layer of skin is made of flat, dead cells. New cells are always being made underneath. They push up, and the old ones flake off.",
+   "tier": "rec"
   },
   {
    "concept": "Hair and nails: dead, yet growing",
@@ -223,7 +226,8 @@
    "perspectives": [],
    "art": "A cut-away of a finger showing the living root of the nail under the skin and the dead nail pushing out, and the same for a hair.",
    "context": "This card explains why haircuts and nail cutting don't hurt, and how hair and nails grow.",
-   "definition": "Hair and nails are made of keratin, a tough material made by living cells. The part you can see is dead. Only the root, under the skin, is alive."
+   "definition": "Hair and nails are made of keratin, a tough material made by living cells. The part you can see is dead. Only the root, under the skin, is alive.",
+   "tier": "opt"
   },
   {
    "concept": "Eyes and their guards",
@@ -237,7 +241,8 @@
    "perspectives": [],
    "art": "An eye with arrows: eyebrow turning sweat aside, lashes catching dust, lid blinking, tears washing.",
    "context": "This card is about how your eyes are protected, and how you can help protect them.",
-   "definition": "The eyes are the organs of sight. Eyelids, eyelashes, eyebrows and tears are their guards."
+   "definition": "The eyes are the organs of sight. Eyelids, eyelashes, eyebrows and tears are their guards.",
+   "tier": "req"
   },
   {
    "concept": "Ears and the wax that cleans them",
@@ -251,7 +256,8 @@
    "perspectives": [],
    "art": "A side cut-away of an ear: the funnel, the canal with wax moving outwards on a little conveyor, and the eardrum.",
    "context": "This card explains how ears hear and how they keep themselves clean.",
-   "definition": "The ears are the organs of hearing. Earwax traps dust and germs in the ear canal, and slowly carries them out."
+   "definition": "The ears are the organs of hearing. Earwax traps dust and germs in the ear canal, and slowly carries them out.",
+   "tier": "opt"
   },
   {
    "concept": "Nose: air, smell and a dust trap",
@@ -265,7 +271,8 @@
    "perspectives": [],
    "art": "A nose cut-away with tiny hairs and mucus catching dust specks as air flows in.",
    "context": "This card is about the nose, and how it stops dust and germs getting inside you.",
-   "definition": "The nose is the organ for breathing in air and for smelling. Hairs and sticky mucus inside it trap dust and germs."
+   "definition": "The nose is the organ for breathing in air and for smelling. Hairs and sticky mucus inside it trap dust and germs.",
+   "tier": "rec"
   },
   {
    "concept": "Mouth and teeth",
@@ -279,7 +286,8 @@
    "perspectives": [],
    "art": "A smiling mouth with front teeth labelled 'cut' and back teeth labelled 'grind', and a toothbrush.",
    "context": "This card is about the mouth and teeth, and why brushing at night matters most.",
-   "definition": "The mouth takes in food and water. Teeth bite and chew food. The tongue tastes, moves food and helps us talk."
+   "definition": "The mouth takes in food and water. Teeth bite and chew food. The tongue tastes, moves food and helps us talk.",
+   "tier": "req"
   },
   {
    "concept": "Hands, fingertips and handwashing",
@@ -293,7 +301,8 @@
    "perspectives": [],
    "art": "Two soapy hands, with the steps of handwashing in small pictures around them: palms, backs, between fingers, thumbs, nails.",
    "context": "This card is about hands: what they do, the ridges on the fingertips, and why we wash them with soap.",
-   "definition": "The hands hold, feel and make things. Fingertips have ridges that make our fingerprints. Hands touch everything, so they carry germs."
+   "definition": "The hands hold, feel and make things. Fingertips have ridges that make our fingerprints. Hands touch everything, so they carry germs.",
+   "tier": "req"
   },
   {
    "concept": "Feet",
@@ -307,7 +316,8 @@
    "perspectives": [],
    "art": "A child's wet footprint on a stone floor, the thin middle showing the arch, next to a pair of chappals.",
    "context": "This card is about feet: what they do and how to keep them healthy.",
-   "definition": "The feet carry the whole weight of the body. They help us stand, balance, walk and run."
+   "definition": "The feet carry the whole weight of the body. They help us stand, balance, walk and run.",
+   "tier": "opt"
   },
   {
    "concept": "Private parts: clean, private and yours",
@@ -321,7 +331,8 @@
    "perspectives": [],
    "art": "A simple outline of a child in vest and underwear, a hand raised to say 'stop', and a trusted grown-up nearby listening.",
    "context": "This card is about the private parts: their names, how to keep them clean, and the rules that keep you safe.",
-   "definition": "Private parts are the parts of the body covered by underwear. Boys have a penis and girls have a vulva. Both have a bottom, with an opening called the anus. They are used to pass urine and stool."
+   "definition": "Private parts are the parts of the body covered by underwear. Boys have a penis and girls have a vulva. Both have a bottom, with an opening called the anus. They are used to pass urine and stool.",
+   "tier": "opt"
   },
   {
    "concept": "Periods: a normal part of growing up",
@@ -335,7 +346,8 @@
     "A big brother brings his sister a hot water bag when she has a tummy ache."
    ],
    "perspectives": [],
-   "art": "A mother and her daughter sitting together, talking, with a pad packet, a clean folded cotton cloth and a bar of soap on the bed beside them."
+   "art": "A mother and her daughter sitting together, talking, with a pad packet, a clean folded cotton cloth and a bar of soap on the bed beside them.",
+   "tier": "opt"
   },
   {
    "concept": "Little guards that look like dirt",
@@ -349,7 +361,8 @@
    "perspectives": [],
    "art": "A team picture: an eyelash, an eyebrow, a blob of earwax, a nose hair and a tear drawn as guards around a sleeping child.",
    "context": "This card explains why some parts that look like dirt are really there to protect you.",
-   "definition": "Earwax, nose mucus, eyelashes, eyebrows and tears are guards. They trap dirt, wash it away or keep it out."
+   "definition": "Earwax, nose mucus, eyelashes, eyebrows and tears are guards. They trap dirt, wash it away or keep it out.",
+   "tier": "rec"
   },
   {
    "concept": "What are fingertip ridges for?",
@@ -374,7 +387,8 @@
     }
    ],
    "art": "A fingertip in a zoom-in circle, with ridges like the lines on a ploughed field, and question marks.",
-   "context": "This card is about the swirly ridges on your fingertips. Scientists know they are unique, but they still argue about what they are for."
+   "context": "This card is about the swirly ridges on your fingertips. Scientists know they are unique, but they still argue about what they are for.",
+   "tier": "opt"
   },
   {
    "concept": "Can we be too clean?",
@@ -399,7 +413,8 @@
     }
    ],
    "art": "A child with soil on their hands from a potted plant, next to a sink with soap, with a balance scale between them.",
-   "context": "This card is about a question scientists still argue about: is it possible to be too clean?"
+   "context": "This card is about a question scientists still argue about: is it possible to be too clean?",
+   "tier": "opt"
   }
  ],
  "agreed": [

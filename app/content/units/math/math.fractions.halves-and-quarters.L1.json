@@ -125,7 +125,8 @@
       "width": 30
      }
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "What a half is",
@@ -156,7 +157,8 @@
       "round": true
      }
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Half of a group",
@@ -184,7 +186,8 @@
      }
     ],
     "title": "8 murukkus shared between two plates"
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "When one is left over",
@@ -216,7 +219,8 @@
      }
     ],
     "title": "7 beans shared between two plates"
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "A real half is never perfectly equal",
@@ -238,7 +242,8 @@
      "explanation": "The exact half is real. It is an idea, and you can think it perfectly clearly. The dosa pieces are rough copies of it. You can only say 'these are not quite equal' because you already know what equal means."
     }
    ],
-   "art": "Two paper half-circles laid one on the other, seen very close up, with a thin sliver of the lower one showing along the edge."
+   "art": "Two paper half-circles laid one on the other, seen very close up, with a thin sliver of the lower one showing along the edge.",
+   "tier": "opt"
   },
   {
    "concept": "Half has its own word",
@@ -252,7 +257,8 @@
     "Half past six on a clock means half of an hour has gone by since six."
    ],
    "perspectives": [],
-   "art": "A vegetable seller's scale with a small heap of tomatoes, and the words half, arai and aadha written above it."
+   "art": "A vegetable seller's scale with a small heap of tomatoes, and the words half, arai and aadha written above it.",
+   "tier": "opt"
   },
   {
    "concept": "Halves in the day, the sky and the Earth",
@@ -282,7 +288,8 @@
       "round": true
      }
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Other living beings make halves too",
@@ -322,7 +329,8 @@
      }
     ],
     "title": "Cells, counted"
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Stretch: half of a half is a quarter",
@@ -356,7 +364,8 @@
       "shaded": 1
      }
     ]
-   }
+   },
+   "tier": "opt"
   }
  ],
  "agreed": [

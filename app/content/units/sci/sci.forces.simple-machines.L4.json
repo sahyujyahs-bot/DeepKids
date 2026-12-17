@@ -141,7 +141,8 @@
     }
    ],
    "art": "A bucket in a well with a wheel at the top, and arrows showing the rope pulled down and the bucket going up, both of the same length.",
-   "context": "This card explains the simplest pulley, the one over a well, and what it does and does not do."
+   "context": "This card explains the simplest pulley, the one over a well, and what it does and does not do.",
+   "tier": "req"
   },
   {
    "concept": "The moving pulley and counting the ropes",
@@ -164,7 +165,8 @@
     }
    ],
    "art": "Three pulley set-ups side by side holding the same box. One has one rope, one has two ropes and one has four ropes, and each has a number for the pull and for the rope pulled.",
-   "context": "This card explains the main result of the Count the Ropes test: how a moving pulley shares a load."
+   "context": "This card explains the main result of the Count the Ropes test: how a moving pulley shares a load.",
+   "tier": "req"
   },
   {
    "concept": "Work: force times distance stays the same",
@@ -187,7 +189,8 @@
     }
    ],
    "art": "Three boxes showing 10 newtons times 0.1 metres, 5 newtons times 0.2 metres and 2.5 newtons times 0.4 metres, all equal to 1 joule.",
-   "context": "This card explains the number that stays the same however you arrange the ropes: force times distance."
+   "context": "This card explains the number that stays the same however you arrange the ropes: force times distance.",
+   "tier": "req"
   },
   {
    "concept": "Where the missing effort goes: friction and efficiency",
@@ -210,7 +213,8 @@
     }
    ],
    "art": "A pulley with two thin arrows of work going in and a thick arrow coming out, and small wavy lines of warmth leaving from the axle and the rope.",
-   "context": "This card explains why the real results in the Count the Ropes test are a little worse than the ideal numbers."
+   "context": "This card explains why the real results in the Count the Ropes test are a little worse than the ideal numbers.",
+   "tier": "opt"
   },
   {
    "concept": "Gears: trading turning strength for speed",
@@ -233,7 +237,8 @@
     }
    ],
    "art": "A bicycle chain going from a big gear at the pedals to a small gear at the back wheel, with the teeth counts and the turns written beside them.",
-   "context": "This card explains what you find in the Bicycle Gears test: why the wheel turns more than once for each pedal turn."
+   "context": "This card explains what you find in the Bicycle Gears test: why the wheel turns more than once for each pedal turn.",
+   "tier": "rec"
   },
   {
    "concept": "The screw: a ramp wound round a rod",
@@ -256,7 +261,8 @@
     }
    ],
    "art": "A paper triangle wound round a pencil so its sloping edge becomes a spiral, beside a bolt with the same spiral and a ruler measuring the gap between two threads.",
-   "context": "This card explains how the paper ramp you wind in the Paper Screw activity becomes a screw."
+   "context": "This card explains how the paper ramp you wind in the Paper Screw activity becomes a screw.",
+   "tier": "rec"
   },
   {
    "concept": "The wedge: two ramps that push things apart",
@@ -279,7 +285,8 @@
     }
    ],
    "art": "A thin wedge and a thick wedge pushed into two blocks of wood, with arrows showing the sideways push, which is bigger for the thin wedge.",
-   "context": "This card explains the wedge as two ramps, the second of the two machines that are really ramps."
+   "context": "This card explains the wedge as two ramps, the second of the two machines that are really ramps.",
+   "tier": "opt"
   },
   {
    "concept": "Six machines, two ideas",
@@ -304,7 +311,8 @@
     }
    ],
    "art": "Six small machines in two columns. A lever, a pulley and a wheel and axle on the left, and a ramp, a wedge and a screw on the right, with a line joining each to its idea.",
-   "context": "This card shows that the six machines from Class 3 are really only two ideas."
+   "context": "This card shows that the six machines from Class 3 are really only two ideas.",
+   "tier": "req"
   },
   {
    "concept": "Compound machines: machines made from machines",
@@ -327,7 +335,8 @@
     }
    ],
    "art": "A bicycle with its levers, gears, wheels and axle, and screws labelled in different colours.",
-   "context": "This card shows how everyday tools are put together from the simple machines in this lesson."
+   "context": "This card shows how everyday tools are put together from the simple machines in this lesson.",
+   "tier": "opt"
   },
   {
    "concept": "Machines smaller than a speck: motors inside living cells",
@@ -350,7 +359,8 @@
     }
    ],
    "art": "A bacterium with a long thread, and a zoomed-in drawing of the ring-shaped motor at the base where the thread joins the cell.",
-   "context": "This card takes the wheel and axle down to the smallest size, inside a single cell."
+   "context": "This card takes the wheel and axle down to the smallest size, inside a single cell.",
+   "tier": "opt"
   },
   {
    "concept": "Why machines can never give out more: energy and time",
@@ -373,7 +383,8 @@
     }
    ],
    "art": "A pulley, a lever and a ramp each with 'work in' and 'work out' arrows of equal size, and Emmy Noether's portrait in a corner.",
-   "context": "This card explains why no machine has ever beaten the trade, and what a mathematician found out about it."
+   "context": "This card explains why no machine has ever beaten the trade, and what a mathematician found out about it.",
+   "tier": "opt"
   },
   {
    "concept": "Who made the first wheels, pulleys and gears?",
@@ -396,7 +407,8 @@
     }
    ],
    "art": "The Antikythera mechanism as a drawing: a bronze box with many gears of different sizes and a dial on the front.",
-   "context": "This card tells what we know, and do not know, about when people first built these machines."
+   "context": "This card tells what we know, and do not know, about when people first built these machines.",
+   "tier": "opt"
   }
  ],
  "agreed": [

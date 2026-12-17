@@ -135,7 +135,8 @@
     }
    ],
    "art": "A sequence of three bottles: a balloon that will not grow inside a sealed bottle, a small hole being made, and the balloon now filling the bottle.",
-   "context": "This card is about the first big idea of the unit: an 'empty' bottle or a 'full' glass of grain is full of air."
+   "context": "This card is about the first big idea of the unit: an 'empty' bottle or a 'full' glass of grain is full of air.",
+   "tier": "req"
   },
   {
    "concept": "Air can be squashed",
@@ -158,7 +159,8 @@
     }
    ],
    "art": "Two syringes side by side, with zoom-in circles: one with air particles far apart being pushed closer, one with water particles touching.",
-   "context": "This card is about why air can be squashed but water cannot."
+   "context": "This card is about why air can be squashed but water cannot.",
+   "tier": "req"
   },
   {
    "concept": "Warm air expands",
@@ -171,7 +173,8 @@
     "A balloon left in a very hot car can swell"
    ],
    "perspectives": [],
-   "art": "A hot-air balloon with a flame below it, and arrows showing warm air spreading out and leaving the open mouth."
+   "art": "A hot-air balloon with a flame below it, and arrows showing warm air spreading out and leaving the open mouth.",
+   "tier": "opt"
   },
   {
    "concept": "Air has weight",
@@ -194,7 +197,8 @@
     }
    ],
    "art": "A small bedroom drawn as a box, with a weighing scale beside it showing that the air inside weighs about the same as a child standing on another scale.",
-   "context": "This card is about the weight of air: very light in a bottle, but heavy in a whole room."
+   "context": "This card is about the weight of air: very light in a bottle, but heavy in a whole room.",
+   "tier": "req"
   },
   {
    "concept": "What air is made of",
@@ -217,7 +221,8 @@
     }
    ],
    "art": "A pie chart of air with a large blue part for nitrogen, a smaller green part for oxygen, and a thin slice for argon, carbon dioxide and water vapour.",
-   "context": "This card is about the gases that air is made of."
+   "context": "This card is about the gases that air is made of.",
+   "tier": "req"
   },
   {
    "concept": "Why we breathe",
@@ -244,7 +249,8 @@
     }
    ],
    "art": "A child with a see-through chest showing the windpipe and two lungs, arrows of air going in and out, and red blood vessels carrying oxygen to the arms and legs.",
-   "context": "This card is about why we breathe, and what happens to the air inside us."
+   "context": "This card is about why we breathe, and what happens to the air inside us.",
+   "tier": "rec"
   },
   {
    "concept": "Plants and air",
@@ -267,7 +273,8 @@
     }
    ],
    "art": "A potted plant drawn twice: in the day with big arrows of carbon dioxide going in and oxygen coming out, and at night with a small arrow of oxygen going in.",
-   "context": "This card is about how plants take from and give to the air."
+   "context": "This card is about how plants take from and give to the air.",
+   "tier": "rec"
   },
   {
    "concept": "Keeping the air we breathe clean",
@@ -281,7 +288,8 @@
     "Planting a neem or a tulsi near the house"
    ],
    "perspectives": [],
-   "art": "A house with windows open and arrows of air going in and out, a neem tree beside the house, and a crossed-out fire of rubbish in the lane."
+   "art": "A house with windows open and arrows of air going in and out, a neem tree beside the house, and a crossed-out fire of rubbish in the lane.",
+   "tier": "opt"
   },
   {
    "concept": "Plants whose roots live in mud",
@@ -304,7 +312,8 @@
     }
    ],
    "art": "A cut-away drawing of a lotus plant in a pond, showing air moving down hollow tubes from the leaf, through the stalk, to the stem in the mud.",
-   "context": "This card is about plants whose roots live in mud, and how they get the air their roots need."
+   "context": "This card is about plants whose roots live in mud, and how they get the air their roots need.",
+   "tier": "opt"
   },
   {
    "concept": "Air carries sound",
@@ -318,7 +327,8 @@
     "Astronauts on the Moon using radios, because there is almost no air to carry sound"
    ],
    "perspectives": [],
-   "art": "A child holding a ringing tumbler to her ear, with curved lines in the air between the tumbler and her ear; beside it, a lightning flash and, later, thunder lines."
+   "art": "A child holding a ringing tumbler to her ear, with curved lines in the air between the tumbler and her ear; beside it, a lightning flash and, later, thunder lines.",
+   "tier": "opt"
   },
   {
    "concept": "Where the oxygen in the air came from",
@@ -339,7 +349,8 @@
     }
    ],
    "art": "A timeline from an early Earth with orange skies and green mats of tiny sea life, to today's blue sky with forests and the sea full of plankton.",
-   "context": "This card is about how the air came to have oxygen in it. The main story is agreed, but some numbers are still being worked out."
+   "context": "This card is about how the air came to have oxygen in it. The main story is agreed, but some numbers are still being worked out.",
+   "tier": "opt"
   }
  ],
  "agreed": [

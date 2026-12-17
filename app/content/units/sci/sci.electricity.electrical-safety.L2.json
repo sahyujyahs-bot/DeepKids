@@ -104,7 +104,8 @@
      "explanation": "Say that it is the current, the amount of electricity through the body, that does the harm, and the path it takes. A small current through the heart can be deadly, and wet skin lets more through."
     }
    ],
-   "art": "One torch cell on one side, and a row of many torch cells stretching across the page on the other side, next to a wall socket."
+   "art": "One torch cell on one side, and a row of many torch cells stretching across the page on the other side, next to a wall socket.",
+   "tier": "req"
   },
   {
    "concept": "Electricity travels through some things and not others",
@@ -127,7 +128,8 @@
      "explanation": "No insulator is perfect. With enough push, such as lightning, even air carries a current."
     }
    ],
-   "art": "A wire cut open, with a label on the copper saying 'conductor' and a label on the plastic saying 'insulator'."
+   "art": "A wire cut open, with a label on the copper saying 'conductor' and a label on the plastic saying 'insulator'.",
+   "tier": "req"
   },
   {
    "concept": "Why water and electricity are a dangerous pair",
@@ -150,7 +152,8 @@
      "explanation": "Pure water is a very poor conductor. Tap water, rain and sweat carry current because of the salts dissolved in them."
     }
    ],
-   "art": "A wet hand with drops falling, reaching towards a switch, and a red cross over it. Beside it, a hand being dried on a towel, with a green tick."
+   "art": "A wet hand with drops falling, reaching towards a switch, and a red cross over it. Beside it, a hand being dried on a towel, with a green tick.",
+   "tier": "rec"
   },
   {
    "concept": "Why a bird can sit on a wire",
@@ -173,7 +176,8 @@
      "explanation": "Find that big birds such as eagles are killed when their wings touch two wires or a wire and a pole. The difference in voltage across the body is what counts."
     }
    ],
-   "art": "A crow sitting on one wire with both feet, and a kite stuck on a wire with a string hanging down to a child, crossed out in red."
+   "art": "A crow sitting on one wire with both feet, and a kite stuck on a wire with a string hanging down to a child, crossed out in red.",
+   "tier": "opt"
   },
   {
    "concept": "What a shock does to a body",
@@ -196,7 +200,8 @@
      "explanation": "Use a shock on purpose. A defibrillator sends a strong electric pulse to stop a heart beating wildly, so that it can start again in step."
     }
    ],
-   "art": "A simple drawing of a child's body with a thin glowing line from the brain down the arm to the hand, showing a nerve message."
+   "art": "A simple drawing of a child's body with a thin glowing line from the brain down the arm to the hand, showing a nerve message.",
+   "tier": "opt"
   }
  ],
  "agreed": [

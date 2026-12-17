@@ -36,7 +36,8 @@
    "perspectives": [],
    "one_view": "That paper is a mat of fibres can be seen with a magnifying glass, so there is one honest view here.",
    "art": "A magnified circle on a notebook page showing a criss-cross mat of thin pale fibres.",
-   "context": "This card says what paper is, before we ask where the fibres come from."
+   "context": "This card says what paper is, before we ask where the fibres come from.",
+   "tier": "req"
   },
   {
    "concept": "The fibres are made of cellulose, which a plant builds from air and water",
@@ -52,7 +53,8 @@
    "perspectives": [],
    "one_view": "Chemists have agreed on what cellulose is since Anselme Payen separated it in France in 1838 and gave it its name soon after.",
    "art": "A leaf taking in sunlight, air and water, with an arrow to a chain of linked beads labelled cellulose, and an arrow from the chain to one long thin fibre.",
-   "context": "This card says what a fibre is made of and where that material comes from."
+   "context": "This card says what a fibre is made of and where that material comes from.",
+   "tier": "req"
   },
   {
    "concept": "In wood, a natural glue called lignin holds the fibres, so papermaking starts by separating them",
@@ -68,7 +70,8 @@
    "perspectives": [],
    "one_view": "How wood is turned into pulp is a matter of record in every mill, so there is one honest view here.",
    "art": "A cut log with a zoom-in showing fibres stuck side by side with brown glue between them, and beside it a tub of water with the same fibres floating free.",
-   "context": "This card explains why wood cannot be made into paper until its fibres are freed, and the two ways mills free them."
+   "context": "This card explains why wood cannot be made into paper until its fibres are freed, and the two ways mills free them.",
+   "tier": "req"
   },
   {
    "concept": "A sheet forms when very watery pulp is drained on a screen",
@@ -84,7 +87,8 @@
    "perspectives": [],
    "one_view": "Every papermaker, by hand or by machine, forms a sheet this way, so there is one honest view here.",
    "art": "A papermaker lifting a framed mesh out of a tub, with water streaming through and a thin pale layer left on top.",
-   "context": "This card shows how loose fibres in water become one flat sheet."
+   "context": "This card shows how loose fibres in water become one flat sheet.",
+   "tier": "req"
   },
   {
    "concept": "No glue is needed: the fibres hold each other as the water leaves",
@@ -112,7 +116,8 @@
     }
    ],
    "art": "Two fibres crossing, with a zoom-in at the crossing point showing tiny dotted links between the two surfaces, and a water drop wedging in between them in a second picture.",
-   "context": "This card answers the puzzle of the lesson: what holds a page together when nobody added glue."
+   "context": "This card answers the puzzle of the lesson: what holds a page together when nobody added glue.",
+   "tier": "req"
   },
   {
    "concept": "Beating the pulp frays the fibres, and frayed fibres hold more tightly",
@@ -127,7 +132,8 @@
    "perspectives": [],
    "one_view": "Beating is craft knowledge that microscopes later confirmed, because the frayed surfaces can be seen.",
    "art": "Two fibres side by side: one smooth like a drinking straw, one swollen with fine threads peeling from its surface.",
-   "context": "This card explains why the same fibre can become soft tissue or hard butter paper."
+   "context": "This card explains why the same fibre can become soft tissue or hard butter paper.",
+   "tier": "req"
   },
   {
    "concept": "The plant decides the paper: long fibres give strength, short fibres give smoothness",
@@ -143,7 +149,8 @@
    "perspectives": [],
    "one_view": "Fibre lengths can be measured under a microscope, and papermakers everywhere choose fibres by them.",
    "art": "Four rows of fibres drawn to scale and labelled cotton, pine, bamboo and eucalyptus, from longest to shortest.",
-   "context": "This card shows that the choice of plant decides what a paper is good for."
+   "context": "This card shows that the choice of plant decides what a paper is good for.",
+   "tier": "req"
   },
   {
    "concept": "Sizing: why ink stays in a neat line on a notebook and spreads on a tissue",
@@ -159,7 +166,8 @@
    "perspectives": [],
    "one_view": "The effect of sizing can be tested with one drop of ink, so there is one honest view here.",
    "art": "A paper napkin with a wide fuzzy ink blot beside a notebook page with a small sharp ink dot.",
-   "context": "This card explains what is added to paper so that people can write on it."
+   "context": "This card explains what is added to paper so that people can write on it.",
+   "tier": "opt"
   },
   {
    "concept": "Before paper: palm leaves, birch bark, papyrus and clay",
@@ -183,7 +191,8 @@
     }
    ],
    "art": "A row of four writing surfaces: a clay tablet, a papyrus sheet with crosswise strips, a long palm-leaf strip with round letters, and a sheet of paper.",
-   "context": "This card shows what people wrote on before paper, and what makes paper different from all of them."
+   "context": "This card shows what people wrote on before paper, and what makes paper different from all of them.",
+   "tier": "opt"
   },
   {
    "concept": "Paper began in China: Cai Lun in 105 CE, and the older sheets found since",
@@ -210,7 +219,8 @@
     }
    ],
    "art": "A papermaker in Han-dynasty China lifting a screen from a wooden tub, with baskets of rags, bark and old fishing net beside the tub.",
-   "context": "This card tells where paper began, and why the usual one-inventor story is too simple."
+   "context": "This card tells where paper began, and why the usual one-inventor story is too simple.",
+   "tier": "rec"
   },
   {
    "concept": "Paper came to India, and the Kagzis made it from cotton rags",
@@ -234,7 +244,8 @@
     }
    ],
    "art": "A Kagzi papermaker in Sanganer peeling a damp sheet from a mould, with rows of sheets drying on a sunlit wall behind.",
-   "context": "This card follows paper from China to India and credits the people who have made it here by hand."
+   "context": "This card follows paper from China to India and credits the people who have made it here by hand.",
+   "tier": "rec"
   },
   {
    "concept": "Wasps made paper from wood long before people did",
@@ -257,7 +268,8 @@
     }
    ],
    "art": "A paper wasp scraping a pale line along a weathered wooden plank, with a small grey nest of open cells hanging nearby.",
-   "context": "This card shows that the idea of making paper from wood came from watching an insect."
+   "context": "This card shows that the idea of making paper from wood came from watching an insect.",
+   "tier": "opt"
   },
   {
    "concept": "A paper mill does the same steps on a huge scale and at great speed",
@@ -273,7 +285,8 @@
    "perspectives": [],
    "one_view": "What happens inside a mill is a matter of record, and a visit shows it directly.",
    "art": "A long paper machine in a mill, with watery pulp at one end, rollers and drums in the middle and a huge reel of paper at the other end, with two workers in helmets and ear protection.",
-   "context": "This card shows how a mill makes paper at scale, and who does the work."
+   "context": "This card shows how a mill makes paper at scale, and who does the work.",
+   "tier": "opt"
   },
   {
    "concept": "A4: a paper size designed so that half a sheet keeps the same shape",
@@ -289,7 +302,8 @@
    "perspectives": [],
    "one_view": "The A sizes are an agreed standard that anyone can check with a ruler.",
    "art": "An A4 sheet folded once into A5 and again into A6, with the three rectangles drawn side by side to show the same shape.",
-   "context": "This card shows a piece of engineering hidden in an ordinary sheet: a shape chosen so that nothing is wasted."
+   "context": "This card shows a piece of engineering hidden in an ordinary sheet: a shape chosen so that nothing is wasted.",
+   "tier": "opt"
   },
   {
    "concept": "Books, newspapers, napkins and chart paper all began as plants, most of them trees",
@@ -305,7 +319,8 @@
    "perspectives": [],
    "one_view": "Where each mill gets its fibre is a matter of record. Which source is best is argued about, and that argument has its own card.",
    "art": "A book, a newspaper, a paper napkin and a chart paper roll in a row, each joined by a thin line back to a tree, a bamboo clump, a sugarcane stalk or a bundle of old paper.",
-   "context": "This card answers a plain question: where do all the paper things in a home come from?"
+   "context": "This card answers a plain question: where do all the paper things in a home come from?",
+   "tier": "opt"
   },
   {
    "concept": "What a sheet costs: trees, water, energy and clean rivers",
@@ -332,7 +347,8 @@
     }
    ],
    "art": "One A4 sheet in the centre with three small pictures beside it: a tree stump, a glass of water and a flame, and a river with fish flowing past a mill in the background.",
-   "context": "This card says honestly what paper costs the Earth, so that a family can decide when a sheet is worth using."
+   "context": "This card says honestly what paper costs the Earth, so that a family can decide when a sheet is worth using.",
+   "tier": "opt"
   },
   {
    "concept": "Recycled paper: old sheets become pulp again, but the fibres wear out",
@@ -348,7 +364,8 @@
    "perspectives": [],
    "one_view": "How paper is recycled is agreed. How many times a fibre can go round is still argued about, and both sides are given under the challenging ideas.",
    "art": "Four pictures in a row: torn newspaper soaking in a bowl with fenugreek seeds, hands mashing grey pulp, pulp rolled thin on a cloth, and a rough grey sheet drying.",
-   "context": "This card shows how old paper becomes new paper, and why recycling cannot go on for ever."
+   "context": "This card shows how old paper becomes new paper, and why recycling cannot go on for ever.",
+   "tier": "rec"
   },
   {
    "concept": "Forest, farm trees or farm leftovers: where should the fibre come from?",
@@ -378,7 +395,8 @@
     }
    ],
    "art": "Four small scenes side by side: a mixed forest with birds, straight rows of eucalyptus, a bamboo clump with new shoots, and a heap of crushed sugarcane stalks.",
-   "context": "This card lays out a real disagreement about where paper's fibre should come from, with no side marked as right."
+   "context": "This card lays out a real disagreement about where paper's fibre should come from, with no side marked as right.",
+   "tier": "opt"
   },
   {
    "concept": "Braille: paper that is read with the fingertips",
@@ -406,7 +424,8 @@
     }
    ],
    "art": "A hand reading a line of raised dots on thick paper, with one Braille cell enlarged to show its two columns of three places.",
-   "context": "This card shows a use of paper that depends on touch, and the argument about whether it is still needed."
+   "context": "This card shows a use of paper that depends on touch, and the argument about whether it is still needed.",
+   "tier": "opt"
   },
   {
    "concept": "Is the page alive, dead, or was it never alive?",
@@ -433,7 +452,8 @@
     }
    ],
    "art": "A cut tree trunk with a thin green ring under the bark labelled living and the wide pale middle labelled walls of cells that have died, with a sheet of paper beside it.",
-   "context": "This card asks a question that the science of paper raises and cannot settle, because the word life itself is not settled."
+   "context": "This card asks a question that the science of paper raises and cannot settle, because the word life itself is not settled.",
+   "tier": "opt"
   },
   {
    "concept": "How long does a page last? Rag paper, acid paper, palm leaf and computer files",
@@ -459,7 +479,8 @@
     }
    ],
    "art": "A cream rag-paper page, a crumbling brown book page, a palm-leaf strip and an old computer disc in a row, each with a small clock showing a different length of time.",
-   "context": "This card asks how long written words can be kept, and shows that even experts answer differently."
+   "context": "This card asks how long written words can be kept, and shows that even experts answer differently.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -174,7 +174,8 @@
    ],
    "perspectives": [],
    "art": "A dark night with three glowing living things: a firefly, a mushroom and a jellyfish, and a Moon labelled with an arrow from the Sun to show it only sends back sunlight.",
-   "context": "This card explains the main idea of the whole unit: what living light is."
+   "context": "This card explains the main idea of the whole unit: what living light is.",
+   "tier": "req"
   },
   {
    "concept": "How a firefly makes their light",
@@ -188,7 +189,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away of a firefly's tail: tiny air tubes bringing oxygen bubbles to glowing cells, with labels drawn as pictures, not words.",
-   "context": "This card is about what happens inside a firefly's tail when they flash."
+   "context": "This card is about what happens inside a firefly's tail when they flash.",
+   "tier": "req"
   },
   {
    "concept": "Living light is cold light",
@@ -202,7 +204,8 @@
    ],
    "perspectives": [],
    "art": "A firefly sitting on a child's open palm, glowing, next to a candle with wavy heat lines above it.",
-   "context": "This card explains why a firefly's light does not burn them."
+   "context": "This card explains why a firefly's light does not burn them.",
+   "tier": "req"
   },
   {
    "concept": "Fireflies talk in flashes",
@@ -216,7 +219,8 @@
    ],
    "perspectives": [],
    "art": "A dark meadow with a flying firefly leaving a dotted trail of flashes, and a firefly on a grass blade answering with one flash.",
-   "context": "This card is about why fireflies flash and how they use their light."
+   "context": "This card is about why fireflies flash and how they use their light.",
+   "tier": "req"
   },
   {
    "concept": "Why did fireflies start glowing?",
@@ -241,7 +245,8 @@
     }
    ],
    "art": "A small glowing larva on a leaf, and a toad turning their face away.",
-   "context": "Scientists agree that fireflies flash to find partners. This card is about why fireflies first began to glow, which is still argued about."
+   "context": "Scientists agree that fireflies flash to find partners. This card is about why fireflies first began to glow, which is still argued about.",
+   "tier": "req"
   },
   {
    "concept": "Glowing mushrooms",
@@ -255,7 +260,8 @@
    ],
    "perspectives": [],
    "art": "Small brown mushrooms on a piece of fallen bamboo, their stems glowing soft green in a dark, damp forest.",
-   "context": "This card is about mushrooms and rotting wood that glow in the forest at night."
+   "context": "This card is about mushrooms and rotting wood that glow in the forest at night.",
+   "tier": "rec"
   },
   {
    "concept": "Why do mushrooms glow?",
@@ -280,7 +286,8 @@
     }
    ],
    "art": "A glowing mushroom at night with a small beetle and a fly landing on the mushroom.",
-   "context": "We know how mushrooms make light. This card is about why they do it, which scientists still argue about."
+   "context": "We know how mushrooms make light. This card is about why they do it, which scientists still argue about.",
+   "tier": "opt"
   },
   {
    "concept": "The deep sea: the biggest home of living light",
@@ -294,7 +301,8 @@
    ],
    "perspectives": [],
    "art": "A deep, black sea dotted with small glowing animals: a lanternfish, a jellyfish, a shrimp and a squid, with a little submarine light far above.",
-   "context": "This card is about the deep sea, the part of the ocean that sunlight never reaches."
+   "context": "This card is about the deep sea, the part of the ocean that sunlight never reaches.",
+   "tier": "rec"
   },
   {
    "concept": "Four jobs for light in the dark sea",
@@ -308,7 +316,8 @@
    ],
    "perspectives": [],
    "art": "Four small panels: an anglerfish with their lure, a hatchetfish with belly lights seen from below, a jellyfish flashing a ring of lights, and two squid flashing at each other.",
-   "context": "This card is about why deep-sea animals glow. There are four main reasons."
+   "context": "This card is about why deep-sea animals glow. There are four main reasons.",
+   "tier": "opt"
   },
   {
    "concept": "Borrowed light: glowing bacteria",
@@ -322,7 +331,8 @@
    ],
    "perspectives": [],
    "art": "A small round squid seen from below, with a glowing patch in their middle, and a zoom circle showing tiny glowing bacteria inside.",
-   "context": "This card is about animals that borrow their light from tiny glowing bacteria."
+   "context": "This card is about animals that borrow their light from tiny glowing bacteria.",
+   "tier": "opt"
   },
   {
    "concept": "Sea sparkle on Indian beaches",
@@ -336,7 +346,8 @@
    ],
    "perspectives": [],
    "art": "Night waves breaking on an Indian beach with coconut palms behind, the foam glowing blue and a child's footprints sparkling.",
-   "context": "This card is about the blue glow sometimes seen in waves on Indian beaches."
+   "context": "This card is about the blue glow sometimes seen in waves on Indian beaches.",
+   "tier": "opt"
   },
   {
    "concept": "Living light began many times",
@@ -349,7 +360,8 @@
    ],
    "perspectives": [],
    "art": "A big branching tree of life with little glowing dots appearing on many separate branches: insects, fungi, fish, jellyfish, bacteria.",
-   "context": "This card is about how often living light has appeared in the history of life. It is a best guess, not a certain fact."
+   "context": "This card is about how often living light has appeared in the history of life. It is a best guess, not a certain fact.",
+   "tier": "opt"
   },
   {
    "concept": "Down to the atoms: chemistry becomes light",
@@ -363,7 +375,8 @@
    ],
    "perspectives": [],
    "art": "A zoom from a firefly's tail into a glowing molecule shaped like a ball-and-stick toy, sending out a single bright dot.",
-   "context": "This card goes down to atoms, to show how a chemical reaction can make light."
+   "context": "This card goes down to atoms, to show how a chemical reaction can make light.",
+   "tier": "rec"
   },
   {
    "concept": "Living light helps doctors and scientists",
@@ -377,7 +390,8 @@
    ],
    "perspectives": [],
    "art": "A scientist looking through a microscope at a cell with parts glowing green, with a jar of jellyfish on the bench.",
-   "context": "This card is about how people use the chemicals of living light."
+   "context": "This card is about how people use the chemicals of living light.",
+   "tier": "opt"
   },
   {
    "concept": "Do people glow?",
@@ -389,7 +403,8 @@
    ],
    "perspectives": [],
    "art": "A dim outline of a child's face in deep darkness, faintly speckled with tiny dots, beside a large camera.",
-   "context": "This card is about a surprising finding: people give out a faint light too."
+   "context": "This card is about a surprising finding: people give out a faint light too.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -42,7 +42,8 @@
     }
    ],
    "art": "Two children facing each other, one labelled 'sender' and one 'receiver', with a wavy line between them labelled 'carrier'.",
-   "context": "This card says what a message is and names its three parts: sender, carrier and receiver."
+   "context": "This card says what a message is and names its three parts: sender, carrier and receiver.",
+   "tier": "req"
   },
   {
    "concept": "Speaking and signing are both full languages",
@@ -65,7 +66,8 @@
     }
    ],
    "art": "One child speaking with wavy lines going to an ear, and another child signing with dotted lines going to an eye.",
-   "context": "This card shows two ways of sending words, by voice and by hands, and says why a language works."
+   "context": "This card shows two ways of sending words, by voice and by hands, and says why a language works.",
+   "tier": "opt"
   },
   {
    "concept": "A voice fades with distance, so people made louder carriers: drums, bells and flags",
@@ -88,7 +90,8 @@
     }
    ],
    "art": "A woman playing a flat parai drum in a lane, with windows opening, and small pictures of a bell, a conch, a flag and a lighthouse.",
-   "context": "This card explains why people invented loud and far-reaching carriers, and why their messages are short and agreed beforehand."
+   "context": "This card explains why people invented loud and far-reaching carriers, and why their messages are short and agreed beforehand.",
+   "tier": "rec"
   },
   {
    "concept": "Writing lets a message wait, and travel without the sender",
@@ -111,7 +114,8 @@
     }
    ],
    "art": "A rock with carved letters beside a palm-leaf strip and a paper postcard, in a row from old to new.",
-   "context": "This card explains what writing adds: a message that can be kept and can travel alone."
+   "context": "This card explains what writing adds: a message that can be kept and can travel alone.",
+   "tier": "req"
   },
   {
    "concept": "A letter is passed along a chain of post workers, from one door to another",
@@ -134,7 +138,8 @@
     }
    ],
    "art": "A chain of small pictures joined by arrows: a child at a red post box, a sorting table, a train, and a postperson on a cycle at a door.",
-   "context": "This card follows one letter through the post and names the workers who pass it along."
+   "context": "This card follows one letter through the post and names the workers who pass it along.",
+   "tier": "req"
   },
   {
    "concept": "A newspaper prints one message many times, for many readers",
@@ -157,7 +162,8 @@
     }
    ],
    "art": "A reporter with a notebook, a printing machine, and a delivery worker on a cycle with a bundle of papers at dawn.",
-   "context": "This card explains how a newspaper is made and why it is a one-to-many, one-way carrier."
+   "context": "This card explains how a newspaper is made and why it is a one-to-many, one-way carrier.",
+   "tier": "opt"
   },
   {
    "concept": "Radio carries sound through the air on waves we cannot see",
@@ -180,7 +186,8 @@
     }
    ],
    "art": "A radio tower sending rings of waves over rooftops to a radio on a kitchen shelf, a boat at sea and a tea shop.",
-   "context": "This card explains how radio sends one voice to many listeners without wires."
+   "context": "This card explains how radio sends one voice to many listeners without wires.",
+   "tier": "rec"
   },
   {
    "concept": "Television sends moving pictures and sound together",
@@ -195,7 +202,8 @@
    "one_view": "How television works is engineering that is measured and agreed.",
    "art": "A flip-book corner with a running figure, beside a camera, a satellite and a television showing a cricket match.",
    "context": "This card explains how television sends moving pictures, and why the movement is made by your eyes.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "A phone lets two people talk at once across any distance",
@@ -210,7 +218,8 @@
    "one_view": "How a phone call travels is engineering that is measured and agreed.",
    "art": "Two phones far apart joined by a line that goes phone, tower, cable under the sea, tower, phone.",
    "context": "This card follows a phone call from one phone to another and names the workers behind it.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Many messages are sent for joy: songs, stories, games and greetings",
@@ -233,7 +242,8 @@
     }
    ],
    "art": "A child making a greeting card, a radio playing music notes, and two dogs in a play bow.",
-   "context": "This card shows that people and other animals also send messages for play and joy."
+   "context": "This card shows that people and other animals also send messages for play and joy.",
+   "tier": "opt"
   },
   {
    "concept": "A message can change each time it is passed on",
@@ -256,7 +266,8 @@
     }
    ],
    "art": "Five children in a row, each with a speech bubble holding a slightly different picture of the same house.",
-   "context": "This card explains why a passed-along message changes without anyone lying, and how to check it."
+   "context": "This card explains why a passed-along message changes without anyone lying, and how to check it.",
+   "tier": "opt"
   },
   {
    "concept": "Some messages are wrong, and some are made to trick",
@@ -279,7 +290,8 @@
     }
    ],
    "art": "A phone screen with a bright 'You have won!' message, and a child turning to show it to a grown-up before touching anything.",
-   "context": "This card says how messages can be misused, gives three checking questions, and says to show a trusted grown-up."
+   "context": "This card says how messages can be misused, gives three checking questions, and says to show a trusted grown-up.",
+   "tier": "opt"
   },
   {
    "concept": "Words can hurt though they touch nothing, so we send messages kindly",
@@ -302,7 +314,8 @@
     }
    ],
    "art": "A child holding a phone and thinking, with a thought bubble showing a friend's face, before pressing send.",
-   "context": "This card explains why unkind messages hurt, what to do about one, and the habits of a kind sender."
+   "context": "This card explains why unkind messages hurt, what to do about one, and the habits of a kind sender.",
+   "tier": "opt"
   },
   {
    "concept": "Do plants send messages? Scientists argue about the word",
@@ -328,7 +341,8 @@
     }
    ],
    "art": "A caterpillar on a leaf, with small scent dots drifting to a neighbouring plant whose leaves are changing.",
-   "context": "This card asks how far the word 'message' reaches, and gives the views of scientists who disagree."
+   "context": "This card asks how far the word 'message' reaches, and gives the views of scientists who disagree.",
+   "tier": "opt"
   }
  ],
  "agreed": [

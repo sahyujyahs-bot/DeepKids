@@ -142,7 +142,8 @@
      "explanation": "Said the right quantity is momentum, which grows with speed alone. Later it was seen that both are real and useful, and they are different things."
     }
    ],
-   "art": "A coin bag held high with a label height energy, and the same bag near the floor with long speed lines labelled movement energy."
+   "art": "A coin bag held high with a label height energy, and the same bag near the floor with long speed lines labelled movement energy.",
+   "tier": "req"
   },
   {
    "concept": "The swap: how a swing trades height for speed",
@@ -166,7 +167,8 @@
      "explanation": "In 1847 stated that energy is never lost, only changed from one form to another. Height energy and motion energy are two forms."
     }
    ],
-   "art": "A pendulum drawn at five points of a swing, with a bar chart beside each showing height energy falling and movement energy rising, then the reverse."
+   "art": "A pendulum drawn at five points of a swing, with a bar chart beside each showing height energy falling and movement energy rising, then the reverse.",
+   "tier": "req"
   },
   {
    "concept": "The peg: the path can change but the height stays",
@@ -189,7 +191,8 @@
      "explanation": "Rely on the same fact. A car rolling down one hill can climb the next hill only up to the height it started at, less what friction takes."
     }
    ],
-   "art": "A pendulum released from the left with a peg halfway down the thread, and a dotted horizontal line showing the bob reaching the same height on the right."
+   "art": "A pendulum released from the left with a peg halfway down the thread, and a dotted horizontal line showing the bob reaching the same height on the right.",
+   "tier": "opt"
   },
   {
    "concept": "How long a swing takes: the rule for the period",
@@ -212,7 +215,8 @@
      "explanation": "In 1672 he took a clock from Paris to Cayenne near the equator and found that it ran slow. Gravity is a little weaker there, so the pendulum took longer."
     }
    ],
-   "art": "A table showing lengths of 25 centimetres, 100 centimetres and 400 centimetres next to periods of 1, 2 and 4 seconds, with a pendulum drawn beside each."
+   "art": "A table showing lengths of 25 centimetres, 100 centimetres and 400 centimetres next to periods of 1, 2 and 4 seconds, with a pendulum drawn beside each.",
+   "tier": "req"
   },
   {
    "concept": "The Earth's pull sets the beat",
@@ -235,7 +239,8 @@
      "explanation": "Took a pendulum clock to Cayenne near the equator and found it ran slow. Gravity is a little weaker there, because the Earth bulges at the equator."
     }
    ],
-   "art": "Two identical pendulums, one on Earth swinging in 2 seconds and one on the Moon swinging in 5 seconds, with the Moon one drawn with a lighter pull arrow."
+   "art": "Two identical pendulums, one on Earth swinging in 2 seconds and one on the Moon swinging in 5 seconds, with the Moon one drawn with a lighter pull arrow.",
+   "tier": "rec"
   },
   {
    "concept": "Why a swing dies down but keeps its beat",
@@ -258,7 +263,8 @@
      "explanation": "Found that this is only close to true for small swings. The beat stays the same as the swing dies down only when it is small."
     }
    ],
-   "art": "A pendulum with smaller and smaller arcs drawn behind it, and an escapement above giving a small push at the bottom of each swing."
+   "art": "A pendulum with smaller and smaller arcs drawn behind it, and an escapement above giving a small push at the bottom of each swing.",
+   "tier": "rec"
   },
   {
    "concept": "Pumping a swing: adding energy with your body",
@@ -281,7 +287,8 @@
      "explanation": "Swing a huge incense burner, the botafumeiro, by pulling the rope at the right moments. It travels in a wide arc, high in the church, by this same trick."
     }
    ],
-   "art": "Three pictures of a child on a swing: crouching at the highest point, standing at the lowest point, and crouching again at the other end."
+   "art": "Three pictures of a child on a swing: crouching at the highest point, standing at the lowest point, and crouching again at the other end.",
+   "tier": "opt"
   },
   {
    "concept": "Resonance in bigger things: pushes that add up",
@@ -304,7 +311,8 @@
      "explanation": "Said the bridge fell because of a twisting flutter, where the bridge's own motion draws energy from the wind. Resonance is real but is not the whole story."
     }
    ],
-   "art": "A footbridge with many people walking, swaying sideways in a curve, with a small arrow showing the sway growing."
+   "art": "A footbridge with many people walking, swaying sideways in a curve, with a small arrow showing the sway growing.",
+   "tier": "opt"
   },
   {
    "concept": "Stiff pendulums: when the whole thing swings",
@@ -327,7 +335,8 @@
      "explanation": "In 1817 used a stiff pendulum with two pivots to measure gravity very exactly. The shape of the pendulum was part of the result."
     }
    ],
-   "art": "A ruler hung from a pencil by a hole at its end, next to a coin pendulum two thirds as long, both labelled with the same swing time."
+   "art": "A ruler hung from a pencil by a hole at its end, next to a coin pendulum two thirds as long, both labelled with the same swing time.",
+   "tier": "opt"
   },
   {
    "concept": "Timing many swings gives a better answer",
@@ -350,7 +359,8 @@
      "explanation": "Say that errors of timing go up and down, so many measures averaged give a better answer than any one. Timing many swings spreads the error of start and stop."
     }
    ],
-   "art": "Two stopwatch faces, one showing a short time with a big red uncertainty bar and one showing a long time with a tiny red bar."
+   "art": "Two stopwatch faces, one showing a short time with a big red uncertainty bar and one showing a long time with a tiny red bar.",
+   "tier": "opt"
   }
  ],
  "agreed": [

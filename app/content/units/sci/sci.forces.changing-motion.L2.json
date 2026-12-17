@@ -89,7 +89,8 @@
     "The wind pushes a kite up into the sky."
    ],
    "perspectives": [],
-   "art": "Three small pictures in a row: a hand squashing foil, a ball racing down a ramp, and a ball turning at a wall, each with an arrow for the force."
+   "art": "Three small pictures in a row: a hand squashing foil, a ball racing down a ramp, and a ball turning at a wall, each with an arrow for the force.",
+   "tier": "req"
   },
   {
    "concept": "A force can change a thing's shape",
@@ -108,7 +109,8 @@
      "explanation": "He gave a name to the way some things go back to their shape after a push. He called it sthitisthapaka, which means 'putting back the state'."
     }
    ],
-   "art": "A hand crumpling foil into a ball next to a hand letting go of a squeezed sponge that springs back."
+   "art": "A hand crumpling foil into a ball next to a hand letting go of a squeezed sponge that springs back.",
+   "tier": "opt"
   },
   {
    "concept": "A force can change a thing's speed",
@@ -122,7 +124,8 @@
     "A football slows down when it rolls onto grass."
    ],
    "perspectives": [],
-   "art": "A ball rolling down a board propped on three books, with the ball drawn three times, further apart each time, to show it going faster."
+   "art": "A ball rolling down a board propped on three books, with the ball drawn three times, further apart each time, to show it going faster.",
+   "tier": "req"
   },
   {
    "concept": "A force can change a thing's direction",
@@ -136,7 +139,8 @@
     "A crow pushes the air with her wings and tail to turn in the sky."
    ],
    "perspectives": [],
-   "art": "A ball rolling at a slant towards a wall and bouncing off at a slant the other way, with arrows for its path."
+   "art": "A ball rolling at a slant towards a wall and bouncing off at a slant the other way, with arrows for its path.",
+   "tier": "rec"
   },
   {
    "concept": "Going round a bend needs a push all the way round",
@@ -150,7 +154,8 @@
     "The Earth's gravity pulls the Moon all the time, so the Moon goes round the Earth instead of flying off straight."
    ],
    "perspectives": [],
-   "art": "A top view of a curved wall with a marble's path following the curve and then a straight dotted line where the wall ends."
+   "art": "A top view of a curved wall with a marble's path following the curve and then a straight dotted line where the wall ends.",
+   "tier": "opt"
   },
   {
    "concept": "Why does a moving thing keep going straight?",
@@ -171,7 +176,8 @@
      "explanation": "He suggested that the way things keep moving might depend on all the stars and other matter in the universe. Scientists still argue about this idea."
     }
    ],
-   "art": "A small space probe far out in black space, with a long straight dotted line behind it and stars all around."
+   "art": "A small space probe far out in black space, with a long straight dotted line behind it and stars all around.",
+   "tier": "opt"
   }
  ],
  "agreed": [

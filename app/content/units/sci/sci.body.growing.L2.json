@@ -78,7 +78,8 @@
     "Many grandparents are a little shorter than they were at 30."
    ],
    "perspectives": [],
-   "art": "A row of human stages: a baby lying on a mat, a toddler walking, a girl of 7, a teenage girl, a mother and a grandmother."
+   "art": "A row of human stages: a baby lying on a mat, a toddler walking, a girl of 7, a teenage girl, a mother and a grandmother.",
+   "tier": "req"
   },
   {
    "concept": "How fast children grow",
@@ -93,7 +94,8 @@
     "A grown-up woman in India is often about 150 to 160 centimetres."
    ],
    "perspectives": [],
-   "art": "A bar chart drawn as children standing in a row by age, 0 to 18, getting taller quickly at first, then slowly, then quickly again in the teens, then staying the same."
+   "art": "A bar chart drawn as children standing in a row by age, 0 to 18, getting taller quickly at first, then slowly, then quickly again in the teens, then staying the same.",
+   "tier": "req"
   },
   {
    "concept": "Why you are taller in the morning",
@@ -106,7 +108,8 @@
     "Doctors try to measure a child at the same time of day each visit, so the change does not fool them."
    ],
    "perspectives": [],
-   "art": "Two side views of a backbone: in the evening the soft discs between the bones are thin and flat, and in the morning they are thick and round."
+   "art": "Two side views of a backbone: in the evening the soft discs between the bones are thin and flat, and in the morning they are thick and round.",
+   "tier": "opt"
   },
   {
    "concept": "What helps a body grow",
@@ -132,7 +135,8 @@
      "explanation": "When Mussolini's 1938 racial laws barred Jewish scientists from universities, Levi-Montalcini set up a laboratory in her bedroom and studied how nerves grow in chick embryos, using sewing needles as tools. Later, in the USA in the 1950s, she and Stanley Cohen discovered nerve growth factor, a chemical messenger that tells nerve cells to grow and where to go. Many scientists doubted for years that one chemical could guide growth, but she and Cohen shared the Nobel Prize in 1986."
     }
    ],
-   "art": "A plate of rice, sambar, a boiled egg and greens, a child sleeping, and a mother and daughter standing back to back to compare height."
+   "art": "A plate of rice, sambar, a boiled egg and greens, a child sleeping, and a mother and daughter standing back to back to compare height.",
+   "tier": "rec"
   },
   {
    "concept": "Smooth or in jumps: how do babies grow?",
@@ -154,7 +158,8 @@
      "explanation": "Measuring a wriggling baby is hard. Small mistakes add up, so growth may really be smoother than it looks."
     }
    ],
-   "art": "Two lines on a chart side by side: one smooth curve going up, and one staircase line going up in sudden steps."
+   "art": "Two lines on a chart side by side: one smooth curve going up, and one staircase line going up in sudden steps.",
+   "tier": "opt"
   }
  ],
  "agreed": [

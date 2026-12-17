@@ -120,7 +120,8 @@
     "A bruise on a banana turns brown, because the cells under the peel were crushed."
    ],
    "perspectives": [],
-   "art": "One large plant cell drawn as a box with two closed bags inside, one bag filled with small dots and the other with small scissor shapes."
+   "art": "One large plant cell drawn as a box with two closed bags inside, one bag filled with small dots and the other with small scissor shapes.",
+   "tier": "req"
   },
   {
    "concept": "Why cut fruit turns brown",
@@ -133,7 +134,8 @@
     "A banana slice in a lunch box is brown by lunch time."
    ],
    "perspectives": [],
-   "art": "Three drawings of one apple slice in a row, white, then cream with brown edges, then brown all over, with a clock above each."
+   "art": "Three drawings of one apple slice in a row, white, then cream with brown edges, then brown all over, with a clock above each.",
+   "tier": "req"
   },
   {
    "concept": "How to stop cut fruit browning, and when people want it",
@@ -146,7 +148,8 @@
     "Tea leaves from one bush in the Nilgiris can become green tea or black tea."
    ],
    "perspectives": [],
-   "art": "A bowl of water with pale cut brinjal pieces in it, next to a plate with brown cut brinjal pieces left in the air."
+   "art": "A bowl of water with pale cut brinjal pieces in it, next to a plate with brown cut brinjal pieces left in the air.",
+   "tier": "rec"
   },
   {
    "concept": "Browning by heat",
@@ -159,7 +162,8 @@
     "Onions fried slowly in oil turn brown and sweet."
    ],
    "perspectives": [],
-   "art": "Four pieces of toast in a row, from white to golden to brown to black."
+   "art": "Four pieces of toast in a row, from white to golden to brown to black.",
+   "tier": "opt"
   },
   {
    "concept": "Why wet food stays pale",
@@ -172,7 +176,8 @@
     "A wet patch on a slice of bread stays pale on the tawa until it has dried."
    ],
    "perspectives": [],
-   "art": "A white idli on a plate beside a golden brown dosa, with a steamer behind the idli and a tawa behind the dosa."
+   "art": "A white idli on a plate beside a golden brown dosa, with a steamer behind the idli and a tawa behind the dosa.",
+   "tier": "opt"
   },
   {
    "concept": "Three ways to make the gas that raises dough",
@@ -185,7 +190,8 @@
     "A puri and a grain of popcorn are puffed by steam."
    ],
    "perspectives": [],
-   "art": "Three foods in a row with a small label under each: a pav with tiny oval yeast cells, a square of dhokla with a spoon of white powder, and a puffed puri with a wisp of steam."
+   "art": "Three foods in a row with a small label under each: a pav with tiny oval yeast cells, a square of dhokla with a spoon of white powder, and a puffed puri with a wisp of steam.",
+   "tier": "req"
   },
   {
    "concept": "Gluten: the net that holds the gas",
@@ -198,7 +204,8 @@
     "Maida dough is stretchier than atta dough, because bits of bran in atta cut into the net."
    ],
    "perspectives": [],
-   "art": "A hand holding a small grey stretchy lump over a bowl of milky white water."
+   "art": "A hand holding a small grey stretchy lump over a bowl of milky white water.",
+   "tier": "req"
   },
   {
    "concept": "What heat does to risen dough",
@@ -211,7 +218,8 @@
     "A cake sinks in the middle if the oven door is opened too soon."
    ],
    "perspectives": [],
-   "art": "A loaf drawn twice, smaller and pale on the left and taller and brown on the right, with the bubbles inside drawn larger in the second loaf."
+   "art": "A loaf drawn twice, smaller and pale on the left and taller and brown on the right, with the bubbles inside drawn larger in the second loaf.",
+   "tier": "opt"
   },
   {
    "concept": "Why onions make us cry",
@@ -224,7 +232,8 @@
     "Crushed mustard seeds mixed with water turn sharp after ten minutes, in a similar way."
    ],
    "perspectives": [],
-   "art": "A chopped onion on a board with thin wavy lines rising from it towards a person's eye, and a tear running down the cheek."
+   "art": "A chopped onion on a board with thin wavy lines rising from it towards a person's eye, and a tear running down the cheek.",
+   "tier": "rec"
   },
   {
    "concept": "Do the sting and the brown protect the plant?",
@@ -245,7 +254,8 @@
      "explanation": "Apple trees whose browning enzyme has been switched off still grow and fruit. The enzyme may do other jobs in the cell that nobody has found yet. One result in tomato does not prove what the enzyme does in every plant."
     }
    ],
-   "art": "An onion bulb in the soil with a green shoot, and a small beetle turning away from a bite mark on the bulb."
+   "art": "An onion bulb in the soil with a green shoot, and a small beetle turning away from a bite mark on the bulb.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -114,7 +114,8 @@
     "A packet of rice in the kitchen holds stored energy that your body can use after you eat it."
    ],
    "perspectives": [],
-   "art": "Four still things, each with a small dotted glow: a stretched rubber band on fingers, a coconut high on a tree, a water tank on a roof and a packet of rice."
+   "art": "Four still things, each with a small dotted glow: a stretched rubber band on fingers, a coconut high on a tree, a water tank on a roof and a packet of rice.",
+   "tier": "req"
   },
   {
    "concept": "Energy waiting in a shape: stretch, squash, bend and twist",
@@ -128,7 +129,8 @@
     "A mattress squashes when you jump on it, then pushes you back up."
    ],
    "perspectives": [],
-   "art": "A row of four drawings: a bent bow with an arrow, a coiled clock spring, a squashed mattress and a twisted rubber band inside a jar."
+   "art": "A row of four drawings: a bent bow with an arrow, a coiled clock spring, a squashed mattress and a twisted rubber band inside a jar.",
+   "tier": "req"
   },
   {
    "concept": "Energy waiting in height",
@@ -142,7 +144,8 @@
     "A coconut high on a palm tree has much more energy waiting than one on a low branch."
    ],
    "perspectives": [],
-   "art": "A tall flat building with a water tank on its roof, a motor pumping water up, and pipes running down to taps on each floor, with the ground-floor tap flowing hardest."
+   "art": "A tall flat building with a water tank on its roof, a motor pumping water up, and pipes running down to taps on each floor, with the ground-floor tap flowing hardest.",
+   "tier": "opt"
   },
   {
    "concept": "Energy waiting in food and fuel",
@@ -156,7 +159,8 @@
     "A candle burns its wax, and the wax's stored energy comes out as light and heat."
    ],
    "perspectives": [],
-   "art": "A plate with a dosa and a banana on a steel table, a bottle of groundnut oil, and a gas flame, with small labels showing which holds the most energy for its weight."
+   "art": "A plate with a dosa and a banana on a steel table, a bottle of groundnut oil, and a gas flame, with small labels showing which holds the most energy for its weight.",
+   "tier": "rec"
   },
   {
    "concept": "Energy waiting in cells and batteries",
@@ -170,7 +174,8 @@
     "An electric scooter is charged overnight, and the stored energy turns its wheels during the day."
    ],
    "perspectives": [],
-   "art": "A dim torch next to a ticking wall clock, with the same AA cell shown going from the torch into the clock."
+   "art": "A dim torch next to a ticking wall clock, with the same AA cell shown going from the torch into the clock.",
+   "tier": "opt"
   },
   {
    "concept": "A store lets energy come out later, quickly or slowly",
@@ -184,7 +189,8 @@
     "A phone is charged for two hours at night and uses the energy slowly all day."
    ],
    "perspectives": [],
-   "art": "Two pictures side by side: a grandmother winding a wall clock with a key on a Sunday, and a calendar showing the clock still ticking on Saturday."
+   "art": "Two pictures side by side: a grandmother winding a wall clock with a key on a Sunday, and a calendar showing the clock still ticking on Saturday.",
+   "tier": "req"
   },
   {
    "concept": "No store gives back everything",
@@ -198,7 +204,8 @@
     "A swing slows down unless someone keeps pushing."
    ],
    "perspectives": [],
-   "art": "A roll-back jar's path drawn as a line going back and forth on a floor, each swing shorter, with tiny sound marks and wavy warmth lines."
+   "art": "A roll-back jar's path drawn as a line going back and forth on a floor, each swing shorter, with tiny sound marks and wavy warmth lines.",
+   "tier": "rec"
   },
   {
    "concept": "Stores in living things",
@@ -212,7 +219,8 @@
     "Your muscles store a little sugar, ready for a sudden run."
    ],
    "perspectives": [],
-   "art": "A groundnut split open beside a young groundnut seedling, a camel walking across sand, and a child running, each with a small glowing store drawn in."
+   "art": "A groundnut split open beside a young groundnut seedling, a camel walking across sand, and a child running, each with a small glowing store drawn in.",
+   "tier": "opt"
   },
   {
    "concept": "What is energy, really?",
@@ -237,7 +245,8 @@
      "explanation": "Energy may be what lets things change. Stored energy is a change that can happen but has not happened yet."
     }
    ],
-   "art": "A child holding a stretched rubber band and looking at it closely with a magnifying glass, with a question mark drawn above."
+   "art": "A child holding a stretched rubber band and looking at it closely with a magnifying glass, with a question mark drawn above.",
+   "tier": "opt"
   }
  ],
  "agreed": [

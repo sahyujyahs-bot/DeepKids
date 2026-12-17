@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "These are the everyday meanings of the two words. Where exactly one ends and the other begins is the question of the whole lesson.",
    "art": "Two shelves, one labelled 'medicines' and one labelled 'poisons', with a dotted arrow showing one bottle moving from one shelf to the other.",
-   "context": "This card gives the two main words in their everyday meaning, before the lesson questions them."
+   "context": "This card gives the two main words in their everyday meaning, before the lesson questions them.",
+   "tier": "req"
   },
   {
    "concept": "The amount taken is called the dose",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "This is a definition and a system of measurement, agreed everywhere.",
    "art": "A paper clip on a balance marked '1 gram', beside a tiny heap of powder marked 'a few milligrams', and a marked dosing cup.",
-   "context": "This card explains the word dose and how small the measured amounts of medicine are."
+   "context": "This card explains the word dose and how small the measured amounts of medicine are.",
+   "tier": "req"
   },
   {
    "concept": "The dose makes the poison: even water and salt can harm in a large enough amount",
@@ -77,7 +79,8 @@
     }
    ],
    "art": "A line of salt heaps growing from a pinch to a full bowl, with a smiling face under the pinch, a neutral face in the middle and a warning sign under the bowl.",
-   "context": "This card states the main idea of the lesson, and credits an Indian text that taught it long before Europe did."
+   "context": "This card states the main idea of the lesson, and credits an Indian text that taught it long before Europe did.",
+   "tier": "req"
   },
   {
    "concept": "Too little does nothing, the right amount helps, and too much harms",
@@ -92,7 +95,8 @@
    "perspectives": [],
    "one_view": "The safe range of each medicine is found by testing and is printed for doctors. The idea itself is agreed.",
    "art": "A long horizontal bar coloured grey at the left ('does nothing'), green in the middle ('helps') and red at the right ('harms'), with one wide green band for one medicine and one narrow green band for another.",
-   "context": "This card turns the dose idea into a picture of three zones, and explains why extra medicine is dangerous."
+   "context": "This card turns the dose idea into a picture of three zones, and explains why extra medicine is dangerous.",
+   "tier": "req"
   },
   {
    "concept": "The same dose acts differently in different bodies",
@@ -108,7 +112,8 @@
    "perspectives": [],
    "one_view": "That bodies differ in how they handle a dose is measured and agreed. It is the reason a medicine prescribed for one person is never shared with another.",
    "art": "The same tablet shown beside an adult, a child, a dog and a vulture, with a different coloured effect drawn in each body.",
-   "context": "This card explains why a dose that suits one body can harm another, and why a child's dose is set by a doctor."
+   "context": "This card explains why a dose that suits one body can harm another, and why a child's dose is set by a doctor.",
+   "tier": "opt"
   },
   {
    "concept": "The way in matters: swallowed, breathed, on the skin or into the blood",
@@ -123,7 +128,8 @@
    "perspectives": [],
    "one_view": "How substances enter the body is studied directly and is agreed.",
    "art": "An outline of a child with four arrows entering: at the mouth, at the nose, at the skin of the hand, and a small injection at the arm, all leading to the bloodstream.",
-   "context": "This card adds the way a substance enters the body, which changes how much arrives and how quickly."
+   "context": "This card adds the way a substance enters the body, which changes how much arrives and how quickly.",
+   "tier": "req"
   },
   {
    "concept": "The body clears a medicine away, which is why doses are spaced",
@@ -138,7 +144,8 @@
    "perspectives": [],
    "one_view": "How the body clears medicines is measured in blood samples and is agreed.",
    "art": "A graph with a wavy line that rises after each dose and falls before the next, staying inside a green band, and a second line where doses come too close and climb into a red band.",
-   "context": "This card explains why a medicine is given at set times, and why an early extra dose is dangerous."
+   "context": "This card explains why a medicine is given at set times, and why an early extra dose is dangerous.",
+   "tier": "req"
   },
   {
    "concept": "Some poisons build up: a tiny dose every day for years",
@@ -153,7 +160,8 @@
    "perspectives": [],
    "one_view": "That these substances build up is agreed. What scientists still argue about is where to set the legal limits, since lower limits cost more to meet.",
    "art": "A calendar stretching over many years with one small drop falling into a child-shaped jar each day, the jar slowly filling.",
-   "context": "This card shows that a dose can also be small and repeated, with two cases from India."
+   "context": "This card shows that a dose can also be small and repeated, with two cases from India.",
+   "tier": "opt"
   },
   {
    "concept": "Every medicine has side effects, and a doctor weighs help against harm",
@@ -168,7 +176,8 @@
    "perspectives": [],
    "one_view": "That medicines have side effects is agreed. Doctors and patients often disagree, reasonably, about how to weigh a particular risk against a particular benefit.",
    "art": "A doctor holding a balance scale, with 'help' on one pan and 'harm' on the other, and a patient looking on.",
-   "context": "This card explains side effects and how a doctor decides whether a medicine is worth giving."
+   "context": "This card explains side effects and how a doctor decides whether a medicine is worth giving.",
+   "tier": "req"
   },
   {
    "concept": "Some of the deadliest poisons have become medicines",
@@ -183,7 +192,8 @@
    "perspectives": [],
    "one_view": "These medicines are in daily use in hospitals. Their history is recorded and agreed.",
    "art": "An arrow with a dark tip on the left and a hospital syringe on the right, joined by a line passing through a balance and a magnifying glass.",
-   "context": "This card shows the dose idea from the other side: strong poisons, carefully measured, used to heal."
+   "context": "This card shows the dose idea from the other side: strong poisons, carefully measured, used to heal.",
+   "tier": "opt"
   },
   {
    "concept": "Many medicines began as a plant's own defence, and healers found them long before chemists did",
@@ -210,7 +220,8 @@
     }
    ],
    "art": "A pink periwinkle plant by a roadside, a willow twig and a wormwood sprig, each joined by a thin arrow to a small medicine bottle.",
-   "context": "This card shows where many medicines came from, and credits the healers and scientists of India and China."
+   "context": "This card shows where many medicines came from, and credits the healers and scientists of India and China.",
+   "tier": "opt"
   },
   {
    "concept": "The safe dose is found by testing, and people disagree about testing on animals",
@@ -237,7 +248,8 @@
     }
    ],
    "art": "Four steps drawn as stairs: a dish of cells, a mouse, one adult volunteer, and a group of patients, with a question mark over the second step.",
-   "context": "This card says how safe doses are found, tells of the woman who stopped a harmful medicine, and gives the argument about animals."
+   "context": "This card says how safe doses are found, tells of the woman who stopped a harmful medicine, and gives the argument about animals.",
+   "tier": "opt"
   },
   {
    "concept": "Antibiotics act on bacteria and do nothing to viruses",
@@ -253,7 +265,8 @@
    "perspectives": [],
    "one_view": "It is agreed that antibiotics do not act on viruses, and that overuse breeds resistance. People argue about who is most to blame. Some point to careless prescribing, some to sales without a prescription, and some to heavy antibiotic use in farm animals.",
    "art": "A bacterium with a thick wall being broken by a tablet-shaped arrow, and beside it a much smaller virus inside a human cell with the same arrow bouncing off.",
-   "context": "This card explains what antibiotics can and cannot do, and why using them when they are not needed harms everyone."
+   "context": "This card explains what antibiotics can and cannot do, and why using them when they are not needed harms everyone.",
+   "tier": "rec"
   },
   {
    "concept": "A vaccine is a small, safe lesson for the body's defences",
@@ -280,7 +293,8 @@
     }
    ],
    "art": "A body's defender cell studying a small 'wanted' poster of a germ, with the real germ arriving later and being recognised at once.",
-   "context": "This card explains what a vaccine does, gives its real risks honestly, and credits the older practice in India and elsewhere."
+   "context": "This card explains what a vaccine does, gives its real risks honestly, and credits the older practice in India and elsewhere.",
+   "tier": "rec"
   },
   {
    "concept": "India has several systems of medicine, and each must answer the same question: how do we know it works?",
@@ -312,7 +326,8 @@
     }
    ],
    "art": "A table with a mortar and herbs, a jar of mineral powders, a strip of tablets and a small vial of sugar pills, and above them all a single question: 'How do we know?'",
-   "context": "This card describes India's systems of medicine fairly, without shaming any family's practice, and says what kind of evidence settles whether a remedy works."
+   "context": "This card describes India's systems of medicine fairly, without shaming any family's practice, and says what kind of evidence settles whether a remedy works.",
+   "tier": "opt"
   },
   {
    "concept": "Nobody can tell a medicine or a poison by looking, smelling or tasting, so a child never takes or tests one alone",
@@ -327,7 +342,8 @@
    "perspectives": [],
    "one_view": "Children's doctors everywhere give this rule. It follows from everything earlier in the lesson: the right dose depends on the substance and the body, and only a trained person can judge both.",
    "art": "A handful of colourful tablets beside a handful of similar-looking sweets, and a child turning to ask a grown-up.",
-   "context": "This card gives the main safety rule of the lesson and the reason behind it."
+   "context": "This card gives the main safety rule of the lesson and the reason behind it.",
+   "tier": "opt"
   },
   {
    "concept": "Poisons are kept in most homes, and three habits keep them safe",
@@ -342,7 +358,8 @@
    "perspectives": [],
    "one_view": "These habits are standard safety advice, and there is one view on them.",
    "art": "A kitchen and bathroom scene with cleaning bottles on a high closed shelf, each in its own labelled container, and a crossed-out picture of a soft-drink bottle filled with blue liquid.",
-   "context": "This card lists the poisons found in ordinary homes and the three habits that keep a family safe."
+   "context": "This card lists the poisons found in ordinary homes and the three habits that keep a family safe.",
+   "tier": "rec"
   },
   {
    "concept": "Poisonous plants of India: look, and do not touch or taste",
@@ -366,7 +383,8 @@
     }
    ],
    "art": "Five plants drawn clearly for recognition: an oleander branch in flower, a datura flower and spiky fruit, red-and-black gunja seeds in a pod, a castor leaf with seed capsule, and a red-and-yellow flame lily, each with a small 'look only' eye symbol.",
-   "context": "This card names poisonous plants a child may pass every day in India, and the one rule that keeps them harmless."
+   "context": "This card names poisonous plants a child may pass every day in India, and the one rule that keeps them harmless.",
+   "tier": "opt"
   },
   {
    "concept": "Venom is injected, and poison is eaten or touched: the snakes, scorpions and toads of India",
@@ -390,7 +408,8 @@
     }
    ],
    "art": "A cobra with hood raised at a safe distance in a field with a rat nearby, and inset drawings of a krait, a Russell's viper, a saw-scaled viper, a red scorpion and a toad, each labelled.",
-   "context": "This card separates venom from poison, names India's four main venomous snakes without fear, and credits the people who make antivenom possible."
+   "context": "This card separates venom from poison, names India's four main venomous snakes without fear, and credits the people who make antivenom possible.",
+   "tier": "opt"
   },
   {
    "concept": "What to do if someone swallows something harmful or is bitten",
@@ -406,7 +425,8 @@
    "perspectives": [],
    "one_view": "These steps follow the advice of India's health services and the World Health Organization. In an emergency there is one thing to do: get trained help fast.",
    "art": "Three simple panels: a child telling a grown-up, a phone showing 112, and the family arriving at a hospital door carrying a medicine bottle.",
-   "context": "This card gives the emergency steps for poisoning and snakebite in plain order."
+   "context": "This card gives the emergency steps for poisoning and snakebite in plain order.",
+   "tier": "opt"
   },
   {
    "concept": "Other animals use medicines and poisons too",
@@ -429,7 +449,8 @@
     }
    ],
    "art": "A chimpanzee peeling a bitter stem with a tracker and a scientist watching from a distance, and beside it a striped caterpillar on a milkweed leaf with an orange butterfly above.",
-   "context": "This card shows that using plant chemicals at the right dose is older and wider than human medicine."
+   "context": "This card shows that using plant chemicals at the right dose is older and wider than human medicine.",
+   "tier": "opt"
   },
   {
    "concept": "Is a tiny dose of a harmful thing ever good, and is any dose truly safe? Scientists disagree",
@@ -456,7 +477,8 @@
     }
    ],
    "art": "Three graphs side by side: a line that stays flat and then rises, a straight line rising from zero, and a J-shaped curve that dips below zero before rising, each labelled with a question mark.",
-   "context": "This card shows where the main rule of the lesson is still argued, and says plainly that 'safe' is partly a judgement."
+   "context": "This card shows where the main rule of the lesson is still argued, and says plainly that 'safe' is partly a judgement.",
+   "tier": "opt"
   }
  ],
  "agreed": [

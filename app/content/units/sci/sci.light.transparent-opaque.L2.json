@@ -80,7 +80,8 @@
     }
    ],
    "context": "This card says what the three words mean.",
-   "art": "Three panels: an arrow of light going straight through glass, an arrow breaking into many small arrows inside a napkin, and an arrow stopping at a steel plate."
+   "art": "Three panels: an arrow of light going straight through glass, an arrow breaking into many small arrows inside a napkin, and an arrow stopping at a steel plate.",
+   "tier": "req"
   },
   {
    "concept": "Each layer stops some of the light",
@@ -103,7 +104,8 @@
     }
    ],
    "context": "This card says why more layers let less light through.",
-   "art": "Five paper squares in a row, with a fat arrow of light going into the first and the arrow getting thinner after each square."
+   "art": "Five paper squares in a row, with a fat arrow of light going into the first and the arrow getting thinner after each square.",
+   "tier": "req"
   },
   {
    "concept": "Hidden is not the same as dark",
@@ -126,7 +128,8 @@
     }
    ],
    "context": "This card says why a pile can hide a picture but still glow.",
-   "art": "A pile of paper squares on a drawing, the drawing hidden, and the same pile held over a torch in a dim room, glowing softly."
+   "art": "A pile of paper squares on a drawing, the drawing hidden, and the same pile held over a torch in a dim room, glowing softly.",
+   "tier": "opt"
   },
   {
    "concept": "Thin enough, almost anything lets light through",
@@ -149,7 +152,8 @@
     }
    ],
    "context": "This card says why thin things let light through.",
-   "art": "A whole cucumber, dark, next to a paper-thin cucumber slice held up to a window, glowing pale green."
+   "art": "A whole cucumber, dark, next to a paper-thin cucumber slice held up to a window, glowing pale green.",
+   "tier": "rec"
   },
   {
    "concept": "Why the deep sea is dark",
@@ -172,7 +176,8 @@
     }
    ],
    "context": "This card says why the deep sea is dark.",
-   "art": "A tall picture of the sea from the surface down: bright blue at the top, dimmer below, black at the bottom, with a glowing anglerfish deep down."
+   "art": "A tall picture of the sea from the surface down: bright blue at the top, dimmer below, black at the bottom, with a glowing anglerfish deep down.",
+   "tier": "opt"
   }
  ],
  "agreed": [

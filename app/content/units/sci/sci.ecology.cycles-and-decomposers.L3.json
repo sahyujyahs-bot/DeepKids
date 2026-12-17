@@ -124,7 +124,8 @@
      "explanation": "In the 1860s he showed with careful flasks that rot starts only when living microbes reach the food. Rot is the work of living beings."
     }
    ],
-   "art": "A fallen tree trunk with mushrooms on it, termites inside a crack, an earthworm in the soil below and a magnified circle of bacteria."
+   "art": "A fallen tree trunk with mushrooms on it, termites inside a crack, an earthworm in the soil below and a magnified circle of bacteria.",
+   "tier": "req"
   },
   {
    "concept": "A mould is a fungus, and grows from spores",
@@ -146,7 +147,8 @@
      "explanation": "Fungi form their own kingdom, and are closer relatives of animals than of plants."
     }
    ],
-   "art": "Three stages of mould on a chapati: a tiny spore landing, white threads spreading, and a fuzzy patch with black spore dots."
+   "art": "Three stages of mould on a chapati: a tiny spore landing, white threads spreading, and a fuzzy patch with black spore dots.",
+   "tier": "req"
   },
   {
    "concept": "How a fungus eats: digesting outside the body",
@@ -168,7 +170,8 @@
      "explanation": "In 1969 he placed fungi in their own kingdom. Later DNA studies showed fungi are closer cousins to animals than to plants. Both fungi and animals eat food made by others."
     }
    ],
-   "art": "A close-up of mould threads on a slice of tomato, with arrows showing enzymes going out of the threads and watery food coming back in."
+   "art": "A close-up of mould threads on a slice of tomato, with arrows showing enzymes going out of the threads and watery food coming back in.",
+   "tier": "req"
   },
   {
    "concept": "What decomposers need: food, water, warmth and air",
@@ -190,7 +193,8 @@
      "explanation": "Peat bogs have almost no oxygen and are acid, so rot is very slow. The Tollund Man, about 2,300 years old, was found in a Danish bog with his skin still preserved. Some microbes rot food without air, so air is not always needed."
     }
    ],
-   "art": "Four small icons in a row, a leaf for food, a drop for water, a sun for warmth and a swirl for air, with a mould patch growing where all four meet."
+   "art": "Four small icons in a row, a leaf for food, a drop for water, a sun for warmth and a swirl for air, with a mould patch growing where all four meet.",
+   "tier": "rec"
   },
   {
    "concept": "How people keep food from rotting",
@@ -213,7 +217,8 @@
      "explanation": "A French confectioner who, around 1809, found that food heated in sealed jars stayed fresh. It was one of the first steps to canning, many years before microbes were known."
     }
    ],
-   "art": "A kitchen shelf with a glass jar of mango pickle, a tin of vadam, a string of dried chillies and a bowl of salt."
+   "art": "A kitchen shelf with a glass jar of mango pickle, a tin of vadam, a string of dried chillies and a bowl of salt.",
+   "tier": "opt"
   },
   {
    "concept": "How earthworms help to make soil",
@@ -235,7 +240,8 @@
      "explanation": "Spent decades on worms. His last book, in 1881, measured that worms bring up and turn over tons of soil per acre every year. Many farmers had thought worms were pests."
     }
    ],
-   "art": "A cut-away of soil with an earthworm's burrow, a leaf being pulled down into it, and a curly heap of casts at the top."
+   "art": "A cut-away of soil with an earthworm's burrow, a leaf being pulled down into it, and a curly heap of casts at the top.",
+   "tier": "opt"
   },
   {
    "concept": "Nature's recycling: from a dead leaf to a new plant",
@@ -257,7 +263,8 @@
      "explanation": "Trace the same cycle in atoms of carbon, nitrogen and others that pass from soil to plants to animals and back through decomposers. They also find that some leave the cycle for long times, as coal or limestone."
     }
    ],
-   "art": "A circle of arrows: a green leaf on a tree, the leaf falling, decomposers eating it in the soil, nutrients going into roots, and a new green leaf."
+   "art": "A circle of arrows: a green leaf on a tree, the leaf falling, decomposers eating it in the soil, nutrients going into roots, and a new green leaf.",
+   "tier": "rec"
   },
   {
    "concept": "Decomposers sense and choose",
@@ -279,7 +286,8 @@
      "explanation": "Watched earthworms choose leaves, shape their burrows and plug holes, and said they act with something like intelligence. Whether to call it choice is still argued."
     }
    ],
-   "art": "An earthworm at the mouth of a burrow, holding a leaf by the pointed tip."
+   "art": "An earthworm at the mouth of a burrow, holding a leaf by the pointed tip.",
+   "tier": "opt"
   },
   {
    "concept": "How long things take to decompose",
@@ -301,7 +309,8 @@
      "explanation": "Find the time depends on warmth, wetness, air and living beings, and can vary hugely. Many estimates are guesses."
     }
    ],
-   "art": "A row of things in soil: a papaya peel, a leaf, a twig and a coconut shell, each with a small clock showing a longer time."
+   "art": "A row of things in soil: a papaya peel, a leaf, a twig and a coconut shell, each with a small clock showing a longer time.",
+   "tier": "opt"
   }
  ],
  "agreed": [

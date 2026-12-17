@@ -113,7 +113,8 @@
     "Glucose monomers joined into starch in rice and cellulose in cotton. n C6H12O6 → (C6H10O5)n + n H2O."
    ],
    "perspectives": [],
-   "art": "A chain of paper clips, one clip circled and labelled monomer, and the whole chain labelled polymer."
+   "art": "A chain of paper clips, one clip circled and labelled monomer, and the whole chain labelled polymer.",
+   "tier": "req"
   },
   {
    "concept": "Starch and cellulose",
@@ -126,7 +127,8 @@
     "Termites and cows depend on microbes to digest cellulose."
    ],
    "perspectives": [],
-   "art": "Two drawings of glucose chains: a coiled chain labelled starch, and straight chains lying side by side labelled cellulose."
+   "art": "Two drawings of glucose chains: a coiled chain labelled starch, and straight chains lying side by side labelled cellulose.",
+   "tier": "rec"
   },
   {
    "concept": "Lined-up chains, strong direction",
@@ -139,7 +141,8 @@
     "Nylon thread is stretched in the factory so the chains line up."
    ],
    "perspectives": [],
-   "art": "Two sheets drawn with arrows: lined-up fibres with a pull along them labelled strong, and a pull across them labelled weak."
+   "art": "Two sheets drawn with arrows: lined-up fibres with a pull along them labelled strong, and a pull across them labelled weak.",
+   "tier": "req"
   },
   {
    "concept": "Short fibres, long thread",
@@ -152,7 +155,8 @@
     "Silk is different. A silkworm's cocoon gives one very long fibre."
    ],
    "perspectives": [],
-   "art": "A cotton yarn drawn very large, showing short fibres overlapping each other in a spiral, with a pull arrow and little arrows showing the squeeze."
+   "art": "A cotton yarn drawn very large, showing short fibres overlapping each other in a spiral, with a pull arrow and little arrows showing the squeeze.",
+   "tier": "opt"
   },
   {
    "concept": "Water, heat and plasticisers",
@@ -165,7 +169,8 @@
     "A soft PVC garden hose has plasticiser added, and a stiff PVC pipe is the same polymer without it."
    ],
    "perspectives": [],
-   "art": "Two drawings of chains: tight together labelled stiff, and with small dots between them labelled bendy."
+   "art": "Two drawings of chains: tight together labelled stiff, and with small dots between them labelled bendy.",
+   "tier": "opt"
   },
   {
    "concept": "Thermoplastics and thermosets",
@@ -178,7 +183,8 @@
     "Tyre rubber is tied by cross-links made with sulfur."
    ],
    "perspectives": [],
-   "art": "Left: noodle-like chains sliding past each other in heat. Right: chains tied at many points into a net, with a flame beneath that does not loosen it."
+   "art": "Left: noodle-like chains sliding past each other in heat. Right: chains tied at many points into a net, with a flame beneath that does not loosen it.",
+   "tier": "opt"
   },
   {
    "concept": "Is a handle one giant molecule?",
@@ -199,7 +205,8 @@
      "explanation": "No. A molecule means a group of atoms with a set size and shape. A net that could be any size is a network, not a molecule."
     }
    ],
-   "art": "A black cooker handle with a zoom-in circle showing a net of tied chains, and a question mark over it."
+   "art": "A black cooker handle with a zoom-in circle showing a net of tied chains, and a question mark over it.",
+   "tier": "opt"
   }
  ],
  "agreed": [

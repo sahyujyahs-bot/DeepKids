@@ -113,7 +113,8 @@
     "A tree: one branch together with the twigs growing from that branch looks like a small tree."
    ],
    "perspectives": [],
-   "art": "Three zoom circles: a whole cauliflower, then a floret, then a piece of floret, each looking alike."
+   "art": "Three zoom circles: a whole cauliflower, then a floret, then a piece of floret, each looking alike.",
+   "tier": "req"
   },
   {
    "concept": "Why living things branch",
@@ -127,7 +128,8 @@
     "A peepal or hibiscus leaf held up to a window shows veins branching into smaller veins."
    ],
    "perspectives": [],
-   "art": "Side by side: a tree with branches, a lung with branching airways, and a leaf with branching veins, all drawn in the same green line style."
+   "art": "Side by side: a tree with branches, a lung with branching airways, and a leaf with branching veins, all drawn in the same green line style.",
+   "tier": "req"
   },
   {
    "concept": "How long is a coast?",
@@ -141,7 +143,8 @@
     "India's coastline was measured again with more detailed maps. The new length was about one and a half times the old one."
    ],
    "perspectives": [],
-   "art": "A wiggly coast on a map, measured twice: once with a few long straight steps that cut across the bays, once with many short steps that follow the bends."
+   "art": "A wiggly coast on a map, measured twice: once with a few long straight steps that cut across the bays, once with many short steps that follow the bends.",
+   "tier": "rec"
   },
   {
    "concept": "Spirals in sunflowers and pineapples",
@@ -155,7 +158,8 @@
     "The leaves on the stem of many plants, seen from above, are spread round the stem so that one leaf hardly shades the next."
    ],
    "perspectives": [],
-   "art": "A sunflower head with its clockwise spirals coloured orange and its anticlockwise spirals coloured blue."
+   "art": "A sunflower head with its clockwise spirals coloured orange and its anticlockwise spirals coloured blue.",
+   "tier": "req"
   },
   {
    "concept": "Why plants grow in Fibonacci spirals",
@@ -180,7 +184,8 @@
      "explanation": "Both explanations are true together. The growing tip starts each new bud where there is the most room and the most of the growth chemical auxin left. That is what makes the good packing."
     }
    ],
-   "art": "A close-up of a plant's growing tip with tiny bumps, each new bump appearing in the widest space between the others."
+   "art": "A close-up of a plant's growing tip with tiny bumps, each new bump appearing in the widest space between the others.",
+   "tier": "rec"
   },
   {
    "concept": "How a snail's shell becomes a spiral",
@@ -194,7 +199,8 @@
     "The horns of a goat and the shell of a nautilus also grow by adding at one end."
    ],
    "perspectives": [],
-   "art": "Three snail shells of increasing size, all the same shape, with the newest band of shell at each opening shaded paler."
+   "art": "Three snail shells of increasing size, all the same shape, with the newest band of shell at each opening shaded paler.",
+   "tier": "opt"
   },
   {
    "concept": "Branches that grow with no plan",
@@ -208,7 +214,8 @@
     "Paint pulled apart between two plates leaves a pattern like a tree."
    ],
    "perspectives": [],
-   "art": "A snowflake, a flash of branching lightning, and a tree-like paint pattern on a plastic sheet, side by side."
+   "art": "A snowflake, a flash of branching lightning, and a tree-like paint pattern on a plastic sheet, side by side.",
+   "tier": "opt"
   },
   {
    "concept": "Fractals made by people",
@@ -222,7 +229,8 @@
     "A Sierpinski triangle: a triangle with triangles cut out of it, again and again."
    ],
    "perspectives": [],
-   "art": "A sketch of a Khajuraho temple tower made of smaller towers, next to a white pulli kolam on a doorstep."
+   "art": "A sketch of a Khajuraho temple tower made of smaller towers, next to a white pulli kolam on a doorstep.",
+   "tier": "opt"
   },
   {
    "concept": "Is nature really fractal?",
@@ -243,7 +251,8 @@
      "explanation": "Fractals are a very useful model for a few levels of size. Real things are only fractal between a biggest and a smallest size, and we should say what those sizes are."
     }
    ],
-   "art": "A fern frond with three zoom circles: the first two show leaflets on leaflets, the third shows a plain smooth leaflet tip."
+   "art": "A fern frond with three zoom circles: the first two show leaflets on leaflets, the third shows a plain smooth leaflet tip.",
+   "tier": "opt"
   }
  ],
  "agreed": [

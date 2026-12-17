@@ -82,7 +82,8 @@
     "A fridge uses electricity to keep curd and milk cold."
    ],
    "perspectives": [],
-   "art": "A cut-away drawing of a flat with small signs by each appliance: a sun by the light, a music note by the TV, a flame by the iron, a snowflake by the fridge and a spinning arrow by the fan."
+   "art": "A cut-away drawing of a flat with small signs by each appliance: a sun by the light, a music note by the TV, a flame by the iron, a snowflake by the fridge and a spinning arrow by the fan.",
+   "tier": "req"
   },
   {
    "concept": "Mains electricity comes from a power station along wires",
@@ -95,7 +96,8 @@
     "At Pavagada in Karnataka, a huge field of solar panels makes electricity from sunlight."
    ],
    "perspectives": [],
-   "art": "A long picture from left to right: a power station, tall towers with wires, a pole on a city street, a building's meter box and a fan in a flat."
+   "art": "A long picture from left to right: a power station, tall towers with wires, a pole on a city street, a building's meter box and a fan in a flat.",
+   "tier": "req"
   },
   {
    "concept": "A cell is a store of electricity that runs down slowly",
@@ -108,7 +110,8 @@
     "A phone battery runs down faster when the torch and the screen are both on."
    ],
    "perspectives": [],
-   "art": "Three drawings of the same AA cell, side by side, with a level line inside dropping lower each time, and a torch above the first and a clock above the last."
+   "art": "Three drawings of the same AA cell, side by side, with a level line inside dropping lower each time, and a torch above the first and a clock above the last.",
+   "tier": "rec"
   },
   {
    "concept": "Living bodies use electricity too",
@@ -130,7 +133,8 @@
      "explanation": "These scientists say a plant's signal is an automatic response, like a reflex, and needs no feeling."
     }
    ],
-   "art": "A touch-me-not plant with one leaf folding after a child's fingertip touches it, and a faint glowing line running down the stalk."
+   "art": "A touch-me-not plant with one leaf folding after a child's fingertip touches it, and a faint glowing line running down the stalk.",
+   "tier": "opt"
   }
  ],
  "agreed": [

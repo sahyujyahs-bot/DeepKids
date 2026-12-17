@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "The three movements and their lengths are measured and agreed. How people count them differs, and the later cards give those views.",
    "art": "Three loops drawn side by side: the Earth spinning, the Moon circling the Earth, and the Earth circling the Sun, each labelled with its length.",
-   "context": "This card names the three repeating movements that every calendar and every festival date is built from."
+   "context": "This card names the three repeating movements that every calendar and every festival date is built from.",
+   "tier": "req"
   },
   {
    "concept": "People do not agree on when a day begins",
@@ -60,7 +61,8 @@
     }
    ],
    "art": "One turning Earth with three little flags on it: sunrise, sunset and midnight, each marked 'day starts here' by a different group of people.",
-   "context": "This card shows that even the simplest sky rhythm, the day, needs a starting point chosen by people."
+   "context": "This card shows that even the simplest sky rhythm, the day, needs a starting point chosen by people.",
+   "tier": "opt"
   },
   {
    "concept": "Through the year the Sun rises at a different place on the horizon",
@@ -75,7 +77,8 @@
    "perspectives": [],
    "one_view": "The yearly swing of the sunrise point is measured the same way everywhere. Its cause is the tilt of the Earth, which is not in dispute.",
    "art": "A horizon with three sunrise points marked June, March and September, and December, and a child marking a window shadow on a wall with tape.",
-   "context": "This card shows how the year can be read from the Sun's rising point and from shadows, without ever looking at the Sun."
+   "context": "This card shows how the year can be read from the Sun's rising point and from shadows, without ever looking at the Sun.",
+   "tier": "req"
   },
   {
    "concept": "The year is not a whole number of days, so calendars need leap days",
@@ -89,7 +92,8 @@
    "perspectives": [],
    "one_view": "The length of the year has been measured to a fraction of a second, and the leap-day rule follows from it.",
    "art": "A circle track for the Earth round the Sun with a finish line, and the Earth crossing it a quarter turn past midnight.",
-   "context": "This card shows the first misfit between sky rhythms: a year is about 365 and a quarter days, never a whole number."
+   "context": "This card shows the first misfit between sky rhythms: a year is about 365 and a quarter days, never a whole number.",
+   "tier": "req"
   },
   {
    "concept": "The Moon's month runs from new Moon to new Moon in about 29 and a half days",
@@ -104,7 +108,8 @@
    "perspectives": [],
    "one_view": "The length of the Moon's round of shapes is measured and agreed. Where a month should start is a choice, and that comes in a later card.",
    "art": "A ring of 30 small Moons from new to full and back, the bright half shaded gold and the dark half shaded blue, with tithi numbers.",
-   "context": "This card gives the length of the Moon's month and the Indian way of counting its 30 steps."
+   "context": "This card gives the length of the Moon's month and the Indian way of counting its 30 steps.",
+   "tier": "req"
   },
   {
    "concept": "The Moon rises about 50 minutes later each day, so it is often in the daytime sky",
@@ -118,7 +123,8 @@
    "perspectives": [],
    "one_view": "The daily delay of moonrise follows from the Moon's measured movement, and anyone can check it over a week.",
    "art": "A clock face with moonrise times marked for new, half, full and half Moon, and a pale half Moon in a blue morning sky above a school gate.",
-   "context": "This card shows why the Moon is not only a night object, and why a new crescent is so hard to catch."
+   "context": "This card shows why the Moon is not only a night object, and why a new crescent is so hard to catch.",
+   "tier": "req"
   },
   {
    "concept": "The Moon has a second, shorter month measured against the stars: the 27 nakshatras",
@@ -140,7 +146,8 @@
     }
    ],
    "art": "The Moon's path as a ring of 27 star groups, with the Earth having moved a short way along its own path so that the Moon needs extra steps to line up with the Sun again.",
-   "context": "This card shows that 'one month' has two honest meanings, depending on whether you compare the Moon with the Sun or with the stars."
+   "context": "This card shows that 'one month' has two honest meanings, depending on whether you compare the Moon with the Sun or with the stars.",
+   "tier": "opt"
   },
   {
    "concept": "The stars are a yearly calendar, and they are in the sky by day as well",
@@ -154,7 +161,8 @@
    "perspectives": [],
    "one_view": "The yearly shift of the stars is measured and follows from the Earth's trip round the Sun.",
    "art": "The Earth at two places on its path round the Sun, with the night side facing different star groups in January and in July.",
-   "context": "This card shows how the stars mark the year, which is the third rhythm that festivals use."
+   "context": "This card shows how the stars mark the year, which is the third rhythm that festivals use.",
+   "tier": "req"
   },
   {
    "concept": "The big misfit: 12 Moon months are about 11 days shorter than a year",
@@ -168,7 +176,8 @@
    "perspectives": [],
    "one_view": "The gap of about 11 days is plain arithmetic on two measured lengths. The disagreement is about what to do with it.",
    "art": "A long strip of 365 squares for the year, with 12 coloured Moon months laid along it and 11 empty squares left at the end.",
-   "context": "This card states the misfit between the Moon's months and the Sun's year that every calendar has to deal with."
+   "context": "This card states the misfit between the Moon's months and the Sun's year that every calendar has to deal with.",
+   "tier": "req"
   },
   {
    "concept": "Answer one: follow only the Moon, and let festivals travel through the seasons",
@@ -190,7 +199,8 @@
     }
    ],
    "art": "A year wheel with the four seasons, and a small crescent marked 'Ramzan' stepping backwards round the wheel, 11 days at a time.",
-   "context": "This card explains why Ramzan and Eid come about 11 days earlier every year."
+   "context": "This card explains why Ramzan and Eid come about 11 days earlier every year.",
+   "tier": "req"
   },
   {
    "concept": "Answer two: follow only the Sun, so festivals keep their season",
@@ -204,7 +214,8 @@
    "perspectives": [],
    "one_view": "Which festivals follow the Sun is a matter of record in each calendar.",
    "art": "A map of India with Pongal, Vishu, Baisakhi, Bohag Bihu and Pohela Boishakh pinned to their regions, each joined by a thread to one small Sun.",
-   "context": "This card explains why harvest and new-year festivals such as Pongal and Vishu keep almost the same date each year."
+   "context": "This card explains why harvest and new-year festivals such as Pongal and Vishu keep almost the same date each year.",
+   "tier": "rec"
   },
   {
    "concept": "Answer three: follow the Moon, and add an extra month to stay with the Sun",
@@ -231,7 +242,8 @@
     }
    ],
    "art": "A row of three years, each with 12 Moon months, and a thirteenth month in a different colour slotted into the third year to close the gap.",
-   "context": "This card explains the extra month that keeps Diwali, Ugadi and Chinese New Year in their seasons."
+   "context": "This card explains the extra month that keeps Diwali, Ugadi and Chinese New Year in their seasons.",
+   "tier": "rec"
   },
   {
    "concept": "Some festivals wait for the Sun, the Moon and a star together",
@@ -245,7 +257,8 @@
    "perspectives": [],
    "one_view": "These date rules are written down by the communities that keep the festivals.",
    "art": "A lock with three dials marked Sun, Moon and star, opening on the day all three line up, with an Onam flower carpet behind it.",
-   "context": "This card shows how one festival date can combine the Sun's month, the Moon's shape and a star."
+   "context": "This card shows how one festival date can combine the Sun's month, the Moon's shape and a star.",
+   "tier": "opt"
   },
   {
    "concept": "See the Moon or calculate it? People still disagree about when a month begins",
@@ -271,7 +284,8 @@
     }
    ],
    "art": "Two rooftops under one sky, one with clear air and people pointing at a thin crescent, one under cloud with people waiting, and a phone showing a calculated Moon.",
-   "context": "This card explains why Eid is sometimes kept on different days in different places, and gives the views on seeing against calculating."
+   "context": "This card explains why Eid is sometimes kept on different days in different places, and gives the views on seeing against calculating.",
+   "tier": "opt"
   },
   {
    "concept": "The Moon's rhythm can be read in the sea: tides",
@@ -285,7 +299,8 @@
    "perspectives": [],
    "one_view": "The link between the Moon and the tides is measured daily at every port, and tide tables are printed years ahead from it.",
    "art": "A harbour drawn twice, at high tide with boats afloat and at low tide with boats on mud, with the Moon's shape shown above each.",
-   "context": "This card shows a tested sky practice: fishing people reading the Moon's month from the tides."
+   "context": "This card shows a tested sky practice: fishing people reading the Moon's month from the tides.",
+   "tier": "rec"
   },
   {
    "concept": "Farmers and travellers read the sky as a working tool",
@@ -307,7 +322,8 @@
     }
    ],
    "art": "A split picture: a Kerala farmer planting a pepper vine in rain under a small star chart, and a Pacific canoe steering towards a star rising at the horizon.",
-   "context": "This card gives sky practices used for farming and travel, in Kerala, the Pacific and Australia."
+   "context": "This card gives sky practices used for farming and travel, in Kerala, the Pacific and Australia.",
+   "tier": "opt"
   },
   {
    "concept": "Non-human animals keep time and find their way by the Sun, Moon and stars",
@@ -329,7 +345,8 @@
     }
    ],
    "art": "A dung beetle rolling a ball in a straight line under the band of the Milky Way, and corals releasing eggs under a nearly full Moon.",
-   "context": "This card shows that corals, beetles and birds also use the Moon and the stars."
+   "context": "This card shows that corals, beetles and birds also use the Moon and the stars.",
+   "tier": "opt"
   },
   {
    "concept": "A slow wobble of the Earth has moved Makar Sankranti away from the shortest day",
@@ -355,7 +372,8 @@
     }
    ],
    "art": "A tilted spinning top with its axis tracing a slow circle, next to an Earth doing the same, and a calendar showing 21 December and 14 January with an arrow between them.",
-   "context": "This card explains why Makar Sankranti no longer falls on the December solstice, and names three people who noticed the slow shift."
+   "context": "This card explains why Makar Sankranti no longer falls on the December solstice, and names three people who noticed the slow shift.",
+   "tier": "rec"
   },
   {
    "concept": "One calendar for India? The question Meghnad Saha's committee faced",
@@ -381,7 +399,8 @@
     }
    ],
    "art": "A table with many regional almanacs in different scripts spread out, and one page headed 'National Calendar' in the middle.",
-   "context": "This card tells how India tried to agree on one calendar in the 1950s, and why families still use many."
+   "context": "This card tells how India tried to agree on one calendar in the 1950s, and why families still use many.",
+   "tier": "opt"
   },
   {
    "concept": "Eclipse practices: an old story, an old explanation and what tests show",
@@ -407,7 +426,8 @@
     }
    ],
    "art": "Two small diagrams, the Moon between the Sun and the Earth and the Moon inside the Earth's shadow, with a family watching a red eclipsed Moon from a terrace.",
-   "context": "This card sets the Rahu story, Aryabhata's explanation and present-day tests side by side, with the one real safety rule."
+   "context": "This card sets the Rahu story, Aryabhata's explanation and present-day tests side by side, with the one real safety rule.",
+   "tier": "opt"
   },
   {
    "concept": "Do the Sun, Moon and stars shape a person's life? Claims and tests",
@@ -433,7 +453,8 @@
     }
    ],
    "art": "A balance scale with a birth chart on one pan and a stack of test result sheets on the other, and a sleeping child under a full Moon at a window.",
-   "context": "This card separates measured effects of the Moon and Sun from astrology's claims, and tells how those claims were tested."
+   "context": "This card separates measured effects of the Moon and Sun from astrology's claims, and tells how those claims were tested.",
+   "tier": "opt"
   },
   {
    "concept": "The rhythms themselves are slowly changing, so no calendar is ever finished",
@@ -447,7 +468,8 @@
    "perspectives": [],
    "one_view": "The slowing of the Earth and the retreat of the Moon are measured directly by lasers and atomic clocks.",
    "art": "A cut fossil coral showing fine daily lines inside yearly bands, with a small Earth and a Moon whose path is drawn slightly wider than an older dotted path.",
-   "context": "This card shows that the day and the month are slowly changing, which is why calendars will always need correcting."
+   "context": "This card shows that the day and the month are slowly changing, which is why calendars will always need correcting.",
+   "tier": "opt"
   }
  ],
  "agreed": [

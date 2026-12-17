@@ -58,7 +58,8 @@
    ],
    "perspectives": [],
    "context": "This card says why a plant needs water.",
-   "art": "A plant's roots drinking water from damp soil, with small blue arrows going up the stem to the leaves."
+   "art": "A plant's roots drinking water from damp soil, with small blue arrows going up the stem to the leaves.",
+   "tier": "req"
   },
   {
    "concept": "Plants need light",
@@ -72,7 +73,8 @@
    ],
    "perspectives": [],
    "context": "This card says why a plant needs light.",
-   "art": "A green leaf in sunlight, with a beam of light shining onto the leaf and a small picture of a food box inside the leaf."
+   "art": "A green leaf in sunlight, with a beam of light shining onto the leaf and a small picture of a food box inside the leaf.",
+   "tier": "req"
   },
   {
    "concept": "A sprout makes their green in the light",
@@ -94,7 +96,8 @@
     }
    ],
    "context": "This card says how a yellow sprout becomes green.",
-   "art": "A row of methi sprouts: yellow on the left, pale green in the middle, bright green on the right, with a sun above the green ones."
+   "art": "A row of methi sprouts: yellow on the left, pale green in the middle, bright green on the right, with a sun above the green ones.",
+   "tier": "rec"
   }
  ],
  "agreed": [

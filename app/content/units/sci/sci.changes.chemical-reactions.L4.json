@@ -130,7 +130,8 @@
      "explanation": "A reaction is atoms regrouped into new substances, and the total mass stays the same."
     }
    ],
-   "art": "A word equation drawn with pictures: a nail, a cloud labelled oxygen and a water drop on the left of an arrow, and a heap of brown rust on the right."
+   "art": "A word equation drawn with pictures: a nail, a cloud labelled oxygen and a water drop on the left of an arrow, and a heap of brown rust on the right.",
+   "tier": "req"
   },
   {
    "concept": "A physical change keeps the same substance",
@@ -153,7 +154,8 @@
      "explanation": "Thought dissolving is partly chemical, as salt joins with water. Arrhenius and van't Hoff said it is a physical split into charged particles. The line between physical and chemical is not always sharp."
     }
    ],
-   "art": "An ice cube, a puddle and a wisp of steam in a row, all labelled 'water'."
+   "art": "An ice cube, a puddle and a wisp of steam in a row, all labelled 'water'.",
+   "tier": "req"
   },
   {
    "concept": "What the fizz of vinegar and baking soda makes",
@@ -175,7 +177,8 @@
      "explanation": "The acid first reacts with the baking soda to make carbonic acid, which then breaks into water and carbon dioxide. Joseph Black, in the 1750s, was the first to study this gas, which he called fixed air."
     }
    ],
-   "art": "A tumbler of fizzing liquid with three labelled arrows coming out: bubbles labelled carbon dioxide, a drop labelled water and a few crystals labelled sodium acetate."
+   "art": "A tumbler of fizzing liquid with three labelled arrows coming out: bubbles labelled carbon dioxide, a drop labelled water and a few crystals labelled sodium acetate.",
+   "tier": "rec"
   },
   {
    "concept": "Five signs of a reaction, and why a sign is only a clue",
@@ -198,7 +201,8 @@
      "explanation": "Warn that each sign can happen without a new substance. Boiling makes bubbles, and dissolving can change colour. To be sure, chemists measure, such as testing what the substance now is."
     }
    ],
-   "art": "Five numbered pictures in a row: a fizzing cup, a cup of tea in two shades, a cup of milk with white lumps, a hand feeling a cool tumbler and a glowing sparkler."
+   "art": "Five numbered pictures in a row: a fizzing cup, a cup of tea in two shades, a cup of milk with white lumps, a hand feeling a cool tumbler and a glowing sparkler.",
+   "tier": "opt"
   },
   {
    "concept": "Rusting: iron reacts with oxygen and water",
@@ -221,7 +225,8 @@
      "explanation": "This pillar, about 1,600 years old, has hardly rusted. Studies find the iron has phosphorus in it, which helps a thin protective layer form on the surface. The old smiths made a metal that resists rust."
     }
    ],
-   "art": "A cut-away drawing of a painted iron bar with a scratch in the paint, a water drop on the scratch and a patch of rust swelling up under the paint."
+   "art": "A cut-away drawing of a painted iron bar with a scratch in the paint, a water drop on the scratch and a patch of rust swelling up under the paint.",
+   "tier": "rec"
   },
   {
    "concept": "A reaction rearranges atoms. It does not make or destroy them",
@@ -243,7 +248,8 @@
      "explanation": "Showed in numbers that atoms combine in fixed amounts and are not made or destroyed."
     }
    ],
-   "art": "Two pairs of small balls and one pair of large balls on the left of an arrow, and on the right two groups, each of one large ball joined to two small balls."
+   "art": "Two pairs of small balls and one pair of large balls on the left of an arrow, and on the right two groups, each of one large ball joined to two small balls.",
+   "tier": "req"
   },
   {
    "concept": "A new substance behaves unlike the substances that made it",
@@ -266,7 +272,8 @@
      "explanation": "The old alchemists of Arabia, India (rasashastra) and Europe searched for ways to change one metal into another. Their work led to many tools and methods of chemistry, though not to gold."
     }
    ],
-   "art": "A piece of silvery metal and a jar of green gas on the left of an arrow, and a small bowl of white table salt on the right."
+   "art": "A piece of silvery metal and a jar of green gas on the left of an arrow, and a small bowl of white table salt on the right.",
+   "tier": "opt"
   },
   {
    "concept": "Reactions give out heat or take heat in",
@@ -289,7 +296,8 @@
      "explanation": "In the 1840s he showed that heat is a form of energy. He stirred water with a paddle and measured the warmth. Reactions give out or take in energy, which often shows up as heat."
     }
    ],
-   "art": "Two steel tumblers side by side, one fizzing with a small blue arrow pointing in and one still, with a child's hands reaching for both."
+   "art": "Two steel tumblers side by side, one fizzing with a small blue arrow pointing in and one still, with a child's hands reaching for both.",
+   "tier": "opt"
   },
   {
    "concept": "Living bodies run on chemical reactions",
@@ -311,7 +319,8 @@
      "explanation": "Made urea, a substance of the body, from non-living chemicals. Biochemistry then showed that life is made of chemical reactions, though how the whole becomes alive is still asked."
     }
    ],
-   "art": "A child breathing out beside a potted tulsi in sunlight, with a small arrow labelled carbon dioxide going from the child to the leaves and one labelled oxygen coming back."
+   "art": "A child breathing out beside a potted tulsi in sunlight, with a small arrow labelled carbon dioxide going from the child to the leaves and one labelled oxygen coming back.",
+   "tier": "opt"
   },
   {
    "concept": "Reactions on the Earth and far beyond it",
@@ -333,7 +342,8 @@
      "explanation": "Find with telescopes that space has chemistry. Molecules such as water and alcohol form on cold dust grains between stars. The amino acid glycine was found in comet dust."
     }
    ],
-   "art": "The red planet Mars in a dark sky, with a small inset picture of a rusty nail lying on red-brown dust."
+   "art": "The red planet Mars in a dark sky, with a small inset picture of a rusty nail lying on red-brown dust.",
+   "tier": "opt"
   }
  ],
  "agreed": [

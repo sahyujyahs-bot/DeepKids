@@ -75,7 +75,8 @@
      "explanation": "Say rolling takes much less effort than sliding, because the part touching the ground is momentarily still. Friction is far smaller for rolling."
     }
    ],
-   "art": "Two pictures side by side: a ball rolling down a slope, and a book sitting still on the same slope."
+   "art": "Two pictures side by side: a ball rolling down a slope, and a book sitting still on the same slope.",
+   "tier": "req"
   },
   {
    "concept": "A rolling thing's shape steers it",
@@ -90,7 +91,8 @@
    ],
    "perspectives": [],
    "art": "A paper cup rolling in a curve on the floor, its wide end leaving a long dotted track and its narrow end a short one.",
-   "one_view": "I asked about scale, scientists, traditions, other beings and history and found no second view. A thing that is wider at one end travels further on that side, so it turns in a curve, and anyone can test this with a cup."
+   "one_view": "I asked about scale, scientists, traditions, other beings and history and found no second view. A thing that is wider at one end travels further on that side, so it turns in a curve, and anyone can test this with a cup.",
+   "tier": "req"
   },
   {
    "concept": "A bounce is a squash and a spring back",
@@ -113,7 +115,8 @@
      "explanation": "Find that a flea jumps by squashing a pad of springy protein called resilin and letting it go. Living bodies also bounce."
     }
    ],
-   "art": "Three pictures of one ball: falling, squashed flat against the floor, and round again going up."
+   "art": "Three pictures of one ball: falling, squashed flat against the floor, and round again going up.",
+   "tier": "rec"
   },
   {
    "concept": "A top stands up only while it spins",
@@ -136,7 +139,8 @@
      "explanation": "Show that the Earth is itself a spinning top. Its axis wobbles in a slow circle, once in about 26,000 years, like a top that is leaning. Indian children have long played with the spinning top, called bambaram or lattu."
     }
    ],
-   "art": "Two tops: one still and fallen on its side, and one spinning upright on its point."
+   "art": "Two tops: one still and fallen on its side, and one spinning upright on its point.",
+   "tier": "opt"
   },
   {
    "concept": "Winding stores your push",
@@ -160,7 +164,8 @@
      "explanation": "Find that living beings store energy in springy parts too. In a human leg the Achilles tendon stretches like a spring and gives back energy on each step."
     }
    ],
-   "art": "A hand turning the key of a wind-up toy, and a cut-away picture of the spring coiling up tight inside."
+   "art": "A hand turning the key of a wind-up toy, and a cut-away picture of the spring coiling up tight inside.",
+   "tier": "opt"
   }
  ],
  "agreed": [

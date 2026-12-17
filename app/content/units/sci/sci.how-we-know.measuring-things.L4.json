@@ -36,7 +36,8 @@
    "perspectives": [],
    "one_view": "That people measure in trade, cooking, health and timekeeping is plain to see in any home or market.",
    "art": "A market stall with a seller weighing onions on a balance, a wall clock behind, a tailor's tape hanging on a hook and a milk packet marked 500 mL.",
-   "context": "This card gives the everyday reasons for measuring, before any units or instruments."
+   "context": "This card gives the everyday reasons for measuring, before any units or instruments.",
+   "tier": "req"
   },
   {
    "concept": "Measuring is comparing with a unit and counting",
@@ -51,7 +52,8 @@
    "perspectives": [],
    "one_view": "This is what the word measuring means in every science. The harder questions about it come in later cards.",
    "art": "A table with nine identical hand-span outlines laid end to end across it, numbered 1 to 9.",
-   "context": "This card says what measuring is, and why a number without a unit means nothing."
+   "context": "This card says what measuring is, and why a number without a unit means nothing.",
+   "tier": "req"
   },
   {
    "concept": "Body units came first, and they differ from person to person",
@@ -74,7 +76,8 @@
     }
    ],
    "art": "Two weavers of different heights each measuring the same cloth along a forearm, with the cloth ending at different points on each arm.",
-   "context": "This card shows where units began and why body units were not enough."
+   "context": "This card shows where units began and why body units were not enough.",
+   "tier": "req"
   },
   {
    "concept": "Standard units are much older than the metre: the Harappan weights",
@@ -97,7 +100,8 @@
     }
    ],
    "art": "A row of seven polished stone cubes in rising size beside a small two-pan balance, with '1, 2, 4, 8, 16, 32, 64' written under them.",
-   "context": "This card shows that people in India made standard units thousands of years before the metric system."
+   "context": "This card shows that people in India made standard units thousands of years before the metric system.",
+   "tier": "rec"
   },
   {
    "concept": "The metric system: one set of units for the whole world",
@@ -120,7 +124,8 @@
     }
    ],
    "art": "An old brass seer weight and a wooden gaz stick on one side of a shop counter and a modern one-kilogram weight and a metre scale on the other.",
-   "context": "This card tells how the world came to share one system of units, and when India joined."
+   "context": "This card tells how the world came to share one system of units, and when India joined.",
+   "tier": "req"
   },
   {
    "concept": "Kilo, centi and milli: one unit made big or small by tens",
@@ -136,7 +141,8 @@
    "perspectives": [],
    "one_view": "The prefixes are fixed by international agreement and mean the same everywhere.",
    "art": "A ladder of steps labelled milli, centi, the plain unit, and kilo, with 'x10' arrows between the rungs.",
-   "context": "This card explains the three prefixes that make sense of most labels on packets and rulers."
+   "context": "This card explains the three prefixes that make sense of most labels on packets and rulers.",
+   "tier": "req"
   },
   {
    "concept": "Length: the metre and its instruments",
@@ -152,7 +158,8 @@
    "perspectives": [],
    "one_view": "The unit of length and its definition are fixed by international agreement.",
    "art": "A notebook ruler, a tailor's soft tape and a steel roll-up tape laid side by side, each next to the thing it suits: a pencil line, a waist and a room.",
-   "context": "This card covers the unit of length and which instrument fits which job."
+   "context": "This card covers the unit of length and which instrument fits which job.",
+   "tier": "req"
   },
   {
    "concept": "Mass: the kilogram, and what a balance really does",
@@ -168,7 +175,8 @@
    "perspectives": [],
    "one_view": "The unit of mass and how balances work are agreed. The open question of what matter is belongs to another lesson and is listed among the open questions.",
    "art": "A two-pan balance with tomatoes on one pan and a one-kilogram iron weight on the other, the beam level, beside a digital kitchen scale showing 1000 g.",
-   "context": "This card covers the unit of mass and shows that a balance works by matching."
+   "context": "This card covers the unit of mass and shows that a balance works by matching.",
+   "tier": "req"
   },
   {
    "concept": "Volume: litres and millilitres, and how to measure a stone",
@@ -184,7 +192,8 @@
    "perspectives": [],
    "one_view": "The units of volume, and finding a volume by the rise of water, are agreed and easy to check at home.",
    "art": "A measuring jug with water at the 300 mL mark, and the same jug with a stone lowered in and the water at 350 mL, with '50 mL' marked between.",
-   "context": "This card covers the units of volume and a way to measure the volume of an odd-shaped thing."
+   "context": "This card covers the units of volume and a way to measure the volume of an odd-shaped thing.",
+   "tier": "opt"
   },
   {
    "concept": "Time: the second, and clocks from a sinking bowl to an atom",
@@ -212,7 +221,8 @@
     }
    ],
    "art": "A copper bowl half sunk in a basin of water on the left, the great triangular sundial at Jaipur in the middle and a small box labelled 'atomic clock' on the right.",
-   "context": "This card covers the unit of time, India's old clocks, and the fact that nobody can yet say what time is."
+   "context": "This card covers the unit of time, India's old clocks, and the fact that nobody can yet say what time is.",
+   "tier": "opt"
   },
   {
    "concept": "Temperature: degrees Celsius, and a scale that people chose",
@@ -228,7 +238,8 @@
    "perspectives": [],
    "one_view": "The temperature scales are fixed by agreement and can be converted exactly into each other.",
    "art": "A fever thermometer and a long laboratory thermometer side by side, with the fever thermometer's short range marked as a small band on the long one.",
-   "context": "This card covers the unit of temperature and shows that the numbers on a scale were chosen by people."
+   "context": "This card covers the unit of temperature and shows that the numbers on a scale were chosen by people.",
+   "tier": "opt"
   },
   {
    "concept": "Choosing an instrument: how much can it measure, and how finely?",
@@ -243,7 +254,8 @@
    "perspectives": [],
    "one_view": "Range and smallest division are plain features printed on every instrument.",
    "art": "A bathroom scale with a letter on it showing 0.0, beside a kitchen scale with the same letter showing 20 g.",
-   "context": "This card teaches how to pick the right instrument, and a way to measure something too small for it."
+   "context": "This card teaches how to pick the right instrument, and a way to measure something too small for it.",
+   "tier": "opt"
   },
   {
    "concept": "Reading an instrument: start at zero and look straight on",
@@ -258,7 +270,8 @@
    "perspectives": [],
    "one_view": "These are working rules that every laboratory teaches, and there is nothing in them to dispute.",
    "art": "A measuring cylinder with three eyes drawn at different heights, sight lines to the water level, and only the level sight line reading the true mark.",
-   "context": "This card gives the three habits for reading a ruler, a scale and a jug correctly."
+   "context": "This card gives the three habits for reading a ruler, a scale and a jug correctly.",
+   "tier": "rec"
   },
   {
    "concept": "Estimating: a sensible guess before you measure",
@@ -273,7 +286,8 @@
    "perspectives": [],
    "one_view": "Estimating is a skill, and its use before measuring is taught by scientists and engineers everywhere.",
    "art": "A child holding a finger against a pencil to guess its length, with a thought bubble showing '1 cm' on the finger and '15?' above the pencil.",
-   "context": "This card shows why a guess comes before a measurement, and gives sizes to carry in your head."
+   "context": "This card shows why a guess comes before a measurement, and gives sizes to carry in your head.",
+   "tier": "rec"
   },
   {
    "concept": "Some things have no single true length: India's coast",
@@ -300,7 +314,8 @@
     }
    ],
    "art": "The same stretch of jagged coast three times, measured with a few long straight steps, with more medium steps and with many tiny steps, with the total length written under each and growing.",
-   "context": "This card pushes against the belief that every thing has one true size waiting to be read."
+   "context": "This card pushes against the belief that every thing has one true size waiting to be read.",
+   "tier": "opt"
   },
   {
    "concept": "Units now rest on nature's constants: the kilogram left its vault in 2019",
@@ -314,7 +329,8 @@
    "perspectives": [],
    "one_view": "The definitions were agreed by the member countries of the metre treaty in 2018 and took effect on 20 May 2019.",
    "art": "A small shiny metal cylinder under three glass covers on the left, crossed by an arrow leading to a drawing of a balance with a coil of wire and a beam of light on the right.",
-   "context": "This card tells how the units stopped depending on objects, and how a shop's weight is linked to the world's."
+   "context": "This card tells how the units stopped depending on objects, and how a shop's weight is linked to the world's.",
+   "tier": "opt"
   },
   {
    "concept": "Mixing up units can be costly",
@@ -329,7 +345,8 @@
    "perspectives": [],
    "one_view": "These events were investigated and their causes are on public record.",
    "art": "A small spacecraft heading too low towards a red planet, with two speech bubbles from two control rooms, one showing a number with 'pounds' and one showing the same number with 'newtons'.",
-   "context": "This card shows, with real events, why the unit matters as much as the number."
+   "context": "This card shows, with real events, why the unit matters as much as the number.",
+   "tier": "opt"
   },
   {
    "concept": "Measuring what you cannot reach: the Earth and Mount Everest",
@@ -352,7 +369,8 @@
     }
    ],
    "art": "A well with sunlight going straight down on one side, a pillar with a short shadow on the other, and a curved line of the Earth joining them with the angle marked.",
-   "context": "This card shows how people measured things far too large to reach, and names the Indian mathematician behind Everest's height."
+   "context": "This card shows how people measured things far too large to reach, and names the Indian mathematician behind Everest's height.",
+   "tier": "rec"
   },
   {
    "concept": "Other living beings measure too",
@@ -379,7 +397,8 @@
     }
    ],
    "art": "Three desert ants on sand heading to a nest hole: one with normal legs stopping at the hole, one on stilts running past it and one with short legs stopping before it.",
-   "context": "This card shows that ants and plants measure, with the experiment that proved it for ants."
+   "context": "This card shows that ants and plants measure, with the experiment that proved it for ants.",
+   "tier": "opt"
   },
   {
    "concept": "Everyday measuring in India: what to read on a packet and at a pump",
@@ -395,7 +414,8 @@
    "perspectives": [],
    "one_view": "These are rules and customs that anyone can check in a shop.",
    "art": "A close-up of a food packet with a finger pointing at 'Net quantity 500 g', beside a petrol pump display showing 0.00 litres.",
-   "context": "This card brings the units into the market, the clinic and the street."
+   "context": "This card brings the units into the market, the clinic and the street.",
+   "tier": "opt"
   },
   {
    "concept": "Can everything be measured?",
@@ -422,7 +442,8 @@
     }
    ],
    "art": "A doctor holding a card with a row of faces from smiling to crying numbered 0 to 10, and two children pointing at different faces.",
-   "context": "This card asks where measuring reaches its limit, with views on both sides."
+   "context": "This card asks where measuring reaches its limit, with views on both sides.",
+   "tier": "opt"
   }
  ],
  "agreed": [

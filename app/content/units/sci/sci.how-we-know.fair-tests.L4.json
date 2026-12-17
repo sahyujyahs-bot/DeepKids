@@ -168,7 +168,8 @@
     "The question is whether the amount of water changes how many seeds sprout. You change the amount of water. You measure the number of seeds that sprout. You keep the same kind of seed, the same plate and the same warmth."
    ],
    "art": "A table with three rows headed change, measure and keep the same, filled in for a spinner test.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Try more than two amounts",
@@ -181,7 +182,8 @@
     "Test paper bridges with 0, 2 and 4 pleats to see how the strength grows."
    ],
    "art": "A line graph with three points joined, next to a graph with only two points, and a question mark between them.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Why the same test gives different numbers",
@@ -194,7 +196,8 @@
     "A cricketer bowling the same ball ten times will not land it on exactly the same spot."
    ],
    "art": "Five slightly different paths of a spinner falling, drawn as five faint lines from the same hand.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Repeating, and the average",
@@ -207,7 +210,8 @@
     "Rainfall in a week, measured daily, is averaged to show a typical day."
    ],
    "art": "Five bars of different heights with a dotted horizontal line across them at the average.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The range: how far the numbers spread",
@@ -220,7 +224,8 @@
     "Two bowlers with the same average speed can have very different ranges."
    ],
    "art": "Two dot graphs with the same middle point, one with tight dots and one with spread-out dots.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The odd result: check, do not hide",
@@ -233,7 +238,8 @@
     "One of ten tomato plants grows twice as tall as the others. Look at the pot, the soil and the light before deciding."
    ],
    "art": "A row of dots on a number line with one far dot circled and a magnifying glass over it.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "How many repeats are enough?",
@@ -254,7 +260,8 @@
      "who": "Many statisticians",
      "explanation": "No single number is right. How many repeats you need depends on how big the wobble is and how small a difference matters. A test with a large wobble needs many tries to be trusted."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "Hoping can bend a test",
@@ -267,7 +274,8 @@
     "A judge in a talent show who hears singers from behind a curtain cannot be pushed by how they look."
    ],
    "art": "A helper holding a stopwatch with a spinner hidden behind a curtain labelled with a letter.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Tables, bar charts and line graphs",
@@ -281,7 +289,8 @@
     "A bar chart read aloud: 'The tube held 16 more coins than the flat strip.'"
    ],
    "art": "A bar chart of four bridges on the left and a line graph of three wing lengths on the right.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Describing a pattern and predicting",
@@ -294,7 +303,8 @@
     "Seeds given 0, 1 and 3 teaspoons of water: say how the number that sprouted changes as the water grows."
    ],
    "art": "A line graph with a finger on a spot between two dots and a question mark above it.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Two measurements on each child: scatter graphs",
@@ -307,7 +317,8 @@
     "Shoe size and reading score: the dots may rise together because older children have both."
    ],
    "art": "A graph of five separate dots drifting upward from left to right.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Writing a conclusion that says no more than you found",
@@ -320,7 +331,8 @@
     "Claim: the pleated bridge held the most. Evidence: an average of 24 coins against 6 for the flat one."
    ],
    "art": "A notebook page with three boxes labelled claim, evidence and reasoning, and a small note beside it marked limits.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Pattern, chance and cause",
@@ -333,7 +345,8 @@
     "Children with bigger shoes read better. That is because they are older, not because of the shoes."
    ],
    "art": "Three branching arrows from a difference in results labelled real cause, chance and hidden difference.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Why a longer wing slows a spinner",
@@ -346,7 +359,8 @@
     "Maple seeds spin down on a single wing and drift far from the tree."
    ],
    "art": "A paper spinner with arrows pushing upward from the air against its spinning wings and a downward arrow for its weight.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Why a fold makes paper strong",
@@ -359,7 +373,8 @@
     "Bamboo and many plant stems are hollow tubes, which are stiff for their weight."
    ],
    "art": "Side view of a flat strip sagging and a pleated strip staying straight between two stacks of books.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   }
  ],
  "agreed": [

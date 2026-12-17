@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "The depths of the hole, the mines and the Earth are measured, and scientists agree on them.",
    "art": "An apple cut in half beside a cut-away Earth, with a pin barely pricking the apple's skin and a label on the Earth reading '12 km of 6,400 km'.",
-   "context": "This card shows how little of the Earth anyone has reached, so the reader sees why clues are needed."
+   "context": "This card shows how little of the Earth anyone has reached, so the reader sees why clues are needed.",
+   "tier": "req"
   },
   {
    "concept": "The rock gets hotter the deeper you go",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "The temperatures were measured with instruments in mines and boreholes in many countries.",
    "art": "A cut-away of a deep mine shaft with thermometers at three depths showing higher and higher readings, and a steaming hot spring at the surface.",
-   "context": "This card gives the first clue about the inside of the Earth: it is hot, and the heat grows with depth."
+   "context": "This card gives the first clue about the inside of the Earth: it is hot, and the heat grows with depth.",
+   "tier": "req"
   },
   {
    "concept": "The whole Earth is much heavier than its surface rocks can explain",
@@ -64,7 +66,8 @@
    "perspectives": [],
    "one_view": "The mass and size of the Earth have been measured many times since Cavendish, and the figures agree.",
    "art": "Three one-litre cubes on kitchen scales: water reading 1 kg, granite 2.7 kg and iron 7.9 kg, with a small Earth labelled 'average 5.5 kg per litre'.",
-   "context": "This card gives the second clue: the deep Earth must be made of something denser than rock."
+   "context": "This card gives the second clue: the deep Earth must be made of something denser than rock.",
+   "tier": "opt"
   },
   {
    "concept": "People in many lands pictured worlds inside the Earth long before anyone could test the idea",
@@ -94,7 +97,8 @@
     }
    ],
    "art": "Four small pictures side by side: an underground world with palaces, a ball of fire under a thin shell, Halley's nested hollow shells, and a solid ball.",
-   "context": "This card shows how people pictured the inside of the Earth before the modern clues, and which pictures were later ruled out."
+   "context": "This card shows how people pictured the inside of the Earth before the modern clues, and which pictures were later ruled out.",
+   "tier": "opt"
   },
   {
    "concept": "An earthquake sends waves right through the Earth, and instruments far away record them",
@@ -109,7 +113,8 @@
    "perspectives": [],
    "one_view": "Seismic waves are recorded every day, and their speeds in different rocks have been measured in laboratories.",
    "art": "A cut-away Earth with an earthquake marked on one side, curved wave paths passing through the inside, and small seismograph stations on the far side drawing wavy lines.",
-   "context": "This card introduces the main tool for studying the deep Earth: waves from earthquakes."
+   "context": "This card introduces the main tool for studying the deep Earth: waves from earthquakes.",
+   "tier": "req"
   },
   {
    "concept": "There are two main kinds of wave, and only one of them can pass through a liquid",
@@ -124,7 +129,8 @@
    "perspectives": [],
    "one_view": "The two kinds of wave and their behaviour in solids and liquids are tested physics.",
    "art": "Two rows of dots: in the first the dots bunch and spread along the row, labelled P wave, and in the second the dots move up and down across the row, labelled S wave, with the S wave stopping at a pool of blue.",
-   "context": "This card explains the two kinds of earthquake wave, which the next cards use to find the layers."
+   "context": "This card explains the two kinds of earthquake wave, which the next cards use to find the layers.",
+   "tier": "req"
   },
   {
    "concept": "The crust is the thin outer layer of rock, and it comes in two kinds",
@@ -139,7 +145,8 @@
    "perspectives": [],
    "one_view": "The boundary Mohorovičić found has since been detected under every continent and ocean.",
    "art": "A cut-away showing thick pale continental crust with a mountain, thin dark oceanic crust under the sea, and a dotted line beneath both labelled 'the boundary found in 1909'.",
-   "context": "This card describes the crust and tells how its lower edge was found."
+   "context": "This card describes the crust and tells how its lower edge was found.",
+   "tier": "req"
   },
   {
    "concept": "The mantle is the thick layer of hot rock that makes up most of the Earth",
@@ -154,7 +161,8 @@
    "perspectives": [],
    "one_view": "The thickness of the mantle comes from seismic waves, and its rock type from samples brought up by volcanoes. Scientists agree on both.",
    "art": "A cut-away of the Earth with the mantle shaded green and a narrow pipe of kimberlite carrying tiny diamonds from deep in the mantle up to the surface.",
-   "context": "This card describes the mantle and shows that a few real pieces of it reach the surface."
+   "context": "This card describes the mantle and shows that a few real pieces of it reach the surface.",
+   "tier": "req"
   },
   {
    "concept": "Mantle rock is solid, and it still flows, very slowly",
@@ -177,7 +185,8 @@
     }
    ],
    "art": "A cut-away of the mantle with slow looping arrows, red rising from the core and blue sinking from the top, and a fingernail beside it labelled 'the same speed'.",
-   "context": "This card explains the most surprising fact about the mantle: it is solid and it moves."
+   "context": "This card explains the most surprising fact about the mantle: it is solid and it moves.",
+   "tier": "rec"
   },
   {
    "concept": "S waves vanish on the far side of the Earth, which shows that the outer core is liquid",
@@ -192,7 +201,8 @@
    "perspectives": [],
    "one_view": "The missing S waves have been confirmed by every large earthquake recorded since, and scientists agree that the outer core is liquid.",
    "art": "A cut-away Earth with an earthquake at the top, S waves reaching stations around the upper part, and a wide shaded zone at the bottom marked 'no S waves arrive here'.",
-   "context": "This card shows how missing waves revealed a liquid layer that nobody has ever seen."
+   "context": "This card shows how missing waves revealed a liquid layer that nobody has ever seen.",
+   "tier": "req"
   },
   {
    "concept": "Inge Lehmann found a solid inner core inside the liquid one",
@@ -207,7 +217,8 @@
    "perspectives": [],
    "one_view": "Later records, and waves that could only have crossed a solid, confirmed Lehmann's result.",
    "art": "A cut-away of the core with a P wave bouncing off a small solid ball in the centre and reaching a station in the zone where no P wave was expected.",
-   "context": "This card tells how the innermost layer was found, and why it is solid although it is so hot."
+   "context": "This card tells how the innermost layer was found, and why it is solid although it is so hot.",
+   "tier": "req"
   },
   {
    "concept": "Three separate clues say the core is mostly iron",
@@ -229,7 +240,8 @@
     }
    ],
    "art": "Three clue cards in a row: a scale showing the heavy Earth, an iron meteorite with a cut and polished face, and a compass, all with arrows pointing to a metal ball.",
-   "context": "This card shows how scientists can name the metal of a place they cannot sample, and where their knowledge stops."
+   "context": "This card shows how scientists can name the metal of a place they cannot sample, and where their knowledge stops.",
+   "tier": "rec"
   },
   {
    "concept": "The layers formed when the young Earth was hot enough for heavy metal to sink",
@@ -244,7 +256,8 @@
    "perspectives": [],
    "one_view": "Scientists agree that the layers formed by sinking and rising. How much of today's heat is left over and how much is new is still being measured.",
    "art": "Three stages of the young Earth: a mixed ball of rock and metal, a glowing ball with dark drops of iron sinking inwards, and a layered Earth with a metal centre.",
-   "context": "This card explains why the Earth has layers at all, and where its inner heat comes from."
+   "context": "This card explains why the Earth has layers at all, and where its inner heat comes from.",
+   "tier": "opt"
   },
   {
    "concept": "Liquid iron moving in the outer core makes the Earth a magnet",
@@ -271,7 +284,8 @@
     }
    ],
    "art": "A cut-away Earth with swirling arrows in the liquid outer core and curved magnetic field lines looping out from the poles, with a small compass on the surface.",
-   "context": "This card connects the liquid outer core to the compass, and shows that the deep Earth reaches the surface every moment."
+   "context": "This card connects the liquid outer core to the compass, and shows that the deep Earth reaches the surface every moment.",
+   "tier": "opt"
   },
   {
    "concept": "Many living beings sense the Earth's magnetic field and steer by it",
@@ -294,7 +308,8 @@
     }
    ],
    "art": "A flock of geese flying over mountains and a sea turtle swimming below, both crossed by faint curved lines of the magnetic field, with a small inset of a bacterium holding a chain of crystals.",
-   "context": "This card shows that the Earth's core matters to living beings, who use its magnetic field to travel."
+   "context": "This card shows that the Earth's core matters to living beings, who use its magnetic field to travel.",
+   "tier": "opt"
   },
   {
    "concept": "The outer shell of the Earth is broken into stiff plates that ride on softer rock",
@@ -309,7 +324,8 @@
    "perspectives": [],
    "one_view": "The plates and their speeds are measured by satellites and by seismographs, and scientists agree on them.",
    "art": "A cut-away of the top 300 kilometres of the Earth showing a stiff upper slab made of crust and upper mantle, a softer layer beneath, and a world map above with the plate edges drawn in.",
-   "context": "This card joins the layers inside the Earth to the plates on the outside."
+   "context": "This card joins the layers inside the Earth to the plates on the outside.",
+   "tier": "rec"
   },
   {
    "concept": "What moves the plates? Scientists give more than one answer",
@@ -335,7 +351,8 @@
     }
    ],
    "art": "A side view of two plates: on the left, mantle arrows carrying a plate like a belt, and on the right, the heavy edge of a plate sinking into the mantle and pulling the rest behind it.",
-   "context": "This card shows that even the cause of plate movement is still argued about, and gives each view."
+   "context": "This card shows that even the cause of plate movement is still argued about, and gives each view.",
+   "tier": "opt"
   },
   {
    "concept": "India is a plate that broke away from a southern land and is still pushing into Asia",
@@ -358,7 +375,8 @@
     }
    ],
    "art": "Four small globes in a row showing India joined to the southern lands, India alone in the ocean, India touching Asia, and India today with the Himalayas marked.",
-   "context": "This card tells how the moving inside of the Earth carried India to where it is and built the Himalayas."
+   "context": "This card tells how the moving inside of the Earth carried India to where it is and built the Himalayas.",
+   "tier": "rec"
   },
   {
    "concept": "Living beings have been found kilometres down in solid rock",
@@ -381,7 +399,8 @@
     }
    ],
    "art": "A magnified view of a thin crack in dark rock with water in it and a few rod-shaped bacteria, with a depth marker reading '2.8 km below the surface'.",
-   "context": "This card shows that the inside of the Earth is a home for living beings, far below where sunlight reaches."
+   "context": "This card shows that the inside of the Earth is a home for living beings, far below where sunlight reaches.",
+   "tier": "opt"
   },
   {
    "concept": "Much about the deep Earth is still unknown, and scientists say so",
@@ -407,7 +426,8 @@
     }
    ],
    "art": "A cut-away Earth drawn like a blurry scan, with two large fuzzy shapes at the base of the mantle under Africa and the Pacific, and question marks beside them and beside the inner core.",
-   "context": "This card marks the edge of what is known about the inside of the Earth."
+   "context": "This card marks the edge of what is known about the inside of the Earth.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -117,7 +117,8 @@
       "n": 7
      }
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Moving things does not change the number",
@@ -131,7 +132,8 @@
     "To count the people sitting in a circle, start with yourself and stop when you come back to yourself."
    ],
    "perspectives": [],
-   "art": "The same 13 beans drawn three ways, as a long line, a heap and a ring, each labelled 13."
+   "art": "The same 13 beans drawn three ways, as a long line, a heap and a ring, each labelled 13.",
+   "tier": "req"
   },
   {
    "concept": "Counting on and counting back",
@@ -152,7 +154,8 @@
     "max": 20,
     "step": 1,
     "title": "Hop on, hop back"
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Counting in twos",
@@ -187,7 +190,8 @@
       "n": 8
      }
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Ten and some more: the numbers from 11 to 20",
@@ -214,7 +218,8 @@
       "n": 4
      }
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Counting never ends",
@@ -228,7 +233,8 @@
     "You could count for your whole life and never reach the last number, because there is none."
    ],
    "perspectives": [],
-   "art": "A number line running off the right edge of the page with an arrow and the words 'and one more'."
+   "art": "A number line running off the right edge of the page with an arrow and the words 'and one more'.",
+   "tier": "opt"
   },
   {
    "concept": "What counts as one?",
@@ -250,7 +256,8 @@
      "explanation": "Numbers are real whether or not anyone counts. Two and one made three before there were people. The chappal heap only shows that 'how many chappals?' and 'how many pairs?' are two different questions, each with one true answer."
     }
    ],
-   "art": "One heap of chappals with two labels pointing at it: '8 chappals' and '4 pairs'."
+   "art": "One heap of chappals with two labels pointing at it: '8 chappals' and '4 pairs'.",
+   "tier": "opt"
   },
   {
    "concept": "Other living beings keep count too",
@@ -272,7 +279,8 @@
      "explanation": "Human counting uses number words in a fixed order and can go on for ever. The bees and crows reached four. The bees may also have been judging how much tent they saw, not how many tents. It is safer to say they keep track of small numbers, in their own way."
     }
    ],
-   "art": "A honeybee flying past a row of three tall yellow tents in a field toward a small dish, and a crow on a perch facing a screen that shows three dots."
+   "art": "A honeybee flying past a row of three tall yellow tents in a field toward a small dish, and a crow on a perch facing a screen that shows three dots.",
+   "tier": "opt"
   },
   {
    "concept": "Stretch: pairs with one left over",
@@ -299,7 +307,8 @@
       "n": 7
      }
     ]
-   }
+   },
+   "tier": "opt"
   }
  ],
  "agreed": [

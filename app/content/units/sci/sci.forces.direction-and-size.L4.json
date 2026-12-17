@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "The newton is the agreed unit of force all over the world, set by international agreement.",
    "art": "A tomato on a palm marked '1 newton', a litre bottle marked '10 newtons' and a school bag marked '30 newtons', each with a downward arrow of a matching length.",
-   "context": "This card gives the first fact about any force: its size, and the unit it is measured in."
+   "context": "This card gives the first fact about any force: its size, and the unit it is measured in.",
+   "tier": "req"
   },
   {
    "concept": "Every force has a direction, and the same size of force can do opposite things",
@@ -57,7 +58,8 @@
     }
    ],
    "art": "A half-open door seen from above with three arrows of equal length: one pushing it open, one pushing it shut and one along the door that moves nothing.",
-   "context": "This card gives the second fact about any force: its direction."
+   "context": "This card gives the second fact about any force: its direction.",
+   "tier": "req"
   },
   {
    "concept": "Some amounts are only a number, and some need a direction too",
@@ -72,7 +74,8 @@
    "perspectives": [],
    "one_view": "Scalar and vector are agreed names in mathematics and physics. The words were first used in this sense by William Rowan Hamilton in the 1840s.",
    "art": "Two columns: on the left a thermometer, a bag of rice and a clock labelled 'number only'; on the right a wind sock, a treasure map with a dotted path and a hand pushing a box labelled 'number and direction'.",
-   "context": "This card sets force among other amounts, and names the two families: number-only amounts and amounts with direction."
+   "context": "This card sets force among other amounts, and names the two families: number-only amounts and amounts with direction.",
+   "tier": "rec"
   },
   {
    "concept": "A force is drawn as an arrow: it points the way the force points, and its length shows the size",
@@ -87,7 +90,8 @@
    "perspectives": [],
    "one_view": "Drawing forces as arrows is an agreed way of writing, like writing numbers with digits. Other ways of thinking about forces come in the later cards.",
    "art": "A dot labelled 'bag' with a downward arrow labelled 'pull of the Earth, 30 newtons' and an equal upward arrow labelled 'pull of the hook, 30 newtons'.",
-   "context": "This card shows how to draw a force as an arrow that holds both its direction and its size."
+   "context": "This card shows how to draw a force as an arrow that holds both its direction and its size.",
+   "tier": "req"
   },
   {
    "concept": "A scale turns newtons into centimetres, and you choose the scale",
@@ -102,7 +106,8 @@
    "perspectives": [],
    "one_view": "Choosing and stating a scale is a drawing rule that everyone who draws forces follows.",
    "art": "Two drawings: a school bag with a 3-centimetre arrow and the note '1 centimetre = 10 newtons', and an elephant with a 4-centimetre arrow and the note '1 centimetre = 10,000 newtons'.",
-   "context": "This card shows how the length of an arrow is tied to the size of the force by a scale."
+   "context": "This card shows how the length of an arrow is tied to the size of the force by a scale.",
+   "tier": "opt"
   },
   {
    "concept": "Where a force acts matters too",
@@ -117,7 +122,8 @@
    "perspectives": [],
    "one_view": "That the place of a force changes its turning effect is measured and agreed. Archimedes gave the rule for levers about 250 BCE.",
    "art": "A door seen from above with two equal arrows, one at the handle and one near the hinges, and a tall box with one arrow near the bottom (slides) and one near the top (tips).",
-   "context": "This card adds the third part of describing a force: the place where it acts."
+   "context": "This card adds the third part of describing a force: the place where it acts.",
+   "tier": "opt"
   },
   {
    "concept": "Forces in the same direction add up",
@@ -132,7 +138,8 @@
    "perspectives": [],
    "one_view": "That forces along the same line add like numbers is confirmed by every spring-scale measurement.",
    "art": "A scooter with two people pushing from behind, a 4-centimetre arrow and a 3-centimetre arrow laid end to end, and one 7-centimetre arrow below labelled '350 newtons'.",
-   "context": "This card begins adding forces with the simplest case: two forces that point the same way."
+   "context": "This card begins adding forces with the simplest case: two forces that point the same way.",
+   "tier": "req"
   },
   {
    "concept": "Forces in opposite directions subtract, and what is left is the net force",
@@ -147,7 +154,8 @@
    "perspectives": [],
    "one_view": "The net force rule is at the base of Newton's laws of motion, and it has passed every test for everyday things.",
    "art": "A scooter with a long arrow forward (200) and a short arrow backward (50), and below it a single arrow forward marked 'net force, 150 newtons'.",
-   "context": "This card adds two forces that point opposite ways and names what is left over: the net force."
+   "context": "This card adds two forces that point opposite ways and names what is left over: the net force.",
+   "tier": "req"
   },
   {
    "concept": "Directions along one line can be written as plus and minus",
@@ -170,7 +178,8 @@
     }
    ],
    "art": "A number line with zero in the middle, 'forward +' to the right and 'backward −' to the left, with an arrow of +200 and an arrow of −50 and the answer +150 marked.",
-   "context": "This card joins the last two cards into one rule, using plus and minus for the two directions along a line."
+   "context": "This card joins the last two cards into one rule, using plus and minus for the two directions along a line.",
+   "tier": "opt"
   },
   {
    "concept": "Equal and opposite forces give a net force of zero, which is not the same as no force",
@@ -185,7 +194,8 @@
    "perspectives": [],
    "one_view": "Physicists agree that zero net force is not the same as no force. Engineers depend on this to work out the strain inside things that stand still.",
    "art": "A rubber squashed between two palms with two equal arrows pointing inward, and a small note 'net force 0, rubber still squashed'.",
-   "context": "This card looks at the special case where opposite forces are equal, and warns that zero net force is not zero force."
+   "context": "This card looks at the special case where opposite forces are equal, and warns that zero net force is not zero force.",
+   "tier": "req"
   },
   {
    "concept": "Forces at an angle do not add like plain numbers",
@@ -200,7 +210,8 @@
    "perspectives": [],
    "one_view": "The way forces at an angle combine has been measured with spring scales since the 1600s and is not disputed.",
    "art": "A toy boat seen from above with a 4-centimetre arrow north and a 3-centimetre arrow east drawn tip to tail, and a 5-centimetre slanting arrow from start to end.",
-   "context": "This card moves from forces along one line to forces at an angle, where simple adding fails."
+   "context": "This card moves from forces along one line to forces at an angle, where simple adding fails.",
+   "tier": "rec"
   },
   {
    "concept": "The tip-to-tail rule adds any forces, in any directions",
@@ -223,7 +234,8 @@
     }
    ],
    "art": "Three arrows drawn tip to tail in different directions with a dotted closing arrow from the first tail to the last tip labelled 'resultant', and the same three arrows in another order ending at the same point.",
-   "context": "This card gives the one rule that adds forces in every case: draw the arrows tip to tail."
+   "context": "This card gives the one rule that adds forces in every case: draw the arrows tip to tail.",
+   "tier": "req"
   },
   {
    "concept": "Turning two forces changes their total from the full sum down to nothing",
@@ -238,7 +250,8 @@
    "perspectives": [],
    "one_view": "These values follow from the tip-to-tail rule and can be checked with three rubber bands on a ring.",
    "art": "Four small drawings of two equal arrows at four angles (same way, right angle, wide apart, opposite) each with its resultant drawn and labelled 20, 14, 10 and 0 newtons.",
-   "context": "This card answers the puzzle from the start: the same two pulls give different totals when their directions change."
+   "context": "This card answers the puzzle from the start: the same two pulls give different totals when their directions change.",
+   "tier": "opt"
   },
   {
    "concept": "One slanting force can be split into two parts that do different jobs",
@@ -253,7 +266,8 @@
    "perspectives": [],
    "one_view": "Splitting a force into components is the tip-to-tail rule used backwards, and it gives results that match measurement.",
    "art": "A child pulling a wheeled suitcase with one slanting arrow along the handle, and dotted arrows showing a forward part and an upward part that together reach the same tip.",
-   "context": "This card runs the adding rule backwards, splitting one slanting force into two useful parts."
+   "context": "This card runs the adding rule backwards, splitting one slanting force into two useful parts.",
+   "tier": "rec"
   },
   {
    "concept": "Builders and sailors aim forces as carefully as they size them",
@@ -268,7 +282,8 @@
    "perspectives": [],
    "one_view": "This card lists uses of the adding rule, and the engineering behind them is standard practice.",
    "art": "A cable-stayed bridge tower with slanting cables on both sides, each cable's pull shown split into an upward part and a sideways part, with the sideways parts cancelling across the tower.",
-   "context": "This card shows how bridges, tugboats and bows are built around the directions of forces."
+   "context": "This card shows how bridges, tugboats and bows are built around the directions of forces.",
+   "tier": "opt"
   },
   {
    "concept": "Living beings sense the direction and size of forces, and add their pulls",
@@ -291,7 +306,8 @@
     }
    ],
    "art": "A sideways seed with the root curving down and the shoot curving up, a zoom into a root-tip cell with grains settled at the bottom, and a group of ants pulling a crumb with small arrows that add to one larger arrow.",
-   "context": "This card shows that sensing and adding forces by direction is done by roots, skin, muscles and ants."
+   "context": "This card shows that sensing and adding forces by direction is done by roots, skin, muscles and ants.",
+   "tier": "opt"
   },
   {
    "concept": "A force arrow is a model: real pushes are spread out",
@@ -314,7 +330,8 @@
     }
    ],
    "art": "A palm pressing on a table drawn twice: once with many tiny arrows all over the palm, and once with a single large arrow at the middle, with an equals sign between them.",
-   "context": "This card asks how true a force arrow is, and shows that it is a model that leaves out how a force is spread."
+   "context": "This card asks how true a force arrow is, and shows that it is a model that leaves out how a force is spread.",
+   "tier": "opt"
   },
   {
    "concept": "The arrow way of writing forces was fought over before it won",
@@ -341,7 +358,8 @@
     }
    ],
    "art": "Three portraits in a row labelled Hamilton 1843, Grassmann 1844 and Gibbs and Heaviside 1880s, with letters flying between two of them.",
-   "context": "This card tells how the mathematics of arrows was invented, and the argument scientists had about it."
+   "context": "This card tells how the mathematics of arrows was invented, and the argument scientists had about it.",
+   "tier": "opt"
   },
   {
    "concept": "Arrows are one way to describe forces, and science has not settled what a force is",
@@ -368,7 +386,8 @@
     }
    ],
    "art": "A falling stone drawn three ways side by side: with a downward force arrow, with two bars labelled energy changing height, and on a curved grid with no arrow.",
-   "context": "This card says where the science runs out: arrows are a description that works, and what a force is remains open."
+   "context": "This card says where the science runs out: arrows are a description that works, and what a force is remains open.",
+   "tier": "opt"
   }
  ],
  "agreed": [

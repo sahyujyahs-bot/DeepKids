@@ -85,7 +85,8 @@
     }
    ],
    "context": "This card says what sorting is. You did it in the Yes-or-No Sort.",
-   "art": "A child's room with socks in one open drawer and shirts in another, and a small girl holding up one sock."
+   "art": "A child's room with socks in one open drawer and shirts in another, and a small girl holding up one sock.",
+   "tier": "req"
   },
   {
    "concept": "A question makes the groups",
@@ -108,7 +109,8 @@
     }
    ],
    "context": "This card is about the question you ask when you sort.",
-   "art": "Two circles of dupatta on the floor, one labelled YES and one labelled NO, with a key and a coin in the YES circle and a pencil and a comb in the NO circle."
+   "art": "Two circles of dupatta on the floor, one labelled YES and one labelled NO, with a key and a coin in the YES circle and a pencil and a comb in the NO circle.",
+   "tier": "req"
   },
   {
    "concept": "A key: yes or no questions, one after another",
@@ -123,7 +125,8 @@
    "perspectives": [],
    "context": "This card is about how a row of questions can find one thing.",
    "art": "A signboard with two questions, a yes arrow and a no arrow from each, and each arrow leading to the next question.",
-   "one_view": "A key is a plain sorting tool. Every key works the same way, with yes or no answers, so there is no other view to show here."
+   "one_view": "A key is a plain sorting tool. Every key works the same way, with yes or no answers, so there is no other view to show here.",
+   "tier": "rec"
   },
   {
    "concept": "A test settles a tricky thing",
@@ -146,7 +149,8 @@
     }
    ],
    "context": "This card is about things that are hard to sort, and how to decide where they go.",
-   "art": "A girl tapping a clear bottle with a spoon and listening carefully, with a second clear bottle beside it."
+   "art": "A girl tapping a clear bottle with a spoon and listening carefully, with a second clear bottle beside it.",
+   "tier": "opt"
   },
   {
    "concept": "Why the steel katori floats and the steel spoon sinks",
@@ -169,7 +173,8 @@
     }
    ],
    "context": "This card explains what you saw in the Sink or Float Sort, where the steel spoon and the steel katori did different things.",
-   "art": "Side by side: a steel spoon at the bottom of a bucket, and a steel katori floating with small arrows under it pointing up to show the water pushing."
+   "art": "Side by side: a steel spoon at the bottom of a bucket, and a steel katori floating with small arrows under it pointing up to show the water pushing.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -126,7 +126,8 @@
     "No way back: batter cooks into a dosa."
    ],
    "perspectives": [],
-   "art": "Three steel plates in a row labelled Back easily, Back with work and No way back, holding a folded paper, a glass of salty water and a piece of toast."
+   "art": "Three steel plates in a row labelled Back easily, Back with work and No way back, holding a folded paper, a glass of salty water and a piece of toast.",
+   "tier": "req"
   },
   {
    "concept": "In a reversible change the substance stays the same",
@@ -139,7 +140,8 @@
     "Sea water dries in the salt pans of Thoothukudi, and salt is left."
    ],
    "perspectives": [],
-   "art": "A zoom circle showing the same round particles in three arrangements: packed in rows, sliding loosely, and far apart."
+   "art": "A zoom circle showing the same round particles in three arrangements: packed in rows, sliding loosely, and far apart.",
+   "tier": "req"
   },
   {
    "concept": "Getting a substance back out of a mixture",
@@ -152,7 +154,8 @@
     "Salt is got from sea water by letting the sun evaporate the water."
    ],
    "perspectives": [],
-   "art": "A hand slowly pouring clear water off a glass, with a white layer of flour staying at the bottom."
+   "art": "A hand slowly pouring clear water off a glass, with a white layer of flour staying at the bottom.",
+   "tier": "opt"
   },
   {
    "concept": "Most irreversible changes make new substances",
@@ -165,7 +168,8 @@
     "A footprint left in wet cement stays in the hard floor for good."
    ],
    "perspectives": [],
-   "art": "A child's footprint set in a grey cement floor, with a trowel lying beside it."
+   "art": "A child's footprint set in a grey cement floor, with a trowel lying beside it.",
+   "tier": "req"
   },
   {
    "concept": "What heat does to starch",
@@ -178,7 +182,8 @@
     "A raw potato is hard, and a boiled potato is soft all the way through."
    ],
    "perspectives": [],
-   "art": "A zoom circle showing small hard starch grains on the left and big swollen, burst grains with tangled threads on the right."
+   "art": "A zoom circle showing small hard starch grains on the left and big swollen, burst grains with tangled threads on the right.",
+   "tier": "req"
   },
   {
    "concept": "What heat does to protein",
@@ -191,7 +196,8 @@
     "Dal turns soft, and its raw smell goes, when its proteins are changed by boiling."
    ],
    "perspectives": [],
-   "art": "A frying pan with an egg, the outer part of the white already solid and the part near the yolk still clear."
+   "art": "A frying pan with an egg, the outer part of the white already solid and the part near the yolk still clear.",
+   "tier": "rec"
   },
   {
    "concept": "Why toast is brown: the Maillard reaction",
@@ -204,7 +210,8 @@
     "A steamed idli stays white, because steam is not hot enough to brown it."
    ],
    "perspectives": [],
-   "art": "Five squares of bread in a row, from white to cream to golden to brown to nearly black."
+   "art": "Five squares of bread in a row, from white to cream to golden to brown to nearly black.",
+   "tier": "opt"
   },
   {
    "concept": "No new substance, and still no easy way back",
@@ -217,7 +224,8 @@
     "A shuffled pack of cards almost never comes back in order by more shuffling."
    ],
    "perspectives": [],
-   "art": "A glass of water with a drop of blue ink spreading in swirls, beside a second glass that is evenly pale blue."
+   "art": "A glass of water with a drop of blue ink spreading in swirls, beside a second glass that is evenly pale blue.",
+   "tier": "opt"
   },
   {
    "concept": "Why people cook",
@@ -230,7 +238,8 @@
     "Lemon juice is squeezed on food after cooking, so that its vitamin C is not destroyed by heat."
    ],
    "perspectives": [],
-   "art": "A kitchen counter with raw rice, raw rajma and an egg on one side, and cooked rice, rajma curry and a boiled egg on the other."
+   "art": "A kitchen counter with raw rice, raw rajma and an egg on one side, and cooked rice, rajma curry and a boiled egg on the other.",
+   "tier": "rec"
   },
   {
    "concept": "Both kinds of change in living bodies, on the Earth and in the stars",
@@ -243,7 +252,8 @@
     "A chana seed who has grown a root cannot draw the root back in."
    ],
    "perspectives": [],
-   "art": "A circle of arrows joining a cloud, rain, a river and the sea, and beside it a single straight arrow from a seed to a seedling."
+   "art": "A circle of arrows joining a cloud, rain, a river and the sea, and beside it a single straight arrow from a seed to a seedling.",
+   "tier": "opt"
   },
   {
    "concept": "Can an irreversible change ever be undone?",
@@ -269,7 +279,8 @@
      "explanation": "For anyone who makes things, the difference is real and sharp. You can melt the ghee again, but you cannot take back the toast. Good work means knowing which step is which before you take it."
     }
    ],
-   "art": "A boiled egg cut in half on one side, and on the other side a thin glass tube spinning in a laboratory stand."
+   "art": "A boiled egg cut in half on one side, and on the other side a thin glass tube spinning in a laboratory stand.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -90,7 +90,8 @@
     "Steel tumblers stacked one inside another"
    ],
    "perspectives": [],
-   "art": "On the left, a neat kolam of loops around five rows of dots. On the right, a heap of rajma beans scattered on a plate."
+   "art": "On the left, a neat kolam of loops around five rows of dots. On the right, a heap of rajma beans scattered on a plate.",
+   "tier": "req"
   },
   {
    "concept": "Why a falling leaf never lands in the same place twice",
@@ -105,7 +106,8 @@
     "A sheet of newspaper sliding off a table and gliding across the floor"
    ],
    "perspectives": [],
-   "art": "Two paths from the same hand: a short straight line for the paper ball, and a long zig-zag for the flat paper leaf, each ending at a cross on the floor."
+   "art": "Two paths from the same hand: a short straight line for the paper ball, and a long zig-zag for the flat paper leaf, each ending at a cross on the floor.",
+   "tier": "req"
   },
   {
    "concept": "Why no two splashes are the same",
@@ -120,7 +122,8 @@
     "Milk splashing as it is poured into a tumbler"
    ],
    "perspectives": [],
-   "art": "Four splash prints in yellow on white paper, each a round middle with little dots around it, all a different shape."
+   "art": "Four splash prints in yellow on white paper, each a round middle with little dots around it, all a different shape.",
+   "tier": "opt"
   },
   {
    "concept": "Messy things still follow rules",
@@ -135,7 +138,8 @@
     "Smoke curling up from an agarbatti"
    ],
    "perspectives": [],
-   "art": "A falling paper leaf with two small arrows on it: one pointing down marked gravity, and one pointing up marked air."
+   "art": "A falling paper leaf with two small arrows on it: one pointing down marked gravity, and one pointing up marked air.",
+   "tier": "opt"
   },
   {
    "concept": "Is anything truly random?",
@@ -161,7 +165,8 @@
      "explanation": "They say that even the tiniest particles may follow hidden rules that we have not found yet. Nobody has settled this."
     }
    ],
-   "art": "A girl looking at a falling leaf through a magnifying glass, with a question mark beside her."
+   "art": "A girl looking at a falling leaf through a magnifying glass, with a question mark beside her.",
+   "tier": "rec"
   }
  ],
  "agreed": [

@@ -94,7 +94,8 @@
     "The mould that grows fuzzy spots on an old chapati is made of microbes."
    ],
    "perspectives": [],
-   "art": "A mustard seed on a fingertip, with a line of tiny bacteria drawn across the seed from one side to the other."
+   "art": "A mustard seed on a fingertip, with a line of tiny bacteria drawn across the seed from one side to the other.",
+   "tier": "req"
   },
   {
    "concept": "Microbes live everywhere",
@@ -108,7 +109,8 @@
     "Even a slice that nobody touched can grow a spot, from microbes that floated in on the air."
    ],
    "perspectives": [],
-   "art": "A cut-away picture of a flat: a child's hand, a flower pot, a katori of curd and the air near a window, each with a zoom circle full of tiny microbes."
+   "art": "A cut-away picture of a flat: a child's hand, a flower pot, a katori of curd and the air near a window, each with a zoom circle full of tiny microbes.",
+   "tier": "req"
   },
   {
    "concept": "How a spot grows",
@@ -122,7 +124,8 @@
     "Spots grow faster in a warm kitchen than in a cold room."
    ],
    "perspectives": [],
-   "art": "Four panels: one tiny cell on a potato slice, then two, then four, then a round spot you can see, with a clock in each panel."
+   "art": "Four panels: one tiny cell on a potato slice, then two, then four, then a round spot you can see, with a clock in each panel.",
+   "tier": "opt"
   },
   {
    "concept": "How curd is made",
@@ -136,7 +139,8 @@
     "Moru, or buttermilk, is curd mixed with water."
    ],
    "perspectives": [],
-   "art": "A steel vessel of warm milk with a spoon of curd going in, a clock, and the same vessel next morning full of thick white curd."
+   "art": "A steel vessel of warm milk with a spoon of curd going in, a clock, and the same vessel next morning full of thick white curd.",
+   "tier": "rec"
   },
   {
    "concept": "Do microbes sense and decide?",
@@ -158,7 +162,8 @@
      "explanation": "Microbes react to chemicals the way the thermostat in an iron box reacts to heat. The thermostat switches the heat off by itself, without any thinking. These are automatic responses, and calling them thinking says too much."
     }
    ],
-   "art": "A single bacterium with a tail, swimming towards a sugar crystal, with small arrows showing the sugar spreading in the water."
+   "art": "A single bacterium with a tail, swimming towards a sugar crystal, with small arrows showing the sugar spreading in the water.",
+   "tier": "opt"
   },
   {
    "concept": "Most microbes are harmless or helpful",
@@ -172,7 +177,8 @@
     "The microbes that cause a cold or a tummy upset are germs."
    ],
    "perspectives": [],
-   "art": "A big crowd of smiling microbes doing jobs, one making curd, one breaking a dead leaf, one in a tummy, and just two grumpy germs at the edge."
+   "art": "A big crowd of smiling microbes doing jobs, one making curd, one breaking a dead leaf, one in a tummy, and just two grumpy germs at the edge.",
+   "tier": "opt"
   }
  ],
  "agreed": [

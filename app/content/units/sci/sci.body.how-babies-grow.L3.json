@@ -157,7 +157,8 @@
    ],
    "perspectives": [],
    "art": "Two small cells meeting in the middle of the picture and becoming one bright new cell, with a faint outline of a child around it.",
-   "context": "This card explains how every person starts: as one single tiny cell."
+   "context": "This card explains how every person starts: as one single tiny cell.",
+   "tier": "req"
   },
   {
    "concept": "One cell becomes many",
@@ -171,7 +172,8 @@
    ],
    "perspectives": [],
    "art": "A row of circles: one cell, then two, four, eight and a small ball of many cells like a raspberry.",
-   "context": "Once there is one cell, how does a whole baby grow? This card explains that cells split again and again."
+   "context": "Once there is one cell, how does a whole baby grow? This card explains that cells split again and again.",
+   "tier": "req"
   },
   {
    "concept": "Cells become different kinds",
@@ -185,7 +187,8 @@
    ],
    "perspectives": [],
    "art": "One plain round cell in the middle, with arrows to a beating heart cell, a long thin nerve cell, a flat red blood cell and a square skin cell.",
-   "context": "All of a baby's cells come from one cell. So how do some become skin and others bone? This card explains it."
+   "context": "All of a baby's cells come from one cell. So how do some become skin and others bone? This card explains it.",
+   "tier": "req"
   },
   {
    "concept": "The womb: the baby's first home",
@@ -199,7 +202,8 @@
    ],
    "perspectives": [],
    "art": "A side view of a mother's body with a cut-away showing a curled baby floating in the womb, the cord and placenta drawn simply.",
-   "context": "Where does a baby grow before they are born? This card explains the womb."
+   "context": "Where does a baby grow before they are born? This card explains the womb.",
+   "tier": "req"
   },
   {
    "concept": "The placenta and the cord: food and air",
@@ -213,7 +217,8 @@
    ],
    "perspectives": [],
    "art": "A simple diagram: the mother's blood on one side of a thin wall in the placenta, the baby's blood on the other, with small arrows for food and oxygen going in and waste going out.",
-   "context": "A baby in the womb cannot eat or breathe air. So how do they get food and air? This card explains the placenta and the cord."
+   "context": "A baby in the womb cannot eat or breathe air. So how do they get food and air? This card explains the placenta and the cord.",
+   "tier": "req"
   },
   {
    "concept": "The water around the baby",
@@ -227,7 +232,8 @@
    ],
    "perspectives": [],
    "art": "A baby floating calmly in a clear bubble of water, with wavy lines showing a bump from outside spreading out and fading before it reaches the baby.",
-   "context": "Why does a baby float in water before they are born? This card explains what the water does."
+   "context": "Why does a baby float in water before they are born? This card explains what the water does.",
+   "tier": "opt"
   },
   {
    "concept": "Nine months of growing",
@@ -241,7 +247,8 @@
    ],
    "perspectives": [],
    "art": "A row of fruits growing in size, a grape, a lemon, a banana, a papaya and a small watermelon, each with the week number under it.",
-   "context": "How long does a baby grow in the womb, and what happens when? This card gives the timeline."
+   "context": "How long does a baby grow in the womb, and what happens when? This card gives the timeline.",
+   "tier": "rec"
   },
   {
    "concept": "What an unborn baby can do",
@@ -255,7 +262,8 @@
    ],
    "perspectives": [],
    "art": "An ultrasound-style picture of a baby sucking their thumb, with little sound waves drawn coming from outside.",
-   "context": "Does a baby do anything before they are born? This card explains what they do in the womb."
+   "context": "Does a baby do anything before they are born? This card explains what they do in the womb.",
+   "tier": "opt"
   },
   {
    "concept": "Birth",
@@ -269,7 +277,8 @@
    ],
    "perspectives": [],
    "art": "A calm hospital room: a mother resting with a newborn on her chest, a nurse smiling nearby, morning light through the window.",
-   "context": "How does a baby come out into the world? This card explains birth."
+   "context": "How does a baby come out into the world? This card explains birth.",
+   "tier": "rec"
   },
   {
    "concept": "The first breath and the belly button",
@@ -283,7 +292,8 @@
    ],
    "perspectives": [],
    "art": "A newborn crying with their first breath, with arrows showing air going into their lungs, and a small drawing of a belly button beside it.",
-   "context": "What happens in the first minutes after a baby is born? This card explains the first breath and the belly button."
+   "context": "What happens in the first minutes after a baby is born? This card explains the first breath and the belly button.",
+   "tier": "opt"
   },
   {
    "concept": "A newborn and the people who care for them",
@@ -297,7 +307,8 @@
    ],
    "perspectives": [],
    "art": "A grandfather holding a tiny baby skin to skin on his chest, the baby's hand wrapped around his finger.",
-   "context": "What does a newborn baby need, and who gives them what they need? This card explains."
+   "context": "What does a newborn baby need, and who gives them what they need? This card explains.",
+   "tier": "opt"
   },
   {
    "concept": "How each cell knows what to become",
@@ -310,7 +321,8 @@
    ],
    "perspectives": [],
    "art": "A growing hand shaped like a paddle, coloured dark on one side fading to light on the other, with fingers starting to appear.",
-   "context": "Every cell has the same instructions. So how does each one know what to become? This card shares scientists' best idea, which is not finished yet."
+   "context": "Every cell has the same instructions. So how does each one know what to become? This card shares scientists' best idea, which is not finished yet.",
+   "tier": "opt"
   },
   {
    "concept": "Why human babies are born so helpless",
@@ -336,7 +348,8 @@
     }
    ],
    "art": "A wobbly newborn foal standing next to a human baby lying on a blanket, with a question mark between them.",
-   "context": "Many animal babies can walk soon after birth, but human babies cannot. This card shows how scientists disagree about why."
+   "context": "Many animal babies can walk soon after birth, but human babies cannot. This card shows how scientists disagree about why.",
+   "tier": "opt"
   }
  ],
  "agreed": [

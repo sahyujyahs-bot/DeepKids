@@ -65,7 +65,8 @@
    ],
    "perspectives": [],
    "context": "This card explains what happened in the Turning Cup experiment, when the sprouts bent back towards the window.",
-   "art": "A sprout stem drawn large, with the shady side shown with longer cells and the stem bending towards a sun."
+   "art": "A sprout stem drawn large, with the shady side shown with longer cells and the stem bending towards a sun.",
+   "tier": "req"
   },
   {
    "concept": "Plants need water",
@@ -79,7 +80,8 @@
    ],
    "perspectives": [],
    "context": "This card is about water, one of the five needs of a plant.",
-   "art": "A droopy plant in dry soil next to the same plant standing tall after watering."
+   "art": "A droopy plant in dry soil next to the same plant standing tall after watering.",
+   "tier": "req"
   },
   {
    "concept": "Plants need air",
@@ -93,7 +95,8 @@
    ],
    "perspectives": [],
    "context": "This card is about air, one of the five needs of a plant.",
-   "art": "A cut-away pot showing roots in soil, with small air gaps between the soil crumbs, and a drainage hole at the bottom."
+   "art": "A cut-away pot showing roots in soil, with small air gaps between the soil crumbs, and a drainage hole at the bottom.",
+   "tier": "rec"
   },
   {
    "concept": "Plants need warmth",
@@ -107,7 +110,8 @@
    ],
    "perspectives": [],
    "context": "This card is about warmth, one of the five needs of a plant.",
-   "art": "A map-like picture of India with a coconut palm on the warm coast, a yellow mustard field in the north in winter, and an apple tree in the hills."
+   "art": "A map-like picture of India with a coconut palm on the warm coast, a yellow mustard field in the north in winter, and an apple tree in the hills.",
+   "tier": "opt"
   },
   {
    "concept": "Plants need soil, or what is in it",
@@ -121,7 +125,8 @@
    ],
    "perspectives": [],
    "context": "This card is about soil, one of the five needs of a plant.",
-   "art": "Two cups side by side: rai sprouts on wet tissue, and rai sprouts in soil, both green."
+   "art": "Two cups side by side: rai sprouts on wet tissue, and rai sprouts in soil, both green.",
+   "tier": "opt"
   },
   {
    "concept": "Does a sprout decide to turn?",
@@ -142,7 +147,8 @@
     }
    ],
    "context": "This card is about a question people argue about: what is a sprout doing when they turn?",
-   "art": "A sprout bending towards a window, with two speech bubbles from two scientists."
+   "art": "A sprout bending towards a window, with two speech bubbles from two scientists.",
+   "tier": "opt"
   }
  ],
  "agreed": [

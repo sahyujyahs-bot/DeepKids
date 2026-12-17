@@ -155,7 +155,8 @@
     "Physical: small stones in rice, which is why we pick and wash it before cooking."
    ],
    "art": "Three plates side by side: one with rice and tiny bacteria, one with a green potato and a skull mark, and one with rice and a stone.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Why smell is not a safe test",
@@ -168,7 +169,8 @@
     "Cut fruit left in the sun can look and taste fresh, and still carry harmful bacteria from a hand or a knife."
    ],
    "art": "A smiling plate of food with a cloud of invisible microbes drawn over it, and a nose with a question mark beside it.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Toxins and spores: why boiling does not always fix it",
@@ -181,7 +183,8 @@
     "Groundnuts with grey-green dust on them should be thrown away, because cooking will not remove the toxin."
    ],
    "art": "A pot of rice with a tiny tough seed-like spore inside and a thermometer showing boiling, with the spore still sitting unharmed.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "The danger zone: how temperature changes the speed of growth",
@@ -194,7 +197,8 @@
     "A pressure cooker reaches about 120 degrees, so it kills many things that a pot of boiling water would not."
    ],
    "art": "A thermometer from minus 20 to 120 degrees with the freezer, fridge, danger zone, hot holding and boiling marked in different colours.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Carriers: healthy people who can still pass on an illness",
@@ -207,7 +211,8 @@
     "A cook with loose motions should stay away from food preparation until she is well."
    ],
    "art": "A cook with a smiling face and a hidden crowd of tiny bacteria inside her, with a speech bubble that says I feel fine.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "How soap works, and why 20 seconds",
@@ -220,7 +225,8 @@
     "Singing a short song twice, or counting to 20, is a way to scrub for long enough."
    ],
    "art": "A magnified drawing of a soap molecule with a water-loving head and an oil-loving tail, lifting a speck of oil with microbes off a fingertip.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "How salt, sugar and drying keep food safe",
@@ -233,7 +239,8 @@
     "A pickle covered with a layer of oil, and always taken out with a dry spoon, stays safe for a year."
    ],
    "art": "A thin-skinned cell in salty water with arrows showing water leaving the cell, next to a salted cucumber slice releasing drops of water.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Reading a food packet",
@@ -246,7 +253,8 @@
     "Fresh paneer with a use by date should be eaten before that date, and thrown away once the date has passed."
    ],
    "art": "A biscuit packet with arrows pointing to a green dot, the ingredient list, the date, the nutrition table and a licence number.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Finding the cause of an outbreak: who ate what",
@@ -259,7 +267,8 @@
     "If every guest ate the rice, this method cannot say whether the rice was the cause, and other clues are needed."
    ],
    "art": "A table with four foods down one side and four columns across for ate and ill, ate and well, did not eat and ill, did not eat and well, with ticks filled in.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Friend or foe? The same microbe in different places",
@@ -272,7 +281,8 @@
     "A small number of Staphylococcus on your skin does no harm. A large number in a cream cake, kept warm, makes a toxin."
    ],
    "art": "A gut drawn as a garden with many small friendly bacteria, and one bacterium in a salad bowl with a red outline.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Is street food safe?",
@@ -298,7 +308,8 @@
      "who": "Many families",
      "explanation": "Choose carefully. Eat food that is cooked hot in front of you, from a busy stall, with a clean-looking cloth and plates. Avoid cut fruit, salad and ice in the hottest months, and carry your own bottle of boiled or filtered water."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "How strictly should we follow food dates? Best before and use by",
@@ -324,7 +335,8 @@
      "who": "Many food scientists",
      "explanation": "Learn what each date means. Trust the use by date on fresh foods that spoil fast. For dry foods, check how they look and how they have been stored. Always be more careful with food for babies, pregnant women and the old."
     }
-   ]
+   ],
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -115,7 +115,8 @@
     "A spiral: the shell of a garden snail."
    ],
    "perspectives": [],
-   "art": "Four small pictures in a row: a sea anemone, a crow, a centipede and a snail, each with the pattern of the body drawn over the animal in red."
+   "art": "Four small pictures in a row: a sea anemone, a crow, a centipede and a snail, each with the pattern of the body drawn over the animal in red.",
+   "tier": "req"
   },
   {
    "concept": "Bodies built in rings: radial symmetry",
@@ -128,7 +129,8 @@
     "The corals of the Gulf of Mannar and Lakshadweep are built by millions of tiny ring-shaped polyps."
    ],
    "perspectives": [],
-   "art": "A sea anemone fixed to a rock, seen from the side, with small arrows of drifting food coming towards her from every direction."
+   "art": "A sea anemone fixed to a rock, seen from the side, with small arrows of drifting food coming towards her from every direction.",
+   "tier": "req"
   },
   {
    "concept": "Bodies built in two halves: bilateral symmetry",
@@ -141,7 +143,8 @@
     "You have two eyes, two ears, two arms and two legs, and one nose on the middle line."
    ],
    "perspectives": [],
-   "art": "A dragonfly seen from above with a dotted line from head to tail, and the labels front, tail, left and right."
+   "art": "A dragonfly seen from above with a dotted line from head to tail, and the labels front, tail, left and right.",
+   "tier": "req"
   },
   {
    "concept": "Why animals who travel have matching sides",
@@ -163,7 +166,8 @@
      "explanation": "Two sides may first have helped the inside of the body, by giving food and water a clear path through. Easy travel may have come later."
     }
    ],
-   "art": "A fish seen from above swimming straight, with two equal arrows pushing back from the two sides of the tail."
+   "art": "A fish seen from above swimming straight, with two equal arrows pushing back from the two sides of the tail.",
+   "tier": "rec"
   },
   {
    "concept": "A starfish starts with two sides and becomes a star",
@@ -176,7 +180,8 @@
     "A dolphin and a shark have a similar shape. A dolphin is a mammal and a shark is a fish, so the shape does not make them close relatives."
    ],
    "perspectives": [],
-   "art": "Three drawings in a row with arrows between them: a tiny two-sided starfish larva, the same larva with a small star growing inside, and a young five-armed starfish."
+   "art": "Three drawings in a row with arrows between them: a tiny two-sided starfish larva, the same larva with a small star growing inside, and a young five-armed starfish.",
+   "tier": "opt"
   },
   {
    "concept": "Bodies built in segments",
@@ -189,7 +194,8 @@
     "A human backbone starts as 33 small bones in a row."
    ],
    "perspectives": [],
-   "art": "A prawn seen from the side with each segment drawn in a different shade, and the feelers, walking legs and swimming legs labelled."
+   "art": "A prawn seen from the side with each segment drawn in a different shade, and the feelers, walking legs and swimming legs labelled.",
+   "tier": "rec"
   },
   {
    "concept": "Bodies with a spiral: the snail's shell",
@@ -202,7 +208,8 @@
     "A shaligram stone from the Gandaki river in Nepal holds a coiled ammonite shell. Ammonites were sea animals who died out long ago."
    ],
    "perspectives": [],
-   "art": "A garden snail on a leaf, with the tip of the shell labelled oldest part and the rim of the opening labelled newest part."
+   "art": "A garden snail on a leaf, with the tip of the shell labelled oldest part and the rim of the opening labelled newest part.",
+   "tier": "opt"
   },
   {
    "concept": "Sponges: animals with no fixed shape",
@@ -215,7 +222,8 @@
     "A sponge the size of a tumbler can pump many buckets of sea water in a day."
    ],
    "perspectives": [],
-   "art": "A cut-away drawing of a vase-shaped sponge, with arrows showing water entering through small holes in the wall and leaving through the large opening at the top."
+   "art": "A cut-away drawing of a vase-shaped sponge, with arrows showing water entering through small holes in the wall and leaving through the large opening at the top.",
+   "tier": "opt"
   },
   {
    "concept": "Tissues: groups of cells that do one job together",
@@ -228,7 +236,8 @@
     "The meat of a fish is muscle tissue, and the skin is covering tissue."
    ],
    "perspectives": [],
-   "art": "A drawing of a hand with four small circles zooming in on skin cells, muscle cells, a tendon and a nerve."
+   "art": "A drawing of a hand with four small circles zooming in on skin cells, muscle cells, a tendon and a nerve.",
+   "tier": "opt"
   },
   {
    "concept": "Why are there so few body plans?",
@@ -257,7 +266,8 @@
      "explanation": "Similar ways of life lead to similar bodies again and again. If history ran again, the plans would turn out much the same."
     }
    ],
-   "art": "A fly and a mouse, each with a row of coloured bands along the body in the same order, and a matching row of coloured blocks below each animal."
+   "art": "A fly and a mouse, each with a row of coloured bands along the body in the same order, and a matching row of coloured blocks below each animal.",
+   "tier": "opt"
   }
  ],
  "agreed": [

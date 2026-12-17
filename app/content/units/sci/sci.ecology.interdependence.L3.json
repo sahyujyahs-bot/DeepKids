@@ -101,7 +101,8 @@
    ],
    "perspectives": [],
    "art": "A neem tree with a crow's nest in her branches, a cow grazing below, an earthworm in the soil, and a family eating idli on a verandah nearby.",
-   "context": "This card says what interdependence means, with everyday examples from around an Indian home."
+   "context": "This card says what interdependence means, with everyday examples from around an Indian home.",
+   "tier": "req"
   },
   {
    "concept": "What plants give animals",
@@ -115,7 +116,8 @@
    ],
    "perspectives": [],
    "art": "A big tree with a weaver bird nest hanging from a branch, a squirrel eating a guava, a bee on a flower and a dog asleep in the shade.",
-   "context": "This card is about the many ways plants keep animals alive."
+   "context": "This card is about the many ways plants keep animals alive.",
+   "tier": "req"
   },
   {
    "concept": "How animals carry pollen",
@@ -129,7 +131,8 @@
    ],
    "perspectives": [],
    "art": "A bee on a yellow mustard flower with pollen on her legs, a fruit bat at a kapok flower at night, and a long-tongued moth at a white star-shaped orchid.",
-   "context": "This card explains pollination: how animals carry pollen so flowers can make seeds."
+   "context": "This card explains pollination: how animals carry pollen so flowers can make seeds.",
+   "tier": "req"
   },
   {
    "concept": "How animals carry seeds",
@@ -143,7 +146,8 @@
    ],
    "perspectives": [],
    "art": "A guava tree with green and yellow guavas, a parrot eating a yellow one, and far away a young guava plant growing beside a wall.",
-   "context": "This card explains seed dispersal: how animals carry seeds to new places."
+   "context": "This card explains seed dispersal: how animals carry seeds to new places.",
+   "tier": "opt"
   },
   {
    "concept": "Why seeds wait inside a fruit",
@@ -157,7 +161,8 @@
    ],
    "perspectives": [],
    "art": "Two small boxes side by side: in one, tomato seeds on wet tissue with tiny white roots; in the other, seeds lying in red tomato juice, unchanged.",
-   "context": "This card explains what you saw in the Juice Test: why the seeds in tomato juice did not sprout."
+   "context": "This card explains what you saw in the Juice Test: why the seeds in tomato juice did not sprout.",
+   "tier": "opt"
   },
   {
    "concept": "Partners that cannot live apart: the fig and the fig wasp",
@@ -171,7 +176,8 @@
    ],
    "perspectives": [],
    "art": "A peepal fig cut in half showing hundreds of tiny flowers inside, and a tiny wasp squeezing in through the hole at the end.",
-   "context": "This card is about one of the closest partnerships in nature: the fig tree and the fig wasp."
+   "context": "This card is about one of the closest partnerships in nature: the fig tree and the fig wasp.",
+   "tier": "rec"
   },
   {
    "concept": "Animals feed the soil",
@@ -184,7 +190,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away view of soil with an earthworm tunnel, roots reaching into the soil, and worm castings on top.",
-   "context": "This card is about one more way animals help plants: by feeding the soil."
+   "context": "This card is about one more way animals help plants: by feeding the soil.",
+   "tier": "opt"
   },
   {
    "concept": "Do plants and animals help each other on purpose?",
@@ -205,7 +212,8 @@
     }
    ],
    "art": "A maize plant with a caterpillar on one leaf and small wasps flying towards her along a wavy line of scent.",
-   "context": "This card is about a real argument: do partners like bees and flowers help each other on purpose?"
+   "context": "This card is about a real argument: do partners like bees and flowers help each other on purpose?",
+   "tier": "opt"
   },
   {
    "concept": "Harm to one kind is harm to many",
@@ -218,7 +226,8 @@
    ],
    "perspectives": [],
    "art": "A person on a ladder in an apple orchard pollinating white flowers with a small brush, and a single bee nearby.",
-   "context": "This card is about what happens when one partner in a web of life is harmed."
+   "context": "This card is about what happens when one partner in a web of life is harmed.",
+   "tier": "rec"
   }
  ],
  "agreed": [

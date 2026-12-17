@@ -70,7 +70,8 @@
     "Your own voice when you talk"
    ],
    "perspectives": [],
-   "art": "A girl following a sound down a hallway towards a kitchen, the sound lines getting bigger as she gets closer to a mixie."
+   "art": "A girl following a sound down a hallway towards a kitchen, the sound lines getting bigger as she gets closer to a mixie.",
+   "tier": "req"
   },
   {
    "concept": "A sound comes from something moving",
@@ -84,7 +85,8 @@
     "A crow pushing air out to call"
    ],
    "perspectives": [],
-   "art": "Two pictures side by side: a still bottle of chana on a table with no sound lines, and the same bottle being shaken with chana flying inside and sound lines around it."
+   "art": "Two pictures side by side: a still bottle of chana on a table with no sound lines, and the same bottle being shaken with chana flying inside and sound lines around it.",
+   "tier": "req"
   },
   {
    "concept": "Loud and soft sounds",
@@ -98,7 +100,8 @@
     "A drum hit hard and hit softly"
    ],
    "perspectives": [],
-   "art": "A girl shaking a bottle hard with big sound lines, next to a boy shaking the same kind of bottle gently with tiny sound lines."
+   "art": "A girl shaking a bottle hard with big sound lines, next to a boy shaking the same kind of bottle gently with tiny sound lines.",
+   "tier": "rec"
   },
   {
    "concept": "Sound sources all around us",
@@ -114,7 +117,8 @@
     "Waves on the beach at Puri"
    ],
    "perspectives": [],
-   "art": "A page divided into four boxes: a family singing, a cow and a crow calling, a mixie and a bicycle bell, and rain and lightning over a sea."
+   "art": "A page divided into four boxes: a family singing, a cow and a crow calling, a mixie and a bicycle bell, and rain and lightning over a sea.",
+   "tier": "opt"
   },
   {
    "concept": "Why do so many birds sing in the early morning?",
@@ -139,7 +143,8 @@
      "explanation": "A bird who sings loudly first thing in the morning shows the neighbours that she or he is healthy and still there."
     }
    ],
-   "art": "A row of birds on a balcony rail at sunrise, a crow, a myna, a bulbul and a koel, each with sound lines coming from the beak."
+   "art": "A row of birds on a balcony rail at sunrise, a crow, a myna, a bulbul and a koel, each with sound lines coming from the beak.",
+   "tier": "opt"
   }
  ],
  "agreed": [

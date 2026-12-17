@@ -145,7 +145,8 @@
     "TRAPPIST-1's habitable zone is only a few million kilometres from the star."
    ],
    "art": "Two stars, a big yellow Sun with a distant green ring and a small red dwarf with a green ring very close in, with planets placed in the rings.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "More than distance: air, size and a magnetic field",
@@ -159,7 +160,8 @@
     "Earth's magnetic field bends away fast particles from the Sun, which helps to keep our air."
    ],
    "art": "Three planets in a row: Venus with a thick yellow atmosphere, Earth with a thin blue atmosphere and a magnetic field, and Mars with almost no atmosphere.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Life without sunlight: chemosynthesis",
@@ -173,7 +175,8 @@
     "Microbes in the dark rocks deep under the ground also live on chemicals, with no light."
    ],
    "art": "A hot vent on the dark sea floor with a group of tube worms, and a cut-open worm showing bacteria inside her body.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Enceladus and Europa: oceans under the ice",
@@ -187,7 +190,8 @@
     "Saturn's pull squeezes Enceladus a little more and a little less as it goes round, which warms the moon inside."
    ],
    "art": "Enceladus with white jets spraying from its south pole, a cutaway showing a hidden ocean and a hot rocky core.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Mars: old lakes, strange rocks and a puzzling gas",
@@ -213,7 +217,8 @@
      "who": "Scientists today",
      "explanation": "Everyone agrees the rock is interesting. Bringing the sample back to labs on Earth would give a much better test, but it is not certain that such a mission will happen."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "Titan: a world with a different kind of liquid",
@@ -227,7 +232,8 @@
     "Dragonfly is a planned drone-like lander that will fly from place to place on Titan."
    ],
    "art": "A dim orange-hazed moon with a dark lake of methane on its surface and a small drone-like lander flying above the shore.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Biosignatures: signs of life in the air of a world",
@@ -241,7 +247,8 @@
     "A bottle of yeast and sugar swells a balloon, but a bottle of sugar alone does not."
    ],
    "art": "Earth with arrows labelled oxygen and methane being refilled by trees, microbes and cattle, and a telescope reading its air.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "False alarms: when a gas is not a sign of life",
@@ -267,7 +274,8 @@
      "who": "Scientists today",
      "explanation": "One gas will never be enough. A claim of life needs several signs that fit together, repeated by different teams, and no better non-living explanation."
     }
-   ]
+   ],
+   "tier": "rec"
   },
   {
    "concept": "How we find planets and read their air",
@@ -281,7 +289,8 @@
     "Each gas in a planet's air takes away its own set of colours from the starlight."
    ],
    "art": "A star with a planet crossing in front of it, a graph of brightness showing a dip, and a rainbow strip with dark gaps for each gas.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "TRAPPIST-1: seven worlds around a red dwarf",
@@ -295,7 +304,8 @@
     "A planet locked to its star has one side in permanent day and one side in permanent night."
    ],
    "art": "A small dim red star at the left with seven planets of different colours in a line to the right, with three of them inside a green zone.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "The Drake equation: a chain of guesses",
@@ -309,7 +319,8 @@
     "Guessing that one step is very rare can reduce the answer from millions of civilisations to almost none."
    ],
    "art": "A funnel with a very large number of stars at the top, and smaller and smaller numbers at each step down to a few at the bottom.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "What counts as alive?",
@@ -335,7 +346,8 @@
      "who": "Scientists today",
      "explanation": "There is no agreed answer. Most scientists work with a flexible idea and judge each case by how many of the signs of life it shows."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "Listening for signals",
@@ -349,7 +361,8 @@
     "A reply to a message sent to a star 40 light-years away would take at least 80 years to come back."
    ],
    "art": "A large radio telescope dish pointed at the night sky, and a printout showing a row of letters and numbers with Wow! written in red pen next to one line.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   }
  ],
  "agreed": [

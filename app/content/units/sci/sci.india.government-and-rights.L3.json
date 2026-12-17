@@ -162,7 +162,8 @@
    ],
    "perspectives": [],
    "art": "A row of people of different ages standing in a line, each holding the same small book with a ribbon.",
-   "context": "This card says what a right is, and how it is different from a gift."
+   "context": "This card says what a right is, and how it is different from a gift.",
+   "tier": "req"
   },
   {
    "concept": "Tax and public money",
@@ -176,7 +177,8 @@
    ],
    "perspectives": [],
    "art": "A bill turning into coins that flow into a big pot, and from the pot into a school, a road and a hospital.",
-   "context": "This card explains tax, and why the government's money comes from almost every family."
+   "context": "This card explains tax, and why the government's money comes from almost every family.",
+   "tier": "opt"
   },
   {
    "concept": "Democracy: the people choose",
@@ -189,7 +191,8 @@
    ],
    "perspectives": [],
    "art": "A line of people of many ages outside a polling booth, each with a blue ink mark on a finger.",
-   "context": "This card explains democracy: how people choose the law-makers, and why every vote counts the same."
+   "context": "This card explains democracy: how people choose the law-makers, and why every vote counts the same.",
+   "tier": "req"
   },
   {
    "concept": "Three jobs of government",
@@ -202,7 +205,8 @@
    ],
    "perspectives": [],
    "art": "Three pillars side by side: a building with a dome for Parliament, an office with a desk for officers, and a court with scales.",
-   "context": "This card names the three parts of government and what each one does."
+   "context": "This card names the three parts of government and what each one does.",
+   "tier": "req"
   },
   {
    "concept": "The Centre and the states",
@@ -216,7 +220,8 @@
    ],
    "perspectives": [],
    "art": "A map of India with a flag over Delhi and a smaller flag over each state, and a village council meeting under a tree in one corner.",
-   "context": "This card explains how the Centre and the states share the work of government, using the CGST and SGST on a bill."
+   "context": "This card explains how the Centre and the states share the work of government, using the CGST and SGST on a bill.",
+   "tier": "req"
   },
   {
    "concept": "The right to go to school",
@@ -230,7 +235,8 @@
    ],
    "perspectives": [],
    "art": "A teacher writing on a blackboard while children of many backgrounds sit together on mats in a bright classroom.",
-   "context": "This card explains the Right to Education Act: what it promises children and what schools may not do."
+   "context": "This card explains the Right to Education Act: what it promises children and what schools may not do.",
+   "tier": "req"
   },
   {
    "concept": "Why school matters, and which schools may teach",
@@ -243,7 +249,8 @@
    ],
    "perspectives": [],
    "art": "A girl reading a bill at a shop counter while the shopkeeper watches, with a small school building behind her.",
-   "context": "This card gives five reasons school matters, and says that a school without recognition may not teach."
+   "context": "This card gives five reasons school matters, and says that a school without recognition may not teach.",
+   "tier": "opt"
   },
   {
    "concept": "Lunch at school",
@@ -256,7 +263,8 @@
    ],
    "perspectives": [],
    "art": "Children sitting in a long row on a school verandah with steel plates, as a cook serves rice and sambar.",
-   "context": "This card is about the free lunch in government schools, and where the idea began."
+   "context": "This card is about the free lunch in government schools, and where the idea began.",
+   "tier": "opt"
   },
   {
    "concept": "The right to know",
@@ -270,7 +278,8 @@
    ],
    "perspectives": [],
    "art": "A woman posting a letter at a post office counter, with a calendar behind her showing 30 days circled.",
-   "context": "This card explains the Right to Information Act: who may ask, how to ask, and how soon the answer must come."
+   "context": "This card explains the Right to Information Act: who may ask, how to ask, and how soon the answer must come.",
+   "tier": "rec"
   },
   {
    "concept": "When an office is late, or says no",
@@ -283,7 +292,8 @@
    ],
    "perspectives": [],
    "art": "A calendar with the days after day 30 crossed out, and a coin dropping into a box for each day.",
-   "context": "This card explains the fine for a late answer, how to appeal, and what may be kept secret."
+   "context": "This card explains the fine for a late answer, how to appeal, and what may be kept secret.",
+   "tier": "opt"
   },
   {
    "concept": "Paid work for village families",
@@ -297,7 +307,8 @@
    ],
    "perspectives": [],
    "art": "Village women and men carrying baskets of earth from a half-dug pond, with a small shaded shelter and a water pot nearby.",
-   "context": "This card explains the rural job guarantee: what it promised village families, and how it changed in 2026."
+   "context": "This card explains the rural job guarantee: what it promised village families, and how it changed in 2026.",
+   "tier": "rec"
   },
   {
    "concept": "More promises of the job guarantee",
@@ -310,7 +321,8 @@
    ],
    "perspectives": [],
    "art": "A shady corner of a village work site where a woman sits with several small children, while mothers dig nearby.",
-   "context": "This card lists more promises of the rural job guarantee, such as a crèche and free treatment."
+   "context": "This card lists more promises of the rural job guarantee, such as a crèche and free treatment.",
+   "tier": "opt"
   },
   {
    "concept": "Why open records stop cheating",
@@ -322,7 +334,8 @@
    ],
    "perspectives": [],
    "art": "A register lying open on a table in the middle of a village meeting, many hands pointing at one line.",
-   "context": "This card explains why reading records aloud to the people they are about helps catch mistakes and cheating."
+   "context": "This card explains why reading records aloud to the people they are about helps catch mistakes and cheating.",
+   "tier": "opt"
   },
   {
    "concept": "Trade with the whole world",
@@ -344,7 +357,8 @@
     }
    ],
    "art": "A globe with a phone, a sack of rice, a silk sari and a bottle of oil around it, each joined to a different country by a dotted line.",
-   "context": "This card is about trade between countries, and the real argument about whether it helps everyone."
+   "context": "This card is about trade between countries, and the real argument about whether it helps everyone.",
+   "tier": "opt"
   },
   {
    "concept": "Does the job guarantee work?",
@@ -369,7 +383,8 @@
     }
    ],
    "art": "A balance scale with a sack of rice and a happy family on one side, and a late-payment notice and a torn register on the other.",
-   "context": "This card is about a real argument: how well India's rural job guarantee worked."
+   "context": "This card is about a real argument: how well India's rural job guarantee worked.",
+   "tier": "rec"
   }
  ],
  "agreed": [

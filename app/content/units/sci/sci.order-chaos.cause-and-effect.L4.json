@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "These are the everyday meanings of the two words. The cards that follow show where the everyday meaning stops working.",
    "art": "A finger flicking a marble with an arrow labelled 'cause', and the marble rolling away with an arrow labelled 'effect'.",
-   "context": "This card gives the two words, cause and effect, that the whole lesson is about."
+   "context": "This card gives the two words, cause and effect, that the whole lesson is about.",
+   "tier": "req"
   },
   {
    "concept": "One effect usually has many causes, and we pick the one we care about",
@@ -57,7 +58,8 @@
     }
    ],
    "art": "A mango falling from a branch with four arrows pointing at it, labelled soft stalk, wind, crow and gravity.",
-   "context": "This card shows that asking for 'the' cause hides a whole group of causes."
+   "context": "This card shows that asking for 'the' cause hides a whole group of causes.",
+   "tier": "req"
   },
   {
    "concept": "To check a cause, ask: would it have happened anyway?",
@@ -79,7 +81,8 @@
     }
    ],
    "art": "Two torches side by side, alike except for the cells, one lit and one dark, with the cells circled.",
-   "context": "This card gives the test for a real cause: change that one thing and see if the effect changes."
+   "context": "This card gives the test for a real cause: change that one thing and see if the effect changes.",
+   "tier": "req"
   },
   {
    "concept": "In physics, a push or pull is called a force, and a force always needs two things",
@@ -94,7 +97,8 @@
    "perspectives": [],
    "one_view": "The meaning of force and its unit are agreed. What a force finally is, deep down, is still asked by physicists, but that question does not change this card.",
    "art": "Three small scenes each with two things joined by a double-headed arrow: a foot and a ball, a hand and a drawer, the Earth and a mango.",
-   "context": "This card says what a force is and points out that every force involves two things."
+   "context": "This card says what a force is and points out that every force involves two things.",
+   "tier": "req"
   },
   {
    "concept": "Action and reaction: when you push something, that thing pushes you back just as hard",
@@ -109,7 +113,8 @@
    "perspectives": [],
    "one_view": "Newton's third law has been tested for more than 300 years, from colliding marbles to planets, and no exception has been found for everyday pushes and pulls and for gravity.",
    "art": "A child pushing a wall with a 50 newton arrow from hand to wall, and an equal 50 newton arrow from wall to hand.",
-   "context": "This card states the rule of action and reaction with numbers."
+   "context": "This card states the rule of action and reaction with numbers.",
+   "tier": "req"
   },
   {
    "concept": "The two forces act on two different things, which is why anything can move at all",
@@ -123,7 +128,8 @@
    "perspectives": [],
    "one_view": "This is how the law is applied, and it is agreed. It answers the most common mistake people make about action and reaction.",
    "art": "A bullock and cart with the forces on the cart drawn in one colour and the forces on the bullock in another, and the hoof pushing the ground backward.",
-   "context": "This card solves the puzzle of how things move even though every push is matched by an equal push back."
+   "context": "This card solves the puzzle of how things move even though every push is matched by an equal push back.",
+   "tier": "req"
   },
   {
    "concept": "Equal forces, unequal effects: the lighter thing moves more",
@@ -138,7 +144,8 @@
    "perspectives": [],
    "one_view": "This follows from Newton's second law, which is measured and agreed.",
    "art": "A child stepping from a small boat to a jetty, with a long arrow on the boat sliding back and a short arrow on the child going forward.",
-   "context": "This card explains why equal forces do not give equal results, using mass."
+   "context": "This card explains why equal forces do not give equal results, using mass.",
+   "tier": "req"
   },
   {
    "concept": "Rockets and squid move by pushing something backward",
@@ -153,7 +160,8 @@
    "perspectives": [],
    "one_view": "How rockets work is settled engineering, used at every launch.",
    "art": "A rocket rising with gas pouring down, a squid jetting with water squirting behind, and a balloon flying, each with two opposite arrows.",
-   "context": "This card shows action and reaction at work in engineering and in a living being."
+   "context": "This card shows action and reaction at work in engineering and in a living being.",
+   "tier": "rec"
   },
   {
    "concept": "In action and reaction, neither comes first, so which one is the cause?",
@@ -175,7 +183,8 @@
     }
    ],
    "art": "A palm against a wall drawn once, with the same picture labelled two ways: 'hand pushes wall' and 'wall pushes hand', and an equals sign between the labels.",
-   "context": "This card shows that the pair of forces is one event, which the words cause and effect do not describe well."
+   "context": "This card shows that the pair of forces is one event, which the words cause and effect do not describe well.",
+   "tier": "opt"
   },
   {
    "concept": "Some effects loop back and change their own cause",
@@ -190,7 +199,8 @@
    "perspectives": [],
    "one_view": "Feedback loops are measured in bodies, machines and markets. Engineers and biologists use the same idea.",
    "art": "A circle of four arrows: thirsty, drink, body has water, not thirsty, with a small minus sign where the loop closes.",
-   "context": "This card moves from straight chains of cause and effect to chains that run in a circle."
+   "context": "This card moves from straight chains of cause and effect to chains that run in a circle.",
+   "tier": "req"
   },
   {
    "concept": "A cause can travel far before its effect shows: the vultures of India",
@@ -204,7 +214,8 @@
    "perspectives": [],
    "one_view": "The link from diclofenac to the vultures' deaths was confirmed by tests and is accepted. How many human deaths followed is an estimate and is given in the notes for checking.",
    "art": "A chain of six pictures joined by arrows: a medicine bottle beside a cow, a vulture on the ground, a carcass in a field, a pack of dogs, a bandaged hand, a hospital.",
-   "context": "This card follows one real chain of causes across India, to show how far an effect can be from its start."
+   "context": "This card follows one real chain of causes across India, to show how far an effect can be from its start.",
+   "tier": "rec"
   },
   {
    "concept": "Engineers trace causes backwards by asking 'why?' again and again",
@@ -218,7 +229,8 @@
    "perspectives": [],
    "one_view": "This is a working method used in factories, hospitals and accident inquiries. People differ only about how many 'whys' are enough.",
    "art": "A staircase going down with five steps, each marked 'why?', from an overflowing tank at the top to a blank duty chart at the bottom.",
-   "context": "This card shows how the idea of chains of causes is used to fix real problems."
+   "context": "This card shows how the idea of chains of causes is used to fix real problems.",
+   "tier": "rec"
   },
   {
    "concept": "Chance: a name for causes we cannot follow, or for no cause at all?",
@@ -240,7 +252,8 @@
     }
    ],
    "art": "A spinning coin with dozens of tiny arrows around it labelled spin, air, thumb, height, and beside it a single atom with a question mark above.",
-   "context": "This card asks what 'chance' means for someone looking for causes."
+   "context": "This card asks what 'chance' means for someone looking for causes.",
+   "tier": "rec"
   },
   {
    "concept": "Choice: when you decide, you become one of the causes",
@@ -262,7 +275,8 @@
     }
    ],
    "art": "A child standing over a ball with two faint paths ahead: one where the ball is kicked towards a window, one where the child walks past.",
-   "context": "This card adds choice to the picture and asks if a choice is a fresh cause or an effect of earlier causes."
+   "context": "This card adds choice to the picture and asks if a choice is a fresh cause or an effect of earlier causes.",
+   "tier": "opt"
   },
   {
    "concept": "Is your choice free? Scientists and philosophers still argue",
@@ -288,7 +302,8 @@
     }
    ],
    "art": "A head in outline with a wavy line rising inside it, a clock face showing a small gap, and a finger lifting, in that order.",
-   "context": "This card gives the main views on free will and one famous experiment that is read in two ways."
+   "context": "This card gives the main views on free will and one famous experiment that is read in two ways.",
+   "tier": "opt"
   },
   {
    "concept": "Karma: an old idea that actions have results that return to the one who acts",
@@ -310,7 +325,8 @@
     }
    ],
    "art": "A hand dropping a pebble into still water with rings spreading out and one ring curving back to the hand.",
-   "context": "This card explains karma as an idea people hold, in the words of three traditions and of their old critics."
+   "context": "This card explains karma as an idea people hold, in the words of three traditions and of their old critics.",
+   "tier": "opt"
   },
   {
    "concept": "The same word, read in different ways, and why karma must never be used to blame",
@@ -332,7 +348,8 @@
     }
    ],
    "art": "Two speech bubbles from the word 'karma': one shows a path worn smooth by many footsteps, the other shows a large ledger book with a question mark over it.",
-   "context": "This card separates two meanings of karma and names the harm that one of them has been used for."
+   "context": "This card separates two meanings of karma and names the harm that one of them has been used for.",
+   "tier": "opt"
   },
   {
    "concept": "Newton's action and reaction is not karma, though people often say it is",
@@ -346,7 +363,8 @@
    "perspectives": [],
    "one_view": "The comparison uses only the plain definitions of each idea. Physicists and scholars of Indian philosophy alike say the two are different kinds of statement.",
    "art": "A table with two columns headed 'Newton's third law' and 'Karma', and four rows: about what, when, on whom, measured how.",
-   "context": "This card compares the physics rule and the idea of karma point by point, because they are often mixed up."
+   "context": "This card compares the physics rule and the idea of karma point by point, because they are often mixed up.",
+   "tier": "opt"
   },
   {
    "concept": "Is the pot already in the clay? An old Indian debate about cause and effect",
@@ -372,7 +390,8 @@
     }
    ],
    "art": "A lump of clay on a potter's wheel with a faint outline of a pot inside it, and a finished pot beside it, with a question mark between the two.",
-   "context": "This card gives the debate between Indian schools about what joins a cause to its effect."
+   "context": "This card gives the debate between Indian schools about what joins a cause to its effect.",
+   "tier": "opt"
   },
   {
    "concept": "Do we ever see a cause, or only one thing following another?",
@@ -398,7 +417,8 @@
     }
    ],
    "art": "A strip of film frames showing two marbles colliding, with a magnifying glass over the moment of touch showing nothing but the two marbles.",
-   "context": "This card asks what a cause really is, and gives three answers from thinkers who disagree."
+   "context": "This card asks what a cause really is, and gives three answers from thinkers who disagree.",
+   "tier": "opt"
   }
  ],
  "agreed": [

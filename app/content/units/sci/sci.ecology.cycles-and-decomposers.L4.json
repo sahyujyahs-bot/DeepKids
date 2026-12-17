@@ -107,7 +107,8 @@
     "Moulds, mushrooms and soil bacteria digest the small bits, and are decomposers."
    ],
    "art": "A dead leaf passing through three scenes: a millipede chewing it, then fungus threads covering the bits, then dark soil.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Rotting is a slow, cool kind of burning",
@@ -120,7 +121,8 @@
     "A candle, a fire and a rotting log all join carbon with oxygen to make carbon dioxide."
    ],
    "art": "A burning log and a rotting log side by side, each with arrows showing oxygen going in and carbon dioxide and heat coming out.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Where does the log go? Mostly into the air",
@@ -133,7 +135,8 @@
     "Banana plants beside a rotting trunk grow with the minerals it releases."
    ],
    "art": "A rotting log with one arrow going up to the air labelled carbon dioxide, and another going down into soil labelled minerals and humus.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Matter goes round, energy goes through",
@@ -146,7 +149,8 @@
     "A compost heap stays warm for weeks because stored energy is leaving as heat."
    ],
    "art": "A circle of arrows for atoms going round, and a straight arrow from the Sun to a wavy line of heat for energy passing through.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Why small pieces rot faster: decomposers work on surfaces",
@@ -159,7 +163,8 @@
     "Worms and millipedes speed up rotting by shredding leaves."
    ],
    "art": "A big cube cut into 64 small cubes, with the new cut faces drawn in colour.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "How dead things feed the next plant",
@@ -172,7 +177,8 @@
     "A rainforest recycles its nutrients so fast that the soil below can look poor."
    ],
    "art": "Dead leaves above soil, with arrows showing the nutrients going down and a new plant's roots taking them up.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Fast and slow cycles: heat, water and air decide",
@@ -185,7 +191,8 @@
     "A dry wooden door frame in a desert can last for decades."
    ],
    "art": "Three scenes side by side: a warm wet forest floor with a thin leaf layer, a cold forest with a thick layer, and a bog with dark peat.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Termites and fungus farms: decomposers work in teams",
@@ -198,7 +205,8 @@
     "Termite mushrooms are collected and eaten in the rainy season in several states of India."
    ],
    "art": "A cutaway of a termite mound showing chewed plant bits, a grey fungus garden and workers tending it.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "When the cleanup crew is missing",
@@ -220,7 +228,8 @@
      "who": "Other scientists",
      "explanation": "Dog numbers also depend on food waste, vaccination and many other things. It is hard to show how much of any rise in rabies came from the loss of vultures alone."
     }
-   ]
+   ],
+   "tier": "opt"
   }
  ],
  "agreed": [

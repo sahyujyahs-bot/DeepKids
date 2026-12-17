@@ -111,7 +111,8 @@
      "explanation": "Elephants raiding farms is a serious problem in Africa and in India. Lucy King and her colleagues noticed that elephants avoid trees with beehives, because bees can sting them around the eyes and inside the trunk, and in 2007 they showed that elephants walked away from the recorded sound of angry bees. They then hung beehives on a wire around farms, so that when an elephant pushes the wire the bees come out, and farmers could also sell the honey. Beehive fences work well in many trials but not everywhere, because in a drought the bees can leave and very hungry elephants sometimes break through."
     }
    ],
-   "art": "A tree with six coloured arrows leaving it, each going to a different animal, and each labelled with one kind of link."
+   "art": "A tree with six coloured arrows leaving it, each going to a different animal, and each labelled with one kind of link.",
+   "tier": "req"
   },
   {
    "concept": "Ecosystem engineers: beings who change the place for everyone else",
@@ -124,7 +125,8 @@
     "Elephants dig waterholes that smaller animals use."
    ],
    "perspectives": [],
-   "art": "A cut-away of soil showing a termite mound, worm tunnels and tree roots, with a snake in one mound and rain water running down the tunnels."
+   "art": "A cut-away of soil showing a termite mound, worm tunnels and tree roots, with a snake in one mound and rain water running down the tunnels.",
+   "tier": "req"
   },
   {
    "concept": "The forest floor is a sponge made by many beings",
@@ -136,7 +138,8 @@
     "Dams below cleared, bare hillsides often fill with mud faster than dams below forests."
    ],
    "perspectives": [],
-   "art": "A cross-section of a forest floor with rain falling on leaves, litter on the ground, root and worm tunnels, and water sinking slowly to a spring."
+   "art": "A cross-section of a forest floor with rain falling on leaves, litter on the ground, root and worm tunnels, and water sinking slowly to a spring.",
+   "tier": "req"
   },
   {
    "concept": "A blanket on the soil: why a layer of leaves keeps soil damp",
@@ -148,7 +151,8 @@
     "Coconut husk placed around a banana plant in Kerala."
    ],
    "perspectives": [],
-   "art": "Two garden beds side by side in the hot sun, one bare and cracked, the other covered with straw and dark with damp soil."
+   "art": "Two garden beds side by side in the hot sun, one bare and cracked, the other covered with straw and dark with damp soil.",
+   "tier": "req"
   },
   {
    "concept": "Reading a trail: every sign is a link",
@@ -160,7 +164,8 @@
     "A tiny heap of sawdust under a tree shows a beetle tunnelling in the wood."
    ],
    "perspectives": [],
-   "art": "A child with a notebook and hand lens crouching beside a mud tube on a tree trunk, with a nibbled leaf and a feather nearby."
+   "art": "A child with a notebook and hand lens crouching beside a mud tube on a tree trunk, with a nibbled leaf and a feather nearby.",
+   "tier": "opt"
   },
   {
    "concept": "Plants send water to the sky",
@@ -184,7 +189,8 @@
      "explanation": "Winds and temperature differences matter more than the forest's pull. The pump idea needs more evidence."
     }
    ],
-   "art": "A forest with arrows of water vapour rising from the leaves into clouds, and rain falling on hills far downwind."
+   "art": "A forest with arrows of water vapour rising from the leaves into clouds, and rain falling on hills far downwind.",
+   "tier": "rec"
   },
   {
    "concept": "Is a forest one thing, or many things?",
@@ -208,7 +214,8 @@
      "explanation": "On the scale of the whole Earth, living and non-living parts together keep the air and the oceans fairly steady, a bit like a body. This 'Gaia' idea is still debated."
     }
    ],
-   "art": "A forest drawn twice, once as a single large tree-shaped body with organs, once as many separate trees and animals each with their own outline."
+   "art": "A forest drawn twice, once as a single large tree-shaped body with organs, once as many separate trees and animals each with their own outline.",
+   "tier": "opt"
   },
   {
    "concept": "Sacred groves: forests kept by a community",
@@ -233,7 +240,8 @@
      "explanation": "Many groves are small and shrinking, and belief in the old rules is fading in some places. A grove alone cannot save a whole landscape."
     }
    ],
-   "art": "An old dark patch of forest with a small stone shrine, standing in the middle of bright green farmland, with a spring running from its foot."
+   "art": "An old dark patch of forest with a small stone shrine, standing in the middle of bright green farmland, with a spring running from its foot.",
+   "tier": "opt"
   },
   {
    "concept": "People who stood up for trees: the Bishnoi and the women of Reni",
@@ -245,7 +253,8 @@
     "Women in the Himalaya continued to protect forests long after Reni."
    ],
    "perspectives": [],
-   "art": "A woman with her arms around a khejri tree in the desert and villagers beside her, facing men with axes."
+   "art": "A woman with her arms around a khejri tree in the desert and villagers beside her, facing men with axes.",
+   "tier": "opt"
   },
   {
    "concept": "Sustainable: taking only what grows back",
@@ -258,7 +267,8 @@
     "Johads and tanks that refill wells."
    ],
    "perspectives": [],
-   "art": "A bamboo clump with a farmer cutting only the tallest, oldest stems, while young shoots rise around her."
+   "art": "A bamboo clump with a farmer cutting only the tallest, oldest stems, while young shoots rise around her.",
+   "tier": "rec"
   },
   {
    "concept": "Shared things: who keeps them safe?",
@@ -278,7 +288,8 @@
      "explanation": "Villagers who use a shared thing can make and keep their own rules. Many have done so for centuries."
     }
    ],
-   "art": "A village pond with a notice of rules painted on a wall beside it, and families taking turns to draw water."
+   "art": "A village pond with a notice of rules painted on a wall beside it, and families taking turns to draw water.",
+   "tier": "opt"
   }
  ],
  "agreed": [

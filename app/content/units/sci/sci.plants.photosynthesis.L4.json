@@ -163,7 +163,8 @@
    ],
    "perspectives": [],
    "art": "A leaf drawn in two halves, a sunny day half with a big arrow of oxygen out and a night half with a small arrow of carbon dioxide out.",
-   "context": "Leaves make food in light. This card shows the other job that a leaf does all the time: spending that food."
+   "context": "Leaves make food in light. This card shows the other job that a leaf does all the time: spending that food.",
+   "tier": "req"
   },
   {
    "concept": "Where each job happens: chloroplasts build, mitochondria spend",
@@ -176,7 +177,8 @@
    ],
    "perspectives": [],
    "art": "A plant cell and an animal cell side by side. The plant cell has green chloroplasts and orange mitochondria. The animal cell has only orange mitochondria.",
-   "context": "Photosynthesis and respiration are two jobs. This card shows the two tiny places inside a cell where those jobs are done."
+   "context": "Photosynthesis and respiration are two jobs. This card shows the two tiny places inside a cell where those jobs are done.",
+   "tier": "req"
   },
   {
    "concept": "The compensation point: the light where making equals spending",
@@ -189,7 +191,8 @@
    ],
    "perspectives": [],
    "art": "A line graph with light on the bottom and gas exchange on the side, a curve crossing a zero line at a dot labelled the compensation point.",
-   "context": "Light decides whether a plant gains or loses sugar. This card names the light level where they exactly break even."
+   "context": "Light decides whether a plant gains or loses sugar. This card names the light level where they exactly break even.",
+   "tier": "req"
   },
   {
    "concept": "Why a pond runs short of oxygen at dawn",
@@ -202,7 +205,8 @@
    ],
    "perspectives": [],
    "art": "A line graph of oxygen in a pond over 24 hours, rising through the day to a peak in the afternoon and falling through the night to a low point at dawn, with a fish mouth at the surface.",
-   "context": "Plants make oxygen, yet fish in a green pond gasp at dawn. This card explains why."
+   "context": "Plants make oxygen, yet fish in a green pond gasp at dawn. This card explains why.",
+   "tier": "rec"
   },
   {
    "concept": "Warm water holds less gas than cold water",
@@ -215,7 +219,8 @@
    ],
    "perspectives": [],
    "art": "Two glasses side by side, a cold one with few oxygen dots and a warm one with bubbles escaping from the glass walls.",
-   "context": "A pond's oxygen depends on more than plants. This card explains why hot weather makes the problem worse."
+   "context": "A pond's oxygen depends on more than plants. This card explains why hot weather makes the problem worse.",
+   "tier": "opt"
   },
   {
    "concept": "What holds photosynthesis back: limiting factors",
@@ -228,7 +233,8 @@
    ],
    "perspectives": [],
    "art": "A water barrel with planks labelled light, carbon dioxide and warmth, and the shortest plank marked as the limit.",
-   "context": "Plants do not make food at the same speed all day. This card explains what sets the speed."
+   "context": "Plants do not make food at the same speed all day. This card explains what sets the speed.",
+   "tier": "req"
   },
   {
    "concept": "Inside the chloroplast: a light stage and a sugar-building stage",
@@ -241,7 +247,8 @@
    ],
    "perspectives": [],
    "art": "A chloroplast cut in half. Sunlight charges small batteries on one side. The batteries move to the other side and feed a machine that joins carbon dioxide into sugar.",
-   "context": "Photosynthesis is often shown as one step, from carbon dioxide and water to sugar and oxygen. This card shows the two stages inside that step."
+   "context": "Photosynthesis is often shown as one step, from carbon dioxide and water to sugar and oxygen. This card shows the two stages inside that step.",
+   "tier": "opt"
   },
   {
    "concept": "Rubisco: the busy enzyme that sometimes grabs the wrong gas",
@@ -254,7 +261,8 @@
    ],
    "perspectives": [],
    "art": "A big enzyme shape with a pocket. A carbon dioxide molecule fits in with a tick, and an oxygen molecule squeezes in beside it with a small cross.",
-   "context": "Photosynthesis depends on one enzyme at the key step. This card shows that enzyme and its weak spot."
+   "context": "Photosynthesis depends on one enzyme at the key step. This card shows that enzyme and its weak spot.",
+   "tier": "opt"
   },
   {
    "concept": "Sugarcane and maize: a carbon dioxide pump (C4)",
@@ -267,7 +275,8 @@
    ],
    "perspectives": [],
    "art": "A cross-section of a sugarcane leaf. Outer green cells grab carbon dioxide and pass it to inner cells around a vein. The sun beats down and the stomata are barely open.",
-   "context": "Hot days make photosynthesis hard. This card shows one way that some plants beat the heat."
+   "context": "Hot days make photosynthesis hard. This card shows one way that some plants beat the heat.",
+   "tier": "opt"
   },
   {
    "concept": "Pineapples and cactuses: opening the stomata at night (CAM)",
@@ -280,7 +289,8 @@
    ],
    "perspectives": [],
    "art": "A cactus under a moon with open stomata and carbon dioxide arrows going in, and the same cactus under a bright sun with closed stomata and sugar being made.",
-   "context": "Some plants live where water is scarce. This card shows how they open their stomata at night instead of in the day."
+   "context": "Some plants live where water is scarce. This card shows how they open their stomata at night instead of in the day.",
+   "tier": "opt"
   },
   {
    "concept": "A carbon atom's trip: the carbon cycle",
@@ -312,7 +322,8 @@
       "value": 1
      }
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Coal and oil are old sunlight",
@@ -325,7 +336,8 @@
    ],
    "perspectives": [],
    "art": "A timeline from a swamp forest with giant ferns, to the plants buried under rock layers, to a seam of black coal, to a power station chimney.",
-   "context": "Burning coal and oil is part of the carbon cycle too. This card shows where they came from."
+   "context": "Burning coal and oil is part of the carbon cycle too. This card shows where they came from.",
+   "tier": "rec"
   },
   {
    "concept": "When there is too much green: algae blooms and low-oxygen water",
@@ -338,7 +350,8 @@
    ],
    "perspectives": [],
    "art": "A pond turning from clear to green to dark, with fish gasping at the surface and a thick mat of algae dying at the edge.",
-   "context": "Green water looks healthy, but it can be dangerous for fish. This card explains how too much of a good thing can use up the oxygen."
+   "context": "Green water looks healthy, but it can be dangerous for fish. This card explains how too much of a good thing can use up the oxygen.",
+   "tier": "opt"
   },
   {
    "concept": "The Earth breathes once a year",
@@ -351,7 +364,8 @@
    ],
    "perspectives": [],
    "art": "A globe with the northern half green in summer and brown in winter, next to a wiggly climbing line graph of carbon dioxide.",
-   "context": "Photosynthesis is big enough to change the air of the whole Earth. This card shows how the carbon dioxide in the air falls and rises every year with the land plants of the north."
+   "context": "Photosynthesis is big enough to change the air of the whole Earth. This card shows how the carbon dioxide in the air falls and rises every year with the land plants of the north.",
+   "tier": "rec"
   },
   {
    "concept": "Is photorespiration a mistake?",
@@ -372,7 +386,8 @@
     }
    ],
    "art": "Two scientists looking at the same drawing of an enzyme. One has a thought bubble of a waste bin and the other has a thought bubble of a safety valve.",
-   "context": "Scientists do not agree on whether photorespiration is a mistake. This card shows two views of it, and the evidence on each side."
+   "context": "Scientists do not agree on whether photorespiration is a mistake. This card shows two views of it, and the evidence on each side.",
+   "tier": "opt"
   },
   {
    "concept": "Can we make leaves better at their job?",
@@ -384,7 +399,8 @@
    ],
    "perspectives": [],
    "art": "A rice plant with a small sugarcane-style pump drawn as a dotted addition, a scientist in a field with a clipboard, and a question mark above.",
-   "context": "Hungry people depend on photosynthesis. This card shows scientists trying to improve it, and why it is hard."
+   "context": "Hungry people depend on photosynthesis. This card shows scientists trying to improve it, and why it is hard.",
+   "tier": "opt"
   }
  ],
  "agreed": [

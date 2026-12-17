@@ -146,7 +146,8 @@
       "round": true
      }
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "How to say and write a unit fraction",
@@ -160,7 +161,8 @@
    ],
    "perspectives": [],
    "art": "A paper strip split into 6 equal parts with one part shaded, and beside it the fraction written with 1 above a line and 6 below, with arrows: '1 part taken' and '6 equal parts in the whole'.",
-   "context": "This card shows how to name a single equal part and how to write it with two numbers and a line."
+   "context": "This card shows how to name a single equal part and how to write it with two numbers and a line.",
+   "tier": "req"
   },
   {
    "concept": "More equal parts means smaller parts",
@@ -197,7 +199,8 @@
       "round": true
      }
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "A fraction of a group",
@@ -220,7 +223,8 @@
       "n": 12
      }
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "The whole decides the size",
@@ -234,7 +238,8 @@
    ],
    "perspectives": [],
    "art": "Two bar models under each other: a long bar labelled 24 with one of its four parts shaded and marked 6, and a bar half as long labelled 12 with one of its four parts shaded and marked 3.",
-   "context": "This card explains why the same fraction, such as one quarter, can be a different amount each time."
+   "context": "This card explains why the same fraction, such as one quarter, can be a different amount each time.",
+   "tier": "rec"
   },
   {
    "concept": "Equal means the same amount, not the same shape",
@@ -248,7 +253,8 @@
    ],
    "perspectives": [],
    "art": "Three same-size squares split into quarters in three ways (4 strips, 4 small squares, 4 triangles), with one quarter of each shaded, and beside them a circle cut by three side-by-side lines with a cross beside it.",
-   "context": "This card explains what 'equal parts' really means. It uses folded paper squares, and water poured into a kadai, which is a round-bottomed cooking pan."
+   "context": "This card explains what 'equal parts' really means. It uses folded paper squares, and water poured into a kadai, which is a round-bottomed cooking pan.",
+   "tier": "rec"
   },
   {
    "concept": "More than one part: a first look",
@@ -273,7 +279,8 @@
       "round": true
      }
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "People wrote fractions in different ways",
@@ -287,7 +294,8 @@
    ],
    "perspectives": [],
    "art": "A row of four small panels: an Egyptian scribe's reed pen and papyrus, a palm-leaf page with two numbers one above the other and no line, a paper with a modern fraction 1 over 4, and old anna coins beside a modern rupee.",
-   "context": "This card is about the human side of fractions: the different ways people in Egypt, India and elsewhere chose to write and name parts of a whole."
+   "context": "This card is about the human side of fractions: the different ways people in Egypt, India and elsewhere chose to write and name parts of a whole.",
+   "tier": "opt"
   },
   {
    "concept": "Fractions in the sky, the Earth and the day",
@@ -301,7 +309,8 @@
    ],
    "perspectives": [],
    "art": "A split picture: the Earth with a ring round it cut into 24 parts on one side and 60 parts on the other, and a half-lit Moon one quarter of the way along a circle drawn round the Earth.",
-   "context": "This card links fractions to the day, the Moon, the air and the sea. It shows that the same thing can be a different fraction when you pick a different whole."
+   "context": "This card links fractions to the day, the Moon, the air and the sea. It shows that the same thing can be a different fraction when you pick a different whole.",
+   "tier": "opt"
   },
   {
    "concept": "Other animals and parts of a whole",
@@ -314,7 +323,8 @@
    ],
    "perspectives": [],
    "art": "A chimpanzee looking at a half-full jar and pointing at half a wooden disc, and beside her three young chicks walking towards one of two picture cards.",
-   "context": "This card is about fractions in other living beings. It tells what two real studies found with a chimpanzee and with chicks, and what is still not known."
+   "context": "This card is about fractions in other living beings. It tells what two real studies found with a chimpanzee and with chicks, and what is still not known.",
+   "tier": "opt"
   },
   {
    "concept": "Can you halve something for ever?",
@@ -364,7 +374,8 @@
       "shaded": 1
      }
     ]
-   }
+   },
+   "tier": "opt"
   }
  ],
  "agreed": [

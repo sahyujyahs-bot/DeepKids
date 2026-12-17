@@ -102,7 +102,8 @@
      "explanation": "Settled the question by studying the jiggling of tiny grains in water, which the atoms were knocking about. Before him, some scientists, such as Ernst Mach, still doubted atoms."
     }
    ],
-   "art": "Three boxes side by side: particles packed in neat rows for a solid, particles close but jumbled for a liquid, and a few particles far apart for a gas."
+   "art": "Three boxes side by side: particles packed in neat rows for a solid, particles close but jumbled for a liquid, and a few particles far apart for a gas.",
+   "tier": "req"
   },
   {
    "context": "This card explains what happens to sugar in water.",
@@ -124,7 +125,8 @@
      "explanation": "Showed in 1905 to 1908 that dissolved particles are real and keep moving, jostled by water molecules. The sugar is spread through the tea as separate molecules."
     }
    ],
-   "art": "A sugar grain drawn as a block of tiny particles, with water particles pulling particles off its corners and edges and carrying them away."
+   "art": "A sugar grain drawn as a block of tiny particles, with water particles pulling particles off its corners and edges and carrying them away.",
+   "tier": "req"
   },
   {
    "context": "This card is about the balance test, where you weighed sugar before and after it dissolved.",
@@ -146,7 +148,8 @@
      "explanation": "In the 1780s he showed by weighing that matter is never lost in any change. The sugar and the water together weigh what they weighed before."
     }
    ],
-   "art": "A bottle of water and a paper packet of sugar on one pan of a balance, and the same bottle of clear sugar water with the empty paper on the same pan, both balanced level."
+   "art": "A bottle of water and a paper packet of sugar on one pan of a balance, and the same bottle of clear sugar water with the empty paper on the same pan, both balanced level.",
+   "tier": "opt"
   },
   {
    "context": "This card sorts out two words people often mix up.",
@@ -168,7 +171,8 @@
      "explanation": "Keep two words. Melting needs heat to loosen a solid by itself. Dissolving needs a liquid to pull the particles away, and works in the cold."
     }
    ],
-   "art": "Two pictures side by side: sugar grains in a dry pan on a flame turning brown and runny, and sugar in a glass of cold water disappearing."
+   "art": "Two pictures side by side: sugar grains in a dry pan on a flame turning brown and runny, and sugar in a glass of cold water disappearing.",
+   "tier": "opt"
   },
   {
    "context": "This card is about the race between a kalkandu lump, sugar grains and powdered sugar.",
@@ -190,7 +194,8 @@
      "explanation": "Use the same rule to design tablets, so that they dissolve in the stomach at just the right speed, some fast and some slowly over hours."
     }
    ],
-   "art": "One big sugar cube beside the same cube crushed into many small pieces, with arrows showing water reaching every small piece from all sides."
+   "art": "One big sugar cube beside the same cube crushed into many small pieces, with arrows showing water reaching every small piece from all sides.",
+   "tier": "opt"
   },
   {
    "context": "This card is about the tall glass test, where sugar lay at the bottom without stirring.",
@@ -212,7 +217,8 @@
      "explanation": "Know by stirring that mixing is much faster than waiting. Stirring carries the liquid itself, and waiting depends on slow spreading."
     }
    ],
-   "art": "A tall glass of water with a thick, clear, shimmering layer at the bottom, and a straw dipping into it."
+   "art": "A tall glass of water with a thick, clear, shimmering layer at the bottom, and a straw dipping into it.",
+   "tier": "rec"
   },
   {
    "context": "This card asks what particles are made of, which goes beyond this lesson.",
@@ -238,7 +244,8 @@
      "explanation": "Say the nucleus is made of quarks. Some theories say quarks are made of something smaller, but nobody has shown it."
     }
    ],
-   "art": "A zoom in four circles: a sugar grain, a sugar particle as a cluster of 45 balls, one atom, and a faint shimmering field."
+   "art": "A zoom in four circles: a sugar grain, a sugar particle as a cluster of 45 balls, one atom, and a faint shimmering field.",
+   "tier": "opt"
   }
  ],
  "agreed": [
