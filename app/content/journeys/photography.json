@@ -1012,53 +1012,16 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
-      "label": "How far the object is from a lens whose focus is at 20 cm",
-      "min": 10,
-      "max": 100,
-      "start": 50,
-      "unit": "cm",
-      "show": [
-       {
-        "at": [
-         10,
-         19
-        ],
-        "say": "Closer than 20 cm: no picture lands on paper. Through the lens you see a bigger, upright view. That is how a magnifier works."
-       },
-       {
-        "at": [
-         20,
-         29
-        ],
-        "say": "Between 20 and 30 cm: the picture lands far behind the lens, 60 cm or more, and it is much bigger than the object, and upside down."
-       },
-       {
-        "at": [
-         30,
-         39
-        ],
-        "say": "Between 30 and 40 cm: the picture lands 40 to 60 cm behind and is still bigger than the object."
-       },
-       {
-        "at": [
-         40,
-         59
-        ],
-        "say": "Between 40 and 60 cm: the picture lands 30 to 40 cm behind. At 40 cm it is exactly the same size as the object."
-       },
-       {
-        "at": [
-         60,
-         100
-        ],
-        "say": "Far away: the picture is small and lands 25 to 30 cm behind the lens, and creeps towards 20 cm the farther the object is. This is the case for faraway things such as your window scene."
-       }
+      "k": "lens",
+      "f": 20,
+      "dist": [
+       10,
+       100,
+       50
       ]
      },
-     "do": "Slide the object from near the lens to far from it and read where the sharp picture would appear and how big it is.",
-     "see": "For one lens, every distance of the object has its own spot where the picture is sharp. Far objects focus near the lens's focus, here 20 cm. A camera focuses by moving the lens, or the sensor, a tiny bit to hit that spot.",
-     "wish": "A lens with a draggable candle on the left and a screen on the right. Rays are redrawn as the candle moves, and the screen's picture turns sharp only at the right place, with the picture's size and direction shown."
+     "do": "Slide the object from near the lens to far from it. The lens has a focus of 20 cm. Read where the sharp picture would appear and how big it is.",
+     "see": "For one lens, every distance of the object has its own spot where the picture is sharp. Far objects focus near the lens's focus, here 20 cm. A camera focuses by moving the lens, or the sensor, a tiny bit to hit that spot."
     },
     {
      "type": "know",

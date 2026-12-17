@@ -1183,88 +1183,20 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
-      "label": "Times a sheet 0.1 mm thick is folded in half",
-      "min": 0,
-      "max": 42,
-      "start": 10,
-      "unit": "folds",
-      "show": [
-       {
-        "at": [
-         0,
-         0.5
-        ],
-        "say": "No folds. One layer, 0.1 mm thick."
-       },
-       {
-        "at": [
-         0.5,
-         5.5
-        ],
-        "say": "Up to 5 folds: up to 32 layers, about 3 mm. A few sheets of card."
-       },
-       {
-        "at": [
-         5.5,
-         10.5
-        ],
-        "say": "Up to 10 folds: up to 1,024 layers, about 10 cm. A thick book."
-       },
-       {
-        "at": [
-         10.5,
-         15.5
-        ],
-        "say": "Up to 15 folds: 32,768 layers, about 3 metres. As high as a room."
-       },
-       {
-        "at": [
-         15.5,
-         20.5
-        ],
-        "say": "Up to 20 folds: over a million layers, about 105 metres. About as long as a football pitch."
-       },
-       {
-        "at": [
-         20.5,
-         25.5
-        ],
-        "say": "Up to 25 folds: about 3.4 kilometres."
-       },
-       {
-        "at": [
-         25.5,
-         30.5
-        ],
-        "say": "Up to 30 folds: about 107 kilometres."
-       },
-       {
-        "at": [
-         30.5,
-         35.5
-        ],
-        "say": "Up to 35 folds: about 3,400 kilometres. Longer than India is tall (about 3,200 km)."
-       },
-       {
-        "at": [
-         35.5,
-         40.5
-        ],
-        "say": "Up to 40 folds: about 110,000 kilometres, more than a quarter of the way to the Moon."
-       },
-       {
-        "at": [
-         40.5,
-         42
-        ],
-        "say": "41 to 42 folds: up to about 440,000 kilometres. The Moon is about 384,000 km away on average. The stack would reach past it."
-       }
-      ]
+      "k": "grow",
+      "what": "Times a sheet 0.1 mm thick is folded in half",
+      "steps": [
+       0,
+       42,
+       10
+      ],
+      "start": 0.0001,
+      "factor": 2,
+      "step": "folds",
+      "unit": "metres tall"
      },
      "do": "Slide the folds from 0 up to 42 and read how tall the block would be each time. Stop at 10, 20, 30 and 42.",
-     "see": "The numbers start small and then explode. This is doubling. Each fold does not add a little. It multiplies everything so far by two.",
-     "wish": "A square sheet folding in half again and again on screen, with a tower of layers growing beside it. The tower is drawn next to a child, then a house, then a hill, then the Moon, each as the layers double. A slider moves the number of folds from 0 to 42 and the picture shows the stack and its height."
+     "see": "The numbers start small and then explode. This is doubling. Each fold does not add a little. It multiplies everything so far by two."
     },
     {
      "type": "know",

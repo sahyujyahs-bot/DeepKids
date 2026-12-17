@@ -1330,39 +1330,17 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
-      "label": "How far the puppet is from the screen",
-      "min": 0,
-      "max": 80,
-      "start": 40,
-      "unit": "cm",
-      "show": [
-       {
-        "at": [
-         0,
-         10
-        ],
-        "say": "Close to the screen: the shadow is about the same size as the puppet and the edges are sharp."
-       },
-       {
-        "at": [
-         11,
-         50
-        ],
-        "say": "Halfway: the shadow is bigger. At 40 centimetres from the screen, a 20 centimetre puppet makes a shadow about 33 centimetres tall. At 50 centimetres it is exactly 40."
-       },
-       {
-        "at": [
-         51,
-         80
-        ],
-        "say": "Close to the light: the shadow is enormous and the edges are blurry. At 80 centimetres from the screen, the same puppet makes a 100 centimetre shadow."
-       }
+      "k": "shadow",
+      "tall": 10,
+      "screen": 50,
+      "dist": [
+       10,
+       100,
+       40
       ]
      },
-     "do": "Slide the puppet away from the screen. The light is 100 centimetres from the screen and the puppet is 20 centimetres tall.",
-     "see": "Every centimetre closer to the light makes the shadow grow faster than the last. Right next to the screen the shadow and the puppet are equal; near the light, the shadow is huge.",
-     "wish": "A light and a puppet the child can drag along a ruler, with the shadow on the screen growing and shrinking and the measured height shown as a number."
+     "do": "Slide the lamp towards the puppet and away from it. The puppet is 10 centimetres tall and the screen is 50 centimetres behind it. Read how tall the shadow is each time.",
+     "see": "The nearer the lamp comes to the puppet, the faster the shadow grows. Far away, the shadow is only a little bigger than the puppet; right up close, it is enormous."
     },
     {
      "type": "know",
