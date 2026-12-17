@@ -383,6 +383,26 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html",
       return ok;
     }),
   );
+  await p.setViewportSize({ width: 320, height: 860 });
+  check(
+    "streams list and a project fit a 320px screen, no picture text clipped",
+    await p.evaluate(() => {
+      const fits = () => document.documentElement.scrollWidth <= 320;
+      const clipped = () =>
+        [...document.querySelectorAll("svg.cdsvg text")].some((t) => {
+          const r = t.getBoundingClientRect(),
+            v = t.ownerSVGElement.getBoundingClientRect();
+          return r.width && (r.right > v.right + 1 || r.left < v.left - 1);
+        });
+      tab = "stream";
+      ui.strmOpen = ui.strm = null;
+      render();
+      const list = fits();
+      document.querySelector('[data-act="strmopen"]')?.click();
+      document.querySelector('[data-act="strmproj"], [data-act="strmact"]')?.click();
+      return list && fits() && !clipped();
+    }),
+  );
   check("no errors on the page" + (errs.length ? ": " + errs.join(" | ") : ""), !errs.length);
   if (toDraw.length)
     console.log(`to draw: ${toDraw.length} activities have fewer step pictures than steps:\n  ` + toDraw.join("\n  "));

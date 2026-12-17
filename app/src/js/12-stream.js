@@ -698,7 +698,7 @@ function codeDraw(p) {
       (p.text || [])
         .map(
           ([x, y, t]) =>
-            `<text class="cdlab" ${p.fit ? `style="font-size:${(13 / k).toFixed(2)}px" ` : ""}x="${x}" y="${y}" text-anchor="middle">${esc(t)}</text>`,
+            `<text class="cdlab" ${p.fit ? 'data-fit="1" ' : ""}x="${x}" y="${y}" text-anchor="middle">${esc(t)}</text>`,
         )
         .join(""),
   };
@@ -761,6 +761,59 @@ const CODE_PIC = {
   anim: codeAnim,
   web: codeWeb,
 };
+/* After a picture is on screen, its words are made to fit it: text marked data-fit is kept at 13 px on the screen
+   whatever its size; a label wider than the picture wraps onto more lines (and the picture grows to hold them).
+   Run again when the screen changes size. */
+function codeFitText(root = document) {
+  const NS = "http://www.w3.org/2000/svg";
+  root.querySelectorAll("svg.cdsvg").forEach((svg) => {
+    const vb = svg.viewBox.baseVal,
+      scale = svg.getBoundingClientRect().width / vb.width;
+    if (!scale) return;
+    svg.dataset.vh ??= vb.height;
+    vb.height = +svg.dataset.vh;
+    let extra = 0;
+    svg.querySelectorAll("text").forEach((t) => {
+      if (t.closest("[transform]")) return;
+      t.dataset.t ??= t.textContent;
+      t.textContent = t.dataset.t;
+      if (t.dataset.fit) t.style.fontSize = (13 / scale).toFixed(2) + "px";
+      const x = +t.getAttribute("x"),
+        y = +t.getAttribute("y"),
+        anchor = t.getAttribute("text-anchor") || "start",
+        room =
+          (anchor === "middle"
+            ? 2 * Math.min(x - vb.x, vb.x + vb.width - x)
+            : anchor === "end"
+              ? x - vb.x
+              : vb.x + vb.width - x) - 1;
+      if (t.getComputedTextLength() <= room) return;
+      const lines = [];
+      let cur = "";
+      t.dataset.t.split(" ").forEach((w) => {
+        t.textContent = cur ? cur + " " + w : w;
+        if (t.getComputedTextLength() > room && cur) {
+          lines.push(cur);
+          cur = w;
+        } else cur = t.textContent;
+      });
+      lines.push(cur);
+      const lh = parseFloat(getComputedStyle(t).fontSize) * 1.15;
+      t.textContent = "";
+      lines.forEach((l, i) => {
+        const r = document.createElementNS(NS, "tspan");
+        r.setAttribute("x", x);
+        r.setAttribute("dy", i ? lh : 0);
+        r.textContent = l;
+        t.append(r);
+      });
+      const w = t.getComputedTextLength();
+      if (w > room) t.style.fontSize = (parseFloat(getComputedStyle(t).fontSize) * (room / w)).toFixed(2) + "px";
+      extra = Math.max(extra, y + (lines.length - 1) * lh + lh * 0.4 - (vb.y + vb.height));
+    });
+    if (extra > 0) vb.height += extra;
+  });
+}
 function codePic(p, says) {
   if (!p) return "";
   const d = CODE_PIC[p.k](p),
@@ -1020,8 +1073,7 @@ function strmIdea(B) {
 }
 // one thing to make, opened: what it is, then every step with its picture, then what to try next
 function strmPage(B, o) {
-  const n = B.steps.length,
-    name = strmOf(B).name;
+  const n = B.steps.length;
   return `<section class="sec pagetop"><h1>${esc(B.name)}</h1><p class="strmtag"><b>Activity: you do and make this</b> · ${n} steps · Level ${B.level}</p></section>
    <section class="sec"><div class="card"><span class="eyebrow">What you need</span><p>${esc(B.need)}</p></div>${strmTrackCard(B)}
    <div class="card">${o.first}</div>${o.key}
@@ -1029,7 +1081,7 @@ function strmPage(B, o) {
    ${strmBehind(B)}
    <div class="card r-you tint">${o.last}<p>${esc(B.after)}</p>${triedRow("make:" + B.id, B.name)}</div>
    ${strmIdea(B)}
-   <div class="row">${o.more || ""}<button class="btn soft" data-act="strmback">Back to all ${name.toLowerCase()}</button></div></section>`;
+   <div class="col">${o.more || ""}<button class="btn soft" data-act="strmback">Back to the list</button></div></section>`;
 }
 /* What is behind a thing to make (format: content/JOURNEYS.md): its day-by-day plan when the craft takes days, then the
    science, maths, history and people inside it. Drawn with the blocks of a journey. */
