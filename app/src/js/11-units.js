@@ -2142,7 +2142,11 @@ function fxLogSession(id) {
   const u = unitBy("unit|" + id),
     F = fxSt(),
     g = u && fxDays(u)[0];
-  if (g && !S.log.some((l) => l.date === today && l.key === u.k && l.kind !== "skipped")) {
+  if (
+    g &&
+    !S.tl[today + "|unticked|" + u.k] &&
+    !S.log.some((l) => l.date === today && l.key === u.k && l.kind !== "skipped")
+  ) {
     if ((F.day[id]?.[today] || 0) >= fxCap(u) * 60) logSession(u, "plan");
   }
   save();
