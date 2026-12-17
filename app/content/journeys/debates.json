@@ -1642,21 +1642,16 @@
     {
      "type": "play",
      "pic": {
-      "k": "toss",
-      "sides": [
-       "Rajma",
-       "Chana"
-      ],
-      "odds": [
-       3,
-       2
-      ],
-      "pick": "A bowl with 60 rajma and 40 chana in every 100. Each toss takes one seed out with eyes shut, looks, and puts the seed back.",
-      "caption": "A chance machine that draws one seed at a time from a bowl that is 60 percent rajma and 40 percent chana, and counts the share of each."
+      "k": "scoop",
+      "share": 0.6,
+      "sizes": [
+       5,
+       20,
+       50
+      ]
      },
-     "do": "Press 'Toss once' five times and read the share of rajma. Press 'Start again' and do five more. Do that a few times. Then press 'Toss 100' several times.",
-     "see": "With 5 seeds the share of rajma leaps about: 40%, 80%, even 100%. With 100 seeds it stays near 60% nearly every time, a few points above or below. With 400 it hardly moves. A bigger fair sample gives a steadier answer, and it never has to be anywhere near the whole bowl.",
-     "wish": "A bowl of 100 dots in two colours. The child picks a scoop size (5, 20 or 50). Each scoop lifts that many dots at random, shows its percent of dark dots, and drops a marker on a number line from 0 to 100, so that after many scoops the child sees small scoops scattered widely and large scoops piled close to the true share."
+     "do": "A bowl of 100 seeds: the 60 coloured dots are rajma and the rest are chana. Press 'Scoop 5' ten times and watch where the dots land on the line. Press 'Clear'. Do the same with 'Scoop 20', then with 'Scoop 50'.",
+     "see": "With 5 seeds the share of rajma leaps about: 40%, 80%, even 100%. With 20 seeds it stays closer to 60%. With 50 it stays near 60% nearly every time, a few points above or below. A bigger fair sample gives a steadier answer, and it never has to be anywhere near the whole bowl."
     },
     {
      "type": "know",

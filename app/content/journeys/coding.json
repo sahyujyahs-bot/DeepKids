@@ -170,52 +170,19 @@
         {
           "type": "play",
           "pic": {
-            "k": "anim",
-            "w": 120,
-            "h": 80,
-            "items": [
-              [
-                "thin",
-                "M20 8V72M36 8V72M52 8V72M68 8V72M84 8V72M100 8V72M20 8H100M20 24H100M20 40H100M20 56H100M20 72H100"
-              ],
-              [
-                "fill",
-                "M84 8H100V24H84Z"
-              ],
-              [
-                "fold",
-                "M28 64L28 32L92 32L92 16"
-              ],
-              [
-                "red",
-                "M24.5 64A3.5 3.5 0 1 0 31.5 64A3.5 3.5 0 1 0 24.5 64Z"
-              ]
+            "k": "robot",
+            "size": 5,
+            "from": [
+              0,
+              4
             ],
-            "text": [
-              [
-                28,
-                77,
-                "start"
-              ],
-              [
-                92,
-                5,
-                "door"
-              ]
-            ],
-            "caption": "A red dot, the robot, follows the dotted path from the start to the door: forward 2, turn right, forward 4, turn left, forward 1.",
-            "moves": [
-              {
-                "item": 3,
-                "path": "M28 64L28 32L92 32L92 16",
-                "dur": 6,
-                "loop": true
-              }
+            "goal": [
+              4,
+              0
             ]
           },
-          "do": "Watch the robot go round three times. Say the cards out loud as it moves. Count how many cards the whole journey needs.",
-          "see": "It takes nine cards: forward, forward, turn right, forward, forward, forward, forward, turn left, forward. Notice that 'forward' appears four times in a row in the middle. Writing the same card again and again is tiring and easy to get wrong. In the next session you will find a shorter way to say it.",
-          "wish": "The child taps four arrow cards (forward, left, right) to build a row of instructions under the grid, presses Go, and the red dot follows them exactly, stopping with a bump if it hits the edge. The grid can be changed to start facing another way."
+          "do": "Use the arrow buttons to steer the robot from the bottom-left corner to the star. Say each step out loud as you press. Count how many presses the whole journey needs.",
+          "see": "The shortest way takes eight presses: four up and four across, such as up, up, up, up, right, right, right, right. Notice that the same arrow appears four times in a row. Writing the same press again and again is tiring and easy to get wrong. In the next session you will find a shorter way to say it."
         },
         {
           "type": "know",
@@ -716,242 +683,11 @@
         {
           "type": "play",
           "pic": {
-            "k": "slider",
-            "label": "The number to show with five lamps (16, 8, 4, 2, 1)",
-            "min": 0,
-            "max": 31,
-            "start": 13,
-            "unit": "",
-            "show": [
-              {
-                "at": [
-                  0,
-                  0
-                ],
-                "say": "0 is written 00000. All lamps off."
-              },
-              {
-                "at": [
-                  1,
-                  1
-                ],
-                "say": "1 is written 00001. 1 = 1."
-              },
-              {
-                "at": [
-                  2,
-                  2
-                ],
-                "say": "2 is written 00010. 2 = 2."
-              },
-              {
-                "at": [
-                  3,
-                  3
-                ],
-                "say": "3 is written 00011. 2 + 1 = 3."
-              },
-              {
-                "at": [
-                  4,
-                  4
-                ],
-                "say": "4 is written 00100. 4 = 4."
-              },
-              {
-                "at": [
-                  5,
-                  5
-                ],
-                "say": "5 is written 00101. 4 + 1 = 5."
-              },
-              {
-                "at": [
-                  6,
-                  6
-                ],
-                "say": "6 is written 00110. 4 + 2 = 6."
-              },
-              {
-                "at": [
-                  7,
-                  7
-                ],
-                "say": "7 is written 00111. 4 + 2 + 1 = 7."
-              },
-              {
-                "at": [
-                  8,
-                  8
-                ],
-                "say": "8 is written 01000. 8 = 8."
-              },
-              {
-                "at": [
-                  9,
-                  9
-                ],
-                "say": "9 is written 01001. 8 + 1 = 9."
-              },
-              {
-                "at": [
-                  10,
-                  10
-                ],
-                "say": "10 is written 01010. 8 + 2 = 10."
-              },
-              {
-                "at": [
-                  11,
-                  11
-                ],
-                "say": "11 is written 01011. 8 + 2 + 1 = 11."
-              },
-              {
-                "at": [
-                  12,
-                  12
-                ],
-                "say": "12 is written 01100. 8 + 4 = 12."
-              },
-              {
-                "at": [
-                  13,
-                  13
-                ],
-                "say": "13 is written 01101. 8 + 4 + 1 = 13."
-              },
-              {
-                "at": [
-                  14,
-                  14
-                ],
-                "say": "14 is written 01110. 8 + 4 + 2 = 14."
-              },
-              {
-                "at": [
-                  15,
-                  15
-                ],
-                "say": "15 is written 01111. 8 + 4 + 2 + 1 = 15."
-              },
-              {
-                "at": [
-                  16,
-                  16
-                ],
-                "say": "16 is written 10000. 16 = 16."
-              },
-              {
-                "at": [
-                  17,
-                  17
-                ],
-                "say": "17 is written 10001. 16 + 1 = 17."
-              },
-              {
-                "at": [
-                  18,
-                  18
-                ],
-                "say": "18 is written 10010. 16 + 2 = 18."
-              },
-              {
-                "at": [
-                  19,
-                  19
-                ],
-                "say": "19 is written 10011. 16 + 2 + 1 = 19."
-              },
-              {
-                "at": [
-                  20,
-                  20
-                ],
-                "say": "20 is written 10100. 16 + 4 = 20."
-              },
-              {
-                "at": [
-                  21,
-                  21
-                ],
-                "say": "21 is written 10101. 16 + 4 + 1 = 21."
-              },
-              {
-                "at": [
-                  22,
-                  22
-                ],
-                "say": "22 is written 10110. 16 + 4 + 2 = 22."
-              },
-              {
-                "at": [
-                  23,
-                  23
-                ],
-                "say": "23 is written 10111. 16 + 4 + 2 + 1 = 23."
-              },
-              {
-                "at": [
-                  24,
-                  24
-                ],
-                "say": "24 is written 11000. 16 + 8 = 24."
-              },
-              {
-                "at": [
-                  25,
-                  25
-                ],
-                "say": "25 is written 11001. 16 + 8 + 1 = 25."
-              },
-              {
-                "at": [
-                  26,
-                  26
-                ],
-                "say": "26 is written 11010. 16 + 8 + 2 = 26."
-              },
-              {
-                "at": [
-                  27,
-                  27
-                ],
-                "say": "27 is written 11011. 16 + 8 + 2 + 1 = 27."
-              },
-              {
-                "at": [
-                  28,
-                  28
-                ],
-                "say": "28 is written 11100. 16 + 8 + 4 = 28."
-              },
-              {
-                "at": [
-                  29,
-                  29
-                ],
-                "say": "29 is written 11101. 16 + 8 + 4 + 1 = 29."
-              },
-              {
-                "at": [
-                  30,
-                  30
-                ],
-                "say": "30 is written 11110. 16 + 8 + 4 + 2 = 30."
-              },
-              {
-                "at": [
-                  31,
-                  31
-                ],
-                "say": "31 is written 11111. 16 + 8 + 4 + 2 + 1 = 31."
-              }
-            ]
+            "k": "bits",
+            "n": 5
           },
-          "do": "Slide to any number. Read which lamps would be on. Then try 15 and 16: what happens to the lamps when the number goes over 15?",
-          "see": "Each lamp is worth double the one on its right, so any number from 0 to 31 has exactly one way to be made. Going from 15 (01111) to 16 (10000) all the small lamps switch off and the next lamp up switches on, just like 99 to 100 in our usual numbers.",
-          "wish": "Five round lamps the child taps to switch on and off. Under them the total shows live (the value of each lamp that is on), and a target number is set; a tick appears when the child makes it."
+          "do": "Tap the lamps to make any number from 0 to 31. Read which lamps are on. Then make 15, and then 16: what happens to the lamps when the number goes over 15?",
+          "see": "Each lamp is worth double the one on its right, so any number from 0 to 31 has exactly one way to be made. Going from 15 (01111) to 16 (10000) all the small lamps switch off and the next lamp up switches on, just like 99 to 100 in our usual numbers."
         },
         {
           "type": "know",

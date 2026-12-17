@@ -1382,74 +1382,17 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
-      "label": "Number of choices in a row (two options each)",
-      "min": 1,
-      "max": 8,
-      "start": 3,
-      "unit": "choices",
-      "show": [
-       {
-        "at": [
-         1,
-         1
-        ],
-        "say": "1 choice, 2 endings. The story splits once."
-       },
-       {
-        "at": [
-         2,
-         2
-        ],
-        "say": "2 choices, 4 endings."
-       },
-       {
-        "at": [
-         3,
-         3
-        ],
-        "say": "3 choices, 8 endings. Eight little stories hidden in one."
-       },
-       {
-        "at": [
-         4,
-         4
-        ],
-        "say": "4 choices, 16 endings."
-       },
-       {
-        "at": [
-         5,
-         5
-        ],
-        "say": "5 choices, 32 endings."
-       },
-       {
-        "at": [
-         6,
-         6
-        ],
-        "say": "6 choices, 64 endings. No writer could write all of them with care."
-       },
-       {
-        "at": [
-         7,
-         7
-        ],
-        "say": "7 choices, 128 endings."
-       },
-       {
-        "at": [
-         8,
-         8
-        ],
-        "say": "8 choices, 256 endings. Just 8 choices, and a story could end in 256 ways."
-       }
-      ]
+      "k": "tree",
+      "branch": 2,
+      "depth": [
+       1,
+       8,
+       3
+      ],
+      "what": "Number of choices in a row (two options each)"
      },
      "do": "Slide the number of choices up and down. Say each number of endings out loud and notice how quickly it grows.",
-     "see": "The number doubles each time, so it grows faster and faster. This is why writers of such books let different paths join up again, so the tree has fewer endings than it could have. Computer games do the same.",
-     "wish": "A branching tree the child can walk: tap a choice and a glowing dot moves down one branch to its ending; a counter shows how many endings are left to find, and a button adds one more choice and shows the tree doubling."
+     "see": "The number doubles each time, so it grows faster and faster. This is why writers of such books let different paths join up again, so the tree has fewer endings than it could have. Computer games do the same."
     },
     {
      "type": "know",

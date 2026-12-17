@@ -1612,109 +1612,20 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
-      "label": "Minutes since one bacterium began",
-      "min": 0,
-      "max": 240,
-      "start": 0,
-      "unit": "min",
-      "show": [
-       {
-        "at": [
-         0,
-         19
-        ],
-        "say": "1 bacterium, growing, about to split."
-       },
-       {
-        "at": [
-         20,
-         39
-        ],
-        "say": "2."
-       },
-       {
-        "at": [
-         40,
-         59
-        ],
-        "say": "4."
-       },
-       {
-        "at": [
-         60,
-         79
-        ],
-        "say": "8 after one hour."
-       },
-       {
-        "at": [
-         80,
-         99
-        ],
-        "say": "16."
-       },
-       {
-        "at": [
-         100,
-         119
-        ],
-        "say": "32."
-       },
-       {
-        "at": [
-         120,
-         139
-        ],
-        "say": "64 after two hours."
-       },
-       {
-        "at": [
-         140,
-         159
-        ],
-        "say": "128."
-       },
-       {
-        "at": [
-         160,
-         179
-        ],
-        "say": "256."
-       },
-       {
-        "at": [
-         180,
-         199
-        ],
-        "say": "512 after three hours."
-       },
-       {
-        "at": [
-         200,
-         219
-        ],
-        "say": "1,024."
-       },
-       {
-        "at": [
-         220,
-         239
-        ],
-        "say": "2,048."
-       },
-       {
-        "at": [
-         240,
-         240
-        ],
-        "say": "4,096 after four hours, all from one. In real food they slow down long before this goes on for a day: the food runs low and their own acid builds up."
-       }
-      ]
+      "k": "grow",
+      "what": "Doublings, one every 20 minutes",
+      "steps": [
+       0,
+       12,
+       0
+      ],
+      "start": 1,
+      "factor": 2,
+      "step": "doublings",
+      "unit": "bacteria"
      },
-     "do": "Slide slowly from 0 to 240 minutes. Say each new number before you read it.",
-     "see": "For the first hour almost nothing seems to happen: 1, 2, 4, 8. Then the numbers leap. This is why food left out for one hour is usually fine and food left out all afternoon may not be: the last doublings add the most.",
-     "wish": "One dot that splits into two, then four, then eight as the slider moves, filling the frame; past 512 the picture zooms out so the crowd still fits. The count is shown beside it."
+     "do": "Slide slowly from 0 to 12 doublings; each one is 20 minutes. Say each new number before you read it.",
+     "see": "For the first hour almost nothing seems to happen: 1, 2, 4, 8. Then the numbers leap. This is why food left out for one hour is usually fine and food left out all afternoon may not be: the last doublings add the most."
     },
     {
      "type": "know",
