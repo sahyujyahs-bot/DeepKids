@@ -15,10 +15,116 @@
   "You will be able to say what an antiparticle is: a twin with the same mass and the opposite electric charge.",
   "You will be able to describe what happens when a particle meets its twin: both vanish and their mass becomes the energy of light.",
   "You will be able to explain that light with enough energy can turn into a particle and its twin, and that the total charge stays the same.",
+  "You will be able to tell how the positron was predicted by Paul Dirac and found by Carl Anderson.",
+  "You will be able to explain how a PET scan in a hospital uses positrons.",
+  "You will be able to say what experiments at CERN have measured about antihydrogen, including that it falls downward.",
   "You will be able to state the open puzzle: the universe has far more matter than antimatter, and nobody knows why.",
   "You will be able to separate what is true about antimatter from film stories about bombs and anti-gravity."
  ],
  "explanations": [
+  {
+   "concept": "Everything is made of atoms, and atoms are made of smaller particles that carry electric charge",
+   "status": "defined",
+   "definition": "An atom has a tiny heavy centre of protons and neutrons, with much lighter electrons around it. Electrons and protons carry electric charge of two opposite kinds.",
+   "description": "A grain of rice, a steel tumbler and your thumb are made of atoms, far too small to see. In the middle of an atom is a tiny heavy centre. It holds particles called protons and neutrons. Around the centre move much lighter particles called electrons. Mass is how much stuff something is made of. A proton has about 1,836 times the mass of an electron. Particles also have electric charge. You have seen it when a balloon rubbed on dry hair pulls the hair towards it. Charge comes in two kinds, positive and negative. Opposite kinds pull each other, and the same kind push each other away. The electron has a charge of minus 1 and the proton has plus 1. The neutron has no charge.",
+   "examples": [
+    "A hydrogen atom, the simplest atom, has one proton in its centre and one electron around it. Plus 1 and minus 1 add to zero, so the atom as a whole has no charge.",
+    "A helium atom has two protons and two neutrons in its centre, and two electrons around it."
+   ],
+   "perspectives": [],
+   "one_view": "That atoms hold protons, neutrons and electrons, and that charge comes in two kinds, is measured and agreed.",
+   "art": "An atom drawn as a small centre of plus-marked and plain balls with minus-marked dots circling it, beside a balloon lifting strands of hair.",
+   "context": "This card explains atoms, electrons, protons and electric charge, which the next cards build on.",
+   "tier": "req",
+   "more": [
+    "Try it: rub a balloon on clean, dry hair for 10 seconds, then lift it away slowly. Your hair rises to follow the balloon, and nothing touches it. Rubbing moved tiny particles from your hair onto the balloon. Now the balloon and the hair carry electric charge, and the charge pulls them together.",
+    "To feel how different the weights are, imagine a 2 kilogram bag of sugar next to a 1 gram sachet. A proton is about 1,836 times heavier than an electron, much like that."
+   ],
+   "pics": [
+    {
+     "art": "A child's head with hair standing up towards a balloon held just above it.",
+     "caption": "The balloon lifts the hair without touching it."
+    },
+    {
+     "art": "A balloon with minus signs and a strand of hair with plus signs, with an arrow showing particles moving from the hair to the balloon.",
+     "caption": "Rubbing moves tiny particles from the hair to the balloon. Now the balloon carries minus charge and the hair carries plus charge."
+    },
+    {
+     "art": "A plus ball and a minus ball with arrows pulling them together, and two plus balls with arrows pushing them apart.",
+     "caption": "Different kinds of charge pull together. The same kind pushes apart."
+    },
+    {
+     "art": "An atom with a small centre marked plus and three small blue electrons moving on loops around it.",
+     "caption": "Inside an atom: a tiny, heavy centre with protons, and light electrons moving around it."
+    },
+    {
+     "art": "A small blue minus ball labelled electron beside a big red plus ball labelled proton, with a sugar bag and a tiny sachet to show the weights.",
+     "caption": "An electron and a proton have opposite charges but very different weights."
+    },
+    {
+     "art": "A hydrogen atom: one red plus proton in the middle, one blue minus electron on a loop, and the sum plus 1 and minus 1 making 0.",
+     "caption": "The hydrogen atom: one proton and one electron. Plus 1 and minus 1 add up to 0."
+    }
+   ]
+  },
+  {
+   "concept": "Every kind of particle has an opposite twin with the same mass and the opposite charge",
+   "status": "defined",
+   "definition": "An antiparticle is a particle with the same mass as its partner and the opposite electric charge. Matter made of antiparticles is called antimatter.",
+   "description": "The last card said that the electron has a charge of minus 1 and the proton plus 1. Now comes the surprise. In 1932 a particle was found with exactly the electron's mass and a charge of plus 1. It is called the positron. The positron is the electron's antiparticle. The proton also has a twin, the antiproton, with the same mass and a charge of minus 1. Every kind of particle that has been checked has such a twin. Matter made of such twins is called antimatter.",
+   "examples": [
+    "Electron: charge minus 1. Positron: charge plus 1. Their masses are equal as closely as anyone can measure.",
+    "Proton: charge plus 1. Antiproton: charge minus 1. An experiment at CERN called BASE has compared the two and found them matched to a few parts in a hundred billion.",
+    "A positron and an antiproton can join to make an atom of antihydrogen, the twin of the simplest ordinary atom."
+   ],
+   "perspectives": [],
+   "one_view": "The existence of antiparticles and their matching masses are measured and agreed.",
+   "art": "Two columns of small balls facing each other like reflections: an electron marked minus opposite a positron marked plus, and a proton marked plus opposite an antiproton marked minus.",
+   "context": "This card says what an antiparticle is, with the electron and the proton as examples.",
+   "tier": "req",
+   "more": [
+    "Try it with four paper slips. Write electron −1 on one and proton +1 on another. Then make two more slips with the sign flipped on each and the size kept. Those two new slips describe the positron and the antiproton.",
+    "Put an antiproton and a positron together, as a proton and an electron make hydrogen, and you get an atom of antihydrogen, the twin of hydrogen. Scientists at CERN have made it."
+   ],
+   "pics": [
+    {
+     "art": "Two paper slips marked electron minus 1 and proton plus 1, with arrows down to two flipped slips marked plus 1 and minus 1.",
+     "caption": "Try it: flip the sign on each slip and keep the size. Your new slips describe the positron and the antiproton."
+    },
+    {
+     "art": "A blue minus electron and a red plus positron of the same size, either side of a dotted mirror line.",
+     "caption": "Twins across a mirror: the same weight and the opposite charge."
+    },
+    {
+     "art": "A hydrogen atom on the left and an antihydrogen atom on the right, with each part flipped in colour and sign.",
+     "caption": "Hydrogen and its twin, antihydrogen. Every part is flipped."
+    }
+   ]
+  },
+  {
+   "concept": "What is flipped in the twin and what stays the same",
+   "status": "defined",
+   "definition": "An antiparticle has the same mass and lifetime as its particle. Its electric charge and a few other labels have the opposite sign.",
+   "description": "The twin is not a ghost and not a shadow. A positron is as real and as solid as an electron. Its mass is the same. If the particle lasts a certain time before breaking up, the twin lasts the same time. What is flipped is the sign of the charge, and the signs of a few other labels that physicists use to keep count of particles. So what about a particle with no charge? The neutron has zero charge, and it still has a twin. A neutron is made of three smaller particles called quarks, which do have charges. The antineutron is made of the three opposite quarks. A photon, the packet of light, has nothing to flip. A photon is its own twin.",
+   "examples": [
+    "A neutron holds quarks with charges of plus two-thirds, minus one-third and minus one-third, which add to zero. An antineutron holds minus two-thirds, plus one-third and plus one-third, which also add to zero.",
+    "The word 'anti' does not mean bad or harmful. It only marks the flipped signs."
+   ],
+   "perspectives": [],
+   "one_view": "Which properties are flipped is fixed by the mathematics of the theory and confirmed by measurement.",
+   "art": "A neutron and an antineutron drawn as circles each holding three small quarks, with the fractions written on each quark and '= 0' under both.",
+   "context": "This card explains exactly how a twin differs from its particle, and covers particles with no charge.",
+   "tier": "req",
+   "more": [
+    "The word anti only says that the charge is flipped. It does not mean bad or dangerous. On a balance, an electron and a positron would sit level, because they weigh the same."
+   ],
+   "pics": [
+    {
+     "art": "A neutron made of three bits marked plus two-thirds, minus one-third and minus one-third, beside an antineutron with every bit flipped.",
+     "caption": "Charge 0 can still have a twin. The neutron's bits add up to 0, and the antineutron's flipped bits also add up to 0."
+    }
+   ]
+  },
   {
    "concept": "Antimatter was first found on paper: Paul Dirac's equation had one answer too many",
    "status": "defined",
@@ -39,7 +145,8 @@
     }
    ],
    "art": "A blackboard showing a square-root sum with two arrows, plus 2 and minus 2, and below it an equation with two arrows, one to an electron and one to a shadowy 'anti-electron' with a question mark.",
-   "context": "This card tells how antimatter was predicted from mathematics before anyone saw it."
+   "context": "This card tells how antimatter was predicted from mathematics before anyone saw it.",
+   "tier": "rec"
   },
   {
    "concept": "Carl Anderson's photograph of 1932: a track that curved the wrong way",
@@ -61,7 +168,36 @@
     }
    ],
    "art": "A round photograph of a cloud chamber with a grey bar across the middle and one thin curved line crossing it, curving more tightly above the bar than below.",
-   "context": "This card tells how the first antiparticle was actually seen."
+   "context": "This card tells how the first antiparticle was actually seen.",
+   "tier": "rec"
+  },
+  {
+   "concept": "When a particle meets its twin, both vanish and light flies out",
+   "status": "defined",
+   "definition": "Annihilation is the meeting of a particle and its antiparticle, in which both disappear and their mass becomes energy, mostly carried away by photons.",
+   "description": "A positron let loose in ordinary material slows down within about a millimetre and meets an electron. Then both are gone. In their place, two photons fly off in exactly opposite directions. A photon is a packet of light. These two are gamma rays, a kind of light with far more energy than the light we see. Each one carries more than 2 lakh times the energy of a photon of green light. Nothing has been destroyed in the sense of lost. The electric charges, plus 1 and minus 1, added up to zero before, and light has zero charge. The energy stored in the two masses is now the energy of the two photons. (Mass is stored energy. The next card explains this.) This meeting is called annihilation, from a Latin word for 'nothing'.",
+   "examples": [
+    "For a tiny moment before they vanish, an electron and a positron can circle each other like a small atom, called positronium. It lasts less than a millionth of a second.",
+    "A proton meeting an antiproton makes a spray of lighter particles, which soon break up and end as light and other light particles."
+   ],
+   "perspectives": [],
+   "one_view": "Annihilation and the energy of its gamma rays are measured every day in hospitals and laboratories.",
+   "art": "An electron and a positron drawn approaching each other, then a small star-burst, then two wavy arrows leaving in exactly opposite directions.",
+   "context": "This card explains what happens when matter and antimatter meet.",
+   "tier": "req",
+   "more": [
+    "Try it with beans. Put 5 dark beans and 5 pale beans on a table. Let the dark ones stand for electrons and the pale ones for positrons. Take away one dark and one pale bean together, again and again, until none are left. In real life, each meeting leaves a flash of light."
+   ],
+   "pics": [
+    {
+     "art": "A table with rows of dark and pale beans in pairs, and one pair being lifted away together.",
+     "caption": "Try it with beans: take one dark and one pale bean away together, again and again."
+    },
+    {
+     "art": "An electron and a positron meeting at a bright spot, with two wavy gamma rays flying off in opposite directions.",
+     "caption": "Both vanish. Two gamma rays fly out in opposite directions. The charges, plus 1 and minus 1, add up to 0, and light has 0 charge."
+    }
+   ]
   },
   {
    "concept": "The flash obeys Einstein's rule that mass is stored energy",
@@ -75,7 +211,8 @@
    "perspectives": [],
    "art": "A balance with one gram of matter and one gram of antimatter on the pans, and beside it a small town of 40,000 lit houses under a calendar showing one year.",
    "context": "This card connects the flash of annihilation to the rule that mass is stored energy.",
-   "one_view": "That mass is stored energy, and how much, has been measured in nuclear reactions and in annihilation, and physicists agree on it."
+   "one_view": "That mass is stored energy, and how much, has been measured in nuclear reactions and in annihilation, and physicists agree on it.",
+   "tier": "rec"
   },
   {
    "concept": "Science can measure energy exactly, and still has no final answer to what energy is",
@@ -97,7 +234,28 @@
     }
    ],
    "art": "A cricket ball in flight, a hot tawa and a lit lamp, each with a number beside it, and a total at the bottom that stays the same.",
-   "context": "This card says plainly where science has no final definition: what energy is."
+   "context": "This card says plainly where science has no final definition: what energy is.",
+   "tier": "rec"
+  },
+  {
+   "concept": "The reverse also happens: light can turn into a particle and its twin",
+   "status": "defined",
+   "definition": "Pair creation is the turning of a high-energy photon into a particle and its antiparticle. The total electric charge is zero before and after.",
+   "description": "If matter and antimatter can become light, can light become matter and antimatter? Yes. A gamma ray with enough energy, passing close to the centre of an atom, can vanish. In its place appear an electron and a positron. This is called pair creation. The photon needs at least as much energy as is stored in the two masses. The pair always appears together. Light has zero charge, and minus 1 and plus 1 add to zero, so the charge count is unchanged. Nobody has ever seen an electron made alone. This is how antimatter is made in laboratories: energy is packed into a small space, and particles and their twins come out in equal numbers.",
+   "examples": [
+    "In Blackett and Occhialini's cloud chamber photographs of 1933, pairs of tracks start from one point and curl in opposite directions.",
+    "In the first second of the universe, the heat was so great that pairs were being made and destroyed everywhere, all the time."
+   ],
+   "perspectives": [
+    {
+     "who": "Irène Joliot-Curie and Frédéric Joliot, in Paris in 1933",
+     "explanation": "They photographed pairs appearing from gamma rays and measured the energy needed. Some accounts say that earlier they had seen positron tracks and taken them for electrons going backwards, and so missed the discovery."
+    }
+   ],
+   "art": "A wavy arrow arriving near a small nucleus and splitting into two spiral tracks curling in opposite directions, one marked minus and one marked plus.",
+   "context": "This card shows that light and matter can turn into each other in both directions, always keeping the charge count.",
+   "one_view": "Light with enough energy makes a particle and its twin together. This is measured, and physicists agree. What a particle really is, is argued, as a later card shows.",
+   "tier": "req"
   },
   {
    "concept": "Antimatter is around you: in bananas, in thunderstorms and in rays from space",
@@ -111,7 +269,8 @@
    "perspectives": [],
    "one_view": "These natural sources of positrons are measured. How many positrons in cosmic rays come from an unknown source is a separate, open question.",
    "art": "A banana, a tender coconut and a thundercloud above them, each with a small plus-marked dot leaving it.",
-   "context": "This card shows that antimatter is a natural, everyday thing in tiny amounts."
+   "context": "This card shows that antimatter is a natural, everyday thing in tiny amounts.",
+   "tier": "opt"
   },
   {
    "concept": "A PET scan uses positrons to show which cells in the body are most active",
@@ -125,7 +284,8 @@
    "perspectives": [],
    "one_view": "How a PET scanner works is established engineering.",
    "art": "A person lying inside a ring of detectors, with one small spot inside the body sending two straight lines out to opposite sides of the ring.",
-   "context": "This card shows a real use of antimatter in hospitals, including in India."
+   "context": "This card shows a real use of antimatter in hospitals, including in India.",
+   "tier": "rec"
   },
   {
    "concept": "At CERN, physicists build whole atoms of antimatter and hold them in magnetic traps",
@@ -139,7 +299,8 @@
    "perspectives": [],
    "one_view": "The making and trapping of antihydrogen is reported by several separate teams and agreed.",
    "art": "A long metal pipe with rings of magnets around it and a small cloud of dots floating in the middle, not touching the walls.",
-   "context": "This card tells how whole atoms of antimatter are made and kept."
+   "context": "This card tells how whole atoms of antimatter are made and kept.",
+   "tier": "rec"
   },
   {
    "concept": "Antihydrogen gives off the same colours of light as hydrogen",
@@ -153,7 +314,8 @@
    "perspectives": [],
    "one_view": "The measurement is published and has not been disputed. Finer tests are under way.",
    "art": "Two identical bar-code-like strips of coloured lines, one labelled hydrogen and one labelled antihydrogen.",
-   "context": "This card asks if an anti-atom behaves exactly like an atom, using its light as the test."
+   "context": "This card asks if an anti-atom behaves exactly like an atom, using its light as the test.",
+   "tier": "opt"
   },
   {
    "concept": "Antimatter falls down, not up",
@@ -175,7 +337,8 @@
     }
    ],
    "art": "A tall upright tube with a cloud of dots in the middle, a few dots leaving from the top and many more leaving from the bottom.",
-   "context": "This card answers the question of whether gravity acts on antimatter in the usual direction."
+   "context": "This card answers the question of whether gravity acts on antimatter in the usual direction.",
+   "tier": "rec"
   },
   {
    "concept": "Antimatter bombs and antimatter engines belong to films, and the numbers show why",
@@ -189,7 +352,41 @@
    "perspectives": [],
    "one_view": "The amounts made and the energy costs are published by CERN, and no physicist disputes them.",
    "art": "A film poster of a glowing jar on one side, and on the other a room-sized magnet with an arrow pointing to an empty-looking spot labelled 'a few atoms'.",
-   "context": "This card sets the film stories about antimatter beside the real amounts."
+   "context": "This card sets the film stories about antimatter beside the real amounts.",
+   "tier": "rec"
+  },
+  {
+   "concept": "The great puzzle: the universe should have made equal amounts, and almost nothing should be left",
+   "status": "idea",
+   "definition": "The matter-antimatter puzzle is the unexplained fact that the universe contains matter and almost no antimatter, although every known way of making particles makes both in equal numbers.",
+   "description": "Every time energy turns into particles in a laboratory, a twin is made for each one. The young, hot universe made particles in the same way. So it should have made matter and antimatter in equal amounts. As the universe cooled, the pairs should have met and vanished, leaving only light. That is very nearly what happened. Space is filled with a faint glow of old light, and it holds more than a billion photons for every particle of matter. Each of those photons is a trace of pairs that met. But the wipe-out was not complete. For about every billion pairs, one extra particle of matter was left with no twin. Every galaxy, every neem tree and every person is made from those leftovers. Why was there an extra one in a billion? Nobody knows.",
+   "examples": [
+    "Put 30 black beans and 31 white beans in a bowl, and take them out one black and one white together. One white bean is left. The universe did this with about a billion pairs for each leftover.",
+    "Had the amounts been exactly equal, the universe today would hold light and almost nothing else."
+   ],
+   "perspectives": [
+    {
+     "who": "Andrei Sakharov, in Moscow in 1967",
+     "explanation": "The universe began with equal amounts, and some process in the first moments tipped the balance. He listed three things such a process would need. First, a way to change the count of matter particles. Second, a difference between matter and antimatter. Third, a universe cooling too fast for things to even out again. This is the most widely held approach."
+    },
+    {
+     "who": "A smaller group of cosmologists",
+     "explanation": "Perhaps the universe simply began with a little more matter, and there is nothing to explain. Most physicists find this unsatisfying, because the evidence says that space stretched extremely fast in the first moments. That would have spread any starting extra so thin that nothing was left."
+    }
+   ],
+   "art": "A huge crowd of paired dots, black with white, fading into a glow, and one single dot left standing with a small galaxy drawn inside it.",
+   "context": "This card states the biggest open question about antimatter.",
+   "tier": "req",
+   "pics": [
+    {
+     "art": "A single blue ball marked 1, with a spiral galaxy, a neem tree and a child drawn around the circle.",
+     "caption": "One bit left over for about every billion pairs. Every galaxy, every neem tree and every one of us is made from the leftovers."
+    },
+    {
+     "art": "A big question mark in a yellow circle.",
+     "caption": "Why was there one extra? Nobody knows yet."
+    }
+   ]
   },
   {
    "concept": "Could far-off galaxies be made of antimatter? Astronomers have looked",
@@ -211,7 +408,8 @@
     }
    ],
    "art": "A map of the sky with two coloured regions and a bright seam drawn between them, crossed out, beside a second map with no seam.",
-   "context": "This card deals with the natural guess that the missing antimatter is simply far away."
+   "context": "This card deals with the natural guess that the missing antimatter is simply far away.",
+   "tier": "opt"
   },
   {
    "concept": "A first clue: Chien-Shiung Wu showed that nature can tell left from right",
@@ -233,7 +431,8 @@
     }
    ],
    "art": "A woman scientist beside a tall cold flask, and a diagram of an atom with more arrows leaving downward than upward, shown beside its mirror image with the arrows reversed.",
-   "context": "This card tells the first discovery that nature is not perfectly even-handed, and credits the scientist who made it."
+   "context": "This card tells the first discovery that nature is not perfectly even-handed, and credits the scientist who made it.",
+   "tier": "opt"
   },
   {
    "concept": "A second clue: matter and antimatter do not behave quite alike, though the difference found is far too small",
@@ -255,7 +454,8 @@
     }
    ],
    "art": "A see-saw with a ball marked 'matter' and a ball marked 'antimatter', tilted by a hair's width, and a ruler showing the tilt needed is much larger than the tilt measured.",
-   "context": "This card explains the known difference between matter and antimatter, and why the difference found is not enough to solve the puzzle."
+   "context": "This card explains the known difference between matter and antimatter, and why the difference found is not enough to solve the puzzle.",
+   "tier": "opt"
   },
   {
    "concept": "Could a particle be its own twin? For the neutrino, nobody knows",
@@ -277,7 +477,8 @@
     }
    ],
    "art": "A particle looking into a mirror and seeing exactly itself, beside an electron looking into a mirror and seeing a positron.",
-   "context": "This card asks if every particle of matter must have a separate twin, which is not yet known."
+   "context": "This card asks if every particle of matter must have a separate twin, which is not yet known.",
+   "tier": "opt"
   },
   {
    "concept": "What is an antiparticle? Three pictures that give the same answers",
@@ -304,7 +505,8 @@
     }
    ],
    "art": "Three small panels: a row of seats with one empty seat, a wavy line with an arrow pointing backward along a clock, and a sheet with one bump upward and one dip downward.",
-   "context": "This card shows that even the question 'what is an antiparticle?' has several answers, and says where science runs out."
+   "context": "This card shows that even the question 'what is an antiparticle?' has several answers, and says where science runs out.",
+   "tier": "opt"
   },
   {
    "concept": "Opposites that arise together: an old idea, and how it differs from antimatter",
@@ -326,7 +528,8 @@
     }
    ],
    "art": "A yin and yang sign on the left and a pair of spiral cloud-chamber tracks on the right, with a dotted line between them marked 'alike in shape, different in kind'.",
-   "context": "This card gives an ancient view of opposites, with its exact source, and says honestly how it differs from the physics."
+   "context": "This card gives an ancient view of opposites, with its exact source, and says honestly how it differs from the physics.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -474,9 +677,9 @@
  "roots": {
   "context": "You have learnt that every particle has a twin and that the universe kept only a tiny leftover of matter. Now we ask what that leftover tells us about ourselves and about what the world is.",
   "deep_truth": {
-   "truth": "In the bean game, 8 dark beans and 7 pale beans were taken away in pairs, and one bean stayed on the table. The young universe did the same with about a billion pairs for each particle that stayed. The pairs became light, and that light still fills the whole sky as a faint glow. Every star, every tree and you are built from the particles that stayed. So all the matter we call 'everything' is the small remainder of a far larger sum.",
+   "truth": "In the bean test, thirty pairs left the bowl and one bean stayed. The young universe did the same with about a billion pairs for each particle that stayed. The pairs became light, and that light still fills the whole sky as a faint glow. Every star, every tree and you are built from the particles that stayed. So all the matter we call 'everything' is the small remainder of a far larger sum.",
    "habit": "We think of the matter around us as the main contents of the universe, and of light as something that merely shines on it. The count shows that matter is the rare leftover, and that the light is the record of nearly all that ever was.",
-   "evidence": "Particles are always made in pairs with their twins, and pairs that meet become photons. The old glow of the sky holds more than a billion photons for every particle of matter. In the bean game, what stayed on the table depended only on the difference between the two counts."
+   "evidence": "Particles are always made in pairs with their twins, and pairs that meet become photons. The old glow of the sky holds more than a billion photons for every particle of matter. In the bean test, what stayed in the bowl depended only on the difference between the two counts."
   },
   "three": {
    "who_am_i": "The particles in your body are survivors of a meeting that turned nearly everything into light. You are made of what was left when the rest cancelled. Knowing this, 'I am made of matter' becomes a longer story than it sounded.",
@@ -578,7 +781,7 @@
   ]
  },
  "playtest": {
-  "note": "Guided pilot of the antimatter lesson. The core ideas are told one small step at a time inside the activity 'Meet the twin' (g0). The 16 cards about Dirac, bananas, PET scans, CERN, gravity and the open puzzles stay as optional 'go deeper' cards. Only the deep fields are written here. The main investigation uses two colours of dried beans or pulses and a bowl, and its result is arithmetic that always works: what is left equals the difference between the two counts, whatever the order of removal. The link from beans to the universe is a comparison and is stated as one. Nothing in the lesson needs a lab, mains electricity or any radioactive source. The banana and the body are mentioned as natural sources of positrons, and the text says the flashes are far too weak to do harm. The PET card describes a hospital scan plainly and without alarm. Facts written from memory are listed below, and no question should rest on them.",
+  "note": "Same lesson as the original, with the core-ideas cards given extra details (hands-on tries, pictures, a few examples) and tagged required, recommended or optional, so the main flow is short and the rest waits in the optional tab. Only the deep fields are written here. The main investigation uses two colours of dried beans or pulses and a bowl, and its result is arithmetic that always works: what is left equals the difference between the two counts, whatever the order of removal. The link from beans to the universe is a comparison and is stated as one. Nothing in the lesson needs a lab, mains electricity or any radioactive source. The banana and the body are mentioned as natural sources of positrons, and the text says the flashes are far too weak to do harm. The PET card describes a hospital scan plainly and without alarm. Facts written from memory are listed below, and no question should rest on them.",
   "main_investigation": "The One Left Over: put unequal handfuls of two colours of beans in a bowl, guess what will remain, then take them out one of each colour together. Repeat with different handfuls and a different order of removal, and find the rule for what is left.",
   "verify": [
    "A banana gives off about one positron every hour or two, and a human body a few thousand a day, from potassium-40.",
@@ -683,6 +886,12 @@
    "art": "A ball marked zero beside a ball marked plus 1."
   },
   {
+   "term": "Quark",
+   "meaning": "A tiny particle that makes up protons and neutrons. Quarks carry charges of two-thirds or one-third.",
+   "example": "A proton is made of three quarks: two up quarks and one down quark.",
+   "art": "A proton drawn as three small balls joined together."
+  },
+  {
    "term": "Antiparticle",
    "meaning": "The twin of a particle. It has the same mass and the opposite electric charge.",
    "example": "The positron is the antiparticle of the electron.",
@@ -737,6 +946,108 @@
    "art": "A wavy arrow turning into two curled tracks, one up and one down."
   },
   {
+   "term": "Mass",
+   "meaning": "How much stuff something is made of, which makes it hard to push. Einstein showed that mass is stored energy.",
+   "example": "A paper clip has a mass of about 1 gram.",
+   "art": "A paper clip on a small kitchen scale."
+  },
+  {
+   "term": "Energy",
+   "meaning": "A word for the amount that decides what can change. Science has no final definition of energy, only a number that stays the same through every change.",
+   "example": "In annihilation, the energy stored in the masses becomes the energy of light.",
+   "art": "A banana beside a bright flash with a question mark between them."
+  },
+  {
+   "term": "Cosmic rays",
+   "meaning": "Fast particles that rain down on Earth from space.",
+   "example": "Cosmic rays hitting the air make showers of particles, including positrons.",
+   "art": "Arrows from space hitting the sky and making a shower of tiny dots."
+  },
+  {
+   "term": "Cloud chamber",
+   "meaning": "A box of damp gas in which a passing charged particle leaves a thin line of mist.",
+   "example": "In 1932 Carl Anderson photographed the positron's track in a cloud chamber.",
+   "art": "A glass box with thin white tracks curving inside."
+  },
+  {
+   "term": "Potassium-40",
+   "meaning": "A rare kind of potassium atom that is unstable and sometimes gives out a positron.",
+   "example": "Bananas and coconut water hold potassium, and a tiny share of it is potassium-40.",
+   "art": "A banana beside a tiny dot marked K-40."
+  },
+  {
+   "term": "PET scan",
+   "meaning": "A hospital scan that uses positrons given out by a sugar solution to map which cells are busiest.",
+   "example": "Doctors use a PET scan to find some cancers and to study the heart and the brain.",
+   "art": "A patient on a table moving through a ring of detectors."
+  },
+  {
+   "term": "Cyclotron",
+   "meaning": "A machine that speeds up particles in a spiral and makes the unstable atoms used in scans.",
+   "example": "Hospitals make fluorine-18 in a cyclotron on the morning of a scan.",
+   "art": "A round metal machine with a beam of dots curling inside."
+  },
+  {
+   "term": "Magnetic trap",
+   "meaning": "A space held by magnets that keeps charged or magnetic things from touching any wall.",
+   "example": "ALPHA at CERN holds antihydrogen in a magnetic trap in a pipe pumped nearly empty.",
+   "art": "A pipe with magnets round it and a tiny dot floating in the middle."
+  },
+  {
+   "term": "CERN",
+   "meaning": "A large physics laboratory on the border of Switzerland and France.",
+   "example": "CERN makes antiprotons and antihydrogen in its machines.",
+   "art": "A map of the border with a round tunnel drawn under it."
+  },
+  {
+   "term": "Gravity",
+   "meaning": "The pull between things that have mass, which makes things fall. Science has no final account of why gravity exists.",
+   "example": "A dropped mango falls to the floor because of gravity.",
+   "art": "A mango falling towards the ground with an arrow pointing down."
+  },
+  {
+   "term": "Mirror image (parity)",
+   "meaning": "A thing and the reflection of it in a mirror. Parity is the question of whether nature's laws look the same in a mirror.",
+   "example": "A snail shell coiling to the right looks coiled to the left in a mirror.",
+   "art": "A snail shell beside the mirror reflection of the shell."
+  },
+  {
+   "term": "Weak force",
+   "meaning": "One of nature's four forces, which makes some unstable atoms change into others.",
+   "example": "Wu's 1957 experiment showed that the weak force is different in a mirror.",
+   "art": "A cobalt atom changing and throwing out an electron."
+  },
+  {
+   "term": "Kaon",
+   "meaning": "A short-lived particle made of quarks, used in tests of matter and antimatter.",
+   "example": "In 1964, kaons did something that the matter-antimatter balance forbids about 2 times in 1,000.",
+   "art": "A tiny track in a detector splitting into two."
+  },
+  {
+   "term": "Neutrino",
+   "meaning": "A very light particle with no charge that passes through the Earth almost untouched.",
+   "example": "Billions of neutrinos from the Sun pass through your thumbnail every second.",
+   "art": "A tiny dot passing through a globe without stopping."
+  },
+  {
+   "term": "Majorana particle",
+   "meaning": "A particle that is its own antiparticle. The photon is one, and nobody knows if the neutrino is one.",
+   "example": "Experiments deep underground watch for a very rare change that would show the neutrino is its own twin.",
+   "art": "A single dot with a mirror and the same dot in the mirror."
+  },
+  {
+   "term": "Field",
+   "meaning": "In physics, something spread through space whose small ripples we call particles. Nobody can say what a field is made of beyond the maths.",
+   "example": "An electron is a ripple in the electron field, and a positron is the other kind of ripple in it.",
+   "art": "A sheet of cloth with small ripples marked electron and positron."
+  },
+  {
+   "term": "Leftover (asymmetry)",
+   "meaning": "A difference between two things that should be equal, such as more matter than antimatter.",
+   "example": "If 31 white and 30 black beans meet in pairs, one white bean is left over.",
+   "art": "A bowl with a single white bean left among empty space."
+  },
+  {
    "term": "Orbit",
    "meaning": "The path of one thing round another, such as an electron round an atom's centre or the Moon round the Earth.",
    "example": "The Moon takes about a month to go once round the Earth in its orbit.",
@@ -759,6 +1070,12 @@
    "meaning": "Energy that travels outwards from something, such as light, heat or gamma rays.",
    "example": "A gamma ray from annihilation is radiation with far more energy than visible light.",
    "art": "A glowing dot with arrows leaving it in every direction."
+  },
+  {
+   "term": "Space",
+   "meaning": "A word for the room in which things sit and move, and also for the emptiness between stars. Science has no final account of what space is, and some physicists think it can bend.",
+   "example": "Between the Earth and the Sun is space that light crosses in about eight minutes.",
+   "art": "The Earth and the Sun with a long gap between them and a question mark."
   }
  ],
  "games": [
@@ -1019,323 +1336,6 @@
   }
  ],
  "activities": [
-  {
-   "id": "g0",
-   "title": "Meet the twin: from a balloon to the biggest puzzle",
-   "mins": 57,
-   "days": 2,
-   "context": "You try something first, then learn one small idea at a time. You start with a balloon and your hair, and end with a puzzle that nobody has solved.",
-   "materials": [
-    {
-     "item": "a balloon",
-     "qty": 1
-    },
-    {
-     "item": "paper slips",
-     "qty": 4
-    },
-    {
-     "item": "a pencil",
-     "qty": 1
-    },
-    {
-     "item": "20 dark beans (kala chana or rajma)",
-     "qty": 20
-    },
-    {
-     "item": "20 pale beans (kabuli chana)",
-     "qty": 20
-    }
-   ],
-   "safety": "Keep beans away from children under 5, who can choke on them.",
-   "schedule": [
-    {
-     "day": 1,
-     "mins": 34,
-     "what": "A balloon and charge, the atom, the hydrogen atom, flipping slips to make a twin."
-    },
-    {
-     "day": 2,
-     "mins": 23,
-     "what": "Twins meeting and becoming light, the beans left over, the puzzle."
-    }
-   ],
-   "record": "Draw the hydrogen atom and its twin, the antihydrogen atom, side by side. Write which parts are flipped.",
-   "setup": [
-    {
-     "art": "A child's head with hair standing up towards a balloon held just above it.",
-     "caption": "1. Rub the balloon on dry hair, then lift it away."
-    },
-    {
-     "art": "A balloon with minus signs on it and a strand of hair with plus signs, with arrows showing particles moving from the hair to the balloon.",
-     "caption": "2. Rubbing moves tiny particles. Now the balloon and hair carry electric charge."
-    },
-    {
-     "art": "Two panels: a plus ball and a minus ball with arrows pulling them together, and two plus balls with arrows pushing them apart.",
-     "caption": "3. Two kinds of charge: different kinds pull, the same kind pushes."
-    },
-    {
-     "art": "A grain of rice, then a zoomed circle of atoms inside it, then a single atom.",
-     "caption": "4. A grain of rice is made of atoms, too small to see."
-    },
-    {
-     "art": "An atom: a small centre marked plus, with three small blue electrons moving on loops around it.",
-     "caption": "5. An atom has a tiny heavy centre with protons, and electrons moving around it."
-    },
-    {
-     "art": "A small blue minus ball labelled electron beside a big red plus ball labelled proton, with a sugar bag and a tiny sachet to show the weights.",
-     "caption": "6. The electron is minus 1 and very light. The proton is plus 1 and heavy."
-    },
-    {
-     "art": "A hydrogen atom: one red plus proton in the middle, one blue minus electron on a loop, and the sum plus 1 and minus 1 making 0.",
-     "caption": "7. Hydrogen has 1 proton and 1 electron. +1 and −1 add up to 0."
-    },
-    {
-     "art": "Two slips on top, electron minus 1 and proton plus 1, with arrows down to two flipped slips marked plus 1 and minus 1.",
-     "caption": "8. Make two slips, then flip the signs to make two new ones."
-    },
-    {
-     "art": "A blue minus electron and a red plus positron of the same size, either side of a dotted mirror line.",
-     "caption": "9. The positron is the electron's twin: same weight, opposite charge."
-    },
-    {
-     "art": "A hydrogen atom on the left and an antihydrogen atom on the right, with the centre and the loop particle each flipped in colour and sign.",
-     "caption": "10. Hydrogen has a twin too. Every part of antihydrogen is flipped."
-    },
-    {
-     "art": "A balance with an electron on one pan and a positron on the other, level.",
-     "caption": "11. Anti does not mean bad. A positron has the same weight as an electron."
-    },
-    {
-     "art": "A neutron made of three bits marked plus two-thirds, minus one-third and minus one-third, beside an antineutron with every bit flipped.",
-     "caption": "12. A neutron has charge 0, and it still has a twin."
-    },
-    {
-     "art": "A table with rows of dark and pale beans in pairs, and one pair being lifted away together.",
-     "caption": "13. Dark beans are electrons and pale beans are positrons. Take them away in pairs."
-    },
-    {
-     "art": "An electron and a positron meeting at a bright spot, with two wavy gamma rays flying off in opposite directions.",
-     "caption": "14. A twin meeting its twin: both vanish and light flies out."
-    },
-    {
-     "art": "A wavy gamma ray arriving at a dot and splitting into an electron curving one way and a positron curving the other.",
-     "caption": "15. Light can turn into a particle and its twin, always together."
-    },
-    {
-     "art": "Eight dark beans in a row above seven pale beans, paired with dotted lines, and the last dark bean left over and circled.",
-     "caption": "16. Take pairs of beans away. Which colour is left over, and how many?"
-    },
-    {
-     "art": "Rows of pairs, each a blue minus ball beside a red plus ball, with an arrow down to a flash of light.",
-     "caption": "17. The young universe made equal pairs. Almost all of them vanished into light."
-    },
-    {
-     "art": "A single blue ball marked 1, with a spiral galaxy, a neem tree and a child drawn around the circle.",
-     "caption": "18. One extra bit in a billion was left. Everything we see is made of it."
-    },
-    {
-     "art": "A big question mark in a yellow circle.",
-     "caption": "19. Why was there one extra? Nobody knows yet."
-    }
-   ],
-   "flow": [
-    {
-     "id": "g0s1",
-     "mins": 4,
-     "do": "Rub a balloon on clean, dry hair for 10 seconds. Lift it away slowly and watch the hair.",
-     "say": "Rub the balloon on your hair for ten seconds. Now lift it away slowly. What does your hair do? What do you think is pulling it?",
-     "kid": "Rub the balloon on your hair for 10 seconds. Lift it up slowly. What does your hair do? Say what you see.",
-     "adult": false,
-     "parent": "Dry weather works best. A steel comb or a plastic comb works too if you have no balloon.",
-     "think": "Nothing touches the hair. So what could be pulling it?"
-    },
-    {
-     "id": "g0s2",
-     "mins": 2,
-     "do": "Read the idea together and look at the picture.",
-     "say": "Rubbing moved tiny particles from your hair onto the balloon. Now the balloon and your hair both carry something called electric charge. Charge is what pulls the hair up.",
-     "kid": "Rubbing moved tiny particles from your hair to the balloon. Now both carry electric charge. Electric charge is what pulls your hair up.",
-     "adult": false
-    },
-    {
-     "id": "g0s3",
-     "mins": 3,
-     "do": "Read the idea together, then answer the question.",
-     "say": "Charge comes in two kinds. We call them plus and minus. Different kinds pull each other. The same kind pushes away.",
-     "kid": "Charge comes in two kinds. We call them plus and minus. Different kinds pull each other. The same kind pushes away.",
-     "adult": false,
-     "check": {
-      "t": "mcq",
-      "q": "Two plus charges meet. What do they do?",
-      "options": [
-       "Pull together",
-       "Push apart",
-       "Nothing at all"
-      ],
-      "a": 1,
-      "why": "The same kind of charge pushes away. Only different kinds pull."
-     }
-    },
-    {
-     "id": "g0s4",
-     "mins": 2,
-     "do": "Read the idea together and look at the picture.",
-     "say": "Everything is made of atoms. A steel tumbler is. A grain of rice is. Your thumb is. Atoms are far too small to see.",
-     "kid": "Everything is made of atoms. Your steel tumbler is. A grain of rice is. So are you. Atoms are far too small to see.",
-     "adult": false
-    },
-    {
-     "id": "g0s5",
-     "mins": 2,
-     "do": "Read the idea together and look at the picture.",
-     "say": "In the middle of an atom is a tiny, heavy centre. It holds particles called protons. Much lighter particles called electrons move around the centre.",
-     "kid": "An atom has a tiny, heavy centre. The centre holds protons. Light electrons move around it.",
-     "adult": false
-    },
-    {
-     "id": "g0s6",
-     "mins": 3,
-     "do": "Read the idea together and look at the picture.",
-     "say": "An electron has a charge of minus 1. A proton has a charge of plus 1. A proton is about 1,836 times heavier than an electron. That is like a 2 kilogram bag of sugar next to a 1 gram sachet.",
-     "kid": "An electron has charge minus 1. A proton has charge plus 1. The proton is about 1,836 times heavier. Think of a 2 kilo bag of sugar and a 1 gram sachet.",
-     "adult": false
-    },
-    {
-     "id": "g0s7",
-     "mins": 3,
-     "do": "Look at the hydrogen atom and add up its charges.",
-     "say": "The simplest atom is hydrogen. It has one proton and one electron. Plus 1 and minus 1 add up to zero. So a hydrogen atom has no charge as a whole.",
-     "kid": "Hydrogen is the simplest atom. It has 1 proton and 1 electron. Plus 1 and minus 1 add up to zero. So the atom has no charge.",
-     "adult": false,
-     "check": {
-      "t": "mcq",
-      "q": "A hydrogen atom has 1 proton and 1 electron. What is its total charge?",
-      "options": [
-       "+2",
-       "0",
-       "−1"
-      ],
-      "a": 1,
-      "why": "Plus 1 and minus 1 cancel, just like 5 steps forward and 5 steps back."
-     }
-    },
-    {
-     "id": "g0s8",
-     "mins": 5,
-     "do": "Write four paper slips. Flip the signs on two of them.",
-     "say": "Write two slips: electron minus 1 and proton plus 1. Now make two more slips. Flip each sign and keep the size. What would you name your new slips?",
-     "kid": "Write 2 slips: electron minus 1, proton plus 1. Make 2 more slips with the signs flipped. Name your new slips.",
-     "adult": false,
-     "parent": "Do not say yet that they are real. Let the child guess first.",
-     "think": "Do you think particles like your new slips are real?"
-    },
-    {
-     "id": "g0s9",
-     "mins": 2,
-     "do": "Read the idea together and compare it with the child's slips.",
-     "say": "Your flipped slip is real. In 1932 a scientist found a particle with the electron's weight and a charge of plus 1. It is called the positron. It is the electron's twin.",
-     "kid": "Your flipped slip is real. In 1932 a particle was found with the electron's weight and charge plus 1. It is the positron. It is the electron's twin.",
-     "adult": false
-    },
-    {
-     "id": "g0s10",
-     "mins": 3,
-     "do": "Look at the two atoms side by side and spot every flipped part.",
-     "say": "The proton has a twin too, the antiproton, with charge minus 1. Put an antiproton and a positron together and you get an atom of antihydrogen. Scientists at CERN have made it.",
-     "kid": "The proton has a twin: the antiproton, charge minus 1. An antiproton and a positron make antihydrogen. CERN has made it.",
-     "adult": false
-    },
-    {
-     "id": "g0s11",
-     "mins": 2,
-     "do": "Read the idea together and look at the balance.",
-     "say": "A twin like this is called antimatter. The word anti only means the charge is flipped. It does not mean bad or dangerous. A positron is as real and solid as an electron.",
-     "kid": "Twins like these are called antimatter. Anti only means the charge is flipped. It does not mean bad. A positron is as solid as an electron.",
-     "adult": false
-    },
-    {
-     "id": "g0s12",
-     "mins": 3,
-     "do": "Read the idea together and look at the pieces inside.",
-     "say": "A neutron has charge zero. Does it have a twin? Yes. Inside, a neutron is built from smaller bits whose charges add up to zero. Its twin is built from the flipped bits, which also add up to zero.",
-     "kid": "A neutron has charge 0. It still has a twin. Inside, it is made of smaller bits with charges adding to 0. The twin has the flipped bits.",
-     "adult": false,
-     "check": {
-      "t": "truefalse",
-      "q": "True or false: a positron has the electron's weight and the opposite charge.",
-      "options": [
-       "True",
-       "False"
-      ],
-      "a": 0,
-      "why": "The twin of a particle has the same weight. Only the sign of its charge is flipped."
-     }
-    },
-    {
-     "id": "g0s13",
-     "mins": 4,
-     "do": "Put 5 dark beans and 5 pale beans on the table. Take one of each away together, again and again.",
-     "say": "Dark beans are electrons. Pale beans are positrons. Take one dark and one pale away together. That is one meeting. Keep going. What is left on the table?",
-     "kid": "Put 5 dark and 5 pale beans on the table. Dark ones are electrons. Pale ones are positrons. Take away one of each, together. What is left?",
-     "adult": false,
-     "parent": "Keep small beans away from children under 5.",
-     "think": "Where did they go? Next we find out what really happens."
-    },
-    {
-     "id": "g0s14",
-     "mins": 3,
-     "do": "Read the idea together and look at the picture.",
-     "say": "When a positron meets an electron, both vanish. Two flashes of light fly off in opposite directions. These are gamma rays, a light with far more energy than the light we see. Nothing is lost. Plus 1 and minus 1 add to zero, and light has zero charge.",
-     "kid": "When a positron meets an electron, both vanish. Two flashes of gamma rays fly out in opposite directions. Gamma rays are light with lots of energy.",
-     "adult": false
-    },
-    {
-     "id": "g0s15",
-     "mins": 2,
-     "do": "Read the idea together and look at the picture.",
-     "say": "It works the other way too. Light with enough energy can turn into an electron and a positron. They always appear together. Nobody has ever seen an electron made alone.",
-     "kid": "It works the other way too. Light with enough energy can turn into an electron and a positron. They always appear together.",
-     "adult": false
-    },
-    {
-     "id": "g0s16",
-     "mins": 8,
-     "do": "Put 8 dark and 7 pale beans in a bowl. Guess, then take them away in pairs. Try again with 12 dark and 9 pale.",
-     "say": "Put 8 dark and 7 pale beans on the table. Guess what will be left, and which colour, and why. Now take one dark and one pale away together until you cannot. Write down what is left. Try 12 dark and 9 pale. Then finish: I thought, I saw, this happens because.",
-     "kid": "Put 8 dark and 7 pale beans down. Guess what is left. Take them away in pairs. Write what is left. Try 12 dark and 9 pale.",
-     "adult": false,
-     "parent": "The beans stand in for particles. The real universe made its pairs differently.",
-     "think": "Say it out loud: I thought, I saw, this happens because."
-    },
-    {
-     "id": "g0s17",
-     "mins": 2,
-     "do": "Read the idea together and look at the picture.",
-     "say": "Scientists think the young universe made matter and its twin in equal amounts. Then the twins met and vanished into light. Space is still full of that old light, more than a billion light particles for every particle of matter.",
-     "kid": "The young universe made matter and its twin in equal amounts. Then the twins met and vanished into light. That old light still fills space.",
-     "adult": false
-    },
-    {
-     "id": "g0s18",
-     "mins": 2,
-     "do": "Read the idea together and look at the picture.",
-     "say": "But the wipe-out was not complete. For about every billion pairs, one extra bit of matter had no twin left to meet. Every galaxy, every neem tree and every one of us is made from those leftovers.",
-     "kid": "Not quite all of them vanished. For about every billion pairs, one extra bit was left. Every galaxy, every neem tree and every one of us is made from those leftovers.",
-     "adult": false
-    },
-    {
-     "id": "g0s19",
-     "mins": 2,
-     "do": "Read the idea together. Then talk about the question.",
-     "say": "Why was there one extra, for every billion pairs? Nobody knows. It is one of the biggest puzzles in science. Remember the one step left over at the start? This is the same kind of leftover.",
-     "kid": "Why was there one extra for every billion pairs? Nobody knows yet. It is one of the biggest puzzles in science.",
-     "adult": false,
-     "think": "If everything is made of leftovers, what does that make you feel?"
-    }
-   ],
-   "art": "A blue minus ball and a red plus ball of the same size either side of a dotted mirror line."
-  },
   {
    "id": "a1",
    "title": "The mirror test: which things look the same in a mirror?",
@@ -1882,6 +1882,42 @@
   },
   {
    "t": "mcq",
+   "p": "In sums, a number times itself makes 4, and the answers are 2 and minus 2. What does this teach about Dirac's equation?",
+   "opts": [
+    "A second answer is always a mistake",
+    "A second answer may describe something real that nobody has seen",
+    "The second answer must be the proton"
+   ],
+   "a": 1,
+   "why": "Dirac's equation had a second answer, like minus 2. It turned out to be the positron. Some physicists first thought it was a fault, and the proton did not fit because it is far heavier.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A scanner catches two gamma rays flying in opposite directions. What does this tell the computer?",
+   "opts": [
+    "The positron met an electron somewhere on the line between the two detectors",
+    "The sugar is on the detector",
+    "The rays came from a patient's skin"
+   ],
+   "a": 0,
+   "why": "Two rays in opposite directions begin at one spot, so the spot is on the line between the two detectors. Lakhs of lines meet at the busy cells.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Antihydrogen atoms are let go in a tall trap and most leave through the bottom. What does this show?",
+   "opts": [
+    "Antimatter has no mass",
+    "Antimatter and matter repel each other",
+    "Antimatter falls down and not up"
+   ],
+   "a": 2,
+   "why": "If antimatter were pushed up by gravity, most would leave through the top. The test shows that it falls downward. It is not yet fine enough to say the rate is exactly the same.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
    "p": "A bowl holds 40 red and 43 blue beans. They leave in red and blue pairs. What is left?",
    "opts": [
     "3 blue beans",
@@ -1890,7 +1926,7 @@
    ],
    "a": 0,
    "why": "Each pair takes one of each colour, so the difference of 3 stays, in the colour that had more. Nothing is left only when the counts are equal.",
-   "outcome": 3
+   "outcome": 6
   },
   {
    "t": "mcq",
@@ -1902,7 +1938,19 @@
    ],
    "a": 1,
    "why": "Equal numbers should have wiped each other out into light. The known difference between matter and antimatter is far too small to explain the leftover. Antimatter has been made in labs many times.",
-   "outcome": 3
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "A film shows a small jar of antimatter that could drive a starship. What is wrong with the story?",
+   "opts": [
+    "Antimatter gives out no energy when it meets matter",
+    "Antimatter is too heavy to carry in a jar",
+    "Making antimatter costs far more energy than it returns, and only tiny amounts can be made"
+   ],
+   "a": 2,
+   "why": "The energy of annihilation is real, and the sums for it are right. The trouble is making and keeping it. All the antimatter CERN has made would light a bulb for a few minutes.",
+   "outcome": 7
   },
   {
    "t": "mcq",
@@ -1914,31 +1962,7 @@
    ],
    "a": 1,
    "why": "In physics, anti means the opposite charge. It has no link to harm. A cream is made of ordinary matter, and no cream is made of antimatter.",
-   "outcome": 4
-  },
-  {
-   "t": "mcq",
-   "p": "What is the twin of a hydrogen atom called?",
-   "opts": [
-    "Antihydrogen",
-    "Helium",
-    "A neutron"
-   ],
-   "a": 0,
-   "outcome": 0,
-   "why": "Flip every part of hydrogen: an antiproton in the middle and a positron around it make antihydrogen."
-  },
-  {
-   "t": "mcq",
-   "p": "A positron and an electron meet. What is the total charge before and after?",
-   "opts": [
-    "Both zero",
-    "Plus 1, then zero",
-    "Zero, then minus 1"
-   ],
-   "a": 0,
-   "outcome": 1,
-   "why": "Plus 1 and minus 1 add up to zero, and the light that comes out has zero charge. So the total is zero both times."
+   "outcome": 7
   }
  ],
  "worksheets": [
@@ -1975,7 +1999,7 @@
      "p": "The word 'anti' in antimatter means the matter is harmful.",
      "a": false,
      "why": "False. It only marks the flipped charge. A positron is as real and as solid as an electron.",
-     "outcome": 4
+     "outcome": 7
     },
     {
      "t": "sort",
@@ -2065,13 +2089,14 @@
      "p": "A bowl holds 25 black and 22 white beans. They leave in black and white pairs. How many beans are left?",
      "a": "3",
      "why": "The difference between 25 and 22 is 3, and the 3 left over are black.",
-     "outcome": 3
+     "outcome": 6
     },
     {
      "t": "draw",
      "p": "Draw a ring of detectors around a patient, a busy spot, and the two gamma rays that show where the spot is.",
      "a": "A circle with detectors round it, a dot inside, and two arrows flying from the dot in opposite directions to two detectors on the ring. A line joins the two detectors through the dot.",
-     "why": "Two rays in opposite directions give a line through the spot. Many lines meet at the spot."
+     "why": "Two rays in opposite directions give a line through the spot. Many lines meet at the spot.",
+     "outcome": 4
     },
     {
      "t": "mcq",
@@ -2082,7 +2107,8 @@
       "Cells that used the most sugar"
      ],
      "a": 2,
-     "why": "The sugar carries the positron-giving atom. Busy cells take up more sugar, so more pairs of rays come from them. The map shows where cells are busy, and doctors use it with other tests."
+     "why": "The sugar carries the positron-giving atom. Busy cells take up more sugar, so more pairs of rays come from them. The map shows where cells are busy, and doctors use it with other tests.",
+     "outcome": 4
     },
     {
      "t": "perspective",
@@ -2099,7 +2125,8 @@
      ],
      "ask": "Which would you trust, and why? What would you do to settle it?",
      "a": "Answers vary. A strong answer says that both views are reasonable, and that the way to settle it is an experiment. The positron was found in 1932.",
-     "why": "Both are fair ways to think. The photograph of 1932 settled this one."
+     "why": "Both are fair ways to think. The photograph of 1932 settled this one.",
+     "outcome": 3
     },
     {
      "t": "write",
@@ -2107,20 +2134,21 @@
      "lines": 2,
      "a": "Antimatter must be made, and making it costs far more energy than it gives back. Only tiny amounts have been made and there is no way to keep a gram.",
      "why": "A strong answer names the cost of making it and the tiny amounts, with one number if you can.",
-     "outcome": 4
+     "outcome": 7
     },
     {
      "t": "truefalse",
      "p": "Antihydrogen atoms released in a tall trap fell upward.",
      "a": false,
-     "why": "False. About four in five left through the bottom, which means antimatter falls down."
+     "why": "False. About four in five left through the bottom, which means antimatter falls down.",
+     "outcome": 5
     },
     {
      "t": "odd",
      "p": "Which is the odd one out, and why? A banana, a PET scan, a thunderstorm, an antimatter bomb.",
      "a": "An antimatter bomb. The other three really give off positrons, and an antimatter bomb belongs in films.",
      "why": "Bananas, hospital scans and thunderstorms make antimatter in tiny amounts. No one can make or keep enough for a bomb.",
-     "outcome": 4
+     "outcome": 7
     },
     {
      "t": "mcq",
@@ -2132,7 +2160,7 @@
      ],
      "a": 0,
      "why": "Every known way of making particles gives equal numbers of matter and antimatter. Yet the universe holds almost no antimatter. Nobody knows why.",
-     "outcome": 3
+     "outcome": 6
     }
    ]
   },
@@ -2181,7 +2209,8 @@
       "Anderson photographs a track bending the positive way",
       "Blackett and Occhialini photograph pairs from light"
      ],
-     "why": "The equation came first, then the claim, then the first photograph, and then the photographs of pairs."
+     "why": "The equation came first, then the claim, then the first photograph, and then the photographs of pairs.",
+     "outcome": 3
     },
     {
      "t": "sort",
@@ -2214,7 +2243,7 @@
      ],
      "a": "as given",
      "why": "The first group has measurements behind it. The second group needs far more antimatter than anyone can make or keep.",
-     "outcome": 4
+     "outcome": 7
     },
     {
      "t": "write",
@@ -2234,7 +2263,7 @@
      ],
      "a": 1,
      "why": "The difference is 1, in the colour that had more. This is about what the young universe did, with a billion pairs for every particle left over.",
-     "outcome": 3
+     "outcome": 6
     },
     {
      "t": "draw",
@@ -2259,7 +2288,7 @@
      "ask": "Which would you want to test first, and what would you look for?",
      "a": "Answers vary. A strong answer says that Sakharov's idea can be tested, and that 'it just was so' ends the search too soon.",
      "why": "Most physicists prefer the first view, since a very fast early stretching of space would have thinned any starting excess away.",
-     "outcome": 3
+     "outcome": 6
     },
     {
      "t": "mcq",
@@ -2270,7 +2299,8 @@
       "Two rays in opposite directions give a line through the source"
      ],
      "a": 2,
-     "why": "A single ray gives no line. A pair gives the line between the two detectors, and many lines meet at the busy spot."
+     "why": "A single ray gives no line. A pair gives the line between the two detectors, and many lines meet at the busy spot.",
+     "outcome": 4
     },
     {
      "t": "match",
@@ -2294,28 +2324,30 @@
       ]
      ],
      "a": "as given",
-     "why": "Each took a different step. Chao's early measurement was not understood at the time, and Wu's experiment was left out of the prize."
+     "why": "Each took a different step. Chao's early measurement was not understood at the time, and Wu's experiment was left out of the prize.",
+     "outcome": 3
     },
     {
      "t": "write",
      "p": "Antihydrogen gives off the same colours of light as hydrogen, to about two parts in a trillion. What does this say about a star made of antimatter?",
      "lines": 2,
      "a": "Its light would look the same as light from an ordinary star, so no telescope could tell them apart by colour alone.",
-     "why": "A strong answer says that colour alone cannot tell matter from antimatter, and so astronomers look for gamma rays at borders."
+     "why": "A strong answer says that colour alone cannot tell matter from antimatter, and so astronomers look for gamma rays at borders.",
+     "outcome": 5
     },
     {
      "t": "truefalse",
      "p": "Telescopes have found glowing borders in the sky where regions of matter and antimatter meet.",
      "a": false,
      "why": "False. Telescopes have mapped gamma rays across the whole sky and found no such borders.",
-     "outcome": 3
+     "outcome": 6
     },
     {
      "t": "count",
      "p": "A bowl holds 1,200 black and 1,199 white beans. They leave in pairs. How many beans are left?",
      "a": "1",
      "why": "1,200 minus 1,199 is 1, and it is a black bean.",
-     "outcome": 3
+     "outcome": 6
     },
     {
      "t": "fill",
@@ -2324,7 +2356,8 @@
       "downward",
       "down"
      ],
-     "why": "About four atoms in five left through the bottom of the tall trap, which is what ordinary hydrogen would do."
+     "why": "About four atoms in five left through the bottom of the tall trap, which is what ordinary hydrogen would do.",
+     "outcome": 5
     }
    ]
   },
@@ -2345,7 +2378,7 @@
      ],
      "a": 2,
      "why": "Nothing measured shows matter to be stronger. Equal amounts should have cancelled, and the one measured difference is far too small to explain what is left.",
-     "outcome": 3
+     "outcome": 6
     },
     {
      "t": "write",
@@ -2353,20 +2386,21 @@
      "lines": 2,
      "a": "For: no law says the starting amounts must be equal. Against: a very fast early stretching of space would have thinned any starting excess, and saying 'it just was so' ends the search.",
      "why": "A strong answer gives a reason on each side and says which one weighs more for the child.",
-     "outcome": 3
+     "outcome": 6
     },
     {
      "t": "odd",
      "p": "Which is the odd one out, and why? Wu's cobalt test, Anderson's cloud chamber, the ALPHA-g trap, an antimatter starship.",
      "a": "The antimatter starship. The other three are experiments done in laboratories. The starship is only an idea, and the sums show it cannot be built.",
      "why": "Each of the experiments measured something. A starship fuelled by antimatter cannot be made.",
-     "outcome": 4
+     "outcome": 7
     },
     {
      "t": "truefalse",
      "p": "The ALPHA-g test proved that antimatter falls at exactly the same rate as matter.",
      "a": false,
-     "why": "False. The test showed that antimatter falls downward, with an uncertainty of about one part in five. Finer tests are being built."
+     "why": "False. The test showed that antimatter falls downward, with an uncertainty of about one part in five. Finer tests are being built.",
+     "outcome": 5
     },
     {
      "t": "perspective",
@@ -2395,7 +2429,8 @@
      "p": "Anderson said he had not been looking for Dirac's particle. Does that make his discovery less important? Explain.",
      "lines": 2,
      "a": "No. A discovery is important for what it shows, and what he photographed was real. Scientists often find things they were not looking for.",
-     "why": "A strong answer separates how a discovery was made from what it shows."
+     "why": "A strong answer separates how a discovery was made from what it shows.",
+     "outcome": 3
     },
     {
      "t": "count",
@@ -2408,7 +2443,8 @@
      "t": "draw",
      "p": "Draw the ring of 12 detectors and four lines for the pairs 12 and 5, 2 and 8, 3 and 9, 4 and 10, and say what you notice.",
      "a": "Four straight lines, three of which cross the middle. The pairs 2 and 8, 3 and 9 and 4 and 10 all pass through the centre, and 12 and 5 does not pass through the centre.",
-     "why": "Three lines cross at the centre, and a fourth line misses it, so the centre is not certain to be the spot. A real scanner uses lakhs of lines to find it."
+     "why": "Three lines cross at the centre, and a fourth line misses it, so the centre is not certain to be the spot. A real scanner uses lakhs of lines to find it.",
+     "outcome": 4
     },
     {
      "t": "mcq",
@@ -2420,7 +2456,7 @@
      ],
      "a": 0,
      "why": "A particle that is its own twin is both matter and antimatter in one. Nobody knows yet if the neutrino is one, and underground experiments are watching.",
-     "outcome": 3
+     "outcome": 6
     },
     {
      "t": "fill",
@@ -2438,7 +2474,7 @@
      "lines": 2,
      "a": "A PET scan uses a tiny amount of sugar with an unstable atom, and each positron it gives off meets an electron within about a millimetre and becomes light. The dose is small, and the atom is nearly all gone within a day.",
      "why": "A strong answer is calm, says what the scan really does, and gives two facts.",
-     "outcome": 4
+     "outcome": 7
     },
     {
      "t": "match",
@@ -2463,7 +2499,7 @@
      ],
      "a": "as given",
      "why": "Each was a real proposal. The tests so far have supported some and weakened others, and none has solved the puzzle.",
-     "outcome": 3
+     "outcome": 6
     },
     {
      "t": "mcq",
@@ -2474,7 +2510,8 @@
       "Antimatter is lighter than air"
      ],
      "a": 1,
-     "why": "A flipped charge made some wonder if gravity flips as well. Einstein's theory says everything falls alike, and the 2023 test found that it falls down."
+     "why": "A flipped charge made some wonder if gravity flips as well. Einstein's theory says everything falls alike, and the 2023 test found that it falls down.",
+     "outcome": 5
     },
     {
      "t": "truefalse",
@@ -2489,7 +2526,7 @@
      "lines": 2,
      "a": "A question such as why the universe has more matter, or whether the neutrino is its own twin. A start could be an underground experiment, a finer test of antihydrogen, or a map of gamma rays in the sky.",
      "why": "A strong answer asks a real open question and names a test or a measurement that could help.",
-     "outcome": 3
+     "outcome": 6
     }
    ]
   }
@@ -2811,19 +2848,20 @@
  "cards_mins": 20,
  "plan": {
   "start_options": [
-   "g0",
+   "e1",
    "story",
    "big_questions",
    "cards",
-   "g1"
+   "g1",
+   "a3"
   ],
   "default_order": [
    "intro",
-   "g0",
+   "e1",
    "summary",
    "terms",
    "explanations",
-   "e1",
+   "explanations_more",
    "a2",
    "story",
    "g1",
@@ -2843,26 +2881,34 @@
    "ws-challenge"
   ],
   "core": [
-   "g0",
+   "e1",
+   "a2",
    "g1"
   ],
   "spine": [
    "intro",
-   "g0",
+   "e1",
+   "explanations",
    "roots",
    "quiz"
   ],
   "required": [
    "intro",
-   "g0",
+   "explanations",
+   "a2",
+   "e1",
    "quiz"
   ],
   "recommended": [
-   "big_questions",
    "roots"
   ],
-  "titles": {
-   "explanations": "More core ideas: how it was found and where it leads"
-  }
+  "main_order": [
+   "intro",
+   "explanations",
+   "a2",
+   "e1",
+   "roots",
+   "quiz"
+  ]
  }
 }
