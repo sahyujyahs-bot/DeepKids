@@ -63,6 +63,10 @@
   "src": "media/img/sci.states.evaporation-and-condensation.L5/flow.e3.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.states.evaporation-and-condensation.L5/intro.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.a1.0": {
   "src": "media/img/sci.states.evaporation-and-condensation.L5/setup.a1.0.webp",
   "drawn": true

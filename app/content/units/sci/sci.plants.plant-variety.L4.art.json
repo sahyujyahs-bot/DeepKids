@@ -47,6 +47,10 @@
   "src": "media/img/sci.plants.plant-variety.L4/flow.p1.webp",
   "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist"
  },
+ "intro": {
+  "src": "media/img/sci.plants.plant-variety.L4/intro.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.a1.0": {
   "src": "media/img/sci.plants.plant-variety.L4/setup.a1.0.webp",
   "drawn": true

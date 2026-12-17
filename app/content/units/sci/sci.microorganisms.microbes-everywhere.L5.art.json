@@ -55,6 +55,10 @@
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/flow.e2.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.microorganisms.microbes-everywhere.L5/intro.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.3": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/setup.e1.3.webp",
   "drawn": true

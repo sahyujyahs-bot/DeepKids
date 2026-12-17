@@ -43,6 +43,10 @@
   "src": "media/img/sci.order-chaos.zero-sum.L4/flow.p1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.order-chaos.zero-sum.L4/intro.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.26": {
   "src": "media/img/sci.order-chaos.zero-sum.L4/term.26.webp",
   "credit": "Morten Ross, CC BY, via iNaturalist"

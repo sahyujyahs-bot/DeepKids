@@ -83,6 +83,10 @@
   "src": "media/img/sci.the-very-small.inside-the-atom.L4/flow.p1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.the-very-small.inside-the-atom.L4/intro.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "summary": {
   "src": "media/img/sci.the-very-small.inside-the-atom.L4/summary.webp",
   "drawn": true
