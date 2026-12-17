@@ -1285,7 +1285,10 @@ function fxDraw(open, cards) {
     mainMin = main.reduce((a, s) => a + s.mins, 0),
     guided = !!u.plan.main_order, // a unit that names its main flow opens on it
     F0 = ui.fxF || (guided ? "main" : "all"),
-    shown = (s) => SL.indexOf(s) === open || F0 === "all" || (F0 === "main" ? TR[s.id] !== "opt" : TR[s.id] === "opt"),
+    shown = (s) =>
+      guided && F0 === "all" && s.id === "explanations_more"
+        ? false
+        : SL.indexOf(s) === open || F0 === "all" || (F0 === "main" ? TR[s.id] !== "opt" : TR[s.id] === "opt"),
     side = guided && F0 !== "all" ? fxTabOrder(u, SL, F0).map((i) => SL[i]) : SL.filter(shown),
     ref = onDkTrack() ? "" : unitRef(u.id),
     groups = [
@@ -1387,7 +1390,12 @@ function fxShowSection(si, ci) {
   if (!s) return fxMap();
   FXSI = si;
   fxUnwatch();
-  const body = FXALL.filter((c) => c.sec === s.id);
+  // on a guided unit's All parts tab the optional core ideas return to their place, so the part holds every card
+  const joined = u.plan.main_order && ui.fxF === "all" && s.id === "explanations",
+    pos = (c) => (c.key.startsWith("expl.") ? +c.key.split(".")[1] : c.key === "agreed" ? 1e3 : -1),
+    body = FXALL.filter((c) => c.sec === s.id || (joined && c.sec === "explanations_more")).sort((x, y) =>
+      joined ? pos(x) - pos(y) : 0,
+    );
   FXCARDS = body;
   const last = FXCARDS.length - 1,
     // a card's label that only repeats the part's own name is left out (the header above it says it)
