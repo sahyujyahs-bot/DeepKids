@@ -217,7 +217,7 @@
    "one_view": "The numbers of 1919 are published. Whether the team judged its photographs fairly is discussed in the section on challenging views.",
    "art": "A black Sun with a glowing ring, a few stars near it with small arrows showing their positions shifted outward, and a wooden telescope under a cloudy sky.",
    "context": "This card shows that a famous deciding test can be uncertain at first, and is trusted only when repeated.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Newton's law was not thrown away: it lives on inside Einstein's theory",
@@ -324,7 +324,7 @@
    ],
    "art": "A laboratory bench of the 1920s with a flask of liquid and a beam of light, two men bending over it, and a doorway where a young woman stands holding a letter.",
    "context": "This card looks at who is remembered for a discovery, with Indian examples and several views.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Today's stubborn mismatches: nobody knows yet which will turn out like Neptune and which like Mercury",
@@ -347,7 +347,7 @@
    ],
    "art": "A spiral galaxy with its outer stars marked by fast arrows and a faint question-marked halo around it, and beside it two rulers giving two slightly different readings.",
    "context": "This card shows that science today has unexplained mismatches of its own, and that their outcome is unknown.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "What stays the same while the ideas change",
@@ -362,7 +362,7 @@
    "one_view": "These working habits are shared across the sciences. Whether there will ever be a final theory is taken up in the roots section and the open questions.",
    "art": "An open notebook passed from an old hand to a young hand, with pages showing a ramp, an orbit and a bent grid.",
    "context": "This card gathers the working habits that lasted through every change of idea in the lesson.",
-   "tier": "rec"
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -231,7 +231,7 @@
    "one_view": "Each inference is the shadow rules run in reverse, and it can be checked by looking for the light.",
    "art": "A photograph-style drawing of a street with long shadows, and a detective's notebook listing: direction of light, height of light, number of lights.",
    "context": "This card teaches the child to infer the conditions from a shadow, using the earlier rules in reverse.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A stick and its shadow can measure the height of a tree or a building",
@@ -271,7 +271,7 @@
    ],
    "art": "The great sloping triangle of the Samrat Yantra with its curved stone scales, and the edge of the shadow falling on a marked hour line.",
    "context": "This card shows how a shadow became a clock, and names the largest stone sundial in the world.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Two sticks in two towns have different shadows at the same moment, and that measured the Earth",
@@ -430,7 +430,7 @@
    ],
    "art": "A child holding up a hand in a torch beam, with a thought bubble holding two pictures: a shadow drawn as a solid dark sheet, and the same shape drawn as a hole in a field of light.",
    "context": "This card asks what kind of thing a shadow is, and gives four answers from India and elsewhere.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

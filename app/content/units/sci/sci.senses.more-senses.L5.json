@@ -101,7 +101,7 @@
    "one_view": "That charges make fields, and that living bodies make faint ones, is measured and agreed. Scientists disagree only about which animals sense such fields and how.",
    "art": "A flatfish lying on the sea floor with faint curved lines spreading from her gills and body into the water, and a small inset of a torch cell marked 1.5 volts.",
    "context": "This card explains what an electric field is and why every living body in water has one.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Sharks and rays sense the faint electric fields of living bodies",
@@ -142,7 +142,7 @@
    ],
    "art": "A knifefish in dark river water with curved field lines around her body, one line bent by a rock and another bent by a water plant.",
    "context": "This card adds a second kind of electric sense: making a field and sensing the changes in it.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Bumblebees and spiders respond to electric fields in the air",
@@ -319,7 +319,7 @@
    "one_view": "That hot objects give off infrared light is measured and agreed, and is the basis of every thermal camera.",
    "art": "A hand held beside a hot tawa with wavy lines of infrared crossing the gap, and a thermal-camera picture of a rat glowing against a dark floor.",
    "context": "This card explains infrared light, which the heat senses of beetles and snakes respond to.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Fire beetles and pit vipers sense infrared from a distance",
@@ -424,7 +424,7 @@
    ],
    "art": "A puppeteer behind a screen speaking while a puppet's mouth moves, with a sound wave leaving the puppeteer and an arrow pointing wrongly at the puppet.",
    "context": "This card shows how a brain joins two senses by trusting the more exact one.",
-   "tier": "req"
+   "tier": "rec"
   },
   {
    "concept": "One sense can change what another seems to report",

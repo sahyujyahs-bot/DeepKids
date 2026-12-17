@@ -36,7 +36,7 @@
    "one_view": "That sound is a vibration handed on through a medium is measured and agreed.",
    "art": "A spoon striking a steel plate with rings spreading through the air to an ear, and beside it a bucket with ripples and a leaf bobbing in place.",
    "context": "This card recalls what a wave is, so that the lesson can ask what happens when two waves meet.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "A wave has high points called crests, low points called troughs, and a length",
@@ -52,7 +52,7 @@
    "one_view": "Crest, trough and wavelength are agreed names for measured things. No other view exists.",
    "art": "A rope tied to a gate with a steady wave on it, arrows marking one crest, one trough, and a ruler from crest to crest marked 'wavelength'.",
    "context": "This card names the parts of a wave that the adding rule uses.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "A wave also has a size and a count: amplitude and frequency",
@@ -140,7 +140,7 @@
    "one_view": "That half a wavelength of extra distance gives a quiet place is measured with sound, water and light. Echoes from walls make the real pattern in a room messier.",
    "art": "A top view of two phones on a table with rings spreading from each, and a child walking along a line where patches are marked 'loud', 'quiet', 'loud'.",
    "context": "This card turns in step and out of step into places you can find by walking.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Noise-cancelling headphones add an upside-down copy of the noise",
@@ -260,7 +260,7 @@
    "one_view": "That open and closed tubes ring in these two sets is measured, and adding explains it. Real instruments, with finger holes and flared ends, are more complicated.",
    "art": "Two tubes side by side with curved lines inside showing the standing waves: the open tube with patterns marked 1, 2, 3, the closed tube with patterns marked 1, 3, 5.",
    "context": "This card carries standing waves from strings to wind instruments.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Rooms have standing waves, and so does a microwave oven",
@@ -356,7 +356,7 @@
    "one_view": "A spectrum is a measured picture and is not in dispute. How fine to make the bars and how long a slice of sound to use are choices the user makes.",
    "art": "A bar chart with one tall bar marked 'flute', beside a bar chart with a row of bars marked 'veena', and below them a strip with climbing bright lines marked 'koel'.",
    "context": "This card shows how the recipe of a sound is drawn and read.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The ear takes a sound apart: each frequency shakes a different place inside it",

@@ -193,7 +193,7 @@
    "perspectives": [],
    "art": "A soil cross-section showing three sorts of water in three colours: water draining down through big gaps, water as a thin film around grains with a root hair drinking it, and water pressed tight to a clay flake.",
    "context": "How can a soil have water in it and still not give any to a plant? This card explains the three kinds of water in soil.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Capillary rise: how water climbs through soil",
@@ -232,7 +232,7 @@
    ],
    "art": "Two soil beds in the Sun: a bare one with arrows of vapour rising and a pale dry top, and one covered in straw with dark damp soil underneath and few arrows.",
    "context": "Why does the top of bare soil dry out so fast? This card explains evaporation and mulch.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "What plants take from the soil: nitrogen, phosphorus and potassium",
@@ -346,7 +346,7 @@
    "perspectives": [],
    "art": "A pH scale as a colour strip from red acid on the left to purple neutral in the middle to blue-green alkaline on the right, with a tea bush at the acid end and a chalky field at the alkaline end.",
    "context": "Soils can be acidic or alkaline. What does that mean for plants? This card explains.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Soils of India and the crops they suit",

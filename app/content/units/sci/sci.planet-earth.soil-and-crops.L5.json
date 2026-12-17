@@ -185,7 +185,7 @@
    "one_view": "The order of farm jobs follows from how a plant grows, and farmers and scientists describe it in the same way.",
    "art": "A winding path through a field with eight signposts in order: plough, seed, manure basket, water channel, weeding hoe, sickle, threshing board and grain bin.",
    "context": "This card lists the jobs of the farming year in order. The next cards take them one at a time.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Preparing the field: tilling loosens soil, and a squeezed lump tells the farmer when to start",

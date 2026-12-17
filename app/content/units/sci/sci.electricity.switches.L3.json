@@ -149,7 +149,7 @@
    "one_view": "That a two-state part stores one bit is the agreed starting point of computer science.",
    "art": "A row of eight rocker switches, some up and some down, with a 1 or a 0 written under each.",
    "context": "This card shows that a switch which stays put is a tiny memory, which leads towards computers.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Two switches in a row need both closed, and two side by side need only one",
@@ -233,7 +233,7 @@
    "one_view": "How fuses and breakers work is settled engineering.",
    "art": "A box of small circuit breakers near an electricity meter with one lever down, and beside it a fuse holder with a melted wire.",
    "context": "This card shows switches that guard a home by opening on their own.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Electric shock: keep back, call 112 and get a grown-up",

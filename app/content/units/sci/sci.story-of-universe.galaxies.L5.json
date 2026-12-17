@@ -327,7 +327,7 @@
    ],
    "art": "A map of white flow lines all curving in towards one bright spot, enclosed by an orange outline, with a small red dot for the Milky Way near one edge.",
    "context": "This card explains how the border of our home supercluster was drawn, and why the drawing is argued over.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "An Indian team found one of the largest superclusters known, and named it Saraswati",
@@ -342,7 +342,7 @@
    "one_view": "The gathering of galaxies is measured from public data. The open question is how rare such giants should be, which the next card takes up.",
    "art": "A dot map of galaxies with one long crowded band outlined, and an inset of five people at computers in a college room.",
    "context": "This card tells of a very large structure found by a team in India, and the question its size raises.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Is there a largest structure? Claims of giants test a basic assumption",
@@ -415,7 +415,7 @@
    ],
    "art": "An old manuscript page with a constellation figure and a small dotted cloud beside it, and beneath it a night scene of people pointing at two pale patches in a southern sky.",
    "context": "This card shows how people in many places saw and thought about other galaxies before anyone knew what they were.",
-   "tier": "rec"
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -270,7 +270,7 @@
    ],
    "art": "A thermometer with marks at 4, 23, 35, 77 and 93 kelvins, a jug labelled liquid nitrogen at 77, and a small black ceramic tablet beside the 93 mark.",
    "context": "This card tells of a discovery that broke a believed limit, and of a theory that is still missing.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Claims of superconductors at room temperature are tested by other laboratories, and several have not survived",

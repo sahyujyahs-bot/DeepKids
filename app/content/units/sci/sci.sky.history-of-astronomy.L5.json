@@ -187,7 +187,7 @@
    "one_view": "What each man wrote is on record and historians agree on it. The card is here because it shows a correct thinker ignoring a correct idea.",
    "art": "Two portraits facing each other with a letter passing between them: under one an ellipse, under the other a circle and a sloshing basin of water.",
    "context": "This card shows that the people we remember as right also ignored good ideas and held wrong ones.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Seeing first is not enough: Harriot and others who did not publish",
@@ -210,7 +210,7 @@
    ],
    "art": "A hand-drawn sketch of the Moon's craters dated 1609 lying in a closed drawer, beside a printed booklet with a similar picture held up in a crowded square.",
    "context": "This card explains why discoveries that were not published, or were published where few could read them, went uncredited.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Galileo's trial was about more than the Earth's motion",
@@ -397,7 +397,7 @@
    ],
    "art": "A high bare summit above the clouds with white domes on one side and a line of people standing across the road on the other.",
    "context": "This card brings the lesson's question to the present, where the answers are still being argued.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

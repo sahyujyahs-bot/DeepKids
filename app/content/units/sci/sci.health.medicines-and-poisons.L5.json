@@ -390,7 +390,7 @@
    ],
    "art": "A map of India with four coloured zones for different Russell's viper venoms, and a small antivenom vial beside each, with arrows between them.",
    "context": "This card shows that the treatment of snakebite is still being improved, and why reaching a hospital quickly matters.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Plants make poisons to defend themselves, and each poison works on some animals and not on others",
@@ -484,7 +484,7 @@
    ],
    "art": "A cow in a field, a vulture eating from a carcass and, in a third frame, an empty tree where vultures once sat, with a small diagram of the medicine passing along each step.",
    "context": "This card gives an Indian case of a medicine that harmed other beings, and what was done about it.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A poison can come from the ground itself: arsenic in the well water of Bengal",

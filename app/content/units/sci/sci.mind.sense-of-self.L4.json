@@ -140,7 +140,7 @@
    "one_view": "The CRISPR memory has been shown directly by experiment. Scientists later turned it into a tool for changing genes.",
    "art": "A strand of bacterial DNA with a row of small coloured cards slotted in, each card matching a different virus drawn above.",
    "context": "This card shows a single cell remembering who attacked them, and passing the memory to their daughters.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Bacteria know their kin: two colonies of the same family merge, and strangers leave a line between them",

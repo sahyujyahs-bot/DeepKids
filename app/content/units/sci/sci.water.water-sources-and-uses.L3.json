@@ -258,7 +258,7 @@
    "art": "A matka cut in half: water inside, tiny channels through the clay, little drops on the outside turning into wavy vapour lines, with red heat arrows leaving the pot.",
    "context": "Matka water feels cool on a hot day, without any electricity. This card explains how a clay pot does it.",
    "how": "e3",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Clear is not the same as clean",
@@ -387,7 +387,7 @@
      }
     ]
    },
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Too much water, all at once",

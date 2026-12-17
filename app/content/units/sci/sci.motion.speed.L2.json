@@ -144,7 +144,7 @@
    ],
    "perspectives": [],
    "art": "A girl sitting in a train looking at her sister beside her, while outside the window a platform rushes past.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Living beings choose their speed",
@@ -167,7 +167,7 @@
     }
    ],
    "art": "A crow gliding slowly over a rooftop, and the same crow speeding away from a cat on a wall.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

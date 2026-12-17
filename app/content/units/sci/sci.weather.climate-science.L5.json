@@ -52,7 +52,7 @@
    "one_view": "These are direct measurements made by many countries, and they agree with one another.",
    "art": "A mountain observatory, a robot float sinking in the sea and a satellite above, each sending a line of numbers to one notebook.",
    "context": "This card shows the first way of studying climate: measuring today's Earth for a long time.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Old ice holds bubbles of old air, so ice is a record of past climates",
@@ -124,7 +124,7 @@
    ],
    "art": "A zigzag graph of temperature over 800,000 years with cold dips and warm peaks, and a small drawing of the Earth's slightly changing path round the Sun.",
    "context": "This card shows what the past records reveal, and raises the puzzle that feedback loops answer.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A feedback loop is a change that comes back round and acts on its own cause",
@@ -278,7 +278,7 @@
    ],
    "art": "A number line from 1 to 6 degrees with a thick bar from 2.5 to 4 marked 'likely', a dot at 3, and two small flags below 2 and near 5 for the other estimates.",
    "context": "This card gives the number scientists use to sum up the loops, and shows honestly how far experts differ.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A climate model is the Earth rebuilt in maths and divided into boxes",
@@ -294,7 +294,7 @@
    "one_view": "What a climate model is and how it works is a matter of description, and scientists agree on it. What models can be trusted for is argued about, and comes in the next cards.",
    "art": "A globe covered in a grid of boxes, with one box lifted out and enlarged to show layers of air above layers of sea, and arrows of heat and wind between neighbouring boxes.",
    "context": "This card shows the third way of studying climate: experiments on a copy of the Earth made of maths.",
-   "tier": "rec"
+   "tier": "req"
   },
   {
    "concept": "Models are tested against the past and against events they did not know were coming",
@@ -369,7 +369,7 @@
    "one_view": "That projections depend on the scenario is how the method is defined. Which scenario is most likely is a matter of opinion and of choices not yet made.",
    "art": "A graph with one line from 1900 to today that then fans out into four coloured lines to 2100, each ending at a different height and labelled with an 'if'.",
    "context": "This card explains why climate models give several futures and not one.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Each possible cause of heating leaves its own pattern, and the pattern found matches greenhouse gases",
@@ -393,7 +393,7 @@
    ],
    "art": "A tall column of air drawn twice: one red at every height labelled 'brighter Sun', one red below and blue above labelled 'greenhouse gas', with a tick beside the second.",
    "context": "This card shows how scientists work out the cause of a change they cannot test in a laboratory.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Some changes may pass a point where they keep going by themselves, and scientists argue about where those points are",
@@ -476,7 +476,7 @@
    ],
    "art": "Four small pictures of carbon dioxide being taken from the air: a mangrove forest, crushed rock on a field, a machine with large fans, and green plankton in the sea.",
    "context": "This card explains the first kind of geoengineering and the argument about depending on it.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The other kind of geoengineering dims the sunlight, and it carries serious risks",

@@ -66,7 +66,7 @@
    ],
    "art": "A walker, a bus full of people and a train drawn to scale beside each other, with the number of people each one carries written above.",
    "context": "This card shows that each kind of transport is good for some trips and poor for others.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Something must push or pull every traveller",
@@ -229,7 +229,7 @@
    ],
    "art": "Three Indian road signs side by side, labelled: the eight-sided red stop sign, the red triangle with a schoolchild, and a red circle with a speed limit.",
    "context": "This card shows how a sign gives its message, and teaches the stop sign and the school-ahead sign.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A road rule works because everyone shares it",

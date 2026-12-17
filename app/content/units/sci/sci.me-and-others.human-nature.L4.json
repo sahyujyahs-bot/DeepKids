@@ -34,7 +34,7 @@
    "one_view": "That humans live in groups and depend on each other is observed in every society ever studied.",
    "art": "A pencil in the centre with thin lines running out to a tree cutter, a miner, a painter, a lorry driver and a shopkeeper.",
    "context": "This card starts from a plain fact: people live in groups and depend on each other for nearly everything.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Cooperation means doing together what nobody could do alone, and many living beings do it",
@@ -217,7 +217,7 @@
    ],
    "art": "A row of five wheeled things from a log roller to a modern bicycle, each handed from one pair of hands to the next.",
    "context": "This card shows how human culture accumulates, so that a group knows more than any one member could discover.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "A language is a set of sounds or signs that a group has agreed on, and India speaks hundreds of them",

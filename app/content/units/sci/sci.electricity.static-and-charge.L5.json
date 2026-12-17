@@ -223,7 +223,7 @@
     }
    ],
    "art": "Five small pictures joined by lines to one word 'charge': a rubbed comb, a cell, a lightning flash, an electric fish and a nerve cell.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A charge that is shaken sends a wave through the field, and that wave is radio or light",
@@ -375,7 +375,7 @@
    "perspectives": [],
    "one_view": "That chemical bonds and the solidity of matter come from electric forces, working under the rules of quantum physics, is agreed among chemists and physicists.",
    "art": "A zoom-in on a fingertip pressing a table, showing two layers of small minus signs facing each other across a tiny gap with arrows pushing apart.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Why are there two kinds of charge, in whole amounts, and exactly equal? Nobody knows",

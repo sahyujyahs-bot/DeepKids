@@ -344,7 +344,7 @@
    ],
    "art": "A river seen from above with a boat whose nose points upstream at 42 degrees, an arrow for the river, an arrow for the nose and a straight arrow across the water.",
    "context": "This card shows the arrow rule working for velocities, on water and in the air.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A vector can be written as a list of numbers, which is how a computer adds arrows",

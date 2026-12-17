@@ -194,7 +194,7 @@
    ],
    "art": "A wavy line with small arrows for electric effects pointing up and down and arrows for magnetic effects pointing in and out, travelling from a spark on one side of a room to a wire loop on the other.",
    "context": "This card says what kind of wave light is, and why scientists of the 1890s believed the argument was over.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The trouble: light knocks electrons out of metal in a way a wave cannot explain",

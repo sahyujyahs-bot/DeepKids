@@ -438,7 +438,7 @@
      }
     ]
    },
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Gravity is a tiny bit different all over the Earth",
@@ -564,7 +564,7 @@
    ],
    "art": "A sideways seedling whose root has bent to grow down, and a zoom into a root-tip cell with tiny grains settled at the bottom.",
    "context": "Living things grew up with gravity. This card looks at how bones and plants use weight, and what scientists still do not know.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Old ideas about heaviness",

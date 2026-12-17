@@ -351,7 +351,7 @@
    "one_view": "The measurements are settled and no second view exists. Chemists write the blue form as copper sulphate with five waters.",
    "art": "A blue crystal and a small heap of white powder with a two-way arrow between them, labelled 'water out' one way and 'water in' the other, under a banner 'laboratory only'.",
    "context": "This card shows the neighbour idea in its simplest case: with water it is blue, and without water it is white.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Why ruby is red and emerald green",
@@ -614,7 +614,7 @@
    ],
    "art": "A pink-brown lump labelled copper and a grey lump labelled zinc with an arrow to a yellow brass lamp, and beside it an oval Aranmula mirror on a brass frame reflecting a child's face.",
    "context": "This card says what an alloy is and credits two South Indian communities who make them.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Catching zinc at Zawar",
@@ -638,7 +638,7 @@
    ],
    "art": "A cutaway furnace with clay pots upside down in the hot upper chamber, tubes leading down through a plate, and drops of metal falling into bowls in a cool lower chamber.",
    "context": "This card credits the zinc smelters of Zawar and explains why their method was needed.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Bidri ware's black",

@@ -104,7 +104,7 @@
    "one_view": "Cooling by evaporation has been measured and is agreed.",
    "art": "A clay pot with tiny beads of water on its outer wall and small wavy arrows of warmth leaving it into the air.",
    "context": "This card explains how a clay pot keeps water cool with no electricity.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Clear water is not always clean water",
@@ -157,7 +157,7 @@
    ],
    "art": "A steel bowl of cloudy rice water being poured onto a potted tulsi plant.",
    "context": "This card shows that 'dirty' depends on what the water is needed for next.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Wasted water is clean water that did no job",
@@ -197,7 +197,7 @@
    ],
    "art": "Seven buckets in a row, with one small tumbler beside them marked 'what you drink'.",
    "context": "This card gives real numbers for a day's water, and shows how little of it is for drinking.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Water is heavy, and in homes without a tap someone carries it",
@@ -220,7 +220,7 @@
    ],
    "art": "A girl, a boy and a man each carrying a bright plastic kudam along a lane, with a weighing scale showing 15 kilograms.",
    "context": "This card lets you feel how heavy water is, and asks who does the carrying.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Other beings store and carry water too",

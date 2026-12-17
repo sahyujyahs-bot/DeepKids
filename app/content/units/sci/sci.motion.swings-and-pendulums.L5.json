@@ -84,7 +84,7 @@
    "one_view": "Where to measure the length follows from the mechanics of swinging bodies and is agreed.",
    "art": "A child sitting on a swing and the same child standing on it, with a dot at the centre of mass in each and a measuring line from the bar to the dot.",
    "context": "This card says exactly what 'length' means for a pendulum, and why standing on a swing changes its period.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The strength of gravity sets the period too, so one pendulum swings differently on the Moon",
@@ -116,7 +116,7 @@
    "one_view": "These differences in gravity are measured to many decimal places today by satellites, and the old pendulum results agree with them.",
    "art": "A globe with a slight bulge at the equator, a pendulum clock in Paris and another near the equator, the second with a small '2 and a half minutes slow' label.",
    "context": "This card tells how a clock that ran slow showed that the Earth's pull changes from place to place. (Level 4 told Richer's story briefly. Here it goes on to Indian measurements.)",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The seconds pendulum is almost exactly one metre long, and that is no accident",
@@ -132,7 +132,7 @@
    "one_view": "The history of the metre is documented, and the length of the seconds pendulum is measured.",
    "art": "A tall clock case with a one-metre rule beside its pendulum, and a small old document labelled '1790: a unit of length from a pendulum?'.",
    "context": "This card joins the pendulum to the metre, and shows why the first plan for the metre was given up.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A pendulum clock has three parts: a beat-keeper, a counter and a supply of energy",

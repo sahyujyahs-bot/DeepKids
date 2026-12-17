@@ -359,7 +359,7 @@
    ],
    "art": "A circle of people of different ages around a drawing of a single cell, each holding a card with a different word on it.",
    "context": "This card gathers the many views on the question the lesson keeps coming back to, so no single view is taken for granted.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The cut-down cell, and the genes nobody understands",
@@ -479,7 +479,7 @@
    "context": "This card answers the first question most people ask about building living beings: what if they escape?",
    "definition": "Biocontainment is any method that stops a made living being from surviving outside the laboratory.",
    "one_view": "Two separate teams got a similar result. Even the builders say this lowers the chance of escape and cannot make the chance zero.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A line that builders have asked each other not to cross",
@@ -523,7 +523,7 @@
    ],
    "art": "Three desks in a row labelled institute, DBT committee and GEAC, with a paper passing along them, and a family watching.",
    "context": "This card moves from what can be built to who owns it, who gains from it and who decides, and shows that India has rules.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Why this work belongs only in approved laboratories",

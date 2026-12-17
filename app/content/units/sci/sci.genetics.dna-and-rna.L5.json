@@ -155,7 +155,7 @@
    "one_view": "PCR is a method in daily use.",
    "art": "A tube with one DNA piece, then arrows through a thermometer going up and down, with the pieces doubling: 1, 2, 4, 8.",
    "context": "This card shows an engineering use: the cell's own way of copying DNA, run by people in a tube.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "To use a gene, a cell copies that one stretch into RNA",
@@ -330,7 +330,7 @@
    ],
    "art": "Three boxes marked DNA, RNA and protein with solid arrows from DNA to RNA and RNA to protein, a dotted arrow from RNA back to DNA, and a crossed-out arrow from protein backwards.",
    "context": "This card states the rule about which way sequence information passes, and the exception that surprised people.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Most RNA is never translated, and scientists disagree about how much of our DNA does anything",
@@ -353,7 +353,7 @@
    ],
    "art": "A long bar representing the genome with a very thin slice coloured for protein-coding, a wider slice shaded with question marks, and an onion beside it.",
    "context": "This card gives a live disagreement: how much of DNA has a job, and what 'having a job' should mean.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Cells copy chemical marks on DNA as well as the letters",

@@ -92,7 +92,7 @@
    "one_view": "The distance and the drift are measured by laser to a few millimetres. How the Moon came to be there is a different question, and astronomers are still working on it.",
    "art": "A laser beam from a telescope to a small mirror on the Moon, with the return path marked, and a pair of balls circling a point inside the larger one.",
    "context": "This card describes our own natural satellite and shows how a distance in space is measured.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Moons are worlds of their own, and a planet's pull can heat a moon from inside",
@@ -140,7 +140,7 @@
    "one_view": "Dates and names here are recorded history, so there is one honest view. What each satellite found, and what it cost, is told in the cards that follow.",
    "art": "A round Sputnik with four antennas, the faceted Aryabhata with solar cells, and a rocket on a pad at Sriharikota.",
    "context": "This card tells how people began to add satellites of their own, and how India joined in.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The higher a satellite flies, the slower it moves and the longer each lap takes",
@@ -260,7 +260,7 @@
    "one_view": "Satellite results and well records agree on the direction, falling water under north-west India. How large the fall is differs a little between studies.",
    "art": "Two satellites in a line above a map of north-west India, with a heavy patch below that tugs the first one ahead.",
    "context": "This card shows the third way satellites help: measuring something hidden under the ground, over a whole region.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Radar sees through cloud and darkness, on the Earth, on Venus and on Titan",
@@ -345,7 +345,7 @@
    ],
    "art": "A night sky with a row of small dots crossing a long photograph as straight streaks, beside a village school with a dish on its roof.",
    "context": "This card presents a present-day argument about satellites, with the case on each side.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "There are four ways to visit another world: fly past, orbit, land, and bring a piece back",
@@ -449,7 +449,7 @@
    "one_view": "How the dishes and the error-checking codes work is settled engineering.",
    "art": "A large dish on a hill, a thin line to a tiny spacecraft, and a far smaller dish with a fridge-light bulb marked 23 watts.",
    "context": "This card explains how news from a far spacecraft gets home.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Far from the Sun, sunlight is too weak for solar panels, so spacecraft carry another source of power",

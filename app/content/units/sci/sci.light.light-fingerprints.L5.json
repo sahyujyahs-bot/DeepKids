@@ -115,7 +115,7 @@
    "one_view": "The discoveries of caesium and rubidium by their spectra are well recorded, and the elements were later prepared and weighed.",
    "art": "A laboratory bench with a small clean burner flame, a brass spectroscope pointed at it, and a notebook page with strips of lines.",
    "context": "This card tells how line patterns became a trusted way to find elements, even ones nobody had met.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The lines come from fixed steps of energy inside each atom",
@@ -223,7 +223,7 @@
    "one_view": "The dates and the line are well recorded. Historians differ a little on how to share the credit among Janssen, Pogson, Lockyer and Frankland.",
    "art": "A camp of tents and brass telescopes at Guntur under a darkened sky with a black disc and a glowing rim, and a strip of spectrum with one yellow line circled.",
    "context": "This card tells how an element was discovered in the Sun's light, from India, before anyone had found it on Earth.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Women at Harvard sorted the spectra of hundreds of thousands of stars into classes",

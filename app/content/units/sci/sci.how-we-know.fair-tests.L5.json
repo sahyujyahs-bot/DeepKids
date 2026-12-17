@@ -91,7 +91,7 @@
    "one_view": "How many values are enough depends on the test, but the reason for a wide spread of values is not disputed.",
    "art": "Two small graphs side by side: one with only two points joined by a straight line and a question mark, one with six points showing a curve that flattens.",
    "context": "This card shows why a plan chooses several values across a wide range before the test begins.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Draw the table before the test: a column for each variable, units in the headings, and room for repeats",
@@ -187,7 +187,7 @@
    "one_view": "A dot plot is a way of drawing. People differ only on when to prefer it over a bar of averages.",
    "art": "A number line from 5 to 7 with eight dots above it, seven clustered around 6 and one alone at 5.1 with a small question mark.",
    "context": "This card shows a graph that keeps every measurement in view.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Reading a graph: say the pattern, read between the points, and be careful beyond the last point",
@@ -251,7 +251,7 @@
    ],
    "art": "A results table with one number starred and a handwritten note beside it, and in the corner a roll of chart paper with a small wiggle circled.",
    "context": "This card says what to do with a measurement that does not fit the others.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Spotting an unfair test: four questions to ask of any investigation",
@@ -367,7 +367,7 @@
    ],
    "art": "Three paper strips labelled only A, B and C hanging in tumblers, a child measuring them, and a grown-up nearby holding a folded paper marked 'key'.",
    "context": "This card shows how a tester's hopes creep into measurements, and how hiding the labels stops them.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Improving an investigation: name the weak point, say the change, and explain how the change helps",
@@ -383,7 +383,7 @@
    "one_view": "Scientists differ on which weak point matters most in a given test, but the three-part shape of a useful improvement is common practice.",
    "art": "A notebook page with three lines headed 'Weak point', 'Change' and 'How it helps', filled in by hand, beside a strip hanging in ink-coloured water.",
    "context": "This card teaches how to suggest an improvement to a test and explain the reason for it.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A conclusion says only what was found: these things, this range, this many tries",

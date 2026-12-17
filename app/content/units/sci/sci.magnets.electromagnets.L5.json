@@ -68,7 +68,7 @@
    "perspectives": [],
    "one_view": "These values come from a rule found by Jean-Baptiste Biot and Félix Savart in 1820 and confirmed ever since.",
    "art": "A wire with rings round it drawn dark close to the wire and paler farther out, labelled 30, 6 and 0.6 microteslas at 2 millimetres, 1 centimetre and 10 centimetres.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "If a current pushes a magnet, the magnet must push the current: the motor effect",
@@ -132,7 +132,7 @@
    "perspectives": [],
    "one_view": "The dependence on angle follows from the same measured law as the size and direction of the force.",
    "art": "A foil strip shown twice over a magnet: once crossing the field arrows squarely with a big push arrow, and once lying along the field arrows with no push arrow.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The Lorentz force: the push is really on each moving charge, and a charge that is still feels nothing from a magnet",
@@ -196,7 +196,7 @@
     }
    ],
    "art": "The Earth with curved field lines, small dots spiralling along the lines down to a ring of green and red light near the north pole, and a small observatory on a mountain in Ladakh under a faint red glow.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Ampère's finding: two wires with currents attract or repel each other, with no magnet anywhere",
@@ -392,7 +392,7 @@
     }
    ],
    "art": "A large ring magnet with small dots circling inside it, each dot carrying a tiny arrow that slowly turns, and two number lines above it that almost meet.",
-   "tier": "rec"
+   "tier": "opt"
   }
  ],
  "agreed": [

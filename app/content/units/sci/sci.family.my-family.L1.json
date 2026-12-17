@@ -100,7 +100,7 @@
    ],
    "art": "A baby in the middle with five pairs of hands around: one feeding, one bathing, one rocking, one holding a picture book, one waving a rattle.",
    "context": "This card shows that raising a child is shared by many carers of every age, women and men, girls and boys.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Care goes both ways: I am cared for, and I care",
@@ -155,7 +155,7 @@
    ],
    "art": "Two grandmothers on either side of a child, one labelled Nani and Ammamma, the other labelled Dadi and Nanamma, with the English word 'grandmother' under both.",
    "context": "This card shows how languages sort family members in different ways, with words a child can try.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "What is the same in every family, and what is different",
@@ -170,7 +170,7 @@
    "one_view": "These are things a child can see by visiting a friend's home.",
    "art": "Two homes side by side at dinner time: a family of three eating idli at a table, and a family of ten eating rice and fish on the floor, both with someone serving and someone laughing.",
    "context": "This card helps a child sort what all families share from what makes each family its own.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A family is made by caring, and not only by birth",
@@ -238,7 +238,7 @@
    "one_view": "Every family goes through changes like these, and a child can see it in their own.",
    "art": "The same family doorway drawn three times over the years: first with a baby, then with a schoolchild and a new aunt, then with a framed photo of a grandfather on the wall.",
    "context": "This card helps a child understand that changes in a family are part of every family's life.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "I belong to bigger families too",

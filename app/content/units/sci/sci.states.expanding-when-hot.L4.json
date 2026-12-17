@@ -91,7 +91,7 @@
    ],
    "art": "A steel ring drawn cold and then hot, with arrows pointing outward from every part and the hole clearly wider, beside a cart wheel with an iron tyre.",
    "context": "This card moves from length to all directions and corrects the common guess that a hole shrinks when its ring is heated.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Why things grow, part one: the particles do not get bigger, they jiggle harder",
@@ -193,7 +193,7 @@
    "one_view": "How a bimetallic strip bends follows directly from the two metals' measured numbers. There is no second view of it.",
    "art": "A straight two-colour strip labelled brass and steel, and the same strip curved when hot with brass on the outside, lifting away from a contact.",
    "context": "This card shows how the different numbers of two metals are used to switch things on and off by temperature.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Materials chosen because they hardly grow, or because they grow together",
@@ -333,7 +333,7 @@
    "one_view": "That the oceans are heating and expanding is measured by thousands of floating instruments and by satellites. How fast the sea will rise in future is debated, and that debate is given under the challenging views.",
    "art": "A cut-away of a deep ocean with a thermometer in it, a dotted line for the old sea level and a solid line slightly higher, and a low island with coconut palms at the edge.",
    "context": "This card applies liquid expansion to the whole ocean and gives the measured rise of the sea.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The ruler grows too, so every length needs a temperature beside it",

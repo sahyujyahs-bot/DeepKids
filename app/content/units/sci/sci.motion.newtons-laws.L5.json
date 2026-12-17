@@ -176,7 +176,7 @@
    "one_view": "That walking, rowing and swimming work by pushing something backward is measured with force plates and water tanks, and is agreed.",
    "art": "A snake boat on a lake with paddles in the water, arrows showing water pushed backward and the boat pushed forward, and a small corner picture of a squid squirting water behind her.",
    "context": "This card turns the third law into the rule for all self-movement.",
-   "tier": "req"
+   "tier": "rec"
   },
   {
    "concept": "With nothing to push on, the only way to start moving is to throw something away",
@@ -256,7 +256,7 @@
    ],
    "art": "An iron-cased rocket with a long bamboo pole tied to it, drawn beside a museum label, with a faded battlefield far in the background.",
    "context": "This card gives India's early part in rocket history, and does not hide what the rockets were for.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Thumba, 1963: India's space rockets began in a fishing village in Kerala",
@@ -356,7 +356,7 @@
    ],
    "art": "A comet's long orbit round the Sun with the dates 1531, 1607, 1682 and 1759 marked, and a small sketch of Neptune tugging on Uranus.",
    "context": "This card shows how the laws were tested against the sky, and credits a calculator who was left out.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Before Newton, thinkers in Greece, China, India, Persia and Europe held parts of these ideas",
@@ -428,7 +428,7 @@
    ],
    "art": "Two hands meeting in a clap with arrows both ways, and beside it two fast-moving charges with a ribbon of field between them carrying a small arrow.",
    "context": "This card looks under the third law, to where it is exact and where a deeper rule takes over.",
-   "tier": "rec"
+   "tier": "opt"
   }
  ],
  "agreed": [

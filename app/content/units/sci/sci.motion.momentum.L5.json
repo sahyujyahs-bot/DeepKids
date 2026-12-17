@@ -115,7 +115,7 @@
    "one_view": "This link between force, time and momentum is Newton's second law, and it is measured and agreed. The Class 5 lesson on Newton's laws explains the pairs of pushes.",
    "art": "Two trolleys touching in a collision with equal arrows pushing each way, and a clock face showing the same short time for both.",
    "context": "This card gives the reason the momentum ledger balances, using Newton's laws.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Movement energy grows with the square of the speed",

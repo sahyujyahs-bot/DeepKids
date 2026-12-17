@@ -124,7 +124,7 @@
    "one_view": "The daily delay of moonrise follows from the Moon's measured movement, and anyone can check it over a week.",
    "art": "A clock face with moonrise times marked for new, half, full and half Moon, and a pale half Moon in a blue morning sky above a school gate.",
    "context": "This card shows why the Moon is not only a night object, and why a new crescent is so hard to catch.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "The Moon has a second, shorter month measured against the stars: the 27 nakshatras",
@@ -162,7 +162,7 @@
    "one_view": "The yearly shift of the stars is measured and follows from the Earth's trip round the Sun.",
    "art": "The Earth at two places on its path round the Sun, with the night side facing different star groups in January and in July.",
    "context": "This card shows how the stars mark the year, which is the third rhythm that festivals use.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "The big misfit: 12 Moon months are about 11 days shorter than a year",
@@ -373,7 +373,7 @@
    ],
    "art": "A tilted spinning top with its axis tracing a slow circle, next to an Earth doing the same, and a calendar showing 21 December and 14 January with an arrow between them.",
    "context": "This card explains why Makar Sankranti no longer falls on the December solstice, and names three people who noticed the slow shift.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "One calendar for India? The question Meghnad Saha's committee faced",

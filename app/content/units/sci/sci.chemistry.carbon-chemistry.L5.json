@@ -81,7 +81,7 @@
    "one_view": "This follows from the measured attraction between -OH groups, which the lesson on shapes of molecules calls a hydrogen bond.",
    "art": "An ethanol molecule with water molecules crowding around its O-H end and none around its carbon end.",
    "context": "This card explains why adding an -OH group changes a molecule so much.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Carboxylic acids and -COOH",
@@ -143,7 +143,7 @@
    "one_view": "These families are agreed. How amino acids build proteins is taken up in the lessons on the molecules of life.",
    "art": "A short chain with an -NH₂ group at one end and a -COOH group at the other, and three such chains linking hand to hand.",
    "context": "This card adds the nitrogen family and shows that one molecule can belong to two families at once.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Same atoms, different order",
@@ -254,7 +254,7 @@
    ],
    "art": "A reviewer at a desk stacked with folders, stamping a page 'more evidence needed', with two mirror-image molecule drawings pinned on the wall.",
    "context": "This card shows why handedness matters for medicines, and corrects a version of the story that is often told wrongly.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Synthesis and yield",

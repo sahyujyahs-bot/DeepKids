@@ -93,7 +93,7 @@
    "one_view": "How meters are built and weighted is an agreed standard. That the standard is built round human ears alone is taken up in the card on other animals.",
    "art": "A phone held at arm's length showing '72 dB(A)', with a small graph beside it of how well a human ear hears low, middle and high pitches.",
    "context": "This card explains what a decibel reading on a meter or a phone really measures.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Deep in the ear, about 15,000 hair cells turn vibration into nerve signals",
@@ -215,7 +215,7 @@
    ],
    "art": "A cracker with circles spreading from it, a mark at 4 metres labelled '125 dB limit', and a child standing much closer at 1 metre.",
    "context": "This card gives India's rule for crackers and shows why the place where you stand matters more than the label on the box.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Noise harms more than the ears: sleep, the heart and the body's alarm system",
@@ -253,7 +253,7 @@
    "one_view": "The finding has been repeated near airports and roads in several countries, including a study of three European airports in 2005. Researchers differ only on the size of the effect.",
    "art": "A school cut in half: on one side a train passing the window and a teacher waiting with her mouth closed, on the other side a quiet class reading.",
    "context": "This card tells of a real test showing that noise harms learning, and that the harm stopped when the noise stopped.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Other animals live inside our noise, and some change their voices because of it",
@@ -277,7 +277,7 @@
    ],
    "art": "A small bird singing on a wire above heavy traffic with her song drawn as a high thin line above a thick low band of traffic rumble, and a whale below a ship in a corner.",
    "context": "This card looks at noise from the side of birds, whales, dogs and plants.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "India's noise rules: four kinds of area, day and night limits, and quiet from 10 at night to 6 in the morning",
@@ -292,7 +292,7 @@
    "one_view": "These are the limits as written in the rules. How well they work, and whose sound they stop, is a real argument and is the subject of the next card.",
    "art": "A simple town map coloured in four zones, factory, market, homes and a ring around a hospital, each with its day and night numbers.",
    "context": "This card states India's noise limits so the child can compare them with their own measurements.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Why rules alone have not made India quiet: whose sound counts?",

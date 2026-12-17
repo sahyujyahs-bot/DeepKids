@@ -91,7 +91,7 @@
    "one_view": "The physics of the runaway loop is accepted, and the heavy hydrogen shows that water was lost. How much water Venus had, and when, is argued in the next card.",
    "art": "A circle of three arrows: 'hotter sea' to 'more water vapour' to 'more heat trapped' and back, with small hydrogen atoms drifting off the top of the picture into space.",
    "context": "This card explains the feedback loop that is thought to have turned Venus into a furnace.",
-   "tier": "req"
+   "tier": "rec"
   },
   {
    "concept": "Did Venus ever have oceans? Scientists disagree",
@@ -163,7 +163,7 @@
    "one_view": "The solar wind and the present loss of air from Mars are measured. How much was lost this way in the past, compared with other ways, is estimated from models.",
    "art": "Mars with a faint thin shell of air and streams of small dots flowing from the Sun's direction, bending round the planet and dragging a tail of air away, with two small spacecraft in orbit.",
    "context": "This card names the solar wind and shows it removing Mars's air, as measured by two spacecraft that arrived in 2014.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The Earth is a giant magnet, powered by liquid iron moving deep inside",

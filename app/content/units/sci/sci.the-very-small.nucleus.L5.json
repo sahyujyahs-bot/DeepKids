@@ -116,7 +116,7 @@
    "one_view": "The curve is drawn from measured masses and is agreed. Which nucleus sits at the very top depends on exactly what is being compared.",
    "art": "A graph shaped like a hill with a steep left side and a long gentle right side, hydrogen at the bottom left, iron and nickel at the top, uranium at the right, and arrows from both ends pointing to the top.",
    "context": "This card shows the one curve that explains why both fusion and fission release energy.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Magic numbers: Maria Goeppert Mayer found that a nucleus has shells",
@@ -212,7 +212,7 @@
    ],
    "art": "A neutron drawn as three small quarks with one changing colour, a proton, an electron and a tiny neutrino leaving, and two stopwatches at the side showing slightly different times.",
    "context": "This card says what causes beta decay and gives a small disagreement between experiments that is still unexplained.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Gamma rays show that a nucleus has energy levels, a million times farther apart than an atom's",
@@ -384,7 +384,7 @@
    ],
    "art": "A cross-section of the ground showing tunnels deep in rock holding rows of canisters, and at the surface a blank signboard with a person wondering what to write on it.",
    "context": "This card corrects a common mix-up about half-life and danger, and gives both sides of the argument about burying waste.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Where does the table of elements end? Superheavy nuclei and the island of stability",
@@ -408,7 +408,7 @@
    ],
    "art": "A sea chart with a long peninsula labelled 'known nuclei', open water beyond it, and a small island in the distance with a question mark.",
    "context": "This card takes the counting argument and the magic numbers to the edge of what is known, where the answer is still a prediction.",
-   "tier": "rec"
+   "tier": "opt"
   }
  ],
  "agreed": [

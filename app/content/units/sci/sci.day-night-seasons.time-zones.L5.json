@@ -92,7 +92,7 @@
    ],
    "art": "A map of India with the Tropic of Cancer drawn across it, the eight states it crosses lightly shaded, and a small pole with no shadow drawn at Chennai.",
    "context": "This card names the special lines of latitude and shows where the Tropic of Cancer crosses India.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "You can read your latitude from the sky: the height of the Pole Star",
@@ -324,7 +324,7 @@
    ],
    "art": "A map of India with a sunrise drawn at the far eastern edge and a still-dark sky at the far western edge, the same clock time written at both, and a dotted line showing where a second zone might begin.",
    "context": "This card sets out the costs of India's one time and the debate about changing it.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A time zone is a decision, and countries have decided very differently",
@@ -364,7 +364,7 @@
    "one_view": "That a date line must exist follows from the Earth being round and clocks changing with longitude. Where to draw it was a choice, and countries have moved it.",
    "art": "A map of the Pacific Ocean with a zigzag line near 180 degrees, 'Monday' written on one side and 'Sunday' on the other, and a bulge in the line round Kiribati.",
    "context": "This card explains why the date must change somewhere, and where that place is.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Today, satellites and very exact clocks find latitude and longitude, and time is still the key",

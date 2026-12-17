@@ -181,7 +181,7 @@
    "one_view": "How these amplifiers work is settled, and nearly every long cable uses them. There is one view.",
    "art": "A weak small pulse entering a short glowing coil of fibre fed by a pump laser, and a tall strong pulse of the same shape leaving it.",
    "context": "This card explains how light is boosted with light inside the cable itself.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A brighter signal is not always a better one, because strong light changes the glass it travels in",
@@ -266,7 +266,7 @@
    ],
    "art": "A small island joined to a mainland by one thin line on the sea floor, with a second dotted line on another route marked as planned.",
    "context": "This card shows what happens to a place that depends on one cable, and asks who decides where cables go.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Cables share the sea with living beings, and the full effect on them is still being studied",

@@ -274,7 +274,7 @@
    "perspectives": [],
    "art": "Four panels: fine drizzle, round and bun-shaped raindrops, a hailstone cut open showing rings, and a six-sided snowflake.",
    "context": "Rain, drizzle, hail and snow all fall from clouds. This card explains what makes them different, and the real shape of a raindrop.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Why rain is fresh but the sea is salty",
@@ -290,7 +290,7 @@
    "art": "A cut-away of the sea with water molecules rising as vapour into a cloud, while little salt cubes stay behind in the water.",
    "context": "Most rain rises from the salty sea, yet rain is not salty. This card explains why, and how salt pans and solar stills use the same trick.",
    "how": "e1",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Plants put water into the air",
@@ -363,7 +363,7 @@
    ],
    "art": "A globe showing a band of rain clouds sliding north over India in summer, with the hot Tibetan plateau glowing behind the Himalaya.",
    "context": "Why does the wind turn wet and blow onto India every June? This card is about the different answers scientists have given.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "How long water stays in each place",

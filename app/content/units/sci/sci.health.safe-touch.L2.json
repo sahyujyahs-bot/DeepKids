@@ -44,7 +44,7 @@
    ],
    "art": "A zoomed-in drawing of a fingertip crowded with small dots for sensors, beside a patch of skin from the back with the dots far apart.",
    "context": "This card explains how skin feels touch, and why a fingertip feels more than the back does.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Your brain can tell your own touch from someone else's touch",
@@ -104,7 +104,7 @@
    "one_view": "Doctors, teachers and child-safety workers agree on what makes a touch safe. The three signs are care, comfort and no secrecy.",
    "art": "Three small scenes: a grown-up and child holding hands at a zebra crossing, two friends hugging, and a nurse with a child whose trusted grown-up sits beside them.",
    "context": "This card says what safe touch is, with examples from an ordinary day.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Unsafe touch hurts, or touches private parts, or has to be kept secret",
@@ -277,7 +277,7 @@
    ],
    "art": "A child holding out a hand to a dog sniffing the child's fingers, with a cat with flat ears walking away, and a touch-me-not plant with folded leaves.",
    "context": "This card turns the rule round: the child also asks before touching people and other animals.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "112 and 1098 are numbers that bring help",

@@ -132,7 +132,7 @@
    ],
    "art": "A band of rainbow colours crossed by thin dark lines, with a young woman and a young man at desks on either side, one labelled Kolkata 1920 and one labelled 1925.",
    "context": "This card tells how people found out what stars are made of without ever going to one, with an Indian equation at the centre of it.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Stars shine by joining small atoms into bigger ones",
@@ -373,7 +373,7 @@
    ],
    "art": "A woman at a desk examining a glass photographic plate with a magnifier, and above her a spiral galaxy with one pulsing star marked.",
    "context": "This card tells how people learnt that our galaxy is not the whole universe, using a rule found by Henrietta Leavitt.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The galaxies are moving apart, because space itself is stretching",

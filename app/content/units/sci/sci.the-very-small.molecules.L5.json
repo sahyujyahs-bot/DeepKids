@@ -96,7 +96,7 @@
    "one_view": "The angle and the bond length are measured and agreed. What a bond is, exactly, is discussed in the Class 4 lesson 'Molecules'.",
    "art": "A methane molecule drawn as a grey ball with four white balls on sticks pointing to the corners of a pyramid, beside a camera tripod.",
    "context": "This card shows the four-group shape in a real molecule that many Indian homes and vehicles burn.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "A pair of electrons that joins no atom still takes room, which bends water and makes ammonia a pyramid",
@@ -429,7 +429,7 @@
    "art": "A nose with receptors drawn as pockets of different shapes, a jasmine flower giving out several molecules, and a keyboard chord drawn beside the pattern of lit pockets.",
    "context": "This card shows that smell begins with molecules fitting receptor proteins, and that a smell is a pattern.",
    "one_view": "That smell begins with a molecule fitting receptors is agreed. The next card says what scientists still argue about.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Scientists still argue about what a smell receptor reads: the shape of the molecule, its wiggle, or both",

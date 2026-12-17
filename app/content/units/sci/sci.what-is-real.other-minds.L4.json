@@ -148,7 +148,7 @@
    ],
    "art": "A crow holding a hooked twig in her beak over a hole in a log, with a grub visible inside.",
    "context": "This card reports what groups of scientists have declared about other animals, and how carefully they worded it.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Pain is the test case: fish and crabs do more than flinch",
@@ -194,7 +194,7 @@
    ],
    "art": "A bumblebee on her hind legs rolling a small coloured wooden ball, with other bees feeding at a dish behind her.",
    "context": "This card takes the question to insects, where likeness to us is weak and behaviour is the main clue.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A test built around human senses mostly measures how human a being is",
@@ -266,7 +266,7 @@
    ],
    "art": "A touch-me-not plant with half the leaves folded, a thin electrical trace drawn on paper beside the stem, and a small portrait of J. C. Bose with an instrument.",
    "context": "This card gives the evidence about plants and the open disagreement among scientists over what it means.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Single cells sense, compare and choose, using chemistry and not nerves",

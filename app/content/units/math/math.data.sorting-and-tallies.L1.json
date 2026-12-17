@@ -328,7 +328,7 @@
      ]
     ]
    },
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "When a thing is hard to place",
@@ -476,7 +476,7 @@
     ],
     "title": "Stars sorted by their light (a simple picture, not real numbers)"
    },
-   "tier": "rec"
+   "tier": "opt"
   }
  ],
  "agreed": [

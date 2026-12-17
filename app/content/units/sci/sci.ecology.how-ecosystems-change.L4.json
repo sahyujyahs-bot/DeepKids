@@ -43,7 +43,7 @@
    ],
    "art": "A pond drawn as a cut-away, with arrows joining sunlight, algae, a snail, a frog, mud and bacteria in a web, and a dotted outline that fades at the edges.",
    "context": "This card says what an ecosystem is, and that every ecosystem carries a history.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Succession: bare ground fills with life in a rough order, as the island of Krakatau showed",
@@ -173,7 +173,7 @@
    ],
    "art": "On the left a neat staircase of stages ending in one tall forest, on the right a patchwork of young and old patches all mixed together, with a question mark between.",
    "context": "This card presents the long argument about whether succession has a fixed end, with the best evidence for each side.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Not every place becomes a forest: grasslands, scrub and deserts are full, ancient ecosystems",
@@ -298,7 +298,7 @@
    ],
    "art": "An elephant on a forest path with four labelled circles around her: a clearing with seedlings, a water hole dug in sand, a dung pile with beetles and a sprouting seed, and a trail used by deer.",
    "context": "This card shows how elephants act as ecosystem engineers, and why their effect depends on numbers and space.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Many keystone beings are small or little loved: fig trees, termites and vultures",
@@ -398,7 +398,7 @@
    ],
    "art": "The same lake twice: on the left clear water with rooted plants, small animals and fish, on the right thick green water with bare mud below, and a curved arrow between that is easy one way and hard the other.",
    "context": "This card explains that recovery has limits, and that a badly damaged place may not return the way it went.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Should people plant a forest, or let one grow back? Both are tried in India",
@@ -427,7 +427,7 @@
    ],
    "art": "Two plots side by side under a sign reading 'year 10': one with planted saplings of many kinds and a worker, the other left alone with shrubs, a few young trees and a perching bird.",
    "context": "This card sets out the argument between planting and waiting, with Indian examples of each.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "How long does healing take? Tree cover returns in decades, and an old forest takes centuries",

@@ -105,7 +105,7 @@
    "one_view": "The pattern of the monsoon winds and its use by sailors is recorded in many old sources and agreed.",
    "art": "A map of the Arabian Sea with a curved arrow from Arabia to Kerala marked June to September, a return arrow marked November to February, and a sailing ship on each.",
    "context": "This card adds wind to muscle as a source of power, and shows how the monsoon set the timetable of sea trade to India.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A traveller has to know where they are: finding the way with the sky, and with instruments",
@@ -128,7 +128,7 @@
    ],
    "art": "A double-hulled canoe at night under a sky of stars, with one sailor pointing to a star near the horizon and long swells drawn as curved lines crossing the sea.",
    "context": "This card covers the knowledge side of transport: how travellers found their way across open sea, with and without instruments.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Engines turn heat into motion, and railways joined the engine to a smooth steel track",
@@ -200,7 +200,7 @@
    "one_view": "The growth of air resistance with speed and the energy figures for vehicles are measured and agreed.",
    "art": "A row of travellers, a cyclist, a full bus, a train, a car with one person and an aeroplane, each with a fuel gauge showing the energy used for one passenger over one kilometre.",
    "context": "This card gives the cost of fast travel: energy use climbs steeply with speed and with empty seats, and the bicycle uses least.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Does faster travel save time? People seem to travel for about an hour a day in every age",
@@ -223,7 +223,7 @@
    ],
    "art": "Three maps of a city at the same scale, a small walking city, a larger tram city and a very wide car city, each with a clock showing one hour.",
    "context": "This card questions the idea that faster transport saves time, and gives the evidence for and against a constant daily travel time.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Signals faster than any runner: drums, fires and flags need a code and a clear path",

@@ -97,7 +97,7 @@
    "one_view": "The effects of night lighting on insects, birds and turtles are well recorded. How much it harms whole populations is still being measured.",
    "art": "A wall lamp at night with moths circling in the light and two geckos waiting on the wall beside the lamp.",
    "context": "This card adds light at night to the list of conditions a city changes, with a lamp and geckos you can watch yourself.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Cities gather food into a few places, which suits living beings who eat many kinds of food",
@@ -201,7 +201,7 @@
    ],
    "art": "A night scene at the edge of a housing colony with a leopard walking along a wall, a dog asleep by a bin and lit windows above.",
    "context": "This card describes large predators sharing a city with people, and the different views of those who live beside them.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Are house sparrows vanishing from Indian cities, and why?",
@@ -224,7 +224,7 @@
    ],
    "art": "An old tiled house with sparrows nesting in gaps under the roof, beside a smooth glass-and-concrete block with none.",
    "context": "This card looks at the evidence on a popular belief about sparrows, and what scientists do and do not know.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A cattle medicine nearly wiped out India's vultures, and the loss changed its cities",
@@ -240,7 +240,7 @@
    "one_view": "The cause of the vulture collapse was tested and confirmed, and is accepted by scientists and by the government.",
    "art": "A group of vultures at the edge of a town in a faded old-photograph style, beside the same spot today with only dogs.",
    "context": "This card tells how a medicine used on cattle removed a city's cleaners, and what followed.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Feeding pigeons and street dogs: kindness, harm, or both?",
@@ -290,7 +290,7 @@
    ],
    "art": "An old town map in ink showing a chain of three tanks joined by channels, with a temple, a grove and streets between them.",
    "context": "This card shows that Indian towns were once planned around water and trees, and why that changed.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Trees cool a city by shade and by releasing water into the air",

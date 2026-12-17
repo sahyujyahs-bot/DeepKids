@@ -213,7 +213,7 @@
    "one_view": "This is how power stations are built, and it can be seen by visiting one, so there is one view to give.",
    "art": "A turbine wheel with blades on a long shaft joined to a generator, with three arrows marked steam, water and wind pointing at the blades.",
    "context": "This card names the turbine, the wheel that turns the generator in a power station.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "India makes most of its electricity by burning coal to make steam that turns turbines",

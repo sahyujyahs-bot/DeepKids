@@ -185,7 +185,7 @@
    "one_view": "The orbit times are measured and the crew timetable is published. There is one view.",
    "art": "The Earth with a small space station on a circle close round it, the circle half over the lit side and half over the dark side, and the number 16 beside a small rising Sun.",
    "context": "This card uses the space station to separate two things: the turning that gives light and dark, and the clock people share.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "When does a day begin? People have given at least four answers",
@@ -212,7 +212,7 @@
    ],
    "art": "A circle for one turn of the Earth with four flags planted on it at midnight, sunrise, noon and sunset, each flag labelled with who starts the day there.",
    "context": "This card shows that the start of a day is a human choice, made differently by different peoples.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The day side takes in heat and the night side gives it out, and air and sea keep the swing small",

@@ -61,7 +61,7 @@
    "one_view": "Lifespans are measured facts for beings kept in zoos or tagged and followed in the wild. For beings who are hard to follow, the numbers are estimates, and later cards say how they are made.",
    "art": "A long line marked from one day to 5,000 years on a stretched scale, with small pictures placed along it: a mayfly, a mouse, a dog, an elephant, a person, a tortoise, a whale and a pine tree.",
    "context": "This card shows that different kinds of beings age at very different speeds, which is the puzzle the lesson works on.",
-   "tier": "rec"
+   "tier": "req"
   },
   {
    "concept": "A body is built of tiny living cells, and each cell carries instructions called DNA",
@@ -129,7 +129,7 @@
    ],
    "art": "A body outline with different regions coloured by how old their cells are, from a few days in the gut to a whole life in the middle of the brain.",
    "context": "This card shows that one body holds cells of many ages, which is why its parts do not age at one speed.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Many cells die on purpose, in a tidy way, and this keeps a body in good shape",
@@ -157,7 +157,7 @@
    ],
    "art": "A hand-shaped paddle with cells in the gaps between fingers drawn fading out, shown in three steps until the fingers stand apart.",
    "context": "This card shows that a body is built and kept by the planned death of cells as well as by growth.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "A badly damaged cell may stop dividing for good and stay where she is",
@@ -298,7 +298,7 @@
    ],
    "art": "Two maps side by side, a mainland with a hunting owl and a fox and a small island with none, and an opossum on each with a longer lifeline on the island.",
    "context": "This card shows how scientists test an idea about ageing against the real world.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Bigger kinds of animals usually live longer, but birds, bats and people break the rule",
@@ -466,7 +466,7 @@
    ],
    "art": "A pair of lines on a graph, one for 'speed' falling gently with age and one for 'knowledge' rising, with a small picture of an elder teaching a child along the rising line.",
    "context": "This card shows that ageing brings gains as well as losses.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Elders hold knowledge that helps everyone around them, among elephants, orcas and people",
@@ -516,7 +516,7 @@
    ],
    "art": "A child holding an older person's hand while a speech bubble shows a kind question, with another bubble crossed out reading 'too old'.",
    "context": "This card names a kind of unfairness, and gives the evidence that how we speak about age matters.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Caring for an older person means keeping them safe, strong, heard and in charge",

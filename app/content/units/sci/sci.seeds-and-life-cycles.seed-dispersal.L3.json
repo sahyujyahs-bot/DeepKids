@@ -219,7 +219,7 @@
    "one_view": "That large animals carry large seeds far is well measured. What happens to a forest after they are gone is being studied now, and appears under the open questions.",
    "art": "A great hornbill in flight with a large fruit in the beak above a forest, and an elephant walking away from a fruiting tree with a dotted trail of droppings behind.",
    "context": "This card shows why big-seeded trees depend on big animals, with examples from Indian forests.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Hooks and burrs: seeds that ride on the outside of animals",
@@ -240,7 +240,7 @@
    "art": "A close-up of one burr showing its curved hooks caught in the loops of a sock, with a dog in the background covered in burrs.",
    "context": "This card shows how hooked fruits travel on fur and clothes, and how a burr led to a human invention.",
    "one_view": "Only one account exists of how burrs work, and anyone can test it with a hook-and-loop strip. The story of the Swiss engineer is a plain record of copying nature.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Ants carry seeds that come with a food parcel",
@@ -255,7 +255,7 @@
    "one_view": "Tests in which the oily lump is removed show that ants then leave the seed alone. So the role of the food parcel is agreed.",
    "art": "A worker ant carrying a mottled castor seed by the pale knob at one end of the seed, toward a nest entrance in the soil.",
    "context": "This card shows a small, easy-to-miss carrier: the ant, paid with a food parcel on the seed.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Some plants throw their own seeds from pods that burst",
@@ -271,7 +271,7 @@
    "one_view": "High-speed films show exactly how these pods open, and scientists agree on the mechanism.",
    "art": "A balsam plant with a fat green pod, and beside the plant the same pod an instant after a finger touched the pod: walls curled up and seeds flying outward.",
    "context": "This card shows how some plants scatter seeds with no carrier, by a pod that snaps open.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A plant senses when the seeds are ready, and times the send-off",
@@ -314,7 +314,7 @@
    "one_view": "Where each food plant first grew is known from old seeds, old writings and DNA, and botanists agree on the plants named here.",
    "art": "A plate of food with chilli, tomato, potato and groundnut, each joined by a dotted line to a sailing ship crossing an ocean on a small map.",
    "context": "This card shows people as seed carriers, with everyday foods that came to India from far away.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Some plants travel with people uninvited, and whether to call them 'weeds' is argued",
@@ -342,7 +342,7 @@
    ],
    "art": "A forest edge thick with lantana in flower, a bulbul eating a berry, and a person carrying a chair woven from lantana stems.",
    "context": "This card shows seeds that travelled with people by accident, and the argument about labels such as 'weed' and 'foreign'.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Most seeds land close by, and the few who go far change the map",

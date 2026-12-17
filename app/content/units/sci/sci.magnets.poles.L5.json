@@ -163,7 +163,7 @@
    "perspectives": [],
    "one_view": "The link between a magnet's strength and the alignment of its inner regions is established by a century of measurement.",
    "art": "Four magnets in a row from a rough dark stone to a shiny silver disc, each with a bar underneath showing how much it can lift.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "A magnet's strength is not fixed for life: heat, hard knocks and bad storage weaken it",
@@ -211,7 +211,7 @@
    "perspectives": [],
    "one_view": "The reading of field direction and strength from filings is standard and agrees with compass and instrument measurements.",
    "art": "A filings pattern round a bar magnet with the thick tufts at the poles circled and labelled 'strong', the thin sides labelled 'weaker' and a small compass sitting on one chain.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "What the filings picture leaves out: the real field is smooth, fills all of space and has no separate lines",

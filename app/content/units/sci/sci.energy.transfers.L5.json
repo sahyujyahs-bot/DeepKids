@@ -116,7 +116,7 @@
    "one_view": "A Sankey diagram is a way of drawing. It adds no new science, and it makes missing energy easy to spot.",
    "art": "A broad arrow entering from the left labelled '100 J coal', with three downward branches labelled as heat at the power station, the lines and the lamp, and a thin arrow leaving on the right labelled '10 J light'.",
    "context": "This card gives a drawing tool that shows a whole energy chain at a glance.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The energy that leaves a chain is nearly always heat, spread too thinly to use again",
@@ -173,7 +173,7 @@
    "one_view": "Energy recovery is everyday engineering. The exact share recovered depends on the route, the timetable and the machine.",
    "art": "An electric metro train slowing into a station with an arrow from its wheels up to the overhead wire and along to a second train that is speeding up.",
    "context": "This card shows how part of the wasted share can be caught and reused.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "India's star labels and the switch to LED bulbs: efficiency as public policy",
@@ -189,7 +189,7 @@
    "one_view": "The labels and programme figures are published by the Government of India. How much energy the country saves as a result is discussed in the card on the rebound effect.",
    "art": "An Indian appliance star label with five stars, three of them filled, beside a 9 watt LED bulb and a 60 watt filament bulb giving the same circle of light.",
    "context": "This card shows efficiency at work in Indian shops and homes.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The kitchen's energy chain: chulha, gas stove and induction stove",
@@ -273,7 +273,7 @@
    "one_view": "That firefly light is made chemically with little heat is agreed. The exact share of reactions that give light was corrected in 2008 and may be refined again.",
    "art": "A firefly on a leaf at dusk with a glowing tail and no heat lines, beside a filament bulb with many heat lines, and a small sign on each showing a hand that can or cannot touch.",
    "context": "This card shows a living being who avoids the heat step that makes old lamps so wasteful.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Does better efficiency always mean less energy used? The rebound effect",
@@ -316,7 +316,7 @@
    "one_view": "Noether's theorem is a proved piece of mathematics and is used across all of modern physics.",
    "art": "A calendar week with a small figure lifting a stone easily on 'Tuesday' and the stone falling hard on 'Wednesday', crossed out, and beside it a woman at a blackboard.",
    "context": "This card gives the deepest known reason for the rule that the whole lesson has been using.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Is energy conserved for the whole expanding universe? Physicists give different answers",

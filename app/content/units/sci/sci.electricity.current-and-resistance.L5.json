@@ -243,7 +243,7 @@
    "perspectives": [],
    "one_view": "Why high voltage loses less in the wire follows from Ohm's law and is the basis of every country's power grid.",
    "art": "A map of India with a line drawn from Chhattisgarh to Tamil Nadu, tall pylons along it, and a small house at the southern end with steps down marked 800,000, 400,000 and 230 volts.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "To measure current the meter goes in the path, and to measure voltage the meter goes across a part",

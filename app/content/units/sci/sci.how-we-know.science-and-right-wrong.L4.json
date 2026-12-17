@@ -133,7 +133,7 @@
    ],
    "art": "A 1930s medicine bottle and a 1950s pill packet on a shelf, with a woman scientist in a lab coat holding up a hand to stop a stamp marked 'approved'.",
    "context": "This card tells the two real events that led to today's testing laws, and shows that each side of the debate reads them differently.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The animals in a laboratory sense pain, and scientists can now read some of the signs",
@@ -287,7 +287,7 @@
    ],
    "art": "A soil bacterium drawn as a small rod with one bright bead on the bacterium's DNA thread, an arrow carrying the bead into the DNA thread of a cotton plant, and a caterpillar on a cotton boll.",
    "context": "This card says what genetic modification is, using Bt cotton, the GM crop grown most widely in India.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "What happened with Bt cotton in India: the facts are still argued over",
@@ -348,7 +348,7 @@
    "one_view": "The sorting itself is not in dispute. The answers to each sorted question are argued in the cards around this one.",
    "art": "Two columns of question cards: one headed with a microscope, one headed with a pair of weighing pans, and a hand placing 'Who owns the seed?' under the pans.",
    "context": "This card sorts the GM crop debate into what tests can answer and what they cannot.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Gene editing changes a crop's own gene, and people disagree about whether that is something new",

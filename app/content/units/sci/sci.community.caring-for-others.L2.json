@@ -430,7 +430,7 @@
    ],
    "art": "Four name badges on a table, reading 'Divyang', 'Differently abled', 'Disabled person' and, in the largest letters, a person's own name, 'Nandini'.",
    "context": "This card deals honestly with the words the child will meet, including the one in the school book.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Is the problem in the person's body, or in the way the world is built?",
@@ -458,7 +458,7 @@
    ],
    "art": "The same woman in a wheelchair drawn twice at the same shop: once stopped at a step, once rolling in by a ramp, with a thought bubble asking 'What changed?'",
    "context": "This card gives the central idea of the lesson: a 'cannot' may sit in the building and not in the person.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "A ramp turns one hard lift into a long, gentle push",
@@ -545,7 +545,7 @@
    "one_view": "How Braille works and who made it are recorded facts. The story of how sighted teachers resisted it is told under 'How we found out'.",
    "art": "A fingertip resting on a Braille cell drawn large, with the six dot positions numbered, beside a strip of tablets with Braille bumps.",
    "context": "This card introduces aids for people who cannot see, starting with one the child can find at home.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A sign language is a full language made with the hands, face and body",
@@ -569,7 +569,7 @@
    ],
    "art": "Two children signing to each other across a classroom, hands drawn in motion, with a third child watching and copying.",
    "context": "This card introduces aids and language for people who cannot hear, and corrects the idea that signing is less than speech.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Is deafness something to be fixed? Deaf people and doctors do not all agree",
@@ -664,7 +664,7 @@
    ],
    "art": "An old man holding a newspaper at arm's length with a child fetching his spectacles, and a handrail on the wall behind.",
    "context": "This card gives the body changes of old age and what the old give to everyone else.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A sick person needs rest, water, food and company, and care must not spread the illness",

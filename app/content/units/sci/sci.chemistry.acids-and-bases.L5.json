@@ -240,7 +240,7 @@
    "one_view": "The idea of partner pairs is agreed in chemistry, and is the same as the pairs of Brønsted and Lowry.",
    "art": "A glass of vinegar with a few acetic acid molecules and a few acetate molecules swapping a proton in the middle, with a spoon of baking soda beside it.",
    "context": "This card introduces the pair of partners that a buffer is made from.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Buffers",
@@ -272,7 +272,7 @@
    "one_view": "The balance points are measured for each acid and are agreed. They depend a little on temperature and on what else is in the liquid.",
    "art": "A strip of pH from 3 to 10 with five coloured bars, one for each partner pair, each centred on its own number and showing where it works best.",
    "context": "This card explains why different jobs need different buffers.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A buffer has a limit",

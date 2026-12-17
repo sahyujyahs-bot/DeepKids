@@ -100,7 +100,7 @@
    "one_view": "Merrill's observation has been repeated in many stars and is accepted as direct evidence that stars build elements.",
    "art": "A red giant star with a strip of its light spread into colours, and three dark lines on the strip circled and labelled technetium.",
    "context": "This card gives the observation that showed stars are making new elements today.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Where gold comes from",
@@ -208,7 +208,7 @@
    ],
    "art": "A black, crusted stone cut open to show pale specks inside, with a magnified circle showing small molecule drawings.",
    "context": "This card describes the carbon molecules found in meteorites and in samples fetched from asteroids, and what they do and do not show.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The sorted Earth",

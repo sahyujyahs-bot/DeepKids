@@ -96,7 +96,7 @@
    "perspectives": [],
    "context": "This card is about how feelings change through a day.",
    "art": "A row of five faces drawn by a child, labelled with clock times from morning to night: sleepy, happy, cross, calm, excited.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Naming a feeling helps",
@@ -137,7 +137,7 @@
    ],
    "context": "This card is about the things that help with big, hard feelings.",
    "art": "A child sitting on a floor cushion, breathing out slowly with puffed cheeks, while an older person sits beside them with an arm round their shoulders.",
-   "tier": "rec"
+   "tier": "req"
   },
   {
    "concept": "Other animals have feelings too",

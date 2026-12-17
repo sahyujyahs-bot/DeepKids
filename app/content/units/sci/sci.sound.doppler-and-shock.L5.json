@@ -290,7 +290,7 @@
    "one_view": "Doppler ultrasound is standard medical practice, checked against direct measurements of blood flow.",
    "art": "A hand holding an ultrasound probe on an arm, a cut-away view of a blood vessel with red cells moving, and wave lines going in evenly and coming back closer together.",
    "context": "This card shows the Doppler effect at work inside the body.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Some bats lower their own voice as they fly, so that the echo comes back at the pitch they hear best",
@@ -329,7 +329,7 @@
    "one_view": "Doppler tracking is routine in every space programme and is checked against other measurements.",
    "art": "A large dish antenna under a night sky pointing at a tiny spacecraft near the Moon, with wave lines between them drawn slightly stretched.",
    "context": "This card shows the Doppler effect used to steer and land spacecraft, with Indian examples.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "As a source nears the speed of sound, the waves in front pile up, and engineers count speed in Mach numbers",

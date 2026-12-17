@@ -187,7 +187,7 @@
    "art": "A view from above of a nearly perfect circle with the Sun a tiny step off the centre, the nearest point marked January and the farthest marked July.",
    "context": "This card gives the real shape of the Earth's path and the real dates of nearest and farthest. They are the facts that the distance idea of seasons has to face.",
    "one_view": "The distances are measured by radar and by spacecraft to within a few metres, and no scientist disputes the dates of nearest and farthest.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Slant matters more than distance",
@@ -304,7 +304,7 @@
    "art": "A leaning Earth with the Sun's rays coming from the left: the top half labelled summer and the bottom half winter, with a small picture of India above and Australia below.",
    "context": "This card follows the leaning ball to the other half of the world, and to the places near the equator where 'summer and winter' hardly fit.",
    "one_view": "This follows straight from the lean of the axis, and weather records from both hemispheres match it every year.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The hottest days come after the longest day",
@@ -320,7 +320,7 @@
    "art": "A graph with two wavy lines over a year: one for hours of daylight peaking in June, and one for temperature peaking a few weeks later.",
    "context": "This card explains a puzzle in the dates: why the hottest and coldest weeks do not fall on the solstices.",
    "one_view": "Seasonal lag is measured at every weather station on Earth. Scientists differ only about its exact size from place to place.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The seasons drive the monsoon",

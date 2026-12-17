@@ -77,7 +77,7 @@
    ],
    "art": "A graph with volume along the bottom and pressure up the side, a rectangle with its inside shaded and labelled 100 joules, and a small piston drawn at each corner.",
    "context": "This card gives the engineer's picture of a cycle, the loop, which later cards use to explain engines and fridges.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The return stroke is the catch: unless the gas is cooled first, pushing it back costs as much as it gave",
@@ -285,7 +285,7 @@
    ],
    "art": "A woman at the tiller of a three-wheeled motor car on a country road, with two boys pushing from behind on a hill.",
    "context": "This card credits the person whose journey turned an engine on a workbench into a vehicle people believed in.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The heat an engine throws away can be used again: by a second engine, or by a job that needs heat",
@@ -437,7 +437,7 @@
    ],
    "art": "A remote control showing 22, 24, 26 and 28 degrees, with a small bar beside each setting showing the best score, and a star label at the side.",
    "context": "This card uses the fridge's score to explain why a slightly higher setting saves electricity.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The work a fridge needs can come without a motor: from a small heater, or from an electric current through two materials",

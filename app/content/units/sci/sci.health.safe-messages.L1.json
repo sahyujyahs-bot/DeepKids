@@ -52,7 +52,7 @@
    "one_view": "These are the plain, known ways that messages travel. People only differ in which ones they use most.",
    "art": "Four panels: a person speaking to a child, a letter with a stamp, a phone showing a text, and a tablet with a pop-up box.",
    "context": "This card lists the four ways a message can reach a child, and which ones can hide the sender.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Other living beings send messages too",
@@ -132,7 +132,7 @@
    "one_view": "That a name can be written or spoken by anyone is a plain fact about how messages are made, and nobody disputes it.",
    "art": "A hand writing 'From: the Moon' at the bottom of a note, with the real Moon looking surprised in the window.",
    "context": "This card shows why you cannot trust a message only because of the name on it.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Your body sends you a message too: the odd feeling",
@@ -261,7 +261,7 @@
    ],
    "art": "A shiny advertisement of a giant toy robot beside the real small robot in a child's hand.",
    "context": "This card shows that sellers also send messages that are made to pull at you, on screens and on packets.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "People invented seals, signatures and passwords to show who really sent a message",

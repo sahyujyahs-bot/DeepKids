@@ -115,7 +115,7 @@
    "one_view": "These uses are engineering in daily service.",
    "art": "A navigation satellite above the Earth with a small clock face on it, and on the ground three radio dishes on different continents, each with a small clock box beside it.",
    "context": "This card shows what masers are for: keeping time and hearing very faint radio signals.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The first laser used a ruby, a flash lamp and the three-level trick",
@@ -179,7 +179,7 @@
    "one_view": "Diode lasers are made in the crores each year, and how they work is settled.",
    "art": "A fingertip with a grain of salt and a tiny dark chip beside it, and a magnified view of the chip with a current arrow going in and a small beam leaving its edge.",
    "context": "This card introduces the diode laser, the small, efficient kind found in fibre links, printers and disc players.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Power is energy per second, so a short pulse and a small spot make the same light do more",
@@ -275,7 +275,7 @@
    "one_view": "Both methods are in daily use, and the 2015 detection has been repeated many times since.",
    "art": "An aircraft firing a fan of thin lines down through a forest canopy to the ground, with the shape of hidden walls showing on a screen, and an inset of an L-shaped detector with two long arms.",
    "context": "This card shows the laser as a measuring tool, from mapping land to sensing ripples in space.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "In war, lasers first served to find and to guide",

@@ -143,7 +143,7 @@
    "one_view": "That a spinning body keeps the direction of its axis is measured and used every day in navigation.",
    "art": "A plastic lid thrown twice across a room: once tumbling with no spin, once flat and level with small curved arrows showing the spin.",
    "context": "This card shows that spin steadies a thing's direction, in a thrown lid, a cricket ball, the Earth and a gyroscope.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Friction can lift a spinning thing: the boiled egg that stands on its end",
@@ -379,7 +379,7 @@
    ],
    "art": "Six small rule cards in the middle of a page, with lines fanning out to more than twenty toys, a fish, a submarine, a wind turbine and a planet.",
    "context": "This card asks why so few rules explain so many different things, and says honestly that science has no agreed answer.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

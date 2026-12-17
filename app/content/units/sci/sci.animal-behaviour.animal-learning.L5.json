@@ -96,7 +96,7 @@
    "one_view": "Spreading and sharpening have been measured in many kinds of animals and are agreed.",
    "art": "Two notes drawn as waves, one followed by a food bowl and the other by nothing, and a dog's drool drops shrinking for the second note.",
    "context": "This card shows that a learned signal starts broad and narrows as the learner finds out what matters.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "When a signal stops being followed by food, the response fades, but the link is not erased",
@@ -120,7 +120,7 @@
    ],
    "art": "A line chart of drool drops falling with each buzzer, then jumping part of the way up after a gap marked 'one day later'.",
    "context": "This card shows that a learned link can fade without being erased, which is why old habits can return.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Learning follows surprise: a signal is learned only if it tells the learner something new",
@@ -404,7 +404,7 @@
    ],
    "art": "A chimpanzee fitting one bamboo stick into another, with fruit lying outside the bars and the sea behind.",
    "context": "This card gives an old debate about whether an animal can solve a problem by seeing the answer.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The thirsty crow tested: do crows understand why stones raise water?",

@@ -201,7 +201,7 @@
    ],
    "art": "Two monkeys beside one fallen guava: one stares, the other is already turning to leave.",
    "context": "This card explains what a rank order does for the group: it replaces most fights with small signals.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Giving way is not the same as following: rank and leading are different",
@@ -297,7 +297,7 @@
    ],
    "art": "A pod of orcas travelling in a line, an older female at the front and a larger male with a tall fin beside her.",
    "context": "This card gives the second female-led case, in the sea, and marks what cannot be known about the leader's memory.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Spotted hyenas and bonobos: females who stand together",
@@ -321,7 +321,7 @@
    ],
    "art": "Two panels: a hyena mother and cub at the front of a clan, and three bonobo females side by side facing a male who is turning away.",
    "context": "This card adds two cases where females hold the highest ranks, one through relatives and one through friends.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Meerkats, honeybees and mole-rats: one mother and many helpers",
@@ -369,7 +369,7 @@
    ],
    "art": "A baboon troop under an acacia: one hunched baboon alone at the edge, and two baboons grooming close together.",
    "context": "This card links how a society works with what happens inside each member's body.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A society's way of life can change, and newcomers learn the new way",
@@ -397,7 +397,7 @@
    ],
    "art": "Male baboons grooming each other on a rock, with a newly arrived young male watching from a little way off.",
    "context": "This card shows that the way a society treats its members is not fixed at birth. It can change and be handed on.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A territory is a space an animal keeps others out of",

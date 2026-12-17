@@ -333,7 +333,7 @@
    "one_view": "The two joinings were first seen under the microscope by Sergei Nawaschin in 1898, in lilies, and have been confirmed in flowering plants many times since.",
    "art": "A zoom-in on one ovule: a tube tip releasing two small cells, one joining the egg cell marked 'embryo', one joining a large central cell marked 'food store'.",
    "context": "This card explains fertilisation, the moment when a new plant begins inside the ovule.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The ovule becomes the seed and the ovary becomes the fruit",
@@ -391,7 +391,7 @@
    "art": "A fig cut in half showing the hollow lined with tiny flowers, with a very small wasp entering through the hole at the end.",
    "context": "This card gives one example of a plant and a pollinator who depend on each other entirely.",
    "one_view": "The wasp's life inside the fig has been watched and counted many times, so botanists agree on how it works.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "In plants, 'male' and 'female' are not two fixed boxes",

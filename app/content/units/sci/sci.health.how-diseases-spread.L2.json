@@ -167,7 +167,7 @@
    ],
    "art": "A covered clay pot with a tap and a long-handled ladle hanging beside it, and next to it a pot of water at a full boil with a small clock showing one minute.",
    "context": "This card explains how tummy germs travel in water and food, and how clean water stops them.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Path four: flies and mosquitoes",
@@ -231,7 +231,7 @@
    ],
    "art": "A child sneezing into a bent elbow beside an open window, with small arrows showing air moving through the room and out.",
    "context": "This card shows how to cover a cough or sneeze, and why open windows help.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Nobody is to blame for being ill, and resting at home helps everyone",
@@ -255,7 +255,7 @@
    ],
    "art": "A child resting at home by a window, waving to a friend at the gate who holds up a drawing.",
    "context": "This card explains why no one is at fault for catching an illness, and why staying home is a kindness.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The body remembers a germ, and a vaccine teaches the body safely",
@@ -283,7 +283,7 @@
    ],
    "art": "A defender cell holding a small 'wanted' picture of a germ. Next to the cell, a health worker giving a baby vaccine drops.",
    "context": "This card explains how the body remembers germs, and how a vaccine uses that memory.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Who helps when we are ill",
@@ -307,7 +307,7 @@
    ],
    "art": "An ASHA worker in a pink sari at a doorway talking with a family, a packet of ORS and a tumbler of water on a stool, and a phone showing 1-1-2.",
    "context": "This card names the people who help when we are ill, explains ORS, and says when to call 112.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Are viruses alive? Scientists do not agree",

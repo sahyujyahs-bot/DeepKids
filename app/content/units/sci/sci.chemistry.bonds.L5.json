@@ -228,7 +228,7 @@
    "one_view": "These boiling points are measured, and chemists agree that hydrogen bonding explains water's high value.",
    "art": "A thermometer with three marks: methane at minus 162, hydrogen sulphide at minus 60 and water at 100 degrees Celsius.",
    "context": "This card compares water with a similar molecule to show how much hydrogen bonds change its boiling point.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Why ice floats",
@@ -244,7 +244,7 @@
    "one_view": "The structure of ordinary ice has been measured with X-rays, and its lower density follows from that structure.",
    "art": "On the left, liquid water molecules crowded close. On the right, the same number of molecules in an open pattern of six-sided rings, taking more space.",
    "context": "This card explains why ice floats, using the four hydrogen bonds each molecule holds in ice.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Dispersion forces",

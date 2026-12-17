@@ -229,7 +229,7 @@
    ],
    "art": "A row of ordinary cells with one cell shown passing through three checkpoints, each marked with a small gate, and a guard protein at the middle gate.",
    "context": "This card explains calmly what cancer is, why it usually takes many years, and what scientists argue about.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Some changes help, and 'helpful' always means helpful to someone, somewhere",
@@ -244,7 +244,7 @@
    "one_view": "Each of these examples has been traced to the gene. That benefit depends on place and way of life is agreed.",
    "art": "Three small scenes: a mountain village, a rice stalk holding on to the grains beside one that has dropped them, and bacteria on a dish with a clear ring around a tablet and a few survivors inside the ring.",
    "context": "This card gives changes that help, and shows that help depends on whose life and which place.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Mutations supply the variety that evolution works on, and they are not aimed at what a being needs",
@@ -286,7 +286,7 @@
    ],
    "art": "A strip of DNA with dots for mutations spread unevenly, thick in some regions and thin in others, and a dial marked 'rate' being turned up by a small cell.",
    "context": "This card looks closely at the word 'random' and gives a real argument among scientists about its limits.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A copied gene is free to change, which is one way new abilities arise",

@@ -190,7 +190,7 @@
    ],
    "art": "A woman in 1850s dress at a sunny window with two tall glass cylinders, each with a thermometer inside, writing numbers in a notebook.",
    "context": "This card tells who first tested a greenhouse gas, what her experiment was, and why her name was missing for so long.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Carbon moves round between the air, living beings, the sea and the rocks",
@@ -206,7 +206,7 @@
    "one_view": "The paths carbon takes have been traced by measuring carbon in air, sea, soil and living bodies for many decades. Scientists differ on the sizes of some flows, but the cycle is not in doubt.",
    "art": "A loop of arrows joining the air, a coconut tree, a cow, a mushroom on a log and the sea, each arrow labelled 'carbon'.",
    "context": "This card shows that carbon dioxide is part of a natural cycle that stayed in balance for thousands of years.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Coal, oil and gas hold carbon that was buried for millions of years, and burning them returns it in a few hundred",

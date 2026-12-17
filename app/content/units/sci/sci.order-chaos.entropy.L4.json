@@ -60,7 +60,7 @@
    ],
    "art": "A strip of film showing two carrom coins meeting and parting, with arrows under it pointing both ways and a tick under each arrow.",
    "context": "This card states the puzzle exactly: two-way rules for molecules, one-way behaviour for cups of tea.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Count the arrangements: mixed rows are far more common than neat ones",
@@ -390,7 +390,7 @@
    "one_view": "Carnot's limit has been confirmed by two centuries of engine building and is not disputed.",
    "art": "A simple engine drawn as a box between a hot red block and a cold blue block, with a large arrow of heat coming in, a medium arrow of work turning a wheel, and a medium arrow of waste heat leaving.",
    "context": "This card shows the second law at work in engineering.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Thinkers in India and elsewhere made decay and renewal central long before the word entropy",

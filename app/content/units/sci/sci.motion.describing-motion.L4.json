@@ -80,7 +80,7 @@
    ],
    "art": "A globe with the equator and the Greenwich line drawn, Chennai marked at 13 degrees north and 80 degrees east, and a second faint line through Ujjain.",
    "context": "This card shows that position numbers change with the reference point, and how people came to agree on one for maps.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The distance travelled and the change of position are two different things",
@@ -173,7 +173,7 @@
    "art": "Two small graphs side by side with time along the bottom and position up the side: a straight sloping line for a toy car and an upward-bending curve for a ball on a tilted board.",
    "context": "This card turns the dot trail into a table and a graph, and shows how each reveals steady or changing velocity.",
    "one_view": "Only one honest view exists. A table and a graph are two ways of writing down the same measured positions, and nobody disputes how to read them.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Acceleration is how much the velocity changes in each second",
@@ -249,7 +249,7 @@
    ],
    "art": "A stone falling beside a tall measuring pole, shown at 0, 1, 2 and 3 seconds at 0, 5, 20 and 45 metres down, with speed labels 0, 10, 20 and 30 metres per second.",
    "context": "This card gives the best-known acceleration in nature, that of a falling thing, with its numbers and its history.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A body can sense acceleration and cannot sense steady velocity",

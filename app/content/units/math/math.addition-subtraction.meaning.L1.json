@@ -339,7 +339,7 @@
      }
     ]
    },
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Before you add: one name for both heaps",
@@ -371,7 +371,7 @@
      }
     ]
    },
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "When 1 and 1 do not make 2: drops and dough",
@@ -399,7 +399,7 @@
      }
     ]
    },
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Adding and taking away are happening all around you",

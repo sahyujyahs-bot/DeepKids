@@ -210,7 +210,7 @@
    "one_view": "Using a model to explain is a method that every science uses. The debates are about particular models, which later cards give.",
    "art": "A dark room with a torch shining on a ball held by a child, half the ball lit, and a pen dot on the edge of the light.",
    "context": "This card shows the first job of a model: explaining something you have seen.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "A good model also predicts, and a prediction can show the model is wrong",
@@ -270,7 +270,7 @@
    "one_view": "These sizes and distances are measured, and the arithmetic of scaling them is not in dispute.",
    "art": "A football at one end of a long school corridor and, far down the corridor, a child crouching to point at a mustard seed on the floor.",
    "context": "This card gives the numbers that show why some diagrams cannot be true to scale, and why they should say so.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "A wrong model can still predict well: the Earth-centred sky",
@@ -458,7 +458,7 @@
    "one_view": "These questions are a working method gathered from the earlier cards, and they carry no dispute of their own.",
    "art": "A magnifying glass held over a globe, with three speech bubbles: 'shows?', 'leaves out?' and 'breaks where?'.",
    "context": "This card gives a short method for judging any model you meet.",
-   "tier": "rec"
+   "tier": "opt"
   }
  ],
  "agreed": [

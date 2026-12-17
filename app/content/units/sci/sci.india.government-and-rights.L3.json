@@ -335,7 +335,7 @@
    "perspectives": [],
    "art": "A register lying open on a table in the middle of a village meeting, many hands pointing at one line.",
    "context": "This card explains why reading records aloud to the people they are about helps catch mistakes and cheating.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Trade with the whole world",
@@ -384,7 +384,7 @@
    ],
    "art": "A balance scale with a sack of rice and a happy family on one side, and a late-payment notice and a torn register on the other.",
    "context": "This card is about a real argument: how well India's rural job guarantee worked.",
-   "tier": "rec"
+   "tier": "opt"
   }
  ],
  "agreed": [

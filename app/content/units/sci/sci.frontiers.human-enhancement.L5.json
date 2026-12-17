@@ -193,7 +193,7 @@
    "one_view": "Historians agree that reading glasses were first made in northern Italy near the end of the 1200s CE. The first maker's name is not known.",
    "art": "A medieval scribe holding round lenses over a book, beside a modern girl in glasses reading a board.",
    "context": "This card looks closely at one very old helper, and shows how a helper that once amazed people becomes ordinary.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Two kinds of help: restoring something, and adding something new",
@@ -287,7 +287,7 @@
    ],
    "art": "Two children at a school gate: one with a small device behind her ear, both signing to each other and laughing.",
    "context": "This card shows why a helper that looks like plain 'restoring' from outside is weighed very differently by the people concerned.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "The Jaipur Foot: a helper designed around how people really live",
@@ -580,7 +580,7 @@
    ],
    "art": "A long jumper in mid-flight over a sand pit, one lower leg a curved blade, with two small arrows: 'slower run-up' pointing back and 'better take-off' pointing up.",
    "context": "This card shows how hard it is to judge a helper that restores a missing leg and may also add something.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Is a gift you were born with fairer than a boost you add? And who can get the boost?",

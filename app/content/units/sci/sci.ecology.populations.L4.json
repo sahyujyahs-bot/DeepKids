@@ -105,7 +105,7 @@
    "one_view": "The dates come from records of the time, and the 2022 DNA study matched them. No serious rival account exists.",
    "art": "A sailing ship at a dock with a wooden crate of rabbits being unloaded, and a man in a hunting coat waiting.",
    "context": "This card tells how wild rabbits came to Australia, the start of the lesson's main story.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "From two dozen to hundreds of crores",
@@ -120,7 +120,7 @@
    "one_view": "The spread is recorded in government reports of the time. The total number is a rough estimate, and the card says so.",
    "art": "Four small maps of Australia for 1860, 1880, 1900 and 1920, with a brown patch growing from one corner until it covers the southern two-thirds.",
    "context": "This card gives the numbers and speed of the rabbits' rise.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Why there, and not at home? What was missing in Australia",
@@ -269,7 +269,7 @@
    "one_view": "The counts on both continents are published. The card states them side by side and leaves the judging to the reader.",
    "art": "A split picture: on the left, people in Spain opening a crate to release rabbits near a lynx. On the right, people in Australia ploughing up a rabbit warren.",
    "context": "This card sets the rabbit in Australia beside the rabbit in Spain, to question the words 'too many'.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Is it right to set a disease on an animal?",
@@ -399,7 +399,7 @@
    "one_view": "The change and its trigger have been shown in the laboratory many times. Why some rains lead to swarms and others do not is still being worked out.",
    "art": "A single green locust alone on a twig, and beside it a crowd of yellow-and-black locusts packed on a stem, with an arrow between them.",
    "context": "This card shows that a rising number can change the animals themselves.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "India's vultures: a crash that raised another number",

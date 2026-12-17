@@ -36,7 +36,7 @@
    "one_view": "This card only names the two parts of a tool, so there is one plain view. The different views come in the cards after it.",
    "art": "A knife, scissors, a grater and a stove, each with the working part coloured red and the holding part coloured green.",
    "context": "This card says what a tool is and shows the two parts every tool has, so you know where a hand belongs.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "A thin edge cuts because the whole push lands on a tiny place",
@@ -175,7 +175,7 @@
    "one_view": "The layers of skin can be seen under a microscope, and scientists agree on them.",
    "art": "A zoomed-in side view of skin with a thin top layer, a thicker layer with red blood tubes and yellow nerve endings, and a small cut reaching the second layer.",
    "context": "This card says what skin does and what a cut is, so the next cards on mending make sense.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Your blood closes a cut by itself, using platelets",
@@ -199,7 +199,7 @@
    ],
    "art": "Four small pictures in a row: a fresh cut with red blood, round platelets piling into a plug, a net of threads over the plug, and a brown scab with new pink skin under it.",
    "context": "This card explains how the body stops bleeding and grows new skin without being told.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "After a small cut: press, wash, cover",
@@ -227,7 +227,7 @@
    ],
    "art": "Three step pictures: a clean cloth pressed on a finger, the finger under a running tap, and a plaster going on.",
    "context": "This card gives the three first-aid steps for a small cut, when to see a doctor, and what people disagree about.",
-   "tier": "req"
+   "tier": "rec"
   },
   {
    "concept": "Why a dirty cut needs a doctor: tetanus bacteria live in soil, not in rust",
@@ -319,7 +319,7 @@
    ],
    "art": "A child's finger touching a hot pan, with a dotted line running up the arm to the backbone and back to the arm muscle, and a second slower dotted line going on up to the brain.",
    "context": "This card explains how skin senses heat, why your hand jumps back by itself, and what pain is for.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "After a burn: cool it under running water for about 20 minutes",
@@ -380,7 +380,7 @@
    ],
    "art": "A triangle with a gas cylinder, a cloud marked 'air' and a spark at its three corners and a flame in the middle, and beside it a lid sliding over a burning pan.",
    "context": "This card explains what a fire needs, how each safety step removes one of those things, and how people have thought about fire.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Tools with a plug: electricity can pass through water and through you",
@@ -397,7 +397,7 @@
    "one_view": "How electricity passes through water and bodies is measured and agreed.",
    "art": "A mixer with its plug pulled out of the socket and lying on the counter, a dry hand beside it, and a wet hand with a red cross near the socket.",
    "context": "This card covers the household tools that use electricity, and why water and plugs are kept apart.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A heavy thing is pulled hard by the Earth, so a dropped one hits hard",
@@ -549,7 +549,7 @@
    ],
    "art": "Round-tipped school scissors, a peeler with its blade in a slot, a pressure cooker with its safety valve marked, and a three-pin plug with the long pin marked.",
    "context": "This card shows how tools are designed so that a mistake does not become an injury.",
-   "tier": "rec"
+   "tier": "opt"
   }
  ],
  "agreed": [

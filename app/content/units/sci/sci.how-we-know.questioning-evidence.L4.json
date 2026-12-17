@@ -193,7 +193,7 @@
    "perspectives": [],
    "art": "Two bar charts side by side: one made from 10 flips with uneven bars, and one made from 200 flips with bars close to the middle.",
    "context": "This card explains why a few tries are shaky evidence and why many tries are steadier.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A fair comparison needs a control group",

@@ -100,7 +100,7 @@
    "one_view": "This follows from what a diagram keeps and what it leaves out, and you can check it by listing the joins.",
    "art": "Three differently shaped drawings of the same one-cell, one-lamp circuit, with a tick, and a fourth with a line that does not reach the cell, with a cross.",
    "context": "This card shows how to tell if two different-looking diagrams are the same circuit.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "To read a diagram, trace the loop with your finger from one terminal of the cell back to the other",
@@ -196,7 +196,7 @@
    ],
    "art": "A zoomed-in view of electrons as small dots bumping between rows of atoms in a thin lamp wire, with the wire glowing.",
    "context": "This card names resistance and explains why adding lamps in series lowers the current for all of them.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "One gap anywhere stops every part of a series loop",
@@ -228,7 +228,7 @@
    "one_view": "The position test gives the same result every time, and the reason follows from the loop having one path.",
    "art": "Two square diagrams side by side, one with the switch before the lamp and one after it, both switches open and both lamps dark.",
    "context": "This card tests the idea that a switch only controls what comes after it.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Cells joined in series make a battery, and their voltages add",
@@ -252,7 +252,7 @@
    ],
    "art": "Three AA cells in a row, plus to minus, with the three-cell battery symbol below and the sum 1.5 + 1.5 + 1.5 = 4.5 volts.",
    "context": "This card explains the word battery, how to draw one, and why cells in series push harder.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The arrow on a diagram points from plus to minus, and the electrons move the other way",

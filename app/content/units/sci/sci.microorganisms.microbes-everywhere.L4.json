@@ -227,7 +227,7 @@
    "one_view": "The life of a bread mould can be watched from start to finish and is not disputed.",
    "art": "Four stages in a row: a spore landing on bread, a thread branching, a white fuzz of threads, and upright stalks topped with dark spore balls releasing dots into the air.",
    "context": "This card explains how mould gets onto bread and grows, and gives the safety rules for growing mould at home.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Protists and tiny algae: single cells with a nucleus who swim, hunt or make food from sunlight",
@@ -298,7 +298,7 @@
    "one_view": "Microbes have been collected and grown, or their DNA read, from all of these places. Where the outer limits of life lie is an open question, listed below.",
    "art": "A cut-away of the Earth's surface with small magnified circles showing microbes in a cloud, a hot spring, a pink salt pan, a block of ice, the deep sea floor and deep rock.",
    "context": "This card shows how far microbes reach, into places once thought to hold no life.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "How many microbes are there? More than the mind can picture, and together they outweigh all animals",
@@ -499,7 +499,7 @@
    ],
    "art": "Four small scenes: a sewage tank with bubbles, a domed gobar gas plant with a pipe to a blue stove flame, a flask of bacteria beside a medicine vial, and an oil slick being eaten by bacteria.",
    "context": "This card shows how people use microbes, and raises the argument about whether a living being can be owned.",
-   "tier": "rec"
+   "tier": "opt"
   }
  ],
  "agreed": [

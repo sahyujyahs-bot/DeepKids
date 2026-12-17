@@ -136,7 +136,7 @@
    "one_view": "These equations are measured and agreed. Real rust and real leaves take many small steps, which the next card explains.",
    "art": "Three panels: a blue gas flame, a rusty gate and a leaf in sunlight, each with its balanced equation written beneath.",
    "context": "This card applies balancing to three reactions a child sees every day.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "What equations leave out",
@@ -220,7 +220,7 @@
    "one_view": "These are sums done from a measured number.",
    "art": "A tumbler with a small pool of water at the bottom, and a thought-bubble showing the whole Earth crowded with people counting.",
    "context": "This card gives a feel for how large the mole is and what that says about atoms.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "How the number was found",
@@ -290,7 +290,7 @@
    "one_view": "Parts per million is a defined way of writing a proportion.",
    "art": "A calendar with eleven and a half days shaded and one tiny tick mark labelled 'one second = 1 ppm'.",
    "context": "This card introduces parts per million and gives a way to picture it.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Tiny amounts, big effects",

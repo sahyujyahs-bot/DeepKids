@@ -283,7 +283,7 @@
    ],
    "art": "A grid of dots drawn twice, the second larger, with one dot circled in both.",
    "context": "This card removes a common wrong picture, an explosion with us in the middle.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Things held together by gravity do not expand",
@@ -363,7 +363,7 @@
    ],
    "art": "A small sun and a huge orange sun side by side, with the inner planets inside the larger one.",
    "context": "This card gives the nearest of all the deadlines and shows that even this one is unimaginably far away.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A white dwarf that gains too much mass explodes, always with nearly the same brightness",
@@ -503,7 +503,7 @@
    "one_view": "The five sigma rule is a shared custom among physicists, not a law of nature. Other sciences use other marks.",
    "art": "A row of coins with seven heads and three tails, and a ladder with rungs marked 1 to 5, the third rung labelled hint and the fifth labelled found.",
    "context": "This card gives the tool for judging every claim about the future of the universe.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Ending one: if the push stays the same, everything thins out and goes cold",
@@ -682,7 +682,7 @@
    ],
    "art": "Several bubbles of different sizes, one labelled ours, with a question mark between them.",
    "context": "This card treats other universes as speculation and shows why scientists disagree about discussing them.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "We can see only the part of the universe whose light has had time to reach us",

@@ -144,7 +144,7 @@
    ],
    "art": "A tongue drawn with the old four-zone map crossed out, beside a tongue dotted evenly with taste buds, and five small pictures: sugar, lemon, salt, bitter gourd and a tomato.",
    "context": "This card corrects the tongue map, names the agreed tastes and sets the Indian list of six beside the modern list.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Chilli feels hot and mint feels cold because they switch on the mouth's heat and cold sensors",
@@ -180,7 +180,7 @@
    "one_view": "Which molecules dissolve in fat and which in water is measured and agreed.",
    "art": "Two small glass bowls, one of water with turmeric sitting as specks at the bottom and one of oil turned clear yellow, with a tempering ladle of popping mustard seeds above.",
    "context": "This card explains why spices are fried in oil, a step found in kitchens all over India.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Milk, butter and mayonnaise are oil and water held together in tiny droplets",
@@ -196,7 +196,7 @@
    "one_view": "Emulsions are seen under any microscope and are agreed.",
    "art": "A glass of milk with a zoom-in circle showing round fat droplets in water, each with a thin coat of tadpole-shaped molecules, and a churning stick in a pot of curd beside it.",
    "context": "This card shows the physics of mixing oil and water, which is behind milk, butter and many sauces.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Food spoils because other living beings eat it, its own enzymes keep working, and oxygen attacks its fats",
@@ -260,7 +260,7 @@
    "one_view": "How fermentation preserves food is measured and agreed. Claims that fermented foods improve health are argued, and appear in the challenging views.",
    "art": "A steel bowl of milk becoming curd in three steps, with a zoom-in of chains of round bacteria among milk droplets and small arrows labelled acid.",
    "context": "This card shows preserving by inviting microbes in, which is how curd and idli batter are made.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Cold slows microbes and heat kills them: the fridge, boiling, pasteurising and tinning",

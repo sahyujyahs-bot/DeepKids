@@ -189,7 +189,7 @@
    "one_view": "The efficiency of power stations is measured and published. The best new coal stations reach a little over 40 parts out of every 100, and no design can reach 100.",
    "art": "A flow picture: coal into a furnace, pipes of water turning to steam, a turbine and generator, then three equal blocks of energy leaving, one along the wires and two as heat from a cooling tower.",
    "context": "This card shows how a coal power station works and that two-thirds of the coal's heat never becomes electricity.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Falling water spins a turbine without burning anything, because the Sun lifted the water first",
@@ -312,7 +312,7 @@
    "one_view": "That supply and demand on a grid must balance at every instant is basic electrical engineering. Which kind of storage will prove cheapest and least harmful is still being worked out.",
    "art": "A graph of a day with a hump of solar output at noon and a hump of use in the evening, and below it two lakes at different heights with water pumped up at noon and running down at night.",
    "context": "This card explains why Sun and wind need storage, and how a pumped store works.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A unit saved at home saves about three units of coal heat",

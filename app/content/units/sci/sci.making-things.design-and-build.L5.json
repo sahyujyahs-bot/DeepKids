@@ -123,7 +123,7 @@
    ],
    "art": "The same scoring table drawn twice, once with plain totals and the tube with a base circled, and once with the upright column tripled and the cone circled.",
    "context": "This card shows that choosing a design depends on what people decide is important.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A prototype is a quick, cheap trial version made to answer one question",
@@ -227,7 +227,7 @@
    "one_view": "That a wider base resists tipping is geometry and is agreed. A base on a real table can still slide, which the card on copies takes up.",
    "art": "A plain tube tipping at 13 degrees beside the same tube on a wide card base tipping at 27 degrees, and a third tube with four feet folded out tipping at 30 degrees.",
    "context": "This card gives the main finding of the lesson in numbers: add a base and the tube stands.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A lower balance point also makes a stand hard to topple: weight at the bottom works even without a wide base",
@@ -403,7 +403,7 @@
    "one_view": "That every design involves trade-offs is accepted by all designers. How to weigh one quality against another is a question of values, which the last card takes up.",
    "art": "A see-saw with the word strong on one end and light on the other, and a small spacecraft looping round the Earth several times before heading for Mars.",
    "context": "This card says no design is best at everything, and gives an Indian example of a tight limit leading to a clever plan.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A failure tells a designer exactly what to fix: a lost Moon lander led to one that landed",

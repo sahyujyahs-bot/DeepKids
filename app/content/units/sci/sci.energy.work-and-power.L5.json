@@ -272,7 +272,7 @@
    "one_view": "Human power has been measured on stairs, cycles and treadmills for over a hundred years, and the ranges are agreed.",
    "art": "A child walking up a flight of stairs with a height arrow marked 3 metres, a weight arrow marked 300 newtons and a timer.",
    "context": "This card lets you put a number on your own power.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Horsepower: an older unit of power that came from selling steam engines",
@@ -313,7 +313,7 @@
    "one_view": "Watt ratings are measured to agreed standards and printed by law on appliances.",
    "art": "A row of household things with watt tags: an LED bulb 9 W, a ceiling fan 75 W, a mixer 750 W, an iron 1,000 W and a geyser 2,000 W, with a star label beside the fan.",
    "context": "This card connects power to the numbers printed on things at home.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Energy used is power multiplied by time, and one unit on the bill is one kilowatt-hour",
@@ -369,7 +369,7 @@
    ],
    "art": "An old drawing-style wheel with curved spokes half full of silvery liquid, more spokes crowded on one side, and a small 'does not turn' note.",
    "context": "This card shows that the work you get out can never be more than the energy you put in. It tells of an early Indian attempt to beat the rule.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "All of a piece of work can become heat, but heat can only partly be turned back into work",

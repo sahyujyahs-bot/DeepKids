@@ -62,7 +62,7 @@
    "one_view": "The two kinds of charge and how they act on each other are measured facts. The open part, what charge is, is said in the card.",
    "art": "A comb held above scraps of paper that are jumping up to it, with small plus and minus signs on comb and paper.",
    "context": "This card gives the everyday clue that atoms are not plain balls: there is electric charge inside matter.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "J. J. Thomson found the electron, a piece far lighter than any atom",
@@ -147,7 +147,7 @@
    "one_view": "The sizes come from many scattering tests since 1911 and are agreed. What the space outside the nucleus is like is the next card's question.",
    "art": "A cricket ground seen from above with one mustard seed on the pitch, labelled 'nucleus', and the whole ground lightly shaded and labelled 'where the electron is'.",
    "context": "This card gives a scale a child can picture for the size and weight of the nucleus.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Is an atom 'mostly empty space'? It depends what you mean by empty",

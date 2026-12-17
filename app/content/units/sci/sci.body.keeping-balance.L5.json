@@ -265,7 +265,7 @@
    ],
    "perspectives": [],
    "art": "Three small drawings in a row: a float valve in a tank, a bent two-metal strip opening a switch, and a pair of spinning balls on a steam engine.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "On-off control and how-much control",
@@ -279,7 +279,7 @@
    ],
    "perspectives": [],
    "art": "Two graphs side by side: a sharp zigzag round a dotted line labelled on-off, and a gentle wave that settles onto the dotted line labelled how-much.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Loops inside one cell",
@@ -293,7 +293,7 @@
    ],
    "perspectives": [],
    "art": "A rod-shaped bacterium with thin tails swimming towards a cloud of sugar dots, with a small circle of arrows drawn inside the cell.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "When a loop is broken, and how people mend it",

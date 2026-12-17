@@ -101,7 +101,7 @@
    ],
    "art": "A row of seven polished stone cubes in rising size beside a small two-pan balance, with '1, 2, 4, 8, 16, 32, 64' written under them.",
    "context": "This card shows that people in India made standard units thousands of years before the metric system.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The metric system: one set of units for the whole world",
@@ -193,7 +193,7 @@
    "one_view": "The units of volume, and finding a volume by the rise of water, are agreed and easy to check at home.",
    "art": "A measuring jug with water at the 300 mL mark, and the same jug with a stone lowered in and the water at 350 mL, with '50 mL' marked between.",
    "context": "This card covers the units of volume and a way to measure the volume of an odd-shaped thing.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Time: the second, and clocks from a sinking bowl to an atom",
@@ -239,7 +239,7 @@
    "one_view": "The temperature scales are fixed by agreement and can be converted exactly into each other.",
    "art": "A fever thermometer and a long laboratory thermometer side by side, with the fever thermometer's short range marked as a small band on the long one.",
    "context": "This card covers the unit of temperature and shows that the numbers on a scale were chosen by people.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Choosing an instrument: how much can it measure, and how finely?",
@@ -370,7 +370,7 @@
    ],
    "art": "A well with sunlight going straight down on one side, a pillar with a short shadow on the other, and a curved line of the Earth joining them with the angle marked.",
    "context": "This card shows how people measured things far too large to reach, and names the Indian mathematician behind Everest's height.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Other living beings measure too",

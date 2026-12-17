@@ -67,7 +67,7 @@
    "one_view": "Tidal heating was predicted and then seen within the same month, and the measured heat of Io matches it.",
    "art": "Jupiter with a moon at two points of an oval path, drawn slightly stretched when near and rounder when far, with small heat marks inside the moon.",
    "context": "This card explains where a cold, small moon gets inner heat: from being stretched and squeezed by its planet.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Europa has a salty ocean under its ice, with about twice the water of all the Earth's seas",
@@ -99,7 +99,7 @@
    "one_view": "Induction is ordinary, tested physics. That Europa's signal means a salty ocean is accepted by nearly all who have studied the data.",
    "art": "Europa with Jupiter's field lines sweeping past, a ring of electric current drawn in a blue layer under the ice, and a small spacecraft with a boom measuring the moon's answering field.",
    "context": "This card explains the method that found Europa's ocean from a passing spacecraft.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Titan is the only moon with thick air, and its air is mostly nitrogen like ours",
@@ -203,7 +203,7 @@
    ],
    "art": "A small capsule lying on desert ground under a parachute, and an inset of a gloved hand in a sealed glass box holding a dish of black gravel.",
    "context": "This card tells what asteroids are made of, using the pieces that two spacecraft brought back.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Comets are ice and dust from the cold edge of the solar system",
@@ -275,7 +275,7 @@
    ],
    "art": "A dark, two-lobed comet with jets of gas, a small boxy lander resting against a cliff on it, and two droplets side by side labelled 'comet 67P' and 'Earth's sea' with different numbers.",
    "context": "This card uses one measurement at a comet to test an old idea about where the Earth's water came from.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Small pieces strike the Earth all the time, and large ones very rarely",
@@ -339,7 +339,7 @@
    "one_view": "The crater's size, age and impact origin are confirmed by drilling and are not disputed. What is argued is how much of the extinction it caused.",
    "art": "A map of the Yucatán coast with a large faint ring half on land and half under the sea, a drilling ship above the ring, and a small village dot at the centre.",
    "context": "This card tells how the predicted crater was found, by people who were looking for something else.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The blast was not what ended the dinosaurs. The long dark that followed did",
@@ -383,7 +383,7 @@
    ],
    "art": "Stepped, flat-topped hills of dark rock in the Western Ghats with thin waterfalls, and an inset map of India with a large shaded patch over Maharashtra and its neighbours.",
    "context": "This card brings in India's part of the story, and the open argument about what share volcanoes had in the extinction.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "People now watch for dangerous asteroids, and have changed the path of one on purpose",

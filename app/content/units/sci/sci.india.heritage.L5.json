@@ -104,7 +104,7 @@
    ],
    "art": "A staircase where each step is a person adding one thing: a cotton plant, a spindle, a loom, a dye pot, a finished sari at the top.",
    "context": "This card gives the second characteristic: nobody starts from zero.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Third characteristic: culture is always changing, even when people try to keep it the same",
@@ -216,7 +216,7 @@
    ],
    "art": "A square archaeological trench with brick walls and a ring well exposed, and two diggers brushing soil from a pot.",
    "context": "This card asks who is remembered and shows a live dispute about dating a site.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "How nature damages monuments: water, salt, roots, heat and earthquakes",
@@ -277,7 +277,7 @@
    ],
    "art": "A blue metal 'Protected Monument' board in front of an old gateway, with a caretaker sweeping the steps beside it.",
    "context": "This card names the protectors, from a national office to a neighbour.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Repair, rebuild or leave alone? Guardians disagree about what 'the real thing' is",
@@ -419,7 +419,7 @@
    "one_view": "What India's natural heritage holds is recorded by surveys and agreed. How to protect it is argued in the next cards and in the conservation lesson.",
    "art": "Four panels: an old banyan with hanging roots, an elephant mother and calf, a wide river with a dolphin's back showing, and a cut rock face with a seam of ore.",
    "context": "This card describes natural heritage under the four heads of trees, animals, rivers and minerals.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Natural and cultural heritage are tied together",

@@ -291,7 +291,7 @@
    ],
    "art": "Two classrooms: one with shut windows and a cloud of tiny dots hanging in the air, one with windows open on two sides and only a few dots left.",
    "context": "This card shows that ventilation also thins out germs, and tells how scientists argued about this very recently.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A courtyard moves air through a traditional house: hot air rises out by day, and cool air sinks in at night",
@@ -355,7 +355,7 @@
    "one_view": "How wind towers work has been measured in standing buildings in Iran and the Gulf, and engineers agree on it.",
    "art": "A flat-roofed desert house with a tall slotted tower, blue arrows entering one side of the tower and flowing down into a room, red arrows rising out the other side.",
    "context": "This card describes the wind catcher, a ventilation tower used from Iran to Sindh, and India's own khus mats.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Termites and honeybees ventilate their homes too",

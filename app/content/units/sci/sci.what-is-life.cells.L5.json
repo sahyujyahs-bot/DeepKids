@@ -252,7 +252,7 @@
    ],
    "perspectives": [],
    "art": "A newborn baby held by her mother, with small coloured dots passing from the mother's skin, from milk, from a grandmother's hands and from a family dog.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The coat on your teeth is a city of bacteria",
@@ -293,7 +293,7 @@
     }
    ],
    "art": "A child's outline made of many small different figures: round cells, rod-shaped bacteria and a few yeasts, all inside one outline.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Down to atoms, and out to the whole Earth",

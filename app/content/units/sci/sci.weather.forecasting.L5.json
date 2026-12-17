@@ -96,7 +96,7 @@
    ],
    "art": "A fishing family on a Tamil Nadu beach at dawn, one woman pointing at the swell and the sky, a boat still on the sand.",
    "context": "This card puts instrument forecasting beside the older skill of reading signs, and says how either can be judged.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A forecast starts with a snapshot: the four numbers from many places at one moment",
@@ -313,7 +313,7 @@
    "one_view": "Weather scientists agree on these three causes.",
    "art": "Three panels: a map with a blank patch, a coarse grid with a small cloud hidden inside one box, and two paths drifting apart.",
    "context": "This card sorts the reasons a forecast fails, so that we know which ones can be fixed.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The sea changes slowly, so a whole season can be forecast though a single day cannot",

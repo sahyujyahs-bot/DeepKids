@@ -185,7 +185,7 @@
    ],
    "art": "A row of fox faces over many generations, from a wary fox on the left to a tail-wagging fox with one floppy ear on the right.",
    "context": "This card follows one long breeding experiment in which a whole behaviour, calm near people, changed with the generations.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Second test: compare newborns of one kind from two different places",
@@ -377,7 +377,7 @@
    "one_view": "These features of habituation have been measured in many kinds of animals and are agreed.",
    "art": "The same falling line chart, with the line jumping back up at the point marked 'band moved to the other wrist', and a flat dotted line marked 'control'.",
    "context": "This card shows how to tell habituation from tiredness, which the Repeat-and-Change Test uses.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Getting used to things lets scientists ask a baby what she can tell apart",

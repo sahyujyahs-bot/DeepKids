@@ -65,7 +65,7 @@
    "one_view": "This is a matter of historical record.",
    "art": "A rocky island white with bird droppings, sea birds overhead, and workers loading sacks onto a sailing ship.",
    "context": "This card describes the nitrogen shortage that chemists were asked to solve.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The Haber-Bosch process",
@@ -95,7 +95,7 @@
    "one_view": "Where the hydrogen comes from and what the process emits are measured and agreed. How fast green ammonia can replace the old kind is uncertain.",
    "art": "A methane molecule and two water molecules going into a box, with four hydrogen molecules coming out of one side and one carbon dioxide molecule rising from a chimney.",
    "context": "This card shows where the hydrogen for ammonia comes from, and the cost that comes with it.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Urea and India's harvests",
@@ -195,7 +195,7 @@
    ],
    "art": "A night sky with red, green, blue and yellow bursts, each labelled with a metal's name, above a small workshop where a worker in a cotton mask packs paper tubes.",
    "context": "This card applies the chemistry of explosives to fireworks, and gives the views of the people who make them and the people who breathe the smoke.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Cracking crude oil",
@@ -321,7 +321,7 @@
    "one_view": "What happened at Bhopal is recorded in court findings and scientific studies. Who should have paid, and how much, is still disputed, and survivors say justice has not been done.",
    "art": "A drawing of two factory plans side by side: one with a huge storage tank marked with a warning sign, the other with only a thin pipe where the tank would be.",
    "context": "This card tells plainly what happened at Bhopal and what chemists and engineers learned from it.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "When a solution becomes a problem",

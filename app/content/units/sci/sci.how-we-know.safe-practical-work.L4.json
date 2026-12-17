@@ -35,7 +35,7 @@
    "one_view": "This card only says what the two words mean in this lesson. The different views about tools and the senses come in later cards.",
    "art": "A kitchen shelf where a tumbler, a spoon, a scale and a clock each wear a small label saying 'equipment'.",
    "context": "This card says what practical work and equipment are, so the rest of the lesson can use both words.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Each measuring tool answers one kind of question",
@@ -211,7 +211,7 @@
    ],
    "art": "A pilot's hand holding a small card of ticked steps in a cockpit, beside a child's hand holding a similar card over a kitchen table.",
    "context": "This card tells where checklists came from, what they achieved, and why people still argue about them.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A hazard that nobody knows about cannot be put on the list",
@@ -451,7 +451,7 @@
    ],
    "art": "Three open books side by side, one in Sanskrit, one in Arabic and one in Chinese, with a pair of hands above each doing a careful test.",
    "context": "This card shows that the habits of careful practical work were written down in India, the Arab world and China long ago.",
-   "tier": "rec"
+   "tier": "opt"
   }
  ],
  "agreed": [
