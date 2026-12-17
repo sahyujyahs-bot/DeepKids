@@ -79,6 +79,10 @@
   "src": "media/img/sci.sky.exploring-space.L5/term.14.webp",
   "drawn": true
  },
+ "term.16": {
+  "src": "media/img/sci.sky.exploring-space.L5/term.16.webp",
+  "credit": "NASA, public domain"
+ },
  "term.17": {
   "src": "media/img/sci.sky.exploring-space.L5/term.17.webp",
   "drawn": true
@@ -135,9 +139,17 @@
   "src": "media/img/sci.sky.exploring-space.L5/term.34.webp",
   "drawn": true
  },
+ "term.35": {
+  "src": "media/img/sci.sky.exploring-space.L5/term.35.webp",
+  "credit": "NASA/JPL-Caltech, public domain"
+ },
  "term.36": {
   "src": "media/img/sci.sky.exploring-space.L5/term.36.webp",
   "drawn": true
+ },
+ "term.37": {
+  "src": "media/img/sci.sky.exploring-space.L5/term.37.webp",
+  "credit": "NASA, public domain"
  },
  "term.38": {
   "src": "media/img/sci.sky.exploring-space.L5/term.38.webp",

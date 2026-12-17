@@ -91,6 +91,10 @@
   "src": "media/img/sci.light.invisible-light.L5/term.1.webp",
   "drawn": true
  },
+ "term.11": {
+  "src": "media/img/sci.light.invisible-light.L5/term.11.webp",
+  "credit": "NASA/JPL/California Institute of Technology, public domain"
+ },
  "term.12": {
   "src": "media/img/sci.light.invisible-light.L5/term.12.webp",
   "drawn": true
@@ -106,6 +110,14 @@
  "term.3": {
   "src": "media/img/sci.light.invisible-light.L5/term.3.webp",
   "drawn": true
+ },
+ "term.31": {
+  "src": "media/img/sci.light.invisible-light.L5/term.31.webp",
+  "credit": "NASA/ESA/JPL/Arizona State Univ., public domain"
+ },
+ "term.34": {
+  "src": "media/img/sci.light.invisible-light.L5/term.34.webp",
+  "credit": "NASA, public domain"
  },
  "term.37": {
   "src": "media/img/sci.light.invisible-light.L5/term.37.webp",
