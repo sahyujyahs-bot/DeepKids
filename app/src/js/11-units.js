@@ -1427,7 +1427,7 @@ function fxShowSection(si, ci) {
       li.querySelector(".fxstack").insertAdjacentHTML(
         "beforeend",
         nx >= 0
-          ? `<button class="btn big fxstart" data-fx="sec" data-s="${nx}">${icon("next")}Next: ${esc(SL[nx].title)}</button>`
+          ? `<div class="fxnext"><p class="fxsm">Next: ${esc(SL[nx].title)}</p><button class="btn big fxstart" data-fx="sec" data-s="${nx}">${icon("next")}Next part</button></div>`
           : f === "main"
             ? `<button class="btn big fxstart" data-fx="deeper">${icon("next")}Continue deeper (optional)</button>`
             : `<button class="btn big fxstart" data-fx="map">${icon("check")}Back to the unit</button>`,
