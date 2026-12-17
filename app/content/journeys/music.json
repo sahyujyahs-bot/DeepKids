@@ -644,109 +644,22 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
-      "label": "Length of string left to shake (the whole string is 24 cm and gives 240 Hz)",
-      "min": 3,
-      "max": 24,
-      "start": 24,
-      "unit": "cm",
-      "show": [
-       {
-        "at": [
-         24,
-         24
-        ],
-        "say": "The whole string. This is Sa, at 240 vibrations a second."
-       },
-       {
-        "at": [
-         19,
-         23
-        ],
-        "say": "A little shorter. The note is climbing from Sa through Ri and Ga."
-       },
-       {
-        "at": [
-         18,
-         18
-        ],
-        "say": "Three-quarters of the string. This is Ma: 4 vibrations for every 3 of Sa. 320 Hz."
-       },
-       {
-        "at": [
-         17,
-         17
-        ],
-        "say": "Between Ma and Pa."
-       },
-       {
-        "at": [
-         16,
-         16
-        ],
-        "say": "Two-thirds of the string. This is Pa: 3 vibrations for every 2 of Sa. 360 Hz."
-       },
-       {
-        "at": [
-         13,
-         15
-        ],
-        "say": "Climbing from Pa through Dha and Ni."
-       },
-       {
-        "at": [
-         12,
-         12
-        ],
-        "say": "Half the string. Upper Sa: 2 vibrations for every 1. 480 Hz. One octave up."
-       },
-       {
-        "at": [
-         9,
-         11
-        ],
-        "say": "The second storey: upper Ri, Ga, Ma."
-       },
-       {
-        "at": [
-         8,
-         8
-        ],
-        "say": "One-third of the string. Upper Pa: 3 vibrations for every 1 of Sa. 720 Hz."
-       },
-       {
-        "at": [
-         7,
-         7
-        ],
-        "say": "Between upper Pa and the next Sa."
-       },
-       {
-        "at": [
-         6,
-         6
-        ],
-        "say": "A quarter of the string. Sa again, two octaves up. 960 Hz."
-       },
-       {
-        "at": [
-         4,
-         5
-        ],
-        "say": "The third storey. The fingers are getting very close together now."
-       },
-       {
-        "at": [
-         3,
-         3
-        ],
-        "say": "One-eighth of the string. Sa, three octaves up. 1,920 Hz."
-       }
-      ]
+      "k": "standing",
+      "length": [
+       3,
+       24,
+       24
+      ],
+      "humps": [
+       1,
+       1,
+       1
+      ],
+      "v": 115.2,
+      "what": "Length of string left to shake (the whole string is 24 cm and gives 240 Hz)"
      },
-     "do": "Slide from 24 down to 3. Stop at 18, 16, 12, 8 and 6 and say the fraction of the string before you read the words.",
-     "see": "The named notes sit at simple fractions of the string: a half, two-thirds, three-quarters. Look also at how the same step needs less and less room: from Sa to upper Sa takes 12 centimetres, and the next octave takes only 6. That is why the frets of a veena or a guitar get closer together as they go up the neck.",
-     "wish": "A real string drawn with a bridge the child drags along it. The shaking part is shown as a blur, the note is played aloud, and the open string can be sounded together with the stopped note so that the child hears how a half, two-thirds and three-quarters sit against Sa."
+     "do": "Slide from 24 down to 3. Stop at 18, 16, 12, 8 and 6 and say the fraction of the string before you read the Hz.",
+     "see": "The named notes sit at simple fractions of the string: a half, two-thirds, three-quarters. Look also at how the same step needs less and less room: from Sa to upper Sa takes 12 centimetres, and the next octave takes only 6. That is why the frets of a veena or a guitar get closer together as they go up the neck."
     },
     {
      "type": "know",

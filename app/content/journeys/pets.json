@@ -2037,60 +2037,17 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
-      "label": "Body size, from the smallest to the largest",
-      "min": 0,
-      "max": 100,
-      "start": 40,
-      "unit": "",
-      "show": [
-       {
-        "at": [
-         0,
-         10
-        ],
-        "say": "A mouse, about 25 grams. The heart beats roughly 500 to 700 times a minute, too fast to count by touch."
-       },
-       {
-        "at": [
-         11,
-         30
-        ],
-        "say": "A cat, about 4 kilograms. Roughly 140 to 220 beats a minute at rest."
-       },
-       {
-        "at": [
-         31,
-         45
-        ],
-        "say": "A small dog, about 8 kilograms. Roughly 90 to 140 beats a minute."
-       },
-       {
-        "at": [
-         46,
-         60
-        ],
-        "say": "A child or a large dog, about 30 kilograms. Roughly 70 to 110 beats a minute."
-       },
-       {
-        "at": [
-         61,
-         80
-        ],
-        "say": "A cow, about 400 kilograms. Roughly 50 to 80 beats a minute."
-       },
-       {
-        "at": [
-         81,
-         100
-        ],
-        "say": "An elephant, about 4,000 kilograms. Roughly 25 to 35 beats a minute: one slow beat about every two seconds."
-       }
-      ]
+      "k": "beat",
+      "bpm": [
+       25,
+       700,
+       100
+      ],
+      "lights": 1,
+      "what": "Heart beats a minute at rest"
      },
-     "do": "Slide from the mouse to the elephant. At each stop, tap the beat on the table with a finger, as fast or as slow as the number says.",
-     "see": "The bigger the body, the slower the resting heart. The same pattern holds for breathing. These figures are rough: every animal's heart speeds up and slows down through the day, and individuals differ.",
-     "wish": "Draw a heart that beats at the rate shown, beside an outline of the animal, growing with the slider (mouse, cat, small dog, child, cow, elephant). Let the child tap along, and show how close their tapping is to the real rate."
+     "do": "Slide the beats a minute from an elephant's, about 30, up to a mouse's, about 600, with a cow's near 60, a child's near 90 and a cat's near 180 between. At each stop, tap the beat on the table with a finger, as fast or as slow as the heart.",
+     "see": "The bigger the body, the slower the resting heart. The same pattern holds for breathing. These figures are rough: every animal's heart speeds up and slows down through the day, and individuals differ."
     },
     {
      "type": "know",

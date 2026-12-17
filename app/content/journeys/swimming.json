@@ -176,46 +176,21 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
-      "label": "Spoons of salt stirred into one glass of water",
-      "min": 0,
-      "max": 8,
-      "start": 0,
-      "unit": "spoons",
-      "show": [
-       {
-        "at": [
-         0,
-         1
-        ],
-        "say": "Almost plain water. The egg weighs more than the same amount of space filled with this water, so the egg lies on the bottom."
-       },
-       {
-        "at": [
-         2,
-         3
-        ],
-        "say": "The water is getting heavier for its size. The egg may stand up on one end, or bounce gently when you tap the glass."
-       },
-       {
-        "at": [
-         4,
-         5
-        ],
-        "say": "Somewhere about here, in most kitchens, the water becomes heavier, size for size, than the egg. The egg lifts off the bottom."
-       },
-       {
-        "at": [
-         6,
-         8
-        ],
-        "say": "Very salty water, saltier than the sea. The egg floats high, with a patch of shell in the air. People float like this in the Dead Sea, a lake between Jordan, Israel and Palestine that is far saltier than any ocean."
-       }
-      ]
+      "k": "float",
+      "dens": [
+       0.2,
+       2,
+       1.08
+      ],
+      "salt": [
+       0,
+       250,
+       0
+      ],
+      "what": "How heavy it is for its size (an egg is about 1.08)"
      },
-     "do": "Slide the salt up one spoon at a time. Stop at the number where your own egg floated.",
-     "see": "There is no magic moment for 'salt'. There is one exact point where the water and the egg weigh the same for their size. Below that point the egg sinks, and above that point the egg floats. Your number may be different from the one here, because spoons, glasses and eggs differ.",
-     "wish": "A glass the child can drop things into (egg, lemon, coin, wood, ice) with a salt slider. Each thing settles at its own height, and a small scale beside the glass compares 'this much water' with 'this much egg'."
+     "do": "Set the block to an egg's heaviness, about 1.08, then slide the salt up. Stop where the block lifts off the bottom.",
+     "see": "There is no magic moment for 'salt'. There is one exact point where the water and the egg weigh the same for their size. Below that point the egg sinks, and above that point the egg floats. Your number may be different from the one here, because spoons, glasses and eggs differ."
     },
     {
      "type": "know",
