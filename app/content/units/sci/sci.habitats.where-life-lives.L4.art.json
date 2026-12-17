@@ -59,6 +59,10 @@
   "src": "media/img/sci.habitats.where-life-lives.L4/flow.p1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.habitats.where-life-lives.L4/intro.webp",
+  "credit": "Rolf Lawrenz, CC BY, via iNaturalist"
+ },
  "setup.e1.1": {
   "src": "media/img/sci.habitats.where-life-lives.L4/setup.e1.1.webp",
   "drawn": true

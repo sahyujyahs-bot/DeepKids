@@ -35,6 +35,10 @@
   "src": "media/img/sci.plants.flower-parts-and-sexes.L5/flow.e2.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.plants.flower-parts-and-sexes.L5/intro.webp",
+  "credit": "Maya Lodhiyal, CC BY, via iNaturalist"
+ },
  "setup.e1.3": {
   "src": "media/img/sci.plants.flower-parts-and-sexes.L5/setup.e1.3.webp",
   "drawn": true

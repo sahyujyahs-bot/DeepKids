@@ -3,8 +3,24 @@
   "src": "media/img/sci.order-chaos.zero-sum.L4/expl.1.webp",
   "drawn": true
  },
+ "expl.11": {
+  "src": "media/img/sci.order-chaos.zero-sum.L4/expl.11.webp",
+  "drawn": true
+ },
+ "expl.14": {
+  "src": "media/img/sci.order-chaos.zero-sum.L4/expl.14.webp",
+  "drawn": true
+ },
  "expl.15": {
   "src": "media/img/sci.order-chaos.zero-sum.L4/expl.15.webp",
+  "drawn": true
+ },
+ "expl.17": {
+  "src": "media/img/sci.order-chaos.zero-sum.L4/expl.17.webp",
+  "drawn": true
+ },
+ "expl.6": {
+  "src": "media/img/sci.order-chaos.zero-sum.L4/expl.6.webp",
   "drawn": true
  },
  "expl.7": {
@@ -26,5 +42,13 @@
  "flow.p1": {
   "src": "media/img/sci.order-chaos.zero-sum.L4/flow.p1.webp",
   "drawn": true
+ },
+ "term.26": {
+  "src": "media/img/sci.order-chaos.zero-sum.L4/term.26.webp",
+  "credit": "Morten Ross, CC BY, via iNaturalist"
+ },
+ "term.27": {
+  "src": "media/img/sci.order-chaos.zero-sum.L4/term.27.webp",
+  "credit": "Tom Field, CC BY, via iNaturalist"
  }
 }

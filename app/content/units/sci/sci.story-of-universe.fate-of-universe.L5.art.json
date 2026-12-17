@@ -63,6 +63,10 @@
   "src": "media/img/sci.story-of-universe.fate-of-universe.L5/flow.p1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.story-of-universe.fate-of-universe.L5/intro.webp",
+  "credit": "NASA/ESA/STScI, public domain"
+ },
  "setup.e2.0": {
   "src": "media/img/sci.story-of-universe.fate-of-universe.L5/setup.e2.0.webp",
   "drawn": true

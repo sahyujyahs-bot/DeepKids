@@ -31,6 +31,10 @@
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/flow.e1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.energy.vehicles-and-fuels.L2/intro.webp",
+  "credit": "Sudhamshu, CC BY, via Openverse (flickr)"
+ },
  "setup.e1.0": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/setup.e1.0.webp",
   "drawn": true

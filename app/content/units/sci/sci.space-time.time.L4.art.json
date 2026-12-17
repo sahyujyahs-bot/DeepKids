@@ -1,4 +1,16 @@
 {
+ "expl.13": {
+  "src": "media/img/sci.space-time.time.L4/expl.13.webp",
+  "drawn": true
+ },
+ "expl.5": {
+  "src": "media/img/sci.space-time.time.L4/expl.5.webp",
+  "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.space-time.time.L4/expl.9.webp",
+  "drawn": true
+ },
  "flow.a1": {
   "src": "media/img/sci.space-time.time.L4/flow.a1.webp",
   "drawn": true
@@ -26,5 +38,13 @@
  "summary": {
   "src": "media/img/sci.space-time.time.L4/summary.webp",
   "credit": "Christoph Braun · CC0 · Wikimedia Commons"
+ },
+ "term.12": {
+  "src": "media/img/sci.space-time.time.L4/term.12.webp",
+  "credit": "Muffet, CC BY, via Openverse (flickr)"
+ },
+ "term.40": {
+  "src": "media/img/sci.space-time.time.L4/term.40.webp",
+  "credit": "NASA, public domain"
  }
 }

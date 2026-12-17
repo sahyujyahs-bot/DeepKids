@@ -11,6 +11,10 @@
   "src": "media/img/sci.ecology.food-chains.L4/expl.10.webp",
   "drawn": true
  },
+ "expl.2": {
+  "src": "media/img/sci.ecology.food-chains.L4/expl.2.webp",
+  "drawn": true
+ },
  "expl.3": {
   "src": "media/img/sci.ecology.food-chains.L4/expl.3.webp",
   "drawn": true
@@ -21,6 +25,10 @@
  },
  "expl.6": {
   "src": "media/img/sci.ecology.food-chains.L4/expl.6.webp",
+  "drawn": true
+ },
+ "expl.7": {
+  "src": "media/img/sci.ecology.food-chains.L4/expl.7.webp",
   "drawn": true
  },
  "expl.9": {
@@ -54,6 +62,10 @@
  "flow.p1": {
   "src": "media/img/sci.ecology.food-chains.L4/flow.p1.webp",
   "drawn": true
+ },
+ "intro": {
+  "src": "media/img/sci.ecology.food-chains.L4/intro.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
   "src": "media/img/sci.ecology.food-chains.L4/setup.a1.0.webp",

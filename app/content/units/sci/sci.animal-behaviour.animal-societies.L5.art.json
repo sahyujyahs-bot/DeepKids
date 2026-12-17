@@ -23,6 +23,10 @@
   "src": "media/img/sci.animal-behaviour.animal-societies.L5/flow.p1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L5/intro.webp",
+  "credit": "Sameer Kulkarni, CC BY, via iNaturalist"
+ },
  "setup.e1.2": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L5/setup.e1.2.webp",
   "drawn": true

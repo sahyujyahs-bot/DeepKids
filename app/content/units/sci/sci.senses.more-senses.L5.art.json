@@ -31,6 +31,10 @@
   "src": "media/img/sci.senses.more-senses.L5/flow.e2.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.senses.more-senses.L5/intro.webp",
+  "credit": "Teja Yantrapalli, CC BY, via iNaturalist"
+ },
  "setup.e1.0": {
   "src": "media/img/sci.senses.more-senses.L5/setup.e1.0.webp",
   "drawn": true

@@ -1,4 +1,24 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.story-of-universe.big-bang.L4/expl.0.webp",
+  "drawn": true
+ },
+ "expl.17": {
+  "src": "media/img/sci.story-of-universe.big-bang.L4/expl.17.webp",
+  "drawn": true
+ },
+ "expl.3": {
+  "src": "media/img/sci.story-of-universe.big-bang.L4/expl.3.webp",
+  "drawn": true
+ },
+ "expl.4": {
+  "src": "media/img/sci.story-of-universe.big-bang.L4/expl.4.webp",
+  "drawn": true
+ },
+ "expl.6": {
+  "src": "media/img/sci.story-of-universe.big-bang.L4/expl.6.webp",
+  "drawn": true
+ },
  "flow.a1": {
   "src": "media/img/sci.story-of-universe.big-bang.L4/flow.a1.webp",
   "drawn": true
@@ -46,5 +66,9 @@
  "summary": {
   "src": "media/img/sci.story-of-universe.big-bang.L4/summary.webp",
   "credit": "NASA/WMAP Science Team · Public domain · Wikimedia Commons"
+ },
+ "term.3": {
+  "src": "media/img/sci.story-of-universe.big-bang.L4/term.3.webp",
+  "credit": "NASA, public domain"
  }
 }

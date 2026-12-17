@@ -19,6 +19,10 @@
   "src": "media/img/sci.animal-behaviour.foraging-and-survival.L5/flow.a2.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.animal-behaviour.foraging-and-survival.L5/intro.webp",
+  "credit": "Rajesh Balakrishnan, CC BY, via iNaturalist"
+ },
  "setup.e1.0": {
   "src": "media/img/sci.animal-behaviour.foraging-and-survival.L5/setup.e1.0.webp",
   "drawn": true

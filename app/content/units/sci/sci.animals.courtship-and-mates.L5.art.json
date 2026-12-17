@@ -35,6 +35,10 @@
   "src": "media/img/sci.animals.courtship-and-mates.L5/flow.p1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.animals.courtship-and-mates.L5/intro.webp",
+  "credit": "Robin White, CC BY, via iNaturalist"
+ },
  "summary": {
   "src": "media/img/sci.animals.courtship-and-mates.L5/summary.webp",
   "credit": "Kandukuru Nagarjun from Bangalore, India · CC BY 2.0 · Wikimedia Commons"
@@ -46,6 +50,10 @@
  "term.10": {
   "src": "media/img/sci.animals.courtship-and-mates.L5/term.10.webp",
   "drawn": true
+ },
+ "term.17": {
+  "src": "media/img/sci.animals.courtship-and-mates.L5/term.17.webp",
+  "credit": "Morten Ross, CC BY, via iNaturalist"
  },
  "term.2": {
   "src": "media/img/sci.animals.courtship-and-mates.L5/term.2.webp",

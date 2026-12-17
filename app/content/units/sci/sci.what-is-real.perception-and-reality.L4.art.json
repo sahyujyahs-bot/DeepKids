@@ -3,8 +3,16 @@
   "src": "media/img/sci.what-is-real.perception-and-reality.L4/expl.2.webp",
   "drawn": true
  },
+ "expl.3": {
+  "src": "media/img/sci.what-is-real.perception-and-reality.L4/expl.3.webp",
+  "drawn": true
+ },
  "expl.4": {
   "src": "media/img/sci.what-is-real.perception-and-reality.L4/expl.4.webp",
+  "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.what-is-real.perception-and-reality.L4/expl.9.webp",
   "drawn": true
  },
  "flow.a2": {
@@ -38,5 +46,9 @@
  "setup.e2.0": {
   "src": "media/img/sci.what-is-real.perception-and-reality.L4/setup.e2.0.webp",
   "drawn": true
+ },
+ "term.42": {
+  "src": "media/img/sci.what-is-real.perception-and-reality.L4/term.42.webp",
+  "credit": "NASA/Carla Thomas, public domain"
  }
 }

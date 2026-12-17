@@ -63,6 +63,10 @@
   "src": "media/img/sci.energy.renewable-and-not.L3/flow.e2.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.energy.renewable-and-not.L3/intro.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.0": {
   "src": "media/img/sci.energy.renewable-and-not.L3/setup.e1.0.webp",
   "drawn": true

@@ -47,6 +47,10 @@
   "src": "media/img/sci.evolution.family-tree-of-life.L4/flow.ch1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.evolution.family-tree-of-life.L4/intro.webp",
+  "credit": "sam-rajnikant, CC BY, via iNaturalist"
+ },
  "setup.e1.0": {
   "src": "media/img/sci.evolution.family-tree-of-life.L4/setup.e1.0.webp",
   "drawn": true

@@ -71,6 +71,10 @@
   "src": "media/img/sci.basic-needs.clothes.L1/flow.e1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.basic-needs.clothes.L1/intro.webp",
+  "credit": "Ashish Wankhade Wankash at English Wikipedia, Public domain, via Wikimedia Commons"
+ },
  "setup.a1.0": {
   "src": "media/img/sci.basic-needs.clothes.L1/setup.a1.0.webp",
   "drawn": true

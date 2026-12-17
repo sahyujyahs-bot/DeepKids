@@ -1,4 +1,20 @@
 {
+ "expl.3": {
+  "src": "media/img/sci.sky.stars-and-galaxies.L4/expl.3.webp",
+  "drawn": true
+ },
+ "expl.4": {
+  "src": "media/img/sci.sky.stars-and-galaxies.L4/expl.4.webp",
+  "drawn": true
+ },
+ "expl.7": {
+  "src": "media/img/sci.sky.stars-and-galaxies.L4/expl.7.webp",
+  "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.sky.stars-and-galaxies.L4/expl.9.webp",
+  "drawn": true
+ },
  "flow.a2": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/flow.a2.webp",
   "drawn": true
@@ -27,8 +43,36 @@
   "src": "media/img/sci.sky.stars-and-galaxies.L4/flow.p1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.sky.stars-and-galaxies.L4/intro.webp",
+  "credit": "NASA, public domain"
+ },
  "summary": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/summary.webp",
   "credit": "The Hubble Heritage Team (AURA/STScI/NASA)NASA Headquarte… · Public domain · Wikimedia Commons"
+ },
+ "term.15": {
+  "src": "media/img/sci.sky.stars-and-galaxies.L4/term.15.webp",
+  "credit": "NASA, public domain"
+ },
+ "term.18": {
+  "src": "media/img/sci.sky.stars-and-galaxies.L4/term.18.webp",
+  "credit": "NASA, public domain"
+ },
+ "term.23": {
+  "src": "media/img/sci.sky.stars-and-galaxies.L4/term.23.webp",
+  "credit": "NASA/JPL/Space Science Institute, public domain"
+ },
+ "term.26": {
+  "src": "media/img/sci.sky.stars-and-galaxies.L4/term.26.webp",
+  "credit": "NASA/JPL/California Institute of Technology, public domain"
+ },
+ "term.27": {
+  "src": "media/img/sci.sky.stars-and-galaxies.L4/term.27.webp",
+  "credit": "P. Horálek/ESO, CC BY 4.0, via Wikimedia Commons"
+ },
+ "term.37": {
+  "src": "media/img/sci.sky.stars-and-galaxies.L4/term.37.webp",
+  "credit": "NASA/Carla Thomas, public domain"
  }
 }

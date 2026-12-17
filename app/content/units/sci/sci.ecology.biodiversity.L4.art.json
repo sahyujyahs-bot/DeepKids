@@ -43,6 +43,10 @@
   "src": "media/img/sci.ecology.biodiversity.L4/flow.a4.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.ecology.biodiversity.L4/intro.webp",
+  "credit": "Morten Ross, CC BY, via iNaturalist"
+ },
  "setup.e1.1": {
   "src": "media/img/sci.ecology.biodiversity.L4/setup.e1.1.webp",
   "drawn": true
@@ -67,6 +71,10 @@
   "src": "media/img/sci.ecology.biodiversity.L4/summary.webp",
   "credit": "Bild von bere von awstburg auf Pixabay\n\nhttps://pixabay.c… · CC0 · Wikimedia Commons"
  },
+ "term.10": {
+  "src": "media/img/sci.ecology.biodiversity.L4/term.10.webp",
+  "credit": "Rejoice Gassah, CC BY, via iNaturalist"
+ },
  "term.16": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.16.webp",
   "drawn": true
@@ -79,6 +87,10 @@
   "src": "media/img/sci.ecology.biodiversity.L4/term.18.webp",
   "drawn": true
  },
+ "term.19": {
+  "src": "media/img/sci.ecology.biodiversity.L4/term.19.webp",
+  "credit": "Morten Ross, CC BY, via iNaturalist"
+ },
  "term.2": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.2.webp",
   "drawn": true
@@ -90,6 +102,14 @@
  "term.21": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.21.webp",
   "drawn": true
+ },
+ "term.22": {
+  "src": "media/img/sci.ecology.biodiversity.L4/term.22.webp",
+  "credit": "Teja Yantrapalli, CC BY, via iNaturalist"
+ },
+ "term.23": {
+  "src": "media/img/sci.ecology.biodiversity.L4/term.23.webp",
+  "credit": "Parth Kansara, CC BY, via iNaturalist"
  },
  "term.24": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.24.webp",

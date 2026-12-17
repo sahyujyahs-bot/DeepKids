@@ -11,6 +11,18 @@
   "src": "media/img/sci.sky.other-worlds.L5/expl.13.webp",
   "drawn": true
  },
+ "expl.16": {
+  "src": "media/img/sci.sky.other-worlds.L5/expl.16.webp",
+  "drawn": true
+ },
+ "expl.17": {
+  "src": "media/img/sci.sky.other-worlds.L5/expl.17.webp",
+  "drawn": true
+ },
+ "expl.19": {
+  "src": "media/img/sci.sky.other-worlds.L5/expl.19.webp",
+  "drawn": true
+ },
  "expl.2": {
   "src": "media/img/sci.sky.other-worlds.L5/expl.2.webp",
   "drawn": true
@@ -54,6 +66,10 @@
  "flow.p1": {
   "src": "media/img/sci.sky.other-worlds.L5/flow.p1.webp",
   "drawn": true
+ },
+ "intro": {
+  "src": "media/img/sci.sky.other-worlds.L5/intro.webp",
+  "credit": "NASA/JPL, public domain"
  },
  "setup.e1.0": {
   "src": "media/img/sci.sky.other-worlds.L5/setup.e1.0.webp",

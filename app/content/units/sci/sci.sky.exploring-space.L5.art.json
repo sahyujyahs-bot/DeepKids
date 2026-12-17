@@ -35,6 +35,10 @@
   "src": "media/img/sci.sky.exploring-space.L5/flow.p1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.sky.exploring-space.L5/intro.webp",
+  "credit": "NASA, public domain"
+ },
  "setup.e1.0": {
   "src": "media/img/sci.sky.exploring-space.L5/setup.e1.0.webp",
   "drawn": true

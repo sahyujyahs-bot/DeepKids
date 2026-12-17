@@ -1,4 +1,8 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.body.digestion.L4/expl.0.webp",
+  "drawn": true
+ },
  "expl.1": {
   "src": "media/img/sci.body.digestion.L4/expl.1.webp",
   "drawn": true
@@ -50,6 +54,10 @@
  "flow.p1": {
   "src": "media/img/sci.body.digestion.L4/flow.p1.webp",
   "drawn": true
+ },
+ "intro": {
+  "src": "media/img/sci.body.digestion.L4/intro.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
   "src": "media/img/sci.body.digestion.L4/setup.a1.0.webp",

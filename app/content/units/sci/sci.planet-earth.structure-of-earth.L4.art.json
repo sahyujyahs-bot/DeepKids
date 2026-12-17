@@ -1,4 +1,28 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.planet-earth.structure-of-earth.L4/expl.0.webp",
+  "drawn": true
+ },
+ "expl.12": {
+  "src": "media/img/sci.planet-earth.structure-of-earth.L4/expl.12.webp",
+  "drawn": true
+ },
+ "expl.17": {
+  "src": "media/img/sci.planet-earth.structure-of-earth.L4/expl.17.webp",
+  "drawn": true
+ },
+ "expl.2": {
+  "src": "media/img/sci.planet-earth.structure-of-earth.L4/expl.2.webp",
+  "drawn": true
+ },
+ "expl.5": {
+  "src": "media/img/sci.planet-earth.structure-of-earth.L4/expl.5.webp",
+  "drawn": true
+ },
+ "expl.6": {
+  "src": "media/img/sci.planet-earth.structure-of-earth.L4/expl.6.webp",
+  "drawn": true
+ },
  "flow.a2": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/flow.a2.webp",
   "drawn": true
@@ -30,5 +54,41 @@
  "summary": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/summary.webp",
   "credit": "Cyrus Read\nGeophysicist\nUSGS, Alaska Volcano Observatory\n… · Public domain · Wikimedia Commons"
+ },
+ "term.13": {
+  "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.13.webp",
+  "credit": "WikiImages, via Pixabay"
+ },
+ "term.28": {
+  "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.28.webp",
+  "credit": "cygig, via Pixabay"
+ },
+ "term.32": {
+  "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.32.webp",
+  "credit": "nicos_fotowelt, via Pixabay"
+ },
+ "term.44": {
+  "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.44.webp",
+  "credit": "wingsofcompassion, via Pixabay"
+ },
+ "term.47": {
+  "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.47.webp",
+  "credit": "r-z, CC BY, via Openverse (flickr)"
+ },
+ "term.48": {
+  "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.48.webp",
+  "credit": "r-z, CC BY, via Openverse (flickr)"
+ },
+ "term.49": {
+  "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.49.webp",
+  "credit": "WikiImages, via Pixabay"
+ },
+ "term.50": {
+  "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.50.webp",
+  "credit": "GetLostMIke, via Pixabay"
+ },
+ "term.9": {
+  "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.9.webp",
+  "credit": "MikeGoad, via Pixabay"
  }
 }

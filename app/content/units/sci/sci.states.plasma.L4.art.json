@@ -3,6 +3,14 @@
   "src": "media/img/sci.states.plasma.L4/expl.0.webp",
   "drawn": true
  },
+ "expl.1": {
+  "src": "media/img/sci.states.plasma.L4/expl.1.webp",
+  "drawn": true
+ },
+ "expl.15": {
+  "src": "media/img/sci.states.plasma.L4/expl.15.webp",
+  "drawn": true
+ },
  "expl.2": {
   "src": "media/img/sci.states.plasma.L4/expl.2.webp",
   "drawn": true
@@ -11,6 +19,18 @@
   "src": "media/img/sci.states.plasma.L4/expl.3.webp",
   "drawn": true
  },
+ "expl.5": {
+  "src": "media/img/sci.states.plasma.L4/expl.5.webp",
+  "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.states.plasma.L4/expl.9.webp",
+  "drawn": true
+ },
+ "intro": {
+  "src": "media/img/sci.states.plasma.L4/intro.webp",
+  "credit": "Juan David Osorio B. from Bogotá, Colombia, CC BY 2.0, via Wikimedia Commons"
+ },
  "setup.e2.0": {
   "src": "media/img/sci.states.plasma.L4/setup.e2.0.webp",
   "drawn": true
@@ -18,5 +38,17 @@
  "setup.e2.2": {
   "src": "media/img/sci.states.plasma.L4/setup.e2.2.webp",
   "drawn": true
+ },
+ "term.25": {
+  "src": "media/img/sci.states.plasma.L4/term.25.webp",
+  "credit": "NASA, public domain"
+ },
+ "term.26": {
+  "src": "media/img/sci.states.plasma.L4/term.26.webp",
+  "credit": "NASA/Carla Thomas, public domain"
+ },
+ "term.28": {
+  "src": "media/img/sci.states.plasma.L4/term.28.webp",
+  "credit": "NASA, public domain"
  }
 }

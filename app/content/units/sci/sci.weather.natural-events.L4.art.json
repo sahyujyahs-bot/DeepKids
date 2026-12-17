@@ -1,4 +1,16 @@
 {
+ "expl.17": {
+  "src": "media/img/sci.weather.natural-events.L4/expl.17.webp",
+  "drawn": true
+ },
+ "expl.3": {
+  "src": "media/img/sci.weather.natural-events.L4/expl.3.webp",
+  "drawn": true
+ },
+ "expl.5": {
+  "src": "media/img/sci.weather.natural-events.L4/expl.5.webp",
+  "drawn": true
+ },
  "intro": {
   "src": "media/img/sci.weather.natural-events.L4/intro.webp",
   "credit": "NASA, public domain"
@@ -18,5 +30,21 @@
  "summary": {
   "src": "media/img/sci.weather.natural-events.L4/summary.webp",
   "credit": "NASA/GSFC, MODIS Rapid Response Team, Jacques Descloitres · Public domain · Wikimedia Commons"
+ },
+ "term.0": {
+  "src": "media/img/sci.weather.natural-events.L4/term.0.webp",
+  "credit": "NASA Goddard Photo and Video, CC BY, via Openverse (nasa)"
+ },
+ "term.14": {
+  "src": "media/img/sci.weather.natural-events.L4/term.14.webp",
+  "credit": "ChattOconeeNF, Public domain, via Openverse (flickr)"
+ },
+ "term.16": {
+  "src": "media/img/sci.weather.natural-events.L4/term.16.webp",
+  "credit": "Aleatoric Consonance, CC BY, via Openverse (flickr)"
+ },
+ "term.2": {
+  "src": "media/img/sci.weather.natural-events.L4/term.2.webp",
+  "credit": "NASA Goddard Photo and Video, CC BY, via Openverse (nasa)"
  }
 }

@@ -35,6 +35,10 @@
   "src": "media/img/sci.ecology.how-ecosystems-change.L5/flow.p1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.ecology.how-ecosystems-change.L5/intro.webp",
+  "credit": "elawrey, CC BY, via iNaturalist"
+ },
  "setup.e1.0": {
   "src": "media/img/sci.ecology.how-ecosystems-change.L5/setup.e1.0.webp",
   "drawn": true

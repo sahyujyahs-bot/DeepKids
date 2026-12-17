@@ -1,4 +1,16 @@
 {
+ "expl.12": {
+  "src": "media/img/sci.waste.reduce-reuse-recycle.L4/expl.12.webp",
+  "drawn": true
+ },
+ "expl.2": {
+  "src": "media/img/sci.waste.reduce-reuse-recycle.L4/expl.2.webp",
+  "drawn": true
+ },
+ "expl.4": {
+  "src": "media/img/sci.waste.reduce-reuse-recycle.L4/expl.4.webp",
+  "drawn": true
+ },
  "flow.a1": {
   "src": "media/img/sci.waste.reduce-reuse-recycle.L4/flow.a1.webp",
   "drawn": true
@@ -26,5 +38,17 @@
  "summary": {
   "src": "media/img/sci.waste.reduce-reuse-recycle.L4/summary.webp",
   "credit": "unknown · Public domain · Wikimedia Commons"
+ },
+ "term.16": {
+  "src": "media/img/sci.waste.reduce-reuse-recycle.L4/term.16.webp",
+  "credit": "cogdogblog, CC BY, via Openverse (flickr)"
+ },
+ "term.17": {
+  "src": "media/img/sci.waste.reduce-reuse-recycle.L4/term.17.webp",
+  "credit": "Horia Varlan, CC BY, via Openverse (flickr)"
+ },
+ "term.31": {
+  "src": "media/img/sci.waste.reduce-reuse-recycle.L4/term.31.webp",
+  "credit": "cogdogblog, CC0, via Openverse (flickr)"
  }
 }

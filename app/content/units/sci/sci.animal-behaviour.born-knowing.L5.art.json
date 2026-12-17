@@ -27,6 +27,10 @@
   "src": "media/img/sci.animal-behaviour.born-knowing.L5/flow.p1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.animal-behaviour.born-knowing.L5/intro.webp",
+  "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist"
+ },
  "setup.e1.0": {
   "src": "media/img/sci.animal-behaviour.born-knowing.L5/setup.e1.0.webp",
   "drawn": true

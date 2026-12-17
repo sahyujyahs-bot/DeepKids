@@ -1,6 +1,18 @@
 {
+ "expl.12": {
+  "src": "media/img/sci.energy.stored-energy.L5/expl.12.webp",
+  "drawn": true
+ },
+ "expl.14": {
+  "src": "media/img/sci.energy.stored-energy.L5/expl.14.webp",
+  "drawn": true
+ },
  "expl.15": {
   "src": "media/img/sci.energy.stored-energy.L5/expl.15.webp",
+  "drawn": true
+ },
+ "expl.19": {
+  "src": "media/img/sci.energy.stored-energy.L5/expl.19.webp",
   "drawn": true
  },
  "expl.5": {
@@ -34,6 +46,10 @@
  "flow.p1": {
   "src": "media/img/sci.energy.stored-energy.L5/flow.p1.webp",
   "drawn": true
+ },
+ "intro": {
+  "src": "media/img/sci.energy.stored-energy.L5/intro.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.e1.1": {
   "src": "media/img/sci.energy.stored-energy.L5/setup.e1.1.webp",

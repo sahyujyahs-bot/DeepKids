@@ -63,6 +63,10 @@
   "src": "media/img/sci.body.kidneys-and-waste.L5/flow.e2.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.body.kidneys-and-waste.L5/intro.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.0": {
   "src": "media/img/sci.body.kidneys-and-waste.L5/setup.e1.0.webp",
   "drawn": true
@@ -90,6 +94,10 @@
  "term.12": {
   "src": "media/img/sci.body.kidneys-and-waste.L5/term.12.webp",
   "drawn": true
+ },
+ "term.15": {
+  "src": "media/img/sci.body.kidneys-and-waste.L5/term.15.webp",
+  "credit": "Roy W. Miner, Public domain, via Wikimedia Commons"
  },
  "term.18": {
   "src": "media/img/sci.body.kidneys-and-waste.L5/term.18.webp",

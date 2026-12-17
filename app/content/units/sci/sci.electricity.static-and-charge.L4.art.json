@@ -19,6 +19,10 @@
   "src": "media/img/sci.electricity.static-and-charge.L4/expl.8.webp",
   "drawn": true
  },
+ "expl.9": {
+  "src": "media/img/sci.electricity.static-and-charge.L4/expl.9.webp",
+  "drawn": true
+ },
  "flow.a1": {
   "src": "media/img/sci.electricity.static-and-charge.L4/flow.a1.webp",
   "drawn": true
@@ -46,6 +50,10 @@
  "flow.p1": {
   "src": "media/img/sci.electricity.static-and-charge.L4/flow.p1.webp",
   "drawn": true
+ },
+ "intro": {
+  "src": "media/img/sci.electricity.static-and-charge.L4/intro.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
   "src": "media/img/sci.electricity.static-and-charge.L4/setup.a1.0.webp",

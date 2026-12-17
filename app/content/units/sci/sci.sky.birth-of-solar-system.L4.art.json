@@ -1,4 +1,32 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.sky.birth-of-solar-system.L4/expl.0.webp",
+  "drawn": true
+ },
+ "expl.1": {
+  "src": "media/img/sci.sky.birth-of-solar-system.L4/expl.1.webp",
+  "drawn": true
+ },
+ "expl.11": {
+  "src": "media/img/sci.sky.birth-of-solar-system.L4/expl.11.webp",
+  "drawn": true
+ },
+ "expl.14": {
+  "src": "media/img/sci.sky.birth-of-solar-system.L4/expl.14.webp",
+  "drawn": true
+ },
+ "expl.20": {
+  "src": "media/img/sci.sky.birth-of-solar-system.L4/expl.20.webp",
+  "drawn": true
+ },
+ "expl.4": {
+  "src": "media/img/sci.sky.birth-of-solar-system.L4/expl.4.webp",
+  "drawn": true
+ },
+ "expl.8": {
+  "src": "media/img/sci.sky.birth-of-solar-system.L4/expl.8.webp",
+  "drawn": true
+ },
  "flow.a1": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/flow.a1.webp",
   "drawn": true
@@ -18,6 +46,10 @@
  "flow.e1": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/flow.e1.webp",
   "drawn": true
+ },
+ "intro": {
+  "src": "media/img/sci.sky.birth-of-solar-system.L4/intro.webp",
+  "credit": "NASA/JPL-Caltech, public domain"
  },
  "summary": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/summary.webp",

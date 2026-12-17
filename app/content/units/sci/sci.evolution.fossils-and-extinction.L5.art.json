@@ -3,6 +3,10 @@
   "src": "media/img/sci.evolution.fossils-and-extinction.L5/expl.0.webp",
   "drawn": true
  },
+ "expl.1": {
+  "src": "media/img/sci.evolution.fossils-and-extinction.L5/expl.1.webp",
+  "drawn": true
+ },
  "expl.3": {
   "src": "media/img/sci.evolution.fossils-and-extinction.L5/expl.3.webp",
   "drawn": true
@@ -30,6 +34,10 @@
  "flow.p1": {
   "src": "media/img/sci.evolution.fossils-and-extinction.L5/flow.p1.webp",
   "drawn": true
+ },
+ "intro": {
+  "src": "media/img/sci.evolution.fossils-and-extinction.L5/intro.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.e1.3": {
   "src": "media/img/sci.evolution.fossils-and-extinction.L5/setup.e1.3.webp",

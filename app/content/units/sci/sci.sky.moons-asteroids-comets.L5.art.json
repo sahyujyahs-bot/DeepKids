@@ -11,6 +11,10 @@
   "src": "media/img/sci.sky.moons-asteroids-comets.L5/expl.10.webp",
   "drawn": true
  },
+ "expl.13": {
+  "src": "media/img/sci.sky.moons-asteroids-comets.L5/expl.13.webp",
+  "drawn": true
+ },
  "expl.14": {
   "src": "media/img/sci.sky.moons-asteroids-comets.L5/expl.14.webp",
   "drawn": true
@@ -54,6 +58,10 @@
  "flow.p1": {
   "src": "media/img/sci.sky.moons-asteroids-comets.L5/flow.p1.webp",
   "drawn": true
+ },
+ "intro": {
+  "src": "media/img/sci.sky.moons-asteroids-comets.L5/intro.webp",
+  "credit": "NASA, public domain"
  },
  "setup.e1.0": {
   "src": "media/img/sci.sky.moons-asteroids-comets.L5/setup.e1.0.webp",

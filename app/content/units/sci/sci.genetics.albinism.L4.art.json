@@ -43,6 +43,10 @@
   "src": "media/img/sci.genetics.albinism.L4/expl.7.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.genetics.albinism.L4/intro.webp",
+  "credit": "Morten Ross, CC BY, via iNaturalist"
+ },
  "setup.e1.0": {
   "src": "media/img/sci.genetics.albinism.L4/setup.e1.0.webp",
   "drawn": true

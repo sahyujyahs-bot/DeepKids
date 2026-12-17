@@ -1,4 +1,20 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L4/expl.0.webp",
+  "drawn": true
+ },
+ "expl.15": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L4/expl.15.webp",
+  "drawn": true
+ },
+ "expl.3": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L4/expl.3.webp",
+  "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L4/expl.9.webp",
+  "drawn": true
+ },
  "flow.a1": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L4/flow.a1.webp",
   "drawn": true
@@ -11,13 +27,33 @@
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L4/flow.ch1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L4/intro.webp",
+  "credit": "Sandipan Das, CC BY, via iNaturalist"
+ },
  "summary": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L4/summary.webp",
   "credit": "Tanner Smida · CC BY 4.0 · Wikimedia Commons"
  },
+ "term.12": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L4/term.12.webp",
+  "credit": "Suhel Quader, CC BY, via iNaturalist"
+ },
  "term.13": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L4/term.13.webp",
   "credit": "DV, CC BY, via iNaturalist"
+ },
+ "term.25": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L4/term.25.webp",
+  "credit": "Harsha Jayaramaiah, CC BY, via iNaturalist"
+ },
+ "term.26": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L4/term.26.webp",
+  "credit": "Sunny Joseph, CC BY, via iNaturalist"
+ },
+ "term.28": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L4/term.28.webp",
+  "credit": "Swarochi Tathagath, CC BY, via iNaturalist"
  },
  "term.35": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L4/term.35.webp",

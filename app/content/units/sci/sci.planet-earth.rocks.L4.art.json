@@ -1,4 +1,36 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.planet-earth.rocks.L4/expl.0.webp",
+  "drawn": true
+ },
+ "expl.1": {
+  "src": "media/img/sci.planet-earth.rocks.L4/expl.1.webp",
+  "drawn": true
+ },
+ "expl.12": {
+  "src": "media/img/sci.planet-earth.rocks.L4/expl.12.webp",
+  "drawn": true
+ },
+ "expl.13": {
+  "src": "media/img/sci.planet-earth.rocks.L4/expl.13.webp",
+  "drawn": true
+ },
+ "expl.15": {
+  "src": "media/img/sci.planet-earth.rocks.L4/expl.15.webp",
+  "drawn": true
+ },
+ "expl.2": {
+  "src": "media/img/sci.planet-earth.rocks.L4/expl.2.webp",
+  "drawn": true
+ },
+ "expl.3": {
+  "src": "media/img/sci.planet-earth.rocks.L4/expl.3.webp",
+  "drawn": true
+ },
+ "expl.7": {
+  "src": "media/img/sci.planet-earth.rocks.L4/expl.7.webp",
+  "drawn": true
+ },
  "flow.a3": {
   "src": "media/img/sci.planet-earth.rocks.L4/flow.a3.webp",
   "drawn": true
@@ -27,8 +59,44 @@
   "src": "media/img/sci.planet-earth.rocks.L4/flow.p1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.planet-earth.rocks.L4/intro.webp",
+  "credit": "Vyacheslav Argenberg, CC BY 4.0, via Wikimedia Commons"
+ },
  "summary": {
   "src": "media/img/sci.planet-earth.rocks.L4/summary.webp",
   "credit": "Yogendra Joshi · CC BY 2.0 · Wikimedia Commons"
+ },
+ "term.16": {
+  "src": "media/img/sci.planet-earth.rocks.L4/term.16.webp",
+  "credit": "Nessa Eull, CC0, via Wikimedia Commons"
+ },
+ "term.17": {
+  "src": "media/img/sci.planet-earth.rocks.L4/term.17.webp",
+  "credit": "r-z, CC BY, via Openverse (flickr)"
+ },
+ "term.2": {
+  "src": "media/img/sci.planet-earth.rocks.L4/term.2.webp",
+  "credit": "James St. John, CC BY, via Openverse (flickr)"
+ },
+ "term.26": {
+  "src": "media/img/sci.planet-earth.rocks.L4/term.26.webp",
+  "credit": "pellaea, CC BY, via Openverse (flickr)"
+ },
+ "term.41": {
+  "src": "media/img/sci.planet-earth.rocks.L4/term.41.webp",
+  "credit": "nicos_fotowelt, via Pixabay"
+ },
+ "term.43": {
+  "src": "media/img/sci.planet-earth.rocks.L4/term.43.webp",
+  "credit": "joakant, via Pixabay"
+ },
+ "term.7": {
+  "src": "media/img/sci.planet-earth.rocks.L4/term.7.webp",
+  "credit": "WikiImages, via Pixabay"
+ },
+ "term.8": {
+  "src": "media/img/sci.planet-earth.rocks.L4/term.8.webp",
+  "credit": "James St. John, CC BY 2.0, via Wikimedia Commons"
  }
 }

@@ -1,4 +1,28 @@
 {
+ "expl.1": {
+  "src": "media/img/sci.sky.solar-system.L4/expl.1.webp",
+  "drawn": true
+ },
+ "expl.2": {
+  "src": "media/img/sci.sky.solar-system.L4/expl.2.webp",
+  "drawn": true
+ },
+ "expl.3": {
+  "src": "media/img/sci.sky.solar-system.L4/expl.3.webp",
+  "drawn": true
+ },
+ "expl.6": {
+  "src": "media/img/sci.sky.solar-system.L4/expl.6.webp",
+  "drawn": true
+ },
+ "expl.8": {
+  "src": "media/img/sci.sky.solar-system.L4/expl.8.webp",
+  "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.sky.solar-system.L4/expl.9.webp",
+  "drawn": true
+ },
  "flow.a1": {
   "src": "media/img/sci.sky.solar-system.L4/flow.a1.webp",
   "drawn": true
@@ -30,6 +54,10 @@
  "flow.p1": {
   "src": "media/img/sci.sky.solar-system.L4/flow.p1.webp",
   "drawn": true
+ },
+ "intro": {
+  "src": "media/img/sci.sky.solar-system.L4/intro.webp",
+  "credit": "NASA/JPL, public domain"
  },
  "setup.a1.0": {
   "src": "media/img/sci.sky.solar-system.L4/setup.a1.0.webp",
@@ -159,8 +187,20 @@
   "src": "media/img/sci.sky.solar-system.L4/term.1.webp",
   "drawn": true
  },
+ "term.15": {
+  "src": "media/img/sci.sky.solar-system.L4/term.15.webp",
+  "credit": "NASA/JPL-Caltech/MSSS, public domain"
+ },
+ "term.2": {
+  "src": "media/img/sci.sky.solar-system.L4/term.2.webp",
+  "credit": "NASA/JPL-Caltech, public domain"
+ },
  "term.5": {
   "src": "media/img/sci.sky.solar-system.L4/term.5.webp",
   "drawn": true
+ },
+ "term.6": {
+  "src": "media/img/sci.sky.solar-system.L4/term.6.webp",
+  "credit": "NASA, public domain"
  }
 }

@@ -1,10 +1,22 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.weather.clouds-and-rain.L4/expl.0.webp",
+  "drawn": true
+ },
  "expl.1": {
   "src": "media/img/sci.weather.clouds-and-rain.L4/expl.1.webp",
   "drawn": true
  },
+ "expl.11": {
+  "src": "media/img/sci.weather.clouds-and-rain.L4/expl.11.webp",
+  "drawn": true
+ },
  "expl.2": {
   "src": "media/img/sci.weather.clouds-and-rain.L4/expl.2.webp",
+  "drawn": true
+ },
+ "expl.3": {
+  "src": "media/img/sci.weather.clouds-and-rain.L4/expl.3.webp",
   "drawn": true
  },
  "expl.8": {
@@ -35,6 +47,10 @@
   "src": "media/img/sci.weather.clouds-and-rain.L4/flow.p1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.weather.clouds-and-rain.L4/intro.webp",
+  "credit": "NASA, public domain"
+ },
  "setup.e1.0": {
   "src": "media/img/sci.weather.clouds-and-rain.L4/setup.e1.0.webp",
   "drawn": true
@@ -46,5 +62,33 @@
  "setup.e2.0": {
   "src": "media/img/sci.weather.clouds-and-rain.L4/setup.e2.0.webp",
   "drawn": true
+ },
+ "term.16": {
+  "src": "media/img/sci.weather.clouds-and-rain.L4/term.16.webp",
+  "credit": "jimmy_tst, CC BY, via Openverse (flickr)"
+ },
+ "term.30": {
+  "src": "media/img/sci.weather.clouds-and-rain.L4/term.30.webp",
+  "credit": "gizmo-the-bandit, CC BY, via Openverse (flickr)"
+ },
+ "term.31": {
+  "src": "media/img/sci.weather.clouds-and-rain.L4/term.31.webp",
+  "credit": "James St. John, CC BY, via Openverse (flickr)"
+ },
+ "term.32": {
+  "src": "media/img/sci.weather.clouds-and-rain.L4/term.32.webp",
+  "credit": "jublke9, CC BY, via Openverse (flickr)"
+ },
+ "term.34": {
+  "src": "media/img/sci.weather.clouds-and-rain.L4/term.34.webp",
+  "credit": "CMoravec, CC BY, via Openverse (flickr)"
+ },
+ "term.38": {
+  "src": "media/img/sci.weather.clouds-and-rain.L4/term.38.webp",
+  "credit": "Thragor, CC BY, via Openverse (flickr)"
+ },
+ "term.41": {
+  "src": "media/img/sci.weather.clouds-and-rain.L4/term.41.webp",
+  "credit": "Leszek.Leszczynski, CC BY, via Openverse (flickr)"
  }
 }

@@ -7,12 +7,28 @@
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/expl.2.webp",
   "drawn": true
  },
+ "expl.3": {
+  "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/expl.3.webp",
+  "drawn": true
+ },
  "expl.4": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/expl.4.webp",
   "drawn": true
  },
  "expl.5": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/expl.5.webp",
+  "drawn": true
+ },
+ "expl.7": {
+  "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/expl.7.webp",
+  "drawn": true
+ },
+ "expl.8": {
+  "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/expl.8.webp",
+  "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/expl.9.webp",
   "drawn": true
  },
  "flow.a1": {
@@ -39,8 +55,16 @@
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/flow.e2.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/intro.webp",
+  "credit": "NASA, public domain"
+ },
  "summary": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/summary.webp",
   "credit": "Cyrus Read\nGeophysicist\nUSGS, Alaska Volcano Observatory\n… · Public domain · Wikimedia Commons"
+ },
+ "term.13": {
+  "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/term.13.webp",
+  "credit": "WikiImages, via Pixabay"
  }
 }

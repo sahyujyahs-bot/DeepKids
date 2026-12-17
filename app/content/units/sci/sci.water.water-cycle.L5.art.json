@@ -47,6 +47,10 @@
   "src": "media/img/sci.water.water-cycle.L5/flow.p1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.water.water-cycle.L5/intro.webp",
+  "credit": "NASA, public domain"
+ },
  "term.12": {
   "src": "media/img/sci.water.water-cycle.L5/term.12.webp",
   "drawn": true

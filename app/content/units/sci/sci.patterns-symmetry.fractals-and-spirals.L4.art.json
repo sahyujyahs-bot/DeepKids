@@ -1,4 +1,28 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.patterns-symmetry.fractals-and-spirals.L4/expl.0.webp",
+  "drawn": true
+ },
+ "expl.2": {
+  "src": "media/img/sci.patterns-symmetry.fractals-and-spirals.L4/expl.2.webp",
+  "drawn": true
+ },
+ "expl.3": {
+  "src": "media/img/sci.patterns-symmetry.fractals-and-spirals.L4/expl.3.webp",
+  "drawn": true
+ },
+ "expl.4": {
+  "src": "media/img/sci.patterns-symmetry.fractals-and-spirals.L4/expl.4.webp",
+  "drawn": true
+ },
+ "expl.6": {
+  "src": "media/img/sci.patterns-symmetry.fractals-and-spirals.L4/expl.6.webp",
+  "drawn": true
+ },
+ "expl.7": {
+  "src": "media/img/sci.patterns-symmetry.fractals-and-spirals.L4/expl.7.webp",
+  "drawn": true
+ },
  "flow.a1": {
   "src": "media/img/sci.patterns-symmetry.fractals-and-spirals.L4/flow.a1.webp",
   "drawn": true
@@ -30,6 +54,10 @@
  "flow.p1": {
   "src": "media/img/sci.patterns-symmetry.fractals-and-spirals.L4/flow.p1.webp",
   "drawn": true
+ },
+ "intro": {
+  "src": "media/img/sci.patterns-symmetry.fractals-and-spirals.L4/intro.webp",
+  "credit": "Jon Sullivan, Public domain, via Wikimedia Commons"
  },
  "setup.a1.0": {
   "src": "media/img/sci.patterns-symmetry.fractals-and-spirals.L4/setup.a1.0.webp",

@@ -1,4 +1,48 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.the-very-small.molecules.L4/expl.0.webp",
+  "drawn": true
+ },
+ "expl.12": {
+  "src": "media/img/sci.the-very-small.molecules.L4/expl.12.webp",
+  "drawn": true
+ },
+ "expl.14": {
+  "src": "media/img/sci.the-very-small.molecules.L4/expl.14.webp",
+  "drawn": true
+ },
+ "expl.18": {
+  "src": "media/img/sci.the-very-small.molecules.L4/expl.18.webp",
+  "drawn": true
+ },
+ "expl.2": {
+  "src": "media/img/sci.the-very-small.molecules.L4/expl.2.webp",
+  "drawn": true
+ },
+ "expl.3": {
+  "src": "media/img/sci.the-very-small.molecules.L4/expl.3.webp",
+  "drawn": true
+ },
+ "expl.5": {
+  "src": "media/img/sci.the-very-small.molecules.L4/expl.5.webp",
+  "drawn": true
+ },
+ "expl.6": {
+  "src": "media/img/sci.the-very-small.molecules.L4/expl.6.webp",
+  "drawn": true
+ },
+ "expl.7": {
+  "src": "media/img/sci.the-very-small.molecules.L4/expl.7.webp",
+  "drawn": true
+ },
+ "expl.8": {
+  "src": "media/img/sci.the-very-small.molecules.L4/expl.8.webp",
+  "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.the-very-small.molecules.L4/expl.9.webp",
+  "drawn": true
+ },
  "flow.a1": {
   "src": "media/img/sci.the-very-small.molecules.L4/flow.a1.webp",
   "drawn": true
@@ -58,5 +102,9 @@
  "summary": {
   "src": "media/img/sci.the-very-small.molecules.L4/summary.webp",
   "credit": "Kota Iwata et al. · CC BY 4.0 · Wikimedia Commons"
+ },
+ "term.19": {
+  "src": "media/img/sci.the-very-small.molecules.L4/term.19.webp",
+  "credit": "edenpictures, CC BY, via Openverse (flickr)"
  }
 }

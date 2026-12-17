@@ -95,6 +95,10 @@
   "src": "media/img/sci.sky.stargazing.L5/flow.p1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.sky.stargazing.L5/intro.webp",
+  "credit": "NASA, public domain"
+ },
  "setup.a1.0": {
   "src": "media/img/sci.sky.stargazing.L5/setup.a1.0.webp",
   "drawn": true

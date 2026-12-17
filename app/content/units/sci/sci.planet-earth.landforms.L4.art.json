@@ -1,4 +1,24 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.planet-earth.landforms.L4/expl.0.webp",
+  "drawn": true
+ },
+ "expl.1": {
+  "src": "media/img/sci.planet-earth.landforms.L4/expl.1.webp",
+  "drawn": true
+ },
+ "expl.12": {
+  "src": "media/img/sci.planet-earth.landforms.L4/expl.12.webp",
+  "drawn": true
+ },
+ "expl.13": {
+  "src": "media/img/sci.planet-earth.landforms.L4/expl.13.webp",
+  "drawn": true
+ },
+ "expl.3": {
+  "src": "media/img/sci.planet-earth.landforms.L4/expl.3.webp",
+  "drawn": true
+ },
  "flow.a1": {
   "src": "media/img/sci.planet-earth.landforms.L4/flow.a1.webp",
   "drawn": true
@@ -19,12 +39,52 @@
   "src": "media/img/sci.planet-earth.landforms.L4/flow.e1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.planet-earth.landforms.L4/intro.webp",
+  "credit": "NASA, public domain"
+ },
  "summary": {
   "src": "media/img/sci.planet-earth.landforms.L4/summary.webp",
   "credit": "NASA Landsat image · Public domain · Wikimedia Commons"
  },
+ "term.15": {
+  "src": "media/img/sci.planet-earth.landforms.L4/term.15.webp",
+  "credit": "Unknown, CC0, via Openverse (rawpixel)"
+ },
+ "term.22": {
+  "src": "media/img/sci.planet-earth.landforms.L4/term.22.webp",
+  "credit": "joakant, via Pixabay"
+ },
+ "term.24": {
+  "src": "media/img/sci.planet-earth.landforms.L4/term.24.webp",
+  "credit": "doctor-a, via Pixabay"
+ },
+ "term.30": {
+  "src": "media/img/sci.planet-earth.landforms.L4/term.30.webp",
+  "credit": "r-z, CC BY, via Openverse (flickr)"
+ },
+ "term.4": {
+  "src": "media/img/sci.planet-earth.landforms.L4/term.4.webp",
+  "credit": "Tuor, via Pixabay"
+ },
+ "term.42": {
+  "src": "media/img/sci.planet-earth.landforms.L4/term.42.webp",
+  "credit": "WikiImages, via Pixabay"
+ },
  "term.47": {
   "src": "media/img/sci.planet-earth.landforms.L4/term.47.webp",
   "credit": "Morten Ross, CC BY, via iNaturalist"
+ },
+ "term.54": {
+  "src": "media/img/sci.planet-earth.landforms.L4/term.54.webp",
+  "credit": "pellaea, CC BY, via Openverse (flickr)"
+ },
+ "term.8": {
+  "src": "media/img/sci.planet-earth.landforms.L4/term.8.webp",
+  "credit": "GetLostMIke, via Pixabay"
+ },
+ "term.9": {
+  "src": "media/img/sci.planet-earth.landforms.L4/term.9.webp",
+  "credit": "WikiImages, via Pixabay"
  }
 }

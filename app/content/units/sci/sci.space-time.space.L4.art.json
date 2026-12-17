@@ -1,4 +1,24 @@
 {
+ "expl.12": {
+  "src": "media/img/sci.space-time.space.L4/expl.12.webp",
+  "drawn": true
+ },
+ "expl.13": {
+  "src": "media/img/sci.space-time.space.L4/expl.13.webp",
+  "drawn": true
+ },
+ "expl.2": {
+  "src": "media/img/sci.space-time.space.L4/expl.2.webp",
+  "drawn": true
+ },
+ "expl.6": {
+  "src": "media/img/sci.space-time.space.L4/expl.6.webp",
+  "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.space-time.space.L4/expl.9.webp",
+  "drawn": true
+ },
  "flow.a1": {
   "src": "media/img/sci.space-time.space.L4/flow.a1.webp",
   "drawn": true
@@ -30,5 +50,13 @@
  "summary": {
   "src": "media/img/sci.space-time.space.L4/summary.webp",
   "credit": "NASA, ESA, CSA, and STScI · Public domain · Wikimedia Commons"
+ },
+ "term.21": {
+  "src": "media/img/sci.space-time.space.L4/term.21.webp",
+  "credit": "NASA/Carla Thomas, public domain"
+ },
+ "term.27": {
+  "src": "media/img/sci.space-time.space.L4/term.27.webp",
+  "credit": "NASA, public domain"
  }
 }

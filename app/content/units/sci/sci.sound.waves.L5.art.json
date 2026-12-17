@@ -1,6 +1,18 @@
 {
+ "expl.11": {
+  "src": "media/img/sci.sound.waves.L5/expl.11.webp",
+  "drawn": true
+ },
  "expl.12": {
   "src": "media/img/sci.sound.waves.L5/expl.12.webp",
+  "drawn": true
+ },
+ "expl.13": {
+  "src": "media/img/sci.sound.waves.L5/expl.13.webp",
+  "drawn": true
+ },
+ "expl.16": {
+  "src": "media/img/sci.sound.waves.L5/expl.16.webp",
   "drawn": true
  },
  "expl.2": {
@@ -21,6 +33,10 @@
  },
  "expl.5": {
   "src": "media/img/sci.sound.waves.L5/expl.5.webp",
+  "drawn": true
+ },
+ "expl.6": {
+  "src": "media/img/sci.sound.waves.L5/expl.6.webp",
   "drawn": true
  },
  "expl.8": {

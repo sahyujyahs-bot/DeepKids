@@ -1,4 +1,24 @@
 {
+ "expl.14": {
+  "src": "media/img/sci.energy.laws-of-energy.L5/expl.14.webp",
+  "drawn": true
+ },
+ "expl.15": {
+  "src": "media/img/sci.energy.laws-of-energy.L5/expl.15.webp",
+  "drawn": true
+ },
+ "expl.16": {
+  "src": "media/img/sci.energy.laws-of-energy.L5/expl.16.webp",
+  "drawn": true
+ },
+ "expl.17": {
+  "src": "media/img/sci.energy.laws-of-energy.L5/expl.17.webp",
+  "drawn": true
+ },
+ "expl.18": {
+  "src": "media/img/sci.energy.laws-of-energy.L5/expl.18.webp",
+  "drawn": true
+ },
  "flow.a1": {
   "src": "media/img/sci.energy.laws-of-energy.L5/flow.a1.webp",
   "drawn": true
@@ -30,6 +50,10 @@
  "flow.p1": {
   "src": "media/img/sci.energy.laws-of-energy.L5/flow.p1.webp",
   "drawn": true
+ },
+ "intro": {
+  "src": "media/img/sci.energy.laws-of-energy.L5/intro.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.energy.laws-of-energy.L5/summary.webp",

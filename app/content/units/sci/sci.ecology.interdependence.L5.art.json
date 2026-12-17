@@ -1,4 +1,8 @@
 {
+ "expl.11": {
+  "src": "media/img/sci.ecology.interdependence.L5/expl.11.webp",
+  "drawn": true
+ },
  "flow.c1": {
   "src": "media/img/sci.ecology.interdependence.L5/flow.c1.webp",
   "drawn": true
@@ -10,6 +14,10 @@
  "flow.p1": {
   "src": "media/img/sci.ecology.interdependence.L5/flow.p1.webp",
   "drawn": true
+ },
+ "intro": {
+  "src": "media/img/sci.ecology.interdependence.L5/intro.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.e1.0": {
   "src": "media/img/sci.ecology.interdependence.L5/setup.e1.0.webp",

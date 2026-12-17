@@ -19,6 +19,14 @@
   "src": "media/img/sci.changes.kitchen-science.L5/expl.4.webp",
   "drawn": true
  },
+ "expl.7": {
+  "src": "media/img/sci.changes.kitchen-science.L5/expl.7.webp",
+  "drawn": true
+ },
+ "intro": {
+  "src": "media/img/sci.changes.kitchen-science.L5/intro.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.0": {
   "src": "media/img/sci.changes.kitchen-science.L5/setup.e1.0.webp",
   "drawn": true

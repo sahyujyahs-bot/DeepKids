@@ -71,6 +71,10 @@
   "src": "media/img/sci.animals.invertebrates.L4/flow.p1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.animals.invertebrates.L4/intro.webp",
+  "credit": "renjus box, CC BY, via iNaturalist"
+ },
  "setup.a1.0": {
   "src": "media/img/sci.animals.invertebrates.L4/setup.a1.0.webp",
   "drawn": true

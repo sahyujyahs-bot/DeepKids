@@ -1,4 +1,48 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.weather.weather.L4/expl.0.webp",
+  "drawn": true
+ },
+ "expl.1": {
+  "src": "media/img/sci.weather.weather.L4/expl.1.webp",
+  "drawn": true
+ },
+ "expl.10": {
+  "src": "media/img/sci.weather.weather.L4/expl.10.webp",
+  "drawn": true
+ },
+ "expl.13": {
+  "src": "media/img/sci.weather.weather.L4/expl.13.webp",
+  "drawn": true
+ },
+ "expl.15": {
+  "src": "media/img/sci.weather.weather.L4/expl.15.webp",
+  "drawn": true
+ },
+ "expl.17": {
+  "src": "media/img/sci.weather.weather.L4/expl.17.webp",
+  "drawn": true
+ },
+ "expl.2": {
+  "src": "media/img/sci.weather.weather.L4/expl.2.webp",
+  "drawn": true
+ },
+ "expl.3": {
+  "src": "media/img/sci.weather.weather.L4/expl.3.webp",
+  "drawn": true
+ },
+ "expl.6": {
+  "src": "media/img/sci.weather.weather.L4/expl.6.webp",
+  "drawn": true
+ },
+ "expl.7": {
+  "src": "media/img/sci.weather.weather.L4/expl.7.webp",
+  "drawn": true
+ },
+ "expl.8": {
+  "src": "media/img/sci.weather.weather.L4/expl.8.webp",
+  "drawn": true
+ },
  "flow.a1": {
   "src": "media/img/sci.weather.weather.L4/flow.a1.webp",
   "drawn": true
@@ -23,6 +67,10 @@
   "src": "media/img/sci.weather.weather.L4/flow.p1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.weather.weather.L4/intro.webp",
+  "credit": "NASA, public domain"
+ },
  "setup.e2.0": {
   "src": "media/img/sci.weather.weather.L4/setup.e2.0.webp",
   "drawn": true
@@ -30,5 +78,13 @@
  "summary": {
   "src": "media/img/sci.weather.weather.L4/summary.webp",
   "credit": "Maxime Raynal from France · CC BY 2.0 · Wikimedia Commons"
+ },
+ "term.23": {
+  "src": "media/img/sci.weather.weather.L4/term.23.webp",
+  "credit": "pingnews.com, Public domain, via Openverse (flickr)"
+ },
+ "term.29": {
+  "src": "media/img/sci.weather.weather.L4/term.29.webp",
+  "credit": "NASA, public domain"
  }
 }

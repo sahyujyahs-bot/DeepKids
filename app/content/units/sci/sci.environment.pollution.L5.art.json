@@ -1,4 +1,8 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.environment.pollution.L5/expl.0.webp",
+  "drawn": true
+ },
  "expl.1": {
   "src": "media/img/sci.environment.pollution.L5/expl.1.webp",
   "drawn": true
@@ -17,6 +21,10 @@
  },
  "expl.6": {
   "src": "media/img/sci.environment.pollution.L5/expl.6.webp",
+  "drawn": true
+ },
+ "expl.8": {
+  "src": "media/img/sci.environment.pollution.L5/expl.8.webp",
   "drawn": true
  },
  "flow.a2": {
@@ -46,6 +54,10 @@
  "flow.p1": {
   "src": "media/img/sci.environment.pollution.L5/flow.p1.webp",
   "drawn": true
+ },
+ "intro": {
+  "src": "media/img/sci.environment.pollution.L5/intro.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.e1.0": {
   "src": "media/img/sci.environment.pollution.L5/setup.e1.0.webp",
