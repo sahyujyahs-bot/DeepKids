@@ -95,6 +95,8 @@ def unit_parts(u):
     """The unit's parts in the order the app's feed shows them (mirrors fxCards/fxSecMeta in the app), each as
     [id, title, kind, minutes, questions the app checks, days it runs, key prefix of those questions, links, schedule, materials, tier]."""
     order = [o for o in u['plan']['default_order'] if o != 'agreed']   # what we know for sure is folded into how it really works
+    tg = [x.get('tier') for x in u.get('explanations', [])]   # a unit that tags its core-ideas cards keeps the optional ones in a part of their own
+    if 'opt' in tg and any(t not in (None, 'opt') for t in tg) and 'explanations' in order and 'explanations_more' not in order: order.insert(order.index('explanations') + 1, 'explanations_more')
     if u.get('roots') and 'roots' not in order: order.append('roots')
     if u.get('how_we_found_out') and 'how_we_found_out' not in order: order.append('how_we_found_out')
     for k in ("videos", "jokes", "maths", "applications", "photos", "spotted", "did_you_know", "ask_kids", "song", "links", "buy"):
@@ -115,8 +117,6 @@ def unit_parts(u):
             mats = [[m, '', ''] if isinstance(m, str) else [m.get('item', ''), str(m.get('qty', '')), bl.get(m.get('buy'), '')] for m in x.get('materials', [])]
             out.append([o, x['title'], k, x.get('mins') or 10, req, x.get('days') or 1, pre, links, sched, mats]); continue
         if o not in PLAB or not u.get(o.replace('_more', '')): continue
-        tiers = {x.get('tier') for x in u.get('explanations', [])}   # a unit that tags its core-ideas cards keeps the optional ones in a part of their own
-        if o == 'explanations_more' and 'opt' not in tiers: continue
         if o == 'song' and u['id'] not in SONG_UNITS: continue   # a song part only when its song is written (the app draws no card otherwise, and its button would open nothing)
         m = {"story": u['story'].get('mins', 10), "terms": round(u.get('cards_mins', 20) / 2), "explanations": 15 if u.get('agreed') else 12, "explanations_more": 8, "quiz": len(u['quiz']), "big_questions": 10,
              "challenging": 8, "videos": sum(v.get('mins', 0) for v in u['videos']), "roots": (u['roots'].get('practice', {}).get('mins') or 3) + 8}.get(o, 5)
@@ -138,7 +138,7 @@ def unit_parts(u):
         first = next((p[0] for p in out if p[2] == kind), None)
         if first: need.add(first)
     for p in out:
-        p.append('req' if p[0] in need or p[2] in ('intro', 'explanations', 'quiz') else 'rec' if p[2] in ('roots', 'big_questions', 'terms', 'how_we_found_out') else 'opt')
+        p.append('opt' if p[0] == 'explanations_more' else 'req' if p[0] in need or p[2] in ('intro', 'explanations', 'quiz') else 'rec' if p[2] in ('roots', 'big_questions', 'terms', 'how_we_found_out') else 'opt')
     return out
 # the unit's games for the Library: quick ones (12 cards or fewer, or nothing to print) carry their rules and the
 # words to write on paper slips, so they can be played without printing
