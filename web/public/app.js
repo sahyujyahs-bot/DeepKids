@@ -1437,9 +1437,10 @@ function pinOrder(s, q) {
 }
 // the opposite of logSession: a lesson ticked off by mistake goes back to not done
 function unlogSession(u, date) {
-  const i = S.log.findIndex((l) => l.date === date && l.key === u.k && l.kind !== "skipped");
-  if (i < 0) return;
-  S.log.splice(i, 1);
+  const n = S.log.length;
+  S.log = S.log.filter((l) => !(l.date === date && l.key === u.k && l.kind !== "skipped"));
+  if (u.board === "unit") S.tl[date + "|unticked|" + u.k] = Date.now(); // the unit's clock must not tick it done again
+  if (S.log.length === n) return;
   const p = u.board !== "unit" && S.progress[u.k];
   if (!p) return;
   p.sessions = Math.max(0, (p.sessions || 0) - 1);
@@ -1447,6 +1448,7 @@ function unlogSession(u, date) {
   else if (p.status === "completed" && p.sessions < sessionsFor(u)) p.status = "learning";
 }
 function logSession(u, kind) {
+  delete S.tl[today + "|unticked|" + u.k];
   if (u.board === "unit") {
     const d = new Date();
     S.log.unshift({
@@ -8396,7 +8398,7 @@ function fxSecMeta(u, o, ent) {
         challenging: 8,
         roots: (u.roots?.practice?.mins || 3) + 8,
       }[o] || 5;
-  return { id: o, title: m[0], emoji: m[1], kind: o, mins, lead: m[2] };
+  return { id: o, title: u.plan.titles?.[o] || m[0], emoji: m[1], kind: o, mins, lead: m[2] };
 }
 /* colour coding: every kind of part has one colour, label, emoji and line icon (and a name for its tile on the unit's
    first screen), used on the first screen, the opening card and every card */
@@ -8677,7 +8679,7 @@ function fxHowTo(u, SL, TR) {
     const L = SL.filter((s) => TR[s.id] === t);
     return `<li><i class="fxtier" data-t="${t}">${FXTIER[t]}</i> ${what} <span class="fxsm">${L.length} part${L.length === 1 ? "" : "s"} · ${L.reduce((n, s) => n + s.mins, 0)} min</span></li>`;
   };
-  return `<section class="fxway"><h2>You don't have to do everything</h2><ul>${line("req", "The core: Learn, one experiment, one activity and the check, plus any part the quiz asks about.")}${line("rec", "The deepest thinking: Roots, Think questions and terms. Best when there is time and mood.")}${line("opt", "Stories, games, projects, worksheets and more. Pick by interest.")}</ul><p class="fxsm">Doing the whole unit gives more ways to meet the same ideas.</p><button class="link xs" data-fx="way">Hide this</button></section>`;
+  return `<section class="fxway"><h2>You don't have to do everything</h2><ul>${line("req", u.plan.required ? "The core path: the guided steps and the check." : "The core: Learn, one experiment, one activity and the check, plus any part the quiz asks about.")}${line("rec", "The deepest thinking: Roots, Think questions and terms. Best when there is time and mood.")}${line("opt", "Stories, games, projects, worksheets and more. Pick by interest.")}</ul><p class="fxsm">Doing the whole unit gives more ways to meet the same ideas.</p><button class="link xs" data-fx="way">Hide this</button></section>`;
 }
 // a video's thumbnail becomes the YouTube player (unit cards and chapter pages)
 function ytPlay(b) {
@@ -8703,7 +8705,7 @@ function fxDraw(open, cards) {
     TR = fxTiers(u, SL),
     main = SL.filter((s) => TR[s.id] !== "opt"),
     mainMin = main.reduce((a, s) => a + s.mins, 0),
-    F0 = ui.fxF || "all",
+    F0 = ui.fxF || (u.plan.required ? "main" : "all"), // a guided unit opens on its short required path
     shown = (s) => SL.indexOf(s) === open || F0 === "all" || (F0 === "main" ? TR[s.id] !== "opt" : TR[s.id] === "opt"),
     ref = onDkTrack() ? "" : unitRef(u.id),
     groups = [
@@ -8726,7 +8728,7 @@ function fxDraw(open, cards) {
   const d =
     fxShow(`<div class="fxpage"><div class="fxclock" role="status">${fxClock(u)}</div><header class="fxhd">${likeBtn("unit|" + u.id, u.title, "fxlike", 'data-fx="like"')}<button class="likebtn fxshare" data-fx="share" aria-label="Share: ${esc(u.title)}">${icon("share")}</button><button class="fxround" data-fx="close" aria-label="Close this unit">${icon("close")}</button><div class="fxcover">${fxCoverPic(u)}</div>
     <div class="fxtitle"><span class="fxeb2">${esc(u.id.split(".")[1].replace(/-/g, " "))} · Class ${cls}</span><h1>${esc(u.title)}</h1>${fxBuildsOn(u)}<span class="fxlab">About this unit</span><p class="fxsum">${esc(u.summary.text)}</p><button class="link sm" data-fx="sum">Read all</button>
-    <div class="fxtiles"><span><b>${mainMin}</b>min to do</span><span><b>${SL.length}</b>parts</span><span><b>${done}</b>done</span>${fxStar()}</div>${ref ? `<p class="fxmeta">${esc(ref)}</p>` : ""}</div></header>
+    <div class="fxtiles"><span><b>${mainMin}</b>min to do</span><span><b>${u.plan.required ? main.length : SL.length}</b>parts</span><span><b>${done}</b>done</span>${fxStar()}</div>${ref ? `<p class="fxmeta">${esc(ref)}</p>` : ""}</div></header>
     <div class="fxcols"><div class="fxcol">${lensCard(u)}${fxLearn(u)}${fxHowTo(u, SL, TR)}${done || spent ? `<div class="fxbar"><i style="width:${(100 * done) / SL.length}%"></i></div><p class="fxsm">${done} of ${SL.length} parts done · ${fxMin(spent)} spent. ${fxScore(u)}</p>` : ""}
     <p class="fxsm">${rank[fxUnitSt("unit|" + u.id)] >= 2 ? "✓ This unit counts as done and comes back in the refresher. " : ""}<button class="link xs" data-fx="unitdone">${fxSt().done[u.id]?.["unit:man"] ? "Undo mark as done" : "Already know this? Mark the unit done"}</button></p>
     ${cont >= 0 && cont < SL.length ? `<button class="btn big fxstart" data-fx="sec" data-s="${cont}" data-c="${pos.c || 0}">${icon("play")}Continue: ${fxKC(SL[cont].kind)[0]}</button>` : `<button class="btn big fxstart" data-fx="sec" data-s="0">${icon("play")}Start</button>`}
@@ -8741,7 +8743,14 @@ function fxDraw(open, cards) {
           : `<section class="fxgroup" data-g="${g}" style="--kc:${FXKC[g][2]}"><h2>${icon(FXKC[g][3])}${FXKC[g][4]}<span>${n ? `${n} of ${L.length} done` : `${L.length} part${L.length === 1 ? "" : "s"}`}</span></h2><ol class="fxparts">${L.map(part).join("")}</ol></section>`;
       })
       .join("")}${fxUnitLinks(u)}${fxAlso(u)}</div>
-    <aside class="fxplan" aria-label="Lesson plan"><h2>Lesson plan</h2><p class="fxsm">Every part, in the order we teach it.</p><ol>${SL.map((s, i) => `<li><button data-fx="sec" data-s="${i}" class="${fxSecState(u, s)}${i === open ? " now" : ""}" style="--kc:${fxKC(s.kind)[2]}"><i>${i + 1}</i><span>${esc(s.title)}</span><em>${s.mins} min</em></button></li>`).join("")}</ol></aside></div></div>`);
+    <aside class="fxplan" aria-label="Lesson plan"><h2>Lesson plan</h2><p class="fxsm">Every part, in the order we teach it.</p><ol>${SL.filter(
+      shown,
+    )
+      .map((s, n) => {
+        const i = SL.indexOf(s);
+        return `<li><button data-fx="sec" data-s="${i}" class="${fxSecState(u, s)}${i === open ? " now" : ""}" style="--kc:${fxKC(s.kind)[2]}"><i>${n + 1}</i><span>${esc(s.title)}</span><em>${s.mins} min</em></button></li>`;
+      })
+      .join("")}</ol></aside></div></div>`);
   d.querySelector(".fxpage").scrollTop = y;
   return d;
 }
@@ -9589,7 +9598,11 @@ function fxLogSession(id) {
   const u = unitBy("unit|" + id),
     F = fxSt(),
     g = u && fxDays(u)[0];
-  if (g && !S.log.some((l) => l.date === today && l.key === u.k && l.kind !== "skipped")) {
+  if (
+    g &&
+    !S.tl[today + "|unticked|" + u.k] &&
+    !S.log.some((l) => l.date === today && l.key === u.k && l.kind !== "skipped")
+  ) {
     if ((F.day[id]?.[today] || 0) >= fxCap(u) * 60) logSession(u, "plan");
   }
   save();
@@ -15721,7 +15734,7 @@ function itemDetail(it, date, upNext) {
     const P = it.u.board === "unit" ? fxProgress(it.u.c.unit) : null;
     return `${P ? `<p class="sm muted dhead">${P.started ? `${P.done} of ${P.parts} parts done` : "Not started yet"}</p>` : ""}
     ${prep.length ? `<div class="sm"><b style="font-family:var(--display)">Have ready</b><ul class="haveready">${prep.map((p) => `<li>${esc(p.task.replace(/^(Gather|Get):? /, "").replace(/ \(\d+\)$/, ""))}</li>`).join("")}</ul></div>` : ""}
-    <div class="row">${!it.done && !it.bonus ? `<button class="btn soft sm" data-act="swap" data-s="${it.s}">Swap topic</button>` : ""}${isT && !it.done ? (it.bonus ? `<button class="btn line sm" data-act="less" data-s="${it.s}">Not now</button>` : `<button class="btn line sm" data-act="skip" data-s="${it.s}">Not today</button>`) : ""}</div>`;
+    <div class="row">${isT && it.done ? `<button class="btn sm" data-act="play" data-id="${it.id}">Open it</button>` : ""}${!it.done && !it.bonus ? `<button class="btn soft sm" data-act="swap" data-s="${it.s}">Swap topic</button>` : ""}${isT && !it.done ? (it.bonus ? `<button class="btn line sm" data-act="less" data-s="${it.s}">Not now</button>` : `<button class="btn line sm" data-act="skip" data-s="${it.s}">Not today</button>`) : ""}</div>`;
   }
   if (it.kind === "prep") {
     const more = it.prep.length - 4;
@@ -16526,7 +16539,7 @@ Object.assign(ACT, {
       if (it.done) {
         unlogSession(it.u, date);
         sfx("flip");
-        toast("Marked as not done");
+        toast("Marked as not finished");
         commit();
         return;
       }
