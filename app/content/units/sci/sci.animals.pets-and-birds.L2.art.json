@@ -23,9 +23,17 @@
   "src": "media/img/sci.animals.pets-and-birds.L2/summary.webp",
   "credit": "Karl Wagner · Public domain · Wikimedia Commons"
  },
+ "term.0": {
+  "src": "media/img/sci.animals.pets-and-birds.L2/term.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.1": {
   "src": "media/img/sci.animals.pets-and-birds.L2/term.1.webp",
   "drawn": true
+ },
+ "term.10": {
+  "src": "media/img/sci.animals.pets-and-birds.L2/term.10.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.11": {
   "src": "media/img/sci.animals.pets-and-birds.L2/term.11.webp",
@@ -43,6 +51,26 @@
   "src": "media/img/sci.animals.pets-and-birds.L2/term.14.webp",
   "drawn": true
  },
+ "term.15": {
+  "src": "media/img/sci.animals.pets-and-birds.L2/term.15.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.16": {
+  "src": "media/img/sci.animals.pets-and-birds.L2/term.16.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.17": {
+  "src": "media/img/sci.animals.pets-and-birds.L2/term.17.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.18": {
+  "src": "media/img/sci.animals.pets-and-birds.L2/term.18.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.19": {
+  "src": "media/img/sci.animals.pets-and-birds.L2/term.19.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.2": {
   "src": "media/img/sci.animals.pets-and-birds.L2/term.2.webp",
   "drawn": true
@@ -54,6 +82,10 @@
  "term.21": {
   "src": "media/img/sci.animals.pets-and-birds.L2/term.21.webp",
   "drawn": true
+ },
+ "term.22": {
+  "src": "media/img/sci.animals.pets-and-birds.L2/term.22.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.23": {
   "src": "media/img/sci.animals.pets-and-birds.L2/term.23.webp",
@@ -71,17 +103,45 @@
   "src": "media/img/sci.animals.pets-and-birds.L2/term.26.webp",
   "drawn": true
  },
+ "term.27": {
+  "src": "media/img/sci.animals.pets-and-birds.L2/term.27.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.28": {
+  "src": "media/img/sci.animals.pets-and-birds.L2/term.28.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.29": {
+  "src": "media/img/sci.animals.pets-and-birds.L2/term.29.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.3": {
+  "src": "media/img/sci.animals.pets-and-birds.L2/term.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.30": {
   "src": "media/img/sci.animals.pets-and-birds.L2/term.30.webp",
   "drawn": true
+ },
+ "term.31": {
+  "src": "media/img/sci.animals.pets-and-birds.L2/term.31.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.32": {
   "src": "media/img/sci.animals.pets-and-birds.L2/term.32.webp",
   "drawn": true
  },
+ "term.33": {
+  "src": "media/img/sci.animals.pets-and-birds.L2/term.33.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.34": {
   "src": "media/img/sci.animals.pets-and-birds.L2/term.34.webp",
   "drawn": true
+ },
+ "term.35": {
+  "src": "media/img/sci.animals.pets-and-birds.L2/term.35.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.4": {
   "src": "media/img/sci.animals.pets-and-birds.L2/term.4.webp",
@@ -95,8 +155,16 @@
   "src": "media/img/sci.animals.pets-and-birds.L2/term.6.webp",
   "drawn": true
  },
+ "term.7": {
+  "src": "media/img/sci.animals.pets-and-birds.L2/term.7.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.8": {
   "src": "media/img/sci.animals.pets-and-birds.L2/term.8.webp",
   "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.animals.pets-and-birds.L2/term.9.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  }
 }
