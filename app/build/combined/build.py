@@ -81,7 +81,7 @@ import re, importlib.util as _iu
 _sp = _iu.spec_from_file_location('c3d', os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'c3_daily.py')); _m = _iu.module_from_spec(_sp); _sp.loader.exec_module(_m); C3D = _m.X   # NCERT Class 3 chapter extras (jokes and more)
 FXORDER = ("intro", "activities", "experiments", "terms", "explanations", "videos", "how_we_found_out", "story", "games", "worksheets", "quiz", "applications", "maths", "projects", "challenges", "big_questions", "open_questions", "challenging", "roots", "spotted", "did_you_know", "ask_kids", "photos", "models", "jokes", "song", "links", "buy")
 FLOWK = ("games", "experiments", "activities", "projects", "challenges")
-PLAB = {"intro": "Before we begin", "story": "The story", "terms": "Flashcards", "explanations": "The core ideas", "how_we_found_out": "How we found out",
+PLAB = {"explanations_more": "More core ideas", "intro": "Before we begin", "story": "The story", "terms": "Flashcards", "explanations": "The core ideas", "how_we_found_out": "How we found out",
         "challenging": "Is this true?", "big_questions": "Big questions", "roots": "Roots", "videos": "Watch", "quiz": "Quiz", "open_questions": "Nobody knows yet",
         "jokes": "Jokes", "maths": "Maths", "applications": "Where people use it", "photos": "Real pictures", "spotted": "Spot it around you", "did_you_know": "Did you know?",
         "ask_kids": "Ask during the day", "song": "Song", "links": "Try these and go see", "buy": "What to buy or find"}
@@ -102,7 +102,7 @@ def unit_parts(u):
     ents = {x['id']: (k, x) for k in FLOWK for x in u.get(k, [])}
     ents.update({w['id']: ('worksheets', w) for w in u.get('worksheets', [])})
     # the same teaching order in every unit (mirrors FXORDER in the app): notice, try, explain, practise, apply, go deeper
-    order.sort(key=lambda o: FXORDER.index(k) if (k := ents[o][0] if o in ents else o) in FXORDER else len(FXORDER))
+    order.sort(key=lambda o: FXORDER.index(k) if (k := ents[o][0] if o in ents else o.replace('_more', '')) in FXORDER else len(FXORDER))
     out = []
     for o in order:
         if o in ents:
@@ -114,13 +114,15 @@ def unit_parts(u):
             bl = {b.get('id'): b.get('url', '') for b in u.get('buy', []) if b.get('id')}
             mats = [[m, '', ''] if isinstance(m, str) else [m.get('item', ''), str(m.get('qty', '')), bl.get(m.get('buy'), '')] for m in x.get('materials', [])]
             out.append([o, x['title'], k, x.get('mins') or 10, req, x.get('days') or 1, pre, links, sched, mats]); continue
-        if o not in PLAB or not u.get(o): continue
+        if o not in PLAB or not u.get(o.replace('_more', '')): continue
+        tiers = {x.get('tier') for x in u.get('explanations', [])}   # a unit that tags its core-ideas cards keeps the optional ones in a part of their own
+        if o == 'explanations_more' and 'opt' not in tiers: continue
         if o == 'song' and u['id'] not in SONG_UNITS: continue   # a song part only when its song is written (the app draws no card otherwise, and its button would open nothing)
-        m = {"story": u['story'].get('mins', 10), "terms": round(u.get('cards_mins', 20) / 2), "explanations": 15 if u.get('agreed') else 12, "quiz": len(u['quiz']), "big_questions": 10,
+        m = {"story": u['story'].get('mins', 10), "terms": round(u.get('cards_mins', 20) / 2), "explanations": 15 if u.get('agreed') else 12, "explanations_more": 8, "quiz": len(u['quiz']), "big_questions": 10,
              "challenging": 8, "videos": sum(v.get('mins', 0) for v in u['videos']), "roots": (u['roots'].get('practice', {}).get('mins') or 3) + 8}.get(o, 5)
         req, pre = (sum(1 for i in u['quiz'] if i.get('t') in CHECK_T), "quiz.") if o == 'quiz' else (0, "")
         links = [mm['math_unit'] for mm in u.get('maths', []) if mm.get('math_unit')] if o == 'maths' else []
-        out.append([o, u['plan'].get('titles', {}).get(o, PLAB[o]), o, m, req, 1, pre, links, [], []])
+        out.append([o, PLAB[o], 'explanations' if o == 'explanations_more' else o, m, req, 1, pre, links, [], []])
     # how much of a unit to do (the app shows it as Required, Recommended or Optional): Required is the way in, the core ideas,
     # the quiz, the first experiment and first activity, and any part a quiz question needs; Recommended is Roots, big
     # questions, flashcards and how we found out; everything else is Optional. A unit is done when both are done.
