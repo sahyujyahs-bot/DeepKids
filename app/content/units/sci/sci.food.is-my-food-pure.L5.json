@@ -182,7 +182,7 @@
    ],
    "art": "A tumbler of milk with a magnified circle showing water, fat droplets, protein and sugar as different shapes, and three speech bubbles each defining 'pure' differently.",
    "context": "This card shows that the main word of the lesson, 'pure', means different things to a chemist, the law and a shopper.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "How any simple test works: find one way the food and the adulterant behave differently",
@@ -297,7 +297,7 @@
    "one_view": "The events of 2008 and the weakness of stand-in measurements are fully documented. The general pattern is also known outside food, and it appears in the big questions.",
    "art": "A lactometer floating in a jar of milk reading 'normal', with small sacks labelled water, sugar and starch tipped in behind the jar.",
    "context": "This card shows that testing is a contest, and tells the worst known case of a test being fooled.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Density and the microscope: two old ways to tell one thing from another",
@@ -421,7 +421,7 @@
    ],
    "art": "A timeline with an ancient market scene and a balance at one end, a medieval inspector in the middle, and a modern food packet with a 14-digit licence number at the other end.",
    "context": "This card gives India's present food law and shows that rules against food fraud are as old as markets.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "What a family can do: buy whole, look closely, test, keep the packet, and report",

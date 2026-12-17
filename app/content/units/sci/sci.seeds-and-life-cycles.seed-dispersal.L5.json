@@ -242,7 +242,7 @@
    ],
    "perspectives": [],
    "art": "A bar chart drawn as columns of seeds: a tall column close to a tree, shorter and shorter columns farther away, and one single seed very far to the right.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Carried by water",
@@ -313,7 +313,7 @@
    ],
    "perspectives": [],
    "art": "An old sailing ship on the sea between two coasts, with a line of small pictures above it going one way (chilli, tomato, potato, maize) and another line going the other way (pepper, mango, sugarcane).",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "People as seed savers",
@@ -327,7 +327,7 @@
    ],
    "perspectives": [],
    "art": "A woman sitting on a veranda among clay pots and cloth bundles of seeds, each with a label, holding out a handful of seeds to a child.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Does a plant decide when to let a seed go?",

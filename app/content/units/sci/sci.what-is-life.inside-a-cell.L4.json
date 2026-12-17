@@ -258,7 +258,7 @@
      "explanation": "The host was a close cousin of today's Asgard archaea, and she already had some genes that eukaryotes use."
     }
    ],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "How does a cell choose which pages to read?",
@@ -272,7 +272,7 @@
    ],
    "art": "Three cells with the same big book in the nucleus, each with a different page lit up in a different colour.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

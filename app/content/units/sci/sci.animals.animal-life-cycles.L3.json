@@ -301,7 +301,7 @@
    "perspectives": [],
    "art": "Three rows: a chick growing into a hen. A small wingless grasshopper growing into a winged one. A caterpillar, chrysalis and butterfly.",
    "context": "This card sorts animals into three kinds, by how they grow up.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Why change shape at all?",
@@ -330,7 +330,7 @@
    "perspectives": [],
    "art": "A tadpole with a small glowing spot in their neck, sending glowing dots through their body towards new legs.",
    "context": "This card explains how a young animal's body knows when to change: chemical messages called hormones.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Are they still the same animal?",
@@ -385,7 +385,7 @@
    "perspectives": [],
    "art": "A big loop: a star exploding, dust becoming a planet, a plant, a caterpillar, a butterfly, a fallen butterfly in soil, and back to a plant.",
    "context": "This card is about where the material in an animal's body comes from, and where that material goes when the animal dies.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "What nobody knows yet",
@@ -399,7 +399,7 @@
    "perspectives": [],
    "art": "A chrysalis hanging from a twig with a big question mark drawn faintly inside the case.",
    "context": "This card lists questions about life cycles that scientists still cannot answer.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

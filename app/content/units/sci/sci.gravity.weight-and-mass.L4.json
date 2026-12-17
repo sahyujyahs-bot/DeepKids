@@ -179,7 +179,7 @@
    ],
    "art": "A graph with stretch along the bottom and load up the side, showing a straight line for a spring and a bent line for a rubber band.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "How strongly a world pulls: newtons for each kilogram",
@@ -291,7 +291,7 @@
    ],
    "art": "A cut-away of the Earth showing rock on the outside and a large iron core in the middle, and a torsion balance with two lead balls in the corner of the picture.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "How scales and the kilogram work today",
@@ -305,7 +305,7 @@
    ],
    "art": "A bathroom scale cut open to show a metal bar with a small grid of wire on it, and a cylinder in a glass bell jar beside it.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Big G: the number scientists cannot agree on",

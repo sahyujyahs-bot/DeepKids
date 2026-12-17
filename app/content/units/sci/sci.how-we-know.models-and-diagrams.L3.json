@@ -150,7 +150,7 @@
    ],
    "art": "An orange with a face of continents drawn on it, beside its peel flattened and torn, beside a rectangular world map with Greenland drawn huge.",
    "context": "This card shows that a map is a model too. Even a trusted map bends the truth in one way to keep it in another.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Some models are made of numbers and run inside computers",
@@ -356,7 +356,7 @@
    "one_view": "This is how engineering is done everywhere, and it is described here as plain fact.",
    "art": "A small model aeroplane on a stand inside a clear tunnel with streamers of smoke flowing over its wings, and an engineer taking notes.",
    "context": "This card shows how models are used in engineering to try an idea safely.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Other living beings use models too",
@@ -414,7 +414,7 @@
    ],
    "art": "A scientist holding up a paper map in front of a real landscape, with the edges of the map lining up with the hills in some places and not in others.",
    "context": "This card gives the open argument about what a successful model tells us about the real world.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The world you see may be a model that your body builds",

@@ -312,7 +312,7 @@
    "one_view": "The fall of pressure with height is measured everywhere and agreed. It was first shown in 1648, as the discovery story in this lesson tells.",
    "art": "A mountain side with four heights marked, sea level, Ooty, Leh and Everest, each with a column of air above it getting shorter, and a chips packet that is flat at the bottom and puffed at the top.",
    "context": "This card shows how pressure changes with height, with examples from Indian hill towns.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Air that spreads out cools, and that is why hill towns are cool",
@@ -328,7 +328,7 @@
    "one_view": "Cooling of rising air is measured by weather balloons every day. The misconception about being nearer the Sun is common, but no scientist holds it.",
    "art": "A parcel of air drawn as a small circle at the foot of a hill and a larger, bluer circle higher up, with thermometers showing 30 degrees below and 18 degrees above.",
    "context": "This card joins pressure to temperature and explains why high places are cold.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Air flows from high pressure towards low pressure, and the turning Earth bends its path",
@@ -392,7 +392,7 @@
    ],
    "art": "A strip of everyday humidity signs: a long hair on a small frame with a pointer, a damp salt dish, a swollen wooden door and a page of an old calendar.",
    "context": "This card shows how hair, salt, wood and old calendars respond to the same three measurements.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

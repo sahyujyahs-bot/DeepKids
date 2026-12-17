@@ -223,7 +223,7 @@
    ],
    "perspectives": [],
    "art": "A bacterium with a thick wall bursting after a tablet, beside a human cell with no wall untouched and a virus with no wall either.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Where medicines come from",
@@ -284,7 +284,7 @@
    "one_view": "Every health centre has jobs like these, so there is one view here. The number of staff and their names change from place to place.",
    "context": "This card says who does what when a family goes to a health centre or a health camp.",
    "art": "A health centre with a doctor at a desk, a nurse weighing a baby, a chemist behind a counter and an ASHA worker walking up a village path.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Vaccines in simple words",

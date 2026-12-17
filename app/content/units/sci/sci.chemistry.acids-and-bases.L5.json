@@ -288,7 +288,7 @@
    "one_view": "The idea of capacity is agreed. How much a given liquid holds is found by experiment, with the drop count.",
    "art": "A graph with drops added on the bottom and pH on the side, showing a long flat stretch and then a sudden drop, beside a sponge soaking up water until it is full.",
    "context": "This card explains the result of the Drop Count: a buffer holds steady only until its store is used up.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Counting drops: titration",
@@ -370,7 +370,7 @@
    ],
    "art": "A diagram showing breath, blood and kidney as three linked circles, with the breath circle marked seconds and the kidney circle marked hours and days.",
    "context": "This card explains how the body refills its buffer, which is why blood stays steady for a lifetime.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Acids in living things",

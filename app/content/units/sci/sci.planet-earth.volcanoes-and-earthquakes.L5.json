@@ -303,7 +303,7 @@
    "one_view": "The pattern is agreed. Scientists argue about whether it holds for the very largest earthquakes a fault can make.",
    "art": "A bar chart with a tiny bar for magnitude 8, a taller bar for 7, a much taller bar for 6, and a bar for 5 that runs off the top.",
    "context": "This card gives the pattern in earthquake sizes, which you can check on a real list.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Aftershocks follow a large earthquake and fade slowly",
@@ -319,7 +319,7 @@
    "one_view": "Seismologists agree aftershocks fade this way. They still cannot say when the largest aftershock will strike.",
    "art": "A line graph that drops steeply at first and then flattens out into a long tail, with tiny houses shaking less and less along it.",
    "context": "This card explains aftershocks and why care is needed for weeks after a large earthquake.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The same earthquake shakes soft ground harder than rock",
@@ -351,7 +351,7 @@
    "one_view": "Engineers agree on how liquefaction works. The hard part is mapping exactly which ground will liquefy.",
    "art": "Four apartment blocks leaning at different angles, one lying on its side, beside a river.",
    "context": "This card explains the main idea of the lesson, which the Sinking House experiment makes in a tray.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Every building has its own beat, and shaking in time with that beat makes it sway most",
@@ -475,7 +475,7 @@
    ],
    "art": "A fault on the left sending a fast thin wave and a slow strong wave towards a city on the right, with a phone in the city showing an alert between the two.",
    "context": "This card separates prediction, forecast and early warning, and says honestly what is not possible.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "People can set off earthquakes, as at the Koyna dam",
@@ -551,7 +551,7 @@
    ],
    "art": "A scientist pointing at a chart of five coloured levels, while village elders watch a film of a volcano on a screen.",
    "context": "This card joins the science of warning signs to the people who must decide to move.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "How should scientists speak about a small chance of a great danger?",
@@ -579,7 +579,7 @@
    ],
    "art": "A worried crowd in an old stone square, and a group of experts at a long table with microphones.",
    "context": "This card gives the hard question of the lesson: how to warn people truthfully.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

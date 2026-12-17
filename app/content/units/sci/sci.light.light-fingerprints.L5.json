@@ -51,7 +51,7 @@
    "one_view": "How a grating spreads light is ordinary, measured optics, and no other account of it is in use.",
    "art": "A close-up of a disc's surface showing fine parallel ridges, with white light arriving and red, green and blue rays leaving at three different angles.",
    "context": "This card explains how a disc spreads light, and why a narrow slit keeps the colours from smearing.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A glowing solid gives a smooth band, and a glowing thin gas gives separate bright lines",
@@ -255,7 +255,7 @@
    "one_view": "Saha's equation is tested physics, used daily in astronomy. Astronomers of the time, such as Henry Norris Russell, took it up within a few years.",
    "art": "Three stars in a row, blue-white, white and orange, each with a strip of spectrum below, the hydrogen lines faint, strong and faint, and a thermometer scale running under all three.",
    "context": "This card explains why stars made of the same elements show different lines: their temperatures differ.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Cecilia Payne found that the stars are mostly hydrogen and helium, and was told this was impossible",
@@ -295,7 +295,7 @@
    "one_view": "The Doppler shift is measured for sound and light every day, including in traffic speed guns and weather radar.",
    "art": "A star with waves bunched on the side facing a telescope and stretched on the other side, and two strips of the same line pattern, one slid slightly towards blue and one towards red.",
    "context": "This card shows that the same lines also tell how fast a star or galaxy is moving towards us or away.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Lines also tell temperature, spin and magnetism, and Indian observatories read the Sun this way",
@@ -311,7 +311,7 @@
    "one_view": "Each of these effects has been produced in the laboratory and matched to the sky.",
    "art": "The white observatory domes on a hill at Kodaikanal, with a strip of spectrum beside them in which one dark line is split into three.",
    "context": "This card shows what else a spectrum tells besides the elements, and where in India the Sun's spectrum is read.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Molecules have fingerprints too, which C. V. Raman found in Kolkata",
@@ -407,7 +407,7 @@
    ],
    "art": "A spiral galaxy with its bright stars in the middle and a faint grey cloud drawn far beyond them, with a question mark and a blank spectrum strip beside the cloud.",
    "context": "This card marks the limit of the method: spectra read only matter that deals with light, and most matter may not.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

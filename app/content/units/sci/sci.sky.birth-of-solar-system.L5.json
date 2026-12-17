@@ -176,7 +176,7 @@
    ],
    "art": "A row of four sketches: a swirling cloud, a comet hitting the Sun, a star passing and a flat disc with a bright centre.",
    "context": "This card tells how the nebular idea was doubted, replaced and then restored. It also gives older ways of thinking about how the world came to be.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The disc round the young Sun was hot near the Sun and very cold far away",
@@ -233,7 +233,7 @@
    "one_view": "The freezing temperatures are measured in laboratories, and ALMA has located one line, through a tracer molecule. The exact distances in our own disc are model values.",
    "art": "A series of circles round a star, labelled water, carbon dioxide and carbon monoxide at increasing distance, with an arrow pointing outward.",
    "context": "This card shows that the frost line for water was the first of several lines.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Beyond the frost line there was about three times as much solid material to build with",
@@ -373,7 +373,7 @@
    ],
    "art": "Two columns: a core growing from small to large and then catching gas, and a disc breaking into a few bright clumps that shrink into planets.",
    "context": "This card sets out the main disagreement about how giant planets form, with the evidence on each side.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The rocky planets were built slowly, by collisions, over tens of millions of years",

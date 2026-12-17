@@ -172,7 +172,7 @@
    "perspectives": [],
    "one_view": "Circular motion of charges in magnetic fields is measured daily in laboratories and hospitals.",
    "art": "A dot moving in a circle with a small arrow always pointing to the centre, beside a top view of a huge ring with small magnets round it.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The Earth's field steers charged particles from the Sun towards the poles, where they make the aurora",
@@ -392,7 +392,7 @@
     }
    ],
    "art": "A large ring magnet with small dots circling inside it, each dot carrying a tiny arrow that slowly turns, and two number lines above it that almost meet.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

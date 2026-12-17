@@ -223,7 +223,7 @@
    ],
    "art": "The same water molecule drawn three ways in a row: as the letters H2O, as balls and sticks, and as three overlapping spheres with a fuzzy edge and motion lines.",
    "context": "This card looks at the clay models themselves and asks what they do and do not show.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "What is a bond, and is water simply H2O?",
@@ -326,7 +326,7 @@
    "one_view": "X-ray crystallography has given the structures of lakhs of substances, and its results are confirmed by other methods.",
    "art": "A beam of X-rays passing through a small crystal on to a photographic plate covered with a pattern of dots, with a woman at a desk beside it filling a page with numbers.",
    "context": "This card explains how anyone knows the shapes used in the clay models.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "For a hundred years, many scientists doubted that molecules were real",
@@ -353,7 +353,7 @@
    ],
    "art": "A magnified view of a speck in water being knocked about by many tiny unseen molecules, with its zigzag path traced behind it.",
    "context": "This card tells how the idea of molecules was doubted and then accepted, and gives older Indian ideas of atoms joining.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Can a substance be fully worked out from its atoms?",

@@ -165,7 +165,7 @@
    ],
    "perspectives": [],
    "art": "A child with a notebook and hand lens crouching beside a mud tube on a tree trunk, with a nibbled leaf and a feather nearby.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Plants send water to the sky",
@@ -215,7 +215,7 @@
     }
    ],
    "art": "A forest drawn twice, once as a single large tree-shaped body with organs, once as many separate trees and animals each with their own outline.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Sacred groves: forests kept by a community",
@@ -241,7 +241,7 @@
     }
    ],
    "art": "An old dark patch of forest with a small stone shrine, standing in the middle of bright green farmland, with a spring running from its foot.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "People who stood up for trees: the Bishnoi and the women of Reni",
@@ -289,7 +289,7 @@
     }
    ],
    "art": "A village pond with a notice of rules painted on a wall beside it, and families taking turns to draw water.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

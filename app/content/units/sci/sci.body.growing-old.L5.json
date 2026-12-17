@@ -185,7 +185,7 @@
    ],
    "art": "A tissue drawn as a street of cells, a few cells sitting still with small puffs of chemical drifting out, and neighbours turning pale.",
    "context": "This card adds a second likely cause of ageing: cells who stop dividing and are not cleared away.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Cells recycle their own worn parts, and the recycling slows with age",
@@ -213,7 +213,7 @@
    ],
    "art": "A cell with a worn part wrapped in a bubble moving towards a round recycling sac, where it breaks into small coloured pieces that float back out.",
    "context": "This card adds a third cause of ageing: the clearing of worn parts inside cells slows down.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Natural selection: a feature that helps a being leave young becomes more common",
@@ -346,7 +346,7 @@
    ],
    "art": "A giant tortoise on grass with a small tag on the shell, and beside her a birth record, a photograph and a sheet of weights marked by year.",
    "context": "This card shows how long tortoises live, and how scientists treat a claim of great age.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Bowhead whales may live for more than two hundred years, and their age is read from clues",
@@ -546,7 +546,7 @@
    ],
    "art": "A bright home scene with an older person laughing with a child over a game, a walking stick in the corner, a night light in the passage and a grown-up writing a note.",
    "context": "This card turns what the lesson has found into ways to care for the older people near you.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Can ageing be slowed? Scientists disagree about the aim, the methods and the limits",

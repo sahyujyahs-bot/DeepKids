@@ -64,7 +64,7 @@
    ],
    "art": "A balance with a banana on one side and a running child on the other, with an equals sign above and a large question mark behind.",
    "context": "This card says honestly that energy can be counted but has no final definition.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Food is stored energy, and food is also what a body is built from",
@@ -403,7 +403,7 @@
    ],
    "art": "A dark sea floor with a chimney of hot cloudy water, tall tube worms with red tips, white clams and crabs, lit by a small submarine's lamps.",
    "context": "This card gives the one known exception to 'all food comes from sunlight', and says how complete the exception is.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Different kinds of bodies spend energy at very different speeds",
@@ -519,7 +519,7 @@
    ],
    "art": "A candle flame and a mouse side by side, each with arrows for fuel and oxygen going in and heat coming out, and a question mark between them.",
    "context": "This card says honestly that 'life' has no final definition, and shows what the flow of energy adds to the question.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

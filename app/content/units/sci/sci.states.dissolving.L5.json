@@ -222,7 +222,7 @@
    "one_view": "The logic of ordering the steps follows from the properties of the parts. There can be more than one order that works.",
    "art": "A flow chart of three steps: a magnet lifting pins from a dry mixture, a funnel filtering sand from salty water, and a dish in the Sun leaving salt, with the property used written under each arrow.",
    "context": "This card puts the methods together and shows why their order matters.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A filter fine enough for dissolved salt: reverse osmosis, and a disagreement about using it at home",
@@ -315,7 +315,7 @@
    ],
    "art": "Two zoomed-in glasses: one with whole sugar molecules floating among water molecules, one with a salt crystal breaking into separate positive and negative ions, and a question mark between two boxes labelled physical and chemical.",
    "context": "This card gives an open disagreement about how to classify dissolving, and shows that a label can fail to fit.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Living bodies are solutions at work, and a kidney is a filter that takes back what the body needs",

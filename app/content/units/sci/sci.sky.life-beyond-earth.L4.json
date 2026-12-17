@@ -290,7 +290,7 @@
    ],
    "art": "A star with a planet crossing in front of it, a graph of brightness showing a dip, and a rainbow strip with dark gaps for each gas.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "TRAPPIST-1: seven worlds around a red dwarf",
@@ -347,7 +347,7 @@
      "explanation": "There is no agreed answer. Most scientists work with a flexible idea and judge each case by how many of the signs of life it shows."
     }
    ],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Listening for signals",

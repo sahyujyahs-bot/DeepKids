@@ -52,7 +52,7 @@
    "one_view": "These are the plain, known ways that messages travel. People only differ in which ones they use most.",
    "art": "Four panels: a person speaking to a child, a letter with a stamp, a phone showing a text, and a tablet with a pop-up box.",
    "context": "This card lists the four ways a message can reach a child, and which ones can hide the sender.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Other living beings send messages too",
@@ -261,7 +261,7 @@
    ],
    "art": "A shiny advertisement of a giant toy robot beside the real small robot in a child's hand.",
    "context": "This card shows that sellers also send messages that are made to pull at you, on screens and on packets.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "People invented seals, signatures and passwords to show who really sent a message",

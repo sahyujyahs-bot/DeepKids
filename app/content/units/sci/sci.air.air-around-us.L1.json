@@ -145,7 +145,7 @@
     }
    ],
    "art": "A row of pictures: a curtain swaying, a kite in the sky, a windmill turning, and a soap bubble drifting.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Living beings need air",
@@ -170,7 +170,7 @@
     }
    ],
    "art": "A child, a cat, a crow, a fish in a bowl and a potted tulsi plant, each with a soft curl of air going in.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

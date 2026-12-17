@@ -163,7 +163,7 @@
    "one_view": "Astronomers agree that stars shine by day as by night. Telescopes can pick out bright stars in the daytime.",
    "art": "The same patch of sky drawn twice, once blue with faint dotted outlines where the stars are, and once dark with the same stars shining.",
    "context": "This card answers why stars show only at night, which the pinhole test lets the child see for themselves.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Not every bright dot at night is a star",
@@ -239,7 +239,7 @@
    "one_view": "That farmers and sailors used the sky is recorded in many lands. The details of some old methods are less well recorded and are given as reported.",
    "art": "A farmer looking at stars low in the dawn sky over a paddy field, and a sailor on a wooden ship holding a small card on a string up to a star.",
    "context": "This card shows how sky watching fed people and guided ships, in India and elsewhere.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Astronomy and astrology both look at the sky, but they are different things",
@@ -267,7 +267,7 @@
    ],
    "art": "Two tables side by side: on one a telescope, a notebook of numbers and a Moon calendar, on the other a hand-drawn birth chart, with the same starry sky above both.",
    "context": "This card says plainly and respectfully how astronomy and astrology differ, and that they began together.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "People in every land have watched the sky, and many who did so in India are named here",

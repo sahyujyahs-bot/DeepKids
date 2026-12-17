@@ -146,7 +146,7 @@
    ],
    "art": "A blackboard showing a square-root sum with two arrows, plus 2 and minus 2, and below it an equation with two arrows, one to an electron and one to a shadowy 'anti-electron' with a question mark.",
    "context": "This card tells how antimatter was predicted from mathematics before anyone saw it.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Carl Anderson's photograph of 1932: a track that curved the wrong way",
@@ -338,7 +338,7 @@
    ],
    "art": "A tall upright tube with a cloud of dots in the middle, a few dots leaving from the top and many more leaving from the bottom.",
    "context": "This card answers the question of whether gravity acts on antimatter in the usual direction.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Antimatter bombs and antimatter engines belong to films, and the numbers show why",
@@ -353,7 +353,7 @@
    "one_view": "The amounts made and the energy costs are published by CERN, and no physicist disputes them.",
    "art": "A film poster of a glowing jar on one side, and on the other a room-sized magnet with an arrow pointing to an empty-looking spot labelled 'a few atoms'.",
    "context": "This card sets the film stories about antimatter beside the real amounts.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The great puzzle: the universe should have made equal amounts, and almost nothing should be left",

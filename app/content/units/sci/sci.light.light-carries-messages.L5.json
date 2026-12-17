@@ -90,7 +90,7 @@
    "one_view": "The short reach of the wave beyond the surface is measured and used in instruments. There is one view.",
    "art": "A zoomed-in surface of glass with a light wave reflecting inside and a faint fading glow just outside, and a fingertip ridge touching the glow and drawing light out.",
    "context": "This card explains why a touch breaks the mirror in your tumbler, and names the Indian scientist who measured it.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A second layer of glass, called cladding, protects the mirror, and three people can claim the idea",
@@ -135,7 +135,7 @@
    "one_view": "Dispersion in glass is measured for every fibre that is sold. There is one view.",
    "art": "A sharp pulse entering a long fibre and coming out wider, with its leading edge tinted one colour and its trailing edge another.",
    "context": "This card gives the second reason a flash smears on a long trip, and how engineers undo it.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Light in glass fades by the same fraction in every kilometre, never by the same amount",
@@ -327,7 +327,7 @@
    ],
    "art": "A tall lattice-shaped glass sponge on the sea floor with a tuft of fine threads at the base, and one thread shown enlarged with a core and layers.",
    "context": "This card shows light guides grown by a sponge and found in the eye, and says what is still uncertain about them.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A single photon cannot be copied without changing it, and this can keep a message secret",
@@ -342,7 +342,7 @@
    "one_view": "The physics is established and such systems are sold. How much they add to everyday safety, compared with good ordinary codes, is argued over by security engineers.",
    "art": "Single small arrows of light, tilted four different ways, travelling one by one along a fibre from one person to another, with a third figure reaching in and one arrow changing tilt.",
    "context": "This card explains how the smallest portions of light can show whether anyone has listened in.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Who invented fibre optics? The Nobel Prize named one person, and many think another was left out",

@@ -106,7 +106,7 @@
    "perspectives": [],
    "art": "A boy drawing a clock from memory with numbers in the wrong places, beside the real clock on the wall.",
    "context": "In the Sure or Right? test, you asked your family about things at home and then checked their answers. This card explains what the test showed: feeling sure does not make an answer right.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Says who? Where a claim comes from",
@@ -171,7 +171,7 @@
    "perspectives": [],
    "art": "A tally chart on a fridge door with two rows, 'Crow cawed, guest came' and 'Crow cawed, no guest', the second row much longer.",
    "context": "This card explains why some sayings feel true even when they are not.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "What makes a claim scientific?",
@@ -210,7 +210,7 @@
    "perspectives": [],
    "art": "A girl reading a railway timetable at a station in Chennai while a train pulls in on time.",
    "context": "This card says why asking 'says who?' does not mean trusting nobody.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

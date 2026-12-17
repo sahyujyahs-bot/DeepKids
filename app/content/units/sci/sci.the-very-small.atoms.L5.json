@@ -140,7 +140,7 @@
    ],
    "art": "A tiny oil drop floating between two metal plates, with five small minus signs drawn on it.",
    "context": "This card shows that charge cannot be divided without end. It comes in whole amounts, one for each electron or proton.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A whole atom is neutral because its counts match, and an atom that gains or loses an electron is an ion",
@@ -276,7 +276,7 @@
    ],
    "art": "A hydrogen atom drawn as a small red speck in the middle, a soft cloud around it, and faint wavy lines of field crossing the whole picture.",
    "context": "This card gives one measured clue about what the empty part of an atom holds, and the ways physicists read it.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Squeeze the empty room out of atoms and you get a white dwarf or a neutron star",

@@ -201,7 +201,7 @@
    ],
    "art": "Four panels: a neem tree, a kingfisher, a mushroom on a log and a circle showing rod-shaped bacteria under a microscope.",
    "context": "This card introduces the kingdoms, the largest groups of life, as the first branches of a key to everything alive.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A key ends at a name, and a two-part scientific name is the same in every language",
@@ -318,7 +318,7 @@
    ],
    "art": "A phone pointed at a leaf with three suggested names on the screen, beside a paper key with one question circled and a question mark.",
    "context": "This card describes keys with no fixed order and apps that compare pictures, and what they cannot tell you.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A DNA barcode identifies a living being from a short stretch of their DNA",
@@ -342,7 +342,7 @@
    ],
    "art": "A feather beside a strip of coloured bars, with an arrow from the strip to a shelf of similar strips, one of which matches.",
    "context": "This card explains identifying by DNA, which works even on a feather or a caterpillar, and where this method falls short.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Bacteria are identified by what they do in yes-or-no tests",
@@ -400,7 +400,7 @@
    ],
    "art": "A long row of giraffes whose coat patterns change slowly from left to right, with two people arguing over where to draw dividing lines.",
    "context": "This card says honestly that the word species, where every key ends, has no single agreed meaning.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Does knowing the name mean knowing the being?",

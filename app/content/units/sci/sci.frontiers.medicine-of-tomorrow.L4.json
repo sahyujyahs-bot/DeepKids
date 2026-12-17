@@ -255,7 +255,7 @@
    "one_view": "Stem cells and Yamanaka's method are established and have been repeated in thousands of laboratories.",
    "art": "One round cell in the centre with arrows leading out to a red blood cell, a skin cell, a nerve cell and a muscle cell, and a curved arrow looping back to the same round cell.",
    "context": "This card defines stem cells and tells how ordinary cells can be turned back into them.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Skin and the surface of the eye can already be grown from a few of a person's own cells",
@@ -335,7 +335,7 @@
    ],
    "art": "A bacterium shaped like a rod with several phages, each like a tiny lunar lander with legs, standing on the bacterium's surface.",
    "context": "This card introduces phages, viruses who attack bacteria, and the argument over using them as medicine.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Machines can now be joined to nerves, to bring back some hearing and movement",
@@ -375,7 +375,7 @@
    ],
    "art": "A vaccine vial at the centre of a world map, with thick arrows going out from India to Africa, Asia and South America.",
    "context": "This card asks who will be able to get new treatments, and gives the two sides of the argument over prices and patents.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "How far should repair go? Healing, improving, and where life ends are questions without agreed answers",
@@ -403,7 +403,7 @@
    ],
    "art": "A road that forks into three paths labelled 'heal', 'improve' and 'live longer', with a child standing at the fork holding a pair of spectacles.",
    "context": "This card raises the questions that new medicine cannot answer by experiment: what counts as healing, and how life and death are defined.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

@@ -98,7 +98,7 @@
    "one_view": "The value of Planck's constant is measured and now fixed by international agreement. Why it has this value is an open question, taken up in the last card.",
    "art": "A sand dune seen from far away as a smooth curve, with a magnifying circle showing separate grains, and the number 6.626 × 10⁻³⁴ written beneath.",
    "context": "This card gives the size of the steps and explains why nobody had noticed them.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Planck did not believe his own steps were real",
@@ -211,7 +211,7 @@
    "one_view": "The Compton effect is measured exactly and used in hospitals and astronomy. Its meaning was disputed for two years, as the next card tells.",
    "art": "A carrom board view: a wavy packet labelled 'X-ray' strikes a small electron, the electron moves off one way and a longer-wavelength wavy packet leaves at an angle the other way.",
    "context": "This card gives the evidence that persuaded most physicists: light packets collide with electrons one to one.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The hold-outs: Bohr tried to keep light a pure wave",
@@ -258,7 +258,7 @@
    ],
    "art": "A table with two boxes drawn four ways for two marked coins and three ways for two unmarked dots, with the middle two coin arrangements joined by a bracket into one.",
    "context": "This card gives the Indian contribution that completed the packet theory: photons are counted without identities.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "What Bose's counting leads to: photons crowd into the same state",

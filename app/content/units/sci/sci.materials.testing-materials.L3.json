@@ -400,7 +400,7 @@
    ],
    "perspectives": [],
    "art": "Three small scenes: a wooden stick floating beside a sunk pebble in a tub, a cane strip bending under a coin, and a glass, a butter paper and a card held over a black dot.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Why strips of the same paper tear at different numbers",
@@ -416,7 +416,7 @@
    "art": "A paper napkin held up to the light, its thin bright patches and thick dark patches showing, with three torn strips below it, each torn at a different thin patch.",
    "context": "In the width test, strips cut from the same napkin held different numbers of coins. This card explains why pieces of the same material are not all equally strong.",
    "how": "e3",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Why things tear where there is a crack",

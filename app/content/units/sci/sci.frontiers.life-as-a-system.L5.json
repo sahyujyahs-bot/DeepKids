@@ -198,7 +198,7 @@
    ],
    "art": "A crowded cell interior packed with shapes, a barrel-shaped helper protein sheltering a half-folded chain, and a floppy ribbon protein wrapping around a partner.",
    "context": "This card shows where the rule 'shape decides the job' holds and where newer findings have stretched it.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Some proteins gather into liquid droplets inside a cell, like oil in water, with no wall around them",
@@ -221,7 +221,7 @@
    ],
    "art": "A cell drawn with a few membrane-wrapped compartments and several round droplets with no outline, two of the droplets merging into one.",
    "context": "This card introduces a newer idea about how cells organise their insides, and the doubts about it.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A cell is built of struts that push and cables that pull, and scientists disagree on the best model for that",
@@ -316,7 +316,7 @@
    ],
    "art": "A ladder with rungs labelled particles, atoms, molecules, cells, bodies and forests, with arrows pointing down along one side and arrows pointing both ways along the other.",
    "context": "This card gives the strongest forms of the argument over whether wholes can be explained from parts.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Could a whole cell be calculated on a computer? A first attempt was made in 2012",

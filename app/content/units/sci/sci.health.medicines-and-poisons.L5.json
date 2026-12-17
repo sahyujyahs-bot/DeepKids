@@ -365,7 +365,7 @@
    ],
    "art": "A cone snail, a Gila monster and a Russell's viper in a row, each with a thin line to a small vial and a hospital symbol.",
    "context": "This card shows how venom proteins became tested medicines in the hands of doctors.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Snakebite is a large health problem in India, and antivenom is still being improved",
@@ -460,7 +460,7 @@
    ],
    "art": "A pond food chain from tiny water animals to a small fish to a kingfisher, with the amount of poison drawn as a growing dot at each step, and a cracked eggshell at the top.",
    "context": "This card shows how a poison can move from a field to a bird far away, and why its use is still argued.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A medicine given to cattle poisoned India's vultures",
@@ -484,7 +484,7 @@
    ],
    "art": "A cow in a field, a vulture eating from a carcass and, in a third frame, an empty tree where vultures once sat, with a small diagram of the medicine passing along each step.",
    "context": "This card gives an Indian case of a medicine that harmed other beings, and what was done about it.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A poison can come from the ground itself: arsenic in the well water of Bengal",

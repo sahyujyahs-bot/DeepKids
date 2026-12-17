@@ -223,7 +223,7 @@
    "art": "The same lodge with long curved arrows from door 1 to 2, 2 to 4, 3 to 6, and every odd door standing open, with a queue from a bus walking towards them.",
    "context": "This card takes the lodge one step further, and prepares the surprising result about even numbers.",
    "definition": "An endless set of rooms can take in an endless set of new guests. Each old guest moves to the room with double the number.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "There are exactly as many even numbers as counting numbers",
@@ -462,7 +462,7 @@
    "art": "A graph whose curve shoots straight up off the top of the page, labelled 'old theory', and a second curve that rises and falls gently, labelled 'measured'.",
    "context": "This card shows how physicists read an infinite answer, with one case that has been resolved. The next card gives one that has not.",
    "definition": "Sometimes a theory gives an infinite answer for something that can be measured. Physicists then take the theory to be incomplete at that point.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A singularity is where our best theory of gravity stops giving answers",
@@ -552,7 +552,7 @@
    ],
    "art": "Five paths leading away from the door of the lodge, each with a small signpost: 'always one more', 'finished sets', 'only what you can build', 'the whole', 'set the question aside'.",
    "context": "This card gathers the views on what infinity is. Maths uses the endless without settling whether it exists outside thought.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

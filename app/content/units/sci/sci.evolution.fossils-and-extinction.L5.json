@@ -219,7 +219,7 @@
    ],
    "perspectives": [],
    "art": "Three panels left to right: a grey plain with ferns and one rat-sized mammal, then young forest with a raccoon-sized mammal, then tall forest with a calf-sized mammal.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The last fossil is not the last animal",
@@ -233,7 +233,7 @@
    ],
    "perspectives": [],
    "art": "A cliff of twenty layers with a red line at the top, and five columns of fossil symbols that stop at different heights below the line.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Lost and found: Lazarus species",
@@ -287,7 +287,7 @@
     }
    ],
    "art": "A staircase going down with five deep steps labelled with ancient dates, and a sixth step only just begun, with people standing at its edge holding it up.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "If life's history ran again, would the same beings appear?",

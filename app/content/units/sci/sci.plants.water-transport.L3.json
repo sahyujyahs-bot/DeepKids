@@ -238,7 +238,7 @@
    ],
    "art": "Four small portraits in a row: Hales with a potted plant on a scale, Strasburger with a glass tube, Dixon and Joly with a tall tree diagram, Bose with his recording instrument.",
    "context": "Scientists argued for a long time about what lifts water up a tree. This card tells the story of that argument and who said what.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Why plants wilt, and spring back",
@@ -357,7 +357,7 @@
    ],
    "art": "A thirsty tomato plant in a pot with a tiny microphone near their stem, little sound waves coming out, and a magnified tube inside with an air bubble.",
    "context": "What happens when a thirsty plant's water threads snap? This card is about air bubbles in the tubes, and a recent surprise: plants that click.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Pipes let plants grow tall",
@@ -425,7 +425,7 @@
    "perspectives": [],
    "art": "A giant redwood next to a tall building for scale, with a dotted line above the treetop labelled 'the limit?' and a scientist on a rope near the top.",
    "context": "Could a tree grow as tall as a mountain? This card is about the limit that water sets on how tall trees can grow.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Plants and bodies: a pull, not a pump",

@@ -369,7 +369,7 @@
    "one_view": "The direction of this shift is measured and agreed for reactions among gases.",
    "art": "A syringe with gas in it being pressed, with the molecules inside drawn fewer and closer afterwards.",
    "context": "This card explains the third kind of push, by counting gas molecules on each side.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Catalysts change speed, not the end point",
@@ -386,7 +386,7 @@
    "one_view": "This follows from measured rates in both directions, and no working chemist disputes it.",
    "art": "Two graphs side by side reaching the same flat level, one sooner than the other.",
    "context": "This card clears up the commonest mistake about balances: faster does not mean more.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Making ammonia in a factory",
@@ -458,7 +458,7 @@
    "one_view": "The measurements and the chemistry are agreed. What the change will do to each kind of shell-building animal is still being worked out.",
    "art": "A cross-section of sea with arrows of gas going in from the air, and a thin shell drawn on the sea floor.",
    "context": "This card shows Le Chatelier's rule at the scale of the whole ocean.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Steady state is not balance",

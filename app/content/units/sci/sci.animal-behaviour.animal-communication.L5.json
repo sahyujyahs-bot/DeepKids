@@ -297,7 +297,7 @@
    ],
    "art": "Four small panels, each with a tit on a branch and a speaker below: one tit scanning, one flying in, one doing both, and one ignoring the sound.",
    "context": "This card shows two meaningful calls joined into a new message, and the first test of whether order matters.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A combination the birds had never heard before",
@@ -321,7 +321,7 @@
    ],
    "art": "A Japanese tit with a black cap and a plainer willow tit on one branch, each with a different sound shape, the two shapes joined in the middle.",
    "context": "This card gives the strongest test so far that a bird uses the parts of a combination and their order.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Babblers and monkeys join calls too",
@@ -393,7 +393,7 @@
    ],
    "art": "Two marmosets with white ear tufts on facing branches, one calling, with a small tag shape floating between them.",
    "context": "This card shows calls that stand for one individual, a feature once thought to belong only to human language.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A honeybee's dance tells her sisters the direction and distance of far-away flowers",
@@ -513,7 +513,7 @@
    ],
    "art": "A young chimpanzee facing a woman, both making a hand sign, with a video camera on a tripod behind them.",
    "context": "This card gives the first route to the language question: teach an ape our signs, and look hard at what was really learned.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Kanzi the bonobo understood new spoken requests",

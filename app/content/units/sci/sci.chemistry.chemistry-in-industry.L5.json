@@ -133,7 +133,7 @@
    "one_view": "These losses are measured in fields, rivers and air samples and are agreed.",
    "art": "A paddy field in cross-section with arrows of nitrogen going three ways: into the plant, down into a well, and up into the air as N₂O.",
    "context": "This card follows the nitrogen that the crop does not use.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "One source, two uses",
@@ -172,7 +172,7 @@
    "one_view": "What an explosion is, chemically, is agreed.",
    "art": "A small solid cube on the left and, on the right, the same cube bursting into a cloud of gas hundreds of times larger, with a stopwatch showing a tiny slice of a second.",
    "context": "This card explains what an explosive is and why nitrogen compounds are so often used in them.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Fireworks: slow, coloured explosives",
@@ -195,7 +195,7 @@
    ],
    "art": "A night sky with red, green, blue and yellow bursts, each labelled with a metal's name, above a small workshop where a worker in a cotton mask packs paper tubes.",
    "context": "This card applies the chemistry of explosives to fireworks, and gives the views of the people who make them and the people who breathe the smoke.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Cracking crude oil",
@@ -226,7 +226,7 @@
    "one_view": "The list of main feedstocks is a matter of industrial record.",
    "art": "A tree diagram with a barrel of oil at the root, seven small molecules on the trunk, and branches ending in a shirt, a chappal, a paint tin, a phone cover and a medicine strip.",
    "context": "This card shows how few starting molecules lie behind the many products of the chemical industry.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Medicines by design",
@@ -249,7 +249,7 @@
    ],
    "art": "A protein drawn as a lock with an odd-shaped keyhole, and a chemist shaping a small molecule-key at a bench to match it.",
    "context": "This card explains what it means to design a medicine, and who first did it.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "From idea to tablet",
@@ -264,7 +264,7 @@
    "one_view": "The stages of testing and the high failure rate are well recorded.",
    "art": "A wide funnel with thousands of tiny molecules at the top, narrowing through four labelled stages to a single strip of tablets at the bottom.",
    "context": "This card describes the long path from a designed molecule to a medicine that can be sold.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "India, medicines and patents",
@@ -359,7 +359,7 @@
    ],
    "art": "Two recipe scrolls side by side, one long with six steps and a big waste bin, one short with three steps and a small bin, both ending in the same tablet.",
    "context": "This card introduces green chemistry and a way of counting waste before any is made.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Who is responsible?",

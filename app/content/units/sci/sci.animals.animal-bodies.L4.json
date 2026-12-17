@@ -211,7 +211,7 @@
    "perspectives": [],
    "art": "Two feet on sand: a narrow hoof sunk deep and a wide camel pad on the surface, with small arrows for pressure.",
    "context": "This explains the Foot Test. It says why a wide foot does not sink.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "How a woodpecker climbs, eats and hits wood",
@@ -254,7 +254,7 @@
    ],
    "art": "Three small drawings of a woodpecker's head: a spongy cushion, a stiff hammer, and a tiny brain in a snug skull.",
    "context": "This is a question that scientists have not settled. Here are the main ideas.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "How an octopus moves, breathes and squeezes",
@@ -284,7 +284,7 @@
    "perspectives": [],
    "art": "Three animals on a balance: a camel, a woodpecker and an octopus, each with a gain on one side and a cost on the other.",
    "context": "This is the idea that ties the three animals together. Each gain has a cost.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Different bodies, same problem",
@@ -299,7 +299,7 @@
    "perspectives": [],
    "art": "An octopus eye and a human eye drawn side by side, with the nerve fibres in front for ours and behind for the octopus.",
    "context": "This shows that two animals can meet the same problem and find different answers.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "How a body part comes to exist",
@@ -314,7 +314,7 @@
    "perspectives": [],
    "art": "Four generations of camels with feet getting slightly wider, with the one with the narrowest feet sinking in sand.",
    "context": "This says how a body part comes to exist. It also says what 'adapted' means.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

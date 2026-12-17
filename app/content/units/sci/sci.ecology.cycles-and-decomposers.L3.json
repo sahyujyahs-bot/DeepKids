@@ -218,7 +218,7 @@
     }
    ],
    "art": "A kitchen shelf with a glass jar of mango pickle, a tin of vadam, a string of dried chillies and a bowl of salt.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "How earthworms help to make soil",
@@ -241,7 +241,7 @@
     }
    ],
    "art": "A cut-away of soil with an earthworm's burrow, a leaf being pulled down into it, and a curly heap of casts at the top.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Nature's recycling: from a dead leaf to a new plant",

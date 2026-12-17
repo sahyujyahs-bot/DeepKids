@@ -198,7 +198,7 @@
    "one_view": "Convergence is agreed. What scientists argue about is how often it happens. Some, such as Simon Conway Morris, think that life finds the same answers again and again.",
    "art": "A bat wing and a crow wing side by side with the bones showing, one a spread hand and one a feathered arm.",
    "context": "This card warns that a shared look is not always a shared ancestor, using the bat puzzle.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "DNA has revealed cousins nobody guessed",
@@ -262,7 +262,7 @@
    ],
    "art": "On the left a ladder with a bacterium at the bottom and a man at the top, crossed out lightly, and on the right a round bush with every tip touching the same outer circle.",
    "context": "This card replaces the picture of a ladder of progress with the picture of a tree whose tips are all the same age.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "People did not come from chimpanzees: living species are cousins, never each other's ancestors",
@@ -338,7 +338,7 @@
    ],
    "art": "A branch holding a rohu, a lungfish, a frog and a child, with one dotted loop drawn round only the rohu and lungfish and labelled 'fish?', and a solid loop round all four.",
    "context": "This card presents a live disagreement about naming: groups by look and habit, or groups by branch only.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A tree or a web? Genes sometimes pass sideways between branches",
@@ -366,7 +366,7 @@
    ],
    "art": "A tree whose lower branches are joined by many thin sideways threads, and two branches that curve together and fuse into one.",
    "context": "This card gives the strongest challenge to the tree picture: genes and whole cells have crossed between branches.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Where is the root, and do viruses belong on the tree? Nobody is sure",
@@ -450,7 +450,7 @@
    "one_view": "These uses are in daily practice. What people still argue about is the last one. Should a species on a lonely branch get more care than a species with many close cousins?",
    "art": "A small branching tree of virus samples on a computer screen, with one new branch coloured red and a scientist pointing to it.",
    "context": "This card shows what the tree is used for outside the classroom.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

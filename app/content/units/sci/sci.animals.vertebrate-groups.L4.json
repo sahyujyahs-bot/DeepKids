@@ -188,7 +188,7 @@
    ],
    "art": "A male and a female bird that look alike, shown twice: plain as people see them, and with different glowing patterns as other birds of their kind see them in ultraviolet.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Mammals: smell, ears and whiskers, and sounds we cannot hear",
@@ -257,7 +257,7 @@
      "explanation": "Some scientists think an animal might use one method for the compass direction and another for a map of where she is. Nobody knows yet."
     }
    ],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Why no animal senses everything",

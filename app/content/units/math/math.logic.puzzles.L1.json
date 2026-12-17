@@ -200,7 +200,7 @@
      }
     ]
    },
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A maze: forks and dead ends",

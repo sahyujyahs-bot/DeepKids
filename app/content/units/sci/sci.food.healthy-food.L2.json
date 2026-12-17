@@ -134,7 +134,7 @@
    "perspectives": [],
    "context": "This card says why some foods are treats.",
    "art": "A banana leaf at an Onam feast, with rice, vegetables and dal, and one small cup of payasam at the edge.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "One food can do more than one job",
@@ -157,7 +157,7 @@
    ],
    "context": "This card is about foods that do more than one job.",
    "art": "A glass of milk in the middle, with three arrows to a growing child, a running child and a strong white tooth.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Water, the drink your body needs",
@@ -185,7 +185,7 @@
    "perspectives": [],
    "context": "This card says why a baby, a child and a grandparent do not eat the same things.",
    "art": "Three bowls on a table: mashed banana for a baby, a full thali for a child, and soft khichdi for a grandmother.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

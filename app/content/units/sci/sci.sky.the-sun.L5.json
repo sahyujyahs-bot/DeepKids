@@ -172,7 +172,7 @@
    "one_view": "The rule that like charges push apart is measured and agreed. What charge finally is, physics does not say. Charge is described by what it does.",
    "art": "Two small balls each marked with a plus sign, with arrows pushing them apart, and below them a comb lifting bits of paper.",
    "context": "This card explains electric charge and why two protons resist coming together, so that the next card can say how they manage it.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Protons join only by a rare chance called tunnelling, so the Sun uses its fuel slowly",
@@ -188,7 +188,7 @@
    "one_view": "Tunnelling is tested every day in laboratories and in electronic parts. Why nature works by chance at that small size is still argued about by physicists.",
    "art": "Two protons pushing apart with arrows, then one slipping through a thin wall and joining the other, beside a crowd at a narrow gate.",
    "context": "This card explains how fusion can happen at all, and why it is slow.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "When hydrogen becomes helium, a little mass goes missing and comes out as energy",
@@ -374,7 +374,7 @@
    ],
    "art": "A loop of field lines arching out of the Sun's surface with a dark spot at each foot, one marked N and one marked S, beside a horseshoe magnet.",
    "context": "This card explains why spots come in pairs, and shows that they are magnetic.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The number of sunspots rises and falls about every 11 years",
@@ -442,7 +442,7 @@
    "one_view": "This is measured by several satellites that are checked against each other. There is no serious other view.",
    "art": "A graph of sunspot number and of total sunlight, rising together, beside a plain arrow for carbon dioxide rising far more.",
    "context": "This card shows a measured result that goes against the first guess: more spots, slightly more light.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The Sun's small changes cannot explain the warming of the Earth",

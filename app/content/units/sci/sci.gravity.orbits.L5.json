@@ -272,7 +272,7 @@
    "art": "The Earth with three labelled orbits: a low ring over the poles, a ring of navigation satellites in the middle, and a single satellite far above the equator.",
    "context": "This card is about the orbits satellites use. It is here so you can link each job, such as weather or maps, to the orbit that suits it.",
    "one_view": "These orbits are engineering choices, and anyone can check them by tracking the satellites. The arguments are about how a crowded sky should be shared, and that has its own card.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Getting up there: rockets",
@@ -352,7 +352,7 @@
    ],
    "art": "The Earth ringed by many small dots, with a telescope picture below it crossed by bright streaks.",
    "context": "This card is about the crowding of low orbit. It is here because it is a live argument, and your generation will have to settle it.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "How far does gravity reach, and what is it?",

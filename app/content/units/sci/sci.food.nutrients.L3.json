@@ -145,7 +145,7 @@
    "perspectives": [],
    "art": "Five baskets labelled carbohydrates, fruit and vegetables, protein, dairy, and fats and sugars, with a bowl of dal balanced on the edge between two of them.",
    "context": "This card explains what food groups are, and why one food can fit in more than one group.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Most foods are a mix of nutrients",
@@ -243,7 +243,7 @@
    "perspectives": [],
    "art": "A child breathing a patch of mist onto a cold steel tumbler, with a jug of water and a slice of watermelon on the table.",
    "context": "This card explains why water is a nutrient, and how the body uses and loses it.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Is fat bad for you?",

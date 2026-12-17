@@ -378,7 +378,7 @@
    "perspectives": [],
    "art": "A child looking up at the night sky, with labels on the Moon '1 second ago', a star '8 years ago' and a faint galaxy '25 lakh years ago'.",
    "context": "We cannot visit the stars. This card is about how light brings us news of them, and why that news is always old.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Gravity can bend light",
@@ -424,7 +424,7 @@
    ],
    "art": "A screen slowly filling with single dots that gradually form bright and dark stripes, with a small detector box beside one slit.",
    "context": "Light behaves like both a wave and packets. This card is about the puzzle of what it really is.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

@@ -251,7 +251,7 @@
     }
    ],
    "art": "Two pictures of the same kitchen shelf: at 7 in the morning with a thermometer showing 19 degrees and white set coconut oil, and at 2 in the afternoon showing 30 degrees and clear oil.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Why salt melts ice, and makes it colder",
@@ -335,7 +335,7 @@
     }
    ],
    "art": "A woman bangle maker holding a glowing soft glass rod over a small furnace and winding it around an iron rod, with finished bangles beside her.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Melting and solidifying are reversible changes",

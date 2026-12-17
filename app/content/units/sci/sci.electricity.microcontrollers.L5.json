@@ -72,7 +72,7 @@
    ],
    "art": "Two columns, a phone with a game, a map and a camera app, and a rice cooker with a single arrow labelled 'its one program'.",
    "context": "This card sets the microcontroller against the computer in a laptop or phone, and shows where the difference blurs.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A program is a list of instructions that the chip follows one step after another",

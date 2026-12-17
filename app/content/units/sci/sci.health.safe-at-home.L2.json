@@ -273,7 +273,7 @@
    ],
    "art": "A pot of hot sambar with a steel spoon and a wooden ladle standing in it, the steel handle glowing red at the top and the wooden handle staying brown.",
    "context": "This card explains what 'hot' is and why some handles burn your hand while others do not.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Hot water and steam burn skin, even with no flame",
@@ -291,7 +291,7 @@
    "one_view": "The times and temperatures were measured, and doctors agree on them.",
    "art": "A steaming cup of tea near the edge of a table with a small hand reaching up, and a pot lid being lifted with the steam rising away from a face.",
    "context": "This card shows that hot liquids and steam burn as badly as fire, with real numbers.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Your skin has heat sensors, and your hand pulls back before you think",
@@ -454,7 +454,7 @@
    ],
    "art": "A child squatting close to a small box with knees bent and back straight, hugging the box, and beside it a woman walking upright with a brass water pot balanced on her head.",
    "context": "This card gives the usual advice for lifting, the reason behind it, and what researchers have found and still disagree on.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A thing that is heavy at the top tips over easily",
@@ -471,7 +471,7 @@
    "one_view": "Balance and tipping are measured and agreed. You can test them with a pencil and a doll.",
    "art": "A tall cupboard with its bottom drawers pulled out and tipping forward, beside a round-bottomed Thanjavur doll rocking back upright with a dot marking its low balance point.",
    "context": "This card explains why tall or top-heavy things fall on people, and how a famous Indian toy shows the same idea.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Other animals use sharp tools too, and their young take years to learn",
@@ -524,7 +524,7 @@
    ],
    "art": "A balance scale with a small plaster on one side and a large pot of boiling water on the other, and a child and a grown-up looking at it together.",
    "context": "This card asks how safe is safe enough, and gives the views of researchers and families who answer differently.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Engineers make tools safer by designing the danger out",

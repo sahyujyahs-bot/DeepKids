@@ -175,7 +175,7 @@
    "perspectives": [],
    "art": "A time-line: a lamplighter, a tonga, a handloom weaver, an auto driver, a delivery rider with a phone.",
    "context": "This card tells why some jobs go and new ones come.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Every job needs skill, and every worker deserves respect",
@@ -204,7 +204,7 @@
    "perspectives": [],
    "art": "A doctor with a thermometer, a farmer with soil in her hand, an engineer with a plan and a scientist with a flask.",
    "context": "This card names people who use science in their work.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Public services",
@@ -233,7 +233,7 @@
    "perspectives": [],
    "art": "A park with a bin, a bench, children in a queue for a slide, and families making a flower carpet.",
    "context": "This card tells about the places everyone shares, and how to keep them clean and safe.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The work of the police and courts",
@@ -247,7 +247,7 @@
    "perspectives": [],
    "art": "A police officer helping a child, and a judge at a desk listening to two people.",
    "context": "This card explains what the police and the courts do for a community.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Who to call in an emergency",
@@ -276,7 +276,7 @@
    "perspectives": [],
    "art": "A mela with a Ferris wheel, an ambulance, a police jeep, a fire engine and a booth with a 'Lost and Found' board.",
    "context": "This card shows which services work at a crowd and in hard times.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Shared resources",
@@ -318,7 +318,7 @@
     }
    ],
    "art": "Two ponds side by side: one dried and cracked with people arguing, one full with people sitting together around a written rule.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "What helps a shared thing last",

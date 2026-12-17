@@ -205,7 +205,7 @@
    "one_view": "Which animals visit which flowers has been watched directly, and these examples are agreed. The debate about how well a flower's shape predicts the visitor comes two cards later.",
    "art": "A night-and-day picture: a sunbird at a red tube flower in sunlight on the left, and a fruit bat at a pale kapok flower under a moon on the right.",
    "context": "This card shows that bees are only one group among many animals who pollinate.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Wind and water carry pollen for plants that need no visitor",
@@ -266,7 +266,7 @@
    "art": "Three small pictures: a pumpkin vine with separate flowers, a flower with anthers open while the stigma is still closed, and a stigma with one pollen grain growing and one stopped.",
    "context": "This card answers why separate flowers exist, and lists the other ways plants avoid their own pollen.",
    "one_view": "Darwin's long growing tests are the main evidence that mixing helps. The next card gives the other side.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Yet peas, groundnut and rice mostly use their own pollen. Is mixing better, or is certainty better?",
@@ -371,7 +371,7 @@
    "one_view": "That these fruits form without fertilisation can be seen by cutting them, and is agreed among botanists.",
    "art": "A shop banana cut across showing tiny black specks, beside a wild banana cut across showing large hard seeds.",
    "context": "This card shows an exception: a fruit that forms without fertilisation and so has no seeds.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A fig tree and the fig wasp need each other completely",

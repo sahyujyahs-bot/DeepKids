@@ -194,7 +194,7 @@
    "perspectives": [],
    "art": "A glass bottle drawn twice: on the left being tapped with a spoon, with the glass wall and water shaking, and on the right being blown across, with the air column shaking.",
    "context": "When you tap bottles with different amounts of water, the notes come in one order. This card explains why blowing across the same bottles reverses the order.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Sound from moving air: whistles, flutes and singing wires",
@@ -239,7 +239,7 @@
    "perspectives": [],
    "art": "A finger on a window with a magnified view of the skin gripping and slipping in tiny jumps, and a violin bow on a string with the same sticking and slipping drawn beside it.",
    "context": "A squeak seems to come from nowhere. This card explains how rubbing makes a sound, and why it only happens when the grip is just right.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A voice is a buzz shaped by a space",
@@ -254,7 +254,7 @@
    "perspectives": [],
    "art": "A side view of a head with vocal folds buzzing at the throat, and the throat and mouth space shown as a bottle shape, with three different mouth shapes giving three vowels.",
    "context": "Your vocal folds vibrate and make a buzz. This card shows how your throat, mouth and nose shape that buzz into words.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Why do some pairs of notes sound sweet?",
@@ -284,7 +284,7 @@
    ],
    "art": "Two tanpura strings played together with a smooth line between them, and two slightly mistuned strings with a wobbly line between them.",
    "context": "Notes that blend well have simple ratios, like 2 to 1 and 3 to 2. This card asks the question that science has not settled: why do those notes feel sweet?",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

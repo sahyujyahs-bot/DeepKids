@@ -96,7 +96,7 @@
    ],
    "art": "A cut tree trunk showing rings, a stalagmite cut lengthways showing fine bands, and an old page of handwritten dates, placed side by side.",
    "context": "This card adds more records of past climate and shows why no single record is trusted alone.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The past records show that the Earth's climate has swung between ice ages and warm times",
@@ -278,7 +278,7 @@
    ],
    "art": "A number line from 1 to 6 degrees with a thick bar from 2.5 to 4 marked 'likely', a dot at 3, and two small flags below 2 and near 5 for the other estimates.",
    "context": "This card gives the number scientists use to sum up the loops, and shows honestly how far experts differ.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A climate model is the Earth rebuilt in maths and divided into boxes",
@@ -310,7 +310,7 @@
    "one_view": "The tests and their results are published and can be checked. How much the tests prove is discussed in the next card.",
    "art": "A graph with a black line of measured temperature and a coloured line from a model running close beside it, with a small dip marked 'Pinatubo, 1991' on both.",
    "context": "This card explains why scientists trust models for some things: they have been tested.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Models cannot see anything smaller than their boxes, and they do worst on local rain",
@@ -338,7 +338,7 @@
    ],
    "art": "A map of south India under a grid of large boxes, with the Western Ghats, a thunderstorm and a city all sitting inside a single box.",
    "context": "This card says plainly what climate models cannot do, and gives the argument about how much that matters.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Nobody can forecast the weather of one day far ahead, but the average can still be worked out",
@@ -353,7 +353,7 @@
    "one_view": "Chaos in weather and the steadiness of long averages are both shown by maths and by experiments with models.",
    "art": "Two wiggly lines that start at the same point and soon go completely different ways, with a straight dotted line through the middle of both marked 'average'.",
    "context": "This card answers a fair objection: if next month's weather is unknown, how can the climate of 2050 be studied?",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A climate projection is an answer to 'what if', because part of the future is people's choices",
@@ -369,7 +369,7 @@
    "one_view": "That projections depend on the scenario is how the method is defined. Which scenario is most likely is a matter of opinion and of choices not yet made.",
    "art": "A graph with one line from 1900 to today that then fans out into four coloured lines to 2100, each ending at a different height and labelled with an 'if'.",
    "context": "This card explains why climate models give several futures and not one.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Each possible cause of heating leaves its own pattern, and the pattern found matches greenhouse gases",
@@ -448,7 +448,7 @@
    ],
    "art": "A balance scale with bars of different heights for carbon dioxide per person in India, the world and the United States on one side, and people of several countries talking round a table on the other.",
    "context": "This card separates what science can answer from what people must decide, and gives several fair views.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "One kind of geoengineering takes carbon dioxide back out of the air",
@@ -476,7 +476,7 @@
    ],
    "art": "Four small pictures of carbon dioxide being taken from the air: a mangrove forest, crushed rock on a field, a machine with large fans, and green plankton in the sea.",
    "context": "This card explains the first kind of geoengineering and the argument about depending on it.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The other kind of geoengineering dims the sunlight, and it carries serious risks",
@@ -508,7 +508,7 @@
    ],
    "art": "A globe with a thin pale haze high above it bouncing a few sunlight arrows away, and three warning signs beside it showing a rain cloud with fewer drops, a sea shell dissolving, and a switch marked 'cannot stop suddenly'.",
    "context": "This card explains the second kind of geoengineering and lays out its risks and the argument about researching it.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

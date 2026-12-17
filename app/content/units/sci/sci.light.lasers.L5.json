@@ -99,7 +99,7 @@
    "one_view": "The dates and the working of the ammonia maser are well recorded.",
    "art": "A stream of small molecules passing between four charged rods, with the upper-level molecules steered into a metal box and the others fanning away, and a smooth wave leaving the box.",
    "context": "This card tells how the first stimulated-emission device worked: by sorting molecules, with microwaves and not light.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Masers became the world's steadiest clocks and most sensitive radio ears",
@@ -115,7 +115,7 @@
    "one_view": "These uses are engineering in daily service.",
    "art": "A navigation satellite above the Earth with a small clock face on it, and on the ground three radio dishes on different continents, each with a small clock box beside it.",
    "context": "This card shows what masers are for: keeping time and hearing very faint radio signals.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The first laser used a ruby, a flash lamp and the three-level trick",
@@ -195,7 +195,7 @@
    "one_view": "Energy, power and their units are defined by agreement and used the same way everywhere.",
    "art": "Two bars of equal area: one long and low labelled '1 joule in 1 second', one very thin and very tall labelled '1 joule in a billionth of a second'.",
    "context": "This card separates energy from power, and shows why short pulses and small spots make laser light so effective.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Even a laser beam spreads, and a wider beam spreads less",
@@ -243,7 +243,7 @@
    "one_view": "Which tissue absorbs which wavelength is measured, and these treatments are in everyday use.",
    "art": "Three beams of different colours arriving at a cross-section of an eye: an ultraviolet beam stopping at the very front surface, a green beam reaching the retina, and an infrared beam stopping in the middle.",
    "context": "This card gives the rule behind laser medicine: match the wavelength to the tissue you want to treat.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "In industry, lasers cut, join, mark and print things too fine for any blade",
@@ -299,7 +299,7 @@
    ],
    "art": "A hillside with a soldier holding a tripod instrument pointed at a distant bridge, a dotted invisible line reaching the bridge, and a small scroll beside it showing a curved mirror focusing sunlight.",
    "context": "This card tells how lasers first entered war, as tools for measuring and aiming, and gives two views of what accuracy achieves.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Lasers that damage by their own heat now exist, and lasers made to blind people are banned",
@@ -327,7 +327,7 @@
    ],
    "art": "A truck with a boxy laser turret under a hazy sky and a small drone far above, and beside the scene a document with a crossed-out eye symbol on it.",
    "context": "This card describes laser weapons as they are today, the one kind that is banned, and the open argument about building them.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A laser can be made without atoms' steps, and even with a living cell",

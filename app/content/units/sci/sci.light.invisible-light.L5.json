@@ -124,7 +124,7 @@
    ],
    "art": "A row of five glowing things from left to right: a dark cold dust cloud, a person, a red-hot iron rod, the yellow Sun and a blue-white star, each with a wave underneath that gets shorter along the row.",
    "context": "This card explains why different objects in the sky send out different kinds of light.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The air lets visible light and most radio waves through, and stops most of the rest",
@@ -180,7 +180,7 @@
    ],
    "art": "An eye with its pupil marked '4 mm' and a huge dish marked '900 m for the same sharpness with 21 cm waves', with a small 45 metre dish beside it.",
    "context": "This card turns the pinhole result into numbers and explains why a radio telescope has to be so large.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Radio astronomy began with a hiss on a telephone line, a dish in a back garden, and a physicist who was made to leave her job",
@@ -273,7 +273,7 @@
    "one_view": "Interferometry has been used since the 1940s and its results are checked against single large dishes, so no rival account exists.",
    "art": "Thirty dishes in a Y shape with dotted lines to one central computer, and a globe with small dishes on several continents linked by arcs.",
    "context": "This card shows how many separate telescopes can see as one, which gives radio astronomy sharp pictures.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A student found a star that ticks like a clock, and the Nobel Prize went to her supervisor",
@@ -333,7 +333,7 @@
    "one_view": "AstroSat's instruments and launch are a matter of public record. Each discovery is credited to the team that reports it.",
    "art": "A satellite with five instruments pointing at one galaxy, and next to it small pictures of the galaxy in visible, ultraviolet and X-ray colours.",
    "context": "This card covers ultraviolet astronomy and shows why watching in several kinds of light at once is useful.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "X-rays pass straight into an ordinary mirror, so an X-ray telescope lets them skim along polished tubes",
@@ -432,7 +432,7 @@
    ],
    "art": "Two measuring tapes side by side, one marked 67 and one marked 73, over a picture of galaxies spreading apart, with a question mark between them.",
    "context": "This card describes an open disagreement that has come from telescopes reading different kinds of light.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Older views of light: one element behind both light and heat, rays that enter the eye, and light that travels straight",
@@ -486,7 +486,7 @@
    ],
    "art": "A snow-topped volcano with white domes on its summit, people sitting together on the road below, and a model of a very large telescope.",
    "context": "This card shows that where we look at the sky from is a question about people and land as well as about science.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

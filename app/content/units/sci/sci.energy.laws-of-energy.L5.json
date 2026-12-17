@@ -96,7 +96,7 @@
    "one_view": "Thermal equilibrium is observed every time and is the basis of all temperature measurement, so there is one view to give.",
    "art": "A hot spoon in cold water at the start with two different thermometer readings, and later the same spoon and water with two equal readings.",
    "context": "This card gives the zeroth law, which is the reason a thermometer can be trusted.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The second law: by itself, heat flows only from hot to cold",
@@ -435,7 +435,7 @@
    ],
    "art": "Two film strips: carrom coins colliding, looking the same forward and backward, and an egg breaking, with the backward strip crossed by a question mark.",
    "context": "This card connects the second law to the direction of time and says what is not known.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "What is energy, really? Science can count it but cannot say what it is",

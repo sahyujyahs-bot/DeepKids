@@ -93,7 +93,7 @@
    "one_view": "The cancelling of opposed voltages is measured and agreed. It is the same arithmetic as adding, with direction counted.",
    "art": "Two cells nose to nose with opposing arrows and a dark bulb, and beneath them three cells, one reversed, with two arrows one way and one the other and a dimly glowing bulb.",
    "context": "This card shows that a cell's push has a direction, which explains why a backwards cell makes a torch go dark.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Current is how much charge passes a point each second, and it is measured in amperes",
@@ -276,7 +276,7 @@
    "one_view": "How long cells last at different currents is measured by every maker of cells, and there is one agreed account.",
    "art": "Two see-through cells with a level of 'pushing chemicals' inside: one joined to a bright bulb with the level dropping fast, one joined to a clock with the level hardly moving.",
    "context": "This card shows the cost of brightness: more current means a shorter life for the cells.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A buzzer, a motor and an LED each answer extra cells in their own way",
@@ -306,7 +306,7 @@
    "one_view": "How batteries are built from cells is a matter of engineering practice that can be checked by opening one, and there is one agreed account.",
    "art": "A 9 volt battery cut open to show six small cells in a row, beside a solar panel with its grid of cells joined by thin lines and a car battery with six chambers.",
    "context": "This card shows the cell rule at work in the batteries and solar panels of everyday life.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Some fish stack thousands of living cells in a row to make hundreds of volts",

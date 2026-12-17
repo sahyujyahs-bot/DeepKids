@@ -202,7 +202,7 @@
    ],
    "art": "A chilli plant with curled yellow leaves on one side, and a vet giving a calf a vaccine on the other.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The five roads germs travel",
@@ -331,7 +331,7 @@
    ],
    "perspectives": [],
    "art": "A heart with its own small arteries drawn on the surface, one of them blocked by a dark clot, and the muscle beyond the block shaded grey.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Diabetes: sugar that stays in the blood",
@@ -359,7 +359,7 @@
    ],
    "perspectives": [],
    "art": "A row of even cells with one cell dividing again and again into a crowded clump, and a cigarette and a gutka packet crossed out beside it.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Risk: what raises the chance, and what it cannot tell",
@@ -373,7 +373,7 @@
    ],
    "perspectives": [],
    "art": "Two crowds of small figures, one labelled tobacco and one labelled no tobacco, with many more red figures in the first crowd but some in both.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "How people find out what kind of disease it is",
@@ -429,7 +429,7 @@
    ],
    "art": "A bathroom shelf with a bar of soap, a toothbrush, a nail clipper and a separate towel for each person.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Where the two kinds of disease meet",
@@ -469,7 +469,7 @@
     }
    ],
    "art": "A child playing in garden soil beside a cow shed, and another child indoors with an inhaler, with a question mark between them.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

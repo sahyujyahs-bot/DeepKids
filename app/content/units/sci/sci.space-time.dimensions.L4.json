@@ -184,7 +184,7 @@
    "one_view": "That flattening loses information is a fact of geometry.",
    "art": "A torch shining on a tilted cube with a six-sided shadow on the wall, and beside it a ball, a coin and a tumbler all casting the same round shadow.",
    "context": "This card shows what is lost when three dimensions are flattened to two, which is how we must picture four.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Each of your eyes receives a flat picture, and your brain builds the depth",
@@ -310,7 +310,7 @@
    "one_view": "The four-times rule has been measured over a huge range of distances. What happens at distances smaller than those tested is taken up in the next two cards.",
    "art": "A lamp at the centre of two nested spheres, the outer at twice the distance with a patch four times as large receiving the same light as a small patch on the inner one.",
    "context": "This card gives the evidence that space has three dimensions, from how light and gravity weaken with distance.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A dimension could be hidden if it is curled up very small",

@@ -221,7 +221,7 @@
    "one_view": "This follows from velocity having a direction, and it is confirmed by every instrument that measures acceleration.",
    "art": "A bus on a curved road seen from above with velocity arrows of equal length at three points, each pointing a new way, and a small arrow at each point towards the inside of the bend.",
    "context": "This card adds the third kind of acceleration: a change of direction at steady speed.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A falling thing gains about 10 metres per second of speed every second",
@@ -388,7 +388,7 @@
    ],
    "art": "A single stone floating on a blank page with a question mark, beside the same stone on a faint grid, and the same stone again joined by dotted lines to a few stars.",
    "context": "This card asks if position is real by itself, and gives the argument between Newton, Leibniz, Mach and Einstein.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Can a thing have an exact position and an exact velocity at one instant?",

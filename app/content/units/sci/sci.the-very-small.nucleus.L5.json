@@ -140,7 +140,7 @@
    ],
    "art": "A woman at a blackboard on which a column of numbers 2, 8, 20, 28, 50, 82, 126 is ringed, with a drawing of nested shells inside a nucleus beside it.",
    "context": "This card adds what the drop picture leaves out, and credits the physicist who found that the nucleus has shells.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Which decay a nucleus makes depends on which side of the stable band it lies",
@@ -188,7 +188,7 @@
    "one_view": "Half-lives are measured and the link to tunnelling is agreed. Whether each single decay has any cause at all is a debate given in the section on challenging views.",
    "art": "A long bar from 'a millionth of a second' to 'longer than the universe' with polonium-214 marked near one end and uranium-238 and thorium-232 near the other.",
    "context": "This card teaches half-life and explains why half-lives differ so wildly between nuclei that decay in the same way.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Beta decay is the weak force at work, and even a lone neutron does it",
@@ -212,7 +212,7 @@
    ],
    "art": "A neutron drawn as three small quarks with one changing colour, a proton, an electron and a tiny neutrino leaving, and two stopwatches at the side showing slightly different times.",
    "context": "This card says what causes beta decay and gives a small disagreement between experiments that is still unexplained.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Gamma rays show that a nucleus has energy levels, a million times farther apart than an atom's",
@@ -260,7 +260,7 @@
    "one_view": "Delayed neutrons are measured, and every power reactor in the world depends on them.",
    "art": "A row of 1,000 small dots with 7 of them coloured differently and marked with tiny clocks, and a control rod half lowered into a reactor core.",
    "context": "This card explains how a chain reaction that moves in ten-thousandths of a second can be steered by people and machines.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Homi Bhabha's three-stage plan, and India's thorium",
@@ -328,7 +328,7 @@
    "one_view": "The tunnelling account of fusion in stars is confirmed by counting the neutrinos that the Sun's fusion sends out.",
    "art": "Two protons facing each other across a tall hill, a faint wavy copy of one leaking through the hill, and an hourglass beside them labelled 'hundreds of crores of years'.",
    "context": "This card explains why fusion in the Sun is so slow, using the same tunnelling that explains alpha decay.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Stars stop at the top of the curve, and heavier nuclei are built by catching neutrons",
@@ -360,7 +360,7 @@
    "one_view": "These uses are established medical practice. Doctors weigh the small dose from a scan against what the scan can find.",
    "art": "A patient lying in a ring-shaped scanner with two thin lines leaving one point in the body in opposite directions and meeting the ring.",
    "context": "This card shows unstable nuclei at work in hospitals, and how their half-lives shape the way they are supplied.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Nuclear waste: the nuclei that last longest are the least fierce, and the hard ones lie in between",
@@ -384,7 +384,7 @@
    ],
    "art": "A cross-section of the ground showing tunnels deep in rock holding rows of canisters, and at the surface a blank signboard with a person wondering what to write on it.",
    "context": "This card corrects a common mix-up about half-life and danger, and gives both sides of the argument about burying waste.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Where does the table of elements end? Superheavy nuclei and the island of stability",
@@ -408,7 +408,7 @@
    ],
    "art": "A sea chart with a long peninsula labelled 'known nuclei', open water beyond it, and a small island in the distance with a question mark.",
    "context": "This card takes the counting argument and the magic numbers to the edge of what is known, where the answer is still a prediction.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

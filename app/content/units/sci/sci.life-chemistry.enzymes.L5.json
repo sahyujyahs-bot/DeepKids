@@ -126,7 +126,7 @@
    "one_view": "This follows from what a catalyst is, and every measurement agrees.",
    "art": "One low hill with small figures walking over it in both directions, and the same enzyme drawn at the top.",
    "context": "This card sets the limit on what an enzyme can do: speed up a possible change, in either direction.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "An enzyme's pocket exists only because a long chain is folded and held by weak bonds",
@@ -209,7 +209,7 @@
    "one_view": "Which enzymes need which partners has been worked out one by one.",
    "art": "An enzyme pocket with a small shining metal atom sitting inside it, and a tiny pile of grains and nuts beside a scale showing a very small weight.",
    "context": "This card explains why enzymes need minerals and vitamins, and why such small amounts are enough.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A cell switches enzymes on and off, so that nothing is made when enough is there",
@@ -232,7 +232,7 @@
    ],
    "art": "A chain of five enzymes passing a molecule along, with the last product looping back to sit on the first enzyme like a hand on a tap.",
    "context": "This card shows that enzymes are not always on: the cell controls them, often by letting the product slow its own making.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "People make different enzymes in different amounts, as with lactase and milk",
@@ -361,7 +361,7 @@
    "one_view": "How washing enzymes work is agreed. Read the packet with a grown-up, and keep all washing powder away from eyes and mouths.",
    "art": "A shirt with a food stain in a bucket of cool water, and a zoom circle showing scissor-like enzymes cutting a long stain molecule into short pieces.",
    "context": "This card explains what enzymes do in washing powder, and why hot water is not always the better choice.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "People cannot yet design an enzyme as good as a natural one, so they breed them",
@@ -406,7 +406,7 @@
    ],
    "art": "A hill with a faint dotted path going straight through its middle and a tiny particle halfway along the path.",
    "context": "This card gives an open argument among scientists about one source of an enzyme's speed.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "An enzyme does life's work, yet nobody can say whether one enzyme is alive, because 'life' has no final definition",

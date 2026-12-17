@@ -281,7 +281,7 @@
    "one_view": "These other ways of making a current are well measured, so there is one view to give.",
    "art": "Three small pictures in a row: a solar panel in the Sun, a cut-open torch cell, and a generator, with only the generator showing a magnet.",
    "context": "This card stops a false simplification: induction is the main way to make electricity, and not the only way.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Mains current goes forward and back 50 times each second, because generators turn",
@@ -406,7 +406,7 @@
    ],
    "art": "A staircase of 'why?' cards going down from a lamp to a generator to a magnet and coil to a last card that is blank.",
    "context": "This card says honestly where the explanation of induction ends and the open questions begin.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

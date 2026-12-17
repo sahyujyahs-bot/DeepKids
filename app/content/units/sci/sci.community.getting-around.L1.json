@@ -66,7 +66,7 @@
    ],
    "art": "A walker, a bus full of people and a train drawn to scale beside each other, with the number of people each one carries written above.",
    "context": "This card shows that each kind of transport is good for some trips and poor for others.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Something must push or pull every traveller",
@@ -258,7 +258,7 @@
    ],
    "art": "Two pictures of the same road: in the first, vehicles on both sides choose any lane and are tangled, and in the second, all keep left and two smooth streams pass.",
    "context": "This card explains why a rule such as keeping left makes a shared road safe.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Keeping safe as a passenger",
@@ -275,7 +275,7 @@
    "one_view": "These practices follow from stopping distance and are agreed by road-safety bodies. The measurements behind helmets are given under what scientists agree on.",
    "art": "Four small pictures: a child with a seat belt in a car, a child with a strapped helmet on a scooter, a child holding a rail in a bus, and a child in a life jacket in a boat.",
    "context": "This card gives the safe habits for riding in a bus, car, auto, train or boat, and the reason behind them.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The helpers of the road",

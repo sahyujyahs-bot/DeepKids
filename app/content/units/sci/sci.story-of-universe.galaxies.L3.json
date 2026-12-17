@@ -111,7 +111,7 @@
    ],
    "perspectives": [],
    "art": "Three views of the same patch of sky: a soft milky glow to the eye, many stars through binoculars, and even more stars through a big telescope.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The shapes of galaxies",
@@ -125,7 +125,7 @@
    ],
    "perspectives": [],
    "art": "Three galaxy pictures side by side: a pinwheel spiral, a smooth glowing egg, and a patchy shapeless cloud.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "What holds a galaxy together",
@@ -160,7 +160,7 @@
    ],
    "perspectives": [],
    "art": "A view from above of a barred spiral galaxy with a small arrow pointing to 'You are here', about halfway out, and a dark dot at the centre.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

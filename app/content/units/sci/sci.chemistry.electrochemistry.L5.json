@@ -181,7 +181,7 @@
    ],
    "art": "A swollen phone battery with a red cross over a charger, an arrow to an e-waste collection bin, and a small world map with a line from a mine in central Africa to a phone.",
    "context": "This card covers how lithium-ion cells age, why they need care, and who pays for their materials.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Electrolysis: electricity forces a reaction",
@@ -221,7 +221,7 @@
    ],
    "art": "Three beakers in a row joined to one battery so the same current passes through all, with different-sized heaps on three balances marked hydrogen 1 gram, copper 32 grams and silver 108 grams.",
    "context": "This card gives Faraday's laws and shows how they hinted that electric charge comes in units.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Electroplating: a thin metal coat",
@@ -242,7 +242,7 @@
    "art": "A tank with a steel spoon on one wire and a silver bar on the other, small silver ions drifting towards the spoon, and a battery joined across them.",
    "context": "This card explains electroplating, a use of electrolysis to coat one metal with another.",
    "one_view": "Electroplating is a daily industrial process, and no rival explanation of how it works is held.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Rust: a cell on wet iron",
@@ -300,7 +300,7 @@
    "art": "A steel ship's hull under water with a grey zinc block bolted on, arrows showing electrons flowing from the block into the hull, and the block drawn pitted and half eaten.",
    "context": "This card gives the second way to stop rust: a more reactive metal that is eaten in place of the iron.",
    "one_view": "Sacrificial protection is measured and used on ships and pipelines, and engineers agree on how it works.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Fed electrons, and stainless steel",
@@ -409,7 +409,7 @@
    ],
    "art": "A single electron drawn as a small dot with a minus sign and a large question mark, with arrows showing it repelling another electron and attracting a proton.",
    "context": "This card says plainly that science can describe how charge behaves but cannot say what charge is.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

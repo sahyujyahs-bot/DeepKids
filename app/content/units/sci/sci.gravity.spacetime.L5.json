@@ -275,7 +275,7 @@
    "one_view": "Gravitational lensing is observed routinely and used as a tool. The sums follow directly from Einstein's theory.",
    "art": "A far galaxy, a cluster of galaxies in the middle and the Earth, with light taking two bent paths round the cluster, and an inset showing a thin bright ring around a yellow galaxy.",
    "context": "This card shows bent light at work on the largest scale, as a tool astronomers now use every day.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A spinning mass drags spacetime round with it",
@@ -323,7 +323,7 @@
    "one_view": "The plan and the Indian contributions are on record. The date when LIGO-India will begin observing is not yet certain.",
    "art": "A map of the world with four L-shaped detectors marked, the one in Maharashtra highlighted, and lines from all four crossing at one small patch of sky.",
    "context": "This card shows where India stands in the newest way of observing the universe, and why a fourth detector far from the others matters.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Amal Kumar Raychaudhuri's equation: gravity makes paths crowd together",
@@ -339,7 +339,7 @@
    "one_view": "The equation is a proven result within Einstein's theory, and its use by Penrose and Hawking is on record.",
    "art": "A bundle of thin lines starting side by side and slowly closing in to a point, with a small portrait of a man at a desk in Kolkata beside it.",
    "context": "This card credits an Indian physicist whose equation, written far from the centres of research, became the key to proving where Einstein's theory fails.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Where the theory predicts its own failure",
@@ -391,7 +391,7 @@
    ],
    "art": "A row of five doors labelled Nordström, Brans and Dicke, Hoyle and Narlikar, Milgrom and Padmanabhan, the first one shut with a cross and the others ajar.",
    "context": "This card lists the serious rivals to Einstein's theory, what each got right, and why most physicists still keep Einstein's.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

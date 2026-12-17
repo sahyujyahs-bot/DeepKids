@@ -202,7 +202,7 @@
    ],
    "art": "A cell sending grey carbon dioxide molecules into a blood vessel, a small sensor in the brainstem, and a nose breathing out the extra carbon dioxide.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Pulse and breathing: speeding up and slowing back down",
@@ -216,7 +216,7 @@
    ],
    "art": "A line graph of pulse against time: low at rest, a sharp rise during exercise, a steep fall in the first minute and a slow fall back to rest.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Pupils: a fast loop the brain runs without you",
@@ -244,7 +244,7 @@
    ],
    "art": "A graph of temperature against time, wobbling above and below a target line and slowly settling, beside a hand on a shower tap.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Set points can move: fever, sleep and the clock",

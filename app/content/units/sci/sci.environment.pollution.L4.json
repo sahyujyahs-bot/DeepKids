@@ -196,7 +196,7 @@
    ],
    "perspectives": [],
    "art": "A zoomed-in drawing of a cloth with gaps, mud grains stuck on top, and tiny dots labelled ions passing through the gaps with the water.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Food in the water uses up the oxygen",
@@ -294,7 +294,7 @@
    ],
    "perspectives": [],
    "art": "A scientist with four test strips and a meter at a stream edge, and a small drawing of a mayfly nymph on a stone.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Microplastics: tiny bits, everywhere",

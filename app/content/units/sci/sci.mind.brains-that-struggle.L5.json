@@ -151,7 +151,7 @@
    ],
    "art": "A grid of dots and lines with several lines rubbed out and a wiggly arrow still finding its way across from left to right.",
    "context": "This card explains the long hidden start of a brain illness, and it is the idea the main investigation tests on paper.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Parkinson's disease: movement slows, stiffens and shakes when dopamine runs short",
@@ -221,7 +221,7 @@
    "one_view": "That these tools help many people is measured. Why deep brain stimulation works is not yet known, and the card says so.",
    "art": "A person eating with a thick-handled spoon, and beside them an outline showing a thin wire from the brain to a small box under the collarbone.",
    "context": "This card shows that helping a struggling brain is also a job for engineers and for families.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Sadness and depression are different things",
@@ -263,7 +263,7 @@
    ],
    "art": "A balance scale with one pan holding a small bottle labelled 'serotonin?' and the other holding many small weights labelled 'loss', 'loneliness', 'genes', 'sleep', 'inflammation'.",
    "context": "This card corrects a popular simple story about depression and gives the rival explanations.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Talking with a trained listener helps, and the listener need not be a doctor",
@@ -353,7 +353,7 @@
    ],
    "art": "A row of children at desks with birthday months above their heads, the youngest at one end wriggling on the chair.",
    "context": "This card describes ADHD and shows, with evidence, that a diagnosis depends on the setting as well as the child.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Autism: a different way of sensing, focusing and meeting other people",
@@ -417,7 +417,7 @@
    ],
    "art": "A forest with many kinds of trees on one side and a tidy plantation of one kind on the other, with a child walking between them.",
    "context": "This card sets out the main debate of the lesson at full strength on both sides.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Where does a difference end and an illness begin? There is no final answer",
@@ -479,7 +479,7 @@
    "one_view": "Studies in many countries agree that stigma delays help. No fair-minded source defends it.",
    "art": "Two children on a step, one with a hand on the other's shoulder, and a grown-up in the doorway turning towards them to listen.",
    "context": "This card says what any person can do, and whom a child should tell.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

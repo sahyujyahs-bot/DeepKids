@@ -76,7 +76,7 @@
    ],
    "art": "A circle of three pictures joined by arrows: a lump of limestone in a kiln, a bucket of white paste, and a plastered wall with small arrows of carbon dioxide going in.",
    "context": "This card joins the first two kinds of reaction in one real cycle, from limestone to wall plaster and back.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Displacement reactions",
@@ -124,7 +124,7 @@
    "one_view": "Chemists agree on this pattern. Whether a reaction counts as one step or two depends on how closely it is examined.",
    "art": "Two pairs of dancers, each pair in matching colours, and then the same four dancers with partners exchanged.",
    "context": "This card adds the pattern in which two compounds exchange partners, and shows that one fizz can hold two kinds of reaction.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Oxidation: gaining oxygen",
@@ -270,7 +270,7 @@
    ],
    "art": "On the left a flame over a spoon of sugar with one big burst of heat. On the right a staircase inside a cell, with an electron stepping down and a small packet of energy collected at each step.",
    "context": "This card shows that respiration in living cells is oxidation carried out in many small steps.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Photosynthesis and oxygen",
@@ -394,7 +394,7 @@
    ],
    "art": "The same pile of reaction cards sorted in two different ways on two tables, one by partner pattern and one by 'electron moves' and 'proton moves'.",
    "context": "This card shows that sorting reactions into kinds is a human choice, and that chemists argue about the best choice.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

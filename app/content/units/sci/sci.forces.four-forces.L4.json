@@ -156,7 +156,7 @@
    ],
    "art": "A zoom-in from a palm on a table to two rows of fuzzy atoms with a tiny gap between them and small arrows pushing apart.",
    "context": "This card shows that the push of a table, and every contact force, is the electromagnetic force between electrons.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Almost every force of daily life is either gravity or the electromagnetic force",
@@ -426,7 +426,7 @@
    ],
    "art": "Two jigsaw pieces labelled 'quantum physics' and 'general relativity', each beautifully patterned, whose edges do not fit, with a question mark between them.",
    "context": "This card says plainly where science stops: nobody has a tested theory that joins gravity with the other three forces.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Why four? And could there be a fifth?",
@@ -449,7 +449,7 @@
    ],
    "art": "Four closed doors in a row labelled with the four forces, and a fifth door at the end drawn in dotted lines with a question mark on it.",
    "context": "This card asks the question the lesson cannot answer: why there are four forces, and whether more are waiting to be found.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

@@ -143,7 +143,7 @@
    "one_view": "The slow, zigzag sum for diffusion was worked out by Albert Einstein in 1905 and has been confirmed by measurement many times. It is not in dispute.",
    "art": "A zigzag random path of one particle that ends only a short straight-line distance from its start, with a ruler showing the short distance against the long path.",
    "context": "This card shows the limit of diffusion, and why living bodies larger than a speck need pumps and tubes.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Melting with particles: the shaking grows until particles break out of their places",
@@ -339,7 +339,7 @@
    ],
    "art": "A split picture: on one side a man holding up an empty palm as if asking to be shown an atom, on the other a microscope view of a speck with its measured zigzag path on squared paper.",
    "context": "This card tells how a real scientific disagreement about unseen particles was settled by a measurement.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Today single atoms can be imaged and moved, one at a time",
@@ -390,7 +390,7 @@
    ],
    "art": "A ladder of zooms from a drop of water to a molecule, to an atom drawn mostly empty, to a ripple on a sheet, with a question mark at the last step.",
    "context": "This card says honestly where the particle picture stops being the whole truth.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

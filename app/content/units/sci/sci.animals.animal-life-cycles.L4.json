@@ -256,7 +256,7 @@
    ],
    "perspectives": [],
    "art": "A row of animal pictures from a mayfly to a Greenland shark, with a ruler showing years.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Why do lifespans differ so much?",
@@ -284,7 +284,7 @@
     }
    ],
    "art": "A mouse, a parakeet, a bat and a naked mole-rat in a line, with a lifespan bar beside each one.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The heartbeat pattern",
@@ -308,7 +308,7 @@
     }
    ],
    "art": "A mouse and an elephant each with a heart and a counter, showing a similar total after a different number of years.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Warm sand, cool sand: when temperature decides",

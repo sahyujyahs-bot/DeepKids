@@ -222,7 +222,7 @@
    ],
    "art": "A sparrow and a crow at a small bowl of rice and a bowl of water on a ledge, and beside it a crossed-out plastic bag with food inside.",
    "context": "This card says which leftovers can go to other animals, and why people disagree about feeding them.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Food in the bin goes to a dump, where it rots and makes a gas that heats the air",
@@ -294,7 +294,7 @@
    "one_view": "This card teaches how to make a riddle and a rhyme. There is no debate here, only many songs.",
    "art": "A child holding up an idli behind their back while another child guesses, with music notes around a boiling Pongal pot.",
    "context": "This card shows how to make a riddle or a rhyme about a food, and why people sing about food.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Is food that nobody ate always 'waste'? It depends on who is looking",
@@ -322,7 +322,7 @@
    ],
    "art": "A banana peel shown three ways: in a compost pot with earthworms, under a tree with ants, and sealed in a plastic bag on a dump.",
    "context": "This card asks if leftover food is always waste, and shows how peels and scraps go back to the soil.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

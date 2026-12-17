@@ -188,7 +188,7 @@
    "one_view": "The scientific meanings of these words are fixed by how they are measured, and scientists agree on them.",
    "art": "A glossy bottle label crowded with the words 'quantum', 'energy' and 'chemical-free', and beside it a plain ruler, a thermometer and a weighing scale.",
    "context": "This card gives the fourth sign of a doubtful claim: scientific words used without anything measured.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Fifth warning sign: a huge claim resting on small evidence",
@@ -264,7 +264,7 @@
    "one_view": "The tobacco and lead campaigns are documented from the companies' own papers, many of them released by courts.",
    "art": "A factory chimney whose smoke forms a large question mark over a town, while a scientist on a hill holds up a core of ice with dark bands near the top.",
    "context": "This card shows how a false appearance of scientific debate can be created on purpose, and how to spot it.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Agreement among experts counts for most when different kinds of evidence point the same way",
@@ -315,7 +315,7 @@
    ],
    "art": "An old handwritten book open beside a sprig of a feathery plant in a beaker of water, and a woman scientist reading the page.",
    "context": "This card shows how traditional knowledge can be tested fairly, with cases that passed and one that has not so far.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A frontier case: do plants learn and remember? Scientists are arguing now",
@@ -376,7 +376,7 @@
    "one_view": "These habits are taught across the sciences, and nobody argues against them, though everybody sometimes fails to keep them.",
    "art": "A child writing a prediction on a slip of paper and sealing it in an envelope before lifting a tumbler to look underneath.",
    "context": "This card turns the lesson's questions on the reader, and gives habits for not fooling oneself.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

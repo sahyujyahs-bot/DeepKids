@@ -166,7 +166,7 @@
    ],
    "art": "On one side, a power station by a river with tall towers carrying wires towards a town. On the other side, a child's hand holding a single AA cell.",
    "context": "Where does the electricity in your home come from? And how is it different from the electricity in a cell? This card explains.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Staying safe with electricity",
@@ -190,7 +190,7 @@
    ],
    "art": "A child drying their hands on a towel before a grown-up switches on a light, and a kite caught on a power line with a red cross beside it.",
    "context": "This card gives the safety rules for electricity, and the reason behind each rule.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A complete circuit",
@@ -310,7 +310,7 @@
    ],
    "art": "A zoomed-in circle on a copper wire, showing tiny dots spread all along it, all drifting the same way, next to a cycle chain going round its gears.",
    "context": "When a bulb lights, what is actually moving inside the wire? This card explains.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Electricity in living things",

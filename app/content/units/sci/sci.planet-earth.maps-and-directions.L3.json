@@ -167,7 +167,7 @@
    ],
    "art": "A child in a living room with the right arm pointing at a sunny window and facing a wall labelled N.",
    "context": "This card tells you how to find north, south, east and west inside your flat, without going out.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Left and right, or north and south?",
@@ -191,7 +191,7 @@
    ],
    "art": "Two girls on the same tile, facing different walls, with dotted arrows showing that 'forward then right' leads them to different places.",
    "context": "This card explains why maps use north, south, east and west instead of left and right.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Symbols, a key and a north arrow",
@@ -263,7 +263,7 @@
    ],
    "art": "A desert ant running across pale sand under a bright Sun, with a dotted zigzag path out and a straight path back to a small nest hole.",
    "context": "This card is about a desert ant, and how she finds her way home with no map at all.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

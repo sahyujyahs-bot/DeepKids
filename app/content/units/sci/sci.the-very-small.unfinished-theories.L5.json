@@ -258,7 +258,7 @@
    ],
    "art": "A balance with a tall pile of mathematics books on one pan and an empty laboratory bench on the other, with two groups of scientists pointing at opposite pans.",
    "context": "This card gives the honest debate about string theory, with the strongest case on each side.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Extra dimensions: directions we could not see if they were curled up very small",
@@ -305,7 +305,7 @@
    ],
    "art": "A piece of handloom cloth that looks smooth, with a magnified circle showing separate crossing threads, beside a grid of space with a magnified circle showing linked loops.",
    "context": "This card presents the main rival to string theory and two further approaches, with Indian scientists who work on them.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A test on a table top may show if gravity follows quantum rules at all",
@@ -351,7 +351,7 @@
    ],
    "art": "The known particles as a row of solid tiles, and above each a faint dotted outline of a partner tile with a name beginning with 's', all marked 'not found'.",
    "context": "This card explains supersymmetry and reports plainly that experiments have not found it.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Dark matter and dark energy: nineteen parts in twenty of the universe are not in any theory",
@@ -466,7 +466,7 @@
    "one_view": "Every accepted new theory in physics has had to give back the old results inside the old range, and physicists treat this as a firm requirement.",
    "art": "Three nested circles labelled from inside out 'Newton', 'Einstein and quantum theory' and a dotted outer circle with a question mark, and Chandrayaan drawn inside the innermost circle.",
    "context": "This card explains why 'unfinished' does not mean 'unreliable'.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Will there ever be a final theory? Physicists and old thinkers disagree",

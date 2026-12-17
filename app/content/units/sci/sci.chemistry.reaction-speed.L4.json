@@ -173,7 +173,7 @@
      "explanation": "In the 1950s this Soviet chemist found a mixture whose colour kept swinging between yellow and clear, so its rate rose and fell. His work was doubted for years. Not every reaction just slows down."
     }
    ],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Warmth speeds things up",
@@ -266,7 +266,7 @@
      "explanation": "Point out that the inside of a cell is very crowded with proteins. This crowding changes how fast reactions inside cells go, and so a test tube is a poor copy of a cell."
     }
    ],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A catalyst speeds up and is not used up",
@@ -312,7 +312,7 @@
      "explanation": "Showed that juice pressed from dead yeast still ferments. Enzymes are chemicals, and cells make them."
     }
    ],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Slowing a change on purpose",
@@ -335,7 +335,7 @@
      "explanation": "Add substances called inhibitors, such as antioxidants, that block the particles that cause spoiling. It is the same goal reached with different tools."
     }
    ],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Changes too slow to see",
@@ -358,7 +358,7 @@
      "explanation": "Find that rocks are slowly changing all the time, as rain and air dissolve and rust them over thousands of years. Slow is not the same as still."
     }
    ],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Not every bump reacts",

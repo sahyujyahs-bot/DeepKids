@@ -73,7 +73,7 @@
    "one_view": "How the supply is joined to the Earth is a matter of how electricity boards build the system, and they publish it. There is no second view of the fact.",
    "art": "A street cut-away: a transformer on poles with a wire going down into a rod in the soil, a house, a person touching a wire, and a dotted loop running through the person and back through the soil to the rod.",
    "context": "This card explains why the floor under your feet counts as a wire, which the bird card left open.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The push behind a current is measured in volts: 1.5 for a cell, 230 for the mains",
@@ -249,7 +249,7 @@
    ],
    "art": "A glass fuse with its thin wire whole, the same fuse with the wire melted through, and beside them an MCB switch with its lever down and the number 16 on it.",
    "context": "This card shows the first safety devices in a home, which protect the wires from too much current.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The third pin: an earth wire gives stray current an easier path than your body",
@@ -347,7 +347,7 @@
    ],
    "art": "A lone tree in a field struck by a branching flash, rings of current spreading in the ground, and at a distance a low building with a metal rod on the roof and a strip running down to the soil.",
    "context": "This card applies the same ideas of path, ground and current to the largest electric event in everyday life.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "If someone is getting a shock: do not touch them, cut the supply, call 112",

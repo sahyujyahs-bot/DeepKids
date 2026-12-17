@@ -76,7 +76,7 @@
    "one_view": "How particles travel into the lungs and blood has been measured directly. Scientists are still finding out what the smallest ones do once inside, which is listed under open questions.",
    "art": "A simple side view of a child's nose, windpipe and lungs, with large dots stopped in the nose, medium dots stuck in the windpipe and the smallest dots reaching a bunch of tiny air sacs.",
    "context": "This card follows a breath of polluted air into the body and shows where each size of particle stops.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Burning fuel also makes gases we cannot see, and some of them turn rain sour",
@@ -124,7 +124,7 @@
    ],
    "art": "A small roadside heap of mixed waste with a tyre giving off black smoke that drifts towards open windows, drawn with a clear cross over the fire.",
    "context": "This card explains why open burning of tyres, plastic and garbage is harmful, and where the real fix lies.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The Air Quality Index turns many measurements into one number and one colour",
@@ -228,7 +228,7 @@
    ],
    "art": "Two identical glasses of clear water with a laboratory report beside each, one marked safe and one marked with high salt and chromium, and a child with a finger raised to say 'do not taste'.",
    "context": "This card covers pollution of water by factories, and why clear water is not proof of clean water.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Garbage left on land can turn living soil barren",
@@ -244,7 +244,7 @@
    "one_view": "That dumped mixed waste damages soil and groundwater is well measured. What microplastics do to soil life is still being studied, and is listed under open questions.",
    "art": "A cut-away of a field edge: on one side dark crumbly soil with roots and an earthworm, on the other a garbage heap with plastic layers and a dark liquid seeping down into pale, empty soil.",
    "context": "This card explains how garbage dumped on land pollutes soil and can make it barren.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Chemicals sprayed to protect crops can harm soil, water and the people who live nearby",
@@ -320,7 +320,7 @@
    ],
    "art": "A drawing in three parts joined by a sound wave: a car horn with a hand held back from it, a wall and a curtain weakening the wave, and a worker wearing ear muffs.",
    "context": "This card gives the ways to reduce noise, sorted by where on the sound's path they act.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Other beings live by sound and darkness, and our noise and light reach them too",
@@ -440,7 +440,7 @@
    ],
    "art": "A price tag on a bolt of dyed cloth, with a dotted line running from the tag to a farmer by a dry field and a fish in a coloured stream, each holding a small part of the bill.",
    "context": "This card explains the 'polluter pays' idea and asks who really bears the cost of pollution.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "People have cleaned rivers, streams and beaches, and the work is not finished",

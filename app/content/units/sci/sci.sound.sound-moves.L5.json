@@ -124,7 +124,7 @@
    ],
    "art": "A child 60 metres from a long wall clapping two wooden spoons in a steady beat, a helper with a phone stopwatch, and a tally of 20 marks on a pad.",
    "context": "This card gives the method of the main test: a long track and many repeats beat a slow thumb on a stopwatch.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "In air, only the temperature changes the speed of sound",
@@ -156,7 +156,7 @@
    "one_view": "The link between the speed of sound and the speed of the particles is worked out from theory and matches the measurements. No scientist disputes it.",
    "art": "A box of dots with short arrows marked 'cool air' and a box of dots with long arrows marked 'hot air', with a push crossing the second box sooner.",
    "context": "This card gives the reason behind the temperature rule, using the moving particles of air.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "In a small room the echoes come back too soon to hear separately, and they blur together",
@@ -352,7 +352,7 @@
    "one_view": "That radio crosses empty space and sound does not is measured and agreed. Every space mission depends on it.",
    "art": "Two astronauts floating apart outside a spacecraft, a zigzag radio line joining their helmets, and a cutaway of one helmet showing a tiny microphone and speaker.",
    "context": "This card separates radio from sound and shows how people talk across a vacuum.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Recordings called 'sounds of space' are measurements that people have turned into sound",
@@ -368,7 +368,7 @@
    "one_view": "The agencies that publish these recordings say openly that they are data turned into sound. How best to choose the rule is up to each scientist.",
    "art": "A spacecraft sending a wiggly graph to a computer, the computer turning the graph into musical notes, and a listener with headphones.",
    "context": "This card explains what 'sounds of space' recordings really are.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Sound does exist in space wherever gas is thick enough: the Sun rings",

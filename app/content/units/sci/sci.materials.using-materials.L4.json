@@ -234,7 +234,7 @@
    "art": "A mud brick cut open to show straw fibres inside it, with a crack starting from one side and stopping when it meets a straw fibre.",
    "context": "Mixing two weak materials can give one strong one. This card explains how a composite works, with the fibre and the matrix.",
    "how": "e1",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Alloys: why mixing metals makes them harder",
@@ -363,7 +363,7 @@
    "perspectives": [],
    "art": "A row of roofs of houses with a magnified view of tiny fibres, and a doctor's notebook showing a long-term study.",
    "context": "A material that does a job well today may cause trouble many years later. This card explains why engineers now look at the long term.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Cost per use: why the cheapest is not always cheapest",
@@ -379,7 +379,7 @@
    "art": "Two price tags, one with a big number beside a short row of tick marks and one with a small number beside a long row of tick marks.",
    "context": "A cheap thing that breaks can cost more in the end. This card explains cost per use, a fair way to compare what we buy.",
    "how": "a1",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Reduce, reuse, repair, recycle: which comes first?",

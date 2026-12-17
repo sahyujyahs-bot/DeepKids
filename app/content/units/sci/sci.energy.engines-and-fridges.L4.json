@@ -125,7 +125,7 @@
    "one_view": "The heating of a squeezed gas is measured and fully explained by the motion of its particles. Rudolf Diesel built his engine in Germany in the 1890s. Whether a fire piston shown in a lecture helped give him the idea is told in some histories and is hard to confirm.",
    "art": "A cycle pump with its lower end glowing faintly and a hand feeling it, beside a cut-away diesel cylinder with air squeezed small at the top and a spray of fuel catching light.",
    "context": "This card adds the fact that squeezing heats a gas and expanding cools it, which explains the diesel engine and prepares for the fridge.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "No engine can turn all of its heat into movement: every engine has to throw some heat away",
@@ -299,7 +299,7 @@
    ],
    "art": "A kitchen with an open fridge and a thermometer rising, and beside it a building wall with an indoor unit blowing cool air into a room and an outdoor unit blowing hot air over a pavement stall.",
    "context": "This card tests the idea of a heat pump on two cases: an open fridge door, and an air conditioner's effect on the street.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A fridge moves about three units of heat for each unit of electricity it takes",

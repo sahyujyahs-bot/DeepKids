@@ -185,7 +185,7 @@
    ],
    "art": "A spider's belly cut open to show two stacks of thin plates like pages of a book.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Open blood and closed blood",
@@ -200,7 +200,7 @@
    ],
    "art": "Two diagrams side by side: red liquid running in closed loops in an earthworm, and pale liquid soaking round the organs of a grasshopper.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Why there are no giant insects today",
@@ -227,7 +227,7 @@
      "explanation": "Insects must shed their hard outer skin to grow. A very big insect would be very heavy while soft and weak. Tubes, weight and moulting may all limit size together."
     }
    ],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Why earthworms come up when it rains",

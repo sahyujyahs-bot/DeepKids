@@ -253,7 +253,7 @@
    "perspectives": [],
    "art": "Two bar charts of the same two numbers, one starting at zero with similar bars and one starting at 90 with a tiny bar and a tall bar.",
    "context": "This card lists five tricks that can make true numbers mislead, and what to ask about each.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "When you cannot run the test: a natural experiment",
@@ -268,7 +268,7 @@
    "perspectives": [],
    "art": "A street of terrace houses with a blue pipe going to the left side and a green pipe going to the right side, and red crosses on mostly the blue houses.",
    "context": "This card explains how a doctor in 1854 found a cause without being able to run a test.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Stronger and weaker evidence",

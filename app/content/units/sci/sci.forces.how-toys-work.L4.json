@@ -205,7 +205,7 @@
    "one_view": "How a slanted blade trades flow for spin is measured in every wind tunnel and agreed.",
    "art": "A paper pinwheel with wind arrows turning it, beside a ceiling fan with arrows of air pushed down, and an equals sign with two arrows between them.",
    "context": "This card finds one rule in the pinwheel and the fan: a slanted blade changes a straight flow into spin, or spin into a flow.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Every thing has one balance point, called the centre of gravity",
@@ -274,7 +274,7 @@
    "one_view": "How swim bladders and submarine tanks change density is measured and agreed.",
    "art": "A fish with a gas bag drawn inside, a submarine with water tanks along its sides and a raisin covered in bubbles, all at different depths in one tank of water.",
    "context": "This card finds the diver toy's rule in fishes, submarines and raisins in a fizzy drink.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A steel needle can rest on water: a rule that works only for small things",
@@ -313,7 +313,7 @@
    ],
    "art": "A small model ship being towed along a long indoor water tank by a carriage, with a full-sized ship drawn faintly behind it.",
    "context": "This card asks when a rule found in a small toy can be trusted for a large machine or a living body.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Toy makers are engineers",

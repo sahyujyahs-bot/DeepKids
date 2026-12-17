@@ -253,7 +253,7 @@
    ],
    "art": "A paddle wheel in a jar of water turned by a weight on a string, with a thermometer in the water.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Things grow bigger when they are warm",
@@ -281,7 +281,7 @@
    ],
    "art": "A clay matka with tiny water drops seeping through its wall and arrows of heat leaving with the evaporating water.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A body that stays at 37 degrees",

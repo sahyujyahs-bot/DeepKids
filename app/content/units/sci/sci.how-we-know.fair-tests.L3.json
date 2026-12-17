@@ -189,7 +189,7 @@
    "perspectives": [],
    "art": "A child at a table with a plan on paper, a short list headed hazards, and a grown-up cutting an apple behind her.",
    "context": "This card says to look for hazards before a test, and how to deal with them.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Writing results in a table",
@@ -218,7 +218,7 @@
    "perspectives": [],
    "art": "A page with three apple slices drawn side by side, each with a label and shaded from pale to brown, beside a small table.",
    "context": "This card says how a drawing can show what a table cannot.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Showing results as a block graph",
@@ -233,7 +233,7 @@
    "perspectives": [],
    "art": "Squared paper with two blocks, underarm up to 7 and overarm up to 4, a numbered scale up the side and labels under each block.",
    "context": "This card says how to read a block graph and what it shows.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Why we repeat a test",
@@ -277,7 +277,7 @@
    "perspectives": [],
    "art": "A close-up of the cut face of an apple, with tiny broken cells, oxygen from the air reaching in, and brown appearing at the surface.",
    "context": "This card explains the science behind the apple test: why a cut apple turns brown, and why lemon slows it down.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Can every question be answered with a fair test?",
@@ -300,7 +300,7 @@
    ],
    "art": "An astronomer at a telescope on one side, and a girl doing an apple test at a kitchen table on the other.",
    "context": "This card is about questions that a fair test cannot answer, and how scientists find things out then.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

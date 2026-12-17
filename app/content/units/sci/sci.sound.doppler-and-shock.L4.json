@@ -68,7 +68,7 @@
    "one_view": "The speeds are measured, and the sum is simple. Fire and ambulance services plan around it.",
    "art": "A road with an ambulance 500 metres from a row of cars, a fast arrow labelled 'sound: 1.5 seconds' and a slow arrow labelled 'ambulance: 30 seconds'.",
    "context": "This card gives the reason warning sounds save lives, with numbers: the sound outruns the danger.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A good warning sound is loud, keeps changing, and is backed by lights and shaking for people who do not hear",
@@ -97,7 +97,7 @@
    ],
    "art": "A siren shown three ways: a wavy line rising and falling for the sound, a flashing light, and a small pad under a pillow with shake lines.",
    "context": "This card says what makes a warning sound work, defines pitch and frequency, and shows how warnings reach people who do not hear.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Many animals besides people give warning calls, and other kinds of animal listen in",
@@ -209,7 +209,7 @@
    "one_view": "Both cases have been measured. For everyday speeds, far below the speed of sound, the two give very nearly the same change.",
    "art": "A train passing a level-crossing bell, with evenly spaced rings round the bell and a passenger's ear meeting the rings quickly on the way in and slowly on the way out.",
    "context": "This card shows the effect depends on the motion between source and listener, whichever of them moves.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The faster the motion, the bigger the change, so the change can be used to measure speed",
@@ -248,7 +248,7 @@
    ],
    "art": "A horseshoe bat in flight sending a steady wave towards a moth among leaves, with the echo from the leaves drawn as a flat line and the echo from the moth's wings as a rippling line.",
    "context": "This card shows an animal using the Doppler effect, in the echoes of their own calls.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Bouncing radio waves off moving things measures their speed: speed guns and cyclone radar",
@@ -342,7 +342,7 @@
    "one_view": "The cone has been photographed and its sweep across the ground mapped with microphones.",
    "art": "A supersonic aircraft high above a row of houses with a cone trailing behind it, the edge of the cone touching the ground at one house marked 'boom now', and houses ahead marked 'not yet'.",
    "context": "This card explains what a sonic boom is and corrects the idea that it happens only once.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Can supersonic flight be made quiet enough to allow over land? Engineers and communities disagree",

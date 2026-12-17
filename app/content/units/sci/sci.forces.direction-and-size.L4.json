@@ -107,7 +107,7 @@
    "one_view": "Choosing and stating a scale is a drawing rule that everyone who draws forces follows.",
    "art": "Two drawings: a school bag with a 3-centimetre arrow and the note '1 centimetre = 10 newtons', and an elephant with a 4-centimetre arrow and the note '1 centimetre = 10,000 newtons'.",
    "context": "This card shows how the length of an arrow is tied to the size of the force by a scale.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Where a force acts matters too",
@@ -179,7 +179,7 @@
    ],
    "art": "A number line with zero in the middle, 'forward +' to the right and 'backward −' to the left, with an arrow of +200 and an arrow of −50 and the answer +150 marked.",
    "context": "This card joins the last two cards into one rule, using plus and minus for the two directions along a line.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Equal and opposite forces give a net force of zero, which is not the same as no force",
@@ -331,7 +331,7 @@
    ],
    "art": "A palm pressing on a table drawn twice: once with many tiny arrows all over the palm, and once with a single large arrow at the middle, with an equals sign between them.",
    "context": "This card asks how true a force arrow is, and shows that it is a model that leaves out how a force is spread.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The arrow way of writing forces was fought over before it won",

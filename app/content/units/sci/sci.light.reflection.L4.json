@@ -227,7 +227,7 @@
    ],
    "art": "An eye near the table surface looking across a plain white page, with a lamp's bright reflection on the far part of the page.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "How much light a surface sends back",
@@ -269,7 +269,7 @@
    ],
    "art": "Three mirrors forming the corner of a box with a beam of light going in and coming straight back along the same direction.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Curved mirrors gather or spread light",
@@ -283,7 +283,7 @@
    ],
    "art": "A concave mirror with rays meeting at one point and a convex mirror with the same rays spreading out.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Light trapped inside glass: optical fibres",

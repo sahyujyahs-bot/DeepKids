@@ -187,7 +187,7 @@
    ],
    "art": "The same world map printed three ways: north at the top, south at the top, and centred on the Pacific Ocean.",
    "context": "This card shows that the top and the centre of a map are customs that could have been different.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Measuring a country with one line and many angles",
@@ -295,7 +295,7 @@
    ],
    "art": "A lattice of thin sticks with small shells tied at some crossings, and beside it a canoe rising on curved swell lines near an island.",
    "context": "This card describes ways of crossing the sea with the map held in memory, from the Chola fleets to the Marshall Islands.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Songlines: can a song be a map?",
@@ -347,7 +347,7 @@
    ],
    "art": "A small wading bird flying over a wide ocean, with a dotted line from Alaska to Tasmania on a globe below.",
    "context": "This card shows that other animals find their way across the world, and says what is known and not known about how.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Satellites find your place, and a projection still draws it",
@@ -387,7 +387,7 @@
    ],
    "art": "A map of a river valley on which a dashed border line crosses hills and fields, and below it the same valley as a photograph with no line anywhere.",
    "context": "This card explains that borders on a map record agreements and claims, and are often not marked on the land.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Four questions to ask of any map",
@@ -403,7 +403,7 @@
    "one_view": "These questions are a habit of careful reading that mapmakers of every school agree on.",
    "art": "A child holding a world map at arm's length, with four small question marks at its centre, top, corner and key.",
    "context": "This card gathers the lesson into four questions for reading any map.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

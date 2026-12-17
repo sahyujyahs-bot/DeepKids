@@ -124,7 +124,7 @@
    ],
    "art": "A balance with one cotton bag on one side and a heap of about 130 thin plastic bags on the other, level.",
    "context": "This card checks reuse with real numbers, so the child learns that the habit matters more than the object.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Repurpose: give a thing a new job",
@@ -221,7 +221,7 @@
    "one_view": "The plan follows from the definitions of the 5Rs. Each family and school will fill it in differently.",
    "art": "A hand-written chart on a wall with five rows, one for each R, a small drawing beside each row, and a column of weekly counts going down.",
    "context": "This card turns the 5Rs into a written plan for paper at home and school, with a way to measure the result.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Metal and glass can be recycled again and again, and that saves a great deal of energy",
@@ -253,7 +253,7 @@
    "one_view": "The world figures come from one careful published count that other scientists accept. Exact shares for India are less certain and are listed in the open questions.",
    "art": "A bar divided into 100 small squares: 9 coloured green for recycled, 12 orange for burned and 79 grey for dumped, with a bottle turning into a fleece jacket beside the green part.",
    "context": "This card is honest about what recycling cannot do for plastic, with the numbers.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "In India most recycling is done by waste pickers and scrap dealers, and their work is skilled",
@@ -326,7 +326,7 @@
    ],
    "art": "A snack packet in the middle of a tug-of-war rope, with a family holding one end, a factory holding the other and a city collection lorry beside the rope.",
    "context": "This card gives a live disagreement about who is responsible for waste.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Can a recycling bin make people use more?",

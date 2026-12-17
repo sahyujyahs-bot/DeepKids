@@ -96,7 +96,7 @@
    ],
    "art": "A touch-me-not plant inside a dark cupboard with leaves open, beside the same plant with leaves folded and a small moon above.",
    "context": "This card shows that the daily clock is far older than brains, and asks if a plant's night rest should be called sleep.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A night of sleep goes round in cycles, and the first half of the night differs from the second",
@@ -203,7 +203,7 @@
    ],
    "art": "Five doors in a row above a sleeping child, each with a small sign: wish, story from noise, practice, sorting, no purpose.",
    "context": "This card gives the main rival ideas about the purpose of dreams, with the evidence for and against.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "In a lucid dream the dreamer knows it is a dream, and this has been proved in a laboratory",
@@ -264,7 +264,7 @@
    ],
    "art": "Two mouse brains side by side with blue arrows of fluid, one labelled 2013 with many arrows and one labelled 2024 with few, and a question mark between them.",
    "context": "This card shows a well-known claim about sleep being tested again, and what happens when two good studies disagree.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "What too little sleep does, and what a boy who stayed awake for 11 days showed",
@@ -296,7 +296,7 @@
    "one_view": "Half-brain sleep has been recorded directly in several species. Whether a half-asleep dolphin experiences anything like being half awake is not known.",
    "art": "A dolphin near the surface with one eye open and one shut, and a brain drawn in two halves, one with slow waves and one with quick waves.",
    "context": "This card shows that asleep and awake can exist in one animal at the same moment.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Sleeping on their feet: how horses, elephants and perching birds lock their bodies",
@@ -320,7 +320,7 @@
    ],
    "art": "A horse standing asleep with the locked leg joints marked, a small bird gripping a wire, and an elephant dozing with trunk resting on the ground.",
    "context": "This card explains the body engineering that lets an animal sleep without lying down, and why even a horse must lie down sometimes.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Do other animals dream? Octopuses change colour and spiders twitch in their sleep",

@@ -196,7 +196,7 @@
    "perspectives": [],
    "art": "A bird's-eye drawing of a small neighbourhood with a post office, a clinic, a school, a bus stop and a market, each with a person standing at the door and a small symbol beside it.",
    "context": "What belongs on a map of the place where you live? This card explains the neighbourhood and its services.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Height on a flat map: contour lines",
@@ -226,7 +226,7 @@
    "perspectives": [],
    "art": "A ship sailing in straight lines above a sea floor, with dots at each sounding along the lines, and a narrow ridge drawn between two lines with a question mark above it.",
    "context": "How can you draw something you cannot see? This card explains soundings and interpolation.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Finding a place from distances: trilateration and GPS",

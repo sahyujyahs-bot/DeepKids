@@ -116,7 +116,7 @@
    ],
    "art": "Two panels: a hand stroking a needle with a bar magnet in one direction with a curved return arrow in the air, and a nail in a coil joined to a cell, with the same lined-up arrows drawn inside both.",
    "context": "This card puts the two methods of making a magnet side by side and shows they do the same work inside the metal.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Switch off the current, and the nail stops being a magnet: an electromagnet is a temporary magnet",
@@ -164,7 +164,7 @@
    "one_view": "Saturation of iron is measured and agreed.",
    "art": "A simple graph with current along the bottom and number of pins up the side: the line climbs steeply and then bends flat, with a nail drawn above the flat part in which every small arrow points the same way.",
    "context": "This card pushes against the idea that more current always means more pull, by showing the limit set by the iron.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Turn the cell round, and the electromagnet's north and south poles swap",
@@ -213,7 +213,7 @@
    "one_view": "Which objects contain which kind of magnet is a matter of taking them apart and looking, and is agreed.",
    "art": "A cut-away view of a home with labels on a fridge door strip, a cupboard catch, a ceiling fan, a mixer, a doorbell and a speaker, permanent magnets marked with one colour and electromagnets with another.",
    "context": "This card finds the magnets in a home and sorts them into the two kinds.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "An electromagnet lets a small current do work far away: the bell, the relay and the telegraph",
@@ -435,7 +435,7 @@
    ],
    "art": "A nail electromagnet with a pin jumping across a gap towards its tip, the gap enlarged in a circle that shows three small pictures: empty space with a question mark, Faraday's lines, and a rippling surface.",
    "context": "This card says plainly where the science of magnets runs out: the field is used every day, and nobody knows what it finally is.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

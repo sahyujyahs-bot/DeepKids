@@ -264,7 +264,7 @@
     "title": "Steps from the door. The mat is at 2.",
     "value": 2
    },
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Left and right go with you",
@@ -400,7 +400,7 @@
     ],
     "title": "What the test showed"
    },
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Down is toward the middle of the Earth",

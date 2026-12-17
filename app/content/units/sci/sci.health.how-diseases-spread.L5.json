@@ -197,7 +197,7 @@
    ],
    "art": "A circle of animals including a person, a dog, a fruit bat, a duck, a cow and an elephant, joined by arrows that point both ways.",
    "context": "This card explains where new diseases come from, and shows that the traffic runs in both directions.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A spillover happens when lives overlap: the story of Nipah and the fruit bats",
@@ -293,7 +293,7 @@
    ],
    "art": "A woman in a pink sari with a register and a vaccine carrier walking down a lane, with a hand pump, a covered drain, a mosquito net and an open window drawn along the lane.",
    "context": "This card names the everyday tools that keep a whole community well, and the people who carry them.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Finding the source is detective work with maps and counts",
@@ -353,7 +353,7 @@
    "one_view": "The levels and their rules are agreed standards used around the world.",
    "art": "A cutaway of a sealed laboratory with arrows showing air flowing inwards, a filter box on the roof, a scientist in a full air-fed suit, and a shower room at the exit.",
    "context": "This card explains how scientists study dangerous germs without letting them out.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Germs change as they spread, and they do not always become milder",
@@ -377,7 +377,7 @@
    ],
    "art": "A row of slightly different virus particles like beads with small changes of colour, and a graph of a rabbit virus's deadliness falling from very high to a middle level and wobbling.",
    "context": "This card looks at how germs change during an epidemic, and tests a popular belief.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Ants, bees, lobsters and monkeys also fight epidemics as communities",

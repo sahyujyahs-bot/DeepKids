@@ -234,7 +234,7 @@
    "perspectives": [],
    "art": "Two lines starting at the same point on a graph and slowly moving apart, ending at a sun on one side and a rain cloud on the other.",
    "context": "This card explains why a forecast for next week is less sure than a forecast for tomorrow.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Warnings that save lives",
@@ -248,7 +248,7 @@
    "perspectives": [],
    "art": "A row of people with bags walking into a cyclone shelter on a coast, under a dark swirling sky, with boats pulled up high on the beach.",
    "context": "This card explains how forecasts of dangerous weather save lives.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Can animals forecast the weather?",

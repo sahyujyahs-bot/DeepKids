@@ -93,7 +93,7 @@
    "one_view": "This rule of spreading light is geometry and has been confirmed by measurement. How astronomers get round the problem and find real distances is described in a later card.",
    "art": "A torch on the left with its beam widening to cover one square at one step, four squares at two steps and nine squares at three steps.",
    "context": "This card explains the result of the torch test and why a star's brightness cannot tell you its distance.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A star's colour tells its temperature",
@@ -246,7 +246,7 @@
    ],
    "art": "Orion as seen from Earth on the left, and on the right a side view showing the same stars strung out at very different distances along the line of sight.",
    "context": "This card shows that star patterns depend on where you stand, and that most are chance line-ups.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The same stars carry different stories in different places",
@@ -270,7 +270,7 @@
    ],
    "art": "The same seven stars drawn three times: as seven seated sages, as a ladle and as a plough, and below them the Pleiades drawn as six women with a baby and as a group of sisters.",
    "context": "This card gives sky stories from India and around the world for the same stars, and shows that none is the one right picture.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "People used the stars as a calendar and a compass",
@@ -312,7 +312,7 @@
    ],
    "art": "Two tables side by side: on one a telescope, a notebook of measurements and a predicted eclipse time, and on the other a birth chart, with a clear line between the two tables.",
    "context": "This card says plainly what astronomy and astrology each are, and why only the first is a science.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The Milky Way is our galaxy, seen from the inside",

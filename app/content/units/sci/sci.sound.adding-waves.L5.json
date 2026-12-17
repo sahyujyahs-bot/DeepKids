@@ -180,7 +180,7 @@
    "one_view": "These limits follow from the wavelength and the speed of sound, and engineers agree on them. Faster chips and extra microphones push the limits a little further each year.",
    "art": "An ear with a wide shaded circle around it marked '100 hertz: quiet zone 34 cm', and beside it an ear with a tiny shaded dot marked '3,400 hertz: quiet zone 1 cm'.",
    "context": "This card explains what cancelling can and cannot remove, using wavelength.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "At sea, many waves can add by chance into one giant wave",
@@ -244,7 +244,7 @@
    ],
    "art": "A string between two pegs drawn three times with one, two and three loops, labelled '1 times', '2 times' and '3 times', and a crossed-out drawing with one and a half loops.",
    "context": "This card explains why standing waves come only in whole numbers of loops, and names the overtones.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Air in a tube rings in standing waves too, and open and closed tubes give different sets",
@@ -380,7 +380,7 @@
    ],
    "art": "A cochlea uncoiled into a tapering strip, narrow at the left and wide at the right, with a small bump near the left marked 'high note' and one near the right marked 'low note'.",
    "context": "This card shows that the body already does what Fourier described.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The missing note: people hear a low note when only its harmonics are played",
@@ -432,7 +432,7 @@
    ],
    "art": "A long steady wave with one narrow bar beside it marked 'sharp pitch', and a tiny burst of wave with a wide hump beside it marked 'blurred pitch'.",
    "context": "This card draws one more result from the recipe of pure tones: time and pitch trade off.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Adding two beams of light can measure a change far smaller than an atom",

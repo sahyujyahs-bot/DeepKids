@@ -164,7 +164,7 @@
    ],
    "art": "A coin sliding on a table with three arrows: down, up and a short one backward labelled friction, and a crossed-out dotted arrow pointing forward.",
    "context": "This card deals with the most common mistake in force diagrams: drawing a forward force on a thing just because it is moving.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "For a still thing the arrows must balance, so a diagram can tell you a force nobody measured",
@@ -285,7 +285,7 @@
    "one_view": "Pressure is defined as force divided by area, and the definition is agreed.",
    "art": "A child's two footprints with many small upward arrows, and one toe print with the same number of arrows crowded together.",
    "context": "This card explains what the single arrow of a normal force stands for, and why the same force can mark one surface and not another.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The normal force can move its place under a thing, and when it reaches the edge the thing tips",
@@ -379,7 +379,7 @@
    ],
    "art": "Two drawings of one person on a floor: on the left Newton's diagram with two arrows, on the right Einstein's with one arrow up from the floor and a curved grid of space and time behind.",
    "context": "This card shows that even the simplest force diagram depends on a picture of gravity, and that science has more than one.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "What holds the floor up? Following the chain of givers to the end",

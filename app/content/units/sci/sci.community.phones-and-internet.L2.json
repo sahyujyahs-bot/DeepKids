@@ -215,7 +215,7 @@
    "one_view": "That names and pictures on a screen can be false is a plain fact about how accounts work. People disagree only about how to guard against it.",
    "art": "A friendly cartoon child's picture on a phone screen, and behind the phone a shadow of a much taller figure holding it.",
    "context": "This card teaches the most important fact for safety: a name on a screen proves nothing about who is typing.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Some facts about you are private, and passwords are never shared with friends",
@@ -406,7 +406,7 @@
    "one_view": "These are agreed safety habits. The disagreements about how much freedom a child should have with devices are given in the card on screen time.",
    "art": "A phone, a tablet, a laptop, a television and a round speaker in a row, each with a small padlock and a small 'ask first' hand.",
    "context": "This card lists the habits that guard a device from misuse, and shows they apply to every device that joins the internet.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A phone used well saves lives and joins people, and not everyone has one",

@@ -171,7 +171,7 @@
    "perspectives": [],
    "art": "A kite swooping low over a busy fish market, a crow on the roof edge watching.",
    "context": "This card is about animals who eat what they find, instead of hunting or grazing.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Camouflage: a match between a body and a place",
@@ -214,7 +214,7 @@
    "perspectives": [],
    "art": "A flock of pigeons bursting up from a road all at once, a hawk shape high above them.",
    "context": "This card is about how prey animals stay alive. Hiding is only one of their ways.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Hunters and prey shape each other",
@@ -228,7 +228,7 @@
    "perspectives": [],
    "art": "A long ribbon of time showing a tiger and a deer changing side by side over many generations, each one turned towards the other.",
    "context": "This card explains how hunters and prey change each other, very slowly, over many generations.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Do animals think and feel while they hunt and hide?",
@@ -250,7 +250,7 @@
    ],
    "art": "A tiger lying in grass with a thought bubble showing a herd of deer, and a deer with raised head and a thought bubble showing the tall grass.",
    "context": "This card asks what goes on inside a hunter and a hunted animal. Scientists do not all agree.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

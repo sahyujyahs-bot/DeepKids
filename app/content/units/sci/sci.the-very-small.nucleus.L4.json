@@ -145,7 +145,7 @@
    ],
    "art": "Two identical nuclei side by side, one bursting with a small flash and one sitting calm, with a clock face between them that has no hands.",
    "context": "This card takes the half-life rule down to one nucleus and finds chance at the bottom.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Beta decay seemed to lose energy, and the puzzle led to the neutrino",
@@ -191,7 +191,7 @@
    "one_view": "The effects of large doses are well known from medicine and from accidents. The effects of very small doses are argued in the next card.",
    "art": "A strand of DNA with one break in it and two small repair molecules moving in to mend the break.",
    "context": "This card explains calmly why radiation needs care, and that the amount is what matters.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Is a very small dose harmful? Scientists disagree",
@@ -353,7 +353,7 @@
    ],
    "art": "A balance with a clear sky and a lit town on one pan and a sealed yellow drum deep underground on the other, with people of different ages looking on.",
    "context": "This card sets out the gravest uses and risks of the nucleus plainly, and gives each side of the argument its best case.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Fusion: light nuclei join, and that is why the Sun shines",

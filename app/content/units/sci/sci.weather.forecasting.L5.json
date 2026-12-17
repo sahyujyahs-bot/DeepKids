@@ -96,7 +96,7 @@
    ],
    "art": "A fishing family on a Tamil Nadu beach at dawn, one woman pointing at the swell and the sky, a boat still on the sand.",
    "context": "This card puts instrument forecasting beside the older skill of reading signs, and says how either can be judged.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A forecast starts with a snapshot: the four numbers from many places at one moment",
@@ -297,7 +297,7 @@
    "one_view": "The way to score chance forecasts over many cases is agreed in statistics.",
    "art": "A row of ten small day pictures under the label '70 out of 100', seven with rain and three dry.",
    "context": "This card shows how to judge a forecast that speaks in chances.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A forecast goes wrong for three separate reasons",
@@ -313,7 +313,7 @@
    "one_view": "Weather scientists agree on these three causes.",
    "art": "Three panels: a map with a blank patch, a coarse grid with a small cloud hidden inside one box, and two paths drifting apart.",
    "context": "This card sorts the reasons a forecast fails, so that we know which ones can be fixed.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The sea changes slowly, so a whole season can be forecast though a single day cannot",
@@ -345,7 +345,7 @@
    "one_view": "The colour codes are set by India's weather office. How best to word a warning so that people act on it is studied by researchers of risk.",
    "art": "A phone showing a district map of a coastal state in green, yellow, orange and red, and a family reading it calmly at a table.",
    "context": "This card shows the last part of a forecast: the warning, and what people do with it.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Programs that learn from old weather now forecast too, and scientists are still testing them",

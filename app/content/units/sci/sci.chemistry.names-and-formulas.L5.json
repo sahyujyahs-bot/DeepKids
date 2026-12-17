@@ -153,7 +153,7 @@
    "one_view": "The difference between an atom and its ion is measured and agreed.",
    "art": "Left: a lump of silvery metal under oil in a jar with a warning sign. Right: a pinch of table salt on idli, with a small Na⁺ label on both.",
    "context": "This card clears up a common mix-up between an element and its ion.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Ions that are groups of atoms",
@@ -268,7 +268,7 @@
    ],
    "art": "A beaker of salt water with small plus and minus particles drifting freely, and no battery or wire anywhere in the picture.",
    "context": "This card tells how the idea of free ions in water was first doubted and then accepted.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "IUPAC keeps the rule book",
@@ -307,7 +307,7 @@
    ],
    "art": "One box of baking soda with four luggage tags tied to it: a kitchen name, a systematic name, an old name and a number.",
    "context": "This card explains why having several names is allowed, and what keeps them from causing confusion.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Shared names for safety",
@@ -401,7 +401,7 @@
    ],
    "art": "A glass of water under a magnifier that shows mostly H₂O molecules, with one or two odd ones marked with question marks.",
    "context": "This card asks where the idea of 'one substance with one name' stops working, and gives three views.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

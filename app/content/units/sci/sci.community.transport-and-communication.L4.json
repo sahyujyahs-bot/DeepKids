@@ -185,7 +185,7 @@
    "one_view": "These are worked figures from distance and speed. The exact times vary with the route and the train.",
    "art": "A bar chart of one journey with five bars of very different lengths labelled on foot, bullock cart, horse relay, train and aeroplane, with the times written on each.",
    "context": "This card compares one long Indian journey across five ages of travel, to show how much and how recently travel time has shrunk.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Speed has a price in energy",
@@ -336,7 +336,7 @@
    "one_view": "Delay and rate are measured quantities, and engineers plan every network with both.",
    "art": "A split picture: a child knocking on a wall with letters appearing one by one on the far side, and a runner arriving with a whole written page, each with a stopwatch.",
    "context": "This card explains the result of the Runner and the Knock Test: how soon a message starts to arrive and how much arrives each second are different things.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Messages also travel across time, and old carriers can outlast new ones",

@@ -142,7 +142,7 @@
    ],
    "art": "A two-slit wall with a tiny photon bouncing off an electron at one slit, two plain bands on the screen, and a laboratory with nobody in it.",
    "context": "This card says what 'observing' means in these experiments and corrects a widespread myth.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Schrödinger's equation, 1926: a rule for how the wave moves and changes",
@@ -253,7 +253,7 @@
    ],
    "art": "A short sharp wave pulse labelled 'clear place, many wavelengths' above a long even wave labelled 'clear wavelength, no single place', with a mridangam beside the first and a nadaswaram beside the second.",
    "context": "This card gives the real reason for the uncertainty principle and corrects the common 'we disturb it by looking' story.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Uncertainty is part of why atoms do not collapse",
@@ -406,7 +406,7 @@
    ],
    "art": "A single road that forks into two at a detector, with the same small figure walking down each fork and looking at a different reading.",
    "context": "This card gives the second explanation: keep only Schrödinger's equation and accept branching.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Explanation 3, the pilot wave: a real particle guided by a real wave",
@@ -430,7 +430,7 @@
    ],
    "art": "A two-slit wall with a broad wave passing through both slits and a single dot riding the wave through one slit along a curving track to the screen.",
    "context": "This card gives the third explanation, and the history of how a faulty proof kept it out of view.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Explanation 4, objective collapse: the wave really does jump, and big things jump fastest",

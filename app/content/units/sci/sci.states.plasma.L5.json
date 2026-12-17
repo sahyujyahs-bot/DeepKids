@@ -188,7 +188,7 @@
    "art": "Two sets of field lines pointing opposite ways meeting at a small cross-shaped spot, with new bent lines springing away from the spot on both sides.",
    "context": "This card explains how energy from the solar wind is let into the Earth's magnetic bubble and stored there.",
    "one_view": "Spacecraft and laboratories have measured reconnection, and no scientist doubts that it happens. The only open argument is about its speed, which is set out in the open questions at the end.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The aurora: electrons guided down field lines make the air glow in two rings round the magnetic poles",
@@ -321,7 +321,7 @@
    ],
    "art": "A ring-shaped glowing plasma inside a ring of coils, with one field line drawn winding round the ring like the stripe on a twisted rope.",
    "context": "This card explains the shape of a magnetic bottle, and the two main ways of building one.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A plasma fights its bottle: it kinks, bulges and bursts, and that has been the hard part for seventy years",

@@ -252,7 +252,7 @@
    "one_view": "Adding by columns gives the same answer as careful drawing, wherever both are done.",
    "art": "Squared paper with three arrows from a ring, a table of their east and north parts underneath, and the total arrow of 50 east and 20 north.",
    "context": "This card gives the method that engineers and computers really use to add many forces.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Three forces that hold a thing still make a closed triangle of arrows",
@@ -276,7 +276,7 @@
    ],
    "art": "A ring with three equal ropes at 120 degrees, and beside it a triangle of three equal arrows laid tip to tail, closing.",
    "context": "This card turns the arrow rule into a test for stillness: the arrows must close.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "In a bridge, each bar pulls or pushes along its own length, and the arrows at every joint close",

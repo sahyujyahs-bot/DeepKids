@@ -155,7 +155,7 @@
    ],
    "art": "A child under a ceiling fan with a thin wavy layer of warm air being swept off the skin, and a wall thermometer showing the same reading with the fan on and off.",
    "context": "This card explains what a fan really does, and why fans are useful in houses.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "An exhaust fan pushes used air out, so that other air must come in",
@@ -171,7 +171,7 @@
    "one_view": "What an exhaust fan does to the air of a room is measured and agreed.",
    "art": "A kitchen with an exhaust fan high in the wall pushing grey air out, and blue arrows entering under the door and through a window.",
    "context": "This card separates the fan that stirs air from the fan that removes it.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Burning adds tiny particles to the air, small enough to reach deep into the lungs",
@@ -251,7 +251,7 @@
    ],
    "art": "A bedroom at night with a glowing mosquito coil on the floor and shut windows, beside the same room with a mosquito net over the bed and the window open.",
    "context": "This card shows that small things burning indoors add to the air as well, and how to keep using them with less harm.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Damp air that cannot leave feeds mould and dust mites",
@@ -406,7 +406,7 @@
    ],
    "art": "A window drawn in the middle with a smoggy street on one side and a room with people and a cooking pot on the other, and a question mark on the window handle.",
    "context": "This card questions the lesson's own word 'fresh', and gives the different advice experts offer when outdoor air is polluted.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Do houseplants clean the air of a room? A famous test said yes, and later sums said hardly at all",

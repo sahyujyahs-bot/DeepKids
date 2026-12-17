@@ -118,7 +118,7 @@
    "one_view": "Both ways of repairing breaks are well studied. The use of gene editing raises questions of right and wrong, which have their own card.",
    "art": "A broken DNA ladder with two paths: one where a matching ladder beside it is used as a pattern, and one where the two ends are simply pressed together with a small gap.",
    "context": "This card covers the hardest kind of damage and shows that gene editing relies on the cell's own repair.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A change that escapes repair stays, and which cell holds the change matters",
@@ -206,7 +206,7 @@
    ],
    "art": "A classroom with children of different bodies working together, one using a wheelchair at a table of the right height and one signing to a friend.",
    "context": "This card says plainly that some mutations bring illness, and how to speak about that with care and accuracy.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Cancer begins when several changes build up in the genes that control cell division",
@@ -377,7 +377,7 @@
    ],
    "art": "A woman farmer holding up several rice panicles of different colours and lengths, with labelled clay pots of seed on a shelf behind her.",
    "context": "This card shows people working with mutations for thousands of years, with India's rice as the example.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Plant breeders also cause mutations on purpose and pick from the results",

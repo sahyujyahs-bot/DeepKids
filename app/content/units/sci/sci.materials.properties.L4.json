@@ -257,7 +257,7 @@
    ],
    "art": "A paper clip being bent back and forth, with a close-up of a crack growing from the outside of the bend.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Work hardening: where the metal was bent, it gets harder",
@@ -299,7 +299,7 @@
    ],
    "art": "A rubber band getting thinner when stretched next to an auxetic foam getting fatter, with a hinged pattern of shapes drawn inside the foam.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Can we predict a material's properties from its atoms?",
@@ -322,7 +322,7 @@
      "explanation": "Real materials are full of flaws and mixtures that are very hard to model. Tests on real samples will always be needed, and a prediction is only as good as the test that checks it."
     }
    ],
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

@@ -201,7 +201,7 @@
    "perspectives": [],
    "art": "Two children at desks: one slouching, one sitting tall with a straight back.",
    "context": "This card says how yoga helps the way you hold your body.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Deep breathing",
@@ -216,7 +216,7 @@
    "perspectives": [],
    "art": "A child sitting cross-legged with a hand on the belly, a small arrow showing the belly rising as the air goes in.",
    "context": "This card says how to do deep breathing and what it helps with.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "What happens while you sleep",
@@ -271,7 +271,7 @@
    "perspectives": [],
    "art": "Two pencil marks on a wall beside a child, one labelled night and one a little higher labelled morning.",
    "context": "This card explains a surprising fact about rest: lying down at night makes you a little taller.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

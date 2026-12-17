@@ -137,7 +137,7 @@
    "one_view": "This lopsided push and pull between particles has been measured and is the accepted reason for expansion in solids. It also explains the exceptions, which come later.",
    "art": "Two particles joined by a link that is drawn as a hard wall on the inner side and a soft spring on the outer side, with a small jiggle and a large jiggle shown above it.",
    "context": "This card answers why harder jiggling pushes particles apart instead of leaving their average place unchanged.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A growing thing that is blocked pushes with enormous force",
@@ -177,7 +177,7 @@
    ],
    "art": "A side view of a bridge with one fixed end and one end on rollers, a toothed joint in the road above, and a pipeline with a U-shaped loop.",
    "context": "This card shows the two ways engineers deal with expansion: leaving room for it, or holding it firmly.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Two metals joined together bend when heated, and that bend can work a switch",
@@ -249,7 +249,7 @@
    ],
    "art": "Three identical syringes or balloons labelled air, hydrogen and carbon dioxide, each shown at 20 degrees and at 40 degrees with the same growth.",
    "context": "This card shows that gases grow far more than liquids, and that all gases grow by nearly the same share.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Run the gas rule backwards and you reach the coldest possible temperature",
@@ -318,7 +318,7 @@
    "one_view": "Both causes are well measured. For wood, the swelling from damp air is many times larger than its growth from heat.",
    "art": "The same wooden door in two panels: under a hot dry Sun with a clear gap at the frame, and in monsoon rain pressed tight against the frame, with water drops entering the wood grain.",
    "context": "This card warns that swelling has more than one cause and shows how a test can tell heat from water.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The sea rises as it warms, because ocean water expands",
@@ -357,7 +357,7 @@
    ],
    "art": "A steel tape lying on a steel rail under the Sun, both drawn with faint longer outlines, and a small inset of surveyors in 1802 with a chain resting in shaded wooden troughs.",
    "context": "This card turns the idea back on the measuring tool and shows why an exact length is stated at a temperature.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Thunder is the sound of air expanding very fast",

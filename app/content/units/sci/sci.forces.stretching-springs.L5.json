@@ -213,7 +213,7 @@
    "one_view": "Breaking strengths are measured by test, and tests in different laboratories agree closely.",
    "art": "A steel wire drawn three times under growing loads: straight, with a thin neck, and snapped at the neck.",
    "context": "This card finishes the account of a growing pull: return, stay stretched, break.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A rubber band does not obey Hooke's law, so a band scale has uneven marks",
@@ -279,7 +279,7 @@
    ],
    "art": "Two scales side by side: a spring balance showing 1 kilogram on Earth, and the same bag on a spring balance on the Moon showing about one-sixth of a kilogram.",
    "context": "This card says what a spring balance really measures, and how that differs from the amount of matter.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A longer wire stretches more, and a thicker wire stretches less",

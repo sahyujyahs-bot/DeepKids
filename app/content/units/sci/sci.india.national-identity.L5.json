@@ -265,7 +265,7 @@
    ],
    "art": "A school assembly with rows of children singing and three children standing straight and silent among them, with a teacher watching thoughtfully.",
    "context": "This card tells what the law does and does not require, through a real case from Kerala.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Reading a banknote: the value, a promise and a signature",
@@ -375,7 +375,7 @@
    ],
    "art": "A shelf of old palm-leaf manuscripts under a bright lamp on one side, and on the other an elderly woman speaking to a single child with a fading speech bubble.",
    "context": "This card looks at two official lists of languages, the honoured and the endangered, and asks who is served by each.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "India has no national dress, and cloth has been a tool of protest and of unfair rules",
@@ -390,7 +390,7 @@
    "one_view": "That India has no official dress is a matter of record. The histories here are well studied.",
    "art": "A clothes line strung across a map of India with a veshti, a mekhela chador, a pheran, a sari and a lungi pegged at the places they come from.",
    "context": "This card shows the variety of dress in India and two moments when clothing was at the centre of a struggle.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "'Classical' dance and music are official lists too, and the people who kept the arts alive were often pushed aside",
@@ -428,7 +428,7 @@
    "one_view": "These facts are on record. They show that a national symbol can be the careful work of a scientist or of an unknown officer, and can succeed or be ignored.",
    "art": "A desk with a wall calendar showing two dates for the same day, one in each system, and a small portrait of a bespectacled scientist beside a sketch of the Sun and Earth.",
    "context": "This card adds two quieter symbols, the national calendar and the school pledge, and credits their makers.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Belonging comes in layers and cannot be ordered, and in some places people disagree about the arrangement",

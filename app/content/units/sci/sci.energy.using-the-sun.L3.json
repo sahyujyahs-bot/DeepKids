@@ -109,7 +109,7 @@
    "one_view": "This is the measured behaviour of every warm thing, from a tumbler to a planet, and scientists agree on it. It follows from energy never being lost, only moved.",
    "art": "A tumbler drawn like a bucket with a tap marked 'sunlight in' and a hole marked 'heat out', and the water level steady between them.",
    "context": "This card gives the one idea that explains every solar heater: compare the heat coming in with the heat going out.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A solar box cooker does three jobs: it gathers sunlight, absorbs it and keeps the heat in",
@@ -205,7 +205,7 @@
    ],
    "art": "A box cooker on a terrace at noon with the family away at work, and the same terrace at night with the family eating by a stove.",
    "context": "This card gives the honest limits of solar cooking and the open argument about how well it works in real homes.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A solar water heater: black tubes under glass, with a wrapped tank above",

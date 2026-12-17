@@ -206,7 +206,7 @@
    "art": "A marble shown at three places on a card ramp, with a tall bar marked stored at the top, equal bars in the middle, and a tall bar marked movement at the bottom.",
    "context": "This card explains what happens to the energy of a ball on a slope, the third everyday thing in this lesson, and the heart of the Marble and the Cup test.",
    "one_view": "The amounts have been measured since Galileo rolled balls down slopes in the early 1600s and are agreed. Where the stored energy of a lifted thing sits is still discussed, and that question belongs with stored energy.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Work: a push that moves a thing transfers energy",
@@ -302,7 +302,7 @@
    ],
    "art": "An energy flow diagram for an old bulb and an LED bulb side by side, the first with a thin light arrow and a fat heat arrow, the second with a much fatter light arrow.",
    "context": "This card sorts the energy coming out of a machine into the part we wanted and the part that spread out, and shows how to draw it.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Energy is never used up: it spreads out",
@@ -330,7 +330,7 @@
    ],
    "art": "A torch cell on the left with a bright glow, and on the right the same room filled with a faint even glow and the cell grey, with an equals sign between them.",
    "context": "This card states the main rule of the lesson, and explains why we can run short of fuel even though energy is never destroyed.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Living beings are energy changers too",
@@ -378,7 +378,7 @@
    ],
    "art": "A child's slate with a column of sums for speed, height, warmth and sound, a line drawn under them, and the same total written twice with a question mark beside it.",
    "context": "This card says honestly what scientists mean by the word energy, and what they still do not know about it.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

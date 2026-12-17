@@ -176,7 +176,7 @@
    ],
    "perspectives": [],
    "art": "Saturn and the Earth drawn side by side to scale, with a long line from Saturn's centre to its cloud tops and a short line from the Earth's centre to its surface.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The normal force: the push of a surface",
@@ -219,7 +219,7 @@
    ],
    "perspectives": [],
    "art": "Four drawings of the same book: alone on a table, pressed by a hand, at the bottom of a pile and on a slope, each with a normal force arrow of a different length.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Applied forces",
@@ -233,7 +233,7 @@
    ],
    "perspectives": [],
    "art": "A child pushing a younger child on a swing, with an arrow from the pushing hands, and the same swing a moment later with no hand and no arrow.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Force diagrams and balanced forces",
@@ -301,7 +301,7 @@
     }
    ],
    "art": "Two pendulums of the same length swinging side by side, one with a box of gold and one with a box of wheat.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

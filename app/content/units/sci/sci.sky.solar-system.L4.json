@@ -201,7 +201,7 @@
    "perspectives": [],
    "art": "A cratered Moon highland next to a smooth dark Moon plain with few craters, and a magnifying glass over a big old crater cut across by a smaller newer one.",
    "context": "This card explains why craters are used as a clock, which is the idea behind the Crater Tray experiment.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "How old is Lonar Lake, the crater in Maharashtra?",
@@ -268,7 +268,7 @@
    "perspectives": [],
    "art": "The Sun at one focus of an oval path with a planet moving fast near the Sun and slow far from it, and a small table showing distance cubed matching year squared.",
    "context": "This card explains the shape of the planets' paths and the rule found by Kepler that links distance and year.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "How big the solar system is: light-minutes and empty space",
@@ -283,7 +283,7 @@
    "perspectives": [],
    "art": "The Sun at the left with clocks marking the light travel time at each planet, from 3 minutes at Mercury to 4 hours at Neptune, and a tiny spacecraft far to the right.",
    "context": "This card explains how large the solar system is and why signals take so long to cross it.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

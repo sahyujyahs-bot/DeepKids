@@ -133,7 +133,7 @@
    "one_view": "These lengths follow from the measured tilt of the Earth, about 23.4 degrees, and from each city's place on the globe.",
    "art": "Two sticks side by side labelled Chennai and Delhi, each with a long December shadow and a short June shadow, Chennai's June shadow drawn on the opposite side.",
    "context": "This card adds the year to the day: the same stick at the same hour has different shadows in different months.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "On two days a year, in places between the tropics, an upright stick has no shadow at local noon",
@@ -149,7 +149,7 @@
    "one_view": "The dates are worked out from the Earth's tilt and each town's latitude, and crowds of schoolchildren check them every year.",
    "art": "A girl standing on a terrace at noon with her shadow as a small dark patch directly under her feet, and an upturned tumbler beside her with no shadow showing.",
    "context": "This card takes the high-light rule to its end: a light straight overhead gives a shadow of no length.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "With a nearby lamp, moving the object towards the lamp makes its shadow bigger",

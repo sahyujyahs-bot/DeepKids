@@ -229,7 +229,7 @@
    ],
    "art": "Four small panels, an X-ray spot pattern, an infrared strip with dark lines, a sharp tip feeling a pentacene molecule, and a frozen drop under an electron beam.",
    "context": "This card tells how shapes too small to see are known, and credits people who read them first.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Air molecules fly about 500 metres every second, yet each one bumps into another about 7 billion times a second",
@@ -286,7 +286,7 @@
    "one_view": "The idea is agreed. For each reaction, the share of well-aimed bumps is found by experiment.",
    "art": "Two molecules drawn with one reactive end each, bumping at three angles, with only the one where the reactive ends touch marked with a tick.",
    "context": "This card adds the second thing a bump needs: the right parts of the two molecules must meet.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Inside a bump, bonds break and form in a few hundred femtoseconds, and flashes of laser light have filmed it",
@@ -455,7 +455,7 @@
    ],
    "art": "Two smell molecules with the same shape but a different wiggle, drawn as springs, beside a nose.",
    "context": "This card gives a live disagreement among scientists about how smell works, with a test that could settle it.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A chilli burns and mint cools because their molecules fit sensors that report temperature",
@@ -479,7 +479,7 @@
    ],
    "art": "A chilli and a mint leaf, each with an arrow to a different drawn lock-shaped sensor in a skin, and labels showing that one opens to heat and one to cool air.",
    "context": "This card shows that a feeling of heat or cold can come from a molecule's shape fitting a sensor.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Computers can follow molecules bump by bump, though exact sums are possible only for the smallest ones",

@@ -205,7 +205,7 @@
    ],
    "perspectives": [],
    "art": "A row of five pictures: a frog's egg jelly, a tadpole, a froglet with a tail, a young frog and a frog on a leaf.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Same job, same shape: why a dolphin looks like a shark",
@@ -235,7 +235,7 @@
    ],
    "perspectives": [],
    "art": "Four skeleton drawings of a human arm, a bat wing, a dolphin flipper and a crow wing, with matching bones in the same colours.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Groups inside groups: the backbone family tree",
@@ -304,7 +304,7 @@
     }
    ],
    "art": "A family tree with a rohu, a shark, a lungfish, a frog, a crow and a cow on its branches, and a loop drawn around the lungfish and the cow.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Animals with no backbone: six big groups",
@@ -319,7 +319,7 @@
    ],
    "perspectives": [],
    "art": "Six small animals in a row, each with one question mark: an ant, a snail, an earthworm, a jellyfish, a starfish and a sponge.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "How scientists check the groups today",

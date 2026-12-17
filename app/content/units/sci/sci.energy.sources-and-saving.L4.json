@@ -257,7 +257,7 @@
    "one_view": "The amount of sunlight reaching the ground and the output of panels are measured facts. How panels should be recycled at the end of their life is a practical problem still being worked out.",
    "art": "A square metre of ground marked '1,000 watts in' under a noon Sun, and a solar panel of the same size marked '200 watts out' wired to two fans and three bulbs.",
    "context": "This card gives the numbers for sunlight and solar panels and notes the one common way to make electricity without a turbine.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Wind, rivers, wood and coal are sunlight of different ages",
@@ -296,7 +296,7 @@
    ],
    "art": "Three panels: a domed nuclear station on a coast with a tiny fuel pellet shown beside a heap of coal, a steaming hot spring in snowy mountains, and a tidal barrier with the Moon above the sea.",
    "context": "This card completes the list of sources with the three that do not trace back to the Sun, and gives both views on nuclear power.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Electricity must be made at the instant it is used, so sources that come and go need a store",
@@ -328,7 +328,7 @@
    "one_view": "The losses in power stations and wires are measured, and so are the watts of each appliance. The sum follows from them.",
    "art": "A balance scale with one glowing LED bulb on one side and three lumps of coal on the other, and below it an old 60 watt bulb beside a 9 watt LED giving the same pool of light.",
    "context": "This card shows why saving electricity at home is multiplied back at the power station, and how much lighting has already saved.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Most of a home's energy goes into heating and cooling, so that is where saving counts most",
@@ -371,7 +371,7 @@
    ],
    "art": "Two pictures of the same street: one with a single dim oil lamp in a window, and one with many bright LED lights in every window and along the road.",
    "context": "This card questions the simple idea that efficiency always reduces energy use, and gives three views on how much is taken back.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Too little energy harms people as surely as too much burning does",

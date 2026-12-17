@@ -159,7 +159,7 @@
    "one_view": "The temperatures of the electrons and of the gas inside such lamps have both been measured, and they differ greatly. This is standard lamp physics.",
    "art": "A cut-away tube light with small fast electrons streaking along, large slow atoms drifting, a white coating on the glass, and a hand resting safely on the tube's surface.",
    "context": "This card corrects the idea that plasma is always extremely hot, using the tube light as the example.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Is a flame a plasma? Scientists do not all give the same answer",
@@ -353,7 +353,7 @@
    ],
    "art": "A row of boxes labelled solid, liquid, gas, plasma, followed by smaller boxes labelled liquid crystal, glass, condensate and a box with three dots drawn as an open door.",
    "context": "This card questions the count of four and shows that the edge of plasma, and the number of states, depend on how we draw lines.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Holding a plasma with magnets, to make the Sun's energy on Earth",

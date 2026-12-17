@@ -108,7 +108,7 @@
    "one_view": "The still layer at a surface is measured in wind tunnels and water tanks, and engineers use it in every design that heats or cools.",
    "art": "A close-up of skin with three bands of air above it: a thin band with no arrows, a band with short arrows, a band with long arrows, and a fan making the first band thinner.",
    "context": "This card explains why moving air or water takes heat faster: it thins the still layer that heat must cross by conduction.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Same temperature, different pace: water takes heat from you far faster than air does",
@@ -205,7 +205,7 @@
    ],
    "art": "The Sun on the left, the Earth on the right, a long dark gap between with wavy arrows crossing it, labelled '15 crore kilometres, about 8 minutes', and a dark pot on Earth where the arrows end.",
    "context": "This card answers the question in the lesson's title: only radiation can cross a vacuum, and the rays turn into heat where they land.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "In space, radiation is the only way to lose heat, so the sunlit side is very hot and the shade is very cold",
@@ -333,7 +333,7 @@
    ],
    "art": "A cut-away termite mound with a thick centre and thin outer flutes, arrows going up the flutes on a sunny side panel and down the flutes on a night side panel.",
    "context": "This card shows a living example of heat-driven flow that scientists are still measuring and arguing about.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Lord Kelvin worked out the Earth's age from cooling by conduction, and his own assistant spotted what he had missed",

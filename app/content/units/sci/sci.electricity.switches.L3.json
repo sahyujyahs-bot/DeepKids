@@ -134,7 +134,7 @@
    "one_view": "These are kinds of switch that can be seen and taken apart, so there is one view.",
    "art": "Six small drawings in a row: a bell push, a rocker switch, a slide switch, a float in a tank, a reed switch with a magnet, and a street light with a sensor.",
    "context": "This card shows the many kinds of switch, which all still only open or close a gap.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A stay-put switch holds a memory of the last thing done to it",
@@ -149,7 +149,7 @@
    "one_view": "That a two-state part stores one bit is the agreed starting point of computer science.",
    "art": "A row of eight rocker switches, some up and some down, with a 1 or a 0 written under each.",
    "context": "This card shows that a switch which stays put is a tiny memory, which leads towards computers.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Two switches in a row need both closed, and two side by side need only one",
@@ -203,7 +203,7 @@
    "one_view": "These are measured values and agreed safety rules.",
    "art": "One AA cell beside a tall stack of 150 AA cells reaching up to a wall socket, with a red hand-off sign on the socket.",
    "context": "This card compares a small cell with the mains by a number, and gives the rule of hands off.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A home switch is put on the live wire, so that 'off' leaves the lamp safe",
@@ -248,7 +248,7 @@
    "one_view": "These are the standard first steps taught for electric shock.",
    "art": "A grown-up reaching to switch off a main switch while a child stands back and holds a phone showing 112.",
    "context": "This card gives the steps to follow if someone gets a shock, starting with what not to do.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A spark jumps when a switch opens, so switches are made to snap",

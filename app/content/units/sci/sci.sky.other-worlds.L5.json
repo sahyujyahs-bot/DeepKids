@@ -195,7 +195,7 @@
    "one_view": "The old magnetism of Mars's crust is measured, and that small bodies cool faster is basic physics. Exactly when and why Mars's churning stopped is still modelled.",
    "art": "The Earth and Mars cut open side by side: the Earth with a large glowing churning core, Mars with a smaller dim core, and striped magnetic patches drawn on Mars's southern crust.",
    "context": "This card links a planet's size to its inner heat, and explains why Mars lost its magnetic field.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Does a planet need a magnetic field to keep its air? This is argued over",
@@ -295,7 +295,7 @@
    ],
    "art": "A graph rising from 280 at the year 1750 to above 420 today, with small drawings of Venus and Mars in the corners and the Earth in the middle.",
    "context": "This card says plainly what the two neighbouring planets teach about the Earth's changing air, without overstating it.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A far planet's air leaves its marks on starlight that passes through it",
@@ -311,7 +311,7 @@
    "one_view": "The method is tested and its detections on giant planets have been repeated with different telescopes.",
    "art": "A star with a small dark planet crossing its face, a thin glowing ring round the planet, and a strip of spectrum below with a few dips marked with the names of gases.",
    "context": "This card explains how the gases in an exoplanet's air are read from starlight during a crossing.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Some exoplanets are losing their air as we watch, and this has sorted small planets into two kinds",

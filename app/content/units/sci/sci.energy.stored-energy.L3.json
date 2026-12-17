@@ -145,7 +145,7 @@
    ],
    "perspectives": [],
    "art": "A tall flat building with a water tank on its roof, a motor pumping water up, and pipes running down to taps on each floor, with the ground-floor tap flowing hardest.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Energy waiting in food and fuel",
@@ -175,7 +175,7 @@
    ],
    "perspectives": [],
    "art": "A dim torch next to a ticking wall clock, with the same AA cell shown going from the torch into the clock.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A store lets energy come out later, quickly or slowly",

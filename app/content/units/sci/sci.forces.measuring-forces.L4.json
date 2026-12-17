@@ -212,7 +212,7 @@
      ]
     ]
    },
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "How sure is a number? Reading error and spread",
@@ -331,7 +331,7 @@
      }
     ]
    },
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Forces change when things move",
@@ -402,7 +402,7 @@
    "perspectives": [],
    "art": "A button resting on the surface of water in a bowl, with tiny arrows pulling outwards along the surface, hanging from the arm of a small balance with weights in the other pan.",
    "context": "The pull of a water surface is over a hundred times smaller than an apple's weight. This card explains where the pull comes from and how it was measured with a simple balance.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Light pushes",
@@ -417,7 +417,7 @@
    "perspectives": [],
    "art": "A thin square shiny sail with sunlight arriving from the left and a small arrow showing the sail being pushed to the right, with a comet tail in the background.",
    "context": "In the Button and the Water test, you measure a water surface's hold, which is only a few thousandths of a newton. This card goes to an even smaller force, one that comes from sunshine.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A small magnet beats the whole Earth",

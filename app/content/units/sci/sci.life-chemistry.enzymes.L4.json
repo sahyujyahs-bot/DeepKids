@@ -174,7 +174,7 @@
    "art": "A simple gut map with the mouth marked 'amylase works', the stomach marked 'strong acid: amylase stops, pepsin works' and the small intestine marked 'acid cancelled: new amylase'.",
    "context": "This card shows that acid switches enzymes off and on, and credits the man whose stomach taught doctors how.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A team of different enzymes cuts each family of food molecules",
@@ -222,7 +222,7 @@
    "art": "A sprouting ragi seed in cut-away with small amylase blobs moving into the white starch store and a stream of sugar flowing to the shoot, beside a green and a yellow banana.",
    "context": "This card shows the same enzyme at work in seeds and fruits, and an Indian use of that enzyme for feeding small children.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The enzymes of microbes do the cooking in idli batter, curd and rice beer",
@@ -274,7 +274,7 @@
    ],
    "art": "A mortar with yeast and sand being ground, a cloth press dripping clear juice into a flask, and the flask bubbling after sugar is added.",
    "context": "This card tells a famous argument between scientists and the experiment that ended it, which the Katori Test repeats in a small way.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "What is an enzyme made of? Mostly protein, as James Sumner showed, but a few are made of RNA",

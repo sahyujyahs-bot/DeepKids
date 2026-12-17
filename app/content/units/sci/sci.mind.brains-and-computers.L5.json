@@ -423,7 +423,7 @@
    ],
    "art": "A cut-away head with a tiny square sensor on top of the brain, a thin cable to a computer, and a robot arm holding a bottle with a straw.",
    "context": "This card explains brain-computer interfaces for movement. They are still research trials with a small number of volunteers.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Signals for speech can be turned into words, so brain privacy now matters",
@@ -537,7 +537,7 @@
    ],
    "art": "A girl tasting a mango, a crow, an octopus and a computer screen in a row, each with a softly glowing question mark above.",
    "context": "This card states plainly where science runs out. The Class 4 lesson on other minds takes the question further.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Using an AI helper safely",
@@ -553,7 +553,7 @@
    "one_view": "Child-safety organisations and teachers agree on these rules. They follow directly from how the programs are made.",
    "art": "A child and a grown-up side by side at one screen, with a closed notebook labelled 'private' on the table and a telephone showing 112 and 1098.",
    "context": "This card gives the safety rules for AI helpers, with the reason for each rule drawn from the earlier cards.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

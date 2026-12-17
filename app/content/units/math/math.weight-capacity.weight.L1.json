@@ -273,7 +273,7 @@
      }
     ]
    },
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A new shape, the same weight",
@@ -310,7 +310,7 @@
     "tilt": "level",
     "title": "The same dough, two shapes"
    },
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Your hands can be fooled",
@@ -347,7 +347,7 @@
     "tilt": "level",
     "title": "Level on the hanger"
    },
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Squirrels and crows judge weight too",

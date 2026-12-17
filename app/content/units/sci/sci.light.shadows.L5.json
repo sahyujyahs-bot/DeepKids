@@ -211,7 +211,7 @@
    "one_view": "The difference is measured every day by observatories and matches the Earth's known path and lean.",
    "art": "A figure-of-eight of dots on a floor beside a stick, with months written beside the dots, and a small graph that wiggles above and below a middle line.",
    "context": "This card gives the first reason a sundial and a clock disagree: the Sun's days are not all the same length.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Clock time is an agreement: all of India uses the Sun's time of one line on the map",
@@ -235,7 +235,7 @@
    ],
    "art": "A map of India with the line at 82.5 degrees east drawn through it, and small sundials at Dibrugarh, Mirzapur, Kochi and Dwarka each showing a different shadow at the same clock time.",
    "context": "This card gives the second reason a sundial and a clock disagree: the clock follows one line on the map, and the shadow follows the place.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Should India have two clock times? Scientists and governments disagree",
@@ -262,7 +262,7 @@
    ],
    "art": "A map of India split by a dotted line in the east, with an early sunrise over tea bushes on one side and a later sunrise over a western shore on the other.",
    "context": "This card shows that clock time is a choice people argue about, with evidence on each side.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The shadow rule works on the Moon and on Mars",

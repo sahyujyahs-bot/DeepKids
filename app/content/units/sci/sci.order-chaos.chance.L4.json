@@ -163,7 +163,7 @@
    "one_view": "The birthday sum is arithmetic and has been checked against real class lists many times.",
    "art": "A classroom of 23 children with thin lines joining every pair, and two children holding the same birthday date.",
    "context": "This card explains why coincidences and rare events happen more often than they feel they should.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Living beings use chance: a bacterium finds food by tumbling at random",
@@ -203,7 +203,7 @@
    "one_view": "That a coin's flight follows the laws of motion, and that a machine can make the result repeat, has been shown by experiment.",
    "art": "A coin-flicking machine with a spring arm, and five coins on the table below all showing heads.",
    "context": "This card finds the source of a coin's chance: not in the coin, but in what the tosser cannot control or know.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "If we knew everything, would chance disappear? Thinkers have answered yes and no",
@@ -250,7 +250,7 @@
    "one_view": "That no measurement predicts the moment a single atom breaks up, and that large numbers follow a steady half-life, is agreed. What it means is debated, and the next card gives the views.",
    "art": "A banana with a magnified circle showing many dots, a few of them flashing, and a detector beside it with uneven clicks drawn as ticks on a line.",
    "context": "This card gives a kind of chance that, so far, nobody has traced to anything hidden.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Is the atom's chance real chance? Physicists have argued about this since the 1920s",
@@ -305,7 +305,7 @@
    ],
    "art": "A long ribbon of digits of pi curling off a page, with a child holding a magnifying glass over it and finding no pattern.",
    "context": "This card says plainly that 'random' is a working word without a final definition, and invites the child to question it.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A probability can mean 'how often' or 'how sure', and statisticians still disagree",

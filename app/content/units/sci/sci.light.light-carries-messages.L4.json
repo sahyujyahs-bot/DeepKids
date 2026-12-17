@@ -216,7 +216,7 @@
    "one_view": "The loss of light in glass is measured in every factory, and the history of how it was reduced is well recorded.",
    "art": "Three glass blocks of growing length with a torch at one end of each: 20 metres of old glass ending dim, 1 kilometre of 1970 glass ending dim, and 15 kilometres of modern fibre ending half bright.",
    "context": "This card explains why ordinary glass could not carry light far, and how purer glass changed that.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The light in a fibre is infrared from a laser, which our eyes cannot see",
@@ -416,7 +416,7 @@
    ],
    "art": "A cuttlefish with stripes rippling along their body, a firefly flashing in the grass, and a seedling leaning away from the shade of a bigger plant.",
    "context": "This card looks at light messages among other living beings and tells why biologists argue over what counts as a message.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "What is information? Science can count it but has not agreed what it is",
@@ -448,7 +448,7 @@
    ],
    "art": "Two identical rows of light pulses, one labelled as a poem and one as a jumble, with the same bit count under each and a question mark between them.",
    "context": "This card says honestly where the science of messages runs out: we can count information, and we cannot yet say what it is.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

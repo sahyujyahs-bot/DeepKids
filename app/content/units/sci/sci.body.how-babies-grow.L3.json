@@ -263,7 +263,7 @@
    "perspectives": [],
    "art": "An ultrasound-style picture of a baby sucking their thumb, with little sound waves drawn coming from outside.",
    "context": "Does a baby do anything before they are born? This card explains what they do in the womb.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Birth",
@@ -293,7 +293,7 @@
    "perspectives": [],
    "art": "A newborn crying with their first breath, with arrows showing air going into their lungs, and a small drawing of a belly button beside it.",
    "context": "What happens in the first minutes after a baby is born? This card explains the first breath and the belly button.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A newborn and the people who care for them",
