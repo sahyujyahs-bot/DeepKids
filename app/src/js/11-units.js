@@ -1224,6 +1224,13 @@ const fxTierFilter = (f) =>
   ]
     .map(([v, n]) => `<button aria-pressed="${f === v}" data-fx="tierf" data-v="${v}">${n}</button>`)
     .join("")}</div>`;
+// a guided unit shows its short path first: the rest waits behind one button, so it is never lost
+function fxDeeper(u, SL, TR, f) {
+  const L = SL.filter((s) => TR[s.id] === "opt");
+  return u.plan.required && f === "main" && L.length
+    ? `<section class="fxway"><h2>More to explore</h2><p class="fxsm">${esc(u.plan.titles?.explanations || "Deeper ideas")}, the story, games, worksheets and more. ${L.length} parts · ${L.reduce((n, s) => n + s.mins, 0)} min</p><button class="btn line" data-fx="tierf" data-v="opt">Show the optional parts</button></section>`
+    : "";
+}
 function fxHowTo(u, SL, TR) {
   if (fxSt().way) return `<p class="fxsm"><button class="link xs" data-fx="way">How to use this unit</button></p>`;
   const line = (t, what) => {
@@ -1293,7 +1300,7 @@ function fxDraw(open, cards) {
           ? ""
           : `<section class="fxgroup" data-g="${g}" style="--kc:${FXKC[g][2]}"><h2>${icon(FXKC[g][3])}${FXKC[g][4]}<span>${n ? `${n} of ${L.length} done` : `${L.length} part${L.length === 1 ? "" : "s"}`}</span></h2><ol class="fxparts">${L.map(part).join("")}</ol></section>`;
       })
-      .join("")}${fxUnitLinks(u)}${fxAlso(u)}</div>
+      .join("")}${fxDeeper(u, SL, TR, F0)}${fxUnitLinks(u)}${fxAlso(u)}</div>
     <aside class="fxplan" aria-label="Lesson plan"><h2>Lesson plan</h2><p class="fxsm">Every part, in the order we teach it.</p><ol>${SL.filter(
       shown,
     )
