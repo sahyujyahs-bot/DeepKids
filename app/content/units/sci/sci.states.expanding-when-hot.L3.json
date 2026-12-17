@@ -67,7 +67,7 @@
    "one_view": "The ball and ring test gives the same answer every time it is done, so scientists hold one view here.",
    "art": "A metal ring on a handle and a metal ball on a chain, drawn twice: the ball resting on the cold ring, and the ball falling through the heated ring.",
    "context": "This card corrects a common guess: heating makes a hole bigger, and never smaller.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Why things expand: their particles move harder and keep further apart",
@@ -132,7 +132,7 @@
    ],
    "art": "A hot bowl of water and a cool lid with small arrows marked 'heat' going from the water into the lid, and a question mark above the word 'energy'.",
    "context": "This card explains why the lesson says heat and not warmth, and where science's knowledge of energy stops.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Different materials expand by different amounts",
@@ -303,7 +303,7 @@
    "one_view": "Line engineers work out the sag for each temperature from measured tables, so there is one view.",
    "art": "Two poles with one wire drawn twice, a shallow blue curve marked 'winter morning' and a deeper red curve marked 'summer afternoon'.",
    "context": "This card explains why overhead wires hang loose, and why the looseness changes with the season.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Expanding as a tool: the iron tyre that grips a wooden wheel",

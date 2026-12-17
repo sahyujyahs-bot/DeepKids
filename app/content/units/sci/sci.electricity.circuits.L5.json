@@ -228,7 +228,7 @@
    "one_view": "The position test gives the same result every time, and the reason follows from the loop having one path.",
    "art": "Two square diagrams side by side, one with the switch before the lamp and one after it, both switches open and both lamps dark.",
    "context": "This card tests the idea that a switch only controls what comes after it.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Cells joined in series make a battery, and their voltages add",
@@ -292,7 +292,7 @@
    "one_view": "Drift speed and signal speed have both been measured many times, and physicists agree on them.",
    "art": "A wire shown as a tube packed with dots along its whole length, a snail next to the wire for scale, and a wavy arrow marked 'the push' racing round the loop.",
    "context": "This card clears up how a lamp can light at once when the electrons themselves move very slowly.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Two models of a circuit, the water loop and the rope loop, and where each one fails",
@@ -316,7 +316,7 @@
    ],
    "art": "Two panels: a pump pushing water round a pipe loop with one narrow section, and two children holding a loop of rope, one pulling and one gripping.",
    "context": "This card compares two ways of picturing a circuit and shows that every model has a place where it stops working.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The energy reaches the lamp through the space around the wires",

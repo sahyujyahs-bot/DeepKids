@@ -217,7 +217,7 @@
     }
    ],
    "art": "Four Indian coins in a row, each with a label under it naming its alloy, and a magnet above the first two.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The list of metals in an alloy does not tell you whether it is magnetic",
@@ -324,7 +324,7 @@
     }
    ],
    "art": "A magnet between two look-alike silver things, a coin clinging to it and a steel plate not, with a brass lamp and a black tawa in the background.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A fair test of metals",
@@ -370,7 +370,7 @@
     }
    ],
    "art": "A magnet lifting a ball of foil, with a cut-away view showing a coin hidden inside the ball.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Choosing an alloy for the job: bone pins and scanners",

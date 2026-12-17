@@ -116,7 +116,7 @@
    "one_view": "These differences in gravity are measured to many decimal places today by satellites, and the old pendulum results agree with them.",
    "art": "A globe with a slight bulge at the equator, a pendulum clock in Paris and another near the equator, the second with a small '2 and a half minutes slow' label.",
    "context": "This card tells how a clock that ran slow showed that the Earth's pull changes from place to place. (Level 4 told Richer's story briefly. Here it goes on to Indian measurements.)",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The seconds pendulum is almost exactly one metre long, and that is no accident",
@@ -180,7 +180,7 @@
    "one_view": "The growth of metals with heat is measured, and its effect on clocks is agreed.",
    "art": "A pendulum made of alternating rods of two metals side by side, with small arrows showing some rods growing downward and others pushing upward.",
    "context": "This card shows how heat spoils a pendulum's timekeeping, and how clockmakers used a second metal to cancel the error.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Every clock is something that repeats, joined to something that counts",
@@ -220,7 +220,7 @@
    "one_view": "The wave shape of a small swing is derived from the laws of motion and matches measurement.",
    "art": "A paper cone trailing salt over a sheet of dark paper that a hand pulls sideways, leaving a smooth wave with its amplitude and its period marked.",
    "context": "This card turns a swing into a picture, a wave on paper, and reads the amplitude and the period from it.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Two swings at right angles draw looped figures, and the simplest figure needs lengths of four to one",
@@ -264,7 +264,7 @@
    ],
    "art": "Two pendulum clocks hanging from one wooden beam with their pendulums swinging in opposite directions, and a tree at night covered in fireflies all lit at once.",
    "context": "This card shows what happens when swinging things are joined: they trade their motion, and they can come to keep the same beat.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Legs swing like pendulums, so the length of a leg sets a walker's natural pace",

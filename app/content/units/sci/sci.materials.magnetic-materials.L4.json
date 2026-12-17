@@ -201,7 +201,7 @@
    ],
    "perspectives": [],
    "art": "Two metal plates, one solid with big swirls and one with slits and tiny swirls.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "How a recycling centre sorts metal",
@@ -229,7 +229,7 @@
    ],
    "perspectives": [],
    "art": "A glass induction cooker top with a coil drawn under it, a steel pan above and curved field lines passing into the pan.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Same steel, different answers: bending can change magnetism",
@@ -243,7 +243,7 @@
    ],
    "perspectives": [],
    "art": "A steel tumbler with small dots at the rim and base showing where a magnet sticks, and none on the smooth wall.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Metal detectors find metal that is not magnetic",
@@ -257,7 +257,7 @@
    ],
    "perspectives": [],
    "art": "A hand holding a metal detector over a coin buried in sand, with field lines and swirl arrows in the coin.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "What the magnet sees in rust",

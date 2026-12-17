@@ -119,7 +119,7 @@
    "perspectives": [],
    "context": "This card says why birds build nests, and how different birds build them.",
    "art": "Five nests: a crow's stick nest in a tree, a tailorbird's leaf cone, a pigeon's few twigs on a window ledge, a baya weaver's hanging grass bag, and a woodpecker's round hole in a tree trunk.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Bird calls are messages",
@@ -142,7 +142,7 @@
    ],
    "context": "This card asks what birds are saying when they call.",
    "art": "Three crows on a wire calling loudly at a cat on a wall below, with sound lines from their beaks.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Feeding birds safely",
@@ -157,7 +157,7 @@
    "perspectives": [],
    "context": "This card says how to help birds near your home without harming them.",
    "art": "A shallow clay bowl of water on a balcony floor with a myna drinking, and a small plate of grains beside it.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

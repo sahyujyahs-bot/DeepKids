@@ -323,7 +323,7 @@
    "one_view": "That storms from the Sun disturb the field and start currents in long wires is well measured. How strong the next great storm will be cannot yet be forecast.",
    "art": "The Sun throwing out a cloud towards the Earth, the field bending, a wavy compass needle, and a power line with small arrows on it.",
    "context": "This card shows that the field can change within hours, and that such changes reach our wires.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Magnetic north is not true north, and it keeps moving, so maps of the field are redrawn every five years",
@@ -339,7 +339,7 @@
    "one_view": "The drifting pole and the weak patch are both measured by satellites and observatories. Forecasts of where they will go next are less sure.",
    "art": "A map of the Arctic with a line of dated dots for the North Magnetic Pole moving from Canada towards Siberia, and a runway number being repainted.",
    "context": "This card shows that the field drifts over years, so every magnetic measurement needs a date.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The southern tip of India lies near the magnetic equator, where the field runs level, and India's first rockets were launched there for that reason",
@@ -425,7 +425,7 @@
    ],
    "art": "A bird's head with two circles, one at the beak showing a grain of iron mineral and one at the eye showing a light beam and a molecule, with a question mark between.",
    "context": "This card says what is known and unknown about the sensor itself, and keeps both ideas open.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Young sea turtles seem to use the field as a map: the strength and the dip together tell them where they are",
@@ -449,7 +449,7 @@
    ],
    "art": "A map of the Atlantic Ocean with three spots, each labelled with a different pair of numbers, and a hatchling turtle swimming a different way at each.",
    "context": "This card moves from sensing a direction to sensing a position, which is a larger ability.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A moth, a mole-rat and a bird: the field is one guide among several, and animals check their guides against each other",

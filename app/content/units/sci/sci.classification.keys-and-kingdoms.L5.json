@@ -323,7 +323,7 @@
     }
    ],
    "art": "A tree diagram whose lower branches are joined by many fine crossing threads, with two thick lines crossing from the bacteria branch to the eukaryote branch.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "How many kingdoms are there today?",
@@ -350,7 +350,7 @@
     }
    ],
    "art": "Three notebooks open side by side showing the same tree of life, one divided by coloured loops into five groups, one into three and one into seven.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Where do viruses go?",

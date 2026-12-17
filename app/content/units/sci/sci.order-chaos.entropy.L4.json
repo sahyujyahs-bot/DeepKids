@@ -60,7 +60,7 @@
    ],
    "art": "A strip of film showing two carrom coins meeting and parting, with arrows under it pointing both ways and a tick under each arrow.",
    "context": "This card states the puzzle exactly: two-way rules for molecules, one-way behaviour for cups of tea.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Count the arrangements: mixed rows are far more common than neat ones",
@@ -217,7 +217,7 @@
    ],
    "art": "A jar of oil and water in two neat layers with a label 'looks tidy, entropy went up', next to a tidy pack of cards with a label 'tidy to whom?'.",
    "context": "This card warns that 'messier' is only a rough picture of entropy, and gives the three main ways scientists put it into words.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Order can be made in one place, but only by spreading more heat somewhere else",
@@ -304,7 +304,7 @@
    ],
    "art": "A box split by a wall with a tiny trapdoor, a small watchful figure at the door holding a notebook full of ticks, fast red dots on one side and slow blue dots on the other.",
    "context": "This card tells the most famous challenge to the second law and what was learned from it.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Entropy gives time a direction",
@@ -331,7 +331,7 @@
    ],
    "art": "A footprint in wet sand with a long arrow labelled 'entropy rises' pointing away from it, and two film strips above: an orbiting planet marked 'either way' and milk in tea marked 'one way'.",
    "context": "This card covers the board point that time has a direction, and gives three different views of why.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The deepest puzzle: why did the universe start with such low entropy?",
@@ -358,7 +358,7 @@
    ],
    "art": "A long slope with a ball rolling down it labelled 'entropy rising', the top of the slope hidden in cloud with a question mark.",
    "context": "This card follows the arrow of time back to its source and reaches an open question.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Where gravity rules, clumping raises entropy, and black holes have the most",

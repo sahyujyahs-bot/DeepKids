@@ -316,7 +316,7 @@
    "perspectives": [],
    "art": "A farmer with a khurpi between rows of young plants, with weeds in her basket, and a thin water channel running along the row.",
    "context": "Why do farmers pull out weeds soon after sowing? This card explains how weeds take from a crop.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Salt in the soil",
@@ -331,7 +331,7 @@
    "perspectives": [],
    "art": "A dry field with a white salt crust on top, irrigation water running in at one side and vapour rising, and a small salty drain at the far end.",
    "context": "Why can watering a field for years make the soil worse? This card explains how salt builds up.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Acid and alkaline soils",

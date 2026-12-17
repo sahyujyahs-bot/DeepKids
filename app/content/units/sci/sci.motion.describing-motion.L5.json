@@ -167,7 +167,7 @@
    "one_view": "Splitting arrows into components is mathematics that every branch of physics uses. There is one view.",
    "art": "A playground seen from above with one slanted arrow from a child, and two dotted arrows, one pointing east and one north, forming a right-angled triangle with it.",
    "context": "This card moves from a line to a flat surface, where velocity needs an arrow and two numbers.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A mover going round a bend at steady speed is accelerating towards the centre, and doubling the speed needs four times as much",
@@ -199,7 +199,7 @@
    "one_view": "Counting coordinates is agreed mathematics. Why space has three directions is an open question, listed below.",
    "art": "Three small drawings in a row: a train on a line with one arrow, a coin on a board with two arrows, and a kite in the air with three arrows, and a drone with three curved turning arrows.",
    "context": "This card counts the numbers needed to describe position and motion on a line, a surface and in space.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The same motion traces different paths for different watchers",
@@ -356,7 +356,7 @@
    ],
    "art": "Two pendulums, each hanging from another pendulum, started from almost the same position, with their two tangled paths drawn in different shades and ending far apart.",
    "context": "This card asks how far a complete description of motion now can tell the future, and gives three views.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

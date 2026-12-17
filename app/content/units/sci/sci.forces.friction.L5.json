@@ -168,7 +168,7 @@
    ],
    "perspectives": [],
    "art": "A walker's back foot with one arrow from the foot pushing back on the floor and one arrow from the floor pushing the foot forward.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Static friction: friction when nothing slides",
@@ -254,7 +254,7 @@
    ],
    "perspectives": [],
    "art": "A swimmer gliding with a drag arrow pointing backward, and a floating boat with an upthrust arrow pointing up and a gravity arrow pointing down.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Is rolling resistance really friction?",

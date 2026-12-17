@@ -193,7 +193,7 @@
    "one_view": "This can be tested directly in a minute, and always gives the same result.",
    "art": "Three string telephones one above another: a tight string with ripples along it and a tick, a drooping string with ripples dying near the cup and a cross, and a tight string pinched by fingers with ripples stopping at the pinch.",
    "context": "This card finds what the string telephone depends on, and ties it to stiffness from the speed cards.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The string beats the air because it keeps the sound in one line",
@@ -230,7 +230,7 @@
    "art": "A knuckle knocking a steel tumbler with many long ripples around it, and the same knuckle knocking a wooden rolling pin with two short ripples.",
    "context": "This card covers the knock on wood and metal, and brings in damping as the reason they differ.",
    "one_view": "How quickly each wood damps a vibration can be measured. Makers choose by listening and long habit, and their choices agree with the measurements.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "When a sound dies away, its energy has become a tiny amount of heat",
@@ -246,7 +246,7 @@
    "one_view": "The turning of sound into heat is measured and follows from the conservation of energy. Why energy is conserved is a deeper question, raised in the lessons on energy.",
    "art": "A sound wave of neat bands entering a thick curtain and coming out much fainter, with the curtain's fibres drawn slightly jiggling.",
    "context": "This card answers where sound goes when it fades, which the knock on wood raised.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "At the border between two materials, most of a sound bounces back",
@@ -262,7 +262,7 @@
    "one_view": "How much sound crosses a boundary is calculated from the stiffness and heaviness of the two materials and matches measurement.",
    "art": "A sound wave in air arriving at a water surface: a thick arrow bouncing back up and a very thin arrow continuing down into the water.",
    "context": "This card explains what happens each time a sound must change medium, as it does several times in a string telephone.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "An echo is reflected sound, and timing an echo measures a distance",
@@ -294,7 +294,7 @@
    "one_view": "Testing by tapping is used across crafts, medicine and engineering, and its physics is the vibration and reflection already described.",
    "art": "Four small scenes in a row: a hand tapping a clay pot, a fruit seller knocking a watermelon, a doctor tapping a chest with two fingers, and a worker tapping a train wheel with a hammer.",
    "context": "This card shows the everyday uses of sound through solids, from the market to the hospital.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Earthquake waves are sound through the whole Earth, and they showed what the centre is made of",
@@ -414,7 +414,7 @@
    ],
    "art": "A tree falling in a forest with ripples spreading through air and ground, a bird turning their head, a line of ants, and an empty outline of a person with a question mark.",
    "context": "This card ends the ladder at the point where the science of sound stops and an open question begins.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

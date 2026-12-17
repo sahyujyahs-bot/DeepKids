@@ -208,7 +208,7 @@
    "one_view": "The balloon is a clear, measured case of the third law. Counting the air pushed out, or counting the pressing on the skin, gives the same answer.",
    "art": "Two balloons side by side: a closed one with arrows on every side that cancel, and an open one with air streaming backward and an arrow of motion forward.",
    "context": "This card answers the lesson's opening question with the first and third laws.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A rocket is pushed by the gas it throws out, so it needs no air to push against",
@@ -404,7 +404,7 @@
    ],
    "art": "A map with a central region marked 'everyday things: Newton works', and three roads leading out marked 'very fast', 'very small' and 'very heavy', each with the name of another theory.",
    "context": "This card marks the edges of the laws, and credits an Indian physicist who worked beyond them.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Which comes first, the push or the push back? Neither, and the deeper rule is about momentum",
@@ -428,7 +428,7 @@
    ],
    "art": "Two hands meeting in a clap with arrows both ways, and beside it two fast-moving charges with a ribbon of field between them carrying a small arrow.",
    "context": "This card looks under the third law, to where it is exact and where a deeper rule takes over.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

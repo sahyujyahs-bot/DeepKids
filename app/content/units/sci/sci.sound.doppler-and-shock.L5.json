@@ -186,7 +186,7 @@
    "one_view": "Reading speeds from shifted spectral lines is checked against other methods and is standard practice in astronomy.",
    "art": "Two rainbow strips one above the other, each crossed by the same pattern of dark lines, the lower pattern moved a little towards the red end, with small arrows showing the shift.",
    "context": "This card explains the trick that makes the Doppler effect of light measurable: fixed dark lines used as marks.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Almost every galaxy shows a redshift, and the farther galaxies show more",
@@ -259,7 +259,7 @@
    ],
    "art": "A balance scale with the number 73 on one pan beside a ladder of stars, the number 67 on the other pan beside a speckled map of the early universe, and the scale not level.",
    "context": "This card presents a debate that is alive today among astronomers who use redshift.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Radar reads speed by bouncing radio waves off a moving thing",

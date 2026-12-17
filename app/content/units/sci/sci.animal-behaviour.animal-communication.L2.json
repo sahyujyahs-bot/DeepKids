@@ -142,7 +142,7 @@
     }
    ],
    "art": "A grey cat purring on a lap, a mother cat purring with three kittens drinking milk, and a cat with a bandaged paw purring on a vet's table.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The tune carries the message",
@@ -172,7 +172,7 @@
    ],
    "perspectives": [],
    "art": "A dog in a play bow, a cat with tail straight up, and a cricket on a leaf with wings lifted, each with a small label of their message.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

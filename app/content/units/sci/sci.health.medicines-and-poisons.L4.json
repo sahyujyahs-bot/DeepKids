@@ -113,7 +113,7 @@
    "one_view": "That bodies differ in how they handle a dose is measured and agreed. It is the reason a medicine prescribed for one person is never shared with another.",
    "art": "The same tablet shown beside an adult, a child, a dog and a vulture, with a different coloured effect drawn in each body.",
    "context": "This card explains why a dose that suits one body can harm another, and why a child's dose is set by a doctor.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The way in matters: swallowed, breathed, on the skin or into the blood",
@@ -327,7 +327,7 @@
    ],
    "art": "A table with a mortar and herbs, a jar of mineral powders, a strip of tablets and a small vial of sugar pills, and above them all a single question: 'How do we know?'",
    "context": "This card describes India's systems of medicine fairly, without shaming any family's practice, and says what kind of evidence settles whether a remedy works.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Nobody can tell a medicine or a poison by looking, smelling or tasting, so a child never takes or tests one alone",
@@ -343,7 +343,7 @@
    "one_view": "Children's doctors everywhere give this rule. It follows from everything earlier in the lesson: the right dose depends on the substance and the body, and only a trained person can judge both.",
    "art": "A handful of colourful tablets beside a handful of similar-looking sweets, and a child turning to ask a grown-up.",
    "context": "This card gives the main safety rule of the lesson and the reason behind it.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Poisons are kept in most homes, and three habits keep them safe",
@@ -426,7 +426,7 @@
    "one_view": "These steps follow the advice of India's health services and the World Health Organization. In an emergency there is one thing to do: get trained help fast.",
    "art": "Three simple panels: a child telling a grown-up, a phone showing 112, and the family arriving at a hospital door carrying a medicine bottle.",
    "context": "This card gives the emergency steps for poisoning and snakebite in plain order.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Other animals use medicines and poisons too",

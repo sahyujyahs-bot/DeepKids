@@ -325,7 +325,7 @@
    ],
    "art": "Three bars of equal height labelled 100 joules at 600 kelvin, 400 kelvin and 330 kelvin, with a shaded part in each showing the work it can give: 50, 25 and 9.",
    "context": "This card shows that equal amounts of heat can be worth very different amounts of work.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Even a small gap in temperature can run an engine, at a small share: the sunlit top of the sea over its cold depths",

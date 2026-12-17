@@ -223,7 +223,7 @@
    "one_view": "The translations, the plates and Fulhame's book survive and can be read. How to weigh each person's share is a matter of judgment.",
    "art": "Three women at three desks: one engraving a plate of laboratory glassware, one writing with books in several languages open beside her, and one holding a piece of cloth over a dish in a small home laboratory.",
    "context": "This card names three women whose work the story of oxygen usually leaves out.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The winner was also wrong: oxygen does not make acids, and heat is not a fluid",
@@ -239,7 +239,7 @@
    "one_view": "Both errors are plainly recorded. They show that the person who overturns a wrong theory can hold others just as wrong.",
    "art": "A page from an old table of elements with 'light' and 'caloric' at the top of the list, and a cannon barrel being bored with heat shimmering off it.",
    "context": "This card shows that replacing a wrong theory with a better one does not make everything in the better one right.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Fire is younger than life: both the fuel and the oxygen were made by living beings",
@@ -271,7 +271,7 @@
    "one_view": "No fire has been observed away from the Earth. Whether some far planet has both oxygen and fuel is unknown.",
    "art": "Four small worlds in a row, Venus, Earth, Mars and Titan, with a single small flame drawn only on the Earth.",
    "context": "This card places fire in the solar system and finds it on one world only, the one with life.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Is fire alive?",
@@ -299,7 +299,7 @@
    ],
    "art": "A checklist with the rows 'takes in', 'gives out', 'grows', 'makes more', 'has cells', 'passes on instructions', and four columns headed flame, seed, virus and cow, with ticks and blanks.",
    "context": "This card takes a child's question seriously and shows that the answer depends on a definition science has not settled.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Flames, whirlpools and living bodies are patterns kept going by a flow",
@@ -323,7 +323,7 @@
    ],
    "art": "A flame, a whirlpool in a basin and a child, each with arrows flowing in and out, drawn in a row under the words 'the pattern stays, the stuff passes through'.",
    "context": "This card gives a way of seeing what fire and living bodies truly share, and where the likeness stops.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Fire in Indian thought and in other traditions: Agni, the five elements and the tended flame",
@@ -371,7 +371,7 @@
    ],
    "art": "A blackened patch of grassland with fresh green shoots rising from the bases of burnt tufts, a thick-barked pine with a scorched trunk and green crown, and a small beetle on a charred log.",
    "context": "This card shows fire as part of how some living communities work, and gives two views of India's grassy woodlands.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "People who manage land with fire: Aboriginal cultural burning, and the argument in India",
@@ -399,7 +399,7 @@
    ],
    "art": "A woman walking through open woodland trailing a low line of small flames through leaf litter, with tall unburnt trees above and a mosaic of burnt and unburnt patches behind.",
    "context": "This card gives the knowledge of peoples who manage land with fire, and the honest disagreement about using it in India today.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Putting out every fire can lead to worse fires",
@@ -439,7 +439,7 @@
    "one_view": "The three ways a wildfire spreads are measured and form the basis of fire fighting everywhere.",
    "art": "A hillside fire in cross-section with wavy lines of heat reaching ahead of the flames, flames leaning uphill, and small glowing embers arcing over a cleared strip to land far ahead.",
    "context": "This card explains why wildfires move in ways that surprise people, using what the lesson has said about heat and flow.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Engineering with fire: from the cooking fire to the rocket engine, the task is to control the mix",
@@ -455,7 +455,7 @@
    "one_view": "These are established engineering practice. How quickly households can move to cleaner cooking is a question of cost and supply, not of science.",
    "art": "A row of four fires from left to right: three stones under a pot with thick smoke, a gas burner with a blue flame, a cut-away engine cylinder with a small flash, and a rocket engine with a clear plume.",
    "context": "This card shows how people put fire to work, and what poor control of it costs.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

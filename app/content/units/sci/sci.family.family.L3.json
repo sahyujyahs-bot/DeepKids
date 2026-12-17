@@ -138,7 +138,7 @@
     }
    ],
    "art": "A bar chart drawn on a kitchen wall: a tall bar for women's minutes of home work and a short bar for men's.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "What parents and guardians must give a child",
@@ -168,7 +168,7 @@
    ],
    "perspectives": [],
    "art": "Savitribai Phule walking to school with a cloth bag, and a group of girls waiting for her at the door.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "How animal families raise their young",
@@ -183,7 +183,7 @@
    ],
    "perspectives": [],
    "art": "A row of animal families: two crows feeding chicks in a nest, a penguin father with an egg on his feet, a mugger crocodile with babies in her mouth, and jungle babblers feeding a chick together.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Why human children need so many helpers",

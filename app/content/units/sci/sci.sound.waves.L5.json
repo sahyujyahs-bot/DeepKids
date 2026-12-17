@@ -148,7 +148,7 @@
    "one_view": "That an open tube rings at about twice its length is measured and agreed. The small extra at the ends is a known correction, studied by physicists such as Lord Rayleigh in the 1800s CE. Its exact size depends on the tube.",
    "art": "A kitchen-roll tube with one long gentle wave drawn inside it and reaching a little past each end, a ruler along the tube, and a phone beside it showing '520 Hz'.",
    "context": "This card gives the way to catch a wavelength at home, which the main test of the lesson uses.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "In air every pitch travels at the same speed, so a higher note must have a shorter wave",
@@ -236,7 +236,7 @@
    "one_view": "That light slows in glass and keeps its frequency is measured. People once argued about whether light speeds up or slows down in glass, and that argument is told in how we found out.",
    "art": "A red beam entering a glass block at a slant and bending, with the crests drawn closer together inside the glass and the beam the same red on both sides.",
    "context": "This card repeats the crossing with light, and shows that colour goes with frequency.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A wave spreads round a corner when the gap is about as wide as the wave",
@@ -292,7 +292,7 @@
    "one_view": "That detail is limited by wavelength is measured and agreed. In 2014 CE Eric Betzig, Stefan Hell and William Moerner shared a Nobel Prize. They had found ways round the limit, using dyes that glow.",
    "art": "A bat with small waves bouncing off a moth and returning, beside a hand in a thick glove failing to feel the letters on a coin.",
    "context": "This card explains why bats, scans and microscopes need short waves to show small things.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "In shallow water, the depth sets the speed of a water wave",
@@ -396,7 +396,7 @@
    ],
    "art": "On the left a wave passing two slits and making bands. On the right single dots landing on a screen and slowly building the same bands.",
    "context": "This card brings in the one behaviour of light that a wave alone cannot explain, and the argument that followed.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Matter has a wavelength too: clear for an electron, far too small to notice for a cricket ball",

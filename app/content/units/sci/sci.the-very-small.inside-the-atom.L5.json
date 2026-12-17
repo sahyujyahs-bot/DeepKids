@@ -248,7 +248,7 @@
    ],
    "art": "A ladder of energy steps where the first rung of shell 4 sits just below the top rungs of shell 3, with an electron choosing the lower rung.",
    "context": "This card explains why the third shell seems to stop at 8, and admits that the filling rule has exceptions.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The outermost electrons decide how an atom behaves, and that is why the periodic table repeats",
@@ -351,7 +351,7 @@
    "one_view": "Xenon compounds can be made and weighed in any well-equipped laboratory. The lesson scientists draw is about method: Bartlett trusted measured energies over a rule of thumb.",
    "art": "A glass flask where a colourless gas and a red gas meet and an orange-yellow powder forms on the wall.",
    "context": "This card shows a famous rule about full shells being overturned by a careful look at the energies.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Living cells run on handing electrons from one atom to another",
@@ -416,7 +416,7 @@
    ],
    "art": "A row of the five atom pictures fading towards a sixth frame that is empty except for a question mark, with a child looking at the empty frame.",
    "context": "This card asks whether today's picture of the atom is final, and says plainly where the science runs out.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

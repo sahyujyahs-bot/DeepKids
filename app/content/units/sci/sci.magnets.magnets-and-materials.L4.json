@@ -165,7 +165,7 @@
    ],
    "perspectives": [],
    "art": "Two rafts, one tiny and one big, joined by equal arrows, with the tiny raft far from its start and the big raft hardly moved.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A nail near a magnet becomes a magnet itself",
@@ -291,7 +291,7 @@
    ],
    "perspectives": [],
    "art": "A bendy fridge magnet seen from the side, with alternating north and south stripes and curved loops reaching out of the front face only.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Magnet against the whole Earth",
@@ -319,7 +319,7 @@
    ],
    "perspectives": [],
    "art": "A comb picking up paper scraps on the left and a magnet picking up pins on the right.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Magnetic memory: how a hard disk and a card hold information",
@@ -333,7 +333,7 @@
    ],
    "perspectives": [],
    "art": "A spinning disk with tiny arrows pointing up and down along a track, and a small head above it.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Is a magnetic field a real thing?",
@@ -364,7 +364,7 @@
     }
    ],
    "art": "Iron filings in curved lines around a magnet, with four small speech bubbles from four different thinkers.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

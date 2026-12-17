@@ -157,7 +157,7 @@
    ],
    "art": "Two school scenes side by side: children reading indoors under a tube light, and children playing in a bright shaded courtyard, with a small sun-brightness scale beside each.",
    "context": "This card gives a live question about children's eyes, with what is known and what is not.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A clouded lens can be replaced: from Sushruta's needle to a plastic lens",
@@ -218,7 +218,7 @@
    "one_view": "Abbe's limit follows from the wave behaviour of light and is confirmed by every microscope built.",
    "art": "A ladder of sizes from a hair to a red blood cell to a bacterium to a virus, with a dotted line marked '200 nanometres' between the bacterium and the virus.",
    "context": "This card shows where magnifying with light stops, and why.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "For a telescope, the width of the front lens matters more than the magnification",

@@ -320,7 +320,7 @@
    ],
    "art": "Detective style: a girl scientist with a magnifying glass looking at a Moon rock and an Earth rock side by side, a computer screen behind her showing two planets colliding.",
    "context": "Nobody saw the Moon being born. This card is about the clues scientists use to work out how it happened, and the ideas they still argue about.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Eclipses are shadows in space",
@@ -376,7 +376,7 @@
    "perspectives": [],
    "art": "A young woman in a Chinese garden pavilion at night, a lamp hanging from the roof, adjusting a round mirror so that the shadow of a round table falls on it.",
    "context": "About 240 years ago, a young woman in China built a model of an eclipse from things in her house. This card is her story.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "What eclipses taught science",
@@ -404,7 +404,7 @@
    "perspectives": [],
    "art": "A wall calendar with small Moon shapes printed on some dates, diyas on the Amavasya square, clay lamps on the Karthigai Deepam full Moon square and a thin crescent on the Eid square.",
    "context": "Why does Diwali fall on a different date each year? This card explains how Indian calendars count by the Moon.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Living things that keep Moon time",
@@ -426,7 +426,7 @@
    ],
    "art": "A full Moon over a coral reef with clouds of tiny pink eggs rising, a dung beetle rolling a ball under the Moon, and an owl on a branch.",
    "context": "People are not the only ones who watch the Moon. This card is about animals that keep time by it, and whether we do too.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The Earth and the Moon go round each other",
@@ -441,7 +441,7 @@
    "perspectives": [],
    "art": "A grown-up and a child holding hands and spinning, beside a drawing of the Earth and the Moon both circling a small dot just inside the Earth.",
    "context": "We say the Moon goes round the Earth. This card shows that the Earth and the Moon both move, round a point they share.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The perfect eclipse will not last for ever",

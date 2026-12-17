@@ -238,7 +238,7 @@
    "one_view": "These are designs of instruments, and how they work is not in dispute.",
    "art": "A close-up of the bottom of a glass clinical thermometer showing the pinch above the bulb and a broken thread of liquid above it, beside a U-shaped maximum and minimum thermometer with two small markers.",
    "context": "This card shows engineering added to expansion: a thermometer that keeps its reading.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Many thermometers today do not use expansion at all",
@@ -254,7 +254,7 @@
    "one_view": "How these instruments work is settled physics and engineering.",
    "art": "Three thermometers in a row with a zoom on each: a digital stick with a bead at the tip, a forehead thermometer with wavy rays entering it, and two wires twisted together at a point.",
    "context": "This card widens the idea of a thermometer: any steady change with temperature will do.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A shared scale let people compare places and centuries",
@@ -296,7 +296,7 @@
    ],
    "art": "A line of people from different times, each with a thermometer, under a line graph that slopes gently down from 37.0 to 36.6.",
    "context": "This card shows that even a number everyone knows depends on the instrument, the method and the people measured.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Most liquids shrink as they freeze. Water expands, and so do a few other substances",
@@ -328,7 +328,7 @@
    "one_view": "The damage done by ice crystals and the working of antifreeze proteins have been measured and are agreed.",
    "art": "A zoom of plant cells before and after freezing: plump boxes with whole walls, then boxes torn by pointed ice crystals, and beside them a fish with a zoom showing small proteins sitting on a tiny ice crystal.",
    "context": "This card carries water's expansion on freezing into living cells.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "What is temperature? The word works well and still hides puzzles",

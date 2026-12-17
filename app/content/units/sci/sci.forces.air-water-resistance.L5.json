@@ -195,7 +195,7 @@
    ],
    "perspectives": [],
    "art": "A flat plate, a ball and a fish shape in flowing water, with a large swirling wake behind the plate, a medium one behind the ball and almost none behind the fish shape.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Upthrust: the push that equals the weight of the water displaced",
@@ -252,7 +252,7 @@
    ],
    "perspectives": [],
    "art": "A sinking coin drawn three times down the page, with the upward arrows growing from short to equal with the downward arrow, and a speed graph that rises and then runs level.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "How a parachute works, and why it has a hole",
@@ -327,7 +327,7 @@
     }
    ],
    "art": "A stick of incense with smoke rising in a straight line for a hand's width and then breaking into curling swirls.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

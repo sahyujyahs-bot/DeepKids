@@ -129,7 +129,7 @@
    ],
    "context": "This card says how plants grow in different habitats.",
    "art": "A lotus in a pond, a cactus in sand, moss on a wet wall, and a coconut palm on a beach, side by side.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Animals in different habitats",
@@ -159,7 +159,7 @@
    "perspectives": [],
    "context": "This card says how rocks are part of a habitat.",
    "art": "A rock cut open to show a crack with a lizard, a damp surface with moss, and crumbled grains turning into soil at the bottom.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Does a seed choose when to start growing?",

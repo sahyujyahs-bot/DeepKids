@@ -250,7 +250,7 @@
    ],
    "perspectives": [],
    "art": "A square forest drawn four times, each time half the size, with a row of animal pictures under each that gets shorter as the forest shrinks.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Small numbers are risky by themselves",
@@ -264,7 +264,7 @@
    ],
    "perspectives": [],
    "art": "Two groups of coins on a table: four coins all showing tails on the left, and sixteen coins with a mix of heads and tails on the right.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Measuring the risk: the Red List",
@@ -293,7 +293,7 @@
    ],
    "perspectives": [],
    "art": "A map of a tiger reserve with a dark green core, a light green buffer around the core, and a thin green corridor leading to a second forest.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "People who protect forests and animals",
@@ -309,7 +309,7 @@
    ],
    "perspectives": [],
    "art": "Four small scenes in a row: women holding tree trunks in a desert village, women standing before trees in the mountains, a crowd with banners beside a rainforest river, and women in woven shawls under a tree full of large storks.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Should people live inside protected areas?",
@@ -350,7 +350,7 @@
    ],
    "perspectives": [],
    "art": "A large shelf of labelled jars where only the first few have labels and the rest, stretching into the distance, are blank.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

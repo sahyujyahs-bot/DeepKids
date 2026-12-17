@@ -251,7 +251,7 @@
    ],
    "perspectives": [],
    "art": "A cat with a pale body and dark ears, face, paws and tail, beside a rectangle with its length and width labelled 'genes' and 'surroundings'.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "How can anyone tell what genes do? Twins and adopted children",
@@ -265,7 +265,7 @@
    ],
    "perspectives": [],
    "art": "Two pairs of twins side by side, one pair looking the same and one pair looking different, with a magnifying glass over a chart between them.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Switches on the DNA: the same letters, read differently",
@@ -279,7 +279,7 @@
    ],
    "perspectives": [],
    "art": "Two identical DNA strips, one with flags on some letters and a closed padlock on a gene, one without flags and with the gene glowing.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Can what happens to a parent be passed on without changing the DNA letters?",

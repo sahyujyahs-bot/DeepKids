@@ -249,7 +249,7 @@
    ],
    "art": "A map of India with a child's position marked and two arrows from it, one to the geographic North Pole and one a few degrees aside to the magnetic pole, with the small angle between them shaded.",
    "context": "This card separates magnetic north from true north and names the angle between them.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The field also points into the ground, and the angle of that dip depends on where you are",
@@ -313,7 +313,7 @@
    ],
    "art": "A cliff made of stacked lava flows, each with an arrow, the arrows pointing north in the top layers and south in lower ones, and beside it a strip of sea floor with matching stripes either side of a ridge.",
    "context": "This card tells what the rock record shows: the Earth's magnetic poles have swapped many times.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Is the next flip on its way? Scientists disagree",
@@ -392,7 +392,7 @@
    ],
    "art": "A robin perched in a round cage ringed by wire coils, a small turtle in a round tank with the same coils, and between them two question-mark bubbles: an eye and a tiny crystal.",
    "context": "This card gives the evidence that birds and turtles sense the Earth's field, and the two competing ideas for how.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Does the Earth's field protect the air and life? Partly, and how much is debated",

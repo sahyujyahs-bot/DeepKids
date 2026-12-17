@@ -228,7 +228,7 @@
    ],
    "art": "The melting line as a nearly upright line leaning slightly left for water, and a second dotted line leaning right labelled most other substances.",
    "context": "This card follows the melting line, and shows how water's odd habit of growing as it freezes appears on the map.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The triple point is the one spot where ice, liquid water and vapour all stay together",
@@ -268,7 +268,7 @@
    ],
    "art": "An ice cube drawn three times in a freezer, smaller each time, with arrows of vapour going to frost on the freezer wall.",
    "context": "This card shows what happens on the lowest strip of the map, and why a freezer slowly dries what is in it.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Every substance has its own map. Carbon dioxide's triple point is above the air's pressure, so dry ice never melts",
@@ -360,7 +360,7 @@
    ],
    "art": "Three small panels: a coloured region with two sliders beside it, a line with one slider and a dot with none.",
    "context": "This card explains why the map has regions, lines and one point, by counting the free choices at each.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The map says which form is steady. It does not say how fast a change will happen, and that is why diamonds last",

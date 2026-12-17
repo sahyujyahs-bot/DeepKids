@@ -179,7 +179,7 @@
    ],
    "art": "A small plant shown in four seasons: leafy in autumn, under frost in winter with a tiny lock closing on a gene, and flowering in spring with the lock still closed.",
    "context": "This card shows a plant storing a memory of cold by closing a gene, and gives two ways of describing that.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A crowd can work the switches: one locust, two bodies",
@@ -194,7 +194,7 @@
    "one_view": "That the two forms are one kind of locust, changed by crowding, is settled. Exactly which marks on the DNA take part is still being worked out.",
    "art": "A single green locust on a twig on the left, and on the right a dense group of black-and-yellow locusts, with an equals sign between their DNA ladders.",
    "context": "This card shows crowding changing gene use so strongly that one insect was once taken for two.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Care can work the switches in rat pups, and people should be slow to apply this to human families",
@@ -239,7 +239,7 @@
    ],
    "art": "A time line from 1944 to 2008 with a pregnant woman at one end, a sixty-year-old person at the other, and a strand of DNA with one mark missing drawn above the line.",
    "context": "This card gives the human evidence that conditions before birth leave lasting marks, and says what that evidence cannot prove.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Identical twins begin with the same marks and drift apart, and the drift is steady enough to tell age",
@@ -269,7 +269,7 @@
    "one_view": "The two rounds of wiping in mammals have been measured directly. How a few genes escape is partly understood.",
    "art": "A strand of DNA covered in small flags passing through a doorway marked 'wipe', and coming out nearly bare with only two or three flags left.",
    "context": "This card explains why most marks made during an animal's lifetime are not passed on.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Three generations can be inside one body, so only the fourth can prove that a mark was inherited",
@@ -284,7 +284,7 @@
    "one_view": "This is a matter of counting who was present, and scientists on every side of the argument accept it.",
    "art": "A pregnant mouse drawn in outline, with a pup inside her, and inside the pup a few tiny dots labelled 'future eggs', numbered 1, 2 and 3, and a fourth mouse outside numbered 4.",
    "context": "This card gives the counting rule needed to tell a direct effect from real inheritance of marks.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Do marks pass to later generations? In plants yes, in small worms yes, in mammals scientists disagree",
@@ -311,7 +311,7 @@
    ],
    "art": "Three columns headed with a flower, a small worm and a mouse, each showing a chain of generations, with the marks drawn firmly in the first two columns and fading with a question mark in the third.",
    "context": "This card lays out the evidence, kingdom by kingdom, on whether gene marks can be inherited.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "An old idea, a tail-cutting test and a warning from history",

@@ -124,7 +124,7 @@
    ],
    "art": "A book on a desk with three rulers beside it, starting from the floor, the street and the sea, showing three different numbers and one equal drop.",
    "context": "This card says that a number for stored energy depends on a chosen zero, and that only changes are fixed.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Only the height counts, and not the road: a pendulum climbs back to its starting height whichever way it swings",
@@ -164,7 +164,7 @@
    "one_view": "The difference between forces that store and forces that do not is measured and agreed. Why spread-out heat does not gather itself again is the subject of the lesson on the laws of energy.",
    "art": "Two paths for a book on a table, one straight and one wiggly, with joules written for each, and beside them a book lifted and dropped with the same joules both ways.",
    "context": "This card marks the limit of the idea: only a force that gives everything back can store energy.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A spring pulls back harder the more it is stretched, so twice the stretch stores four times the energy",
@@ -292,7 +292,7 @@
    "one_view": "The numbers for each store are measured and agreed. Which store suits which job is a matter of engineering, cost and care for the living world.",
    "art": "A balance with a tiny pinch of sugar on one pan and a large tank of water on a hill on the other, tipping towards the sugar.",
    "context": "This card compares stores by the energy in each kilogram, which explains why different jobs use different stores.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Draw stored energy against position and you get a landscape of hills and dips. Things are pushed downhill on it",
@@ -324,7 +324,7 @@
    "one_view": "The kinds of balance are measured and agreed. Whether one particular boulder will ever move depends on its shape, its weight and the rock under it.",
    "art": "Four small pictures: a marble in a bowl, a pencil on its point, a marble on a flat table and a round boulder in a small dip on a sloping rock with a deep valley beyond.",
    "context": "This card says where things can rest on an energy landscape, and introduces the small dip high up, where stores wait.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A store waits because a small hill stands between it and the lower valley. A trigger pushes it over",

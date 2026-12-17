@@ -166,7 +166,7 @@
    "perspectives": [],
    "art": "A map of India with five small houses drawn on it: Kerala, Assam, Ladakh, the Nilgiris and Kutch.",
    "context": "This card is about why homes in different parts of India look so different.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Roofs and rain",
@@ -181,7 +181,7 @@
    "perspectives": [],
    "art": "A side view of roof tiles overlapping, upper over lower, with blue arrows of rain running from tile to tile and off the edge.",
    "context": "This card explains what the Rain on the Roof test and the tile test show: why roofs slope, and which way tiles must overlap.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Wind and earthquakes push sideways",
@@ -225,7 +225,7 @@
    ],
    "art": "A brick wall with a pattern of gaps letting sunlight and breeze through into a cool room.",
    "context": "This card is about new designs for homes, and a real argument about which materials are best.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Safety rules when building and at home",
@@ -240,7 +240,7 @@
    "perspectives": [],
    "art": "A woman builder on a site wearing a yellow helmet, strong boots and a bright orange jacket, carrying bricks.",
    "context": "This card lists the main safety rules for building, and why each one matters.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

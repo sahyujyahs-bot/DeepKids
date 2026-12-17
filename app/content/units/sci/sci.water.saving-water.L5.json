@@ -323,7 +323,7 @@
    "one_view": "Which way water runs over land is decided by the shape of the land, and can be mapped. Planners and villagers agree on the unit and differ only on what to build in it.",
    "art": "A bowl-shaped valley with a dotted line along the surrounding ridge, trenches and trees high up, bunded fields in the middle and a check dam and village at the low point.",
    "context": "This card explains the watershed, the unit by which villages and governments plan water.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Big dams store a river's water for millions of people, and their costs are still argued over",
@@ -375,7 +375,7 @@
    ],
    "art": "A city in the middle with arrows coming in from a lake, a river canal, a well, a rooftop and a seaside plant, and an arrow looping from a treatment plant back to factories.",
    "context": "This card shows how a city puts storage, recharge and careful use into one plan, using Chennai as the example.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Who should look after shared water? Three answers, each with evidence",
@@ -403,7 +403,7 @@
    ],
    "art": "One round pond in the centre with three paths leading to it, marked by a rule book, a price tag and a circle of people sitting together.",
    "context": "This card presents the main views on how water that belongs to everyone can be kept from running out.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Cleaning water means removing three different things: particles, microbes and dissolved chemicals",
@@ -419,7 +419,7 @@
    "one_view": "What each method removes has been tested many times in laboratories, and the results agree.",
    "art": "Three tumblers of water: one cloudy with mud settling, one clear with tiny microbes drawn in a magnified circle, and one clear with dissolved dots shown in a second magnified circle.",
    "context": "This card sorts what can be wrong with water into three kinds, so that each cleaning method can be judged honestly.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Boiling kills microbes, and folded cloth removes many of them: what each home method can and cannot do",

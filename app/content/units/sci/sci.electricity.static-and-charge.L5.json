@@ -183,7 +183,7 @@
    "perspectives": [],
    "one_view": "These are measured facts about air, sparks and the human body, and safety rules everywhere are built on them.",
    "art": "A tiny spark between a fingertip and a door handle marked 'thousands of volts, very little charge', beside a wall socket marked '230 volts, charge keeps coming' with a red warning cross.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Charge can be stored on two metal sheets with a gap between them: the capacitor",
@@ -307,7 +307,7 @@
     }
    ],
    "art": "A sorting table with two trays marked 'seen, written, repeated' and 'told but not tested', and cards showing a motor, a glowing tube, a row of far-off lamps and a ray.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Could power be sent to the whole world without wires? Tesla's unfinished tower",
@@ -399,7 +399,7 @@
     }
    ],
    "art": "A balance scale with one heavy ball marked plus and one tiny ball marked minus, perfectly level, and a large question mark above.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

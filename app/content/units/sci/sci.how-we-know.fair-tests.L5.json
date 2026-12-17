@@ -131,7 +131,7 @@
    ],
    "art": "A side-view line diagram of a pencil across a tumbler with a paper strip hanging into water, labelled 'strip 2 cm wide', 'water 1 cm deep', 'ruler', 'wet edge'.",
    "context": "This card explains when a labelled drawing is the right record, alongside or in place of a table.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A bar chart compares separate groups",
@@ -187,7 +187,7 @@
    "one_view": "A dot plot is a way of drawing. People differ only on when to prefer it over a bar of averages.",
    "art": "A number line from 5 to 7 with eight dots above it, seven clustered around 6 and one alone at 5.1 with a small question mark.",
    "context": "This card shows a graph that keeps every measurement in view.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Reading a graph: say the pattern, read between the points, and be careful beyond the last point",
@@ -227,7 +227,7 @@
    ],
    "art": "The same two values, 50 and 52, drawn twice: once on a scale from 0 with nearly equal bars, once on a scale from 49 with one bar three times the other.",
    "context": "This card shows how the choice of scale changes what a graph seems to say.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "An odd result is kept, starred and looked into, never rubbed out",
@@ -367,7 +367,7 @@
    ],
    "art": "Three paper strips labelled only A, B and C hanging in tumblers, a child measuring them, and a grown-up nearby holding a folded paper marked 'key'.",
    "context": "This card shows how a tester's hopes creep into measurements, and how hiding the labels stops them.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Improving an investigation: name the weak point, say the change, and explain how the change helps",
@@ -383,7 +383,7 @@
    "one_view": "Scientists differ on which weak point matters most in a given test, but the three-part shape of a useful improvement is common practice.",
    "art": "A notebook page with three lines headed 'Weak point', 'Change' and 'How it helps', filled in by hand, beside a strip hanging in ink-coloured water.",
    "context": "This card teaches how to suggest an improvement to a test and explain the reason for it.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A conclusion says only what was found: these things, this range, this many tries",
@@ -407,7 +407,7 @@
    ],
    "art": "Two speech bubbles from the same child: a large one saying 'Newspaper is the best paper!' crossed out, and a smaller one giving the measured result with its limits.",
    "context": "This card shows how to write a conclusion that claims no more than the results show.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A result counts for more when someone else repeats the test and finds the same",

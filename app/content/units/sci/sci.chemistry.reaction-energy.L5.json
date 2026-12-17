@@ -140,7 +140,7 @@
    ],
    "art": "A child holding a balance scale with a flame on one pan and a lump of sugar on the other, and a large question mark drawn in the space between them.",
    "context": "This card stops to say plainly that energy is a number science counts very well and cannot yet define.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Breaking and making bonds",
@@ -170,7 +170,7 @@
    "one_view": "These amounts are measured, and the sum of bonds broken and bonds made matches the heat that comes out to within a few percent.",
    "art": "A simple account book with two columns, 'paid to break bonds: 1,370' and 'got back from new bonds: 1,850', and a flame labelled 'left over as heat: 480'.",
    "context": "This card does the sum for one real reaction, so the child sees heat as the difference between two amounts.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A fuel and oxygen together",
@@ -366,7 +366,7 @@
    "one_view": "The difference between whether a reaction can go and how fast it goes is basic to chemistry and is not disputed.",
    "art": "A book and a diamond ring each sitting calmly on a high ledge behind a very tall hump, with a lower ledge on the far side labelled 'ash and gases' and 'graphite'.",
    "context": "This card separates two questions that are easy to mix up: can this reaction happen, and how soon?",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Joining uphill to downhill",

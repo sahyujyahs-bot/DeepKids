@@ -157,7 +157,7 @@
    ],
    "perspectives": [],
    "art": "Three boxes: ice with molecules packed in a pattern, water with them close but jumbled, steam with them far apart. Each molecule is a red ball with two white balls.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Breaking and making bonds",
@@ -186,7 +186,7 @@
    ],
    "perspectives": [],
    "art": "Left: a diamond with a zoomed view of a 3D frame of carbon atoms. Right: a pencil with a zoomed view of flat sheets stacked like pages.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Water that carries electricity",
@@ -200,7 +200,7 @@
    ],
    "perspectives": [],
    "art": "Two glasses: one with plus and minus dots drifting towards two pencils and many bubbles, one with plain sugar molecules and almost no bubbles.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Is a bond real?",

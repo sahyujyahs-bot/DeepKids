@@ -171,7 +171,7 @@
    ],
    "perspectives": [],
    "art": "A toy on a plate seen from above, with a torch on four sides in turn and the shadow pointing the opposite way each time.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Two lights, two shadows",
@@ -248,7 +248,7 @@
    ],
    "perspectives": [],
    "art": "A shadow-play stage at night: a white cloth glowing from oil lamps behind it, leather puppet shadows of an elephant and a king, and people sitting on mats in front.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

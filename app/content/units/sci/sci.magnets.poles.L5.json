@@ -131,7 +131,7 @@
    "perspectives": [],
    "one_view": "The effect of a magnet's shape and pole spacing on its field is calculated and measured routinely by engineers.",
    "art": "Two cut-away magnets: a long bar with wide field loops reaching far, and a striped sheet with many tight small loops hugging its surface.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Scientists measure the pull in newtons and the field in teslas, and a kitchen scale can measure a magnet's pull",
@@ -235,7 +235,7 @@
     }
    ],
    "art": "The same magnet drawn three ways: with filings, with a few neat drawn lines, and with a smooth shading that is dark near the poles and fades away.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Other ways to see a field: a small compass, a dark liquid full of iron dust, and the sensor inside a phone",
@@ -347,7 +347,7 @@
    "perspectives": [],
    "one_view": "These precautions come from how the devices work and from medical advice, and are not in dispute.",
    "art": "A magnet in the centre with four crossed-out pictures round it at a distance: a phone, a card with a dark stripe, a chest with a small device and a toddler's hand.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Engineers use force without touching to sort, to lift and to float: from atta mills to floating trains",

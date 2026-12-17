@@ -193,7 +193,7 @@
    ],
    "perspectives": [],
    "art": "A big ball and a small ball joined by a faint line, with a cross on the line close to the big ball, a small circle drawn round the cross for the big ball's path and a wide circle for the small ball's path.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "What counts as a planet: the three tests of 2006",
@@ -230,7 +230,7 @@
    ],
    "perspectives": [],
    "art": "A row of bodies from small to large: a tiny lumpy Eros, a potato-shaped Phobos, a nearly round Vesta, then round Ceres and round Pluto.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A true model uses one scale for sizes and distances",
@@ -318,7 +318,7 @@
     }
    ],
    "art": "The Sun and planets as a tiny dot inside a bubble, the bubble inside a huge round shell of small icy dots, with a small spacecraft between the bubble and the shell.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A wobbling star gives away hidden planets",

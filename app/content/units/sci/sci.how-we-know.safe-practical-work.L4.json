@@ -327,7 +327,7 @@
    "one_view": "Reasoning from a known case to a new one is how predictions are made in every science. Whether such reasoning can ever be certain is a real debate, taken up in the roots.",
    "art": "A stepping-stone path from a stone marked 'sugar in warm water, tested' to a stone marked 'rock salt in warm water, not yet tested', with a child mid-step.",
    "context": "This card shows how to predict in a situation you have never met, by stepping from a case you know.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Judging a prediction: write it first, then find the difference from the result",
@@ -358,7 +358,7 @@
    "one_view": "Comparing a miss with the spread of repeats is the standard method. Each field then sets how small a miss it needs.",
    "art": "A number line from 40 to 60 seconds with three dots at 48, 52 and 56, a shaded band between them, one arrow at 50 inside the band and one at 40 outside.",
    "context": "This card gives a fair way to decide if a prediction was close: compare the miss with how much the results spread anyway.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A missed prediction asks three questions: was the reason wrong, the tool wrong, or the doing wrong?",
@@ -378,7 +378,7 @@
    "art": "A notebook page with a big question mark and three arrows from it, labelled 'my reason?', 'my tool?' and 'my doing?', each with a small picture.",
    "context": "This card says what to do with a prediction that missed.",
    "one_view": "Checking the doing and the tool before the idea is ordinary practice, and no school of science argues against it. The real argument is about when to give up the idea itself, and that has its own card.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A miss alone cannot say whether a hidden cause or a wrong rule is to blame: Neptune and Vulcan",
@@ -401,7 +401,7 @@
    ],
    "art": "A sky chart with two small planets drawn in: Neptune with a tick beside it and Vulcan with a question mark.",
    "context": "This card shows that scientists themselves argue about what a miss means.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Can everything be predicted? Some things, only a short way ahead",

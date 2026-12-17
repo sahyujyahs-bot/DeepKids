@@ -163,7 +163,7 @@
    "one_view": "Doctors and the World Health Organization agree on these safety steps. How much sun is best for making vitamin D varies with skin, place and season, and doctors advise on it person by person.",
    "art": "A child in a full-sleeved cotton shirt and wide hat under a neem tree at midday, with a bottle of sunscreen and sunglasses beside them, and a crossed-out picture of an eye looking at the Sun.",
    "context": "This card gives the plain safety rules for ultraviolet light and for the Sun.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The ozone layer high in the air stops most of the Sun's harmful ultraviolet",
@@ -202,7 +202,7 @@
    ],
    "art": "The same yellow flower drawn twice side by side: plain yellow as a child sees it, and with a bold dark centre and guide lines as a bee's ultraviolet-seeing eye would find the flower.",
    "context": "This card shows that the edge of 'visible' is different for different animals, and asks whose view of a flower is the true one.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "X-rays pass through skin and muscle and are stopped by bone",
@@ -289,7 +289,7 @@
    "one_view": "How microwaves heat food and why the door mesh contains them are understood and agreed. Whether weak microwaves from phones affect health is a separate question, given in a later card.",
    "art": "A microwave oven seen from the front with long wavy lines bouncing inside, short light rays passing out through the door's dotted mesh, and the long waves stopped by it.",
    "context": "This card explains microwaves, including why you can see into a microwave oven but the waves cannot get out.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Radio waves are the longest light, and Jagadish Chandra Bose was among the first to master them",

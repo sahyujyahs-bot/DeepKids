@@ -194,7 +194,7 @@
    ],
    "art": "Two beetroot cells drawn side by side. The left one has a whole skin and red dots inside. The right one has a torn skin and red dots leaking out.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Living things that fail the tests: mules, worker bees and dry seeds",
@@ -222,7 +222,7 @@
    ],
    "art": "A date palm seed in a museum drawer, a seedling in a pot, and a calendar page showing 2,000 years between them.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Scientists' working definitions of life",
@@ -248,7 +248,7 @@
      "explanation": "It is too early to write a definition. People used 'water' for thousands of years before anyone knew it was H2O. We will define life well only after we find a theory of life, perhaps by finding a second kind of life that did not start on Earth."
     }
    ],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Viruses: alive, not alive, or something in between?",

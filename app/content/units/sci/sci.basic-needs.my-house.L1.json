@@ -66,7 +66,7 @@
    ],
    "art": "A one-room home drawn three times, as morning kitchen, afternoon study and night bedroom, with the same window in each.",
    "context": "This card looks at rooms and shows that the jobs of a home matter more than the number of walls.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Light comes in through openings, and it travels in straight lines",
@@ -138,7 +138,7 @@
    "one_view": "That people built with nearby materials is plain from old houses in every region. The debate about which material is better comes in a later card.",
    "art": "Four small houses in a row, of bamboo, of stone, of mud with a thatch roof and of red laterite blocks, each with the material lying beside it.",
    "context": "This card explains why old houses in different parts of India are made of different things.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Houses are shaped for the weather of their place",
@@ -244,7 +244,7 @@
    ],
    "art": "A room at night with a gecko near a tube light, a spider web in a corner, a line of ants and a sparrow's nest in a roof hole, each circled.",
    "context": "This card asks you to count everyone who lives in your house, and people are only some of them.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Mud house or cement house: which is better?",
@@ -271,7 +271,7 @@
    ],
    "art": "A mud house and a cement house side by side at noon, with a thermometer in each and a child thinking between them.",
    "context": "This card gives both sides of a question that builders and families in India still argue about.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A house and a home are not the same thing",

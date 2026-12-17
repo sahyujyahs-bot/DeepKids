@@ -228,7 +228,7 @@
    ],
    "art": "The same city street drawn twice, flooded on the left and with a queue of pots at a water tanker on the right, and between them a tank and a wetland holding water.",
    "context": "This card joins floods and droughts as two results of having too few places for water to wait.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "India's monsoon is tied to the temperature of an ocean on the other side of the world",
@@ -291,7 +291,7 @@
    "one_view": "That harm follows vulnerability, and that plans must include every person and animal, is agreed by disaster agencies in India and worldwide.",
    "art": "A hand-drawn lane map with each house marked with small symbols for an elder, a wheelchair, a baby and a cow, and arrows showing who helps whom to the shelter.",
    "context": "This card teaches planning for elders, people with disability and animals, and says plainly that people harmed are not to blame.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Neighbours are the first helpers, and communities rebuild together",
@@ -307,7 +307,7 @@
    "one_view": "The part played by neighbours and local groups is recorded after every large event, and disaster agencies now plan for it.",
    "art": "Villagers passing bamboo poles and stones hand to hand to build a footbridge over a stream, with a school visible on the far bank.",
    "context": "This card shows how communities and local helpers respond, with the bamboo bridge and three real examples.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A '100-year flood' can come two years in a row",
@@ -323,7 +323,7 @@
    "one_view": "This is the agreed meaning of the term in engineering. The uncertainty lies in the records, which are often short.",
    "art": "A cloth bag with 99 white beads and 1 red bead beside a river map with a shaded band labelled '1 chance in a hundred each year'.",
    "context": "This card explains how the size of a rare flood is described on paper, and corrects a common mistake about it.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Should a river be walled in, or given room? Engineers disagree",
@@ -350,7 +350,7 @@
    ],
    "art": "Two cross-sections of a river: one squeezed between high walls with its bed raised above the fields, one with walls set far back and a wide green strip that is allowed to flood.",
    "context": "This card gives a real disagreement among engineers about how to live beside rivers.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Is a warmer world making these events stronger? Partly yes, and scientists are still measuring",

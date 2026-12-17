@@ -120,7 +120,7 @@
    ],
    "context": "This card is about a question nobody has fully answered: why humans and other animals need sleep at all.",
    "art": "Three small panels: a brain with links being trimmed, a brain with water washing through, and a bat asleep in a dark cave.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "How a bedtime routine helps you fall asleep",
@@ -150,7 +150,7 @@
    "perspectives": [],
    "context": "This card is about the many ways humans and other animals sleep.",
    "art": "A night picture: a bat hanging upside down, crows crowded in a big tree, a parrot with her beak tucked in, and a child asleep at a window.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

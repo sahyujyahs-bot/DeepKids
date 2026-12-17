@@ -171,7 +171,7 @@
    "one_view": "The published work of the Siromoneys and Kamala Krithivasan is on record, and the count in the example is plain multiplication.",
    "art": "A woman's hand letting rice flour fall in a looping line around a 3 by 3 grid of dots, with three small move-symbols drawn beside it.",
    "context": "This card finds the multiplication rule in an everyday art, and credits the Chennai scientists who studied it.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "An exact arrangement and an outside look are different things, and one look can hide many arrangements",
@@ -265,7 +265,7 @@
    ],
    "art": "A short label reading 'A to K, four suits' tied to a sorted fan of cards, and a very long paper list trailing from a jumbled fan.",
    "context": "This card gives a second meaning of 'messy', one that links counting to computers.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "One shuffle leaves a fingerprint: rising runs",
@@ -303,7 +303,7 @@
    ],
    "art": "A graph with shuffles 1 to 10 along the bottom and a line that stays high until 5, then drops steeply around 7.",
    "context": "This card shows that even 'how many shuffles?' has more than one right answer, depending on the measure.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Could a mixed thing ever return to tidy? Poincaré, Zermelo and Boltzmann",
@@ -363,7 +363,7 @@
    "one_view": "The counts are multiplication, and security experts everywhere build on them.",
    "art": "Two padlocks: a short one decorated with many kinds of symbols, and a long plain one, with a larger number written under the long one.",
    "context": "This card puts the multiplication rule to work in something every family uses.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Living cells use the multiplication rule to make millions of defenders from a few hundred pieces",

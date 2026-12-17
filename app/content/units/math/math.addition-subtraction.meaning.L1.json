@@ -302,7 +302,7 @@
      }
     ]
    },
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Taking away here is adding there",
@@ -371,7 +371,7 @@
      }
     ]
    },
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "When 1 and 1 do not make 2: drops and dough",
@@ -399,7 +399,7 @@
      }
     ]
    },
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Adding and taking away are happening all around you",

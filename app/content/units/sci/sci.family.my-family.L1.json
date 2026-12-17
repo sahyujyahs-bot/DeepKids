@@ -131,7 +131,7 @@
    "one_view": "These are the everyday words of each language. Families may use others, and all are correct.",
    "art": "A mother figure in the centre with speech bubbles around her from children in different clothes: Amma, Aai, Ma.",
    "context": "This card gives the words for mother, father and grandparents in several Indian languages.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Some languages have separate words for older and younger, and for the mother's side and the father's side",
@@ -155,7 +155,7 @@
    ],
    "art": "Two grandmothers on either side of a child, one labelled Nani and Ammamma, the other labelled Dadi and Nanamma, with the English word 'grandmother' under both.",
    "context": "This card shows how languages sort family members in different ways, with words a child can try.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "What is the same in every family, and what is different",
@@ -170,7 +170,7 @@
    "one_view": "These are things a child can see by visiting a friend's home.",
    "art": "Two homes side by side at dinner time: a family of three eating idli at a table, and a family of ten eating rice and fish on the floor, both with someone serving and someone laughing.",
    "context": "This card helps a child sort what all families share from what makes each family its own.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A family is made by caring, and not only by birth",
@@ -223,7 +223,7 @@
    "one_view": "These family lives of animals have been watched for many years by field scientists and are agreed.",
    "art": "An elephant herd walking in a line with a calf in the middle, an old female in front, and a hornbill passing a fruit into a slit in a tree trunk above them.",
    "context": "This card shows that families are found among many animals, and not only among people.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Families change, and they go on",
@@ -238,7 +238,7 @@
    "one_view": "Every family goes through changes like these, and a child can see it in their own.",
    "art": "The same family doorway drawn three times over the years: first with a baby, then with a schoolchild and a new aunt, then with a framed photo of a grandfather on the wall.",
    "context": "This card helps a child understand that changes in a family are part of every family's life.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "I belong to bigger families too",
@@ -261,7 +261,7 @@
    ],
    "art": "Rings like a ripple in a pond: a child at the centre, then a home, a street, a school, a map of India, the Earth, and a ring of animals and trees.",
    "context": "This card widens the idea of family from the home to all living beings, and leaves the child to think how far it goes.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

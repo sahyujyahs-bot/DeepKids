@@ -193,7 +193,7 @@
    "one_view": "The units of volume, and finding a volume by the rise of water, are agreed and easy to check at home.",
    "art": "A measuring jug with water at the 300 mL mark, and the same jug with a stone lowered in and the water at 350 mL, with '50 mL' marked between.",
    "context": "This card covers the units of volume and a way to measure the volume of an odd-shaped thing.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Time: the second, and clocks from a sinking bowl to an atom",
@@ -239,7 +239,7 @@
    "one_view": "The temperature scales are fixed by agreement and can be converted exactly into each other.",
    "art": "A fever thermometer and a long laboratory thermometer side by side, with the fever thermometer's short range marked as a small band on the long one.",
    "context": "This card covers the unit of temperature and shows that the numbers on a scale were chosen by people.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Choosing an instrument: how much can it measure, and how finely?",
@@ -255,7 +255,7 @@
    "one_view": "Range and smallest division are plain features printed on every instrument.",
    "art": "A bathroom scale with a letter on it showing 0.0, beside a kitchen scale with the same letter showing 20 g.",
    "context": "This card teaches how to pick the right instrument, and a way to measure something too small for it.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Reading an instrument: start at zero and look straight on",
@@ -315,7 +315,7 @@
    ],
    "art": "The same stretch of jagged coast three times, measured with a few long straight steps, with more medium steps and with many tiny steps, with the total length written under each and growing.",
    "context": "This card pushes against the belief that every thing has one true size waiting to be read.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Units now rest on nature's constants: the kilogram left its vault in 2019",
@@ -330,7 +330,7 @@
    "one_view": "The definitions were agreed by the member countries of the metre treaty in 2018 and took effect on 20 May 2019.",
    "art": "A small shiny metal cylinder under three glass covers on the left, crossed by an arrow leading to a drawing of a balance with a coil of wire and a beam of light on the right.",
    "context": "This card tells how the units stopped depending on objects, and how a shop's weight is linked to the world's.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Mixing up units can be costly",
@@ -443,7 +443,7 @@
    ],
    "art": "A doctor holding a card with a row of faces from smiling to crying numbered 0 to 10, and two children pointing at different faces.",
    "context": "This card asks where measuring reaches its limit, with views on both sides.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

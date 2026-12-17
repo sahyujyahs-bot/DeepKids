@@ -259,7 +259,7 @@
     }
    ],
    "art": "A magnified pit in an embryo with tiny spinning hairs sweeping fluid to one side, and an arrow towards the left.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Asymmetry that helps a living being",
@@ -274,7 +274,7 @@
    ],
    "perspectives": [],
    "art": "A flounder lying on the sea floor with both eyes on top, next to a barn owl's face with the ears at different heights.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Symmetry in the smallest things",
@@ -331,7 +331,7 @@
    ],
    "perspectives": [],
    "art": "A cooled block of cobalt inside a magnet coil with a small counter above it and below it, one counting more than the other.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

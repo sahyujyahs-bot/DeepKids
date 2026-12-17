@@ -156,7 +156,7 @@
    "one_view": "The feedback between the winds and the sea is shown by models and by measurement, and is agreed.",
    "art": "A circle of four arrows: weaker wind, warmer east, weaker loop of air, weaker wind.",
    "context": "This card explains why a small change in the Pacific becomes a big one.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "An El Niño often starts with a burst of wind and a slow wave under the sea",
@@ -328,7 +328,7 @@
    "one_view": "Rain records for Tamil Nadu show extra north-east monsoon rain in most El Niño years, such as 1997 and 2015. The size of the effect differs from year to year.",
    "art": "A map of India split in two shades: the west and centre dry in summer, the south-east wet in winter, with a thin arrow to the Pacific.",
    "context": "This card shows that one cause in the Pacific gives opposite results in places not far apart.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A season's total can hide a flood: Kerala in 2018",
@@ -408,7 +408,7 @@
    ],
    "art": "A long timeline of El Niño events with the next stretch shown as a grey fan of possible lines.",
    "context": "This card ends the ladder with a question that nobody can yet answer.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

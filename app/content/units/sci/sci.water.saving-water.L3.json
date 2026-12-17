@@ -184,7 +184,7 @@
    "perspectives": [],
    "art": "A simple left-to-right picture of a water plant: a river, a mixing tank with alum, a settling tank, a sand filter bed, a chlorine tank, and a pipe going to a city of flats.",
    "context": "This card follows river water through the steps a city uses to make it clean.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Clear is not the same as safe",
@@ -264,7 +264,7 @@
    "perspectives": [],
    "art": "Arrows from a kitchen sink and a bathroom bucket to a potted plant, a mop and a toilet, with a red cross on an arrow from an oily kadai.",
    "context": "This card is about which used water can do a second job, and which must go down the drain.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Why home RO purifiers throw water away",
@@ -278,7 +278,7 @@
    "perspectives": [],
    "art": "A wall-mounted water purifier with two pipes: one filling a steel jug with drinking water, the other filling a bucket with reject water.",
    "context": "This card explains why many home water purifiers send water away, and how to use that water.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Why save water if the Earth has so much?",

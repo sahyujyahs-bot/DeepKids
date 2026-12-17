@@ -321,7 +321,7 @@
    ],
    "art": "A zigzag line showing one smell particle bouncing between many air particles on its way across a room.",
    "context": "This card explains why a smell takes minutes to cross a room, though gas particles are very fast.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "How many particles are in a drop?",
@@ -345,7 +345,7 @@
    ],
    "art": "A drop of water on a fingertip, with arrows pointing to a long number of zeros.",
    "context": "This card explains how many particles one drop holds.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Inside a particle: atoms are mostly empty space",
@@ -417,7 +417,7 @@
    ],
    "art": "A ball-and-stick drawing of a molecule next to a fuzzy cloud drawing of the same molecule.",
    "context": "This card is about what a model is, and why we should check where it stops working.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

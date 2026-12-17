@@ -88,7 +88,7 @@
    "one_view": "The argument of the tied stones is in Galileo's own books and is accepted as sound reasoning.",
    "art": "Three falling shapes side by side: a large stone, a small stone, and the two tied together with a question mark between two arrows of different lengths.",
    "context": "This card shows the second way an idea changes: careful reasoning finds that it contradicts itself.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A new instrument can find something that no argument predicted: the yellow line seen from Guntur",
@@ -240,7 +240,7 @@
    ],
    "art": "A large circle labelled with a bent grid, and inside it a smaller circle labelled with an apple, with a rocket and a satellite sitting near the edge of the small circle.",
    "context": "This card asks what happens to an old idea after a new one wins, and gives two views.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "How do ideas change? Thinkers give at least four different answers",
@@ -271,7 +271,7 @@
    ],
    "art": "Four small scenes: an idea knocked over by one arrow, a crowded room suddenly rearranged, an old chair being left empty, and two people in debate with one repeating the other's words.",
    "context": "This card gives four rival accounts of how science changes, including one from India.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Einstein was wrong too, and his wrong side of an argument still did useful work",
@@ -362,7 +362,7 @@
    "one_view": "These working habits are shared across the sciences. Whether there will ever be a final theory is taken up in the roots section and the open questions.",
    "art": "An open notebook passed from an old hand to a young hand, with pages showing a ramp, an orbit and a bent grid.",
    "context": "This card gathers the working habits that lasted through every change of idea in the lesson.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

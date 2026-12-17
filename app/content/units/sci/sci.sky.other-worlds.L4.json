@@ -297,7 +297,7 @@
    "one_view": "That the zone's distance scales with the star's brightness follows directly from how light spreads, and is agreed.",
    "art": "Three stars in a row, a small red one, a yellow one and a large white one, each with a green band drawn round it, close in for the red and far out for the white.",
    "context": "This card shows that 'the right distance' is different for every star.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The zone is not enough: air decides the temperature",
@@ -327,7 +327,7 @@
    "one_view": "That small bodies lose their air is well understood and is seen across our solar system.",
    "art": "The Earth and the Moon side by side at the same distance from the Sun, the Earth with a blue layer of air and seas, the Moon bare and grey, with small arrows showing gas escaping from it.",
    "context": "This card uses the Moon to show that distance from the star is only one condition for liquid water.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Is the Earth rare? Scientists disagree about what else a living world needs",
@@ -354,7 +354,7 @@
    ],
    "art": "The Earth with labelled helpers round it: a magnetic field, a large Moon, Jupiter in the distance and a crack showing moving plates, each with a small question mark.",
    "context": "This card gives the argument over whether worlds like the Earth are common or rare, with the evidence each side uses.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Red dwarf worlds: the most common homes may be the strangest",

@@ -259,7 +259,7 @@
    ],
    "art": "Two hands side by side: one evenly brown, one brown with clear white patches over the knuckles, with a small zoom-in showing skin with melanocytes and skin without.",
    "context": "This card separates vitiligo from albinism, because the two are often confused and both carry false beliefs in India.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A leucistic animal can make melanin, but their pigment cells never reached parts of the skin",
@@ -283,7 +283,7 @@
    ],
    "art": "A side view of an unborn animal with dots travelling from a strip on the back down towards the belly and legs, most arriving, some stopping halfway. Beside it, the grown dog with white feet and belly.",
    "context": "This card explains leucism, a second cause of white animals, and gives the eye test that tells it from albinism.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "White tigers are not albino: they make the black pigment and not the orange",
@@ -359,7 +359,7 @@
    "one_view": "That a seedling without chlorophyll cannot feed on light and dies has been seen in every crop studied and is agreed.",
    "art": "A row of five maize seedlings in a tray, four green and one white, with a small calendar showing day 5 (all standing) and day 14 (the white one fallen).",
    "context": "This card shows why losing chlorophyll is far more serious for a plant than losing melanin is for an animal.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Moong sprouts grown in the dark and cream leaf patches are pale but alive, because something else feeds them",
@@ -375,7 +375,7 @@
    "one_view": "Each of these has been observed directly: sprouts turning green in light, and sugar moving from green patches to cream patches.",
    "art": "Two panels: pale moong sprouts coming out of an open cupboard and turning green on a windowsill, and a money plant leaf half cream and half green with sugar arrows from the green half to the cream half.",
    "context": "This card shows two ways a pale plant stays alive: on the seed's store, and on sugar from green patches next to her.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A plant with no chlorophyll at all can live white for years when a green plant feeds her: the redwood shoot and the ghost pipe",
@@ -469,7 +469,7 @@
    ],
    "art": "A cross-section of a hillside: a sunlit river with dark-backed fish above, and a black cave pool with white, eyeless fish of the same shape below.",
    "context": "This card takes up the lesson's open question, why some living beings lose a colour and keep living, with the views scientists hold.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "There is no sharp line between 'pale' and 'albinism'",
@@ -496,7 +496,7 @@
    ],
    "art": "A row of ten tumblers filled from empty to full with dark liquid, and a child's hand holding a marker over the row, unsure where to draw a line.",
    "context": "This card shows where the science runs out: 'albinism' is a useful word with no sharp edge.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

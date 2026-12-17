@@ -65,7 +65,7 @@
    "one_view": "Short tandem repeats are observed directly, and their use for identification is agreed worldwide.",
    "art": "Two strips of DNA letters with the group GATA boxed 8 times on the first strip and 11 times on the second.",
    "context": "This card introduces repeated stretches of DNA, whose lengths differ between people.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "You carry two copies of every such place, so each place gives two numbers",
@@ -295,7 +295,7 @@
    ],
    "art": "Two identical twin girls, one holding a cricket bat and one holding a paintbrush, with the same small DNA ladder drawn above each.",
    "context": "This card states what a genome cannot tell: a genome does not fix a person's body, abilities, character or group.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "One body can hold more than one genome, which upsets the idea of 'one person, one DNA'",

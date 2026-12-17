@@ -63,7 +63,7 @@
    ],
    "art": "Three livers drawn side by side with a slow, a usual and a fast enzyme shown as small scissors, and the same tablet above each.",
    "context": "This card explains medicines matched to a person's genes, and why the idea is still used for only a few medicines.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Cancer is the body's own cells dividing without waiting for a signal",
@@ -226,7 +226,7 @@
    ],
    "art": "A time line from 1990 to 2017 with a rising path that dips sharply at 1999 and 2003, then climbs again, with small figures marking each event.",
    "context": "This card tells of the failures in gene therapy's history and what was changed because of them.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A gene therapy made and tested in India: the haemophilia trial at Vellore",
@@ -292,7 +292,7 @@
    ],
    "art": "A world map with small portraits pinned at Japan, Spain, Lithuania, France, Germany and the United States, joined by a dotted line, and one medal in the corner.",
    "context": "This card gives the fuller, disputed story of who should be credited for CRISPR gene editing.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Messenger RNA: sending a cell the message and letting the body make the medicine",
@@ -332,7 +332,7 @@
    ],
    "art": "A skin cell on the left, an arrow marked with four small keys, a round plain stem cell in the middle, and arrows on the right to a nerve cell, a heart cell and an eye cell.",
    "context": "This card explains how grown cells can be turned back into stem cells, and the first careful use of them in a person.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Regenerative medicine: what has been shown so far, and what is still a hope",
@@ -467,7 +467,7 @@
    "one_view": "These checks and safety rules are shared by doctors and medical councils everywhere.",
    "art": "A newspaper headline with the words 'miracle cure' and four small question marks drawn around it, and a phone showing the number 112.",
    "context": "This card gives a child four questions for judging news about cures, and the safety rules for real illness.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

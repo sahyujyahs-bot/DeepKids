@@ -67,7 +67,7 @@
    "one_view": "Tidal heating was predicted and then seen within the same month, and the measured heat of Io matches it.",
    "art": "Jupiter with a moon at two points of an oval path, drawn slightly stretched when near and rounder when far, with small heat marks inside the moon.",
    "context": "This card explains where a cold, small moon gets inner heat: from being stretched and squeezed by its planet.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Europa has a salty ocean under its ice, with about twice the water of all the Earth's seas",
@@ -139,7 +139,7 @@
    ],
    "art": "A Titan landscape under an orange sky: a branching river running between hills of ice to a dark smooth sea, with large slow raindrops falling.",
    "context": "This card shows that Titan has weather and seas like the Earth's, made with a different liquid.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Moons come from at least three beginnings, and for some the beginning is argued over",
@@ -203,7 +203,7 @@
    ],
    "art": "A small capsule lying on desert ground under a parachute, and an inset of a gloved hand in a sealed glass box holding a dish of black gravel.",
    "context": "This card tells what asteroids are made of, using the pieces that two spacecraft brought back.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Comets are ice and dust from the cold edge of the solar system",
@@ -307,7 +307,7 @@
    "one_view": "How energy of motion depends on speed is measured, tested physics, and crater sizes have been checked with experiments and explosions.",
    "art": "A small rock arriving at a slant with a speed label of 20 kilometres each second, and a round crater many times wider than the rock, with a raised rim and rays of thrown-out material.",
    "context": "This card explains why speed matters more than size in an impact, and why craters are round and wide.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A thin layer of clay, found all over the world, holds a metal that comes from space",
@@ -355,7 +355,7 @@
    "one_view": "That darkness and cold followed the impact is supported by soot, sulphur and fossil evidence. Models differ on how long the dark lasted.",
    "art": "A dim grey landscape under a dark sky with bare tree trunks, a large dinosaur skeleton in the distance, and in the foreground a small furry mammal at a burrow mouth and a small bird on a branch.",
    "context": "This card explains how one impact in one place harmed living beings across the whole Earth.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Huge volcanoes in India were erupting at the same time, and their share of the blame is argued over",
@@ -383,7 +383,7 @@
    ],
    "art": "Stepped, flat-topped hills of dark rock in the Western Ghats with thin waterfalls, and an inset map of India with a large shaded patch over Maharashtra and its neighbours.",
    "context": "This card brings in India's part of the story, and the open argument about what share volcanoes had in the extinction.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "People now watch for dangerous asteroids, and have changed the path of one on purpose",
@@ -399,7 +399,7 @@
    "one_view": "The survey counts and the DART result are measured. How best to deal with an asteroid found late, or with a loose pile of rubble, is still being studied.",
    "art": "A small boxy spacecraft about to strike a little grey moonlet that circles a larger asteroid, with the moonlet's old path and its new, smaller path drawn as two rings.",
    "context": "This card shows what people can do about impacts that earlier living beings could not: find the rocks early and nudge one aside.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The words moon, asteroid and comet have no sharp edges",

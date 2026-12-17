@@ -276,7 +276,7 @@
    ],
    "art": "A loaf of raisin bread rising, with the raisins the same size before and after and only the gaps between them larger.",
    "context": "This card says exactly what grows in an expanding universe, and shows that scientists argue about the best words for it.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The universe is not expanding into anything that we know of",
@@ -299,7 +299,7 @@
    ],
    "art": "A number line with dots at 1, 2, 3, 4 and below it the same dots moved to 2, 4, 6, 8, both lines running off the page at each end.",
    "context": "This card answers the question every child asks about expansion, and says what is unknown.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "We can see things that are now about 4,600 crore light-years away, in a universe 1,380 crore years old",
@@ -314,7 +314,7 @@
    "one_view": "The size of the observable universe follows from the measured expansion and is agreed to within a few parts in a hundred. What lies beyond it cannot be observed.",
    "art": "A circle with the Earth at its centre labelled 'what we can see', a small ant on a stretching rubber band below, and beyond the circle a faded continuation marked 'light not yet arrived'.",
    "context": "This card deals with a number that looks like a mistake and shows why it is right.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The overall shape of space: flat as far as anyone can measure, and nobody knows the whole",

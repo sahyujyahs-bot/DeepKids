@@ -52,7 +52,7 @@
    "one_view": "The brain's blood supply and oxygen use have been measured many times, and scientists agree on them.",
    "art": "A pinkish brain covered with a fine net of red and blue vessels, beside a grey preserved brain in a jar, with a small label showing '2 in 100 of weight, 20 in 100 of oxygen'.",
    "context": "This card explains the brain's colour and what the colour tells us about how hard the brain works.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The brain controls nearly every function of the body, and the body also informs and feeds the brain",
@@ -76,7 +76,7 @@
    ],
    "art": "A figure with arrows running down from the brain to legs, heart and tongue, and an equal number of arrows running up from the gut, heart and hands to the brain.",
    "context": "This card gives the board's statement about control and then shows the traffic in the other direction.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A neuron is a cell who sends signals, and a human brain has about 86 billion of them",

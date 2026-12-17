@@ -156,7 +156,7 @@
    "one_view": "The radio fingerprints of these molecules are matched against laboratory measurements, and the detections are accepted. How the molecules form is less settled, and the next card takes that up.",
    "art": "A large radio dish pointed at a dark cloud among stars, with small drawings of a water molecule, an ammonia molecule and a carbon ball floating in the cloud.",
    "context": "This card tells how molecules were found in the gas between the stars, and how many are now known.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Dust grains and cold chemistry",
@@ -248,7 +248,7 @@
    "one_view": "The match between the Sun and the chondrites is measured for dozens of elements. Which exact kind of chondrite the Earth was built from is still discussed by specialists.",
    "art": "Three bar charts side by side labelled Sun, chondrite and Earth's crust: the first two alike, the third clearly different, with far less iron.",
    "context": "This card says how scientists know the make-up of the whole Earth without reaching its core.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Atoms as clocks: zircon",
@@ -324,7 +324,7 @@
    "one_view": "That the sea's salt is in near balance is shown by old sea-floor sediments. The exact size of each way out is still being measured.",
    "art": "A sea in cross-section with arrows bringing salt in from a river, and arrows taking it out as spray, as a buried salt bed, and into a hot spring on the sea floor.",
    "context": "This card explains why the sea's saltiness stays steady, and why an early attempt to date the ocean by its salt failed.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The sea takes up carbon dioxide",
@@ -340,7 +340,7 @@
    "one_view": "The fall in pH is measured directly at long-running ocean stations. How each kind of sea being will respond over many generations is an open question, listed below.",
    "art": "A cross-section of sea surface with carbon dioxide molecules crossing from air to water, a pH strip showing 8.2 and 8.1, and a small spiral-shelled snail swimming.",
    "context": "This card explains what happens to sea water as it takes up carbon dioxide, with the measured numbers and without alarm.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Argon and the one-second cleaner",
@@ -380,7 +380,7 @@
    ],
    "art": "A radio dish aimed at a pale cloudy planet, and beside it a wiggly graph with one small dip circled and a question mark.",
    "context": "This card gives two recent disputed claims about the chemistry of Venus and Mars, to show how remote readings are tested.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

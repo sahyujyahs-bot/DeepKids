@@ -168,7 +168,7 @@
    "art": "A table of four germs against four protections, with one tick in each row: net for malaria, boiled water for cholera, mask for flu, soap for stomach germs.",
    "context": "This card shows that no single protection fits every illness, and that knowing the route removes needless fear.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Germs can leave a body before the person feels ill",
@@ -184,7 +184,7 @@
    "art": "A calendar strip of seven days: the first three days show a smiling child with a faint dotted cloud, the fourth day shows the same child in bed.",
    "context": "This card explains the quiet days between catching germs and feeling ill, when spreading can already happen.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "One ill person can lead to many, because the numbers double",
@@ -208,7 +208,7 @@
    ],
    "art": "A branching tree of dots: 1, 2, 4, 8, 16, beside a second short tree that shrinks from 8 to 4 to 2 to 1.",
    "context": "This card shows with numbers why an illness can grow very fast, and why a small cut in spreading is enough to end it.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Break any one link and that chain stops, and several weak barriers add up",
@@ -338,7 +338,7 @@
    "art": "Two rooms: one sealed with a thick haze of specks round the people, one with windows open on both sides and arrows of air carrying the specks out.",
    "context": "This card explains why open windows and outdoor space lower the chance of breathing in germs.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A vaccine protects one person and also slows the chain for everyone",
@@ -442,7 +442,7 @@
    ],
    "art": "A health worker sitting beside a patient at the same height, sharing a bench, with a clinic door open behind them.",
    "context": "This card explains why blame is both unfair and harmful, and raises the hard question of keeping people apart.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Why do colds and flu come in seasons? Nobody is sure",

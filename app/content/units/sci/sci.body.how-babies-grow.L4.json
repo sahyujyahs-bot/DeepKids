@@ -181,7 +181,7 @@
    ],
    "art": "A ball of cells splitting into two halves, and each half growing into a baby, drawn as two small curled babies side by side.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Building by taking away: cells that die on purpose",
@@ -237,7 +237,7 @@
    ],
    "art": "A line graph of height against age that rises steeply at the start, flattens through childhood, bends up again in the teens, and then levels off.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Soft bones, soft spots",
@@ -265,7 +265,7 @@
    ],
    "art": "Two nerve cell networks side by side: a dense tangle labelled as a young child, and a smaller network with a few thick, strong connections labelled as after practice.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "What shapes a person: genes, surroundings, or both?",

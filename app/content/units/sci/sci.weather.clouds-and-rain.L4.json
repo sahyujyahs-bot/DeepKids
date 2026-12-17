@@ -196,7 +196,7 @@
    ],
    "art": "Three sky panels side by side: a puffy heap labelled cumulus, a flat grey sheet labelled stratus, and thin high strands labelled cirrus.",
    "context": "This card gives the three shape names that all other cloud names are built from.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Clouds are also named by height: low, middle and high, in ten main kinds",
@@ -221,7 +221,7 @@
    ],
    "art": "A tall sky chart with three bands marked low, middle and high, the ten cloud kinds drawn at their heights, and one tall cumulonimbus crossing all three.",
    "context": "This card adds height to shape, which gives the full names used in weather reports.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Two kinds of cloud bring most rain: nimbostratus and cumulonimbus",
@@ -341,7 +341,7 @@
    ],
    "art": "A small aeroplane with flares flying under a cloud, and beside it two rain gauges marked 'seeded' and 'not seeded' with a question mark between them.",
    "context": "This card shows an engineering use of the seed idea, and why cloud seeding is so hard to prove.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Clouds both cool and heat the Earth, and which effect will grow is not settled",
@@ -364,7 +364,7 @@
    ],
    "art": "A split picture: by day a low thick cloud bouncing sun arrows upward, and by night a high thin cloud turning heat arrows from the ground back down.",
    "context": "This card shows that clouds matter to the whole Earth's heat, and marks where scientists disagree.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "People have long read clouds as signs of rain, and only some of the signs have been tested",

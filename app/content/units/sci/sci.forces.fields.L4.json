@@ -196,7 +196,7 @@
    "one_view": "Scientists agree on how field lines are drawn and read. The deeper argument, about what the field is, comes in a later card.",
    "art": "Iron filings in curves around a bar magnet on a white card, with a few of the curves traced in pencil.",
    "context": "This card shows how to see a magnetic field, and warns that the picture is not the thing.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The Earth has a magnetic field, made deep inside, and it slowly moves",
@@ -327,7 +327,7 @@
    ],
    "art": "A balance with a glowing field around a magnet on one pan and a page of equations on the other pan.",
    "context": "This card gives the main argument about fields, with the best case on each side.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Einstein described gravity as the shape of space and time",

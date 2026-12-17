@@ -230,7 +230,7 @@
    "perspectives": [],
    "art": "A tall building with a roof tank, and thick arrows of water push at the ground-floor tap and thin ones at the top-floor tap.",
    "context": "This card explains why taps in tall buildings run at different strengths.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Dams and pipes: stronger at the bottom",
@@ -275,7 +275,7 @@
    "perspectives": [],
    "art": "A pipe of liquid with a squashed air bubble in the middle, and a push arrow weaker on the far side of the bubble.",
    "context": "This card explains why air bubbles spoil a hydraulic machine.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Pressure in the body and the deep sea",
@@ -290,7 +290,7 @@
    "perspectives": [],
    "art": "A diver sinking through the sea with arrows of push getting bigger, and a deep-sea fish at the bottom.",
    "context": "This card explains how pressure affects living bodies.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "How does a siphon work?",

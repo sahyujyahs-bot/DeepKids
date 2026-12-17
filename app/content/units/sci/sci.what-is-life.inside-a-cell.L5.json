@@ -201,7 +201,7 @@
    ],
    "perspectives": [],
    "art": "A small round bag inside a cell, with an arrow showing hydrogen peroxide going in and water and oxygen bubbles coming out.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The cytoskeleton: three kinds of fibre that are always being rebuilt",
@@ -215,7 +215,7 @@
    ],
    "perspectives": [],
    "art": "One cell drawn three times, showing thin fibres under the membrane, rope-like fibres across the cell, and tubes spreading out from near the nucleus.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Motor proteins: carrying cargo along the tracks",
@@ -230,7 +230,7 @@
    ],
    "perspectives": [],
    "art": "A two-footed motor protein walking along a tube towards the edge of a cell, carrying a round vesicle much bigger than itself.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A bacterial cell compared with one of your cells",
@@ -284,7 +284,7 @@
     }
    ],
    "art": "Two timelines side by side: in one a large cell swallows a bacterium, in the other a small cell with a bacterium inside grows large.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

@@ -164,7 +164,7 @@
    ],
    "art": "A shelf of many small jars, each holding a differently patterned virus ball, with a child's hand having ticked off only a few.",
    "context": "This card explains what a cold is and why people catch colds over and over.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Flu is caused by a different virus and is usually a harder illness than a cold",
@@ -180,7 +180,7 @@
    "art": "Two children in bed: one sitting up with a tissue and a red nose labelled 'cold', one lying flat with a thermometer and aching limbs labelled 'flu'.",
    "context": "This card separates flu from colds and explains how new kinds of flu arise.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Much of feeling ill is your own body's defence at work",
@@ -328,7 +328,7 @@
    ],
    "art": "A light microscope view of an amoeba with a few dark round dots inside, and an inset showing one dot as a many-sided shell covered in fine hairs.",
    "context": "This card shows an exception to the size rule, and how a method of sorting hid these viruses for years.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Old virus instructions are part of your own DNA",
@@ -380,7 +380,7 @@
    ],
    "art": "A line drawn across a page with 'living' on one side and 'not living' on the other, and a virus particle sitting exactly on the line.",
    "context": "This card gives the open argument about whether viruses are alive, and says plainly that science has no final definition of life.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Where did viruses come from? Three ideas, and none is proved",

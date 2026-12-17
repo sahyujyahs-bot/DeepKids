@@ -219,7 +219,7 @@
    "one_view": "This follows directly from the momentum ledger and has no competing view.",
    "art": "A ball hitting a wall and sticking, beside a ball hitting a wall and returning, with change arrows of one length and two lengths.",
    "context": "This card shows why direction in the ledger matters in practice.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Two equal balls that meet in a glancing bounce leave at a right angle to each other",
@@ -283,7 +283,7 @@
    "one_view": "The Moon's drift is measured directly by laser, and the spin ledger accounts for it. No competing explanation is in use.",
    "art": "The Earth with two tidal bulges, a small arrow showing slowing spin, and the Moon a little further out than a dotted earlier position, with '3.8 centimetres a year' beside it.",
    "context": "This card shows a conservation law at work across the Earth and the Moon over millions of years.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "For a hundred years thinkers argued over which measure of motion nature keeps",
@@ -339,7 +339,7 @@
    ],
    "art": "A playroom with numbered wooden blocks, one under a rug and one in a locked box, and a row of labelled jars: movement, height, spring, heat, sound, light, food.",
    "context": "This card says honestly where science runs out on the word 'energy'.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Symmetry: some changes leave a thing exactly as it was",
@@ -379,7 +379,7 @@
    ],
    "art": "A three-row chart with a map pin joined by an arrow to 'momentum', a clock joined to 'energy' and a compass joined to 'spin', and a thrown ball with a steady sideways arrow and a changing up-and-down arrow.",
    "context": "This card gives the reason behind every conservation law in the lesson, told through a thrown ball.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The whole universe is not the same from one age to the next, so its total energy is in question",

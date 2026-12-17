@@ -221,7 +221,7 @@
    "perspectives": [],
    "art": "A piece of coral with a zoom-in showing a single polyp sitting in a stony cup, with small green dots inside the polyp's body.",
    "definition": "A coral is a colony of small cnidarians called polyps. Each polyp builds a cup of limestone under their body, and the cups of many generations make a reef.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Molluscs: a soft body, a mantle, a foot and a toothed ribbon",
@@ -319,7 +319,7 @@
    "perspectives": [],
    "art": "A simple loop diagram: body, two small hearts, two gills, one large heart, and back to the body, with the blood drawn pale before the gills and blue after them.",
    "definition": "An octopus has two gill hearts, each of which pushes blood through one gill, and one main heart, which pushes the blood from the gills around the body.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Clever arms: most of an octopus's nerve cells are outside her brain",

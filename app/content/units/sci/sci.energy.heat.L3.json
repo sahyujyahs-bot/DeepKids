@@ -130,7 +130,7 @@
    ],
    "art": "A thermometer bulb in hot water, with a zoomed-in picture of the narrow tube and the red liquid creeping up it.",
    "context": "This card explains why the red line moves, and why you must wait before reading it.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Two kinds of thermometer",
@@ -274,7 +274,7 @@
    ],
    "art": "Two hands in the same middle bowl, one with a little blue 'cold?' bubble and one with a little red 'warm?' bubble, and a thermometer in the bowl showing one number.",
    "context": "This card explains the two-hands bowl test, and why we need a thermometer.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

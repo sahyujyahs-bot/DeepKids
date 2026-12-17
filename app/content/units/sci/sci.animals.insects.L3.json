@@ -84,7 +84,7 @@
    ],
    "art": "Four animals side by side with their legs numbered: an ant (6), a spider (8), a woodlouse (14) and a centipede (many), with a tick beside the ant only.",
    "context": "This card shows how to tell insects from spiders, centipedes and other small animals, and three different ways people sort them.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Six legs walk as two tripods, so a walking insect never tips over",
@@ -271,7 +271,7 @@
    "one_view": "The stages can be watched by keeping the insects, and scientists agree on them.",
    "art": "Top row: a grasshopper egg, three nymphs of growing size with growing wing buds, and an adult. Bottom row: a dragonfly nymph under water, the nymph on a reed splitting open, and an adult dragonfly in the air.",
    "context": "This card shows the second way insects grow up, and how some insects spend their youth in water.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Bees and other insects carry pollen, and much of our food depends on them",
@@ -421,7 +421,7 @@
    ],
    "art": "A rose stem crowded with green aphids, a red ladybird eating one, and a spiky dark ladybird larva eating another.",
    "context": "This card shows how hunting insects protect plants, with one success in India and one warning.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Insects who clean up: dung beetles, termites, ants and maggots",
@@ -438,7 +438,7 @@
    "one_view": "The work of decomposers is measured in fields and forests, and scientists agree on it.",
    "art": "A dung beetle standing on a ball of dung under a night sky with the Milky Way, and beside it a fallen log being hollowed by termites.",
    "context": "This card shows the insects who clear away dung and dead things, and what happens where they are missing.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Some insects carry illness: the mosquito, and how the proof was found in India",
@@ -500,7 +500,7 @@
    ],
    "art": "One caterpillar drawn twice: on a chewed curry-leaf plant with a frowning gardener, and as a butterfly on a flower with pollen on the legs.",
    "context": "This card looks hard at the word 'pest' and shows that the same insect can harm in one place and help in another.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Sprays that kill insects also reach bees, and there are bee-safe ways",
@@ -529,7 +529,7 @@
    ],
    "art": "A vegetable patch with marigolds between the rows, a net over seedlings, a yellow sticky card on a stick and a ladybird on a leaf, with bees on the flowers.",
    "context": "This card explains why sprays harm helpful insects too, lists bee-safe ways, and gives the argument over pesticides fairly.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Are insects disappearing? The counts disagree",
@@ -591,7 +591,7 @@
    ],
    "art": "A bumblebee with her front legs on a small coloured wooden ball, rolling it across a table, with other balls scattered behind.",
    "context": "This card sets out what experiments show about insect minds, and gives the views of scientists and traditions who read the evidence differently.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

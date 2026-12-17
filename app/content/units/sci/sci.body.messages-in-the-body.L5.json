@@ -281,7 +281,7 @@
    ],
    "perspectives": [],
    "art": "A cell with one molecule on a receptor outside, and inside it a chain of steps drawn as one dot, then ten dots, then a hundred dots, ending in a stream of sugar molecules leaving the cell.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Puberty: the hormones that change a child's body",

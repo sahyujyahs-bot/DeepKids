@@ -245,7 +245,7 @@
    "one_view": "The background light has been mapped by several satellites, and the counts follow from its measured temperature.",
    "art": "A dark field of space with one lonely atom in a large box and hundreds of tiny wavy arrows of light crossing the same box.",
    "context": "This card looks for emptiness in the best place nature offers, and finds it full of light.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Absolute zero is the bottom of temperature, and it can be approached and never reached",
@@ -277,7 +277,7 @@
    "one_view": "Zero-point motion is measured in atoms, molecules and liquid helium, and no working theory does without it.",
    "art": "A row of atoms as small balls at the bottom of shallow bowls, each drawn slightly blurred to show a leftover jiggle.",
    "context": "This card shows that nature's lowest state is not a state of rest, which prepares for the vacuum.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Take out every atom and every ray of light, and fields are still there",
@@ -346,7 +346,7 @@
    ],
    "art": "Two small flat plates facing each other with many tiny waves pressing on their outer sides and only a few between them.",
    "context": "This card gives the most famous experiment about the vacuum and the honest dispute over what it proves.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The vacuum's jitter now limits the world's most delicate instruments",
@@ -406,7 +406,7 @@
    ],
    "art": "Two people on either side of an empty glass box, one pointing at it and saying nothing is there, the other holding up a list titled 'fields, laws, space'.",
    "context": "This card shows that the word 'nothing' means different things to different experts, and that the difference matters.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Why is there something and not nothing? The question behind the question",

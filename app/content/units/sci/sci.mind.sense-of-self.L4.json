@@ -217,7 +217,7 @@
    ],
    "art": "An outline of a child filled with two colours of dots in nearly equal numbers, with the gut region densest in the second colour.",
    "context": "This card gives the careful count of the cells in a body, and asks which of them are 'you'.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Your cells wear identity markers, and your defence cells are schooled to accept them",
@@ -263,7 +263,7 @@
    ],
    "art": "A cell on patrol with two thought bubbles: one asks 'Is this me?' and the other asks 'Is anything being hurt?'",
    "context": "This card shows that the idea 'the body attacks what is not self' is itself questioned by scientists.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Mothers and children carry a few of each other's living cells for decades",
@@ -310,7 +310,7 @@
    "one_view": "Both effects are well established. They show that the feeling of owning a body is something the brain produces from evidence, and can produce wrongly.",
    "art": "A table with a screen down the middle: a real hand hidden on one side, a rubber hand in view on the other, and two paintbrushes stroking both at once.",
    "context": "This card shows that the line around 'my body' is drawn by the brain and can be shifted in minutes.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Who recognises themselves in a mirror, and is a mirror a fair test?",
@@ -365,7 +365,7 @@
    ],
    "art": "Three panels: an ant colony drawn inside the outline of one large ant, a lichen on a rock split into three coloured layers, and a banyan with many trunks under one canopy.",
    "context": "This card shows that even counting 'one' living being depends on a rule that people choose.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A living being makes their own parts and their own edge: the idea of autopoiesis",

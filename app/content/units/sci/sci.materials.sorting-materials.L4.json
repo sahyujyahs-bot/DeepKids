@@ -171,7 +171,7 @@
    ],
    "art": "A ladder of ten foods with a shaded band in the middle labelled foods that change group, and the foods at the two ends labelled never change.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Two numbers make a map",
@@ -236,7 +236,7 @@
    ],
    "art": "A star map with colour across and brightness up, showing a diagonal band of dots, a clump of giants above it and a single white dwarf below it.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The map of materials: families that appear by themselves",
@@ -306,7 +306,7 @@
    ],
    "art": "A tree diagram of a spice shelf with spices at the top, then seeds powders and leaves, and then four jars of seeds below.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Sorting plastics: the number in the triangle",
@@ -320,7 +320,7 @@
    ],
    "art": "The bottoms of four plastic things in a row, each with the triangle of arrows and a number, 1, 2, 5 and 7.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Sorting by computers: clumps in many numbers",
@@ -334,7 +334,7 @@
    ],
    "art": "A computer screen showing a cloud of coloured dots in three clumps, with two clumps overlapping and one standing apart.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

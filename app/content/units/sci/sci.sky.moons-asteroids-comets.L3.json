@@ -190,7 +190,7 @@
    "perspectives": [],
    "art": "Three pictures in a row: a grain in space labelled meteoroid, a streak of light in the sky labelled meteor, and a dark stone on the ground labelled meteorite.",
    "context": "This card sorts out three words that people often mix up.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Why a shooting star glows",
@@ -205,7 +205,7 @@
    "perspectives": [],
    "art": "A tiny grain with a glowing ball of hot air in front of it and a long bright trail behind, high above the clouds.",
    "context": "This card explains how a grain as small as a grain of rava makes a light you can see from far away.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Meteor showers come from comet dust",
@@ -220,7 +220,7 @@
    "perspectives": [],
    "art": "The Earth's round path and a comet's long stretched path crossing, with a trail of dust along the comet's path and the Earth just reaching the crossing.",
    "context": "This card explains why some nights have many shooting stars, and why they come back on the same dates each year.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "How did our Moon form?",

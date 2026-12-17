@@ -393,7 +393,7 @@
    "one_view": "These rules come from the Reserve Bank of India's public guidance and from the police, and they agree.",
    "art": "A child and a grown-up looking at a phone showing a message that says 'Share your OTP to win', with a large cross over it, and the numbers 112 and 1930 on a card beside them.",
    "context": "This card gives the rules for keeping money safe at ATMs and on phones, and the numbers to call.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Not everyone can use ATMs and phone payments, so people disagree about giving up cash",

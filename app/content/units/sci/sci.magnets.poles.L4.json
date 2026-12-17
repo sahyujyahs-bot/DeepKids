@@ -262,7 +262,7 @@
     }
    ],
    "art": "A chart of pull against distance, a steep curve that falls quickly at first and then flattens, with a magnet drawn at the left.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Fields add and cancel",
@@ -286,7 +286,7 @@
     }
    ],
    "art": "Two pairs of bar magnets side by side, one pair with north next to north and arrows adding, one with north next to south and arrows cancelling.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "What blocks a magnetic field and what does not",
@@ -310,7 +310,7 @@
     }
    ],
    "art": "A magnet, a thick iron lid and a paper clip, with field lines running into the lid and not reaching the clip.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "One picture that explains both attract and repel",

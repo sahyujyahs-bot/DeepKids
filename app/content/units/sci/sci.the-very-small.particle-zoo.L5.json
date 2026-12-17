@@ -168,7 +168,7 @@
    "one_view": "The cosmic-ray record is well documented. How much credit Chowdhuri and Bose were owed is a matter of historical judgement, and most historians now say their work was undervalued.",
    "art": "A woman placing a wrapped photographic plate on a rocky hillside with snow peaks behind, and a magnified circle showing a thin dotted track across the plate.",
    "context": "This card shows how particles were first found without machines, and credits an Indian woman physicist.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Forces are carried by particles too: the photon, the gluon, and the W and Z",
@@ -258,7 +258,7 @@
    ],
    "art": "A wide calm sheet of water with one small round ripple on it labelled 'an electron', and a second sheet below with a different ripple labelled 'a photon'.",
    "context": "This card gives the modern answer to 'what is a particle?', and says where that answer stops.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The Standard Model is one table of 17 kinds of particle",
@@ -334,7 +334,7 @@
    "one_view": "The link between energy and the smallest detail that can be seen follows from tested wave physics.",
    "art": "Three probes side by side: a wide wave washing over a small pebble without showing it, a medium wave showing its outline, and a very fine wave showing its bumps.",
    "context": "This card explains why studying the smallest things needs the largest machines.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Nobody sees a Higgs boson: detectors record the pieces, and the proof is in the counting",
@@ -357,7 +357,7 @@
    ],
    "art": "A cross-section of a round detector in rings, with curved tracks spreading from the centre and two straight green bars pointing outward, beside a graph with a small bump.",
    "context": "This card explains how a particle that lasts almost no time can be said to be found.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The Higgs boson was found at CERN in 2012, with Indian teams in the experiments",

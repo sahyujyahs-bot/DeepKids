@@ -250,7 +250,7 @@
    ],
    "perspectives": [],
    "art": "A mountain slope with five bands from bottom to top: broad-leaved forest, oak and rhododendron, fir trees, grass, and snow, with a thermometer beside each band.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The Andaman and Nicobar Islands: rainforest, buttress roots and coral reefs",
@@ -265,7 +265,7 @@
    ],
    "perspectives": [],
    "art": "An island seen in cut-away: tall rainforest trees with fin-like roots on thin soil above, and a coral reef with fish in clear water below.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The Sundarbans: a forest in salty mud",
@@ -295,7 +295,7 @@
    ],
    "perspectives": [],
    "art": "A wide lake with round floating islands of green plants, a deer with curved antlers standing on one of them, and blue hills behind.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The Western Ghats: rainforest, sholas and protected valleys",
@@ -339,7 +339,7 @@
    ],
    "perspectives": [],
    "art": "A map of India with four small pictures joined by lines to their parks: a rhinoceros, a lion, a tiger and a flock of birds over a lake.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Endemic and rare: why unique places have living beings of their own",
@@ -384,7 +384,7 @@
    ],
    "perspectives": [],
    "art": "Two paper towers side by side: a tall thin one standing in still air, and the same tower falling over while a short wide tower stands firm in front of a fan.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Is traditional knowledge a kind of science?",
@@ -438,7 +438,7 @@
     }
    ],
    "art": "A coastal village seen from above with a belt of mangroves between the houses and the sea, and a second village on a bare beach nearby.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Why India has so many kinds of land",
@@ -475,7 +475,7 @@
     }
    ],
    "art": "A family standing on a hill looking at a forest, a river and a far line of mountains, with a wooden bangle box of lac bangles in the child's hand.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

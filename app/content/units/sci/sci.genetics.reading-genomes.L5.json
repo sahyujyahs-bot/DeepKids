@@ -118,7 +118,7 @@
    "one_view": "Where the reference came from, and its blind spots, are documented by the projects themselves.",
    "art": "A single ruler laid beside many different leaves, some of which stick out past the ruler's end where there are no markings.",
    "context": "This card explains what a reference genome is, whose DNA it came from, and why India reads its own.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Reading machines went from a building to a pocket, and now track outbreaks within days",
@@ -250,7 +250,7 @@
    "one_view": "The damage pattern of old DNA and the methods for excluding modern DNA are well tested and agreed.",
    "art": "A long clean strand labelled 'fresh' beside many tiny broken pieces labelled 'old', with the end letters of the old pieces marked in a different colour.",
    "context": "This card explains how scientists tell truly old DNA from modern DNA that has got into a sample.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "How far back can DNA be read? About twenty lakh years in the cold, and far less in the heat",
@@ -265,7 +265,7 @@
    "one_view": "The ages reached and the effect of heat on DNA are measured results.",
    "art": "A thermometer beside a time line: a frozen mammoth tooth far along the line, a soil sample further still, and a sun-baked bone near the start with only a few letters left.",
    "context": "This card gives the limits of ancient DNA and explains why little survives in India's climate.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "What DNA says about the peoples of India: everyone is a mixture, and scholars read the details differently",
@@ -292,7 +292,7 @@
    ],
    "art": "A map of South Asia with three soft arrows of different colours merging into one blended colour that covers the whole map.",
    "context": "This card gives what genome studies have found about India's population history, and the different ways scholars read it.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A genome is never only one person's, so one person's consent is not the whole of it",
@@ -319,7 +319,7 @@
    ],
    "art": "One figure handing over a small tube, with faint lines running from the tube to a ring of other figures standing behind who were not asked.",
    "context": "This card explains why reading one genome touches many people, and gives the views on consent.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "An 'ancestry test' compares you with today's collections, and its percentages are estimates",

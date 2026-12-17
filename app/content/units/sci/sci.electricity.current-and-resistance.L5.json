@@ -83,7 +83,7 @@
    "perspectives": [],
    "one_view": "The scattering picture of resistance in metals has been tested for a century. Materials where it fails are described in the cards on Ohm's law and on superconductors.",
    "art": "Rows of round atoms with small shake marks, and one electron zigzagging through them leaving small heat sparks behind.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Ohm's law in words: twice the push gives twice the flow, and twice the resistance gives half the flow",
@@ -211,7 +211,7 @@
    "perspectives": [],
    "one_view": "The fall in total resistance when branches are added is a direct result of the junction rule and Ohm's law.",
    "art": "A ticket window with one counter and a long queue, then two counters with a short queue, beside one bulb and then two bulbs side by side joined to a cell.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A short circuit is Ohm's law with almost no resistance: the current becomes huge, and the cell and wire heat up",
@@ -371,7 +371,7 @@
     }
    ],
    "art": "A cut pipe spilling water beside a cut wire with nothing coming out, and a large question mark over the word 'energy'.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

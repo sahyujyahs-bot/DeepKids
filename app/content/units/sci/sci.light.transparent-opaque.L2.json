@@ -129,7 +129,7 @@
    ],
    "context": "This card says why a pile can hide a picture but still glow.",
    "art": "A pile of paper squares on a drawing, the drawing hidden, and the same pile held over a torch in a dim room, glowing softly.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Thin enough, almost anything lets light through",
@@ -177,7 +177,7 @@
    ],
    "context": "This card says why the deep sea is dark.",
    "art": "A tall picture of the sea from the surface down: bright blue at the top, dimmer below, black at the bottom, with a glowing anglerfish deep down.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

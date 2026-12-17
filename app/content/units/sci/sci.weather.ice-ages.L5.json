@@ -143,7 +143,7 @@
    ],
    "art": "A long timeline bar labelled 'the present ice age, 2.6 million years', with many thin blue cold stripes and narrow orange mild stripes, and a tiny arrow at the far right saying 'we are here'.",
    "context": "This card sorts out the words ice age, glacial and interglacial, and places today inside them.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The cold and mild times have come in a rhythm: about every 100,000 years lately, and every 41,000 years before that",
@@ -328,7 +328,7 @@
    "art": "A length of ice core lying on a table with a few darker bands, one labelled 'volcanic ash' and one labelled 'dust', and a graph line of temperature rising and falling along its length.",
    "context": "This card explains how temperature, dust and volcanic ash are read from the ice of a core.",
    "one_view": "That the share of heavy water in snow follows temperature is measured directly in rain and snow today. No other account is held.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The bubbles hold real air from the past, and carbon dioxide in them rose and fell with the temperature",

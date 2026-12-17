@@ -111,7 +111,7 @@
    "one_view": "The strength limits of materials are measured in laboratories, and engineers everywhere use the same idea.",
    "art": "A child's foot breaking through a thin thermocol sheet, beside the same child standing safely on a plank laid across soft mud.",
    "context": "This card gives the limit of the normal force: a surface can match the press only until it gives way.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The normal force points straight out of the surface, which is not always up",
@@ -199,7 +199,7 @@
    "one_view": "Careful measurements of collisions between unequal things always give equal and opposite forces, and scientists agree on it.",
    "art": "A foot kicking a football with two equal arrows marked 100 newtons, one on the ball and one on the foot, the ball shown flying far and the foot only slightly slowed.",
    "context": "This card clears up the commonest doubt about the third law: equal pushes can have very unequal results.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The two pushes never cancel, because they act on different things",
@@ -231,7 +231,7 @@
    "one_view": "Physicists agree on how to pick out the pairs. The mix-up of balanced forces with third-law pairs is a common slip in schoolbooks, and it is not a scientific dispute.",
    "art": "A book on a table on a small drawing of the Earth, with four arrows in two colours: one colour for the pair between book and table, another for the pair between book and Earth.",
    "context": "This card separates two things that look alike: balanced forces on one thing, and the two forces of a pair.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "You walk because the ground pushes you forward",
@@ -271,7 +271,7 @@
    ],
    "art": "A swimmer, a crow, a squid and a rocket in a row, each with one arrow showing what they push backward and an equal arrow showing the push forward on them.",
    "context": "This card carries the third law from the ground to water, air and empty space.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Roots, worms and mushrooms push on the ground and are pushed back",
@@ -384,7 +384,7 @@
    ],
    "art": "A child pressing a hand on a table with a question mark where the arrow would be, and three small thought pictures: a spring scale, a field of ripples and a curved sheet.",
    "context": "This card says where the science runs out: the word 'force' is used every day and has no final definition.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

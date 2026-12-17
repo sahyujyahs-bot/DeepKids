@@ -220,7 +220,7 @@
    ],
    "art": "A protein ribbon drawn half in firm dark lines and half in faint dotted lines, with a question mark over the dotted half.",
    "context": "This card lists what AlphaFold cannot do and gives three views on whether the folding problem is solved.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "What a learning program is",
@@ -248,7 +248,7 @@
    ],
    "art": "A funnel into which thousands of small labelled cards are poured, with a single answer card coming out of the bottom and a person holding it up to check against a flask.",
    "context": "This card says what a learning program does in chemistry and what remains unknown about such programs.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Medicines designed by computer",
@@ -384,7 +384,7 @@
    ],
    "art": "A short strand of six lettered blocks with two half-strands lining up beside it, then two full strands separating.",
    "context": "This card describes molecules made by chemists that copy themselves, and asks where chemistry ends and living begins.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Computing and storing with molecules",
@@ -436,7 +436,7 @@
    ],
    "art": "A worker in gloves and a mask sorting circuit boards into labelled crates at a clean bench, with a poster on the wall showing a battery inside a red crossed circle.",
    "context": "This card follows a device's atoms after it is thrown away, describes India's recycling workers, and gives the safety rules.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

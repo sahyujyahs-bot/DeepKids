@@ -385,7 +385,7 @@
    "perspectives": [],
    "art": "Three zoomed-in grids of atoms: springs squashed then springing back, a row of atoms slipping one step sideways, and a crack opening at a scratch.",
    "context": "This card zooms in, far past anything a microscope can show. It explains why things spring back, stay changed or break.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "What is glass, really?",
@@ -411,7 +411,7 @@
    ],
    "art": "A sheet of glass beside a zoom of jumbled glass atoms, with a question mark between them.",
    "context": "Glass is hard and brittle. This card is about a surprise: scientists still argue about what kind of stuff it is. The card on old church windows busts a popular myth about it.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Living things grow to match the forces on them",
@@ -426,7 +426,7 @@
    "perspectives": [],
    "art": "Three panels: an astronaut exercising on a treadmill with straps, a short thick tree bent by wind on a hill, and a child measured against a wall at morning and night.",
    "context": "Your body is shaped by forces too. This card is about how living things change shape, and grow stronger, when they are pushed and pulled.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Forces shape the Earth",
@@ -459,7 +459,7 @@
     ],
     "note": "The difference is about 43 kilometres. The bars look nearly the same, because 43 is tiny next to 12,700."
    },
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Forces shape moons, stars and space itself",

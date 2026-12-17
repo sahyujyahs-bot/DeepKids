@@ -186,7 +186,7 @@
    "one_view": "That a generator's electrical output is paid for by the work of turning it is one of the most firmly tested results in physics.",
    "art": "A hand turning a small motor's shaft with its two wires joined and an arrow at the shaft marked 'push-back', and a second picture with the wires apart and no arrow.",
    "context": "This card explains the result of the Push-Back Test: a closed loop lets current flow, and the current resists the turning.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Induced currents also swirl inside solid metal, and they slow a moving magnet without touching it",
@@ -226,7 +226,7 @@
    "one_view": "The link between rotor speed, number of poles and frequency is exact arithmetic, so there is no rival view.",
    "art": "A cutaway of a large generator with a spinning electromagnet inside a ring of fixed coils, a turbine at one end and wires leaving at the other.",
    "context": "This card connects the toy motor to real generators, and shows where 50 hertz comes from.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Coal, falling water, wind and nuclear heat all do one job: they turn the shaft against the push-back",

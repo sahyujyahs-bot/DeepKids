@@ -108,7 +108,7 @@
    "one_view": "That a bar's frequency goes up four times when it is halved is measured and agreed. The reason is in the card on stiffness and weight.",
    "art": "A steel ruler pinned under a book at a table's edge, drawn three times with 20, 10 and 5 centimetres free, labelled '10', '40' and '160 shakes each second'.",
    "context": "This card tests the halving rule on a ruler and finds that it fails.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A shorter ruler is much stiffer for its weight, and that is why it rings four times faster",
@@ -344,7 +344,7 @@
    "one_view": "That a tihai fits its cycle by a sum is arithmetic. How long and how surprising to make it is a matter of each player's style.",
    "art": "A row of 17 dots with the first 16 in one box and the 17th in the next box marked 'sam', and brackets below showing 5, a gap of 1, 5, a gap of 1, and 5.",
    "context": "This card shows arithmetic used inside a performance, to land a phrase on the first beat.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Most songs have a part that keeps coming back",
@@ -368,7 +368,7 @@
    ],
    "art": "A song drawn as a path: a box marked 'pallavi' at the centre, with three loops going out to boxes marked 'anupallavi', 'charanam 1', 'charanam 2' and each returning to the centre.",
    "context": "This card gives the largest pattern in a song: the part that returns.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Four questions sort sounds, and loudness is not one of them",
@@ -416,7 +416,7 @@
    "one_view": "That meaning and a sense of control change how a sound feels is shown in studies of noise. How much each one counts for a given person is not settled.",
    "art": "One school bell drawn twice: with children running out happily under a clock at half past three, and with a sleepy child covering their ears under a clock at eight.",
    "context": "This card gives the reason that lies in the listener, to set beside the two that lie in the sound.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Why do patterns in sound please us? There are several answers and no agreement",
@@ -508,7 +508,7 @@
    ],
    "art": "A circle marked 'music?' with a veena and a singer clearly inside it, and a magpie-robin, a rain cloud, a train and a silent piano placed on its dotted edge.",
    "context": "This card ends the ladder with the question the whole lesson leads to, which has no agreed answer.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

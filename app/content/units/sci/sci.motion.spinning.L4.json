@@ -230,7 +230,7 @@
    "art": "A spin dryer drum with clothes against the wall and water drops leaving through holes, beside a test tube with settled blood cells at the outer end.",
    "context": "This card is about how spinning separates parts of a mixture.",
    "how": "a4",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Bends in roads, rails and cycles: friction, tilt and lean",
@@ -246,7 +246,7 @@
    "art": "Three small pictures: a car sliding straight off a wet bend, a railway curve with the outer rail higher, and a cyclist leaning into a turn.",
    "context": "This card explains why bends are dangerous at speed, and what builders and riders do about it.",
    "how": "e2",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Circles that go up and down: buckets, loops and giant wheels",
@@ -307,7 +307,7 @@
    ],
    "art": "A girl in a spinning drum fairground ride pressed against the wall, with two thought bubbles beside her, one saying 'inertia' and one saying 'centrifugal force'.",
    "context": "This card is about a question scientists still discuss: whether the outward feeling should be called a force.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

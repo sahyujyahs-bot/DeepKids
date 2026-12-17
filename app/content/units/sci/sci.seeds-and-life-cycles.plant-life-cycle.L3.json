@@ -368,7 +368,7 @@
      ]
     ]
    },
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "New plants without seeds",
@@ -383,7 +383,7 @@
    "perspectives": [],
    "art": "A potato with shoots from its eyes, an onion in a glass growing roots, and a patharchatta leaf with tiny plants along its edge.",
    "context": "Not every new plant grows from a seed. This card is about plants that make copies of themselves from a piece.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Deep down: a plant is built from air",
@@ -411,7 +411,7 @@
    "perspectives": [],
    "art": "A dead plant lying on soil, with mushrooms, earthworms and bacteria breaking them down, and arrows showing atoms going into the air and soil and up into a new seedling.",
    "context": "Does a plant's life cycle end when they die? This card follows what happens to a plant's body after death.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Every seed carries a copy of the plant's instructions",
@@ -473,7 +473,7 @@
    ],
    "art": "A green hillside of bamboo all flowering at once, with a giant question-mark clock in the sky.",
    "context": "Some plants wait many years and then flower all at once. This card is about an open puzzle: how do they keep count?",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A life cycle in space",

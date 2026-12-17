@@ -266,7 +266,7 @@
     ],
     "title": "Three stories. Each row is 5 and 3."
    },
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "One word can fool you",
@@ -294,7 +294,7 @@
      }
     ]
    },
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Say the answer with its name, and check it",
@@ -349,7 +349,7 @@
     ],
     "title": "The sum needs only the mangoes"
    },
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Story sums at home and in the sky",

@@ -228,7 +228,7 @@
    ],
    "art": "A child with their back to the Sun holding a card with a small hole, and a small crescent-shaped spot of light on white paper on the ground.",
    "context": "This card says why the Sun harms the eye and gives the safe ways to watch an eclipse.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Why is the sky dark at night? The answer is that the stars have not been shining forever",
@@ -252,7 +252,7 @@
    ],
    "art": "A forest where every sight line ends on a trunk, beside a night sky drawn as shells of stars with the outermost shells left blank and marked 'light not yet arrived'.",
    "context": "This card takes up an old puzzle about the dark sky and shows what the darkness tells us about the age of the universe.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The Milky Way is our own galaxy seen from inside, and the farthest thing an eye can see is another galaxy",
@@ -305,7 +305,7 @@
    "one_view": "The methods are recorded by sailors and historians and have been tested on modern voyages. There is one view.",
    "art": "A sailor on a wooden boat at night holding a small board at arm's length on a knotted string, lining it up between the horizon and a star.",
    "context": "This card shows how sailors of the Indian Ocean and the Pacific used the stars to find their way.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Other animals read the stars too",
@@ -328,7 +328,7 @@
    ],
    "art": "A dung beetle rolling a ball in a straight line under the band of the Milky Way, and a small bird in a round planetarium dome with stars projected above.",
    "context": "This card shows that birds, beetles and seals have been found to steer by the night sky.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Once in a while a 'new star' appears, and bare eyes have caught it first",

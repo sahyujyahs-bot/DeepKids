@@ -191,7 +191,7 @@
    "one_view": "That fragment patterns repeat is measured fact. The limits of matching against a library are also agreed, and chemists report a match as a level of confidence.",
    "art": "A molecule drawn as a chain snapping into three pieces, above a bar chart of the pieces' masses, next to a shelf of similar charts with one glowing as the match.",
    "context": "This card explains how the pieces a molecule breaks into become a fingerprint, and where matching against a library can go wrong.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The centres of some atoms act as tiny magnets, and their answers to radio waves show which atoms are neighbours",
@@ -381,7 +381,7 @@
    ],
    "art": "A photographic plate of scattered dots on the left, a computer in the middle, and a ball-and-stick molecule on the right, joined by arrows marked 'worked out'.",
    "context": "This card asks what kind of knowledge an image of atoms is, and gives three views.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "'What is inside?' has a different answer at each depth, and science has no final definition of matter",

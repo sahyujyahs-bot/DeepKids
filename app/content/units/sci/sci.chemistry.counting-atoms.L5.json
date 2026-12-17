@@ -136,7 +136,7 @@
    "one_view": "These equations are measured and agreed. Real rust and real leaves take many small steps, which the next card explains.",
    "art": "Three panels: a blue gas flame, a rusty gate and a leaf in sunlight, each with its balanced equation written beneath.",
    "context": "This card applies balancing to three reactions a child sees every day.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "What equations leave out",
@@ -343,7 +343,7 @@
    "one_view": "Detection limits are a standard and agreed part of measurement.",
    "art": "A lab report with the line 'Arsenic: below 1 ppb' circled, beside a glass of clear water.",
    "context": "This card explains what a laboratory really means when it reports that nothing was found.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Seeing single atoms",

@@ -194,7 +194,7 @@
    ],
    "art": "A staircase of chips shrinking step by step from left to right, ending at a wall a few atoms thick with a faint electron shown on both sides of it at once.",
    "context": "This card shows the limit that the size of atoms sets on chips, and a live argument among engineers.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A superconductor carries current with no resistance at all, and the man who made the measurement is seldom named",
@@ -247,7 +247,7 @@
    "one_view": "The theory of Bardeen, Cooper and Schrieffer predicts measured values for metals such as lead and tin closely and is accepted for them. Bardeen is the only person to have received the Nobel Prize in physics twice, for the transistor and for this. The lesson 'Strange states of matter' describes the same kind of shared wave in helium and in cold gases.",
    "art": "A lattice of plus ions with one electron leaving a slightly bunched trail behind it and a second electron following the trail, and above, many such pairs joined by one long smooth wave.",
    "context": "This card explains why a superconductor has no resistance.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "In 1986 a ceramic became a superconductor at a temperature nobody expected, and there is still no agreed explanation",
@@ -399,7 +399,7 @@
    "one_view": "These structures have been photographed with electron microscopes and measured. Scientists agree on how each one works.",
    "art": "Four zoom circles: rows of tiny rods in a peacock feather, the split hair tips of a gecko's toe, a water drop sitting on a bumpy lotus leaf, and a bacterium with a chain of dark crystals inside.",
    "context": "This card shows that nano-materials are common in the living world.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Are nano-materials safe for bodies, rivers and soil? The evidence is incomplete",
@@ -422,7 +422,7 @@
    ],
    "art": "A sock in a washing machine with tiny specks flowing out through a pipe into a river, where small fish and a zoom circle of bacteria are shown.",
    "context": "This card asks what happens to nano-materials after use, with the views of those who make them and those who study rivers.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

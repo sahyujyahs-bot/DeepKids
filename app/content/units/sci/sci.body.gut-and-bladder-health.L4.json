@@ -141,7 +141,7 @@
    ],
    "art": "A wheat grain cut open to show a brown outer coat and white inside, with two piles of flour beside it, brown atta and white maida, and a small bar for fibre above each.",
    "context": "This card says where fibre is found, with numbers, and how the view of fibre changed from useless to needed.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The gut moves its contents in waves, and a meal sets off the urge to pass stool",
@@ -263,7 +263,7 @@
    "one_view": "The causes of urinary infections in children are well studied, and doctors agree on them.",
    "art": "A bladder with a few small bacteria near the outlet, shown twice: washed out by a strong stream in one picture, and multiplying in still urine in the other.",
    "context": "This card explains why not holding on, and drinking enough, protect the bladder.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "How much water is enough? Thirst and the colour of urine tell you better than a fixed number",
@@ -303,7 +303,7 @@
    "one_view": "The routes by which gut germs spread, and the effect of soap, have been tested in many trials, and scientists agree on them.",
    "art": "A chart with stool on the left, a mouth on the right, and five routes between them marked fingers, flies, fields, fluids and food, with a toilet blocking the start and a bar of soap blocking the fingers route.",
    "context": "This card explains how gut illness spreads from stool, and why soap is needed and water alone is not enough.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "When the gut loses water too fast, sugar and salt in water save lives",

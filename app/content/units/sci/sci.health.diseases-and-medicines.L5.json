@@ -261,7 +261,7 @@
    ],
    "perspectives": [],
    "art": "A row of three pictures: a blood pressure cuff on an arm, a thirsty girl with a bottle of water, and a family walking in a park at sunset.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Tobacco and alcohol: harm to the whole family",
@@ -275,7 +275,7 @@
    ],
    "perspectives": [],
    "art": "Two pictures side by side: a snuffed-out bidi beside a small child coughing, and a closed liquor bottle with a family sharing a meal behind it.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "What a medicine does, and what only the body can do",
@@ -320,7 +320,7 @@
    ],
    "perspectives": [],
    "art": "A clear glass of pale brown water with a FULL line and a HALF line, and a line graph beside it that climbs in saw-teeth and levels off.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The dose: enough to work, and too little to harm",
@@ -490,7 +490,7 @@
    ],
    "perspectives": [],
    "art": "A locked medicine box on a high kitchen shelf, with a measuring cup beside it and a small child far below reaching only as high as the counter.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

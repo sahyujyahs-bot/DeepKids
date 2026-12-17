@@ -288,7 +288,7 @@
     }
    ],
    "art": "Three pictures of a child on a swing: crouching at the highest point, standing at the lowest point, and crouching again at the other end.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Resonance in bigger things: pushes that add up",
@@ -312,7 +312,7 @@
     }
    ],
    "art": "A footbridge with many people walking, swaying sideways in a curve, with a small arrow showing the sway growing.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Stiff pendulums: when the whole thing swings",
@@ -336,7 +336,7 @@
     }
    ],
    "art": "A ruler hung from a pencil by a hole at its end, next to a coin pendulum two thirds as long, both labelled with the same swing time.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Timing many swings gives a better answer",
@@ -360,7 +360,7 @@
     }
    ],
    "art": "Two stopwatch faces, one showing a short time with a big red uncertainty bar and one showing a long time with a tiny red bar.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

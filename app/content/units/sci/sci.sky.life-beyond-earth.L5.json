@@ -187,7 +187,7 @@
    ],
    "art": "A long timeline of the Earth from a glowing ball on the left to today on the right, with a small flag for 'oldest traces of life' planted surprisingly near the left end.",
    "context": "This card weighs the best single clue about how common life might be, and shows why it is weaker than it looks.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A living world can look dead from far away for a very long time",
@@ -301,7 +301,7 @@
    "one_view": "The brightness figures are plain physics. The telescope is a plan, and its date and design may change.",
    "art": "A bright star with a dark disc held in front of it, and just beside the disc's edge a single tiny pale blue dot.",
    "context": "This card explains why Earth-like planets round Sun-like stars are so hard to study, and what is being planned.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "If Mars has or had life, the first question is whether that life is our cousin",
@@ -324,7 +324,7 @@
    ],
    "art": "Two young planets side by side, both with blue seas, and a small rock on a dotted path between them with an arrow at each end.",
    "context": "This card explains what scientists would most want to know if life is ever found on Mars, and why.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Fermi's question: if life is common, where is everybody?",

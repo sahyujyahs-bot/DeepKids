@@ -121,7 +121,7 @@
    ],
    "art": "Four baskets in a row labelled food, cash, plantation and horticulture, each holding its crops, with a coconut placed on the edge between two baskets.",
    "context": "This card gives the four groups of crops used in India's school books and crop reports.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "India has three crop seasons: kharif with the monsoon, rabi in the cool months, and zaid in between",
@@ -169,7 +169,7 @@
    ],
    "art": "A crop calendar strip along the bottom with ripe rice in January and ripe wheat in April, and above it a Pongal pot, a Bihu straw house and a Baisakhi dance.",
    "context": "This card shows how the crop seasons shape the festival year.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Growing a crop is a fixed order of jobs, from preparing the field to storing the grain",
@@ -260,7 +260,7 @@
    ],
    "art": "A vessel of salt water with empty seeds floating on top and heavy seeds resting at the bottom, beside a tray of seeds being mixed with a dark coating by gloved hands.",
    "context": "This card covers seed selection and seed treatment, which come just before sowing.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Sowing: each seed needs the right depth and enough room",
@@ -380,7 +380,7 @@
    ],
    "art": "A crop field with a perch holding an owl, a spider's web between stalks, a border of marigolds, and at the far edge an adult in gloves, mask and boots with a sprayer.",
    "context": "This card covers crop protection, including why farm chemicals are never for children to handle.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Harvesting, threshing, winnowing and storing: the last jobs decide how much of the crop is kept",

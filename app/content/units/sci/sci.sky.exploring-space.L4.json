@@ -188,7 +188,7 @@
    "perspectives": [],
    "art": "Three circles round the Earth for the space station, a navigation satellite and a geostationary satellite, with lap times of 90 minutes, 12 hours and 24 hours.",
    "context": "This card is about how the height of an orbit decides the speed and the time of a lap.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A rocket carries fuel to lift its fuel",
@@ -249,7 +249,7 @@
    "perspectives": [],
    "art": "A rainbow strip with radio waves, infrared, visible light, ultraviolet and X-rays labelled, and a small telescope for each kind.",
    "context": "This card is about telescopes that catch kinds of light that we cannot see.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Light takes time: looking far is looking back",
@@ -279,7 +279,7 @@
    "perspectives": [],
    "art": "An astronaut running on a treadmill fixed to the wall of the space station, with elastic cords holding her down.",
    "context": "This card is about how a body changes in space and how astronauts protect themselves.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Space junk",
@@ -294,7 +294,7 @@
    "perspectives": [],
    "art": "A swarm of tiny dots round the Earth, a satellite with a cracked panel, and an arrow showing a dead satellite being pushed into a higher graveyard orbit.",
    "context": "This card is about the broken things left in orbit and why they are a danger.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Could people ever reach another star?",
@@ -359,7 +359,7 @@
    "perspectives": [],
    "art": "A team in a control room with a screen showing a lander near the Moon and a hand writing 'What went wrong?' on a board.",
    "context": "This card is about how ISRO tries again after a failed landing and reaches the Moon's south pole.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

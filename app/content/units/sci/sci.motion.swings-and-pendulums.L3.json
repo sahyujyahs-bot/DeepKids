@@ -254,7 +254,7 @@
     }
    ],
    "art": "The inside of a wall clock: a long pendulum with a brass disc and a nut underneath, and a toothed wheel at the top that moves one tooth with each swing.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Living things that swing like pendulums",
@@ -277,7 +277,7 @@
     }
    ],
    "art": "A hoolock gibbon hanging from a branch by one long arm, swinging forward towards the next branch, with a curved arrow showing the swing.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

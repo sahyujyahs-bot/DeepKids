@@ -241,7 +241,7 @@
      }
     ]
    },
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Where the oxygen comes from",
@@ -408,7 +408,7 @@
    ],
    "art": "A green leaf next to an imagined black leaf and a purple microbe, with a big question mark between them.",
    "context": "Leaves are green because chlorophyll bounces green light away. This card asks a harder question: why did plants end up green at all?",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Life without sunlight",

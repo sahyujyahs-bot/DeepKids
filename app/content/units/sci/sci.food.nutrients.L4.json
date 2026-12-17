@@ -211,7 +211,7 @@
    ],
    "perspectives": [],
    "art": "A small scoop of raw rice beside a big pot of cooked rice, both labelled with the same total energy.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Reading a food label",
@@ -225,7 +225,7 @@
    ],
    "perspectives": [],
    "art": "The back of a biscuit packet with arrows pointing to the per 100 gram column, the servings line, the ingredient list, the green dot and the date.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Sugar hides under many names",

@@ -219,7 +219,7 @@
    "one_view": "That water presses harder with depth is measured every day by divers and dam engineers, and it fully explains upthrust.",
    "art": "A block under water with short arrows pressing down on its top, long arrows pressing up on its bottom and equal arrows on both sides, beside a bottle with three jets where the lowest reaches farthest.",
    "context": "This card explains where upthrust comes from: deeper water presses harder.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The upthrust is as big as the weight of the water pushed aside",
@@ -299,7 +299,7 @@
    "one_view": "The densities of fresh and salt water are measured values, and the effect follows directly from Archimedes' principle.",
    "art": "Two tumblers side by side: a grape resting on the bottom in plain water, and a grape floating in water with a pile of salt beside it.",
    "context": "This card shows that the liquid matters too: a denser liquid gives more upthrust.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Air pushes up too, so we live at the bottom of an ocean of air",
@@ -339,7 +339,7 @@
    ],
    "art": "A cut-through fish showing a swim bladder, a shark showing a large liver, a lotus stalk showing air channels, and a small submarine with water tanks.",
    "context": "This card shows how fish, sharks, birds, plants and submarines set their own floating and sinking.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Engineers choose how much resistance and how much upthrust they want",
@@ -379,7 +379,7 @@
    ],
    "art": "A stick of incense with smoke that rises in a straight line and then breaks into curls, with a question mark beside the curls.",
    "context": "This card says where the science runs out: the whirling flow behind moving things is not fully understood.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

@@ -139,7 +139,7 @@
    ],
    "art": "Two drawings side by side: a flat disc with a tall mountain in the centre and a small Sun circling it, and a ball lit from one side.",
    "context": "This card gives the strongest old rival to the ball-shaped Earth and the evidence that decided between them.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "People proved that the hour differs between places by timing one eclipse of the Moon from two cities",
@@ -212,7 +212,7 @@
    ],
    "art": "A circle for one turn of the Earth with four flags planted on it at midnight, sunrise, noon and sunset, each flag labelled with who starts the day there.",
    "context": "This card shows that the start of a day is a human choice, made differently by different peoples.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The day side takes in heat and the night side gives it out, and air and sea keep the swing small",
@@ -228,7 +228,7 @@
    "one_view": "The heat gained and lost by day and night is measured from the ground and by satellites. There is one view.",
    "art": "A globe with yellow arrows of sunlight arriving on the lit side and wavy red arrows of heat leaving from both sides, with a cloud sending some red arrows back down on the night side.",
    "context": "This card explains why nights are cooler, when the coldest moment comes, and why deserts swing more than coasts.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The daily heating and cooling makes a wind that turns round each day on every coast",
@@ -243,7 +243,7 @@
    "one_view": "Sea and land breezes are measured by every coastal weather station. There is one view.",
    "art": "A coast drawn twice: by day with an arrow of wind from sea to land and rising air over the land, and by night with the arrow reversed.",
    "context": "This card shows a wind caused by day and night that reverses on every coast each day.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Radio waves travel much farther at night, because the Sun changes the upper air each day",

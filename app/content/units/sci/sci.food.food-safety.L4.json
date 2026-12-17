@@ -212,7 +212,7 @@
    ],
    "art": "A cook with a smiling face and a hidden crowd of tiny bacteria inside her, with a speech bubble that says I feel fine.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "How soap works, and why 20 seconds",
@@ -254,7 +254,7 @@
    ],
    "art": "A biscuit packet with arrows pointing to a green dot, the ingredient list, the date, the nutrition table and a licence number.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Finding the cause of an outbreak: who ate what",
@@ -268,7 +268,7 @@
    ],
    "art": "A table with four foods down one side and four columns across for ate and ill, ate and well, did not eat and ill, did not eat and well, with ticks filled in.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Friend or foe? The same microbe in different places",
@@ -282,7 +282,7 @@
    ],
    "art": "A gut drawn as a garden with many small friendly bacteria, and one bacterium in a salad bowl with a red outline.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Is street food safe?",

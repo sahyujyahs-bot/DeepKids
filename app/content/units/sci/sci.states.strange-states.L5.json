@@ -95,7 +95,7 @@
    "one_view": "The antifreeze proteins and the frog's freezing have been measured many times. How the proteins grip ice so exactly is still being worked out.",
    "art": "On one side a fish under sea ice with small hooked molecules sitting on a tiny ice crystal in a zoom circle. On the other side a frog in leaf litter with frost on their back.",
    "context": "This card shows two opposite ways in which living beings deal with supercooled water in their own bodies.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A liquid crystal flows like a liquid while its molecules keep a common direction",
@@ -172,7 +172,7 @@
    ],
    "art": "A cutaway of one spot of a screen: a lamp at the back, a filter with upright lines, a layer of rods twisting a quarter turn, and a filter with level lines, with light passing through. Beside it the same spot with the rods standing straight and no light coming out.",
    "context": "This card explains how the liquid crystals in a calculator or screen switch a spot from bright to dark.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The skin of every living cell is a liquid crystal",
@@ -240,7 +240,7 @@
    "one_view": "The creeping film and the whirlpools of fixed strength have been measured and photographed in many laboratories. They are among the few places where quantum rules show themselves at a size the eye can see.",
    "art": "A small glass cup hanging above a bath of liquid, with a thin film drawn creeping up its inner wall, over the rim and down the outside, and a drop falling from its base.",
    "context": "This card shows two things a superfluid does that no ordinary liquid can do.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Why helium does it: the atoms begin to move as one wave, and two great physicists disagreed about how",
@@ -305,7 +305,7 @@
    "one_view": "The link between an atom's speed and its wavelength has been measured directly, and the temperature at which condensates form matches the sum. In physics, 'cannot be told apart' is a statement about what any measurement could find, and does not depend on anyone watching.",
    "art": "Three rows of the same few atoms: at the top small sharp dots far apart, in the middle fuzzy blobs nearly touching, at the bottom one long smooth hump covering them all.",
    "context": "This card explains, with numbers, why extreme cold makes separate atoms merge into one wave.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "It took 70 years to make one: about 2,000 atoms, in Colorado, on 5 June 1995",
@@ -358,7 +358,7 @@
    ],
    "art": "A small white star the size of the Earth beside the Earth itself, with a zoom circle showing nuclei packed close in a sea of fast-moving electrons, and a small ship on the sea below.",
    "context": "This card shows a strange state of matter that holds up dead stars, and tells how its discoverer was treated.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Some new states are claimed and then withdrawn: the supersolid, and the time crystal",
@@ -409,7 +409,7 @@
    ],
    "art": "A child's hand holding a short list reading 'solid, liquid, gas', with a long scroll unrolling behind it covered in small pictures of many arrangements of dots, rods and waves.",
    "context": "This card says plainly that the number of states is not settled, and asks the child what they would count.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

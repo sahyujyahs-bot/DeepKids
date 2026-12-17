@@ -358,7 +358,7 @@
    "perspectives": [],
    "art": "A finger pressing a table, with a zoom circle showing the fuzzy electron clouds of the skin and the table pushing apart, never quite touching.",
    "context": "When you push something, what is really happening? This card zooms in to the atoms.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Tiny forces and huge forces",
@@ -507,7 +507,7 @@
    ],
    "art": "A mango falling from a tree, with three thought bubbles: invisible strings, a curved sheet, and tiny particles flying between Earth and mango.",
    "context": "We can count forces in newtons. This card asks a harder question that scientists still argue about: what is a force?",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Does measuring change what you measure?",

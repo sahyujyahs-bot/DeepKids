@@ -148,7 +148,7 @@
    "art": "A ladder standing against a wall with rungs labelled with an apple, a bottle, a cell, a phone, a chapati, an electricity unit and a petrol can.",
    "perspectives": [],
    "definition": "Everyday things hold very different amounts of energy, from one joule to millions of joules. If you line them up like the rungs of a ladder, each rung is about ten times the one below.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Power: how fast energy moves",
@@ -190,7 +190,7 @@
    "art": "A child sitting on a stool with a faint orange glow around them like a bulb, and a thermal camera style picture beside it.",
    "perspectives": [],
    "definition": "A resting grown-up uses food energy at about 80 to 100 watts all day, and a child a little less. Hard work makes it more.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Useful energy and spread-out energy",

@@ -195,7 +195,7 @@
    "one_view": "How scattering depends on particle size was worked out by Gustav Mie in 1908 and has been confirmed many times.",
    "art": "Three panels: tiny dots scattering mostly blue arrows, large drops scattering arrows of all colours, and a white cloud above.",
    "context": "This card shows that the size of the scatterer decides the colour, and explains white clouds and Mars's sky.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Why the sea is blue: C. V. Raman disagreed with Rayleigh",
@@ -239,7 +239,7 @@
    "one_view": "Electron microscopes show these structures directly, and their sizes match the colours they send back.",
    "art": "A kingfisher feather with a zoom-in circle showing a spongy network of tiny holes, and blue arrows bouncing out of it.",
    "context": "This card connects the blue sky to blue feathers: both are colour made by structure and not by pigment.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "One kind of sensor cannot see colour, which is why moonlit nights look grey to us",
@@ -372,7 +372,7 @@
    ],
    "art": "A mango in the centre with a child, a bee and a parrot looking at it, each with an empty thought-bubble holding only a question mark.",
    "context": "This card says plainly where the science of colour ends: at the experience of colour itself.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Do the colour words of your language change the colours you see?",

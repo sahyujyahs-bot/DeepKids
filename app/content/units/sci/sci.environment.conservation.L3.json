@@ -173,7 +173,7 @@
    "perspectives": [],
    "art": "A row of animals with what they give: a buffalo and a steel can of milk, a hen and eggs, a bee and honey, a silkworm and a silk thread, a sheep and wool.",
    "context": "This card lists animals that help people and what each one needs in return.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Caring for animals is also the law",
@@ -188,7 +188,7 @@
    "perspectives": [],
    "art": "A family in a Tamil Nadu village on Mattu Pongal, bathing a cow with painted blue and red horns and a flower garland.",
    "context": "This card says what good care for animals looks like, and what the law in India says.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Soil needs a cover",
@@ -231,7 +231,7 @@
    ],
    "art": "A hillside with terraces and grass, and a row of trees at a field's edge with arrows showing the wind slowed.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Why forests matter",
@@ -289,7 +289,7 @@
    ],
    "art": "A child planting a sapling, a compost pit, and a farmer spreading cow dung on a field.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Is it fair to use animals at all?",
@@ -339,7 +339,7 @@
    ],
    "art": "A wetland with herons and storks on trees, and a mat of tall grass covering the shallow water where buffaloes used to graze.",
    "context": "This card is about whether grazing animals belong in protected places.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

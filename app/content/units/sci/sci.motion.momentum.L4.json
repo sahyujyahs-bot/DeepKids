@@ -228,7 +228,7 @@
    "one_view": "This difference between the two quantities is measured in every collision experiment, so there is one view to give.",
    "art": "Two clay balls flying together and sticking in a still lump with small heat marks, beside two steel balls flying together and bouncing apart.",
    "context": "This card shows a collision where momentum is conserved while kinetic energy turns into heat and bending.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Momentum is not energy: one mover has both numbers, and they grow differently with speed",
@@ -260,7 +260,7 @@
    ],
    "art": "A car drawn at two speeds: at the lower speed a short momentum arrow and one energy block, at double the speed an arrow twice as long and four energy blocks.",
    "context": "This card separates momentum from kinetic energy and tells how scientists argued for a century over which one measures motion.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The row of hanging steel balls: why one ball in means one ball out",
@@ -394,7 +394,7 @@
    ],
    "art": "Two identical carrom boards drawn a short distance apart with an equals sign between them, and an arrow from the pair to the words 'momentum is conserved'.",
    "context": "This card gives Emmy Noether's discovery: conservation laws come from the sameness of nature's laws in every place and at every time.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Physicists long thought that left-right sameness was conserved, and one experiment showed it is not",

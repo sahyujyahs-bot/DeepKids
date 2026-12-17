@@ -152,7 +152,7 @@
    ],
    "art": "A bar showing a day with 47 coloured segments out of 100 marked 'mind elsewhere', beside a phone with a small beep sound.",
    "context": "This card gives a number for how often minds wander, and what that number does and does not show.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A habit is something you do without deciding, set off by a cue",
@@ -240,7 +240,7 @@
    ],
    "art": "A girl looking into a hand mirror that shows a drawing of several small scenes from her day, and a friend's mirror beside it showing slightly different scenes.",
    "context": "This card shows how a brain builds a story of the self from memory, and why the story can change.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Is the 'me' only a story? Philosophers and traditions disagree",
@@ -440,7 +440,7 @@
    ],
    "art": "A calm classroom with children sitting in different ways, one gazing at the window, one drawing, one writing and one asking a teacher a question, with a trusted grown-up kneeling beside one of them.",
    "context": "This card says that people differ, that nobody is to blame, and that the first step is to tell a trusted grown-up.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Rats, monkeys and dogs have networks like the default network, and whether they daydream is not known",

@@ -272,7 +272,7 @@
    "perspectives": [],
    "art": "A world map with little pictures: a lodestone in Greece, a floating iron fish in China, a surgeon with a magnet in India, a ship with a bowl of water in the Arabian Sea.",
    "context": "Who first found magnets, and what did they do with them? This card tells the story of the lodestone across the world.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "How did lodestones become magnets?",
@@ -363,7 +363,7 @@
      ]
     ]
    },
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The Earth's magnetic field shields us, and makes auroras",
@@ -404,7 +404,7 @@
    ],
    "art": "A night scene: a robin in a cage looking up, a turtle hatchling heading into the sea, and a magnified bacterium with a chain of tiny black crystals inside.",
    "context": "Can living things sense the Earth's magnetic field? This card is about those that do, and the open question of how.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Every material responds to a magnet, a little",

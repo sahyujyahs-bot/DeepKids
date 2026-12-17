@@ -329,7 +329,7 @@
    ],
    "art": "Two labels over the same drawing of a round cell, one reading built life and the other reading swapped the instructions.",
    "context": "This card is about one word, and it makes the news reports in the rest of the lesson easier to judge.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Is a made cell a living being? Many views",
@@ -374,7 +374,7 @@
    "context": "This card is the lesson's sharpest surprise: a cell can be built and still not be understood.",
    "definition": "A minimal cell is a living cell carrying the smallest set of genes its builders could leave in place.",
    "one_view": "The gene counts are agreed by everyone. What the unknown genes do is an open question rather than a disagreement.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Why the first designs of the small cell failed",
@@ -389,7 +389,7 @@
    "context": "This card follows the last one and says why the small cell took so many tries.",
    "definition": "A quasi-essential gene is one a cell can live without for a short time, but needs in order to grow well.",
    "one_view": "The builders themselves reported their failures, so nobody disputes them.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A malaria medicine brewed in tanks, and why the tanks stood idle",
@@ -523,7 +523,7 @@
    ],
    "art": "Three desks in a row labelled institute, DBT committee and GEAC, with a paper passing along them, and a family watching.",
    "context": "This card moves from what can be built to who owns it, who gains from it and who decides, and shows that India has rules.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Why this work belongs only in approved laboratories",
@@ -538,7 +538,7 @@
    "context": "This card says plainly where this work may be done, and what you do at home instead.",
    "definition": "Making, changing or growing microbes is laboratory work that needs training, approved rooms and permission from the authorities.",
    "one_view": "Scientists, governments and safety committees all agree on this, so there is one view here.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A signature inside the DNA, and a misprint that stayed",

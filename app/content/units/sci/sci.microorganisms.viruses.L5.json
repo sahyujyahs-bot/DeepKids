@@ -287,7 +287,7 @@
    "perspectives": [],
    "art": "Four small panels in a row: a whole virus with a smiling weak look, a whole virus with a broken thread inside, a single spike on its own, and a short message strand inside a fat bubble.",
    "context": "This card explains the four main kinds of vaccine and gives Indian examples of each.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A message as a vaccine: the work of Katalin Karikó",
@@ -317,7 +317,7 @@
    "perspectives": [],
    "art": "Three rows of virus particles: the first row all identical, the second row each slightly different from the last, and the third row a crowd of many clearly different types.",
    "context": "This card explains why the measles vaccine lasts for years, why the flu vaccine changes every year, and why the common cold has no vaccine.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Ending a virus for good",
@@ -332,7 +332,7 @@
    "perspectives": [],
    "art": "A health worker at a railway platform in India putting two drops into the mouth of a small child held by her mother, with a marker pen ready to mark the child's little finger.",
    "context": "This card explains why smallpox could be ended for good, how India ended wild polio, and why some viruses cannot be ended that way.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Hidden viruses that stayed: virus DNA in our own genome",
@@ -362,7 +362,7 @@
    "perspectives": [],
    "art": "A row of neat coiled proteins on a cell surface, with a flat folded one at the left end touching its neighbour, which is half unwound and flattening.",
    "context": "This card explains what a prion is, and how a shape can be passed from one protein to the next without any genes.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Are prions always harmful?",

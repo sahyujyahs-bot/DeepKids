@@ -169,7 +169,7 @@
    "art": "A coast with a hot land on the left and a cool sea on the right, and a loop of arrows rising over the land, flowing back along the top and sinking over the sea.",
    "perspectives": [],
    "definition": "The same loop works at every size. On a beach in the day, land warms faster than sea, so air rises over the land and cool sea air flows in as a sea breeze. At night the land cools faster and the wind turns round.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Convection inside the Earth and the Sun",
@@ -233,7 +233,7 @@
    "art": "A fridge with its door open and arrows of warm room air going in and a cool heavy cloud spilling along the floor.",
    "perspectives": [],
    "definition": "Heat always moves from a hotter place to a cooler place. There is no cold stuff that moves. When something feels cold, heat is moving out of you into it.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A flame in space is a ball",

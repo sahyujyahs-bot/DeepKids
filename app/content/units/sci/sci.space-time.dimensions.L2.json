@@ -128,7 +128,7 @@
    ],
    "perspectives": [],
    "art": "A small flat girl drawn on paper, inside a pencil circle, looking at a coin edge-on as a line.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Is anything really flat?",
@@ -151,7 +151,7 @@
     }
    ],
    "art": "A pile of 100 sheets of paper next to a ruler showing 1 centimetre, and one single sheet seen from the side as a thin line.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

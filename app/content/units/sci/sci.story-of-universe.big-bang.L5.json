@@ -87,7 +87,7 @@
    ],
    "art": "Two journal pages side by side, one in French with a paragraph outlined, one in English with a blank gap where that paragraph would be.",
    "context": "This card tells who first found the law of expansion, and solves an old suspicion about lost credit.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The age crisis: for twenty years the universe seemed younger than the Earth",
@@ -152,7 +152,7 @@
    ],
    "art": "Two panels: on the left a grid with fixed galaxies and the grid lines spreading. On the right the same galaxies with small arrows pointing away from each other on a plain background.",
    "context": "This card asks what red shift means, and shows that two pictures of it give the same measurements.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The leftover glow passes a test: galaxy clusters cast shadows in it",
@@ -220,7 +220,7 @@
    "one_view": "The deuterium measurement and the glow measurement agree within their small uncertainties. The one light atom that does not fit, lithium, is listed among the open questions.",
    "art": "A dial like a pressure gauge labelled 'how crowded was matter?' with its needle set by a tiny deuterium atom, and a second needle from a speckled sky map pointing to the same mark.",
    "context": "This card shows how a trace of heavy hydrogen measures how much ordinary matter the universe holds.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The first minutes could not build carbon, so carbon had to wait for stars",
@@ -235,7 +235,7 @@
    "one_view": "The two gaps are measured facts of nuclear physics, and the making of carbon in stars is confirmed in laboratories.",
    "art": "A staircase of atom centres with steps numbered 1 to 12, the steps numbered 5 and 8 missing, and three helium centres leaping the gaps together inside a star.",
    "context": "This card explains why the Big Bang made only the lightest atoms, and where the rest come from.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Three separate clocks now give ages that fit together",
@@ -365,7 +365,7 @@
    "one_view": "The prediction follows directly from tested physics and has indirect support. It is marked as an idea only because no one has detected these neutrinos directly.",
    "art": "A child's thumb held up with countless faint dotted lines passing straight through it, and a small label '340 in every cubic centimetre'.",
    "context": "This card describes a prediction of the Big Bang theory that has not yet been tested directly.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "What came before is unknown, and here is how people have tried to test it",
@@ -392,7 +392,7 @@
    ],
    "art": "A timeline running left from 'today' to a hazy wall marked 'one second', with four faint dotted paths continuing behind the wall, each ending in a question mark.",
    "context": "This card says plainly that nobody knows what preceded the Big Bang, and reports the tests tried so far.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Can the past be endless? Thinkers argued this by reason alone, long before any evidence",
@@ -423,7 +423,7 @@
    ],
    "art": "Four figures from different lands and centuries seated in a circle, each holding out a hand as if making a point, with a night sky above them.",
    "context": "This card shows that the argument over a beginning is far older than the evidence, and that reason alone left it open.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

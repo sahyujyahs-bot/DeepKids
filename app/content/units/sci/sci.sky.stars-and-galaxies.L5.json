@@ -502,7 +502,7 @@
    ],
    "art": "A person standing inside a flat disc of dots, with a band of dense dots in the direction along the disc and few dots in the direction up.",
    "context": "This card explains why a flat disc of stars looks like a stripe across the sky.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Astronomers mapped the Milky Way from inside, and dust hid its true shape for many years",
@@ -582,7 +582,7 @@
    ],
    "art": "Two spiral galaxies passing through each other with a few stars marked, and one star shown as a marble in a huge empty hall.",
    "context": "This card shows how galaxies grow, and why a galaxy is mostly empty space.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

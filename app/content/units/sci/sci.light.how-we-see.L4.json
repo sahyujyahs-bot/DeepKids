@@ -266,7 +266,7 @@
    "perspectives": [],
    "art": "A painting of a road with converging lines, a house overlapping a tree, and smaller far hills drawn in haze, with labels for each clue.",
    "context": "You might think depth needs two eyes. This card says what happens when there is only one.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Hunters and hunted: where the eyes sit",
@@ -337,7 +337,7 @@
    ],
    "art": "The Moon near a row of trees and a house on the horizon looking large, and the Moon high above in empty sky looking small, with a lentil at arm's length covering each.",
    "context": "The Moon looks different sizes at different times. This card gives the main ideas about why, and says that scientists do not agree.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Why we have a blind spot and an octopus does not",
@@ -352,7 +352,7 @@
    "perspectives": [],
    "art": "A cutaway human eye with nerve fibres in front of the retina and a blind spot, beside an octopus eye with the nerve fibres behind.",
    "context": "Each of your eyes has a blind spot, a place with no light-catching cells. This card says why it is there.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Two pictures that join in the eye",

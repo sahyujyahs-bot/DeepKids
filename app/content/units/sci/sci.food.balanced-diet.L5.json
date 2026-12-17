@@ -267,7 +267,7 @@
    "perspectives": [],
    "art": "A mother feeding a baby from a small bowl of soft rice and dal, with fruit and milk beside.",
    "context": "This card tells what to feed a baby, from birth to the first year.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Why your eyes need vitamin A",
@@ -295,7 +295,7 @@
    ],
    "perspectives": [],
    "art": "Six different plates in a row, each a different size and with different foods, with a small figure beside each: a toddler, a girl, a teenage girl, a pregnant woman, a worker and a grandmother.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Cheap ways to make food more nourishing",
@@ -324,7 +324,7 @@
    "perspectives": [],
    "art": "A year wheel with a mango in summer, a lychee in early summer and a guava and an orange in winter.",
    "context": "This card tells why seasonal and local food is a good choice.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Preventing deficiency: food, fortified food, sunlight and tablets",
@@ -338,7 +338,7 @@
    ],
    "perspectives": [],
    "art": "A salt packet marked 'iodised', a child playing in midday sun, and a health worker handing a strip of red tablets to a pregnant woman.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Fibre, water and too much of a good thing",
@@ -352,7 +352,7 @@
    ],
    "perspectives": [],
    "art": "A sieve of bran flakes, a tumbler of water and a small heap of six sugar cubes beside a fizzy drink bottle.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "What causes kwashiorkor?",

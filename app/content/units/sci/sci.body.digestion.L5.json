@@ -241,7 +241,7 @@
    ],
    "perspectives": [],
    "art": "A food tube drawn as a strip with three coloured zones, labelled mouth pH 7, stomach pH 2 and small intestine pH 7, with a different enzyme shape in each zone.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The stomach: acid, pepsin and a wall that protects itself",
@@ -328,7 +328,7 @@
    "perspectives": [],
    "art": "A kitchen with a covered pot of fresh dal on the stove and a steel glass of chaas, beside a child holding a sore belly and a grown-up with a packet of ORS.",
    "context": "After the food tube and its microbes, this card shows what happens when digestion is upset. It tells what usually causes it, what helps at home and when a doctor is needed.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Other animals: the same tube, with different lengths and chambers",
@@ -343,7 +343,7 @@
    ],
    "perspectives": [],
    "art": "Four animals in a row, a cat, a child, a rabbit and a cow, each with a coiled line beneath showing how long the intestines are, with the large intestine part drawn in a different colour.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Did cooking shrink the human gut?",

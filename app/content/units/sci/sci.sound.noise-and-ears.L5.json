@@ -78,7 +78,7 @@
    "one_view": "This is how the decibel scale is defined, so there is only one honest view.",
    "art": "One horn labelled 90 dB, two horns labelled 93 dB, ten horns labelled 100 dB, drawn as growing piles of small energy blocks.",
    "context": "This card shows the special arithmetic of decibels, which is needed to read every number later in the lesson.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A sound-level meter listens the way a human ear does, and a phone can be one",
@@ -176,7 +176,7 @@
    ],
    "art": "A hair cell joined to a nerve by several small links, shown before and after loud sound, with half the links missing afterwards though the cell looks the same.",
    "context": "This card presents a live debate: does loud sound do lasting harm even when hearing seems to recover?",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The ear has its own guard, and a sudden bang is too quick for it",
@@ -215,7 +215,7 @@
    ],
    "art": "A cracker with circles spreading from it, a mark at 4 metres labelled '125 dB limit', and a child standing much closer at 1 metre.",
    "context": "This card gives India's rule for crackers and shows why the place where you stand matters more than the label on the box.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Noise harms more than the ears: sleep, the heart and the body's alarm system",
@@ -277,7 +277,7 @@
    ],
    "art": "A small bird singing on a wire above heavy traffic with her song drawn as a high thin line above a thick low band of traffic rumble, and a whale below a ship in a corner.",
    "context": "This card looks at noise from the side of birds, whales, dogs and plants.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "India's noise rules: four kinds of area, day and night limits, and quiet from 10 at night to 6 in the morning",
@@ -397,7 +397,7 @@
    "one_view": "What makes a warning effective has been tested for decades in factories, hospitals and vehicles, and the three needs are agreed.",
    "art": "A pressure cooker, a train, an ambulance and a coastal siren tower in a row, each with its sound pattern and its meaning written beneath.",
    "context": "This card turns to the sounds we need to be loud, and explains what makes a warning work.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Other animals give warnings too, and scientists argue about what their calls mean",
@@ -439,7 +439,7 @@
    "one_view": "Alarm fatigue has been measured in hospitals and control rooms, and the need for quiet vehicles to be heard is accepted by regulators. The designs for solving both are still being improved.",
    "art": "A nurse's station ringed with many small beeping symbols and one real alarm lost among them, beside a silent electric scooter approaching a child at a kerb.",
    "context": "This card shows the two ways a warning system fails: by crying out too often, and by not sounding at all.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Is there such a thing as silence?",

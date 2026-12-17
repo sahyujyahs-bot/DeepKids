@@ -172,7 +172,7 @@
    "art": "A cut-away of a cell's edge showing two rows of fatty molecules, heads outward and tails touching in the middle, with water on both sides.",
    "context": "This card shows that fat is a building material of every cell, and not only a store.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Proteins are chains of twenty kinds of units, folded into shapes that do life's work",
@@ -320,7 +320,7 @@
    ],
    "art": "A balance with a block of butter on one pan and a pile of sugar cubes on the other, and three scientists pointing at different pans.",
    "context": "This card gives a long and unfinished argument among scientists about fats and sugar, and how money affected it.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "No single molecule in food is alive, yet a cell made of them is, and science cannot say exactly where life starts",

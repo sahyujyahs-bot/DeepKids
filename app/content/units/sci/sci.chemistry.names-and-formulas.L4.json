@@ -215,7 +215,7 @@
    ],
    "perspectives": [],
    "art": "Two glasses of pale liquid, the second holding twice as much lemon juice, with eight drops falling into the first and sixteen into the second.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Everyday names, chemical names and formulas",
@@ -243,7 +243,7 @@
    ],
    "perspectives": [],
    "art": "Two small pans on a stove, one with a cold steel plate above it covered in tiny drops, and the other with a plate that is dry.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "What a formula leaves out",
@@ -257,7 +257,7 @@
    ],
    "perspectives": [],
    "art": "Two different ball-and-stick shapes built from the same set of balls, with the same formula written under each.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Formulas in living bodies, on the Earth and in space",
@@ -297,7 +297,7 @@
     }
    ],
    "art": "The formula H₂O drawn twice: once carved into a rock, and once written on a slate held by a person.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

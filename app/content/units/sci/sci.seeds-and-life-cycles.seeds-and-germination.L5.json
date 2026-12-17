@@ -179,7 +179,7 @@
    ],
    "perspectives": [],
    "art": "A cloth with 20 seeds in four neat rows of 5, most with roots, and a notebook showing 18 out of 20 equals 90 percent.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A dry seed: alive, with almost no water",
@@ -221,7 +221,7 @@
    ],
    "perspectives": [],
    "art": "A timeline arrow: a dry seed, a swollen seed marked 'can still be dried', then a seed with a root and a red line marked 'no way back'.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Dormancy: seeds that wait even when they have water",
@@ -290,7 +290,7 @@
     }
    ],
    "art": "A split picture: a cold room with sealed packets on one side, and women farmers sorting seeds on a mat beside a millet field on the other.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Is a dry seed alive while nothing is happening inside?",

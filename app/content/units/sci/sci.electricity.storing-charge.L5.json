@@ -226,7 +226,7 @@
    "one_view": "These are safety facts on which engineers and doctors agree.",
    "art": "A closed camera and a closed phone charger each with a clear 'do not open' cross, beside an open tray holding two pencil cells, a small capacitor and an LED with a tick.",
    "context": "This card states the safety rule that follows directly from the energy rule, and explains the voltage printed on a capacitor.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A thundercloud and the ground make a capacitor many kilometres wide",

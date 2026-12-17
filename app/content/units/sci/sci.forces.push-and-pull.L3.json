@@ -261,7 +261,7 @@
    "perspectives": [],
    "art": "Three panels: a magnet pulling a clip through paper, a balloon lifting bits of paper, and the Earth pulling the Moon with a faint dotted arrow.",
    "context": "Can you push or pull something without touching it? This card is about forces that work across a gap.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Some things can only pull: ropes and muscles",
@@ -276,7 +276,7 @@
    "perspectives": [],
    "art": "An arm in two positions, front muscle bunched and pulling when bent, back muscle bunched and pulling when straight.",
    "context": "Can a rope push? Can your muscles? This card is about things that can only pull, and how the body works around that.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Plants and nature push and pull too",
@@ -331,7 +331,7 @@
    "perspectives": [],
    "art": "A child mid-jump above a giant Earth, a long arrow from the Earth pulling the child down and an equal arrow from the child pulling the Earth up.",
    "context": "Gravity pulls you down to the Earth. This card is about the surprising other half of that pull.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Light can push",
@@ -406,7 +406,7 @@
    ],
    "art": "Two magnets pushing apart, with four thought bubbles above them showing an arrow, a question mark, a bent sheet of space, and tiny particles flying between.",
    "context": "This card is about a question that science has not settled. Scientists can measure every push and pull, but they still argue about what a force really is.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

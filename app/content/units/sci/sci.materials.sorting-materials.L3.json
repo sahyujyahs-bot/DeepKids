@@ -420,7 +420,7 @@
    ],
    "art": "A kitchen shelf with rice, ketchup, toothpaste and jelly each sitting on a line between a stone and a glass of water.",
    "context": "You might think sorting into solid, liquid and gas is easy. This card is about the things that will not stay in one group.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Sorting the atoms: Mendeleev's gaps",
@@ -508,7 +508,7 @@
      ]
     ]
    },
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Sorting living things: where does the platypus go?",

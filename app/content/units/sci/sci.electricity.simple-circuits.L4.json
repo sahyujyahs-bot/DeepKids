@@ -197,7 +197,7 @@
    ],
    "perspectives": [],
    "art": "A circuit diagram of a cell, a switch and a bulb, with each symbol labelled and a small photo of the real part beside it.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Which way does electricity flow?",
@@ -216,7 +216,7 @@
     }
    ],
    "art": "A circuit diagram with a large arrow going from the plus end of the cell, and a smaller row of dots going the opposite way.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Electrons crawl, but the bulb lights at once",
@@ -268,7 +268,7 @@
    ],
    "perspectives": [],
    "art": "A simple plan of a room with two supply wires running along the wall, and a light with its switch, a fan and a socket, each on its own branch.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Where does the energy of a circuit travel?",
