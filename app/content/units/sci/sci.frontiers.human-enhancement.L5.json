@@ -176,7 +176,8 @@
    "perspectives": [],
    "one_view": "That people and some other animals use tools is observed everywhere. What the tools mean for fairness is taken up in later cards.",
    "art": "One child shown four ways: barefoot, in chappals, on a bicycle, and writing a long sum with a pencil.",
-   "context": "This card starts from what everyone already does: all of us use helpers. The rest of the lesson sorts them."
+   "context": "This card starts from what everyone already does: all of us use helpers. The rest of the lesson sorts them.",
+   "tier": "req"
   },
   {
    "concept": "Glasses: a helper so ordinary that nobody calls it an upgrade",
@@ -191,7 +192,8 @@
    "perspectives": [],
    "one_view": "Historians agree that reading glasses were first made in northern Italy near the end of the 1200s CE. The first maker's name is not known.",
    "art": "A medieval scribe holding round lenses over a book, beside a modern girl in glasses reading a board.",
-   "context": "This card looks closely at one very old helper, and shows how a helper that once amazed people becomes ordinary."
+   "context": "This card looks closely at one very old helper, and shows how a helper that once amazed people becomes ordinary.",
+   "tier": "req"
   },
   {
    "concept": "Two kinds of help: restoring something, and adding something new",
@@ -214,7 +216,8 @@
     }
    ],
    "art": "A pair of glasses and a pair of binoculars side by side, the same eye drawn behind each, one arrow labelled 'restoring' and one labelled 'adding'.",
-   "context": "This card gives the two words the debate uses, and says why this lesson avoids the word 'fixing' for people."
+   "context": "This card gives the two words the debate uses, and says why this lesson avoids the word 'fixing' for people.",
+   "tier": "req"
   },
   {
    "concept": "Restoring and adding are two ends of one slope, and the slope keeps shifting",
@@ -240,7 +243,8 @@
     }
    ],
    "art": "A gentle slope across the page with glasses at the left foot, binoculars at the right top, and a vaccine, a coffee tumbler and a bicycle placed at different heights with question marks.",
-   "context": "This card shows why sorting helpers into two boxes fails, and why the sorting is a decision made by people."
+   "context": "This card shows why sorting helpers into two boxes fails, and why the sorting is a decision made by people.",
+   "tier": "req"
   },
   {
    "concept": "A pacemaker keeps a heart in time from inside the body",
@@ -255,7 +259,8 @@
    "perspectives": [],
    "one_view": "How a pacemaker works is agreed by heart doctors everywhere. The arguments in this lesson are about newer helpers.",
    "art": "A heart with a small flat device under the collarbone, one thin wire running into the heart, and a steady line of beats on a screen.",
-   "context": "This card shows a machine sharing the work of a living organ for a lifetime. Hardly anyone calls this an upgrade."
+   "context": "This card shows a machine sharing the work of a living organ for a lifetime. Hardly anyone calls this an upgrade.",
+   "tier": "req"
   },
   {
    "concept": "A cochlear implant carries sound signals to the hearing nerve, and families choose differently",
@@ -281,7 +286,8 @@
     }
    ],
    "art": "Two children at a school gate: one with a small device behind her ear, both signing to each other and laughing.",
-   "context": "This card shows why a helper that looks like plain 'restoring' from outside is weighed very differently by the people concerned."
+   "context": "This card shows why a helper that looks like plain 'restoring' from outside is weighed very differently by the people concerned.",
+   "tier": "req"
   },
   {
    "concept": "The Jaipur Foot: a helper designed around how people really live",
@@ -296,7 +302,8 @@
    "perspectives": [],
    "one_view": "The history and design of the Jaipur Foot are well recorded by BMVSS and by museums of science. The count of limbs is the organisation's own.",
    "art": "A workbench in Jaipur with a rubber and wood foot, a craftsman bending its ankle, and a farmer squatting comfortably beside it.",
-   "context": "This card shows that the wearer's own life decides what a good helper is. A helper that looks advanced can still fail that test."
+   "context": "This card shows that the wearer's own life decides what a good helper is. A helper that looks advanced can still fail that test.",
+   "tier": "req"
   },
   {
    "concept": "The people who use a helper are the experts on it",
@@ -311,7 +318,8 @@
    "perspectives": [],
    "one_view": "Makers of limbs and hearing devices now design together with the people who use them. Disabled people's movements had asked for this for many years.",
    "art": "A designer with a blade for a lower leg at a drawing table, sketching a new foot, with three earlier models on a shelf.",
-   "context": "This card names the first experts in this whole debate: the people who live with the helpers."
+   "context": "This card names the first experts in this whole debate: the people who live with the helpers.",
+   "tier": "rec"
   },
   {
    "concept": "A tool helps one job and can get in the way of another",
@@ -326,7 +334,8 @@
    "perspectives": [],
    "one_view": "Designers, coaches and therapists agree that a tool must be judged with a particular person and a particular task. The Pea Race lets you check this.",
    "art": "A young archer seated on a stool, holding a bow steady with her foot and drawing the string with a release strapped to her shoulder.",
-   "context": "This card gives the idea behind the Pea Race: a helper is a fit between a person, a tool and a task."
+   "context": "This card gives the idea behind the Pea Race: a helper is a fit between a person, a tool and a task.",
+   "tier": "opt"
   },
   {
    "concept": "Is the difficulty in the body, or in the world built around the body?",
@@ -353,7 +362,8 @@
     }
    ],
    "art": "A school door with steps and a ramp side by side, children of different heights going in together, one in a wheelchair, one carrying a cello case, one pushing a small cart.",
-   "context": "This card turns the main question round. Sometimes the thing to change is the building, the rule or the language, and the body can stay as it is."
+   "context": "This card turns the main question round. Sometimes the thing to change is the building, the rule or the language, and the body can stay as it is.",
+   "tier": "opt"
   },
   {
    "concept": "A device can add a sense that human bodies do not have",
@@ -375,7 +385,8 @@
     }
    ],
    "art": "A man with a thin antenna curving over his head, looking at a tomato and a patch of sky, with two different musical notes above the antenna.",
-   "context": "This card shows the far end of the slope: a helper that adds something new. It was one adult's choice about his own body, and nobody needs one."
+   "context": "This card shows the far end of the slope: a helper that adds something new. It was one adult's choice about his own body, and nobody needs one.",
+   "tier": "opt"
   },
   {
    "concept": "Brain implants read signals from the brain so that a person can move a cursor or a robot arm",
@@ -402,7 +413,8 @@
     }
    ],
    "art": "A woman in a wheelchair watching a robot arm lift a bottle with a straw towards her, a thin cable running from a small plug on her head to a computer.",
-   "context": "This card covers brain chips: what they really do today, for whom, and what is hoped and feared."
+   "context": "This card covers brain chips: what they really do today, for whom, and what is hoped and feared.",
+   "tier": "opt"
   },
   {
    "concept": "Gene changes: treating one person is different from changing children not yet born",
@@ -429,7 +441,8 @@
     }
    ],
    "art": "Two panels: a round red blood cell and a curved, stiff one in a narrow vessel, and a family tree where one edited person's change stays with them in the first tree and passes down every branch in the second.",
-   "context": "This card covers gene changes: treating one living person, and the far more disputed idea of changing people not yet born."
+   "context": "This card covers gene changes: treating one living person, and the far more disputed idea of changing people not yet born.",
+   "tier": "opt"
   },
   {
    "concept": "Is your notebook part of your mind?",
@@ -452,7 +465,8 @@
     }
    ],
    "art": "A man on a city street reading a small notebook, a dotted line joining his head to the page, beside a woman simply walking the same way.",
-   "context": "This card asks whether helpers for the mind are part of the mind. Science alone cannot settle this, because it turns on what we mean by 'mind'."
+   "context": "This card asks whether helpers for the mind are part of the mind. Science alone cannot settle this, because it turns on what we mean by 'mind'.",
+   "tier": "opt"
   },
   {
    "concept": "Does leaning on a phone weaken memory? The evidence is thin",
@@ -478,7 +492,8 @@
     }
    ],
    "art": "A girl holding a phone with a list on the screen, and a thought bubble holding only a small box labelled 'saved in phone'.",
-   "context": "This card gives the evidence, for and against, on the question you test in the Notebook Mind experiment."
+   "context": "This card gives the evidence, for and against, on the question you test in the Notebook Mind experiment.",
+   "tier": "opt"
   },
   {
    "concept": "More red blood cells carry more oxygen to working muscles",
@@ -493,7 +508,8 @@
    "perspectives": [],
    "one_view": "How EPO and red blood cells work is agreed by body scientists. Whether raising them is fair is the question of the next two cards.",
    "art": "A kidney sending small message arrows to a bone, new red blood cells flowing out of the bone towards a pair of running legs.",
-   "context": "This card explains the body's own way of raising oxygen delivery, which the sport cards need."
+   "context": "This card explains the body's own way of raising oxygen delivery, which the sport cards need.",
+   "tier": "opt"
   },
   {
    "concept": "Some people are born with a boost: the skier whose gene made extra red blood cells",
@@ -508,7 +524,8 @@
    "perspectives": [],
    "one_view": "The gene variant in Mantyranta's family was published in 1993 and is not disputed. What it means for fairness is disputed, as the card on gifts and boosts shows.",
    "art": "A skier on a snowy track, and beside him a marrow cell with a small receiver catching EPO messages, its off-switch drawn as missing.",
-   "context": "This card gives the case that tests our feelings about fairness: a boost that came by birth."
+   "context": "This card gives the case that tests our feelings about fairness: a boost that came by birth.",
+   "tier": "rec"
   },
   {
    "concept": "Sport allows some boosts and bans others, so it must say what a contest is for",
@@ -535,7 +552,8 @@
     }
    ],
    "art": "Three runners at a start line, one beside a mountain, one beside a tent, one beside a syringe, each with the same label 'more red blood cells', and a referee holding a rule book.",
-   "context": "This card shows that fairness rules come from deciding what a contest is meant to test."
+   "context": "This card shows that fairness rules come from deciding what a contest is meant to test.",
+   "tier": "opt"
   },
   {
    "concept": "Should a jumper with a blade compete against everyone?",
@@ -561,7 +579,8 @@
     }
    ],
    "art": "A long jumper in mid-flight over a sand pit, one lower leg a curved blade, with two small arrows: 'slower run-up' pointing back and 'better take-off' pointing up.",
-   "context": "This card shows how hard it is to judge a helper that restores a missing leg and may also add something."
+   "context": "This card shows how hard it is to judge a helper that restores a missing leg and may also add something.",
+   "tier": "rec"
   },
   {
    "concept": "Is a gift you were born with fairer than a boost you add? And who can get the boost?",
@@ -587,7 +606,8 @@
     }
    ],
    "art": "Two children at a starting line with a question mark between them, and behind them a long queue of people waiting at a table marked 'free glasses'.",
-   "context": "This card gathers the debate: gifts, boosts, and the question of who gets help at all. No answer is given, because people weigh these values differently."
+   "context": "This card gathers the debate: gifts, boosts, and the question of who gets help at all. No answer is given, because people weigh these values differently.",
+   "tier": "opt"
   }
  ],
  "agreed": [

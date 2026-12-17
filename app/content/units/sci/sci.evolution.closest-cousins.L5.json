@@ -144,7 +144,8 @@
     "In 2015, a 13-million-year-old tooth of a small ape was found at Ramnagar in Jammu and Kashmir. Scientists named the ape Kapi ramnagarensis in 2020. They think this ape was an early relative of gibbons. It is only one tooth, so they are careful about it."
    ],
    "perspectives": [],
-   "art": "A branching tree with gibbons splitting off first, then orangutans, then gorillas, and a last fork leading to humans on one side and to chimpanzees and bonobos on the other."
+   "art": "A branching tree with gibbons splitting off first, then orangutans, then gorillas, and a last fork leading to humans on one side and to chimpanzees and bonobos on the other.",
+   "tier": "req"
   },
   {
    "concept": "What 'almost 99 per cent the same DNA' really means",
@@ -158,7 +159,8 @@
     "The same DNA comparison works for any two living beings. The more recent their common ancestor, the more alike their DNA."
    ],
    "perspectives": [],
-   "art": "A grid of 100 small squares with one square coloured red and three coloured blue, beside two long rows of DNA letters with one differing letter circled."
+   "art": "A grid of 100 small squares with one square coloured red and three coloured blue, beside two long rows of DNA letters with one differing letter circled.",
+   "tier": "req"
   },
   {
    "concept": "The joined chromosome: 48 and 46",
@@ -171,7 +173,8 @@
     "The join did not remove any genes. It only changed how the same DNA is packed."
    ],
    "perspectives": [],
-   "art": "Two short striped chromosomes with coloured tips above, and one long chromosome below made of the same two stripe patterns, with the coloured tips meeting in its middle."
+   "art": "Two short striped chromosomes with coloured tips above, and one long chromosome below made of the same two stripe patterns, with the coloured tips meeting in its middle.",
+   "tier": "req"
   },
   {
    "concept": "Same plan, different measurements: ape bodies",
@@ -185,7 +188,8 @@
     "An orangutan's arms can span more than 2 metres from fingertip to fingertip, for reaching between branches."
    ],
    "perspectives": [],
-   "art": "A human skeleton and a chimpanzee skeleton standing side by side at the same height, with matching bones in the arm and hand shaded the same colour."
+   "art": "A human skeleton and a chimpanzee skeleton standing side by side at the same height, with matching bones in the arm and hand shaded the same colour.",
+   "tier": "opt"
   },
   {
    "concept": "Tools: what Jane Goodall saw, and what came after",
@@ -200,7 +204,8 @@
     "Tools are not only for apes. On Great Nicobar Island, Indian scientists led by Arijit Pal saw long-tailed macaques wrap and wipe food, and clean between their teeth with threads and fibres."
    ],
    "perspectives": [],
-   "art": "A chimpanzee sitting by a termite mound, pulling a thin stem out of a hole, with several termites clinging to the end of the stem."
+   "art": "A chimpanzee sitting by a termite mound, pulling a thin stem out of a hole, with several termites clinging to the end of the stem.",
+   "tier": "req"
   },
   {
    "concept": "Culture: learned traditions that differ from group to group",
@@ -214,7 +219,8 @@
     "In the game Learned, Place or Genes? you sort differences between groups in the way Whiten's team did."
    ],
    "perspectives": [],
-   "art": "Two groups of chimpanzees on either side of a river, one group cracking nuts on stones and the other clasping hands overhead while grooming."
+   "art": "Two groups of chimpanzees on either side of a river, one group cracking nuts on stones and the other clasping hands overhead while grooming.",
+   "tier": "req"
   },
   {
    "concept": "How young apes learn: years of watching",
@@ -227,7 +233,8 @@
     "In a test in 2005, young chimpanzees who could see that a step did nothing left it out. Children of three and four copied every step."
    ],
    "perspectives": [],
-   "art": "A young chimpanzee sitting very close to her mother, eyes on the mother's hands as the mother lifts a stone over a nut on a flat root."
+   "art": "A young chimpanzee sitting very close to her mother, eyes on the mother's hands as the mother lifts a stone over a nut on a flat root.",
+   "tier": "opt"
   },
   {
    "concept": "Feelings and bonds",
@@ -241,7 +248,8 @@
     "Grooming a friend takes up hours of a chimpanzee's day. It cleans the hair, and it keeps friendships strong."
    ],
    "perspectives": [],
-   "art": "An adult chimpanzee with one arm round the shoulders of another who sits hunched after a fight."
+   "art": "An adult chimpanzee with one arm round the shoulders of another who sits hunched after a fight.",
+   "tier": "opt"
   },
   {
    "concept": "What goes on in an ape's mind: memory, self and other minds",
@@ -255,7 +263,8 @@
     "Chimpanzees remember where fruit trees are, and seem to plan routes to reach them early."
    ],
    "perspectives": [],
-   "art": "A young chimpanzee touching white squares on a screen, with the hidden numbers 1 to 5 shown faintly inside the squares."
+   "art": "A young chimpanzee touching white squares on a screen, with the hidden numbers 1 to 5 shown faintly inside the squares.",
+   "tier": "rec"
   },
   {
    "concept": "Gestures, calls and the language question",
@@ -281,7 +290,8 @@
      "explanation": "Asking whether apes can learn our language is the wrong test. Their own gestures and calls already carry meaning, and that is what should be studied."
     }
    ],
-   "art": "Two chimpanzees facing each other, one holding out an open hand palm up, the other looking at the hand."
+   "art": "Two chimpanzees facing each other, one holding out an open hand palm up, the other looking at the hand.",
+   "tier": "opt"
   },
   {
    "concept": "Chimpanzees and bonobos: fighting, hunting, sharing and peace",
@@ -294,7 +304,8 @@
     "After a hunt, a chimpanzee holding meat is surrounded by others holding out open hands. Many are given a piece."
    ],
    "perspectives": [],
-   "art": "A split picture: on one side a line of male chimpanzees walking silently along a forest path, on the other a group of bonobo females sitting close and sharing fruit."
+   "art": "A split picture: on one side a line of male chimpanzees walking silently along a forest path, on the other a group of bonobo females sitting close and sharing fruit.",
+   "tier": "opt"
   },
   {
    "concept": "How we know: watching for years, and who did the watching",
@@ -307,7 +318,8 @@
     "Louis Leakey, who sent Jane Goodall to Gombe, also helped Dian Fossey and Biruté Galdikas begin."
    ],
    "perspectives": [],
-   "art": "A young woman with a notebook sitting on a grassy ridge above a forest at dawn, and in a second panel, a Tanzanian man with a clipboard following a chimpanzee along a forest path."
+   "art": "A young woman with a notebook sitting on a grassy ridge above a forest at dawn, and in a second panel, a Tanzanian man with a clipboard following a chimpanzee along a forest path.",
+   "tier": "rec"
   },
   {
    "concept": "So are humans special?",
@@ -337,7 +349,8 @@
      "explanation": "Each time a line is drawn between humans and other animals, later evidence rubs it out. It is better to ask what each species is good at than to look for a line."
     }
    ],
-   "art": "A child and a chimpanzee sitting side by side on a log, each looking at their own open hand."
+   "art": "A child and a chimpanzee sitting side by side on a log, each looking at their own open hand.",
+   "tier": "rec"
   },
   {
    "concept": "Our cousins are in danger, and so are their cultures",
@@ -350,7 +363,8 @@
     "In 2016, a judge in Mendoza in Argentina ruled that a chimpanzee named Cecilia, who had lived in a zoo for more than 30 years, had some basic rights. Cecilia was moved to a sanctuary."
    ],
    "perspectives": [],
-   "art": "A small patch of tall forest with a gibbon family in the canopy, surrounded by tea bushes and crossed by a railway line."
+   "art": "A small patch of tall forest with a gibbon family in the canopy, surrounded by tea bushes and crossed by a railway line.",
+   "tier": "opt"
   }
  ],
  "agreed": [

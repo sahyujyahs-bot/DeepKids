@@ -42,7 +42,8 @@
     }
    ],
    "art": "A ballot box at the centre with three arrows leading from it, labelled 'equal vote', 'again every five years' and 'rights for all'.",
-   "context": "This card deepens the meaning of democracy beyond counting hands."
+   "context": "This card deepens the meaning of democracy beyond counting hands.",
+   "tier": "req"
   },
   {
    "concept": "People chose leaders by pot and palm leaf a thousand years ago, and almost everyone was left out",
@@ -68,7 +69,8 @@
     }
    ],
    "art": "A stone temple wall covered in carved Tamil letters, and in front of it a small boy drawing a palm-leaf ticket from a clay pot while elders watch.",
-   "context": "This card shows an old Indian way of choosing leaders and asks if it deserves the name democracy."
+   "context": "This card shows an old Indian way of choosing leaders and asks if it deserves the name democracy.",
+   "tier": "opt"
   },
   {
    "concept": "Universal adult franchise: India gave every adult a vote from its first election",
@@ -90,7 +92,8 @@
     }
    ],
    "art": "A long queue of women and men of 1952 outside a village school used as a polling station, some carrying children.",
-   "context": "This card explains the right to vote and compares India with older democracies."
+   "context": "This card explains the right to vote and compares India with older democracies.",
+   "tier": "req"
   },
   {
    "concept": "The counting rule matters: the same votes can give different winners",
@@ -112,7 +115,8 @@
     }
    ],
    "art": "One stack of fifteen ballots feeding into three counting machines drawn as simple boxes, each showing a different winner.",
-   "context": "This card links the home investigation to how India's elections turn votes into seats."
+   "context": "This card links the home investigation to how India's elections turn votes into seats.",
+   "tier": "opt"
   },
   {
    "concept": "The Lok Sabha: the house the people elect directly",
@@ -126,7 +130,8 @@
    "perspectives": [],
    "one_view": "The make-up and powers of the Lok Sabha are set out in the Constitution. Arguments about who gets how many seats come in a later card.",
    "art": "A horseshoe-shaped chamber with rows of green seats, a Speaker's chair at the centre, and a visitor's gallery with schoolchildren.",
-   "context": "This card describes the Lok Sabha plainly for reference."
+   "context": "This card describes the Lok Sabha plainly for reference.",
+   "tier": "req"
   },
   {
    "concept": "The Rajya Sabha: the house of the states, which is never dissolved",
@@ -148,7 +153,8 @@
     }
    ],
    "art": "A chamber with rows of red seats, and a wall chart showing one-third of the seats shaded for 'retire this year'.",
-   "context": "This card describes the Rajya Sabha and the argument about needing two houses."
+   "context": "This card describes the Rajya Sabha and the argument about needing two houses.",
+   "tier": "req"
   },
   {
    "concept": "Who sits in Parliament? Few women so far, and an argument about the south's share of seats",
@@ -174,7 +180,8 @@
     }
    ],
    "art": "A row of 100 small seated figures with 14 coloured differently, beside a map of India with the southern states outlined.",
-   "context": "This card asks how well Parliament mirrors the people, with two live arguments."
+   "context": "This card asks how well Parliament mirrors the people, with two live arguments.",
+   "tier": "opt"
   },
   {
    "concept": "How a bill becomes a law, and how courts can check Parliament",
@@ -196,7 +203,8 @@
     }
    ],
    "art": "A flow of six boxes joined by arrows: bill, debate, committee, vote in two houses, President's signature, Act, with a small court building off to the side joined by a dotted arrow.",
-   "context": "This card shows the path of a law and the check that follows it."
+   "context": "This card shows the path of a law and the check that follows it.",
+   "tier": "req"
   },
   {
    "concept": "Local government is the third level, and the makers of the Constitution disagreed about villages",
@@ -218,7 +226,8 @@
     }
    ],
    "art": "A three-step pyramid labelled Union, State and Local, with a village well, a streetlight and a waste cart drawn on the bottom step.",
-   "context": "This card places local government in the whole system and gives the disagreement among the Constitution's makers."
+   "context": "This card places local government in the whole system and gives the disagreement among the Constitution's makers.",
+   "tier": "opt"
   },
   {
    "concept": "The gram sabha: every adult of the village, meeting face to face",
@@ -240,7 +249,8 @@
     }
    ],
    "art": "A village meeting under a large tree, people seated on the ground in a wide half-circle, a woman standing to speak and a clerk writing in a register.",
-   "context": "This card explains the gram sabha, the base of the panchayat system."
+   "context": "This card explains the gram sabha, the base of the panchayat system.",
+   "tier": "req"
   },
   {
    "concept": "The three levels of panchayat: village, block and district",
@@ -262,7 +272,8 @@
     }
    ],
    "art": "Three nested outlines, a village inside a block inside a district, with a small office building drawn at each level.",
-   "context": "This card names and describes the three levels of panchayat."
+   "context": "This card names and describes the three levels of panchayat.",
+   "tier": "req"
   },
   {
    "concept": "Seats reserved for women in panchayats: a fair test showed that it changes what gets built",
@@ -284,7 +295,8 @@
     }
    ],
    "art": "A woman panchayat president seated at a desk signing a paper, with villagers waiting and a drinking-water tap being fitted outside the window.",
-   "context": "This card shows how a reservation rule became a fair test, and what the test found."
+   "context": "This card shows how a reservation rule became a fair test, and what the test found.",
+   "tier": "rec"
   },
   {
    "concept": "Towns and cities: nagar panchayat, municipality and municipal corporation",
@@ -306,7 +318,8 @@
     }
    ],
    "art": "Three street scenes in a row growing in size: a small-town market, a busy town bus stand, and a big-city skyline, each with its local body's signboard.",
-   "context": "This card names the local bodies of towns and cities and shows how to find your own."
+   "context": "This card names the local bodies of towns and cities and shows how to find your own.",
+   "tier": "opt"
   },
   {
    "concept": "The Constitution's rights and duties, to read together",
@@ -328,7 +341,8 @@
     }
    ],
    "art": "An open booklet showing six small icons for the six groups of rights: a balance, an open hand, a broken chain, a lamp, a book and a court building.",
-   "context": "This card lists the rights and duties and shows that two rights can pull against each other."
+   "context": "This card lists the rights and duties and shows that two rights can pull against each other.",
+   "tier": "req"
   },
   {
    "concept": "Spotting unequal treatment of women in everyday numbers",
@@ -350,7 +364,8 @@
     }
    ],
    "art": "Two clock faces side by side with a shaded slice for daily unpaid housework, a large slice on one and a small slice on the other.",
-   "context": "This card teaches how to see unfairness in public figures without blaming any family."
+   "context": "This card teaches how to see unfairness in public figures without blaming any family.",
+   "tier": "opt"
   },
   {
    "concept": "Why have women been treated unequally? Several causes, and none of them is nature",
@@ -376,7 +391,8 @@
     }
    ],
    "art": "A Khasi house on a hill slope with a grandmother, mother and youngest daughter at the door, and a small inset of an elephant family walking behind an old female.",
-   "context": "This card gives the main explanations for women's unequal treatment and the evidence that custom, and not nature, is at work."
+   "context": "This card gives the main explanations for women's unequal treatment and the evidence that custom, and not nature, is at work.",
+   "tier": "opt"
   },
   {
    "concept": "Girls' education: from a school that was pelted with mud to a right in the Constitution",
@@ -398,7 +414,8 @@
     }
    ],
    "art": "A woman of the 1850s in a nine-yard sari walking down a lane with a cloth bundle under her arm, small girls with slates following her.",
-   "context": "This card tells how girls' schooling was won and names the law that now protects it."
+   "context": "This card tells how girls' schooling was won and names the law that now protects it.",
+   "tier": "rec"
   },
   {
    "concept": "Kerala and Tamil Nadu: two examples, with more than one explanation each",
@@ -424,7 +441,8 @@
     }
    ],
    "art": "A village verandah at dusk with adults of all ages seated on mats holding slates, taught by a teenage volunteer beside a small electric lamp.",
-   "context": "This card looks at two southern examples and refuses to give either a single cause or a simple verdict."
+   "context": "This card looks at two southern examples and refuses to give either a single cause or a simple verdict.",
+   "tier": "opt"
   },
   {
    "concept": "Laws and steps that protect girls and women",
@@ -438,7 +456,8 @@
    "perspectives": [],
    "one_view": "What each law says is on public record. How well the laws work is disputed, and that argument has its own card.",
    "art": "A timeline from 1956 to 2013 with seven small flags, each carrying a year and a simple icon such as a house deed, a balance and a school.",
-   "context": "This card names the laws and steps that protect girls' and women's rights."
+   "context": "This card names the laws and steps that protect girls' and women's rights.",
+   "tier": "opt"
   },
   {
    "concept": "Dowry: what it is, why it is unfair, and why it is illegal",
@@ -460,7 +479,8 @@
     }
    ],
    "art": "A balance scale with a pile of gold, a vehicle key and banknotes on one pan and an empty pan on the other, with the scale crossed by a red line.",
-   "context": "This card explains dowry and the law against it in plain words."
+   "context": "This card explains dowry and the law against it in plain words.",
+   "tier": "opt"
   },
   {
    "concept": "Dowry in its present form is quite new, and historians disagree about how it spread",
@@ -486,7 +506,8 @@
     }
    ],
    "art": "Two arrows between two houses: an older, faded arrow carrying a small bundle from the groom's house to the bride's, and a newer, thick arrow carrying a large load the other way.",
-   "context": "This card shows that today's dowry has a history, which means it can change again."
+   "context": "This card shows that today's dowry has a history, which means it can change again.",
+   "tier": "opt"
   },
   {
    "concept": "Why a law can fail, and what makes it work",
@@ -512,7 +533,8 @@
     }
    ],
    "art": "A group of village women seated in a circle on a verandah with a savings ledger and a small cash box, one of them reading aloud from a printed sheet.",
-   "context": "This card gives a fair account of why laws fail and how people have made them work."
+   "context": "This card gives a fair account of why laws fail and how people have made them work.",
+   "tier": "rec"
   }
  ],
  "agreed": [

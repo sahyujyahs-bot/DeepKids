@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "The make-up of living tissue has been measured in thousands of species, and the four families are found in all of them.",
    "art": "A bar divided into coloured parts for one human body: a long blue part for water, then parts for protein, lipid, carbohydrate, nucleic acid and minerals, each labelled.",
-   "context": "This card gives the whole list first: water and four families of large molecules, in every living being."
+   "context": "This card gives the whole list first: water and four families of large molecules, in every living being.",
+   "tier": "req"
   },
   {
    "concept": "Three of the four families are chains: small units joined end to end",
@@ -48,7 +49,8 @@
    "perspectives": [],
    "one_view": "That these molecules are chains of joined units was settled by chemists in the first half of the 1900s and is measured routinely.",
    "art": "A jasmine garland beside three drawn chains: beads marked 'sugar', beads of twenty colours marked 'amino acid', and beads of four colours marked 'nucleotide', with a small water drop leaving each new link.",
-   "context": "This card gives the building plan shared by three of the four families, and explains digestion as taking chains apart with water."
+   "context": "This card gives the building plan shared by three of the four families, and explains digestion as taking chains apart with water.",
+   "tier": "req"
   },
   {
    "concept": "Carbohydrates begin with sugars, and glucose is the sugar nearly every cell uses for energy",
@@ -63,7 +65,8 @@
    "perspectives": [],
    "one_view": "The structures of the common sugars were worked out by Emil Fischer and others by about 1900 and are not disputed.",
    "art": "A six-cornered ring labelled 'glucose', and beside it pairs of rings labelled 'sucrose: glucose + fructose' and 'lactose: glucose + galactose', with a sugarcane stalk and a tumbler of milk.",
-   "context": "This card introduces the small sugars, the units from which all bigger carbohydrates are made."
+   "context": "This card introduces the small sugars, the units from which all bigger carbohydrates are made.",
+   "tier": "req"
   },
   {
    "concept": "Starch and glycogen are glucose chains for storing fuel",
@@ -78,7 +81,8 @@
    "perspectives": [],
    "one_view": "The structure and role of starch and glycogen are measured and agreed.",
    "art": "A cut potato with a zoom circle showing coiled, branching chains of six-cornered rings, and a small liver with the same kind of chain drawn inside.",
-   "context": "This card shows how plants and animals store glucose by joining the units into chains."
+   "context": "This card shows how plants and animals store glucose by joining the units into chains.",
+   "tier": "rec"
   },
   {
    "concept": "Cellulose is also a glucose chain, but a different link makes a strong fibre instead of a food store",
@@ -94,7 +98,8 @@
    "perspectives": [],
    "one_view": "The two kinds of link between glucose units are measured facts of chemistry.",
    "art": "Two chains of the same six-cornered rings: one coiled like a spring and labelled 'starch', one straight and stacked in a bundle labelled 'cellulose', with an idli beside the first and a cotton boll beside the second.",
-   "context": "This card pushes against the idea that what a thing is made of decides what it is: the same glucose, joined differently, gives food or fibre."
+   "context": "This card pushes against the idea that what a thing is made of decides what it is: the same glucose, joined differently, gives food or fibre.",
+   "tier": "rec"
   },
   {
    "concept": "Lipids are the molecules that do not mix with water, and fats and oils store the most energy in the least weight",
@@ -110,7 +115,8 @@
    "perspectives": [],
    "one_view": "The structure of fats and their energy content are measured and agreed. How much of each kind of fat suits a person is a question for the lessons on diet, and nutrition scientists still study it.",
    "art": "A fat molecule drawn as a small head with three long zigzag tails, beside a balance scale on which one gram of fat lifts more than two grams of starch.",
-   "context": "This card introduces lipids through the fats and oils, and explains why living beings choose fat for long-term fuel."
+   "context": "This card introduces lipids through the fats and oils, and explains why living beings choose fat for long-term fuel.",
+   "tier": "req"
   },
   {
    "concept": "Lipids build the thin skin around every cell",
@@ -125,7 +131,8 @@
    "perspectives": [],
    "one_view": "The double-layer structure of membranes has been seen with electron microscopes and is accepted.",
    "art": "A cut-through of a round cell with a zoom on its edge showing two rows of small balls with paired tails pointing inward, water on both sides, and one protein gate sitting in the layer.",
-   "context": "This card shows a second great job of lipids: making the boundary of every cell."
+   "context": "This card shows a second great job of lipids: making the boundary of every cell.",
+   "tier": "opt"
   },
   {
    "concept": "Other lipids work as waterproofing, messengers and vitamins",
@@ -140,7 +147,8 @@
    "perspectives": [],
    "one_view": "The structures and roles of these lipids are measured. What level of cholesterol in the blood is best for health is a medical question that doctors continue to study.",
    "art": "A lotus leaf with round water beads on it, a honeycomb with a bee building a cell, and a small four-ring molecule labelled 'cholesterol' sitting in a strip of cell membrane.",
-   "context": "This card widens the lipid family beyond fat and oil, and corrects the idea that cholesterol is only something bad."
+   "context": "This card widens the lipid family beyond fat and oil, and corrects the idea that cholesterol is only something bad.",
+   "tier": "opt"
   },
   {
    "concept": "Proteins are chains of amino acids, and there are twenty kinds of amino acid to choose from",
@@ -155,7 +163,8 @@
    "perspectives": [],
    "one_view": "The twenty standard amino acids and the chain structure of proteins are established. Two further rare amino acids are used by some living beings, which does not change the picture.",
    "art": "A string of beads in twenty different colours, with three short strings below it using the same colours in different orders, labelled 'silk', 'muscle' and 'an enzyme'.",
-   "context": "This card introduces proteins and shows why twenty different units make so many more molecules possible than one repeated unit."
+   "context": "This card introduces proteins and shows why twenty different units make so many more molecules possible than one repeated unit.",
+   "tier": "req"
   },
   {
    "concept": "A protein works because of its folded shape, and heat or acid can undo the fold",
@@ -182,7 +191,8 @@
     }
    ],
    "art": "A bead chain on the left, the same chain folded into a compact knot with a pocket in the middle, and on the right the chain loosened and tangled over a small flame, with a fried egg beside it.",
-   "context": "This card explains that a protein's shape is what does the work, and shows what the child sees in the kitchen when the shape is lost."
+   "context": "This card explains that a protein's shape is what does the work, and shows what the child sees in the kitchen when the shape is lost.",
+   "tier": "req"
   },
   {
    "concept": "Proteins do most of the work in a cell: speeding reactions, carrying, building, moving, defending and signalling",
@@ -197,7 +207,8 @@
    "perspectives": [],
    "one_view": "These roles of proteins are established by a century of biochemistry.",
    "art": "Six small pictures in a ring around the word 'proteins': a pair of scissors for enzymes, a red blood cell carrying dots, a rope for collagen, an arm bending, a Y-shaped antibody gripping a germ, and a letter being posted for hormones.",
-   "context": "This card lists the main kinds of work proteins do, so the child sees why cells make so many of them."
+   "context": "This card lists the main kinds of work proteins do, so the child sees why cells make so many of them.",
+   "tier": "req"
   },
   {
    "concept": "Enzymes: each one fits one job and makes one reaction go thousands of times faster",
@@ -212,7 +223,8 @@
    "perspectives": [],
    "one_view": "How enzymes work has been measured for thousands of enzymes. The lesson on speeding up and slowing down a change describes catalysts more generally.",
    "art": "A folded protein with a pocket, a starch chain entering the pocket, and two sugar units leaving, with a small counter beside it showing a very large number per second.",
-   "context": "This card looks closely at the proteins that control every reaction in a cell."
+   "context": "This card looks closely at the proteins that control every reaction in a cell.",
+   "tier": "rec"
   },
   {
    "concept": "Protein in food: your body needs nine amino acids from outside, and many kinds of plate supply them",
@@ -227,7 +239,8 @@
    "perspectives": [],
    "one_view": "Which amino acids are essential for humans was established by feeding studies in the 1930s and 1940s and is agreed. How much protein a person needs each day depends on the person, and is covered in the lessons on diet.",
    "art": "A plate of idli with sambar beside a plate with an egg and a piece of fish, and under both the same row of nine coloured beads all ticked.",
-   "context": "This card connects proteins to the dinner plate and states fairly that many kinds of food supply the needed amino acids."
+   "context": "This card connects proteins to the dinner plate and states fairly that many kinds of food supply the needed amino acids.",
+   "tier": "rec"
   },
   {
    "concept": "Your body is built from food that has been taken apart and put together again, and the rebuilding never stops",
@@ -254,7 +267,8 @@
     }
    ],
    "art": "A fountain keeping the same shape while water flows through, and beside it the outline of a child with small coloured dots entering from a plate of food and other dots leaving.",
-   "context": "This card replaces the picture of the body as a fixed thing with the measured fact that its molecules are constantly exchanged with food."
+   "context": "This card replaces the picture of the body as a fixed thing with the measured fact that its molecules are constantly exchanged with food.",
+   "tier": "opt"
   },
   {
    "concept": "Nucleic acids carry the instructions: three letters of DNA or RNA stand for one amino acid",
@@ -268,7 +282,8 @@
    "perspectives": [],
    "one_view": "The genetic code has been read in thousands of species and confirmed by building genes to order.",
    "art": "A strip of letters in groups of three, each group joined by a line to one coloured bead, and the beads joined into a short chain that begins to fold.",
-   "context": "This card introduces the fourth family and adds what the DNA lessons leave out: the code that joins nucleic acids to proteins."
+   "context": "This card introduces the fourth family and adds what the DNA lessons leave out: the code that joins nucleic acids to proteins.",
+   "tier": "req"
   },
   {
    "concept": "One nucleotide, ATP, carries energy around every cell",
@@ -283,7 +298,8 @@
    "perspectives": [],
    "one_view": "The role of ATP as the common energy carrier of cells has been confirmed in every living being studied.",
    "art": "A market with one big note being changed into many small coins marked 'ATP', and the coins being handed over at stalls labelled 'muscle', 'building proteins' and 'copying DNA'.",
-   "context": "This card shows that the nucleotide family also supplies the energy carrier of all cells."
+   "context": "This card shows that the nucleotide family also supplies the energy carrier of all cells.",
+   "tier": "opt"
   },
   {
    "concept": "The ribosome is where instructions become proteins, and is built from both RNA and protein",
@@ -298,7 +314,8 @@
    "perspectives": [],
    "one_view": "The structure and working of the ribosome have been confirmed by several laboratories using different methods.",
    "art": "A two-part blob sitting on a ribbon of letters, with a chain of coloured beads growing out of the top and small carrier molecules bringing single beads in from the side.",
-   "context": "This card shows the place where nucleic acids and proteins meet, and credits the scientists who made its structure visible."
+   "context": "This card shows the place where nucleic acids and proteins meet, and credits the scientists who made its structure visible.",
+   "tier": "opt"
   },
   {
    "concept": "The four families are often joined to one another, as in the sugars that mark your blood group",
@@ -313,7 +330,8 @@
    "perspectives": [],
    "one_view": "The chemistry of the ABO blood groups was worked out in the 1950s and is not disputed.",
    "art": "Three red blood cells with small chains sticking out: one chain ending in a triangle labelled A, one ending in a square labelled B, and one with the tip missing labelled O.",
-   "context": "This card shows that the four families combine, and gives a familiar example in blood groups."
+   "context": "This card shows that the four families combine, and gives a familiar example in blood groups.",
+   "tier": "opt"
   },
   {
    "concept": "Every living being uses the same four families and nearly the same code",
@@ -336,7 +354,8 @@
     }
    ],
    "art": "A tiger, a tamarind tree, a mushroom and a bacterium in the four corners, each joined by a line to the same small set of symbols in the centre: a DNA ladder, a ribosome, a bead chain, a membrane and ATP.",
-   "context": "This card steps back to show that the four families and the code are shared by all known life."
+   "context": "This card steps back to show that the four families and the code are shared by all known life.",
+   "tier": "opt"
   },
   {
    "concept": "Life uses left-handed amino acids and right-handed sugars, and nobody knows why",
@@ -358,7 +377,8 @@
     }
    ],
    "art": "Two hands held up palm to palm with a mirror line between them, and under each hand a small molecule drawn as a mirror image of the other, one ticked 'used by life' and one marked with a question mark.",
-   "context": "This card tells the child about a plain fact of life's molecules that science cannot yet explain."
+   "context": "This card tells the child about a plain fact of life's molecules that science cannot yet explain.",
+   "tier": "opt"
   },
   {
    "concept": "Which came first? Proteins need nucleic acids to be built, and nucleic acids need proteins to be copied",
@@ -384,7 +404,8 @@
     }
    ],
    "art": "A hen and an egg facing each other, relabelled 'protein' and 'nucleic acid', with three thought-bubbles above them showing an RNA strand, a sea-floor vent and a shallow pool in sunlight.",
-   "context": "This card presents a live scientific debate about how the molecules of life first got started."
+   "context": "This card presents a live scientific debate about how the molecules of life first got started.",
+   "tier": "opt"
   },
   {
    "concept": "Are these molecules alive? Science has no agreed definition of life",
@@ -406,7 +427,8 @@
     }
    ],
    "art": "A row from left to right: a single folded protein, a strand of DNA, a virus, a bacterium and a child, with a dotted line labelled 'alive?' that a hand is holding and has not yet placed anywhere.",
-   "context": "This card says plainly that the word 'life' has no final definition and invites the child to place the line."
+   "context": "This card says plainly that the word 'life' has no final definition and invites the child to place the line.",
+   "tier": "opt"
   }
  ],
  "agreed": [

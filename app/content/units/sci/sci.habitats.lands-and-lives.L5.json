@@ -174,7 +174,8 @@
     "The Sundarbans have salty tidal mud and mangrove trees. Crabs, mudskippers and swimming tigers live there."
    ],
    "perspectives": [],
-   "art": "Three small landscapes in a row, a sandy desert, a wet green hill forest and a muddy mangrove swamp, each with one animal."
+   "art": "Three small landscapes in a row, a sandy desert, a wet green hill forest and a muddy mangrove swamp, each with one animal.",
+   "tier": "req"
   },
   {
    "concept": "What makes one region differ from another: rain, height, salt and soil",
@@ -188,7 +189,8 @@
     "For soil, rainforest soil keeps its plant food in the top few centimetres, so even giant trees have shallow roots."
    ],
    "perspectives": [],
-   "art": "Four simple signs in a row: a rain gauge, a mountain with a height scale, a pinch of salt falling into water, and a spade of soil."
+   "art": "Four simple signs in a row: a rain gauge, a mountain with a height scale, a pinch of salt falling into water, and a spade of soil.",
+   "tier": "req"
   },
   {
    "concept": "Five kinds of forest, from wet to dry",
@@ -202,7 +204,8 @@
     "Himalayan forest: deodar and fir trees on cold slopes, where snow slides off their sloping branches."
    ],
    "perspectives": [],
-   "art": "Five trees in a row from wet to dry: a tall rainforest tree, a leafy sal, a bare dry-season teak, a thorny babool and a mangrove with roots in the mud, with a rain gauge beneath each."
+   "art": "Five trees in a row from wet to dry: a tall rainforest tree, a leafy sal, a bare dry-season teak, a thorny babool and a mangrove with roots in the mud, with a rain gauge beneath each.",
+   "tier": "req"
   },
   {
    "concept": "India's ten ecological regions",
@@ -217,7 +220,8 @@
     "On the coast at Puri in Odisha, fishing families push their boats into the surf each morning. Children pick up sea shells on the sand. The sand artist Sudarsan Pattnaik, who grew up in Puri, shapes huge sculptures on its beach. Olive ridley turtles come to nest on Odisha's shore. The Thar is hundreds of kilometres from any sea. There, families keep camels and sheep, and save rain in kunds."
    ],
    "perspectives": [],
-   "art": "A map of India divided into ten coloured zones with a key down the side."
+   "art": "A map of India divided into ten coloured zones with a key down the side.",
+   "tier": "req"
   },
   {
    "concept": "Mountains and rain: the wet side and the dry side",
@@ -230,7 +234,8 @@
     "Mawsynram is on the wet side and gets about 1,190 centimetres. A hundred kilometres north, Guwahati gets about 170."
    ],
    "perspectives": [],
-   "art": "A side view of the Western Ghats with arrows of wet wind rising from the sea, heavy rain on the left slope, and thin dry air sinking over a brown plateau on the right."
+   "art": "A side view of the Western Ghats with arrows of wet wind rising from the sea, heavy rain on the left slope, and thin dry air sinking over a brown plateau on the right.",
+   "tier": "req"
   },
   {
    "concept": "Height: every kilometre up is about six degrees cooler",
@@ -244,7 +249,8 @@
     "In cold, high hills, people build and dress for the cold. In snowy parts of Himachal Pradesh and Kashmir, houses have steep sloping roofs, so snow slides off before its weight can break them. Families wear thick wool, such as the pheran in Kashmir. Himalayan slopes are so steep that farmers cut them into flat steps, called terraces, to grow crops. Fir and deodar trees are cone-shaped, so snow slips off their branches."
    ],
    "perspectives": [],
-   "art": "A mountain slope with five bands from bottom to top: broad-leaved forest, oak and rhododendron, fir trees, grass, and snow, with a thermometer beside each band."
+   "art": "A mountain slope with five bands from bottom to top: broad-leaved forest, oak and rhododendron, fir trees, grass, and snow, with a thermometer beside each band.",
+   "tier": "opt"
   },
   {
    "concept": "The Andaman and Nicobar Islands: rainforest, buttress roots and coral reefs",
@@ -258,7 +264,8 @@
     "Barren Island, in the Andaman Sea, is India's only active volcano."
    ],
    "perspectives": [],
-   "art": "An island seen in cut-away: tall rainforest trees with fin-like roots on thin soil above, and a coral reef with fish in clear water below."
+   "art": "An island seen in cut-away: tall rainforest trees with fin-like roots on thin soil above, and a coral reef with fish in clear water below.",
+   "tier": "opt"
   },
   {
    "concept": "The Sundarbans: a forest in salty mud",
@@ -272,7 +279,8 @@
     "The Indian part of the Sundarbans has about 100 tigers."
    ],
    "perspectives": [],
-   "art": "A muddy creek at low tide with mangrove trees on both banks, pencil-like roots sticking up from the mud, a mudskipper on the bank and a tiger swimming across."
+   "art": "A muddy creek at low tide with mangrove trees on both banks, pencil-like roots sticking up from the mud, a mudskipper on the bank and a tiger swimming across.",
+   "tier": "rec"
   },
   {
    "concept": "North-East India: the wettest hills, living bridges and a floating park",
@@ -286,7 +294,8 @@
     "The Apatani people of Arunachal Pradesh raise fish in the same flooded fields where their rice grows."
    ],
    "perspectives": [],
-   "art": "A wide lake with round floating islands of green plants, a deer with curved antlers standing on one of them, and blue hills behind."
+   "art": "A wide lake with round floating islands of green plants, a deer with curved antlers standing on one of them, and blue hills behind.",
+   "tier": "opt"
   },
   {
    "concept": "The Western Ghats: rainforest, sholas and protected valleys",
@@ -300,7 +309,8 @@
     "The Kani people of the Agasthya hills know hundreds of forest plants and their uses."
    ],
    "perspectives": [],
-   "art": "High grassy hills covered with blue flowers, dark shola forest in the valleys, and a Nilgiri tahr standing on a rock."
+   "art": "High grassy hills covered with blue flowers, dark shola forest in the valleys, and a Nilgiri tahr standing on a rock.",
+   "tier": "rec"
   },
   {
    "concept": "Two kinds of desert: the hot Thar and cold Ladakh",
@@ -313,7 +323,8 @@
     "Ladakh has snow leopards, wild asses called kiang, and black-necked cranes who nest beside high lakes."
    ],
    "perspectives": [],
-   "art": "Two scenes side by side: a round mud house beside a covered tank on sand dunes, and a flat-roofed mud-brick house under snowy peaks with a water channel running past."
+   "art": "Two scenes side by side: a round mud house beside a covered tank on sand dunes, and a flat-roofed mud-brick house under snowy peaks with a water channel running past.",
+   "tier": "opt"
   },
   {
    "concept": "Birds and animals of the regions, and the parks that guard them",
@@ -327,7 +338,8 @@
     "Keoladeo National Park in Rajasthan: winter birds from the far north."
    ],
    "perspectives": [],
-   "art": "A map of India with four small pictures joined by lines to their parks: a rhinoceros, a lion, a tiger and a flock of birds over a lake."
+   "art": "A map of India with four small pictures joined by lines to their parks: a rhinoceros, a lion, a tiger and a flock of birds over a lake.",
+   "tier": "opt"
   },
   {
    "concept": "Endemic and rare: why unique places have living beings of their own",
@@ -341,7 +353,8 @@
     "On a floating lake, the sangai deer lives at Loktak Lake in Manipur."
    ],
    "perspectives": [],
-   "art": "A map of India with four small pictures joined to their places by lines: a hornbill, a mountain goat, a wild ass and a deer with curved antlers."
+   "art": "A map of India with four small pictures joined to their places by lines: a hornbill, a mountain goat, a wild ass and a deer with curved antlers.",
+   "tier": "opt"
   },
   {
    "concept": "Traditional knowledge: what it is and how it is built",
@@ -356,7 +369,8 @@
     "In the Agasthya hills, the Kani people use the arogyapacha plant against tiredness."
    ],
    "perspectives": [],
-   "art": "A grandmother showing a girl how to tie a young tree root along a bamboo pole across a small stream."
+   "art": "A grandmother showing a girl how to tie a young tree root along a bamboo pole across a small stream.",
+   "tier": "rec"
   },
   {
    "concept": "Knowledge fits the land where it was tested",
@@ -369,7 +383,8 @@
     "A living root bridge would die in the Thar. The rubber fig needs wet air all year."
    ],
    "perspectives": [],
-   "art": "Two paper towers side by side: a tall thin one standing in still air, and the same tower falling over while a short wide tower stands firm in front of a fan."
+   "art": "Two paper towers side by side: a tall thin one standing in still air, and the same tower falling over while a short wide tower stands firm in front of a fan.",
+   "tier": "opt"
   },
   {
    "concept": "Is traditional knowledge a kind of science?",
@@ -395,7 +410,8 @@
      "explanation": "Traditional knowledge is knowledge, practice and belief joined together and handed down. It is a different way of knowing, which overlaps with science and can work beside it."
     }
    ],
-   "art": "A scientist with a notebook and an older forest guide kneeling on either side of a small plant, both pointing at the fruit."
+   "art": "A scientist with a notebook and an older forest guide kneeling on either side of a small plant, both pointing at the fruit.",
+   "tier": "opt"
   },
   {
    "concept": "Do mangroves protect a coast from a tsunami?",
@@ -421,7 +437,8 @@
      "explanation": "In the Odisha cyclone of 1999, villages with wider mangroves had fewer deaths, even after allowing for distance and height. Mangroves do protect against storm floods."
     }
    ],
-   "art": "A coastal village seen from above with a belt of mangroves between the houses and the sea, and a second village on a bare beach nearby."
+   "art": "A coastal village seen from above with a belt of mangroves between the houses and the sea, and a second village on a bare beach nearby.",
+   "tier": "opt"
   },
   {
    "concept": "Why India has so many kinds of land",
@@ -434,7 +451,8 @@
     "The earthquake of 26 December 2004 happened where the Indian plate slides under its neighbour, near Sumatra."
    ],
    "perspectives": [],
-   "art": "A globe showing India as a separate piece of land drifting north across the ocean towards Asia, with a dotted path behind it and mountains crumpling up where the two meet."
+   "art": "A globe showing India as a separate piece of land drifting north across the ocean towards Asia, with a dotted path behind it and mountains crumpling up where the two meet.",
+   "tier": "req"
   },
   {
    "concept": "India's natural heritage: ours to use with care",
@@ -456,7 +474,8 @@
      "explanation": "Steel for bridges and railways needs iron from the ground, and a mine gives work to many families. Mining should be done with care, and the land mended after."
     }
    ],
-   "art": "A family standing on a hill looking at a forest, a river and a far line of mountains, with a wooden bangle box of lac bangles in the child's hand."
+   "art": "A family standing on a hill looking at a forest, a river and a far line of mountains, with a wooden bangle box of lac bangles in the child's hand.",
+   "tier": "opt"
   }
  ],
  "agreed": [

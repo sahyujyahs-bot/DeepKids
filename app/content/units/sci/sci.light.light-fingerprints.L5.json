@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "That light can be spread into a spectrum, and that each place in it matches one wavelength, has been measured and agreed since the early 1800s.",
    "art": "A beam of white light entering a prism and fanning out to a band from red to violet on a wall, with a small ruler under the band marked 700 at red and 400 at violet.",
-   "context": "This card says what a spectrum is and why spreading light out shows more than the eye can."
+   "context": "This card says what a spectrum is and why spreading light out shows more than the eye can.",
+   "tier": "req"
   },
   {
    "concept": "An old music disc spreads light too, and the tool that does this job is called a spectroscope",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "How a grating spreads light is ordinary, measured optics, and no other account of it is in use.",
    "art": "A close-up of a disc's surface showing fine parallel ridges, with white light arriving and red, green and blue rays leaving at three different angles.",
-   "context": "This card explains how a disc spreads light, and why a narrow slit keeps the colours from smearing."
+   "context": "This card explains how a disc spreads light, and why a narrow slit keeps the colours from smearing.",
+   "tier": "opt"
   },
   {
    "concept": "A glowing solid gives a smooth band, and a glowing thin gas gives separate bright lines",
@@ -64,7 +66,8 @@
    "perspectives": [],
    "one_view": "These two kinds of spectrum can be seen by anyone with a spectroscope, and nobody disputes them.",
    "art": "Two bands one above the other: a smooth rainbow labelled 'hot wire', and a black band with a few thin bright lines labelled 'thin glowing gas'.",
-   "context": "This card shows that the kind of spectrum depends on what is glowing: a solid or a thin gas."
+   "context": "This card shows that the kind of spectrum depends on what is glowing: a solid or a thin gas.",
+   "tier": "req"
   },
   {
    "concept": "Every element gives its own set of lines, and no two elements share a set",
@@ -79,7 +82,8 @@
    "perspectives": [],
    "one_view": "The line positions of every element have been measured in laboratories many times, and the tables are used all over the world.",
    "art": "Three black strips labelled hydrogen, sodium and mercury, each with its own bright lines at different places along the same ruler of wavelengths.",
-   "context": "This card gives the central fact of the lesson: each element has a set of lines that no other element has."
+   "context": "This card gives the central fact of the lesson: each element has a set of lines that no other element has.",
+   "tier": "req"
   },
   {
    "concept": "Flame colours were the first clue: salt turns a flame yellow, and fireworks use the same fact",
@@ -94,7 +98,8 @@
    "perspectives": [],
    "one_view": "Which element gives which flame colour is settled chemistry, checked in school and college laboratories every year.",
    "art": "A Deepavali night sky over a town with red, green, blue and yellow firework bursts, each labelled with its element: strontium, barium, copper, sodium.",
-   "context": "This card tells how flame colours first linked colour to elements, and why a spectroscope does the job better than the eye."
+   "context": "This card tells how flame colours first linked colour to elements, and why a spectroscope does the job better than the eye.",
+   "tier": "req"
   },
   {
    "concept": "Two people in Germany matched lines to elements, and found two new elements by their light alone",
@@ -109,7 +114,8 @@
    "perspectives": [],
    "one_view": "The discoveries of caesium and rubidium by their spectra are well recorded, and the elements were later prepared and weighed.",
    "art": "A laboratory bench with a small clean burner flame, a brass spectroscope pointed at it, and a notebook page with strips of lines.",
-   "context": "This card tells how line patterns became a trusted way to find elements, even ones nobody had met."
+   "context": "This card tells how line patterns became a trusted way to find elements, even ones nobody had met.",
+   "tier": "rec"
   },
   {
    "concept": "The lines come from fixed steps of energy inside each atom",
@@ -136,7 +142,8 @@
     }
    ],
    "art": "A ladder with unevenly spaced steps beside an atom, an electron dropping from the third step to the second, and a red wavy arrow leaving.",
-   "context": "This card explains where the lines come from: electrons dropping between fixed energy levels."
+   "context": "This card explains where the lines come from: electrons dropping between fixed energy levels.",
+   "tier": "req"
   },
   {
    "concept": "Sunlight has thin dark lines in it, where colours are missing",
@@ -151,7 +158,8 @@
    "perspectives": [],
    "one_view": "The dark lines are seen by every instrument that spreads sunlight finely, and their positions are agreed.",
    "art": "A wide band of the Sun's colours crossed by many thin dark lines, with the letters C, D, F and H marked under four of the strongest.",
-   "context": "This card introduces the dark lines in sunlight, the puzzle that the next card solves."
+   "context": "This card introduces the dark lines in sunlight, the puzzle that the next card solves.",
+   "tier": "req"
   },
   {
    "concept": "A cooler gas takes away exactly the colours it would give out, so the dark lines name the gas",
@@ -166,7 +174,8 @@
    "perspectives": [],
    "one_view": "That a gas absorbs the same lines it emits has been tested in laboratories since 1859 and follows from the energy levels of atoms.",
    "art": "Three panels: a glowing gas giving bright lines, a hot lamp giving a smooth band, and the lamp seen through the cool gas giving the same band with dark lines at the same places.",
-   "context": "This card explains what makes dark lines, and how they show which elements are in the Sun's outer gas."
+   "context": "This card explains what makes dark lines, and how they show which elements are in the Sun's outer gas.",
+   "tier": "req"
   },
   {
    "concept": "The sky and the ground are made of the same elements",
@@ -197,7 +206,8 @@
     }
    ],
    "art": "A split picture: a blacksmith's spark with a strip of iron lines under it, and the Sun with a strip of dark lines at the same places.",
-   "context": "This card tells what the matched lines showed: the Sun and stars are made of the same elements as the Earth."
+   "context": "This card tells what the matched lines showed: the Sun and stars are made of the same elements as the Earth.",
+   "tier": "opt"
   },
   {
    "concept": "Helium was found on the Sun, seen from Guntur, 27 years before it was found on Earth",
@@ -212,7 +222,8 @@
    "perspectives": [],
    "one_view": "The dates and the line are well recorded. Historians differ a little on how to share the credit among Janssen, Pogson, Lockyer and Frankland.",
    "art": "A camp of tents and brass telescopes at Guntur under a darkened sky with a black disc and a glowing rim, and a strip of spectrum with one yellow line circled.",
-   "context": "This card tells how an element was discovered in the Sun's light, from India, before anyone had found it on Earth."
+   "context": "This card tells how an element was discovered in the Sun's light, from India, before anyone had found it on Earth.",
+   "tier": "rec"
   },
   {
    "concept": "Women at Harvard sorted the spectra of hundreds of thousands of stars into classes",
@@ -227,7 +238,8 @@
    "perspectives": [],
    "one_view": "The classes and the women who made them are well recorded. What the classes meant was unknown at the time, and the next two cards tell how it was worked out.",
    "art": "A woman at a sloping desk by a window, studying a glass photograph plate covered in tiny streaks with a magnifying lens, with boxes of plates stacked beside her.",
-   "context": "This card tells who sorted the stars by their spectra, and the puzzle their sorting raised."
+   "context": "This card tells who sorted the stars by their spectra, and the puzzle their sorting raised.",
+   "tier": "opt"
   },
   {
    "concept": "Meghnad Saha showed that a star's lines depend on its temperature, and not only on what the star is made of",
@@ -242,7 +254,8 @@
    "perspectives": [],
    "one_view": "Saha's equation is tested physics, used daily in astronomy. Astronomers of the time, such as Henry Norris Russell, took it up within a few years.",
    "art": "Three stars in a row, blue-white, white and orange, each with a strip of spectrum below, the hydrogen lines faint, strong and faint, and a thermometer scale running under all three.",
-   "context": "This card explains why stars made of the same elements show different lines: their temperatures differ."
+   "context": "This card explains why stars made of the same elements show different lines: their temperatures differ.",
+   "tier": "opt"
   },
   {
    "concept": "Cecilia Payne found that the stars are mostly hydrogen and helium, and was told this was impossible",
@@ -265,7 +278,8 @@
     }
    ],
    "art": "A young woman at a desk with strips of star spectra and pages of sums, and beside her a round chart of the Sun: a huge slice marked hydrogen, a large slice marked helium and a thin sliver marked everything else.",
-   "context": "This card tells the main discovery of the lesson, who made it, and how she came to doubt it in her own thesis."
+   "context": "This card tells the main discovery of the lesson, who made it, and how she came to doubt it in her own thesis.",
+   "tier": "rec"
   },
   {
    "concept": "A line's exact place shifts if the source is moving towards us or away, which gives its speed",
@@ -280,7 +294,8 @@
    "perspectives": [],
    "one_view": "The Doppler shift is measured for sound and light every day, including in traffic speed guns and weather radar.",
    "art": "A star with waves bunched on the side facing a telescope and stretched on the other side, and two strips of the same line pattern, one slid slightly towards blue and one towards red.",
-   "context": "This card shows that the same lines also tell how fast a star or galaxy is moving towards us or away."
+   "context": "This card shows that the same lines also tell how fast a star or galaxy is moving towards us or away.",
+   "tier": "opt"
   },
   {
    "concept": "Lines also tell temperature, spin and magnetism, and Indian observatories read the Sun this way",
@@ -295,7 +310,8 @@
    "perspectives": [],
    "one_view": "Each of these effects has been produced in the laboratory and matched to the sky.",
    "art": "The white observatory domes on a hill at Kodaikanal, with a strip of spectrum beside them in which one dark line is split into three.",
-   "context": "This card shows what else a spectrum tells besides the elements, and where in India the Sun's spectrum is read."
+   "context": "This card shows what else a spectrum tells besides the elements, and where in India the Sun's spectrum is read.",
+   "tier": "opt"
   },
   {
    "concept": "Molecules have fingerprints too, which C. V. Raman found in Kolkata",
@@ -310,7 +326,8 @@
    "perspectives": [],
    "one_view": "The Raman effect is measured in laboratories worldwide. Historians note that two Soviet physicists, Grigory Landsberg and Leonid Mandelstam, saw the same effect in crystals in the same month.",
    "art": "A beam of green light passing through a glass flask of clear liquid, with faint light leaving sideways and a strip showing one strong green line and two faint lines beside it.",
-   "context": "This card extends fingerprints from atoms to molecules, and tells of the discovery made in Kolkata in 1928."
+   "context": "This card extends fingerprints from atoms to molecules, and tells of the discovery made in Kolkata in 1928.",
+   "tier": "opt"
   },
   {
    "concept": "Living bodies have spectra, and they are read on a fingertip and from a satellite",
@@ -325,7 +342,8 @@
    "perspectives": [],
    "one_view": "These absorption patterns are measured and used every day in farming and medicine.",
    "art": "A fingertip in a clip with red light passing through it, and beside it a satellite above green and brown fields with arrows of red and infrared light rising to it.",
-   "context": "This card shows the same idea at work on living beings: plants read from orbit and blood read through a finger."
+   "context": "This card shows the same idea at work on living beings: plants read from orbit and blood read through a finger.",
+   "tier": "opt"
   },
   {
    "concept": "Some strange lines turned out to be new elements, and some did not",
@@ -340,7 +358,8 @@
    "perspectives": [],
    "one_view": "Both lines have since been produced from oxygen and iron, so their owners are known.",
    "art": "Three name cards pinned on a board: 'helium' with a tick, and 'nebulium' and 'coronium' each crossed out and relabelled 'oxygen' and 'iron'.",
-   "context": "This card shows the method correcting itself: one guessed element was real, and two were known elements in strange conditions."
+   "context": "This card shows the method correcting itself: one guessed element was real, and two were known elements in strange conditions.",
+   "tier": "opt"
   },
   {
    "concept": "How much oxygen and carbon the Sun holds is still argued over",
@@ -363,7 +382,8 @@
     }
    ],
    "art": "The Sun cut open like a fruit, its surface drawn as boiling cells on one half and as ripples of sound waves on the other, with two labels showing two different numbers for oxygen.",
-   "context": "This card shows that reading amounts from lines still depends on models, and that the Sun's own recipe is not fully settled."
+   "context": "This card shows that reading amounts from lines still depends on models, and that the Sun's own recipe is not fully settled.",
+   "tier": "opt"
   },
   {
    "concept": "Most of the universe gives no lines at all",
@@ -386,7 +406,8 @@
     }
    ],
    "art": "A spiral galaxy with its bright stars in the middle and a faint grey cloud drawn far beyond them, with a question mark and a blank spectrum strip beside the cloud.",
-   "context": "This card marks the limit of the method: spectra read only matter that deals with light, and most matter may not."
+   "context": "This card marks the limit of the method: spectra read only matter that deals with light, and most matter may not.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "That a compass needle is a magnet turning in the Earth's field has been tested for more than 400 years and is agreed. What makes the Earth's field is a later card.",
    "art": "A compass needle balanced on a point, with faint curved lines for the Earth's field running through the room and the needle lying along them.",
-   "context": "This card gives the two ideas everything else needs: what a magnetic field is, and why a compass needle turns."
+   "context": "This card gives the two ideas everything else needs: what a magnetic field is, and why a compass needle turns.",
+   "tier": "req"
   },
   {
    "concept": "A compass shows the sum of every field at its spot, and it cannot tell you which part came from where",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "That magnetic fields add together is measured and agreed. No other scientific account is in use.",
    "art": "A compass on a floor with four arrows reaching the needle: one from the Earth, one from a steel almirah, one from a magnet and one from a pillar, and the needle lying along their total.",
-   "context": "This card gives the result of the Home Field Map: a compass reading is always a sum."
+   "context": "This card gives the result of the Home Field Map: a compass reading is always a sum.",
+   "tier": "req"
   },
   {
    "concept": "A coil of wire carrying a current is a magnet that can be switched on and off: an electromagnet",
@@ -73,7 +75,8 @@
     }
    ],
    "art": "A loop with one AA cell, a small lit torch bulb and a coil of wire, with a compass beside the coil and its needle swung towards the coil.",
-   "context": "This card explains the electromagnet, which later cards use to measure, cancel and copy the Earth's field."
+   "context": "This card explains the electromagnet, which later cards use to measure, cancel and copy the Earth's field.",
+   "tier": "req"
   },
   {
    "concept": "Put a coil's field across the Earth's field, and the needle settles in between: this turns a compass into a measuring tool",
@@ -96,7 +99,8 @@
     }
    ],
    "art": "A compass inside a flat coil, with two arrows at right angles, one for the Earth's field and one for the coil's, and the needle between them at 45 degrees.",
-   "context": "This card shows how two fields share one needle, and how that lets a coil and a compass measure each other."
+   "context": "This card shows how two fields share one needle, and how that lets a coil and a compass measure each other.",
+   "tier": "req"
   },
   {
    "concept": "The Earth's field at any place needs three numbers: how strong it is, which way it points along the ground, and how steeply it dips",
@@ -111,7 +115,8 @@
    "perspectives": [],
    "one_view": "These three numbers are measured all over the world and are agreed. The open questions begin when we ask where the field comes from and how animals sense it.",
    "art": "A globe with small arrows that stand upright at the poles and lie flat at the equator, with a number for strength beside each.",
-   "context": "This card names the three numbers that describe the Earth's field at a place. Later cards say which of them an instrument or an animal reads."
+   "context": "This card names the three numbers that describe the Earth's field at a place. Later cards say which of them an instrument or an animal reads.",
+   "tier": "req"
   },
   {
    "concept": "A steel ship bends her own compass, and a coil with current can cancel the ship's field",
@@ -126,7 +131,8 @@
    "perspectives": [],
    "one_view": "The deviation of ship compasses and the use of coils to cancel a ship's field are well-known engineering. Nobody disputes how they work.",
    "art": "A ship seen from above, circled by a coil wire, with a compass on the bridge and arrows for the Earth's field and the ship's field.",
-   "context": "This card shows a large real case of fields adding up, and an electromagnet used to take a field away."
+   "context": "This card shows a large real case of fields adding up, and an electromagnet used to take a field away.",
+   "tier": "opt"
   },
   {
    "concept": "To measure the Earth's field alone, people build huts with no iron in them, and send sensors into space",
@@ -141,7 +147,8 @@
    "perspectives": [],
    "one_view": "Measuring the field is a matter of engineering, and the methods are agreed.",
    "art": "A small hut labelled 'no iron' with an instrument inside, a satellite above, and a close-up of a small iron core inside two coils.",
-   "context": "This card explains how the Earth's share of the field is measured and recorded, which lets later cards describe how it changes."
+   "context": "This card explains how the Earth's share of the field is measured and recorded, which lets later cards describe how it changes.",
+   "tier": "opt"
   },
   {
    "concept": "Under the rock, the Earth has a layer of liquid iron about 2,260 kilometres thick, with a solid iron ball at the centre",
@@ -164,7 +171,8 @@
     }
    ],
    "art": "A cut-open Earth with four labelled layers: thin crust, thick rocky mantle, liquid outer core and solid inner core, with an earthquake wave stopped at the liquid.",
-   "context": "This card describes the inside of the Earth and how we know it, before the lesson asks how that inside makes a field."
+   "context": "This card describes the inside of the Earth and how we know it, before the lesson asks how that inside makes a field.",
+   "tier": "req"
   },
   {
    "concept": "The core is far too hot to be a fixed magnet, so the Earth's field cannot be stored",
@@ -187,7 +195,8 @@
     }
    ],
    "art": "A glowing red-hot nail that drops a pin, beside a cool nail that holds a pin, with an arrow to a hot Earth core labelled 'too hot to store magnetism'.",
-   "context": "This card rules out the bar-magnet picture, so that the next card can say what makes the field."
+   "context": "This card rules out the bar-magnet picture, so that the next card can say what makes the field.",
+   "tier": "req"
   },
   {
    "concept": "Churning liquid iron in the outer core makes electric currents, and those currents make the Earth's field",
@@ -214,7 +223,8 @@
     }
    ],
    "art": "A cut-open Earth showing a solid inner core, a liquid outer core with spiral columns of flow, and the rock above.",
-   "context": "This card says what makes the Earth's field, and ties it to electromagnets and generators."
+   "context": "This card says what makes the Earth's field, and ties it to electromagnets and generators.",
+   "tier": "req"
   },
   {
    "concept": "What has kept the core churning for billions of years? Scientists disagree about the age of the solid inner core",
@@ -240,7 +250,8 @@
     }
    ],
    "art": "A time line from a young Earth to now, with the inner core drawn as a small circle that grows, and a question mark over its starting time.",
-   "context": "This card shows that even for a field we measure well, the story of what powers it is still being worked out."
+   "context": "This card shows that even for a field we measure well, the story of what powers it is still being worked out.",
+   "tier": "opt"
   },
   {
    "concept": "The Earth's field has swapped its north and south many times, and cooled lava keeps the record",
@@ -255,7 +266,8 @@
    "perspectives": [],
    "one_view": "That the field has reversed many times is agreed, from rocks on every continent and from the sea floor. Why and when each reversal happens is an open question.",
    "art": "A cliff of stacked lava layers, each with a small arrow, some arrows pointing one way and some the opposite way, with a compass at the top.",
-   "context": "This card shows that the field made by the core does not stay the same, and how rocks keep its history."
+   "context": "This card shows that the field made by the core does not stay the same, and how rocks keep its history.",
+   "tier": "rec"
   },
   {
    "concept": "Computers and tanks of liquid metal have copied the Earth's dynamo, and even its reversals",
@@ -269,7 +281,8 @@
    "perspectives": [],
    "one_view": "The computer models and the sodium tests are real results, and most researchers accept what they show. How closely they match the real core is still being checked.",
    "art": "A computer screen with swirling field lines, and next to it a metal tank with pipes and arrows for flowing liquid.",
-   "context": "This card shows how the dynamo idea is tested without anyone going down to the core."
+   "context": "This card shows how the dynamo idea is tested without anyone going down to the core.",
+   "tier": "opt"
   },
   {
    "concept": "The Earth's field reaches far out into space and forms a bubble that the Sun's wind flows round",
@@ -293,7 +306,8 @@
     }
    ],
    "art": "The Earth in a teardrop-shaped bubble of field lines with arrows for the solar wind bending around it, and a long tail on the dark side.",
-   "context": "This card shows how far the Earth's field reaches, and what it does to the particles streaming from the Sun."
+   "context": "This card shows how far the Earth's field reaches, and what it does to the particles streaming from the Sun.",
+   "tier": "rec"
   },
   {
    "concept": "A storm from the Sun can shake the Earth's field, move a compass needle and push currents through long wires",
@@ -308,7 +322,8 @@
    "perspectives": [],
    "one_view": "That storms from the Sun disturb the field and start currents in long wires is well measured. How strong the next great storm will be cannot yet be forecast.",
    "art": "The Sun throwing out a cloud towards the Earth, the field bending, a wavy compass needle, and a power line with small arrows on it.",
-   "context": "This card shows that the field can change within hours, and that such changes reach our wires."
+   "context": "This card shows that the field can change within hours, and that such changes reach our wires.",
+   "tier": "opt"
   },
   {
    "concept": "Magnetic north is not true north, and it keeps moving, so maps of the field are redrawn every five years",
@@ -323,7 +338,8 @@
    "perspectives": [],
    "one_view": "The drifting pole and the weak patch are both measured by satellites and observatories. Forecasts of where they will go next are less sure.",
    "art": "A map of the Arctic with a line of dated dots for the North Magnetic Pole moving from Canada towards Siberia, and a runway number being repainted.",
-   "context": "This card shows that the field drifts over years, so every magnetic measurement needs a date."
+   "context": "This card shows that the field drifts over years, so every magnetic measurement needs a date.",
+   "tier": "opt"
   },
   {
    "concept": "The southern tip of India lies near the magnetic equator, where the field runs level, and India's first rockets were launched there for that reason",
@@ -339,7 +355,8 @@
    "perspectives": [],
    "one_view": "The place of the magnetic equator was measured, and it was the stated reason for choosing Thumba. Nobody disputes it.",
    "art": "A map of India with a thin line across the far south marked 'magnetic equator', a rocket at Thumba, and small dip needles lying level there and tilted in Delhi.",
-   "context": "This card places the Earth's field in South India and shows how knowing it shaped Indian space science."
+   "context": "This card places the Earth's field in South India and shows how knowing it shaped Indian space science.",
+   "tier": "opt"
   },
   {
    "concept": "To find out whether an animal senses the Earth's field, researchers turn the field with coils and change nothing else",
@@ -354,7 +371,8 @@
    "perspectives": [],
    "one_view": "Changing the field with coils is a fair test, and every research group in this area uses it.",
    "art": "A round cage inside a cube of three pairs of coils, with a bird in the cage, an arrow for the Earth's field and a second arrow turned by the coils.",
-   "context": "This card explains the method behind every finding about animals in the cards that follow."
+   "context": "This card explains the method behind every finding about animals in the cards that follow.",
+   "tier": "rec"
   },
   {
    "concept": "A robin reads the dip of the field, so her compass tells 'towards the pole' from 'towards the equator', and not north from south",
@@ -377,7 +395,8 @@
     }
    ],
    "art": "A robin in a funnel cage, with the field lines drawn slanting into the ground, and a second picture with the slant flipped and the robin turned round.",
-   "context": "This card gives the best-tested case of an animal reading the field, and shows that her compass works differently from a needle."
+   "context": "This card gives the best-tested case of an animal reading the field, and shows that her compass works differently from a needle.",
+   "tier": "opt"
   },
   {
    "concept": "How does a body sense a magnetic field? Two ideas are both still alive: tiny iron crystals, and a chemical reaction started by light",
@@ -405,7 +424,8 @@
     }
    ],
    "art": "A bird's head with two circles, one at the beak showing a grain of iron mineral and one at the eye showing a light beam and a molecule, with a question mark between.",
-   "context": "This card says what is known and unknown about the sensor itself, and keeps both ideas open."
+   "context": "This card says what is known and unknown about the sensor itself, and keeps both ideas open.",
+   "tier": "opt"
   },
   {
    "concept": "Young sea turtles seem to use the field as a map: the strength and the dip together tell them where they are",
@@ -428,7 +448,8 @@
     }
    ],
    "art": "A map of the Atlantic Ocean with three spots, each labelled with a different pair of numbers, and a hatchling turtle swimming a different way at each.",
-   "context": "This card moves from sensing a direction to sensing a position, which is a larger ability."
+   "context": "This card moves from sensing a direction to sensing a position, which is a larger ability.",
+   "tier": "opt"
   },
   {
    "concept": "A moth, a mole-rat and a bird: the field is one guide among several, and animals check their guides against each other",
@@ -442,7 +463,8 @@
    "perspectives": [],
    "one_view": "That the field is one of several guides is agreed. How much weight each guide gets differs between species and is still being studied.",
    "art": "A moth in flight with four arrows pointing to the Moon and stars, a mountain outline, the field and a scent trail, all agreeing on one path.",
-   "context": "This card shows that a magnetic sense works alongside other senses, each checking the others."
+   "context": "This card shows that a magnetic sense works alongside other senses, each checking the others.",
+   "tier": "opt"
   },
   {
    "concept": "Do cattle stand north to south? Does the human brain answer to the field? Researchers disagree on both",
@@ -468,7 +490,8 @@
     }
    ],
    "art": "A view from above of cattle in a field, most facing along one line, with a question mark, next to a person seated inside a frame of coils with brain-wave lines.",
-   "context": "This card keeps two surprising claims open and shows how such claims are tested."
+   "context": "This card keeps two surprising claims open and shows how such claims are tested.",
+   "tier": "opt"
   },
   {
    "concept": "Older views of the magnet: a stone that loves iron, a stone with a soul, and a spoon that points south",
@@ -494,7 +517,8 @@
     }
    ],
    "art": "Four small drawings side by side: a lodestone spoon on a plate, an iron fish in a bowl of oil, a needle on a leaf, and a modern compass.",
-   "context": "This card gives the older explanations of the magnet from India, Greece and China, each a careful answer for its time."
+   "context": "This card gives the older explanations of the magnet from India, Greece and China, each a careful answer for its time.",
+   "tier": "opt"
   },
   {
    "concept": "What is a magnetic sense like for the one who has it? Nobody knows",
@@ -520,7 +544,8 @@
     }
    ],
    "art": "A robin looking at a landscape, with a faint pattern of curved light and shade laid over the view, and a small question mark beside her.",
-   "context": "This card says honestly where the study of animals' magnetic sense ends, and what question it leaves."
+   "context": "This card says honestly where the study of animals' magnetic sense ends, and what question it leaves.",
+   "tier": "opt"
   }
  ],
  "agreed": [

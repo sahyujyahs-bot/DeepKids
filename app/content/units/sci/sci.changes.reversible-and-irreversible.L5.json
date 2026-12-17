@@ -43,7 +43,8 @@
     }
    ],
    "art": "A table with two columns, same material and new material, and two rows, goes back and does not go back, with ice, atta, a turmeric strip and a burnt dosa in the four boxes.",
-   "context": "This card sets up the lesson's main tool: two questions about a change, kept apart."
+   "context": "This card sets up the lesson's main tool: two questions about a change, kept apart.",
+   "tier": "req"
   },
   {
    "concept": "A new material forms when atoms leave their old partners and join new ones",
@@ -58,7 +59,8 @@
    "perspectives": [],
    "one_view": "That chemical change is a rearrangement of atoms has been tested for more than two hundred years and is agreed.",
    "art": "Left: three whole molecules moving apart, labelled physical change. Right: two molecules breaking and their coloured balls joining into two new groupings, labelled chemical change.",
-   "context": "This card says what a new material is, in terms of atoms and molecules."
+   "context": "This card says what a new material is, in terms of atoms and molecules.",
+   "tier": "req"
   },
   {
    "concept": "In burning, most of the new material leaves as gases you cannot see",
@@ -73,7 +75,8 @@
    "perspectives": [],
    "one_view": "The products of burning have been collected and weighed since the 1770s, and scientists agree on them.",
    "art": "A pile of firewood on one pan of a balance and a tiny heap of ash on the other, with large pale clouds labelled carbon dioxide and water vapour rising away.",
-   "context": "This card shows burning as the making of new materials, most of which leave as gas."
+   "context": "This card shows burning as the making of new materials, most of which leave as gas.",
+   "tier": "req"
   },
   {
    "concept": "In rusting, iron joins oxygen and water, and the rust is heavier and bulkier than the iron was",
@@ -88,7 +91,8 @@
    "perspectives": [],
    "one_view": "The make-up of rust and its weight are measured and agreed.",
    "art": "A balance with a clean iron nail on one side and the same nail fully rusted and visibly heavier on the other, with small oxygen balls shown joining the rust.",
-   "context": "This card shows rusting as iron gaining oxygen, which makes rust heavier than the iron."
+   "context": "This card shows rusting as iron gaining oxygen, which makes rust heavier than the iron.",
+   "tier": "req"
   },
   {
    "concept": "Some metals make a thin 'rust' that seals them, and Delhi's iron pillar does too",
@@ -111,7 +115,8 @@
     }
    ],
    "art": "The tall dark iron pillar in a courtyard, with a zoom-in showing grey iron, a thin tight layer over it, and drops of rain stopped at the layer.",
-   "context": "This card shows that joining with oxygen does not always destroy a metal, and credits the smiths who made the Delhi pillar."
+   "context": "This card shows that joining with oxygen does not always destroy a metal, and credits the smiths who made the Delhi pillar.",
+   "tier": "opt"
   },
   {
    "concept": "Rusting can be undone, in a furnace: iron ore is rock made of the same material as rust",
@@ -126,7 +131,8 @@
    "perspectives": [],
    "one_view": "Smelting is done every day in steel plants and is fully agreed.",
    "art": "A tall furnace cut open: red ore and black coke going in at the top, glowing liquid iron running out at the bottom, carbon dioxide leaving at the top.",
-   "context": "This card shows that an 'irreversible' change such as rusting can be reversed with enough heat and the right helper."
+   "context": "This card shows that an 'irreversible' change such as rusting can be reversed with enough heat and the right helper.",
+   "tier": "rec"
   },
   {
    "concept": "Cooking with heat runs many chemical changes at once and tangles long molecules together",
@@ -141,7 +147,8 @@
    "perspectives": [],
    "one_view": "Food scientists agree on these changes. The debate about undoing them comes in the card on living cells.",
    "art": "Left: folded ribbons floating apart in water. Right: the same ribbons unfolded and joined into a net with water trapped in the holes, an egg frying above.",
-   "context": "This card shows cooking as the forming of new materials, in many changes at the same time."
+   "context": "This card shows cooking as the forming of new materials, in many changes at the same time.",
+   "tier": "opt"
   },
   {
    "concept": "Some cooking needs no flame: bacteria, yeasts and a fruit's own enzymes make new materials too",
@@ -156,7 +163,8 @@
    "perspectives": [],
    "one_view": "The work of microbes and enzymes in these foods is measured and agreed.",
    "art": "A steel vessel of risen batter with bubbles, a zoom-in circle showing rod-shaped bacteria and oval yeasts among starch grains, and a green banana beside a yellow one.",
-   "context": "This card shows that living beings and their enzymes also make new materials in the kitchen, with no heat."
+   "context": "This card shows that living beings and their enzymes also make new materials in the kitchen, with no heat.",
+   "tier": "opt"
   },
   {
    "concept": "A chemical change that goes back: turmeric turns red with soap and yellow again with lemon",
@@ -171,7 +179,8 @@
    "perspectives": [],
    "one_view": "The colour change of curcumin with acids and bases is well measured and agreed.",
    "art": "A yellow paper strip with three patches in a row: yellow, red after a soapy cotton bud, and yellow again after a lemon drop, with arrows there and back.",
-   "context": "This card explains the main investigation and shows that a chemical change can be reversible."
+   "context": "This card explains the main investigation and shows that a chemical change can be reversible.",
+   "tier": "req"
   },
   {
    "concept": "In your blood, a chemical change goes there and back with every trip round the body",
@@ -186,7 +195,8 @@
    "perspectives": [],
    "one_view": "The loading and unloading of oxygen by haemoglobin has been measured since the 1800s and is agreed.",
    "art": "A loop of blood vessel between lungs and a leg muscle, bright red cells going out with small oxygen balls attached and darker cells coming back without them.",
-   "context": "This card shows a reversible chemical change inside the child's own body."
+   "context": "This card shows a reversible chemical change inside the child's own body.",
+   "tier": "rec"
   },
   {
    "concept": "Many chemical changes run both ways at the same moment and settle at a balance",
@@ -209,7 +219,8 @@
     }
    ],
    "art": "A sealed soda bottle with equal arrows up and down between the drink and the gas space, beside an open bottle with arrows only upwards and out.",
-   "context": "This card introduces equilibrium, and shows that one change can go two ways or one way depending on whether anything escapes."
+   "context": "This card introduces equilibrium, and shows that one change can go two ways or one way depending on whether anything escapes.",
+   "tier": "req"
   },
   {
    "concept": "A change is hard to undo when its new materials and its heat have scattered",
@@ -224,7 +235,8 @@
    "perspectives": [],
    "one_view": "That undoing a spread-out change costs energy is one of the best-tested findings in science. The lesson on the laws of energy takes it further.",
    "art": "Two panels: a paper strip where red patch and lemon drop sit side by side with arrows both ways, and a burnt log with gas and heat arrows fanning far out over rooftops.",
-   "context": "This card gives the lesson's main answer: what makes a change hard to undo is scattering."
+   "context": "This card gives the lesson's main answer: what makes a change hard to undo is scattering.",
+   "tier": "req"
   },
   {
    "concept": "There are far more scattered arrangements than neat ones, so changes run towards scattering",
@@ -239,7 +251,8 @@
    "perspectives": [],
    "one_view": "Boltzmann's counting is accepted and is used every day in chemistry and engineering. What it leaves unexplained is the next card's subject.",
    "art": "Ten coins in a row all heads with '1 way' below, and ten coins mixed with '252 ways' below, beside a drop of ink spreading in a bucket.",
-   "context": "This card explains, by counting, why spreading out happens and gathering back does not."
+   "context": "This card explains, by counting, why spreading out happens and gathering back does not.",
+   "tier": "req"
   },
   {
    "concept": "The rules for single particles work equally well backwards, so why does the world run one way?",
@@ -265,7 +278,8 @@
     }
    ],
    "art": "Two film strips: marbles colliding with a both-ways arrow under it, and a tumbler shattering with a one-way arrow and a question mark.",
-   "context": "This card says honestly where the explanation of one-way change runs out."
+   "context": "This card says honestly where the explanation of one-way change runs out.",
+   "tier": "opt"
   },
   {
    "concept": "Lime goes in a full circle: from shell to powder to wall and back to shell",
@@ -280,7 +294,8 @@
    "perspectives": [],
    "one_view": "The three changes of the lime cycle are measured and agreed. Wet lime is never handled by a child.",
    "art": "A circle of four pictures joined by arrows: seashells, a kiln giving off gas, a pot of white paste, and a smooth white wall, with the arrow from the wall leading back to the shells.",
-   "context": "This card shows chemical changes that people have long used as a full circle."
+   "context": "This card shows chemical changes that people have long used as a full circle.",
+   "tier": "rec"
   },
   {
    "concept": "Fired clay cannot go back to mud, and Indian thinkers argued about what the fire does",
@@ -307,7 +322,8 @@
     }
    ],
    "art": "Two buckets of water: in one an unfired pot slumping into mud, in the other a fired red pot standing whole, with a kiln glowing behind.",
-   "context": "This card shows an everyday irreversible change and an old Indian debate about exactly this change."
+   "context": "This card shows an everyday irreversible change and an old Indian debate about exactly this change.",
+   "tier": "opt"
   },
   {
    "concept": "Is the changed thing really new? An old debate that chemistry has not ended",
@@ -333,7 +349,8 @@
     }
    ],
    "art": "A pot of milk and a pot of curd with a question mark between them, and three small thought-bubbles: a seed with oil inside, a loom with a new cloth, and a flowing stream.",
-   "context": "This card gives three Indian answers to the question of whether a change makes something truly new."
+   "context": "This card gives three Indian answers to the question of whether a change makes something truly new.",
+   "tier": "opt"
   },
   {
    "concept": "Growing up looked like the most one-way change of all, until 2006",
@@ -356,7 +373,8 @@
     }
    ],
    "art": "A branching road from one round cell to skin, nerve, bone and blood cells, with a bold dashed arrow leading from the skin cell back to the start.",
-   "context": "This card shows a change in living cells that was thought one-way and was reversed in a laboratory."
+   "context": "This card shows a change in living cells that was thought one-way and was reversed in a laboratory.",
+   "tier": "opt"
   },
   {
    "concept": "Over long times the Earth undoes what we call irreversible, and iron's story shows how",
@@ -378,7 +396,8 @@
     }
    ],
    "art": "A large loop: an ancient sea with red layers settling, a red-banded cliff, a furnace, a tawa, and a rusty tawa in the rain, with an arrow back to the sea.",
-   "context": "This card widens the view from a kitchen to the whole Earth, where one-way changes join into cycles."
+   "context": "This card widens the view from a kitchen to the whole Earth, where one-way changes join into cycles.",
+   "tier": "opt"
   },
   {
    "concept": "Engineers must know which changes go back: cement, plastics and what can be recycled",
@@ -393,7 +412,8 @@
    "perspectives": [],
    "one_view": "These are working facts of materials engineering and are agreed. Whether plastics can ever be fully un-made is a live argument, given in the challenging views.",
    "art": "Two rows: a plastic bottle melting into pellets and becoming a new bottle, with a loop arrow, and a cooker handle and a concrete block each with a one-way arrow to rubble.",
-   "context": "This card shows how engineers use the difference between changes that go back and changes that do not."
+   "context": "This card shows how engineers use the difference between changes that go back and changes that do not.",
+   "tier": "opt"
   }
  ],
  "agreed": [

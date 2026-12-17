@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "This is a way of sorting that chemists agree on. Its limits come in a later card.",
    "art": "Two separate groups of balls, one of hydrogen pairs and one of oxygen pairs, with an arrow to a single group of water molecules.",
-   "context": "This card names the first kind of reaction, in which substances join into one."
+   "context": "This card names the first kind of reaction, in which substances join into one.",
+   "tier": "req"
   },
   {
    "concept": "Decomposition reactions",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "Chemists agree on this pattern and on the need for an energy supply.",
    "art": "One group of baking soda units with a flame-free heat symbol and an arrow to three groups: washing soda, water and carbon dioxide bubbles in a cake.",
-   "context": "This card names the second kind of reaction, in which one substance splits, and says it needs energy."
+   "context": "This card names the second kind of reaction, in which one substance splits, and says it needs energy.",
+   "tier": "req"
   },
   {
    "concept": "Lime that turns back to stone",
@@ -73,7 +75,8 @@
     }
    ],
    "art": "A circle of three pictures joined by arrows: a lump of limestone in a kiln, a bucket of white paste, and a plastered wall with small arrows of carbon dioxide going in.",
-   "context": "This card joins the first two kinds of reaction in one real cycle, from limestone to wall plaster and back."
+   "context": "This card joins the first two kinds of reaction in one real cycle, from limestone to wall plaster and back.",
+   "tier": "opt"
   },
   {
    "concept": "Displacement reactions",
@@ -88,7 +91,8 @@
    "perspectives": [],
    "one_view": "The reaction and its direction are observed facts. The reason for the direction is in the next card.",
    "art": "A plastic tumbler of blue liquid with a grey nail, and beside it the same tumbler later with pale green liquid and a copper-coloured nail.",
-   "context": "This card names the third kind of reaction, in which one element pushes another out of a compound."
+   "context": "This card names the third kind of reaction, in which one element pushes another out of a compound.",
+   "tier": "req"
   },
   {
    "concept": "The reactivity series",
@@ -103,7 +107,8 @@
    "perspectives": [],
    "one_view": "The order comes from many repeated tests and chemists agree on it. A few neighbours in the list change places under special conditions.",
    "art": "A ladder with a metal's name on each rung from potassium at the top to gold at the bottom, with a nugget of gold drawn beside the lowest rung and red rock beside iron.",
-   "context": "This card gives the order of metals that predicts every displacement."
+   "context": "This card gives the order of metals that predicts every displacement.",
+   "tier": "req"
   },
   {
    "concept": "Double displacement reactions",
@@ -118,7 +123,8 @@
    "perspectives": [],
    "one_view": "Chemists agree on this pattern. Whether a reaction counts as one step or two depends on how closely it is examined.",
    "art": "Two pairs of dancers, each pair in matching colours, and then the same four dancers with partners exchanged.",
-   "context": "This card adds the pattern in which two compounds exchange partners, and shows that one fizz can hold two kinds of reaction."
+   "context": "This card adds the pattern in which two compounds exchange partners, and shows that one fizz can hold two kinds of reaction.",
+   "tier": "opt"
   },
   {
    "concept": "Oxidation: gaining oxygen",
@@ -138,7 +144,8 @@
    ],
    "art": "A balance with a clean iron nail on one pan and, in a second picture, the same nail fully rusted and the pan lower, with the extra weight marked 'oxygen'.",
    "context": "This card gives the first meaning of oxidation and shows that rusting and burning are the same kind of reaction at different speeds.",
-   "one_view": "Burning and rusting were weighed by many chemists after Lavoisier, and all of them found that both add something from the air."
+   "one_view": "Burning and rusting were weighed by many chemists after Lavoisier, and all of them found that both add something from the air.",
+   "tier": "req"
   },
   {
    "concept": "Reduction: losing oxygen",
@@ -161,7 +168,8 @@
     }
    ],
    "art": "A small clay furnace with layers of red ore and black charcoal, a worker at the bellows, and a glowing lump of iron at the base, drawn as a diagram and not a scene to copy.",
-   "context": "This card gives the first meaning of reduction, and shows it in the old Indian craft of making iron."
+   "context": "This card gives the first meaning of reduction, and shows it in the old Indian craft of making iron.",
+   "tier": "req"
   },
   {
    "concept": "Redox: always a pair",
@@ -176,7 +184,8 @@
    "perspectives": [],
    "one_view": "This follows from the fact that atoms are kept in every reaction, and chemists agree on it.",
    "art": "A see-saw with 'iron oxide loses oxygen' on the end going down and 'carbon gains oxygen' on the end going up, with an oxygen atom passing between them.",
-   "context": "This card shows that oxidation and reduction are two halves of one event."
+   "context": "This card shows that oxidation and reduction are two halves of one event.",
+   "tier": "req"
   },
   {
    "concept": "Oxidation as losing electrons",
@@ -199,7 +208,8 @@
     }
    ],
    "art": "An iron atom handing two small dots marked 'electrons' to a copper particle in blue liquid, with labels 'oxidised' and 'reduced'.",
-   "context": "This card gives the modern meaning of oxidation and reduction, by electrons lost and gained."
+   "context": "This card gives the modern meaning of oxidation and reduction, by electrons lost and gained.",
+   "tier": "opt"
   },
   {
    "concept": "Redox and not redox",
@@ -214,7 +224,8 @@
    "perspectives": [],
    "one_view": "Both ways of sorting are standard. Which one a chemist uses depends on the question being asked.",
    "art": "A grid with rows marked combination, decomposition, displacement and double displacement, and two columns marked 'redox' and 'not redox', with one example in each filled box.",
-   "context": "This card shows that the four patterns and the redox test are two separate ways of sorting the same reactions."
+   "context": "This card shows that the four patterns and the redox test are two separate ways of sorting the same reactions.",
+   "tier": "opt"
   },
   {
    "concept": "Why a cut apple browns",
@@ -234,7 +245,8 @@
    ],
    "art": "A zoom into a cut apple surface: broken cells, an enzyme drawn as a small helper shape, oxygen molecules arriving, and colourless dots turning brown.",
    "context": "This card explains the browning of cut fruit as a redox reaction, and how lemon juice stops it.",
-   "one_view": "Browning of cut fruit by an enzyme and oxygen has been studied in many laboratories, and the account here is the one chemists agree on."
+   "one_view": "Browning of cut fruit by an enzyme and oxygen has been studied in many laboratories, and the account here is the one chemists agree on.",
+   "tier": "rec"
   },
   {
    "concept": "Breathing is slow oxidation",
@@ -257,7 +269,8 @@
     }
    ],
    "art": "On the left a flame over a spoon of sugar with one big burst of heat. On the right a staircase inside a cell, with an electron stepping down and a small packet of energy collected at each step.",
-   "context": "This card shows that respiration in living cells is oxidation carried out in many small steps."
+   "context": "This card shows that respiration in living cells is oxidation carried out in many small steps.",
+   "tier": "opt"
   },
   {
    "concept": "Photosynthesis and oxygen",
@@ -272,7 +285,8 @@
    "perspectives": [],
    "one_view": "The overall reaction and the rise of oxygen are well supported by evidence. Why the rise came when it did is debated, and is described under the challenging views.",
    "art": "A circle with a leaf on one side and a breathing child and a crow on the other, joined by arrows marked 'sugar and oxygen' one way and 'carbon dioxide and water' the other.",
-   "context": "This card shows photosynthesis as the reverse redox reaction to respiration, and tells how living beings put oxygen in the air."
+   "context": "This card shows photosynthesis as the reverse redox reaction to respiration, and tells how living beings put oxygen in the air.",
+   "tier": "opt"
   },
   {
    "concept": "Oxide layers and corrosion",
@@ -287,7 +301,8 @@
    "perspectives": [],
    "one_view": "These layers have been measured and chemists agree on how they protect.",
    "art": "Two cut-away views: aluminium with a thin unbroken clear layer and oxygen bouncing off, and iron with a cracked flaky layer and oxygen and water getting through.",
-   "context": "This card explains why a more reactive metal such as aluminium can outlast iron."
+   "context": "This card explains why a more reactive metal such as aluminium can outlast iron.",
+   "tier": "rec"
   },
   {
    "concept": "Oxidising and reducing agents",
@@ -302,7 +317,8 @@
    "perspectives": [],
    "one_view": "These are standard terms and chemists agree on them.",
    "art": "A triangle with corners marked 'fuel gives electrons', 'oxygen takes electrons' and 'heat to start', and a rocket beside it with two tanks marked hydrogen and oxygen.",
-   "context": "This card names the giver and the taker of electrons in a redox reaction, using fire and a rocket."
+   "context": "This card names the giver and the taker of electrons in a redox reaction, using fire and a rocket.",
+   "tier": "opt"
   },
   {
    "concept": "Zinc from Zawar",
@@ -325,7 +341,8 @@
     }
    ],
    "art": "A cut-away drawing of an upside-down clay pot in a furnace, with zinc vapour passing down a tube into a cool chamber and dripping into a bowl.",
-   "context": "This card shows an Indian solution to a hard reduction problem, getting zinc from its ore."
+   "context": "This card shows an Indian solution to a hard reduction problem, getting zinc from its ore.",
+   "tier": "rec"
   },
   {
    "concept": "Oxidation states: bookkeeping",
@@ -348,7 +365,8 @@
     }
    ],
    "art": "A methane molecule and a carbon dioxide molecule, each with its electron cloud shaded, and a ledger book beside them with the entries 'minus 4' and 'plus 4'.",
-   "context": "This card says honestly that 'losing electrons' is often a way of counting shared electrons, and not a full hand-over."
+   "context": "This card says honestly that 'losing electrons' is often a way of counting shared electrons, and not a full hand-over.",
+   "tier": "opt"
   },
   {
    "concept": "Sorting reactions: a human choice",
@@ -375,7 +393,8 @@
     }
    ],
    "art": "The same pile of reaction cards sorted in two different ways on two tables, one by partner pattern and one by 'electron moves' and 'proton moves'.",
-   "context": "This card shows that sorting reactions into kinds is a human choice, and that chemists argue about the best choice."
+   "context": "This card shows that sorting reactions into kinds is a human choice, and that chemists argue about the best choice.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "The shape of the edge follows from lighting a ball from one side, and photographs from space show it. There is one view.",
    "art": "A globe lit from the right with the ring between light and dark drawn as a dotted circle, and two small arrows on it marked 'crossing into light' and 'crossing out of light'.",
-   "context": "This card gives the name and the shape of the edge between day and night."
+   "context": "This card gives the name and the shape of the edge between day and night.",
+   "tier": "req"
   },
   {
    "concept": "Sunrise for one place and sunset for another are the same ring, met from two sides",
@@ -48,7 +49,8 @@
    "perspectives": [],
    "one_view": "This follows directly from the ring and is checked every day by sunrise and sunset tables. There is one view.",
    "art": "A globe seen from above the North Pole with the ring as a line across it, India on one end of the line marked 'sunrise' and the east coast of North America near the other end marked 'sunset'.",
-   "context": "This card shows that a sunrise and a sunset can be one event, seen from two sides of the world."
+   "context": "This card shows that a sunrise and a sunset can be one event, seen from two sides of the world.",
+   "tier": "req"
   },
   {
    "concept": "The place exactly opposite India is open ocean, and North America is nearly opposite",
@@ -62,7 +64,8 @@
    "perspectives": [],
    "one_view": "Antipodes are found by simple geometry on a globe. There is one view.",
    "art": "A cut-away globe with a straight needle through its centre from Chennai to a point in the Pacific Ocean, and New York marked a little to one side of that point.",
-   "context": "This card finds the point opposite India and shows that North America is nearly, but not quite, opposite."
+   "context": "This card finds the point opposite India and shows that North America is nearly, but not quite, opposite.",
+   "tier": "req"
   },
   {
    "concept": "To find the hour in another country, count the hours between its clock and India's",
@@ -77,7 +80,8 @@
    "perspectives": [],
    "one_view": "The differences are set by law in each country and are simple sums. There is one view.",
    "art": "Two clock faces side by side, one labelled Madurai showing 8 in the evening with a dark window, one labelled New York showing 9:30 in the morning with a bright window.",
-   "context": "This card shows how to work out the clock time in North America from the time in India."
+   "context": "This card shows how to work out the clock time in North America from the time in India.",
+   "tier": "req"
   },
   {
    "concept": "A little more than half of the Earth is lit, and the edge of the light is a wide soft band",
@@ -92,7 +96,8 @@
    "perspectives": [],
    "one_view": "These amounts are measured and used in every table of sunrise and sunset. There is one view.",
    "art": "A globe with a bright half, then three narrow bands of fading light labelled 6, 12 and 18 degrees, then a fully dark part covering about a third.",
-   "context": "This card corrects the round statement that 'half the Earth is lit', and explains twilight as a band."
+   "context": "This card corrects the round statement that 'half the Earth is lit', and explains twilight as a band.",
+   "tier": "req"
   },
   {
    "concept": "In 499 CE Aryabhata named four cities a quarter-turn apart, at sunrise, noon, sunset and midnight at one moment",
@@ -106,7 +111,8 @@
    "perspectives": [],
    "one_view": "That the Aryabhatiya says this is agreed by its translators. How later astronomers treated his turning Earth is a separate story.",
    "art": "A globe with four small cities on its equator a quarter-turn apart, labelled sunrise, midday, sunset and midnight, and an old palm-leaf page beside it.",
-   "context": "This card shows that an Indian astronomer stated the idea of this lesson in 499 CE."
+   "context": "This card shows that an Indian astronomer stated the idea of this lesson in 499 CE.",
+   "tier": "req"
   },
   {
    "concept": "Other old pictures of the world also explained day in one place and night in another, and evidence chose between them",
@@ -132,7 +138,8 @@
     }
    ],
    "art": "Two drawings side by side: a flat disc with a tall mountain in the centre and a small Sun circling it, and a ball lit from one side.",
-   "context": "This card gives the strongest old rival to the ball-shaped Earth and the evidence that decided between them."
+   "context": "This card gives the strongest old rival to the ball-shaped Earth and the evidence that decided between them.",
+   "tier": "opt"
   },
   {
    "concept": "People proved that the hour differs between places by timing one eclipse of the Moon from two cities",
@@ -146,7 +153,8 @@
    "perspectives": [],
    "one_view": "The records exist and the method is sound. The exact hours in the oldest record are rough, as the writers who kept them said.",
    "art": "A Moon partly covered by a round shadow in the centre, with two watchers on two rooftops far apart, each beside a water clock showing a different hour.",
-   "context": "This card tells how people first measured that different places have different hours at one moment."
+   "context": "This card tells how people first measured that different places have different hours at one moment.",
+   "tier": "rec"
   },
   {
    "concept": "From space the day and night of the whole Earth can be seen at once",
@@ -161,7 +169,8 @@
    "perspectives": [],
    "one_view": "These are photographs that anyone can look up. There is one view.",
    "art": "A satellite view of the Earth's disc centred on India, with the right-hand edge fading into night and a few city lights showing in the dark part.",
-   "context": "This card shows how the whole pattern of day and night is now photographed from space."
+   "context": "This card shows how the whole pattern of day and night is now photographed from space.",
+   "tier": "rec"
   },
   {
    "concept": "On the space station the Sun rises about 16 times in 24 hours, so the crew's 'day' is an agreement",
@@ -175,7 +184,8 @@
    "perspectives": [],
    "one_view": "The orbit times are measured and the crew timetable is published. There is one view.",
    "art": "The Earth with a small space station on a circle close round it, the circle half over the lit side and half over the dark side, and the number 16 beside a small rising Sun.",
-   "context": "This card uses the space station to separate two things: the turning that gives light and dark, and the clock people share."
+   "context": "This card uses the space station to separate two things: the turning that gives light and dark, and the clock people share.",
+   "tier": "rec"
   },
   {
    "concept": "When does a day begin? People have given at least four answers",
@@ -201,7 +211,8 @@
     }
    ],
    "art": "A circle for one turn of the Earth with four flags planted on it at midnight, sunrise, noon and sunset, each flag labelled with who starts the day there.",
-   "context": "This card shows that the start of a day is a human choice, made differently by different peoples."
+   "context": "This card shows that the start of a day is a human choice, made differently by different peoples.",
+   "tier": "opt"
   },
   {
    "concept": "The day side takes in heat and the night side gives it out, and air and sea keep the swing small",
@@ -216,7 +227,8 @@
    "perspectives": [],
    "one_view": "The heat gained and lost by day and night is measured from the ground and by satellites. There is one view.",
    "art": "A globe with yellow arrows of sunlight arriving on the lit side and wavy red arrows of heat leaving from both sides, with a cloud sending some red arrows back down on the night side.",
-   "context": "This card explains why nights are cooler, when the coldest moment comes, and why deserts swing more than coasts."
+   "context": "This card explains why nights are cooler, when the coldest moment comes, and why deserts swing more than coasts.",
+   "tier": "opt"
   },
   {
    "concept": "The daily heating and cooling makes a wind that turns round each day on every coast",
@@ -230,7 +242,8 @@
    "perspectives": [],
    "one_view": "Sea and land breezes are measured by every coastal weather station. There is one view.",
    "art": "A coast drawn twice: by day with an arrow of wind from sea to land and rising air over the land, and by night with the arrow reversed.",
-   "context": "This card shows a wind caused by day and night that reverses on every coast each day."
+   "context": "This card shows a wind caused by day and night that reverses on every coast each day.",
+   "tier": "opt"
   },
   {
    "concept": "Radio waves travel much farther at night, because the Sun changes the upper air each day",
@@ -244,7 +257,8 @@
    "perspectives": [],
    "one_view": "The daily change of the ionosphere is measured continuously around the world. There is one view.",
    "art": "The Earth's curve drawn twice: by day a radio wave soaked up in a low layer, and by night the wave bouncing off a high layer to a far town.",
-   "context": "This card shows a change in the upper air at nightfall that lets radio reach far places."
+   "context": "This card shows a change in the upper air at nightfall that lets radio reach far places.",
+   "tier": "opt"
   },
   {
    "concept": "The night side of the Earth glows faintly by itself",
@@ -258,7 +272,8 @@
    "perspectives": [],
    "one_view": "Airglow is measured from the ground and from orbit. There is one view.",
    "art": "The curved edge of the dark Earth seen from orbit with a thin pale green line just above it and stars beyond.",
-   "context": "This card shows that the dark side of the Earth gives out a faint light of its own."
+   "context": "This card shows that the dark side of the Earth gives out a faint light of its own.",
+   "tier": "opt"
   },
   {
    "concept": "As the edge of night passes over the sea, a huge number of animals swim up from the deep",
@@ -281,7 +296,8 @@
     }
    ],
    "art": "A cut-away of the sea at dusk with a thick cloud of small shrimp-like animals and small fish with light spots rising from deep dark water towards the surface.",
-   "context": "This card shows the largest daily movement of living beings on Earth, which follows the edge of night across every ocean."
+   "context": "This card shows the largest daily movement of living beings on Earth, which follows the edge of night across every ocean.",
+   "tier": "opt"
   },
   {
    "concept": "Green plants make food and oxygen only on the lit side, so the air itself changes between day and night",
@@ -295,7 +311,8 @@
    "perspectives": [],
    "one_view": "The daily swing of carbon dioxide and oxygen is measured in forests, fields and ponds. There is one view.",
    "art": "A globe with green leaves on the lit side giving out small circles of oxygen, and on the dark side leaves, a deer and a mushroom all giving out small circles of carbon dioxide.",
-   "context": "This card shows that the living world works differently on the lit and dark sides of the Earth at every moment."
+   "context": "This card shows that the living world works differently on the lit and dark sides of the Earth at every moment.",
+   "tier": "opt"
   },
   {
    "concept": "Some worlds keep one face to their star forever, and nobody knows if life could live on the edge between",
@@ -317,7 +334,8 @@
     }
    ],
    "art": "A planet beside a small red star with one side glowing hot, the other side blue-white with ice, and a narrow green ring between them.",
-   "context": "This card looks at planets with no change of day and night, and at the open question of life on their edge."
+   "context": "This card looks at planets with no change of day and night, and at the open question of life on their edge.",
+   "tier": "opt"
   },
   {
    "concept": "Is it 'the same moment' in India and in America? For clocks, yes. For physics, the question is harder than it looks",
@@ -343,7 +361,8 @@
     }
    ],
    "art": "The Earth with India and North America marked, joined by a wavy dotted line labelled 'the same moment?', and a satellite clock above showing a slightly different time from a ground clock.",
-   "context": "This card asks what 'at the same moment' means across the world, and says where physics has no final answer."
+   "context": "This card asks what 'at the same moment' means across the world, and says where physics has no final answer.",
+   "tier": "opt"
   }
  ],
  "agreed": [

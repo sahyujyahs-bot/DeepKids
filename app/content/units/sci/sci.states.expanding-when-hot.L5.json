@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "How a liquid thermometer magnifies expansion is plain geometry and is not in dispute.",
    "art": "A thermometer drawn large, with the bulb shaded and a zoom on the tube showing it thinner than a hair, and an arrow from 'tiny swelling here' at the bulb to 'big movement here' in the tube.",
-   "context": "This card explains the trick inside every liquid thermometer: a small expansion is made visible by a narrow tube."
+   "context": "This card explains the trick inside every liquid thermometer: a small expansion is made visible by a narrow tube.",
+   "tier": "req"
   },
   {
    "concept": "The first instruments showed hotter and colder, with no numbers",
@@ -57,7 +58,8 @@
     }
    ],
    "art": "An old glass thermoscope: a round bulb at the top, a long thin tube dipping into a bowl of coloured water, with a few scratched marks on the tube.",
-   "context": "This card shows the step before measurement: a device that shows change and cannot yet give a number."
+   "context": "This card shows the step before measurement: a device that shows change and cannot yet give a number.",
+   "tier": "req"
   },
   {
    "concept": "Sealing a liquid in glass made a thermometer that ignores the weather, and then every maker had a different scale",
@@ -71,7 +73,8 @@
    "perspectives": [],
    "one_view": "This is the history of the instruments as historians of science record it.",
    "art": "A row of three old sealed glass thermometers of different lengths, each with a different number of bead-like marks, standing in the same bowl of water at different heights.",
-   "context": "This card shows the problem that came next: good instruments with no agreed numbers."
+   "context": "This card shows the problem that came next: good instruments with no agreed numbers.",
+   "tier": "req"
   },
   {
    "concept": "A temperature scale needs fixed points that anyone can reproduce, and steps between them",
@@ -86,7 +89,8 @@
    "perspectives": [],
    "one_view": "How the scales were set up is a matter of record. What 'equal steps' means is a real question, and it is the subject of the cards on mercury against alcohol and on the Halfway Test.",
    "art": "A blank thermometer in a bowl of melting ice with a hand marking a line, the same thermometer in steam above a kettle held by a grown-up, and a ruler dividing the gap into 100 parts.",
-   "context": "This card gives the recipe for a scale: two marks anyone can reproduce, and a way of dividing the gap."
+   "context": "This card gives the recipe for a scale: two marks anyone can reproduce, and a way of dividing the gap.",
+   "tier": "req"
   },
   {
    "concept": "Equal steps on the tube are equal steps of temperature only if the liquid grows evenly, and liquids do not agree",
@@ -108,7 +112,8 @@
     }
    ],
    "art": "Two thermometers side by side in one bath, one filled with silver liquid reading 50, one with red liquid reading 44, both with the same marks at 0 and 100.",
-   "context": "This card uncovers the assumption hidden in evenly spaced marks, and the first test of it."
+   "context": "This card uncovers the assumption hidden in evenly spaced marks, and the first test of it.",
+   "tier": "req"
   },
   {
    "concept": "Water fails the halfway test badly: it grows little when cold and much more when warm",
@@ -124,7 +129,8 @@
    "perspectives": [],
    "one_view": "These are measured volumes of water, repeated to high accuracy for more than a century.",
    "art": "A graph of the volume of one litre of water against temperature from 0 to 40 degrees: a curve that is nearly flat at the left and climbs more and more steeply to the right, with the halfway point of the temperature marked and the volume there shown as far below half.",
-   "context": "This card gives the result of the Halfway Test and the numbers behind it."
+   "context": "This card gives the result of the Halfway Test and the numbers behind it.",
+   "tier": "opt"
   },
   {
    "concept": "Below 4 degrees, water goes backwards, so a water thermometer would give one reading for two different temperatures",
@@ -143,7 +149,8 @@
    ],
    "art": "A straw thermometer drawn three times at 2, 4 and 6 degrees, the level lowest at 4 and equal at 2 and 6, with a question mark over the two equal ones.",
    "context": "This card shows the worst fault of water as a thermometer liquid: near freezing, it gives the same reading for two temperatures.",
-   "one_view": "Scientists agree that water is smallest at about 4 degrees and grows again as it cools towards freezing. The reason for the turn is explained in the lesson on the properties of water, and one bold idea about it is met under the challenging views."
+   "one_view": "Scientists agree that water is smallest at about 4 degrees and grows again as it cools towards freezing. The reason for the turn is explained in the lesson on the properties of water, and one bold idea about it is met under the challenging views.",
+   "tier": "rec"
   },
   {
    "concept": "Why mercury and alcohol were chosen, and what each cannot do",
@@ -158,7 +165,8 @@
    "perspectives": [],
    "one_view": "These are the measured properties of the two liquids, and the reasons makers themselves gave.",
    "art": "A table with two columns headed by a silver thermometer and a red one, with ticks and crosses beside small pictures: a snowflake, a boiling pot, an eye, a skull-and-crossbones warning sign.",
-   "context": "This card explains the choice of thermometer liquids as a set of trade-offs."
+   "context": "This card explains the choice of thermometer liquids as a set of trade-offs.",
+   "tier": "req"
   },
   {
    "concept": "Gases became the referee, and then temperature was defined without any material at all",
@@ -172,7 +180,8 @@
    "perspectives": [],
    "one_view": "The kelvin scale and the use of gas thermometers as standards are agreed by all national measurement laboratories.",
    "art": "A large glass bulb of gas joined to a U-shaped tube of liquid, labelled 'the referee', with a small mercury thermometer and a small alcohol thermometer beside it being checked.",
-   "context": "This card shows how scientists escaped from the quirks of each liquid: first by using gases, then by a definition that needs no substance."
+   "context": "This card shows how scientists escaped from the quirks of each liquid: first by using gases, then by a definition that needs no substance.",
+   "tier": "rec"
   },
   {
    "concept": "The circle in measuring temperature: how do you test a thermometer without a better thermometer?",
@@ -198,7 +207,8 @@
     }
    ],
    "art": "A circle of arrows joining three pictures: a hand feeling a tumbler, a glass thermometer, and a gas thermometer, each arrow labelled 'checks'.",
-   "context": "This card names a real puzzle under every measurement of temperature and gives three ways people answer it."
+   "context": "This card names a real puzzle under every measurement of temperature and gives three ways people answer it.",
+   "tier": "opt"
   },
   {
    "concept": "Since 2019 the kelvin has been defined by a fixed number, and no longer by water",
@@ -212,7 +222,8 @@
    "perspectives": [],
    "one_view": "This is an international agreement, in force since 20 May 2019.",
    "art": "A calendar page marked 20 May 2019, with a sealed glass cell of water, ice and vapour on one side fading out, and a row of digits on the other side fading in.",
-   "context": "This card brings the story of the scale up to today: temperature now rests on a number, not on a substance."
+   "context": "This card brings the story of the scale up to today: temperature now rests on a number, not on a substance.",
+   "tier": "opt"
   },
   {
    "concept": "A kink in the tube lets a thermometer remember the highest temperature it reached",
@@ -226,7 +237,8 @@
    "perspectives": [],
    "one_view": "These are designs of instruments, and how they work is not in dispute.",
    "art": "A close-up of the bottom of a glass clinical thermometer showing the pinch above the bulb and a broken thread of liquid above it, beside a U-shaped maximum and minimum thermometer with two small markers.",
-   "context": "This card shows engineering added to expansion: a thermometer that keeps its reading."
+   "context": "This card shows engineering added to expansion: a thermometer that keeps its reading.",
+   "tier": "opt"
   },
   {
    "concept": "Many thermometers today do not use expansion at all",
@@ -241,7 +253,8 @@
    "perspectives": [],
    "one_view": "How these instruments work is settled physics and engineering.",
    "art": "Three thermometers in a row with a zoom on each: a digital stick with a bead at the tip, a forehead thermometer with wavy rays entering it, and two wires twisted together at a point.",
-   "context": "This card widens the idea of a thermometer: any steady change with temperature will do."
+   "context": "This card widens the idea of a thermometer: any steady change with temperature will do.",
+   "tier": "opt"
   },
   {
    "concept": "A shared scale let people compare places and centuries",
@@ -255,7 +268,8 @@
    "perspectives": [],
    "one_view": "The existence of the records and the size of the warming are agreed among the groups that analyse them, who work separately and get closely matching results.",
    "art": "A hand writing a number in an old ledger beside a glass thermometer in a white slatted box, and above it a long graph of yearly temperature wiggling slowly upward.",
-   "context": "This card shows what a shared number makes possible: knowledge that no single person could hold."
+   "context": "This card shows what a shared number makes possible: knowledge that no single person could hold.",
+   "tier": "opt"
   },
   {
    "concept": "Is normal body temperature 37 degrees? The famous number is being questioned",
@@ -281,7 +295,8 @@
     }
    ],
    "art": "A line of people from different times, each with a thermometer, under a line graph that slopes gently down from 37.0 to 36.6.",
-   "context": "This card shows that even a number everyone knows depends on the instrument, the method and the people measured."
+   "context": "This card shows that even a number everyone knows depends on the instrument, the method and the people measured.",
+   "tier": "opt"
   },
   {
    "concept": "Most liquids shrink as they freeze. Water expands, and so do a few other substances",
@@ -296,7 +311,8 @@
    "perspectives": [],
    "one_view": "Which substances expand on freezing is measured and agreed. How much the antimony in type metal expanded the whole mixture is described differently in different books.",
    "art": "Two rows of 'before and after freezing': a bottle of water that bulges, and a bottle of oil that dips in, with a tray of small metal letters beside them.",
-   "context": "This card places water's swelling on freezing among a small group of substances that do the same."
+   "context": "This card places water's swelling on freezing among a small group of substances that do the same.",
+   "tier": "rec"
   },
   {
    "concept": "What freezing does to living cells, and how some living beings avoid the damage",
@@ -311,7 +327,8 @@
    "perspectives": [],
    "one_view": "The damage done by ice crystals and the working of antifreeze proteins have been measured and are agreed.",
    "art": "A zoom of plant cells before and after freezing: plump boxes with whole walls, then boxes torn by pointed ice crystals, and beside them a fish with a zoom showing small proteins sitting on a tiny ice crystal.",
-   "context": "This card carries water's expansion on freezing into living cells."
+   "context": "This card carries water's expansion on freezing into living cells.",
+   "tier": "opt"
   },
   {
    "concept": "What is temperature? The word works well and still hides puzzles",
@@ -333,7 +350,8 @@
     }
    ],
    "art": "A crowd of dots with a thermometer beside it reading a number, and one dot alone with a thermometer showing only a question mark.",
-   "context": "This card says honestly that temperature, like energy and time, is a word science uses well without a final definition."
+   "context": "This card says honestly that temperature, like energy and time, is a word science uses well without a final definition.",
+   "tier": "opt"
   }
  ],
  "agreed": [

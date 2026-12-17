@@ -42,7 +42,8 @@
     }
    ],
    "art": "Four small drawings in a row, a flexed arm, a nerve cell with a spark, a root hair and a skin cell, each with a small price tag.",
-   "context": "This card says that every job in a cell needs energy, and says honestly that energy is a working word."
+   "context": "This card says that every job in a cell needs energy, and says honestly that energy is a working word.",
+   "tier": "req"
   },
   {
    "concept": "Food holds a lot of energy, but a cell cannot release it all at once",
@@ -56,7 +57,8 @@
    "perspectives": [],
    "one_view": "That food holds energy and that cells release it in small steps is measured and agreed.",
    "art": "A burning groundnut on a pin with a big flame, beside a cell with many tiny sparks spread through the cell.",
-   "context": "This card states the problem a cell faces: food energy comes in amounts too large and in the wrong form."
+   "context": "This card states the problem a cell faces: food energy comes in amounts too large and in the wrong form.",
+   "tier": "req"
   },
   {
    "concept": "ATP is a small molecule with three phosphate groups in a row",
@@ -70,7 +72,8 @@
    "perspectives": [],
    "one_view": "The structure of ATP was worked out by chemists by the 1940s and confirmed many times.",
    "art": "A simple diagram of ATP: a hexagon and pentagon for adenosine with three circles marked P in a row, each with a small minus sign.",
-   "context": "This card shows what ATP is made of, so that spending and recharging can be explained."
+   "context": "This card shows what ATP is made of, so that spending and recharging can be explained.",
+   "tier": "req"
   },
   {
    "concept": "Spending ATP: the last phosphate comes off, and the pieces settle into a calmer state",
@@ -92,7 +95,8 @@
     }
    ],
    "art": "ATP with three P circles, then an arrow, then ADP with two P circles and one P drifting off, surrounded by small water molecules.",
-   "context": "This card explains how ATP is spent, and corrects the common saying that energy sits inside one bond."
+   "context": "This card explains how ATP is spent, and corrects the common saying that energy sits inside one bond.",
+   "tier": "req"
   },
   {
    "concept": "Recharging: energy from food joins the phosphate back, and the same ATP is used again and again",
@@ -106,7 +110,8 @@
    "perspectives": [],
    "one_view": "The loop between ATP and ADP is measured in living cells. The exact daily amounts are estimates and are given with 'about'.",
    "art": "A circle with ATP at the top and ADP at the bottom, a plate of food feeding the upward arrow and a muscle taking from the downward arrow.",
-   "context": "This card shows that ATP is recycled, which is how a small amount does a huge amount of work."
+   "context": "This card shows that ATP is recycled, which is how a small amount does a huge amount of work.",
+   "tier": "req"
   },
   {
    "concept": "Why ATP is called currency, and where the coin picture breaks",
@@ -132,7 +137,8 @@
     }
    ],
    "art": "A large note labelled glucose being changed at a counter into a pile of about thirty small coins labelled ATP.",
-   "context": "This card explains the word 'currency' and tests the coin picture against what ATP really does."
+   "context": "This card explains the word 'currency' and tests the coin picture against what ATP really does.",
+   "tier": "req"
   },
   {
    "concept": "A cell keeps only a few seconds' worth of ATP, and keeps the savings as glycogen and fat",
@@ -146,7 +152,8 @@
    "perspectives": [],
    "one_view": "These amounts have been measured in muscle many times. They vary from person to person and are given as rough figures.",
    "art": "Three containers of rising size: a tiny coin purse marked ATP, a small tin marked phosphocreatine, and a large trunk marked glycogen and fat.",
-   "context": "This card shows how small the ATP supply is, which is the reason ATP must be remade every moment."
+   "context": "This card shows how small the ATP supply is, which is the reason ATP must be remade every moment.",
+   "tier": "opt"
   },
   {
    "concept": "Breathing brings oxygen in, and cellular respiration is what cells do with it",
@@ -160,7 +167,8 @@
    "perspectives": [],
    "one_view": "The overall reaction of respiration has been measured since the 1780s and is agreed. Its inner steps come in the next cards.",
    "art": "A child's outline with air entering the lungs, a red line carrying oxygen to a muscle cell, and a blue line carrying carbon dioxide back to the breath.",
-   "context": "This card separates breathing from cellular respiration and shows how the first serves the second."
+   "context": "This card separates breathing from cellular respiration and shows how the first serves the second.",
+   "tier": "req"
   },
   {
    "concept": "Most ATP is made inside mitochondria",
@@ -174,7 +182,8 @@
    "perspectives": [],
    "one_view": "Mitochondria can be seen with microscopes and their ATP-making has been measured. Where they came from is told in a later card.",
    "art": "A cut-open mitochondrion showing the smooth outer membrane and the deeply folded inner membrane.",
-   "context": "This card names the place where respiration happens, before the steps are explained."
+   "context": "This card names the place where respiration happens, before the steps are explained.",
+   "tier": "req"
   },
   {
    "concept": "A cell takes glucose apart in many small steps, so that the energy can be caught",
@@ -188,7 +197,8 @@
    "perspectives": [],
    "one_view": "The steps were worked out between about 1900 and 1960 and are agreed. How the last stage makes ATP was fiercely argued, as the next card tells.",
    "art": "A staircase with a glucose molecule at the top, small ATP coins collected on several steps, and carbon dioxide and water at the bottom.",
-   "context": "This card gives the route from glucose to carbon dioxide in three stages, and why small steps matter."
+   "context": "This card gives the route from glucose to carbon dioxide in three stages, and why small steps matter.",
+   "tier": "opt"
   },
   {
    "concept": "The electron chain does not make ATP directly: it pumps protons across a membrane, like water raised behind a dam",
@@ -210,7 +220,8 @@
     }
    ],
    "art": "A membrane drawn as a wall with small pumps pushing dots marked H+ to the upper side, where they crowd like water behind a dam.",
-   "context": "This card tells the surprising middle step of respiration, and the long argument before it was accepted."
+   "context": "This card tells the surprising middle step of respiration, and the long argument before it was accepted.",
+   "tier": "rec"
   },
   {
    "concept": "The protons flow back through ATP synthase, a spinning enzyme who makes ATP",
@@ -224,7 +235,8 @@
    "perspectives": [],
    "one_view": "The turning has been seen directly and is agreed. Details of how the ring grips each proton are still studied.",
    "art": "A mushroom-shaped enzyme in a membrane with a curved arrow round the ring, dots marked H+ passing through, and ATP leaving the head.",
-   "context": "This card completes the path: the flow of protons turns an enzyme, and the turning makes ATP."
+   "context": "This card completes the path: the flow of protons turns an enzyme, and the turning makes ATP.",
+   "tier": "rec"
   },
   {
    "concept": "Without oxygen a cell still makes a little ATP, and the old story about lactic acid is doubted",
@@ -250,7 +262,8 @@
     }
    ],
    "art": "A sprinter's leg muscle with a short path from glucose to lactate marked '2 ATP', and an arrow carrying lactate to the heart to be used as fuel.",
-   "context": "This card explains how cells manage when oxygen is short, and shows a famous school fact being revised."
+   "context": "This card explains how cells manage when oxygen is short, and shows a famous school fact being revised.",
+   "tier": "rec"
   },
   {
    "concept": "More than half the energy of food becomes heat, and that heat keeps you at 37 degrees Celsius",
@@ -264,7 +277,8 @@
    "perspectives": [],
    "one_view": "The shares are measured with instruments that record heat and oxygen use together. There is one honest view of the figures.",
    "art": "A bar divided into two parts, a smaller part marked ATP and a larger part marked heat, beside a shivering child wrapped in a shawl.",
-   "context": "This card follows the energy that does not become ATP, and shows what bodies do with it."
+   "context": "This card follows the energy that does not become ATP, and shows what bodies do with it.",
+   "tier": "opt"
   },
   {
    "concept": "Plants make ATP too, with light in their chloroplasts and with oxygen in their mitochondria",
@@ -278,7 +292,8 @@
    "perspectives": [],
    "one_view": "That plants respire has been measured since the early 1800s, and the shared machinery is agreed.",
    "art": "A plant cell with a green chloroplast and an orange mitochondrion, each with a small spinning enzyme in an inner membrane.",
-   "context": "This card corrects the idea that only animals respire, and shows the same ATP machine at work in a leaf."
+   "context": "This card corrects the idea that only animals respire, and shows the same ATP machine at work in a leaf.",
+   "tier": "opt"
   },
   {
    "concept": "Every known living being uses ATP, and mitochondria were once free-living bacteria",
@@ -300,7 +315,8 @@
     }
    ],
    "art": "A large cell taking in a small rod-shaped bacterium on the left, and on the right the same cell with the bacterium now drawn as a mitochondrion.",
-   "context": "This card shows that ATP is shared by all life, and tells where mitochondria came from."
+   "context": "This card shows that ATP is shared by all life, and tells where mitochondria came from.",
+   "tier": "opt"
   },
   {
    "concept": "Where the ATP goes: the brain and tiny pumps are the biggest spenders, and people use ATP to test for cleanliness",
@@ -314,7 +330,8 @@
    "perspectives": [],
    "one_view": "These shares are estimates from measurements of oxygen use, given with 'about'.",
    "art": "A body outline with the brain and heart glowing, a zoom on a membrane pump, and a hand holding a swab meter showing a small green light.",
-   "context": "This card shows what the ATP is spent on, and one way people use ATP outside the body."
+   "context": "This card shows what the ATP is spent on, and one way people use ATP outside the body.",
+   "tier": "opt"
   },
   {
    "concept": "ATP is also a letter of RNA and a signal between cells, and nobody knows why life settled on ATP",
@@ -336,7 +353,8 @@
     }
    ],
    "art": "ATP in the centre with three arrows: one to a muscle marked 'energy', one to an RNA strand marked 'letter A', and one to a neighbouring cell marked 'signal'.",
-   "context": "This card adds ATP's other jobs and asks an open question about why life uses this molecule."
+   "context": "This card adds ATP's other jobs and asks an open question about why life uses this molecule.",
+   "tier": "opt"
   },
   {
    "concept": "Prana and qi: older words for what keeps a body going",
@@ -358,7 +376,8 @@
     }
    ],
    "art": "A person sitting with one hand on the belly, breath drawn as a soft line, beside a small drawing of bees following one bee out of a hive.",
-   "context": "This card gives how Indian and Chinese traditions spoke of breath and life, and keeps those teachings apart from the chemistry."
+   "context": "This card gives how Indian and Chinese traditions spoke of breath and life, and keeps those teachings apart from the chemistry.",
+   "tier": "opt"
   },
   {
    "concept": "ATP shows how energy is used, and still nobody can say what energy is",
@@ -380,7 +399,8 @@
     }
    ],
    "art": "A chain of six pictures joined by arrows: the Sun, a rice plant, a plate, a mitochondrion, a lifted arm and wavy heat lines, with the same number written under each.",
-   "context": "This card says where the science runs out: we can count energy through every change and cannot yet say what it is."
+   "context": "This card says where the science runs out: we can count energy through every change and cannot yet say what it is.",
+   "tier": "opt"
   }
  ],
  "agreed": [

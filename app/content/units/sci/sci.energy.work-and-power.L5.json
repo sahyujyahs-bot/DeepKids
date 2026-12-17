@@ -44,7 +44,8 @@
     }
    ],
    "art": "A child pulling a bucket up a well with an arrow for the pull and an arrow for the movement, both pointing up.",
-   "context": "This card gives the science meaning of work and sets it beside the everyday meaning."
+   "context": "This card gives the science meaning of work and sets it beside the everyday meaning.",
+   "tier": "req"
   },
   {
    "concept": "A force is measured in newtons, and one kilogram presses down with about 10 newtons",
@@ -59,7 +60,8 @@
    "perspectives": [],
    "one_view": "The newton is an agreed international unit, and the pull of the Earth on a kilogram is measured everywhere at close to 9.8 newtons.",
    "art": "An open palm holding a small lemon marked 'about 1 newton', and beside it a one-litre bottle on a spring balance reading about 10 newtons.",
-   "context": "This card gives the unit of force that the work sum needs."
+   "context": "This card gives the unit of force that the work sum needs.",
+   "tier": "req"
   },
   {
    "concept": "Work is the force multiplied by the distance moved, and is measured in joules",
@@ -75,7 +77,8 @@
    "perspectives": [],
    "one_view": "This is the agreed definition of work in physics, and the joule is the agreed international unit.",
    "art": "A bottle lifted from floor to table beside a metre scale, with the sum '10 newtons × 1 metre = 10 joules' written next to it.",
-   "context": "This card turns work into a number you can calculate."
+   "context": "This card turns work into a number you can calculate.",
+   "tier": "req"
   },
   {
    "concept": "If nothing moves, no work is done, however hard the push",
@@ -91,7 +94,8 @@
    "perspectives": [],
    "one_view": "This follows directly from the definition of work, and physicists do not dispute it.",
    "art": "A child pushing a wall with a large force arrow and a distance marked '0 metres', and the sum 'big force × 0 = 0 joules'.",
-   "context": "This card shows the clearest case of effort with no work done."
+   "context": "This card shows the clearest case of effort with no work done.",
+   "tier": "req"
   },
   {
    "concept": "Holding a load still tires you, because work is being done inside your muscles",
@@ -106,7 +110,8 @@
    "perspectives": [],
    "one_view": "That muscle fibres use energy to hold a steady pull is measured and agreed. The two statements, no work on the load and work inside the muscle, are both true at their own scale.",
    "art": "An outstretched arm holding a bottle, with a zoom-in circle on the upper arm showing tiny fibres gripping and letting go, and small heat waves.",
-   "context": "This card explains why you get tired even when the science sum says zero work."
+   "context": "This card explains why you get tired even when the science sum says zero work.",
+   "tier": "opt"
   },
   {
    "concept": "Only the part of a force that points along the movement does work",
@@ -129,7 +134,8 @@
     }
    ],
    "art": "A woman porter carrying a suitcase on her head along a platform, with an upward force arrow and a sideways movement arrow at right angles, then the same porter on stairs with both arrows partly upward.",
-   "context": "This card shows why the direction of the force matters when deciding whether work is done."
+   "context": "This card shows why the direction of the force matters when deciding whether work is done.",
+   "tier": "opt"
   },
   {
    "concept": "A force that points against the movement takes energy away, as friction and brakes do",
@@ -144,7 +150,8 @@
    "perspectives": [],
    "one_view": "That friction turns the energy of movement into heat has been measured many times, and physicists agree on it.",
    "art": "A book sliding on a floor with a forward movement arrow and a backward friction arrow, and small heat waves rising where book and floor touch.",
-   "context": "This card shows what happens when a force works against a movement."
+   "context": "This card shows what happens when a force works against a movement.",
+   "tier": "opt"
   },
   {
    "concept": "Work and energy are different: a thing has energy, and work is energy being handed over by a force",
@@ -168,7 +175,8 @@
     }
    ],
    "art": "A purse marked 'energy: what a thing has' beside two hands passing coins marked 'work: energy handed over by a force'.",
-   "context": "This card tells work and energy apart, which the board asks for, and points out a weak spot in the usual definition."
+   "context": "This card tells work and energy apart, which the board asks for, and points out a weak spot in the usual definition.",
+   "tier": "req"
   },
   {
    "concept": "The work done on a thing shows up as energy the thing has gained",
@@ -183,7 +191,8 @@
    "perspectives": [],
    "one_view": "That the work done on a thing equals the energy it gains has been tested in countless measurements and is agreed.",
    "art": "Three small panels: a bottle raised to a table, a cycle pushed into motion, and two palms rubbed together, each marked with the kind of energy gained.",
-   "context": "This card joins work to energy: one is the handing over, the other is what has been gained."
+   "context": "This card joins work to energy: one is the handing over, the other is what has been gained.",
+   "tier": "req"
   },
   {
    "concept": "Energy can be counted exactly, but nobody can say what energy is",
@@ -205,7 +214,8 @@
     }
    ],
    "art": "Two identical bottles, one on the floor and one on a table, with '+10 joules' beside the raised one and a question mark over both.",
-   "context": "This card says honestly where the science of energy stops."
+   "context": "This card says honestly where the science of energy stops.",
+   "tier": "opt"
   },
   {
    "concept": "A machine never reduces the work: it lets you use a smaller force over a longer distance",
@@ -229,7 +239,8 @@
     }
    ],
    "art": "A drum being rolled up a long plank onto a lorry, with '125 newtons × 4 metres' on the plank and '500 newtons × 1 metre' on a dotted straight-up arrow.",
-   "context": "This card explains what machines really do for us, with a sum that shows the work unchanged."
+   "context": "This card explains what machines really do for us, with a sum that shows the work unchanged.",
+   "tier": "rec"
   },
   {
    "concept": "Power is how fast work is done, and is measured in watts",
@@ -244,7 +255,8 @@
    "perspectives": [],
    "one_view": "This is the agreed definition of power in physics, and the watt is the agreed international unit.",
    "art": "Two children on a staircase with equal bags, one near the top with a timer showing 5 seconds and one lower with a timer showing 15 seconds.",
-   "context": "This card adds time to the picture: the same work can be done fast or slowly."
+   "context": "This card adds time to the picture: the same work can be done fast or slowly.",
+   "tier": "req"
   },
   {
    "concept": "You can work out your own power from a flight of stairs",
@@ -259,7 +271,8 @@
    "perspectives": [],
    "one_view": "Human power has been measured on stairs, cycles and treadmills for over a hundred years, and the ranges are agreed.",
    "art": "A child walking up a flight of stairs with a height arrow marked 3 metres, a weight arrow marked 300 newtons and a timer.",
-   "context": "This card lets you put a number on your own power."
+   "context": "This card lets you put a number on your own power.",
+   "tier": "rec"
   },
   {
    "concept": "Horsepower: an older unit of power that came from selling steam engines",
@@ -282,7 +295,8 @@
     }
    ],
    "art": "A horse walking in a circle turning a mill shaft, beside a small steam engine and a modern water pump marked '0.5 HP'.",
-   "context": "This card explains the unit printed on pumps and engines, and where it came from."
+   "context": "This card explains the unit printed on pumps and engines, and where it came from.",
+   "tier": "opt"
   },
   {
    "concept": "The watts on an appliance tell you how fast it uses energy",
@@ -298,7 +312,8 @@
    "perspectives": [],
    "one_view": "Watt ratings are measured to agreed standards and printed by law on appliances.",
    "art": "A row of household things with watt tags: an LED bulb 9 W, a ceiling fan 75 W, a mixer 750 W, an iron 1,000 W and a geyser 2,000 W, with a star label beside the fan.",
-   "context": "This card connects power to the numbers printed on things at home."
+   "context": "This card connects power to the numbers printed on things at home.",
+   "tier": "opt"
   },
   {
    "concept": "Energy used is power multiplied by time, and one unit on the bill is one kilowatt-hour",
@@ -313,7 +328,8 @@
    "perspectives": [],
    "one_view": "The kilowatt-hour is a defined unit, and the sums are arithmetic.",
    "art": "An electricity bill with the word 'units' circled, an arrow to '1 unit = 1,000 watts for 1 hour', and a geyser with a half-hour clock beside an LED bulb with a 111-hour clock.",
-   "context": "This card shows how watts and hours together make the units a family pays for."
+   "context": "This card shows how watts and hours together make the units a family pays for.",
+   "tier": "req"
   },
   {
    "concept": "No machine turns all the energy it takes in into the work we want",
@@ -328,7 +344,8 @@
    "perspectives": [],
    "one_view": "Efficiencies are measured in laboratories to agreed standards, and none has ever been found to reach the whole.",
    "art": "A bar for a filament bulb with a thin slice marked 'light' and a wide slice marked 'heat', beside a bar for an LED bulb with a much larger 'light' slice.",
-   "context": "This card explains why two machines with the same watts can do different amounts of useful work."
+   "context": "This card explains why two machines with the same watts can do different amounts of useful work.",
+   "tier": "opt"
   },
   {
    "concept": "Nobody has ever built a machine that gives out more work than the energy put in",
@@ -351,7 +368,8 @@
     }
    ],
    "art": "An old drawing-style wheel with curved spokes half full of silvery liquid, more spokes crowded on one side, and a small 'does not turn' note.",
-   "context": "This card shows that the work you get out can never be more than the energy you put in. It tells of an early Indian attempt to beat the rule."
+   "context": "This card shows that the work you get out can never be more than the energy you put in. It tells of an early Indian attempt to beat the rule.",
+   "tier": "rec"
   },
   {
    "concept": "All of a piece of work can become heat, but heat can only partly be turned back into work",
@@ -366,7 +384,8 @@
    "perspectives": [],
    "one_view": "This limit has been tested on every kind of heat engine since the 1820s and is agreed by physicists.",
    "art": "On the left, palms rubbing with an arrow 'work → all heat'. On the right, an engine with a wide arrow of heat going in, a narrow arrow of work coming out and a second arrow of waste heat leaving.",
-   "context": "This card shows a one-way street in nature that links work, heat and every engine."
+   "context": "This card shows a one-way street in nature that links work, heat and every engine.",
+   "tier": "opt"
   },
   {
    "concept": "Twice the speed means four times the energy, so four times the work to stop",
@@ -389,7 +408,8 @@
     }
    ],
    "art": "Two brass balls falling into a tray of clay from different heights, one leaving a shallow dent and the faster one a dent four times as deep.",
-   "context": "This card shows how the energy of movement grows with speed, and credits the woman who settled a long debate."
+   "context": "This card shows how the energy of movement grows with speed, and credits the woman who settled a long debate.",
+   "tier": "opt"
   },
   {
    "concept": "Living beings do work with muscles, hearts and wings, at very different powers",
@@ -404,7 +424,8 @@
    "perspectives": [],
    "one_view": "The work and power of hearts, muscles and wings have been measured directly, and the figures are agreed within a range.",
    "art": "A child's chest with the heart drawn as a small pump marked 'about 1 watt', an ant carrying a sugar grain up a wall and a goose flying over a snow peak.",
-   "context": "This card shows that the same sums for work and power apply to living bodies."
+   "context": "This card shows that the same sums for work and power apply to living bodies.",
+   "tier": "opt"
   },
   {
    "concept": "The science word 'work' leaves out most of what people mean by work",
@@ -431,7 +452,8 @@
     }
    ],
    "art": "A woman sitting still beside a sleeping child at night, a girl bent over a chessboard and a pump lifting water, with a joule meter that reads only on the pump.",
-   "context": "This card says plainly what the physics word does not measure, and gives three views on what should count."
+   "context": "This card says plainly what the physics word does not measure, and gives three views on what should count.",
+   "tier": "opt"
   }
  ],
  "agreed": [

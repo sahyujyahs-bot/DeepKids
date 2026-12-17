@@ -162,7 +162,8 @@
     "An auto-rickshaw driver in Bengaluru buys compressed natural gas by the kilogram."
    ],
    "perspectives": [],
-   "art": "A kitchen scale showing a tumbler of fizzing liquid, with an arrow of invisible gas leaving and the number on the scale going down."
+   "art": "A kitchen scale showing a tumbler of fizzing liquid, with an arrow of invisible gas leaving and the number on the scale going down.",
+   "tier": "req"
   },
   {
    "concept": "The three states compared",
@@ -176,7 +177,8 @@
     "One teaspoon of water, 5 millilitres, boils into about 8.5 litres of steam."
    ],
    "perspectives": [],
-   "art": "A table with three rows, solid, liquid and gas, and ticks and crosses under the headings keeps shape, keeps volume, flows, can be squashed."
+   "art": "A table with three rows, solid, liquid and gas, and ticks and crosses under the headings keeps shape, keeps volume, flows, can be squashed.",
+   "tier": "req"
   },
   {
    "concept": "Why a gas fills its container",
@@ -189,7 +191,8 @@
     "Open a bottle of perfume in Mysuru, and by evening some of its particles are streets away."
    ],
    "perspectives": [],
-   "art": "A room drawn from above with a perfume bottle in one corner and dots spreading out in zigzag paths to every part of the room."
+   "art": "A room drawn from above with a perfume bottle in one corner and dots spreading out in zigzag paths to every part of the room.",
+   "tier": "req"
   },
   {
    "concept": "Compressing a gas, and turning it into a liquid",
@@ -202,7 +205,8 @@
     "A cycle tyre holds air squeezed to between three and five times the pressure of the air outside."
    ],
    "perspectives": [],
-   "art": "A cut-away drawing of a red LPG cylinder with clear liquid in the lower part, gas above it, and a pipe leading to a blue stove flame."
+   "art": "A cut-away drawing of a red LPG cylinder with clear liquid in the lower part, gas above it, and a pipe leading to a blue stove flame.",
+   "tier": "rec"
   },
   {
    "concept": "One gas can be heavier than another",
@@ -215,7 +219,8 @@
     "Weather balloons sent up every day from Chennai and Thiruvananthapuram are filled with hydrogen, the lightest gas."
    ],
    "perspectives": [],
-   "art": "Three balloons of the same size: one rising on a string, one hanging level, one resting on the floor, labelled helium, air and carbon dioxide."
+   "art": "Three balloons of the same size: one rising on a string, one hanging level, one resting on the floor, labelled helium, air and carbon dioxide.",
+   "tier": "opt"
   },
   {
    "concept": "Why air seems to weigh nothing",
@@ -228,7 +233,8 @@
     "About 10 tonnes of air rest on every square metre of the ground at sea level."
    ],
    "perspectives": [],
-   "art": "A girl holding a bag of water under the surface of a bucket of water with one finger, looking surprised at how light it feels."
+   "art": "A girl holding a bag of water under the surface of a bucket of water with one finger, looking surprised at how light it feels.",
+   "tier": "opt"
   },
   {
    "concept": "What air is made of",
@@ -241,7 +247,8 @@
     "Carbon dioxide is rare in air, yet plants build their bodies from this gas."
    ],
    "perspectives": [],
-   "art": "A pie chart of dry air with a large slice for nitrogen, a smaller slice for oxygen and a thin sliver for argon and other gases."
+   "art": "A pie chart of dry air with a large slice for nitrogen, a smaller slice for oxygen and a thin sliver for argon and other gases.",
+   "tier": "rec"
   },
   {
    "concept": "Air pollution: what we add to the air",
@@ -254,7 +261,8 @@
     "After a heavy monsoon shower in Mumbai, the AQI often falls, because rain washes dust out of the air."
    ],
    "perspectives": [],
-   "art": "A greased clear plastic square taped beside a window that faces a busy road, with dark specks stuck to it."
+   "art": "A greased clear plastic square taped beside a window that faces a busy road, with dark specks stuck to it.",
+   "tier": "opt"
   },
   {
    "concept": "How many states of matter are there?",
@@ -280,7 +288,8 @@
      "explanation": "The states are boxes that people drew. Glass, gels, foams and pastes sit between the boxes, so asking for one exact number is not useful."
     }
    ],
-   "art": "Three labelled boxes, solid, liquid and gas, with a pane of glass, a tube of toothpaste and a lightning flash sitting on the lines between them."
+   "art": "Three labelled boxes, solid, liquid and gas, with a pane of glass, a tube of toothpaste and a lightning flash sitting on the lines between them.",
+   "tier": "opt"
   }
  ],
  "agreed": [

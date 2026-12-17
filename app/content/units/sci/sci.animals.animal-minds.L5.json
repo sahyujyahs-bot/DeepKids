@@ -138,7 +138,8 @@
    ],
    "perspectives": [],
    "art": "A street dog running with her tail tucked while a cracker bursts behind her, with a small heartbeat line drawn above her.",
-   "definition": "An emotion is a state of the body and brain that prepares an animal to act, and it can be measured from outside. A feeling is what that state is like from inside."
+   "definition": "An emotion is a state of the body and brain that prepares an animal to act, and it can be measured from outside. A feeling is what that state is like from inside.",
+   "tier": "req"
   },
   {
    "concept": "The waggle dance: a message that stands for a place",
@@ -151,7 +152,8 @@
    ],
    "perspectives": [],
    "art": "A honeybee on a vertical comb running upwards at a slant with a wavy trail, an arrow marked 'up', and above the hive a sun and a patch of flowers set at the same slant.",
-   "definition": "The waggle dance is a honeybee's signal for where food is. The angle of the waggle run from straight up gives the direction from the sun. The length of the waggle gives the distance."
+   "definition": "The waggle dance is a honeybee's signal for where food is. The angle of the waggle run from straight up gives the direction from the sun. The length of the waggle gives the distance.",
+   "tier": "req"
   },
   {
    "concept": "How a bee measures distance",
@@ -164,7 +166,8 @@
    ],
    "perspectives": [],
    "art": "A honeybee flying through a narrow tunnel with a black and white pattern on the walls, and streak lines showing the pattern rushing past her eyes.",
-   "definition": "A flying honeybee measures distance by optic flow, which is how much the scene moves across her eyes during the flight."
+   "definition": "A flying honeybee measures distance by optic flow, which is how much the scene moves across her eyes during the flight.",
+   "tier": "req"
   },
   {
    "concept": "Do the other bees really use the dance?",
@@ -189,7 +192,8 @@
      "explanation": "The dance uses symbols and is about things that are not present, and both are rare among signals. But it covers only a few subjects and has no grammar, so they do not call it a language."
     }
    ],
-   "art": "A honeybee with a thin radar aerial on her back flying over a field, with a dotted straight path drawn from a release point."
+   "art": "A honeybee with a thin radar aerial on her back flying over a field, with a dotted straight path drawn from a release point.",
+   "tier": "rec"
   },
   {
    "concept": "India's honeybees dance in different dialects",
@@ -202,7 +206,8 @@
    ],
    "perspectives": [],
    "art": "Three combs side by side: a small comb around a twig with a bee dancing on the flat top, a huge hanging comb under a ledge, and a comb inside a hollow tree trunk.",
-   "definition": "A dance dialect is one kind of bee's own scale for how much waggling stands for how much distance."
+   "definition": "A dance dialect is one kind of bee's own scale for how much waggling stands for how much distance.",
+   "tier": "opt"
   },
   {
    "concept": "Elephant rumbles: calls too low for us to hear",
@@ -215,7 +220,8 @@
    ],
    "perspectives": [],
    "art": "A forest valley with one elephant family in the foreground and a second family far away among trees, joined by long, wide wavy lines.",
-   "definition": "A rumble is a long, very low elephant call. Its lowest part is infrasound, which is sound below the lowest pitch people can hear."
+   "definition": "A rumble is a long, very low elephant call. Its lowest part is infrasound, which is sound below the lowest pitch people can hear.",
+   "tier": "rec"
   },
   {
    "concept": "Messages through the ground",
@@ -236,7 +242,8 @@
      "explanation": "The tests show elephants can detect ground signals. They do not yet show how often wild elephants rely on them, or from how far."
     }
    ],
-   "art": "A side view of an elephant standing still with one front foot pressed flat, and ripples in the soil reaching the foot from the left."
+   "art": "A side view of an elephant standing still with one front foot pressed flat, and ripples in the soil reaching the foot from the left.",
+   "tier": "opt"
   },
   {
    "concept": "Names, comfort and the dead: what elephants do for each other",
@@ -261,7 +268,8 @@
      "explanation": "Words like 'grief' and 'anger' are sorted partly by human language and culture. Other animals surely have pleasant and unpleasant states, but those states may not divide up the way our words do."
     }
    ],
-   "art": "Two Asian elephants standing close, one touching the other's face with the tip of her trunk."
+   "art": "Two Asian elephants standing close, one touching the other's face with the tip of her trunk.",
+   "tier": "opt"
   },
   {
    "concept": "How to test for a feeling: the trade-off",
@@ -274,7 +282,8 @@
    ],
    "perspectives": [],
    "art": "A hermit crab climbing out of a small plain shell on the left, and another hermit crab staying inside a larger shell on the right, each with a small lightning mark beside the shell.",
-   "definition": "A trade-off test changes what an animal can gain, and checks whether that changes how much harm the animal accepts. A reflex does not change with the reward. A weighed choice does."
+   "definition": "A trade-off test changes what an animal can gain, and checks whether that changes how much harm the animal accepts. A reflex does not change with the reward. A weighed choice does.",
+   "tier": "req"
   },
   {
    "concept": "Moods in small bodies: the pessimistic bee and the anxious crayfish",
@@ -295,7 +304,8 @@
      "explanation": "The shaking changed how the bees responded. That shows an emotion-like state of the body. It does not show what the state is like for the bee, or whether it is like anything."
     }
    ],
-   "art": "Two honeybees each facing a small dish with a question mark, one reaching forward with her tongue and one leaning back."
+   "art": "Two honeybees each facing a small dish with a question mark, one reaching forward with her tongue and one leaning back.",
+   "tier": "opt"
   },
   {
    "concept": "The same signalling chemicals in a bee, a crayfish and you",
@@ -308,7 +318,8 @@
    ],
    "perspectives": [],
    "art": "A simple family tree with a human, a crayfish and a honeybee at the tips, and the same small chemical drawing placed beside each one and at the shared root.",
-   "definition": "A signalling chemical is released by one cell to pass a message to another. Many of the signalling chemicals in human brains are also found in insects, crabs, worms and even plants."
+   "definition": "A signalling chemical is released by one cell to pass a message to another. Many of the signalling chemicals in human brains are also found in insects, crabs, worms and even plants.",
+   "tier": "opt"
   },
   {
    "concept": "Who is conscious? The debate",
@@ -333,7 +344,8 @@
      "explanation": "Feeling does not begin with brains. Jain texts count the senses of every living being, down to those with one sense. Bose measured responses in plants and metals. Goff argues that experience is a basic feature of all matter."
     }
    ],
-   "art": "A long table with an elephant, a crow, a fish, a crab and a bee sitting on one side and three scientists with notebooks on the other."
+   "art": "A long table with an elephant, a crow, a fish, a crab and a bee sitting on one side and three scientists with notebooks on the other.",
+   "tier": "req"
   },
   {
    "concept": "Feeling without a brain like ours",
@@ -358,7 +370,8 @@
      "explanation": "Even a full map of a brain's activity does not explain why that activity is felt. Until that is solved, no brain test can settle who is conscious."
     }
    ],
-   "art": "A row of four brains drawn to very different sizes and shapes, labelled human, crow, octopus and honeybee."
+   "art": "A row of four brains drawn to very different sizes and shapes, labelled human, crow, octopus and honeybee.",
+   "tier": "opt"
   },
   {
    "concept": "Why it matters: asking animals what they want",
@@ -371,7 +384,8 @@
    ],
    "perspectives": [],
    "art": "A hen standing at a small gate between a bare wire pen and a pen with loose earth and grass, with a woman watching from behind a low screen.",
-   "definition": "A preference test lets an animal choose between two things, and sometimes pay a cost for one of them. It shows what the animal wants and how much."
+   "definition": "A preference test lets an animal choose between two things, and sometimes pay a cost for one of them. It shows what the animal wants and how much.",
+   "tier": "opt"
   }
  ],
  "agreed": [

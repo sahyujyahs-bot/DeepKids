@@ -33,7 +33,8 @@
    "perspectives": [],
    "one_view": "These are measured sizes and counts. The ranges are wide because the measuring is hard, and not because astronomers disagree about what a galaxy is.",
    "art": "A side view and a top view of the Milky Way with a small arrow marking the Sun, and labels for stars, gas, dust and a faint wide halo of unseen matter.",
-   "context": "This card says what a galaxy is made of, and gives the sizes used in the rest of the lesson."
+   "context": "This card says what a galaxy is made of, and gives the sizes used in the rest of the lesson.",
+   "tier": "req"
   },
   {
    "concept": "Galaxies come in three main shapes, and the famous chart of them is not a life story",
@@ -59,7 +60,8 @@
     }
    ],
    "art": "Hubble's tuning fork: round and oval galaxies along the handle, then two prongs of spirals, one prong with bars, and a ragged irregular galaxy drawn off to one side.",
-   "context": "This card names the main shapes of galaxies and corrects a common misreading of the chart that sorts them."
+   "context": "This card names the main shapes of galaxies and corrects a common misreading of the chart that sorts them.",
+   "tier": "req"
   },
   {
    "concept": "A galaxy's colour tells if it is still making stars",
@@ -73,7 +75,8 @@
    "perspectives": [],
    "one_view": "That blue light means young stars is measured and agreed. Why star-making stops is argued, and a later card gives the sides.",
    "art": "Two galaxies side by side: a blue spiral with bright knots along its arms, and a smooth red oval, with a small graph below showing a blue crowd and a red crowd of dots.",
-   "context": "This card shows how colour reveals whether a galaxy is still making stars."
+   "context": "This card shows how colour reveals whether a galaxy is still making stars.",
+   "tier": "req"
   },
   {
    "concept": "Stars are born in cold dark clouds called star nurseries",
@@ -95,7 +98,8 @@
     }
    ],
    "art": "A dark cloud with pillars, a few new stars glowing inside it, and a cut-away arrow showing a clump of gas shrinking into a star.",
-   "context": "This card explains where in a galaxy new stars come from."
+   "context": "This card explains where in a galaxy new stars come from.",
+   "tier": "req"
   },
   {
    "concept": "The universe made stars fastest about 1,000 crore years ago",
@@ -109,7 +113,8 @@
    "perspectives": [],
    "one_view": "The rise and fall has been measured many ways and is agreed. Its causes are still being worked out.",
    "art": "A hill-shaped curve of star-making against time, with a small Sun marked on the downward slope and 'today' at the low right end.",
-   "context": "This card shows that galaxies have a history, and that star-making was once far busier than it is now."
+   "context": "This card shows that galaxies have a history, and that star-making was once far busier than it is now.",
+   "tier": "opt"
   },
   {
    "concept": "Galaxies grow by merging, and the Milky Way has eaten smaller galaxies",
@@ -123,7 +128,8 @@
    "perspectives": [],
    "one_view": "Mergers are seen at every stage in photographs and are matched by computer models. The open part is how often they happened.",
    "art": "Two spirals passing each other with long curved tails of stars pulled out, and beside them a single smooth oval labelled 'later'.",
-   "context": "This card shows that a galaxy is built up from smaller ones, and that our own galaxy is too."
+   "context": "This card shows that a galaxy is built up from smaller ones, and that our own galaxy is too.",
+   "tier": "req"
   },
   {
    "concept": "Almost every big galaxy has a giant black hole at its centre",
@@ -137,7 +143,8 @@
    "perspectives": [],
    "one_view": "The black holes and the pattern are measured. How the pattern arose is argued, and a later card gives the sides.",
    "art": "A galaxy with a round central bulge and a tiny black dot at the middle, beside a graph where bigger bulges line up with bigger black holes.",
-   "context": "This card introduces the giant black holes at the centres of galaxies, which the next cards need."
+   "context": "This card introduces the giant black holes at the centres of galaxies, which the next cards need.",
+   "tier": "req"
   },
   {
    "concept": "Gas falling towards a black hole shines more fiercely than stars do",
@@ -151,7 +158,8 @@
    "perspectives": [],
    "one_view": "That falling gas powers bright galaxy centres has been checked by many kinds of measurement. No other source gives enough light from so small a space.",
    "art": "A glowing flat disc of gas spiralling round a small black circle, with the inner part white-hot and the outer part orange.",
-   "context": "This card explains how something that gives out no light can make the brightest steady glow in the universe."
+   "context": "This card explains how something that gives out no light can make the brightest steady glow in the universe.",
+   "tier": "rec"
   },
   {
    "concept": "A quasar is an active centre so bright that it hides its own galaxy",
@@ -173,7 +181,8 @@
     }
    ],
    "art": "A photograph-like field of faint stars with one star-like dot circled, and below it a strip of colours whose dark lines are all shifted towards the red end.",
-   "context": "This card tells how quasars were found and why they are thought to be so far, so bright and so small."
+   "context": "This card tells how quasars were found and why they are thought to be so far, so bright and so small.",
+   "tier": "opt"
   },
   {
    "concept": "Seyfert galaxies, quasars, blazars and radio galaxies are one engine seen from different sides",
@@ -195,7 +204,8 @@
     }
    ],
    "art": "One drawing of a disc, a dusty ring and two jets, with three eyes looking at it from above, from an angle and from the side, each labelled with a different name.",
-   "context": "This card shows that several names for active galaxies describe one structure seen from different directions."
+   "context": "This card shows that several names for active galaxies describe one structure seen from different directions.",
+   "tier": "opt"
   },
   {
    "concept": "Why do big galaxies stop making stars? Scientists disagree",
@@ -221,7 +231,8 @@
     }
    ],
    "art": "A red oval galaxy with two faint jets blowing bubbles in a surrounding haze, and three small question-mark tags: 'heated?', 'starved?', 'swept clean?'.",
-   "context": "This card gives three rival explanations for why star-making stops in a galaxy."
+   "context": "This card gives three rival explanations for why star-making stops in a galaxy.",
+   "tier": "opt"
   },
   {
    "concept": "Galaxies gather in groups, and ours is the Local Group",
@@ -235,7 +246,8 @@
    "perspectives": [],
    "one_view": "The members and motions of the Local Group are measured. Only the count of faint dwarfs keeps changing.",
    "art": "A map of the Local Group seen from above: two big spirals, one smaller one, and many small dots clustered round the two big ones.",
-   "context": "This card places the Milky Way among its nearest neighbours."
+   "context": "This card places the Milky Way among its nearest neighbours.",
+   "tier": "rec"
   },
   {
    "concept": "A cluster holds hundreds or thousands of galaxies, and most of its ordinary matter is hot gas between them",
@@ -249,7 +261,8 @@
    "perspectives": [],
    "one_view": "The galaxies, the hot gas and the total mass of clusters are each measured in more than one way. What the unseen matter is belongs to another lesson.",
    "art": "The same cluster drawn twice: on the left as many small galaxies, on the right as one smooth glowing cloud, with a bar chart of stars, gas and unseen matter.",
-   "context": "This card describes galaxy clusters and what they are mostly made of."
+   "context": "This card describes galaxy clusters and what they are mostly made of.",
+   "tier": "opt"
   },
   {
    "concept": "Until the 1980s most astronomers thought galaxies were spread evenly",
@@ -263,7 +276,8 @@
    "perspectives": [],
    "one_view": "Later surveys of lakhs and then crores of galaxies showed the same sheets and gaps, so the pattern is not in doubt.",
    "art": "A fan-shaped slice map with dots for galaxies: the dots trace curved lines round empty patches, and one long line of dots runs across the fan.",
-   "context": "This card tells how the large pattern of galaxies was first mapped, and how it surprised the map-makers."
+   "context": "This card tells how the large pattern of galaxies was first mapped, and how it surprised the map-makers.",
+   "tier": "opt"
   },
   {
    "concept": "The cosmic web: filaments, walls, knots and voids",
@@ -285,7 +299,8 @@
     }
    ],
    "art": "A dark cube laced with bright threads meeting at glowing knots, with big dark bubbles between them, and small labels: filament, wall, knot, void.",
-   "context": "This card describes the largest pattern in the universe and how gravity built it."
+   "context": "This card describes the largest pattern in the universe and how gravity built it.",
+   "tier": "rec"
   },
   {
    "concept": "Our supercluster, Laniakea, was drawn by watching which way galaxies flow",
@@ -311,7 +326,8 @@
     }
    ],
    "art": "A map of white flow lines all curving in towards one bright spot, enclosed by an orange outline, with a small red dot for the Milky Way near one edge.",
-   "context": "This card explains how the border of our home supercluster was drawn, and why the drawing is argued over."
+   "context": "This card explains how the border of our home supercluster was drawn, and why the drawing is argued over.",
+   "tier": "opt"
   },
   {
    "concept": "An Indian team found one of the largest superclusters known, and named it Saraswati",
@@ -325,7 +341,8 @@
    "perspectives": [],
    "one_view": "The gathering of galaxies is measured from public data. The open question is how rare such giants should be, which the next card takes up.",
    "art": "A dot map of galaxies with one long crowded band outlined, and an inset of five people at computers in a college room.",
-   "context": "This card tells of a very large structure found by a team in India, and the question its size raises."
+   "context": "This card tells of a very large structure found by a team in India, and the question its size raises.",
+   "tier": "opt"
   },
   {
    "concept": "Is there a largest structure? Claims of giants test a basic assumption",
@@ -347,7 +364,8 @@
     }
    ],
    "art": "Two panels of dots: one truly random, one with a real arc hidden in it, and a child's pencil joining dots into a curve in both.",
-   "context": "This card presents an open argument about whether the universe is even on the largest scales."
+   "context": "This card presents an open argument about whether the universe is even on the largest scales.",
+   "tier": "opt"
   },
   {
    "concept": "The smallest galaxies are the hardest test for dark matter and for its rival",
@@ -369,7 +387,8 @@
     }
    ],
    "art": "The Milky Way seen edge-on with small dwarf galaxies arranged in a thin tilted ring round it, and one very faint see-through galaxy off to the side.",
-   "context": "This card shows where small galaxies fit, and do not fit, the two main ideas about unseen mass."
+   "context": "This card shows where small galaxies fit, and do not fit, the two main ideas about unseen mass.",
+   "tier": "opt"
   },
   {
    "concept": "People recorded other galaxies and wondered about them long before telescopes",
@@ -395,7 +414,8 @@
     }
    ],
    "art": "An old manuscript page with a constellation figure and a small dotted cloud beside it, and beneath it a night scene of people pointing at two pale patches in a southern sky.",
-   "context": "This card shows how people in many places saw and thought about other galaxies before anyone knew what they were."
+   "context": "This card shows how people in many places saw and thought about other galaxies before anyone knew what they were.",
+   "tier": "rec"
   }
  ],
  "agreed": [

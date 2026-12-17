@@ -137,7 +137,8 @@
     "A rohu fish alive today is no more 'ancient' than you are. Your line and the rohu's line parted about 435 million years ago, and both have changed ever since."
    ],
    "perspectives": [],
-   "art": "The same tree of four animals drawn twice, with one fork flipped in the second drawing and an equals sign between the two."
+   "art": "The same tree of four animals drawn twice, with one fork flipped in the second drawing and an equals sign between the two.",
+   "tier": "req"
   },
   {
    "concept": "Building a tree from bodies: look for shared new features",
@@ -150,7 +151,8 @@
     "Dolphin calves are born with a few whiskers on the snout, which soon fall out. Even this small trace of hair marks the dolphin as a mammal."
    ],
    "perspectives": [],
-   "art": "A table with a shark, a dolphin and a cow down the side and features across the top, with ticks showing that the dolphin and the cow share lungs, milk and hair."
+   "art": "A table with a shark, a dolphin and a cow down the side and features across the top, with ticks showing that the dolphin and the cow share lungs, milk and hair.",
+   "tier": "req"
   },
   {
    "concept": "Choosing between trees: count the changes",
@@ -163,7 +165,8 @@
     "A computer can count changes on millions of possible trees. With 10 groups there are more than 34 million possible trees."
    ],
    "perspectives": [],
-   "art": "Three small trees of a shark, a dolphin and a cow, each with tick marks on the branches and a total written below: 14, 10 and 16."
+   "art": "Three small trees of a shark, a dolphin and a cow, each with tick marks on the branches and a total written below: 14, 10 and 16.",
+   "tier": "req"
   },
   {
    "concept": "Building a tree from DNA",
@@ -176,7 +179,8 @@
     "During the COVID-19 years, scientists read the virus's sequence from patients all over the world. They drew its family tree week by week, and so could see where each new variant had come from."
    ],
    "perspectives": [],
-   "art": "Three rows of DNA letters lined up one above another, with a short coloured block inserted at the same place in two of the rows."
+   "art": "Three rows of DNA letters lined up one above another, with a short coloured block inserted at the same place in two of the rows.",
+   "tier": "req"
   },
   {
    "concept": "The molecular clock: chance mistakes that keep time",
@@ -189,7 +193,8 @@
     "A new baby has some dozens of new mutations that neither parent had. One study of families in Iceland, published in 2012, counted them directly."
    ],
    "perspectives": [],
-   "art": "Two family lines drawn as two rows of squares running away from one starting square, each line gaining a few more coloured squares at every step."
+   "art": "Two family lines drawn as two rows of squares running away from one starting square, each line gaining a few more coloured squares at every step.",
+   "tier": "rec"
   },
   {
    "concept": "Setting the clock: a known date, and an honest range",
@@ -202,7 +207,8 @@
     "The purple frog of the Western Ghats and the tiny frogs of the Seychelles islands split about 131 million years ago, by the clock. India and the Seychelles broke apart about 65 million years ago. So the two frog families were already separate, and both rode the drifting land."
    ],
    "perspectives": [],
-   "art": "A time line with a fossil pinned at one known date, and a bracket around a second, undated fork showing a range of possible dates."
+   "art": "A time line with a fossil pinned at one known date, and a bracket around a second, undated fork showing a range of possible dates.",
+   "tier": "opt"
   },
   {
    "concept": "Fast genes, slow genes and clocks that run at different speeds",
@@ -228,7 +234,8 @@
      "explanation": "Both are partly right. The clock gives a wide range for such old dates, and the range should be stated every time."
     }
    ],
-   "art": "Two strips of twelve squares: one almost completely coloured in, and one with only three coloured squares."
+   "art": "Two strips of twelve squares: one almost completely coloured in, and one with only three coloured squares.",
+   "tier": "opt"
   },
   {
    "concept": "Surprising cousins",
@@ -242,7 +249,8 @@
     "In your kitchen, the tomato's closest relative is the potato. Brinjal comes next and chilli after that. All four belong to one plant family."
    ],
    "perspectives": [],
-   "art": "Four pairs joined by forks: a whale with a hippo, a dugong with an elephant, a crocodile with a crow, and a tomato with a potato."
+   "art": "Four pairs joined by forks: a whale with a hippo, a dugong with an elephant, a crocodile with a crow, and a tomato with a potato.",
+   "tier": "rec"
   },
   {
    "concept": "When genes disagree with each other",
@@ -255,7 +263,8 @@
     "When two splits are far apart in time, nearly every gene gives the same tree."
    ],
    "perspectives": [],
-   "art": "A wide tree of gorilla, chimpanzee and human drawn as a hollow tube, with a thin coloured line inside that joins the human and the gorilla first."
+   "art": "A wide tree of gorilla, chimpanzee and human drawn as a hollow tube, with a thin coloured line inside that joins the human and the gorilla first.",
+   "tier": "opt"
   },
   {
    "concept": "Trees of anything that is copied",
@@ -268,7 +277,8 @@
     "A message passed along a line of whispering children changes a little at each child. The last versions on two branches of the line share the early changes."
    ],
    "perspectives": [],
-   "art": "Three hand-written notebooks open at the same page, with the same odd numbering circled in two of them."
+   "art": "Three hand-written notebooks open at the same page, with the same odd numbering circled in two of them.",
+   "tier": "opt"
   },
   {
    "concept": "Two clocks made of chance: DNA and radioactive atoms",
@@ -281,7 +291,8 @@
     "A tossed coin is chance each time. A thousand tossed coins give very nearly 500 heads."
    ],
    "perspectives": [],
-   "art": "A layer of grey volcanic ash above and below a fossil bone in a cliff, with a small strip of coloured DNA squares drawn beside the bone."
+   "art": "A layer of grey volcanic ash above and below a fossil bone in a cliff, with a small strip of coloured DNA squares drawn beside the bone.",
+   "tier": "opt"
   },
   {
    "concept": "The frontier: the first fork of the animals, and the root of the whole tree",
@@ -303,7 +314,8 @@
      "explanation": "Comb jelly DNA has changed very fast, and fast-changing branches are easily misplaced by tree-building methods. The result should be repeated with more species."
     }
    ],
-   "art": "A tree whose lowest fork is drawn twice in dotted lines, once with a sponge branching first and once with a comb jelly branching first, and a question mark between them."
+   "art": "A tree whose lowest fork is drawn twice in dotted lines, once with a sponge branching first and once with a comb jelly branching first, and a question mark between them.",
+   "tier": "opt"
   }
  ],
  "agreed": [

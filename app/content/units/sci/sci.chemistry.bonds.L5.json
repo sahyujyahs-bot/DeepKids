@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "The shapes of small molecules have been measured many times with X-rays and other methods, and chemists agree on them.",
    "art": "A straight carbon dioxide molecule beside a bent water molecule, each drawn as balls joined by sticks, with the angle marked.",
-   "context": "This card shows that two molecules with three atoms each can have different shapes."
+   "context": "This card shows that two molecules with three atoms each can have different shapes.",
+   "tier": "req"
   },
   {
    "concept": "Electron pairs push apart",
@@ -58,7 +59,8 @@
     }
    ],
    "art": "Three sets of long balloons tied at the knots: two in a line, three in a flat triangle, four pointing to the corners of a pyramid.",
-   "context": "This card gives the one rule behind every molecule's shape: electron pairs push each other apart."
+   "context": "This card gives the one rule behind every molecule's shape: electron pairs push each other apart.",
+   "tier": "req"
   },
   {
    "concept": "Methane and the tetrahedron",
@@ -78,7 +80,8 @@
    ],
    "art": "A marshmallow-and-toothpick methane model standing on three legs, with the angle 109.5 degrees marked between two toothpicks.",
    "context": "This card shows that molecules are not flat: methane's four bonds point to the corners of a tetrahedron.",
-   "one_view": "The shape of methane has been measured by many methods in many laboratories, and no scientist argues for a different shape."
+   "one_view": "The shape of methane has been measured by many methods in many laboratories, and no scientist argues for a different shape.",
+   "tier": "req"
   },
   {
    "concept": "Lone pairs: ammonia and water",
@@ -94,7 +97,8 @@
    "perspectives": [],
    "one_view": "These angles are measured values, and the lone-pair explanation is the one chemists agree on for these three molecules.",
    "art": "Three models in a row, methane, ammonia and water, with bare toothpicks drawn as pale clouds where the lone pairs are.",
-   "context": "This card explains why water is bent: two of oxygen's four electron pairs are not bonds."
+   "context": "This card explains why water is bent: two of oxygen's four electron pairs are not bonds.",
+   "tier": "req"
   },
   {
    "concept": "Electronegativity and polar bonds",
@@ -117,7 +121,8 @@
     }
    ],
    "art": "An oxygen atom and a hydrogen atom sharing two dots, with the dots drawn nearer the oxygen and small signs 'slightly minus' and 'slightly plus'.",
-   "context": "This card explains unequal sharing, the reason one end of a bond can be slightly negative."
+   "context": "This card explains unequal sharing, the reason one end of a bond can be slightly negative.",
+   "tier": "req"
   },
   {
    "concept": "Shape and polar molecules",
@@ -140,7 +145,8 @@
     }
    ],
    "art": "A straight carbon dioxide molecule with two equal arrows pointing outwards and cancelling, beside a bent water molecule with two arrows adding up to one arrow towards the oxygen.",
-   "context": "This card joins shape and unequal sharing to show why water is polar and carbon dioxide is not."
+   "context": "This card joins shape and unequal sharing to show why water is polar and carbon dioxide is not.",
+   "tier": "req"
   },
   {
    "concept": "The hydrogen bond",
@@ -160,7 +166,8 @@
    ],
    "art": "Five bent water molecules, with dotted lines from each hydrogen to a neighbour's oxygen, and solid lines for the bonds inside each molecule.",
    "context": "This card says what a hydrogen bond is and how weak and brief each one is.",
-   "one_view": "A hydrogen bond between water molecules is measured with many methods, and chemists agree on what it is. Where it ends is argued in the last card."
+   "one_view": "A hydrogen bond between water molecules is measured with many methods, and chemists agree on what it is. Where it ends is argued in the last card.",
+   "tier": "req"
   },
   {
    "concept": "Cohesion and surface tension",
@@ -180,7 +187,8 @@
    ],
    "art": "A cut-away water drop showing one molecule in the middle with arrows on all sides, and one at the top with arrows only sideways and down.",
    "context": "This card uses hydrogen bonds to explain surface tension, the cause of the dome of water on a coin.",
-   "one_view": "Surface tension is measured in every school and industrial laboratory, and the explanation by molecular pulls is accepted by all chemists."
+   "one_view": "Surface tension is measured in every school and industrial laboratory, and the explanation by molecular pulls is accepted by all chemists.",
+   "tier": "opt"
   },
   {
    "concept": "Adhesion and climbing water",
@@ -203,7 +211,8 @@
     }
    ],
    "art": "A strip of tissue with its end in a tumbler of coloured water and the colour partway up, beside a tall tree with a thin blue line from root to leaf.",
-   "context": "This card shows water holding on to other materials, which lets it climb a tissue and a tree."
+   "context": "This card shows water holding on to other materials, which lets it climb a tissue and a tree.",
+   "tier": "opt"
   },
   {
    "concept": "Boiling point and hydrogen bonds",
@@ -218,7 +227,8 @@
    "perspectives": [],
    "one_view": "These boiling points are measured, and chemists agree that hydrogen bonding explains water's high value.",
    "art": "A thermometer with three marks: methane at minus 162, hydrogen sulphide at minus 60 and water at 100 degrees Celsius.",
-   "context": "This card compares water with a similar molecule to show how much hydrogen bonds change its boiling point."
+   "context": "This card compares water with a similar molecule to show how much hydrogen bonds change its boiling point.",
+   "tier": "rec"
   },
   {
    "concept": "Why ice floats",
@@ -233,7 +243,8 @@
    "perspectives": [],
    "one_view": "The structure of ordinary ice has been measured with X-rays, and its lower density follows from that structure.",
    "art": "On the left, liquid water molecules crowded close. On the right, the same number of molecules in an open pattern of six-sided rings, taking more space.",
-   "context": "This card explains why ice floats, using the four hydrogen bonds each molecule holds in ice."
+   "context": "This card explains why ice floats, using the four hydrogen bonds each molecule holds in ice.",
+   "tier": "rec"
   },
   {
    "concept": "Dispersion forces",
@@ -256,7 +267,8 @@
     }
    ],
    "art": "Two round molecules side by side, each with its electron cloud bunched a little to the left, and a dotted line of attraction between them.",
-   "context": "This card introduces the weakest pulls, which act between all molecules, even those with no charged sides."
+   "context": "This card introduces the weakest pulls, which act between all molecules, even those with no charged sides.",
+   "tier": "opt"
   },
   {
    "concept": "How a gecko sticks",
@@ -279,7 +291,8 @@
     }
    ],
    "art": "A gecko on a ceiling, with three zoom circles: a toe pad with ridges, a row of hairs, and the split tips touching the surface.",
-   "context": "This card shows a living being using millions of the weakest pulls to hold their whole weight."
+   "context": "This card shows a living being using millions of the weakest pulls to hold their whole weight.",
+   "tier": "rec"
   },
   {
    "concept": "Oil, water and soap",
@@ -294,7 +307,8 @@
    "perspectives": [],
    "one_view": "Chemists agree on this explanation. The details of how water molecules arrange themselves around an oil molecule are still studied.",
    "art": "A tumbler with a yellow oil layer on water, and a zoom showing soap molecules with their tails in an oil droplet and their heads in the water.",
-   "context": "This card explains why oil and water separate, and how soap, with two different ends, joins them."
+   "context": "This card explains why oil and water separate, and how soap, with two different ends, joins them.",
+   "tier": "opt"
   },
   {
    "concept": "DNA and hydrogen bonds",
@@ -314,7 +328,8 @@
    ],
    "art": "A short piece of DNA drawn as a twisted ladder, with solid lines along the sides and dotted lines for the rungs: two dots between A and T, three between G and C.",
    "context": "This card shows hydrogen bonds at work in every living cell, joining the two strands of DNA.",
-   "one_view": "The pairing of DNA strands by hydrogen bonds was shown by X-ray pictures and by later measurements, and no rival explanation is held."
+   "one_view": "The pairing of DNA strands by hydrogen bonds was shown by X-ray pictures and by later measurements, and no rival explanation is held.",
+   "tier": "opt"
   },
   {
    "concept": "Weak pulls fold proteins",
@@ -337,7 +352,8 @@
     }
    ],
    "art": "A straight bead chain on the left folding into a compact knot-like shape on the right, with dotted lines where parts of the chain attract each other.",
-   "context": "This card shows that the shapes of proteins, which run every living body, are held by weak pulls."
+   "context": "This card shows that the shapes of proteins, which run every living body, are held by weak pulls.",
+   "tier": "opt"
   },
   {
    "concept": "How the nose tells smells apart",
@@ -360,7 +376,8 @@
     }
    ],
    "art": "Two mirror-image molecules, one above a spearmint leaf and one above caraway seeds, each approaching a pocket in a receptor.",
-   "context": "This card shows an open debate about how weak pulls and shape let a nose recognise a molecule."
+   "context": "This card shows an open debate about how weak pulls and shape let a nose recognise a molecule.",
+   "tier": "opt"
   },
   {
    "concept": "Engineers copy weak pulls",
@@ -383,7 +400,8 @@
     }
    ],
    "art": "A round water drop sitting on the tips of tiny bumps on a lotus leaf, beside a patch of gecko tape holding a steel tumbler to a wall.",
-   "context": "This card shows two uses of weak pulls in engineering, one that makes them large and one that makes them small."
+   "context": "This card shows two uses of weak pulls in engineering, one that makes them large and one that makes them small.",
+   "tier": "opt"
   },
   {
    "concept": "Old ideas of why particles join",
@@ -410,7 +428,8 @@
     }
    ],
    "art": "Three small panels: paired dots joining into a triad, a smooth and a rough particle drawn together, and two atoms with hooks.",
-   "context": "This card gives old Indian and Greek answers to the question of why particles hold together."
+   "context": "This card gives old Indian and Greek answers to the question of why particles hold together.",
+   "tier": "opt"
   },
   {
    "concept": "Where a bond begins",
@@ -437,7 +456,8 @@
     }
    ],
    "art": "A long bar shaded from dark at one end, marked 'strong bonds', to pale at the other, marked 'weakest pulls', with no dividing line.",
-   "context": "This card says honestly that 'bond' has no final definition, and that holds between atoms come in every strength."
+   "context": "This card says honestly that 'bond' has no final definition, and that holds between atoms come in every strength.",
+   "tier": "opt"
   }
  ],
  "agreed": [

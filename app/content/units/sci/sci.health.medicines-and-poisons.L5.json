@@ -43,7 +43,8 @@
     }
    ],
    "art": "One small bottle in the middle with arrows to a child, a dog and a seedling, and a different sign beside each: a tick, a cross and a question mark.",
-   "context": "This card says what the words medicine and poison mean, which every later card depends on."
+   "context": "This card says what the words medicine and poison mean, which every later card depends on.",
+   "tier": "req"
   },
   {
    "concept": "Natural does not mean safe, and made in a laboratory does not mean harmful",
@@ -66,7 +67,8 @@
     }
    ],
    "art": "Two shelves, one with a cobra, a wild mushroom and a bunch of leaves and one with a tablet, a bottle of clean water and a plastic spoon, each with a small question mark.",
-   "context": "This card clears up a common mistake that stops people from asking the right question about a substance."
+   "context": "This card clears up a common mistake that stops people from asking the right question about a substance.",
+   "tier": "req"
   },
   {
    "concept": "A new medicine is found by testing thousands of substances against one question, and most of them fail",
@@ -93,7 +95,8 @@
     }
    ],
    "art": "A funnel with many small bottles pouring in at the top, fewer at each of four stages marked cells, animals, small groups of people and large groups of people, and one bottle coming out at the bottom.",
-   "context": "This card says how new medicines are found, and why the path is long and most tries fail."
+   "context": "This card says how new medicines are found, and why the path is long and most tries fail.",
+   "tier": "req"
   },
   {
    "concept": "Many medicines began as plants that healers had used for centuries",
@@ -116,7 +119,8 @@
     }
    ],
    "art": "A woman chemist in a 1970s laboratory holding an old book open beside a bunch of sweet wormwood, with a flask on the bench and a periwinkle and a sarpagandha plant drawn small at the side.",
-   "context": "This card shows that healers' knowledge is a starting point for finding medicines, and that testing is still needed."
+   "context": "This card shows that healers' knowledge is a starting point for finding medicines, and that testing is still needed.",
+   "tier": "rec"
   },
   {
    "concept": "People argue about who owns the knowledge that a medicine began with",
@@ -143,7 +147,8 @@
     }
    ],
    "art": "A Kani elder pointing to a plant on a forest slope while a scientist writes in a notebook, and a scale between them with a leaf on one side and a bag of coins on the other.",
-   "context": "This card shows that a medicine can begin in a community's knowledge, and that the fair way to share the gain is argued."
+   "context": "This card shows that a medicine can begin in a community's knowledge, and that the fair way to share the gain is argued.",
+   "tier": "opt"
   },
   {
    "concept": "Germs are tiny living beings, and only a few kinds make people ill",
@@ -158,7 +163,8 @@
    "perspectives": [],
    "one_view": "Scientists have seen bacteria and viruses under microscopes for more than a hundred years, and they know how the two differ. Whether viruses count as alive is still argued, because nobody has a final meaning for the word alive.",
    "art": "A zoom-in from a spoon of soil to rod-shaped and round bacteria, with a much smaller virus drawn beside one bacterium for scale.",
-   "context": "This card says what bacteria and viruses are, so that the cards on antibiotics and resistance can be followed."
+   "context": "This card says what bacteria and viruses are, so that the cards on antibiotics and resistance can be followed.",
+   "tier": "req"
   },
   {
    "concept": "Antibiotics come from microbes in the soil, who make them against their rivals",
@@ -181,7 +187,8 @@
     }
    ],
    "art": "A handful of dark soil with tiny microbes drawn in colour, some firing small arrows at others, and a lab dish beside it with clear rings around small white dots.",
-   "context": "This card shows where antibiotics come from, and names people who were nearly left out of the story."
+   "context": "This card shows where antibiotics come from, and names people who were nearly left out of the story.",
+   "tier": "req"
   },
   {
    "concept": "Germs become resistant through variety, survival and copying",
@@ -196,7 +203,8 @@
    "perspectives": [],
    "one_view": "Biologists agree on how resistance arises, and have watched it happen in laboratories and hospitals. They disagree only about how best to slow it.",
    "art": "A dish of many bacteria in two colours, a few of one colour, with an arrow marked 'medicine' removing most of the other colour, and a third picture with the first colour filling the dish.",
-   "context": "This card explains how resistance arises, in a way that holds for any medicine and any germ."
+   "context": "This card explains how resistance arises, in a way that holds for any medicine and any germ.",
+   "tier": "req"
   },
   {
    "concept": "Resistant germs are there before the medicine arrives, as Esther Lederberg's velvet test showed",
@@ -220,7 +228,8 @@
     }
    ],
    "art": "A square of velvet being pressed on a dish of bacterial dots, then onto three dishes, with the same dots appearing in the same places, and an arrow back to the first dish with those dots circled.",
-   "context": "This card gives the key experiment showing that a medicine selects resistant germs and does not create them."
+   "context": "This card gives the key experiment showing that a medicine selects resistant germs and does not create them.",
+   "tier": "req"
   },
   {
    "concept": "Bacteria can hand resistance to their neighbours, even to other kinds of bacteria",
@@ -243,7 +252,8 @@
     }
    ],
    "art": "Two bacteria touching with a small ring passing across, and in a map behind them, arrows of the ring travelling between cities, rivers and a ship.",
-   "context": "This card shows that resistance spreads sideways between bacteria, which makes it a problem shared by the whole world."
+   "context": "This card shows that resistance spreads sideways between bacteria, which makes it a problem shared by the whole world.",
+   "tier": "opt"
   },
   {
    "concept": "Slowing resistance takes everyone: doctors, hospitals, farms, factories and families",
@@ -266,7 +276,8 @@
     }
    ],
    "art": "A circle of five hands, a doctor, a hospital cleaner, a farmer, a factory worker and a child washing hands, each holding a small shield against a cloud of resistant germs.",
-   "context": "This card shows that slowing resistance is a shared task, and what each group can do."
+   "context": "This card shows that slowing resistance is a shared task, and what each group can do.",
+   "tier": "rec"
   },
   {
    "concept": "The search for new antibiotics goes on: in soil, in computers and among viruses who attack bacteria",
@@ -289,7 +300,8 @@
     }
    ],
    "art": "Three doors in a row, one with a handful of soil, one with a computer screen of molecules and one with a tiny virus shaped like a lunar lander, each leading towards a bottle.",
-   "context": "This card shows where scientists are looking for medicines against resistant bacteria, and what is still uncertain."
+   "context": "This card shows where scientists are looking for medicines against resistant bacteria, and what is still uncertain.",
+   "tier": "opt"
   },
   {
    "concept": "Venom is a mixture of many proteins, and each one acts on one part of a body",
@@ -304,7 +316,8 @@
    "perspectives": [],
    "one_view": "The make-up of the main snake venoms, and how each protein acts, has been worked out in many laboratories. How many venoms are still unstudied is a separate matter.",
    "art": "A cobra's fang above a muscle cell with a gate on its surface, and a small shaped key labelled 'venom protein' fitting into the gate, blocking a nerve's message.",
-   "context": "This card says what venom is made of and how venom acts."
+   "context": "This card says what venom is made of and how venom acts.",
+   "tier": "opt"
   },
   {
    "concept": "Venom arose separately in many kinds of animals, and some animals resist it",
@@ -327,7 +340,8 @@
     }
    ],
    "art": "A tree of life with branches for snake, spider, scorpion, cone snail, jellyfish and platypus, each marked with a small drop of venom, and a mongoose at the side with a gate on her muscle cell drawn differently.",
-   "context": "This card shows that many kinds of animals evolved venom separately, and that some evolved to resist it."
+   "context": "This card shows that many kinds of animals evolved venom separately, and that some evolved to resist it.",
+   "tier": "opt"
   },
   {
    "concept": "Some medicines are copies of venom proteins, and most venoms have never been studied",
@@ -350,7 +364,8 @@
     }
    ],
    "art": "A cone snail, a Gila monster and a Russell's viper in a row, each with a thin line to a small vial and a hospital symbol.",
-   "context": "This card shows how venom proteins became tested medicines in the hands of doctors."
+   "context": "This card shows how venom proteins became tested medicines in the hands of doctors.",
+   "tier": "opt"
   },
   {
    "concept": "Snakebite is a large health problem in India, and antivenom is still being improved",
@@ -374,7 +389,8 @@
     }
    ],
    "art": "A map of India with four coloured zones for different Russell's viper venoms, and a small antivenom vial beside each, with arrows between them.",
-   "context": "This card shows that the treatment of snakebite is still being improved, and why reaching a hospital quickly matters."
+   "context": "This card shows that the treatment of snakebite is still being improved, and why reaching a hospital quickly matters.",
+   "tier": "rec"
   },
   {
    "concept": "Plants make poisons to defend themselves, and each poison works on some animals and not on others",
@@ -398,7 +414,8 @@
     }
    ],
    "art": "An aak plant with milky sap, a plain tiger butterfly caterpillar eating a leaf, a bird turning away from the caterpillar, and a chilli plant with a bird carrying a seed.",
-   "context": "This card shows why plants make poisons, and that one substance can harm one animal and not another."
+   "context": "This card shows why plants make poisons, and that one substance can harm one animal and not another.",
+   "tier": "opt"
   },
   {
    "concept": "Some foods hold poisons, and old recipes remove them",
@@ -413,7 +430,8 @@
    "perspectives": [],
    "one_view": "Food scientists and cooks agree on this and it has been measured. What is not known is who first found these methods, and how.",
    "art": "A pot of kappa pieces on a stove with an adult's hands pouring water away, and beside it a bowl of soaked rajma, each with a small warning sign on the raw form.",
-   "context": "This card shows how cooks' knowledge turns poisonous plants into safe food."
+   "context": "This card shows how cooks' knowledge turns poisonous plants into safe food.",
+   "tier": "opt"
   },
   {
    "concept": "Some poisons build up along a food chain, as the story of DDT shows",
@@ -441,7 +459,8 @@
     }
    ],
    "art": "A pond food chain from tiny water animals to a small fish to a kingfisher, with the amount of poison drawn as a growing dot at each step, and a cracked eggshell at the top.",
-   "context": "This card shows how a poison can move from a field to a bird far away, and why its use is still argued."
+   "context": "This card shows how a poison can move from a field to a bird far away, and why its use is still argued.",
+   "tier": "opt"
   },
   {
    "concept": "A medicine given to cattle poisoned India's vultures",
@@ -464,7 +483,8 @@
     }
    ],
    "art": "A cow in a field, a vulture eating from a carcass and, in a third frame, an empty tree where vultures once sat, with a small diagram of the medicine passing along each step.",
-   "context": "This card gives an Indian case of a medicine that harmed other beings, and what was done about it."
+   "context": "This card gives an Indian case of a medicine that harmed other beings, and what was done about it.",
+   "tier": "opt"
   },
   {
    "concept": "A poison can come from the ground itself: arsenic in the well water of Bengal",
@@ -487,7 +507,8 @@
     }
    ],
    "art": "A hand pump in a village courtyard with a red mark on it, a test kit beside it and a small cross-section of underground layers showing arsenic in a layer of grey sand.",
-   "context": "This card shows that a poison need not come from a factory, and that testing is the only way to know."
+   "context": "This card shows that a poison need not come from a factory, and that testing is the only way to know.",
+   "tier": "opt"
   },
   {
    "concept": "Air can carry particles too small to see, and they act as a slow poison",
@@ -511,7 +532,8 @@
     }
    ],
    "art": "A hair strand beside a tiny dot labelled PM2.5 thirty times thinner, a smoky kitchen with a mother and child seen from outside, and a clean gas stove with an open window.",
-   "context": "This card shows that air can carry a poison nobody can see, and how its sources are being tackled."
+   "context": "This card shows that air can carry a poison nobody can see, and how its sources are being tackled.",
+   "tier": "opt"
   },
   {
    "concept": "When a poison escapes: the Bhopal gas leak of 1984, and the people who kept asking for justice",
@@ -534,7 +556,8 @@
     }
    ],
    "art": "A dim night street with a tall factory chimney in the distance and a crowd of people moving away, drawn simply and gently, with a woman holding a banner in a later frame.",
-   "context": "This card names India's worst industrial disaster, and the people who kept asking for justice."
+   "context": "This card names India's worst industrial disaster, and the people who kept asking for justice.",
+   "tier": "opt"
   },
   {
    "concept": "In an emergency, tell a grown-up, call 112 and go to a hospital",
@@ -549,7 +572,8 @@
    "perspectives": [],
    "one_view": "Doctors and poison centres agree on these steps. Treatment that works is given by a doctor in a hospital, and no home remedy takes its place.",
    "art": "A phone showing 112 and 1800 116 117, a hospital sign, and a grown-up carrying a bottle and a child, with a crossed-out salt glass and spoon.",
-   "context": "This card says what to do in an emergency and what not to do, so that help comes fast."
+   "context": "This card says what to do in an emergency and what not to do, so that help comes fast.",
+   "tier": "req"
   },
   {
    "concept": "For a snakebite, keep the person still and go to a hospital at once",
@@ -565,7 +589,8 @@
    "perspectives": [],
    "one_view": "The World Health Organization and India's health ministry give the same steps. Antivenom in a hospital is the only treatment shown to work against venom.",
    "art": "A calm scene of a grown-up carrying a child with one leg held still towards an ambulance, with small crossed-out pictures of a blade, a tight band and a bunch of herbs.",
-   "context": "This card gives the first steps for a snakebite, and the common actions that do harm."
+   "context": "This card gives the first steps for a snakebite, and the common actions that do harm.",
+   "tier": "rec"
   }
  ],
  "agreed": [

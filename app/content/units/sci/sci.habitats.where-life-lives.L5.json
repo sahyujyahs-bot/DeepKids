@@ -150,7 +150,8 @@
     "Lantana grows very well in India. Yet no lantana grew here until people brought the plant about 200 years ago."
    ],
    "perspectives": [],
-   "art": "Three small pictures in a row: a camel on sand, a camel looking across a sea, and a continent sliding with animals standing on it."
+   "art": "Three small pictures in a row: a camel on sand, a camel looking across a sea, and a continent sliding with animals standing on it.",
+   "tier": "req"
   },
   {
    "concept": "Barriers: what stops a living being from spreading",
@@ -163,7 +164,8 @@
     "The Palghat Gap is a low, warm, dry break in the cool, wet hills of the Western Ghats. Some hill birds and frogs live on only one side of it."
    ],
    "perspectives": [],
-   "art": "A row of four barriers, each with a different animal stopped there: a frog at the sea, a snake at a snowy mountain, a tree seed at a desert, a penguin at warm water."
+   "art": "A row of four barriers, each with a different animal stopped there: a frog at the sea, a snake at a snowy mountain, a tree seed at a desert, a penguin at warm water.",
+   "tier": "req"
   },
   {
    "concept": "Crossing a barrier: flying, floating, rafting and riding",
@@ -176,7 +178,8 @@
     "A kind of dragonfly called the globe skimmer flies across the sea between India and East Africa."
    ],
    "perspectives": [],
-   "art": "A mat of floating branches on the open sea with two green iguanas clinging to it, and a small island on the horizon."
+   "art": "A mat of floating branches on the open sea with two green iguanas clinging to it, and a small island on the horizon.",
+   "tier": "req"
   },
   {
    "concept": "The ground moves: tectonic plates",
@@ -189,7 +192,8 @@
     "Your fingernails grow about 4 centimetres in a year. That is close to the speed of a plate."
    ],
    "perspectives": [],
-   "art": "A slice through the Earth showing a thin cracked shell on top of a thick glowing layer with slow curling arrows, and a continent riding on one piece of shell."
+   "art": "A slice through the Earth showing a thin cracked shell on top of a thick glowing layer with slow curling arrows, and a continent riding on one piece of shell.",
+   "tier": "req"
   },
   {
    "concept": "Gondwana, and India's long journey",
@@ -202,7 +206,8 @@
     "Very old rocks in eastern Madagascar match very old rocks in south-west India."
    ],
    "perspectives": [],
-   "art": "Four small maps in a row showing India joined to Madagascar, then alone in the sea, then near Asia, then pressed into Asia with mountains."
+   "art": "Four small maps in a row showing India joined to Madagascar, then alone in the sea, then near Asia, then pressed into Asia with mountains.",
+   "tier": "req"
   },
   {
    "concept": "Who rode on India, and who walked in later?",
@@ -227,7 +232,8 @@
      "explanation": "Fossils from the time when India was an island are rare. Until more are found, nobody can say how many kinds of passengers there were, or how many died on the way."
     }
    ],
-   "art": "A plump purple frog with a pointed snout on wet soil, and across a drawn sea a tiny brown frog on a leaf on a small island."
+   "art": "A plump purple frog with a pointed snout on wet soil, and across a drawn sea a tiny brown frog on a leaf on a small island.",
+   "tier": "opt"
   },
   {
    "concept": "Why kangaroos live only in and near Australia",
@@ -240,7 +246,8 @@
     "Wallabies taken to New Zealand by people in the 1870s now live wild there. So relatives of kangaroos can live outside Australia once they are carried."
    ],
    "perspectives": [],
-   "art": "A map with Australia drifting away from Antarctica, and small kangaroos, koalas and wombats standing on the moving land."
+   "art": "A map with Australia drifting away from Antarctica, and small kangaroos, koalas and wombats standing on the moving land.",
+   "tier": "opt"
   },
   {
    "concept": "Wallace's Line: shallow seas, deep seas and land bridges",
@@ -253,7 +260,8 @@
     "The line is sharper for mammals than for birds, bats and insects, because many of those can fly across."
    ],
    "perspectives": [],
-   "art": "A side view of the sea floor between three islands, with a shallow shelf between the first two and a deep trench before the third, and a dotted line showing the lower ice-age sea."
+   "art": "A side view of the sea floor between three islands, with a shallow shelf between the first two and a deep trench before the third, and a dotted line showing the lower ice-age sea.",
+   "tier": "opt"
   },
   {
    "concept": "Groups that are kept apart become different",
@@ -266,7 +274,8 @@
     "Leopards of India and Sri Lanka were one group until about 7,000 years ago. They still look almost the same."
    ],
    "perspectives": [],
-   "art": "One group of birds on a single landmass, then the land split by sea into two parts, and the birds on each part drawn with slightly different beaks and colours."
+   "art": "One group of birds on a single landmass, then the land split by sea into two parts, and the birds on each part drawn with slightly different beaks and colours.",
+   "tier": "req"
   },
   {
    "concept": "Islands: few arrive, and those few change",
@@ -279,7 +288,8 @@
     "The cool, wet hilltops of the Western Ghats have frogs and birds found on only one group of hills."
    ],
    "perspectives": [],
-   "art": "A mainland with many kinds of animals, a near island with several kinds, and a far island with only a bird, a bat and a gecko."
+   "art": "A mainland with many kinds of animals, a near island with several kinds, and a far island with only a bird, a bat and a gecko.",
+   "tier": "rec"
   },
   {
    "concept": "Native, introduced and invasive",
@@ -292,7 +302,8 @@
     "Invasive in India: lantana, water hyacinth, parthenium, the giant African snail."
    ],
    "perspectives": [],
-   "art": "Three baskets in a row labelled native, introduced and invasive, holding a neem twig, a bunch of chillies and a sprig of lantana."
+   "art": "Three baskets in a row labelled native, introduced and invasive, holding a neem twig, a bunch of chillies and a sprig of lantana.",
+   "tier": "rec"
   },
   {
    "concept": "Four invasive species of India",
@@ -304,7 +315,8 @@
     "A thorny tree from the Americas was planted for firewood in dry parts of India from 1877. In Tamil Nadu these trees are called seemai karuvelam, and they now cover large areas of dry land."
    ],
    "perspectives": [],
-   "art": "Four small pictures: a lantana bush, a pond covered with purple-flowered floating plants, a weed with tiny white flowers by a road, and a large brown snail on a leaf."
+   "art": "Four small pictures: a lantana bush, a pond covered with purple-flowered floating plants, a weed with tiny white flowers by a road, and a large brown snail on a leaf.",
+   "tier": "rec"
   },
   {
    "concept": "Why do some newcomers take over?",
@@ -334,7 +346,8 @@
      "explanation": "A species brought many times, in large numbers and to many places has many chances to settle. Garden plants are brought again and again, which is why so many invaders began as garden plants."
     }
    ],
-   "art": "A lantana bush drawn twice: at home with caterpillars, beetles and spots of disease on the leaves, and in India with clean, whole leaves."
+   "art": "A lantana bush drawn twice: at home with caterpillars, beetles and spots of disease on the leaves, and in India with clean, whole leaves.",
+   "tier": "opt"
   },
   {
    "concept": "Biological control: bringing the missing enemy",
@@ -346,7 +359,8 @@
     "In 1872 nine small Indian mongooses were taken to Jamaica to hunt rats in sugarcane fields. They also ate native birds and lizards."
    ],
    "perspectives": [],
-   "art": "A scientist in a closed room offering a potted rice plant, a banana leaf and a floating fern to a tiny beetle, who sits only on the fern."
+   "art": "A scientist in a closed room offering a potted rice plant, a banana leaf and a floating fern to a tiny beetle, who sits only on the fern.",
+   "tier": "opt"
   },
   {
    "concept": "Should every newcomer be removed?",
@@ -371,7 +385,8 @@
      "explanation": "These trees grow where nothing else will, and they are our income in a year without rain. If they are removed, something must replace what they give us."
     }
    ],
-   "art": "A life-size elephant made of woven brown stems standing in a forest clearing, with two craftspeople weaving the trunk."
+   "art": "A life-size elephant made of woven brown stems standing in a forest clearing, with two craftspeople weaving the trunk.",
+   "tier": "opt"
   },
   {
    "concept": "From atoms deep in the Earth to frogs on islands: is the Earth unusual?",
@@ -392,7 +407,8 @@
      "explanation": "We know of one living planet. A planet without moving plates might support life in ways we have not imagined. One example cannot tell us what is needed."
     }
    ],
-   "art": "A cut-away Earth with tiny glowing atoms deep inside, arrows rising to a moving plate, and on the surface two small lands drifting apart with a frog on each."
+   "art": "A cut-away Earth with tiny glowing atoms deep inside, arrows rising to a moving plate, and on the surface two small lands drifting apart with a frog on each.",
+   "tier": "opt"
   }
  ],
  "agreed": [

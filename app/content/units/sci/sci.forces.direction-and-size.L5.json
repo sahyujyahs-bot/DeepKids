@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "Scalar is a naming word with a fixed meaning that all scientists share.",
    "art": "A kitchen scale with rice, a clock and a thermometer in a row, each with one number beside it and no arrow.",
-   "context": "This card names the simple kind of amount, so that the other kind stands out."
+   "context": "This card names the simple kind of amount, so that the other kind stands out.",
+   "tier": "req"
   },
   {
    "concept": "A force needs a direction as well as a size, so a force is a vector",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "That a force has a size and a direction is agreed and tested. A later card shows that a few amounts with a direction are still not vectors.",
    "art": "A door seen from above three times, with an equal arrow pushing it open, pushing it shut and pushing along its length.",
-   "context": "This card names the second kind of amount, the kind that needs a direction."
+   "context": "This card names the second kind of amount, the kind that needs a direction.",
+   "tier": "req"
   },
   {
    "concept": "A force is drawn as an arrow: the length shows the size and the head shows the direction",
@@ -64,7 +66,8 @@
    "perspectives": [],
    "one_view": "Drawing to scale is a method, and everyone who uses it agrees on how it works.",
    "art": "Squared paper with a compass rose in the corner, a scale note '1 cm = 10 newtons', a 5 centimetre arrow pointing north and a 12 centimetre arrow pointing east.",
-   "context": "This card gives the drawing tool that every later card uses."
+   "context": "This card gives the drawing tool that every later card uses.",
+   "tier": "req"
   },
   {
    "concept": "Distance counts every metre you walked, and displacement is the straight arrow from start to end",
@@ -79,7 +82,8 @@
    "perspectives": [],
    "one_view": "Distance and displacement are fixed definitions, so there is one view of them.",
    "art": "A map of a walk: 400 metres east to a temple tower, then 300 metres north to a market, with a straight 500 metre arrow from the start to the end.",
-   "context": "This card shows a scalar and a vector side by side in one walk."
+   "context": "This card shows a scalar and a vector side by side in one walk.",
+   "tier": "req"
   },
   {
    "concept": "Speed is how fast, and velocity is how fast and which way",
@@ -94,7 +98,8 @@
    "perspectives": [],
    "one_view": "Speed and velocity have fixed meanings in science. In everyday talk the two words are used alike, and that is fine when the direction does not matter.",
    "art": "A bus seen from above on a roundabout with four arrows of equal length at four points on the circle, each pointing along the road.",
-   "context": "This card gives a second scalar and vector pair, which the cards on boats and bends will need."
+   "context": "This card gives a second scalar and vector pair, which the cards on boats and bends will need.",
+   "tier": "req"
   },
   {
    "concept": "Arrows add tip to tail, and the order does not change the answer",
@@ -109,7 +114,8 @@
    "perspectives": [],
    "one_view": "The tip-to-tail rule is how vectors are defined to add, and it has been tested for walks, velocities and forces.",
    "art": "A page with two routes drawn from home to market, one east then north, one north then east, forming a rectangle with the diagonal arrow across it.",
-   "context": "This card gives the adding rule for arrows, first for walks, where anyone can check it on foot."
+   "context": "This card gives the adding rule for arrows, first for walks, where anyone can check it on foot.",
+   "tier": "req"
   },
   {
    "concept": "Pulls along one line add or subtract, so pulls at an angle must give something in between",
@@ -124,7 +130,8 @@
    "perspectives": [],
    "one_view": "Adding forces along one line is the simplest case of the arrow rule, and it is measured and agreed.",
    "art": "A cart drawn twice: with two arrows pointing east marked 120 and 50, total 170, and with arrows pointing opposite ways marked 120 and 50, total 70.",
-   "context": "This card sets the two extreme answers, so that the answer for an angle makes sense."
+   "context": "This card sets the two extreme answers, so that the answer for an angle makes sense.",
+   "tier": "req"
   },
   {
    "concept": "Two ropes at a right angle: 120 newtons east and 50 newtons north make 130 newtons",
@@ -139,7 +146,8 @@
    "perspectives": [],
    "one_view": "How two forces at a right angle add has been checked with spring balances and moving carts for over three hundred years. Nobody disputes it.",
    "art": "Squared paper with a 12 centimetre arrow east, a 5 centimetre arrow north from its tip, a 13 centimetre arrow across, and an angle of about 23 degrees marked.",
-   "context": "This card answers the lesson's opening question by drawing."
+   "context": "This card answers the lesson's opening question by drawing.",
+   "tier": "req"
   },
   {
    "concept": "The square rule checks the ruler: at a right angle, the squares of the two pulls add up",
@@ -166,7 +174,8 @@
     }
    ],
    "art": "A right-angled triangle with sides 12, 5 and 13, with squares drawn on each side and their areas written as 144, 25 and 169.",
-   "context": "This card gives a second way to find the resultant, and credits the people who found the rule."
+   "context": "This card gives a second way to find the resultant, and credits the people who found the rule.",
+   "tier": "opt"
   },
   {
    "concept": "Two equal pulls at an angle: the wider apart the ropes, the less they pull together",
@@ -181,7 +190,8 @@
    "perspectives": [],
    "one_view": "The resultant at each angle is a fact of geometry. Every value in this card can be drawn and measured.",
    "art": "A table of six angles with six small drawings of two ropes on a cart, each with the total in newtons: 200, 173, 141, 100, 52 and 0.",
-   "context": "This card shows how the angle alone changes what two fixed pulls can do."
+   "context": "This card shows how the angle alone changes what two fixed pulls can do.",
+   "tier": "rec"
   },
   {
    "concept": "Why arrows work for forces: each force acts as if the others were not there",
@@ -209,7 +219,8 @@
     }
    ],
    "art": "A puck on ice from above with an east arrow and a north arrow and its path along the diagonal, and beside it a ruler on a table corner knocking one coin sideways while another drops straight, both landing together.",
-   "context": "This card gives the reason behind the arrow rule, and says where the rule is known to give way."
+   "context": "This card gives the reason behind the arrow rule, and says where the rule is known to give way.",
+   "tier": "opt"
   },
   {
    "concept": "One slanting push can be split into a forward part and a downward part",
@@ -224,7 +235,8 @@
    "perspectives": [],
    "one_view": "The sizes of the parts at each angle are facts of geometry. Later mathematics gives them the names cosine and sine, and here a table is enough.",
    "art": "A person pushing a handcart with a handle at 30 degrees below level, with a 100 newton arrow along the handle split into a level 87 newton arrow and a downward 50 newton arrow.",
-   "context": "This card runs the adding rule backwards, which the next cards use to add awkward forces."
+   "context": "This card runs the adding rule backwards, which the next cards use to add awkward forces.",
+   "tier": "rec"
   },
   {
    "concept": "For many forces at awkward angles, add the east parts and the north parts separately",
@@ -239,7 +251,8 @@
    "perspectives": [],
    "one_view": "Adding by columns gives the same answer as careful drawing, wherever both are done.",
    "art": "Squared paper with three arrows from a ring, a table of their east and north parts underneath, and the total arrow of 50 east and 20 north.",
-   "context": "This card gives the method that engineers and computers really use to add many forces."
+   "context": "This card gives the method that engineers and computers really use to add many forces.",
+   "tier": "opt"
   },
   {
    "concept": "Three forces that hold a thing still make a closed triangle of arrows",
@@ -262,7 +275,8 @@
     }
    ],
    "art": "A ring with three equal ropes at 120 degrees, and beside it a triangle of three equal arrows laid tip to tail, closing.",
-   "context": "This card turns the arrow rule into a test for stillness: the arrows must close."
+   "context": "This card turns the arrow rule into a test for stillness: the arrows must close.",
+   "tier": "opt"
   },
   {
    "concept": "In a bridge, each bar pulls or pushes along its own length, and the arrows at every joint close",
@@ -285,7 +299,8 @@
     }
    ],
    "art": "A joint of two bars at 45 degrees carrying a 100 newton load, with arrows of 71 newtons in each bar, and a small drawing of the Howrah Bridge behind.",
-   "context": "This card shows the closed-arrow test at work in a real structure."
+   "context": "This card shows the closed-arrow test at work in a real structure.",
+   "tier": "opt"
   },
   {
    "concept": "Taking one arrow away from another gives a change, and a change in velocity needs a force",
@@ -300,7 +315,8 @@
    "perspectives": [],
    "one_view": "Subtracting arrows follows from adding them, and the inward push on anything moving in a circle is measured and agreed.",
    "art": "Two velocity arrows from one point, 20 east and 20 north, with a dotted change arrow between their tips pointing north-west.",
-   "context": "This card uses arrows to find a hidden force on a bus whose speed never changes."
+   "context": "This card uses arrows to find a hidden force on a bus whose speed never changes.",
+   "tier": "opt"
   },
   {
    "concept": "Velocities add like forces: a boat crossing a river does not go where its nose points",
@@ -327,7 +343,8 @@
     }
    ],
    "art": "A river seen from above with a boat whose nose points upstream at 42 degrees, an arrow for the river, an arrow for the nose and a straight arrow across the water.",
-   "context": "This card shows the arrow rule working for velocities, on water and in the air."
+   "context": "This card shows the arrow rule working for velocities, on water and in the air.",
+   "tier": "rec"
   },
   {
    "concept": "A vector can be written as a list of numbers, which is how a computer adds arrows",
@@ -342,7 +359,8 @@
    "perspectives": [],
    "one_view": "Writing a vector as a list of numbers agrees exactly with drawing it as an arrow. People choose whichever is easier for the job.",
    "art": "A phone with three arrows labelled east, north and up, and a list of three numbers beside it, with an arrow in space drawn from them.",
-   "context": "This card takes the arrow off the page and into three directions, the way machines handle it."
+   "context": "This card takes the arrow off the page and into three directions, the way machines handle it.",
+   "tier": "opt"
   },
   {
    "concept": "Electric current has a direction along its wire and still adds like a plain number",
@@ -362,7 +380,8 @@
    ],
    "one_view": "That currents at a junction add as plain numbers is measured in every circuit, and no other account is in use.",
    "art": "Two wires meeting at a junction at three different angles, each time marked 3 amperes and 2 amperes going in and 5 amperes going out.",
-   "context": "This card tests the meaning of 'vector' on an amount that looks like one and is not."
+   "context": "This card tests the meaning of 'vector' on an amount that looks like one and is not.",
+   "tier": "opt"
   },
   {
    "concept": "Big turns have a direction too, and they fail the arrow test because their order matters",
@@ -385,7 +404,8 @@
     }
    ],
    "art": "A book turned in two orders: on the left, turned then tipped, on the right, tipped then turned, ending with the covers facing different ways.",
-   "context": "This card gives a hands-on case where order matters, to show what the arrow rule quietly assumes."
+   "context": "This card gives a hands-on case where order matters, to show what the arrow rule quietly assumes.",
+   "tier": "opt"
   },
   {
    "concept": "What is a direction? Science uses directions everywhere and has not settled what they are",
@@ -412,7 +432,8 @@
     }
    ],
    "art": "A single small ball in an empty dark space with a question mark where a compass would be, and next to it two balls with an arrow between them.",
-   "context": "This card asks what all the arrows were standing on, and says honestly that nobody yet knows."
+   "context": "This card asks what all the arrows were standing on, and says honestly that nobody yet knows.",
+   "tier": "opt"
   }
  ],
  "agreed": [

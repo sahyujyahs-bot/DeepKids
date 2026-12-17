@@ -43,7 +43,8 @@
     }
    ],
    "art": "A compass rose with an arrow coming in from the west labelled 'west wind', a wind vane pointing into it, and incense smoke leaning east.",
-   "context": "This card says what wind is and how winds are named, so the later cards can ask what makes air move."
+   "context": "This card says what wind is and how winds are named, so the later cards can ask what makes air move.",
+   "tier": "req"
   },
   {
    "concept": "Air has weight, and the weight of the air above presses on everything below",
@@ -63,7 +64,8 @@
    ],
    "art": "A child standing beside a bedroom with '43 kilograms of air' written inside it, and a tall column of air above one square metre of ground labelled '10 tonnes'.",
    "context": "This card shows that air is heavy, because wind is caused by differences in that weight.",
-   "one_view": "That air has weight and pressure is measured by every barometer, and scientists do not disagree. The one name here credits the first person to show it."
+   "one_view": "That air has weight and pressure is measured by every barometer, and scientists do not disagree. The one name here credits the first person to show it.",
+   "tier": "req"
   },
   {
    "concept": "Heated air expands, so a box of hot air weighs less than a box of cold air",
@@ -78,7 +80,8 @@
    "one_view": "The expansion of heated air was measured in the 1700s and 1800s and is described by a simple law that scientists agree on.",
    "art": "Two equal boxes: one at 20 degrees with many dots close together marked 1.2 kilograms, one at 50 degrees with fewer dots spread out marked 1.1 kilograms.",
    "context": "This card gives the link between heat and weight: heating air makes it lighter for its size.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "'Hot air rises' means that colder, heavier air pushes in under it and lifts it",
@@ -101,7 +104,8 @@
     }
    ],
    "art": "A patch of hot ground with a bubble of red air above it, blue arrows of colder air sliding in underneath from both sides, and the red bubble being pushed up.",
-   "context": "This card corrects a common short saying, and shows that every rise needs a sinking beside it."
+   "context": "This card corrects a common short saying, and shows that every rise needs a sinking beside it.",
+   "tier": "req"
   },
   {
    "concept": "Rising air and sinking air join into a loop, and wind is the bottom of the loop",
@@ -116,7 +120,8 @@
    "one_view": "Convection loops are seen in laboratories, kitchens and the sky, and scientists agree on how they form.",
    "art": "A side view of a loop of arrows over a hot town and a cool lake: up over the town, across the top, down over the lake, and back along the ground, with 'wind' written on the bottom arrow.",
    "context": "This card joins rising and sinking into a loop, which is the pattern behind every wind in this lesson.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Air moves from high pressure to low pressure",
@@ -131,7 +136,8 @@
    "one_view": "Pressure is measured hourly at thousands of weather stations, and its link with wind is agreed.",
    "art": "A simple weather map with an H and an L, lines of equal pressure round each, and arrows of wind flowing from H towards L.",
    "context": "This card gives the weather forecaster's way of saying the same thing: wind flows from high pressure to low.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "By day the land heats faster than the sea, and a sea breeze blows in",
@@ -146,7 +152,8 @@
    "one_view": "Sea breezes are measured with balloons and radar on coasts all over the world, and the explanation is agreed.",
    "art": "A beach at midday seen from the side: hot sand with air rising, an arrow of cool air coming in from the sea near the ground, and a fainter arrow going back out to sea higher up.",
    "context": "This card is the first real wind in the lesson: the loop set up each day between hot land and cooler sea.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "By night the land cools faster than the sea, and the breeze turns round",
@@ -160,7 +167,8 @@
    "one_view": "The night-time reversal is measured in the same way as the sea breeze and is not disputed.",
    "art": "The same beach at night: cool land, a slightly hotter sea, an arrow of air moving from land to sea near the ground and a fainter arrow returning above, with a sail boat heading out.",
    "context": "This card shows the same loop running backwards, so the child sees that the direction depends only on which side is hotter.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Hills make the same pair of breezes: up the slope by day and down by night",
@@ -174,7 +182,8 @@
    "one_view": "Slope winds are measured in mountain regions worldwide and are agreed.",
    "art": "A hill and valley in two panels: by day, arrows climbing the sunny slope to a small cloud on top, and by night, blue arrows draining down into a misty valley floor.",
    "context": "This card shows the loop a third time, away from any coast, so the idea is seen to be general.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "The Earth spins, so winds that travel far are turned",
@@ -197,7 +206,8 @@
     }
    ],
    "art": "A globe with a faster arrow at the Equator and a slower arrow at Delhi's latitude, and a wind arrow leaving the Equator northward and curving to the right.",
-   "context": "This card adds the one new cause that large winds need and small breezes do not: the turning Earth."
+   "context": "This card adds the one new cause that large winds need and small breezes do not: the turning Earth.",
+   "tier": "opt"
   },
   {
    "concept": "The largest loops circle the Earth: air rises near the Equator and sinks near the deserts",
@@ -216,7 +226,8 @@
    ],
    "art": "A cut through the Earth's air from the Equator to 30 degrees north: tall clouds and rising arrows at the Equator, a high arrow northward, sinking arrows over a desert, and a surface arrow bent back from the north-east.",
    "context": "This card scales the loop up to the whole Earth, and prepares the ground for the monsoon.",
-   "one_view": "The great loops of air near the Equator are measured by balloons and satellites, and scientists agree on them. The one name here credits the researchers who found the rising part."
+   "one_view": "The great loops of air near the Equator are measured by balloons and satellites, and scientists agree on them. The one name here credits the researchers who found the rising part.",
+   "tier": "req"
   },
   {
    "concept": "The south-west monsoon: from June to September the wind comes from the sea",
@@ -231,7 +242,8 @@
    "one_view": "The dates, directions and rainfall are measured by the India Meteorological Department every year. What exactly drives the monsoon is debated, and a later card gives the debate.",
    "art": "A map of the Indian Ocean in June with long arrows starting south of the Equator, crossing it, bending right and sweeping onto India from the south-west.",
    "context": "This card describes the summer monsoon wind using the loop and the Earth's spin together.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "The north-east monsoon: from October to December the wind turns and waters Tamil Nadu",
@@ -246,7 +258,8 @@
    "one_view": "The reversal and its rainfall are measured yearly and are not in dispute.",
    "art": "The same map in November with arrows now blowing from the north-east, dry over North India, crossing the Bay of Bengal and bringing rain clouds to the Tamil Nadu coast.",
    "context": "This card completes the monsoon with its return flow, which matters most to South India's east coast.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Is the monsoon a giant sea breeze? Scientists disagree",
@@ -272,7 +285,8 @@
     }
    ],
    "art": "Three small maps of India side by side: one with a large sea-breeze loop, one with a band of rain cloud shifted north over India, and one with the Himalaya drawn as a wall holding back blue arrows from the north.",
-   "context": "This card questions the simple picture from the earlier cards and gives the three main scientific views."
+   "context": "This card questions the simple picture from the earlier cards and gives the three main scientific views.",
+   "tier": "opt"
   },
   {
    "concept": "Fast rivers of air, called jet streams, blow high above us",
@@ -292,7 +306,8 @@
    ],
    "art": "A side view of the air over India with a narrow ribbon of fast arrows high up, an aeroplane inside it, and the Himalaya below with the ribbon shown to their north.",
    "context": "This card shows the top of the great loops, where the fastest winds blow unseen from the ground.",
-   "one_view": "Jet streams are measured every day by balloons and aircraft, and scientists agree on them. The one name here credits the first person to find them."
+   "one_view": "Jet streams are measured every day by balloons and aircraft, and scientists agree on them. The one name here credits the first person to find them.",
+   "tier": "opt"
   },
   {
    "concept": "Wind speeds up through gaps, and wind farms are built there",
@@ -308,7 +323,8 @@
    "one_view": "The speeding up of flow through a gap and the cube rule for wind power are standard, tested engineering.",
    "art": "A line of hills with one gap, wind arrows crowding and lengthening through the gap, and rows of wind turbines on the far side all facing the gap.",
    "context": "This card turns monsoon winds into an engineering use, and brings in the real maths of wind power.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Builders, and termites, use rising hot air to cool their homes",
@@ -330,7 +346,8 @@
     }
    ],
    "art": "A cut-away courtyard house with cool air entering low and hot air leaving from the open court, beside a cut-away termite mound with tunnels and small two-way arrows.",
-   "context": "This card shows people and termites both using the rise of hot air, and a correction to a popular story about mounds."
+   "context": "This card shows people and termites both using the rise of hot air, and a correction to a popular story about mounds.",
+   "tier": "opt"
   },
   {
    "concept": "Sailors crossed the Indian Ocean on the monsoon winds for over two thousand years",
@@ -356,7 +373,8 @@
     }
    ],
    "art": "A map of the Arabian Sea with a sailing ship going west under arrows marked 'winter' and another returning east under arrows marked 'summer', between Kerala and Arabia.",
-   "context": "This card shows the oldest large use of the monsoon winds, and asks who gets credit for knowledge."
+   "context": "This card shows the oldest large use of the monsoon winds, and asks who gets credit for knowledge.",
+   "tier": "opt"
   },
   {
    "concept": "Other living beings travel on the winds too",
@@ -376,7 +394,8 @@
    ],
    "art": "A flock of small falcons and a line of dragonflies crossing a sea under arrows of north-east wind, with a small spider drifting on a silk thread in the corner.",
    "context": "This card looks at wind from the side of other animals and plants, for whom it is a road.",
-   "one_view": "That living beings travel on winds is observed and measured, and the one study named here credits researchers who tracked it."
+   "one_view": "That living beings travel on winds is observed and measured, and the one study named here credits researchers who tracked it.",
+   "tier": "opt"
   },
   {
    "concept": "Nobody can predict a single gust: turbulence is not fully understood",
@@ -403,7 +422,8 @@
     }
    ],
    "art": "A thread of incense smoke rising smoothly and then breaking into larger and smaller curls, with a question mark beside the smallest curl.",
-   "context": "This card marks where the science of wind runs out, in a problem that anyone can see in a wisp of smoke."
+   "context": "This card marks where the science of wind runs out, in a problem that anyone can see in a wisp of smoke.",
+   "tier": "opt"
   },
   {
    "concept": "Other planets have winds, driven by the same two things: uneven heat and spin",
@@ -417,7 +437,8 @@
    "one_view": "These winds are measured by spacecraft and telescopes. The observations are agreed, though the causes on Venus and Neptune are still studied.",
    "art": "Four planets in a row with wind arrows: Mars with a small dust whirl, Venus with a fast high band, Jupiter with stripes and a red oval, Neptune with long streaks.",
    "context": "This card checks the lesson's ideas on other worlds, and ends on a wind that science cannot yet explain.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   }
  ],
  "agreed": [

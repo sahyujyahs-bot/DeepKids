@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "Weighing by orbits has been tested on planets, moons and spacecraft for more than three hundred years and is not disputed at these scales.",
    "art": "The Sun with the Earth on a circular path, a speed arrow on the Earth labelled '30 km each second', and a balance scale drawn faintly behind the Sun.",
-   "context": "This card gives the tool used throughout the lesson: speed in orbit shows how much matter is pulling."
+   "context": "This card gives the tool used throughout the lesson: speed in orbit shows how much matter is pulling.",
+   "tier": "req"
   },
   {
    "concept": "In the solar system, the far planets go slower than the near ones",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "The planets' speeds are measured directly and fit the law of gravity very closely.",
    "art": "A graph with four dots for Mercury, Earth, Jupiter and Neptune sloping down from left to right, speed on the upright axis and distance along the bottom.",
-   "context": "This card shows what orbits look like when the matter is all in the middle, so the reader knows what to expect of a galaxy."
+   "context": "This card shows what orbits look like when the matter is all in the middle, so the reader knows what to expect of a galaxy.",
+   "tier": "req"
   },
   {
    "concept": "Astronomers expected the outer stars of a galaxy to be slow as well",
@@ -63,7 +65,8 @@
    "perspectives": [],
    "one_view": "Measuring speed from the shift of light is a standard, well-tested method.",
    "art": "A tilted spiral galaxy with its left side tinted slightly blue and its right side slightly red, and arrows showing which side comes towards us.",
-   "context": "This card sets out the prediction, and explains how the speed of a far-off star can be measured at all."
+   "context": "This card sets out the prediction, and explains how the speed of a far-off star can be measured at all.",
+   "tier": "req"
   },
   {
    "concept": "Vera Rubin and Kent Ford found that the outer stars do not slow down",
@@ -78,7 +81,8 @@
    "perspectives": [],
    "one_view": "The flat rotation curves have been measured in thousands of galaxies by many teams. Nobody disputes the measurement. What it means is the next card.",
    "art": "A graph with two lines: a dotted line falling away labelled 'expected', and a solid line staying level labelled 'measured', with a small spiral galaxy above it.",
-   "context": "This card gives the central observation of the lesson and credits the people who made it."
+   "context": "This card gives the central observation of the lesson and credits the people who made it.",
+   "tier": "req"
   },
   {
    "concept": "The flat speeds mean one of two things: unseen matter, or a different law of gravity",
@@ -100,7 +104,8 @@
     }
    ],
    "art": "A fork in a road with two signboards: 'more matter than we see' and 'gravity works differently far out', and a galaxy at the fork.",
-   "context": "This card names the two possible meanings of the flat speeds before any evidence is weighed."
+   "context": "This card names the two possible meanings of the flat speeds before any evidence is weighed.",
+   "tier": "req"
   },
   {
    "concept": "Fritz Zwicky saw the same puzzle forty years earlier, and was mostly ignored",
@@ -114,7 +119,8 @@
    "perspectives": [],
    "one_view": "This is the history of who measured what, which is on record.",
    "art": "A cluster of many small galaxies with arrows of different lengths showing their fast movement, and a note in old handwriting: 'dunkle Materie?'",
-   "context": "This card shows that the puzzle was first seen in 1933, and that good evidence can be passed over."
+   "context": "This card shows that the puzzle was first seen in 1933, and that good evidence can be passed over.",
+   "tier": "rec"
   },
   {
    "concept": "Gravity bends light, and that gives a second way to weigh things",
@@ -128,7 +134,8 @@
    "perspectives": [],
    "one_view": "Lensing has been photographed around hundreds of clusters and matches Einstein's prediction for light.",
    "art": "A cluster of yellow galaxies with thin blue arcs curved around it, and dotted lines showing light from a far galaxy bending round the cluster to reach a telescope.",
-   "context": "This card adds a second, separate kind of evidence that does not depend on measuring speeds."
+   "context": "This card adds a second, separate kind of evidence that does not depend on measuring speeds.",
+   "tier": "req"
   },
   {
    "concept": "In one pair of crashing clusters, the mass and the visible gas are in different places",
@@ -150,7 +157,8 @@
     }
    ],
    "art": "Two pink blobs of hot gas close together in the middle, with two larger blue regions on either side labelled 'where the mass is'.",
-   "context": "This card describes the observation that most astronomers find the strongest evidence for dark matter."
+   "context": "This card describes the observation that most astronomers find the strongest evidence for dark matter.",
+   "tier": "req"
   },
   {
    "concept": "The oldest light in the universe also points to unseen matter",
@@ -164,7 +172,8 @@
    "perspectives": [],
    "one_view": "The measurements of the old light are agreed. That they give the same amount of unseen matter as galaxies and clusters do is the main reason most scientists accept dark matter.",
    "art": "An oval map of the whole sky speckled with tiny warm and cool patches, labelled 'the oldest light'.",
-   "context": "This card gives the third separate kind of evidence, from the young universe."
+   "context": "This card gives the third separate kind of evidence, from the young universe.",
+   "tier": "rec"
   },
   {
    "concept": "What dark matter is not: not black, not ordinary dust, and not made of atoms",
@@ -178,7 +187,8 @@
    "perspectives": [],
    "one_view": "The searches that ruled out dim ordinary objects as the main answer are accepted. What dark matter is, as opposed to what it is not, is the next card.",
    "art": "A window pane with stars seen clearly through it, labelled 'dark matter is see-through', beside a black cloud blocking stars, labelled 'not like this'.",
-   "context": "This card clears away what the word 'dark' wrongly suggests."
+   "context": "This card clears away what the word 'dark' wrongly suggests.",
+   "tier": "req"
   },
   {
    "concept": "What dark matter might be: only ideas so far",
@@ -204,7 +214,8 @@
     }
    ],
    "art": "Three doors, each with a question mark and a label: 'heavy slow particle', 'very light particle', 'tiny old black holes', and a child standing before them.",
-   "context": "This card lists the main guesses about what dark matter is, and says plainly that they are guesses."
+   "context": "This card lists the main guesses about what dark matter is, and says plainly that they are guesses.",
+   "tier": "opt"
   },
   {
    "concept": "Searches deep underground have found nothing so far",
@@ -226,7 +237,8 @@
     }
    ],
    "art": "A cutaway of a mountain with a shining tank deep inside, and thin dotted lines of particles from space stopped by the rock above.",
-   "context": "This card reports honestly that the hunt for dark matter particles has so far come up empty."
+   "context": "This card reports honestly that the hunt for dark matter particles has so far come up empty.",
+   "tier": "opt"
   },
   {
    "concept": "The rival idea: change the law of gravity",
@@ -252,7 +264,8 @@
     }
    ],
    "art": "A graph of gravity's strength against distance with two lines that match close in and separate far out, one labelled 'Newton' and one 'MOND'.",
-   "context": "This card gives the main rival to dark matter its strongest case, and its real difficulties."
+   "context": "This card gives the main rival to dark matter its strongest case, and its real difficulties.",
+   "tier": "opt"
   },
   {
    "concept": "History has gone both ways: once the hidden thing was real, and once the law was wrong",
@@ -266,7 +279,8 @@
    "perspectives": [],
    "one_view": "Both stories are well-recorded history. They do not tell us which way dark matter will go.",
    "art": "Two panels: a telescope finding a blue planet labelled 'Neptune, found 1846', and an empty patch of sky near the Sun labelled 'Vulcan, never found'.",
-   "context": "This card shows why both the dark matter idea and the changed-gravity idea deserve to be taken seriously."
+   "context": "This card shows why both the dark matter idea and the changed-gravity idea deserve to be taken seriously.",
+   "tier": "opt"
   },
   {
    "concept": "A second surprise: the growth of the universe is speeding up",
@@ -281,7 +295,8 @@
    "perspectives": [],
    "one_view": "The speeding up has since been supported by other methods, including the oldest light and the spacing of galaxies. What causes it is the next card.",
    "art": "A ball thrown upward that, against all expectation, moves faster the higher it gets, drawn beside a row of galaxies spreading apart with lengthening arrows.",
-   "context": "This card gives the second great surprise, the one that led to the words 'dark energy'."
+   "context": "This card gives the second great surprise, the one that led to the words 'dark energy'.",
+   "tier": "rec"
   },
   {
    "concept": "Dark energy is a name for whatever is making the growth speed up",
@@ -303,7 +318,8 @@
     }
    ],
    "art": "Two labelled jars: one marked 'dark matter: clumps, pulls together' with a lumpy haze inside, and one marked 'dark energy: smooth, pushes apart' with an even glow.",
-   "context": "This card says what the term dark energy stands for and keeps it apart from dark matter."
+   "context": "This card says what the term dark energy stands for and keeps it apart from dark matter.",
+   "tier": "opt"
   },
   {
    "concept": "The simplest guess: empty space itself has energy, called the cosmological constant",
@@ -325,7 +341,8 @@
     }
    ],
    "art": "A box of empty space labelled with a tiny glow, then the same box doubled in size with twice as many tiny glows, and arrows pushing its walls outward.",
-   "context": "This card explains the leading idea about dark energy at an honest, simple level, and its unsolved problem."
+   "context": "This card explains the leading idea about dark energy at an honest, simple level, and its unsolved problem.",
+   "tier": "opt"
   },
   {
    "concept": "The budget of the universe: about 5 parts ordinary matter, 27 dark matter, 68 dark energy",
@@ -347,7 +364,8 @@
     }
    ],
    "art": "A pie chart with a thin slice labelled 'atoms: 5', a larger slice labelled 'dark matter: 27' and the largest labelled 'dark energy: 68'.",
-   "context": "This card gives the numbers, and separates what is measured from what is only named."
+   "context": "This card gives the numbers, and separates what is measured from what is only named.",
+   "tier": "rec"
   },
   {
    "concept": "Two ways of measuring how fast the universe grows do not agree",
@@ -369,7 +387,8 @@
     }
    ],
    "art": "Two rulers measuring the same stretch of expanding space and showing slightly different readings, with a puzzled astronomer between them.",
-   "context": "This card shows a live disagreement inside the standard picture, which may be a clue to what is missing."
+   "context": "This card shows a live disagreement inside the standard picture, which may be a clue to what is missing.",
+   "tier": "opt"
   },
   {
    "concept": "What happens far in the future depends on what dark energy is",
@@ -391,7 +410,8 @@
     }
    ],
    "art": "Three small sketches of the far future: galaxies spreading thin, galaxies torn into shreds, and galaxies falling back together, each with a question mark.",
-   "context": "This card shows how much of the long-term future hangs on an unanswered question."
+   "context": "This card shows how much of the long-term future hangs on an unanswered question.",
+   "tier": "opt"
   },
   {
    "concept": "What is solid and what is not known, said plainly",
@@ -406,7 +426,8 @@
    "perspectives": [],
    "one_view": "This card sorts what earlier cards taught into measured and not known, and adds no new claim.",
    "art": "A table with two columns headed 'measured' and 'not known', with ticks in the first and question marks in the second.",
-   "context": "This card gathers the whole lesson into one honest list of what is known and what is not."
+   "context": "This card gathers the whole lesson into one honest list of what is known and what is not.",
+   "tier": "opt"
   }
  ],
  "agreed": [

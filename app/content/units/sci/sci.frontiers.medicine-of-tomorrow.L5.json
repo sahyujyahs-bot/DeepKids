@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "How small-molecule medicines act on proteins is measured and agreed. The lesson on medicines and poisons tells how the dose decides between help and harm.",
    "art": "A large folded protein drawn as a knobbly shape with one pocket, and a tiny medicine molecule sitting in the pocket like a key in a lock.",
-   "context": "This card says how ordinary tablets work, so that the newer treatments can be compared with them."
+   "context": "This card says how ordinary tablets work, so that the newer treatments can be compared with them.",
+   "tier": "req"
   },
   {
    "concept": "Genes help to decide how fast a body clears a medicine, so a few doses are now matched to genes",
@@ -61,7 +62,8 @@
     }
    ],
    "art": "Three livers drawn side by side with a slow, a usual and a fast enzyme shown as small scissors, and the same tablet above each.",
-   "context": "This card explains medicines matched to a person's genes, and why the idea is still used for only a few medicines."
+   "context": "This card explains medicines matched to a person's genes, and why the idea is still used for only a few medicines.",
+   "tier": "opt"
   },
   {
    "concept": "Cancer is the body's own cells dividing without waiting for a signal",
@@ -84,7 +86,8 @@
     }
    ],
    "art": "A sheet of tidy cells in rows, with one cell in the middle dividing into a small heap that pushes the neighbours aside.",
-   "context": "This card says in plain words what cancer is and what it is not."
+   "context": "This card says in plain words what cancer is and what it is not.",
+   "tier": "req"
   },
   {
    "concept": "Why do elephants and whales not get far more cancer than we do? Nobody is sure",
@@ -110,7 +113,8 @@
     }
    ],
    "art": "An elephant, a person and a mouse drawn to scale, each with a small counter showing 'cells' and a question mark above the elephant.",
-   "context": "This card gives an unsolved puzzle about cancer in large animals, and shows that other animals may hold answers."
+   "context": "This card gives an unsolved puzzle about cancer in large animals, and shows that other animals may hold answers.",
+   "tier": "rec"
   },
   {
    "concept": "Surgery, strong rays and chemotherapy are the older treatments, and they still save the most lives",
@@ -124,7 +128,8 @@
    "perspectives": [],
    "one_view": "How these three treatments act, and their side effects, are measured and agreed among doctors.",
    "art": "Three small panels: a surgeon's gloved hands, a ray machine aimed at one marked spot, and a drip bag with medicine spreading through a body outline.",
-   "context": "This card describes the three older cancer treatments and explains why chemotherapy has side effects."
+   "context": "This card describes the three older cancer treatments and explains why chemotherapy has side effects.",
+   "tier": "req"
   },
   {
    "concept": "A targeted medicine fits a protein that only the cancer cells make",
@@ -151,7 +156,8 @@
     }
    ],
    "art": "Two chromosomes swapping their tips, an arrow to a new joined gene, and a small tablet-shaped molecule plugging the protein that the gene builds.",
-   "context": "This card shows how knowing one exact change in a cancer cell led to a medicine aimed at that change, and the argument about its price."
+   "context": "This card shows how knowing one exact change in a cancer cell led to a medicine aimed at that change, and the argument about its price.",
+   "tier": "req"
   },
   {
    "concept": "Immune therapy helps the body's own defence cells to see the cancer",
@@ -165,7 +171,8 @@
    "perspectives": [],
    "one_view": "That these medicines work in some people is shown by large trials. Why they fail in others is an open question, given at the end of the lesson.",
    "art": "A T cell beside a cancer cell, with the cancer cell's small hand pressing a 'stop' button on the T cell, and a medicine shaped like a cap covering the button.",
-   "context": "This card explains treatments that free the body's own defence cells to attack cancer."
+   "context": "This card explains treatments that free the body's own defence cells to attack cancer.",
+   "tier": "req"
   },
   {
    "concept": "CAR-T: a person's own T cells are given a new gene and returned as a living medicine",
@@ -179,7 +186,8 @@
    "perspectives": [],
    "one_view": "How CAR-T cells are made and what risks they carry are well described. How far the method can reach is still being tested.",
    "art": "Four steps in a circle: blood drawn from an arm, a T cell receiving a gene from a small virus, a flask full of multiplying cells, and a drip bag returning them.",
-   "context": "This card explains how a person's own cells are turned into a medicine, and where the method stops working."
+   "context": "This card explains how a person's own cells are turned into a medicine, and where the method stops working.",
+   "tier": "opt"
   },
   {
    "concept": "Gene therapy adds a working gene, and an emptied virus is the carrier",
@@ -194,7 +202,8 @@
    "perspectives": [],
    "one_view": "The method is described the same way by all who use it. The arguments are about safety, cost and how long the effect lasts, and they come in the next cards.",
    "art": "A virus drawn as a small many-sided shell, opened to show one strand of DNA being placed inside, with three arrows to a vein, an eye and a dish of cells.",
-   "context": "This card explains what gene therapy is and the three ways a new gene is delivered."
+   "context": "This card explains what gene therapy is and the three ways a new gene is delivered.",
+   "tier": "req"
   },
   {
    "concept": "Gene therapy's first twenty years held deaths and setbacks, and the field slowed down to learn",
@@ -216,7 +225,8 @@
     }
    ],
    "art": "A time line from 1990 to 2017 with a rising path that dips sharply at 1999 and 2003, then climbs again, with small figures marking each event.",
-   "context": "This card tells of the failures in gene therapy's history and what was changed because of them."
+   "context": "This card tells of the failures in gene therapy's history and what was changed because of them.",
+   "tier": "opt"
   },
   {
    "concept": "A gene therapy made and tested in India: the haemophilia trial at Vellore",
@@ -230,7 +240,8 @@
    "perspectives": [],
    "one_view": "The trial's results are reported facts about five people. What they mean for everyone with haemophilia is not yet known, and the trial's own doctors say so.",
    "art": "A hospital building on a hill with temple towers in the distance, and in front a table with five numbered folders and one small bag of cells.",
-   "context": "This card gives an Indian gene therapy trial and shows honestly what a small trial can and cannot tell."
+   "context": "This card gives an Indian gene therapy trial and shows honestly what a small trial can and cannot tell.",
+   "tier": "rec"
   },
   {
    "concept": "Gene editing changes the letters in place, and can now change a single letter",
@@ -253,7 +264,8 @@
     }
    ],
    "art": "A long strand of DNA letters with one letter circled, and a small tool changing a single G to an A while the rest of the strand stays whole.",
-   "context": "This card explains the newest gene editing, which changes one letter, and the first treatment built for a single child."
+   "context": "This card explains the newest gene editing, which changes one letter, and the first treatment built for a single child.",
+   "tier": "req"
   },
   {
    "concept": "Who found CRISPR? Many people in many countries, and the prize and the patents went to a few",
@@ -279,7 +291,8 @@
     }
    ],
    "art": "A world map with small portraits pinned at Japan, Spain, Lithuania, France, Germany and the United States, joined by a dotted line, and one medal in the corner.",
-   "context": "This card gives the fuller, disputed story of who should be credited for CRISPR gene editing."
+   "context": "This card gives the fuller, disputed story of who should be credited for CRISPR gene editing.",
+   "tier": "opt"
   },
   {
    "concept": "Messenger RNA: sending a cell the message and letting the body make the medicine",
@@ -294,7 +307,8 @@
    "perspectives": [],
    "one_view": "How mRNA medicines work is agreed. Which illnesses they will help beyond vaccines is still being tested.",
    "art": "A tiny bubble of fat carrying a wavy strand into a cell, and inside the cell a ribosome reading the strand and building a protein.",
-   "context": "This card explains mRNA medicines beyond vaccines and credits the scientist who was not believed for years."
+   "context": "This card explains mRNA medicines beyond vaccines and credits the scientist who was not believed for years.",
+   "tier": "req"
   },
   {
    "concept": "Stem cells made from skin: turning a grown cell back to the beginning",
@@ -317,7 +331,8 @@
     }
    ],
    "art": "A skin cell on the left, an arrow marked with four small keys, a round plain stem cell in the middle, and arrows on the right to a nerve cell, a heart cell and an eye cell.",
-   "context": "This card explains how grown cells can be turned back into stem cells, and the first careful use of them in a person."
+   "context": "This card explains how grown cells can be turned back into stem cells, and the first careful use of them in a person.",
+   "tier": "opt"
   },
   {
    "concept": "Regenerative medicine: what has been shown so far, and what is still a hope",
@@ -338,7 +353,8 @@
     }
    ],
    "art": "Two shelves: a low shelf labelled 'shown' holding a skin sheet, an eye and a few small cell clusters, and a high shelf labelled 'hoped for' holding outlines of a heart and a kidney.",
-   "context": "This card sorts what regenerative medicine can really do today from what is only hoped for, and warns about unproven clinics."
+   "context": "This card sorts what regenerative medicine can really do today from what is only hoped for, and warns about unproven clinics.",
+   "tier": "opt"
   },
   {
    "concept": "Computers that read scans, and computers that predict the shape of a protein",
@@ -364,7 +380,8 @@
     }
    ],
    "art": "A photograph of the back of an eye on a screen with small marked spots, and beside it a ribbon drawing of a folded protein.",
-   "context": "This card explains two ways computers now help medicine, with their limits and an overlooked scientist from Chennai."
+   "context": "This card explains two ways computers now help medicine, with their limits and an overlooked scientist from Chennai.",
+   "tier": "opt"
   },
   {
    "concept": "New limbs and joints work best when the people who use them help to design them",
@@ -378,7 +395,8 @@
    "perspectives": [],
    "one_view": "These devices and their limits are described the same way by engineers and users. The arguments about how far such devices should go are in the lesson on upgrading the human body.",
    "art": "An artificial knee made of four short linked bars shown bent and straight, with a woman engineer and a user looking at it together.",
-   "context": "This card gives the newest work on artificial limbs, with an example designed in Chennai."
+   "context": "This card gives the newest work on artificial limbs, with an example designed in Chennai.",
+   "tier": "opt"
   },
   {
    "concept": "Fitting the treatment to the person is an old idea in India's medical traditions",
@@ -403,7 +421,8 @@
     }
    ],
    "art": "A vaidya feeling the pulse of a patient on one side, and a laboratory worker holding a small tube of blood on the other, with the same patient drawn in both halves.",
-   "context": "This card sets today's gene-matched medicine beside an old Indian idea, and says honestly where they differ."
+   "context": "This card sets today's gene-matched medicine beside an old Indian idea, and says honestly where they differ.",
+   "tier": "opt"
   },
   {
    "concept": "A cure that costs crores: who pays, and who decides?",
@@ -432,7 +451,8 @@
     }
    ],
    "art": "A balance with one small vial on one pan and a crowd of tiny figures on the other, and a hand hovering above, unsure which way to tip it.",
-   "context": "This card gives the real prices of new treatments and the strongest reasons on each side of the argument about them."
+   "context": "This card gives the real prices of new treatments and the strongest reasons on each side of the argument about them.",
+   "tier": "rec"
   },
   {
    "concept": "Hope without promises: how to read news of a 'miracle cure', and what to do when someone is ill",
@@ -446,7 +466,8 @@
    "perspectives": [],
    "one_view": "These checks and safety rules are shared by doctors and medical councils everywhere.",
    "art": "A newspaper headline with the words 'miracle cure' and four small question marks drawn around it, and a phone showing the number 112.",
-   "context": "This card gives a child four questions for judging news about cures, and the safety rules for real illness."
+   "context": "This card gives a child four questions for judging news about cures, and the safety rules for real illness.",
+   "tier": "opt"
   }
  ],
  "agreed": [

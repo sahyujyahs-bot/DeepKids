@@ -162,7 +162,8 @@
     "Your heart is a muscle. It squeezes blood out by getting shorter all round. Blood coming back in stretches it again."
    ],
    "perspectives": [],
-   "art": "A hand pulling a bucket up on a rope beside an arm muscle pulling a forearm up, with the word 'pull' on both."
+   "art": "A hand pulling a bucket up on a rope beside an arm muscle pulling a forearm up, with the word 'pull' on both.",
+   "tier": "req"
   },
   {
    "concept": "Muscles you choose and muscles that work alone",
@@ -174,7 +175,8 @@
     "Involuntary: your heart beating, and your intestines squeezing food along."
    ],
    "perspectives": [],
-   "art": "A child's hand reaching for a roti, with arrows showing the finger muscles, and beside it a heart and a gut drawn with a small sleeping moon."
+   "art": "A child's hand reaching for a roti, with arrows showing the finger muscles, and beside it a heart and a gut drawn with a small sleeping moon.",
+   "tier": "opt"
   },
   {
    "concept": "Inside a muscle: threads that slide",
@@ -187,7 +189,8 @@
     "Gerty Cori and Carl Cori worked out how muscles and the liver pass fuel between them. In 1947 Gerty Cori became the first woman to win the Nobel Prize in Physiology or Medicine."
    ],
    "perspectives": [],
-   "art": "Thick threads with tiny bent arms gripping thin threads, drawn in two frames: threads overlapping a little, then overlapping a lot, with the threads themselves the same length in both."
+   "art": "Thick threads with tiny bent arms gripping thin threads, drawn in two frames: threads overlapping a little, then overlapping a lot, with the threads themselves the same length in both.",
+   "tier": "req"
   },
   {
    "concept": "Antagonistic pairs: every muscle needs a partner",
@@ -201,7 +204,8 @@
     "Lowering a bucket into a well slowly: the same arm muscles that lift it are working to let it down."
    ],
    "perspectives": [],
-   "art": "An arm drawn twice. In one the front muscle is short and the back muscle is long. In the other the back muscle is short and the front muscle is long."
+   "art": "An arm drawn twice. In one the front muscle is short and the back muscle is long. In the other the back muscle is short and the front muscle is long.",
+   "tier": "req"
   },
   {
    "concept": "Counting your bones: the longest and the smallest",
@@ -213,7 +217,8 @@
     "The smallest bone is in the ear, inside your head, where you cannot feel it at all."
    ],
    "perspectives": [],
-   "art": "A child's skeleton standing beside a ruler, the thigh bone coloured long and orange, with a tiny ear bone drawn big in a circle beside the head."
+   "art": "A child's skeleton standing beside a ruler, the thigh bone coloured long and orange, with a tiny ear bone drawn big in a circle beside the head.",
+   "tier": "opt"
   },
   {
    "concept": "Six kinds of moving joint",
@@ -229,7 +234,8 @@
     "Gliding: between the small bones of the wrist and the ankle."
    ],
    "perspectives": [],
-   "art": "Six small drawings in a row, each showing a joint beside an everyday object: a door hinge, a ball in a cup, a key in a lock, a rider on a saddle, an egg in a spoon and two flat tiles sliding."
+   "art": "Six small drawings in a row, each showing a joint beside an everyday object: a door hinge, a ball in a cup, a key in a lock, a rider on a saddle, an egg in a spoon and two flat tiles sliding.",
+   "tier": "req"
   },
   {
    "concept": "Inside a moving joint: cartilage, fluid and ligaments",
@@ -242,7 +248,8 @@
     "Collagen's rope of three strands was worked out in Madras, which is now Chennai, in 1954."
    ],
    "perspectives": [],
-   "art": "A knee joint cut open from the side, showing two bone ends with pale caps, a thin layer of fluid between them, a bag round the joint and bands at the sides."
+   "art": "A knee joint cut open from the side, showing two bone ends with pale caps, a thin layer of fluid between them, a bag round the joint and bands at the sides.",
+   "tier": "req"
   },
   {
    "concept": "Muscles can be far from the part they move",
@@ -255,7 +262,8 @@
     "The index finger and the little finger each have an extra muscle of their own for straightening. The ring finger has none."
    ],
    "perspectives": [],
-   "art": "A forearm and hand with the skin shown clear, muscles bunched near the elbow and long thin cords running through the wrist to the fingertips."
+   "art": "A forearm and hand with the skin shown clear, muscles bunched near the elbow and long thin cords running through the wrist to the fingertips.",
+   "tier": "opt"
   },
   {
    "concept": "An exoskeleton: muscles inside a tube",
@@ -268,7 +276,8 @@
     "The coconut crab is the largest arthropod living on land. A big one weighs about 4 kilograms. Coconut crabs have been recorded on India's Nicobar Islands."
    ],
    "perspectives": [],
-   "art": "A crab claw drawn as if made of glass, with a large muscle and a small muscle inside it, each fixed to a flat plate that leads to the moving finger of the claw."
+   "art": "A crab claw drawn as if made of glass, with a large muscle and a small muscle inside it, each fixed to a flat plate that leads to the moving finger of the claw.",
+   "tier": "rec"
   },
   {
    "concept": "Growing inside armour: moulting",
@@ -281,7 +290,8 @@
     "A caterpillar moults several times before becoming a pupa."
    ],
    "perspectives": [],
-   "art": "A cicada half out of a split brown skin on a tree trunk, pale and soft, with wings still crumpled."
+   "art": "A cicada half out of a split brown skin on a tree trunk, pale and soft, with wings still crumpled.",
+   "tier": "opt"
   },
   {
    "concept": "A spider's leg: a muscle on one side, liquid pressure on the other",
@@ -294,7 +304,8 @@
     "Here the antagonistic pair is a muscle and a liquid."
    ],
    "perspectives": [],
-   "art": "A spider's leg drawn in two frames, bent with a small muscle pulling inside the joint, and straight with arrows showing liquid pressing outward inside the leg."
+   "art": "A spider's leg drawn in two frames, bent with a small muscle pulling inside the joint, and straight with arrows showing liquid pressing outward inside the leg.",
+   "tier": "rec"
   },
   {
    "concept": "A hydrostatic skeleton: the earthworm",
@@ -308,7 +319,8 @@
     "A caterpillar is an insect with a soft body. Their body is held firm by liquid under pressure."
    ],
    "perspectives": [],
-   "art": "An earthworm in soil with some segments long and thin and others short and fat, and a close-up ring showing circular muscle outside, lengthwise muscle inside and liquid in the middle."
+   "art": "An earthworm in soil with some segments long and thin and others short and fat, and a close-up ring showing circular muscle outside, lengthwise muscle inside and liquid in the middle.",
+   "tier": "rec"
   },
   {
    "concept": "A tongue, a trunk and an octopus arm: muscle that is its own skeleton",
@@ -321,7 +333,8 @@
     "An octopus can bend her arm at any point along it, because the arm has no bones to limit it."
    ],
    "perspectives": [],
-   "art": "A tongue, an elephant's trunk and an octopus arm, each drawn short and fat and then long and thin, with the same amount of colour filling both shapes."
+   "art": "A tongue, an elephant's trunk and an octopus arm, each drawn short and fat and then long and thin, with the same amount of colour filling both shapes.",
+   "tier": "opt"
   },
   {
    "concept": "Thinner by half, longer by four",
@@ -334,7 +347,8 @@
     "It works backwards too. A worm segment that shortens a little gets much fatter, and grips the burrow wall."
    ],
    "perspectives": [],
-   "art": "Three dough rolls made from equal lumps, one short and wide, one four times as long and half as wide, and one very long and thin, with a ruler under them."
+   "art": "Three dough rolls made from equal lumps, one short and wide, one four times as long and half as wide, and one very long and thin, with a ruler under them.",
+   "tier": "opt"
   },
   {
    "concept": "Water skeletons in plants",
@@ -347,7 +361,8 @@
     "A crisp cucumber is crisp because the cells are full of water under pressure."
    ],
    "perspectives": [],
-   "art": "A sprig of coriander drawn twice, drooping on a counter and standing up in a tumbler of water, with a close-up of slack cells and full cells."
+   "art": "A sprig of coriander drawn twice, drooping on a counter and standing up in a tumbler of water, with a close-up of slack cells and full cells.",
+   "tier": "opt"
   },
   {
    "concept": "Why are there no giant insects on land?",
@@ -376,7 +391,8 @@
      "explanation": "Large insects are easy food for birds and bats, who fly better and are warm-blooded. On this view insects stay small because the place of the large flying animal is already taken."
     }
    ],
-   "art": "A beetle on a child's palm beside a faint outline of the same beetle drawn as big as a dog, with a question mark."
+   "art": "A beetle on a child's palm beside a faint outline of the same beetle drawn as big as a dog, with a question mark.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -42,7 +42,8 @@
     }
    ],
    "art": "A harbour on the Kerala coast with sacks of pepper and bales of cloth on the sand, small Indian boats, and one tall European ship anchored offshore.",
-   "context": "This card explains what drew Europeans to India and what kind of body the Company was."
+   "context": "This card explains what drew Europeans to India and what kind of body the Company was.",
+   "tier": "req"
   },
   {
    "concept": "From trader to ruler: Plassey in 1757, Buxar in 1764 and the right to collect Bengal's taxes in 1765",
@@ -68,7 +69,8 @@
     }
    ],
    "art": "A mango grove by a river with two armies drawn up, the far larger one with a section of horsemen standing still and apart.",
-   "context": "This card tells how a company became a government in eight years."
+   "context": "This card tells how a company became a government in eight years.",
+   "tier": "req"
   },
   {
    "concept": "How Indian rulers lost their kingdoms: forced alliances and the rule against adopted heirs",
@@ -94,7 +96,8 @@
     }
    ],
    "art": "A map of India around 1856 with kingdoms shaded as 'taken', 'tied by alliance' and 'still independent', and a calendar strip of years along the edge.",
-   "context": "This card shows how rulers were harmed, which is one of the causes of 1857."
+   "context": "This card shows how rulers were harmed, which is one of the causes of 1857.",
+   "tier": "opt"
   },
   {
    "concept": "Resistance began in the south, about a hundred years before 1857",
@@ -120,7 +123,8 @@
     }
    ],
    "art": "A map of south India with small portraits placed at Sivaganga, Panchalankurichi, Srirangapatna, Wayanad, Kittur and Vellore, each with a date.",
-   "context": "This card credits early southern resistance and asks what to call it."
+   "context": "This card credits early southern resistance and asks what to call it.",
+   "tier": "rec"
   },
   {
    "concept": "How the rule harmed farmers: tax in cash, forced crops and famine",
@@ -146,7 +150,8 @@
     }
    ],
    "art": "A farmer couple handing coins to a tax clerk at a table under a tree, their field of indigo plants behind them and an empty grain bin beside the hut.",
-   "context": "This card shows how rule from a counting-house fell on the people who grew the food."
+   "context": "This card shows how rule from a counting-house fell on the people who grew the food.",
+   "tier": "req"
   },
   {
    "concept": "How the rule harmed weavers: India went from clothing the world to buying British cloth",
@@ -168,7 +173,8 @@
     }
    ],
    "art": "A woman at a spinning wheel in a doorway, and in the street beyond a cart stacked with bolts of mill cloth stamped with a foreign mark.",
-   "context": "This card weighs how far policy and how far machines ruined India's cloth trade."
+   "context": "This card weighs how far policy and how far machines ruined India's cloth trade.",
+   "tier": "req"
   },
   {
    "concept": "Was India's wealth drained away? An argument that began in 1867 and is not over",
@@ -194,7 +200,8 @@
     }
    ],
    "art": "A large set of scales with sacks of grain, cotton and coins sliding towards a ship on one side, and a railway engine and a telegraph pole on the other.",
-   "context": "This card sets out the strongest views in the argument about the cost of British rule."
+   "context": "This card sets out the strongest views in the argument about the cost of British rule.",
+   "tier": "rec"
   },
   {
    "concept": "Adivasi peoples rose again and again to defend forest and land",
@@ -216,7 +223,8 @@
     }
    ],
    "art": "Archers with bows on a forested hillside looking down at a line of surveyors with chains and poles in the valley.",
-   "context": "This card credits adivasi risings and asks whose freedom they were fighting for."
+   "context": "This card credits adivasi risings and asks whose freedom they were fighting for.",
+   "tier": "opt"
   },
   {
    "concept": "1857: the causes and the leaders of the great revolt",
@@ -230,7 +238,8 @@
    "perspectives": [],
    "one_view": "The main causes and leaders are well recorded in documents from both sides. What the revolt should be called is disputed, and has a card of its own.",
    "art": "Sepoys in red coats marching along a dusty road towards the walls of Delhi at dawn.",
-   "context": "This card gives the causes and leaders of 1857."
+   "context": "This card gives the causes and leaders of 1857.",
+   "tier": "req"
   },
   {
    "concept": "1857: why the revolt failed, and what it changed",
@@ -252,7 +261,8 @@
     }
    ],
    "art": "A telegraph line running across open country, with a steamship unloading soldiers at a river port in the distance.",
-   "context": "This card explains the failure of 1857 and the changes that followed."
+   "context": "This card explains the failure of 1857 and the changes that followed.",
+   "tier": "opt"
   },
   {
    "concept": "Mutiny, rebellion or first war of independence? The name depends on who is speaking",
@@ -278,7 +288,8 @@
     }
    ],
    "art": "Three book covers side by side showing the same scene of 1857, with three different titles.",
-   "context": "This card shows how the name given to 1857 carries a judgement."
+   "context": "This card shows how the name given to 1857 carries a judgement.",
+   "tier": "opt"
   },
   {
    "concept": "Freedom from whom? Reformers who fought caste and the rule of men over women",
@@ -300,7 +311,8 @@
     }
    ],
    "art": "Two women teachers of the 1850s in a small classroom of girls sitting on the floor with slates.",
-   "context": "This card widens 'freedom' to the struggles inside Indian society."
+   "context": "This card widens 'freedom' to the struggles inside Indian society.",
+   "tier": "opt"
   },
   {
    "concept": "The Congress, Swadeshi and the south: from petitions to boycott",
@@ -322,7 +334,8 @@
     }
    ],
    "art": "A steamship at a southern port flying an Indian company's flag, with a crowd on the quay.",
-   "context": "This card follows the struggle from polite requests to boycott, with southern leaders in view."
+   "context": "This card follows the struggle from polite requests to boycott, with southern leaders in view.",
+   "tier": "req"
   },
   {
    "concept": "Gandhiji's two ideas: ahimsa and satyagraha",
@@ -348,7 +361,8 @@
     }
    ],
    "art": "A line of men and women walking calmly towards a row of policemen, their hands empty and held open at their sides.",
-   "context": "This card defines ahimsa and satyagraha and says where they came from."
+   "context": "This card defines ahimsa and satyagraha and says where they came from.",
+   "tier": "req"
   },
   {
    "concept": "1917 to 1919: Champaran, a harsh new law, and the killing at Jallianwala Bagh",
@@ -362,7 +376,8 @@
    "perspectives": [],
    "one_view": "The events are documented by the government's own inquiry and by an Indian one. Only the number of dead is disputed, and both figures are given here.",
    "art": "A narrow lane leading into a walled garden with an old well, shown empty and quiet.",
-   "context": "This card tells Gandhi's first campaign in India and the event that turned many against the rule."
+   "context": "This card tells Gandhi's first campaign in India and the event that turned many against the rule.",
+   "tier": "rec"
   },
   {
    "concept": "1920 to 1922: Non-Cooperation, Malabar and Chauri Chaura",
@@ -388,7 +403,8 @@
     }
    ],
    "art": "A street bonfire of cloth bundles at night with a crowd around it, and in the foreground a woman spinning thread on a small wheel.",
-   "context": "This card tells the first mass movement, and two violent events that people still read differently."
+   "context": "This card tells the first mass movement, and two violent events that people still read differently.",
+   "tier": "opt"
   },
   {
    "concept": "1930: the Salt March, from Dandi to Vedaranyam",
@@ -411,7 +427,8 @@
     }
    ],
    "art": "A long column of walkers on a dusty village road by the sea, led by a thin man with a staff, with women carrying pots of sea water nearby.",
-   "context": "This card tells the Salt March and its southern and frontier chapters."
+   "context": "This card tells the Salt March and its southern and frontier chapters.",
+   "tier": "req"
   },
   {
    "concept": "1942: Quit India, and who stayed out of it",
@@ -433,7 +450,8 @@
     }
    ],
    "art": "An elderly woman in a white sari walking at the head of a procession, holding a flag high with both hands.",
-   "context": "This card tells the last mass movement and is honest about who opposed it."
+   "context": "This card tells the last mass movement and is honest about who opposed it.",
+   "tier": "rec"
   },
   {
    "concept": "Gandhiji had serious critics, and their arguments deserve a fair hearing",
@@ -459,7 +477,8 @@
     }
    ],
    "art": "Two men seated facing each other across a low table piled with papers, one in a suit and spectacles, one in a homespun shawl, both leaning forward in argument.",
-   "context": "This card gives the main criticisms of Gandhi and the replies, without taking a side."
+   "context": "This card gives the main criticisms of Gandhi and the replies, without taking a side.",
+   "tier": "opt"
   },
   {
    "concept": "Other paths: revolutionaries, and an army raised abroad",
@@ -481,7 +500,8 @@
     }
    ],
    "art": "A group of young women in plain military uniform standing in a line in a forest clearing, with their commander, a doctor, facing them.",
-   "context": "This card credits those who chose arms, and states the argument about Bose's allies."
+   "context": "This card credits those who chose arms, and states the argument about Bose's allies.",
+   "tier": "opt"
   },
   {
    "concept": "A struggle of every region, and four answers to why the British finally left",
@@ -511,7 +531,8 @@
     }
    ],
    "art": "A map of India dotted with small portraits in every region, each joined by a thread to one knot at the centre.",
-   "context": "This card names fighters region by region and gives the rival answers to why the rule ended."
+   "context": "This card names fighters region by region and gives the rival answers to why the rule ended.",
+   "tier": "opt"
   },
   {
    "concept": "The Bengal famine of 1943: a disaster made worse by rulers who answered to no Indian voter",
@@ -537,7 +558,8 @@
     }
    ],
    "art": "A pencil sketch, in the style of a reporter's notebook, of an empty village lane with a closed grain shop.",
-   "context": "This card tells a wartime famine plainly and gives the views on who was responsible."
+   "context": "This card tells a wartime famine plainly and gives the views on who was responsible.",
+   "tier": "opt"
   },
   {
    "concept": "15 August 1947: Independence, and Partition",
@@ -564,7 +586,8 @@
     }
    ],
    "art": "A flag being raised on a tall pole at dawn above a huge quiet crowd, and in a corner inset a long line of bullock carts loaded with household goods.",
-   "context": "This card says what Independence meant and tells Partition briefly and plainly."
+   "context": "This card says what Independence meant and tells Partition briefly and plainly.",
+   "tier": "req"
   },
   {
    "concept": "What is freedom, and why must it be protected?",
@@ -590,7 +613,8 @@
     }
    ],
    "art": "A polling booth with a long mixed queue of voters, the first of them showing an inked finger, and a child watching from the gate.",
-   "context": "This card asks what freedom means and says how it is kept."
+   "context": "This card asks what freedom means and says how it is kept.",
+   "tier": "opt"
   }
  ],
  "agreed": [

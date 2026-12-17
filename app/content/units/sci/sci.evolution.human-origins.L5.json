@@ -137,7 +137,8 @@
     "In the activity Who Lived When, you draw each kind as a bar on a time line and count how many bars overlap."
    ],
    "perspectives": [],
-   "art": "A bushy tree with many branches, most ending in a small cross, several branches running side by side at the same height, and one branch reaching the top."
+   "art": "A bushy tree with many branches, most ending in a small cross, several branches running side by side at the same height, and one branch reaching the top.",
+   "tier": "req"
   },
   {
    "concept": "Neanderthals",
@@ -150,7 +151,8 @@
     "Red marks in three Spanish caves were dated to more than 64,000 years ago and credited to Neanderthals. Other scientists doubt the dating."
    ],
    "perspectives": [],
-   "art": "A Neanderthal family in a cave mouth in snowy country: a woman scraping a hide with a stone tool, a child watching, and an older man with one arm held close to his chest sitting by the fire."
+   "art": "A Neanderthal family in a cave mouth in snowy country: a woman scraping a hide with a stone tool, a child watching, and an older man with one arm held close to his chest sitting by the fire.",
+   "tier": "req"
   },
   {
    "concept": "Denisovans: a people first known from DNA",
@@ -163,7 +165,8 @@
     "The Ayta Magbukon people of the Philippines carry about 5 percent Denisovan DNA, the highest share known."
    ],
    "perspectives": [],
-   "art": "A cave in a snowy mountainside, and beside it three small objects drawn large: a finger bone, a big molar tooth and a jaw bone, each with a line to a row of DNA letters."
+   "art": "A cave in a snowy mountainside, and beside it three small objects drawn large: a finger bone, a big molar tooth and a jaw bone, each with a line to a row of DNA letters.",
+   "tier": "rec"
   },
   {
    "concept": "The small humans of the islands, and Homo naledi",
@@ -176,7 +179,8 @@
     "Lee Berger's team says Homo naledi buried their dead in the cave. Most other scientists who reviewed the evidence were not convinced."
    ],
    "perspectives": [],
-   "art": "A woman of today standing beside a Homo floresiensis woman who reaches only to her waist, with a small elephant-like Stegodon in the background."
+   "art": "A woman of today standing beside a Homo floresiensis woman who reaches only to her waist, with a small elephant-like Stegodon in the background.",
+   "tier": "opt"
   },
   {
    "concept": "What a fossil can tell us, and what it cannot",
@@ -189,7 +193,8 @@
     "The tool makers of Attirampakkam left thousands of hand axes. Nobody knows which kind of human they were, because no bones were found with the tools."
    ],
    "perspectives": [],
-   "art": "A skeleton laid out on a table with labels pointing to a thigh bone 'height', teeth 'age and food', a healed rib 'old injury', and empty question marks floating where skin, hair and voice would be."
+   "art": "A skeleton laid out on a table with labels pointing to a thigh bone 'height', teeth 'age and food', a healed rib 'old injury', and empty question marks floating where skin, hair and voice would be.",
+   "tier": "req"
   },
   {
    "concept": "How DNA is read from old bones",
@@ -202,7 +207,8 @@
     "The oldest DNA from a human relative is about 430,000 years old. It comes from a cave in Spain called Sima de los Huesos."
    ],
    "perspectives": [],
-   "art": "Three panels: a long unbroken ribbon of letters in a living cell, the same ribbon cut into many short scraps in an old bone, and a computer screen lining the scraps up in overlapping rows."
+   "art": "Three panels: a long unbroken ribbon of letters in a living cell, the same ribbon cut into many short scraps in an old bone, and a computer screen lining the scraps up in overlapping rows.",
+   "tier": "req"
   },
   {
    "concept": "What the old DNA showed: the kinds of humans mixed",
@@ -215,7 +221,8 @@
     "In the activity Whose Child, you read pairs of DNA markers to work out who a mystery child's parents were."
    ],
    "perspectives": [],
-   "art": "A simple family tree with three coloured branches labelled 'our ancestors', 'Neanderthals' and 'Denisovans', and thin arrows crossing between the branches where children were born."
+   "art": "A simple family tree with three coloured branches labelled 'our ancestors', 'Neanderthals' and 'Denisovans', and thin arrows crossing between the branches where children were born.",
+   "tier": "rec"
   },
   {
    "concept": "Why the Neanderthal pieces are short, and different in each person",
@@ -228,7 +235,8 @@
     "The man from Romania had very long Neanderthal pieces. That is how scientists knew his Neanderthal ancestor lived only a few generations before him."
    ],
    "perspectives": [],
-   "art": "Five rows of squares one under another, the top row all red, each lower row with a shorter red block, and beside them six people each holding a different small red piece."
+   "art": "Five rows of squares one under another, the top row all red, each lower row with a shorter red block, and beside them six people each holding a different small red piece.",
+   "tier": "opt"
   },
   {
    "concept": "Were Neanderthals a different species?",
@@ -254,7 +262,8 @@
      "explanation": "The argument cannot be settled, because there is no single definition of a species that fits every case. It is more useful to describe what happened than to argue about the label."
     }
    ],
-   "art": "Two skulls side by side, one tall and round with a chin and one long and low with a brow ridge, with a dotted line between them that fades out halfway down."
+   "art": "Two skulls side by side, one tall and round with a chin and one long and low with a brow ridge, with a dotted line between them that fades out halfway down.",
+   "tier": "opt"
   },
   {
    "concept": "What makes us human?",
@@ -284,7 +293,8 @@
      "explanation": "Neanderthals used colours and ornaments and may have made marks on cave walls. Symbols were not ours alone."
     }
    ],
-   "art": "A circle of small pictures, a stone tool, a fire, a painted hand, a grave with flowers and two people talking, each with a small label showing which other humans or animals also do it."
+   "art": "A circle of small pictures, a stone tool, a fire, a painted hand, a grave with flowers and two people talking, each with a small label showing which other humans or animals also do it.",
+   "tier": "opt"
   },
   {
    "concept": "Why are we the only humans left?",
@@ -310,7 +320,8 @@
      "explanation": "Neanderthals did not only die out. Many were absorbed into our ancestors' much larger population, and their DNA lives on."
     }
    ],
-   "art": "A wide snowy valley with one small Neanderthal camp fire in the distance and a larger group of newcomers walking in from the other side."
+   "art": "A wide snowy valley with one small Neanderthal camp fire in the distance and a larger group of newcomers walking in from the other side.",
+   "tier": "opt"
   }
  ],
  "agreed": [

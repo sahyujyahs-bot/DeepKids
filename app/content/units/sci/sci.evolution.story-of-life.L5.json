@@ -137,7 +137,8 @@
     "A flame has a steady supply of energy but no skin and no instructions. So a flame is not counted as alive either."
    ],
    "perspectives": [],
-   "art": "Three drawings side by side: a bubble labelled 'skin', a chain of letters labelled 'instructions', and a small flame labelled 'energy', with arrows joining all three."
+   "art": "Three drawings side by side: a bubble labelled 'skin', a chain of letters labelled 'instructions', and a small flame labelled 'energy', with arrows joining all three.",
+   "tier": "req"
   },
   {
    "concept": "Hydrothermal vents: black smokers and alkaline vents",
@@ -151,7 +152,8 @@
     "In the Hot Vent in a Jar test, hot coloured water rises out of a small bottle through cold water. Vent water rises for the same reason."
    ],
    "perspectives": [],
-   "art": "A cut-away of the sea floor showing cold water going down cracks, heating up, and coming out through a black chimney on one side and white chimneys on the other."
+   "art": "A cut-away of the sea floor showing cold water going down cracks, heating up, and coming out through a black chimney on one side and white chimneys on the other.",
+   "tier": "req"
   },
   {
    "concept": "Life at vents lives on chemicals, not on sunlight",
@@ -164,7 +166,8 @@
     "Inside the Lost City chimneys live archaea who feed on hydrogen and methane from the rock."
    ],
    "perspectives": [],
-   "art": "A cluster of tall white tube worms with red plumes beside a vent, with a zoom-in circle showing rod-shaped bacteria inside one worm."
+   "art": "A cluster of tall white tube worms with red plumes beside a vent, with a zoom-in circle showing rod-shaped bacteria inside one worm.",
+   "tier": "opt"
   },
   {
    "concept": "The alkaline vent idea: energy from a difference",
@@ -177,7 +180,8 @@
     "Russell described alkaline vents as a likely place for life to start in 1989. The Lost City vents were found 11 years later, in 2000."
    ],
    "perspectives": [],
-   "art": "A zoom into a white chimney wall full of tiny chambers, with alkaline water on one side, acid sea water on the other, and small arrows crossing the thin wall."
+   "art": "A zoom into a white chimney wall full of tiny chambers, with alkaline water on one side, acid sea water on the other, and small arrows crossing the thin wall.",
+   "tier": "req"
   },
   {
    "concept": "The RNA world idea",
@@ -203,7 +207,8 @@
      "explanation": "Short chains of amino acids form easily and help RNA to hold its shape. In this view there was never a world of RNA alone."
     }
    ],
-   "art": "One RNA chain shown twice: on the left stretched out as a row of letters, on the right folded into a shape that grips another molecule."
+   "art": "One RNA chain shown twice: on the left stretched out as a row of letters, on the right folded into a shape that grips another molecule.",
+   "tier": "req"
   },
   {
    "concept": "The copying problem: more letters, more mistakes",
@@ -216,7 +221,8 @@
     "When you copy a long phone number by hand, you are more likely to slip than with a short one."
    ],
    "perspectives": [],
-   "art": "A short chain and a long chain, each copied three times in a row, with the long chain's copies showing more and more red wrong letters."
+   "art": "A short chain and a long chain, each copied three times in a row, with the long chain's copies showing more and more red wrong letters.",
+   "tier": "opt"
   },
   {
    "concept": "Skins that form by themselves, and the trouble with salt",
@@ -238,7 +244,8 @@
      "explanation": "The earlier tests used only one or two kinds of fatty molecule. A vent would make a mixture, and a mixture forms skins well in warm, salty, alkaline water. So the salt argument does not rule out vents."
     }
    ],
-   "art": "A zoom-in of tadpole-shaped molecules in water arranged in a double layer that curves round into a hollow ball."
+   "art": "A zoom-in of tadpole-shaped molecules in water arranged in a double layer that curves round into a hollow ball.",
+   "tier": "opt"
   },
   {
    "concept": "Warm pools on land: wet and dry, again and again",
@@ -251,7 +258,8 @@
     "Hot springs rise today at Manikaran in Himachal Pradesh and at Yellowstone in the United States. Small pools at the edges of such springs dry out and fill again."
    ],
    "perspectives": [],
-   "art": "A small steaming pool on bare dark rock under a hazy sky, with a pale dried ring around the edge and a zoom-in showing small molecules joined into a chain."
+   "art": "A small steaming pool on bare dark rock under a hazy sky, with a pale dried ring around the edge and a zoom-in showing small molecules joined into a chain.",
+   "tier": "rec"
   },
   {
    "concept": "Where did life begin? The debate today",
@@ -281,7 +289,8 @@
      "explanation": "The evidence is not strong enough to choose. Different steps may have happened in different places, and the place may never be known for sure."
     }
    ],
-   "art": "A split picture: on the left, white chimneys on a dark sea floor, and on the right, a steaming pool on bare land, with a question mark between them."
+   "art": "A split picture: on the left, white chimneys on a dark sea floor, and on the right, a steaming pool on bare land, with a question mark between them.",
+   "tier": "opt"
   },
   {
    "concept": "LUCA: reading the ancestor from living cells",
@@ -294,7 +303,8 @@
     "The oldest fossils that almost all scientists accept are stromatolites in Western Australia, about 3.48 billion years old. LUCA is older than any known fossil."
    ],
    "perspectives": [],
-   "art": "A tree diagram with three big branches labelled bacteria, archaea and 'cells with a nucleus', all meeting at one cell at the base labelled LUCA."
+   "art": "A tree diagram with three big branches labelled bacteria, archaea and 'cells with a nucleus', all meeting at one cell at the base labelled LUCA.",
+   "tier": "rec"
   },
   {
    "concept": "Deep time on a scale model",
@@ -307,7 +317,8 @@
     "The universe is about 13,800 million years old. On the same scale, that would need a little more than three arm spans."
    ],
    "perspectives": [],
-   "art": "A child with arms stretched wide, coloured stickers along one arm and across her chest, and one tiny sticker at the very tip of a finger."
+   "art": "A child with arms stretched wide, coloured stickers along one arm and across her chest, and one tiny sticker at the very tip of a finger.",
+   "tier": "opt"
   }
  ],
  "agreed": [

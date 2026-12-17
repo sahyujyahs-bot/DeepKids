@@ -33,7 +33,8 @@
    "perspectives": [],
    "one_view": "This card only separates two measurements. There is no rival view of the measurements themselves. What they mean is taken up in later cards.",
    "art": "Two small graphs side by side: one line starting very high and dropping to zero almost at once, another starting low and running on flat to the edge of the page.",
-   "context": "This card sets up the two measures, strength and reach, that every later card uses to compare the four forces."
+   "context": "This card sets up the two measures, strength and reach, that every later card uses to compare the four forces.",
+   "tier": "req"
   },
   {
    "concept": "A pull that spreads out evenly from a point thins by the inverse-square rule",
@@ -56,7 +57,8 @@
     }
    ],
    "art": "A bulb at the left with rays spreading through one square at 1 metre, then four squares at 2 metres, then nine squares at 3 metres, each set of squares fainter.",
-   "context": "This card explains where the inverse-square rule comes from, using light and area, before the rule is applied to gravity and electricity."
+   "context": "This card explains where the inverse-square rule comes from, using light and area, before the rule is applied to gravity and electricity.",
+   "tier": "req"
   },
   {
    "concept": "Gravity follows the inverse-square rule and never reaches zero",
@@ -71,7 +73,8 @@
    "perspectives": [],
    "one_view": "The inverse-square fall of gravity across the solar system is measured to great exactness. Whether the rule changes at very small or very large distances is an open question with its own cards.",
    "art": "The Earth with three markers: a child on the ground labelled 100, the space station close above labelled 88, and the Moon far off labelled 1 in 3,600.",
-   "context": "This card applies the inverse-square rule to gravity with real numbers, and corrects the idea that there is no gravity in orbit."
+   "context": "This card applies the inverse-square rule to gravity with real numbers, and corrects the idea that there is no gravity in orbit.",
+   "tier": "req"
   },
   {
    "concept": "The electric force follows the same rule and is enormously stronger at every distance",
@@ -86,7 +89,8 @@
    "perspectives": [],
    "one_view": "Coulomb's rule and the size of the ratio are measured and agreed. Why the ratio is so vast is the open question in a later card.",
    "art": "Two tiny protons with a huge double-headed arrow pushing them apart labelled 'electric' and a hair-thin arrow pulling them together labelled 'gravity'.",
-   "context": "This card shows that gravity and the electric force can be compared at any distance, and gives the size of the gap between them."
+   "context": "This card shows that gravity and the electric force can be compared at any distance, and gives the size of the gap between them.",
+   "tier": "req"
   },
   {
    "concept": "The stronger long-reach force cancels itself, which is why a magnet's pull dies so quickly",
@@ -101,7 +105,8 @@
    "perspectives": [],
    "one_view": "Cancelling of opposite charges and poles is measured and agreed.",
    "art": "A bar magnet with a clip close to one pole (a long arrow from the near pole, a short one from the far pole) and a second clip far away with two arrows of almost equal length pointing opposite ways.",
-   "context": "This card explains why the electromagnetic force, in spite of endless reach, acts as a short-reach force in daily life, and why the magnet in the investigation fades so fast."
+   "context": "This card explains why the electromagnetic force, in spite of endless reach, acts as a short-reach force in daily life, and why the magnet in the investigation fades so fast.",
+   "tier": "req"
   },
   {
    "concept": "Gravity only attracts, so it adds up, and with enough matter the weakest force wins",
@@ -116,7 +121,8 @@
    "perspectives": [],
    "one_view": "That gravity always attracts ordinary matter and so adds up is measured and agreed. Whether anything could repel by gravity is noted under open questions.",
    "art": "A row of bodies by size: a lumpy potato-shaped rock, a slightly rounded one, then a clean ball, with a line marked 'a few hundred kilometres' where the shapes turn round.",
-   "context": "This card explains how the weakest force comes to control everything large: it never cancels."
+   "context": "This card explains how the weakest force comes to control everything large: it never cancels.",
+   "tier": "rec"
   },
   {
    "concept": "Inside the nucleus a third force is about 100 times the electric force, and it is gone a few proton-widths away",
@@ -131,7 +137,8 @@
    "perspectives": [],
    "one_view": "The strength and short reach of the force between protons and neutrons are measured in thousands of scattering experiments and agreed.",
    "art": "Two protons shown three times: far apart with repelling arrows, closer with bigger repelling arrows, and touching with a thick band clamping them together.",
-   "context": "This card puts numbers on the strong force and shows that the strongest force has one of the shortest reaches."
+   "context": "This card puts numbers on the strong force and shows that the strongest force has one of the shortest reaches.",
+   "tier": "req"
   },
   {
    "concept": "A heavy carrier particle gives a short reach: Yukawa's idea, and Bibha Chowdhuri's photographs",
@@ -154,7 +161,8 @@
     }
    ],
    "art": "Two pairs of children throwing a ball: one pair far apart tossing a light balloon, one pair standing almost toe to toe passing a heavy steel pot.",
-   "context": "This card gives the reason a force's reach can be short, and credits the Indian physicists whose early evidence is often left out."
+   "context": "This card gives the reason a force's reach can be short, and credits the Indian physicists whose early evidence is often left out.",
+   "tier": "req"
   },
   {
    "concept": "Short reach against long reach decides how big a nucleus can be",
@@ -169,7 +177,8 @@
    "perspectives": [],
    "one_view": "The limit on the size of nuclei, and its cause in the contest of the two forces, are agreed. Whether an 'island' of longer-lived very heavy nuclei exists is being tested in laboratories.",
    "art": "A small nucleus with every particle touching every other, and a large nucleus where grip-lines join only neighbours while long repelling arrows cross the whole nucleus between protons.",
-   "context": "This card shows strength and reach competing inside one object, which explains why there are only about ninety kinds of natural atom."
+   "context": "This card shows strength and reach competing inside one object, which explains why there are only about ninety kinds of natural atom.",
+   "tier": "rec"
   },
   {
    "concept": "Between quarks the strong force does not fade at all, and that trapped energy is most of your mass",
@@ -184,7 +193,8 @@
    "perspectives": [],
    "one_view": "Confinement is seen in every experiment, and computer calculations of the strong force give the proton's mass correctly. A complete proof from the equations is still missing, and that is listed among the open questions.",
    "art": "Two quarks joined by a thick glowing tube being pulled apart, the tube snapping in the middle and a new quark appearing at each broken end.",
-   "context": "This card shows the one force that does not weaken with distance, and what that means for where mass comes from."
+   "context": "This card shows the one force that does not weaken with distance, and what that means for where mass comes from.",
+   "tier": "opt"
   },
   {
    "concept": "The weak force is weak only because its reach is so tiny",
@@ -199,7 +209,8 @@
    "perspectives": [],
    "one_view": "The masses of the W and Z particles and the reach of the weak force are measured and agreed. Why those particles are heavy while the photon has no mass is linked to the Higgs field, which is mentioned in a later card.",
    "art": "A cut-away Earth with a thin straight line passing clean through it from the Sun on one side to a sleeping child on the night side.",
-   "context": "This card corrects the idea that the weak force is feeble by nature: its smallness comes from short reach."
+   "context": "This card corrects the idea that the weak force is feeble by nature: its smallness comes from short reach.",
+   "tier": "opt"
   },
   {
    "concept": "Because the weak force so rarely acts, it works as nature's slow clock",
@@ -214,7 +225,8 @@
    "perspectives": [],
    "one_view": "Half-lives are measured directly and the method of carbon dating is agreed, with known corrections.",
    "art": "A row of five jars of beads: full, half, a quarter, an eighth, a sixteenth, with '5,730 years' written between each pair, and a piece of old charcoal beside them.",
-   "context": "This card shows what the weak force's rarity is good for: steady clocks for dating, and a Sun that lasts."
+   "context": "This card shows what the weak force's rarity is good for: steady clocks for dating, and a Sun that lasts.",
+   "tier": "opt"
   },
   {
    "concept": "So which force is strongest? The honest answer changes with the distance",
@@ -237,7 +249,8 @@
     }
    ],
    "art": "A long horizontal strip marked from 'nucleus' through 'atom', 'child', 'mountain' and 'planet' to 'galaxy', coloured in three bands for the strong force, the electromagnetic force and gravity, with small clock symbols scattered all along for the weak force.",
-   "context": "This card answers the lesson's title question plainly: each force is strongest somewhere, and the usual ranking is true at one distance only."
+   "context": "This card answers the lesson's title question plainly: each force is strongest somewhere, and the usual ranking is true at one distance only.",
+   "tier": "rec"
   },
   {
    "concept": "A star is a contest among all four forces, and Chandrasekhar found the point where gravity wins",
@@ -252,7 +265,8 @@
    "perspectives": [],
    "one_view": "The limit is confirmed by the masses of the white dwarfs astronomers have measured. None is found above it.",
    "art": "A star drawn as a ball with four labelled arrows (gravity inwards, hot gas outwards, a tiny clock at the core, light streaming out), and beside it a ship on the sea with a young man writing at a desk.",
-   "context": "This card shows the four forces acting in one object, and tells how a student from Madras found where the weakest force overpowers the rest."
+   "context": "This card shows the four forces acting in one object, and tells how a student from Madras found where the weakest force overpowers the rest.",
+   "tier": "opt"
   },
   {
    "concept": "Do the strengths meet at very high energy? Many physicists think so, and the proof has not come",
@@ -275,7 +289,8 @@
     }
    ],
    "art": "A graph with three lines starting apart at the left and sloping towards each other, almost but not exactly meeting at the far right, where a dotted circle and a question mark sit.",
-   "context": "This card presents grand unification as an untested idea with a clear prediction that has so far failed to appear."
+   "context": "This card presents grand unification as an untested idea with a clear prediction that has so far failed to appear.",
+   "tier": "opt"
   },
   {
    "concept": "Why is gravity so weak? Nobody knows, and one idea is that it leaks into directions we cannot see",
@@ -298,7 +313,8 @@
     }
    ],
    "art": "A flat sheet with a small figure on it and a fountain of gravity-lines rising from a mass, most of the lines curving off the sheet into the space above it.",
-   "context": "This card states an unsolved puzzle, the weakness of gravity, with one testable idea and the test's result so far."
+   "context": "This card states an unsolved puzzle, the weakness of gravity, with one testable idea and the test's result so far.",
+   "tier": "opt"
   },
   {
    "concept": "Does gravity's rule change over huge distances? Galaxies have started an argument",
@@ -321,7 +337,8 @@
     }
    ],
    "art": "A spiral galaxy with speed arrows on stars at three distances from the centre, all the same length, and a faint dotted line showing the shorter arrows the old rule expected.",
-   "context": "This card shows a live dispute about whether gravity's reach follows the same rule across a galaxy, and credits the astronomer whose measurements began it."
+   "context": "This card shows a live dispute about whether gravity's reach follows the same rule across a galaxy, and credits the astronomer whose measurements began it.",
+   "tier": "opt"
   },
   {
    "concept": "Is four the right count? It depends on what you decide to call a force",
@@ -344,7 +361,8 @@
     }
    ],
    "art": "A hand holding up four fingers, with a second, ghostly hand behind it showing two, three and five fingers at once.",
-   "context": "This card questions the count of four itself, with an old Indian classification beside the modern ones."
+   "context": "This card questions the count of four itself, with an old Indian classification beside the modern ones.",
+   "tier": "opt"
   },
   {
    "concept": "Engineers choose a force by its strength and its reach",
@@ -359,7 +377,8 @@
    "perspectives": [],
    "one_view": "These uses are in daily practice and rest on agreed measurements.",
    "art": "A dish antenna on a flat roof pointing at a fixed satellite, with the Earth turning below and a dotted circle for the orbit marked '36,000 kilometres'.",
-   "context": "This card shows how the strength and reach of each force decide what people build with it."
+   "context": "This card shows how the strength and reach of each force decide what people build with it.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "These four measurements are agreed and are taken the same way by weather offices in every country.",
    "art": "A small weather station on a school roof with a thermometer in a white slatted box, a wind vane, spinning cups and a dial, each labelled.",
-   "context": "This card names the four measurements that every forecast is built from."
+   "context": "This card names the four measurements that every forecast is built from.",
+   "tier": "req"
   },
   {
    "concept": "Humidity is the amount of invisible water in the air",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "What humidity is and how it is measured are agreed.",
    "art": "Two washing lines: one in a dry desert town with clothes drying fast, one on a wet coastal day with clothes dripping, and small dots of vapour in the air of each.",
-   "context": "This card explains humidity, the third of the four numbers, and why it warns of cloud."
+   "context": "This card explains humidity, the third of the four numbers, and why it warns of cloud.",
+   "tier": "req"
   },
   {
    "concept": "Air pressure is the push of all the air above you",
@@ -65,7 +67,8 @@
    "perspectives": [],
    "one_view": "That air has weight and presses on everything is measured and agreed.",
    "art": "A tall see-through column of air standing on a child's open palm, with a one-kilogram bag of rice drawn beside a one-centimetre square.",
-   "context": "This card explains air pressure, the fourth number, and why a fall in pressure is a sign of rain."
+   "context": "This card explains air pressure, the fourth number, and why a fall in pressure is a sign of rain.",
+   "tier": "req"
   },
   {
    "concept": "People forecast from signs long before instruments, and many still do",
@@ -92,7 +95,8 @@
     }
    ],
    "art": "A fishing family on a Tamil Nadu beach at dawn, one woman pointing at the swell and the sky, a boat still on the sand.",
-   "context": "This card puts instrument forecasting beside the older skill of reading signs, and says how either can be judged."
+   "context": "This card puts instrument forecasting beside the older skill of reading signs, and says how either can be judged.",
+   "tier": "opt"
   },
   {
    "concept": "A forecast starts with a snapshot: the four numbers from many places at one moment",
@@ -106,7 +110,8 @@
    "perspectives": [],
    "one_view": "Taking readings together at fixed hours is a worldwide agreement, and no other method is in use.",
    "art": "A map of India with dots in many towns, each dot carrying four tiny icons, and one clock face showing the same time over the whole map.",
-   "context": "This card says what a forecast needs first: many readings taken at the same moment."
+   "context": "This card says what a forecast needs first: many readings taken at the same moment.",
+   "tier": "req"
   },
   {
    "concept": "Stations, ships and buoys measure near the ground, and they leave big gaps",
@@ -121,7 +126,8 @@
    "perspectives": [],
    "one_view": "The gaps in measurement are a plain fact of geography, and scientists agree on them.",
    "art": "A world map with many dots on land, thin lines of dots along sea routes, and wide empty stretches of ocean, desert and ice.",
-   "context": "This card shows where readings near the ground come from, and where there are none."
+   "context": "This card shows where readings near the ground come from, and where there are none.",
+   "tier": "req"
   },
   {
    "concept": "Weather balloons measure the air high above the ground",
@@ -136,7 +142,8 @@
    "perspectives": [],
    "one_view": "How a weather balloon works is measured and settled.",
    "art": "A tall column of sky with a small balloon at the ground, a swollen balloon half-way up and a burst balloon at the top with a parachute and box.",
-   "context": "This card shows how forecasters measure the air above our heads."
+   "context": "This card shows how forecasters measure the air above our heads.",
+   "tier": "rec"
   },
   {
    "concept": "Satellites watch the whole sky from above, from two kinds of path",
@@ -151,7 +158,8 @@
    "perspectives": [],
    "one_view": "The two kinds of path and what each sees are measured facts.",
    "art": "The Earth with one satellite far above the Equator marked 36,000 km and a nearer one looping over both poles, with a cyclone swirl below.",
-   "context": "This card shows how satellites fill many of the gaps that stations and balloons leave."
+   "context": "This card shows how satellites fill many of the gaps that stations and balloons leave.",
+   "tier": "rec"
   },
   {
    "concept": "Radar sees the rain inside a storm, and which way it is moving",
@@ -166,7 +174,8 @@
    "perspectives": [],
    "one_view": "How radar works is a settled part of physics.",
    "art": "A radar dish on a coast sending rings of waves towards a cyclone, with a colour map beside it showing heavy rain in red and light rain in green.",
-   "context": "This card shows how forecasters look inside a storm."
+   "context": "This card shows how forecasters look inside a storm.",
+   "tier": "opt"
   },
   {
    "concept": "A weather model cuts the air into boxes and works out each box a few minutes ahead",
@@ -181,7 +190,8 @@
    "perspectives": [],
    "one_view": "Moving the laws of physics forward in small jumps of time is the accepted base of modern forecasting.",
    "art": "The sky above India cut into a grid of see-through boxes, with wind arrows passing from box to box and a small clock moving forward.",
-   "context": "This card shows how today's readings are turned into tomorrow's weather."
+   "context": "This card shows how today's readings are turned into tomorrow's weather.",
+   "tier": "req"
   },
   {
    "concept": "The first forecast by calculation was done by hand, and it came out wrong",
@@ -197,7 +207,8 @@
    "perspectives": [],
    "one_view": "The history of the first calculated forecast is well recorded.",
    "art": "A man at a plain table with piles of paper sums, a sketch of a huge round hall of people calculating, and a modern computer rack.",
-   "context": "This card tells where the idea of calculating the weather began, and why the first try failed."
+   "context": "This card tells where the idea of calculating the weather began, and why the first try failed.",
+   "tier": "opt"
   },
   {
    "concept": "Before a model runs, the readings must be blended into one picture that fits together",
@@ -212,7 +223,8 @@
    "perspectives": [],
    "one_view": "Blending readings with a model is standard in every weather office. The best way of doing it is still being improved.",
    "art": "Scattered dots of readings on a map, a smooth model picture beside them, and a third picture where the two are blended.",
-   "context": "This card explains how scattered readings become a starting picture a model can use."
+   "context": "This card explains how scattered readings become a starting picture a model can use.",
+   "tier": "opt"
   },
   {
    "concept": "Tiny differences at the start grow into big differences later",
@@ -236,7 +248,8 @@
     }
    ],
    "art": "Two thin paths starting side by side on a map of forks, staying together at first and ending far apart.",
-   "context": "This card tells what chaos is and how it was found."
+   "context": "This card tells what chaos is and how it was found.",
+   "tier": "req"
   },
   {
    "concept": "Chaos is not chance, and small weather is lost sooner than big weather",
@@ -251,7 +264,8 @@
    "perspectives": [],
    "one_view": "Scientists agree that errors grow and that small weather is lost first. Where exactly the limit lies is debated, and has its own card.",
    "art": "Three rulers of different lengths: a short one marked 'thunderstorm, hours', a middle one marked 'cyclone, days', a long one marked 'season, months'.",
-   "context": "This card separates chaos from luck, and shows that small things become unpredictable first."
+   "context": "This card separates chaos from luck, and shows that small things become unpredictable first.",
+   "tier": "opt"
   },
   {
    "concept": "Forecasters run the model many times, and the spread of the runs shows how sure to be",
@@ -266,7 +280,8 @@
    "perspectives": [],
    "one_view": "Ensembles are used by every large weather office.",
    "art": "A map of the Bay of Bengal with fifty thin tracks starting from one cyclone and fanning out towards the coast in a cone.",
-   "context": "This card shows how forecasters turn the limit set by chaos into a measure of how sure they are."
+   "context": "This card shows how forecasters turn the limit set by chaos into a measure of how sure they are.",
+   "tier": "rec"
   },
   {
    "concept": "A chance forecast can only be judged over many days",
@@ -281,7 +296,8 @@
    "perspectives": [],
    "one_view": "The way to score chance forecasts over many cases is agreed in statistics.",
    "art": "A row of ten small day pictures under the label '70 out of 100', seven with rain and three dry.",
-   "context": "This card shows how to judge a forecast that speaks in chances."
+   "context": "This card shows how to judge a forecast that speaks in chances.",
+   "tier": "opt"
   },
   {
    "concept": "A forecast goes wrong for three separate reasons",
@@ -296,7 +312,8 @@
    "perspectives": [],
    "one_view": "Weather scientists agree on these three causes.",
    "art": "Three panels: a map with a blank patch, a coarse grid with a small cloud hidden inside one box, and two paths drifting apart.",
-   "context": "This card sorts the reasons a forecast fails, so that we know which ones can be fixed."
+   "context": "This card sorts the reasons a forecast fails, so that we know which ones can be fixed.",
+   "tier": "opt"
   },
   {
    "concept": "The sea changes slowly, so a whole season can be forecast though a single day cannot",
@@ -311,7 +328,8 @@
    "perspectives": [],
    "one_view": "That the slow sea shapes the season is measured. How well it can be used for forecasts is still being studied.",
    "art": "A calendar with a fast jagged line marked 'daily weather' and a slow smooth wave marked 'heat of the sea'.",
-   "context": "This card shows why a forecast for months ahead is possible when a forecast for the twentieth day is not."
+   "context": "This card shows why a forecast for months ahead is possible when a forecast for the twentieth day is not.",
+   "tier": "opt"
   },
   {
    "concept": "A forecast helps only when it becomes a warning that people can act on",
@@ -326,7 +344,8 @@
    "perspectives": [],
    "one_view": "The colour codes are set by India's weather office. How best to word a warning so that people act on it is studied by researchers of risk.",
    "art": "A phone showing a district map of a coastal state in green, yellow, orange and red, and a family reading it calmly at a table.",
-   "context": "This card shows the last part of a forecast: the warning, and what people do with it."
+   "context": "This card shows the last part of a forecast: the warning, and what people do with it.",
+   "tier": "opt"
   },
   {
    "concept": "Programs that learn from old weather now forecast too, and scientists are still testing them",
@@ -353,7 +372,8 @@
     }
    ],
    "art": "A large supercomputer hall on one side and one small machine on the other, each showing a similar cyclone map.",
-   "context": "This card describes a new way of forecasting that is still being tested."
+   "context": "This card describes a new way of forecasting that is still being tested.",
+   "tier": "opt"
   },
   {
    "concept": "Is two weeks a wall that no instrument can break? Scientists disagree",
@@ -380,7 +400,8 @@
     }
    ],
    "art": "A long road marked in days, with a gate at about day 14 and a few signposts beyond it marked 'weekly averages'.",
-   "context": "This card ends the ladder on a question that scientists still argue about."
+   "context": "This card ends the ladder on a question that scientists still argue about.",
+   "tier": "opt"
   }
  ],
  "agreed": [

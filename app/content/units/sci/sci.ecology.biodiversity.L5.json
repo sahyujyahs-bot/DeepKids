@@ -149,7 +149,8 @@
     "Biodiversity also means variety inside one species. India once grew many thousands of varieties of rice."
    ],
    "perspectives": [],
-   "art": "A page from a naturalist's notebook with small drawings of twenty different living beings, each with a tally mark count beside them."
+   "art": "A page from a naturalist's notebook with small drawings of twenty different living beings, each with a tally mark count beside them.",
+   "tier": "req"
   },
   {
    "concept": "Endemic species: living in only one place",
@@ -163,7 +164,8 @@
     "One forest: wild Asiatic lions live only in and around Gir in Gujarat."
    ],
    "perspectives": [],
-   "art": "A map of India with six small pictures joined by lines to the only place where each one lives."
+   "art": "A map of India with six small pictures joined by lines to the only place where each one lives.",
+   "tier": "req"
   },
   {
    "concept": "Why islands and hilltops have species of their own",
@@ -176,7 +178,8 @@
     "The Nilgiri tahr lives on high grassy cliffs. Hot lowland forest separates one herd's hills from the next."
    ],
    "perspectives": [],
-   "art": "A side view of three hills rising out of a layer of cloud, each top with a different small animal on the summit, like islands in a white sea."
+   "art": "A side view of three hills rising out of a layer of cloud, each top with a different small animal on the summit, like islands in a white sea.",
+   "tier": "req"
   },
   {
    "concept": "Four special places of India",
@@ -190,7 +193,8 @@
     "Western Ghats: the lion-tailed macaque, the Nilgiri tahr and the purple frog."
    ],
    "perspectives": [],
-   "art": "A map of India with four regions coloured: the island chain in the east, the delta in Bengal, the north-eastern hills and the long strip down the west coast."
+   "art": "A map of India with four regions coloured: the island chain in the east, the delta in Bengal, the north-eastern hills and the long strip down the west coast.",
+   "tier": "opt"
   },
   {
    "concept": "Biodiversity hotspots",
@@ -203,7 +207,8 @@
     "A hotspot has two parts to its meaning: many endemic species, and great loss already."
    ],
    "perspectives": [],
-   "art": "A world map where 36 small regions glow red, with a magnifying glass over the west coast of India."
+   "art": "A world map where 36 small regions glow red, with a magnifying glass over the west coast of India.",
+   "tier": "rec"
   },
   {
    "concept": "Extinction: when the last one dies",
@@ -216,7 +221,8 @@
     "Found again: the forest owlet in 1997, after 113 years."
    ],
    "perspectives": [],
-   "art": "A museum shelf with a dodo skeleton, and beside it a photograph of a small living owl pinned up with the date 1997."
+   "art": "A museum shelf with a dodo skeleton, and beside it a photograph of a small living owl pinned up with the date 1997.",
+   "tier": "req"
   },
   {
    "concept": "Five causes of extinction today",
@@ -229,7 +235,8 @@
     "Corals around Lakshadweep and the Andamans: bleached by warm water in very hot years."
    ],
    "perspectives": [],
-   "art": "Five small panels: a bulldozer at a forest edge, a net full of fish, a rat beside a nest of eggs, a pipe pouring dirty water into a river, and a thermometer in the sea beside white coral."
+   "art": "Five small panels: a bulldozer at a forest edge, a net full of fish, a rat beside a nest of eggs, a pipe pouring dirty water into a river, and a thermometer in the sea beside white coral.",
+   "tier": "req"
   },
   {
    "concept": "A smaller forest holds fewer species",
@@ -242,7 +249,8 @@
     "A city park holds fewer species than a large forest, even when every tree in the park is protected."
    ],
    "perspectives": [],
-   "art": "A square forest drawn four times, each time half the size, with a row of animal pictures under each that gets shorter as the forest shrinks."
+   "art": "A square forest drawn four times, each time half the size, with a row of animal pictures under each that gets shorter as the forest shrinks.",
+   "tier": "opt"
   },
   {
    "concept": "Small numbers are risky by themselves",
@@ -255,7 +263,8 @@
     "Narcondam hornbill: about a thousand birds on one island."
    ],
    "perspectives": [],
-   "art": "Two groups of coins on a table: four coins all showing tails on the left, and sixteen coins with a mix of heads and tails on the right."
+   "art": "Two groups of coins on a table: four coins all showing tails on the left, and sixteen coins with a mix of heads and tails on the right.",
+   "tier": "opt"
   },
   {
    "concept": "Measuring the risk: the Red List",
@@ -269,7 +278,8 @@
     "Critically Endangered: great Indian bustard, gharial."
    ],
    "perspectives": [],
-   "art": "A ladder leaning on a wall with a different Indian animal on each step and the word Extinct on the ground below the ladder."
+   "art": "A ladder leaning on a wall with a different Indian animal on each step and the word Extinct on the ground below the ladder.",
+   "tier": "rec"
   },
   {
    "concept": "Protected areas: size, shape and joins",
@@ -282,7 +292,8 @@
     "A sacred grove is a small protected area kept by a village, sometimes for hundreds of years."
    ],
    "perspectives": [],
-   "art": "A map of a tiger reserve with a dark green core, a light green buffer around the core, and a thin green corridor leading to a second forest."
+   "art": "A map of a tiger reserve with a dark green core, a light green buffer around the core, and a thin green corridor leading to a second forest.",
+   "tier": "opt"
   },
   {
    "concept": "People who protect forests and animals",
@@ -297,7 +308,8 @@
     "Pangti, Nagaland, 2013: a village that had hunted Amur falcons began to protect them."
    ],
    "perspectives": [],
-   "art": "Four small scenes in a row: women holding tree trunks in a desert village, women standing before trees in the mountains, a crowd with banners beside a rainforest river, and women in woven shawls under a tree full of large storks."
+   "art": "Four small scenes in a row: women holding tree trunks in a desert village, women standing before trees in the mountains, a crowd with banners beside a rainforest river, and women in woven shawls under a tree full of large storks.",
+   "tier": "opt"
   },
   {
    "concept": "Should people live inside protected areas?",
@@ -323,7 +335,8 @@
      "explanation": "It depends on the place and the species. A strict core for the animals who need it, and shared forest around the core, can serve both."
     }
    ],
-   "art": "A forest village of a few thatched houses with cattle, and a tiger's pugmarks on the path beside the houses."
+   "art": "A forest village of a few thatched houses with cattle, and a tiger's pugmarks on the path beside the houses.",
+   "tier": "opt"
   },
   {
    "concept": "How many species are there, and how fast are they going?",
@@ -336,7 +349,8 @@
     "Some species probably die out before anybody has named them."
    ],
    "perspectives": [],
-   "art": "A large shelf of labelled jars where only the first few have labels and the rest, stretching into the distance, are blank."
+   "art": "A large shelf of labelled jars where only the first few have labels and the rest, stretching into the distance, are blank.",
+   "tier": "opt"
   }
  ],
  "agreed": [

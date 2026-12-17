@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "That sound is a vibration handed on through a medium is measured and agreed.",
    "art": "A spoon striking a steel plate with rings spreading through the air to an ear, and beside it a bucket with ripples and a leaf bobbing in place.",
-   "context": "This card recalls what a wave is, so that the lesson can ask what happens when two waves meet."
+   "context": "This card recalls what a wave is, so that the lesson can ask what happens when two waves meet.",
+   "tier": "req"
   },
   {
    "concept": "A wave has high points called crests, low points called troughs, and a length",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "Crest, trough and wavelength are agreed names for measured things. No other view exists.",
    "art": "A rope tied to a gate with a steady wave on it, arrows marking one crest, one trough, and a ruler from crest to crest marked 'wavelength'.",
-   "context": "This card names the parts of a wave that the adding rule uses."
+   "context": "This card names the parts of a wave that the adding rule uses.",
+   "tier": "req"
   },
   {
    "concept": "A wave also has a size and a count: amplitude and frequency",
@@ -65,7 +67,8 @@
    "perspectives": [],
    "one_view": "Amplitude and frequency are measured and agreed. Pitch is what a listener hears, so it is close to frequency and is not the same thing.",
    "art": "Two ropes with waves of the same wavelength, one with low crests marked 'small amplitude', one with tall crests marked 'big amplitude', and a stopwatch counting waves passing a post.",
-   "context": "This card gives the two remaining words needed for adding waves: how big and how often."
+   "context": "This card gives the two remaining words needed for adding waves: how big and how often.",
+   "tier": "req"
   },
   {
    "concept": "Where two waves overlap, their heights add, and afterwards each goes on unchanged",
@@ -80,7 +83,8 @@
    "perspectives": [],
    "one_view": "Adding is a measured rule for waves of ordinary size, on water and in sound, light and radio. Very big waves, such as the blast of an explosion, do not add so simply.",
    "art": "A tank seen from above with two sets of rings crossing, and a side view below showing a 3-centimetre crest plus a 2-centimetre crest making 5, and a crest plus a trough making a flat line.",
-   "context": "This card gives the one rule the whole lesson uses: overlapping waves add."
+   "context": "This card gives the one rule the whole lesson uses: overlapping waves add.",
+   "tier": "req"
   },
   {
    "concept": "Waves in step make a bigger wave, and waves out of step cancel",
@@ -103,7 +107,8 @@
     }
    ],
    "art": "Two pairs of waves: one pair with crests lined up adding to a wave twice as tall, one pair shifted by half a wavelength adding to a flat line.",
-   "context": "This card names the two extreme results of adding two equal waves."
+   "context": "This card names the two extreme results of adding two equal waves.",
+   "tier": "req"
   },
   {
    "concept": "When waves cancel in one place, their energy has moved to another place",
@@ -118,7 +123,8 @@
    "perspectives": [],
    "one_view": "That energy is kept when waves cancel has been checked with sound, water and light. Physicists use 'energy' for a number that stays the same through every change. What energy is in the end, science cannot yet say.",
    "art": "A row of alternating tall-wave and flat patches with small bar charts above: bars of height 4 over the tall patches, 0 over the flat ones, and a dotted line at 2 marked 'average'.",
-   "context": "This card answers the natural worry about cancelling: nothing is lost, the energy moves."
+   "context": "This card answers the natural worry about cancelling: nothing is lost, the energy moves.",
+   "tier": "req"
   },
   {
    "concept": "Two speakers playing one note make loud places and quiet places in a room",
@@ -133,7 +139,8 @@
    "perspectives": [],
    "one_view": "That half a wavelength of extra distance gives a quiet place is measured with sound, water and light. Echoes from walls make the real pattern in a room messier.",
    "art": "A top view of two phones on a table with rings spreading from each, and a child walking along a line where patches are marked 'loud', 'quiet', 'loud'.",
-   "context": "This card turns in step and out of step into places you can find by walking."
+   "context": "This card turns in step and out of step into places you can find by walking.",
+   "tier": "req"
   },
   {
    "concept": "Noise-cancelling headphones add an upside-down copy of the noise",
@@ -156,7 +163,8 @@
     }
    ],
    "art": "A cutaway of a headphone cup showing a tiny microphone outside, a chip, and a speaker inside, with three stacked waves marked 'noise', 'copy' and 'sum, nearly flat'.",
-   "context": "This card shows cancelling put to use, in the headphones named in the lesson's opening."
+   "context": "This card shows cancelling put to use, in the headphones named in the lesson's opening.",
+   "tier": "rec"
   },
   {
    "concept": "Cancelling works best on low, steady sounds",
@@ -171,7 +179,8 @@
    "perspectives": [],
    "one_view": "These limits follow from the wavelength and the speed of sound, and engineers agree on them. Faster chips and extra microphones push the limits a little further each year.",
    "art": "An ear with a wide shaded circle around it marked '100 hertz: quiet zone 34 cm', and beside it an ear with a tiny shaded dot marked '3,400 hertz: quiet zone 1 cm'.",
-   "context": "This card explains what cancelling can and cannot remove, using wavelength."
+   "context": "This card explains what cancelling can and cannot remove, using wavelength.",
+   "tier": "opt"
   },
   {
    "concept": "At sea, many waves can add by chance into one giant wave",
@@ -194,7 +203,8 @@
     }
    ],
    "art": "A small ship among ordinary waves with one wave twice as tall rising ahead, and an inset showing several small waves whose crests line up at one point.",
-   "context": "This card shows adding at work on the largest scale, with a real debate about the cause."
+   "context": "This card shows adding at work on the largest scale, with a real debate about the cause.",
+   "tier": "opt"
   },
   {
    "concept": "A wave on a string adds to its own reflection and makes a pattern that stays in place",
@@ -209,7 +219,8 @@
    "perspectives": [],
    "one_view": "That a standing wave is the sum of a wave and its reflection is plain adding. It has been checked on strings, in pipes and with light.",
    "art": "A rope tied to a gate drawn twice: once swinging as a single wide loop between dotted outlines, once as two loops with a dot marked 'node' in the middle.",
-   "context": "This card introduces the standing wave, the pattern behind every string instrument."
+   "context": "This card introduces the standing wave, the pattern behind every string instrument.",
+   "tier": "req"
   },
   {
    "concept": "Only patterns that fit the string can last, so a string rings at 1, 2, 3 times its lowest frequency",
@@ -232,7 +243,8 @@
     }
    ],
    "art": "A string between two pegs drawn three times with one, two and three loops, labelled '1 times', '2 times' and '3 times', and a crossed-out drawing with one and a half loops.",
-   "context": "This card explains why standing waves come only in whole numbers of loops, and names the overtones."
+   "context": "This card explains why standing waves come only in whole numbers of loops, and names the overtones.",
+   "tier": "opt"
   },
   {
    "concept": "Air in a tube rings in standing waves too, and open and closed tubes give different sets",
@@ -247,7 +259,8 @@
    "perspectives": [],
    "one_view": "That open and closed tubes ring in these two sets is measured, and adding explains it. Real instruments, with finger holes and flared ends, are more complicated.",
    "art": "Two tubes side by side with curved lines inside showing the standing waves: the open tube with patterns marked 1, 2, 3, the closed tube with patterns marked 1, 3, 5.",
-   "context": "This card carries standing waves from strings to wind instruments."
+   "context": "This card carries standing waves from strings to wind instruments.",
+   "tier": "opt"
   },
   {
    "concept": "Rooms have standing waves, and so does a microwave oven",
@@ -262,7 +275,8 @@
    "perspectives": [],
    "one_view": "Standing waves in rooms and ovens follow from the size of the box and are measured. Hall designers and oven makers plan for them.",
    "art": "A side view of a bathroom with one wide loop of a standing wave between the walls and a child humming, beside a microwave oven with a wavy pattern inside and a turning plate.",
-   "context": "This card finds standing waves in two everyday boxes: a room and an oven."
+   "context": "This card finds standing waves in two everyday boxes: a room and an oven.",
+   "tier": "opt"
   },
   {
    "concept": "Beats: two notes of nearly the same frequency are heard as one note that swells and fades",
@@ -277,7 +291,8 @@
    "perspectives": [],
    "one_view": "That beats are the sum of two close notes is plain adding, and the count has been checked for centuries by people who tune instruments.",
    "art": "Two waves of slightly different wavelength drawn one above the other, and below them their sum: a wave whose size swells and shrinks, with the swells marked '4 each second'.",
-   "context": "This card explains the wobble between two fans from the lesson's opening."
+   "context": "This card explains the wobble between two fans from the lesson's opening.",
+   "tier": "rec"
   },
   {
    "concept": "When beats come too fast to count, some listeners hear a third, low note that is not in the air",
@@ -300,7 +315,8 @@
     }
    ],
    "art": "Two loudspeakers playing notes marked 1,000 and 1,200, a microphone whose screen shows two bars only, and a listener with a thought bubble showing a third bar at 200.",
-   "context": "This card follows beats as they speed up, into a note that exists only for the listener."
+   "context": "This card follows beats as they speed up, into a note that exists only for the listener.",
+   "tier": "opt"
   },
   {
    "concept": "Every steady sound can be built by adding pure tones",
@@ -323,7 +339,8 @@
     }
    ],
    "art": "A smooth wave marked '1', a smaller faster wave marked '3' and a still smaller one marked '5', with a plus sign between them and their sum drawn as a nearly square wave.",
-   "context": "This card turns adding round: a single sound is itself a sum of simple waves."
+   "context": "This card turns adding round: a single sound is itself a sum of simple waves.",
+   "tier": "rec"
   },
   {
    "concept": "A spectrum is a picture of a sound's recipe",
@@ -338,7 +355,8 @@
    "perspectives": [],
    "one_view": "A spectrum is a measured picture and is not in dispute. How fine to make the bars and how long a slice of sound to use are choices the user makes.",
    "art": "A bar chart with one tall bar marked 'flute', beside a bar chart with a row of bars marked 'veena', and below them a strip with climbing bright lines marked 'koel'.",
-   "context": "This card shows how the recipe of a sound is drawn and read."
+   "context": "This card shows how the recipe of a sound is drawn and read.",
+   "tier": "rec"
   },
   {
    "concept": "The ear takes a sound apart: each frequency shakes a different place inside it",
@@ -361,7 +379,8 @@
     }
    ],
    "art": "A cochlea uncoiled into a tapering strip, narrow at the left and wide at the right, with a small bump near the left marked 'high note' and one near the right marked 'low note'.",
-   "context": "This card shows that the body already does what Fourier described."
+   "context": "This card shows that the body already does what Fourier described.",
+   "tier": "opt"
   },
   {
    "concept": "The missing note: people hear a low note when only its harmonics are played",
@@ -388,7 +407,8 @@
     }
    ],
    "art": "A bar chart with bars at 200, 300 and 400 and a dotted empty space at 100, and a listener with a thought bubble showing a bar at 100.",
-   "context": "This card gives a case where the heard note is not in the air, and the long argument about why."
+   "context": "This card gives a case where the heard note is not in the air, and the long argument about why.",
+   "tier": "opt"
   },
   {
    "concept": "A very short sound cannot have a sharp pitch",
@@ -411,7 +431,8 @@
     }
    ],
    "art": "A long steady wave with one narrow bar beside it marked 'sharp pitch', and a tiny burst of wave with a wide hump beside it marked 'blurred pitch'.",
-   "context": "This card draws one more result from the recipe of pure tones: time and pitch trade off."
+   "context": "This card draws one more result from the recipe of pure tones: time and pitch trade off.",
+   "tier": "opt"
   },
   {
    "concept": "Adding two beams of light can measure a change far smaller than an atom",
@@ -434,7 +455,8 @@
     }
    ],
    "art": "An L-shaped pair of long tunnels seen from above with a laser at the corner, a beam going down each arm to a mirror, and the two returning beams adding at a detector that shows a faint glow.",
-   "context": "This card shows the adding rule used as the most sensitive ruler ever built."
+   "context": "This card shows the adding rule used as the most sensitive ruler ever built.",
+   "tier": "opt"
   },
   {
    "concept": "Is a note one thing or many? Nobody has a full account of how many tones become one heard sound",
@@ -461,7 +483,8 @@
     }
    ],
    "art": "A veena with one line of sound leaving it, the line fanning into many thin coloured lines at an ear, and joining again into one line inside the listener's head.",
-   "context": "This card ends the ladder with the open question that all the adding and splitting leads to."
+   "context": "This card ends the ladder with the open question that all the adding and splitting leads to.",
+   "tier": "opt"
   }
  ],
  "agreed": [

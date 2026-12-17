@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "That light slows in glass and water has been measured directly since 1850. There is one view.",
    "art": "A row of marching children crossing at a slant from a road onto sand, the row bending, beside a light beam bending as it enters water.",
-   "context": "This card explains why light bends at a surface: it changes speed there."
+   "context": "This card explains why light bends at a surface: it changes speed there.",
+   "tier": "req"
   },
   {
    "concept": "The exact law of bending was found in Baghdad in about 984 CE, and it carries a later man's name",
@@ -56,7 +57,8 @@
     }
    ],
    "art": "An old manuscript page with a geometric drawing of a ray bending through a curved lens, and a small map marking Baghdad.",
-   "context": "This card tells who first found the law of bending, and why the name on a law may not be the name of its finder."
+   "context": "This card tells who first found the law of bending, and why the name on a law may not be the name of its finder.",
+   "tier": "rec"
   },
   {
    "concept": "Light trying to leave glass at a big slant is all reflected back in",
@@ -71,7 +73,8 @@
    "perspectives": [],
    "one_view": "Total internal reflection follows from the law of refraction and is measured in every school laboratory. There is one view.",
    "art": "Three rays inside water meeting the surface: one steep ray passing out, one at the critical angle running along the surface, and one slanted ray reflected back down.",
-   "context": "This card explains the mirror that keeps light inside glass, and says when it appears."
+   "context": "This card explains the mirror that keeps light inside glass, and says when it appears.",
+   "tier": "req"
   },
   {
    "concept": "The reflected light reaches a tiny way beyond the surface, so anything touching the glass lets light leak out",
@@ -86,7 +89,8 @@
    "perspectives": [],
    "one_view": "The short reach of the wave beyond the surface is measured and used in instruments. There is one view.",
    "art": "A zoomed-in surface of glass with a light wave reflecting inside and a faint fading glow just outside, and a fingertip ridge touching the glow and drawing light out.",
-   "context": "This card explains why a touch breaks the mirror in your tumbler, and names the Indian scientist who measured it."
+   "context": "This card explains why a touch breaks the mirror in your tumbler, and names the Indian scientist who measured it.",
+   "tier": "opt"
   },
   {
    "concept": "A second layer of glass, called cladding, protects the mirror, and three people can claim the idea",
@@ -100,7 +104,8 @@
    "perspectives": [],
    "one_view": "Why cladding is needed is settled. Who should be credited for fibre optics as a whole is argued over, and a later card gives the sides.",
    "art": "A cut end of a fibre showing a very small bright core in the centre of a wider ring of cladding, with a plastic coat outside.",
-   "context": "This card explains what the cladding is for and names the people who first tried it."
+   "context": "This card explains what the cladding is for and names the people who first tried it.",
+   "tier": "req"
   },
   {
    "concept": "The core is made very thin, so that all the light takes one path and a flash stays sharp",
@@ -114,7 +119,8 @@
    "perspectives": [],
    "one_view": "The link between core width and the number of paths is worked out from wave sums and confirmed by measurement. There is one view.",
    "art": "Two fibres side by side: a thick core with three zigzag paths and a smeared pulse at the end, and a thin core with one straight path and a sharp pulse at the end.",
-   "context": "This card explains why the light-carrying core of a long-distance fibre is thinner than a hair."
+   "context": "This card explains why the light-carrying core of a long-distance fibre is thinner than a hair.",
+   "tier": "req"
   },
   {
    "concept": "Different colours travel at slightly different speeds in glass, which also smears a flash",
@@ -128,7 +134,8 @@
    "perspectives": [],
    "one_view": "Dispersion in glass is measured for every fibre that is sold. There is one view.",
    "art": "A sharp pulse entering a long fibre and coming out wider, with its leading edge tinted one colour and its trailing edge another.",
-   "context": "This card gives the second reason a flash smears on a long trip, and how engineers undo it."
+   "context": "This card gives the second reason a flash smears on a long trip, and how engineers undo it.",
+   "tier": "opt"
   },
   {
    "concept": "Light in glass fades by the same fraction in every kilometre, never by the same amount",
@@ -143,7 +150,8 @@
    "perspectives": [],
    "one_view": "Fading by a fixed fraction is measured on every cable and follows from how scattering and absorption work. There is one view.",
    "art": "A long fibre marked every 15 kilometres, with a bar above each mark showing the light left: full, half, quarter, eighth.",
-   "context": "This card explains how a signal fades, and tells how glass was made clear enough for long distances."
+   "context": "This card explains how a signal fades, and tells how glass was made clear enough for long distances.",
+   "tier": "req"
   },
   {
    "concept": "The light used is infrared at about 1,550 nanometres, because glass is clearest there",
@@ -157,7 +165,8 @@
    "perspectives": [],
    "one_view": "The loss of glass at each wavelength is measured and agreed. There is one view.",
    "art": "A graph-like valley drawn between two slopes labelled scattering on the left and absorption on the right, with the lowest point marked 1,550.",
-   "context": "This card explains why the light in a fibre is invisible infrared of one special wavelength."
+   "context": "This card explains why the light in a fibre is invisible infrared of one special wavelength.",
+   "tier": "req"
   },
   {
    "concept": "The faded light is made strong again inside the fibre, without being turned into electricity",
@@ -171,7 +180,8 @@
    "perspectives": [],
    "one_view": "How these amplifiers work is settled, and nearly every long cable uses them. There is one view.",
    "art": "A weak small pulse entering a short glowing coil of fibre fed by a pump laser, and a tall strong pulse of the same shape leaving it.",
-   "context": "This card explains how light is boosted with light inside the cable itself."
+   "context": "This card explains how light is boosted with light inside the cable itself.",
+   "tier": "rec"
   },
   {
    "concept": "A brighter signal is not always a better one, because strong light changes the glass it travels in",
@@ -185,7 +195,8 @@
    "perspectives": [],
    "one_view": "Shannon's rule and the effect of strong light on glass are both established. How to get round the limit is argued over, and the debates section gives the proposals.",
    "art": "Three pulses on a wavy noise floor: one too small and lost in the noise, one of middle height and clean, and one very tall with a bent, distorted top.",
-   "context": "This card explains why turning up the brightness stops helping, and what sets the best strength for a signal."
+   "context": "This card explains why turning up the brightness stops helping, and what sets the best strength for a signal.",
+   "tier": "opt"
   },
   {
    "concept": "One flash can carry several bits, by changing its timing and the direction in which the wave shakes",
@@ -199,7 +210,8 @@
    "perspectives": [],
    "one_view": "These methods are in everyday use on long cables. There is one view.",
    "art": "A grid of sixteen dots, each dot labelled with four digits of 0 and 1, and an arrow from one flash of light to one dot.",
-   "context": "This card explains how one flash of light carries several bits, and so how one fibre carries so much."
+   "context": "This card explains how one flash of light carries several bits, and so how one fibre carries so much.",
+   "tier": "opt"
   },
   {
    "concept": "A phone call is cut into small packets of numbers, and each packet finds its own way",
@@ -214,7 +226,8 @@
    "perspectives": [],
    "one_view": "This is how telephone networks are built today. There is one view.",
    "art": "A strip of eight small pictures in a row: a mouth, a microphone, a row of digits, a tower, a fibre under waves, a tower, a phone, an ear.",
-   "context": "This card follows a phone call across the ocean step by step and says what it is made of at each step."
+   "context": "This card follows a phone call across the ocean step by step and says what it is made of at each step.",
+   "tier": "req"
   },
   {
    "concept": "The delay on a call is set by the speed of light in glass and the length of the route",
@@ -229,7 +242,8 @@
    "perspectives": [],
    "one_view": "These delays are worked out from measured speeds and distances. There is one view.",
    "art": "A globe with a cable along the sea floor marked 75 thousandths of a second and a path up to a high satellite and down again marked a quarter of a second.",
-   "context": "This card works out how long a call takes to cross an ocean, and why a satellite call has a pause."
+   "context": "This card works out how long a call takes to cross an ocean, and why a satellite call has a pause.",
+   "tier": "opt"
   },
   {
    "concept": "Some islands and countries hang on a single cable, and who gets a cable is a decision people make",
@@ -251,7 +265,8 @@
     }
    ],
    "art": "A small island joined to a mainland by one thin line on the sea floor, with a second dotted line on another route marked as planned.",
-   "context": "This card shows what happens to a place that depends on one cable, and asks who decides where cables go."
+   "context": "This card shows what happens to a place that depends on one cable, and asks who decides where cables go.",
+   "tier": "rec"
   },
   {
    "concept": "Cables share the sea with living beings, and the full effect on them is still being studied",
@@ -273,7 +288,8 @@
     }
    ],
    "art": "A cable lying on the sea floor with a sponge and an anemone growing on it, and a ray swimming just above it.",
-   "context": "This card looks at the cables from the side of the sea beings who live with them, and says what is known and not known."
+   "context": "This card looks at the cables from the side of the sea beings who live with them, and says what is known and not known.",
+   "tier": "opt"
   },
   {
    "concept": "A fibre can also be a sensor: the same cable that carries calls can detect an earthquake",
@@ -287,7 +303,8 @@
    "perspectives": [],
    "one_view": "The detections are published measurements. How useful cable sensing will be for warning of tsunamis is still being tested.",
    "art": "A cable on a shaking sea floor with small zigzag lines round it, and at the shore station a wiggly trace on a screen.",
-   "context": "This card shows that a fibre can report what is happening along its own length, such as an earthquake under the sea."
+   "context": "This card shows that a fibre can report what is happening along its own length, such as an earthquake under the sea.",
+   "tier": "opt"
   },
   {
    "concept": "Living beings guided light through glass and through cells long before people did",
@@ -309,7 +326,8 @@
     }
    ],
    "art": "A tall lattice-shaped glass sponge on the sea floor with a tuft of fine threads at the base, and one thread shown enlarged with a core and layers.",
-   "context": "This card shows light guides grown by a sponge and found in the eye, and says what is still uncertain about them."
+   "context": "This card shows light guides grown by a sponge and found in the eye, and says what is still uncertain about them.",
+   "tier": "opt"
   },
   {
    "concept": "A single photon cannot be copied without changing it, and this can keep a message secret",
@@ -323,7 +341,8 @@
    "perspectives": [],
    "one_view": "The physics is established and such systems are sold. How much they add to everyday safety, compared with good ordinary codes, is argued over by security engineers.",
    "art": "Single small arrows of light, tilted four different ways, travelling one by one along a fibre from one person to another, with a third figure reaching in and one arrow changing tilt.",
-   "context": "This card explains how the smallest portions of light can show whether anyone has listened in."
+   "context": "This card explains how the smallest portions of light can show whether anyone has listened in.",
+   "tier": "opt"
   },
   {
    "concept": "Who invented fibre optics? The Nobel Prize named one person, and many think another was left out",
@@ -345,7 +364,8 @@
     }
    ],
    "art": "A row of portraits in simple line drawing with dates under them, from a water jet in 1841 to a glass fibre in 1970, with one portrait of a man in a turban in the centre.",
-   "context": "This card tells who did what in the making of fibre optics, and gives both sides of the dispute over credit."
+   "context": "This card tells who did what in the making of fibre optics, and gives both sides of the dispute over credit.",
+   "tier": "opt"
   }
  ],
  "agreed": [

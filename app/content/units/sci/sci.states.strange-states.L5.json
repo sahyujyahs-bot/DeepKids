@@ -41,7 +41,8 @@
     }
    ],
    "art": "Three boxes of the same small arrows: in the first they sit in neat rows all pointing up, in the second they are scattered but all point up, in the third they are scattered and point every way.",
-   "context": "This card gives the question used through the whole lesson: what do the particles of this state share?"
+   "context": "This card gives the question used through the whole lesson: what do the particles of this state share?",
+   "tier": "req"
   },
   {
    "concept": "A state can last beyond its changing point, because the new state needs a seed to start",
@@ -55,7 +56,8 @@
    "perspectives": [],
    "one_view": "Supercooling and nucleation are measured in laboratories and in clouds every day. Scientists agree on the outline given here, though the exact steps by which the first seed forms in water are still being studied.",
    "art": "A clear bottle of water with a thermometer reading minus 5, and beside it the same bottle a moment after a tap, filled with white needles of ice spreading from one point.",
-   "context": "This card explains how water can stay liquid below zero and why it then freezes in a flash."
+   "context": "This card explains how water can stay liquid below zero and why it then freezes in a flash.",
+   "tier": "req"
   },
   {
    "concept": "Clean droplets of water stay liquid down to about minus 40 degrees, and clouds are full of them",
@@ -77,7 +79,8 @@
     }
    ],
    "art": "A cloud with a height scale and temperatures marked at its side, full of round liquid droplets, with one droplet turning into a six-sided crystal where a speck of dust touches it.",
-   "context": "This card says how cold liquid water can get, and shows supercooled water at work in clouds."
+   "context": "This card says how cold liquid water can get, and shows supercooled water at work in clouds.",
+   "tier": "rec"
   },
   {
    "concept": "Living beings in the cold either stop ice from starting or let it form in safe places",
@@ -91,7 +94,8 @@
    "perspectives": [],
    "one_view": "The antifreeze proteins and the frog's freezing have been measured many times. How the proteins grip ice so exactly is still being worked out.",
    "art": "On one side a fish under sea ice with small hooked molecules sitting on a tiny ice crystal in a zoom circle. On the other side a frog in leaf litter with frost on their back.",
-   "context": "This card shows two opposite ways in which living beings deal with supercooled water in their own bodies."
+   "context": "This card shows two opposite ways in which living beings deal with supercooled water in their own bodies.",
+   "tier": "opt"
   },
   {
    "concept": "A liquid crystal flows like a liquid while its molecules keep a common direction",
@@ -113,7 +117,8 @@
     }
    ],
    "art": "Three test tubes over a scale of temperature: a white solid, a milky liquid with small rods all pointing upward, and a clear liquid with rods pointing every way.",
-   "context": "This card says what a liquid crystal is and tells how its discovery was doubted."
+   "context": "This card says what a liquid crystal is and tells how its discovery was doubted.",
+   "tier": "req"
   },
   {
    "concept": "Crowding alone can line rods up, with no pull between them",
@@ -127,7 +132,8 @@
    "perspectives": [],
    "one_view": "Onsager's result is a piece of mathematics that has been confirmed in experiments with rod-shaped viruses and with man-made rods. In real liquid crystals, weak attractions between the molecules also play a part.",
    "art": "Two trays seen from above: a nearly empty one with sticks at all angles, and a crowded one with sticks side by side, a small arrow showing one stick still free to slide.",
-   "context": "This card explains why rod-shaped particles line up when they are crowded, which is what the main investigation tests."
+   "context": "This card explains why rod-shaped particles line up when they are crowded, which is what the main investigation tests.",
+   "tier": "req"
   },
   {
    "concept": "There are several kinds of liquid crystal, and one kind was discovered in Bengaluru in 1977",
@@ -141,7 +147,8 @@
    "perspectives": [],
    "one_view": "These kinds are told apart by how they bend light and X-rays, and the sorting is agreed. The discovery of the disc-shaped kind in Bengaluru is recorded in the journals of the time.",
    "art": "Four small panels: scattered parallel rods, rods in layers, layers of rods whose direction turns step by step, and discs piled into leaning columns.",
-   "context": "This card sorts liquid crystals by what their molecules share, and credits the Indian team who found a new kind."
+   "context": "This card sorts liquid crystals by what their molecules share, and credits the Indian team who found a new kind.",
+   "tier": "opt"
   },
   {
    "concept": "A liquid crystal screen makes a dark patch by using a small voltage to turn its molecules",
@@ -164,7 +171,8 @@
     }
    ],
    "art": "A cutaway of one spot of a screen: a lamp at the back, a filter with upright lines, a layer of rods twisting a quarter turn, and a filter with level lines, with light passing through. Beside it the same spot with the rods standing straight and no light coming out.",
-   "context": "This card explains how the liquid crystals in a calculator or screen switch a spot from bright to dark."
+   "context": "This card explains how the liquid crystals in a calculator or screen switch a spot from bright to dark.",
+   "tier": "opt"
   },
   {
    "concept": "The skin of every living cell is a liquid crystal",
@@ -178,7 +186,8 @@
    "perspectives": [],
    "one_view": "Seymour Singer and Garth Nicolson described the membrane as a 'fluid mosaic' in 1972. Many measurements since have confirmed that its molecules are ordered and flowing at once.",
    "art": "A slice of cell membrane: two rows of molecules with round heads outward and wavy tails inward, with curved arrows showing molecules sliding sideways and a large protein floating among them.",
-   "context": "This card shows that the liquid crystal state is part of every living cell."
+   "context": "This card shows that the liquid crystal state is part of every living cell.",
+   "tier": "opt"
   },
   {
    "concept": "Helium is the one substance that stays liquid all the way down to the lowest possible temperature",
@@ -192,7 +201,8 @@
    "perspectives": [],
    "one_view": "Absolute zero and helium's refusal to freeze at ordinary pressure are measured facts. The lessons on gases and on the laws of energy explain the kelvin scale more fully.",
    "art": "A tall thermometer with two scales side by side, Celsius and kelvin, marked at boiling water, melting ice, liquid helium at 4 kelvins and zero at the very bottom.",
-   "context": "This card sets the scale of cold for the rest of the lesson and explains why helium stays liquid."
+   "context": "This card sets the scale of cold for the rest of the lesson and explains why helium stays liquid.",
+   "tier": "req"
   },
   {
    "concept": "Below about 2 kelvins liquid helium becomes a superfluid, found by two teams at once, and only one man got the prize",
@@ -214,7 +224,8 @@
     }
    ],
    "art": "Two glass flasks of liquid helium side by side: one boiling with bubbles, labelled 4 kelvins, and one perfectly still and clear, labelled 2 kelvins.",
-   "context": "This card says what a superfluid is, and tells of a shared discovery with an unshared prize."
+   "context": "This card says what a superfluid is, and tells of a shared discovery with an unshared prize.",
+   "tier": "req"
   },
   {
    "concept": "A superfluid creeps up walls and out of an open cup, and when stirred it turns only in whirlpools of one fixed strength",
@@ -228,7 +239,8 @@
    "perspectives": [],
    "one_view": "The creeping film and the whirlpools of fixed strength have been measured and photographed in many laboratories. They are among the few places where quantum rules show themselves at a size the eye can see.",
    "art": "A small glass cup hanging above a bath of liquid, with a thin film drawn creeping up its inner wall, over the rim and down the outside, and a drop falling from its base.",
-   "context": "This card shows two things a superfluid does that no ordinary liquid can do."
+   "context": "This card shows two things a superfluid does that no ordinary liquid can do.",
+   "tier": "opt"
   },
   {
    "concept": "Why helium does it: the atoms begin to move as one wave, and two great physicists disagreed about how",
@@ -250,7 +262,8 @@
     }
    ],
    "art": "On the left, atoms as dots with arrows pointing every way and one being knocked aside. On the right, the same atoms all joined by one long smooth wave moving in one direction.",
-   "context": "This card explains why a superfluid has no friction, and gives the two rival accounts of it."
+   "context": "This card explains why a superfluid has no friction, and gives the two rival accounts of it.",
+   "tier": "req"
   },
   {
    "concept": "Bose's counting and Einstein's prediction: cool a gas far enough and a large share of its atoms drop into one single state",
@@ -276,7 +289,8 @@
     }
    ],
    "art": "A staircase of energy steps with many dots spread over the steps on the left, and on the right, at a lower temperature, nearly all the dots piled on the bottom step.",
-   "context": "This card tells what Bose and Einstein each contributed to the idea of the condensate, and that the prediction was long doubted."
+   "context": "This card tells what Bose and Einstein each contributed to the idea of the condensate, and that the prediction was long doubted.",
+   "tier": "req"
   },
   {
    "concept": "Why the atoms merge: a colder atom has a longer wave, and at last the waves overlap",
@@ -290,7 +304,8 @@
    "perspectives": [],
    "one_view": "The link between an atom's speed and its wavelength has been measured directly, and the temperature at which condensates form matches the sum. In physics, 'cannot be told apart' is a statement about what any measurement could find, and does not depend on anyone watching.",
    "art": "Three rows of the same few atoms: at the top small sharp dots far apart, in the middle fuzzy blobs nearly touching, at the bottom one long smooth hump covering them all.",
-   "context": "This card explains, with numbers, why extreme cold makes separate atoms merge into one wave."
+   "context": "This card explains, with numbers, why extreme cold makes separate atoms merge into one wave.",
+   "tier": "opt"
   },
   {
    "concept": "It took 70 years to make one: about 2,000 atoms, in Colorado, on 5 June 1995",
@@ -304,7 +319,8 @@
    "perspectives": [],
    "one_view": "The date, the numbers and the method are recorded in the team's paper of 1995, and condensates are now made in hundreds of laboratories.",
    "art": "A tiny glowing cloud at the centre of six laser beams inside a glass cell, with coils of wire above and below, and a few fast atoms flying off over the edge of an invisible bowl.",
-   "context": "This card tells how the first condensate was made, seventy years after it was predicted."
+   "context": "This card tells how the first condensate was made, seventy years after it was predicted.",
+   "tier": "rec"
   },
   {
    "concept": "What a condensate does: two of them overlap in stripes, and light can be slowed to the speed of a bicycle",
@@ -318,7 +334,8 @@
    "perspectives": [],
    "one_view": "These results were published with photographs and have been repeated elsewhere. They are observations, and nobody disputes them.",
    "art": "Two fuzzy clouds spreading towards each other, and between them a band of clear dark and bright stripes. Below, a cyclist riding beside a short pulse of light.",
-   "context": "This card gives the evidence that a condensate is a single wave, and credits two women who did much of the best work with it."
+   "context": "This card gives the evidence that a condensate is a single wave, and credits two women who did much of the best work with it.",
+   "tier": "rec"
   },
   {
    "concept": "Inside a dead star, matter is squeezed until only the rule about electrons holds it up, and a 19-year-old from Madras found the limit",
@@ -340,7 +357,8 @@
     }
    ],
    "art": "A small white star the size of the Earth beside the Earth itself, with a zoom circle showing nuclei packed close in a sea of fast-moving electrons, and a small ship on the sea below.",
-   "context": "This card shows a strange state of matter that holds up dead stars, and tells how its discoverer was treated."
+   "context": "This card shows a strange state of matter that holds up dead stars, and tells how its discoverer was treated.",
+   "tier": "opt"
   },
   {
    "concept": "Some new states are claimed and then withdrawn: the supersolid, and the time crystal",
@@ -363,7 +381,8 @@
     }
    ],
    "art": "A laboratory notebook open to two pages: on the left a graph with a clear dip circled, dated 2004, and on the right the same graph, flat, dated 2012, in the same handwriting.",
-   "context": "This card shows how a claimed new state is tested, and a scientist publicly correcting his own result."
+   "context": "This card shows how a claimed new state is tested, and a scientist publicly correcting his own result.",
+   "tier": "opt"
   },
   {
    "concept": "How many states of matter are there? Nobody can give a final count",
@@ -389,7 +408,8 @@
     }
    ],
    "art": "A child's hand holding a short list reading 'solid, liquid, gas', with a long scroll unrolling behind it covered in small pictures of many arrangements of dots, rods and waves.",
-   "context": "This card says plainly that the number of states is not settled, and asks the child what they would count."
+   "context": "This card says plainly that the number of states is not settled, and asks the child what they would count.",
+   "tier": "opt"
   }
  ],
  "agreed": [

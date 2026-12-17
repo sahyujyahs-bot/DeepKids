@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "That acids and bases work against each other is agreed. Chemists keep three exact meanings of the words, which a later card compares.",
    "art": "A kitchen shelf with lemon, vinegar and tamarind on one side and soap and baking soda on the other, and a cup of lemon juice fizzing over baking soda.",
-   "context": "This card starts in the kitchen: what acids and bases are like, and that they work against each other."
+   "context": "This card starts in the kitchen: what acids and bases are like, and that they work against each other.",
+   "tier": "req"
   },
   {
    "concept": "Indicators",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "That these dyes change colour with acids and bases is seen in any kitchen. Why each dye changes where it does is explained in the card on switch points.",
    "art": "Three glasses of red cabbage water: pink with lemon juice, purple with plain water and blue-green with baking soda.",
-   "context": "This card gives the tool used all through the lesson: a dye whose colour shows acid or base."
+   "context": "This card gives the tool used all through the lesson: a dye whose colour shows acid or base.",
+   "tier": "req"
   },
   {
    "concept": "Old names for acids and alkalis",
@@ -76,7 +78,8 @@
     }
    ],
    "art": "A kitchen shelf with tamarind, lime and curd on one side and a pot of ash and a bar of soap on the other, linked by a drawn arrow marked kshara.",
-   "context": "This card credits the cooks, healers and soap-makers who knew acids and alkalis by what they do."
+   "context": "This card credits the cooks, healers and soap-makers who knew acids and alkalis by what they do.",
+   "tier": "opt"
   },
   {
    "concept": "What every acid gives away",
@@ -92,7 +95,8 @@
    "perspectives": [],
    "one_view": "That acids in water give hydrogen ions has been agreed since the work of Svante Arrhenius in the 1880s. Wider meanings of the word acid are compared in a later card.",
    "art": "A hydrogen atom drawn as a proton with an electron cloud, an arrow to a bare proton, and the proton sitting on a bent water molecule marked H3O+.",
-   "context": "This card says what acids have in common: each gives away a proton."
+   "context": "This card says what acids have in common: each gives away a proton.",
+   "tier": "req"
   },
   {
    "concept": "How a proton moves through water",
@@ -115,7 +119,8 @@
     }
    ],
    "art": "A row of water molecules drawn as small bent shapes, with a single bright proton jumping from one to the next like a baton in a relay.",
-   "context": "This card shows how the proton of an acid travels through water."
+   "context": "This card shows how the proton of an acid travels through water.",
+   "tier": "req"
   },
   {
    "concept": "What a base does",
@@ -130,7 +135,8 @@
    "perspectives": [],
    "one_view": "The Brønsted–Lowry idea is the one chemists use most for reactions in water. Other definitions are compared in a later card.",
    "art": "Three small scenes, acetic acid transferring a proton to water, water transferring a proton to ammonia, and bicarbonate taking one from lemon juice, each with an arrow for the proton.",
-   "context": "This card gives the most used meaning of acid and base: proton giver and proton taker."
+   "context": "This card gives the most used meaning of acid and base: proton giver and proton taker.",
+   "tier": "req"
   },
   {
    "concept": "The pH number",
@@ -145,7 +151,8 @@
    "perspectives": [],
    "one_view": "The pH scale is a measuring tool that all chemists use. What exactly a pH meter measures is taken up with the challenging ideas.",
    "art": "A line of pH numbers from 2 to 10 with a lemon, vinegar, curd, milk, water, baking soda and soap placed along it, and '10 times' written between neighbouring numbers.",
-   "context": "This card turns 'how acid' into a number, now that the hydrogen ion has been explained."
+   "context": "This card turns 'how acid' into a number, now that the hydrogen ion has been explained.",
+   "tier": "req"
   },
   {
    "concept": "Strong and weak acids",
@@ -168,7 +175,8 @@
     }
    ],
    "art": "Two glasses of the same size, one with 200 acid molecules all drawn split into two pieces, and one with 200 molecules of which only one is drawn split.",
-   "context": "This card explains the words strong and weak: the share of an acid's molecules that transfer a proton to water."
+   "context": "This card explains the words strong and weak: the share of an acid's molecules that transfer a proton to water.",
+   "tier": "req"
   },
   {
    "concept": "Strong is not the same as concentrated",
@@ -183,7 +191,8 @@
    "perspectives": [],
    "one_view": "This is arithmetic on measured values, so only one honest reading exists.",
    "art": "Two glasses, a small one marked strong with a few molecules and a big one marked weak with a lot of molecules, and a spoon of baking soda beside each.",
-   "context": "This card separates two ideas that are often mixed up: the strength of an acid and the amount of it."
+   "context": "This card separates two ideas that are often mixed up: the strength of an acid and the amount of it.",
+   "tier": "rec"
   },
   {
    "concept": "Weak is not harmless",
@@ -198,7 +207,8 @@
    "perspectives": [],
    "one_view": "The hazards of each chemical are measured and written on its label. No kitchen test needs a strong acid or base.",
    "art": "A shelf with a bottle of vinegar, a lemon and a bag of baking soda in front, and a locked cupboard behind marked with a warning symbol.",
-   "context": "This card gives the safety meaning of the last two cards: strength and amount both count."
+   "context": "This card gives the safety meaning of the last two cards: strength and amount both count.",
+   "tier": "opt"
   },
   {
    "concept": "pH beyond 0 and 14",
@@ -213,7 +223,8 @@
    "perspectives": [],
    "one_view": "These values come from measured constants and are agreed. The Class 4 lesson on the pH scale explains how each pH number means ten times more.",
    "art": "A long pH scale from −2 to 16 with 0 to 14 shaded as the usual range, and a separate small marker for neutral at 25 °C, 37 °C and 100 °C.",
-   "context": "This card corrects two things most charts get wrong: the scale has no fixed ends, and neutral is not always 7."
+   "context": "This card corrects two things most charts get wrong: the scale has no fixed ends, and neutral is not always 7.",
+   "tier": "opt"
   },
   {
    "concept": "Partner bases",
@@ -228,7 +239,8 @@
    "perspectives": [],
    "one_view": "The idea of partner pairs is agreed in chemistry, and is the same as the pairs of Brønsted and Lowry.",
    "art": "A glass of vinegar with a few acetic acid molecules and a few acetate molecules swapping a proton in the middle, with a spoon of baking soda beside it.",
-   "context": "This card introduces the pair of partners that a buffer is made from."
+   "context": "This card introduces the pair of partners that a buffer is made from.",
+   "tier": "opt"
   },
   {
    "concept": "Buffers",
@@ -243,7 +255,8 @@
    "perspectives": [],
    "one_view": "Buffers are well understood and used all over chemistry and biology. The numbers come from the equation worked out by Lawrence Henderson in 1908 and Karl Hasselbalch in 1916.",
    "art": "Two beakers, one of plain water with its pH arrow falling fast and one of a buffer with its pH arrow barely moving, each with the same squeeze of acid falling in.",
-   "context": "This card shows what a partner pair can do: hold the pH of a liquid nearly steady."
+   "context": "This card shows what a partner pair can do: hold the pH of a liquid nearly steady.",
+   "tier": "req"
   },
   {
    "concept": "The balance point",
@@ -258,7 +271,8 @@
    "perspectives": [],
    "one_view": "The balance points are measured for each acid and are agreed. They depend a little on temperature and on what else is in the liquid.",
    "art": "A strip of pH from 3 to 10 with five coloured bars, one for each partner pair, each centred on its own number and showing where it works best.",
-   "context": "This card explains why different jobs need different buffers."
+   "context": "This card explains why different jobs need different buffers.",
+   "tier": "rec"
   },
   {
    "concept": "A buffer has a limit",
@@ -273,7 +287,8 @@
    "perspectives": [],
    "one_view": "The idea of capacity is agreed. How much a given liquid holds is found by experiment, with the drop count.",
    "art": "A graph with drops added on the bottom and pH on the side, showing a long flat stretch and then a sudden drop, beside a sponge soaking up water until it is full.",
-   "context": "This card explains the result of the Drop Count: a buffer holds steady only until its store is used up."
+   "context": "This card explains the result of the Drop Count: a buffer holds steady only until its store is used up.",
+   "tier": "opt"
   },
   {
    "concept": "Counting drops: titration",
@@ -288,7 +303,8 @@
    "perspectives": [],
    "one_view": "Titration is a standard method and is agreed. Its accuracy depends on the dropper, the indicator and how carefully the count is done.",
    "art": "A narrow tube of liquid dripping into a glass of milk with a few drops of indicator, and a dairy worker writing down the number of drops.",
-   "context": "This card shows that the drop count in this lesson is the same method that laboratories and dairies use."
+   "context": "This card shows that the drop count in this lesson is the same method that laboratories and dairies use.",
+   "tier": "rec"
   },
   {
    "concept": "Why indicators change colour",
@@ -304,7 +320,8 @@
    "perspectives": [],
    "one_view": "The switch points are measured for each dye. The Class 4 lesson on the pH scale tells how indicators work.",
    "art": "Three strips of colour for pH 2 to 12, one for cabbage with many colours, one for turmeric with a single jump from yellow to red, and one for tea with a slow change.",
-   "context": "This card explains how indicators work, and why cabbage, turmeric and tea behave differently."
+   "context": "This card explains how indicators work, and why cabbage, turmeric and tea behave differently.",
+   "tier": "opt"
   },
   {
    "concept": "Blood as a buffer",
@@ -328,7 +345,8 @@
     }
    ],
    "art": "A drop of blood at the centre with arrows to a pair of lungs, a pair of kidneys and a pair of buffers, the carbonic acid and bicarbonate pair marked 1 to 20.",
-   "context": "This card applies buffers to the child's own body: how blood stays steady."
+   "context": "This card applies buffers to the child's own body: how blood stays steady.",
+   "tier": "rec"
   },
   {
    "concept": "Breath and kidneys",
@@ -351,7 +369,8 @@
     }
    ],
    "art": "A diagram showing breath, blood and kidney as three linked circles, with the breath circle marked seconds and the kidney circle marked hours and days.",
-   "context": "This card explains how the body refills its buffer, which is why blood stays steady for a lifetime."
+   "context": "This card explains how the body refills its buffer, which is why blood stays steady for a lifetime.",
+   "tier": "opt"
   },
   {
    "concept": "Acids in living things",
@@ -368,7 +387,8 @@
    "perspectives": [],
    "one_view": "That these are acids in the proton-giving sense is agreed. Their other roles in the body are told in lessons on proteins and DNA.",
    "art": "Four small molecule drawings, an amino acid, a fatty acid, a chain of DNA and vitamin C, each with the proton-giving part circled.",
-   "context": "This card shows the idea of an acid at work inside living beings."
+   "context": "This card shows the idea of an acid at work inside living beings.",
+   "tier": "opt"
   },
   {
    "concept": "Lactic acid: milk, curd and muscle",
@@ -392,7 +412,8 @@
    ],
    "one_view": "That curd and muscle make lactic acid is agreed. What it does for tiredness is still being worked out.",
    "art": "Two small pictures side by side: a sugar molecule in milk split into lactic acid by bacteria in curd, and a glucose molecule in a muscle split into two lactic acid molecules.",
-   "context": "This card shows where the lactic acid of curd and of muscle comes from."
+   "context": "This card shows where the lactic acid of curd and of muscle comes from.",
+   "tier": "opt"
   },
   {
    "concept": "Three meanings of acid",
@@ -420,7 +441,8 @@
     }
    ],
    "art": "Three overlapping circles, one for each definition, with the proton giver in the Arrhenius and Brønsted circle and the electron-pair taker in the largest Lewis circle.",
-   "context": "This card answers the lesson's question about what acids really are, and shows that the answer depends on the job."
+   "context": "This card answers the lesson's question about what acids really are, and shows that the answer depends on the job.",
+   "tier": "opt"
   },
   {
    "concept": "Superacids",
@@ -435,7 +457,8 @@
    "perspectives": [],
    "one_view": "The strength of superacids is measured on special scales and is agreed. The records change as new ones are made.",
    "art": "A drawn scale going far below the usual pH 0 mark, with a lemon at the top, battery acid near the middle and magic acid and fluoroantimonic acid far below, behind a locked door.",
-   "context": "This card shows the far end of the idea of strength, well beyond anything used in this lesson."
+   "context": "This card shows the far end of the idea of strength, well beyond anything used in this lesson.",
+   "tier": "opt"
   }
  ],
  "agreed": [

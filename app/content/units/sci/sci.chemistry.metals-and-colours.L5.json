@@ -254,7 +254,8 @@
    "perspectives": [],
    "one_view": "That matter is made of atoms and that metals are a family of elements is measured and agreed. What matter finally is, deep down, science cannot yet say.",
    "art": "A copper wire, an iron nail and a gold bangle, each with a magnified circle showing neat rows of identical balls labelled 'copper atoms', 'iron atoms', 'gold atoms'.",
-   "context": "This card gives the first words the lesson needs: atom, element and metal."
+   "context": "This card gives the first words the lesson needs: atom, element and metal.",
+   "tier": "req"
   },
   {
    "concept": "Compounds look different",
@@ -269,7 +270,8 @@
    "perspectives": [],
    "one_view": "That compounds differ from their elements is measured and agreed. It was one of the first findings of chemistry.",
    "art": "An iron nail beside a pile of orange rust with a plus sign and a puff of air between them, and a copper wire beside blue crystals and a green stone.",
-   "context": "This card says what a compound is, because every colour in this lesson comes from metal atoms inside compounds."
+   "context": "This card says what a compound is, because every colour in this lesson comes from metal atoms inside compounds.",
+   "tier": "req"
   },
   {
    "concept": "Colour is light taken away",
@@ -292,7 +294,8 @@
     }
    ],
    "art": "A beam of white light drawn as a bundle of rainbow stripes hitting a red hibiscus, with the green and blue stripes stopping inside the petal and the red stripe bouncing to an eye.",
-   "context": "This card explains what colour is, so that the lesson can ask what metals do to it."
+   "context": "This card explains what colour is, so that the lesson can ask what metals do to it.",
+   "tier": "req"
   },
   {
    "concept": "Single metal atoms give colour",
@@ -307,7 +310,8 @@
    "perspectives": [],
    "one_view": "That these colours depend on thinly spread metal atoms is shown by removing the metal and seeing the colour go. Chemists agree on it.",
    "art": "A ruby with a magnified circle showing a regular grid of small grey balls and one larger red-marked ball among them, beside a turmeric root and a beetroot marked 'no metal'.",
-   "context": "This card states where the metal atoms are in a coloured thing, and that some colours need no metal."
+   "context": "This card states where the metal atoms are in a coloured thing, and that some colours need no metal.",
+   "tier": "req"
   },
   {
    "concept": "Neighbours change the colour",
@@ -330,7 +334,8 @@
     }
    ],
    "art": "One copper atom drawn three times: ringed by six water molecules and coloured blue, ringed by a different set and coloured blue-green, ringed by another set and coloured green.",
-   "context": "This card gives the central idea: colour belongs to the metal and its neighbours together."
+   "context": "This card gives the central idea: colour belongs to the metal and its neighbours together.",
+   "tier": "req"
   },
   {
    "concept": "Copper sulphate needs water",
@@ -345,7 +350,8 @@
    "perspectives": [],
    "one_view": "The measurements are settled and no second view exists. Chemists write the blue form as copper sulphate with five waters.",
    "art": "A blue crystal and a small heap of white powder with a two-way arrow between them, labelled 'water out' one way and 'water in' the other, under a banner 'laboratory only'.",
-   "context": "This card shows the neighbour idea in its simplest case: with water it is blue, and without water it is white."
+   "context": "This card shows the neighbour idea in its simplest case: with water it is blue, and without water it is white.",
+   "tier": "req"
   },
   {
    "concept": "Why ruby is red and emerald green",
@@ -368,7 +374,8 @@
     }
    ],
    "art": "A red stone and a green stone, each with a small diagram of one chromium atom ringed by six oxygen atoms, with thicker arrows pressing inward on the atom under the red stone.",
-   "context": "This card answers the opening question about the ruby and the emerald."
+   "context": "This card answers the opening question about the ruby and the emerald.",
+   "tier": "req"
   },
   {
    "concept": "Six neighbours in a fixed shape",
@@ -390,7 +397,8 @@
     }
    ],
    "art": "A central ball with six smaller balls around it: four in a flat square, one above, one below. Beside it two copies with two of the six balls coloured green, side by side in one and opposite in the other.",
-   "context": "This card gives the shape in which neighbours sit, which explains how one formula can have two colours."
+   "context": "This card gives the shape in which neighbours sit, which explains how one formula can have two colours.",
+   "tier": "opt"
   },
   {
    "concept": "Electron jumps and colour",
@@ -413,7 +421,8 @@
     }
    ],
    "art": "A metal atom with two shelves drawn beside it, an electron on the lower shelf and an arrow to the upper shelf. Two versions: shelves far apart with a blue light ray absorbed, shelves close with a red light ray absorbed.",
-   "context": "This card gives the reason behind the neighbour rule, and says plainly that it is a model."
+   "context": "This card gives the reason behind the neighbour rule, and says plainly that it is a model.",
+   "tier": "req"
   },
   {
    "concept": "Electrons hopping between atoms",
@@ -428,7 +437,8 @@
    "perspectives": [],
    "one_view": "That these colours come from an electron moving between two metal atoms is measured and agreed. Beginners' books often leave it out, which makes one rule seem to cover every colour.",
    "art": "Two metal atoms side by side, labelled 'iron' and 'titanium', with a small electron drawn mid-hop between them and a deep blue stone above.",
-   "context": "This card adds a second way metals make colour, so that the first way is not taken for the whole account."
+   "context": "This card adds a second way metals make colour, so that the first way is not taken for the whole account.",
+   "tier": "opt"
   },
   {
    "concept": "Metals that give out light",
@@ -451,7 +461,8 @@
     }
    ],
    "art": "A night sky with red, green and blue firework bursts, each labelled with a metal: strontium, barium, copper, and a small gas flame flashing yellow labelled 'sodium'.",
-   "context": "This card shows the opposite process to absorbing: metal atoms giving out coloured light when heated."
+   "context": "This card shows the opposite process to absorbing: metal atoms giving out coloured light when heated.",
+   "tier": "opt"
   },
   {
    "concept": "Leaf green and blood red",
@@ -474,7 +485,8 @@
     }
    ],
    "art": "Two identical flat rings side by side, one with a green centre labelled 'magnesium' under a leaf, one with a red centre labelled 'iron' under a drop of blood.",
-   "context": "This card finds the same metal-in-a-ring plan in plants and in animals, including people."
+   "context": "This card finds the same metal-in-a-ring plan in plants and in animals, including people.",
+   "tier": "rec"
   },
   {
    "concept": "Blue blood and copper",
@@ -497,7 +509,8 @@
     }
    ],
    "art": "An octopus with blue vessels drawn inside one arm, beside a pair of copper atoms holding an oxygen molecule between them, and a small human hand with red vessels for comparison.",
-   "context": "This card compares iron blood with copper blood, and clears up the idea that human blood is ever blue."
+   "context": "This card compares iron blood with copper blood, and clears up the idea that human blood is ever blue.",
+   "tier": "opt"
   },
   {
    "concept": "Iron and tea make black ink",
@@ -512,7 +525,8 @@
    "perspectives": [],
    "one_view": "That iron and tannins form a dark compound is measured and agreed. Which mixture gives the best ink was worked out by makers through trial, long before the chemistry was known.",
    "art": "Four clear cups in a row: plain brown tea, black tea-and-iron, a paler cup marked 'lemon first', and a fourth cup, with a jar of rusty nails in vinegar behind them.",
-   "context": "This card explains the main home test of the lesson, which uses only cold tea, vinegar and rusty nails."
+   "context": "This card explains the main home test of the lesson, which uses only cold tea, vinegar and rusty nails.",
+   "tier": "opt"
   },
   {
    "concept": "Mordants fix dyes",
@@ -535,7 +549,8 @@
     }
    ],
    "art": "A strand of cotton fibre, a metal atom gripping it, and a dye molecule gripped on the atom's other side, with two finished cloth squares beside it: yellow labelled 'alum' and black labelled 'iron'.",
-   "context": "This card shows the neighbour idea at work in dyeing, which the story and the dye project use."
+   "context": "This card shows the neighbour idea at work in dyeing, which the story and the dye project use.",
+   "tier": "opt"
   },
   {
    "concept": "Copper left in air and damp grows a blue-green crust",
@@ -550,7 +565,8 @@
    "perspectives": [],
    "one_view": "Chemists agree that the crust is a compound of copper with substances from air and water. Should an old bronze be cleaned, or its patina left? Museum workers and temple caretakers decide differently.",
    "art": "Three shallow dishes each with a piece of copper wire on tissue: one with a blue-green crust marked 'vinegar and salt', one dull marked 'water', one bright marked 'dry'.",
-   "context": "This card explains the second home test, the crust grown on copper over three days."
+   "context": "This card explains the second home test, the crust grown on copper over three days.",
+   "tier": "opt"
   },
   {
    "concept": "Rust and the Delhi pillar",
@@ -573,7 +589,8 @@
     }
    ],
    "art": "The Delhi iron pillar in a courtyard, with a magnified circle of its surface showing grey iron, a thin dark tight layer above it, and rain drops stopped at the layer.",
-   "context": "This card shows a surface compound that protects, and credits the makers of the pillar."
+   "context": "This card shows a surface compound that protects, and credits the makers of the pillar.",
+   "tier": "rec"
   },
   {
    "concept": "Alloys: metals mixed",
@@ -596,7 +613,8 @@
     }
    ],
    "art": "A pink-brown lump labelled copper and a grey lump labelled zinc with an arrow to a yellow brass lamp, and beside it an oval Aranmula mirror on a brass frame reflecting a child's face.",
-   "context": "This card says what an alloy is and credits two South Indian communities who make them."
+   "context": "This card says what an alloy is and credits two South Indian communities who make them.",
+   "tier": "rec"
   },
   {
    "concept": "Catching zinc at Zawar",
@@ -619,7 +637,8 @@
     }
    ],
    "art": "A cutaway furnace with clay pots upside down in the hot upper chamber, tubes leading down through a plate, and drops of metal falling into bowls in a cool lower chamber.",
-   "context": "This card credits the zinc smelters of Zawar and explains why their method was needed."
+   "context": "This card credits the zinc smelters of Zawar and explains why their method was needed.",
+   "tier": "rec"
   },
   {
    "concept": "Bidri ware's black",
@@ -642,7 +661,8 @@
     }
    ],
    "art": "A Bidri vase, matt black with a bright silver vine pattern, beside a small heap of reddish soil and a worker's hand rubbing paste on a grey unfinished piece.",
-   "context": "This card shows a patina made deliberately, and credits the artisans of Bidar."
+   "context": "This card shows a patina made deliberately, and credits the artisans of Bidar.",
+   "tier": "opt"
   },
   {
    "concept": "Electrons as tiny magnets",
@@ -656,7 +676,8 @@
    "perspectives": [],
    "one_view": "That the magnetic pull of these compounds comes from unpaired electrons is measured and agreed. Why an electron is a magnet at all is described by physics and not explained in simpler terms.",
    "art": "A metal atom with small arrows for electrons: paired arrows pointing opposite ways and crossed out, and three single arrows pointing up and glowing, with a tiny bar-magnet symbol beside the atom.",
-   "context": "This card links colour to magnetism, and prepares for the molecule-sized magnet."
+   "context": "This card links colour to magnetism, and prepares for the molecule-sized magnet.",
+   "tier": "opt"
   },
   {
    "concept": "A magnet the size of a molecule",
@@ -679,7 +700,8 @@
     }
    ],
    "art": "A single cage-like molecule with twelve small balls at its centre and a north-south arrow through it, beside a thermometer marked 'room', 'freezer', 'liquid nitrogen' and a star near the bottom.",
-   "context": "This card presents the molecule-sized magnet and the real argument about its use."
+   "context": "This card presents the molecule-sized magnet and the real argument about its use.",
+   "tier": "opt"
   },
   {
    "concept": "Colours nobody can yet design",
@@ -702,7 +724,8 @@
     }
    ],
    "art": "A laboratory bench with a tray of small heaps of powder in dull colours and one brilliant blue heap, and a computer screen beside it showing a question mark over a molecule.",
-   "context": "This card ends the ladder at the edge of what chemists can do: explaining a colour is easier than predicting one."
+   "context": "This card ends the ladder at the edge of what chemists can do: explaining a colour is easier than predicting one.",
+   "tier": "opt"
   }
  ],
  "agreed": [

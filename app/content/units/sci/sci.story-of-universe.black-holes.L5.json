@@ -33,7 +33,8 @@
    "perspectives": [],
    "one_view": "Electron pressure is tested physics and white dwarfs are measured. What Fowler's conclusion left out is the subject of the next card.",
    "art": "A cut-away star with arrows of gravity pointing in and arrows of pressure pointing out, and beside it a tiny white ball next to the Earth for size.",
-   "context": "This card explains what holds a dead star up, which the whole lesson builds on."
+   "context": "This card explains what holds a dead star up, which the whole lesson builds on.",
+   "tier": "req"
   },
   {
    "concept": "Chandrasekhar's limit: electron pressure can hold up no more than about 1.4 Suns",
@@ -47,7 +48,8 @@
    "perspectives": [],
    "one_view": "The limit follows from two tested theories and matches every white dwarf measured. Only its exact value shifts a little with what the star is made of.",
    "art": "A graph with mass along the bottom and size up the side: a curve falling as mass grows and dropping to zero at a dotted line marked '1.4 Suns'.",
-   "context": "This card states the limit that the lesson is named for, and how it was found."
+   "context": "This card states the limit that the lesson is named for, and how it was found.",
+   "tier": "req"
   },
   {
    "concept": "Two others reached a limit before Chandrasekhar, and their names were left off",
@@ -69,7 +71,8 @@
     }
    ],
    "art": "Three desks in three countries, each with a figure writing: one labelled Tartu 1929, one Leeds 1930, one a ship's cabin 1930.",
-   "context": "This card gives the full credit for the limit, including two people the usual account leaves out."
+   "context": "This card gives the full credit for the limit, including two people the usual account leaves out.",
+   "tier": "opt"
   },
   {
    "concept": "Eddington rejected the limit in public, and most astronomers followed him",
@@ -95,7 +98,8 @@
     }
    ],
    "art": "A wood-panelled meeting room with a young man standing at a blackboard and an older man in the front row rising to speak.",
-   "context": "This card tells how the limit was received, and gives both men's reasoning fairly."
+   "context": "This card tells how the limit was received, and gives both men's reasoning fairly.",
+   "tier": "opt"
   },
   {
    "concept": "Above the limit, a second opponent takes over: neutrons, in a neutron star",
@@ -117,7 +121,8 @@
     }
    ],
    "art": "Three balls with size notes: a white dwarf beside the Earth, a neutron star beside an outline of a city, with a dotted arrow leading on to a question mark.",
-   "context": "This card describes the second support that can hold a dead star up, and says that it also has a limit."
+   "context": "This card describes the second support that can hold a dead star up, and says that it also has a limit.",
+   "tier": "req"
   },
   {
    "concept": "Above the second limit nothing can stop the fall: the sums of 1938 and 1939",
@@ -131,7 +136,8 @@
    "perspectives": [],
    "one_view": "The solution is exact mathematics within Einstein's theory. What happens at the very centre, where the theory itself fails, is a separate question taken up in a later card.",
    "art": "A star drawn four times, each smaller, with a dotted circle it passes through, and an old journal page dated 1 September 1939.",
-   "context": "This card tells who first worked out that a heavy enough star must fall in without end."
+   "context": "This card tells who first worked out that a heavy enough star must fall in without end.",
+   "tier": "req"
   },
   {
    "concept": "Which stars become black holes is not a neat rule, and some may vanish without exploding",
@@ -153,7 +159,8 @@
     }
    ],
    "art": "The same patch of a distant galaxy shown twice, dated 2007 and 2015: a bright dot circled in the first, an empty circle in the second.",
-   "context": "This card shows that the birth of a black hole is still being worked out, with one possible case caught in the act."
+   "context": "This card shows that the birth of a black hole is still being worked out, with one possible case caught in the act.",
+   "tier": "opt"
   },
   {
    "concept": "The horizon is 3 kilometres across for each Sun of mass, and a big black hole is not dense",
@@ -167,7 +174,8 @@
    "perspectives": [],
    "one_view": "The size of the horizon follows directly from Einstein's theory and has been checked against the photographs described in a later card.",
    "art": "A row of black circles of growing size, each labelled with a mass and a radius, and beneath each a small jar showing how thinly its matter would be spread.",
-   "context": "This card gives the rule for a black hole's size and corrects the belief that all black holes are dense."
+   "context": "This card gives the rule for a black hole's size and corrects the belief that all black holes are dense.",
+   "tier": "req"
   },
   {
    "concept": "A black hole is described completely by three numbers",
@@ -181,7 +189,8 @@
    "perspectives": [],
    "one_view": "The result is proved mathematically within Einstein's theory. Whether quantum physics adds finer detail at the horizon is part of the information puzzle in a later card.",
    "art": "Two identical black circles with spin arrows, one fed by a stream of stars and the other by a stream of newspapers and old shoes, with a label '= the same'.",
-   "context": "This card shows how little a black hole keeps of what made it, which sets up the lesson's hardest puzzle."
+   "context": "This card shows how little a black hole keeps of what made it, which sets up the lesson's hardest puzzle.",
+   "tier": "req"
   },
   {
    "concept": "The first black hole found: an unseen partner swinging a giant star",
@@ -195,7 +204,8 @@
    "perspectives": [],
    "one_view": "The swing of the star and the mass of its partner have been re-measured for fifty years with the same result. The Class 3 lesson explains the method with a hands-on activity.",
    "art": "A large blue star with a stream of gas curling from it into a small bright disc with a dark centre, and a wavy line below showing the star's light shifting red and blue.",
-   "context": "This card tells how the first black hole was identified, by what it does to a star we can see."
+   "context": "This card tells how the first black hole was identified, by what it does to a star we can see.",
+   "tier": "rec"
   },
   {
    "concept": "A disturbed black hole rings like a bell: predicted in 1970, heard in 2015",
@@ -209,7 +219,8 @@
    "perspectives": [],
    "one_view": "The ringing matches the prediction within the measurement's uncertainty. Louder signals in future may show whether the pitch is exactly what three numbers alone allow.",
    "art": "A steel tumbler being tapped with a spoon beside a black circle with ripples spreading from it, and below both a wavy line that shrinks to flat.",
-   "context": "This card gives the second kind of evidence for black holes: the sound, in ripples of space, of one settling down."
+   "context": "This card gives the second kind of evidence for black holes: the sound, in ripples of space, of one settling down.",
+   "tier": "opt"
   },
   {
    "concept": "The first photograph: a ring of hot gas round a shadow, taken with a telescope as wide as the Earth",
@@ -223,7 +234,8 @@
    "perspectives": [],
    "one_view": "The ring has the size Einstein's theory predicts for a black hole of 650 crore Suns. A challenge to the picture, and the team's answer, are in the next card.",
    "art": "A globe with eight small dishes marked on it joined by thin lines, and beside it the fuzzy orange ring with a dark centre.",
-   "context": "This card describes how the first picture of a black hole was taken, and what the picture shows."
+   "context": "This card describes how the first picture of a black hole was taken, and what the picture shows.",
+   "tier": "rec"
   },
   {
    "concept": "The photograph was built from scattered data, so the team tested themselves before they trusted it",
@@ -245,7 +257,8 @@
     }
    ],
    "art": "Four separate rooms, each with people at computers and each screen showing a slightly different fuzzy ring, with a closed door between the rooms.",
-   "context": "This card explains how scientists checked that the black hole picture was not something their own methods had made up."
+   "context": "This card explains how scientists checked that the black hole picture was not something their own methods had made up.",
+   "tier": "opt"
   },
   {
    "concept": "Falling in: the faller and the far watcher give different, correct accounts",
@@ -267,7 +280,8 @@
     }
    ],
    "art": "A split picture: on the left a distant ship watching a small reddened probe frozen at the edge of a black circle. On the right the view from the probe, already inside, with its lamp blinking normally.",
-   "context": "This card describes what would be seen by something falling into a black hole and by someone watching from outside."
+   "context": "This card describes what would be seen by something falling into a black hole and by someone watching from outside.",
+   "tier": "opt"
   },
   {
    "concept": "A black hole has a temperature: a student's guess that Hawking set out to disprove",
@@ -293,7 +307,8 @@
     }
    ],
    "art": "A row of three black circles from large to small with thermometers beside them reading colder for the large and hotter for the small, and faint wisps leaving the smallest.",
-   "context": "This card explains the prediction that black holes glow faintly, and how it grew out of an argument."
+   "context": "This card explains the prediction that black holes glow faintly, and how it grew out of an argument.",
+   "tier": "rec"
   },
   {
    "concept": "The information puzzle: is the record of what fell in destroyed?",
@@ -323,7 +338,8 @@
     }
    ],
    "art": "A notebook falling towards a black circle on the left, and on the right a cloud of faint glowing dots with a question mark, asking if the notebook's words are among them.",
-   "context": "This card states the deepest open puzzle about black holes and four serious answers to it."
+   "context": "This card states the deepest open puzzle about black holes and four serious answers to it.",
+   "tier": "opt"
   },
   {
    "concept": "At the centre the sums give endless numbers, which means the theory has stopped working",
@@ -345,7 +361,8 @@
     }
    ],
    "art": "A funnel shape narrowing downwards into a patch of blank paper marked with a question mark, and a small note pinned beside it: 'the sums stop here'.",
-   "context": "This card says honestly what is and is not known about the centre of a black hole."
+   "context": "This card says honestly what is and is not known about the centre of a black hole.",
+   "tier": "opt"
   },
   {
    "concept": "Could a singularity exist with no horizon to hide it? Penrose's guess and Pankaj Joshi's challenge",
@@ -371,7 +388,8 @@
     }
    ],
    "art": "Two drawings side by side: a bright point wrapped in a dark sphere, and the same bright point with no sphere and rays of light leaving it.",
-   "context": "This card presents an unproved guess at the heart of black hole theory, and Indian work that questions it."
+   "context": "This card presents an unproved guess at the heart of black hole theory, and Indian work that questions it.",
+   "tier": "opt"
   },
   {
    "concept": "Black holes might also have formed in the first second, with no star involved",
@@ -393,7 +411,8 @@
     }
    ],
    "art": "A hot glowing early universe with a few tiny black dots scattered in it, and an inset comparing one dot to a single atom.",
-   "context": "This card describes a kind of black hole that may or may not exist, and why people search for it."
+   "context": "This card describes a kind of black hole that may or may not exist, and why people search for it.",
+   "tier": "opt"
   }
  ],
  "agreed": [

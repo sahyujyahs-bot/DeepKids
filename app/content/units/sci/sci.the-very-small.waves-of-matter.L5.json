@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "This result has been recorded many times and is not disputed. The dispute is over what it means, and it runs through the rest of this lesson.",
    "art": "Three panels of one screen behind two slits: about twenty scattered dots, a few hundred dots, and thousands of dots forming clear stripes.",
-   "context": "This card sets up the puzzle with light before the lesson turns to matter: single dots that build a wave pattern."
+   "context": "This card sets up the puzzle with light before the lesson turns to matter: single dots that build a wave pattern.",
+   "tier": "req"
   },
   {
    "concept": "De Broglie's guess, 1924: if light waves come in packets, perhaps matter particles come with waves",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "De Broglie's rule for the wavelength has been confirmed for electrons, neutrons, atoms and molecules. What the wave is remains debated, as later cards show.",
    "art": "A balance with a photon on one side labelled 'wave that acts as a packet' and an electron on the other labelled 'particle that acts as a wave?', and a young man writing between them.",
-   "context": "This card gives the idea of matter waves and the rule for their wavelength."
+   "context": "This card gives the idea of matter waves and the rule for their wavelength.",
+   "tier": "req"
   },
   {
    "concept": "The numbers: an electron's wavelength is the size of an atom, and a cricket ball's is beyond measuring",
@@ -63,7 +65,8 @@
    "perspectives": [],
    "one_view": "These wavelengths follow from de Broglie's rule and measured masses, and electron microscopes confirm them daily.",
    "art": "A scale bar showing an atom, with an electron's wave drawn about the same size beside it, and a cricket ball with a wave so fine it is drawn as a solid line and labelled 10⁻³⁴ metre.",
-   "context": "This card shows with numbers why matter waves matter for electrons and never show for everyday things."
+   "context": "This card shows with numbers why matter waves matter for electrons and never show for everyday things.",
+   "tier": "req"
   },
   {
    "concept": "1927: electrons bounce off a crystal in a wave pattern",
@@ -77,7 +80,8 @@
    "perspectives": [],
    "one_view": "Electron diffraction is a standard laboratory method and is not disputed.",
    "art": "A beam of electrons striking rows of atoms in a crystal and leaving in a few strong directions, with a photographic plate beside it showing rings.",
-   "context": "This card gives the first proof that electrons have a wave side."
+   "context": "This card gives the first proof that electrons have a wave side.",
+   "tier": "req"
   },
   {
    "concept": "One electron at a time through two slits: each lands as a dot, and the dots build stripes",
@@ -91,7 +95,8 @@
    "perspectives": [],
    "one_view": "The single-electron build-up has been filmed and repeated. All physicists accept what was seen.",
    "art": "A film strip of four frames from the same detector: 10 dots, 200 dots, 6,000 dots and finally clear stripes.",
-   "context": "This card shows the central experiment of the lesson: single electrons that each obey a wave pattern."
+   "context": "This card shows the central experiment of the lesson: single electrons that each obey a wave pattern.",
+   "tier": "req"
   },
   {
    "concept": "Atoms and large molecules do it too, and nobody has found an upper limit",
@@ -113,7 +118,8 @@
     }
    ],
    "art": "A staircase of objects by size: electron, neutron, atom, football molecule, 2,000-atom molecule, each with small stripes beneath, and beyond them a virus and a dust grain with question marks.",
-   "context": "This card shows that matter waves are a general rule, and marks the edge of what has been tested."
+   "context": "This card shows that matter waves are a general rule, and marks the edge of what has been tested.",
+   "tier": "rec"
   },
   {
    "concept": "Find out which slit, and the stripes vanish. No mind is needed for that",
@@ -135,7 +141,8 @@
     }
    ],
    "art": "A two-slit wall with a tiny photon bouncing off an electron at one slit, two plain bands on the screen, and a laboratory with nobody in it.",
-   "context": "This card says what 'observing' means in these experiments and corrects a widespread myth."
+   "context": "This card says what 'observing' means in these experiments and corrects a widespread myth.",
+   "tier": "opt"
   },
   {
    "concept": "Schrödinger's equation, 1926: a rule for how the wave moves and changes",
@@ -157,7 +164,8 @@
     }
    ],
    "art": "A veena string showing its first three vibration patterns, beside a nucleus with an electron wave drawn in three allowed patterns round it.",
-   "context": "This card introduces the equation at the centre of quantum theory and the wave function it describes."
+   "context": "This card introduces the equation at the centre of quantum theory and the wave function it describes.",
+   "tier": "req"
   },
   {
    "concept": "Born's rule: the wave gives chances, not certainties",
@@ -179,7 +187,8 @@
     }
    ],
    "art": "A wavy line above a screen, tall in some places and flat in others, with many dots on the screen under the tall parts and none under the flat parts.",
-   "context": "This card explains what the wave function is used for: it gives the odds for each place a particle may be found."
+   "context": "This card explains what the wave function is used for: it gives the odds for each place a particle may be found.",
+   "tier": "req"
   },
   {
    "concept": "Superposition: what 'in two places at once' does and does not mean",
@@ -205,7 +214,8 @@
     }
    ],
    "art": "A two-slit wall with a faint wave passing through both slits and, on the screen, one single sharp dot, with a small label 'sum of two parts' over the wave.",
-   "context": "This card replaces a loose popular saying with what is measured, and marks where agreement ends."
+   "context": "This card replaces a loose popular saying with what is measured, and marks where agreement ends.",
+   "tier": "rec"
   },
   {
    "concept": "Heisenberg's uncertainty principle, 1927: position and motion cannot both be sharp",
@@ -219,7 +229,8 @@
    "perspectives": [],
    "one_view": "The uncertainty relation is a proven result of the theory and has been confirmed by experiment. Why it holds is the subject of the next card.",
    "art": "Two pictures of the same electron: in one it is a small sharp dot with arrows of many lengths and directions, in the other it is a wide blur with one clear arrow.",
-   "context": "This card states the uncertainty principle with numbers for an electron and for a cricket ball."
+   "context": "This card states the uncertainty principle with numbers for an electron and for a cricket ball.",
+   "tier": "req"
   },
   {
    "concept": "Uncertainty is a property of all waves, not clumsiness in measuring",
@@ -241,7 +252,8 @@
     }
    ],
    "art": "A short sharp wave pulse labelled 'clear place, many wavelengths' above a long even wave labelled 'clear wavelength, no single place', with a mridangam beside the first and a nadaswaram beside the second.",
-   "context": "This card gives the real reason for the uncertainty principle and corrects the common 'we disturb it by looking' story."
+   "context": "This card gives the real reason for the uncertainty principle and corrects the common 'we disturb it by looking' story.",
+   "tier": "opt"
   },
   {
    "concept": "Uncertainty is part of why atoms do not collapse",
@@ -255,7 +267,8 @@
    "perspectives": [],
    "one_view": "The size of the hydrogen atom worked out from these rules matches measurement closely, and the account is standard.",
    "art": "A nucleus with an electron wave drawn at its natural size, an inward arrow labelled 'attraction' and an outward arrow labelled 'cost of squeezing', and a faint, tightly squeezed wave crossed out at the centre.",
-   "context": "This card shows the uncertainty principle doing useful work: it helps to hold every atom open."
+   "context": "This card shows the uncertainty principle doing useful work: it helps to hold every atom open.",
+   "tier": "opt"
   },
   {
    "concept": "Tunnelling: a matter wave leaks through a wall the particle has too little energy to climb",
@@ -269,7 +282,8 @@
    "perspectives": [],
    "one_view": "Tunnelling is measured in many kinds of experiment and used in working devices.",
    "art": "A hump with a marble rolling back from it on one side and, below, a wave meeting a thin wall, fading inside it and continuing much smaller beyond.",
-   "context": "This card explains tunnelling as plain wave behaviour, before the next cards show where it matters."
+   "context": "This card explains tunnelling as plain wave behaviour, before the next cards show where it matters.",
+   "tier": "rec"
   },
   {
    "concept": "The Sun shines because of tunnelling",
@@ -283,7 +297,8 @@
    "perspectives": [],
    "one_view": "That the Sun is powered by joining nuclei helped by tunnelling is confirmed, among other ways, by particles called neutrinos that arrive from its core.",
    "art": "Two protons approaching each other with a hill of repulsion between them, one proton's wave passing through the hill, and the Sun shining behind.",
-   "context": "This card shows that a strange-sounding quantum effect is the reason there is daylight."
+   "context": "This card shows that a strange-sounding quantum effect is the reason there is daylight.",
+   "tier": "opt"
   },
   {
    "concept": "Tunnelling at work in a phone, a microscope and living cells",
@@ -298,7 +313,8 @@
    "perspectives": [],
    "one_view": "Tunnelling in memory chips and microscopes is engineering fact. Its part in some enzymes is established, and its wider role in biology is still being worked out.",
    "art": "Three small pictures: a memory cell with electrons passing through a thin layer onto an island, a needle tip above a row of atoms with electrons crossing the gap, and an enzyme with a hydrogen nucleus passing through a barrier.",
-   "context": "This card shows where tunnelling is used by engineers and by living cells."
+   "context": "This card shows where tunnelling is used by engineers and by living cells.",
+   "tier": "opt"
   },
   {
    "concept": "Schrödinger's cat, 1935: an objection, not a description of a cat",
@@ -320,7 +336,8 @@
     }
    ],
    "art": "A closed box drawn in cut-away with a cat, a small detector and a flask, and above the box Schrödinger at a desk writing, with a thought bubble holding a large question mark.",
-   "context": "This card tells what the famous cat was for: Schrödinger used her to argue that the theory was unfinished."
+   "context": "This card tells what the famous cat was for: Schrödinger used her to argue that the theory was unfinished.",
+   "tier": "rec"
   },
   {
    "concept": "The measurement problem: when do many possibilities become one result?",
@@ -342,7 +359,8 @@
     }
    ],
    "art": "A smooth spreading wave on the left, a single dot on the right, and between them a closed curtain with a question mark on it.",
-   "context": "This card names the open problem at the heart of quantum theory, which the next four cards try in different ways to answer."
+   "context": "This card names the open problem at the heart of quantum theory, which the next four cards try in different ways to answer.",
+   "tier": "opt"
   },
   {
    "concept": "Explanation 1, the Copenhagen view: the wave function is a tool for prediction",
@@ -364,7 +382,8 @@
     }
    ],
    "art": "A physicist at a table of dials and meters with a notebook of odds, and a blank space where the electron would be drawn.",
-   "context": "This card gives the first and most taught explanation, with its strength and its weak point."
+   "context": "This card gives the first and most taught explanation, with its strength and its weak point.",
+   "tier": "opt"
   },
   {
    "concept": "Explanation 2, many worlds: no jump ever happens, and every outcome occurs",
@@ -386,7 +405,8 @@
     }
    ],
    "art": "A single road that forks into two at a detector, with the same small figure walking down each fork and looking at a different reading.",
-   "context": "This card gives the second explanation: keep only Schrödinger's equation and accept branching."
+   "context": "This card gives the second explanation: keep only Schrödinger's equation and accept branching.",
+   "tier": "opt"
   },
   {
    "concept": "Explanation 3, the pilot wave: a real particle guided by a real wave",
@@ -409,7 +429,8 @@
     }
    ],
    "art": "A two-slit wall with a broad wave passing through both slits and a single dot riding the wave through one slit along a curving track to the screen.",
-   "context": "This card gives the third explanation, and the history of how a faulty proof kept it out of view."
+   "context": "This card gives the third explanation, and the history of how a faulty proof kept it out of view.",
+   "tier": "opt"
   },
   {
    "concept": "Explanation 4, objective collapse: the wave really does jump, and big things jump fastest",
@@ -431,7 +452,8 @@
     }
    ],
    "art": "A wide wave that suddenly shrinks to a narrow spike, with a clock beside an electron showing 'millions of years' and a clock beside a cat showing 'almost at once'.",
-   "context": "This card gives the fourth explanation, which is the one experiments may be able to confirm or rule out."
+   "context": "This card gives the fourth explanation, which is the one experiments may be able to confirm or rule out.",
+   "tier": "opt"
   }
  ],
  "agreed": [

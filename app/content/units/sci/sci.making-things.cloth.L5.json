@@ -180,7 +180,8 @@
     "A coir rope from Kerala is made of two or three twisted strands of coconut fibre, twisted together the other way."
    ],
    "perspectives": [],
-   "art": "Three pictures in a row: loose cotton fibres, the same fibres twisted into one yarn, and three yarns twisted together into a thicker thread."
+   "art": "Three pictures in a row: loose cotton fibres, the same fibres twisted into one yarn, and three yarns twisted together into a thicker thread.",
+   "tier": "req"
   },
   {
    "concept": "Weaving: warp, weft and the loom",
@@ -194,7 +195,8 @@
     "A Pattamadai mat from Tirunelveli is woven the same way, with fine korai grass as the weft and cotton as the warp."
    ],
    "perspectives": [],
-   "art": "A simple loom seen from the side: tight warp threads, half of them lifted, a shuttle passing through the gap, and finished cloth rolled at the front."
+   "art": "A simple loom seen from the side: tight warp threads, half of them lifted, a shuttle passing through the gap, and finished cloth rolled at the front.",
+   "tier": "req"
   },
   {
    "concept": "Knitting: one thread in loops",
@@ -208,7 +210,8 @@
     "Many families unravel an outgrown sweater, steam the crinkled wool straight and knit a new one."
    ],
    "perspectives": [],
-   "art": "A close-up drawing of knitted cloth with one row's thread coloured red, looping up and down across the picture, and below it the same red thread pulled out straight and much longer."
+   "art": "A close-up drawing of knitted cloth with one row's thread coloured red, looping up and down across the picture, and below it the same red thread pulled out straight and much longer.",
+   "tier": "req"
   },
   {
    "concept": "Why a cut edge frays, and what stops it",
@@ -221,7 +224,8 @@
     "The inside seams of a ready-made shirt are wrapped in loops of thread by a machine, to stop the cut edges fraying."
    ],
    "perspectives": [],
-   "art": "Four cloth edges side by side: a straight cut with a long fringe, a zigzag cut with a short fringe, a slant cut with almost none, and a neat selvedge."
+   "art": "Four cloth edges side by side: a straight cut with a long fringe, a zigzag cut with a short fringe, a slant cut with almost none, and a neat selvedge.",
+   "tier": "req"
   },
   {
    "concept": "Stitches and seams",
@@ -235,7 +239,8 @@
     "In a running stitch, one thread runs through every stitch. If that thread breaks, the rest of the line can slide loose and come undone."
    ],
    "perspectives": [],
-   "art": "Three seams drawn from the side, cut through the cloth: a running stitch dipping in and out, a backstitch overlapping underneath, and a machine lockstitch with two threads hooked together inside the cloth."
+   "art": "Three seams drawn from the side, cut through the cloth: a running stitch dipping in and out, a backstitch overlapping underneath, and a machine lockstitch with two threads hooked together inside the cloth.",
+   "tier": "opt"
   },
   {
    "concept": "Natural fibres from plants and animals",
@@ -249,7 +254,8 @@
     "A woollen sweater squeezed in the fist shrinks to a small lump, because most of the sweater is air."
    ],
    "perspectives": [],
-   "art": "A map of India with small pictures: a cotton boll on the Deccan, jute stems soaking in a pond in Bengal, coconut husks in Kerala, sheep on the Deccan plateau and a goat high in Ladakh."
+   "art": "A map of India with small pictures: a cotton boll on the Deccan, jute stems soaking in a pond in Bengal, coconut husks in Kerala, sheep on the Deccan plateau and a goat high in Ladakh.",
+   "tier": "rec"
   },
   {
    "concept": "Silk and the life of the silk moth",
@@ -275,7 +281,8 @@
      "explanation": "The moths who come out cannot fly or feed and live only a few days. The silk costs more and is less shiny. So the gain for the moths is small."
     }
    ],
-   "art": "A circle of four pictures joined by arrows: tiny eggs on paper, a pale caterpillar on a mulberry leaf, a cocoon cut open to show the brown pupa, and a cream moth beside an empty cocoon."
+   "art": "A circle of four pictures joined by arrows: tiny eggs on paper, a pale caterpillar on a mulberry leaf, a cocoon cut open to show the brown pupa, and a cream moth beside an empty cocoon.",
+   "tier": "rec"
   },
   {
    "concept": "Synthetic fibres, blends, and what all fibres share",
@@ -288,7 +295,8 @@
     "Most cloth sold as bamboo is viscose made from bamboo, so it is partly natural and partly factory-made."
    ],
    "perspectives": [],
-   "art": "A factory nozzle with many fine holes pushing out shiny filaments, drawn beside a hand pressing idiyappam dough through a brass press."
+   "art": "A factory nozzle with many fine holes pushing out shiny filaments, drawn beside a hand pressing idiyappam dough through a brass press.",
+   "tier": "opt"
   },
   {
    "concept": "Weaving and stitching by other animals",
@@ -301,7 +309,8 @@
     "A leaf nest of weaver ants on a mango or jackfruit tree is white inside with larval silk."
    ],
    "perspectives": [],
-   "art": "A male baya weaver, yellow-headed, hanging under a half-built grass nest with a strip in his beak, while a brown female looks on from a twig."
+   "art": "A male baya weaver, yellow-headed, hanging under a half-built grass nest with a strip in his beak, while a brown female looks on from a twig.",
+   "tier": "opt"
   },
   {
    "concept": "Five ways to put a pattern into cloth",
@@ -315,7 +324,8 @@
     "Natural dye is made by boiling beetroot, hibiscus or marigold in water, straining the liquid, and soaking the cloth in it overnight."
    ],
    "perspectives": [],
-   "art": "Five small cloth squares in a row: a woven check, a blurred ikat diamond, a field of bandhani dots, a block-printed flower and an embroidered star."
+   "art": "Five small cloth squares in a row: a woven check, a blurred ikat diamond, a field of bandhani dots, a block-printed flower and an embroidered star.",
+   "tier": "opt"
   },
   {
    "concept": "Handloom, power loom and khadi",
@@ -341,7 +351,8 @@
      "explanation": "I buy mill cloth for everyday wear and handloom for what I will keep for years. Both have a place, if weavers are paid fairly."
     }
    ],
-   "art": "A split picture: on the left a woman weaving at a wooden handloom, on the right a row of fast power looms in a shed."
+   "art": "A split picture: on the left a woman weaving at a wooden handloom, on the right a row of fast power looms in a shed.",
+   "tier": "opt"
   },
   {
    "concept": "What happens to old cloth",
@@ -367,7 +378,8 @@
      "explanation": "Cloth that reaches us clean, dry and of one fibre becomes yarn again. Blends and dirty cloth mostly become stuffing or waste."
     }
    ],
-   "art": "A ladder with five steps drawn beside a pile of old clothes: wear longer, mend, pass on, remake, recycle."
+   "art": "A ladder with five steps drawn beside a pile of old clothes: wear longer, mend, pass on, remake, recycle.",
+   "tier": "opt"
   }
  ],
  "agreed": [

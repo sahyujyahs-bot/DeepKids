@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "How sequencing machines work, and their limits, are measured and agreed.",
    "art": "A very long thread labelled 'chromosome' being snipped into many short pieces, with a small machine reading one piece and printing a line of letters.",
-   "context": "This card explains why every genome has to be read as short pieces."
+   "context": "This card explains why every genome has to be read as short pieces.",
+   "tier": "req"
   },
   {
    "concept": "Overlaps between the pieces give back the order, and a computer must find them",
@@ -48,7 +49,8 @@
    "perspectives": [],
    "one_view": "The method of assembly by overlaps is standard and agreed.",
    "art": "Four short strips of letters laid in a staircase so that the matching ends sit one above the other, and one long joined strip below them.",
-   "context": "This card explains how a computer puts short reads back into their order."
+   "context": "This card explains how a computer puts short reads back into their order.",
+   "tier": "req"
   },
   {
    "concept": "Every place is read about thirty times, because reading machines make slips",
@@ -62,7 +64,8 @@
    "perspectives": [],
    "one_view": "Coverage and error rates are measured for every machine and are not disputed.",
    "art": "A stack of thirty short strips lined up over one column, twenty-nine showing G and one showing T, with a tick beside the G.",
-   "context": "This card explains why a genome is read many times over, and how real differences are told from reading slips."
+   "context": "This card explains why a genome is read many times over, and how real differences are told from reading slips.",
+   "tier": "req"
   },
   {
    "concept": "Repeats made the first 'finished' human genome unfinished for nineteen years",
@@ -76,7 +79,8 @@
    "perspectives": [],
    "one_view": "The gaps in the 2003 genome and their filling in 2022 are documented facts.",
    "art": "A jigsaw puzzle nearly complete, with the picture parts joined and a large hole where all the pieces are identical blue sky.",
-   "context": "This card explains why repeated stretches of DNA are the hardest to read, and how long the human genome really took."
+   "context": "This card explains why repeated stretches of DNA are the hardest to read, and how long the human genome really took.",
+   "tier": "rec"
   },
   {
    "concept": "The race to read the human genome was also a fight about who would own the text",
@@ -98,7 +102,8 @@
     }
    ],
    "art": "Two running tracks side by side, one lane with flags of several countries and an open book, the other with a company building and a locked book, meeting at one finish line.",
-   "context": "This card tells how the human genome came to be free for everyone, and that it might not have been."
+   "context": "This card tells how the human genome came to be free for everyone, and that it might not have been.",
+   "tier": "opt"
   },
   {
    "concept": "The 'human reference genome' came mostly from one man, and a reference from few people misses many",
@@ -112,7 +117,8 @@
    "perspectives": [],
    "one_view": "Where the reference came from, and its blind spots, are documented by the projects themselves.",
    "art": "A single ruler laid beside many different leaves, some of which stick out past the ruler's end where there are no markings.",
-   "context": "This card explains what a reference genome is, whose DNA it came from, and why India reads its own."
+   "context": "This card explains what a reference genome is, whose DNA it came from, and why India reads its own.",
+   "tier": "opt"
   },
   {
    "concept": "Reading machines went from a building to a pocket, and now track outbreaks within days",
@@ -126,7 +132,8 @@
    "perspectives": [],
    "one_view": "The fall in cost and the uses in outbreaks are recorded facts.",
    "art": "A row of three machines shrinking from a room-sized cabinet to a desk box to a small stick plugged into a laptop, with a strand of DNA passing through a tiny hole.",
-   "context": "This card shows how fast and small genome reading has become, with examples from Kerala and from space."
+   "context": "This card shows how fast and small genome reading has become, with examples from Kerala and from space.",
+   "tier": "rec"
   },
   {
    "concept": "Bioinformatics began with a woman who collected protein texts in a book",
@@ -140,7 +147,8 @@
    "perspectives": [],
    "one_view": "Margaret Dayhoff's role is recorded in the history of the field, though she is left out of many short accounts.",
    "art": "A woman at a 1960s desk with punched cards and a thick book open at a table of letters, and behind her a modern screen showing the same kind of letters.",
-   "context": "This card says what bioinformatics is and credits the scientist who founded it."
+   "context": "This card says what bioinformatics is and credits the scientist who founded it.",
+   "tier": "opt"
   },
   {
    "concept": "To compare two DNA texts, a computer slides one along the other and counts the matches",
@@ -154,7 +162,8 @@
    "perspectives": [],
    "one_view": "Alignment is mathematics, and its methods are agreed. What a match means is discussed in the cards that follow.",
    "art": "Two strips of letters, the lower one shown in three positions, with a small tally beside each position: 5, 4 and then 18.",
-   "context": "This card explains the basic act behind all DNA comparison: lining two texts up."
+   "context": "This card explains the basic act behind all DNA comparison: lining two texts up.",
+   "tier": "req"
   },
   {
    "concept": "A missing or extra letter throws the match off, so the computer must be allowed to leave gaps",
@@ -168,7 +177,8 @@
    "perspectives": [],
    "one_view": "How gaps are handled is agreed mathematics. The point about 'missing' and 'extra' is a plain consequence of it.",
    "art": "Two strips that match on the left, drift out of step in the middle, and match again on the right after a small empty box is drawn into the lower strip.",
-   "context": "This card explains gaps in alignment, and shows that 'missing' and 'extra' depend on which text is the standard."
+   "context": "This card explains gaps in alignment, and shows that 'missing' and 'extra' depend on which text is the standard.",
+   "tier": "req"
   },
   {
    "concept": "A genome has no spaces or headings, so finding the genes is a second puzzle",
@@ -182,7 +192,8 @@
    "perspectives": [],
    "one_view": "The methods for finding genes are standard. The exact number of human genes is still adjusted from year to year.",
    "art": "A long unbroken line of letters with a magnifying glass picking out a small 'start' flag and a 'stop' flag far apart, and a few highlighted stretches between them.",
-   "context": "This card explains why having the letters of a genome is not the same as knowing the genes."
+   "context": "This card explains why having the letters of a genome is not the same as knowing the genes.",
+   "tier": "req"
   },
   {
    "concept": "'How alike are two species?' has more than one true answer, depending on what is counted",
@@ -196,7 +207,8 @@
    "perspectives": [],
    "one_view": "Each of these figures is a measured result. They differ because they count different things.",
    "art": "Three magnifying glasses over the same pair of aligned strips: one counting single changed letters, one counting gaps, one pointing at a stretch that has no partner.",
-   "context": "This card shows that a single 'percent the same' number hides choices about what to count."
+   "context": "This card shows that a single 'percent the same' number hides choices about what to count.",
+   "tier": "opt"
   },
   {
    "concept": "Linking letters to health needs lakhs of genomes, and most of those read so far are European",
@@ -222,7 +234,8 @@
     }
    ],
    "art": "A large crowd of small figures of which four-fifths are one colour, feeding into a funnel labelled 'score', and a single figure of another colour looking at the result with a question mark.",
-   "context": "This card explains how letters are linked to health, why most traits involve thousands of places, and why the data so far are lopsided."
+   "context": "This card explains how letters are linked to health, why most traits involve thousands of places, and why the data so far are lopsided.",
+   "tier": "rec"
   },
   {
    "concept": "Old DNA is broken and chemically worn, and that wear is how scientists know it is old",
@@ -236,7 +249,8 @@
    "perspectives": [],
    "one_view": "The damage pattern of old DNA and the methods for excluding modern DNA are well tested and agreed.",
    "art": "A long clean strand labelled 'fresh' beside many tiny broken pieces labelled 'old', with the end letters of the old pieces marked in a different colour.",
-   "context": "This card explains how scientists tell truly old DNA from modern DNA that has got into a sample."
+   "context": "This card explains how scientists tell truly old DNA from modern DNA that has got into a sample.",
+   "tier": "opt"
   },
   {
    "concept": "How far back can DNA be read? About twenty lakh years in the cold, and far less in the heat",
@@ -250,7 +264,8 @@
    "perspectives": [],
    "one_view": "The ages reached and the effect of heat on DNA are measured results.",
    "art": "A thermometer beside a time line: a frozen mammoth tooth far along the line, a soil sample further still, and a sun-baked bone near the start with only a few letters left.",
-   "context": "This card gives the limits of ancient DNA and explains why little survives in India's climate."
+   "context": "This card gives the limits of ancient DNA and explains why little survives in India's climate.",
+   "tier": "opt"
   },
   {
    "concept": "What DNA says about the peoples of India: everyone is a mixture, and scholars read the details differently",
@@ -276,7 +291,8 @@
     }
    ],
    "art": "A map of South Asia with three soft arrows of different colours merging into one blended colour that covers the whole map.",
-   "context": "This card gives what genome studies have found about India's population history, and the different ways scholars read it."
+   "context": "This card gives what genome studies have found about India's population history, and the different ways scholars read it.",
+   "tier": "opt"
   },
   {
    "concept": "A genome is never only one person's, so one person's consent is not the whole of it",
@@ -302,7 +318,8 @@
     }
    ],
    "art": "One figure handing over a small tube, with faint lines running from the tube to a ring of other figures standing behind who were not asked.",
-   "context": "This card explains why reading one genome touches many people, and gives the views on consent."
+   "context": "This card explains why reading one genome touches many people, and gives the views on consent.",
+   "tier": "opt"
   },
   {
    "concept": "An 'ancestry test' compares you with today's collections, and its percentages are estimates",
@@ -324,7 +341,8 @@
     }
    ],
    "art": "A pie chart with neat coloured slices, and behind it two different shelves of labelled jars from two companies, with arrows showing that the slices change with the shelf.",
-   "context": "This card explains what ancestry percentages really are, and why they should be read with caution."
+   "context": "This card explains what ancestry percentages really are, and why they should be read with caution.",
+   "tier": "opt"
   }
  ],
  "agreed": [

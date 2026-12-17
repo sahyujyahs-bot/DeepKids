@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "What the Earth looks like from orbit is recorded in thousands of photographs. What that sight means to people is a separate matter, taken up in a later card.",
    "art": "A round blue Earth with swirls of white cloud over India and the Indian Ocean, seen through a round spacecraft window.",
-   "context": "This card gives the view of the Earth from space, with Rakesh Sharma's answer in 1984."
+   "context": "This card gives the view of the Earth from space, with Rakesh Sharma's answer in 1984.",
+   "tier": "req"
   },
   {
    "concept": "What an astronaut can and cannot see",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "These are observations that astronauts' photographs confirm. The lesson's main test lets you check the reason, which is size.",
    "art": "Two views of the same land from orbit: by day with no lines, and by night with clusters of city lights and one thin orange line.",
-   "context": "This card says which things show from orbit and which do not, and why one border can be seen at night."
+   "context": "This card says which things show from orbit and which do not, and why one border can be seen at night.",
+   "tier": "req"
   },
   {
    "concept": "The air is a very thin skin, and the Earth has no sharp edge",
@@ -64,7 +66,8 @@
    "perspectives": [],
    "one_view": "The thinning of the air with height is measured. Where to say that space begins is an agreement, and the card says so.",
    "art": "The curved edge of the Earth from orbit with a thin glowing blue line of air above it and black space beyond.",
-   "context": "This card shows how thin the layer of air is, and that the Earth fades into space without an edge."
+   "context": "This card shows how thin the layer of air is, and that the Earth fades into space without an edge.",
+   "tier": "req"
   },
   {
    "concept": "Does seeing the whole Earth change people? The overview effect",
@@ -91,7 +94,8 @@
     }
    ],
    "art": "The Earth, half lit, rising above a grey curved horizon of the Moon.",
-   "context": "This card asks if the sight of the whole Earth changes people, and gives three views."
+   "context": "This card asks if the sight of the whole Earth changes people, and gives three views.",
+   "tier": "rec"
   },
   {
    "concept": "One air: what goes up in one place comes down in another",
@@ -106,7 +110,8 @@
    "perspectives": [],
    "one_view": "The mixing of the atmosphere is measured by weather balloons, satellites and tracer gases, and is not disputed.",
    "art": "A globe with a pale band of dust stretching from North Africa across the Atlantic to the green of South America.",
-   "context": "This card shows that the air is one mixed body, with a volcano and desert dust as examples."
+   "context": "This card shows that the air is one mixed body, with a volcano and desert dust as examples.",
+   "tier": "req"
   },
   {
    "concept": "One ocean: the bath toys that went round the world",
@@ -121,7 +126,8 @@
    "perspectives": [],
    "one_view": "The ocean currents are mapped by floats, satellites and ships. The toys are a famous accidental check on those maps.",
    "art": "A map of the Pacific Ocean with small yellow ducks along curved arrows leading from one spot in mid-ocean to several coasts.",
-   "context": "This card shows that the ocean is one moving body of water, using the 1992 spill of bath toys."
+   "context": "This card shows that the ocean is one moving body of water, using the 1992 spill of bath toys.",
+   "tier": "req"
   },
   {
    "concept": "Most of the living world is plants and bacteria, and humans are a tiny share",
@@ -144,7 +150,8 @@
     }
    ],
    "art": "A bar divided into 100 squares: 82 green for plants, 13 grey for bacteria, a few for fungi and others, and a sliver of one square for all animals.",
-   "context": "This card counts who lives on the Earth by mass, and shows how small the human share is."
+   "context": "This card counts who lives on the Earth by mass, and shows how small the human share is.",
+   "tier": "req"
   },
   {
    "concept": "Is the Earth itself alive? The Gaia idea and its critics",
@@ -175,7 +182,8 @@
     }
    ],
    "art": "The Earth drawn with arrows looping between forest, cloud, sea and rock, and a question mark at the centre.",
-   "context": "This card gives the Gaia idea and the strongest scientific objections to it, without repeating the daisy model taught elsewhere."
+   "context": "This card gives the Gaia idea and the strongest scientific objections to it, without repeating the daisy model taught elsewhere.",
+   "tier": "rec"
   },
   {
    "concept": "Places that belong to no country: Antarctica, the high seas and the Moon",
@@ -198,7 +206,8 @@
     }
    ],
    "art": "A map of Antarctica with no borders, small flags of many countries at scattered research stations, and penguins on the ice edge.",
-   "context": "This card describes places that countries have agreed to share, and asks if the sharing has been truly tested."
+   "context": "This card describes places that countries have agreed to share, and asks if the sharing has been truly tested.",
+   "tier": "opt"
   },
   {
    "concept": "Chipko: one movement, two ways of telling it",
@@ -225,7 +234,8 @@
     }
    ],
    "art": "Women standing with their arms round tall trunks on a steep hillside, with men holding axes standing back.",
-   "context": "This card looks again at Chipko and asks if it was about saving trees or about who may use them."
+   "context": "This card looks again at Chipko and asks if it was about saving trees or about who may use them.",
+   "tier": "opt"
   },
   {
    "concept": "The Narmada dam: when both sides are telling the truth",
@@ -252,7 +262,8 @@
     }
    ],
    "art": "A wide dam across a river, with green irrigated fields on one side of the picture and the roofs of a half-drowned village on the other.",
-   "context": "This card tells the Narmada dam story from three sides, to show that sharing can mean real loss for some."
+   "context": "This card tells the Narmada dam story from three sides, to show that sharing can mean real loss for some.",
+   "tier": "opt"
   },
   {
    "concept": "Sacred groves: forest kept by belief",
@@ -279,7 +290,8 @@
     }
    ],
    "art": "A small dense patch of tall trees and hanging climbers with a stone lamp at its edge, surrounded by open fields and houses.",
-   "context": "This card describes India's sacred groves and three ways of understanding them."
+   "context": "This card describes India's sacred groves and three ways of understanding them.",
+   "tier": "opt"
   },
   {
    "concept": "Planetary boundaries: an attempt to measure the limits of the shared home",
@@ -306,7 +318,8 @@
     }
    ],
    "art": "A circle divided into nine wedges like a cut orange, some wedges coloured green inside the safe ring and some reaching past it in orange.",
-   "context": "This card explains the planetary boundaries and gives the main criticisms of them."
+   "context": "This card explains the planetary boundaries and gives the main criticisms of them.",
+   "tier": "opt"
   },
   {
    "concept": "Who used how much? Fair shares of one sky",
@@ -333,7 +346,8 @@
     }
    ],
    "art": "A large circle of sky divided into slices of very different sizes, with small figures of people standing beside each slice.",
-   "context": "This card tells how two Indian writers raised the question of fair shares of the atmosphere."
+   "context": "This card tells how two Indian writers raised the question of fair shares of the atmosphere.",
+   "tier": "rec"
   },
   {
    "concept": "Your lunch came from four continents: sharing seeds and food",
@@ -356,7 +370,8 @@
     }
    ],
    "art": "A plate of rice and sambar at the centre of a world map, with thin lines from each ingredient to the region where it was first grown.",
-   "context": "This card traces one meal to show how crops have been shared between continents."
+   "context": "This card traces one meal to show how crops have been shared between continents.",
+   "tier": "opt"
   },
   {
    "concept": "Sharing knowledge: the weather reports and the end of smallpox",
@@ -371,7 +386,8 @@
    "perspectives": [],
    "one_view": "That shared weather data and the smallpox campaign worked is a matter of record. Whether countries will share as freely in future is an open question, listed below.",
    "art": "A ring of small weather stations around a globe, each sending a thin line to all the others, with a cyclone swirl over the Bay of Bengal.",
-   "context": "This card gives two cases where sharing knowledge across borders solved a problem no country could solve alone."
+   "context": "This card gives two cases where sharing knowledge across borders solved a problem no country could solve alone.",
+   "tier": "opt"
   },
   {
    "concept": "'The world is one family': an old saying, and who is in the family",
@@ -398,7 +414,8 @@
     }
    ],
    "art": "A large banyan tree with people of many kinds, a crow, a squirrel, ants and a cow all resting in the shade of the tree.",
-   "context": "This card gives two old Indian sayings about the world as one family, a warning from within the tradition, and an opposing view."
+   "context": "This card gives two old Indian sayings about the world as one family, a warning from within the tradition, and an opposing view.",
+   "tier": "opt"
   }
  ],
  "agreed": [

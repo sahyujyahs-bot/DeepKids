@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "That an argument from facts to 'should' needs a value among its steps is a point of logic, accepted by nearly all philosophers. Whether the gap can be bridged another way is debated in a later card.",
    "art": "A staircase of steps labelled 'fact', 'fact', 'fact', then a gap, then a top step labelled 'should', with a small plank labelled 'value' lying beside the gap.",
-   "context": "This card names the gap between facts and 'should', which the whole lesson circles."
+   "context": "This card names the gap between facts and 'should', which the whole lesson circles.",
+   "tier": "req"
   },
   {
    "concept": "An old Indian form of the same gap: can the senses show us dharma?",
@@ -60,7 +61,8 @@
     }
    ],
    "art": "Three seated teachers in different robes under one tree, with a deer watching them from the shade.",
-   "context": "This card shows that the question of facts and 'should' was argued in India in its own terms."
+   "context": "This card shows that the question of facts and 'should' was argued in India in its own terms.",
+   "tier": "req"
   },
   {
    "concept": "Can science cross the gap? Sam Harris says yes, and most philosophers say not so fast",
@@ -85,7 +87,8 @@
     }
    ],
    "art": "Two cliffs labelled 'is' and 'ought' with one person building a bridge from the first and two others examining the first plank with a magnifying glass.",
-   "context": "This card gives the best modern attempt to cross the gap, and the best replies."
+   "context": "This card gives the best modern attempt to cross the gap, and the best replies.",
+   "tier": "req"
   },
   {
    "concept": "Values enter science itself at one point: how sure is sure enough?",
@@ -106,7 +109,8 @@
     }
    ],
    "art": "Two identical test reports, one clipped to a box of belt buckles and one to a medicine bottle, with a low bar drawn above the first and a high bar above the second.",
-   "context": "This card finds the exact spot where a value judgement sits inside ordinary scientific work."
+   "context": "This card finds the exact spot where a value judgement sits inside ordinary scientific work.",
+   "tier": "req"
   },
   {
    "concept": "Bhopal, 1984: who carries the risk when a factory is built?",
@@ -121,7 +125,8 @@
    "perspectives": [],
    "one_view": "The main events are on public record. The exact death toll and the cause of the water entering the tank are still disputed, and the card gives the range.",
    "art": "A factory wall at night with a pale cloud drifting over a dense settlement of small houses, and in the corner a newspaper with a warning headline dated two years earlier.",
-   "context": "This card shows 'how sure is sure enough' decided badly, with the cost carried by those who had no voice."
+   "context": "This card shows 'how sure is sure enough' decided badly, with the cost carried by those who had no voice.",
+   "tier": "req"
   },
   {
    "concept": "Tuskegee: a forty-year study that watched men stay ill",
@@ -136,7 +141,8 @@
    "perspectives": [],
    "one_view": "The facts come from the government's own files and its apology in 1997. Nobody defends the study today.",
    "art": "A country clinic porch in the 1930s with men waiting on a bench, and a locked cabinet behind the doctor with a bottle inside it.",
-   "context": "This card gives the case that made informed consent a rule and not a courtesy."
+   "context": "This card gives the case that made informed consent a rule and not a courtesy.",
+   "tier": "rec"
   },
   {
    "concept": "Henrietta Lacks: cells taken without asking that are still alive in laboratories",
@@ -159,7 +165,8 @@
     }
    ],
    "art": "A portrait of a smiling woman in 1940s dress beside a row of laboratory flasks, joined by a thin line.",
-   "context": "This card asks who owns a part of a person, using a case where great good and a clear wrong came from the same act."
+   "context": "This card asks who owns a part of a person, using a case where great good and a clear wrong came from the same act.",
+   "tier": "rec"
   },
   {
    "concept": "India's rules for research on people, and a case where they failed",
@@ -174,7 +181,8 @@
    "perspectives": [],
    "one_view": "The events and the rules that followed are on public record in reports to Parliament and in the published guidelines.",
    "art": "A school hostel doorway with a warden holding a sheaf of forms, and a line of girls behind her who have not been shown them.",
-   "context": "This card brings the lesson home: India has old ideals and modern rules, and consent can still be skipped."
+   "context": "This card brings the lesson home: India has old ideals and modern rules, and consent can still be skipped.",
+   "tier": "req"
   },
   {
    "concept": "Whose pain counts? The circle has been drawn in many places",
@@ -200,7 +208,8 @@
     }
    ],
    "art": "Rings drawn on the ground around a seated person: the nearest holds people, the next a dog and a cow, then a fish and a crab, then a bee and a plant, with the outermost ring left open.",
-   "context": "This card shows new evidence moving an old boundary, and an Indian tradition that set the boundary widest."
+   "context": "This card shows new evidence moving an old boundary, and an Indian tradition that set the boundary widest.",
+   "tier": "opt"
   },
   {
    "concept": "A clone is a later-born twin: Dolly, and what 277 tries means",
@@ -215,7 +224,8 @@
    "perspectives": [],
    "one_view": "How cloning is done and the counts from the Dolly experiment are published facts. Whether it should be done is the next card.",
    "art": "An egg cell under a fine glass needle, with an arrow to a lamb standing beside an adult ewe who looks the same.",
-   "context": "This card explains what a clone is, with the numbers that show how many attempts fail."
+   "context": "This card explains what a clone is, with the numbers that show how many attempts fail.",
+   "tier": "rec"
   },
   {
    "concept": "Should we clone? Farm animals, pets, lost species, people",
@@ -240,7 +250,8 @@
     }
    ],
    "art": "A balance with a single healthy ferret kit in one pan and, in the other, a stack of small empty egg dishes.",
-   "context": "This card applies the gap between 'can' and 'should' to cloning, case by case."
+   "context": "This card applies the gap between 'can' and 'should' to cloning, case by case.",
+   "tier": "opt"
   },
   {
    "concept": "Stem cells: cells that have not yet settled what to become",
@@ -263,7 +274,8 @@
     }
    ],
    "art": "A hollow ball of cells with the inner cluster coloured, and arrows from it to a nerve cell, a muscle cell and a blood cell.",
-   "context": "This card explains stem cells and why the first source of them divided people."
+   "context": "This card explains stem cells and why the first source of them divided people.",
+   "tier": "opt"
   },
   {
    "concept": "Four genes turn a skin cell back: a discovery that changed the dilemma",
@@ -278,7 +290,8 @@
    "perspectives": [],
    "one_view": "The discovery has been repeated in thousands of laboratories and earned a Nobel Prize in 2012. What to allow with embryo-like models is still being decided.",
    "art": "A skin cell with four small keys entering it and an arrow curving back to a round, unspecialised cell.",
-   "context": "This card shows a scientific discovery dissolving one ethical dilemma and opening another."
+   "context": "This card shows a scientific discovery dissolving one ethical dilemma and opening another.",
+   "tier": "opt"
   },
   {
    "concept": "Editing the genes of babies: the line a scientist crossed in 2018",
@@ -303,7 +316,8 @@
     }
    ],
    "art": "Two DNA ladders: one inside a single figure with an arrow that stops there, and one inside a baby with arrows running on to smaller figures below.",
-   "context": "This card separates two uses of one tool, because the right answer may differ between them."
+   "context": "This card separates two uses of one tool, because the right answer may differ between them.",
+   "tier": "opt"
   },
   {
    "concept": "A gene drive could change or remove a whole species: who can consent to that?",
@@ -328,7 +342,8 @@
     }
    ],
    "art": "A map of Africa with a few mosquitoes released at one dot and a tint spreading outwards across borders drawn as dotted lines.",
-   "context": "This card presents a choice whose effects cannot be kept inside the place that makes it."
+   "context": "This card presents a choice whose effects cannot be kept inside the place that makes it.",
+   "tier": "opt"
   },
   {
    "concept": "Golden rice and GM mustard: both sides say they speak for the poor",
@@ -353,7 +368,8 @@
     }
    ],
    "art": "Two bowls of cooked rice, one white and one pale yellow, with a farmer and a child looking at them from opposite sides of a table.",
-   "context": "This card gives a food dilemma where the facts are mostly agreed and the argument is about trust and control."
+   "context": "This card gives a food dilemma where the facts are mostly agreed and the argument is about trust and control.",
+   "tier": "opt"
   },
   {
    "concept": "A conservation dilemma: the good of a species against one animal's survival",
@@ -378,7 +394,8 @@
     }
    ],
    "art": "A sedated tusker on a lorry on a hill road, with villagers watching from one side and a line of elephants standing at the forest edge on the other.",
-   "context": "This card sets the life of one animal against the good of a species and of a village, using a recent case from South India."
+   "context": "This card sets the life of one animal against the good of a species and of a village, using a recent case from South India.",
+   "tier": "opt"
   },
   {
    "concept": "When two good aims collide: clean power and the great Indian bustard",
@@ -399,7 +416,8 @@
     }
    ],
    "art": "A tall bustard walking in dry grass with rows of solar panels and overhead power lines behind, and small bright markers hung on one wire.",
-   "context": "This card shows a hard choice between two things that the same people value."
+   "context": "This card shows a hard choice between two things that the same people value.",
+   "tier": "opt"
   },
   {
    "concept": "Scientists have sometimes stopped themselves: the Asilomar meeting of 1975",
@@ -421,7 +439,8 @@
     }
    ],
    "art": "A wooden hall by the sea with scientists around tables, and outside the window a small crowd of ordinary people looking in.",
-   "context": "This card gives a case of scientists governing themselves, and the limit of that."
+   "context": "This card gives a case of scientists governing themselves, and the limit of that.",
+   "tier": "opt"
   },
   {
    "concept": "Who decides? The veil, and those who can never sit at the table",
@@ -446,7 +465,8 @@
     }
    ],
    "art": "A round table with four people whose faces are hidden by a hanging cloth, and beyond the table a mouse, a river and the faint outline of a child not yet born.",
-   "context": "This card gives three ways of deciding who decides, and it is the idea the main investigation tests."
+   "context": "This card gives three ways of deciding who decides, and it is the idea the main investigation tests.",
+   "tier": "opt"
   }
  ],
  "agreed": [

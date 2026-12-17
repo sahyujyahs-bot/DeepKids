@@ -150,7 +150,8 @@
     "The first complete reading of a human genome, with no gaps, was finished in 2022. It has about 3,055 million pairs of letters."
    ],
    "perspectives": [],
-   "art": "A twisted ladder opening down the middle like a zip, with new letters joining each open half."
+   "art": "A twisted ladder opening down the middle like a zip, with new letters joining each open half.",
+   "tier": "req"
   },
   {
    "concept": "From gene to protein: the cell reads three letters at a time",
@@ -163,7 +164,8 @@
     "Since the 1980s, most insulin for people with diabetes has been made by bacteria or yeast that carry the human gene."
    ],
    "perspectives": [],
-   "art": "A strip of DNA letters in groups of three, a small machine sliding along it, and a chain of coloured beads coming out."
+   "art": "A strip of DNA letters in groups of three, a small machine sliding along it, and a chain of coloured beads coming out.",
+   "tier": "req"
   },
   {
    "concept": "One changed letter: the haemoglobin gene",
@@ -176,7 +178,8 @@
     "In July 2023 India began a national mission to test millions of people for sickle cell disease and to care for those who have it."
    ],
    "perspectives": [],
-   "art": "Two rows of ten beads that differ in one bead only, with a round red blood cell under the first row and a curved one under the second."
+   "art": "Two rows of ten beads that differ in one bead only, with a round red blood cell under the first row and a curved one under the second.",
+   "tier": "rec"
   },
   {
    "concept": "Chromosomes: 46 pieces, in 23 pairs",
@@ -189,7 +192,8 @@
     "Modern sugarcane has more than 100 chromosomes, because it carries many sets."
    ],
    "perspectives": [],
-   "art": "A woman scientist at a microscope, with a round inset showing pairs of small rod-shaped chromosomes."
+   "art": "A woman scientist at a microscope, with a round inset showing pairs of small rod-shaped chromosomes.",
+   "tier": "req"
   },
   {
    "concept": "Why sisters and brothers differ",
@@ -202,7 +206,8 @@
     "Any two people already match in about 999 of every 1,000 DNA letters. 'Sharing half' is about which parent's copy you got, not about the letters."
    ],
    "perspectives": [],
-   "art": "Two parents above four children, each child drawn as a different mix of the same four colours."
+   "art": "Two parents above four children, each child drawn as a different mix of the same four colours.",
+   "tier": "req"
   },
   {
    "concept": "XX or XY: the sperm cell settles it",
@@ -216,7 +221,8 @@
     "In honey bees, an egg that is fertilised becomes a female. An egg that is not fertilised becomes a male."
    ],
    "perspectives": [],
-   "art": "An egg cell marked X with two sperm cells swimming towards it, one marked X and one marked Y."
+   "art": "An egg cell marked X with two sperm cells swimming towards it, one marked X and one marked Y.",
+   "tier": "rec"
   },
   {
    "concept": "Two copies of each gene: dominant and hidden versions",
@@ -229,7 +235,8 @@
     "Mendel crossed tall pea plants with short ones. All the young were tall. Short plants appeared again in the next generation."
    ],
    "perspectives": [],
-   "art": "A family tree with blood drops labelled A and B for the parents and A, B, AB and O for four children."
+   "art": "A family tree with blood drops labelled A and B for the parents and A, B, AB and O for four children.",
+   "tier": "opt"
   },
   {
    "concept": "Nature and nurture work together",
@@ -243,7 +250,8 @@
     "In a trial in 12 schools in Guangzhou in China, one extra outdoor class each day lowered the number of children who became short-sighted."
    ],
    "perspectives": [],
-   "art": "A cat with a pale body and dark ears, face, paws and tail, beside a rectangle with its length and width labelled 'genes' and 'surroundings'."
+   "art": "A cat with a pale body and dark ears, face, paws and tail, beside a rectangle with its length and width labelled 'genes' and 'surroundings'.",
+   "tier": "opt"
   },
   {
    "concept": "How can anyone tell what genes do? Twins and adopted children",
@@ -256,7 +264,8 @@
     "In The Twin Clue activity, you read made-up twin results and work out which features go more with genes."
    ],
    "perspectives": [],
-   "art": "Two pairs of twins side by side, one pair looking the same and one pair looking different, with a magnifying glass over a chart between them."
+   "art": "Two pairs of twins side by side, one pair looking the same and one pair looking different, with a magnifying glass over a chart between them.",
+   "tier": "opt"
   },
   {
    "concept": "Switches on the DNA: the same letters, read differently",
@@ -269,7 +278,8 @@
     "Identical twins look most alike as babies. As adults they often differ more in health."
    ],
    "perspectives": [],
-   "art": "Two identical DNA strips, one with flags on some letters and a closed padlock on a gene, one without flags and with the gene glowing."
+   "art": "Two identical DNA strips, one with flags on some letters and a closed padlock on a gene, one without flags and with the gene glowing.",
+   "tier": "opt"
   },
   {
    "concept": "Can what happens to a parent be passed on without changing the DNA letters?",
@@ -294,7 +304,8 @@
      "explanation": "In these living beings, inheritance of tags and of small RNA signals is well shown. It may be a real, if small, second way of inheriting. More work is needed to learn how far it goes in other animals."
     }
    ],
-   "art": "Three generations of a family in a row, with a small flag on a DNA strip above the first and a question mark above the third."
+   "art": "Three generations of a family in a row, with a small flag on a DNA strip above the first and a question mark above the third.",
+   "tier": "opt"
   },
   {
    "concept": "Is DNA a blueprint, or something the cell uses?",
@@ -319,7 +330,8 @@
      "explanation": "DNA does nothing alone. It is read by the cell, and the cell is shaped by the body and the surroundings. He argues that no one level is in charge, neither the gene nor the cell nor the body."
     }
    ],
-   "art": "A rolled building plan on one side and an open recipe book in a busy kitchen on the other, with a DNA strip between them."
+   "art": "A rolled building plan on one side and an open recipe book in a busy kitchen on the other, with a DNA strip between them.",
+   "tier": "opt"
   }
  ],
  "agreed": [

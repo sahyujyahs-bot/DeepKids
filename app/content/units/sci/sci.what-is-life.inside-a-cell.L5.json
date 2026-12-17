@@ -144,7 +144,8 @@
     "A drop of ink in a still tumbler reaches the water next to it in seconds. Without stirring or currents, it would take weeks to colour the whole tumbler evenly."
    ],
    "perspectives": [],
-   "art": "Three pieces of potato cut open, with a coloured rim 2, 4 and 8 millimetres deep, labelled 1 hour, 4 hours and 16 hours."
+   "art": "Three pieces of potato cut open, with a coloured rim 2, 4 and 8 millimetres deep, labelled 1 hour, 4 hours and 16 hours.",
+   "tier": "req"
   },
   {
    "concept": "The route of a protein: rough ER, Golgi body, vesicle",
@@ -157,7 +158,8 @@
     "One cell that makes antibodies can send out thousands of antibody molecules every second. She is almost filled with rough ER."
    ],
    "perspectives": [],
-   "art": "A protein chain passing from a ribosome into a folded bag, then inside a bubble to a stack of flat bags, then in a second bubble to the cell's edge and out."
+   "art": "A protein chain passing from a ribosome into a folded bag, then inside a bubble to a stack of flat bags, then in a second bubble to the cell's edge and out.",
+   "tier": "req"
   },
   {
    "concept": "How a protein finds its place: the label is part of the protein",
@@ -170,7 +172,8 @@
     "James Rothman, Randy Schekman and Thomas Südhof shared a Nobel Prize in 2013 for showing how vesicles find the right membrane and join it."
    ],
    "perspectives": [],
-   "art": "Four folded proteins, each with a differently coloured tag, heading to four places in a cell: the nucleus, a mitochondrion, a lysosome and the outside."
+   "art": "Four folded proteins, each with a differently coloured tag, heading to four places in a cell: the nucleus, a mitochondrion, a lysosome and the outside.",
+   "tier": "req"
   },
   {
    "concept": "Lysosomes: bags of enzymes that work only in acid",
@@ -183,7 +186,8 @@
     "A white blood cell that has swallowed a bacterium joins the bag to a lysosome, and the enzymes digest the bacterium."
    ],
    "perspectives": [],
-   "art": "A round bag labelled 'acid inside', with small enzymes cutting a long chain into short pieces that pass out into the cell."
+   "art": "A round bag labelled 'acid inside', with small enzymes cutting a long chain into short pieces that pass out into the cell.",
+   "tier": "rec"
   },
   {
    "concept": "Peroxisomes: small bags that deal with a harmful chemical",
@@ -196,7 +200,8 @@
     "The foam on a cut cleaned with hydrogen peroxide is oxygen, made by catalase from your own cells."
    ],
    "perspectives": [],
-   "art": "A small round bag inside a cell, with an arrow showing hydrogen peroxide going in and water and oxygen bubbles coming out."
+   "art": "A small round bag inside a cell, with an arrow showing hydrogen peroxide going in and water and oxygen bubbles coming out.",
+   "tier": "opt"
   },
   {
    "concept": "The cytoskeleton: three kinds of fibre that are always being rebuilt",
@@ -209,7 +214,8 @@
     "Skin cells are tied to each other by keratin ropes. That is why skin can stretch over a bent knee without tearing."
    ],
    "perspectives": [],
-   "art": "One cell drawn three times, showing thin fibres under the membrane, rope-like fibres across the cell, and tubes spreading out from near the nucleus."
+   "art": "One cell drawn three times, showing thin fibres under the membrane, rope-like fibres across the cell, and tubes spreading out from near the nucleus.",
+   "tier": "opt"
   },
   {
    "concept": "Motor proteins: carrying cargo along the tracks",
@@ -223,7 +229,8 @@
     "Every step of a motor protein is paid for with ATP. ATP was found in muscle in 1929 by Cyrus Fiske and Yellapragada Subbarow, who was born in Bhimavaram in Andhra Pradesh."
    ],
    "perspectives": [],
-   "art": "A two-footed motor protein walking along a tube towards the edge of a cell, carrying a round vesicle much bigger than itself."
+   "art": "A two-footed motor protein walking along a tube towards the edge of a cell, carrying a round vesicle much bigger than itself.",
+   "tier": "opt"
   },
   {
    "concept": "A bacterial cell compared with one of your cells",
@@ -236,7 +243,8 @@
     "Bacteria do some chemistry that no animal or plant cell can do. Some take nitrogen from the air. Some live on iron or sulphur."
    ],
    "perspectives": [],
-   "art": "A rod-shaped bacterium and an animal cell drawn to the same scale, with shared parts in one colour and different parts in another."
+   "art": "A rod-shaped bacterium and an animal cell drawn to the same scale, with shared parts in one colour and different parts in another.",
+   "tier": "opt"
   },
   {
    "concept": "Mitochondria were once free-living bacteria: the evidence",
@@ -249,7 +257,8 @@
     "In 2024, scientists reported a sea alga whose nitrogen-catching bacterium has become a true part of the cell. It is the first known organelle that takes nitrogen from the air."
    ],
    "perspectives": [],
-   "art": "A mitochondrion and a free-living bacterium side by side at the same size, each with a ring of DNA and small ribosomes inside."
+   "art": "A mitochondrion and a free-living bacterium side by side at the same size, each with a ring of DNA and small ribosomes inside.",
+   "tier": "rec"
   },
   {
    "concept": "Which came first: the large cell or the mitochondrion?",
@@ -274,7 +283,8 @@
      "explanation": "The relatives of the host already have a few skeleton proteins and long arms. Perhaps the host slowly wrapped her arms round her partners. Then both changes happened together."
     }
    ],
-   "art": "Two timelines side by side: in one a large cell swallows a bacterium, in the other a small cell with a bacterium inside grows large."
+   "art": "Two timelines side by side: in one a large cell swallows a bacterium, in the other a small cell with a bacterium inside grows large.",
+   "tier": "opt"
   }
  ],
  "agreed": [

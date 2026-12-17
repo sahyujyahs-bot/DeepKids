@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "The three steps are a way of sorting the work of memory that nearly all memory scientists use. The disagreements are about what happens inside each step, and they come in later cards.",
    "art": "Three boxes in a row joined by arrows: an eye and ear taking in a breakfast scene, a small folded note being kept, and a child with a thought-cloud bringing the scene back.",
-   "context": "This card sets out the three things that must all work for you to remember anything."
+   "context": "This card sets out the three things that must all work for you to remember anything.",
+   "tier": "req"
   },
   {
    "concept": "Working memory holds a few things for a few seconds",
@@ -62,7 +63,8 @@
     }
    ],
    "art": "A small tray with four cups, each holding a group of digits, and a fifth group falling off the edge of the tray.",
-   "context": "This card looks at the smallest and shortest kind of memory, the one you are using to read this sentence."
+   "context": "This card looks at the smallest and shortest kind of memory, the one you are using to read this sentence.",
+   "tier": "req"
   },
   {
    "concept": "Long-lasting memory comes in different kinds, kept by different parts of the brain",
@@ -77,7 +79,8 @@
    "perspectives": [],
    "one_view": "That these kinds of memory can be lost separately has been confirmed in many people after brain injuries. Scientists still discuss how sharply the kinds divide in a healthy brain.",
    "art": "Three small pictures: a child on a first day at school labelled event, a map of the Indian coast labelled fact, a child cycling labelled skill, with a curved seahorse-shaped part of the brain drawn beside the first two.",
-   "context": "This card sorts lasting memories into three kinds and shows how scientists learned that they are separate."
+   "context": "This card sorts lasting memories into three kinds and shows how scientists learned that they are separate.",
+   "tier": "req"
   },
   {
    "concept": "Forgetting is fast at first and then slow, and it is part of a working memory",
@@ -100,7 +103,8 @@
     }
    ],
    "art": "A graph with a line that drops steeply in the first day and then runs almost flat for a month, with a few syllable cards fading along it.",
-   "context": "This card measures forgetting and asks if forgetting is a failure or a tool."
+   "context": "This card measures forgetting and asks if forgetting is a failure or a tool.",
+   "tier": "req"
   },
   {
    "concept": "A memory is rebuilt from what was kept and what the person already knows",
@@ -127,7 +131,8 @@
     }
    ],
    "art": "The same story drawn three times in a row, each shorter: a canoe with ghost figures, then a plain boat, then only two people fishing.",
-   "context": "This card gives the first experiment showing that people rebuild a memory and do not play it back."
+   "context": "This card gives the first experiment showing that people rebuild a memory and do not play it back.",
+   "tier": "req"
   },
   {
    "concept": "A question asked afterwards can change what a person remembers",
@@ -142,7 +147,8 @@
    "perspectives": [],
    "one_view": "The effect of later information on memory has been repeated in hundreds of experiments and is not disputed. How far it reaches is disputed, and a later card gives that argument.",
    "art": "Two groups watching the same film of two cars touching, one group under the word 'hit' and one under the word 'smashed', and above the second group a thought-cloud with broken glass.",
-   "context": "This card shows that the words used after an event become part of the memory of it."
+   "context": "This card shows that the words used after an event become part of the memory of it.",
+   "tier": "req"
   },
   {
    "concept": "A brain can remember a word that was never said, because it keeps the meaning",
@@ -165,7 +171,8 @@
     }
    ],
    "art": "A list of ten sleep words on a card, and beside it a grown-up confidently ticking an eleventh word, 'sleep', that is drawn in dotted letters.",
-   "context": "This card explains the test at the heart of this lesson, and why grown-ups are fooled more than children."
+   "context": "This card explains the test at the heart of this lesson, and why grown-ups are fooled more than children.",
+   "tier": "opt"
   },
   {
    "concept": "Feeling sure about a memory does not make the memory right",
@@ -192,7 +199,8 @@
     }
    ],
    "art": "Two handwritten notes by the same person dated two and a half years apart, describing the same moment differently, with a meter marked 'sure' pointing to full on both.",
-   "context": "This card tests the common belief that a vivid, certain memory must be a true one."
+   "context": "This card tests the common belief that a vivid, certain memory must be a true one.",
+   "tier": "req"
   },
   {
    "concept": "Can a whole event be remembered that never happened? The evidence and its limits",
@@ -218,7 +226,8 @@
     }
    ],
    "art": "A family photograph album with four pictures, three in full colour and one drawn in dotted outline, and a hand pausing over the dotted one.",
-   "context": "This card looks at how far false memory can go, where scientists disagree, and why care is needed on both sides."
+   "context": "This card looks at how far false memory can go, where scientists disagree, and why care is needed on both sides.",
+   "tier": "rec"
   },
   {
    "concept": "Each time a memory is called up it becomes changeable for a while, and is then saved again",
@@ -233,7 +242,8 @@
    "perspectives": [],
    "one_view": "Reconsolidation has been shown in rats, snails, crabs and people for some kinds of memory. Scientists are still finding which memories reopen and under what conditions.",
    "art": "A clay tablet with marks on it shown in three stages: hard on a shelf, softened in a hand with one mark being changed, and set hard again on the shelf.",
-   "context": "This card explains the brain mechanism that lets a memory change when it is recalled."
+   "context": "This card explains the brain mechanism that lets a memory change when it is recalled.",
+   "tier": "rec"
   },
   {
    "concept": "Memory may be built for imagining the future, and not for keeping records",
@@ -255,7 +265,8 @@
     }
    ],
    "art": "A child's head with a row of loose picture tiles inside, and two arrows: one joining tiles into a past birthday scene, one joining the same tiles into a not-yet-taken train journey.",
-   "context": "This card offers one answer to why brains rebuild memories. It is a well-supported idea and not a settled fact."
+   "context": "This card offers one answer to why brains rebuild memories. It is a well-supported idea and not a settled fact.",
+   "tier": "opt"
   },
   {
    "concept": "Where in the brain is a memory kept? Scientists have part of the answer",
@@ -281,7 +292,8 @@
     }
    ],
    "art": "A brain with a scattered pattern of a few dozen lit neurons joined by thick lines, and beside it a flatworm regrowing a head with a small question mark.",
-   "context": "This card follows the hundred-year search for the place where a memory lives, which is not over."
+   "context": "This card follows the hundred-year search for the place where a memory lives, which is not over.",
+   "tier": "opt"
   },
   {
    "concept": "A habit is a memory that acts without being called up, and it is tied to a cue",
@@ -304,7 +316,8 @@
     }
    ],
    "art": "A hand reaching for a light switch on the left wall of a new room while the switch is on the right wall, with a dotted outline of the old room behind.",
-   "context": "This card shows that some of what you remember never passes through remembering at all."
+   "context": "This card shows that some of what you remember never passes through remembering at all.",
+   "tier": "opt"
   },
   {
    "concept": "Spacing practice out, and calling a memory up, make it last",
@@ -319,7 +332,8 @@
    "perspectives": [],
    "one_view": "The spacing and testing effects have been found for over a century, in many ages and subjects. No serious view disputes them, though schools still use them less than the evidence suggests.",
    "art": "Two calendars: one with all the practice crammed into a single day, one with small practice marks on four separate days, and a bar chart showing the second lasting longer.",
-   "context": "This card turns the science of rebuilding into two practical findings about learning."
+   "context": "This card turns the science of rebuilding into two practical findings about learning.",
+   "tier": "rec"
   },
   {
    "concept": "People have built ways to keep a memory exact: the recitation methods of the Vedas",
@@ -342,7 +356,8 @@
     }
    ],
    "art": "A teacher and a student sitting face to face, and between them a line of word-blocks shown in three patterns: in a row, in overlapping pairs, and in a back-and-forth weave.",
-   "context": "This card shows how people engineered a memory that does not drift, using sound and pattern."
+   "context": "This card shows how people engineered a memory that does not drift, using sound and pattern.",
+   "tier": "opt"
   },
   {
    "concept": "Memory is also kept outside the head: in writing, in phones and in other people",
@@ -369,7 +384,8 @@
     }
    ],
    "art": "A child's head with dotted lines running out to a shopping list, a knotted cord, a phone and a friend, each holding one small picture tile.",
-   "context": "This card asks where a person's memory ends, a question that is 2,400 years old and newly sharp."
+   "context": "This card asks where a person's memory ends, a question that is 2,400 years old and newly sharp.",
+   "tier": "opt"
   },
   {
    "concept": "Other animals remember events, places and each other, and how like ours their remembering is remains open",
@@ -392,7 +408,8 @@
     }
    ],
    "art": "A blue-grey jay standing over two hiding places in a tray of sand, one marked with a worm and one with a peanut, and a small calendar showing five days passed.",
-   "context": "This card looks at remembering in other animals and at the limits of what experiments can tell us about it."
+   "context": "This card looks at remembering in other animals and at the limits of what experiments can tell us about it.",
+   "tier": "opt"
   },
   {
    "concept": "Indian thinkers argued over whether memory is a source of knowledge",
@@ -415,7 +432,8 @@
     }
    ],
    "art": "Two seated scholars facing each other with a palm-leaf book between them, one pointing back over the shoulder to a past scene, the other holding up a hand as if weighing it.",
-   "context": "This card shows that the question 'can memory be trusted?' was debated in India long before the experiments."
+   "context": "This card shows that the question 'can memory be trusted?' was debated in India long before the experiments.",
+   "tier": "opt"
   },
   {
    "concept": "Knowing how memory works has changed how witnesses are questioned",
@@ -430,7 +448,8 @@
    "perspectives": [],
    "one_view": "Courts and police in many countries have adopted these methods on the strength of the research. They are uses of findings that are agreed.",
    "art": "A row of similar-looking people behind glass, a witness looking carefully, and an officer standing with their back turned so that no hint can pass.",
-   "context": "This card shows one place where the science of rebuilt memory is used to treat people more fairly."
+   "context": "This card shows one place where the science of rebuilt memory is used to treat people more fairly.",
+   "tier": "opt"
   },
   {
    "concept": "Does memory make you who you are? Nobody has settled it",
@@ -456,7 +475,8 @@
     }
    ],
    "art": "A lamp burning at dusk, at midnight and at dawn, with a child, an adult and an elder each sitting beside one of the three flames.",
-   "context": "This card follows the science of memory to the question of who is doing the remembering."
+   "context": "This card follows the science of memory to the question of who is doing the remembering.",
+   "tier": "opt"
   }
  ],
  "agreed": [

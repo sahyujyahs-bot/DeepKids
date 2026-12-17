@@ -46,7 +46,8 @@
     }
    ],
    "art": "One mixer-grinder with a wavy sound line going to two rooms: in one a smiling cook, in the other a person with a pillow over their head.",
-   "context": "This card separates sound, which can be measured, from noise, which is a listener's judgement."
+   "context": "This card separates sound, which can be measured, from noise, which is a listener's judgement.",
+   "tier": "req"
   },
   {
    "concept": "Sound strength is counted in decibels: a whisper is about 30 and a mixer-grinder about 90",
@@ -60,7 +61,8 @@
    "perspectives": [],
    "one_view": "The decibel scale is an agreed standard, so there is one honest view. The numbers for everyday sounds are rough and vary with distance and make.",
    "art": "A ladder of sounds from a rustling leaf at the bottom to a firecracker at the top, each rung with its decibel number.",
-   "context": "This card says what a decibel number means before the next card shows how decibels add."
+   "context": "This card says what a decibel number means before the next card shows how decibels add.",
+   "tier": "req"
   },
   {
    "concept": "Decibels do not add like ordinary numbers: two horns are 3 decibels more than one",
@@ -75,7 +77,8 @@
    "perspectives": [],
    "one_view": "This is how the decibel scale is defined, so there is only one honest view.",
    "art": "One horn labelled 90 dB, two horns labelled 93 dB, ten horns labelled 100 dB, drawn as growing piles of small energy blocks.",
-   "context": "This card shows the special arithmetic of decibels, which is needed to read every number later in the lesson."
+   "context": "This card shows the special arithmetic of decibels, which is needed to read every number later in the lesson.",
+   "tier": "opt"
   },
   {
    "concept": "A sound-level meter listens the way a human ear does, and a phone can be one",
@@ -89,7 +92,8 @@
    "perspectives": [],
    "one_view": "How meters are built and weighted is an agreed standard. That the standard is built round human ears alone is taken up in the card on other animals.",
    "art": "A phone held at arm's length showing '72 dB(A)', with a small graph beside it of how well a human ear hears low, middle and high pitches.",
-   "context": "This card explains what a decibel reading on a meter or a phone really measures."
+   "context": "This card explains what a decibel reading on a meter or a phone really measures.",
+   "tier": "rec"
   },
   {
    "concept": "Deep in the ear, about 15,000 hair cells turn vibration into nerve signals",
@@ -103,7 +107,8 @@
    "perspectives": [],
    "one_view": "The structure of the cochlea and the damage loud sound does to hair cells have been seen directly under microscopes since the 1800s. Scientists do not disagree about it.",
    "art": "A cut-open cochlea with a zoom circle showing two rows of hair cells: one row with upright tufts, one with bent and broken tufts.",
-   "context": "This card goes inside the ear to show the cells that loud sound harms, and how."
+   "context": "This card goes inside the ear to show the cells that loud sound harms, and how.",
+   "tier": "req"
   },
   {
    "concept": "In people, dead hair cells are not replaced. In birds and fishes, they are",
@@ -125,7 +130,8 @@
     }
    ],
    "art": "Two rows of hair cells after loud sound: a human row with gaps and scars, and a chicken's row with small new cells growing in the gaps.",
-   "context": "This card explains why noise damage is permanent in people, and tells how birds showed that it need not be so in every animal."
+   "context": "This card explains why noise damage is permanent in people, and tells how birds showed that it need not be so in every animal.",
+   "tier": "req"
   },
   {
    "concept": "Muffled hearing and ringing after loud sound are the ear's report of overwork",
@@ -147,7 +153,8 @@
     }
    ],
    "art": "A child leaving a loud function with a cotton-wool cloud drawn round her head and a thin wavy line in one ear labelled 'ringing'.",
-   "context": "This card explains the two warning signs that follow loud sound, and says honestly what is not yet known about the ringing."
+   "context": "This card explains the two warning signs that follow loud sound, and says honestly what is not yet known about the ringing.",
+   "tier": "req"
   },
   {
    "concept": "Hearing can come back after loud sound while hidden damage stays",
@@ -168,7 +175,8 @@
     }
    ],
    "art": "A hair cell joined to a nerve by several small links, shown before and after loud sound, with half the links missing afterwards though the cell looks the same.",
-   "context": "This card presents a live debate: does loud sound do lasting harm even when hearing seems to recover?"
+   "context": "This card presents a live debate: does loud sound do lasting harm even when hearing seems to recover?",
+   "tier": "opt"
   },
   {
    "concept": "The ear has its own guard, and a sudden bang is too quick for it",
@@ -182,7 +190,8 @@
    "perspectives": [],
    "one_view": "The reflex and its timing have been measured many times in clinics, so there is only one honest view.",
    "art": "Three tiny ear bones with a small muscle pulling the last one, and a timeline below showing a cracker's bang arriving long before the muscle tightens.",
-   "context": "This card describes the ear's built-in protection and shows exactly why it fails against crackers and other bangs."
+   "context": "This card describes the ear's built-in protection and shows exactly why it fails against crackers and other bangs.",
+   "tier": "req"
   },
   {
    "concept": "Crackers and other bangs: the law sets a limit of 125 decibels at 4 metres",
@@ -205,7 +214,8 @@
     }
    ],
    "art": "A cracker with circles spreading from it, a mark at 4 metres labelled '125 dB limit', and a child standing much closer at 1 metre.",
-   "context": "This card gives India's rule for crackers and shows why the place where you stand matters more than the label on the box."
+   "context": "This card gives India's rule for crackers and shows why the place where you stand matters more than the label on the box.",
+   "tier": "opt"
   },
   {
    "concept": "Noise harms more than the ears: sleep, the heart and the body's alarm system",
@@ -227,7 +237,8 @@
     }
    ],
    "art": "A sleeping child with a small heart-rate line above the bed that jumps each time a lorry passes outside the window.",
-   "context": "This card shows that noise acts on the whole body, even at levels that are safe for the ears."
+   "context": "This card shows that noise acts on the whole body, even at levels that are safe for the ears.",
+   "tier": "req"
   },
   {
    "concept": "Noise slows learning: the school beside the railway",
@@ -241,7 +252,8 @@
    "perspectives": [],
    "one_view": "The finding has been repeated near airports and roads in several countries, including a study of three European airports in 2005. Researchers differ only on the size of the effect.",
    "art": "A school cut in half: on one side a train passing the window and a teacher waiting with her mouth closed, on the other side a quiet class reading.",
-   "context": "This card tells of a real test showing that noise harms learning, and that the harm stopped when the noise stopped."
+   "context": "This card tells of a real test showing that noise harms learning, and that the harm stopped when the noise stopped.",
+   "tier": "rec"
   },
   {
    "concept": "Other animals live inside our noise, and some change their voices because of it",
@@ -264,7 +276,8 @@
     }
    ],
    "art": "A small bird singing on a wire above heavy traffic with her song drawn as a high thin line above a thick low band of traffic rumble, and a whale below a ship in a corner.",
-   "context": "This card looks at noise from the side of birds, whales, dogs and plants."
+   "context": "This card looks at noise from the side of birds, whales, dogs and plants.",
+   "tier": "opt"
   },
   {
    "concept": "India's noise rules: four kinds of area, day and night limits, and quiet from 10 at night to 6 in the morning",
@@ -278,7 +291,8 @@
    "perspectives": [],
    "one_view": "These are the limits as written in the rules. How well they work, and whose sound they stop, is a real argument and is the subject of the next card.",
    "art": "A simple town map coloured in four zones, factory, market, homes and a ring around a hospital, each with its day and night numbers.",
-   "context": "This card states India's noise limits so the child can compare them with their own measurements."
+   "context": "This card states India's noise limits so the child can compare them with their own measurements.",
+   "tier": "rec"
   },
   {
    "concept": "Why rules alone have not made India quiet: whose sound counts?",
@@ -304,7 +318,8 @@
     }
    ],
    "art": "A busy junction with a traffic signal whose display shows a decibel number, and around it a band, a loudspeaker and many horns, each with its own sound line.",
-   "context": "This card asks why noise stays high in India in spite of clear rules, and gives three different answers."
+   "context": "This card asks why noise stays high in India in spite of clear rules, and gives three different answers.",
+   "tier": "opt"
   },
   {
    "concept": "Three ways to protect ears: make less sound, get farther or put something between, and stay for less time",
@@ -319,7 +334,8 @@
    "perspectives": [],
    "one_view": "Source, path and time are the three parts of every hearing-protection plan used by health agencies, so there is only one honest view.",
    "art": "Three panels: a hand turning a volume knob down, a child walking away from a loudspeaker and putting in earplugs, and a clock with a short slice shaded.",
-   "context": "This card gives the three levers that protect hearing, with real numbers for earplugs and cotton wool."
+   "context": "This card gives the three levers that protect hearing, with real numbers for earplugs and cotton wool.",
+   "tier": "req"
   },
   {
    "concept": "Ear protection in numbers: foam earplugs and ear muffs cut a lot, and cotton wool cuts very little",
@@ -333,7 +349,8 @@
    "perspectives": [],
    "one_view": "Health agencies give these numbers as rough guides, and they agree on them, so there is only one honest view.",
    "art": "Three ears side by side: one with a foam plug, one with ear muffs and one with a puff of cotton wool, each with a bar showing how many decibels it cuts.",
-   "context": "This card gives real numbers for earplugs, ear muffs and cotton wool, so that a family can choose well."
+   "context": "This card gives real numbers for earplugs, ear muffs and cotton wool, so that a family can choose well.",
+   "tier": "opt"
   },
   {
    "concept": "Earphones put the source inside the ear, so volume and hours both count",
@@ -347,7 +364,8 @@
    "perspectives": [],
    "one_view": "The weekly allowance comes from the same measured relation between sound dose and damage used for workplaces. The debate on hidden damage, in an earlier card, could one day lower these numbers.",
    "art": "A child wearing earphones with a volume bar at 60 per cent and a weekly calendar partly shaded to show listening hours.",
-   "context": "This card applies the rules of sound dose to earphones, which many children now use every day."
+   "context": "This card applies the rules of sound dose to earphones, which many children now use every day.",
+   "tier": "rec"
   },
   {
    "concept": "Engineering quiet: block it, soak it up, or cancel it with its own mirror image",
@@ -362,7 +380,8 @@
    "perspectives": [],
    "one_view": "These three methods are standard engineering, and how well each works has been measured.",
    "art": "Three small diagrams: a wall bouncing sound back, a thick curtain with sound fading inside it, and two opposite waves adding up to a flat line.",
-   "context": "This card shows the three ways engineers make things quieter, including how noise-cancelling headphones work."
+   "context": "This card shows the three ways engineers make things quieter, including how noise-cancelling headphones work.",
+   "tier": "opt"
   },
   {
    "concept": "Some sounds are loud on purpose: what makes a good warning",
@@ -377,7 +396,8 @@
    "perspectives": [],
    "one_view": "What makes a warning effective has been tested for decades in factories, hospitals and vehicles, and the three needs are agreed.",
    "art": "A pressure cooker, a train, an ambulance and a coastal siren tower in a row, each with its sound pattern and its meaning written beneath.",
-   "context": "This card turns to the sounds we need to be loud, and explains what makes a warning work."
+   "context": "This card turns to the sounds we need to be loud, and explains what makes a warning work.",
+   "tier": "opt"
   },
   {
    "concept": "Other animals give warnings too, and scientists argue about what their calls mean",
@@ -403,7 +423,8 @@
     }
    ],
    "art": "A langur barking from a branch, chital deer below with heads up and beginning to run, and a tiger half-hidden in the grass.",
-   "context": "This card shows that warning by sound is shared across animals, and presents the debate about what an alarm call means."
+   "context": "This card shows that warning by sound is shared across animals, and presents the debate about what an alarm call means.",
+   "tier": "opt"
   },
   {
    "concept": "Too many warnings become noise, and a vehicle with no sound is a danger too",
@@ -417,7 +438,8 @@
    "perspectives": [],
    "one_view": "Alarm fatigue has been measured in hospitals and control rooms, and the need for quiet vehicles to be heard is accepted by regulators. The designs for solving both are still being improved.",
    "art": "A nurse's station ringed with many small beeping symbols and one real alarm lost among them, beside a silent electric scooter approaching a child at a kerb.",
-   "context": "This card shows the two ways a warning system fails: by crying out too often, and by not sounding at all."
+   "context": "This card shows the two ways a warning system fails: by crying out too often, and by not sounding at all.",
+   "tier": "opt"
   },
   {
    "concept": "Is there such a thing as silence?",
@@ -447,7 +469,8 @@
     }
    ],
    "art": "A person sitting alone in a room lined with deep foam wedges, with two small sound lines, one high and one low, coming from inside their own body.",
-   "context": "This card asks what the opposite of noise is, and finds that science and old Indian texts both doubt that full silence can be heard."
+   "context": "This card asks what the opposite of noise is, and finds that science and old Indian texts both doubt that full silence can be heard.",
+   "tier": "opt"
   }
  ],
  "agreed": [

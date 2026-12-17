@@ -43,7 +43,8 @@
     }
    ],
    "art": "A map of India with small pictures placed on it: a snow leopard in the north, a tiger in the centre, a purple frog in the south-west, a dolphin in a lagoon on the east coast and a coral reef by the islands.",
-   "context": "This card says what natural heritage means and how much of the world's living variety India holds."
+   "context": "This card says what natural heritage means and how much of the world's living variety India holds.",
+   "tier": "req"
   },
   {
    "concept": "Some heritage grows back, some takes thousands of years, and some never returns",
@@ -58,7 +59,8 @@
    "perspectives": [],
    "one_view": "The rates at which forests, soil, groundwater and ores form are measured. The arguments begin when people decide how fast to use each one.",
    "art": "A row of four hourglasses of growing size labelled bamboo, forest tree, soil and iron ore, with the last one almost too big for the page.",
-   "context": "This card sorts natural heritage by how quickly it is replaced, from bamboo to iron ore."
+   "context": "This card sorts natural heritage by how quickly it is replaced, from bamboo to iron ore.",
+   "tier": "req"
   },
   {
    "concept": "The biscuit and the crumbs: restoring an amount is not restoring the thing",
@@ -81,7 +83,8 @@
     }
    ],
    "art": "A whole biscuit beside a heap of crumbs pushed into the same round outline, and below them a natural forest beside rows of one kind of tree.",
-   "context": "This card uses the Biscuit Mine to show why replanting an area is not the same as restoring a forest."
+   "context": "This card uses the Biscuit Mine to show why replanting an area is not the same as restoring a forest.",
+   "tier": "opt"
   },
   {
    "concept": "Planting trees is not always conservation: the Nilgiri grasslands",
@@ -108,7 +111,8 @@
     }
    ],
    "art": "A rounded hill with dark forest in its folds and pale grass on its top, a mountain goat on the grass, and on the next hill straight rows of tall thin trees.",
-   "context": "This card tells how the Nilgiri grasslands were planted with foreign trees, to show that tree planting can harm."
+   "context": "This card tells how the Nilgiri grasslands were planted with foreign trees, to show that tree planting can harm.",
+   "tier": "req"
   },
   {
    "concept": "What counts as a forest? India's forest numbers and the argument over them",
@@ -131,7 +135,8 @@
     }
    ],
    "art": "A satellite-style picture divided into four green squares that look alike from above, with small side views showing a natural forest, a coconut grove, a rubber estate and a eucalyptus plantation.",
-   "context": "This card explains how India measures forest cover and why scientists disagree about what the number shows."
+   "context": "This card explains how India measures forest cover and why scientists disagree about what the number shows.",
+   "tier": "opt"
   },
   {
    "concept": "Protected areas and Project Tiger",
@@ -146,7 +151,8 @@
    "perspectives": [],
    "one_view": "The dates, the law and the number of reserves are on record. How well the project has worked, and for whom, is argued in the next three cards.",
    "art": "A map of India dotted with small green patches for tiger reserves, with thin dotted lines joining some of them.",
-   "context": "This card gives the history of protected areas and Project Tiger in India."
+   "context": "This card gives the history of protected areas and Project Tiger in India.",
+   "tier": "req"
   },
   {
    "concept": "Counting tigers: from footprints to cameras, and why the answer is a range",
@@ -169,7 +175,8 @@
     }
    ],
    "art": "A camera box strapped to a tree trunk beside a forest path, and two photographs of tiger flanks side by side with their stripe patterns circled.",
-   "context": "This card tells how tiger counting changed after Sariska and why scientists still argue about the totals."
+   "context": "This card tells how tiger counting changed after Sariska and why scientists still argue about the totals.",
+   "tier": "req"
   },
   {
    "concept": "The cost of a reserve: villages that were moved",
@@ -192,7 +199,8 @@
     }
    ],
    "art": "A cluster of thatched houses in a forest clearing with a loaded bullock cart leaving along a track, and in the forest shadow the shape of a tiger watching.",
-   "context": "This card looks at the families moved out of tiger reserves, and gives both sides of that policy."
+   "context": "This card looks at the families moved out of tiger reserves, and gives both sides of that policy.",
+   "tier": "rec"
   },
   {
    "concept": "The Soliga of the Biligiri Rangana hills: people and tigers in one forest",
@@ -219,7 +227,8 @@
     }
    ],
    "art": "A forest slope with tall trees, a woman collecting gooseberries into a basket, thick thorny shrub covering the ground behind her, and a camera trap on a nearby trunk.",
-   "context": "This card tells how the Soliga people won forest rights inside a tiger reserve, and what is argued about the case."
+   "context": "This card tells how the Soliga people won forest rights inside a tiger reserve, and what is argued about the case.",
+   "tier": "rec"
   },
   {
    "concept": "Minerals: the hill that is ore to some and home to others",
@@ -246,7 +255,8 @@
     }
    ],
    "art": "A forested hill cut away to show a red-brown layer of ore under the trees, with a small village on its slope and a line of trucks waiting on the plain below.",
-   "context": "This card shows why minerals are the hardest heritage to conserve, using Niyamgiri and Kudremukh."
+   "context": "This card shows why minerals are the hardest heritage to conserve, using Niyamgiri and Kudremukh.",
+   "tier": "opt"
   },
   {
    "concept": "Rivers and dams: a store of water and a blocked road",
@@ -269,7 +279,8 @@
     }
    ],
    "art": "A river seen from the side with a dam across it, deep still water on one side, a thin stream on the other, and silver fish gathered below the wall.",
-   "context": "This card explains what a dam gives and what it blocks, with the hilsa of the Ganga as the example."
+   "context": "This card explains what a dam gives and what it blocks, with the hilsa of the Ganga as the example.",
+   "tier": "opt"
   },
   {
    "concept": "Communities who protect wild animals without being told to",
@@ -292,7 +303,8 @@
     }
    ],
    "art": "A village street with large white storks nesting in the trees above tiled roofs, and children walking to school underneath.",
-   "context": "This card gives four Indian examples of communities protecting wildlife by their own choice, and one honest cost."
+   "context": "This card gives four Indian examples of communities protecting wildlife by their own choice, and one honest cost.",
+   "tier": "rec"
   },
   {
    "concept": "Conserving the variety of crops: seed savers and their critics",
@@ -319,7 +331,8 @@
     }
    ],
    "art": "A table covered with small heaps of rice grains in many colours, from white to red to black, each with a hand-written label.",
-   "context": "This card describes the conserving of old crop varieties and gives three views on how it should be done."
+   "context": "This card describes the conserving of old crop varieties and gives three views on how it should be done.",
+   "tier": "opt"
   },
   {
    "concept": "Rewilding: bringing animals back, and back to what?",
@@ -346,7 +359,8 @@
     }
    ],
    "art": "A cheetah stepping out of a wooden crate onto dry grassland, with a fence line and a watching vehicle far behind.",
-   "context": "This card looks at rewilding through the cheetahs at Kuno and asks which past a restoration should aim for."
+   "context": "This card looks at rewilding through the cheetahs at Kuno and asks which past a restoration should aim for.",
+   "tier": "rec"
   },
   {
    "concept": "When two good things collide: the bustard and the power lines",
@@ -369,7 +383,8 @@
     }
    ],
    "art": "A tall brown-and-white bird flying low over dry grassland towards a row of power pylons, with solar panels shining in the distance.",
-   "context": "This card shows a conflict between two good aims, clean power and a rare bird, and how a court tried to balance them."
+   "context": "This card shows a conflict between two good aims, clean power and a rare bird, and how a court tried to balance them.",
+   "tier": "opt"
   },
   {
    "concept": "How many kinds of living beings are there? The honest answer",
@@ -396,7 +411,8 @@
     }
    ],
    "art": "A large jar almost full of small coloured beads with only a thin top layer labelled, and a scientist's hand lifting out one bead with tweezers.",
-   "context": "This card says honestly how uncertain the total number of species is, and why."
+   "context": "This card says honestly how uncertain the total number of species is, and why.",
+   "tier": "opt"
   },
   {
    "concept": "Why protect? Three reasons, and why they sometimes disagree",
@@ -423,7 +439,8 @@
     }
    ],
    "art": "A large old tree with three people standing before the tree: one holding a water pot, one looking up at a bird's nest, one with hands folded.",
-   "context": "This card sets out three reasons people give for conservation and shows where they pull apart."
+   "context": "This card sets out three reasons people give for conservation and shows where they pull apart.",
+   "tier": "req"
   },
   {
    "concept": "Watching without touching: how a family takes part safely",
@@ -438,7 +455,8 @@
    "perspectives": [],
    "one_view": "The law and the advice of wildlife rescuers agree on keeping distance. It protects the animal and the child.",
    "art": "A child at a window with a notebook, counting birds on a tree outside, with no cage or feeding bowl anywhere.",
-   "context": "This card says how a family can take part in conservation safely, by watching wild animals from a distance."
+   "context": "This card says how a family can take part in conservation safely, by watching wild animals from a distance.",
+   "tier": "opt"
   }
  ],
  "agreed": [

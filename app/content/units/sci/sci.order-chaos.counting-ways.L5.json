@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "The multiplication rule is a fact of arithmetic that you can check by listing small cases.",
    "art": "A branching tree: three dosas at the first level, two chutneys under each, giving six leaf plates.",
-   "context": "This card gives the one rule from which every other count in the lesson is built."
+   "context": "This card gives the one rule from which every other count in the lesson is built.",
+   "tier": "req"
   },
   {
    "concept": "The orders of a row: multiply the counts down to 1",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "The rule follows directly from the multiplication rule, and Bhaskara's answers can be checked by anyone.",
    "art": "Four hands holding a conch, a discus, a mace and a lotus, with small arrows showing two of the objects swapping places.",
-   "context": "This card counts orders, the first of the three main kinds of counting."
+   "context": "This card counts orders, the first of the three main kinds of counting.",
+   "tier": "req"
   },
   {
    "concept": "Order-counts grow so fast that a small pile soon outruns the age of the universe",
@@ -64,7 +66,8 @@
    "perspectives": [],
    "one_view": "These figures are arithmetic, worked out by a computer program from the factorial rule and the measured age of the universe.",
    "art": "A staircase of waiting times: a calendar page for 10 cards, a school uniform growing bigger for 12, a stone-age hunter for 15, a galaxy for 20.",
-   "context": "This card turns a big number into waiting times, so its size can be felt."
+   "context": "This card turns a big number into waiting times, so its size can be felt.",
+   "tier": "req"
   },
   {
    "concept": "Choosing without caring about order: count the orders, then divide out the repeats",
@@ -79,7 +82,8 @@
    "perspectives": [],
    "one_view": "The rule is arithmetic, and the old Indian figures of 63 and 1,820 agree with it exactly.",
    "art": "Four fruits in a row with six looping lines, each joining a different pair.",
-   "context": "This card counts choices where order does not matter, and shows the rule in use in old Indian texts."
+   "context": "This card counts choices where order does not matter, and shows the rule in use in old Indian texts.",
+   "tier": "req"
   },
   {
    "concept": "Pingala's question: how many rhythms can long and short syllables make?",
@@ -102,7 +106,8 @@
     }
    ],
    "art": "A row of small curved and straight marks for light and heavy syllables, branching into 2, 4, 8 and 16 patterns.",
-   "context": "This card shows that counting patterns began, in India, with poets and not with gamblers."
+   "context": "This card shows that counting patterns began, in India, with poets and not with gamblers.",
+   "tier": "rec"
   },
   {
    "concept": "The Meru Prastara: a triangle of numbers that counts combinations",
@@ -125,7 +130,8 @@
     }
    ],
    "art": "A triangle of numbers drawn like a stepped mountain, with two small arrows showing 3 and 3 adding to the 6 below them.",
-   "context": "This card gives the triangle that answers every 'choose some from many' question, and the dispute over its name."
+   "context": "This card gives the triangle that answers every 'choose some from many' question, and the dispute over its name.",
+   "tier": "rec"
   },
   {
    "concept": "Virahanka's count: rhythms measured in beats give 1, 2, 3, 5, 8, 13",
@@ -148,7 +154,8 @@
     }
    ],
    "art": "Rows of short and long blocks filling strips of 1, 2, 3, 4 and 5 beats, with the count 1, 2, 3, 5, 8 written at the side.",
-   "context": "This card shows a famous number pattern arising from counting rhythms, and who found it first."
+   "context": "This card shows a famous number pattern arising from counting rhythms, and who found it first.",
+   "tier": "opt"
   },
   {
    "concept": "A kolam is built from a few moves, and a few moves give a vast number of designs",
@@ -163,7 +170,8 @@
    "perspectives": [],
    "one_view": "The published work of the Siromoneys and Kamala Krithivasan is on record, and the count in the example is plain multiplication.",
    "art": "A woman's hand letting rice flour fall in a looping line around a 3 by 3 grid of dots, with three small move-symbols drawn beside it.",
-   "context": "This card finds the multiplication rule in an everyday art, and credits the Chennai scientists who studied it."
+   "context": "This card finds the multiplication rule in an everyday art, and credits the Chennai scientists who studied it.",
+   "tier": "opt"
   },
   {
    "concept": "An exact arrangement and an outside look are different things, and one look can hide many arrangements",
@@ -178,7 +186,8 @@
    "perspectives": [],
    "one_view": "The two terms are definitions used throughout physics, and the counts come from the Meru Prastara.",
    "art": "A row of ten coins seen close up with each face marked, and the same row seen from far away as a tag reading '5 heads'.",
-   "context": "This card joins the counting rules to the physical world: what we see from outside is a label on a crowd of exact arrangements."
+   "context": "This card joins the counting rules to the physical world: what we see from outside is a label on a crowd of exact arrangements.",
+   "tier": "req"
   },
   {
    "concept": "With many pieces, nearly every arrangement looks the same from outside",
@@ -193,7 +202,8 @@
    "perspectives": [],
    "one_view": "The shares are computed exactly from the Meru Prastara rule, and every measurement on gases agrees with them.",
    "art": "Three bar charts side by side for 10, 100 and 10,000 coins, each a hump, with the hump growing narrower and taller.",
-   "context": "This card gives the main reason messy wins: with many pieces, the even mix holds almost all the arrangements."
+   "context": "This card gives the main reason messy wins: with many pieces, the even mix holds almost all the arrangements.",
+   "tier": "req"
   },
   {
    "concept": "Boltzmann's count: entropy tracks the number of digits in the number of arrangements",
@@ -216,7 +226,8 @@
     }
    ],
    "art": "A gravestone with a short formula, and beside it two dice with a multiplication sign between them and a plus sign between two small tags reading 'digits'.",
-   "context": "This card explains why entropy uses a logarithm, in terms of digits."
+   "context": "This card explains why entropy uses a logarithm, in terms of digits.",
+   "tier": "req"
   },
   {
    "concept": "Every exact order is equally rare, and 'tidy' is a small club that we have named",
@@ -231,7 +242,8 @@
    "perspectives": [],
    "one_view": "That each order is equally likely in a fair shuffle is the definition of fair, and Laplace's point follows from counting.",
    "art": "Two fans of cards, one perfectly sorted and one jumbled, each with an identical tag reading '1 in a 68-digit number'.",
-   "context": "This card corrects a common mistake: tidy orders are not individually rarer, only fewer."
+   "context": "This card corrects a common mistake: tidy orders are not individually rarer, only fewer.",
+   "tier": "opt"
   },
   {
    "concept": "Most orders cannot be described in fewer words than it takes to list them",
@@ -252,7 +264,8 @@
     }
    ],
    "art": "A short label reading 'A to K, four suits' tied to a sorted fan of cards, and a very long paper list trailing from a jumbled fan.",
-   "context": "This card gives a second meaning of 'messy', one that links counting to computers."
+   "context": "This card gives a second meaning of 'messy', one that links counting to computers.",
+   "tier": "opt"
   },
   {
    "concept": "One shuffle leaves a fingerprint: rising runs",
@@ -267,7 +280,8 @@
    "perspectives": [],
    "one_view": "The doubling limit is proved mathematics, and the count of 1,014 was checked by a computer program.",
    "art": "A row of ten numbered slips in the order 1, 6, 2, 7, 3, 8, 4, 9, 5, 10, with one coloured line threading through 1 to 5 and another through 6 to 10.",
-   "context": "This card gives the idea behind the main investigation: a way to measure how mixed a packet really is."
+   "context": "This card gives the idea behind the main investigation: a way to measure how mixed a packet really is.",
+   "tier": "rec"
   },
   {
    "concept": "How many shuffles mix a pack? Seven, by one measure, and it depends on what 'mixed' means",
@@ -288,7 +302,8 @@
     }
    ],
    "art": "A graph with shuffles 1 to 10 along the bottom and a line that stays high until 5, then drops steeply around 7.",
-   "context": "This card shows that even 'how many shuffles?' has more than one right answer, depending on the measure."
+   "context": "This card shows that even 'how many shuffles?' has more than one right answer, depending on the measure.",
+   "tier": "opt"
   },
   {
    "concept": "Could a mixed thing ever return to tidy? Poincaré, Zermelo and Boltzmann",
@@ -309,7 +324,8 @@
     }
    ],
    "art": "A drop of ink spreading in a tumbler of water, with a clock beside it whose single hand has gone round so many times that the turns are drawn as a thick spiral.",
-   "context": "This card takes the toughest objection to 'messy wins' and gives Boltzmann's numerical reply."
+   "context": "This card takes the toughest objection to 'messy wins' and gives Boltzmann's numerical reply.",
+   "tier": "opt"
   },
   {
    "concept": "Is 'messy' in the world, or in how we choose to describe it?",
@@ -330,7 +346,8 @@
     }
    ],
    "art": "The same fan of cards shown twice: once with only its red and black colours visible, looking sorted, and once with the numbers visible, looking jumbled.",
-   "context": "This card raises the deepest open issue of the lesson: how much of 'order' depends on the describer."
+   "context": "This card raises the deepest open issue of the lesson: how much of 'order' depends on the describer.",
+   "tier": "opt"
   },
   {
    "concept": "Counting ways keeps secrets safe: a longer password beats a fancier one",
@@ -345,7 +362,8 @@
    "perspectives": [],
    "one_view": "The counts are multiplication, and security experts everywhere build on them.",
    "art": "Two padlocks: a short one decorated with many kinds of symbols, and a long plain one, with a larger number written under the long one.",
-   "context": "This card puts the multiplication rule to work in something every family uses."
+   "context": "This card puts the multiplication rule to work in something every family uses.",
+   "tier": "opt"
   },
   {
    "concept": "Living cells use the multiplication rule to make millions of defenders from a few hundred pieces",
@@ -360,7 +378,8 @@
    "perspectives": [],
    "one_view": "The joining of gene pieces has been seen directly in DNA from defence cells, and the counts are multiplication.",
    "art": "Three trays of small coloured gene pieces, with one piece lifted from each and joined into a strip, and many different strips fanning out below.",
-   "context": "This card shows that counting ways is something living cells do, and not only something people calculate."
+   "context": "This card shows that counting ways is something living cells do, and not only something people calculate.",
+   "tier": "opt"
   },
   {
    "concept": "Boltzmann's daring guess, and the 'lone observer' problem that sank it",
@@ -385,7 +404,8 @@
     }
    ],
    "art": "A wide grey speckled field with one small bright patch in it, and inside the patch a tiny house with a lit window.",
-   "context": "This card shows the lesson's counting rule deciding a question about the whole universe."
+   "context": "This card shows the lesson's counting rule deciding a question about the whole universe.",
+   "tier": "opt"
   },
   {
    "concept": "Seven ways of saying from three: Jain thinkers counted viewpoints too",
@@ -408,7 +428,8 @@
     }
    ],
    "art": "Three coloured circles, with seven small groups below showing each single circle, each pair and all three together.",
-   "context": "This card ends the ladder by showing the same counting rule at work in philosophy and in medicine."
+   "context": "This card ends the ladder by showing the same counting rule at work in philosophy and in medicine.",
+   "tier": "opt"
   }
  ],
  "agreed": [

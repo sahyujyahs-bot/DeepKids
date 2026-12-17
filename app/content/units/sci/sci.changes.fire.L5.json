@@ -42,7 +42,8 @@
     }
    ],
    "art": "A cut-away lamp flame with small arrows showing fuel gas rising from the wick, air entering at the sides and hot gas leaving the tip, beside a stream of water with similar arrows.",
-   "context": "This card says what kind of thing a flame is: a happening that keeps a shape, like a stream of water."
+   "context": "This card says what kind of thing a flame is: a happening that keeps a shape, like a stream of water.",
+   "tier": "req"
   },
   {
    "concept": "A flame stays in place because two speeds are equal",
@@ -57,7 +58,8 @@
    "perspectives": [],
    "one_view": "The balance of flow speed and burning speed is measured and used in the design of every burner.",
    "art": "A girl walking up a down-moving escalator and staying level with a sign on the wall, beside a stove burner with a blue flame hovering just above the holes.",
-   "context": "This card explains what holds a flame's shape steady, since no skin or container does."
+   "context": "This card explains what holds a flame's shape steady, since no skin or container does.",
+   "tier": "req"
   },
   {
    "concept": "Burning is a chemical reaction that happens in hundreds of small steps",
@@ -72,7 +74,8 @@
    "perspectives": [],
    "one_view": "The step-by-step chemistry of simple flames has been measured in detail and is agreed.",
    "art": "A methane molecule and two oxygen molecules on the left, carbon dioxide and water on the right, and between them a tangle of many small arrows passing through fragments with loose ends.",
-   "context": "This card looks inside the one-line reaction of burning and finds a chain of many quick steps."
+   "context": "This card looks inside the one-line reaction of burning and finds a chain of many quick steps.",
+   "tier": "req"
   },
   {
    "concept": "Fuel and air can sit together for years because burning needs a start-up push",
@@ -87,7 +90,8 @@
    "perspectives": [],
    "one_view": "Activation energy is measured for thousands of reactions and is one of the settled ideas of chemistry.",
    "art": "A boulder resting in a small dip at the top of a long slope, with a hand about to push it over the rim.",
-   "context": "This card explains why things that can burn do not burn all the time."
+   "context": "This card explains why things that can burn do not burn all the time.",
+   "tier": "req"
   },
   {
    "concept": "Smouldering: burning with no flame",
@@ -102,7 +106,8 @@
    "perspectives": [],
    "one_view": "Smouldering is well studied by fire scientists. It is a main cause of deaths in house fires, because the gas reaches sleeping people before any flame appears.",
    "art": "A glowing incense stick tip with a thin line of smoke, beside a cross-section of ground with a red glowing coal seam below cracked earth.",
-   "context": "This card shows that a flame is only one form of burning, and that the flameless form is slower, cooler and often more dangerous."
+   "context": "This card shows that a flame is only one form of burning, and that the flameless form is slower, cooler and often more dangerous.",
+   "tier": "req"
   },
   {
    "concept": "Some fires start by themselves, with no spark",
@@ -117,7 +122,8 @@
    "perspectives": [],
    "one_view": "Self-heating is well understood and is covered by safety rules for storing hay, coal, oil-soaked cloth and grain.",
    "art": "A cut-away haystack coloured cool at the edges and glowing at the centre, with a looped arrow labelled 'heat makes it faster, faster makes more heat'.",
-   "context": "This card applies the idea of a start-up push to fires that seem to come from nowhere."
+   "context": "This card applies the idea of a start-up push to fires that seem to come from nowhere.",
+   "tier": "opt"
   },
   {
    "concept": "The fire triangle is a tool for stopping fires, and it leaves two things out",
@@ -132,7 +138,8 @@
    "perspectives": [],
    "one_view": "Fire scientists agree on the triangle as a practical rule and on its limits.",
    "art": "A triangle with its sides labelled fuel, heat and oxygen, a fourth side sketched in as a dotted line labelled 'chain', and a small firework with a note 'carries its own oxidiser'.",
-   "context": "This card teaches the fire triangle and is honest that 'fire needs oxygen' is a simplification."
+   "context": "This card teaches the fire triangle and is honest that 'fire needs oxygen' is a simplification.",
+   "tier": "req"
   },
   {
    "concept": "Phlogiston: the wrong theory of burning that explained a great deal",
@@ -155,7 +162,8 @@
     }
    ],
    "art": "A chemist of the 1700s beside a bench with a burning candle under a glass jar, a heap of charcoal and a lump of metal ore, with faint wisps labelled 'phlogiston' leaving each one.",
-   "context": "This card gives the old theory of fire at its strongest, so that its fall can be understood fairly."
+   "context": "This card gives the old theory of fire at its strongest, so that its fall can be understood fairly.",
+   "tier": "rec"
   },
   {
    "concept": "The fact phlogiston could not handle: metals get heavier when they burn",
@@ -170,7 +178,8 @@
    "perspectives": [],
    "one_view": "The weight gain is measured and agreed. How long a theory should be kept after such a fact turns up is a question historians still discuss.",
    "art": "A balance with a shiny lump of tin on one pan and a heavier-reading pile of grey powder on the other, with a puzzled chemist looking on.",
-   "context": "This card gives the single measurement that phlogiston could not explain without strain."
+   "context": "This card gives the single measurement that phlogiston could not explain without strain.",
+   "tier": "rec"
   },
   {
    "concept": "Three people and one gas: who discovered oxygen?",
@@ -197,7 +206,8 @@
     }
    ],
    "art": "Three portraits in a row, a pharmacist with a small flask, a minister with a large lens and a man with a precise balance, each looking at the same glass jar in the middle.",
-   "context": "This card tells how oxygen was found and shows that 'who discovered it' can be a harder question than it sounds."
+   "context": "This card tells how oxygen was found and shows that 'who discovered it' can be a harder question than it sounds.",
+   "tier": "rec"
   },
   {
    "concept": "The people left out: Marie-Anne Paulze Lavoisier, Claudine Picardet and Elizabeth Fulhame",
@@ -212,7 +222,8 @@
    "perspectives": [],
    "one_view": "The translations, the plates and Fulhame's book survive and can be read. How to weigh each person's share is a matter of judgment.",
    "art": "Three women at three desks: one engraving a plate of laboratory glassware, one writing with books in several languages open beside her, and one holding a piece of cloth over a dish in a small home laboratory.",
-   "context": "This card names three women whose work the story of oxygen usually leaves out."
+   "context": "This card names three women whose work the story of oxygen usually leaves out.",
+   "tier": "opt"
   },
   {
    "concept": "The winner was also wrong: oxygen does not make acids, and heat is not a fluid",
@@ -227,7 +238,8 @@
    "perspectives": [],
    "one_view": "Both errors are plainly recorded. They show that the person who overturns a wrong theory can hold others just as wrong.",
    "art": "A page from an old table of elements with 'light' and 'caloric' at the top of the list, and a cannon barrel being bored with heat shimmering off it.",
-   "context": "This card shows that replacing a wrong theory with a better one does not make everything in the better one right."
+   "context": "This card shows that replacing a wrong theory with a better one does not make everything in the better one right.",
+   "tier": "opt"
   },
   {
    "concept": "Fire is younger than life: both the fuel and the oxygen were made by living beings",
@@ -242,7 +254,8 @@
    "perspectives": [],
    "one_view": "The charcoal record and the oxygen limits are measured. Exactly how much oxygen the air held at each time is still being worked out.",
    "art": "A long timeline of the Earth with a thin band at the far right coloured orange and labelled 'fire', beginning where small green plants first appear on land.",
-   "context": "This card shows that fire depends on life twice over, for its fuel and for its oxygen."
+   "context": "This card shows that fire depends on life twice over, for its fuel and for its oxygen.",
+   "tier": "req"
   },
   {
    "concept": "The Earth is the only world where fire is known",
@@ -257,7 +270,8 @@
    "perspectives": [],
    "one_view": "No fire has been observed away from the Earth. Whether some far planet has both oxygen and fuel is unknown.",
    "art": "Four small worlds in a row, Venus, Earth, Mars and Titan, with a single small flame drawn only on the Earth.",
-   "context": "This card places fire in the solar system and finds it on one world only, the one with life."
+   "context": "This card places fire in the solar system and finds it on one world only, the one with life.",
+   "tier": "opt"
   },
   {
    "concept": "Is fire alive?",
@@ -284,7 +298,8 @@
     }
    ],
    "art": "A checklist with the rows 'takes in', 'gives out', 'grows', 'makes more', 'has cells', 'passes on instructions', and four columns headed flame, seed, virus and cow, with ticks and blanks.",
-   "context": "This card takes a child's question seriously and shows that the answer depends on a definition science has not settled."
+   "context": "This card takes a child's question seriously and shows that the answer depends on a definition science has not settled.",
+   "tier": "opt"
   },
   {
    "concept": "Flames, whirlpools and living bodies are patterns kept going by a flow",
@@ -307,7 +322,8 @@
     }
    ],
    "art": "A flame, a whirlpool in a basin and a child, each with arrows flowing in and out, drawn in a row under the words 'the pattern stays, the stuff passes through'.",
-   "context": "This card gives a way of seeing what fire and living bodies truly share, and where the likeness stops."
+   "context": "This card gives a way of seeing what fire and living bodies truly share, and where the likeness stops.",
+   "tier": "opt"
   },
   {
    "concept": "Fire in Indian thought and in other traditions: Agni, the five elements and the tended flame",
@@ -330,7 +346,8 @@
     }
    ],
    "art": "A hill at dusk with a large flame at its summit and rows of small clay lamps on doorsteps below, and in a corner a simple diagram of five linked circles.",
-   "context": "This card gives the place of fire in Indian and other old ways of thinking, and says how their idea of an element differs from chemistry's."
+   "context": "This card gives the place of fire in Indian and other old ways of thinking, and says how their idea of an element differs from chemistry's.",
+   "tier": "opt"
   },
   {
    "concept": "Plants and animals of fire country are shaped by fire, and some depend on it",
@@ -353,7 +370,8 @@
     }
    ],
    "art": "A blackened patch of grassland with fresh green shoots rising from the bases of burnt tufts, a thick-barked pine with a scorched trunk and green crown, and a small beetle on a charred log.",
-   "context": "This card shows fire as part of how some living communities work, and gives two views of India's grassy woodlands."
+   "context": "This card shows fire as part of how some living communities work, and gives two views of India's grassy woodlands.",
+   "tier": "opt"
   },
   {
    "concept": "People who manage land with fire: Aboriginal cultural burning, and the argument in India",
@@ -380,7 +398,8 @@
     }
    ],
    "art": "A woman walking through open woodland trailing a low line of small flames through leaf litter, with tall unburnt trees above and a mosaic of burnt and unburnt patches behind.",
-   "context": "This card gives the knowledge of peoples who manage land with fire, and the honest disagreement about using it in India today."
+   "context": "This card gives the knowledge of peoples who manage land with fire, and the honest disagreement about using it in India today.",
+   "tier": "opt"
   },
   {
    "concept": "Putting out every fire can lead to worse fires",
@@ -403,7 +422,8 @@
     }
    ],
    "art": "Two versions of the same hillside: one with a patchwork of small old burn scars and open ground, the other thick with dead undergrowth and a wall of flame climbing through it.",
-   "context": "This card applies the fire triangle to a whole landscape and explains a result that surprised the people whose job was to stop fires."
+   "context": "This card applies the fire triangle to a whole landscape and explains a result that surprised the people whose job was to stop fires.",
+   "tier": "opt"
   },
   {
    "concept": "How a wildfire travels: glowing heat, rising air and flying embers",
@@ -418,7 +438,8 @@
    "perspectives": [],
    "one_view": "The three ways a wildfire spreads are measured and form the basis of fire fighting everywhere.",
    "art": "A hillside fire in cross-section with wavy lines of heat reaching ahead of the flames, flames leaning uphill, and small glowing embers arcing over a cleared strip to land far ahead.",
-   "context": "This card explains why wildfires move in ways that surprise people, using what the lesson has said about heat and flow."
+   "context": "This card explains why wildfires move in ways that surprise people, using what the lesson has said about heat and flow.",
+   "tier": "opt"
   },
   {
    "concept": "Engineering with fire: from the cooking fire to the rocket engine, the task is to control the mix",
@@ -433,7 +454,8 @@
    "perspectives": [],
    "one_view": "These are established engineering practice. How quickly households can move to cleaner cooking is a question of cost and supply, not of science.",
    "art": "A row of four fires from left to right: three stones under a pot with thick smoke, a gas burner with a blue flame, a cut-away engine cylinder with a small flash, and a rocket engine with a clear plume.",
-   "context": "This card shows how people put fire to work, and what poor control of it costs."
+   "context": "This card shows how people put fire to work, and what poor control of it costs.",
+   "tier": "opt"
   }
  ],
  "agreed": [

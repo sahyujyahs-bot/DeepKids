@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "This three-way sorting is a working tool and not a law. Whether a sharp line can be drawn at all is argued in the next card.",
    "art": "Three trays in a row labelled with a tick, a pair of crossed pencils and a mask, with arrows showing a few cards moving from one tray to another.",
-   "context": "This card gives a simple way of sorting claims, and warns that the sorting is rough."
+   "context": "This card gives a simple way of sorting claims, and warns that the sorting is rough.",
+   "tier": "req"
   },
   {
    "concept": "Is there a sharp line between science and pseudoscience? Philosophers disagree",
@@ -60,7 +61,8 @@
     }
    ],
    "art": "A long strip shading gradually from white to black, with a clear sun at one end, a clear moon at the other, and a question mark in the grey middle.",
-   "context": "This card gives the real argument about where science ends, so that the warning signs in the next cards are used with care."
+   "context": "This card gives the real argument about where science ends, so that the warning signs in the next cards are used with care.",
+   "tier": "req"
   },
   {
    "concept": "A real scientific debate has rules: the ash of Toba and the tools of Jwalapuram",
@@ -82,7 +84,8 @@
     }
    ],
    "art": "A cut-away of a dig with a pale band of ash across the middle, stone tools marked below and above the band, and two scientists pointing at different layers.",
-   "context": "This card shows what a real argument among scientists looks like, using a site in South India."
+   "context": "This card shows what a real argument among scientists looks like, using a site in South India.",
+   "tier": "req"
   },
   {
    "concept": "Ancient India named three kinds of debate, and only one of them seeks the truth",
@@ -104,7 +107,8 @@
     }
    ],
    "art": "Three pairs of debaters under a tree: one pair examining an object together, one pair shouting past each other, and one pair in which a person stands with folded arms shaking their head.",
-   "context": "This card gives an old Indian tool for telling an honest debate from a contest and from mere attack."
+   "context": "This card gives an old Indian tool for telling an honest debate from a contest and from mere attack.",
+   "tier": "opt"
   },
   {
    "concept": "First warning sign: the effect vanishes when the tester does not know the answer",
@@ -118,7 +122,8 @@
    "perspectives": [],
    "one_view": "That blinding removes this kind of effect has been shown repeatedly. A few of the Munich organisers read their own data more hopefully, and later analysis by others found no skill.",
    "art": "A barn drawn in section, with a person walking the upper floor holding a forked stick and a small pipe on a trolley hidden beneath the floorboards.",
-   "context": "This card gives the first sign of a doubtful claim, and explains why the tester must not know the answer."
+   "context": "This card gives the first sign of a doubtful claim, and explains why the tester must not know the answer.",
+   "tier": "req"
   },
   {
    "concept": "Second warning sign: an effect that stays at the edge of what can be detected",
@@ -140,7 +145,8 @@
     }
    ],
    "art": "A glass jar with a metal rod and wires on a laboratory bench, a thermometer beside it, and a graph line that wobbles just above zero without ever rising.",
-   "context": "This card gives the second sign of a doubtful claim, with a famous case in which Indian laboratories also took part."
+   "context": "This card gives the second sign of a doubtful claim, with a famous case in which Indian laboratories also took part.",
+   "tier": "req"
   },
   {
    "concept": "Third warning sign: a claim that is counted right whatever happens, and how astrology was tested",
@@ -166,7 +172,8 @@
     }
    ],
    "art": "A birth chart drawn as a square grid, a sealed envelope beside it, and a coin standing on its edge between them.",
-   "context": "This card gives the third sign of a doubtful claim, and a careful Indian test of astrology, told with respect for all sides."
+   "context": "This card gives the third sign of a doubtful claim, and a careful Indian test of astrology, told with respect for all sides.",
+   "tier": "req"
   },
   {
    "concept": "Fourth warning sign: scientific words used for their sound",
@@ -180,7 +187,8 @@
    "perspectives": [],
    "one_view": "The scientific meanings of these words are fixed by how they are measured, and scientists agree on them.",
    "art": "A glossy bottle label crowded with the words 'quantum', 'energy' and 'chemical-free', and beside it a plain ruler, a thermometer and a weighing scale.",
-   "context": "This card gives the fourth sign of a doubtful claim: scientific words used without anything measured."
+   "context": "This card gives the fourth sign of a doubtful claim: scientific words used without anything measured.",
+   "tier": "opt"
   },
   {
    "concept": "Fifth warning sign: a huge claim resting on small evidence",
@@ -195,7 +203,8 @@
    "perspectives": [],
    "one_view": "That bigger claims need stronger evidence is accepted throughout science. The astronomer Carl Sagan made the saying famous, and it goes back at least to the mathematician Laplace.",
    "art": "A balance with a huge speech bubble on one pan and a single small weight on the other, the pan with the bubble sinking.",
-   "context": "This card gives the fifth sign of a doubtful claim, with a case from Tamil Nadu."
+   "context": "This card gives the fifth sign of a doubtful claim, with a case from Tamil Nadu.",
+   "tier": "req"
   },
   {
    "concept": "'They laughed at Galileo' proves nothing: what the outsiders who were right did differently",
@@ -209,7 +218,8 @@
    "perspectives": [],
    "one_view": "The ulcer story is documented history, and the logic of the point is not disputed.",
    "art": "A large crowd of small figures each holding up a paper, with a spotlight on only two of them whose papers are being copied by others.",
-   "context": "This card answers a common argument for fringe claims, and shows what really separates a rejected truth from a rejected mistake."
+   "context": "This card answers a common argument for fringe claims, and shows what really separates a rejected truth from a rejected mistake.",
+   "tier": "rec"
   },
   {
    "concept": "Science goes wrong inside science too: honest error and fraud are different things",
@@ -223,7 +233,8 @@
    "perspectives": [],
    "one_view": "These cases are fully documented. They show both that science makes mistakes and that it has ways of catching them, some quick and some very slow.",
    "art": "Two graphs side by side with the same jagged line, a magnifying glass over them, and a woman scientist pointing at the matching wiggles.",
-   "context": "This card shows that science's own results can be wrong, and separates honest error from fraud."
+   "context": "This card shows that science's own results can be wrong, and separates honest error from fraud.",
+   "tier": "opt"
   },
   {
    "concept": "Many published findings do not repeat, and scientists are changing their habits because of it",
@@ -237,7 +248,8 @@
    "perspectives": [],
    "one_view": "The replication results are published and broadly accepted. How bad the problem is in each field is still argued, and appears in the challenging views.",
    "art": "A row of ten test tubes of which only four are filled, and a hand writing a plan on a sheet with a clock above it showing a time before the experiment.",
-   "context": "This card shows a weakness inside ordinary science, and what scientists are doing about it."
+   "context": "This card shows a weakness inside ordinary science, and what scientists are doing about it.",
+   "tier": "rec"
   },
   {
    "concept": "A debate can be manufactured: doubt as a product",
@@ -251,7 +263,8 @@
    "perspectives": [],
    "one_view": "The tobacco and lead campaigns are documented from the companies' own papers, many of them released by courts.",
    "art": "A factory chimney whose smoke forms a large question mark over a town, while a scientist on a hill holds up a core of ice with dark bands near the top.",
-   "context": "This card shows how a false appearance of scientific debate can be created on purpose, and how to spot it."
+   "context": "This card shows how a false appearance of scientific debate can be created on purpose, and how to spot it.",
+   "tier": "opt"
   },
   {
    "concept": "Agreement among experts counts for most when different kinds of evidence point the same way",
@@ -273,7 +286,8 @@
     }
    ],
    "art": "Five ropes of different colours and textures, coming from five directions, all tied to the same ring.",
-   "context": "This card explains when expert agreement deserves trust, and why different kinds of evidence matter more than numbers of people."
+   "context": "This card explains when expert agreement deserves trust, and why different kinds of evidence matter more than numbers of people.",
+   "tier": "rec"
   },
   {
    "concept": "Old remedies and local knowledge are neither proven nor false until tested, and some have passed brilliantly",
@@ -300,7 +314,8 @@
     }
    ],
    "art": "An old handwritten book open beside a sprig of a feathery plant in a beaker of water, and a woman scientist reading the page.",
-   "context": "This card shows how traditional knowledge can be tested fairly, with cases that passed and one that has not so far."
+   "context": "This card shows how traditional knowledge can be tested fairly, with cases that passed and one that has not so far.",
+   "tier": "opt"
   },
   {
    "concept": "A frontier case: do plants learn and remember? Scientists are arguing now",
@@ -322,7 +337,8 @@
     }
    ],
    "art": "A potted touch-me-not on a small sliding platform, with leaves folded in the first picture and open in the second after the same drop.",
-   "context": "This card gives a question that scientists are truly arguing about today, and shows how to recognise a real frontier debate."
+   "context": "This card gives a question that scientists are truly arguing about today, and shows how to recognise a real frontier debate.",
+   "tier": "opt"
   },
   {
    "concept": "Even scientists argue about the label: the 2023 quarrel over theories of consciousness",
@@ -344,7 +360,8 @@
     }
    ],
    "art": "Two groups of scientists at one long table signing the same sheet of test rules, and behind them a third group holding up a banner with a single stern word crossed by a question mark.",
-   "context": "This card shows that scientists themselves dispute where the line of science lies, in a live argument about consciousness."
+   "context": "This card shows that scientists themselves dispute where the line of science lies, in a live argument about consciousness.",
+   "tier": "opt"
   },
   {
    "concept": "The easiest person to fool is yourself, and there are habits that guard against it",
@@ -358,7 +375,8 @@
    "perspectives": [],
    "one_view": "These habits are taught across the sciences, and nobody argues against them, though everybody sometimes fails to keep them.",
    "art": "A child writing a prediction on a slip of paper and sealing it in an envelope before lifting a tumbler to look underneath.",
-   "context": "This card turns the lesson's questions on the reader, and gives habits for not fooling oneself."
+   "context": "This card turns the lesson's questions on the reader, and gives habits for not fooling oneself.",
+   "tier": "opt"
   }
  ],
  "agreed": [

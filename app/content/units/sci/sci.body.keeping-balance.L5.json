@@ -180,7 +180,8 @@
     "A flush tank: the float, then the arm, then the inlet tap."
    ],
    "perspectives": [],
-   "art": "A circle of three boxes labelled sensor, control centre and effector, joined by arrows, with a fourth arrow from the effector back through 'the level' to the sensor."
+   "art": "A circle of three boxes labelled sensor, control centre and effector, joined by arrows, with a fourth arrow from the effector back through 'the level' to the sensor.",
+   "tier": "req"
   },
   {
    "concept": "Closed loop or open loop: does the news come back?",
@@ -193,7 +194,8 @@
     "Pouring with eyes shut is open loop. Pouring while watching the level is closed loop."
    ],
    "perspectives": [],
-   "art": "Two drawings side by side: a tap filling a bucket that overflows with nobody watching, and a flush tank whose float has shut its tap."
+   "art": "Two drawings side by side: a tap filling a bucket that overflows with nobody watching, and a flush tank whose float has shut its tap.",
+   "tier": "req"
   },
   {
    "concept": "Set point, error and negative feedback",
@@ -206,7 +208,8 @@
     "A float in a flush tank is below its set height, so the tap is open. As the float rises, the error shrinks to nothing and the tap shuts."
    ],
    "perspectives": [],
-   "art": "A horizontal dotted line labelled set point, with a wavy level line above and below it and small arrows always pointing back towards the dotted line."
+   "art": "A horizontal dotted line labelled set point, with a wavy level line above and below it and small arrows always pointing back towards the dotted line.",
+   "tier": "req"
   },
   {
    "concept": "Delay: a loop must go round faster than the change it is correcting",
@@ -219,7 +222,8 @@
     "When the hot tap takes a few seconds to answer, people turn it too far, and then too far back."
    ],
    "perspectives": [],
-   "art": "A short pencil tipping over quickly beside a long stick tipping slowly, with a small clock under each showing a shorter and a longer time."
+   "art": "A short pencil tipping over quickly beside a long stick tipping slowly, with a small clock under each showing a shorter and a longer time.",
+   "tier": "req"
   },
   {
    "concept": "Standing up: the blood pressure loop",
@@ -232,7 +236,8 @@
     "Astronauts back from months in orbit often feel faint when they first stand, because their loop has had no practice against gravity."
    ],
    "perspectives": [],
-   "art": "A child lying down and the same child standing, with the blood in the standing body drawn pulled a little towards the legs, and small sensors marked in the neck with a nerve going to the brainstem."
+   "art": "A child lying down and the same child standing, with the blood in the standing body drawn pulled a little towards the legs, and small sensors marked in the neck with a nerve going to the brainstem.",
+   "tier": "req"
   },
   {
    "concept": "Control centres: the brain, and cells that are their own control",
@@ -245,7 +250,8 @@
     "One cell as sensor and control: a beta cell in the pancreas for glucose."
    ],
    "perspectives": [],
-   "art": "A body outline with the brainstem, the hypothalamus and the pancreas each marked by a small circle of arrows."
+   "art": "A body outline with the brainstem, the hypothalamus and the pancreas each marked by a small circle of arrows.",
+   "tier": "rec"
   },
   {
    "concept": "Machines with loops: the float, the bending strip and the spinning balls",
@@ -258,7 +264,8 @@
     "Voltage stabiliser beside a fridge or television: it senses the mains voltage and switches its coils to correct the voltage."
    ],
    "perspectives": [],
-   "art": "Three small drawings in a row: a float valve in a tank, a bent two-metal strip opening a switch, and a pair of spinning balls on a steam engine."
+   "art": "Three small drawings in a row: a float valve in a tank, a bent two-metal strip opening a switch, and a pair of spinning balls on a steam engine.",
+   "tier": "opt"
   },
   {
    "concept": "On-off control and how-much control",
@@ -271,7 +278,8 @@
     "Shivering can be a small tremble or a strong shake, depending on how cold you are."
    ],
    "perspectives": [],
-   "art": "Two graphs side by side: a sharp zigzag round a dotted line labelled on-off, and a gentle wave that settles onto the dotted line labelled how-much."
+   "art": "Two graphs side by side: a sharp zigzag round a dotted line labelled on-off, and a gentle wave that settles onto the dotted line labelled how-much.",
+   "tier": "opt"
   },
   {
    "concept": "Loops inside one cell",
@@ -284,7 +292,8 @@
     "The guard cells round each tiny pore in a leaf close the pore when the plant is short of water."
    ],
    "perspectives": [],
-   "art": "A rod-shaped bacterium with thin tails swimming towards a cloud of sugar dots, with a small circle of arrows drawn inside the cell."
+   "art": "A rod-shaped bacterium with thin tails swimming towards a cloud of sugar dots, with a small circle of arrows drawn inside the cell.",
+   "tier": "opt"
   },
   {
    "concept": "When a loop is broken, and how people mend it",
@@ -297,7 +306,8 @@
     "A helper who fans and cools a person with heatstroke is acting as that person's effector. Heatstroke needs a doctor quickly."
    ],
    "perspectives": [],
-   "art": "A girl with a small round sensor patch on her upper arm and a small pump clipped at her waist, with a dotted line joining the two."
+   "art": "A girl with a small round sensor patch on her upper arm and a small pump clipped at her waist, with a dotted line joining the two.",
+   "tier": "rec"
   },
   {
    "concept": "Is a set point really written somewhere in the body?",
@@ -318,7 +328,8 @@
      "explanation": "There is no single controller and no stored number. Sweating, shivering and skin blood flow are separate loops, each with its own sensors and its own switching temperature. They seem to agree only because they all respond to the same body temperature. The steady 37 degrees is what their combined action produces."
     }
    ],
-   "art": "A brain with a thermostat dial drawn inside it and a large question mark over the dial."
+   "art": "A brain with a thermostat dial drawn inside it and a large question mark over the dial.",
+   "tier": "opt"
   },
   {
    "concept": "Does a loop want something?",
@@ -343,7 +354,8 @@
      "explanation": "A bacterium's swimming is chemistry that evolution has tuned. They call it goal-directed, and they avoid the word 'want' for a single cell."
     }
    ],
-   "art": "A thermostat dial and a swimming bacterium side by side, each with a small thought bubble holding a question mark."
+   "art": "A thermostat dial and a swimming bacterium side by side, each with a small thought bubble holding a question mark.",
+   "tier": "opt"
   },
   {
    "concept": "Does the Earth keep its own temperature steady?",
@@ -364,7 +376,8 @@
      "explanation": "Living beings do change the air and the sea, and some loops are real. But nothing shows that the whole planet is regulated for the good of life. Some changes made by living beings seem to have harmed most other life."
     }
    ],
-   "art": "The Earth seen from space with a circle of arrows round it passing through rain, rock, sea and air."
+   "art": "The Earth seen from space with a circle of arrows round it passing through rain, rock, sea and air.",
+   "tier": "opt"
   }
  ],
  "agreed": [

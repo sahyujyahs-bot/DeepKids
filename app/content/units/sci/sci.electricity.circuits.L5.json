@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "What a circuit diagram is has been agreed by the people who draw and use them. The different ways of drawing the symbols come in the next card.",
    "art": "On the left a messy photo-like drawing of a torch circuit with curling wires. On the right the same circuit as a square diagram, with an arrow labelled 'what is joined to what'.",
-   "context": "This card says what a circuit diagram is and the one question it answers."
+   "context": "This card says what a circuit diagram is and the one question it answers.",
+   "tier": "req"
   },
   {
    "concept": "The symbols: a cell is a long and a short line, a lamp is a circle with a cross, a switch is a lifted gap",
@@ -57,7 +58,8 @@
     }
    ],
    "art": "A chart of symbols in two columns: cell, battery of three cells, wire, joined wires with a dot, crossing wires, lamp as circle with cross, lamp as circle with loop, open switch, closed switch, LED.",
-   "context": "This card teaches the symbols you need to draw a circuit, and shows that people in different places draw two of them differently."
+   "context": "This card teaches the symbols you need to draw a circuit, and shows that people in different places draw two of them differently.",
+   "tier": "req"
   },
   {
    "concept": "A diagram is a model, and a model leaves things out on purpose",
@@ -81,7 +83,8 @@
     }
    ],
    "art": "A metro map with straight coloured lines beside the real winding route of the same line on a city map.",
-   "context": "This card explains that a diagram is a model, and that leaving things out is what makes a model useful."
+   "context": "This card explains that a diagram is a model, and that leaving things out is what makes a model useful.",
+   "tier": "req"
   },
   {
    "concept": "One circuit can have many correct diagrams, and one diagram can be built in many ways",
@@ -96,7 +99,8 @@
    "perspectives": [],
    "one_view": "This follows from what a diagram keeps and what it leaves out, and you can check it by listing the joins.",
    "art": "Three differently shaped drawings of the same one-cell, one-lamp circuit, with a tick, and a fourth with a line that does not reach the cell, with a cross.",
-   "context": "This card shows how to tell if two different-looking diagrams are the same circuit."
+   "context": "This card shows how to tell if two different-looking diagrams are the same circuit.",
+   "tier": "opt"
   },
   {
    "concept": "To read a diagram, trace the loop with your finger from one terminal of the cell back to the other",
@@ -111,7 +115,8 @@
    "perspectives": [],
    "one_view": "Tracing the loop is a method, and anyone can check that it gives the right answer by building the circuit.",
    "art": "A child's finger following the line of a square circuit diagram, with small footprints showing the path round and back to the cell.",
-   "context": "This card gives the way to read any circuit diagram: follow the loop all the way round."
+   "context": "This card gives the way to read any circuit diagram: follow the loop all the way round.",
+   "tier": "req"
   },
   {
    "concept": "In a series circuit, every part sits in one single loop",
@@ -126,7 +131,8 @@
    "perspectives": [],
    "one_view": "The meaning of 'series' is a definition that engineers agree on.",
    "art": "A square diagram with a battery of two cells, a switch and two lamps all on one loop, and beside it a ring of beads on a string.",
-   "context": "This card says what a series circuit is and how to spot one on a diagram."
+   "context": "This card says what a series circuit is and how to spot one on a diagram.",
+   "tier": "req"
   },
   {
    "concept": "Current is the flow of electric charge, and it is the same at every point of a series loop",
@@ -149,7 +155,8 @@
     }
    ],
    "art": "A series loop with two lamps and three small meters, one before, one between and one after the lamps, all showing the same reading.",
-   "context": "This card says what current is and tests the common idea that a lamp uses up current."
+   "context": "This card says what current is and tests the common idea that a lamp uses up current.",
+   "tier": "req"
   },
   {
    "concept": "The push of the cells is called voltage, and in a series loop it is shared out among the parts",
@@ -164,7 +171,8 @@
    "perspectives": [],
    "one_view": "The sharing of voltage in a series loop is measured with a voltmeter and agreed. What voltage is, in terms of energy and charge, is one account that physicists share.",
    "art": "A series loop with a battery marked 3 volts and two lamps, each with a bracket marked 1.5 volts, and the sum 1.5 + 1.5 = 3 written below.",
-   "context": "This card names the push of the cells, voltage, and shows how a series loop shares it out."
+   "context": "This card names the push of the cells, voltage, and shows how a series loop shares it out.",
+   "tier": "req"
   },
   {
    "concept": "Every part resists the current, and in series the resistances add up",
@@ -187,7 +195,8 @@
     }
    ],
    "art": "A zoomed-in view of electrons as small dots bumping between rows of atoms in a thin lamp wire, with the wire glowing.",
-   "context": "This card names resistance and explains why adding lamps in series lowers the current for all of them."
+   "context": "This card names resistance and explains why adding lamps in series lowers the current for all of them.",
+   "tier": "rec"
   },
   {
    "concept": "One gap anywhere stops every part of a series loop",
@@ -202,7 +211,8 @@
    "perspectives": [],
    "one_view": "This follows directly from a series circuit having one path, and any child can test it with a cell circuit.",
    "art": "A series string of five lamps with the third one broken and all five dark, and a small fuse symbol drawn in the loop.",
-   "context": "This card shows the weakness of a series loop and how engineers turn it into a safety feature."
+   "context": "This card shows the weakness of a series loop and how engineers turn it into a safety feature.",
+   "tier": "rec"
   },
   {
    "concept": "A switch works the same wherever it sits in a series loop",
@@ -217,7 +227,8 @@
    "perspectives": [],
    "one_view": "The position test gives the same result every time, and the reason follows from the loop having one path.",
    "art": "Two square diagrams side by side, one with the switch before the lamp and one after it, both switches open and both lamps dark.",
-   "context": "This card tests the idea that a switch only controls what comes after it."
+   "context": "This card tests the idea that a switch only controls what comes after it.",
+   "tier": "opt"
   },
   {
    "concept": "Cells joined in series make a battery, and their voltages add",
@@ -240,7 +251,8 @@
     }
    ],
    "art": "Three AA cells in a row, plus to minus, with the three-cell battery symbol below and the sum 1.5 + 1.5 + 1.5 = 4.5 volts.",
-   "context": "This card explains the word battery, how to draw one, and why cells in series push harder."
+   "context": "This card explains the word battery, how to draw one, and why cells in series push harder.",
+   "tier": "opt"
   },
   {
    "concept": "The arrow on a diagram points from plus to minus, and the electrons move the other way",
@@ -263,7 +275,8 @@
     }
    ],
    "art": "A series loop with a large arrow marked 'conventional current' going from the long line of the cell round to the short line, and small dots marked 'electrons' drifting the other way.",
-   "context": "This card explains why the arrow on diagrams and the movement of electrons point opposite ways."
+   "context": "This card explains why the arrow on diagrams and the movement of electrons point opposite ways.",
+   "tier": "rec"
   },
   {
    "concept": "Electrons drift slower than a snail, yet the lamp lights at once",
@@ -278,7 +291,8 @@
    "perspectives": [],
    "one_view": "Drift speed and signal speed have both been measured many times, and physicists agree on them.",
    "art": "A wire shown as a tube packed with dots along its whole length, a snail next to the wire for scale, and a wavy arrow marked 'the push' racing round the loop.",
-   "context": "This card clears up how a lamp can light at once when the electrons themselves move very slowly."
+   "context": "This card clears up how a lamp can light at once when the electrons themselves move very slowly.",
+   "tier": "opt"
   },
   {
    "concept": "Two models of a circuit, the water loop and the rope loop, and where each one fails",
@@ -301,7 +315,8 @@
     }
    ],
    "art": "Two panels: a pump pushing water round a pipe loop with one narrow section, and two children holding a loop of rope, one pulling and one gripping.",
-   "context": "This card compares two ways of picturing a circuit and shows that every model has a place where it stops working."
+   "context": "This card compares two ways of picturing a circuit and shows that every model has a place where it stops working.",
+   "tier": "opt"
   },
   {
    "concept": "The energy reaches the lamp through the space around the wires",
@@ -324,7 +339,8 @@
     }
    ],
    "art": "A simple loop of cell and lamp with faint arrows flowing through the space beside the wires from the cell to the lamp.",
-   "context": "This card gives the deeper answer to how energy gets from the cell to the lamp, and why two honest descriptions exist."
+   "context": "This card gives the deeper answer to how energy gets from the cell to the lamp, and why two honest descriptions exist.",
+   "tier": "opt"
   },
   {
    "concept": "What is electric charge? Science can measure it, and cannot say what it is",
@@ -347,7 +363,8 @@
     }
    ],
    "art": "Two small spheres marked with a minus sign pushing apart with a question mark between them.",
-   "context": "This card tells you plainly that the word 'charge' names something science can measure and has not explained."
+   "context": "This card tells you plainly that the word 'charge' names something science can measure and has not explained.",
+   "tier": "opt"
   },
   {
    "concept": "Living beings build series circuits too: the electric eel stacks thousands of cells",
@@ -362,7 +379,8 @@
    "perspectives": [],
    "one_view": "The structure of the eel's electric organ and the voltages have been measured directly.",
    "art": "A side view of an electric eel with a zoomed-in strip of the body showing rows of flat cells stacked like a pile of coins, each marked 0.15 volt.",
-   "context": "This card shows that the series rule, voltages add, is used by a living fish as well as by a torch."
+   "context": "This card shows that the series rule, voltages add, is used by a living fish as well as by a torch.",
+   "tier": "opt"
   },
   {
    "concept": "From a diagram on paper to a chip with billions of parts",
@@ -377,7 +395,8 @@
    "perspectives": [],
    "one_view": "This card describes how engineers work, which is a matter of record.",
    "art": "A phone chip the size of a fingernail beside a huge wall of tiny circuit diagrams, with one block zoomed in to show familiar symbols.",
-   "context": "This card follows the circuit diagram from a child's torch to the largest circuits people make."
+   "context": "This card follows the circuit diagram from a child's torch to the largest circuits people make.",
+   "tier": "opt"
   }
  ],
  "agreed": [

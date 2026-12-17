@@ -45,7 +45,8 @@
     }
    ],
    "art": "A great tree whose branches end in a banyan, a crow, a mushroom, a child and a rod-shaped bacterium, all meeting in one trunk labelled 'one example'.",
-   "context": "This card explains the basic limit on all thinking about life elsewhere: we know only one kind."
+   "context": "This card explains the basic limit on all thinking about life elsewhere: we know only one kind.",
+   "tier": "req"
   },
   {
    "concept": "'Extreme' is our word: many beings need conditions that would harm us",
@@ -59,7 +60,8 @@
    "perspectives": [],
    "one_view": "These beings and their preferred conditions are measured in laboratories. The only thing questioned here is the name we give them.",
    "art": "Three small scenes: a steaming yellow acid pool, a round green lake in a crater, and a dark sea floor, each with a magnified circle showing thriving clusters of microbes.",
-   "context": "This card widens the idea of a home, and points out the human-centred slant in the word 'extreme'."
+   "context": "This card widens the idea of a home, and points out the human-centred slant in the word 'extreme'.",
+   "tier": "req"
   },
   {
    "concept": "Growth has measured limits of heat, cold and dryness, and they rule some places out",
@@ -81,7 +83,8 @@
     }
    ],
    "art": "Three sliding scales side by side, for heat, cold and dryness, each with a green band marked 'growth measured' and a red mark where Venus's clouds fall on the dryness scale.",
-   "context": "This card gives the measured edges of where known life can grow, and shows how they are used."
+   "context": "This card gives the measured edges of where known life can grow, and shows how they are used.",
+   "tier": "req"
   },
   {
    "concept": "Surviving is not the same as living: tardigrades and bacteria in open space",
@@ -95,7 +98,8 @@
    "perspectives": [],
    "one_view": "The space experiments were controlled and repeated. What they mean for life travelling between worlds is taken up in a later card.",
    "art": "A plump eight-legged tardigrade on the left, and on the right the same animal shrivelled into a barrel shape floating outside a spacecraft window.",
-   "context": "This card separates two things that are often mixed up: enduring a place and living in it."
+   "context": "This card separates two things that are often mixed up: enduring a place and living in it.",
+   "tier": "rec"
   },
   {
    "concept": "A whole world of life exists deep in rock, with no need of sunlight",
@@ -109,7 +113,8 @@
    "perspectives": [],
    "one_view": "Deep life has been found by many separate drilling projects. Only its total amount is uncertain.",
    "art": "A cut-away of the ground with a mine shaft going down past layers of rock to a wet crack, where a magnified circle shows a few rod-shaped bacteria.",
-   "context": "This card shows that life does not need a sunlit surface, which changes which worlds are worth searching."
+   "context": "This card shows that life does not need a sunlit surface, which changes which worlds are worth searching.",
+   "tier": "req"
   },
   {
    "concept": "Nobody knows how life began, and the two leading ideas point to different worlds",
@@ -135,7 +140,8 @@
     }
    ],
    "art": "Two scenes joined by a question mark: white chimneys on a dark sea floor, and a small steaming pool on bare rock under a bright sun, half dried at the edges.",
-   "context": "This card explains why the unsolved question of life's beginning decides which worlds look most promising."
+   "context": "This card explains why the unsolved question of life's beginning decides which worlds look most promising.",
+   "tier": "req"
   },
   {
    "concept": "Could life have arrived from space? The balloon flights from Hyderabad",
@@ -157,7 +163,8 @@
     }
    ],
    "art": "A huge clear balloon high above a curved Earth carrying a small frame of steel flasks, with arrows pointing both up from the ground and down from space, each with a question mark.",
-   "context": "This card presents the idea that life travels through space, and an Indian experiment that tested part of it."
+   "context": "This card presents the idea that life travels through space, and an Indian experiment that tested part of it.",
+   "tier": "opt"
   },
   {
    "concept": "Life appeared early on the Earth, and scientists disagree about what that tells us",
@@ -179,7 +186,8 @@
     }
    ],
    "art": "A long timeline of the Earth from a glowing ball on the left to today on the right, with a small flag for 'oldest traces of life' planted surprisingly near the left end.",
-   "context": "This card weighs the best single clue about how common life might be, and shows why it is weaker than it looks."
+   "context": "This card weighs the best single clue about how common life might be, and shows why it is weaker than it looks.",
+   "tier": "opt"
   },
   {
    "concept": "A living world can look dead from far away for a very long time",
@@ -193,7 +201,8 @@
    "perspectives": [],
    "one_view": "The history of oxygen is read from rocks of many ages and is agreed in outline. The card applies that history to the search.",
    "art": "The Earth drawn twice: once young, brownish and hazy with a telescope report reading 'no signs', and once blue-green today with a report reading 'oxygen found'.",
-   "context": "This card shows that finding no sign of life on a world does not prove that the world is lifeless."
+   "context": "This card shows that finding no sign of life on a world does not prove that the world is lifeless.",
+   "tier": "opt"
   },
   {
    "concept": "Looking for life without knowing its chemistry",
@@ -215,7 +224,8 @@
     }
    ],
    "art": "A sorting tray of small molecule shapes, most of them simple and mixed, with one compartment full of identical, intricate, left-leaning shapes circled.",
-   "context": "This card describes ways to search for life that might be built differently from ours."
+   "context": "This card describes ways to search for life that might be built differently from ours.",
+   "tier": "opt"
   },
   {
    "concept": "A sign of life is graded on a ladder of seven steps before anyone should say 'found'",
@@ -237,7 +247,8 @@
     }
    ],
    "art": "A ladder with seven rungs leaning against a small planet, each rung labelled with a short phrase, and a newspaper at the bottom rung with a too-bold headline.",
-   "context": "This card gives a tool for judging any news report that claims a sign of life."
+   "context": "This card gives a tool for judging any news report that claims a sign of life.",
+   "tier": "req"
   },
   {
    "concept": "Enceladus sprays its ocean into space, and the spray holds food, energy and phosphorus",
@@ -259,7 +270,8 @@
     }
    ],
    "art": "A small white moon with blue cracks at its base and a fan of spray shooting out into space, and a spacecraft flying through the spray.",
-   "context": "This card shows why one small moon of Saturn is among the most promising places known, and what is still unsure."
+   "context": "This card shows why one small moon of Saturn is among the most promising places known, and what is still unsure.",
+   "tier": "rec"
   },
   {
    "concept": "Europa: a spacecraft is on its way, built to judge the home and not to find the inhabitants",
@@ -273,7 +285,8 @@
    "perspectives": [],
    "one_view": "The ocean is inferred from several kinds of measurement, as the Class 5 lesson on moons explains. What it contains is unknown until the spacecraft arrives.",
    "art": "A cracked, cream-coloured moon with a small spacecraft with wide solar panels flying past, and a cut-away wedge showing ice above a deep blue ocean.",
-   "context": "This card describes the next great step in the search, and makes clear what it is and is not designed to find."
+   "context": "This card describes the next great step in the search, and makes clear what it is and is not designed to find.",
+   "tier": "rec"
   },
   {
    "concept": "To see an Earth beside its star, the star must be dimmed about 1,000 crore times",
@@ -287,7 +300,8 @@
    "perspectives": [],
    "one_view": "The brightness figures are plain physics. The telescope is a plan, and its date and design may change.",
    "art": "A bright star with a dark disc held in front of it, and just beside the disc's edge a single tiny pale blue dot.",
-   "context": "This card explains why Earth-like planets round Sun-like stars are so hard to study, and what is being planned."
+   "context": "This card explains why Earth-like planets round Sun-like stars are so hard to study, and what is being planned.",
+   "tier": "opt"
   },
   {
    "concept": "If Mars has or had life, the first question is whether that life is our cousin",
@@ -309,7 +323,8 @@
     }
    ],
    "art": "Two young planets side by side, both with blue seas, and a small rock on a dotted path between them with an arrow at each end.",
-   "context": "This card explains what scientists would most want to know if life is ever found on Mars, and why."
+   "context": "This card explains what scientists would most want to know if life is ever found on Mars, and why.",
+   "tier": "opt"
   },
   {
    "concept": "Fermi's question: if life is common, where is everybody?",
@@ -339,7 +354,8 @@
     }
    ],
    "art": "A lunch table with four people, one holding up a hand mid-question, and through the window behind them a huge, quiet, star-filled sky.",
-   "context": "This card states the most famous puzzle about life elsewhere and four serious answers to it."
+   "context": "This card states the most famous puzzle about life elsewhere and four serious answers to it.",
+   "tier": "opt"
   },
   {
    "concept": "How much has been searched? About one hot tub out of all the oceans",
@@ -353,7 +369,8 @@
    "perspectives": [],
    "one_view": "The comparison is a calculation from the published searches. Its exact size depends on assumptions, and every version gives a tiny fraction.",
    "art": "A small hot tub standing on a beach beside an ocean that fills the whole picture to the horizon.",
-   "context": "This card measures how little of the possible search for signals has been done."
+   "context": "This card measures how little of the possible search for signals has been done.",
+   "tier": "opt"
   },
   {
    "concept": "Three famous 'maybes', and how each was checked",
@@ -367,7 +384,8 @@
    "perspectives": [],
    "one_view": "The records of all three cases are public. They are here to show the method: repeat, rule out the ordinary, and say 'unexplained' when that is the honest word.",
    "art": "A strip of old computer printout with a column of letters and numbers circled in red ink and the word 'Wow!' in the margin.",
-   "context": "This card shows how scientists treat an exciting possible signal, using three real cases."
+   "context": "This card shows how scientists treat an exciting possible signal, using three real cases.",
+   "tier": "opt"
   },
   {
    "concept": "Many traditions expected other worlds, and expecting is not the same as finding",
@@ -393,7 +411,8 @@
     }
    ],
    "art": "A shaft of sunlight slanting through a small window into a dark room, full of bright floating specks, with a child reaching a hand into the beam.",
-   "context": "This card shows how old the hope of other worlds is, and why hope has to be followed by a search."
+   "context": "This card shows how old the hope of other worlds is, and why hope has to be followed by a search.",
+   "tier": "opt"
   }
  ],
  "agreed": [

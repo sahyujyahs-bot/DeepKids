@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "These are the agreed names for the parts of a lever, used the same way by engineers everywhere.",
    "art": "A spoon opening a tin lid, labelled fulcrum at the rim, effort at the hand, load at the lid, with the long effort arm and the short load arm marked.",
-   "context": "This card names the parts of a lever, which every later card uses."
+   "context": "This card names the parts of a lever, which every later card uses.",
+   "tier": "req"
   },
   {
    "concept": "The turning effect of a force grows with its distance from the fulcrum",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "The turning effect can be measured with weights and a ruler, and the measurements always agree.",
    "art": "A door seen from above with the same small arrow drawn at three distances from the hinge, and a curved turning arrow that grows bigger at each.",
-   "context": "This card explains why the place of a push matters as much as its size."
+   "context": "This card explains why the place of a push matters as much as its size.",
+   "tier": "req"
   },
   {
    "concept": "The rule of the lever: weight multiplied by distance is the same on both sides",
@@ -73,7 +75,8 @@
     }
    ],
    "art": "A ruler on a pencil with 3 coins at the 4 centimetre mark on the left and 1 coin at the 12 centimetre mark on the right, with the sums 3 x 4 and 1 x 12 written above.",
-   "context": "This card gives the rule that decides whether a lever balances, with numbers to check it."
+   "context": "This card gives the rule that decides whether a lever balances, with numbers to check it.",
+   "tier": "req"
   },
   {
    "concept": "Weighing uses the lever rule: the balance and the steelyard",
@@ -96,7 +99,8 @@
     }
    ],
    "art": "A two-pan balance beside a steelyard, with the steelyard's sliding weight and numbered arm clearly shown.",
-   "context": "This card shows how the lever rule is used to weigh things, from Harappan cities to markets today."
+   "context": "This card shows how the lever rule is used to weigh things, from Harappan cities to markets today.",
+   "tier": "rec"
   },
   {
    "concept": "How many times a lever multiplies your force: the mechanical advantage",
@@ -111,7 +115,8 @@
    "perspectives": [],
    "one_view": "Mechanical advantage is a ratio that can be measured directly, so there is one view of it.",
    "art": "A crowbar on a brick lifting a stone, with the 100 centimetre and 10 centimetre arms marked and a small arrow of 200 newtons and a large arrow of 2,000 newtons.",
-   "context": "This card puts a number on how much a lever multiplies a force."
+   "context": "This card puts a number on how much a lever multiplies a force.",
+   "tier": "req"
   },
   {
    "concept": "What the lever makes you pay: your hand must move farther, so the work stays the same",
@@ -134,7 +139,8 @@
     }
    ],
    "art": "A crowbar shown in two positions: the hand end swinging down through a long arc and the stone end rising through a short arc, with the two distances marked.",
-   "context": "This card shows the price of a bigger force: a longer movement, with the same total work."
+   "context": "This card shows the price of a bigger force: a longer movement, with the same total work.",
+   "tier": "req"
   },
   {
    "concept": "First-class levers have the fulcrum in the middle",
@@ -150,7 +156,8 @@
    "perspectives": [],
    "one_view": "The three classes are a way of sorting levers by the order of their parts, and the sorting is the same in every textbook.",
    "art": "Four small drawings in a row, each with the fulcrum marked by a triangle in the middle: a see-saw, scissors, a well-sweep with bucket, and a hand pump handle.",
-   "context": "This card describes the first class of lever and what it can do."
+   "context": "This card describes the first class of lever and what it can do.",
+   "tier": "req"
   },
   {
    "concept": "Second-class levers have the load in the middle and always multiply force",
@@ -166,7 +173,8 @@
    "perspectives": [],
    "one_view": "That the effort arm is longer than the load arm follows from the order of the parts, so there is no second view.",
    "art": "A wheelbarrow in side view with the wheel marked fulcrum, the sand marked load in the middle and the hands marked effort at the handles.",
-   "context": "This card describes the second class of lever and why it always multiplies force."
+   "context": "This card describes the second class of lever and why it always multiplies force.",
+   "tier": "req"
   },
   {
    "concept": "Third-class levers have the effort in the middle and always make the force smaller",
@@ -189,7 +197,8 @@
     }
    ],
    "art": "A child sweeping with a broom, with the top hand marked fulcrum, the lower hand marked effort and the bristles marked load, and a wide arc drawn at the bristles.",
-   "context": "This card describes the third class of lever, which gives up force to gain speed and reach."
+   "context": "This card describes the third class of lever, which gives up force to gain speed and reach.",
+   "tier": "req"
   },
   {
    "concept": "The class belongs to the arrangement, so one tool can be a lever of different classes",
@@ -212,7 +221,8 @@
     }
    ],
    "art": "A spade drawn twice: once levering soil against the edge of a hole, and once lifting soil, with the fulcrum, effort and load marked in different places.",
-   "context": "This card shows that a lever's class is about how the parts are arranged, not about which tool it is."
+   "context": "This card shows that a lever's class is about how the parts are arranged, not about which tool it is.",
+   "tier": "opt"
   },
   {
    "concept": "Your elbow is a third-class lever when the biceps bends it",
@@ -227,7 +237,8 @@
    "perspectives": [],
    "one_view": "The places where the biceps tendon joins the bone can be seen and measured in any human arm, so the arrangement is not in doubt.",
    "art": "A side view of a bent arm holding a packet, with the bones drawn, the elbow marked fulcrum, the biceps tendon marked effort close to the elbow, and the hand marked load.",
-   "context": "This card finds a lever in the arm and works out how hard the muscle must pull."
+   "context": "This card finds a lever in the arm and works out how hard the muscle must pull.",
+   "tier": "rec"
   },
   {
    "concept": "Muscles can only pull, so they work in pairs, and straightening the elbow is a first-class lever",
@@ -242,7 +253,8 @@
    "perspectives": [],
    "one_view": "That muscles only pull, and so come in opposing pairs, is agreed by everyone who studies bodies.",
    "art": "A side view of an arm pushing down on a table, with the triceps tendon passing behind the elbow to the tip of the forearm bone, and the elbow joint marked as the fulcrum in the middle.",
-   "context": "This card explains why every joint has opposing muscles, and finds a first-class lever at the elbow."
+   "context": "This card explains why every joint has opposing muscles, and finds a first-class lever at the elbow.",
+   "tier": "opt"
   },
   {
    "concept": "The knee is a lever, and the kneecap makes the effort arm longer",
@@ -257,7 +269,8 @@
    "perspectives": [],
    "one_view": "The way the kneecap lengthens the effort arm has been measured in many studies of the knee, and anatomists agree on it.",
    "art": "A side view of a seated child's leg straightening, with the thigh muscle, the tendon running over the kneecap, the knee marked fulcrum and the foot marked load.",
-   "context": "This card finds the lever in the knee and explains what the kneecap is for."
+   "context": "This card finds the lever in the knee and explains what the kneecap is for.",
+   "tier": "opt"
   },
   {
    "concept": "Standing on tiptoe: second-class lever or first-class? Anatomists disagree",
@@ -283,7 +296,8 @@
     }
    ],
    "art": "A foot on tiptoe drawn twice, once with the fulcrum triangle under the toes and once with the fulcrum marked at the ankle, with the calf's pull and the body's weight drawn on both.",
-   "context": "This card presents a real disagreement about which class of lever the foot is."
+   "context": "This card presents a real disagreement about which class of lever the foot is.",
+   "tier": "opt"
   },
   {
    "concept": "Why bodies use levers that lose force: they gain speed, reach and a slim limb",
@@ -307,7 +321,8 @@
     }
    ],
    "art": "Three limbs side by side with the muscle attachment marked: a human arm, a horse's leg with muscle high up, and a mole's short thick arm with the attachment far from the joint.",
-   "context": "This card explains why most limbs are built to gain speed and reach by giving up force."
+   "context": "This card explains why most limbs are built to gain speed and reach by giving up force.",
+   "tier": "opt"
   },
   {
    "concept": "A wheel and axle, a pulley and a gear are levers that keep on turning",
@@ -322,7 +337,8 @@
    "perspectives": [],
    "one_view": "That a wheel and axle follows the lever rule can be checked with a screwdriver and a ruler, so there is one view.",
    "art": "A screwdriver seen end-on, drawn as a large circle for the handle and a small circle for the shaft, with a lever drawn across both to show the long and short arms.",
-   "context": "This card shows that several other simple machines are levers in a round shape."
+   "context": "This card shows that several other simple machines are levers in a round shape.",
+   "tier": "opt"
   },
   {
    "concept": "Real machines lose some of your work to friction",
@@ -337,7 +353,8 @@
    "perspectives": [],
    "one_view": "That friction turns some work into heat has been measured in every machine tested, so there is one view.",
    "art": "A lever with a small wavy heat mark at its fulcrum, a thick arrow of work going in and a slightly thinner arrow coming out.",
-   "context": "This card explains why a real machine always gives back a little less than it is given."
+   "context": "This card explains why a real machine always gives back a little less than it is given.",
+   "tier": "rec"
   },
   {
    "concept": "No machine gives out more energy than is put in, though people have tried for centuries",
@@ -360,7 +377,8 @@
     }
    ],
    "art": "Bhaskara's wheel with curved, half-filled spokes, and beside it a simple count showing few weights far from the centre on one side and many weights near the centre on the other.",
-   "context": "This card tells why machines that run for ever do not work, starting with a famous Indian design."
+   "context": "This card tells why machines that run for ever do not work, starting with a famous Indian design.",
+   "tier": "opt"
   },
   {
    "concept": "Why is the lever rule true? Thinkers have given different reasons",
@@ -386,7 +404,8 @@
     }
    ],
    "art": "A balanced ruler with a thought bubble above each end: one showing a mirror-image pair of coins, the other showing the sum force times distance.",
-   "context": "This card asks why the lever rule holds, and gives three thinkers' different answers."
+   "context": "This card asks why the lever rule holds, and gives three thinkers' different answers.",
+   "tier": "opt"
   },
   {
    "concept": "Levers from the very large to the very small: cranes, ear bones and molecules",
@@ -401,7 +420,8 @@
    "perspectives": [],
    "one_view": "Each of these levers has been measured, and each follows the same rule as the ruler and coins.",
    "art": "Three pictures linked by one drawing of a lever: a tower crane with its concrete block, the three tiny ear bones behind an eardrum, and a myosin molecule with its swinging arm.",
-   "context": "This card shows the same lever rule at work in cranes, ears and muscles."
+   "context": "This card shows the same lever rule at work in cranes, ears and muscles.",
+   "tier": "opt"
   },
   {
    "concept": "Choosing a lever is a design decision: force, speed, reach and who will use it",
@@ -424,7 +444,8 @@
     }
    ],
    "art": "Two hand pumps side by side, one with a short handle and a straining adult, one with a long handle and a child pumping easily, with the swing of each handle shown as an arc.",
-   "context": "This card shows how the lever rule is used to make design choices, and who is affected by them."
+   "context": "This card shows how the lever rule is used to make design choices, and who is affected by them.",
+   "tier": "opt"
   },
   {
    "concept": "The list of six simple machines is a human choice, and 'machine' has no sharp definition",
@@ -451,7 +472,8 @@
     }
    ],
    "art": "The six simple machines in a circle, with dotted lines joining wheel and pulley to the lever and joining wedge and screw to the ramp, and a human arm and a crow's beak just outside the circle with question marks.",
-   "context": "This card questions the usual list of simple machines and asks what a machine is."
+   "context": "This card questions the usual list of simple machines and asks what a machine is.",
+   "tier": "opt"
   }
  ],
  "agreed": [

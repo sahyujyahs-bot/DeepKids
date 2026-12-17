@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "That sound is a vibration handed on through a medium is measured and agreed. Older ideas about what carries sound come in a later card.",
    "art": "A spoon tapping a steel tumbler, with a row of dots for air particles leading to an ear, the first few dots bunched together and a small arrow marked 'the push' moving along the row.",
-   "context": "This card says what sound is, so that the lesson can ask how fast it travels and what it needs."
+   "context": "This card says what sound is, so that the lesson can ask how fast it travels and what it needs.",
+   "tier": "req"
   },
   {
    "concept": "Sound takes time to arrive, so you see a far-off thing before you hear it",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "The delay between seeing and hearing is measured and agreed. Here 'time' means only what a clock counts. Science has no final definition of what time is.",
    "art": "A far roof with a raised hammer and a small clock face reading 0.3 seconds beside a line of sound crossing a field to a child who is watching.",
-   "context": "This card gives the speed of sound in air and the everyday sign of it: a far sound arrives late."
+   "context": "This card gives the speed of sound in air and the everyday sign of it: a far sound arrives late.",
+   "tier": "req"
   },
   {
    "concept": "Count the seconds between a flash and its thunder, and you know how far the storm is",
@@ -65,7 +67,8 @@
    "perspectives": [],
    "one_view": "Timing a flash against its thunder is a plain sum from a measured speed, and nobody disputes it.",
    "art": "A child at a doorway counting on fingers, a lightning flash over distant hills, and a line marked '3 seconds = 1 kilometre' between the cloud and the house.",
-   "context": "This card turns the delay of sound into a way of measuring distance."
+   "context": "This card turns the delay of sound into a way of measuring distance.",
+   "tier": "req"
   },
   {
    "concept": "Players far apart cannot keep time by listening, because each beat reaches them late",
@@ -80,7 +83,8 @@
    "perspectives": [],
    "one_view": "That a delay of 0.3 seconds upsets a fast rhythm is plain arithmetic. How each group solves the problem differs with its training and tradition.",
    "art": "A wide ground with drummers at both ends, a wavy line of sound crossing slowly between them, and every drummer's eyes on a leader holding up a stick in the middle.",
-   "context": "This card shows the delay of sound at work in music, where a third of a second matters."
+   "context": "This card shows the delay of sound at work in music, where a third of a second matters.",
+   "tier": "opt"
   },
   {
    "concept": "An echo is your own sound coming back from a far wall",
@@ -95,7 +99,8 @@
    "perspectives": [],
    "one_view": "That an echo is returned sound, with a delay set by the distance there and back, is measured and agreed.",
    "art": "A child clapping two wooden blocks, a curved line of sound going to a far wall and a fainter line returning, with '34 m' marked along the ground and '0.2 seconds' beside the returning line.",
-   "context": "This card explains what an echo is and gives the sum for its delay."
+   "context": "This card explains what an echo is and gives the sum for its delay.",
+   "tier": "req"
   },
   {
    "concept": "To measure something very fast, use a long distance and repeat the timing many times",
@@ -118,7 +123,8 @@
     }
    ],
    "art": "A child 60 metres from a long wall clapping two wooden spoons in a steady beat, a helper with a phone stopwatch, and a tally of 20 marks on a pad.",
-   "context": "This card gives the method of the main test: a long track and many repeats beat a slow thumb on a stopwatch."
+   "context": "This card gives the method of the main test: a long track and many repeats beat a slow thumb on a stopwatch.",
+   "tier": "opt"
   },
   {
    "concept": "In air, only the temperature changes the speed of sound",
@@ -133,7 +139,8 @@
    "perspectives": [],
    "one_view": "The effect of temperature on the speed of sound in air is measured and agreed. Damp air carries sound very slightly faster than dry air, by less than one part in a hundred.",
    "art": "Two thermometers, one reading 0 degrees with a short arrow marked '331' and one reading 40 degrees with a longer arrow marked '355', and beside them a whistle and a drum with arrows of equal length.",
-   "context": "This card says what changes the speed of sound in air and what does not."
+   "context": "This card says what changes the speed of sound in air and what does not.",
+   "tier": "req"
   },
   {
    "concept": "Hot air hands the push on sooner, because its particles move faster",
@@ -148,7 +155,8 @@
    "perspectives": [],
    "one_view": "The link between the speed of sound and the speed of the particles is worked out from theory and matches the measurements. No scientist disputes it.",
    "art": "A box of dots with short arrows marked 'cool air' and a box of dots with long arrows marked 'hot air', with a push crossing the second box sooner.",
-   "context": "This card gives the reason behind the temperature rule, using the moving particles of air."
+   "context": "This card gives the reason behind the temperature rule, using the moving particles of air.",
+   "tier": "opt"
   },
   {
    "concept": "In a small room the echoes come back too soon to hear separately, and they blur together",
@@ -171,7 +179,8 @@
     }
    ],
    "art": "A small tiled bathroom with a child singing and many short bouncing lines between the walls, beside a living room with curtains and a sofa where the lines fade after one bounce.",
-   "context": "This card explains why near walls give a lingering blur where far walls give a clear echo."
+   "context": "This card explains why near walls give a lingering blur where far walls give a clear echo.",
+   "tier": "opt"
   },
   {
    "concept": "A row of equal steps turns a clap into a chirp",
@@ -194,7 +203,8 @@
     }
    ],
    "art": "A child clapping at the foot of a wide flight of stone steps, with a small curved line returning from each step and the lines arriving at the ear in an evenly spaced row.",
-   "context": "This card shows how many small echoes at equal gaps add up to a note."
+   "context": "This card shows how many small echoes at equal gaps add up to a note.",
+   "tier": "opt"
   },
   {
    "concept": "A car's parking sensor measures distance by timing an echo",
@@ -209,7 +219,8 @@
    "perspectives": [],
    "one_view": "Measuring distance by echo is a plain use of a measured speed. Designers choose different pitches and corrections, and the sum stays the same.",
    "art": "The back of a car with small curved lines leaving the bumper, bouncing off a wall and returning, and a dashboard display reading '1.0 m'.",
-   "context": "This card shows the echo sum used the other way round, to find a distance."
+   "context": "This card shows the echo sum used the other way round, to find a distance.",
+   "tier": "rec"
   },
   {
    "concept": "Some animals, and some people, find their way by listening for echoes",
@@ -232,7 +243,8 @@
     }
    ],
    "art": "A swiftlet flying in a dark cave with small curved lines going out and returning from the rock, and beside her a person with a white cane clicking near a wall and an open doorway.",
-   "context": "This card shows echo-timing done by living beings, including people."
+   "context": "This card shows echo-timing done by living beings, including people.",
+   "tier": "rec"
   },
   {
    "concept": "Pump the air out of a jar, and a ticking watch inside falls silent",
@@ -255,7 +267,8 @@
     }
    ],
    "art": "A glass jar on a pump with a pocket watch hanging inside on a thread, drawn twice: once full of dots with sound lines reaching an ear, once nearly empty of dots with no sound lines.",
-   "context": "This card gives the test that shows sound needs a medium, before the lesson goes out into space."
+   "context": "This card gives the test that shows sound needs a medium, before the lesson goes out into space.",
+   "tier": "req"
   },
   {
    "concept": "Old Indian thinkers asked what carries sound, and they gave different answers",
@@ -282,7 +295,8 @@
     }
    ],
    "art": "Three panels: a seated teacher pointing to the open sky, a lamp lighting a pot in a dark room, and a watch in a glass jar on a pump.",
-   "context": "This card sets the old Indian answers about what carries sound beside the answer the jar test gave."
+   "context": "This card sets the old Indian answers about what carries sound beside the answer the jar test gave.",
+   "tier": "opt"
   },
   {
    "concept": "Between the stars the particles are too far apart to hand a push on",
@@ -297,7 +311,8 @@
    "perspectives": [],
    "one_view": "That sound needs matter close enough to hand a push on is measured and agreed. Light is a different kind of wave and needs no matter.",
    "art": "Two sugar cubes side by side: one packed solid with tiny dots and marked 'your room', one holding a single dot and marked 'between the stars'.",
-   "context": "This card explains why the space between the stars is silent, by counting particles."
+   "context": "This card explains why the space between the stars is silent, by counting particles.",
+   "tier": "req"
   },
   {
    "concept": "Going up, the air thins slowly and high notes are lost first, so silence has no sharp edge",
@@ -320,7 +335,8 @@
     }
    ],
    "art": "A tall strip of sky from ground to 100 kilometres with dots thinning upwards, a whistle note stopping part-way up and a drum note reaching a little higher.",
-   "context": "This card shows that sound fades gradually with height, and that the 'edge of space' is an agreed line."
+   "context": "This card shows that sound fades gradually with height, and that the 'edge of space' is an agreed line.",
+   "tier": "opt"
   },
   {
    "concept": "Astronauts talk by radio, which is not sound",
@@ -335,7 +351,8 @@
    "perspectives": [],
    "one_view": "That radio crosses empty space and sound does not is measured and agreed. Every space mission depends on it.",
    "art": "Two astronauts floating apart outside a spacecraft, a zigzag radio line joining their helmets, and a cutaway of one helmet showing a tiny microphone and speaker.",
-   "context": "This card separates radio from sound and shows how people talk across a vacuum."
+   "context": "This card separates radio from sound and shows how people talk across a vacuum.",
+   "tier": "opt"
   },
   {
    "concept": "Recordings called 'sounds of space' are measurements that people have turned into sound",
@@ -350,7 +367,8 @@
    "perspectives": [],
    "one_view": "The agencies that publish these recordings say openly that they are data turned into sound. How best to choose the rule is up to each scientist.",
    "art": "A spacecraft sending a wiggly graph to a computer, the computer turning the graph into musical notes, and a listener with headphones.",
-   "context": "This card explains what 'sounds of space' recordings really are."
+   "context": "This card explains what 'sounds of space' recordings really are.",
+   "tier": "opt"
   },
   {
    "concept": "Sound does exist in space wherever gas is thick enough: the Sun rings",
@@ -365,7 +383,8 @@
    "perspectives": [],
    "one_view": "The Sun's ringing is measured every day and is agreed. How it was found is told in how we found out.",
    "art": "A cutaway of the Sun with curved lines bouncing around inside, the surface drawn with a dotted outline slightly larger and smaller, and a small telescope on a hill pointing at it.",
-   "context": "This card gives the first place in space where sound exists: inside the Sun."
+   "context": "This card gives the first place in space where sound exists: inside the Sun.",
+   "tier": "rec"
   },
   {
    "concept": "Sound waves also cross the hot gas between galaxies, with notes far too low to hear",
@@ -379,7 +398,8 @@
    "perspectives": [],
    "one_view": "Astronomers agree that the Perseus ripples are sound waves. How much they heat the gas is still argued, as the challenging views show.",
    "art": "A cluster of small spiral and oval galaxies in a glowing haze, with wide ring-shaped ripples spreading out from the centre.",
-   "context": "This card gives a second place in space where sound exists, on a far larger scale than the Sun."
+   "context": "This card gives a second place in space where sound exists, on a far larger scale than the Sun.",
+   "tier": "opt"
   },
   {
    "concept": "The young universe was filled with sound, and its pattern can still be seen in the sky",
@@ -394,7 +414,8 @@
    "perspectives": [],
    "one_view": "That sound waves crossed the early universe and left this pattern is agreed by astronomers. What happened before that time is an open question.",
    "art": "A sky map dotted with galaxies with faint rings drawn among them, each ring the same size and marked '500 million light-years'.",
-   "context": "This card ends the ladder with the oldest sound known, and the pattern it left."
+   "context": "This card ends the ladder with the oldest sound known, and the pattern it left.",
+   "tier": "opt"
   }
  ],
  "agreed": [

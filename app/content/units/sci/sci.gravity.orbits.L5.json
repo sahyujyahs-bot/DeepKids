@@ -148,7 +148,8 @@
     }
    ],
    "art": "The Sun with the Earth going round it, the Moon going round the Earth, and a tiny artificial satellite going round the Earth close in.",
-   "context": "This card says what a satellite is. It is here because the word covers the Moon, the Earth and a machine like INSAT."
+   "context": "This card says what a satellite is. It is here because the word covers the Moon, the Earth and a machine like INSAT.",
+   "tier": "req"
   },
   {
    "concept": "An orbit is falling round",
@@ -175,7 +176,8 @@
     }
    ],
    "art": "Newton's mountain: the Earth with a tall mountain, and four paths from its top, three landing farther and farther away and the fourth going all the way round.",
-   "context": "This card explains what an orbit is. It comes after your whirling test, and it is the main idea of the lesson."
+   "context": "This card explains what an orbit is. It comes after your whirling test, and it is the main idea of the lesson.",
+   "tier": "req"
   },
   {
    "concept": "Too slow, just right, too fast",
@@ -191,7 +193,8 @@
    "perspectives": [],
    "art": "The Earth with three paths from one launch point: a short curve that lands, a circle, a stretched oval, and an open curve that leaves.",
    "context": "This card says what speed does to a launched thing. It is here because the same launch can end in three ways.",
-   "one_view": "These speeds are measured and used for every launch, so scientists do not argue about them. The word 'escape' is the part that needs care, and the description explains it."
+   "one_view": "These speeds are measured and used for every launch, so scientists do not argue about them. The word 'escape' is the part that needs care, and the description explains it.",
+   "tier": "req"
   },
   {
    "concept": "Higher orbits are slower and take longer",
@@ -206,7 +209,8 @@
    "perspectives": [],
    "art": "The Earth with four orbits drawn at different heights, each labelled with its time for one trip: 92 minutes, 12 hours, 1 day and 27 days.",
    "context": "This card is about how height changes an orbit. It explains the result of your second whirling test.",
-   "one_view": "The time for one trip is measured for every satellite, moon and planet, and all of them fit Kepler's rule. The one place where the rule seems to fail is the outer parts of galaxies, and that debate has its own card."
+   "one_view": "The time for one trip is measured for every satellite, moon and planet, and all of them fit Kepler's rule. The one place where the rule seems to fail is the outer parts of galaxies, and that debate has its own card.",
+   "tier": "req"
   },
   {
    "concept": "Astronauts float because they are falling",
@@ -234,7 +238,8 @@
     }
    ],
    "art": "An astronaut floating inside a station, with one arrow from her towards the Earth labelled gravity and no arrow from the floor.",
-   "context": "This card explains why astronauts float. It is here because many books say there is no gravity in space, and that is not true."
+   "context": "This card explains why astronauts float. It is here because many books say there is no gravity in space, and that is not true.",
+   "tier": "rec"
   },
   {
    "concept": "The Moon is falling too, and it pulls back",
@@ -249,7 +254,8 @@
    "perspectives": [],
    "art": "The Earth and the Moon, with the Moon's straight-ahead path drawn as a dotted line and a small arrow showing its fall towards the Earth.",
    "context": "This card is about the Earth's natural satellite. It is here because the Moon was the first test of the idea that an orbit is a fall.",
-   "one_view": "The Moon's distance, its fall and its drift outwards are measured directly with lasers, and scientists do not offer another reading of them. How the Moon first formed is not settled, and it is among the open questions."
+   "one_view": "The Moon's distance, its fall and its drift outwards are measured directly with lasers, and scientists do not offer another reading of them. How the Moon first formed is not settled, and it is among the open questions.",
+   "tier": "opt"
   },
   {
    "concept": "Kinds of orbit and the jobs they do",
@@ -265,7 +271,8 @@
    "perspectives": [],
    "art": "The Earth with three labelled orbits: a low ring over the poles, a ring of navigation satellites in the middle, and a single satellite far above the equator.",
    "context": "This card is about the orbits satellites use. It is here so you can link each job, such as weather or maps, to the orbit that suits it.",
-   "one_view": "These orbits are engineering choices, and anyone can check them by tracking the satellites. The arguments are about how a crowded sky should be shared, and that has its own card."
+   "one_view": "These orbits are engineering choices, and anyone can check them by tracking the satellites. The arguments are about how a crowded sky should be shared, and that has its own card.",
+   "tier": "opt"
   },
   {
    "concept": "Getting up there: rockets",
@@ -281,7 +288,8 @@
    "perspectives": [],
    "art": "A rocket's path from a launch pad on the coast, going up, bending over the sea and dropping two used stages, with the satellite released level at the top.",
    "context": "This card is about how a satellite gets its speed. It is here because a rocket's main job is sideways speed, not height.",
-   "one_view": "How a rocket works is tested at every launch, and engineers agree on it. Other ways to reach orbit, such as a cable from the ground, are still only designs on paper."
+   "one_view": "How a rocket works is tested at every launch, and engineers agree on it. Other ways to reach orbit, such as a cable from the ground, are still only designs on paper.",
+   "tier": "opt"
   },
   {
    "concept": "India's road to orbit, the Moon and Mars",
@@ -310,7 +318,8 @@
     }
    ],
    "art": "A timeline with five pictures: a rocket nose on a bicycle at Thumba, the many-sided Aryabhata, an INSAT dish in a village, Mangalyaan near Mars, and the Chandrayaan-3 lander on the Moon.",
-   "context": "This card tells how India reached orbit and went beyond. It is here because the usual telling names a few men and leaves out many of the people who did the work."
+   "context": "This card tells how India reached orbit and went beyond. It is here because the usual telling names a few men and leaves out many of the people who did the work.",
+   "tier": "rec"
   },
   {
    "concept": "A crowded sky: space debris and bright satellites",
@@ -342,7 +351,8 @@
     }
    ],
    "art": "The Earth ringed by many small dots, with a telescope picture below it crossed by bright streaks.",
-   "context": "This card is about the crowding of low orbit. It is here because it is a live argument, and your generation will have to settle it."
+   "context": "This card is about the crowding of low orbit. It is here because it is a live argument, and your generation will have to settle it.",
+   "tier": "opt"
   },
   {
    "concept": "How far does gravity reach, and what is it?",
@@ -373,7 +383,8 @@
     }
    ],
    "art": "The Earth sitting in a bent grid of lines, with a satellite following a curved line of the grid round it.",
-   "context": "This card is about gravity itself. It is here because an orbit is gravity's work, and nobody yet knows fully what gravity is."
+   "context": "This card is about gravity itself. It is here because an orbit is gravity's work, and nobody yet knows fully what gravity is.",
+   "tier": "opt"
   }
  ],
  "agreed": [

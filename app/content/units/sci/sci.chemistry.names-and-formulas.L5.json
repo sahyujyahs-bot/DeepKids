@@ -41,7 +41,8 @@
     }
    ],
    "art": "A blue crystal on a market cloth with three name tags tied to it in English, Sanskrit and Tamil.",
-   "context": "This card shows the problem that shared chemical names were invented to solve."
+   "context": "This card shows the problem that shared chemical names were invented to solve.",
+   "tier": "req"
   },
   {
    "concept": "Naming in rasashastra",
@@ -63,7 +64,8 @@
     }
    ],
    "art": "An open palm-leaf manuscript with small drawings of a furnace, a lump of yellow sulfur and a blue crystal, grouped in two rows.",
-   "context": "This card shows that India had its own careful system of naming and grouping substances, and what that system was built on."
+   "context": "This card shows that India had its own careful system of naming and grouping substances, and what that system was built on.",
+   "tier": "opt"
   },
   {
    "concept": "Names that show the parts",
@@ -86,7 +88,8 @@
     }
    ],
    "art": "A woman at a desk drawing laboratory glassware with a fine pen, while four men behind her argue over a long list of words.",
-   "context": "This card tells when and why chemists first agreed to name substances by rule."
+   "context": "This card tells when and why chemists first agreed to name substances by rule.",
+   "tier": "req"
   },
   {
    "concept": "Metal plus non-metal: the -ide rule",
@@ -101,7 +104,8 @@
    "perspectives": [],
    "one_view": "This is a naming rule that chemists everywhere have agreed to follow, so there is one view of how to apply it.",
    "art": "Two word cards, 'sodium' and 'chlorine', with scissors cutting '-ine' off the second and a new '-ide' card taking its place.",
-   "context": "This card gives the first naming rule, for a metal joined to a non-metal."
+   "context": "This card gives the first naming rule, for a metal joined to a non-metal.",
+   "tier": "req"
   },
   {
    "concept": "What an ion is",
@@ -116,7 +120,8 @@
    "perspectives": [],
    "one_view": "That ions exist and carry these charges has been measured in many ways, so chemists hold one view on it. How the idea was fought over comes in a later card.",
    "art": "A sodium atom handing one small electron to a chlorine atom, with a plus sign appearing on the first and a minus sign on the second.",
-   "context": "This card explains what an ion is, which the next rules all depend on."
+   "context": "This card explains what an ion is, which the next rules all depend on.",
+   "tier": "req"
   },
   {
    "concept": "Charges add up to zero",
@@ -131,7 +136,8 @@
    "perspectives": [],
    "one_view": "This is arithmetic that follows from the measured charges, and every measured salt agrees with it.",
    "art": "A balance with one large '2+' weight on the left pan and two small '1−' weights on the right pan, level.",
-   "context": "This card shows how the charges of ions decide the small numbers in a formula."
+   "context": "This card shows how the charges of ions decide the small numbers in a formula.",
+   "tier": "req"
   },
   {
    "concept": "Atoms and ions behave differently",
@@ -146,7 +152,8 @@
    "perspectives": [],
    "one_view": "The difference between an atom and its ion is measured and agreed.",
    "art": "Left: a lump of silvery metal under oil in a jar with a warning sign. Right: a pinch of table salt on idli, with a small Na⁺ label on both.",
-   "context": "This card clears up a common mix-up between an element and its ion."
+   "context": "This card clears up a common mix-up between an element and its ion.",
+   "tier": "opt"
   },
   {
    "concept": "Ions that are groups of atoms",
@@ -161,7 +168,8 @@
    "perspectives": [],
    "one_view": "These groups have been weighed, measured and pictured with X-rays, and chemists agree on them.",
    "art": "A copper ion beside a cluster of one yellow ball and four red balls ringed by a dotted line marked '2−'.",
-   "context": "This card introduces ions made of several atoms and shows how brackets are used in a formula."
+   "context": "This card introduces ions made of several atoms and shows how brackets are used in a formula.",
+   "tier": "rec"
   },
   {
    "concept": "The endings -ide, -ate and -ite tell you about oxygen",
@@ -176,7 +184,8 @@
    "perspectives": [],
    "one_view": "This is an agreed naming rule with a few old exceptions, which the card names.",
    "art": "Three jars labelled sulfide, sulfite and sulfate, each with a small picture of a sulfur ball holding zero, three and four oxygen balls.",
-   "context": "This card shows how the ending of a name tells you if oxygen is present."
+   "context": "This card shows how the ending of a name tells you if oxygen is present.",
+   "tier": "rec"
   },
   {
    "concept": "Roman numerals for metals",
@@ -199,7 +208,8 @@
     }
    ],
    "art": "Two heaps of powder, one black and one red-brown, labelled iron(II) oxide and iron(III) oxide, with Fe²⁺ and Fe³⁺ drawn above them.",
-   "context": "This card explains the Roman numerals you see in some chemical names."
+   "context": "This card explains the Roman numerals you see in some chemical names.",
+   "tier": "req"
   },
   {
    "concept": "Two non-metals: counting words",
@@ -214,7 +224,8 @@
    "perspectives": [],
    "one_view": "This is an agreed naming rule.",
    "art": "A row of Greek counting words on cards, mono to hexa, each with that many dots, and two gas cylinders labelled CO and CO₂.",
-   "context": "This card gives the naming rule for compounds of two non-metals."
+   "context": "This card gives the naming rule for compounds of two non-metals.",
+   "tier": "rec"
   },
   {
    "concept": "Counting carbons: meth, eth, prop, but",
@@ -229,7 +240,8 @@
    "perspectives": [],
    "one_view": "This is an agreed naming rule.",
    "art": "Four short chains of 1, 2, 3 and 4 black balls, labelled meth, eth, prop and but, beside a red LPG cylinder.",
-   "context": "This card shows how the names of carbon compounds count carbon atoms."
+   "context": "This card shows how the names of carbon compounds count carbon atoms.",
+   "tier": "opt"
   },
   {
    "concept": "Ions in salt water: Arrhenius",
@@ -255,7 +267,8 @@
     }
    ],
    "art": "A beaker of salt water with small plus and minus particles drifting freely, and no battery or wire anywhere in the picture.",
-   "context": "This card tells how the idea of free ions in water was first doubted and then accepted."
+   "context": "This card tells how the idea of free ions in water was first doubted and then accepted.",
+   "tier": "opt"
   },
   {
    "concept": "IUPAC keeps the rule book",
@@ -269,7 +282,8 @@
    "perspectives": [],
    "one_view": "Who keeps the rules is a matter of record. Views on particular rules come in the next cards.",
    "art": "A round table of chemists from many countries, with a red book and a blue book in the middle and hands raised to vote.",
-   "context": "This card tells who decides the rules of chemical naming."
+   "context": "This card tells who decides the rules of chemical naming.",
+   "tier": "opt"
   },
   {
    "concept": "One substance, several names",
@@ -292,7 +306,8 @@
     }
    ],
    "art": "One box of baking soda with four luggage tags tied to it: a kitchen name, a systematic name, an old name and a number.",
-   "context": "This card explains why having several names is allowed, and what keeps them from causing confusion."
+   "context": "This card explains why having several names is allowed, and what keeps them from causing confusion.",
+   "tier": "opt"
   },
   {
    "concept": "Shared names for safety",
@@ -307,7 +322,8 @@
    "perspectives": [],
    "one_view": "That shared names prevent harm is agreed. Where the system still has gaps is described in the examples and in the story.",
    "art": "A tanker lorry with a diamond-shaped flame sign and an orange number plate, and a fire fighter reading it from a distance.",
-   "context": "This card shows two places where shared chemical names protect people every day."
+   "context": "This card shows two places where shared chemical names protect people every day.",
+   "tier": "opt"
   },
   {
    "concept": "Chemical words in every language",
@@ -333,7 +349,8 @@
     }
    ],
    "art": "The symbol O in the centre, with speech bubbles around it holding the word for oxygen in Tamil, Hindi, German, Chinese and English.",
-   "context": "This card sets out a real argument about chemical words in Indian languages, with the reasons on each side."
+   "context": "This card sets out a real argument about chemical words in Indian languages, with the reasons on each side.",
+   "tier": "opt"
   },
   {
    "concept": "Who names a new element",
@@ -355,7 +372,8 @@
     }
    ],
    "art": "Three flags planted on one square of the periodic table, each with a different name tag, and a referee holding up a card marked 1997.",
-   "context": "This card shows that naming an element is also a decision about whom to honour."
+   "context": "This card shows that naming an element is also a decision about whom to honour.",
+   "tier": "opt"
   },
   {
    "concept": "Where names run out",
@@ -382,7 +400,8 @@
     }
    ],
    "art": "A glass of water under a magnifier that shows mostly H₂O molecules, with one or two odd ones marked with question marks.",
-   "context": "This card asks where the idea of 'one substance with one name' stops working, and gives three views."
+   "context": "This card asks where the idea of 'one substance with one name' stops working, and gives three views.",
+   "tier": "opt"
   }
  ],
  "agreed": [

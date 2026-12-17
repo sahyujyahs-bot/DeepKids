@@ -164,7 +164,8 @@
    "perspectives": [],
    "one_view": "How a neuron fires has been measured since the 1950s and is agreed. The Class 5 lesson on the brain and nerves shows how it was found.",
    "art": "One neuron drawn like a tree: short branches on the left labelled 'signals in', a round cell body, and one long fibre to the right labelled 'spike out', with a small doorbell beside it.",
-   "context": "This card gives the first foundation: what a living neuron is and what a spike is."
+   "context": "This card gives the first foundation: what a living neuron is and what a spike is.",
+   "tier": "req"
   },
   {
    "concept": "Neurons add up the signals they receive, and their connections change with use",
@@ -179,7 +180,8 @@
    "perspectives": [],
    "one_view": "That synapses change strength with use is well measured. How lakhs of such changes add up to one new idea is still an open question.",
    "art": "A close-up of the gap between two neurons, with small dots crossing the gap, and a second panel where the same gap is drawn with more dots and labelled 'stronger after use'.",
-   "context": "This card gives the second foundation: neurons add up signals, and learning changes the strength of their connections."
+   "context": "This card gives the second foundation: neurons add up signals, and learning changes the strength of their connections.",
+   "tier": "req"
   },
   {
    "concept": "An artificial neuron is a small sum: multiply, add, compare",
@@ -194,7 +196,8 @@
    "perspectives": [],
    "one_view": "This is the standard meaning of an artificial neuron in computer science. Whether such a sum resembles a real neuron is taken up in a later card.",
    "art": "A circle with two arrows coming in, labelled 'softness × 3 beans' and 'smell × 1 bean', a plus sign inside the circle, and a dashed line marked 'threshold 6'.",
-   "context": "This card explains the borrowed idea at the centre of the lesson, and shows that an artificial neuron is arithmetic."
+   "context": "This card explains the borrowed idea at the centre of the lesson, and shows that an artificial neuron is arithmetic.",
+   "tier": "req"
   },
   {
    "concept": "A perceptron's weights are nudged after each mistake",
@@ -217,7 +220,8 @@
     }
    ],
    "art": "A child lifting one bean off a saucer, beside a mango card marked with a red cross, and a small chart of mistakes falling over three rounds: 3, 2, 0.",
-   "context": "This card explains the rule you act out in the Mango Machine, and what 'learning' means for a machine."
+   "context": "This card explains the rule you act out in the Mango Machine, and what 'learning' means for a machine.",
+   "tier": "req"
   },
   {
    "concept": "Layers of artificial neurons pick out small features first, then bigger patterns",
@@ -240,7 +244,8 @@
     }
    ],
    "art": "Three rows of small squares: the first showing short lines at different angles, the second curves and corners, the third whole numerals.",
-   "context": "This card shows how single sums are stacked into networks, and that the layered plan was also borrowed from brains."
+   "context": "This card shows how single sums are stacked into networks, and that the layered plan was also borrowed from brains.",
+   "tier": "req"
   },
   {
    "concept": "Brains are slow at each step, and do a vast number of steps at the same moment",
@@ -255,7 +260,8 @@
    "perspectives": [],
    "one_view": "The speeds are measured, and the '100 steps' argument is simple arithmetic that few dispute. It tells us the brain is parallel. It does not tell us what the parallel work is.",
    "art": "On the left one runner sprinting down a long track. On the right a wide crowd, each person passing a ball one step forward at the same instant.",
-   "context": "This card gives the first big difference between brains and ordinary computers: slow parts, working all together."
+   "context": "This card gives the first big difference between brains and ordinary computers: slow parts, working all together.",
+   "tier": "req"
   },
   {
    "concept": "One real neuron does far more than one artificial neuron",
@@ -277,7 +283,8 @@
     }
    ],
    "art": "A single real neuron with tree-like branches on the left, an equals sign with a question mark, and a stack of eight rows of small circles on the right.",
-   "context": "This card explains why scientists say artificial networks are inspired by brains and are not copies of them."
+   "context": "This card explains why scientists say artificial networks are inspired by brains and are not copies of them.",
+   "tier": "rec"
   },
   {
    "concept": "Brains come in many designs: bee, crow and octopus",
@@ -300,7 +307,8 @@
     }
    ],
    "art": "A honeybee, a crow holding a hooked twig and an octopus, each beside a small outline of where her neurons are.",
-   "context": "This card widens 'brain' beyond the human one, so that the comparison with computers is not only about people."
+   "context": "This card widens 'brain' beyond the human one, so that the comparison with computers is not only about people.",
+   "tier": "opt"
   },
   {
    "concept": "A child can learn from one example, and most networks need thousands",
@@ -326,7 +334,8 @@
     }
    ],
    "art": "A child pointing at one odd letter on a card, then at the matching letter in a crowd of twenty different ones.",
-   "context": "This card gives another difference between brains and networks, and the argument over what causes that difference."
+   "context": "This card gives another difference between brains and networks, and the argument over what causes that difference.",
+   "tier": "rec"
   },
   {
    "concept": "A network can be fooled by a change that people cannot even see",
@@ -341,7 +350,8 @@
    "perspectives": [],
    "one_view": "That such images exist is agreed and easy to repeat. How to protect networks from them is unsolved, and each defence so far has been followed by a new trick.",
    "art": "Two panda photographs that look identical, with a plus sign and a square of faint grey speckles between them, labelled 'panda' and 'gibbon'.",
-   "context": "This card shows that a right answer can come from clues very different from a person's. This matters for cars that steer themselves and for medical scans."
+   "context": "This card shows that a right answer can come from clues very different from a person's. This matters for cars that steer themselves and for medical scans.",
+   "tier": "rec"
   },
   {
    "concept": "A network carries the gaps of the examples that shaped it",
@@ -364,7 +374,8 @@
     }
    ],
    "art": "A wall of small face photographs, most of one skin tone, feeding into a network drawn as rows of dots, and two result slips: one with a tick, one with a cross.",
-   "context": "This card shows that a network's mistakes can be unfair in a patterned way, and why."
+   "context": "This card shows that a network's mistakes can be unfair in a patterned way, and why.",
+   "tier": "opt"
   },
   {
    "concept": "A chat helper is a very large network whose weights were set to continue text",
@@ -387,7 +398,8 @@
     }
    ],
    "art": "A sentence on a strip of paper with the last word missing, and three candidate words on cards with bars of different heights above them.",
-   "context": "This card explains what today's AI helpers are made of, using what the earlier cards built, and why they can be wrong while sounding sure."
+   "context": "This card explains what today's AI helpers are made of, using what the earlier cards built, and why they can be wrong while sounding sure.",
+   "tier": "opt"
   },
   {
    "concept": "A brain-computer interface reads the brain's signals for movement",
@@ -410,7 +422,8 @@
     }
    ],
    "art": "A cut-away head with a tiny square sensor on top of the brain, a thin cable to a computer, and a robot arm holding a bottle with a straw.",
-   "context": "This card explains brain-computer interfaces for movement. They are still research trials with a small number of volunteers."
+   "context": "This card explains brain-computer interfaces for movement. They are still research trials with a small number of volunteers.",
+   "tier": "opt"
   },
   {
    "concept": "Signals for speech can be turned into words, so brain privacy now matters",
@@ -432,7 +445,8 @@
     }
    ],
    "art": "A woman in a wheelchair facing a screen on which a sentence is appearing word by word, one word marked in red as an error.",
-   "context": "This card covers speech interfaces, and separates what they can do today from what people fear."
+   "context": "This card covers speech interfaces, and separates what they can do today from what people fear.",
+   "tier": "opt"
   },
   {
    "concept": "Can a machine be creative?",
@@ -462,7 +476,8 @@
     }
    ],
    "art": "A Go board with one stone glowing on the right side, and beside it an old printed page headed 'Note G'.",
-   "context": "This card gives a 180-year-old argument and a recent case. People still disagree, partly because 'creative' has no agreed test."
+   "context": "This card gives a 180-year-old argument and a recent case. People still disagree, partly because 'creative' has no agreed test.",
+   "tier": "opt"
   },
   {
    "concept": "Is a brain a kind of computer, or is that only a comparison?",
@@ -489,7 +504,8 @@
     }
    ],
    "art": "Four small pictures in a row, each with a brain drawn inside: a fountain with pipes, a clock, a telephone switchboard, a computer chip, and a fifth empty frame with a question mark.",
-   "context": "This card gathers the comparison between brains and computers and gives the main views. No view is settled."
+   "context": "This card gathers the comparison between brains and computers and gives the main views. No view is settled.",
+   "tier": "opt"
   },
   {
    "concept": "Could a computer have experience? Nobody knows, and views differ widely",
@@ -520,7 +536,8 @@
     }
    ],
    "art": "A girl tasting a mango, a crow, an octopus and a computer screen in a row, each with a softly glowing question mark above.",
-   "context": "This card states plainly where science runs out. The Class 4 lesson on other minds takes the question further."
+   "context": "This card states plainly where science runs out. The Class 4 lesson on other minds takes the question further.",
+   "tier": "opt"
   },
   {
    "concept": "Using an AI helper safely",
@@ -535,7 +552,8 @@
    "perspectives": [],
    "one_view": "Child-safety organisations and teachers agree on these rules. They follow directly from how the programs are made.",
    "art": "A child and a grown-up side by side at one screen, with a closed notebook labelled 'private' on the table and a telephone showing 112 and 1098.",
-   "context": "This card gives the safety rules for AI helpers, with the reason for each rule drawn from the earlier cards."
+   "context": "This card gives the safety rules for AI helpers, with the reason for each rule drawn from the earlier cards.",
+   "tier": "opt"
   }
  ],
  "agreed": [

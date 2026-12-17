@@ -230,7 +230,8 @@
    "perspectives": [],
    "one_view": "That earthquakes come from sudden slip on faults is agreed. Harry Fielding Reid worked it out after the San Francisco earthquake of 1906 CE.",
    "art": "Two blocks of rock pressed together along a crack, shown three times: straight, bent with a fence curved across them, and slipped with the fence broken and shifted.",
-   "context": "This card gives the cause of earthquakes, which every later card builds on."
+   "context": "This card gives the cause of earthquakes, which every later card builds on.",
+   "tier": "req"
   },
   {
    "concept": "India has many earthquakes and almost no volcanoes, because of how its plate meets its neighbours",
@@ -253,7 +254,8 @@
     }
    ],
    "art": "A map of India with the Himalaya shaded as a belt of quakes, a tiny flame mark at the Andaman Sea, and arrows showing the plate moving north.",
-   "context": "This card says where India's earthquakes and its one volcano come from."
+   "context": "This card says where India's earthquakes and its one volcano come from.",
+   "tier": "req"
   },
   {
    "concept": "Shaking travels through the Earth as waves, and instruments record them",
@@ -268,7 +270,8 @@
    "perspectives": [],
    "one_view": "How seismic waves travel is measured every day by thousands of instruments and is agreed.",
    "art": "An earthquake under the ground sending out two rings of waves marked P and S, and a seismograph on the surface drawing a small wiggle followed by a large one.",
-   "context": "This card explains how shaking travels and how it is recorded, which the cards on magnitude and warnings use."
+   "context": "This card explains how shaking travels and how it is recorded, which the cards on magnitude and warnings use.",
+   "tier": "req"
   },
   {
    "concept": "Magnitude measures the size of an earthquake, and each step up means about 32 times the energy",
@@ -283,7 +286,8 @@
    "perspectives": [],
    "one_view": "The meaning of magnitude and the figure of about 32 times for each step are agreed.",
    "art": "A staircase where each step is much taller than the one before, marked 5, 6, 7 and 8, with a small flame on step 5 and a huge one on step 8.",
-   "context": "This card explains the magnitude number that news reports give, and why one step is a large jump."
+   "context": "This card explains the magnitude number that news reports give, and why one step is a large jump.",
+   "tier": "req"
   },
   {
    "concept": "Small earthquakes are common and large ones are rare, in a steady pattern",
@@ -298,7 +302,8 @@
    "perspectives": [],
    "one_view": "The pattern is agreed. Scientists argue about whether it holds for the very largest earthquakes a fault can make.",
    "art": "A bar chart with a tiny bar for magnitude 8, a taller bar for 7, a much taller bar for 6, and a bar for 5 that runs off the top.",
-   "context": "This card gives the pattern in earthquake sizes, which you can check on a real list."
+   "context": "This card gives the pattern in earthquake sizes, which you can check on a real list.",
+   "tier": "opt"
   },
   {
    "concept": "Aftershocks follow a large earthquake and fade slowly",
@@ -313,7 +318,8 @@
    "perspectives": [],
    "one_view": "Seismologists agree aftershocks fade this way. They still cannot say when the largest aftershock will strike.",
    "art": "A line graph that drops steeply at first and then flattens out into a long tail, with tiny houses shaking less and less along it.",
-   "context": "This card explains aftershocks and why care is needed for weeks after a large earthquake."
+   "context": "This card explains aftershocks and why care is needed for weeks after a large earthquake.",
+   "tier": "opt"
   },
   {
    "concept": "The same earthquake shakes soft ground harder than rock",
@@ -328,7 +334,8 @@
    "perspectives": [],
    "one_view": "That soft ground makes shaking bigger is agreed. How much bigger must be measured place by place.",
    "art": "A cut-away view of a city on a bowl of soft clay, with big wiggle lines in the clay and small ones in the rock hills around.",
-   "context": "This card explains why one earthquake does very different harm in two places."
+   "context": "This card explains why one earthquake does very different harm in two places.",
+   "tier": "req"
   },
   {
    "concept": "Shaking can turn loose, wet sand into a liquid for a short time",
@@ -343,7 +350,8 @@
    "perspectives": [],
    "one_view": "Engineers agree on how liquefaction works. The hard part is mapping exactly which ground will liquefy.",
    "art": "Four apartment blocks leaning at different angles, one lying on its side, beside a river.",
-   "context": "This card explains the main idea of the lesson, which the Sinking House experiment makes in a tray."
+   "context": "This card explains the main idea of the lesson, which the Sinking House experiment makes in a tray.",
+   "tier": "opt"
   },
   {
    "concept": "Every building has its own beat, and shaking in time with that beat makes it sway most",
@@ -358,7 +366,8 @@
    "perspectives": [],
    "one_view": "Resonance is agreed physics. The one-tenth rule is only rough, and cracking changes a building's sway, so engineers calculate each building separately.",
    "art": "A row of buildings of different heights on shaking ground, with the middle-height ones swaying wildly and the others barely moving.",
-   "context": "This card explains resonance, which the Swaying Strings experiment shows."
+   "context": "This card explains resonance, which the Swaying Strings experiment shows.",
+   "tier": "opt"
   },
   {
    "concept": "Buildings cause most of the harm in an earthquake, so India maps the risk and sets building rules",
@@ -381,7 +390,8 @@
     }
    ],
    "art": "A map of India shaded in four tones for zones II to V, beside a small house drawn with bands tying its walls together at the base, the windows and the roof.",
-   "context": "This card explains why buildings matter most and how India grades its earthquake risk."
+   "context": "This card explains why buildings matter most and how India grades its earthquake risk.",
+   "tier": "req"
   },
   {
    "concept": "When the ground shakes: drop, cover and hold on",
@@ -396,7 +406,8 @@
    "perspectives": [],
    "one_view": "These steps follow the NDMA's published guidance. Schools and offices in zones IV and V practise them in drills.",
    "art": "A family of different ages crouched under a sturdy table, with a neighbour's hand reaching out to a person in a wheelchair, and a round mud house standing in the background.",
-   "context": "This card gives the safety steps for an earthquake, as India's disaster authority advises."
+   "context": "This card gives the safety steps for an earthquake, as India's disaster authority advises.",
+   "tier": "rec"
   },
   {
    "concept": "A tsunami is a set of long sea waves made when the sea floor moves suddenly",
@@ -411,7 +422,8 @@
    "perspectives": [],
    "one_view": "How tsunamis form and travel is agreed, and their arrival times can be calculated.",
    "art": "A cross-section of the sea: the sea floor jumping up at one side, long low waves crossing deep water, and the waves rising tall near a beach.",
-   "context": "This card explains tsunamis and what to do near the sea, as India's disaster authority advises."
+   "context": "This card explains tsunamis and what to do near the sea, as India's disaster authority advises.",
+   "tier": "rec"
   },
   {
    "concept": "A warning can be a story: Smong, the Moken and the Onge",
@@ -434,7 +446,8 @@
     }
    ],
    "art": "Villagers walking uphill in a calm line away from a beach where the sea has pulled far back, with an elder pointing the way.",
-   "context": "This card shows that warning knowledge can be carried by people as well as by instruments."
+   "context": "This card shows that warning knowledge can be carried by people as well as by instruments.",
+   "tier": "rec"
   },
   {
    "concept": "Nobody can predict the day of an earthquake, and a few seconds of warning are possible once one starts",
@@ -461,7 +474,8 @@
     }
    ],
    "art": "A fault on the left sending a fast thin wave and a slow strong wave towards a city on the right, with a phone in the city showing an alert between the two.",
-   "context": "This card separates prediction, forecast and early warning, and says honestly what is not possible."
+   "context": "This card separates prediction, forecast and early warning, and says honestly what is not possible.",
+   "tier": "opt"
   },
   {
    "concept": "People can set off earthquakes, as at the Koyna dam",
@@ -484,7 +498,8 @@
     }
    ],
    "art": "A dam holding back a wide lake in green hills, with small cracks in the rock below the water.",
-   "context": "This card shows that human works can change how the ground behaves."
+   "context": "This card shows that human works can change how the ground behaves.",
+   "tier": "opt"
   },
   {
    "concept": "A volcano usually gives signs before erupting, which makes volcanoes easier to forecast than earthquakes",
@@ -511,7 +526,8 @@
     }
    ],
    "art": "A mountain with a swollen side, small lines showing quakes beneath it, a puff of gas at the top and a scientist aiming an instrument from far away.",
-   "context": "This card explains the signs of a waking volcano, which the Alert Level game uses."
+   "context": "This card explains the signs of a waking volcano, which the Alert Level game uses.",
+   "tier": "opt"
   },
   {
    "concept": "A forecast saves lives only when people understand it and act: Pinatubo, 1991",
@@ -534,7 +550,8 @@
     }
    ],
    "art": "A scientist pointing at a chart of five coloured levels, while village elders watch a film of a volcano on a screen.",
-   "context": "This card joins the science of warning signs to the people who must decide to move."
+   "context": "This card joins the science of warning signs to the people who must decide to move.",
+   "tier": "opt"
   },
   {
    "concept": "How should scientists speak about a small chance of a great danger?",
@@ -561,7 +578,8 @@
     }
    ],
    "art": "A worried crowd in an old stone square, and a group of experts at a long table with microphones.",
-   "context": "This card gives the hard question of the lesson: how to warn people truthfully."
+   "context": "This card gives the hard question of the lesson: how to warn people truthfully.",
+   "tier": "opt"
   }
  ],
  "agreed": [

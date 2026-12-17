@@ -41,7 +41,8 @@
     }
    ],
    "art": "Three see-through outlines of the same child, one inside the other: the innermost marked with a hand, the middle with a pointing finger pressing a switch, the outer with a small open book.",
-   "context": "This card gives a working map of three layers of self, which the remaining cards take one at a time."
+   "context": "This card gives a working map of three layers of self, which the remaining cards take one at a time.",
+   "tier": "req"
   },
   {
    "concept": "The feeling 'I did that' is a match between what you planned and what you then sensed",
@@ -56,7 +57,8 @@
    "perspectives": [],
    "one_view": "That the sense of agency depends on a match between forecast and result is supported by many experiments. What it says about free choice is a separate and open question.",
    "art": "A child pressing a lift button, with a thought-arrow from her head to the button marked 'forecast' and a return arrow from the lit button marked 'result', the two arrows meeting.",
-   "context": "This card explains the doer layer: the feeling of causing an action comes from a forecast that matches what happens."
+   "context": "This card explains the doer layer: the feeling of causing an action comes from a forecast that matches what happens.",
+   "tier": "req"
   },
   {
    "concept": "Knowing your own face: the mirror mark test, and the age when most children begin to pass it",
@@ -71,7 +73,8 @@
    "perspectives": [],
    "one_view": "The pattern Amsterdam found has been repeated many times in children raised with mirrors. Whether it holds for children everywhere, and what it means, are taken up in the following cards.",
    "art": "Three small scenes: a baby smiling and patting a mirror, a toddler hiding her face from the mirror, and an older toddler touching a red dot on her own nose while looking at the mirror.",
-   "context": "This card describes the test that the next seven cards depend on, and the usual ages at which children's behaviour at a mirror changes."
+   "context": "This card describes the test that the next seven cards depend on, and the usual ages at which children's behaviour at a mirror changes.",
+   "tier": "req"
   },
   {
    "concept": "What a mirror asks of you: four steps from 'who is that?' to 'that is me'",
@@ -86,7 +89,8 @@
    "perspectives": [],
    "one_view": "These four steps are a description of what is seen in animal after animal. They are a method, and there is no rival method to set against them on this card.",
    "art": "A four-panel strip of an elephant at a large mirror: reaching over the top of it, touching the glass, swaying with head bobs, and looking into their own open mouth.",
-   "context": "This card breaks mirror self-recognition into four steps, and shows that matching timing is how a being works out 'that is me'."
+   "context": "This card breaks mirror self-recognition into four steps, and shows that matching timing is how a being works out 'that is me'.",
+   "tier": "req"
   },
   {
    "concept": "Is the mirror test the same for children everywhere? Studies in several countries say no",
@@ -109,7 +113,8 @@
     }
    ],
    "art": "Two children the same age before two mirrors, each with a red dot on the forehead: one rubbing the dot, one standing very still with hands by her sides, looking.",
-   "context": "This card shows that even in people the mirror test measures upbringing as well as self-knowledge, which matters before we use it on other animals."
+   "context": "This card shows that even in people the mirror test measures upbringing as well as self-knowledge, which matters before we use it on other animals.",
+   "tier": "opt"
   },
   {
    "concept": "Chimpanzees were the first non-human animals shown to know themselves in a mirror",
@@ -124,7 +129,8 @@
    "perspectives": [],
    "one_view": "Gallup's result with chimpanzees has been repeated many times and is agreed. What passing means is argued in a later card.",
    "art": "A young chimpanzee sitting before a mirror, one finger touching a red mark above the eyebrow while the eyes stay on the reflection.",
-   "context": "This card tells how the mark test was first done with a non-human animal, and why the sleeping medicine and the no-mirror period made it a fair test."
+   "context": "This card tells how the mark test was first done with a non-human animal, and why the sleeping medicine and the no-mirror period made it a fair test.",
+   "tier": "rec"
   },
   {
    "concept": "Dolphins, elephants and magpies: each passed with a different body",
@@ -147,7 +153,8 @@
     }
    ],
    "art": "Three panels: a dolphin twisting sideways before an underwater mirror, an elephant's trunk touching a white cross on her forehead, and a magpie scratching at a yellow sticker under the beak.",
-   "context": "This card shows how the test was rebuilt for a body with flippers, a trunk and a beak, and how small the numbers of passing animals are."
+   "context": "This card shows how the test was rebuilt for a body with flippers, a trunk and a beak, and how small the numbers of passing animals are.",
+   "tier": "opt"
   },
   {
    "concept": "A small reef fish passed the mark test, and scientists argued about what that means",
@@ -174,7 +181,8 @@
     }
    ],
    "art": "A small blue-striped fish before a mirror set in sand, turned to show a brown spot on the throat, with a faint scrape-mark in the sand below.",
-   "context": "This card presents a current dispute in which the same result is read three ways, by the three scientists most involved."
+   "context": "This card presents a current dispute in which the same result is read three ways, by the three scientists most involved.",
+   "tier": "rec"
   },
   {
    "concept": "A nose instead of an eye: dogs fail at the mirror and pass a test built for smell",
@@ -197,7 +205,8 @@
     }
    ],
    "art": "A street dog walking straight past a mirror leaned on a wall, nose down at a lamp post, with wavy scent lines rising from the post.",
-   "context": "This card shows why failing the mirror test proves little: the test is written in the language of eyes, and many animals live by other senses."
+   "context": "This card shows why failing the mirror test proves little: the test is written in the language of eyes, and many animals live by other senses.",
+   "tier": "opt"
   },
   {
    "concept": "What does passing the mirror test actually show? Three readings",
@@ -224,7 +233,8 @@
     }
    ],
    "art": "One chimpanzee at a mirror with three thought-bubbles held up by three people behind: one bubble says 'me', one shows a matching pair of moving arms, one shows an onion cut to show its rings.",
-   "context": "This card gives three ways scientists interpret a pass on the mirror test, from richest to leanest."
+   "context": "This card gives three ways scientists interpret a pass on the mirror test, from richest to leanest.",
+   "tier": "rec"
   },
   {
    "concept": "Knowing what you do not know: dolphins, rats and bees can decline a question",
@@ -247,7 +257,8 @@
     }
    ],
    "art": "A dolphin underwater facing three paddles, hovering between two of them and drifting towards a third paddle marked with a question mark.",
-   "context": "This card adds a second kind of self-knowledge that needs no mirror: sensing how sure you are."
+   "context": "This card adds a second kind of self-knowledge that needs no mirror: sensing how sure you are.",
+   "tier": "opt"
   },
   {
    "concept": "A self stretched over time: remembering your own past and planning for your own future",
@@ -270,7 +281,8 @@
     }
    ],
    "art": "A blue-and-grey jay burying a peanut in a sand tray, with a small thought-picture of a sunrise and an empty breakfast dish.",
-   "context": "This card shows that a self reaching into the past and the future can be tested, in birds as well as in children."
+   "context": "This card shows that a self reaching into the past and the future can be tested, in birds as well as in children.",
+   "tier": "req"
   },
   {
    "concept": "The story of 'me' begins about age three or four, and other people help to write it",
@@ -289,7 +301,8 @@
     }
    ],
    "art": "A grown-up and a small child on a step in the evening, the grown-up asking a question, and between them a loose string of small pictures of the day being threaded together.",
-   "context": "This card says when the life story starts and shows that it is built in conversation, which is why it differs between families and cultures."
+   "context": "This card says when the life story starts and shows that it is built in conversation, which is why it differs between families and cultures.",
+   "tier": "req"
   },
   {
    "concept": "Anything tied to 'me' is remembered better: the self-reference effect",
@@ -312,7 +325,8 @@
     }
    ],
    "art": "A word card being held up against a web of small pictures (a cricket bat, a school, a lizard, a birthday cake), with new threads tying the card into the web.",
-   "context": "This card explains the result of the main investigation and gives two readings of why 'me' helps memory."
+   "context": "This card explains the result of the main investigation and gives two readings of why 'me' helps memory.",
+   "tier": "opt"
   },
   {
    "concept": "The story is edited to fit who you are today, and you expect to change less than you will",
@@ -327,7 +341,8 @@
    "perspectives": [],
    "one_view": "The 2013 result is a large measured finding. The debates about what the self is come in the later cards.",
    "art": "A road with a child standing on it: behind her the road has many sharp bends, ahead she has drawn it perfectly straight, while a faint dotted line shows more bends to come.",
-   "context": "This card shows that the life story is rewritten backwards and forwards, with a large survey as evidence."
+   "context": "This card shows that the life story is rewritten backwards and forwards, with a large survey as evidence.",
+   "tier": "opt"
   },
   {
    "concept": "A hard sentence in your story, such as 'I am bad at this', is a summary and can be rewritten",
@@ -350,7 +365,8 @@
     }
    ],
    "art": "A child's notebook open to a page where the sentence 'I am bad at maths' has a pencil line through 'am bad at' and small tally marks of ordinary good days in the margin.",
-   "context": "This card applies the science of the edited life story to unkind thoughts about oneself, gently, and says where a child can turn."
+   "context": "This card applies the science of the edited life story to unkind thoughts about oneself, gently, and says where a child can turn.",
+   "tier": "opt"
   },
   {
    "concept": "A person can lose the story and still be someone: the self without memory",
@@ -373,7 +389,8 @@
     }
    ],
    "art": "A man at a piano with his hands on the keys and a woman entering the room, his face lit with recognition, and behind him a bookshelf drawn with blank pages.",
-   "context": "This card uses the case of a real person with severe memory loss, told with respect, to separate the story self from the feeling of being here now."
+   "context": "This card uses the case of a real person with severe memory loss, told with respect, to separate the story self from the feeling of being here now.",
+   "tier": "opt"
   },
   {
    "concept": "No single spot in the brain holds the self",
@@ -388,7 +405,8 @@
    "perspectives": [],
    "one_view": "That self-related tasks draw on several separate networks is a consistent finding of brain imaging. What this means for whether a self exists is debated in the following card.",
    "art": "A side view and a middle-slice view of a brain with three differently coloured groups of patches, joined by thin lines, labelled body, story and inside-feelings.",
-   "context": "This card answers 'where is the self in the brain?' with the finding that it is spread across several networks."
+   "context": "This card answers 'where is the self in the brain?' with the finding that it is spread across several networks.",
+   "tier": "req"
   },
   {
    "concept": "Is the story the self, or is there someone the story is told to? Thinkers disagree",
@@ -419,7 +437,8 @@
     }
    ],
    "art": "A steel pan of still water on the ground reflecting a child's face, with a second, fainter outline of the child standing behind and looking at the looker.",
-   "context": "This card sets out the main views on what the self finally is, from modern philosophers, the Upanishads and Buddhist teaching, and leaves the choice open."
+   "context": "This card sets out the main views on what the self finally is, from modern philosophers, the Upanishads and Buddhist teaching, and leaves the choice open.",
+   "tier": "opt"
   },
   {
    "concept": "Who else has an inner 'me'? What scientists have agreed to say, and what nobody knows",
@@ -442,7 +461,8 @@
     }
    ],
    "art": "A circle of beings seen from above (a child, an elephant, a crow, an octopus, a bee, a small fish), each with a soft glow inside, and a question mark in each glow of a different size.",
-   "context": "This card states carefully what scientists have and have not agreed about inner experience in non-human animals."
+   "context": "This card states carefully what scientists have and have not agreed about inner experience in non-human animals.",
+   "tier": "opt"
   },
   {
    "concept": "Where the science of self is used: animal care, courts and robots that model their own bodies",
@@ -465,7 +485,8 @@
     }
    ],
    "art": "A four-legged robot with one shortened leg tilting as it tries a new way of walking, and beside it an elephant in a wide forest camp with other elephants.",
-   "context": "This card shows three places where research on self-knowledge is put to use: animal care, law and robot design."
+   "context": "This card shows three places where research on self-knowledge is put to use: animal care, law and robot design.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "This is a working rule that scientists share. The cards that follow give the places where people disagree about testing.",
    "art": "A speech bubble with 'Which paper is best?' crossed out, and below it the sentence 'Which paper lets water climb highest in 10 minutes?' with 'paper' and 'height' circled.",
-   "context": "This card shows how to turn a loose question into one a test can answer."
+   "context": "This card shows how to turn a loose question into one a test can answer.",
+   "tier": "req"
   },
   {
    "concept": "Every test has three kinds of variable: the one you change, the one you measure and the ones you keep the same",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "These three names are agreed across school science and working laboratories. Only the words differ a little from book to book.",
    "art": "Three labelled boxes in a row: 'I change' with a clock, 'I measure' with a ruler, 'I keep the same' with a strip of paper, a tumbler and a pair of scissors.",
-   "context": "This card gives the names scientists use for the three kinds of things in a test."
+   "context": "This card gives the names scientists use for the three kinds of things in a test.",
+   "tier": "req"
   },
   {
    "concept": "Write the plan and the prediction before the test, so that you cannot fool yourself afterwards",
@@ -72,7 +74,8 @@
     }
    ],
    "art": "A notebook page headed 'Plan' with six short lines and a date at the top, and beside it the same child later holding a wet strip and looking surprised.",
-   "context": "This card explains why the plan and the prediction are written down before the first measurement."
+   "context": "This card explains why the plan and the prediction are written down before the first measurement.",
+   "tier": "req"
   },
   {
    "concept": "Choose at least five values, spread wide, or the pattern stays hidden",
@@ -87,7 +90,8 @@
    "perspectives": [],
    "one_view": "How many values are enough depends on the test, but the reason for a wide spread of values is not disputed.",
    "art": "Two small graphs side by side: one with only two points joined by a straight line and a question mark, one with six points showing a curve that flattens.",
-   "context": "This card shows why a plan chooses several values across a wide range before the test begins."
+   "context": "This card shows why a plan chooses several values across a wide range before the test begins.",
+   "tier": "req"
   },
   {
    "concept": "Draw the table before the test: a column for each variable, units in the headings, and room for repeats",
@@ -102,7 +106,8 @@
    "perspectives": [],
    "one_view": "Table layouts are a shared habit that lets one person read another person's results quickly. There is no rival school of thought here.",
    "art": "An empty hand-ruled table with six columns, the time values 1, 2, 4, 6, 8, 10 already filled in down the first column.",
-   "context": "This card shows how to build a results table before any measurement is taken."
+   "context": "This card shows how to build a results table before any measurement is taken.",
+   "tier": "req"
   },
   {
    "concept": "A labelled diagram records what a table cannot: how the test was set up",
@@ -125,7 +130,8 @@
     }
    ],
    "art": "A side-view line diagram of a pencil across a tumbler with a paper strip hanging into water, labelled 'strip 2 cm wide', 'water 1 cm deep', 'ruler', 'wet edge'.",
-   "context": "This card explains when a labelled drawing is the right record, alongside or in place of a table."
+   "context": "This card explains when a labelled drawing is the right record, alongside or in place of a table.",
+   "tier": "opt"
   },
   {
    "concept": "A bar chart compares separate groups",
@@ -140,7 +146,8 @@
    "perspectives": [],
    "one_view": "The rule that separate groups get bars is a shared drawing habit, and nobody argues for a rival rule.",
    "art": "A bar chart with three bars labelled newspaper, brown paper and notebook paper, the side line marked in centimetres from 0 to 7.",
-   "context": "This card shows which results suit a bar chart, and how to draw one."
+   "context": "This card shows which results suit a bar chart, and how to draw one.",
+   "tier": "req"
   },
   {
    "concept": "A line graph shows how one measured number changes as another measured number changes",
@@ -163,7 +170,8 @@
     }
    ],
    "art": "A line graph with time in minutes along the bottom and height in centimetres up the side, six crosses joined by a curve that rises steeply and then flattens.",
-   "context": "This card shows which results suit a line graph, and what the joining line claims."
+   "context": "This card shows which results suit a line graph, and what the joining line claims.",
+   "tier": "req"
   },
   {
    "concept": "A dot plot shows every single measurement, so the spread stays visible",
@@ -178,7 +186,8 @@
    "perspectives": [],
    "one_view": "A dot plot is a way of drawing. People differ only on when to prefer it over a bar of averages.",
    "art": "A number line from 5 to 7 with eight dots above it, seven clustered around 6 and one alone at 5.1 with a small question mark.",
-   "context": "This card shows a graph that keeps every measurement in view."
+   "context": "This card shows a graph that keeps every measurement in view.",
+   "tier": "opt"
   },
   {
    "concept": "Reading a graph: say the pattern, read between the points, and be careful beyond the last point",
@@ -193,7 +202,8 @@
    "perspectives": [],
    "one_view": "The difference in safety between reading inside and outside the measured range is agreed by everyone who works with graphs.",
    "art": "The climbing water curve with a dotted line dropped from the curve at 5 minutes to the scale, and beyond 10 minutes two faint dotted paths, one rising and one flat, with a question mark.",
-   "context": "This card teaches how to put a graph's pattern into words and how far its line can be trusted."
+   "context": "This card teaches how to put a graph's pattern into words and how far its line can be trusted.",
+   "tier": "rec"
   },
   {
    "concept": "A graph can mislead: check the scale before you believe the picture",
@@ -216,7 +226,8 @@
     }
    ],
    "art": "The same two values, 50 and 52, drawn twice: once on a scale from 0 with nearly equal bars, once on a scale from 49 with one bar three times the other.",
-   "context": "This card shows how the choice of scale changes what a graph seems to say."
+   "context": "This card shows how the choice of scale changes what a graph seems to say.",
+   "tier": "opt"
   },
   {
    "concept": "An odd result is kept, starred and looked into, never rubbed out",
@@ -239,7 +250,8 @@
     }
    ],
    "art": "A results table with one number starred and a handwritten note beside it, and in the corner a roll of chart paper with a small wiggle circled.",
-   "context": "This card says what to do with a measurement that does not fit the others."
+   "context": "This card says what to do with a measurement that does not fit the others.",
+   "tier": "rec"
   },
   {
    "concept": "Spotting an unfair test: four questions to ask of any investigation",
@@ -254,7 +266,8 @@
    "perspectives": [],
    "one_view": "The four questions gather rules that working scientists share. The next cards take the hardest two, hidden differences and the tester's hopes, one at a time.",
    "art": "A checklist of four questions on a clipboard, beside a drawing of a wide strip in a steaming tumbler and a thin strip in a plain one.",
-   "context": "This card gives a short list of questions that find the unfair part of a test."
+   "context": "This card gives a short list of questions that find the unfair part of a test.",
+   "tier": "req"
   },
   {
    "concept": "Some differences are hidden, so let a coin decide what goes where",
@@ -281,7 +294,8 @@
     }
    ],
    "art": "A balcony with ten pots in a row, a child tossing a coin, and small labels A and B scattered in no pattern along the row.",
-   "context": "This card explains how chance protects a test from differences nobody thought of."
+   "context": "This card explains how chance protects a test from differences nobody thought of.",
+   "tier": "rec"
   },
   {
    "concept": "Living beings differ from one another, so test many: why we sow ten seeds and not one",
@@ -304,7 +318,8 @@
     }
    ],
    "art": "Three small beds labelled moong, methi and mustard, each with ten numbered spots, some with seedlings and some bare, and a tally table beside them.",
-   "context": "This card explains why tests on living beings use many individuals, using a seed bed of ten seeds per crop."
+   "context": "This card explains why tests on living beings use many individuals, using a seed bed of ten seeds per crop.",
+   "tier": "rec"
   },
   {
    "concept": "Outdoors nobody can hold the weather still, so compare side by side and write the weather down",
@@ -327,7 +342,8 @@
     }
    ],
    "art": "Two trays of seedlings side by side on a balcony under one cloud, with a notebook showing a column of small sun and rain symbols for each day.",
-   "context": "This card explains how to test fairly when the weather cannot be controlled."
+   "context": "This card explains how to test fairly when the weather cannot be controlled.",
+   "tier": "opt"
   },
   {
    "concept": "The tester's hopes can change the result, so test without knowing which is which",
@@ -350,7 +366,8 @@
     }
    ],
    "art": "Three paper strips labelled only A, B and C hanging in tumblers, a child measuring them, and a grown-up nearby holding a folded paper marked 'key'.",
-   "context": "This card shows how a tester's hopes creep into measurements, and how hiding the labels stops them."
+   "context": "This card shows how a tester's hopes creep into measurements, and how hiding the labels stops them.",
+   "tier": "opt"
   },
   {
    "concept": "Improving an investigation: name the weak point, say the change, and explain how the change helps",
@@ -365,7 +382,8 @@
    "perspectives": [],
    "one_view": "Scientists differ on which weak point matters most in a given test, but the three-part shape of a useful improvement is common practice.",
    "art": "A notebook page with three lines headed 'Weak point', 'Change' and 'How it helps', filled in by hand, beside a strip hanging in ink-coloured water.",
-   "context": "This card teaches how to suggest an improvement to a test and explain the reason for it."
+   "context": "This card teaches how to suggest an improvement to a test and explain the reason for it.",
+   "tier": "opt"
   },
   {
    "concept": "A conclusion says only what was found: these things, this range, this many tries",
@@ -388,7 +406,8 @@
     }
    ],
    "art": "Two speech bubbles from the same child: a large one saying 'Newspaper is the best paper!' crossed out, and a smaller one giving the measured result with its limits.",
-   "context": "This card shows how to write a conclusion that claims no more than the results show."
+   "context": "This card shows how to write a conclusion that claims no more than the results show.",
+   "tier": "opt"
   },
   {
    "concept": "A result counts for more when someone else repeats the test and finds the same",
@@ -403,7 +422,8 @@
    "perspectives": [],
    "one_view": "That results should be repeatable by others is one of the most widely shared rules in science. People argue about how often repeats are really done, not about their worth.",
    "art": "Two homes in two towns joined by a dotted line carrying a sheet of paper marked 'Method', each home with the same strip-and-tumbler set-up.",
-   "context": "This card explains why a result needs to be repeated by other people, not only by the first tester."
+   "context": "This card explains why a result needs to be repeated by other people, not only by the first tester.",
+   "tier": "opt"
   },
   {
    "concept": "Is a fair test the only way to know something? People have long disagreed",
@@ -434,7 +454,8 @@
     }
    ],
    "art": "Four small scenes in a row: an eye looking at a strip, smoke rising behind a hill, a child comparing two leaves, and a child listening to an elder.",
-   "context": "This card sets fair tests beside other ways of knowing, and gives the old and new arguments about them."
+   "context": "This card sets fair tests beside other ways of knowing, and gives the old and new arguments about them.",
+   "tier": "opt"
   },
   {
    "concept": "What is a cause? A fair test finds causes, yet nobody has a final definition of the word",
@@ -465,7 +486,8 @@
     }
    ],
    "art": "A paper strip touching water with the wet edge rising, and between the water and the edge a faint dotted arrow labelled with a question mark.",
-   "context": "This card says where the science runs out: fair tests find causes, but the word 'cause' has no final definition."
+   "context": "This card says where the science runs out: fair tests find causes, but the word 'cause' has no final definition.",
+   "tier": "opt"
   }
  ],
  "agreed": [

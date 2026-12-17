@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "That scale changes heat, risk and waste is basic engineering and is agreed.",
    "art": "A small glass flask on a laboratory bench beside a tower-sized steel reactor, with a person drawn at the same scale next to each.",
-   "context": "This card explains why making a substance in a factory is a different problem from making it in a laboratory."
+   "context": "This card explains why making a substance in a factory is a different problem from making it in a laboratory.",
+   "tier": "req"
   },
   {
    "concept": "Nitrogen is locked",
@@ -48,7 +49,8 @@
    "perspectives": [],
    "one_view": "The strength of the nitrogen bond and the bacteria who break it are measured and agreed.",
    "art": "Two nitrogen atoms gripped together by three thick bars, with a lightning bolt on one side and small bacteria in a root lump on the other.",
-   "context": "This card explains why the most plentiful gas in the air was out of reach for crops."
+   "context": "This card explains why the most plentiful gas in the air was out of reach for crops.",
+   "tier": "req"
   },
   {
    "concept": "Before 1913: guano and desert salt",
@@ -62,7 +64,8 @@
    "perspectives": [],
    "one_view": "This is a matter of historical record.",
    "art": "A rocky island white with bird droppings, sea birds overhead, and workers loading sacks onto a sailing ship.",
-   "context": "This card describes the nitrogen shortage that chemists were asked to solve."
+   "context": "This card describes the nitrogen shortage that chemists were asked to solve.",
+   "tier": "rec"
   },
   {
    "concept": "The Haber-Bosch process",
@@ -76,7 +79,8 @@
    "perspectives": [],
    "one_view": "The process and its history are well recorded. What it led to is taken up in the next cards.",
    "art": "A thick steel cylinder cut open to show a soft inner lining and tiny holes in the outer wall, with arrows of gas going in at the top and liquid dripping out below.",
-   "context": "This card describes how nitrogen from the air was first turned into ammonia in a factory."
+   "context": "This card describes how nitrogen from the air was first turned into ammonia in a factory.",
+   "tier": "req"
   },
   {
    "concept": "Where the hydrogen comes from",
@@ -90,7 +94,8 @@
    "perspectives": [],
    "one_view": "Where the hydrogen comes from and what the process emits are measured and agreed. How fast green ammonia can replace the old kind is uncertain.",
    "art": "A methane molecule and two water molecules going into a box, with four hydrogen molecules coming out of one side and one carbon dioxide molecule rising from a chimney.",
-   "context": "This card shows where the hydrogen for ammonia comes from, and the cost that comes with it."
+   "context": "This card shows where the hydrogen for ammonia comes from, and the cost that comes with it.",
+   "tier": "req"
   },
   {
    "concept": "Urea and India's harvests",
@@ -112,7 +117,8 @@
     }
    ],
    "art": "A farmer scattering white urea grains across a green paddy field, with a neem tree at the edge of the field.",
-   "context": "This card shows what factory nitrogen has meant for India, with two views of the result."
+   "context": "This card shows what factory nitrogen has meant for India, with two views of the result.",
+   "tier": "req"
   },
   {
    "concept": "Where the extra nitrogen goes",
@@ -126,7 +132,8 @@
    "perspectives": [],
    "one_view": "These losses are measured in fields, rivers and air samples and are agreed.",
    "art": "A paddy field in cross-section with arrows of nitrogen going three ways: into the plant, down into a well, and up into the air as N₂O.",
-   "context": "This card follows the nitrogen that the crop does not use."
+   "context": "This card follows the nitrogen that the crop does not use.",
+   "tier": "opt"
   },
   {
    "concept": "One source, two uses",
@@ -148,7 +155,8 @@
     }
    ],
    "art": "One pipe leaving an ammonia plant and forking in two: one branch ends in a sack of fertiliser, the other in a stack of shells.",
-   "context": "This card tells how the reaction that feeds people also armed a war, and gives two views of the chemist at its centre."
+   "context": "This card tells how the reaction that feeds people also armed a war, and gives two views of the chemist at its centre.",
+   "tier": "opt"
   },
   {
    "concept": "What an explosion is",
@@ -163,7 +171,8 @@
    "perspectives": [],
    "one_view": "What an explosion is, chemically, is agreed.",
    "art": "A small solid cube on the left and, on the right, the same cube bursting into a cloud of gas hundreds of times larger, with a stopwatch showing a tiny slice of a second.",
-   "context": "This card explains what an explosive is and why nitrogen compounds are so often used in them."
+   "context": "This card explains what an explosive is and why nitrogen compounds are so often used in them.",
+   "tier": "opt"
   },
   {
    "concept": "Fireworks: slow, coloured explosives",
@@ -185,7 +194,8 @@
     }
    ],
    "art": "A night sky with red, green, blue and yellow bursts, each labelled with a metal's name, above a small workshop where a worker in a cotton mask packs paper tubes.",
-   "context": "This card applies the chemistry of explosives to fireworks, and gives the views of the people who make them and the people who breathe the smoke."
+   "context": "This card applies the chemistry of explosives to fireworks, and gives the views of the people who make them and the people who breathe the smoke.",
+   "tier": "opt"
   },
   {
    "concept": "Cracking crude oil",
@@ -200,7 +210,8 @@
    "perspectives": [],
    "one_view": "How cracking works and what it yields are agreed.",
    "art": "A long chain molecule entering a glowing furnace tube and leaving as several short pieces, each with a double bond marked.",
-   "context": "This card explains how oil becomes the starting point for materials."
+   "context": "This card explains how oil becomes the starting point for materials.",
+   "tier": "req"
   },
   {
    "concept": "Seven building blocks",
@@ -214,7 +225,8 @@
    "perspectives": [],
    "one_view": "The list of main feedstocks is a matter of industrial record.",
    "art": "A tree diagram with a barrel of oil at the root, seven small molecules on the trunk, and branches ending in a shirt, a chappal, a paint tin, a phone cover and a medicine strip.",
-   "context": "This card shows how few starting molecules lie behind the many products of the chemical industry."
+   "context": "This card shows how few starting molecules lie behind the many products of the chemical industry.",
+   "tier": "opt"
   },
   {
    "concept": "Medicines by design",
@@ -236,7 +248,8 @@
     }
    ],
    "art": "A protein drawn as a lock with an odd-shaped keyhole, and a chemist shaping a small molecule-key at a bench to match it.",
-   "context": "This card explains what it means to design a medicine, and who first did it."
+   "context": "This card explains what it means to design a medicine, and who first did it.",
+   "tier": "opt"
   },
   {
    "concept": "From idea to tablet",
@@ -250,7 +263,8 @@
    "perspectives": [],
    "one_view": "The stages of testing and the high failure rate are well recorded.",
    "art": "A wide funnel with thousands of tiny molecules at the top, narrowing through four labelled stages to a single strip of tablets at the bottom.",
-   "context": "This card describes the long path from a designed molecule to a medicine that can be sold."
+   "context": "This card describes the long path from a designed molecule to a medicine that can be sold.",
+   "tier": "opt"
   },
   {
    "concept": "India, medicines and patents",
@@ -276,7 +290,8 @@
     }
    ],
    "art": "A world map with arrows carrying medicine boxes out from India to Africa, Asia and South America, and a balance beside it weighing a patent paper against a row of people.",
-   "context": "This card tells how India came to make medicines for much of the world, and sets out a debate that is still open."
+   "context": "This card tells how India came to make medicines for much of the world, and sets out a debate that is still open.",
+   "tier": "opt"
   },
   {
    "concept": "Counting the waste",
@@ -290,7 +305,8 @@
    "perspectives": [],
    "one_view": "The E-factor figures and the Patancheru measurements are published and agreed.",
    "art": "One small tablet on the left pan of a balance and a heap of drums marked 'used solvent' overflowing the right pan.",
-   "context": "This card shows that the cleanest-looking products can have the dirtiest routes, with an example from South India."
+   "context": "This card shows that the cleanest-looking products can have the dirtiest routes, with an example from South India.",
+   "tier": "req"
   },
   {
    "concept": "Bhopal, 1984",
@@ -304,7 +320,8 @@
    "perspectives": [],
    "one_view": "What happened at Bhopal is recorded in court findings and scientific studies. Who should have paid, and how much, is still disputed, and survivors say justice has not been done.",
    "art": "A drawing of two factory plans side by side: one with a huge storage tank marked with a warning sign, the other with only a thin pipe where the tank would be.",
-   "context": "This card tells plainly what happened at Bhopal and what chemists and engineers learned from it."
+   "context": "This card tells plainly what happened at Bhopal and what chemists and engineers learned from it.",
+   "tier": "rec"
   },
   {
    "concept": "When a solution becomes a problem",
@@ -318,7 +335,8 @@
    "perspectives": [],
    "one_view": "The harms of lead in petrol and of these gases are measured and agreed.",
    "art": "A cheerful 1930s advertisement-style drawing of a car and a refrigerator, with faint grey trails rising from both towards a thin band high in the sky.",
-   "context": "This card shows that a product can do harm even when it works exactly as planned."
+   "context": "This card shows that a product can do harm even when it works exactly as planned.",
+   "tier": "req"
   },
   {
    "concept": "Green chemistry",
@@ -340,7 +358,8 @@
     }
    ],
    "art": "Two recipe scrolls side by side, one long with six steps and a big waste bin, one short with three steps and a small bin, both ending in the same tablet.",
-   "context": "This card introduces green chemistry and a way of counting waste before any is made."
+   "context": "This card introduces green chemistry and a way of counting waste before any is made.",
+   "tier": "opt"
   },
   {
    "concept": "Who is responsible?",
@@ -366,7 +385,8 @@
     }
    ],
    "art": "A molecule in the centre with three people around it, a scientist, a factory owner and a resident with a child, each pointing at one of the others.",
-   "context": "This card sets out an open question about responsibility that runs through the whole lesson."
+   "context": "This card sets out an open question about responsibility that runs through the whole lesson.",
+   "tier": "opt"
   }
  ],
  "agreed": [

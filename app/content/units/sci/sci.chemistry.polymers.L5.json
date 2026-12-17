@@ -33,7 +33,8 @@
    "perspectives": [],
    "one_view": "Both ways of growing a chain are well studied and agreed.",
    "art": "Top: paper clips being added one by one to a chain. Bottom: two hands joining while each drops a small droplet of water.",
-   "context": "This card explains the two ways in which long chain molecules are built."
+   "context": "This card explains the two ways in which long chain molecules are built.",
+   "tier": "req"
   },
   {
    "concept": "Same monomer, different material",
@@ -47,7 +48,8 @@
    "perspectives": [],
    "one_view": "The link between chain shape and material is measured and agreed.",
    "art": "Two bundles of chains: one of neat straight lines packed close, one of branched lines with gaps, labelled 'pipe' and 'milk packet'.",
-   "context": "This card shows that the shape of a chain matters as much as what the chain is made of."
+   "context": "This card shows that the shape of a chain matters as much as what the chain is made of.",
+   "tier": "req"
   },
   {
    "concept": "Cells build exact chains",
@@ -61,7 +63,8 @@
    "perspectives": [],
    "one_view": "The exact sequences of proteins and DNA have been read directly and are agreed.",
    "art": "Top: a heap of plain chains of many different lengths. Bottom: three identical chains of coloured beads in exactly the same order.",
-   "context": "This card compares how exactly a living cell builds a polymer with how a factory does."
+   "context": "This card compares how exactly a living cell builds a polymer with how a factory does.",
+   "tier": "req"
   },
   {
    "concept": "Proteins fold by themselves",
@@ -83,7 +86,8 @@
     }
    ],
    "art": "A loose string of beads on the left curling, step by step, into a compact knot-like shape on the right, with no hands in the picture.",
-   "context": "This card shows a chain molecule arranging itself, which leads to the idea of self-assembly."
+   "context": "This card shows a chain molecule arranging itself, which leads to the idea of self-assembly.",
+   "tier": "req"
   },
   {
    "concept": "Weak holds build structures",
@@ -97,7 +101,8 @@
    "perspectives": [],
    "one_view": "That weak attractions can build ordered structures is measured and agreed. How far the idea reaches is taken up in later cards.",
    "art": "Puzzle pieces drifting in a tray, a few already clicked together correctly, and one ill-fitting pair drifting apart again.",
-   "context": "This card introduces molecules that build structures by themselves."
+   "context": "This card introduces molecules that build structures by themselves.",
+   "tier": "req"
   },
   {
    "concept": "Self-assembly in every cell",
@@ -111,7 +116,8 @@
    "perspectives": [],
    "one_view": "These examples have been repeated in many laboratories and are agreed.",
    "art": "Small tadpole-shaped molecules in water arranging themselves into a double layer that curves round into a closed bubble.",
-   "context": "This card shows that self-assembly is how living cells build many of their parts."
+   "context": "This card shows that self-assembly is how living cells build many of their parts.",
+   "tier": "rec"
   },
   {
    "concept": "Host and guest",
@@ -125,7 +131,8 @@
    "perspectives": [],
    "one_view": "Host and guest chemistry is well established, and Pedersen, Lehn and Donald Cram shared a Nobel Prize for it in 1987.",
    "art": "A crown-shaped ring of atoms with one round ion sitting snugly in the centre, and a smaller ion slipping through a second, larger ring.",
-   "context": "This card shows how chemists learned to design molecules that recognise and hold a partner."
+   "context": "This card shows how chemists learned to design molecules that recognise and hold a partner.",
+   "tier": "opt"
   },
   {
    "concept": "Molecular machines",
@@ -139,7 +146,8 @@
    "perspectives": [],
    "one_view": "These molecules have been made and watched moving. What they will be used for is not yet known.",
    "art": "Two rings linked like chain links, a ring sliding along a rod with a stopper at each end, and a tiny four-wheeled frame on a flat surface.",
-   "context": "This card describes the smallest machines people have built, and the cell's machines that came first."
+   "context": "This card describes the smallest machines people have built, and the cell's machines that came first.",
+   "tier": "opt"
   },
   {
    "concept": "Polymers that heal themselves",
@@ -153,7 +161,8 @@
    "perspectives": [],
    "one_view": "These materials exist and have been tested. How strong and long-lasting they can be made is still being worked out.",
    "art": "A strip of rubber cut in two, then the two halves pressed together, then one whole strip being stretched.",
-   "context": "This card shows a new kind of material that uses reversible holds, and can mend itself."
+   "context": "This card shows a new kind of material that uses reversible holds, and can mend itself.",
+   "tier": "opt"
   },
   {
    "concept": "The first plastics came from plants",
@@ -175,7 +184,8 @@
     }
    ],
    "art": "An old shop shelf with celluloid combs, billiard balls and a doll, and a small elephant and turtle drawn in the corner looking on.",
-   "context": "This card tells how plastics began, and why they were first welcomed."
+   "context": "This card tells how plastics began, and why they were first welcomed.",
+   "tier": "opt"
   },
   {
    "concept": "Polymers designed for a job",
@@ -190,7 +200,8 @@
    "perspectives": [],
    "one_view": "These materials are in everyday use and their chemistry is agreed.",
    "art": "Three small pictures in a row: a plastic film lighting a bulb, a pinch of powder swelling into a mound of gel, and a surgical thread fading away in tissue.",
-   "context": "This card gives examples of new materials designed by choosing the right chain."
+   "context": "This card gives examples of new materials designed by choosing the right chain.",
+   "tier": "opt"
   },
   {
    "concept": "How much plastic there is",
@@ -204,7 +215,8 @@
    "perspectives": [],
    "one_view": "These are the best published estimates. Later studies give somewhat different totals and the same overall picture.",
    "art": "A bar divided into 100 small squares: 9 green for recycled, 12 orange for burned, and 79 grey for dumped or lost.",
-   "context": "This card gives the size of the plastic question in numbers."
+   "context": "This card gives the size of the plastic question in numbers.",
+   "tier": "opt"
   },
   {
    "concept": "Why plastics last",
@@ -218,7 +230,8 @@
    "perspectives": [],
    "one_view": "The chemistry of why these chains resist enzymes is agreed.",
    "art": "An enzyme drawn as scissors cutting a starch chain at a marked link, and the same scissors sliding uselessly along a smooth polythene chain.",
-   "context": "This card explains why most plastics do not rot."
+   "context": "This card explains why most plastics do not rot.",
+   "tier": "req"
   },
   {
    "concept": "Microplastics",
@@ -240,7 +253,8 @@
     }
    ],
    "art": "A magnifying glass over a pinch of sea salt showing a few tiny coloured specks among the crystals.",
-   "context": "This card says honestly what is known and not known about tiny pieces of plastic."
+   "context": "This card says honestly what is known and not known about tiny pieces of plastic.",
+   "tier": "req"
   },
   {
    "concept": "Waste-pickers do the recycling",
@@ -263,7 +277,8 @@
     }
    ],
    "art": "A woman in gloves and an apron with an identity card sorting plastic into labelled sacks at a neat dry waste centre.",
-   "context": "This card credits the people who do most of India's plastic recycling and gives two views on their future."
+   "context": "This card credits the people who do most of India's plastic recycling and gives two views on their future.",
+   "tier": "opt"
   },
   {
    "concept": "Why recycling is hard",
@@ -278,7 +293,8 @@
    "perspectives": [],
    "one_view": "These limits of mechanical recycling are well measured and agreed.",
    "art": "Three bins: a clear bottle turning into a T-shirt, a milk packet turning into a new bag, and a shiny chips packet with a cross over an empty arrow.",
-   "context": "This card explains why collecting plastic does not by itself solve the problem."
+   "context": "This card explains why collecting plastic does not by itself solve the problem.",
+   "tier": "rec"
   },
   {
    "concept": "Cutting plastic back to monomers",
@@ -300,7 +316,8 @@
     }
    ],
    "art": "A bacterium beside a bottle, with small scissor-shaped enzymes snipping a chain into single units that drift back towards a new bottle mould.",
-   "context": "This card describes a hopeful method of recycling, and its limits."
+   "context": "This card describes a hopeful method of recycling, and its limits.",
+   "tier": "opt"
   },
   {
    "concept": "Indian answers, old and new",
@@ -315,7 +332,8 @@
    "perspectives": [],
    "one_view": "These are records of what has been done. Whether each measure works well enough is argued in the next card and under 'Challenging views'.",
    "art": "A road roller on a new black road with a heap of shredded plastic beside it, and in the corner a meal served on a banana leaf.",
-   "context": "This card gives examples from India of using less plastic and finding uses for plastic waste."
+   "context": "This card gives examples from India of using less plastic and finding uses for plastic waste.",
+   "tier": "rec"
   },
   {
    "concept": "Plastic: the problem, or the use?",
@@ -341,7 +359,8 @@
     }
    ],
    "art": "A bathtub overflowing with plastic items: one person turns the tap down, one mops the floor, and one redesigns the items so they dissolve back into the tap.",
-   "context": "This card sets out the main sides of the plastic debate fairly."
+   "context": "This card sets out the main sides of the plastic debate fairly.",
+   "tier": "opt"
   }
  ],
  "agreed": [
