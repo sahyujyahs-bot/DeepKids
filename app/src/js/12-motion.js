@@ -321,6 +321,76 @@ const MOSIM = {
       };
     },
   },
+  // a thing in water: it floats if it is lighter than the water, and salt makes water heavier
+  float: {
+    sliders: (p) => [
+      ["d", p.what || "How heavy it is for its size", p.dens || [0.2, 2, 0.9], " g/cm³"],
+      ...(p.salt ? [["salt", "Salt in the water", p.salt, " g/litre"]] : []),
+    ],
+    draw(p, v) {
+      const w = 1 + (v.salt || 0) * 0.0007,
+        sink = v.d >= w,
+        under = Math.min(1, v.d / w),
+        y = sink ? 57 : 36 - (1 - under) * 18;
+      return {
+        svg: `<path class="cdc" d="M20 10V76H100V10"/><rect class="cdc cdoff" x="21" y="36" width="78" height="39"/><rect class="cdf" x="50" y="${y.toFixed(1)}" width="20" height="18"/><path class="cdthread" d="M21 36H99"/>`,
+        say: sink
+          ? `It is ${v.d} g/cm³ and the water is ${w.toFixed(3)}: heavier than the water, so it sinks.`
+          : `It is ${v.d} g/cm³ and the water is ${w.toFixed(3)}: it floats with ${Math.round(under * 100)}% of it under the water.`,
+      };
+    },
+  },
+  // a standing wave in a string or an air tube: shorter and more humps mean a higher note
+  standing: {
+    sliders: (p) => [
+      ["len", p.what || "Length", p.length || [20, 100, 50], " cm"],
+      ["n", "Humps", p.humps || [1, 5, 1], ""],
+    ],
+    draw(p, v) {
+      const f = (v.n * (p.v || 340)) / (2 * (v.len / 100)),
+        x1 = 10 + (v.len / (p.length || [20, 100])[1]) * 100,
+        wave = (a) =>
+          `M${Array.from({ length: 61 }, (_, i) => `${(10 + ((x1 - 10) * i) / 60).toFixed(1)} ${(40 - a * Math.sin((v.n * Math.PI * i) / 60)).toFixed(1)}`).join("L")}`;
+      return {
+        svg: `<path class="cdc" d="M10 12V68M${x1.toFixed(1)} 12V68"/><path class="cdpath" d="${wave(18)}">${motionCalm() ? "" : `<animate attributeName="d" values="${wave(18)};${wave(-18)};${wave(18)}" dur="1.2s" repeatCount="indefinite"/>`}</path>`,
+        say: `${v.n} hump${v.n > 1 ? "s" : ""} on ${v.len} cm: about ${Math.round(f).toLocaleString("en-IN")} wiggles a second (Hz). Shorter or more humps, a higher note.`,
+      };
+    },
+  },
+  // a pulse or a beat: a ring of lights that go on in turn at a tempo, or one light as a heart
+  beat: {
+    sliders: (p) => [["bpm", p.what || "Beats a minute", p.bpm || [40, 200, 80], ""]],
+    draw(p, v) {
+      const n = p.lights || 1,
+        one = 60 / v.bpm;
+      return {
+        svg: Array.from({ length: n }, (_, i) => {
+          const a = (i / n) * 2 * Math.PI - Math.PI / 2,
+            x = n > 1 ? 60 + 28 * Math.cos(a) : 60,
+            y = n > 1 ? 40 + 28 * Math.sin(a) : 40;
+          return `<circle class="cdgoal" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${n > 1 ? 4 : 12}">${motionCalm() ? "" : `<animate attributeName="r" values="${n > 1 ? "7;3.5;3.5" : "17;12;12"}" keyTimes="0;0.2;1" dur="${(one * n).toFixed(2)}s" begin="${(one * i).toFixed(2)}s" repeatCount="indefinite"/>`}</circle>`;
+        }).join(""),
+        say: `${v.bpm} beats a minute: one every ${one.toFixed(2)} s, about ${Math.round(v.bpm / 6)} in ten seconds.`,
+      };
+    },
+  },
+  // a ball kicked or bowled with spin, seen from above: spin bends it, speed straightens it (a simple picture)
+  curve: {
+    sliders: (p) => [
+      ["speed", "Speed", p.speed || [10, 40, 25], " m/s"],
+      ["spin", "Spin", p.spin || [0, 10, 0], ""],
+    ],
+    draw(p, v) {
+      const bend = (v.spin * 8) / v.speed,
+        side = Math.min(40, bend * 12);
+      return {
+        svg: `<path class="cdc cdoff" d="M60 72V8"/><path class="cdpath" d="M60 72Q${(60 + side * 2).toFixed(1)} 40 ${(60 + side).toFixed(1)} 8"/><circle class="cdf" cx="${(60 + side).toFixed(1)}" cy="8" r="3"/><circle class="cdgoal" cx="60" cy="72" r="3"/>`,
+        say: v.spin
+          ? `Spin ${v.spin} at ${v.speed} m/s bends it about ${bend.toFixed(1)} m across 20 m. Slower and it bends more.`
+          : "No spin: it goes straight.",
+      };
+    },
+  },
   slider: {
     sliders: (p) => [["x", p.label, [p.min, p.max, p.start], p.unit ? " " + p.unit : ""]],
     draw(p, v) {
@@ -440,6 +510,95 @@ const MOBTN = {
           )
           .join(""),
         say: `${st.n} discs need at least ${2 ** st.n - 1} moves. You are at move ${st.k}${st.k === 2 ** st.n - 1 ? ": the whole stack has moved." : "."}`,
+      };
+    },
+  },
+  // a chess piece on an empty board: every square it could go to (the arrows walk it about)
+  board: {
+    start: () => ({ pc: "knight", x: 3, y: 4 }),
+    keys: () => [
+      ["knight", "Knight"],
+      ["rook", "Rook"],
+      ["bishop", "Bishop"],
+      ["queen", "Queen"],
+      ["king", "King"],
+      ["up", "↑"],
+      ["left", "←"],
+      ["right", "→"],
+      ["down", "↓"],
+    ],
+    act(p, st, d) {
+      if (["knight", "rook", "bishop", "queen", "king"].includes(d)) return { ...st, pc: d };
+      const x = st.x + ({ left: -1, right: 1 }[d] || 0),
+        y = st.y + ({ up: -1, down: 1 }[d] || 0);
+      return x < 0 || y < 0 || x > 7 || y > 7 ? st : { ...st, x, y };
+    },
+    draw(p, st) {
+      const steps = {
+          knight: [
+            [1, 2],
+            [2, 1],
+            [-1, 2],
+            [-2, 1],
+            [1, -2],
+            [2, -1],
+            [-1, -2],
+            [-2, -1],
+          ],
+          king: [
+            [1, 0],
+            [-1, 0],
+            [0, 1],
+            [0, -1],
+            [1, 1],
+            [1, -1],
+            [-1, 1],
+            [-1, -1],
+          ],
+        },
+        rays = {
+          rook: [
+            [1, 0],
+            [-1, 0],
+            [0, 1],
+            [0, -1],
+          ],
+          bishop: [
+            [1, 1],
+            [1, -1],
+            [-1, 1],
+            [-1, -1],
+          ],
+        },
+        hit = [];
+      rays.queen = [...rays.rook, ...rays.bishop];
+      const dirs = steps[st.pc];
+      if (dirs)
+        dirs.forEach(
+          ([a, b]) => st.x + a >= 0 && st.x + a < 8 && st.y + b >= 0 && st.y + b < 8 && hit.push([st.x + a, st.y + b]),
+        );
+      else
+        rays[st.pc].forEach(([a, b]) => {
+          for (let k = 1; st.x + a * k >= 0 && st.x + a * k < 8 && st.y + b * k >= 0 && st.y + b * k < 8; k++)
+            hit.push([st.x + a * k, st.y + b * k]);
+        });
+      const c = 8.5,
+        at = (i) => (8 + i * c).toFixed(1);
+      return {
+        svg:
+          Array.from(
+            { length: 64 },
+            (_, i) =>
+              `<rect class="${(i + ((i / 8) | 0)) % 2 ? "cdc cdoff" : "cdc"}" x="${at(i % 8)}" y="${(6 + ((i / 8) | 0) * c).toFixed(1)}" width="${c}" height="${c}"/>`,
+          ).join("") +
+          hit
+            .map(
+              ([x, y]) =>
+                `<circle class="cdgoal" cx="${(+at(x) + c / 2).toFixed(1)}" cy="${(6 + y * c + c / 2).toFixed(1)}" r="2.2"/>`,
+            )
+            .join("") +
+          `<circle class="cdf" cx="${(+at(st.x) + c / 2).toFixed(1)}" cy="${(6 + st.y * c + c / 2).toFixed(1)}" r="3.6"/>`,
+        say: `A ${st.pc} here, on an empty board, can go to ${hit.length} squares (the dots).`,
       };
     },
   },

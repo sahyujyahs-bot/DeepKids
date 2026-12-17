@@ -90,6 +90,11 @@ const JOURNEY = {
         { k: "robot", size: 5, goal: [2, 0], walls: [[1, 1]] },
         { k: "hanoi", n: 3 },
         { k: "scoop", share: 0.3 },
+        { k: "float", salt: [0, 250, 0] },
+        { k: "standing" },
+        { k: "beat", lights: 8 },
+        { k: "curve" },
+        { k: "board" },
         {
           k: "triangle",
           sides: [
@@ -202,7 +207,7 @@ const JOURNEY = {
   await shot("1-home");
   await p.click('[data-act="jnygo"][data-s="one"]');
   await p.waitForTimeout(300);
-  check("session draws all block types", (await p.$$eval(".jnyb", (L) => L.length)) === 31);
+  check("session draws all block types", (await p.$$eval(".jnyb", (L) => L.length)) === 36);
   check("the moving drawing has a motion", (await p.$$("animateMotion")).length >= 2);
   check(
     "every slider picture is painted",
@@ -236,6 +241,11 @@ const JOURNEY = {
   check(
     "a lamp switched on adds to the number",
     /1 = 1/.test(await p.$eval('.mobtn[data-p*="bits"] .mosay', (e) => e.textContent)),
+  );
+  await p.click('.mobtn[data-p*="board"] [data-do="rook"]');
+  check(
+    "a rook on the board reaches 14 squares",
+    /14 squares/.test(await p.$eval('.mobtn[data-p*="board"] .mosay', (e) => e.textContent)),
   );
   await p.click('.mobtn[data-p*="hanoi"] [data-do="next"]');
   check(
