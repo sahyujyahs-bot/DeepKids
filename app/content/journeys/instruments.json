@@ -1116,67 +1116,22 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
-      "label": "Length of a flute's air column (open at both ends)",
-      "min": 15,
-      "max": 70,
-      "start": 33,
-      "unit": "cm",
-      "show": [
-       {
-        "at": [
-         15,
-         18
-        ],
-        "say": "About 1,000 shakes each second. A very small, high flute."
-       },
-       {
-        "at": [
-         19,
-         24
-        ],
-        "say": "About 700 to 900 shakes each second. A small flute with a bright, high voice, like many Carnatic flutes."
-       },
-       {
-        "at": [
-         25,
-         30
-        ],
-        "say": "About 570 to 680 shakes each second."
-       },
-       {
-        "at": [
-         31,
-         36
-        ],
-        "say": "About 470 to 550 shakes each second. Near 33 cm the note is the C that sits one octave above the middle of a keyboard."
-       },
-       {
-        "at": [
-         37,
-         48
-        ],
-        "say": "About 350 to 460 shakes each second. A middle-sized bansuri."
-       },
-       {
-        "at": [
-         49,
-         60
-        ],
-        "say": "About 280 to 350 shakes each second. A large bansuri with a deep, soft voice."
-       },
-       {
-        "at": [
-         61,
-         70
-        ],
-        "say": "About 240 to 280 shakes each second. Near 65 cm the note is middle C. A flute this long needs a wide stretch of the fingers."
-       }
-      ]
+      "k": "standing",
+      "length": [
+       15,
+       70,
+       33
+      ],
+      "humps": [
+       1,
+       4,
+       1
+      ],
+      "v": 340,
+      "what": "Length of a flute's air column, open at both ends"
      },
-     "do": "Slide the pipe longer and shorter. Find 33 cm, then find 65 cm.",
-     "see": "Twice the length gives half the shakes, the same rule as for a string. When a flute player lifts fingers off the holes, the air column works roughly as if it ended at the first open hole. So opening holes from the far end, one at a time, shortens the column and climbs the scale. It is only roughly so: the size of each hole and the wall of the bamboo change the note a little, and makers place and widen every hole by ear.",
-     "wish": "Two pipes side by side with the air drawn as dots. In the closed pipe the dots near the open end slide in and out a lot and the dots at the closed end stay still. In the open pipe the dots at both ends move and the middle stays still. A length slider stretches the pipes and the motion slows; a button closes or opens the end."
+     "do": "Keep one hump and slide the pipe longer and shorter. Find 33 cm, then find 65 cm. Then add humps and watch the note climb.",
+     "see": "Twice the length gives half the shakes, the same rule as for a string. When a flute player lifts fingers off the holes, the air column works roughly as if it ended at the first open hole. So opening holes from the far end, one at a time, shortens the column and climbs the scale. It is only roughly so: the size of each hole and the wall of the bamboo change the note a little, and makers place and widen every hole by ear."
     },
     {
      "type": "know",

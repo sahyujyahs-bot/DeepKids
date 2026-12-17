@@ -176,47 +176,20 @@
     {
      "type": "play",
      "pic": {
-      "k": "anim",
-      "w": 120,
-      "h": 80,
-      "items": [
-       [
-        "thin",
-        "M40 10H80M40 10V5M80 10V5"
-       ],
-       [
-        "dark",
-        "M50 40A2 2 0 1 0 54 40A2 2 0 1 0 50 40ZM55 40A2 2 0 1 0 59 40A2 2 0 1 0 55 40ZM60 40A2 2 0 1 0 64 40A2 2 0 1 0 60 40ZM65 40A2 2 0 1 0 69 40A2 2 0 1 0 65 40Z"
-       ],
-       [
-        "fold",
-        "M60 70L60 44"
-       ],
-       [
-        "fill",
-        "M57 70A3 3 0 1 0 63 70A3 3 0 1 0 57 70ZM60 67V73"
-       ]
+      "k": "curve",
+      "speed": [
+       10,
+       40,
+       25
       ],
-      "moves": [
-       {
-        "item": 3,
-        "path": "M60 70C82 56 84 30 72 12",
-        "dur": 3,
-        "loop": true
-       }
-      ],
-      "spins": [
-       {
-        "item": 3,
-        "deg": -1080,
-        "dur": 3
-       }
-      ],
-      "caption": "A free kick seen from above. The ball spins anticlockwise as it flies, and its path bends to the left, round the wall and into the goal."
+      "spin": [
+       0,
+       10,
+       0
+      ]
      },
-     "do": "Press play. Watch the mark on the ball to see which way it is spinning. Then point with your finger: which way is the front of the ball turning?",
-     "see": "The ball is spinning anticlockwise, seen from above. Its front is turning to the left, and the whole path bends to the left. A ball follows its nose: it swerves the way its front is turning.",
-     "wish": "A ball seen from above with air streaming past it. A slider sets the spin from fast clockwise, through none, to fast anticlockwise. The air streams behind the ball tilt to one side and the path of the ball bends to the other, more with more spin. With no spin the path is straight."
+     "do": "Slide the spin up from none and watch the path bend. Then speed the ball up and watch it straighten. This is a simple picture of the idea.",
+     "see": "With no spin the ball goes straight. More spin bends the path more, and a faster ball bends less. A ball follows its nose: it swerves the way its front is turning. Real balls are messier, but the pattern holds."
     },
     {
      "type": "know",

@@ -1097,53 +1097,17 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
-      "label": "Beats per minute",
-      "min": 40,
-      "max": 180,
-      "start": 60,
-      "unit": "bpm",
-      "show": [
-       {
-        "at": [
-         40,
-         59
-        ],
-        "say": "Slow, like a gentle walk. Each beat lasts more than one second."
-       },
-       {
-        "at": [
-         60,
-         60
-        ],
-        "say": "60 beats a minute. One beat every second, exactly like a clock tick."
-       },
-       {
-        "at": [
-         61,
-         119
-        ],
-        "say": "A walking or dancing pace. Each beat lasts less than a second, more than half a second."
-       },
-       {
-        "at": [
-         120,
-         120
-        ],
-        "say": "120 beats a minute. Two beats every second, like a quick march."
-       },
-       {
-        "at": [
-         121,
-         180
-        ],
-        "say": "Fast. Each beat is shorter than half a second. Actors have to speak sharply to stay in time."
-       }
-      ]
+      "k": "beat",
+      "bpm": [
+       40,
+       180,
+       60
+      ],
+      "lights": 8,
+      "what": "Beats a minute"
      },
-     "do": "Slide the speed and say out loud how long one beat is.",
-     "see": "Faster beats are shorter. The number of beats in a minute is the speed, and one beat lasts 60 divided by that number of seconds.",
-     "wish": "A ring of eight lights that blink in turn at the speed chosen, with the first beat of each group brighter, so the child can feel the cycle at any speed."
+     "do": "Slide the speed and watch the lights go round. Say out loud how long one beat is.",
+     "see": "Faster beats are shorter. The number of beats in a minute is the speed, and one beat lasts 60 divided by that number of seconds."
     },
     {
      "type": "know",
