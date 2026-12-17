@@ -224,6 +224,7 @@ document.getElementById("backTop").onclick = goBack;
 document.getElementById("guideBtn").onclick = onGuideBtn;
 addEventListener("resize", guideResize);
 addEventListener("resize", iamReplace);
+addEventListener("resize", () => codeFitText());
 // drag to reorder: the Up next queue and today's list
 initDrag();
 addEventListener("change", yearStartChange);

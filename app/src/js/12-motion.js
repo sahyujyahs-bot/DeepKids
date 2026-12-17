@@ -120,8 +120,7 @@ const MOSIM = {
           p.items.map(([ink, from, to]) => `<path class="${CODE_INK[ink]}" d="${motionLerp(from, to, t)}"/>`).join("") +
           (p.text || [])
             .map(
-              ([x, y, w]) =>
-                `<text class="cdlab" style="font-size:${(13 / (300 / ((p.w || 120) + 4))).toFixed(2)}px" x="${x}" y="${y}" text-anchor="middle">${esc(w)}</text>`,
+              ([x, y, w]) => `<text class="cdlab" data-fit="1" x="${x}" y="${y}" text-anchor="middle">${esc(w)}</text>`,
             )
             .join(""),
         say: `${v.x}${p.unit ? " " + p.unit : ""}${says ? ": " + says.say : ""}`,
@@ -430,7 +429,7 @@ const MOBTN = {
         svg: st
           .map(
             (x, i) =>
-              `<circle class="${x ? "cdgoal" : "cdc cdoff"}" cx="${(5 + w * (i + 0.5)).toFixed(1)}" cy="34" r="${Math.min(12, w / 2 - 2).toFixed(1)}"/><text class="cdlab" style="font-size:${(13 / 2.4).toFixed(2)}px" x="${(5 + w * (i + 0.5)).toFixed(1)}" y="62" text-anchor="middle">${2 ** (n - 1 - i)}</text>`,
+              `<circle class="${x ? "cdgoal" : "cdc cdoff"}" cx="${(5 + w * (i + 0.5)).toFixed(1)}" cy="34" r="${Math.min(12, w / 2 - 2).toFixed(1)}"/><text class="cdlab" data-fit="1" x="${(5 + w * (i + 0.5)).toFixed(1)}" y="62" text-anchor="middle">${2 ** (n - 1 - i)}</text>`,
           )
           .join(""),
         say: on.length
@@ -682,6 +681,7 @@ function motionPaint(el) {
     d = MOSIM[p.k].draw(p, motionVals(el), el);
   el.querySelector("svg").innerHTML = d.svg;
   el.querySelector(".mosay").textContent = d.say;
+  codeFitText(el);
 }
 const motionKind = (k) => MOSIM[k] || MOBTN[k] || k === "count" || k === "toss";
 function motionSim(p, says) {
@@ -713,6 +713,7 @@ function motionButtonsPaint(el) {
     d = MOBTN[p.k].draw(p, JSON.parse(el.dataset.s));
   el.querySelector("svg").innerHTML = d.svg;
   el.querySelector(".mosay").textContent = d.say;
+  codeFitText(el);
 }
 // a chance machine: toss once or many times and watch the share settle. p.sides names the two outcomes, p.odds is their weights
 function motionToss(p) {

@@ -122,6 +122,7 @@ p {
 }
 .col {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 12px;
 }
 .ico {
@@ -2625,7 +2626,7 @@ dialog.mini::backdrop {
 /* Library card lists (resources, worth buying, watch): cards side by side where there is room, with space between */
 .grid2 {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr));
   gap: 14px;
 }
 .grid2:has(.rescard) {
@@ -5376,10 +5377,15 @@ strong {
 .card {
   padding: 18px;
   display: grid;
+  grid-template-columns: minmax(
+    0,
+    1fr
+  ); /* a card never grows wider than the screen: long words wrap, pictures shrink */
   gap: 12px;
 }
 .sec {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 12px;
   margin-top: 30px;
 }
@@ -6123,7 +6129,7 @@ header.top #backTop {
 }
 .rsgrid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(250px, 100%), 1fr));
   gap: 14px;
 }
 .rscard {
@@ -6792,6 +6798,7 @@ header.top #backTop {
 /* Journeys: a session is a run of cards; sliders and moving pictures come from js/12-motion.js */
 .jnyb {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 8px;
   margin-bottom: 12px;
 }
@@ -6825,7 +6832,15 @@ header.top #backTop {
 }
 .jnyopts {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 8px;
+}
+.jnyopt {
+  /* a choice is a whole sentence, so it wraps (the one button that may) */
+  white-space: normal;
+  justify-content: flex-start;
+  text-align: left;
+  padding: 12px 18px;
 }
 .jnyopt[aria-pressed="true"] {
   border-color: var(--peri);
@@ -9129,11 +9144,11 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 /* the streams to choose from, one card each: its picture on the left, its name and what it is on the right */
 .strmlist {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(340px, 100%), 1fr));
   gap: 12px;
 }
 .strmcard.strmrow {
-  grid-template-columns: 84px 1fr;
+  grid-template-columns: 84px minmax(0, 1fr);
   column-gap: 14px;
   align-items: center;
 }
@@ -9144,6 +9159,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 }
 .strmcard {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 6px;
   text-align: left;
   padding: 16px;
@@ -9319,7 +9335,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 .bkgrid {
   display: grid;
   gap: 12px;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr));
 }
 .bkcard {
   display: flex;
