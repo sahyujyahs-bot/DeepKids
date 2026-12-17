@@ -441,50 +441,80 @@
     {
      "type": "play",
      "pic": {
-      "k": "anim",
+      "k": "morph",
       "w": 120,
       "h": 80,
+      "label": "Water the stone has pushed aside",
+      "min": 0,
+      "max": 40,
+      "start": 0,
+      "unit": "ml",
       "items": [
        [
         "soft",
-        "M40 40H80V70H40Z"
+        "M41 44L79 44L79 74L41 74Z",
+        "M41 39.6L79 39.6L79 74L41 74Z"
+       ],
+       [
+        "fill",
+        "M53 32L67 32L67 44L53 44Z",
+        "M53 39.6L67 39.6L67 51.6L53 51.6Z"
        ],
        [
         "cut",
-        "M40 14V70H80V14"
+        "M40 12V74H80V12",
+        "M40 12V74H80V12"
        ],
        [
         "thin",
-        "M36 40H40M36 30H40M36 20H40M36 50H40M36 60H40"
+        "M80 44H86",
+        "M80 44H86"
        ],
        [
-        "dark",
-        "M54 8A6 6 0 1 0 66 8A6 6 0 1 0 54 8Z"
-       ],
-       [
-        "soft",
-        "M40 34H80V40H40Z"
+        "thin",
+        "M80 39.6H86",
+        "M80 39.6H86"
        ]
       ],
-      "moves": [
-       {
-        "item": 3,
-        "path": "M60 8L60 62",
-        "dur": 4,
-        "loop": true
-       }
+      "text": [
+       [
+        103,
+        48,
+        "200 ml"
+       ],
+       [
+        103,
+        40,
+        "240 ml"
+       ]
       ],
-      "pulses": [
+      "caption": "A stone block being lowered into a jug that holds 200 millilitres of water. The slider is how many millilitres of water the stone has pushed aside; the stone sinks and the water level rises together, up to the 240 ml mark.",
+      "show": [
        {
-        "item": 4,
-        "dur": 4
+        "at": [
+         0,
+         0
+        ],
+        "say": "The stone just touches the water. Nothing has been pushed aside yet."
+       },
+       {
+        "at": [
+         1,
+         39
+        ],
+        "say": "The stone is going under. The level rises by exactly the part of the stone that is under the water."
+       },
+       {
+        "at": [
+         40,
+         40
+        ],
+        "say": "The whole stone is under: 40 ml pushed aside, the stone's own size, so the level has risen from 200 to 240 ml. Lowering it further would change nothing."
        }
-      ],
-      "caption": "A stone is lowered into a jug of water. As the stone goes under, the water level rises by the stone's own size."
+      ]
      },
-     "do": "Watch the stone go down and the level go up. Say 'now' at the moment the stone is completely under.",
-     "see": "The level rises only while the stone is going under. Once the whole stone is below the surface, lowering the stone further changes nothing. A thing can only push aside as much water as its own size.",
-     "wish": "A jug with millilitre marks. The child drags a stone, a potato, a toy boat or a steel bowl into it. The water level rises smoothly as each goes under and a readout shows the millilitres moved aside. The boat and the bowl float, and show how much water a floating thing moves aside."
+     "do": "Slide the stone down into the water and read how many millilitres it has pushed aside. Say 'now' at the moment the stone is completely under.",
+     "see": "The level rises only while the stone is going under, by the size of the part that is under. Once the whole stone is below the surface, lowering it further changes nothing, so the slider stops there. A thing that sinks can only push aside as much water as its own size. A floating boat is different: it pushes aside water that weighs as much as the boat."
     },
     {
      "type": "know",
@@ -2936,56 +2966,96 @@
     {
      "type": "play",
      "pic": {
-      "k": "anim",
+      "k": "morph",
       "w": 120,
       "h": 80,
+      "label": "Strongest tide",
+      "min": 0,
+      "max": 5,
+      "start": 2,
+      "unit": "km/h",
       "items": [
        [
         "paper",
-        "M4 4H116V14Q60 20 4 12Z"
+        "M4 3L116 3L116 13L4 13Z",
+        "M4 3L116 3L116 13L4 13Z"
        ],
        [
         "paper",
-        "M4 76H116V66Q60 60 4 68Z"
+        "M4 67L116 67L116 77L4 77Z",
+        "M4 67L116 67L116 77L4 77Z"
        ],
        [
-        "soft",
-        "M4 12Q60 20 116 14V66Q60 60 4 68Z"
-       ],
-       [
-        "fold",
-        "M60 63V17"
+        "cut",
+        "M60 67L60 64.8L60 62.5L60 60.2L60 58L60 55.8L60 53.5L60 51.2L60 49L60 46.8L60 44.5L60 42.2L60 40L60 37.8L60 35.5L60 33.2L60 31L60 28.8L60 26.5L60 24.2L60 22L60 19.8L60 17.5L60 15.2L60 13",
+        "M60 67L64.1 64.8L67.8 62.5L71.1 60.2L73.6 58L75.1 55.8L75.7 53.5L75.1 51.2L73.6 49L71.1 46.8L67.8 44.5L64.1 42.2L60 40L55.9 37.8L52.2 35.5L48.9 33.2L46.4 31L44.9 28.8L44.3 26.5L44.9 24.2L46.4 22L48.9 19.8L52.2 17.5L55.9 15.2L60 13"
        ],
        [
         "dark",
-        "M57.5 63A2.5 2.5 0 1 0 62.5 63A2.5 2.5 0 1 0 57.5 63Z"
+        "M62.2 67L61.9 68.1L61.1 68.9L60 69.2L58.9 68.9L58.1 68.1L57.8 67L58.1 65.9L58.9 65.1L60 64.8L61.1 65.1L61.9 65.9Z",
+        "M62.2 67L61.9 68.1L61.1 68.9L60 69.2L58.9 68.9L58.1 68.1L57.8 67L58.1 65.9L58.9 65.1L60 64.8L61.1 65.1L61.9 65.9Z"
        ]
       ],
       "text": [
        [
-        60,
-        9,
+        22,
+        10.5,
         "England"
        ],
        [
-        60,
-        74,
+        22,
+        74.5,
         "France"
        ]
       ],
-      "moves": [
+      "caption": "A swimmer's track from France at the bottom to England at the top. The swimmer heads straight across at a steady speed while the tide pushes sideways, one way and then back. The slider is how strong the tide is: with none the track is straight, and the stronger the tide the bigger the S.",
+      "show": [
        {
-        "item": 4,
-        "path": "M60 63C92 54 92 44 60 40C28 36 28 26 60 17",
-        "dur": 8,
-        "loop": true
+        "at": [
+         0,
+         0
+        ],
+        "say": "No tide: she swims straight across, 34 km, in about 12 hours at 2.7 km/h."
+       },
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "The strongest tide is 1 km/h. She swims at a steady 2.7 km/h for about 12 hours and, with the tide carrying her, moves 35 km over the sea bed to cross 34 km of Channel."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "The strongest tide is 2 km/h. She swims at a steady 2.7 km/h for about 12 hours and, with the tide carrying her, moves 38 km over the sea bed to cross 34 km of Channel."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "The strongest tide is 3 km/h. She swims at a steady 2.7 km/h for about 12 hours and, with the tide carrying her, moves 43 km over the sea bed to cross 34 km of Channel."
+       },
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "The strongest tide is 4 km/h. She swims at a steady 2.7 km/h for about 12 hours and, with the tide carrying her, moves 48 km over the sea bed to cross 34 km of Channel."
+       },
+       {
+        "at": [
+         5,
+         5
+        ],
+        "say": "The strongest tide is 5 km/h. She swims at a steady 2.7 km/h for about 12 hours and, with the tide carrying her, moves 54 km over the sea bed to cross 34 km of Channel."
        }
-      ],
-      "caption": "A swimmer, shown as a dot, crosses from France at the bottom to England at the top. The tide carries her to the right for the first half and back to the left for the second half, so her path is an S."
+      ]
      },
-     "do": "Watch the dot cross. Point to the place where the tide turns.",
-     "see": "The dot never swims sideways on purpose. Every bit of sideways movement is the sea's doing. The swimmer's own speed and the water's speed add together, and the path you see is the sum.",
-     "wish": "Two sliders: the swimmer's speed and the strength of the tide. The dot crosses and leaves a trail, and a readout shows the hours taken and the kilometres really swum. A slow swimmer in a strong tide traces a long zigzag; a fast one traces a gentle S."
+     "do": "Slide the strength of the tide from none to the strongest and watch the track bend into an S. Point to the places where the tide turns.",
+     "see": "The swimmer never swims sideways on purpose. Every bit of sideways movement is the sea's doing. The swimmer's own speed and the water's speed add together, and the track you see is the sum. A stronger tide makes the track longer, so she moves further over the sea bed in the same time. This picture keeps her speed steady and the tide as one simple back and forth."
     },
     {
      "type": "people",

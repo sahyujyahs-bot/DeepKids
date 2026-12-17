@@ -1410,53 +1410,16 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
-      "label": "Angle of the arm, measured up from hanging straight down",
-      "min": 0,
-      "max": 180,
-      "start": 90,
-      "unit": "degrees",
-      "show": [
-       {
-        "at": [
-         0,
-         20
-        ],
-        "say": "The arm hangs by the side. Arm and body make one line."
-       },
-       {
-        "at": [
-         21,
-         65
-        ],
-        "say": "Around 45: halfway between hanging and level. Half a right angle."
-       },
-       {
-        "at": [
-         66,
-         110
-        ],
-        "say": "Around 90: the arm is level, straight out from the shoulder. A right angle with the body. Two arms like this make one straight line of 180 degrees across the chest."
-       },
-       {
-        "at": [
-         111,
-         155
-        ],
-        "say": "Around 135: halfway between level and straight up. A right angle and a half."
-       },
-       {
-        "at": [
-         156,
-         180
-        ],
-        "say": "The arm points straight up: 180 degrees from where it started. A half turn."
-       }
+      "k": "joint",
+      "label": "Angle of the arm from hanging",
+      "deg": [
+       0,
+       180,
+       90
       ]
      },
-     "do": "Slide to 45, 90, 135 and 180, and hold your own arm at each angle. Then pick any number, hold your arm there, and ask a helper to guess the angle.",
-     "see": "An angle is an amount of turning. Your arm turns at the shoulder, so every arm position has an angle. Dancers do not say the numbers, but a teacher who calls 'arm higher' is asking for more degrees.",
-     "wish": "A stick dancer beside the slider whose arm turns to the chosen angle, with the angle shown as a shaded wedge at the shoulder; a second switch mirrors the pose to the other arm."
+     "do": "Slide to 45, 90, 135 and 180, and hold your own arm at each angle. The long line on the left is your body hanging down from the shoulder, and the other line is your arm. Then pick any number, hold your arm there, and ask a helper to guess the angle.",
+     "see": "An angle is an amount of turning. The shaded wedge is the amount your arm has turned away from hanging. At 90 your arm is level, a right angle with the body, and two arms like that make one straight line of 180 degrees across the chest. At 180 the arm points straight up, a half turn. Dancers do not say the numbers, but a teacher who calls 'arm higher' is asking for more degrees."
     },
     {
      "type": "know",

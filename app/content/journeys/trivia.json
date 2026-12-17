@@ -145,42 +145,184 @@
      "pic": {
       "k": "anim",
       "w": 120,
-      "h": 60,
+      "h": 82,
       "items": [
        [
         "paper",
-        "M6 22H22V38H6Z"
+        "M16.5 14L15.9 16.2L14.2 17.9L12 18.5L9.8 17.9L8.1 16.2L7.5 14L8.1 11.8L9.7 10.1L12 9.5L14.2 10.1L15.9 11.7Z"
        ],
        [
         "paper",
-        "M36 22H52V38H36Z"
-       ],
-       [
-        "paper",
-        "M66 22H82V38H66Z"
-       ],
-       [
-        "paper",
-        "M96 22H112V38H96Z"
+        "M16.5 29L15.9 31.2L14.2 32.9L12 33.5L9.8 32.9L8.1 31.2L7.5 29L8.1 26.8L9.7 25.1L12 24.5L14.2 25.1L15.9 26.8Z"
        ],
        [
         "red",
-        "M11 30A3 3 0 1 0 17 30A3 3 0 1 0 11 30Z"
+        "M79.4 33.5H100.4"
+       ],
+       [
+        "paper",
+        "M16.5 44L15.9 46.2L14.2 47.9L12 48.5L9.8 47.9L8.1 46.2L7.5 44L8.1 41.8L9.7 40.1L12 39.5L14.2 40.1L15.9 41.8Z"
+       ],
+       [
+        "red",
+        "M50.2 48.5H59.2"
+       ],
+       [
+        "paper",
+        "M16.5 59L15.9 61.2L14.2 62.9L12 63.5L9.8 62.9L8.1 61.2L7.5 59L8.1 56.8L9.7 55.1L12 54.5L14.2 55.1L15.9 56.8Z"
+       ],
+       [
+        "paper",
+        "M16.5 74L15.9 76.2L14.2 77.9L12 78.5L9.8 77.9L8.1 76.2L7.5 74L8.1 71.8L9.7 70.1L12 69.5L14.2 70.1L15.9 71.8Z"
+       ],
+       [
+        "red",
+        "M38.6 78.5H47.6"
+       ],
+       [
+        "fill",
+        "M14.4 14L14.1 15.2L13.2 16.1L12 16.4L10.8 16.1L9.9 15.2L9.6 14L9.9 12.8L10.8 11.9L12 11.6L13.2 11.9L14.1 12.8Z"
+       ]
+      ],
+      "text": [
+       [
+        30.0,
+        16,
+        "Asha"
+       ],
+       [
+        43.1,
+        16,
+        "saw"
+       ],
+       [
+        54.7,
+        16,
+        "two"
+       ],
+       [
+        69.30000000000001,
+        16,
+        "green"
+       ],
+       [
+        89.9,
+        16,
+        "parrots"
+       ],
+       [
+        30.0,
+        31,
+        "Asha"
+       ],
+       [
+        43.1,
+        31,
+        "saw"
+       ],
+       [
+        54.7,
+        31,
+        "two"
+       ],
+       [
+        69.30000000000001,
+        31,
+        "green"
+       ],
+       [
+        89.9,
+        31,
+        "carrots"
+       ],
+       [
+        30.0,
+        46,
+        "Asha"
+       ],
+       [
+        43.1,
+        46,
+        "saw"
+       ],
+       [
+        54.7,
+        46,
+        "ten"
+       ],
+       [
+        69.30000000000001,
+        46,
+        "green"
+       ],
+       [
+        89.9,
+        46,
+        "carrots"
+       ],
+       [
+        30.0,
+        61,
+        "Asha"
+       ],
+       [
+        43.1,
+        61,
+        "saw"
+       ],
+       [
+        54.7,
+        61,
+        "ten"
+       ],
+       [
+        69.30000000000001,
+        61,
+        "green"
+       ],
+       [
+        89.9,
+        61,
+        "carrots"
+       ],
+       [
+        30.0,
+        76,
+        "Asha"
+       ],
+       [
+        43.1,
+        76,
+        "ate"
+       ],
+       [
+        54.7,
+        76,
+        "ten"
+       ],
+       [
+        69.30000000000001,
+        76,
+        "green"
+       ],
+       [
+        89.9,
+        76,
+        "carrots"
        ]
       ],
       "moves": [
        {
-        "item": 4,
-        "path": "M14 30L44 30L74 30L104 30",
-        "dur": 6,
+        "item": 8,
+        "path": "M12 14L12 29L12 44L12 59L12 74",
+        "dur": 8,
         "loop": true
        }
       ],
-      "caption": "A red dot, the message, is handed on from the first person to the last. Each handover is a chance for a word to slip."
+      "caption": "Five people in a row, the first at the top. A red dot is the message, handed from each person to the next. Beside each person is the sentence they heard and passed on. A red line under a word marks a word that changed at that handover."
      },
-     "do": "Watch the red dot travel from the first box to the last. Count the handovers. Then count the handovers if there were ten people in the line.",
-     "see": "Each handover is a chance for something to change. More hands, more chances. A fact that has passed through ten mouths has had nine chances to go wrong. Your own count in the last try is a small version of this.",
-     "wish": "Five people in a row. A short sentence travels from the first to the last, and at each handover one word may change colour and be replaced, so the sentence at the end is different from the first. A tap replays it with a different set of changes."
+     "do": "Read the sentence beside each person, from the top. Find the red lines: each marks a word that changed at that handover. Then count the handovers if there were ten people in the line.",
+     "see": "Each handover is a chance for something to change. More hands, more chances. A fact that has passed through ten mouths has had nine chances to go wrong. Your own count in the last try is a small version of this."
     },
     {
      "type": "know",
@@ -1533,40 +1675,121 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
-      "label": "Times you reviewed it, on different days",
+      "k": "morph",
+      "w": 120,
+      "h": 84,
+      "label": "Days since you learned it",
       "min": 0,
-      "max": 5,
+      "max": 60,
       "start": 0,
-      "unit": "",
+      "unit": "days",
+      "items": [
+       [
+        "paper",
+        "M10 12L114 12L114 64L10 64Z",
+        "M10 12L114 12L114 64L10 64Z"
+       ],
+       [
+        "cut",
+        "M10 12L10.9 26.7L11.7 37.3L11.7 12L12.6 18.9L13.5 24.9L14.3 30.1L15.2 34.6L15.2 12L16.1 15.2L16.9 18.1L17.8 20.9L18.7 23.5L19.5 26L20.4 28.3L21.3 30.4L22.1 32.5L22.1 12L23 13.4L23.9 14.8L24.7 16.2L25.6 17.5L26.5 18.7L27.3 20L28.2 21.2L29.1 22.4L29.9 23.5L30.8 24.6L31.7 25.7L32.5 26.7L33.4 27.8L34.3 28.8L35.1 29.7L36 30.7L36 12L36.9 12.6L37.7 13.3L38.6 13.9L39.5 14.5L40.3 15.2L41.2 15.8L42.1 16.4L42.9 16.9L43.8 17.5L44.7 18.1L45.5 18.7L46.4 19.2L47.3 19.8L48.1 20.3L49 20.9L49.9 21.4L50.7 22L51.6 22.5L52.5 23L53.3 23.5L54.2 24L55.1 24.5L55.9 25L56.8 25.5L57.7 26L58.5 26.4L59.4 26.9L60.3 27.4L61.1 27.8L62 28.3L62 12L62.9 12.3L63.7 12.6L64.6 12.9L65.5 13.1L66.3 13.4L67.2 13.7L68.1 14L68.9 14.3L69.8 14.5L70.7 14.8L71.5 15.1L72.4 15.4L73.3 15.6L74.1 15.9L75 16.2L75.9 16.4L76.7 16.7L77.6 16.9L78.5 17.2L79.3 17.5L80.2 17.7L81.1 18L81.9 18.2L82.8 18.5L83.7 18.7L84.5 19L85.4 19.2L86.3 19.5L87.1 19.7L88 20L88.9 20.2L89.7 20.5L90.6 20.7L91.5 21L92.3 21.2L93.2 21.4L94.1 21.7L94.9 21.9L95.8 22.1L96.7 22.4L97.5 22.6L98.4 22.8L99.3 23L100.1 23.3L101 23.5L101.9 23.7L102.7 23.9L103.6 24.2L104.5 24.4L105.3 24.6L106.2 24.8L107.1 25L107.9 25.3L108.8 25.5L109.7 25.7L110.5 25.9L111.4 26.1L112.3 26.3L113.1 26.5L114 26.7",
+        "M10 12L10.9 26.7L11.7 37.3L11.7 12L12.6 18.9L13.5 24.9L14.3 30.1L15.2 34.6L15.2 12L16.1 15.2L16.9 18.1L17.8 20.9L18.7 23.5L19.5 26L20.4 28.3L21.3 30.4L22.1 32.5L22.1 12L23 13.4L23.9 14.8L24.7 16.2L25.6 17.5L26.5 18.7L27.3 20L28.2 21.2L29.1 22.4L29.9 23.5L30.8 24.6L31.7 25.7L32.5 26.7L33.4 27.8L34.3 28.8L35.1 29.7L36 30.7L36 12L36.9 12.6L37.7 13.3L38.6 13.9L39.5 14.5L40.3 15.2L41.2 15.8L42.1 16.4L42.9 16.9L43.8 17.5L44.7 18.1L45.5 18.7L46.4 19.2L47.3 19.8L48.1 20.3L49 20.9L49.9 21.4L50.7 22L51.6 22.5L52.5 23L53.3 23.5L54.2 24L55.1 24.5L55.9 25L56.8 25.5L57.7 26L58.5 26.4L59.4 26.9L60.3 27.4L61.1 27.8L62 28.3L62 12L62.9 12.3L63.7 12.6L64.6 12.9L65.5 13.1L66.3 13.4L67.2 13.7L68.1 14L68.9 14.3L69.8 14.5L70.7 14.8L71.5 15.1L72.4 15.4L73.3 15.6L74.1 15.9L75 16.2L75.9 16.4L76.7 16.7L77.6 16.9L78.5 17.2L79.3 17.5L80.2 17.7L81.1 18L81.9 18.2L82.8 18.5L83.7 18.7L84.5 19L85.4 19.2L86.3 19.5L87.1 19.7L88 20L88.9 20.2L89.7 20.5L90.6 20.7L91.5 21L92.3 21.2L93.2 21.4L94.1 21.7L94.9 21.9L95.8 22.1L96.7 22.4L97.5 22.6L98.4 22.8L99.3 23L100.1 23.3L101 23.5L101.9 23.7L102.7 23.9L103.6 24.2L104.5 24.4L105.3 24.6L106.2 24.8L107.1 25L107.9 25.3L108.8 25.5L109.7 25.7L110.5 25.9L111.4 26.1L112.3 26.3L113.1 26.5L114 26.7"
+       ],
+       [
+        "soft",
+        "M10 12L114 12L114 64L10 64Z",
+        "M114 12L114 12L114 64L114 64Z"
+       ],
+       [
+        "fold",
+        "M10 12L10.9 26.7L11.7 37.3L12.6 44.9L13.5 50.3L14.3 54.2L15.2 57L16.1 59L16.9 60.4L17.8 61.4L18.7 62.1L19.5 62.7L20.4 63L21.3 63.3L22.1 63.5L23 63.6L23.9 63.7L24.7 63.8L25.6 63.9L26.5 63.9L27.3 63.9L28.2 64L29.1 64L29.9 64L30.8 64L31.7 64L32.5 64L33.4 64L34.3 64L35.1 64L36 64L36.9 64L37.7 64L38.6 64L39.5 64L40.3 64L41.2 64L42.1 64L42.9 64L43.8 64L44.7 64L45.5 64L46.4 64L47.3 64L48.1 64L49 64L49.9 64L50.7 64L51.6 64L52.5 64L53.3 64L54.2 64L55.1 64L55.9 64L56.8 64L57.7 64L58.5 64L59.4 64L60.3 64L61.1 64L62 64L62.9 64L63.7 64L64.6 64L65.5 64L66.3 64L67.2 64L68.1 64L68.9 64L69.8 64L70.7 64L71.5 64L72.4 64L73.3 64L74.1 64L75 64L75.9 64L76.7 64L77.6 64L78.5 64L79.3 64L80.2 64L81.1 64L81.9 64L82.8 64L83.7 64L84.5 64L85.4 64L86.3 64L87.1 64L88 64L88.9 64L89.7 64L90.6 64L91.5 64L92.3 64L93.2 64L94.1 64L94.9 64L95.8 64L96.7 64L97.5 64L98.4 64L99.3 64L100.1 64L101 64L101.9 64L102.7 64L103.6 64L104.5 64L105.3 64L106.2 64L107.1 64L107.9 64L108.8 64L109.7 64L110.5 64L111.4 64L112.3 64L113.1 64L114 64",
+        "M10 12L10.9 26.7L11.7 37.3L12.6 44.9L13.5 50.3L14.3 54.2L15.2 57L16.1 59L16.9 60.4L17.8 61.4L18.7 62.1L19.5 62.7L20.4 63L21.3 63.3L22.1 63.5L23 63.6L23.9 63.7L24.7 63.8L25.6 63.9L26.5 63.9L27.3 63.9L28.2 64L29.1 64L29.9 64L30.8 64L31.7 64L32.5 64L33.4 64L34.3 64L35.1 64L36 64L36.9 64L37.7 64L38.6 64L39.5 64L40.3 64L41.2 64L42.1 64L42.9 64L43.8 64L44.7 64L45.5 64L46.4 64L47.3 64L48.1 64L49 64L49.9 64L50.7 64L51.6 64L52.5 64L53.3 64L54.2 64L55.1 64L55.9 64L56.8 64L57.7 64L58.5 64L59.4 64L60.3 64L61.1 64L62 64L62.9 64L63.7 64L64.6 64L65.5 64L66.3 64L67.2 64L68.1 64L68.9 64L69.8 64L70.7 64L71.5 64L72.4 64L73.3 64L74.1 64L75 64L75.9 64L76.7 64L77.6 64L78.5 64L79.3 64L80.2 64L81.1 64L81.9 64L82.8 64L83.7 64L84.5 64L85.4 64L86.3 64L87.1 64L88 64L88.9 64L89.7 64L90.6 64L91.5 64L92.3 64L93.2 64L94.1 64L94.9 64L95.8 64L96.7 64L97.5 64L98.4 64L99.3 64L100.1 64L101 64L101.9 64L102.7 64L103.6 64L104.5 64L105.3 64L106.2 64L107.1 64L107.9 64L108.8 64L109.7 64L110.5 64L111.4 64L112.3 64L113.1 64L114 64"
+       ],
+       [
+        "thin",
+        "M10 12V64H114M11.7 64V67M15.2 64V67M22.1 64V67M36 64V67M62 64V67",
+        "M10 12V64H114M11.7 64V67M15.2 64V67M22.1 64V67M36 64V67M62 64V67"
+       ]
+      ],
+      "text": [
+       [
+        11.733333333333334,
+        74,
+        "1"
+       ],
+       [
+        15.2,
+        74,
+        "3"
+       ],
+       [
+        22.133333333333333,
+        74,
+        "7"
+       ],
+       [
+        36.0,
+        74,
+        "15"
+       ],
+       [
+        62.0,
+        74,
+        "30"
+       ],
+       [
+        62,
+        10,
+        "how much you remember"
+       ]
+      ],
+      "caption": "How much of a fact you remember as days pass. A solid line jumps back up on each review day, marked by the numbers at the bottom, and then falls more slowly each time. A dashed line shows a fact never looked at again, which fades fast. The slider moves through the days. The shape is typical, not exact for any one person.",
       "show": [
        {
         "at": [
          0,
          0
         ],
-        "say": "You met the fact once. By next week most of it will have faded."
+        "say": "Day 0: you have just learned the fact. The dashed line shows what happens if you never look at it again: it fades fast."
        },
        {
         "at": [
          1,
          2
         ],
-        "say": "One or two quick reviews, each just as you start to forget. It stays much longer."
+        "say": "Day 1: the first quick review, just as it is fading. The line jumps back up, and the next fade is slower."
        },
        {
         "at": [
          3,
-         5
+         6
         ],
-        "say": "Three to five reviews spread out: it can last months or years, and each review needs only a quick look."
+        "say": "Day 3: a second review. It faded more slowly this time, and falls more slowly again."
+       },
+       {
+        "at": [
+         7,
+         14
+        ],
+        "say": "Day 7: a third review. Each time the fall is gentler."
+       },
+       {
+        "at": [
+         15,
+         29
+        ],
+        "say": "Day 15: a fourth review. The line now stays high for weeks."
+       },
+       {
+        "at": [
+         30,
+         60
+        ],
+        "say": "Day 30: a fifth review. Now the fact fades so slowly that it can last months. The dashed line, never reviewed, is almost gone."
        }
-      ],
-      "caption": "A slider for the number of reviews on different days and what it does to how long a fact stays."
+      ]
      },
-     "do": "Slide from no reviews up to five. Read what changes in how long the fact lasts.",
-     "see": "Each review sets the fact deeper, and you need less time each time. The exact numbers vary from person to person and fact to fact, so this shows the shape and not a promise.",
-     "wish": "A line that falls after learning something, getting flatter and slower to fall each time the child taps 'review', like a staircase of curves, with a label for the day of each review."
+     "do": "Slide through the days, from the day you learned the fact to day 60. Watch what happens on each numbered review day, and how the solid line falls afterwards, compared with the dashed line.",
+     "see": "Each review sets the fact deeper, and you need less time each time. The review days here (1, 3, 7, 15 and 30) are only one example. The exact numbers vary from person to person and fact to fact, so this shows the shape and not a promise."
     },
     {
      "type": "know",
@@ -1764,47 +1987,186 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
-      "label": "Answers to choose from, per question",
-      "min": 2,
-      "max": 6,
-      "start": 2,
-      "unit": "choices",
+      "k": "morph",
+      "w": 120,
+      "h": 80,
+      "label": "Questions you got right by guessing",
+      "min": 0,
+      "max": 10,
+      "start": 5,
+      "unit": "right",
+      "items": [
+       [
+        "fill",
+        "M11 63.8L18.6 63.8L18.6 64L11 64Z",
+        "M11 63.8L18.6 63.8L18.6 64L11 64Z"
+       ],
+       [
+        "fill",
+        "M20.6 61.9L28.2 61.9L28.2 64L20.6 64Z",
+        "M20.6 61.9L28.2 61.9L28.2 64L20.6 64Z"
+       ],
+       [
+        "fill",
+        "M30.2 54.7L37.8 54.7L37.8 64L30.2 64Z",
+        "M30.2 54.7L37.8 54.7L37.8 64L30.2 64Z"
+       ],
+       [
+        "fill",
+        "M39.8 39.2L47.4 39.2L47.4 64L39.8 64Z",
+        "M39.8 39.2L47.4 39.2L47.4 64L39.8 64Z"
+       ],
+       [
+        "fill",
+        "M49.4 20.7L57 20.7L57 64L49.4 64Z",
+        "M49.4 20.7L57 20.7L57 64L49.4 64Z"
+       ],
+       [
+        "fill",
+        "M59 12L66.6 12L66.6 64L59 64Z",
+        "M59 12L66.6 12L66.6 64L59 64Z"
+       ],
+       [
+        "fill",
+        "M68.6 20.7L76.2 20.7L76.2 64L68.6 64Z",
+        "M68.6 20.7L76.2 20.7L76.2 64L68.6 64Z"
+       ],
+       [
+        "fill",
+        "M78.2 39.2L85.8 39.2L85.8 64L78.2 64Z",
+        "M78.2 39.2L85.8 39.2L85.8 64L78.2 64Z"
+       ],
+       [
+        "fill",
+        "M87.8 54.7L95.4 54.7L95.4 64L87.8 64Z",
+        "M87.8 54.7L95.4 54.7L95.4 64L87.8 64Z"
+       ],
+       [
+        "fill",
+        "M97.4 61.9L105 61.9L105 64L97.4 64Z",
+        "M97.4 61.9L105 61.9L105 64L97.4 64Z"
+       ],
+       [
+        "fill",
+        "M107 63.8L114.6 63.8L114.6 64L107 64Z",
+        "M107 63.8L114.6 63.8L114.6 64L107 64Z"
+       ],
+       [
+        "red",
+        "M14.8 67L11.8 73L17.8 73Z",
+        "M110.8 67L107.8 73L113.8 73Z"
+       ],
+       [
+        "thin",
+        "M14.8 8V64",
+        "M110.8 8V64"
+       ],
+       [
+        "thin",
+        "M8 64H116",
+        "M8 64H116"
+       ]
+      ],
+      "text": [
+       [
+        14.8,
+        79,
+        "0"
+       ],
+       [
+        62.8,
+        79,
+        "5"
+       ],
+       [
+        110.8,
+        79,
+        "10"
+       ]
+      ],
+      "caption": "A bar graph for a ten-question true-or-false quiz answered by pure guessing. Each bar is how many of the 1,024 equally likely ways to guess give that score. The bars rise to a hill in the middle, at 5 right, and are tiny at 0 and 10. The slider moves a marker along the scores.",
       "show": [
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "Guessing every answer of a true-or-false quiz: 0 right happens in 1 of 1,024: about 1 in 1,000. Out of every 1,024 equally likely ways to guess ten questions."
+       },
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "Guessing every answer of a true-or-false quiz: 1 right happens in 10 of 1,024: about 1 in 100. Out of every 1,024 equally likely ways to guess ten questions."
+       },
        {
         "at": [
          2,
          2
         ],
-        "say": "True or false: a guess is right half the time. All ten right by guessing: 1 chance in 1,024."
+        "say": "Guessing every answer of a true-or-false quiz: 2 right happens in 45 of 1,024: about 1 in 23. Out of every 1,024 equally likely ways to guess ten questions."
        },
        {
         "at": [
          3,
          3
         ],
-        "say": "Three choices: a guess is right 1 time in 3."
+        "say": "Guessing every answer of a true-or-false quiz: 3 right happens in 120 of 1,024: about 1 in 9. Out of every 1,024 equally likely ways to guess ten questions."
        },
        {
         "at": [
          4,
          4
         ],
-        "say": "Four choices: a guess is right 1 time in 4. All ten right: 1 chance in 1,048,576, about one in ten lakh."
+        "say": "Guessing every answer of a true-or-false quiz: 4 right happens in 210 of 1,024: about 1 in 5. Out of every 1,024 equally likely ways to guess ten questions."
        },
        {
         "at": [
          5,
+         5
+        ],
+        "say": "Guessing every answer of a true-or-false quiz: 5 right happens in 252 of 1,024: about 1 in 4, the most common score. Out of every 1,024 equally likely ways to guess ten questions."
+       },
+       {
+        "at": [
+         6,
          6
         ],
-        "say": "Five or six choices: a guess is right 1 time in 5 or 1 in 6. Many choices make guessing harder, but only if the wrong ones are believable."
+        "say": "Guessing every answer of a true-or-false quiz: 6 right happens in 210 of 1,024: about 1 in 5. Out of every 1,024 equally likely ways to guess ten questions."
+       },
+       {
+        "at": [
+         7,
+         7
+        ],
+        "say": "Guessing every answer of a true-or-false quiz: 7 right happens in 120 of 1,024: about 1 in 9. Out of every 1,024 equally likely ways to guess ten questions."
+       },
+       {
+        "at": [
+         8,
+         8
+        ],
+        "say": "Guessing every answer of a true-or-false quiz: 8 right happens in 45 of 1,024: about 1 in 23. Out of every 1,024 equally likely ways to guess ten questions."
+       },
+       {
+        "at": [
+         9,
+         9
+        ],
+        "say": "Guessing every answer of a true-or-false quiz: 9 right happens in 10 of 1,024: about 1 in 100. Out of every 1,024 equally likely ways to guess ten questions."
+       },
+       {
+        "at": [
+         10,
+         10
+        ],
+        "say": "Guessing every answer of a true-or-false quiz: 10 right happens in 1 of 1,024: about 1 in 1,000. Out of every 1,024 equally likely ways to guess ten questions."
        }
-      ],
-      "caption": "A slider for how many answers to choose from, and how likely a blind guess is to be right."
+      ]
      },
-     "do": "Slide the number of choices from 2 to 6 and read how likely a blind guess is.",
-     "see": "More choices make a lucky guess rarer. But four silly choices are no better than two: if three are obviously wrong, a guesser really has a choice of one.",
-     "wish": "Coin flips fall one by one into a bar graph for the score of a ten-question quiz. The child can run 10 or 100 quizzes at a time and watch the bars settle into a hill shape around 5."
+     "do": "Slide from 0 right to 10 right and read how often each score turns up when every answer on a true-or-false quiz is a blind guess.",
+     "see": "Guessing gives about 5 right far more often than 0 or 10: all ten right by guessing is 1 chance in 1,024. With more choices a lucky guess is rarer still: four choices make all ten right 1 chance in 1,048,576. But four silly choices are no better than two: if three are obviously wrong, a guesser really has a choice of one."
     },
     {
      "type": "know",

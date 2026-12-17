@@ -75,6 +75,7 @@ All drawn by code in a viewbox, never uploaded images. Use these (the app is bei
 - `{ "k":"beat", "bpm":[40,200,80], "lights":8 }`: lights that go on in turn at a tempo (`lights` 1 gives a single pulsing heart).
 - `{ "k":"curve", "speed":[10,40,25], "spin":[0,10,0] }`: a kicked or bowled ball seen from above; spin bends it, speed straightens it (a simple picture, say so).
 - `{ "k":"board" }`: a chess piece on an empty board; piece buttons and arrows; the dots are every square it could go to.
+- `{ "k":"paint", "size":[10,10], "brushes":[["Rice","cdf"],["Dal","cdgoal"]], "mirror":false, "cell":4, "unit":"m²" }`: a grid the child taps to paint with a chosen brush (second tap clears); undo button; the words give each brush's squares and area (`cell` is the area of one square). `mirror:true` also paints the mirror square, for symmetry. Brush ink names are CSS classes: `cdf`, `cdgoal`, `cdx`.
 - `{ "k":"count", "items":"🏸", "total":20, "pick":"the thing to count" }`: `total` small pictures the child taps to cross off as they count, with a running total.
 
 Write each picture's `aria` text in `caption`/`text`; it is read aloud to children who cannot see it.

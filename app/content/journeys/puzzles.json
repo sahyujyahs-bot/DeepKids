@@ -1576,12 +1576,84 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
+      "k": "morph",
+      "w": 120,
+      "h": 64,
       "label": "Numbers a square could still hold",
       "min": 0,
       "max": 4,
       "start": 4,
-      "unit": "numbers",
+      "unit": "",
+      "items": [
+       [
+        "paper",
+        "M8 16L112 16L112 48L8 48Z",
+        "M8 16L112 16L112 48L8 48Z"
+       ],
+       [
+        "soft",
+        "M14 20L34 20L34 44L14 44Z",
+        "M14 20L34 20L34 44L14 44Z"
+       ],
+       [
+        "soft",
+        "M39 20L59 20L59 44L39 44Z",
+        "M39 20L59 20L59 44L39 44Z"
+       ],
+       [
+        "soft",
+        "M64 20L84 20L84 44L64 44Z",
+        "M64 20L84 20L84 44L64 44Z"
+       ],
+       [
+        "soft",
+        "M89 20L109 20L109 44L89 44Z",
+        "M89 20L109 20L109 44L89 44Z"
+       ],
+       [
+        "cut",
+        "M20.3 29L23.3 26L23.3 38",
+        "M20.3 29L23.3 26L23.3 38"
+       ],
+       [
+        "cut",
+        "M43.8 28.2L46 26L49.8 26L51.3 28.2L51.3 30.5L43.8 38L51.3 38",
+        "M43.8 28.2L46 26L49.8 26L51.3 28.2L51.3 30.5L43.8 38L51.3 38"
+       ],
+       [
+        "cut",
+        "M68.8 26L76.3 26L72.5 31.2L76.3 33.5L76.3 36.5L74 38L70.3 38L68.8 36.5",
+        "M68.8 26L76.3 26L72.5 31.2L76.3 33.5L76.3 36.5L74 38L70.3 38L68.8 36.5"
+       ],
+       [
+        "cut",
+        "M99.8 38L99.8 26L93.8 34.2L102 34.2",
+        "M99.8 38L99.8 26L93.8 34.2L102 34.2"
+       ],
+       [
+        "fill",
+        "M8 18L110 18L110 46L8 46Z",
+        "M108 18L110 18L110 46L108 46Z"
+       ],
+       [
+        "cut",
+        "M8 16L112 16L112 48L8 48Z",
+        "M8 16L112 16L112 48L8 48Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        10,
+        "one square's pencil notes"
+       ],
+       [
+        60,
+        60,
+        "rubbed out as numbers go in nearby"
+       ]
+      ],
+      "caption": "One empty square of a four by four grid, with its pencil notes 1, 2, 3 and 4. As the slider goes down, a rubber wipes the notes out from the right, one for each number written in the same row, column or box.",
       "show": [
        {
         "at": [
@@ -1620,8 +1692,7 @@
        }
       ]
      },
-     "wish": "A real four by four grid the child taps. For each empty square, the app shows tiny 'pencil notes' of the numbers still possible, and the notes shrink when the child writes a number in a nearby square.",
-     "do": "Slide from 4 down to 1. This is how an expert reads a grid: not 'what is the answer?' but 'which square has the fewest numbers left?'.",
+     "do": "Slide from 4 down to 1. Each step is one more number written in this square's row, column or box, and the rubber wipes that number out of the notes. This is how an expert reads a grid: not 'what is the answer?' but 'which square has the fewest numbers left?'.",
      "see": "Solving is mostly looking for the square with the fewest choices and filling it. Each number you write cuts the choices of other squares, and so one answer opens the door to the next. If you ever reach a square with 0, something went wrong earlier."
     },
     {

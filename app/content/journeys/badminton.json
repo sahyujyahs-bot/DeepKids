@@ -377,37 +377,215 @@
      "pic": {
       "k": "anim",
       "w": 120,
-      "h": 80,
+      "h": 86,
       "items": [
        [
         "thin",
         "M4 74H116"
        ],
        [
+        "fold",
+        "M14 62L16.3 58.5L18.6 55.2L20.9 52L23.2 49L25.5 46.2L27.8 43.6L30.1 41.2L32.4 39L34.7 36.9L37 35L39.3 33.3L41.6 31.8L43.9 30.4L46.2 29.2L48.5 28.2L50.8 27.4L53.1 26.8L55.4 26.4L57.7 26.1L60 26L62.3 26.1L64.6 26.4L66.9 26.8L69.2 27.4L71.5 28.2L73.8 29.2L76.1 30.4L78.4 31.8L80.7 33.3L83 35L85.3 36.9L87.6 39L89.9 41.2L92.2 43.6L94.5 46.2L96.8 49L99.1 52L101.4 55.2L103.7 58.5L106 62"
+       ],
+       [
         "fill",
-        "M14 65.6L27.2 71L27.2 53L14 58.4ZM14 65.6A3.6 3.6 0 0 1 14 58.4Z"
+        "M-398.1 -401.8L-398.1 -393.7L-405.5 -396.4L-400.3 -402.7ZM-400.5 -403.3a1.7 1.7 0 1 0 3.4 0a1.7 1.7 0 1 0 -3.4 0"
+       ],
+       [
+        "fill",
+        "M-397.8 -401.5L-399.3 -393.5L-406 -397.4L-399.8 -402.7ZM-399.9 -403a1.7 1.7 0 1 0 3.4 0a1.7 1.7 0 1 0 -3.4 0"
+       ],
+       [
+        "fill",
+        "M-397.5 -401.1L-400.4 -393.4L-406.4 -398.4L-399.4 -402.6ZM-399.5 -402.7a1.7 1.7 0 1 0 3.4 0a1.7 1.7 0 1 0 -3.4 0"
+       ],
+       [
+        "fill",
+        "M-397.4 -400.6L-401.6 -393.6L-406.6 -399.6L-398.9 -402.5ZM-399 -402.2a1.7 1.7 0 1 0 3.4 0a1.7 1.7 0 1 0 -3.4 0"
+       ],
+       [
+        "fill",
+        "M-397.3 -400.2L-402.6 -394L-406.5 -400.7L-398.5 -402.2ZM-398.7 -401.8a1.7 1.7 0 1 0 3.4 0a1.7 1.7 0 1 0 -3.4 0"
+       ],
+       [
+        "fill",
+        "M-397.3 -399.7L-403.6 -394.5L-406.3 -401.9L-398.2 -401.9ZM-398.4 -401.2a1.7 1.7 0 1 0 3.4 0a1.7 1.7 0 1 0 -3.4 0"
+       ],
+       [
+        "fill",
+        "M-397.4 -399.2L-404.5 -395.2L-405.9 -402.9L-397.8 -401.6ZM-398.3 -400.6a1.7 1.7 0 1 0 3.4 0a1.7 1.7 0 1 0 -3.4 0"
+       ],
+       [
+        "fill",
+        "M-397.6 -398.8L-405.3 -396.1L-405.3 -403.9L-397.6 -401.2ZM-398.2 -400a1.7 1.7 0 1 0 3.4 0a1.7 1.7 0 1 0 -3.4 0"
+       ],
+       [
+        "fill",
+        "M-397.8 -398.4L-405.9 -397.1L-404.5 -404.8L-397.4 -400.8ZM-398.3 -399.4a1.7 1.7 0 1 0 3.4 0a1.7 1.7 0 1 0 -3.4 0"
+       ],
+       [
+        "fill",
+        "M-398.2 -398.1L-406.3 -398.1L-403.6 -405.5L-397.3 -400.3ZM-398.4 -398.8a1.7 1.7 0 1 0 3.4 0a1.7 1.7 0 1 0 -3.4 0"
+       ],
+       [
+        "fill",
+        "M-398.5 -397.8L-406.5 -399.3L-402.6 -406L-397.3 -399.8ZM-398.7 -398.2a1.7 1.7 0 1 0 3.4 0a1.7 1.7 0 1 0 -3.4 0"
+       ],
+       [
+        "fill",
+        "M-398.9 -397.5L-406.6 -400.4L-401.6 -406.4L-397.4 -399.4ZM-399 -397.8a1.7 1.7 0 1 0 3.4 0a1.7 1.7 0 1 0 -3.4 0"
+       ],
+       [
+        "fill",
+        "M-399.4 -397.4L-406.4 -401.6L-400.4 -406.6L-397.5 -398.9ZM-399.5 -397.3a1.7 1.7 0 1 0 3.4 0a1.7 1.7 0 1 0 -3.4 0"
+       ],
+       [
+        "fill",
+        "M-399.8 -397.3L-406 -402.6L-399.3 -406.5L-397.8 -398.5ZM-399.9 -397a1.7 1.7 0 1 0 3.4 0a1.7 1.7 0 1 0 -3.4 0"
+       ],
+       [
+        "fill",
+        "M-400.3 -397.3L-405.5 -403.6L-398.1 -406.3L-398.1 -398.2ZM-400.5 -396.7a1.7 1.7 0 1 0 3.4 0a1.7 1.7 0 1 0 -3.4 0"
+       ],
+       [
+        "fill",
+        "M-401.2 -397.6L-403.9 -405.3L-396.1 -405.3L-398.8 -397.6ZM-401.7 -396.5a1.7 1.7 0 1 0 3.4 0a1.7 1.7 0 1 0 -3.4 0"
+       ],
+       [
+        "fill",
+        "M-401.9 -398.2L-401.9 -406.3L-394.5 -403.6L-399.7 -397.3ZM-402.9 -396.7a1.7 1.7 0 1 0 3.4 0a1.7 1.7 0 1 0 -3.4 0"
+       ],
+       [
+        "fill",
+        "M11.8 63.5L13.3 55.5L20 59.4L13.8 64.7ZM10.6 65a1.7 1.7 0 1 0 3.4 0a1.7 1.7 0 1 0 -3.4 0"
        ]
       ],
       "moves": [
        {
-        "item": 1,
-        "path": "M14 62Q60 -10 106 62",
-        "dur": 3,
+        "item": 2,
+        "path": "M-400 -400L-400 -398.9M17.5 56.7L17.5 56.8M-400 -400L-400 -397.5",
+        "dur": 3.083,
+        "loop": true
+       },
+       {
+        "item": 3,
+        "path": "M-400 -400L-400 -399M17.2 57.1L17.2 57.2M-400 -400L-400 -399.8M18.2 55.7L18.2 55.8M18.5 55.3L18.5 55.4M18.8 54.8L18.8 54.9M19.2 54.4L19.2 54.5M19.5 53.9L19.5 54M-400 -400L-400 -398.1",
+        "dur": 3.083,
+        "loop": true
+       },
+       {
+        "item": 4,
+        "path": "M-400 -400L-400 -399.1M16.9 57.6L16.9 57.7M-400 -400L-400 -399.8M17.9 56.2L17.9 56.3M-400 -400L-400 -399.5M25.5 46.2L25.5 46.3M-400 -400L-400 -398.2",
+        "dur": 3.083,
+        "loop": true
+       },
+       {
+        "item": 5,
+        "path": "M-400 -400L-400 -399.2M16.6 58.1L16.6 58.2M-400 -400L-400 -399M31.3 40L31.3 40.1M37 35L37 35.1M-400 -400L-400 -398.4",
+        "dur": 3.083,
+        "loop": true
+       },
+       {
+        "item": 6,
+        "path": "M-400 -400L-400 -397.9M42.8 31L42.8 31.1M-400 -400L-400 -398.5",
+        "dur": 3.083,
+        "loop": true
+       },
+       {
+        "item": 7,
+        "path": "M-400 -400L-400 -399.3M16.3 58.6L16.3 58.7M-400 -400L-400 -398.6M48.5 28.2L48.5 28.3M-400 -400L-400 -398.6",
+        "dur": 3.083,
+        "loop": true
+       },
+       {
+        "item": 8,
+        "path": "M-400 -400L-400 -397.7M54.3 26.6L54.3 26.7M-400 -400L-400 -398.7",
+        "dur": 3.083,
+        "loop": true
+       },
+       {
+        "item": 9,
+        "path": "M-400 -400L-400 -399.4M15.9 59L15.9 59.1M-400 -400L-400 -398.3M60 26L60 26.1M-400 -400L-400 -398.8",
+        "dur": 3.083,
+        "loop": true
+       },
+       {
+        "item": 10,
+        "path": "M-400 -400L-400 -397.5M65.8 26.6L65.8 26.7M-400 -400L-400 -398.9",
+        "dur": 3.083,
+        "loop": true
+       },
+       {
+        "item": 11,
+        "path": "M-400 -400L-400 -399.5M15.6 59.5L15.6 59.6M-400 -400L-400 -398M71.5 28.3L71.5 28.4M-400 -400L-400 -399",
+        "dur": 3.083,
+        "loop": true
+       },
+       {
+        "item": 12,
+        "path": "M-400 -400L-400 -397.3M77.3 31.1L77.3 31.2M-400 -400L-400 -399.1",
+        "dur": 3.083,
+        "loop": true
+       },
+       {
+        "item": 13,
+        "path": "M-400 -400L-400 -397.2M83 35L83 35.1M88.8 40.1L88.8 40.2M-400 -400L-400 -399.3",
+        "dur": 3.083,
+        "loop": true
+       },
+       {
+        "item": 14,
+        "path": "M-400 -400L-400 -399.6M15.3 60L15.3 60.1M-400 -400L-400 -397.5M94.5 46.3L94.5 46.4M100.3 53.6L100.3 53.7M-400 -400L-400 -399.5",
+        "dur": 3.083,
+        "loop": true
+       },
+       {
+        "item": 15,
+        "path": "M-400 -400L-400 -396.8M106 62L106 62.5",
+        "dur": 3.083,
+        "loop": true
+       },
+       {
+        "item": 16,
+        "path": "M-400 -400L-400 -399.7M15 60.5L15 60.6M-400 -400L-400 -396.7",
+        "dur": 3.083,
+        "loop": true
+       },
+       {
+        "item": 17,
+        "path": "M-400 -400L-400 -399.8M14.6 61L14.6 61.1M-400 -400L-400 -396.6",
+        "dur": 3.083,
+        "loop": true
+       },
+       {
+        "item": 18,
+        "path": "M-400 -400L-400 -399.9M14.3 61.5L14.3 61.6M-400 -400L-400 -396.5",
+        "dur": 3.083,
+        "loop": true
+       },
+       {
+        "item": 19,
+        "path": "M14 62L14 62.1M-400 -400L-400 -396.4",
+        "dur": 3.083,
         "loop": true
        }
       ],
-      "spins": [
-       {
-        "item": 1,
-        "deg": 180,
-        "dur": 0.6
-       }
+      "text": [
+       [
+        24,
+        83,
+        "slow motion"
+       ],
+       [
+        76,
+        12,
+        "normal speed"
+       ]
       ],
-      "caption": "A shuttle is hit feathers first. Almost at once it turns round, and then flies the rest of the way cork first."
+      "caption": "A shuttle is hit feathers first. In slow motion at the start it swings half a turn, wobbles a little and settles cork first. The rest of the flight is shown at normal speed, cork first all the way down."
      },
-     "do": "Press play and watch the start of the flight. Play it again and say 'now' when the shuttle has finished turning.",
-     "see": "The shuttle starts feathers first, swings round near the very beginning, and stays cork first all the way down. The turn uses only a tiny part of the flight.",
-     "wish": "Show the flip in slow motion at the start (a half turn, then two small wobbles that die away), then normal speed for the rest of the flight. A button to start it feathers first, sideways or cork first, to show that every start ends cork first."
+     "do": "Watch the start of the flight in slow motion, then the rest at normal speed. Watch it again and say 'now' when the shuttle has finished turning.",
+     "see": "The shuttle starts feathers first, swings round near the very beginning, wobbles a little and then stays cork first all the way down. The turn uses only a tiny part of the flight. In slow motion you can see it, but at normal speed it is over almost at once."
     },
     {
      "type": "know",
@@ -2346,14 +2524,19 @@
     {
      "type": "play",
      "pic": {
-      "k": "count",
-      "items": "🏸",
-      "total": 21,
-      "pick": "Out of 21 rallies, how many do you think the 6-in-10 player will win?"
+      "k": "toss",
+      "sides": [
+       "Meenakshi",
+       "Arun"
+      ],
+      "odds": [
+       6,
+       4
+      ],
+      "pick": "Out of 21 rallies, how many do you think Meenakshi will win? She wins 6 rallies in every 10. Each toss is one rally."
      },
-     "do": "Make your guess, then play the 21 rallies. Do it five times over and write down the five results.",
-     "see": "The results jump about: perhaps 11, then 15, then 12. That jumping about is chance. But the stronger player's count is above half nearly every time. The more rallies there are in a game, the less often chance can hide who is better.",
-     "wish": "Each shuttle is one rally, won by player A with a chance the child sets (5, 6 or 7 in 10). The shuttles fall one by one into A's pile or B's pile. A 'play a whole game' button repeats until someone wins, and a running tally shows how many games each has won."
+     "do": "Make your guess, then press 'Toss once' 21 times, one for each rally, and count Meenakshi's wins. Do it five times over, pressing 'Start again' each time, and write down the five results. Then press 'Toss 100' and look at the shares.",
+     "see": "The results jump about: perhaps 11, then 15, then 12. That jumping about is chance. But the stronger player's count is above half nearly every time. The more rallies there are in a game, the less often chance can hide who is better. The longest run in your tosses shows how long a lucky or unlucky streak can last."
     },
     {
      "type": "know",

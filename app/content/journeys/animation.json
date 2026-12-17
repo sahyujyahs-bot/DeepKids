@@ -1176,111 +1176,129 @@
     {
      "type": "play",
      "pic": {
-      "k": "morph",
+      "k": "anim",
       "w": 120,
       "h": 80,
-      "label": "How gently it starts and stops",
-      "min": 0,
-      "max": 10,
-      "start": 0,
-      "unit": "",
       "items": [
        [
         "thin",
-        "M8 48L112 48",
-        "M8 48L112 48"
+        "M8 33L112 33"
+       ],
+       [
+        "thin",
+        "M8 67L112 67"
+       ],
+       [
+        "soft",
+        "M11.4 28a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
+       ],
+       [
+        "soft",
+        "M22.9 28a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
+       ],
+       [
+        "soft",
+        "M34.4 28a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
+       ],
+       [
+        "soft",
+        "M45.9 28a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
+       ],
+       [
+        "soft",
+        "M57.4 28a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
+       ],
+       [
+        "soft",
+        "M68.9 28a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
+       ],
+       [
+        "soft",
+        "M80.4 28a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
+       ],
+       [
+        "soft",
+        "M91.9 28a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
+       ],
+       [
+        "soft",
+        "M103.4 28a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
+       ],
+       [
+        "soft",
+        "M11.4 62a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
+       ],
+       [
+        "soft",
+        "M14.9 62a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
+       ],
+       [
+        "soft",
+        "M24.9 62a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
+       ],
+       [
+        "soft",
+        "M39.8 62a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
+       ],
+       [
+        "soft",
+        "M57.4 62a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
+       ],
+       [
+        "soft",
+        "M75 62a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
+       ],
+       [
+        "soft",
+        "M89.9 62a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
+       ],
+       [
+        "soft",
+        "M99.9 62a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
+       ],
+       [
+        "soft",
+        "M103.4 62a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
        ],
        [
         "fill",
-        "M10.6 40C10.6 38.1 12.1 36.6 14 36.6C15.9 36.6 17.4 38.1 17.4 40C17.4 41.9 15.9 43.4 14 43.4C12.1 43.4 10.6 41.9 10.6 40Z",
-        "M10.6 40C10.6 38.1 12.1 36.6 14 36.6C15.9 36.6 17.4 38.1 17.4 40C17.4 41.9 15.9 43.4 14 43.4C12.1 43.4 10.6 41.9 10.6 40Z"
+        "M11.4 28a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
        ],
        [
         "fill",
-        "M22.1 40C22.1 38.1 23.6 36.6 25.5 36.6C27.4 36.6 28.9 38.1 28.9 40C28.9 41.9 27.4 43.4 25.5 43.4C23.6 43.4 22.1 41.9 22.1 40Z",
-        "M14.1 40C14.1 38.1 15.6 36.6 17.5 36.6C19.4 36.6 20.9 38.1 20.9 40C20.9 41.9 19.4 43.4 17.5 43.4C15.6 43.4 14.1 41.9 14.1 40Z"
-       ],
-       [
-        "fill",
-        "M33.6 40C33.6 38.1 35.1 36.6 37 36.6C38.9 36.6 40.4 38.1 40.4 40C40.4 41.9 38.9 43.4 37 43.4C35.1 43.4 33.6 41.9 33.6 40Z",
-        "M24.1 40C24.1 38.1 25.6 36.6 27.5 36.6C29.4 36.6 30.9 38.1 30.9 40C30.9 41.9 29.4 43.4 27.5 43.4C25.6 43.4 24.1 41.9 24.1 40Z"
-       ],
-       [
-        "fill",
-        "M45.1 40C45.1 38.1 46.6 36.6 48.5 36.6C50.4 36.6 51.9 38.1 51.9 40C51.9 41.9 50.4 43.4 48.5 43.4C46.6 43.4 45.1 41.9 45.1 40Z",
-        "M39 40C39 38.1 40.5 36.6 42.4 36.6C44.3 36.6 45.8 38.1 45.8 40C45.8 41.9 44.3 43.4 42.4 43.4C40.5 43.4 39 41.9 39 40Z"
-       ],
-       [
-        "fill",
-        "M56.6 40C56.6 38.1 58.1 36.6 60 36.6C61.9 36.6 63.4 38.1 63.4 40C63.4 41.9 61.9 43.4 60 43.4C58.1 43.4 56.6 41.9 56.6 40Z",
-        "M56.6 40C56.6 38.1 58.1 36.6 60 36.6C61.9 36.6 63.4 38.1 63.4 40C63.4 41.9 61.9 43.4 60 43.4C58.1 43.4 56.6 41.9 56.6 40Z"
-       ],
-       [
-        "fill",
-        "M68.1 40C68.1 38.1 69.6 36.6 71.5 36.6C73.4 36.6 74.9 38.1 74.9 40C74.9 41.9 73.4 43.4 71.5 43.4C69.6 43.4 68.1 41.9 68.1 40Z",
-        "M74.2 40C74.2 38.1 75.7 36.6 77.6 36.6C79.5 36.6 81 38.1 81 40C81 41.9 79.5 43.4 77.6 43.4C75.7 43.4 74.2 41.9 74.2 40Z"
-       ],
-       [
-        "fill",
-        "M79.6 40C79.6 38.1 81.1 36.6 83 36.6C84.9 36.6 86.4 38.1 86.4 40C86.4 41.9 84.9 43.4 83 43.4C81.1 43.4 79.6 41.9 79.6 40Z",
-        "M89.1 40C89.1 38.1 90.6 36.6 92.5 36.6C94.4 36.6 95.9 38.1 95.9 40C95.9 41.9 94.4 43.4 92.5 43.4C90.6 43.4 89.1 41.9 89.1 40Z"
-       ],
-       [
-        "fill",
-        "M91.1 40C91.1 38.1 92.6 36.6 94.5 36.6C96.4 36.6 97.9 38.1 97.9 40C97.9 41.9 96.4 43.4 94.5 43.4C92.6 43.4 91.1 41.9 91.1 40Z",
-        "M99.1 40C99.1 38.1 100.6 36.6 102.5 36.6C104.4 36.6 105.9 38.1 105.9 40C105.9 41.9 104.4 43.4 102.5 43.4C100.6 43.4 99.1 41.9 99.1 40Z"
-       ],
-       [
-        "fill",
-        "M102.6 40C102.6 38.1 104.1 36.6 106 36.6C107.9 36.6 109.4 38.1 109.4 40C109.4 41.9 107.9 43.4 106 43.4C104.1 43.4 102.6 41.9 102.6 40Z",
-        "M102.6 40C102.6 38.1 104.1 36.6 106 36.6C107.9 36.6 109.4 38.1 109.4 40C109.4 41.9 107.9 43.4 106 43.4C104.1 43.4 102.6 41.9 102.6 40Z"
+        "M11.4 62a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
        ]
+      ],
+      "moves": [
+       {
+        "item": 20,
+        "path": "M14 28L14 28.4M25.5 28L25.5 28.1M37 28L37 28.1M48.5 28L48.5 28.1M60 28L60 28.1M71.5 28L71.5 28.1M83 28L83 28.1M94.5 28L94.5 28.1M106 28L106 28.4",
+        "dur": 1.25,
+        "loop": true
+       },
+       {
+        "item": 21,
+        "path": "M14 62L14 62.4M17.5 62L17.5 62.1M27.5 62L27.5 62.1M42.4 62L42.4 62.1M60 62L60 62.1M77.6 62L77.6 62.1M92.5 62L92.5 62.1M102.5 62L102.5 62.1M106 62L106 62.4",
+        "dur": 1.25,
+        "loop": true
+       }
       ],
       "text": [
        [
-        14,
-        62,
-        "start"
-       ],
-       [
-        106,
-        62,
-        "end"
+        60,
+        13,
+        "even gaps"
        ],
        [
         60,
-        20,
-        "9 drawings of one ball"
+        47,
+        "eased gaps"
        ]
       ],
-      "caption": "Nine drawings of one ball along a track. As the slider moves, the drawings in the middle spread apart and the drawings near each end crowd together.",
-      "show": [
-       {
-        "at": [
-         0,
-         2
-        ],
-        "say": "Even gaps. The ball starts at full speed, keeps the same speed and stops dead, like a bead pushed along a ruler by a machine."
-       },
-       {
-        "at": [
-         3,
-         6
-        ],
-        "say": "The gaps near the ends are getting smaller. The ball now starts a little gently and stops a little gently."
-       },
-       {
-        "at": [
-         7,
-         10
-        ],
-        "say": "Small gaps at both ends, big gaps in the middle. The ball eases away, is fastest half-way and settles softly. A swing, a train and your own arm move like this."
-       }
-      ]
+      "caption": "Two balls cross a track, each drawn in nine positions, shown 12 positions a second. The top ball's positions are evenly spaced. The bottom ball's are close together near each end and far apart in the middle. Both take the same time."
      },
-     "do": "Slide from 0 to 10 and watch the nine drawings of the ball shift along the track. The first and the last never move.",
-     "see": "The ball takes 9 drawings to cross every time, so the timing is the same. Only the spacing changes. With even gaps it moves like a machine. With small gaps at the ends it starts gently and settles gently, the way things with weight really move.",
-     "wish": "Play the nine drawings as a real ball crossing the track at 12 drawings a second, again and again, so the child sees the movement that each spacing makes, with the nine positions shown faintly behind it."
+     "do": "Watch the two balls cross, again and again. Each is played from nine drawings, 12 drawings a second, and the faint circles show where every drawing sits. Both take exactly the same time.",
+     "see": "The top ball's drawings are evenly spaced, so it moves like a machine: the same speed from the first drawing to the last, then a dead stop. The bottom ball's drawings are close together near both ends and far apart in the middle, so it eases away, is fastest half-way and settles softly, the way things with weight really move. The number of drawings and the time are the same. Only the spacing changes."
     },
     {
      "type": "know",
@@ -1876,61 +1894,143 @@
     {
      "type": "play",
      "pic": {
-      "k": "morph",
+      "k": "anim",
       "w": 120,
-      "h": 80,
-      "label": "How soft the ball is",
-      "min": 0,
-      "max": 10,
-      "start": 0,
-      "unit": "",
+      "h": 84,
       "items": [
        [
         "thin",
-        "M8 66L112 66",
-        "M8 66L112 66"
+        "M2 68L118 68"
        ],
        [
         "fill",
-        "M44 50C44 41.2 51.2 34 60 34C68.8 34 76 41.2 76 50C76 58.8 68.8 66 60 66C51.2 66 44 58.8 44 50Z",
-        "M31.6 57C31.6 52 44.3 48 60 48C75.7 48 88.4 52 88.4 57C88.4 62 75.7 66 60 66C44.3 66 31.6 62 31.6 57Z"
+        "M3.8 19.8a4.2 4.2 0 1 0 8.4 0a4.2 4.2 0 1 0 -8.4 0"
+       ],
+       [
+        "fill",
+        "M33.8 19.8a4.2 4.2 0 1 0 8.4 0a4.2 4.2 0 1 0 -8.4 0"
+       ],
+       [
+        "fill",
+        "M-403.4 -400a3.4 5.2 0 1 0 6.7 0a3.4 5.2 0 1 0 -6.7 0"
+       ],
+       [
+        "fill",
+        "M-406.3 -400a6.3 2.8 0 1 0 12.6 0a6.3 2.8 0 1 0 -12.6 0"
+       ],
+       [
+        "fill",
+        "M63.8 19.8a4.2 4.2 0 1 0 8.4 0a4.2 4.2 0 1 0 -8.4 0"
+       ],
+       [
+        "fill",
+        "M93.8 19.8a4.2 4.2 0 1 0 8.4 0a4.2 4.2 0 1 0 -8.4 0"
+       ],
+       [
+        "fill",
+        "M-403.4 -400a3.4 5.2 0 1 0 6.7 0a3.4 5.2 0 1 0 -6.7 0"
+       ],
+       [
+        "fill",
+        "M-406.3 -400a6.3 2.8 0 1 0 12.6 0a6.3 2.8 0 1 0 -12.6 0"
        ]
+      ],
+      "moves": [
+       {
+        "item": 1,
+        "path": "M8 19.8L8 19.9M8.4 19.8L8.4 19.9M8.7 19.8L8.7 19.9M9.1 21L9.1 21.1M9.5 24.7L9.5 24.8M9.8 30.8L9.8 30.9M10.2 39.4L10.2 39.5M10.5 50.4L10.5 50.5M10.9 63.8L10.9 63.9M11.3 54L11.3 54.1M11.6 50.8L11.6 50.9M12 54L12 54.1M12.4 63.8L12.4 63.9M12.7 60.8L12.7 60.9M13.1 63.8L13.1 63.9M13.5 63.8L13.5 63.9M13.8 63.8L13.8 63.9M14.2 63.8L14.2 63.9M14.5 63.8L14.5 63.9M14.9 63.8L14.9 63.9M15.3 63.8L15.3 63.9M15.6 63.8L15.6 63.9M16 63.8L16 63.9M16.4 63.8L16.4 63.9M16.7 63.8L16.7 63.9M17.1 63.8L17.1 63.9M17.5 63.8L17.5 63.9M17.8 63.8L17.8 63.9M18.2 63.8L18.2 63.9M18.5 63.8L18.5 63.9M18.9 63.8L18.9 63.9M19.3 63.8L19.3 63.9M19.6 63.8L19.6 63.9M20 63.8L20 63.9M20.4 63.8L20.4 63.9M20.7 63.8L20.7 63.9M21.1 63.8L21.1 63.9M21.5 63.8L21.5 63.9M21.8 63.8L21.8 63.9M22.2 63.8L22.2 63.9M22.5 63.8L22.5 63.9M22.9 63.8L22.9 63.9M23.3 63.8L23.3 63.9M23.6 63.8L23.6 63.9M24 63.8L24 63.9",
+        "dur": 3.75,
+        "loop": true
+       },
+       {
+        "item": 2,
+        "path": "M38 19.8L38 19.9M38.4 19.8L38.4 19.9M38.7 19.8L38.7 19.9M39.1 21L39.1 21.1M39.5 24.7L39.5 24.8M-400 -400L-400 -399.5M41.6 50.8L41.6 50.9M-400 -400L-400 -399.8M42.7 60.8L42.7 60.9M-400 -400L-400 -399.9M43.5 63.8L43.5 63.9M43.8 63.8L43.8 63.9M44.2 63.8L44.2 63.9M44.5 63.8L44.5 63.9M44.9 63.8L44.9 63.9M45.3 63.8L45.3 63.9M45.6 63.8L45.6 63.9M46 63.8L46 63.9M46.4 63.8L46.4 63.9M46.7 63.8L46.7 63.9M47.1 63.8L47.1 63.9M47.5 63.8L47.5 63.9M47.8 63.8L47.8 63.9M48.2 63.8L48.2 63.9M48.5 63.8L48.5 63.9M48.9 63.8L48.9 63.9M49.3 63.8L49.3 63.9M49.6 63.8L49.6 63.9M50 63.8L50 63.9M50.4 63.8L50.4 63.9M50.7 63.8L50.7 63.9M51.1 63.8L51.1 63.9M51.5 63.8L51.5 63.9M51.8 63.8L51.8 63.9M52.2 63.8L52.2 63.9M52.5 63.8L52.5 63.9M52.9 63.8L52.9 63.9M53.3 63.8L53.3 63.9M53.6 63.8L53.6 63.9M54 63.8L54 63.9",
+        "dur": 3.75,
+        "loop": true
+       },
+       {
+        "item": 3,
+        "path": "M-400 -400L-400 -399.5M39.8 29.8L39.8 29.9M40.2 38.3L40.2 38.4M40.5 49.3L40.5 49.4M-400 -400L-400 -399.9M41.3 53L41.3 53.1M-400 -400L-400 -399.9M42 53L42 53.1M-400 -400L-400 -396.7",
+        "dur": 3.75,
+        "loop": true
+       },
+       {
+        "item": 4,
+        "path": "M-400 -400L-400 -399.2M40.9 65.2L40.9 65.3M-400 -400L-400 -399.7M42.4 65.2L42.4 65.3M-400 -400L-400 -399.9M43.1 65.2L43.1 65.3M-400 -400L-400 -397",
+        "dur": 3.75,
+        "loop": true
+       },
+       {
+        "item": 5,
+        "path": "M68 19.8L68 19.9M68.4 19.8L68.4 19.9M68.7 19.8L68.7 19.9M69.1 21L69.1 21.1M69.5 24.7L69.5 24.8M69.8 30.8L69.8 30.9M70.2 39.4L70.2 39.5M70.5 50.4L70.5 50.5M70.9 63.8L70.9 63.9M71.3 51.6L71.3 51.7M71.6 42L71.6 42.1M72 35.2L72 35.3M72.4 31.2L72.4 31.3M72.7 29.8L72.7 29.9M73.1 31.2L73.1 31.3M73.5 35.2L73.5 35.3M73.8 42L73.8 42.1M74.2 51.6L74.2 51.7M74.5 63.8L74.5 63.9M74.9 53.9L74.9 54M75.3 46.5L75.3 46.6M75.6 41.6L75.6 41.7M76 39.1L76 39.2M76.4 39.1L76.4 39.2M76.7 41.6L76.7 41.7M77.1 46.5L77.1 46.6M77.5 53.9L77.5 54M77.8 63.8L77.8 63.9M78.2 55.5L78.2 55.6M78.5 49.9L78.5 50M78.9 47.1L78.9 47.2M79.3 47.1L79.3 47.2M79.6 49.9L79.6 50M80 55.5L80 55.6M80.4 63.8L80.4 63.9M80.7 57.4L80.7 57.5M81.1 54.2L81.1 54.3M81.5 54.2L81.5 54.3M81.8 57.4L81.8 57.5M82.2 63.8L82.2 63.9M82.5 60.2L82.5 60.3M82.9 60.2L82.9 60.3M83.3 63.8L83.3 63.9M83.6 63.8L83.6 63.9M84 63.8L84 63.9",
+        "dur": 3.75,
+        "loop": true
+       },
+       {
+        "item": 6,
+        "path": "M98 19.8L98 19.9M98.4 19.8L98.4 19.9M98.7 19.8L98.7 19.9M99.1 21L99.1 21.1M99.5 24.7L99.5 24.8M-400 -400L-400 -399.3M102.4 31.2L102.4 31.3M102.7 29.8L102.7 29.9M103.1 31.2L103.1 31.3M-400 -400L-400 -399.4M105.6 41.6L105.6 41.7M106 39.1L106 39.2M106.4 39.1L106.4 39.2M106.7 41.6L106.7 41.7M-400 -400L-400 -399.6M108.5 49.9L108.5 50M108.9 47.1L108.9 47.2M109.3 47.1L109.3 47.2M109.6 49.9L109.6 50M-400 -400L-400 -399.8M110.7 57.4L110.7 57.5M111.1 54.2L111.1 54.3M111.5 54.2L111.5 54.3M111.8 57.4L111.8 57.5M-400 -400L-400 -399.9M112.5 60.2L112.5 60.3M112.9 60.2L112.9 60.3M-400 -400L-400 -399.9M113.6 63.8L113.6 63.9M114 63.8L114 63.9",
+        "dur": 3.75,
+        "loop": true
+       },
+       {
+        "item": 7,
+        "path": "M-400 -400L-400 -399.5M99.8 29.8L99.8 29.9M100.2 38.3L100.2 38.4M100.5 49.3L100.5 49.4M-400 -400L-400 -399.9M101.3 50.5L101.3 50.6M101.6 41L101.6 41.1M102 34.2L102 34.3M-400 -400L-400 -399.7M103.5 34.2L103.5 34.3M103.8 41L103.8 41.1M104.2 50.5L104.2 50.6M-400 -400L-400 -399.9M104.9 52.9L104.9 53M105.3 45.5L105.3 45.6M-400 -400L-400 -399.6M107.1 45.5L107.1 45.6M107.5 52.9L107.5 53M-400 -400L-400 -399.9M108.2 54.4L108.2 54.5M-400 -400L-400 -399.6M110 54.4L110 54.5M-400 -400L-400 -398.9",
+        "dur": 3.75,
+        "loop": true
+       },
+       {
+        "item": 8,
+        "path": "M-400 -400L-400 -399.2M100.9 65.2L100.9 65.3M-400 -400L-400 -399.1M104.5 65.2L104.5 65.3M-400 -400L-400 -399.2M107.8 65.2L107.8 65.3M-400 -400L-400 -399.4M110.4 65.2L110.4 65.3M-400 -400L-400 -399.6M112.2 65.2L112.2 65.3M-400 -400L-400 -399.8M113.3 65.2L113.3 65.3M-400 -400L-400 -399.8",
+        "dur": 3.75,
+        "loop": true
+       }
       ],
       "text": [
        [
-        60,
+        16,
+        10,
+        "heavy"
+       ],
+       [
+        46,
+        10,
+        "heavy"
+       ],
+       [
         76,
-        "the moment of landing"
+        10,
+        "light"
+       ],
+       [
+        106,
+        10,
+        "light"
+       ],
+       [
+        16,
+        78,
+        "plain"
+       ],
+       [
+        46,
+        78,
+        "squash"
+       ],
+       [
+        76,
+        78,
+        "plain"
+       ],
+       [
+        106,
+        78,
+        "squash"
        ]
       ],
-      "caption": "A ball at the moment it lands. As the slider moves, the ball becomes wider and flatter, and stays the same amount of ball.",
-      "show": [
-       {
-        "at": [
-         0,
-         2
-        ],
-        "say": "Hardly any squash. This reads as a marble or a cricket ball: hard and heavy."
-       },
-       {
-        "at": [
-         3,
-         6
-        ],
-        "say": "Some squash. This reads as a rubber ball or a football."
-       },
-       {
-        "at": [
-         7,
-         10
-        ],
-        "say": "A great deal of squash: a water balloon, or a ball of wet dough. Width times height has stayed nearly the same all the way: 32 × 32 is 1,024, and 57 × 18 is 1,026."
-       }
-      ]
+      "caption": "Four balls bounce at once, each across its own patch of floor. The two on the left are heavy: they bounce low and stop bouncing quickly. The two on the right are light: they bounce high and float. The balls marked squash flatten when they land and stretch when they move fast; the plain ones stay round."
      },
-     "do": "Slide from 0 to 10 and watch the ball at the moment it lands.",
-     "see": "The more a shape squashes, the softer it looks. A ball that hardly changes looks hard. In every position the ball is wider by as much as it is flatter, so your eye believes it is the same ball.",
-     "wish": "A ball that bounces across the picture, with two switches the child can turn on and off: squash and stretch, and heavy or light. Heavy gives lower bounces that die quickly. Light gives high, floating ones."
+     "do": "Watch the four balls bounce, again and again. The two on the left are heavy and the two on the right are light. In each pair, one ball squashes when it lands and stretches when it moves fast, and the other stays round.",
+     "see": "The heavy balls bounce low and soon stop. The light ones bounce high and float. The balls that squash and stretch look softer and more alive than the plain ones, yet they keep the same amount of ball: each one is wider by as much as it is flatter, and taller by as much as it is thinner, so your eye believes it is the same ball."
     },
     {
      "type": "know",

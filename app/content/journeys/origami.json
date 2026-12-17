@@ -2474,33 +2474,54 @@
     {
      "type": "play",
      "pic": {
-      "k": "anim",
+      "k": "morph",
       "w": 120,
       "h": 80,
+      "label": "How folded the sheet is",
+      "min": 0,
+      "max": 10,
+      "start": 0,
+      "unit": "",
       "items": [
        [
         "fold",
-        "M15 10L103 10M21 25L109 25M15 40L103 40M21 55L109 55M15 70L103 70"
+        "M15 10L103 10M21 25L109 25M15 40L103 40M21 55L109 55M15 70L103 70",
+        "M50.2 25L67.8 25M51.4 32.5L69 32.5M50.2 40L67.8 40M51.4 47.5L69 47.5M50.2 55L67.8 55"
        ],
        [
         "red",
-        "M15 10L21 25L15 40L21 55L15 70M37 10L43 25L37 40L43 55L37 70M59 10L65 25L59 40L65 55L59 70M81 10L87 25L81 40L87 55L81 70M103 10L109 25L103 40L109 55L103 70"
+        "M15 10L21 25L15 40L21 55L15 70M37 10L43 25L37 40L43 55L37 70M59 10L65 25L59 40L65 55L59 70M81 10L87 25L81 40L87 55L81 70M103 10L109 25L103 40L109 55L103 70",
+        "M50.2 25L51.4 32.5L50.2 40L51.4 47.5L50.2 55M54.6 25L55.8 32.5L54.6 40L55.8 47.5L54.6 55M59 25L60.2 32.5L59 40L60.2 47.5L59 55M63.4 25L64.6 32.5L63.4 40L64.6 47.5L63.4 55M67.8 25L69 32.5L67.8 40L69 47.5L67.8 55"
        ]
       ],
-      "pulses": [
+      "text": [],
+      "caption": "A sheet of paper seen from above, with dashed straight creases going across and red zigzag creases going up and down. As the slider moves from flat to folded, all the creases crowd closer together until the whole sheet is a small narrow bundle.",
+      "show": [
        {
-        "item": 0,
-        "dur": 2
+        "at": [
+         0,
+         0
+        ],
+        "say": "Flat: the sheet laid open, every crease showing."
        },
        {
-        "item": 1,
-        "dur": 2
+        "at": [
+         1,
+         9
+        ],
+        "say": "Partly folded. The dashed straight creases and the red zigzag creases have moved together: no crease can move without the rest."
+       },
+       {
+        "at": [
+         10,
+         10
+        ],
+        "say": "Folded right down to a small, thin bundle. One push closed it; one pull opens it."
        }
       ]
      },
-     "do": "Watch the pattern flex. The dashed creases and the red zigzag creases breathe in and out together.",
-     "see": "The straight creases and the zigzag creases work as a team. The sheet cannot move one part without the whole sheet moving too. That is what makes it open in a single pull.",
-     "wish": "A flat Miura sheet slowly folding down into a thin packed block and opening again, the creases seen from above, with a slider that changes how open it is from fully flat to fully folded. A small solar panel is shown folded and opened in the same way."
+     "do": "Slide the sheet from flat to folded and back. Watch the dashed straight creases and the red zigzag creases move together, and see how small the sheet becomes.",
+     "see": "The straight creases and the zigzag creases work as a team. The sheet cannot move one part without the whole sheet moving too. That is what makes it open in a single pull. The picture looks down on the sheet, so you see only how the creases crowd together; in real paper the flaps also tilt up and down out of the page."
     },
     {
      "type": "know",

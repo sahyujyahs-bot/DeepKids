@@ -549,44 +549,162 @@
     {
      "type": "play",
      "pic": {
-      "k": "anim",
+      "k": "morph",
       "w": 120,
       "h": 80,
+      "label": "How far away the wall is",
+      "min": 25,
+      "max": 90,
+      "start": 60,
+      "unit": "m",
       "items": [
        [
         "paper",
+        "M6 10H114V66H6Z",
         "M6 10H114V66H6Z"
        ],
        [
-        "dark",
-        "M15 38A3 3 0 1 0 21 38A3 3 0 1 0 15 38Z"
+        "thin",
+        "M18 38L34 52",
+        "M18 38L34 52"
        ],
        [
         "red",
-        "M16 38A2 2 0 1 0 20 38A2 2 0 1 0 16 38Z"
+        "M18 38L43 38L34 52",
+        "M18 38L108 38L34 52"
        ],
        [
         "fill",
-        "M106 12H110V64H106Z"
+        "M43 12h4v52h-4Z",
+        "M108 12h4v52h-4Z"
        ],
        [
         "dark",
-        "M51 52A3 3 0 1 0 57 52A3 3 0 1 0 51 52Z"
+        "M15 38C15 36.3 16.3 35 18 35C19.7 35 21 36.3 21 38C21 39.7 19.7 41 18 41C16.3 41 15 39.7 15 38Z",
+        "M15 38C15 36.3 16.3 35 18 35C19.7 35 21 36.3 21 38C21 39.7 19.7 41 18 41C16.3 41 15 39.7 15 38Z"
+       ],
+       [
+        "dark",
+        "M31 52C31 50.3 32.3 49 34 49C35.7 49 37 50.3 37 52C37 53.7 35.7 55 34 55C32.3 55 31 53.7 31 52Z",
+        "M31 52C31 50.3 32.3 49 34 49C35.7 49 37 50.3 37 52C37 53.7 35.7 55 34 55C32.3 55 31 53.7 31 52Z"
        ]
       ],
-      "caption": "A pulse of sound leaves the speaker at the left, bounces off the wall at the right, and comes back to the listener in the middle.",
-      "moves": [
+      "text": [
+       [
+        18,
+        30,
+        "clap"
+       ],
+       [
+        34,
+        62,
+        "listener"
+       ]
+      ],
+      "show": [
        {
-        "item": 2,
-        "path": "M18 38 L108 38 L54 52",
-        "dur": 4,
-        "loop": true
+        "at": [
+         25,
+         29
+        ],
+        "say": "The echo reaches the listener about 0.07 seconds after the clap. That is under about a tenth of a second behind the clap, so the echo blurs into it and the hall just sounds boomy."
+       },
+       {
+        "at": [
+         30,
+         34
+        ],
+        "say": "The echo reaches the listener about 0.09 seconds after the clap. That is under about a tenth of a second behind the clap, so the echo blurs into it and the hall just sounds boomy."
+       },
+       {
+        "at": [
+         35,
+         39
+        ],
+        "say": "The echo reaches the listener about 0.12 seconds after the clap. Now the clap and its echo are far enough apart to hear as two."
+       },
+       {
+        "at": [
+         40,
+         44
+        ],
+        "say": "The echo reaches the listener about 0.15 seconds after the clap. Now the clap and its echo are far enough apart to hear as two."
+       },
+       {
+        "at": [
+         45,
+         49
+        ],
+        "say": "The echo reaches the listener about 0.17 seconds after the clap. Now the clap and its echo are far enough apart to hear as two."
+       },
+       {
+        "at": [
+         50,
+         54
+        ],
+        "say": "The echo reaches the listener about 0.20 seconds after the clap. A clear echo, well after the clap. It also comes back fainter, because the sound has spread out over the longer way."
+       },
+       {
+        "at": [
+         55,
+         59
+        ],
+        "say": "The echo reaches the listener about 0.23 seconds after the clap. A clear echo, well after the clap. It also comes back fainter, because the sound has spread out over the longer way."
+       },
+       {
+        "at": [
+         60,
+         64
+        ],
+        "say": "The echo reaches the listener about 0.26 seconds after the clap. A clear echo, well after the clap. It also comes back fainter, because the sound has spread out over the longer way."
+       },
+       {
+        "at": [
+         65,
+         69
+        ],
+        "say": "The echo reaches the listener about 0.29 seconds after the clap. A clear echo, well after the clap. It also comes back fainter, because the sound has spread out over the longer way."
+       },
+       {
+        "at": [
+         70,
+         74
+        ],
+        "say": "The echo reaches the listener about 0.32 seconds after the clap. A clear echo, well after the clap. It also comes back fainter, because the sound has spread out over the longer way."
+       },
+       {
+        "at": [
+         75,
+         79
+        ],
+        "say": "The echo reaches the listener about 0.34 seconds after the clap. A clear echo, well after the clap. It also comes back fainter, because the sound has spread out over the longer way."
+       },
+       {
+        "at": [
+         80,
+         84
+        ],
+        "say": "The echo reaches the listener about 0.37 seconds after the clap. A clear echo, well after the clap. It also comes back fainter, because the sound has spread out over the longer way."
+       },
+       {
+        "at": [
+         85,
+         89
+        ],
+        "say": "The echo reaches the listener about 0.40 seconds after the clap. A clear echo, well after the clap. It also comes back fainter, because the sound has spread out over the longer way."
+       },
+       {
+        "at": [
+         90,
+         90
+        ],
+        "say": "The echo reaches the listener about 0.43 seconds after the clap. A clear echo, well after the clap. It also comes back fainter, because the sound has spread out over the longer way."
        }
-      ]
+      ],
+      "caption": "A hall seen from above. A clap at the left, a listener nearby, and a wall on the right that can be moved. The grey line is the straight way to the listener; the red line is the way by the wall."
      },
-     "do": "Watch the red dot. It is a piece of the clap travelling. Notice that it reaches the listener first straight across, then a second time after bouncing.",
-     "see": "The listener hears the clap, and then a little later hears it again from the wall. That second one is an echo. The longer the way back, the later it arrives.",
-     "wish": "The wall should be draggable: the child moves it nearer or farther and the delay and the strength of the echo change, with a number showing the time in seconds."
+     "do": "Slide the wall nearer and farther. The red line is the clap's way to the wall and back to the listener. Watch it grow, and read the seconds.",
+     "see": "The listener hears the clap straight away, and then a little later hears it again from the wall. That second one is an echo. The longer the way back, the later it arrives, and the fainter it is. The seconds use 343 metres a second for sound in warm air, and the picture has one metre to each step across."
     },
     {
      "type": "know",

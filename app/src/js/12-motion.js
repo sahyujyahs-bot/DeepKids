@@ -602,6 +602,37 @@ const MOBTN = {
       };
     },
   },
+  // a grid the child paints square by square with a few brushes (and optionally a mirror), with a tally and an undo
+  paint: {
+    start: () => ({ b: 0, cells: {}, h: [] }),
+    keys: (p) => [...p.brushes.map(([lab], i) => ["b" + i, lab]), ["undo", "Undo"]],
+    act(p, st, d) {
+      if (d === "undo") return st.h.length ? { b: st.b, cells: st.h.at(-1), h: st.h.slice(0, -1) } : st;
+      if (d[0] === "b") return { ...st, b: +d.slice(1) };
+      const [x, y] = d.slice(1).split(",").map(Number),
+        cells = { ...st.cells },
+        put = (cx) => (cells[cx + "," + y] === st.b ? delete cells[cx + "," + y] : (cells[cx + "," + y] = st.b));
+      put(x);
+      if (p.mirror && p.size[0] - 1 - x !== x) put(p.size[0] - 1 - x);
+      return { b: st.b, cells, h: [...st.h, st.cells].slice(-40) };
+    },
+    draw(p, st) {
+      const [cols, rows] = p.size,
+        c = Math.min(110 / cols, 68 / rows),
+        x0 = 60 - (cols * c) / 2,
+        n = p.brushes.map((_, i) => Object.values(st.cells).filter((b) => b === i).length);
+      return {
+        svg:
+          Array.from({ length: cols * rows }, (_, i) => {
+            const x = i % cols,
+              y = (i / cols) | 0,
+              b = st.cells[x + "," + y];
+            return `<rect class="${b === undefined ? "cdc cdoff" : p.brushes[b][1]}" data-act="mogo" data-do="c${x},${y}" x="${(x0 + x * c).toFixed(1)}" y="${(6 + y * c).toFixed(1)}" width="${c.toFixed(1)}" height="${c.toFixed(1)}"/>`;
+          }).join("") + (p.mirror ? `<path class="cdthread" d="M60 4V${(8 + rows * c).toFixed(1)}"/>` : ""),
+        say: `${p.brushes.map(([lab], i) => `${lab}: ${n[i]} square${n[i] === 1 ? "" : "s"}${p.cell ? ` = ${(n[i] * p.cell).toLocaleString("en-IN")} ${p.unit || ""}` : ""}`).join(" · ")}. Brush now: ${p.brushes[st.b][0]}.`,
+      };
+    },
+  },
   // a bowl of dots with some coloured: a small scoop can miss the true share, a big one gets close
   scoop: {
     start: () => [],

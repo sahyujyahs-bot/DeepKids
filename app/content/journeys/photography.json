@@ -661,39 +661,144 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
+      "k": "morph",
+      "w": 120,
+      "h": 84,
       "label": "Width of the hole",
       "min": 1,
       "max": 10,
       "start": 5,
       "unit": "mm",
+      "items": [
+       [
+        "cut",
+        "M14 52V30M10.5 34L14 30L17.5 34",
+        "M14 52V30M10.5 34L14 30L17.5 34"
+       ],
+       [
+        "thin",
+        "M14 30L108 49M14 30L108 51M14 50L108 29M14 50L108 31",
+        "M14 30L108 40M14 30L108 60M14 50L108 20M14 50L108 40"
+       ],
+       [
+        "dark",
+        "M59 6L63 6L63 39.5L59 39.5Z",
+        "M59 6L63 6L63 35L59 35Z"
+       ],
+       [
+        "dark",
+        "M59 40.5L63 40.5L63 74L59 74Z",
+        "M59 45L63 45L63 74L59 74Z"
+       ],
+       [
+        "cut",
+        "M108 6V74",
+        "M108 6V74"
+       ],
+       [
+        "fill",
+        "M105 29L111 29L111 51L105 51Z",
+        "M105 20L111 20L111 60L105 60Z"
+       ],
+       [
+        "dark",
+        "M108 30V50M104.5 46L108 50L111.5 46",
+        "M108 30V50M104.5 46L108 50L111.5 46"
+       ]
+      ],
+      "text": [
+       [
+        16,
+        62,
+        "scene"
+       ],
+       [
+        61,
+        81,
+        "hole"
+       ],
+       [
+        104,
+        81,
+        "picture"
+       ]
+      ],
+      "caption": "A side view of a dark room. An arrow stands on the left, a wall with a hole in the middle, and a screen on the right. Thin lines from the top and bottom of the arrow cross at the hole and land on the screen, upside down. As the hole widens the lines spread, and the blurred fringe round the picture on the screen grows.",
       "show": [
        {
         "at": [
          1,
+         1
+        ],
+        "say": "the sharpest picture, but the least light. You would need a very dark room and patient eyes."
+       },
+       {
+        "at": [
+         2,
          2
         ],
-        "say": "A very small hole: a sharp picture, but very dim. You need a very dark room and patient eyes."
+        "say": "4 times the light of the 1 mm hole. Still sharp."
        },
        {
         "at": [
          3,
+         3
+        ],
+        "say": "9 times the light of the 1 mm hole. A picture you can see, a little soft."
+       },
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "16 times the light of the 1 mm hole. The edges are getting soft."
+       },
+       {
+        "at": [
+         5,
          5
         ],
-        "say": "A middle hole: a picture you can see, a little soft."
+        "say": "25 times the light of the 1 mm hole. Soft, and easy to see."
        },
        {
         "at": [
          6,
+         6
+        ],
+        "say": "36 times the light of the 1 mm hole. Bright but blurry: each point of the scene is a blob."
+       },
+       {
+        "at": [
+         7,
+         7
+        ],
+        "say": "49 times the light of the 1 mm hole. The blobs are starting to overlap."
+       },
+       {
+        "at": [
+         8,
+         8
+        ],
+        "say": "64 times the light of the 1 mm hole. The blobs overlap and the picture is a smear."
+       },
+       {
+        "at": [
+         9,
+         9
+        ],
+        "say": "81 times the light of the 1 mm hole. Very bright, very blurry."
+       },
+       {
+        "at": [
+         10,
          10
         ],
-        "say": "A wide hole: bright but very blurry. Each point of the scene becomes a blob the size of the hole, and the blobs overlap."
+        "say": "100 times the light of the 1 mm hole. Bright, and the picture is a blur."
        }
       ]
      },
-     "do": "Slide the hole from small to wide and watch the words. Notice that you gain brightness but lose sharpness.",
-     "see": "Light through a hole follows its area, so a hole twice as wide lets in four times as much light. That is why the picture gets bright quickly, while the blur grows too.",
-     "wish": "A dark room with a bright window scene and a hole whose size the child changes with a slider. The upside-down picture on the back wall gets brighter and blurrier as the hole widens, and rays can be shown crossing at the hole."
+     "do": "Slide the hole from small to wide. Watch the lines from the top and bottom of the arrow cross at the hole and spread out on the screen. Notice that you gain light but lose sharpness.",
+     "see": "Light through a hole follows its area, so a hole twice as wide lets in four times as much light. That is why the picture gets bright quickly, while the blur grows too. Here each point of the arrow becomes a blob about twice as wide as the hole, because the screen is as far behind the hole as the arrow is in front. The drawing is a slice through the hole, so read the amount of light from the words, not from the lines."
     },
     {
      "type": "know",
