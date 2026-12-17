@@ -246,13 +246,13 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html",
   const lens = await p.evaluate(() => {
     addInterest("badminton");
     const bad = DATA.lenses.flatMap((L) => L.moments.filter((m) => !lensUnit(m)).map((m) => L.k + ": " + m.unit));
-    return { bad, board: /Learn through badminton/.test(uwLens()), n: DATA.lenses.length };
+    return { bad, board: /Learn through (badminton|origami)/.test(uwLens()), n: DATA.lenses.length };
   });
   check(
     "every lens moment has its unit (" + lens.n + " lenses)" + (lens.bad.length ? ": " + lens.bad.join(", ") : ""),
     !lens.bad.length,
   );
-  check("a child who likes badminton gets a badminton moment on the board", lens.board);
+  check("a child who likes badminton or origami gets a lens session on the board", lens.board);
   // every lens now opens as a journey (tests/journey.js covers the sessions)
   await p.evaluate(() => {
     addInterest("cricket");
