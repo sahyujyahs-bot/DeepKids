@@ -1666,106 +1666,21 @@
     {
      "type": "play",
      "pic": {
-      "k": "anim",
-      "w": 120,
-      "h": 80,
-      "items": [
-       [
-        "thin",
-        "M32 40a28 28 0 1 0 56 0a28 28 0 1 0 -56 0Z"
-       ],
-       [
-        "dark",
-        "M57.6 12.0a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0Z"
-       ],
-       [
-        "paper",
-        "M77.39999999999999 20.2a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0Z"
-       ],
-       [
-        "paper",
-        "M85.6 40.0a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0Z"
-       ],
-       [
-        "paper",
-        "M77.39999999999999 59.8a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0Z"
-       ],
-       [
-        "dark",
-        "M57.6 68.0a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0Z"
-       ],
-       [
-        "paper",
-        "M37.800000000000004 59.8a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0Z"
-       ],
-       [
-        "dark",
-        "M29.6 40.0a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0Z"
-       ],
-       [
-        "paper",
-        "M37.800000000000004 20.2a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0Z"
-       ],
-       [
-        "red",
-        "M56.6 12a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0 -6.8 0Z"
-       ]
+      "k": "wheel",
+      "a": [
+       5,
+       8,
+       8
       ],
-      "text": [
-       [
-        60.0,
-        6.0,
-        "1 clap"
-       ],
-       [
-        86.9,
-        16.3,
-        "2 little"
-       ],
-       [
-        98.0,
-        41.0,
-        "3 ring"
-       ],
-       [
-        86.9,
-        65.7,
-        "4 middle"
-       ],
-       [
-        60.0,
-        76.0,
-        "5 clap"
-       ],
-       [
-        33.1,
-        65.7,
-        "6 wave"
-       ],
-       [
-        22.0,
-        41.0,
-        "7 clap"
-       ],
-       [
-        33.1,
-        16.3,
-        "8 wave"
-       ]
+      "b": [
+       3,
+       6,
+       3
       ],
-      "moves": [
-       {
-        "item": 9,
-        "path": "M60 12A28 28 0 1 1 59.9 12",
-        "dur": 8,
-        "loop": true
-       }
-      ],
-      "caption": "A ring of eight marks for the eight beats of Adi tala, labelled clap, little, ring, middle, clap, wave, clap, wave. A red dot travels round the ring, one mark for each beat, and keeps going round."
+      "beat": 0.5
      },
-     "do": "Keep Adi tala with your hand in time with the red dot: one action as the dot passes each mark. When that is steady, say 'ta ki ta' over it and watch where each 'ta' falls on the ring.",
-     "see": "A tala does not march in a line and stop. It goes round and comes back to beat 1, and musicians feel beat 1 as home. A group of three walks round the ring landing in a new spot each time, until after three trips it lands on home again.",
-     "wish": "A tala wheel with sound: the child picks Adi (8), Rupaka (6), Khanda Chapu (5) or Misra Chapu (7). A hand picture shows clap, finger or wave on each beat as the dot goes round, with a soft tick. The child can lay a repeating group of 3, 5 or 6 over it and see its first sound marked on the ring each time, and a counter shows the cycles until it meets beat 1 again."
+     "do": "Slide the outer ring to 8 (Adi), 6 (Rupaka), 5 or 7 and keep that tala with your hand as the hand goes round. Then set the inner ring to a group of 3 and watch where the two hands meet.",
+     "see": "A tala does not march in a line and stop. It goes round and comes back to beat 1, and musicians feel beat 1 as home. A group of three walks round the outer ring landing in a new spot each time, and the words tell you after how many beats both hands are home together again."
     },
     {
      "type": "know",

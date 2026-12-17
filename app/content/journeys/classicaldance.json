@@ -1112,50 +1112,15 @@
     {
      "type": "play",
      "pic": {
-      "k": "anim",
-      "w": 120,
-      "h": 80,
-      "items": [
-       [
-        "thin",
-        "M100 40A40 28 0 1 1 20 40A40 28 0 1 1 100 40"
-       ],
-       [
-        "dark",
-        "M97 40a3 3 0 1 0 6 0a3 3 0 1 0 -6 0Z"
-       ],
-       [
-        "paper",
-        "M47 40L73 40M55.5 40a4.5 4.5 0 1 0 9 0a4.5 4.5 0 1 0 -9 0Z"
-       ]
-      ],
-      "moves": [
-       {
-        "item": 1,
-        "path": "M100 40A40 28 0 1 1 20 40A40 28 0 1 1 100 40",
-        "dur": 8,
-        "loop": true
-       }
-      ],
-      "spins": [
-       {
-        "item": 2,
-        "deg": 360,
-        "dur": 2
-       }
-      ],
-      "text": [
-       [
-        60,
-        76,
-        "one goes round, one spins"
-       ]
-      ],
-      "caption": "Seen from above. A dancer in the middle, drawn as a head with two arms out, spins on the spot. A second dancer, drawn as a dot, travels round a big circle."
+      "k": "spin",
+      "reach": [
+       0,
+       10,
+       10
+      ]
      },
-     "do": "Watch the dancer in the middle and the dancer on the circle. Count how many times the middle dancer spins while the other goes once round.",
-     "see": "There are two kinds of turning here. The middle dancer turns about a line through their own body: that is spinning, or rotation. The outer dancer turns about a point outside their body: that is going round, or revolution. The Earth does both at once: one spin a day, one trip round the Sun a year.",
-     "wish": "The spinning dancer seen from above with a slider for how far the arms are held out. Arms pulled in: the spin gets faster. Arms stretched out: the spin slows, with no extra push. A counter shows turns in ten seconds."
+     "do": "Slide the arms out and then in, and watch how long one turn takes. Which is faster?",
+     "see": "Arms pulled in, the same spin gets quicker, with no extra push. This is turning about a line through the body: spinning, or rotation. Going round a point outside the body is revolution. The Earth does both at once: one spin a day, one trip round the Sun a year."
     },
     {
      "type": "know",
@@ -1470,14 +1435,21 @@
     {
      "type": "play",
      "pic": {
-      "k": "count",
-      "items": "👏",
-      "total": 16,
-      "pick": "Tap one for each beat of teental, saying the count aloud. Which beats are claps, and which one is the wave?"
+      "k": "wheel",
+      "a": [
+       2,
+       16,
+       8
+      ],
+      "b": [
+       2,
+       16,
+       10
+      ],
+      "beat": 0.4
      },
-     "do": "Tap through the sixteen beats while you count. Then do it again and say 'clap' or 'wave' on beats 1, 5, 9 and 13.",
-     "see": "Sixteen is four groups of four. The claps on 1, 5 and 13 and the silent wave on 9 are signposts. A dancer who loses the count listens for the wave, which Kathak musicians call khali, 'empty', and knows that beat one is eight beats away.",
-     "wish": "Two wheels side by side, one with 8 dots and one with 10, each with a pointer that steps one dot per beat with a tick sound. Both start at dot 1. A flash and a bell when both pointers are on dot 1 together, and a counter of beats so far. The child can change the two numbers (from 2 to 16) to try 3 against 4, 6 against 8 and so on."
+     "do": "Watch both hands go round. Wait for the moment they are on beat 1 together, then change the two numbers to try 3 against 4, or 6 against 8.",
+     "see": "Two cycles of different lengths part and come together again on beat 1, the sam. The words tell you after how many beats. A dancer who loses the count listens for that shared beat, and knows where home is."
     },
     {
      "type": "know",

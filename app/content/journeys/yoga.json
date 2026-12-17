@@ -178,46 +178,15 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
-      "label": "How far the middle of your weight has drifted sideways from the middle of your foot",
-      "min": 0,
-      "max": 12,
-      "start": 0,
-      "unit": "cm",
-      "show": [
-       {
-        "at": [
-         0,
-         1.4
-        ],
-        "say": "Right above the middle of your foot. Earth's pull runs straight down through the foot. You are steady."
-       },
-       {
-        "at": [
-         1.5,
-         3.4
-        ],
-        "say": "Drifting. The muscles round your ankle pull to bring you back. This is the wobble you can feel in your foot."
-       },
-       {
-        "at": [
-         3.5,
-         4.4
-        ],
-        "say": "About 4 centimetres out: at the very edge of a foot about 8 centimetres wide. This is the last moment your ankle can save you."
-       },
-       {
-        "at": [
-         4.5,
-         12
-        ],
-        "say": "Outside your foot. No ankle is strong enough now. You must throw an arm or the free leg the other way, bend at the hip, or put your foot down and make a new, wider base."
-       }
+      "k": "balance",
+      "lean": [
+       -30,
+       30,
+       0
       ]
      },
-     "do": "Slide slowly from 0 to 12. At each stop, stand on one leg and lean that much on purpose, next to your wall.",
-     "see": "Balance has one rule: the middle of your weight must stay above the part of you that touches the ground. Inside the foot, small muscles can fix a wobble. Outside it, only moving a part of your body, or a new step, will do.",
-     "wish": "A stick person on one leg, seen from the front. As the slider moves, the dot at the middle of the body and its dashed line to the floor move sideways. The line is green while it lands inside the foot and turns red the moment it leaves the foot; then an arm swings out the other way and the dot comes back."
+     "do": "Slide the lean slowly from side to side. At each stop, stand on one leg and lean that much on purpose, next to your wall.",
+     "see": "Balance has one rule: the middle of your weight must stay above the part of you that touches the ground. While the line lands on the foot, small muscles can fix a wobble. Beside it, only moving a part of your body, or a new step, will do."
     },
     {
      "type": "know",
@@ -1419,30 +1388,20 @@
     {
      "type": "play",
      "pic": {
-      "k": "anim",
-      "w": 120,
-      "h": 80,
-      "items": [
-       [
-        "soft",
-        "M30 40A30 30 0 1 0 90 40A30 30 0 1 0 30 40Z"
-       ],
-       [
-        "fill",
-        "M48 40A12 12 0 1 0 72 40A12 12 0 1 0 48 40Z"
-       ]
+      "k": "pacer",
+      "inn": [
+       2,
+       6,
+       3
       ],
-      "pulses": [
-       {
-        "item": 1,
-        "dur": 8
-       }
-      ],
-      "caption": "A circle that slowly grows and slowly shrinks, over and over, inside a larger ring. It is a pacer for easy, slow breathing: in as it grows, out as it shrinks."
+      "out": [
+       2,
+       6,
+       5
+      ]
      },
-     "do": "Sit comfortably. Breathe in gently through your nose as the circle grows, and out as it shrinks. Follow it for ten breaths, then stop and breathe as usual.",
-     "see": "Ten breaths with the circle take about a minute and a half. That is about seven breaths a minute, a good deal slower than the number you counted in session 3. Notice whether following something outside you was easier than counting in your head.",
-     "wish": "A breathing pacer: a circle that grows for 3 seconds and shrinks for 5 seconds with no pause, with a small counter of breaths, and two sliders so the child can set the seconds in and the seconds out (2 to 6 each). It never shows a 'hold' step."
+     "do": "Sit comfortably. Breathe in gently through your nose as the circle grows, and out as it shrinks. Try other seconds with the sliders, then follow it for ten breaths and stop and breathe as usual.",
+     "see": "Ten breaths with the circle take about a minute and a half. That is about seven breaths a minute, a good deal slower than the number you counted in session 3. Notice whether following something outside you was easier than counting in your head."
     },
     {
      "type": "know",
@@ -2422,53 +2381,16 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
-      "label": "Angle at a joint",
-      "min": 0,
-      "max": 180,
-      "start": 90,
-      "unit": "°",
-      "show": [
-       {
-        "at": [
-         0,
-         10
-        ],
-        "say": "Folded shut. Your knee when you sit back on your heels, as in Balasana, the child's pose."
-       },
-       {
-        "at": [
-         11,
-         89
-        ],
-        "say": "An acute angle, sharper than the corner of a book. Your elbow when your hand touches your shoulder is about 30 or 40 degrees."
-       },
-       {
-        "at": [
-         90,
-         90
-        ],
-        "say": "A right angle, like the corner of a page. In Dandasana, the staff pose, the body and the legs make this L."
-       },
-       {
-        "at": [
-         91,
-         170
-        ],
-        "say": "An obtuse angle, wider than a book corner. The knees in a dancer's half-sitting, the hips in a gentle forward bend."
-       },
-       {
-        "at": [
-         171,
-         180
-        ],
-        "say": "A straight line, or very nearly. In Tadasana, the mountain pose, ankle, knee, hip and shoulder are in one line."
-       }
+      "k": "joint",
+      "label": "Elbow",
+      "deg": [
+       0,
+       180,
+       90
       ]
      },
      "do": "Slide to an angle and make it with your own elbow, then with your knee. Find 90 exactly.",
-     "see": "Every joint position is an angle, and four words cover them all: acute, right, obtuse and straight. A teacher who says 'knee over the ankle' or 'arms in one line' is giving you geometry.",
-     "wish": "A stick figure whose elbow (or knee, chosen with a button) opens and closes as the slider moves, with the angle drawn as a coloured wedge and its size in degrees, and the wedge flashing when it reaches 45, 90 and 180."
+     "see": "Every joint position is an angle, and four words cover them all: acute, right, obtuse and straight. A teacher who says 'knee over the ankle' or 'arms in one line' is giving you geometry."
     },
     {
      "type": "know",

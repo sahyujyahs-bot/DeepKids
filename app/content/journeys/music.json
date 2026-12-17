@@ -2342,14 +2342,21 @@
     {
      "type": "play",
      "pic": {
-      "k": "count",
-      "items": "👏",
-      "total": 16,
-      "pick": "One cycle of teental. Tap one for each beat as you say the drum words."
+      "k": "wheel",
+      "a": [
+       7,
+       16,
+       16
+      ],
+      "b": [
+       3,
+       5,
+       3
+      ],
+      "beat": 0.5
      },
-     "do": "Tap one for each beat while you say 'dha dhin dhin dha' aloud. Pause when 4, 8, 12 and 16 are crossed off, and say whether the next beat is a clap or a wave.",
-     "see": "Sixteen is four fours. The third four, beats 9 to 12, is the 'empty' group, called khali and shown by a wave. Its drum words change too, from 'dhin' to 'tin'. That change is a signpost: it tells everyone, without counting, that the cycle is past halfway. After beat 16, the next beat is beat 1 again. That first beat is called sam, and it is where the music lands.",
-     "wish": "A tala wheel. The beats sit round a circle and light up one after another at a tempo the child sets, with a hand shown clapping, counting fingers or waving. The child chooses Adi (8), Rupak (7) or teental (16), or builds a tala from groups of their own. A second ring can run a pattern of 3 or 5 against it, to show the moment the two meet again on beat 1."
+     "do": "Set the outer ring to 8 (Adi), 7 (Rupak) or 16 (teental) and follow the hand with your claps. Then set the inner ring to 3 or 5 and watch the two meet again on beat 1.",
+     "see": "A tala is a circle: after the last beat, the next beat is beat 1 again, called sam, where the music lands. A pattern of 3 or 5 laid over it drifts away and then meets beat 1 again, and the words say after how many beats."
     },
     {
      "type": "know",

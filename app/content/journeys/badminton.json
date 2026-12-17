@@ -925,46 +925,28 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
-      "label": "1 centimetre in your drawing stands for this many centimetres of real court",
-      "min": 10,
-      "max": 200,
-      "start": 100,
-      "unit": "cm",
-      "show": [
-       {
-        "at": [
-         10,
-         39
-        ],
-        "say": "A big floor drawing. At 10, the court is 134 cm by 61 cm: your mini court."
-       },
-       {
-        "at": [
-         40,
-         69
-        ],
-        "say": "A poster. At 50, the court is 26.8 cm by 12.2 cm, which just fits on a sheet of printer paper."
-       },
-       {
-        "at": [
-         70,
-         129
-        ],
-        "say": "A notebook drawing. At 100, the court is 13.4 cm by 6.1 cm: one centimetre for every metre."
-       },
-       {
-        "at": [
-         130,
-         200
-        ],
-        "say": "A small card. At 200, the court is 6.7 cm by 3.05 cm, and the lines are getting hard to draw."
-       }
-      ]
+      "k": "triangle",
+      "sides": [
+       [
+        1,
+        13,
+        3
+       ],
+       [
+        1,
+        13,
+        4
+       ],
+       [
+        1,
+        13,
+        5
+       ]
+      ],
+      "unit": "spaces"
      },
-     "do": "Slide to choose a scale. Work out the length and width of the drawing before you read the words.",
-     "see": "The shape never changes, only its size. A scale drawing keeps every angle and keeps the long side the same number of times the short side.",
-     "wish": "A rope triangle the child can drag: three sides whose lengths change in whole spaces, with the angle at one corner shown in degrees. The corner mark turns into a square when the sides reach 3, 4, 5 (or 6, 8, 10; or 5, 12, 13)."
+     "do": "Drag the three sides to make the rope triangle. Find a triangle with a square corner, then find more.",
+     "see": "A 3, 4, 5 triangle has a square corner, and so do 6, 8, 10 and 5, 12, 13. Make every side twice as long and the shape does not change, only its size, which is why a small drawing of the court can keep all its angles."
     },
     {
      "type": "know",
