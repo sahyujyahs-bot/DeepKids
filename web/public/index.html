@@ -157,6 +157,7 @@ p {
 }
 .col {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 12px;
 }
 .ico {
@@ -2660,7 +2661,7 @@ dialog.mini::backdrop {
 /* Library card lists (resources, worth buying, watch): cards side by side where there is room, with space between */
 .grid2 {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr));
   gap: 14px;
 }
 .grid2:has(.rescard) {
@@ -5411,10 +5412,15 @@ strong {
 .card {
   padding: 18px;
   display: grid;
+  grid-template-columns: minmax(
+    0,
+    1fr
+  ); /* a card never grows wider than the screen: long words wrap, pictures shrink */
   gap: 12px;
 }
 .sec {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 12px;
   margin-top: 30px;
 }
@@ -6158,7 +6164,7 @@ header.top #backTop {
 }
 .rsgrid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(250px, 100%), 1fr));
   gap: 14px;
 }
 .rscard {
@@ -6827,6 +6833,7 @@ header.top #backTop {
 /* Journeys: a session is a run of cards; sliders and moving pictures come from js/12-motion.js */
 .jnyb {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 8px;
   margin-bottom: 12px;
 }
@@ -6860,7 +6867,15 @@ header.top #backTop {
 }
 .jnyopts {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 8px;
+}
+.jnyopt {
+  /* a choice is a whole sentence, so it wraps (the one button that may) */
+  white-space: normal;
+  justify-content: flex-start;
+  text-align: left;
+  padding: 12px 18px;
 }
 .jnyopt[aria-pressed="true"] {
   border-color: var(--peri);
@@ -7331,9 +7346,23 @@ header.top #backTop {
   margin: 0 auto;
   padding: 18px 16px 0;
 }
+/* The one rule for how a unit is laid out: every stack of blocks in it is a single column exactly as wide as its
+   parent. Without it a grid column grows to its widest picture or line, and the unit runs off the screen. A new
+   stack in a unit goes in this list. */
+.fxcol,
+.fxparts,
+.fxstack,
+.fxtxt,
+.fxlistv,
+.fxcount,
+.fxstrips,
+.fxsec,
+.fxlens,
+.fxwhat {
+  grid-template-columns: minmax(0, 1fr);
+}
 .fxcol {
   display: grid;
-  grid-template-columns: minmax(0, 1fr); /* a long word wraps; it never makes the column wider than the screen */
   gap: 12px;
   min-width: 0;
   max-width: 760px;
@@ -7344,6 +7373,12 @@ header.top #backTop {
 }
 .fxstart {
   width: 100%;
+}
+.fxnext {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+  text-align: center;
 }
 /* the kinds of part as a row of round pills; it stays at the top while the list scrolls */
 .fxjump {
@@ -7412,7 +7447,6 @@ header.top #backTop {
   margin: 0;
   padding: 0;
   display: grid;
-  grid-template-columns: minmax(0, 1fr);
   gap: 12px;
 }
 .fxpart {
@@ -9162,11 +9196,11 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 /* the streams to choose from, one card each: its picture on the left, its name and what it is on the right */
 .strmlist {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(340px, 100%), 1fr));
   gap: 12px;
 }
 .strmcard.strmrow {
-  grid-template-columns: 84px 1fr;
+  grid-template-columns: 84px minmax(0, 1fr);
   column-gap: 14px;
   align-items: center;
 }
@@ -9177,6 +9211,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 }
 .strmcard {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 6px;
   text-align: left;
   padding: 16px;
@@ -9352,7 +9387,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 .bkgrid {
   display: grid;
   gap: 12px;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr));
 }
 .bkcard {
   display: flex;
@@ -9530,9 +9565,9 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   </div>
 </dialog>
 
-<script>window.DK_BUILD="0999ac7c2f64aef9f6";window.DK_APPV="0999ac7c2f";window.DK_DATAV="64ae808b06";window.DK_ITEMPARTS=4</script>
-<script src="/config.js?v=0999ac7c2f64aef9f6"></script>
+<script>window.DK_BUILD="0a14630bc2a530f9f6";window.DK_APPV="0a14630bc2";window.DK_DATAV="a530919069";window.DK_ITEMPARTS=4</script>
+<script src="/config.js?v=0a14630bc2a530f9f6"></script>
 <script src="/vendor/supabase-2.118.0.js"></script>
-<script src="/platform.js?v=0999ac7c2f64aef9f6"></script>
+<script src="/platform.js?v=0a14630bc2a530f9f6"></script>
 </body>
 </html>

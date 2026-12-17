@@ -8734,7 +8734,10 @@ function fxDraw(open, cards) {
     mainMin = main.reduce((a, s) => a + s.mins, 0),
     guided = !!u.plan.main_order, // a unit that names its main flow opens on it
     F0 = ui.fxF || (guided ? "main" : "all"),
-    shown = (s) => SL.indexOf(s) === open || F0 === "all" || (F0 === "main" ? TR[s.id] !== "opt" : TR[s.id] === "opt"),
+    shown = (s) =>
+      guided && F0 === "all" && s.id === "explanations_more"
+        ? false
+        : SL.indexOf(s) === open || F0 === "all" || (F0 === "main" ? TR[s.id] !== "opt" : TR[s.id] === "opt"),
     side = guided && F0 !== "all" ? fxTabOrder(u, SL, F0).map((i) => SL[i]) : SL.filter(shown),
     ref = onDkTrack() ? "" : unitRef(u.id),
     groups = [
@@ -8836,7 +8839,12 @@ function fxShowSection(si, ci) {
   if (!s) return fxMap();
   FXSI = si;
   fxUnwatch();
-  const body = FXALL.filter((c) => c.sec === s.id);
+  // on a guided unit's All parts tab the optional core ideas return to their place, so the part holds every card
+  const joined = u.plan.main_order && ui.fxF === "all" && s.id === "explanations",
+    pos = (c) => (c.key.startsWith("expl.") ? +c.key.split(".")[1] : c.key === "agreed" ? 1e3 : -1),
+    body = FXALL.filter((c) => c.sec === s.id || (joined && c.sec === "explanations_more")).sort((x, y) =>
+      joined ? pos(x) - pos(y) : 0,
+    );
   FXCARDS = body;
   const last = FXCARDS.length - 1,
     // a card's label that only repeats the part's own name is left out (the header above it says it)
@@ -8876,7 +8884,7 @@ function fxShowSection(si, ci) {
       li.querySelector(".fxstack").insertAdjacentHTML(
         "beforeend",
         nx >= 0
-          ? `<button class="btn big fxstart" data-fx="sec" data-s="${nx}">${icon("next")}Next: ${esc(SL[nx].title)}</button>`
+          ? `<div class="fxnext"><p class="fxsm">Next: ${esc(SL[nx].title)}</p><button class="btn big fxstart" data-fx="sec" data-s="${nx}">${icon("next")}Next part</button></div>`
           : f === "main"
             ? `<button class="btn big fxstart" data-fx="deeper">${icon("next")}Continue deeper (optional)</button>`
             : `<button class="btn big fxstart" data-fx="map">${icon("check")}Back to the unit</button>`,
@@ -12575,8 +12583,7 @@ const MOSIM = {
           p.items.map(([ink, from, to]) => `<path class="${CODE_INK[ink]}" d="${motionLerp(from, to, t)}"/>`).join("") +
           (p.text || [])
             .map(
-              ([x, y, w]) =>
-                `<text class="cdlab" style="font-size:${(13 / (300 / ((p.w || 120) + 4))).toFixed(2)}px" x="${x}" y="${y}" text-anchor="middle">${esc(w)}</text>`,
+              ([x, y, w]) => `<text class="cdlab" data-fit="1" x="${x}" y="${y}" text-anchor="middle">${esc(w)}</text>`,
             )
             .join(""),
         say: `${v.x}${p.unit ? " " + p.unit : ""}${says ? ": " + says.say : ""}`,
@@ -12885,7 +12892,7 @@ const MOBTN = {
         svg: st
           .map(
             (x, i) =>
-              `<circle class="${x ? "cdgoal" : "cdc cdoff"}" cx="${(5 + w * (i + 0.5)).toFixed(1)}" cy="34" r="${Math.min(12, w / 2 - 2).toFixed(1)}"/><text class="cdlab" style="font-size:${(13 / 2.4).toFixed(2)}px" x="${(5 + w * (i + 0.5)).toFixed(1)}" y="62" text-anchor="middle">${2 ** (n - 1 - i)}</text>`,
+              `<circle class="${x ? "cdgoal" : "cdc cdoff"}" cx="${(5 + w * (i + 0.5)).toFixed(1)}" cy="34" r="${Math.min(12, w / 2 - 2).toFixed(1)}"/><text class="cdlab" data-fit="1" x="${(5 + w * (i + 0.5)).toFixed(1)}" y="62" text-anchor="middle">${2 ** (n - 1 - i)}</text>`,
           )
           .join(""),
         say: on.length
@@ -13137,6 +13144,7 @@ function motionPaint(el) {
     d = MOSIM[p.k].draw(p, motionVals(el), el);
   el.querySelector("svg").innerHTML = d.svg;
   el.querySelector(".mosay").textContent = d.say;
+  codeFitText(el);
 }
 const motionKind = (k) => MOSIM[k] || MOBTN[k] || k === "count" || k === "toss";
 function motionSim(p, says) {
@@ -13168,6 +13176,7 @@ function motionButtonsPaint(el) {
     d = MOBTN[p.k].draw(p, JSON.parse(el.dataset.s));
   el.querySelector("svg").innerHTML = d.svg;
   el.querySelector(".mosay").textContent = d.say;
+  codeFitText(el);
 }
 // a chance machine: toss once or many times and watch the share settle. p.sides names the two outcomes, p.odds is their weights
 function motionToss(p) {
@@ -14353,7 +14362,7 @@ function codeDraw(p) {
       (p.text || [])
         .map(
           ([x, y, t]) =>
-            `<text class="cdlab" ${p.fit ? `style="font-size:${(13 / k).toFixed(2)}px" ` : ""}x="${x}" y="${y}" text-anchor="middle">${esc(t)}</text>`,
+            `<text class="cdlab" ${p.fit ? 'data-fit="1" ' : ""}x="${x}" y="${y}" text-anchor="middle">${esc(t)}</text>`,
         )
         .join(""),
   };
@@ -14416,6 +14425,59 @@ const CODE_PIC = {
   anim: codeAnim,
   web: codeWeb,
 };
+/* After a picture is on screen, its words are made to fit it: text marked data-fit is kept at 13 px on the screen
+   whatever its size; a label wider than the picture wraps onto more lines (and the picture grows to hold them).
+   Run again when the screen changes size. */
+function codeFitText(root = document) {
+  const NS = "http://www.w3.org/2000/svg";
+  root.querySelectorAll("svg.cdsvg").forEach((svg) => {
+    const vb = svg.viewBox.baseVal,
+      scale = svg.getBoundingClientRect().width / vb.width;
+    if (!scale) return;
+    svg.dataset.vh ??= vb.height;
+    vb.height = +svg.dataset.vh;
+    let extra = 0;
+    svg.querySelectorAll("text").forEach((t) => {
+      if (t.closest("[transform]")) return;
+      t.dataset.t ??= t.textContent;
+      t.textContent = t.dataset.t;
+      if (t.dataset.fit) t.style.fontSize = (13 / scale).toFixed(2) + "px";
+      const x = +t.getAttribute("x"),
+        y = +t.getAttribute("y"),
+        anchor = t.getAttribute("text-anchor") || "start",
+        room =
+          (anchor === "middle"
+            ? 2 * Math.min(x - vb.x, vb.x + vb.width - x)
+            : anchor === "end"
+              ? x - vb.x
+              : vb.x + vb.width - x) - 1;
+      if (t.getComputedTextLength() <= room) return;
+      const lines = [];
+      let cur = "";
+      t.dataset.t.split(" ").forEach((w) => {
+        t.textContent = cur ? cur + " " + w : w;
+        if (t.getComputedTextLength() > room && cur) {
+          lines.push(cur);
+          cur = w;
+        } else cur = t.textContent;
+      });
+      lines.push(cur);
+      const lh = parseFloat(getComputedStyle(t).fontSize) * 1.15;
+      t.textContent = "";
+      lines.forEach((l, i) => {
+        const r = document.createElementNS(NS, "tspan");
+        r.setAttribute("x", x);
+        r.setAttribute("dy", i ? lh : 0);
+        r.textContent = l;
+        t.append(r);
+      });
+      const w = t.getComputedTextLength();
+      if (w > room) t.style.fontSize = (parseFloat(getComputedStyle(t).fontSize) * (room / w)).toFixed(2) + "px";
+      extra = Math.max(extra, y + (lines.length - 1) * lh + lh * 0.4 - (vb.y + vb.height));
+    });
+    if (extra > 0) vb.height += extra;
+  });
+}
 function codePic(p, says) {
   if (!p) return "";
   const d = CODE_PIC[p.k](p),
@@ -14675,8 +14737,7 @@ function strmIdea(B) {
 }
 // one thing to make, opened: what it is, then every step with its picture, then what to try next
 function strmPage(B, o) {
-  const n = B.steps.length,
-    name = strmOf(B).name;
+  const n = B.steps.length;
   return `<section class="sec pagetop"><h1>${esc(B.name)}</h1><p class="strmtag"><b>Activity: you do and make this</b> · ${n} steps · Level ${B.level}</p></section>
    <section class="sec"><div class="card"><span class="eyebrow">What you need</span><p>${esc(B.need)}</p></div>${strmTrackCard(B)}
    <div class="card">${o.first}</div>${o.key}
@@ -14684,7 +14745,7 @@ function strmPage(B, o) {
    ${strmBehind(B)}
    <div class="card r-you tint">${o.last}<p>${esc(B.after)}</p>${triedRow("make:" + B.id, B.name)}</div>
    ${strmIdea(B)}
-   <div class="row">${o.more || ""}<button class="btn soft" data-act="strmback">Back to all ${name.toLowerCase()}</button></div></section>`;
+   <div class="col">${o.more || ""}<button class="btn soft" data-act="strmback">Back to the list</button></div></section>`;
 }
 /* What is behind a thing to make (format: content/JOURNEYS.md): its day-by-day plan when the craft takes days, then the
    science, maths, history and people inside it. Drawn with the blocks of a journey. */
@@ -19885,7 +19946,7 @@ function onTrackView() {
       return `<div class="trow2 ${subjClass(s)}"><div class="row" style="justify-content:space-between"><b>${SUBJ[s]} · Class ${DATA.levels[S.levels[s]].cls}</b><span class="trkchip ${gap < 0 ? "behind" : gap > 0 ? "ahead" : "even"}">${gap < 0 ? `${-gap} behind` : gap > 0 ? `${gap} ahead` : "On track"}</span></div>
        ${bar("done", `${esc(S.child || "Your child")} has done`, done)}${bar("school", "A school would have done by now", exp)}
        <p class="xs muted">The total is the ${U.length} topics of this class's syllabus. Topics you add yourself are extras: they are counted below and never change this total.</p>
-       ${catchUp.length ? `<details><summary class="sm">To catch up: ${catchUp.length} topic${catchUp.length > 1 ? "s" : ""}</summary>${catchUp.map((u) => `<div class="row catchrow"><button class="plain ylrow" data-act="chapter" data-k="${u.k}">${esc(chT(u))}</button><button class="btn xs soft" data-act="catchup" data-s="${s}" data-ks="${u.k}">Do next</button></div>`).join("")}<button class="btn sm" data-act="catchup" data-s="${s}" data-ks="${esc(catchUp.map((u) => u.k).join("~"))}">Put all ${catchUp.length} at the front of the queue</button></details>` : ""}
+       ${catchUp.length ? `<details><summary class="sm">To catch up: ${catchUp.length} topic${catchUp.length > 1 ? "s" : ""}</summary>${catchUp.map((u) => `<div class="row catchrow"><button class="plain ylrow" data-act="chapter" data-k="${u.k}">${esc(chT(u))}</button><button class="btn xs soft" data-act="catchup" data-s="${s}" data-ks="${u.k}">Do next</button></div>`).join("")}<button class="btn sm" data-act="catchup" data-s="${s}" data-ks="${esc(catchUp.map((u) => u.k).join("~"))}">Queue all ${catchUp.length} first</button></details>` : ""}
        ${extras.length ? `<details><summary class="sm">Extra topics done: ${extras.length}</summary>${extras.map((u) => `<button class="plain ylrow" data-act="chapter" data-k="${u.k}">✓ ${esc(chT(u))}</button>`).join("")}</details>` : ""}</div>`;
     })
     .join("");
@@ -24569,6 +24630,7 @@ function renderSheet(top) {
   scrollBack(body, place);
   applyAll();
   motionStart(body);
+  codeFitText(body);
   editBtn();
 }
 // every sheet by its mode: the screen it shows
@@ -24687,6 +24749,7 @@ function drawAll() {
   segIntoView();
   applyAll();
   motionStart(main);
+  codeFitText(main);
   editBtn();
   try {
     if (ACC) fxFab();
@@ -25354,6 +25417,7 @@ document.getElementById("backTop").onclick = goBack;
 document.getElementById("guideBtn").onclick = onGuideBtn;
 addEventListener("resize", guideResize);
 addEventListener("resize", iamReplace);
+addEventListener("resize", () => codeFitText());
 // drag to reorder: the Up next queue and today's list
 initDrag();
 addEventListener("change", yearStartChange);
