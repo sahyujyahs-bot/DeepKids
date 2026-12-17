@@ -1,0 +1,2784 @@
+{
+ "id": "stories",
+ "name": "Comics, stories and sci-fi",
+ "for": [
+  "Comics",
+  "Fiction",
+  "Sci Fi"
+ ],
+ "match": [
+  "comic",
+  "comics",
+  "story",
+  "stories",
+  "fiction",
+  "novel",
+  "sci fi",
+  "scifi",
+  "science fiction",
+  "write",
+  "author",
+  "fantasy",
+  "cartoon",
+  "manga",
+  "book"
+ ],
+ "about": "Twelve sittings for a child who reads, writes and draws stories and comics: how a story is built (want, trouble, turn, end), how a comic page works, how old Indian tales travelled, what stories do to the body, branching stories as trees, worlds with rules, science fiction, giants and scale, and whose voice is missing. Each sitting has something to try with things from home, and the last one ends with the child making a story or comic with a surprising ending.",
+ "sessions": [
+  {
+   "id": "shape",
+   "n": 1,
+   "title": "Want, trouble, turn, end",
+   "question": "Why do I keep listening to a story, and how is it built inside?",
+   "minutes": 25,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Think of a story you love, from a book, a film, a grandmother or a comic. Someone in it wants something, and something gets in the way. That is why you kept listening. Today you find out how a story works inside, the way you could take a toy apart to see the spring.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M8 66L112 66"
+       ],
+       [
+        "red",
+        "M8 60C30 58 42 52 56 34C66 20 72 14 80 30C88 46 98 56 112 52"
+       ],
+       [
+        "dark",
+        "M6.4 60A1.6 1.6 0 1 0 9.6 60A1.6 1.6 0 1 0 6.4 60Z"
+       ],
+       [
+        "dark",
+        "M54.4 34A1.6 1.6 0 1 0 57.6 34A1.6 1.6 0 1 0 54.4 34Z"
+       ],
+       [
+        "dark",
+        "M78.4 30A1.6 1.6 0 1 0 81.6 30A1.6 1.6 0 1 0 78.4 30Z"
+       ],
+       [
+        "dark",
+        "M110.4 52A1.6 1.6 0 1 0 113.6 52A1.6 1.6 0 1 0 110.4 52Z"
+       ]
+      ],
+      "text": [
+       [
+        14,
+        52,
+        "wants"
+       ],
+       [
+        44,
+        26,
+        "trouble"
+       ],
+       [
+        90,
+        22,
+        "turn"
+       ],
+       [
+        106,
+        62,
+        "end"
+       ],
+       [
+        60,
+        76,
+        "time"
+       ]
+      ],
+      "caption": "A line that starts low, climbs as trouble grows, bends at a turn, and settles at the end. Four dots mark what the character wants, the trouble, the turn and the ending."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Pull a story apart in four boxes",
+     "need": "Paper, a pencil, and a story you know well (or ask a grown-up to tell you one).",
+     "steps": [
+      {
+       "t": "Fold a sheet of paper into four boxes, by folding it in half and in half again. Number the boxes 1 to 4."
+      },
+      {
+       "t": "Pick a story you know. In box 1, write or draw who the main someone is and what they WANT. A want can be small: a mango, a friend, a lost slipper."
+      },
+      {
+       "t": "In box 2, draw the TROUBLE: what gets in the way. In box 3, the TURN: the moment something changes (a new idea, a helper, a mistake). In box 4, how it ENDS."
+      },
+      {
+       "t": "Tell your four boxes aloud to someone at home. Ask them: could they guess which story it is?"
+      }
+     ],
+     "record": [
+      {
+       "k": "story1",
+       "label": "Name of the story you took apart",
+       "unit": ""
+      },
+      {
+       "k": "want1",
+       "label": "What the main someone wanted (a few words)",
+       "unit": ""
+      },
+      {
+       "k": "turn1",
+       "label": "What the turn was (a few words)",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Here is a story with no trouble in it: 'Kavya wanted a mango. The mango tree was low. She picked a mango and ate it. The end.' Why does nobody tell this story twice?",
+     "options": [
+      "The mango was too small",
+      "Nothing got in her way, so nothing could surprise us",
+      "Stories must be long"
+     ],
+     "answer": 1,
+     "why": "Nothing got in her way. Trouble is what makes us lean in and wonder what will happen. Notice that the trouble does not have to be a villain: it can be a tree that is too tall, a rule, a fear, or two wants that clash. If you guessed 'too small', you were thinking about what happened. Stories are about what stands in the way."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How far through the story are we?",
+      "min": 0,
+      "max": 100,
+      "start": 10,
+      "unit": "% through",
+      "show": [
+       {
+        "at": [
+         0,
+         25
+        ],
+        "say": "Beginning. We meet Kavya and learn what she wants: the biggest mango, right at the top of the tree. Nothing has gone wrong yet, but we already care."
+       },
+       {
+        "at": [
+         26,
+         50
+        ],
+        "say": "Trouble. She jumps and cannot reach. She tries a stick and it snaps. She tries again. The want is the same, and the trouble is bigger. This is where we lean in."
+       },
+       {
+        "at": [
+         51,
+         75
+        ],
+        "say": "The turn. A crow on the branch caws loudly, and a neighbour's daughter, Thenmozhi, hears it and comes over with a long hook. Something changes the situation, and it is not luck alone: Kavya called out and asked for help."
+       },
+       {
+        "at": [
+         76,
+         100
+        ],
+        "say": "The end. Kavya has the mango. But she gives the first slice to the crow and the hook-bringer, and now she is someone who shares. A good ending answers the want and also shows who the character has become."
+       }
+      ]
+     },
+     "do": "Slide from the start to the end of Kavya's little story. Stop in each part and read what is happening. Then slide back to the middle and say what you would change to make the trouble bigger.",
+     "see": "Four parts: want, trouble, turn, end. The line in the picture at the top climbs with the trouble and bends at the turn. Stories from every country and every century are built this way, though not all of them. Some do it differently, and you will meet one in a moment."
+    },
+    {
+     "type": "know",
+     "title": "What a character wants, and why it matters",
+     "text": "A story needs someone, a want, and something in the way. The want is what drives everything. In the Panchatantra, a hungry crow wants water on a hot day. In a cartoon, a cat wants to catch a mouse. In a long story, the want can change halfway through: she began by wanting to win, and ends up wanting to help.\n\nThe turn is the part many people forget. It is the moment the trouble starts to give way. It can come from a clever idea, from a helper, from a mistake that turns out useful, or from the character changing her mind. The best turns feel surprising and yet fair: when you look back you can see they were hinted at.\n\nNot every story uses this shape. In Japan and China and Korea there is an old four-part way of telling a story, called kishotenketsu: set up the scene, develop it, then a twist that surprises, then bring it together, often with no fight at all. Many stories around the world are built to show a place or a feeling, not a fight. Ursula Le Guin, who wrote fantasy and science fiction, argued that stories about a hero and a spear are only one kind of story. Another kind is a basket, a story that carries things. We will keep both ideas.",
+     "unit": "sci.how-we-know.stories-of-discovery"
+    },
+    {
+     "type": "people",
+     "who": "Vishnu Sharma, according to tradition",
+     "when": "Date uncertain; scholars place the Panchatantra between about 2,300 and 1,700 years ago",
+     "where": "India",
+     "text": "The Panchatantra is a very old collection of animal stories in Sanskrit. Tradition says a teacher called Vishnu Sharma told them to three young princes who were not interested in lessons, and they became wise by listening. Whether that is exactly how it happened, nobody can prove. What is clear is that the stories are built from wants and troubles: a crow, a crocodile, a monkey, each wants something and has something in the way. Many other storytellers across India told versions of the same tales, in Tamil, Telugu, Kannada, Malayalam, Bengali and more, and the tellers shaped them as they went.",
+     "credit": "The author is known by a name in the tradition and the real tellers over the centuries are mostly nameless. Many of them were grandmothers and mothers telling at bedtime."
+    },
+    {
+     "type": "open",
+     "q": "Does every good story need a fight?",
+     "views": [
+      {
+       "who": "Writers who teach the want-trouble-turn-end shape",
+       "view": "Trouble keeps us wanting to know what happens, and it is easy to learn from."
+      },
+      {
+       "who": "Storytelling traditions such as kishotenketsu in East Asia",
+       "view": "A story can be built on four parts with no fight: a quiet scene, a development, a twist of view, and a coming together."
+      },
+      {
+       "who": "Ursula K. Le Guin (1929 to 2018)",
+       "view": "Stories about conflict are only one shape. A story can hold and carry things the way a basket does."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Copy your four-box story onto a new page and make the TROUBLE bigger. What changes in the TURN? Write one line about which part of a story you think matters most, and why.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "comic",
+   "n": 2,
+   "title": "How a comic page is built",
+   "question": "Why can a few boxes and some white gaps tell a whole story?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at a comic page, in a newspaper strip, a magazine or a book. It is cut into boxes with white gaps between them. The boxes are called panels and the gaps are called gutters. Nothing happens inside a gutter: no picture, no words. And yet that is where the story jumps from one moment to the next.",
+     "pic": {
+      "k": "draw",
+      "w": 100,
+      "h": 122,
+      "items": [
+       [
+        "paper",
+        "M4 4H96V118H4Z"
+       ],
+       [
+        "thin",
+        "M6 6H56V42H6Z"
+       ],
+       [
+        "thin",
+        "M60 6H94V42H60Z"
+       ],
+       [
+        "thin",
+        "M6 46H94V70H6Z"
+       ],
+       [
+        "thin",
+        "M6 74H34V114H6Z"
+       ],
+       [
+        "thin",
+        "M38 74H66V114H38Z"
+       ],
+       [
+        "thin",
+        "M70 74H94V114H70Z"
+       ]
+      ],
+      "text": [
+       [
+        31,
+        26,
+        "panel"
+       ],
+       [
+        76,
+        45,
+        "gutter"
+       ]
+      ],
+      "caption": "A comic page with six panels of different sizes. The white gaps between panels are called gutters."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A three-panel jump",
+     "need": "Paper, a pencil, a ruler.",
+     "steps": [
+      {
+       "t": "Fold a page in thirds so you have three tall boxes, or rule three boxes in a row. Leave a clear gap between them for gutters."
+      },
+      {
+       "t": "Panel 1: draw a girl in the doorway, holding a clay pot in both hands, smiling. Panel 3: draw the same girl crying, with broken pieces on the floor."
+      },
+      {
+       "t": "Do NOT draw panel 2 yet. Show your two panels to someone and ask: what happened in the middle? Write down what they say."
+      },
+      {
+       "t": "Now draw panel 2 any way you like (a slip, a hand, a dog, a bump). Does your idea match what your reader guessed?"
+      }
+     ],
+     "record": [
+      {
+       "k": "jump1",
+       "label": "What your reader said happened in the gutter (a few words)",
+       "unit": ""
+      },
+      {
+       "k": "jump2",
+       "label": "How many different guesses you heard",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "A comic shows a hand lifting an axe in panel 1, and a tree falling in panel 2, with nothing in between. How much of the chopping did the reader see?",
+     "options": [
+      "All of it",
+      "None of it. The reader supplied it in the gutter.",
+      "Half of it"
+     ],
+     "answer": 1,
+     "why": "None. We never saw a single blow, and yet everyone 'saw' the chopping. The reader's mind fills the gap between two pictures. The comics thinker Scott McCloud, in his book Understanding Comics (1993), called this closure. The artist trusts you to join the dots, and that makes you a partner in the story. If you guessed 'all of it' you were right about what you felt you saw."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 100,
+      "h": 122,
+      "items": [
+       [
+        "paper",
+        "M4 4H96V118H4Z"
+       ],
+       [
+        "thin",
+        "M6 6H56V42H6Z"
+       ],
+       [
+        "thin",
+        "M60 6H94V42H60Z"
+       ],
+       [
+        "thin",
+        "M6 46H94V70H6Z"
+       ],
+       [
+        "thin",
+        "M6 74H34V114H6Z"
+       ],
+       [
+        "thin",
+        "M38 74H66V114H38Z"
+       ],
+       [
+        "thin",
+        "M70 74H94V114H70Z"
+       ],
+       [
+        "red",
+        "M28.6 24A2.4 2.4 0 1 0 33.4 24A2.4 2.4 0 1 0 28.6 24Z"
+       ]
+      ],
+      "caption": "A red dot follows the path your eyes take across the page: top left, top right, the wide panel, then the bottom row from left to right.",
+      "moves": [
+       {
+        "item": 7,
+        "path": "M31 24L77 24L50 58L20 94L52 94L82 94",
+        "dur": 6,
+        "loop": true
+       }
+      ]
+     },
+     "do": "Watch the red dot. It shows the usual reading path for a comic in English or Hindi: left to right, row by row. Think about where YOUR eyes want to go first. Is it always the biggest panel?",
+     "see": "The path zigzags like a Z. A big panel holds the eye longer, which tells you that the moment inside it lasts longer. A tiny panel is a blink. Artists use size to control time. In Japanese manga the rows read right to left, and the dot would run the opposite way. Urdu also reads from right to left.",
+     "wish": "A comic-page builder: the child drags the edges of panels to resize them and a clock beside each panel shows how long a moment it feels, so a big panel shows a long pause and a small panel a flash."
+    },
+    {
+     "type": "know",
+     "title": "What a panel can do",
+     "text": "A panel is a frozen moment. Put several side by side and you have time. A wide panel can show a long walk. A thin panel can show a quick glance. A panel with no words can be the loudest part of the page.\n\nWords come in balloons. The pointed tail shows who is speaking. A round balloon is speech. A balloon with little bubbles leading to it is a thought. A jagged edge shows a shout. Sound words (Thud! Crash! Pop!) are drawn as part of the picture.\n\nA good comic does not say in words what the picture already shows. If the picture shows rain and a closed umbrella, a balloon that says 'It is raining' is wasted. Better: the balloon says 'I told you to bring it.' That is called showing, not telling. The pictures and the words each do a job the other cannot.",
+     "unit": "math.shapes-2d.recognising-shapes"
+    },
+    {
+     "type": "people",
+     "who": "Rodolphe Topffer, and Marie Duval",
+     "when": "Topffer 1799 to 1846; Duval about 1847 to 1890",
+     "where": "Geneva, and London",
+     "text": "Rodolphe Topffer was a Swiss teacher who drew picture stories with panels and words for his pupils in the 1830s. Many historians call him one of the first to build stories this way in Europe. In Britain, Marie Duval drew comic strips for magazines in the 1860s and 1870s, with a cheeky character, Ally Sloper, who later became famous. Her drawings were published under the name of a man, and for a long time he was given most of the credit. Historians have since looked again and say she was the main drawer.",
+     "credit": "Marie Duval's work was long credited mostly to a man. Picture stories also existed much earlier in India (see session 6), long before these two."
+    },
+    {
+     "type": "open",
+     "q": "Is reading a comic a different kind of reading?",
+     "views": [
+      {
+       "who": "Scott McCloud and other comics makers",
+       "view": "Comics are their own language: pictures, words and gutters working together."
+      },
+      {
+       "who": "Some teachers and parents",
+       "view": "Comics are a good way into reading, and a long book can come later or alongside, whichever a child enjoys."
+      },
+      {
+       "who": "Readers who love comics",
+       "view": "A page can be read slowly, like a poem, and the pictures tell things the words never could."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw a six-panel page about a small trouble from your own day. Make one panel big, and use one panel with no words. Colour the gutters if you like.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "tales",
+   "n": 3,
+   "title": "Stories inside stories: old tales of India",
+   "question": "Why did the oldest stories we know come with a story inside a story?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Before there was any printing, there were people sitting in a circle, or on a verandah at night, and one voice telling. Many of India's oldest tales are stories inside stories: a king asks a question, a teller answers with a tale, and inside that tale someone tells another. It is like a set of boxes that open one into the next.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M6 6H114V74H6Z"
+       ],
+       [
+        "thin",
+        "M18 16H102V66H18Z"
+       ],
+       [
+        "red",
+        "M30 26H90V56H30Z"
+       ],
+       [
+        "fill",
+        "M42 34H78V48H42Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        12,
+        "the teller"
+       ],
+       [
+        60,
+        22,
+        "a tale inside"
+       ],
+       [
+        60,
+        40,
+        "a tale inside"
+       ],
+       [
+        60,
+        76,
+        "stories inside stories"
+       ]
+      ],
+      "caption": "Boxes inside boxes. A teller tells a tale, and inside that tale a character tells another tale, and so on."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Remember ten things two ways",
+     "need": "A grown-up helper, paper and pencil, and a timer or a clock.",
+     "steps": [
+      {
+       "t": "Ask your helper to read you a list of ten things, slowly: lamp, river, lorry, mango, drum, umbrella, rooster, kite, spoon, ladder. Count to ten, then say as many as you can. Write down how many."
+      },
+      {
+       "t": "Now ask your helper to make a different list of ten things and read it WITH a story, one story that links them in order: 'a girl lit a lamp, walked to a river...'. Wait the same count, then tell as many as you can."
+      },
+      {
+       "t": "Compare. Did the story help? Was it the same for your helper? Try it on a third person too."
+      }
+     ],
+     "record": [
+      {
+       "k": "memList",
+       "label": "Words remembered from the plain list",
+       "unit": "words"
+      },
+      {
+       "k": "memStory",
+       "label": "Words remembered from the story",
+       "unit": "words"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Why might storytellers who could not write have put long lists of advice, laws or family history inside stories?",
+     "options": [
+      "Because stories are shorter",
+      "Because a story gives each fact a place to hang, so it is easier to remember",
+      "Because lists are not true"
+     ],
+     "answer": 1,
+     "why": "Stories give facts a place to hang. Most people find ordered things easier to remember when they are joined by who did what and why. Your own two results may show it, though a small test like yours can come out either way, and that is a good thing to notice. Storytellers across the world have used this: the story carries the knowledge from one generation to the next without a book."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M6 6H114V74H6Z"
+       ],
+       [
+        "thin",
+        "M18 16H102V66H18Z"
+       ],
+       [
+        "thin",
+        "M30 26H90V56H30Z"
+       ],
+       [
+        "fill",
+        "M42 34H78V48H42Z"
+       ],
+       [
+        "red",
+        "M8 10A2 2 0 1 0 12 10A2 2 0 1 0 8 10Z"
+       ]
+      ],
+      "caption": "A dot travels into the middle box and out again, like a listener going into a story inside a story and coming back.",
+      "moves": [
+       {
+        "item": 4,
+        "path": "M10 10L24 20L36 30L60 40L36 30L24 20L10 10",
+        "dur": 6,
+        "loop": true
+       }
+      ]
+     },
+     "do": "Watch the dot go into the middle and come back out. Count the boxes. Then think of a story you know in which someone starts telling another story.",
+     "see": "In the Panchatantra, a story is told to princes, and animals inside it tell stories to each other, and sometimes one of those tells another. After the deepest story ends, the teller steps back out, one box at a time, until we are back with the first listener."
+    },
+    {
+     "type": "know",
+     "title": "Four great story collections of India",
+     "text": "The Panchatantra (about 'five books'), in Sanskrit, is full of animals who plot, trick, help and learn. It travelled far: it was put into Pahlavi, the language of Persia, about 1,500 years ago, and from there into Arabic, where it was called Kalila wa Dimna, and then into many other languages. A tale about a monkey and a crocodile from an Indian river was being told in other lands.\n\nThe Jataka tales are stories of the Buddha's earlier lives, when he was born as a deer, a monkey, a bird and others. Scenes from them are carved on the stone railings of Bharhut and Sanchi, and painted in the Ajanta caves. So a story could be read as a row of pictures long before a printing press.\n\nThe Kathasaritsagara, 'the ocean of the streams of stories', was written in Sanskrit by Somadeva in Kashmir around the 11th century. It holds hundreds of tales in a huge nest of stories.\n\nVikram and Betaal comes from the same world of stories. A king, Vikram, must carry a spirit called Betaal, who hangs from a tree in a body. On the way, Betaal tells a story that ends in a hard question. If Vikram knows the answer and says nothing, his head will split. If he answers, Betaal flies back to the tree, and the whole thing starts again. That is a story with its own built-in loop.",
+     "unit": "sci.community.sending-messages"
+    },
+    {
+     "type": "people",
+     "who": "Somadeva",
+     "when": "About the 11th century",
+     "where": "Kashmir",
+     "text": "Somadeva was a poet who wrote the Kathasaritsagara for a queen, in Sanskrit. He tells us that it is a retelling of a much older collection, the Brihatkatha, written by Gunadhya, which has not survived in its first form. So we know part of an older book only because a later writer carefully gathered it again. Retelling and keeping is as much a part of storytelling as making up.",
+     "credit": "The tellers of the original tales, and the women who told them at home for centuries, are not named in any book."
+    },
+    {
+     "type": "history",
+     "title": "Why did stories travel so far?",
+     "text": "Traders, monks, sailors and soldiers carried stories along roads and sea routes. A story is light. It needs no luggage, and it can be told in any language, with names and details changed to suit the listeners. The Panchatantra went west to Persia and Arabic-speaking lands, and then to Europe. The Jataka tales went east with Buddhist monks to places such as Sri Lanka, Southeast Asia, China and Japan. Each place shaped them to its own animals and customs.",
+     "when": "Over about 2,000 years"
+    },
+    {
+     "type": "open",
+     "q": "Who owns a story that everyone has told for a thousand years?",
+     "views": [
+      {
+       "who": "Written records and scholars",
+       "view": "The first collections are the earliest we can point to, and we credit the compilers, such as Vishnu Sharma (by tradition) and Somadeva."
+      },
+      {
+       "who": "Oral tellers and communities",
+       "view": "The story belongs to everyone who ever told it, because every telling changes it a little."
+      },
+      {
+       "who": "Many modern writers",
+       "view": "Retelling is allowed and good, so long as we credit where it came from."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write a story inside a story. A child tells a younger child a bedtime story, and inside it a mouse tells another. Draw the boxes first, then fill them.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "layout",
+   "n": 4,
+   "title": "Sharing out a comic page",
+   "question": "How much of a page does each panel get, and what does that do to the story?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Every comic page is a piece of paper, and an artist has to share it out. Margins, gutters and panels all take their share. Look at a comic page and ask: how much of the page is picture, and how much is white? Is any panel exactly half the page? This is a maths problem, and a fraction one.",
+     "pic": {
+      "k": "draw",
+      "w": 100,
+      "h": 120,
+      "items": [
+       [
+        "paper",
+        "M4 4H96V116H4Z"
+       ],
+       [
+        "thin",
+        "M10 10H90V110H10Z"
+       ],
+       [
+        "fill",
+        "M10 10H48V42H10Z"
+       ],
+       [
+        "fill",
+        "M52 10H90V42H52Z"
+       ],
+       [
+        "fill",
+        "M10 46H48V78H10Z"
+       ],
+       [
+        "fill",
+        "M52 46H90V78H52Z"
+       ],
+       [
+        "fill",
+        "M10 78H48V110H10Z"
+       ],
+       [
+        "fill",
+        "M52 78H90V110H52Z"
+       ]
+      ],
+      "text": [
+       [
+        50,
+        6,
+        "20 cm"
+       ],
+       [
+        8,
+        60,
+        "30"
+       ]
+      ],
+      "caption": "A comic page 20 centimetres wide and 30 centimetres tall. A margin of 2 centimetres is left all round, and six equal panels sit inside it with gaps between them."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Fold and share out a page",
+     "need": "A sheet of paper, a ruler, a pencil.",
+     "steps": [
+      {
+       "t": "Measure your paper in centimetres, width and height. Write them down."
+      },
+      {
+       "t": "Fold it in half, then in half again, then once more. Open it and count the boxes the creases make: that is 8, each one eighth of the page."
+      },
+      {
+       "t": "Colour in 2 boxes red. What fraction of the page is red? Colour 3 more blue. What fraction is blue, and what fraction is left white?"
+      },
+      {
+       "t": "Now plan a comic page: draw one big panel that is exactly half the page (4 boxes), and fill the other half with smaller panels, each one box. How many small panels?"
+      }
+     ],
+     "record": [
+      {
+       "k": "pageW",
+       "label": "Width of your page",
+       "unit": "cm"
+      },
+      {
+       "k": "pageH",
+       "label": "Height of your page",
+       "unit": "cm"
+      },
+      {
+       "k": "smallPanels",
+       "label": "Small panels in your plan",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "A page has one big panel taking half of it, and four equal small panels sharing the other half. What fraction of the page is each small panel?",
+     "options": [
+      "1 quarter",
+      "1 eighth",
+      "1 tenth"
+     ],
+     "answer": 1,
+     "why": "One eighth. Half the page is shared among 4 panels, and half divided by 4 is one eighth. A quick way: half of half is a quarter, half of a quarter is an eighth. If you guessed one quarter, that is the share of each panel if the big panel were not there and the four panels shared the whole page."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Number of equal panels on a page",
+      "min": 1,
+      "max": 12,
+      "start": 6,
+      "unit": "panels",
+      "show": [
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "One panel is a splash page. The whole page is one picture, one big moment."
+       },
+       {
+        "at": [
+         2,
+         3
+        ],
+        "say": "Two or three panels: each is one half or one third. Big moments, slow story."
+       },
+       {
+        "at": [
+         4,
+         6
+        ],
+        "say": "Four to six panels: the usual comic page. Each panel is between one quarter and one sixth of the picture space."
+       },
+       {
+        "at": [
+         7,
+         9
+        ],
+        "say": "Seven to nine panels: each is small, one seventh to one ninth. Fast, busy, lots of cuts."
+       },
+       {
+        "at": [
+         10,
+         12
+        ],
+        "say": "Ten to twelve panels: tiny panels, each a twelfth or more of the page. Things happen quickly, and the page may feel crowded."
+       }
+      ]
+     },
+     "do": "Slide the number of panels up and down. For each number, say the fraction of the picture space that one panel gets, and how the page would feel to read.",
+     "see": "More panels means a smaller share for each. Share is a fraction: 1 over the number of panels. That is why a page with 12 panels reads fast and a splash page makes you stop."
+    },
+    {
+     "type": "know",
+     "title": "Beats: counting the moments of a story",
+     "text": "Comic makers call each small moment of a story a beat. In a quiet scene a beat might be a look. In an action scene a beat might be a jump. A page with six panels often holds six beats, one in each panel, though one beat can fill a panel and a long beat can cross two.\n\nWhy count them? Because the number of beats on a page controls time. A story told in four beats is quick. A story told in forty beats is slow and detailed. Good storytellers choose which moments to spend beats on. Long beats go on the part that matters most, the turn.\n\nThe same counting works for a story told aloud or a film. You can count the beats of a story you know: how many does it take to get from the want to the end?",
+     "unit": "math.fractions.fractions-of-a-whole"
+    },
+    {
+     "type": "math",
+     "title": "Sharing out a page",
+     "text": "A page has a width and a height. A margin leaves a smaller area for panels. Inside it, panels and gutters share out the space. Area is how much surface: width times height.",
+     "worked": [
+      {
+       "t": "Page: 20 cm wide and 30 cm tall. Its area:",
+       "eq": "20 × 30 = 600 cm²"
+      },
+      {
+       "t": "With a 2 cm margin on every side, the room for panels is 16 cm wide and 26 cm tall:",
+       "eq": "16 × 26 = 416 cm²"
+      },
+      {
+       "t": "Six panels in two columns and three rows, with 1 cm gutters. Each panel is 7.5 cm wide, because 16 minus one gutter, shared by two:",
+       "eq": "(16 − 1) ÷ 2 = 7.5"
+      },
+      {
+       "t": "And 8 cm tall, because 26 minus two gutters, shared by three:",
+       "eq": "(26 − 2) ÷ 3 = 8"
+      },
+      {
+       "t": "Each panel's area, and six of them:",
+       "eq": "7.5 × 8 = 60 cm²;  6 × 60 = 360 cm²"
+      },
+      {
+       "t": "So the gutters take what is left of the 416:",
+       "eq": "416 − 360 = 56 cm²"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your page is {pageW} cm by {pageH} cm. What is its area?",
+       "a": "Multiply the two numbers: {pageW} × {pageH}.",
+       "hint": "Width × height."
+      },
+      {
+       "q": "On a page with 8 equal panels in four rows of 2, what fraction of the picture space is one panel? What fraction is a row of two?",
+       "a": "One panel is 1 eighth. A row of two panels is 2 eighths, which is 1 quarter.",
+       "hint": "Eight panels, so 1 over 8."
+      },
+      {
+       "q": "A page has 1 big panel taking one half of the picture space, and 3 equal small panels sharing the other half. What fraction of the picture space is each small panel?",
+       "a": "One sixth. Half divided among 3 is one sixth, because 6 of them make a whole page.",
+       "hint": "Half divided by 3."
+      },
+      {
+       "q": "A story told in 24 beats goes onto pages with 6 panels each. How many pages?",
+       "a": "24 ÷ 6 = 4 pages.",
+       "hint": "How many sixes make 24?"
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Anant Pai",
+     "when": "1929 to 2011",
+     "where": "Karkala in Karnataka, and Mumbai",
+     "text": "Anant Pai, known to children as Uncle Pai, was born in Karkala, in what is now Karnataka. In 1967 he began Amar Chitra Katha, the picture-story books of Indian tales, in which a page is cut into panels with captions and balloons. He often told how an idea came to him when he saw children on a television quiz who could answer questions about Greek gods but not about Rama's mother. Whether it happened just so or not, by his own account that was the spark. Through the next decades children across India learned history, myths and the lives of real people through comic pages.",
+     "credit": "The artists who drew the pages, many of them working in studios, are less known than the editor. Look inside an old copy for their names."
+    },
+    {
+     "type": "open",
+     "q": "Does a comic page need to add up neatly?",
+     "views": [
+      {
+       "who": "Artists who break the grid",
+       "view": "Some pages have panels that overlap, slant or spill out of their box. Rules are there to bend when the story needs it."
+      },
+      {
+       "who": "Artists who keep a tidy grid",
+       "view": "A calm, regular grid lets the reader forget the page and live in the story."
+      },
+      {
+       "who": "Scott McCloud",
+       "view": "Panel shapes and sizes shape time. A choice about space is always a choice about how the story feels."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Plan a comic page with fractions. Write the fraction of the page each panel takes, and check they add up to the whole. Then draw it.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "body",
+   "n": 5,
+   "title": "What a story does to my body",
+   "question": "Why does my body feel things that are only in a story?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Have you ever held your breath in a story, or laughed out loud alone, or felt your eyes sting at a sad part, though nothing was happening to you? A page of words, or a picture, and your whole body joined in. Today you find out how, and what scientists still do not know.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 70,
+      "items": [
+       [
+        "thin",
+        "M4 36L116 36"
+       ],
+       [
+        "red",
+        "M4 36H24L28 20L32 52L36 36H54L58 12L62 60L66 36H84L88 26L92 46L96 36H116"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        8,
+        "your heartbeat"
+       ],
+       [
+        40,
+        66,
+        "calm"
+       ],
+       [
+        100,
+        66,
+        "thrilled"
+       ]
+      ],
+      "caption": "A line showing a heartbeat as tiny spikes. The spikes crowd closer together when someone is excited."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A pulse and a story",
+     "need": "A grown-up to read aloud, a clock or timer with seconds, and a pencil.",
+     "steps": [
+      {
+       "t": "Sit still for a minute. Find your pulse: two fingers (not your thumb) on the inside of your wrist, below the thumb. Count the beats for 15 seconds, then multiply by 4. Do it twice and write the second number."
+      },
+      {
+       "t": "Ask your helper to read you an exciting passage, about 3 minutes. It could be a chase, a storm, or a cliffhanger from any story you love. Keep listening."
+      },
+      {
+       "t": "As soon as the reading stops (do not wait), count your pulse for 15 seconds and multiply by 4."
+      },
+      {
+       "t": "Sit quietly for 2 minutes and count again. Write all three numbers. Your pulse may rise, or not. Both are real results."
+      },
+      {
+       "t": "Optional: note what your body did. Did you hold your breath? Did your hands go cool or warm? Did you smile?"
+      }
+     ],
+     "record": [
+      {
+       "k": "pulseBefore",
+       "label": "Pulse before the story",
+       "unit": "beats a minute"
+      },
+      {
+       "k": "pulseDuring",
+       "label": "Pulse straight after the exciting part",
+       "unit": "beats a minute"
+      },
+      {
+       "k": "pulseAfter",
+       "label": "Pulse after 2 quiet minutes",
+       "unit": "beats a minute"
+      }
+     ],
+     "safety": "Sit down and keep still. If counting your pulse is hard, a helper can count it for you."
+    },
+    {
+     "type": "predict",
+     "q": "You sit still and listen to a thrilling story. Your body is not in danger. What do you think your body does?",
+     "options": [
+      "Nothing: it only reacts to real danger",
+      "Some bodies change a little: breath, heart or skin",
+      "All bodies race as if running"
+     ],
+     "answer": 1,
+     "why": "Some bodies change a little. Many people feel a quickening of breath or heartbeat, or goosebumps, or a hot face, even though they are safe. But not everyone does, and not every story causes it. You may have found that your pulse hardly moved, and that is real information, not a failed test. Your body knows the story is not real, but it joins in anyway."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How gripping is the moment?",
+      "min": 0,
+      "max": 100,
+      "start": 20,
+      "unit": "out of 100",
+      "show": [
+       {
+        "at": [
+         0,
+         25
+        ],
+        "say": "A calm, quiet moment. Breathing is slow and even. The body is resting."
+       },
+       {
+        "at": [
+         26,
+         50
+        ],
+        "say": "Interest. You are leaning in. Breathing may be a little shallower, and you may stop moving."
+       },
+       {
+        "at": [
+         51,
+         75
+        ],
+        "say": "Tension. The heart may speed up, the palms may go damp, and the breath may catch. Many people say they hold their breath."
+       },
+       {
+        "at": [
+         76,
+         100
+        ],
+        "say": "A big moment. Some people get goosebumps, tears, laughter or a shiver. Others feel almost nothing. Both are normal."
+       }
+      ]
+     },
+     "do": "Slide up and down and read how a body may react at each level. Then think of a moment in a story where YOU felt each stage.",
+     "see": "These are common patterns, not rules. Bodies are different, and so is every reader. What scientists find is that the body often joins a story it knows is made up. How and why is not fully settled."
+    },
+    {
+     "type": "know",
+     "title": "Reading is a body thing too",
+     "text": "When you read, your eyes do not glide along the line. They hop. They stop, jump, stop again, several times in each second, and they take in words only when they stop. The jumps are called saccades. Your brain stitches the pieces into one smooth line, and you never feel a hop.\n\nWhen you listen to a story, your brain is busy too. In 2010 a team led by the scientist Uri Hasson in Princeton recorded brain activity while a person told a story and others listened. They reported that the listeners' brain patterns often followed the teller's, a moment later. It does not mean the teller and listener share one mind, but it hints that a told story can bring minds into step.\n\nThere is another question: do stories make us kinder? Some researchers, such as Keith Oatley and Raymond Mar, found that people who read a lot of fiction score a little higher on tests of understanding other people's feelings. Other teams tried to repeat one famous experiment (by David Kidd and Emanuele Castano, 2013) and found a smaller effect or none. So we say: it is a good question, and the answer is not settled.\n\nIndia's old book on the theatre, the Natyashastra, names eight feelings that art can bring, called rasas: love, laughter, sorrow, anger, courage, fear, disgust and wonder. Later thinkers added a ninth, peace. Stories are a way of feeling them safely.",
+     "unit": "sci.body.heart-blood-breath"
+    },
+    {
+     "type": "people",
+     "who": "Uri Hasson, and Keith Oatley",
+     "when": "Hasson's team 2010; Oatley's work from about 2000 onwards",
+     "where": "Princeton, USA; Toronto, Canada",
+     "text": "Uri Hasson and his team asked what happens in the brain when one person tells a story and another listens. Keith Oatley, a psychologist who is also a novelist, has studied what fiction does for understanding other people, and has written that stories work like a flight simulator for the social world, where we can practise feeling what it is like to be someone else. Not all scientists agree on how much we gain, and your pulse test is one tiny part of that big question.",
+     "credit": "Bharata Muni, named in tradition as the author of the Natyashastra, is the older source of rasa theory, and Indian thinkers wrote about the feelings of art long before the modern experiments."
+    },
+    {
+     "type": "open",
+     "q": "Why do some people love scary or sad stories?",
+     "views": [
+      {
+       "who": "Psychologists who study play",
+       "view": "Safe fear is like a game. We practise strong feelings in a place where we are safe."
+      },
+      {
+       "who": "Some researchers on empathy",
+       "view": "Sad stories let us feel for others and may make us kinder, but studies disagree."
+      },
+      {
+       "who": "Some readers",
+       "view": "Some people simply do not enjoy fear or sorrow in stories, and that is fine. Not every person feels stories in the same way."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your own heartbeat line for the exciting story: a calm line, a taller line, a calm line again. Write down which line was the biggest part and what the story was doing then.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "tellers",
+   "n": 6,
+   "title": "Voices, scrolls and the first comics of India",
+   "question": "Who told stories to children in India before comic books, and how?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Not every story waited for a printing press. Some travelled in a person's voice, a drum, a painted scroll or a pair of puppets, in villages and temple courtyards. Many still do. The story is not only the words: it is the voice, the tune, the pictures and the people watching.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M10 14H110V54H10Z"
+       ],
+       [
+        "thin",
+        "M14 18H34V50H14Z"
+       ],
+       [
+        "thin",
+        "M38 18H58V50H38Z"
+       ],
+       [
+        "thin",
+        "M62 18H82V50H62Z"
+       ],
+       [
+        "thin",
+        "M86 18H106V50H86Z"
+       ],
+       [
+        "dark",
+        "M1 34A5 5 0 1 0 11 34A5 5 0 1 0 1 34Z"
+       ],
+       [
+        "dark",
+        "M109 34A5 5 0 1 0 119 34A5 5 0 1 0 109 34Z"
+       ],
+       [
+        "fold",
+        "M60 60L60 76"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        8,
+        "a picture scroll"
+       ],
+       [
+        60,
+        70,
+        "the teller sings and points"
+       ]
+      ],
+      "caption": "A long painted scroll with four scenes in a row. A storyteller stands in front, sings and points to each scene as the story goes."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Tell a story with a scroll",
+     "need": "A long strip of paper (join two sheets with tape), pencils or crayons, and an audience of at least one.",
+     "steps": [
+      {
+       "t": "Fold the long strip into 4 equal parts. Open it and mark the four boxes."
+      },
+      {
+       "t": "Choose a short story you know (or your own from session 1). Draw one scene in each box with big, simple pictures that can be seen from a metre away."
+      },
+      {
+       "t": "Hold the scroll up. Tell the story out loud, with a tune or a beat if you like (clap, tap a plate with a spoon, hum). Point to each scene as you tell it."
+      },
+      {
+       "t": "Ask your audience: which scene did you remember most? Did the tune help? Write down what they say."
+      }
+     ],
+     "record": [
+      {
+       "k": "scrollScene",
+       "label": "The scene your audience remembered best (a few words)",
+       "unit": ""
+      },
+      {
+       "k": "scrollTune",
+       "label": "Did a tune or beat help? (yes, no, a bit)",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "In a performance with a picture scroll, which part gives the audience the story?",
+     "options": [
+      "Only the pictures",
+      "Only the words",
+      "The pictures, the words, the tune and the teller together"
+     ],
+     "answer": 2,
+     "why": "All of them together. The scroll alone shows scenes, the song alone gives words, and the teller joins them and keeps the audience with her, or him. A comic book is, in a way, doing the same job on paper: pictures and words in a row. Your own scroll will have shown you which part of the job each does."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M10 14H110V54H10Z"
+       ],
+       [
+        "thin",
+        "M14 18H34V50H14Z"
+       ],
+       [
+        "thin",
+        "M38 18H58V50H38Z"
+       ],
+       [
+        "thin",
+        "M62 18H82V50H62Z"
+       ],
+       [
+        "thin",
+        "M86 18H106V50H86Z"
+       ],
+       [
+        "red",
+        "M21.6 64A2.4 2.4 0 1 0 26.4 64A2.4 2.4 0 1 0 21.6 64Z"
+       ]
+      ],
+      "caption": "A red dot, the teller's pointing hand, moves along under the four scenes, one after another, as the song goes on.",
+      "moves": [
+       {
+        "item": 5,
+        "path": "M24 64L48 64L72 64L96 64L96 64L24 64",
+        "dur": 8,
+        "loop": true
+       }
+      ]
+     },
+     "do": "Watch the hand move under the four scenes. Imagine singing each scene. How long would you stay on the one where the story turns?",
+     "see": "The teller decides how long to stay on each picture. A scene that matters gets a longer song, a bigger gesture. The teller is the one who controls time, just as a panel size controls time in a comic."
+    },
+    {
+     "type": "know",
+     "title": "Tellers who sing, act and show",
+     "text": "Pandavani, from Chhattisgarh, is a way of telling the Mahabharata with a tambura, singing and acting out the story, one performer taking many roles. The tambura becomes a bow, a mace or a chariot as the story needs. One of its most honoured performers is a woman, Teejan Bai.\n\nBurrakatha, from Andhra and Telangana, is told by a lead teller and two supporters. The lead holds a tambura called the burra, and the others play small drums and take part in the story with questions and jokes. Tellers have used it for tales of heroes and also for news and messages.\n\nVillupattu, 'bow song', comes from Tamil Nadu. A large bow is the main instrument, and the singers tell the story with drums and a pot, and a chorus that joins in.\n\nIn Rajasthan, the story of Pabuji is told in front of a long painted cloth called a phad. The teller sings, and a woman, the bhopi, dances beside the cloth with a lamp, showing the scene that is being told. In Bengal and Odisha, scroll painters called patuas paint and sing their stories. In Andhra, Kerala and Karnataka, puppeteers use leather shadow puppets behind a lit screen, as in tholu bommalata and tholpavakoothu.\n\nLong before comic books, India was telling stories with pictures in a row.",
+     "unit": "sci.sound.music"
+    },
+    {
+     "type": "people",
+     "who": "Teejan Bai",
+     "when": "Born 1956",
+     "where": "Chhattisgarh",
+     "text": "Teejan Bai is a Pandavani singer who learned the Mahabharata by listening as a child and went on to perform across India and in other countries. India has honoured her with a Padma Shri and later with higher awards. She tells a long epic from memory, in a voice that rises and falls, and acts all the characters herself, with only a tambura in her hand.",
+     "credit": "Many of the people who keep these arts alive are women and men from small villages whose names are not in books. Look for the names of local tellers in your own region."
+    },
+    {
+     "type": "history",
+     "title": "From scroll to magazine to comic",
+     "text": "Print came to Indian children slowly. In 1947, in Madras, Chandamama began as a Telugu and Tamil children's magazine, started by B. Nagi Reddi and Chakrapani, and it later appeared in many Indian languages. Its serial of Vikram and Betaal, drawn by the artist known as Shankar, is remembered by generations of readers. In Tamil, Chandamama was known as Ambulimama. Children's magazines in other languages followed: Balamitra, Balarama in Malayalam, and more. In 1967 came Amar Chitra Katha and in 1980 Tinkle, both begun by Anant Pai. Comic strips such as Suppandi in Tinkle, and Bobanum Mollyum in the Malayalam magazine Balarama, made generations laugh.",
+     "when": "1947 onwards"
+    },
+    {
+     "type": "open",
+     "q": "Will printed comics and magazines survive the screen?",
+     "views": [
+      {
+       "who": "Publishers and many readers",
+       "view": "Printed picture stories remain loved, because holding a page, turning it and keeping it is a pleasure that a screen does not give."
+      },
+      {
+       "who": "Makers who work on screens",
+       "view": "Webcomics reach more people, cost less to share and let more people, including children and women, publish their own."
+      },
+      {
+       "who": "Storytellers of oral traditions",
+       "view": "Stories have survived the move from voice to scroll to print. They will find a new way again."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Add a page about a storyteller from your region or family: who tells stories near you, and how? Ask one person and write what they say, in their own words.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "branch",
+   "n": 7,
+   "title": "Choose your own ending: stories as trees",
+   "question": "If a story has choices in it, how many different stories are hiding inside?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Have you read a book where you choose what the hero does next: 'If you open the door, turn to page 14; if you run away, turn to page 22'? The story is not a line any more. It is a tree, with a start, branches and many endings. This is exactly how computer games and some computer programs are built, and there is real maths inside.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 84,
+      "items": [
+       [
+        "thin",
+        "M65 10L32 34"
+       ],
+       [
+        "thin",
+        "M65 10L98 34"
+       ],
+       [
+        "thin",
+        "M32 34L16 60"
+       ],
+       [
+        "thin",
+        "M32 34L48 60"
+       ],
+       [
+        "thin",
+        "M98 34L82 60"
+       ],
+       [
+        "thin",
+        "M98 34L114 60"
+       ],
+       [
+        "dark",
+        "M62 10A3 3 0 1 0 68 10A3 3 0 1 0 62 10Z"
+       ],
+       [
+        "dark",
+        "M29.4 34A2.6 2.6 0 1 0 34.6 34A2.6 2.6 0 1 0 29.4 34Z"
+       ],
+       [
+        "dark",
+        "M95.4 34A2.6 2.6 0 1 0 100.6 34A2.6 2.6 0 1 0 95.4 34Z"
+       ],
+       [
+        "fill",
+        "M13.4 60A2.6 2.6 0 1 0 18.6 60A2.6 2.6 0 1 0 13.4 60Z"
+       ],
+       [
+        "fill",
+        "M45.4 60A2.6 2.6 0 1 0 50.6 60A2.6 2.6 0 1 0 45.4 60Z"
+       ],
+       [
+        "fill",
+        "M79.4 60A2.6 2.6 0 1 0 84.6 60A2.6 2.6 0 1 0 79.4 60Z"
+       ],
+       [
+        "fill",
+        "M111.4 60A2.6 2.6 0 1 0 116.6 60A2.6 2.6 0 1 0 111.4 60Z"
+       ]
+      ],
+      "text": [
+       [
+        65,
+        4,
+        "start"
+       ],
+       [
+        22,
+        22,
+        "left"
+       ],
+       [
+        108,
+        22,
+        "right"
+       ],
+       [
+        16,
+        70,
+        "end A"
+       ],
+       [
+        48,
+        70,
+        "end B"
+       ],
+       [
+        82,
+        70,
+        "end C"
+       ],
+       [
+        114,
+        70,
+        "end D"
+       ],
+       [
+        65,
+        80,
+        "two choices make four endings"
+       ]
+      ],
+      "caption": "A tree of choices. The story starts at the top, splits into two paths after the first choice, and splits again after the second, giving four different endings."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Build a story tree with cards",
+     "need": "Eight small pieces of paper or cards (cut a page in 8), a pencil, a table or the floor.",
+     "steps": [
+      {
+       "t": "Write the START on one card: someone finds a small door at the back of a garden, and it is slightly open. Put it at the top."
+      },
+      {
+       "t": "Write two choices for the first card on two new cards: 'she goes in' and 'she knocks first'. Place them below."
+      },
+      {
+       "t": "Under each of those two, write two more cards, one for each choice, ending with something that happens. You will need 4 more cards."
+      },
+      {
+       "t": "Count your endings, the cards at the bottom. Then ask someone to play: they read the start, pick a branch, and follow it down. Do they want to go back and try the other way?"
+      }
+     ],
+     "record": [
+      {
+       "k": "endings1",
+       "label": "Number of endings in your tree",
+       "unit": ""
+      },
+      {
+       "k": "cards1",
+       "label": "Number of cards you used altogether",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Now add a third choice to every ending, with two options each. How many endings will the tree have?",
+     "options": [
+      "6",
+      "8",
+      "12"
+     ],
+     "answer": 1,
+     "why": "Eight. Every time you add a choice with two options, the number of endings doubles. 2 choices make 4 endings, and 3 choices make 8. It is like folding a paper: each fold doubles the layers. If you guessed 6, you added two for the extra choice; but each of the 4 endings splits into 2, so 4 × 2 = 8."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Number of choices in a row (two options each)",
+      "min": 1,
+      "max": 8,
+      "start": 3,
+      "unit": "choices",
+      "show": [
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "1 choice, 2 endings. The story splits once."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "2 choices, 4 endings."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "3 choices, 8 endings. Eight little stories hidden in one."
+       },
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "4 choices, 16 endings."
+       },
+       {
+        "at": [
+         5,
+         5
+        ],
+        "say": "5 choices, 32 endings."
+       },
+       {
+        "at": [
+         6,
+         6
+        ],
+        "say": "6 choices, 64 endings. No writer could write all of them with care."
+       },
+       {
+        "at": [
+         7,
+         7
+        ],
+        "say": "7 choices, 128 endings."
+       },
+       {
+        "at": [
+         8,
+         8
+        ],
+        "say": "8 choices, 256 endings. Just 8 choices, and a story could end in 256 ways."
+       }
+      ]
+     },
+     "do": "Slide the number of choices up and down. Say each number of endings out loud and notice how quickly it grows.",
+     "see": "The number doubles each time, so it grows faster and faster. This is why writers of such books let different paths join up again, so the tree has fewer endings than it could have. Computer games do the same.",
+     "wish": "A branching tree the child can walk: tap a choice and a glowing dot moves down one branch to its ending; a counter shows how many endings are left to find, and a button adds one more choice and shows the tree doubling."
+    },
+    {
+     "type": "know",
+     "title": "If, then, and the tree inside a program",
+     "text": "A computer program follows instructions, and some of them are choices: IF the door is open, THEN go in, ELSE knock. A branching story is a program that the reader runs. The words 'if' and 'then' are all the logic it needs.\n\nA game also remembers things. If a reader picks up a key at the start, later a locked door can open. The thing the game remembers is called a flag, or a variable. This is how a story can hold 'what you did earlier' without a new page for each path.\n\nThe tree has names. The top is the root, the splits are branches, a point where the path divides is a node, and the endings at the bottom are leaves. Scientists use trees too: a family tree, and the tree of life, which shows how living beings are related.\n\nOne of the oldest branching stories in India is Vikram and Betaal. Each of Betaal's tales ends in a question, and the king's choice, to answer or to stay silent, decides what happens. The tree is only one level deep each time, but it keeps coming back to the same tree.",
+     "unit": "math.logic.puzzles"
+    },
+    {
+     "type": "math",
+     "title": "Doubling down the tree",
+     "text": "Count the leaves of the tree level by level. Each level doubles the one above. Doubling again and again is the heart of branching stories and of many puzzles.",
+     "worked": [
+      {
+       "t": "At the start there is 1 card (the root).",
+       "eq": "1"
+      },
+      {
+       "t": "After the first choice: 2 cards. After the second: 4 cards. After the third: 8 cards.",
+       "eq": "2, 4, 8"
+      },
+      {
+       "t": "The whole tree for 3 choices holds all the cards from every level:",
+       "eq": "1 + 2 + 4 + 8 = 15 cards"
+      },
+      {
+       "t": "The endings are only the last level:",
+       "eq": "8 cards"
+      },
+      {
+       "t": "For 4 choices, the last level doubles again:",
+       "eq": "8 × 2 = 16 endings"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You built a tree with {cards1} cards and {endings1} endings. Does your count match 1 + 2 + 4 (two choices)?",
+       "a": "If you made two choices, you have 1 + 2 + 4 = 7 cards and 4 endings. If your numbers differ, check which cards you left out or added.",
+       "hint": "Count each level."
+      },
+      {
+       "q": "A tree has 4 choices, two options each. How many endings, and how many cards in all?",
+       "a": "16 endings. Cards: 1 + 2 + 4 + 8 + 16 = 31.",
+       "hint": "Add each level."
+      },
+      {
+       "q": "Every choice has three options instead of two, and there are 2 choices. How many endings?",
+       "a": "3 × 3 = 9 endings.",
+       "hint": "Each ending splits into three."
+      },
+      {
+       "q": "A writer wants a story with 6 choices but cannot write 64 endings. She lets some paths join again. Why does that help?",
+       "a": "If two different paths lead to the same later part, she only writes that part once, so there are fewer cards to write.",
+       "hint": "Join paths and reuse the same part."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Vikram and Betaal's tellers, and Ada Lovelace",
+     "when": "Baital Pachisi about 1,000 years ago or more; Lovelace 1815 to 1852",
+     "where": "India; London",
+     "text": "The twenty-five stories of Vikram and Betaal, in Sanskrit as the Baital Pachisi, are passed down by many tellers whose names we do not know, and they were retold in every Indian language. Each ends with a question and a choice, which makes them a branching story. In 1843, in London, Ada Lovelace (Augusta Ada King, Countess of Lovelace) wrote notes about Charles Babbage's planned machine, the Analytical Engine, and described how it could follow instructions, including steps that repeat. Many historians call her notes the first published description of a computer program, though they argue about how much of it was her own idea and how much Babbage's.",
+     "credit": "Lovelace's part has been doubted and then defended many times. The Indian tellers who built the nesting of Vikram and Betaal are unnamed."
+    },
+    {
+     "type": "open",
+     "q": "Is a story with many endings still a story?",
+     "views": [
+      {
+       "who": "Writers of gamebooks and games",
+       "view": "The reader becomes a partner in the story, and each reading is different."
+      },
+      {
+       "who": "Writers who prefer a single ending",
+       "view": "A story is a shaped thing, and an author's choices of what happens are the heart of it."
+      },
+      {
+       "who": "Betaal's tradition",
+       "view": "A story can end on a question, and leave the listener to choose what comes next."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw the whole tree for a three-choice story of your own, with all 8 endings, and colour the ending you like best. Write down the two choices that led there.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "worlds",
+   "n": 8,
+   "title": "Building a world with rules",
+   "question": "What makes a made-up world feel real?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Think of a story world you love, like a kingdom, an island, a planet or a school full of magic. Why does it feel real? Because it has rules that do not wobble. Today you build a world of your own, and find out how the best story makers keep their rules.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 84,
+      "items": [
+       [
+        "paper",
+        "M20 40C20 20 40 12 62 14C84 10 108 20 110 42C112 62 90 74 64 72C40 76 20 62 20 40Z"
+       ],
+       [
+        "dark",
+        "M38.2 36A1.8 1.8 0 1 0 41.8 36A1.8 1.8 0 1 0 38.2 36Z"
+       ],
+       [
+        "dark",
+        "M94.2 58A1.8 1.8 0 1 0 97.8 58A1.8 1.8 0 1 0 94.2 58Z"
+       ],
+       [
+        "red",
+        "M40 36C60 30 80 50 96 58"
+       ],
+       [
+        "thin",
+        "M14 80L54 80"
+       ],
+       [
+        "thin",
+        "M14 78L14 82"
+       ],
+       [
+        "thin",
+        "M54 78L54 82"
+       ]
+      ],
+      "text": [
+       [
+        40,
+        30,
+        "village"
+       ],
+       [
+        96,
+        66,
+        "temple"
+       ],
+       [
+        34,
+        76,
+        "scale: 1 cm = 5 km"
+       ]
+      ],
+      "caption": "A made-up island with a village, a temple and a path joining them. A scale bar shows what a length on the map means in kilometres."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Draw a map to scale",
+     "need": "Paper, pencil, a ruler, string.",
+     "steps": [
+      {
+       "t": "Draw a made-up island or valley, big enough to fill half a page. Mark two places: a village and a place your character wants to reach."
+      },
+      {
+       "t": "Make a scale bar. Decide that 1 cm on your paper is 5 km in your world. Draw a bar 4 cm long and write '20 km'."
+      },
+      {
+       "t": "Lay the string along the path your character walks (bending with the path). Hold it straight and measure it in cm."
+      },
+      {
+       "t": "Work out the real distance, and then how many days it takes to walk, if a person walks about 20 km a day on a hard road (4 km an hour for five hours)."
+      }
+     ],
+     "record": [
+      {
+       "k": "mapCm",
+       "label": "Length of your path on the map",
+       "unit": "cm"
+      },
+      {
+       "k": "mapKm",
+       "label": "Real distance in your world",
+       "unit": "km"
+      },
+      {
+       "k": "mapDays",
+       "label": "Days to walk it",
+       "unit": "days"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "On the Moon, gravity is about one sixth of Earth's. If you jumped there as hard as you can jump here, how high would you go?",
+     "options": [
+      "About the same",
+      "About six times as high",
+      "About one sixth as high"
+     ],
+     "answer": 1,
+     "why": "About six times as high, if you jumped with the same push. The Moon's gravity is weaker, so it pulls you back more slowly. Story worlds with small gravity must show it: tall jumps, slow falls, floating dust. If a writer forgets, readers notice. That is what 'keeping the rules' means."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Gravity of your world, compared with Earth",
+      "min": 1,
+      "max": 100,
+      "start": 100,
+      "unit": "% of Earth's",
+      "show": [
+       {
+        "at": [
+         1,
+         20
+        ],
+        "say": "A small world, with gravity like the Moon's (about 17%) or less. Walking is slow floating. Hair and cloth and water move in a dreamy way, and one jump could take you off the ground for a long time."
+       },
+       {
+        "at": [
+         21,
+         60
+        ],
+        "say": "Like Mars (about 38%) or a little more. Jumps are high, falls are slow, and carrying heavy loads is easier. Bones may grow thin if people live here a long time."
+       },
+       {
+        "at": [
+         61,
+         99
+        ],
+        "say": "Slightly lighter than Earth. You could jump a little higher, and a ball would fly a little further."
+       },
+       {
+        "at": [
+         100,
+         100
+        ],
+        "say": "Like Earth. This is the world we know."
+       }
+      ]
+     },
+     "do": "Slide gravity down and imagine one scene in your world: a child jumping, a ball thrown, a mango falling from a tree. How must your story show it?",
+     "see": "Change one rule and many things change with it. A world with less gravity needs different buildings, different animals, different games. That is how a world feels real: the rules join up."
+    },
+    {
+     "type": "know",
+     "title": "Rules that keep a world real",
+     "text": "A world has three kinds of rules. First, rules of nature: how gravity, light, weather, plants, animals and water work. Second, rules of people: who can do what, who decides, who gets left out, and how families, food and work are shared. Third, rules of magic or machines, if you have them: what they can do, what they cost and who can use them.\n\nThe golden rule is that a rule you break must be paid for. If a character can heal anything with a wave of her hand, there must be a cost, or a limit, or the trouble in your story disappears. Ursula Le Guin built her Earthsea world on a rule that the old magicians knew: using power changes the balance of things, so every spell has a cost.\n\nReal worlds help. If a world has two suns, a person would have two shadows, and light would fall from two sides. If the seasons are very long, farmers would plan very differently. Writers look at a real planet and ask what follows. Where rules and science meet is where the best worlds are made.",
+     "unit": "sci.sky.solar-system"
+    },
+    {
+     "type": "math",
+     "title": "Maps, scale and a journey",
+     "text": "A map is a small drawing of a big place. A scale says how a small length stands for a big one, and distance divided by speed gives the time.",
+     "worked": [
+      {
+       "t": "On the map, 1 cm stands for 5 km. A path of 6 cm on the map is how long in the world?",
+       "eq": "6 × 5 = 30 km"
+      },
+      {
+       "t": "A person walks about 4 km in an hour. How long to walk 30 km?",
+       "eq": "30 ÷ 4 = 7.5 hours"
+      },
+      {
+       "t": "If she walks 5 hours a day, 7.5 hours is one and a half days of walking. So the trip takes",
+       "eq": "1 and a half days"
+      },
+      {
+       "t": "A bullock cart goes about 3 km an hour. How far in 6 hours?",
+       "eq": "3 × 6 = 18 km"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your path measured {mapCm} cm on a 1 cm = 5 km map. How many kilometres is that in your world?",
+       "a": "Multiply {mapCm} by 5.",
+       "hint": "1 cm is 5 km."
+      },
+      {
+       "q": "A character rides a camel at 5 km an hour for 8 hours. How far does she travel in a day?",
+       "a": "5 × 8 = 40 km.",
+       "hint": "Speed times time."
+      },
+      {
+       "q": "The desert crossing in your story is 120 km, and a traveller walks 20 km a day. How many days?",
+       "a": "120 ÷ 20 = 6 days, so the story needs food and water for 6 days.",
+       "hint": "Divide the distance by the distance a day."
+      },
+      {
+       "q": "A world is twice as wide as a map shows. Does the walking time double?",
+       "a": "Yes. Twice the distance takes twice as long at the same speed.",
+       "hint": "Time grows with distance."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Ursula K. Le Guin, and Rokeya Sakhawat Hossain",
+     "when": "Le Guin 1929 to 2018; Rokeya 1880 to 1932",
+     "where": "Berkeley, California; Bengal",
+     "text": "Ursula Le Guin was born in California and wrote the Earthsea books, beginning in 1968, where every spell has a cost and a true name holds power. Her father was an anthropologist, and she often invented whole cultures. Rokeya Sakhawat Hossain, from Bengal, wrote in 1905 about a place called Ladyland, where the rules were turned upside down: women ran science and public life, and men lived indoors. Both invented a world not to escape from rules but to ask which rules are worth keeping.",
+     "credit": "Rokeya's story was published in 1905, 63 years before Earthsea, and is much less widely known than it should be."
+    },
+    {
+     "type": "open",
+     "q": "Should a made-up world follow the rules of science?",
+     "views": [
+      {
+       "who": "Writers of 'hard' science fiction",
+       "view": "Yes. The rules of physics and biology should hold, because readers trust a world that keeps its word."
+      },
+      {
+       "who": "Writers of fantasy",
+       "view": "The rules should hold inside the story, but they need not be our rules. Magic can work in any way, as long as it is consistent."
+      },
+      {
+       "who": "Some storytellers of Indian myth and folk tale",
+       "view": "Stories of talking animals and flying chariots work by a different truth, a teaching truth, and they have lasted for thousands of years."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write the Rule Book of your world on one page: three rules of nature, three rules of people, and one rule of magic or machines with its cost.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "scifi",
+   "n": 9,
+   "title": "Sci-fi: ideas that grew and ideas that were wrong",
+   "question": "How does a story about the future change what scientists make, and what did it get wrong?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Have you read a story with a robot, a spaceship, a time machine or a talking computer? Those are science fiction. For about two hundred years, writers have asked 'what if?' about science, and sometimes scientists and engineers have read those stories, got ideas, and made something. Sometimes the stories got it wrong. Today you meet both.",
+     "pic": {
+      "k": "draw",
+      "w": 140,
+      "h": 70,
+      "items": [
+       [
+        "thin",
+        "M8 36L132 36"
+       ],
+       [
+        "dark",
+        "M14 32L14 40"
+       ],
+       [
+        "dark",
+        "M36 32L36 40"
+       ],
+       [
+        "dark",
+        "M62 32L62 40"
+       ],
+       [
+        "dark",
+        "M84 32L84 40"
+       ],
+       [
+        "dark",
+        "M104 32L104 40"
+       ],
+       [
+        "dark",
+        "M124 32L124 40"
+       ]
+      ],
+      "text": [
+       [
+        14,
+        26,
+        "1818"
+       ],
+       [
+        36,
+        26,
+        "1905"
+       ],
+       [
+        62,
+        26,
+        "1920"
+       ],
+       [
+        84,
+        26,
+        "1945"
+       ],
+       [
+        104,
+        26,
+        "1961"
+       ],
+       [
+        124,
+        26,
+        "1969"
+       ],
+       [
+        14,
+        50,
+        "Frankenstein"
+       ],
+       [
+        40,
+        54,
+        "Sultana's Dream"
+       ],
+       [
+        66,
+        62,
+        "robots"
+       ],
+       [
+        84,
+        50,
+        "satellites"
+       ],
+       [
+        104,
+        54,
+        "Shonku"
+       ],
+       [
+        124,
+        62,
+        "Moon"
+       ]
+      ],
+      "caption": "A timeline of ideas from fiction and science, from 1818 to 1969. Each mark is a year: a novel, a short story, an idea."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Your own what-if, tested",
+     "need": "Paper, pencil, a helper, and (if you like) a clock.",
+     "steps": [
+      {
+       "t": "Write one 'what if' about the future, in one sentence. Examples: 'What if every house made its own water from the air?' or 'What if people could live on the Moon?'"
+      },
+      {
+       "t": "Under it, list three things that would have to be true for your 'what if' to work, and one thing that would go wrong."
+      },
+      {
+       "t": "Ask a helper to guess which part is hardest to believe. Is it science (how it works) or people (would they use it)?"
+      },
+      {
+       "t": "Look in your home for something in your house that would have sounded like science fiction to your great-grandparents. Write down what it is and, if you can, ask the oldest person you know what they thought."
+      }
+     ],
+     "record": [
+      {
+       "k": "whatIf",
+       "label": "Your what-if sentence (a few words)",
+       "unit": ""
+      },
+      {
+       "k": "oldWonder",
+       "label": "The thing that once sounded like science fiction",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Which of these did science fiction stories get WRONG?",
+     "options": [
+      "Venus is a warm jungle planet, with swamps and rain",
+      "People will have mobile phones",
+      "Stories can inspire new inventions"
+     ],
+     "answer": 0,
+     "why": "The Venus jungle. Many stories before about 1960 imagined Venus as a steamy swamp. When space probes arrived in the 1960s and 1970s, we found a surface hotter than any oven, around 460 degrees Celsius, under thick clouds. Sci-fi is not a forecast. It asks 'what if?', and a what-if can be wrong, and that is how we learn. The other two were, if anything, guessed about right."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Year of the idea",
+      "min": 1818,
+      "max": 1969,
+      "start": 1905,
+      "unit": "year",
+      "show": [
+       {
+        "at": [
+         1818,
+         1850
+        ],
+        "say": "1818: Mary Shelley's Frankenstein asks what happens when someone makes a living being and then walks away from her. The question about the people who make life, and what they owe, is still alive."
+       },
+       {
+        "at": [
+         1851,
+         1919
+        ],
+        "say": "1905: Rokeya Sakhawat Hossain's Sultana's Dream imagines a land with solar heat for cooking, flying machines and people controlling the weather, all invented by women."
+       },
+       {
+        "at": [
+         1920,
+         1944
+        ],
+        "say": "1920: Karel Capek's play R.U.R. brings the word 'robot', from a Czech word for forced labour. His brother Josef suggested the word."
+       },
+       {
+        "at": [
+         1945,
+         1960
+        ],
+        "say": "1945: Arthur C. Clarke writes in a magazine that satellites in a high orbit could carry radio signals around the world. Satellites like that, many of them, are now above us."
+       },
+       {
+        "at": [
+         1961,
+         1968
+        ],
+        "say": "1961: Satyajit Ray's Professor Shonku, a scientist in Bengal, begins writing his diary of strange inventions and travels."
+       },
+       {
+        "at": [
+         1969,
+         1969
+        ],
+        "say": "1969: Humans land on the Moon, an idea that many science fiction writers, and engineers who read them, had dreamed about for generations."
+       }
+      ]
+     },
+     "do": "Slide along the timeline and read what each year held. Choose the one you would most like to read.",
+     "see": "Ideas build on one another. A story in 1818 asks a question about making life that is still alive, a story in 1905 imagines a world of solar heat and flight made by women, and a magazine article in 1945 turns a story-style idea into an engineering plan. It takes people to carry an idea across years."
+    },
+    {
+     "type": "know",
+     "title": "What fiction guessed, what it missed, and what it asked",
+     "text": "Rokeya Sakhawat Hossain's 'Sultana's Dream' was printed in 1905 in an English magazine in Madras, the Indian Ladies' Magazine, edited by Kamala Satthianadhan. In it, a woman named Sultana visits Ladyland, where women run science and the state, and men stay at home in the mardana, the men's quarters, the opposite of what Rokeya saw around her. The women of Ladyland cook with heat gathered from the Sun, steer flying machines, and draw rain from clouds with a machine. Solar cookers and flying machines did arrive; rain-making is still not solved. But the lasting thing in the story is a question: why is it that the world is made by one half of its people?\n\nArthur C. Clarke, in 1945, worked out that a satellite about 36,000 km above the equator goes round once in 24 hours, so it stays over one spot. He was not a prophet. He did the physics, and he put it in a magazine. Radio satellites were built later, by engineers.\n\nBut science fiction has also been wrong. In the 1890s, the astronomer Percival Lowell thought he saw long straight canals on Mars, built by Martians. The idea began with 'canali', the word for channels that the Italian astronomer Giovanni Schiaparelli used in the 1870s. Writers such as H. G. Wells ran with the idea of Martians. Later telescopes and space probes showed no canals. Writers also put loud explosions in the silence of space, where there is no air for sound.\n\nSo, a fair rule: science fiction does not predict. It imagines, asks and tests ideas, and some come true.",
+     "unit": "sci.gravity.orbits"
+    },
+    {
+     "type": "math",
+     "title": "A timeline you can measure",
+     "text": "A timeline turns years into lengths. Pick a scale, for instance 1 cm for 10 years, and the gaps between events become distances you can see.",
+     "worked": [
+      {
+       "t": "From Shelley's Frankenstein (1818) to Rokeya's story (1905):",
+       "eq": "1905 − 1818 = 87 years"
+      },
+      {
+       "t": "On a 1 cm = 10 years timeline, that gap is:",
+       "eq": "87 ÷ 10 = 8.7 cm"
+      },
+      {
+       "t": "Rokeya (1905) to Clarke's article (1945):",
+       "eq": "1945 − 1905 = 40 years, 4 cm"
+      },
+      {
+       "t": "Clarke (1945) to the Moon landing (1969):",
+       "eq": "1969 − 1945 = 24 years, 2.4 cm"
+      },
+      {
+       "t": "Shelley to the Moon landing:",
+       "eq": "1969 − 1818 = 151 years, 15.1 cm"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Make your own timeline: put 1818, 1905, 1945 and 1969 on a strip at 1 cm to 10 years. How long a strip do you need?",
+       "a": "From 1818 to 1969 is 151 years, so 15.1 cm. Allow a little extra for labels.",
+       "hint": "Subtract the first year from the last."
+      },
+      {
+       "q": "Satyajit Ray's first Shonku story was in 1961. How many years after Clarke's article?",
+       "a": "1961 − 1945 = 16 years.",
+       "hint": "Subtract."
+      },
+      {
+       "q": "How old was Rokeya, born in 1880, when she wrote Sultana's Dream in 1905?",
+       "a": "1905 − 1880 = 25 years old.",
+       "hint": "Subtract the birth year."
+      },
+      {
+       "q": "Mary Shelley was born in 1797. How old was she when Frankenstein was published in 1818?",
+       "a": "About 20. She was born in August 1797 and the book came out in January 1818, so she was 20. She began the story at 18.",
+       "hint": "Subtract and think about birthdays."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Rokeya Sakhawat Hossain, Mary Shelley, Octavia Butler, Satyajit Ray, Jayant Narlikar",
+     "when": "1880 to 1932; 1797 to 1851; 1947 to 2006; 1921 to 1992; 1938 to 2025",
+     "where": "Bengal; England; California; Bengal; Pune",
+     "text": "Rokeya wrote Sultana's Dream in 1905 and founded a school for girls in Calcutta in 1911, after her husband's death, and ran it in the face of much criticism. Mary Shelley began Frankenstein at the age of 18, at a lake in Switzerland, in 1816, and published it in 1818. Octavia Butler, who wrote Kindred (1979) and Parable of the Sower (1993), was one of the first Black women to be widely known for science fiction, and in 1995 she won a MacArthur award. Satyajit Ray wrote the Professor Shonku stories, about a Bengali scientist who builds strange machines, for the children's magazine Sandesh. Jayant Narlikar, an astronomer, wrote science fiction in Marathi and English, and helped found IUCAA, a centre for astronomy in Pune.",
+     "credit": "Mary Shelley's first edition was published without her name. For a long time, Rokeya's work was little known outside Bengal. Women writers were often left out of lists of 'fathers' of science fiction."
+    },
+    {
+     "type": "history",
+     "title": "Madras, 1905",
+     "text": "Sultana's Dream was printed in The Indian Ladies' Magazine, a Madras magazine. A magazine from the South printed a writer from the East, in English, and carried her far. It is a reminder that India's stories have always moved between places and languages, and that women's magazines were a way for women to be heard.",
+     "when": "1905"
+    },
+    {
+     "type": "open",
+     "q": "Does reading science fiction make better scientists?",
+     "views": [
+      {
+       "who": "Many scientists and engineers",
+       "view": "Stories gave them their first picture of what could be done, and made them want to try."
+      },
+      {
+       "who": "Historians of science",
+       "view": "Only sometimes. The ideas often come from within science itself, and stories get the credit later."
+      },
+      {
+       "who": "Writers like Octavia Butler",
+       "view": "Fiction is a good place to ask what could go wrong and who will be harmed, and that is useful for scientists as well."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write the first page of your own science fiction story, or a diary entry by someone living in it. What is the one thing in your world that does NOT work the way ours does?",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "giants",
+   "n": 10,
+   "title": "How big can a giant be?",
+   "question": "Could a giant, or a tiny person, from a story really exist?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Giants in stories are enormous, towering people. Tiny people, like the Lilliputians in Gulliver's Travels, are about as tall as your hand. These stories are fun, but could such people really live? Scale is a puzzle in both maths and bodies, and it has caught out many writers.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 84,
+      "items": [
+       [
+        "fill",
+        "M10 40H22V52H10Z"
+       ],
+       [
+        "fill",
+        "M52 16H76V40H52Z"
+       ],
+       [
+        "fill",
+        "M52 40H76V64H52Z"
+       ],
+       [
+        "thin",
+        "M52 16H100V64H52Z"
+       ],
+       [
+        "red",
+        "M88 64H112V88H88Z"
+       ]
+      ],
+      "text": [
+       [
+        16,
+        34,
+        "1"
+       ],
+       [
+        64,
+        10,
+        "2 by 2"
+       ],
+       [
+        25,
+        76,
+        "1 cm side"
+       ],
+       [
+        106,
+        80,
+        "big"
+       ]
+      ],
+      "caption": "A small square and a square twice as wide. The big square needs four small ones to cover it, not two."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Doubling a cube",
+     "need": "Eight small blocks, sugar cubes or dice (all the same size), and paper and pencil. If you have none, draw squares on squared paper instead.",
+     "steps": [
+      {
+       "t": "Take one block. Count its faces: a cube has 6. Count how many blocks there are: 1."
+      },
+      {
+       "t": "Now build a cube twice as long, twice as wide and twice as tall, using 8 small blocks. Look at one face of the big cube: how many small block-faces make it? (A big cube has 6 faces.)"
+      },
+      {
+       "t": "Count all the small faces you can see on the outside of the big cube. Compare it with the outside of the single block."
+      },
+      {
+       "t": "Write down: how many times did the blocks multiply, and how many times did the outside faces multiply?"
+      }
+     ],
+     "record": [
+      {
+       "k": "blocks2",
+       "label": "Blocks in the double-size cube",
+       "unit": ""
+      },
+      {
+       "k": "faces2",
+       "label": "Small faces showing on the outside of the double-size cube",
+       "unit": ""
+      },
+      {
+       "k": "faces1",
+       "label": "Faces on one block",
+       "unit": ""
+      }
+     ],
+     "safety": "If you use sugar cubes, do not eat them until you have finished and washed your hands."
+    },
+    {
+     "type": "predict",
+     "q": "You make a giant who is exactly twice as tall, twice as wide and twice as deep as a person. How much heavier than a person is she?",
+     "options": [
+      "Twice as heavy",
+      "Four times as heavy",
+      "Eight times as heavy"
+     ],
+     "answer": 2,
+     "why": "Eight times, just as 8 blocks make the double cube. The weight grows with the volume, and the volume grows with height × width × depth, each doubled: 2 × 2 × 2 = 8. If you guessed twice as heavy, you were thinking only about height. A giant is much heavier than she looks. This is the key to everything in this session."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How many times taller than a normal person?",
+      "min": 1,
+      "max": 10,
+      "start": 2,
+      "unit": "times taller",
+      "show": [
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "Normal size. Weight 1, bone strength 1, skin 1."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "Twice as tall. Skin and bone grow 4 times, but weight grows 8 times. Every bone carries twice the load per bit of bone."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "Three times as tall. Bone strength 9, weight 27. Each bone carries 3 times the load."
+       },
+       {
+        "at": [
+         4,
+         5
+        ],
+        "say": "Four or five times as tall. Weight is 64 to 125 times; bone strength is 16 to 25 times. A body like ours would struggle badly."
+       },
+       {
+        "at": [
+         6,
+         10
+        ],
+        "say": "Six to ten times as tall. Weight is 216 to 1,000 times; bone strength 36 to 100 times. A body shaped like ours would break its own legs."
+       }
+      ]
+     },
+     "do": "Slide the height up and read how weight and bone strength change. Where does the 'load on each bone' become too much for a body shaped like ours?",
+     "see": "A bone's strength depends on how thick it is, which grows as height × height. Weight grows as height × height × height. So taller makes weight win. The way out is a different shape: thicker legs. That is why elephants have such wide legs.",
+     "wish": "A simple standing person that grows when the slider moves; beside it, a bar for weight grows much faster than a bar for bone strength, and the legs thicken to show the new shape needed."
+    },
+    {
+     "type": "know",
+     "title": "Why giants cannot be scaled-up people",
+     "text": "The big idea is this. When you scale a shape up, the length grows by some number, say 2. Areas such as the thickness of a bone, the skin and the breathing surface of the lungs grow by that number times itself, 4. Volumes, which decide the weight, grow by that number times itself times itself, 8. This is called the square-cube idea.\n\nGalileo described it in 1638. In 1926 the biologist J. B. S. Haldane wrote an essay, 'On Being the Right Size', that is still read. Haldane later moved to India, in 1957, and worked in Bhubaneswar until his death in 1964.\n\nWhat does it mean for living beings? An elephant has legs like pillars because a body so heavy needs wide bones; a tiny deer has thin legs. A very small animal, such as a shrew, has so much skin for her weight that she loses heat quickly and must eat nearly all the time. An ant can carry many times her own weight, because her legs are strong for her tiny weight. And Lilliputians, only one twelfth of Gulliver's height, would have bodies that lose heat fast and would need a lot of food for their size, though Jonathan Swift's book plays by its own rules. In it, Swift has Gulliver's meals counted as 1,728 Lilliputian meals, because 12 × 12 × 12 = 1,728, so he did use the cube.\n\nStory writers can still have giants and tiny people. They just need to give them new shapes and new rules.",
+     "unit": "sci.body.bones-and-joints"
+    },
+    {
+     "type": "math",
+     "title": "Squares, cubes and giants",
+     "text": "When every length is multiplied by a number, area is multiplied by that number twice, and volume (and weight) three times.",
+     "worked": [
+      {
+       "t": "Double a cube: its volume is multiplied by",
+       "eq": "2 × 2 × 2 = 8"
+      },
+      {
+       "t": "Its outside surface is multiplied by",
+       "eq": "2 × 2 = 4"
+      },
+      {
+       "t": "A single block has 6 faces. The double cube has 6 faces, each 2 by 2, which is 4 small faces.",
+       "eq": "6 × 4 = 24 small faces"
+      },
+      {
+       "t": "A person 12 times as tall (like Gulliver among the Lilliputians) has weight",
+       "eq": "12 × 12 × 12 = 1,728 times"
+      },
+      {
+       "t": "And bone thickness (area)",
+       "eq": "12 × 12 = 144 times"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your double cube showed {faces2} small faces outside. A single block shows {faces1}. How many times more?",
+       "a": "The outside grew 4 times (24 ÷ 6). If your count is different, count again, face by face.",
+       "hint": "Divide the big number by the small number."
+      },
+      {
+       "q": "A giant is 3 times as tall as a person. How many times heavier, and how many times thicker are her bones (in area)?",
+       "a": "Weight: 3 × 3 × 3 = 27 times. Bone area: 3 × 3 = 9 times. So each bit of bone carries 3 times the load.",
+       "hint": "Cube for weight, square for area."
+      },
+      {
+       "q": "A tiny person is half as tall as you. What fraction of your weight is she?",
+       "a": "One eighth. Half times half times half is 1 eighth.",
+       "hint": "Half, three times."
+      },
+      {
+       "q": "An elephant is much heavier than a deer. Why are her legs so thick?",
+       "a": "Because weight grows faster than bone strength as bodies get bigger, so big bodies need thicker bones for their size.",
+       "hint": "Think about the load on each bone."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "J. B. S. Haldane, and Galileo",
+     "when": "Haldane 1892 to 1964; Galileo 1564 to 1642",
+     "where": "Oxford, London, Bhubaneswar; Pisa and Padua",
+     "text": "John Burdon Sanderson Haldane was a British scientist who studied genes, and who also wrote popular essays. He moved to India in 1957, because, he said, he was unhappy with British politics, and became an Indian citizen. He worked at the Indian Statistical Institute and later in Bhubaneswar. Galileo, in 1638, wrote about why bones of bigger animals must be thicker, in his book on two new sciences.",
+     "credit": "Haldane worked with Indian colleagues, among them the statistician P. C. Mahalanobis, who started the Indian Statistical Institute in Calcutta."
+    },
+    {
+     "type": "open",
+     "q": "Can a giant or tiny being exist in a story that is true to science?",
+     "views": [
+      {
+       "who": "Writers like Swift (1726)",
+       "view": "Swift said little about the science, and used size to show how silly people can be."
+      },
+      {
+       "who": "Scientists and science writers",
+       "view": "A very large or very small body needs a very different shape from ours, and a writer can use that to make a better, truer creature."
+      },
+      {
+       "who": "Storytellers of old myths",
+       "view": "Giants and tiny beings carry meaning, such as power and fear or cleverness and luck, and need not be possible in the way a real animal would be."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Design a creature that is ten times taller than a person. Draw it, and say how its legs, bones, skin and food must be different. Label at least three parts.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "view",
+   "n": 11,
+   "title": "Whose story is it? Seeing from the other side",
+   "question": "Who tells a story, who is left out, and what changes when someone else holds the pen?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "In the Panchatantra, a monkey living in a rose-apple tree by a river makes friends with a crocodile, who brings him to her home. The story is told from the monkey's side, and it is the monkey who is clever. But what about the crocodile's wife, who wanted the monkey's heart? And who else was there? Whose story is it, and who is not in it?",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 84,
+      "items": [
+       [
+        "fill",
+        "M60 52L60 36M52 36L68 36L60 22Z"
+       ],
+       [
+        "dark",
+        "M60 52L60 60"
+       ],
+       [
+        "thin",
+        "M52 62H68V62.1H52Z"
+       ],
+       [
+        "red",
+        "M14 20L48 32M46.3 30.1L48 32L45.4 32.4"
+       ],
+       [
+        "red",
+        "M116 20L72 32M74.5 32.6L72 32L73.9 30.2"
+       ],
+       [
+        "red",
+        "M64 80L64 66M62.8 68.3L64 66L65.2 68.3"
+       ],
+       [
+        "thin",
+        "M7 18A5 5 0 1 0 17 18A5 5 0 1 0 7 18Z"
+       ],
+       [
+        "thin",
+        "M113 18A5 5 0 1 0 123 18A5 5 0 1 0 113 18Z"
+       ],
+       [
+        "thin",
+        "M60 80A4 4 0 1 0 68 80A4 4 0 1 0 60 80Z"
+       ]
+      ],
+      "text": [
+       [
+        22,
+        8,
+        "the monkey"
+       ],
+       [
+        108,
+        8,
+        "the crocodile's wife"
+       ],
+       [
+        64,
+        76,
+        "the tree"
+       ],
+       [
+        64,
+        10,
+        "one tree, many views"
+       ]
+      ],
+      "caption": "A single tree with three arrows pointing at it from three different places. Each arrow is someone who sees the tree from their own side."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Retell it from the other side",
+     "need": "Paper, a pencil, and a story you know well.",
+     "steps": [
+      {
+       "t": "Choose a story you know where one person is the hero, such as the monkey and the crocodile, or a fairy tale. Write the names of everyone in it, including the ones who hardly speak."
+      },
+      {
+       "t": "Pick the person who has the fewest words, or who is said to be the villain. Write what she (or he) wanted at the start, what scared her, and what she thought of the hero."
+      },
+      {
+       "t": "Retell the story in 6 sentences, as her. Start with 'I' and say what you saw, heard and wanted. Do not change what happened, only how it looks from her side."
+      },
+      {
+       "t": "Read your retelling to someone who knows the first version. Ask: does the story feel different? Does the villain still seem a villain?"
+      }
+     ],
+     "record": [
+      {
+       "k": "povWho",
+       "label": "Whose side you retold it from (a few words)",
+       "unit": ""
+      },
+      {
+       "k": "povDiff",
+       "label": "One thing that felt different (a few words)",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "A story is told only from the point of view of the hero. What might the reader miss?",
+     "options": [
+      "Nothing: the hero tells all there is",
+      "What the other people wanted and why",
+      "The ending"
+     ],
+     "answer": 1,
+     "why": "What others wanted and why. A story told from one side shows the hero's reasons and hides everyone else's. The monkey's tale is the monkey's, and the crocodile has reasons too. This is not saying the hero is wrong. It is asking the reader to remember there was another side. If you guessed 'nothing', you were reading as most of us do, trusting the person telling the tale."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How many points of view have we heard?",
+      "min": 1,
+      "max": 5,
+      "start": 1,
+      "unit": "views",
+      "show": [
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "One view. The story feels simple and clear, and we may take it for the whole truth."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "Two views. The story gets bigger and starts to wobble. Who is right? Both of them, a little."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "Three views. The truth begins to look like a place seen from different sides, each seeing something real."
+       },
+       {
+        "at": [
+         4,
+         5
+        ],
+        "say": "Four or five views. A crowd. Now the story is rich, though harder to tell. Readers must decide what to believe, and notice who has not spoken yet."
+       }
+      ]
+     },
+     "do": "Slide up and add one voice at a time to a story you know. After each, ask: who is still not heard?",
+     "see": "More views make a truer picture. But there will always be someone not yet in it, so a good storyteller keeps asking who else was there."
+    },
+    {
+     "type": "know",
+     "title": "Who tells, who is missing, and who gets to draw",
+     "text": "A point of view is the place a story is seen from. 'I' tells you what one person sees and feels, and hides what she does not know. 'He' or 'she' can look from outside, or from inside many heads.\n\nStories can leave people out without anyone meaning to. Ask four questions of any story. Who is the main person? Who speaks, and who is only talked about? Who is missing, who would know a different part of the truth? And who made the story and decided what to put in?\n\nMarjane Satrapi, who was born in Iran, drew her childhood in the comic memoir Persepolis, in black and white, from the view of a girl growing up when her country's government changed. She chose to draw it herself, in a plain style, so that readers all over the world could look through a girl's eyes.\n\nIn old Tamil, the epic Silappatikaram, by Ilango Adigal, tells of Kannagi, a woman who seeks justice from a king. Scholars place it between about 1,500 and 1,800 years ago, and it keeps a woman at the centre. Its companion, Manimekalai, by a poet called Seethalai Sathanar, follows a young woman who gives up her place to feed the hungry.\n\nIn Malayalam, Vaikom Muhammad Basheer's Pathummayude Aadu (1959) is a gentle comic tale about a family, a girl named Pathumma and her goat, told in the words of ordinary people.",
+     "unit": "sci.what-is-real.other-minds"
+    },
+    {
+     "type": "people",
+     "who": "Marjane Satrapi, Mahasweta Devi, Ilango Adigal and Seethalai Sathanar, Vaikom Muhammad Basheer",
+     "when": "Satrapi born 1969; Mahasweta Devi 1926 to 2016; Basheer 1908 to 1994",
+     "where": "Iran and France; Bengal; Tamil Nadu; Kerala",
+     "text": "Mahasweta Devi, a writer in Bengali, wrote for years about the lives of adivasi communities and landless people, whom many other writers had left out, and she also wrote for children. She won the Jnanpith Award in 1996 for her contributions. Marjane Satrapi tells her story as a girl in a black-and-white graphic memoir, and she also made a film from it. Ilango Adigal and Seethalai Sathanar in Tamil, and Basheer in Malayalam, put a woman, a girl or ordinary people at the centre long ago.",
+     "credit": "Many people whose stories were told only by others have later told their own, including adivasi writers, Dalit writers and women, in many languages. Look for them in your own language."
+    },
+    {
+     "type": "history",
+     "title": "Pictures that spoke for people who could not",
+     "text": "Cartoons have long been used to say what is hard to say aloud. In India, K. Shankar Pillai (1902 to 1989), a Malayali cartoonist from Kerala, started Shankar's Weekly in 1948, a magazine of cartoons that even the Prime Minister of the day did not escape, and which closed in 1975. R. K. Laxman (1921 to 2015), of Mysore, drew the Common Man, a quiet, bespectacled onlooker, for the newspaper The Times of India for decades. A cartoon can tell the powerful what an ordinary person is thinking. Shankar also founded a children's book trust and a museum of dolls from many countries.",
+     "when": "1948 onwards"
+    },
+    {
+     "type": "open",
+     "q": "Should a storyteller write about people whose lives are not her own?",
+     "views": [
+      {
+       "who": "Writers who say yes, with care",
+       "view": "Imagination is how we come to understand others. A story gets better when its writer listens, learns and checks with the people she writes about."
+      },
+      {
+       "who": "Writers who say speak for yourself",
+       "view": "People who have been left out of stories have the strongest right to tell them, and others should help by listening and passing on the pen."
+      },
+      {
+       "who": "Many readers",
+       "view": "Both matter. Read widely, and look for stories by people who live the life they write about."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write a short scene from the point of view of someone nobody listens to in a story you know. Then draw a small cartoon of the same scene from a very different side.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "make",
+   "n": 12,
+   "title": "Make your own story with a surprise ending",
+   "question": "Can I make a whole story or comic that someone else enjoys, with an ending they did not guess?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "You have taken stories apart and put pieces together: want, trouble, turn and end; panels, gutters and beats; trees of choices; worlds with rules; points of view. Now you make one all the way through, a short story or a comic of your own, with an ending that surprises the person who reads it.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 84,
+      "items": [
+       [
+        "thin",
+        "M8 70L122 70"
+       ],
+       [
+        "fill",
+        "M14 56H34V70H14Z"
+       ],
+       [
+        "fill",
+        "M38 44H58V70H38Z"
+       ],
+       [
+        "fill",
+        "M62 30H82V70H62Z"
+       ],
+       [
+        "red",
+        "M86 16H106V70H86Z"
+       ],
+       [
+        "dark",
+        "M114 14L116 20L122 20L117 24L119 30L114 26L109 30L111 24L106 20L112 20Z"
+       ]
+      ],
+      "text": [
+       [
+        24,
+        52,
+        "want"
+       ],
+       [
+        48,
+        40,
+        "trouble"
+       ],
+       [
+        72,
+        26,
+        "turn"
+       ],
+       [
+        96,
+        12,
+        "clue"
+       ],
+       [
+        114,
+        40,
+        "surprise!"
+       ]
+      ],
+      "caption": "A staircase of four rising blocks, each one a part of the story, with a clue planted along the way and a star at the top for the surprise."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Plan the surprise",
+     "need": "Paper, a pencil, your notebook pages from earlier sessions, and a helper who has not heard your story.",
+     "steps": [
+      {
+       "t": "Look back through your notebook. Pick one idea you liked: a character from session 1, a world from session 8, a viewpoint from session 11, a what-if from session 9."
+      },
+      {
+       "t": "On a page write: WHO wants WHAT. What is in the way? What is the turn? Then write two possible endings: the one most people would guess, and a different one that is still fair."
+      },
+      {
+       "t": "For the surprise ending, choose a CLUE to plant earlier, a small thing a careful reader could notice (a muddy shoe, a missing key, a word said twice). Write where you will place it."
+      },
+      {
+       "t": "Decide the form: a comic of 6 to 8 panels (use your layout from session 4), or a story of one page. Draw or write a rough version."
+      },
+      {
+       "t": "Ask your helper to read it up to the last page, and to say aloud what they think happens next. Write what they say. Then show the ending."
+      }
+     ],
+     "record": [
+      {
+       "k": "guessers",
+       "label": "People who read your story and guessed the ending",
+       "unit": ""
+      },
+      {
+       "k": "guessedRight",
+       "label": "How many of them guessed it right",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Your friend reads your story and is totally surprised by the ending, but says: 'That is not fair. Nothing hinted at it.' What went wrong?",
+     "options": [
+      "The ending was too good",
+      "The surprise had no clue planted earlier",
+      "Readers do not like surprises"
+     ],
+     "answer": 1,
+     "why": "No clue was planted. A surprise that nothing hinted at feels like a trick. A surprise that can be traced back to a small hint feels clever: readers say 'Oh! I should have seen that!' The best surprises are the ones that were fair the whole time. That is why you chose a clue in the plan."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How much of the ending is hinted?",
+      "min": 0,
+      "max": 100,
+      "start": 40,
+      "unit": "% hinted",
+      "show": [
+       {
+        "at": [
+         0,
+         15
+        ],
+        "say": "No hint at all. Readers feel cheated, 'it came from nowhere'."
+       },
+       {
+        "at": [
+         16,
+         45
+        ],
+        "say": "A small hint, hidden among other details. A good ending: most readers do not guess, but when they look back they can find it."
+       },
+       {
+        "at": [
+         46,
+         75
+        ],
+        "say": "Many hints. Some readers guess it, and they feel clever. Others miss it, and they are still pleased."
+       },
+       {
+        "at": [
+         76,
+         100
+        ],
+        "say": "Hints everywhere. Almost everyone guesses the ending, so there is no surprise left."
+       }
+      ]
+     },
+     "do": "Slide to different amounts of hint and read what the reader feels. Then decide how much you want in your story, and mark the clue in your own plan.",
+     "see": "A surprise needs a little hiding and a little fairness. Aim for the middle: enough hint that it can be found, little enough that most readers do not guess."
+    },
+    {
+     "type": "know",
+     "title": "Making and sharing a finished story",
+     "text": "Making is more than one go. Write or draw a rough version, put it down for a day, then come back like a stranger and ask: where did I get bored? where did I get lost? Cut what is not needed. In a comic, cut words that the picture already says. In a story, cut a sentence and see if anything is missing.\n\nWhen you are ready, read it to someone, or let someone read it alone while you watch their face. You will learn more from one reader's face than from a day of thinking.\n\nWhen you use another person's story, such as a Panchatantra tale, a character from a book or a picture you did not draw, say so on the page. Credit is how a storyteller says thank you. Retelling is old and welcome, and it is called retelling, not copying, when you name where it came from.\n\nFinally, put your name on your work. Some women, such as Marie Duval and Mary Shelley, had their work published without their name or credited to a man. Your name belongs on yours.",
+     "unit": "sci.how-we-know.asking-questions"
+    },
+    {
+     "type": "math",
+     "title": "Did the surprise work?",
+     "text": "A surprise can be counted. The share of readers who did not guess is a fraction of everyone who read it, and it tells you whether your surprise worked.",
+     "worked": [
+      {
+       "t": "Ten readers read the story. Seven did not guess the ending. The share who were surprised:",
+       "eq": "7 out of 10 = 7/10 = 70%"
+      },
+      {
+       "t": "Three guessed it. Check: 7 + 3 =",
+       "eq": "10"
+      },
+      {
+       "t": "If the share who guessed is 3 out of 10, as a fraction in tenths and as a percentage:",
+       "eq": "3/10 = 30%"
+      },
+      {
+       "t": "For 20 readers, with 14 surprised:",
+       "eq": "14 ÷ 20 = 7/10 = 70%"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You asked {guessers} people, and {guessedRight} guessed right. What fraction guessed right?",
+       "a": "{guessedRight} out of {guessers}. For example, 3 out of 10 is 3/10.",
+       "hint": "Part over whole."
+      },
+      {
+       "q": "What fraction were surprised?",
+       "a": "The whole minus those who guessed: ({guessers} − {guessedRight}) out of {guessers}.",
+       "hint": "Take away those who guessed."
+      },
+      {
+       "q": "Is it better that 0 readers guess, or about 1 or 2 in 10? Why?",
+       "a": "1 or 2 in 10 is often good: it shows that the clue can be found, and so the ending is fair. If 0 guess, the hint may be too hidden.",
+       "hint": "Think about fairness."
+      },
+      {
+       "q": "A comic has 8 panels. The surprise is in the last panel and the clue is in panel 3. What fraction of the page sits between the clue and the surprise?",
+       "a": "Panels 4 to 7 sit between them: 4 panels out of 8, which is 1/2.",
+       "hint": "Count the panels between them."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Every storyteller before you",
+     "when": "Over thousands of years",
+     "where": "Everywhere",
+     "text": "You have met Vishnu Sharma and Somadeva, Teejan Bai and the bhopi dancing with her lamp, Anant Pai and the artists who drew his pages, Rokeya, Mary Shelley, Octavia Butler, Ursula Le Guin, Satyajit Ray, Jayant Narlikar, Marjane Satrapi, Mahasweta Devi and many tellers whose names were never written down. Your story joins theirs.",
+     "credit": "Look again at the list and notice how many women were left out of the usual lists of storytellers, or were credited less than the men beside them. Your book can put them back."
+    },
+    {
+     "type": "open",
+     "q": "Why do we need new stories at all, when there are so many already?",
+     "views": [
+      {
+       "who": "Many storytellers",
+       "view": "Each generation has new troubles and new questions, and needs new stories to look at them."
+      },
+      {
+       "who": "Teachers of old tales",
+       "view": "The old stories are still good, and a new story is often an old story retold in a new place."
+      },
+      {
+       "who": "Scientists who study the brain",
+       "view": "Why humans everywhere tell stories is still a question without a settled answer."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Put your finished story or comic in your book. Add a title page with your name. Write a short note: who read it, how many guessed the ending, and what you would change next time.",
+     "kind": "write"
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Story Book",
+  "closing": "By the end your child has a book in their own hand: a story pulled apart into four boxes, a comic page, a story inside a story, a page shared out in fractions, a heartbeat line, a scroll story, a tree of choices, a map to scale with its journey times, a timeline of science fiction, a creature built for its size, a retelling from the other side, and one real thing they made at the end: a short story or comic with an ending that surprises, read by someone else and counted."
+ }
+}

@@ -1,0 +1,3810 @@
+{
+ "id": "animation",
+ "name": "Animation",
+ "for": [
+  "Animation"
+ ],
+ "match": [
+  "animation",
+  "animate",
+  "cartoon",
+  "flipbook",
+  "stop motion",
+  "film"
+ ],
+ "about": "Twelve sittings that take a child who loves cartoons through everything inside a moving picture: how the eye and brain turn still drawings into movement, frames and frame rate, timing and spacing, the physics of a bounce, weight, loops and circles, stop-motion, shadows, sound, and the people who built animation in India and around the world. Each sitting has something real to make with paper and a pencil (a phone helps in two sittings and is never needed), adds pages to a book the child keeps, and the last one ends with the child's own short film.",
+ "sessions": [
+  {
+   "id": "flip",
+   "n": 1,
+   "title": "A picture that moves",
+   "question": "My drawing stays still on the paper. So how can I make it move?",
+   "minutes": 20,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Pause any cartoon and look. Nothing is moving: you are looking at one still picture. Let it play, and the still pictures follow each other so quickly that you see running, flying and laughing. Every animated film ever made is a pile of still pictures. Today you make the smallest pile there is: two.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M8 18H50V62H8Z"
+       ],
+       [
+        "paper",
+        "M70 18H112V62H70Z"
+       ],
+       [
+        "thin",
+        "M12 56L46 56"
+       ],
+       [
+        "thin",
+        "M74 56L108 56"
+       ],
+       [
+        "fill",
+        "M23 50A6 6 0 1 0 35 50A6 6 0 1 0 23 50Z"
+       ],
+       [
+        "fill",
+        "M85 32A6 6 0 1 0 97 32A6 6 0 1 0 85 32Z"
+       ],
+       [
+        "cut",
+        "M53 40L67 40M64.4 41.4L67 40L64.4 38.6"
+       ]
+      ],
+      "text": [
+       [
+        29,
+        12,
+        "picture 1"
+       ],
+       [
+        91,
+        12,
+        "picture 2"
+       ],
+       [
+        60,
+        34,
+        "flick"
+       ],
+       [
+        60,
+        74,
+        "nothing on the paper moves"
+       ]
+      ],
+      "caption": "Two still pictures side by side. In the first a ball rests on the ground. In the second the ball is in the air. An arrow between them says flick."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The two-page flick",
+     "need": "One strip of paper about as long as your hand and three fingers wide (cut from any used sheet), and a pencil.",
+     "steps": [
+      {
+       "t": "Fold the strip in half so that it has a top page and a bottom page, joined at the fold."
+      },
+      {
+       "t": "On the bottom page draw something very plain: a ball on the ground, or a face with a closed mouth. Press firmly."
+      },
+      {
+       "t": "Lay the top page down over it. You can see your drawing through the paper. Trace it, but change one thing: the ball is now in the air, or the mouth is wide open."
+      },
+      {
+       "t": "Roll the top page tightly round the pencil so that it stays curled. Hold the fold down with one hand. With the other, slide the pencil quickly back and forth, so that the top page rolls flat and springs back, again and again.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "thin",
+          "M12 62L108 62"
+         ],
+         [
+          "cut",
+          "M12 62L60 59A9 9 0 1 0 70 49"
+         ],
+         [
+          "dark",
+          "M56.5 50A4.5 4.5 0 1 0 65.5 50A4.5 4.5 0 1 0 56.5 50Z"
+         ],
+         [
+          "cut",
+          "M50 34L88 34M85.4 35.4L88 34L85.4 32.6"
+         ],
+         [
+          "cut",
+          "M88 28L50 28M52.6 26.6L50 28L52.6 29.4"
+         ]
+        ],
+        "text": [
+         [
+          18,
+          72,
+          "fold"
+         ],
+         [
+          60,
+          72,
+          "bottom page"
+         ],
+         [
+          36,
+          50,
+          "top page"
+         ],
+         [
+          78,
+          46,
+          "pencil"
+         ],
+         [
+          69,
+          20,
+          "slide the pencil back and forth"
+         ]
+        ],
+        "caption": "A folded strip of paper seen from the side. The bottom page lies flat. The top page is curled round a pencil. Arrows show the pencil sliding back and forth so the top page uncurls and curls again."
+       }
+      },
+      {
+       "t": "Try it slowly, then quickly. Ask someone to count ten seconds while you flick at the speed that looks best, and count your flicks."
+      }
+     ],
+     "record": [
+      {
+       "k": "moved",
+       "label": "What seemed to move in your picture",
+       "unit": ""
+      },
+      {
+       "k": "flicks",
+       "label": "Flicks in 10 seconds at the speed that looked best",
+       "unit": "flicks"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "While the ball seemed to jump, what was really happening on the paper?",
+     "options": [
+      "The pencil lines slid up the page",
+      "Two still pictures were taking turns, and nothing on either page moved",
+      "The paper stretched and pulled the ball up"
+     ],
+     "answer": 1,
+     "why": "Each page stayed exactly as you drew it. You only swapped which page you could see. If you felt sure the ball itself went up, that is the whole secret of animation: the movement was made by you, the one watching. In the next sitting you find out where."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Pictures shown each second",
+      "min": 1,
+      "max": 24,
+      "start": 2,
+      "unit": "pictures",
+      "show": [
+       {
+        "at": [
+         1,
+         3
+        ],
+        "say": "You see separate pictures, one after another, like pages being turned."
+       },
+       {
+        "at": [
+         4,
+         9
+        ],
+        "say": "You begin to see movement, but in jerks."
+       },
+       {
+        "at": [
+         10,
+         15
+        ],
+        "say": "Movement. A great deal of drawn animation uses 12 new drawings each second."
+       },
+       {
+        "at": [
+         16,
+         24
+        ],
+        "say": "Smooth movement. Cinema film shows 24 pictures each second."
+       }
+      ]
+     },
+     "do": "Slide from 1 picture a second up to 24 and read what a watcher sees.",
+     "see": "There is no sharp line where pictures turn into movement. It also depends on how much changes from one picture to the next: small changes join easily, big jumps do not. Your two-page flick sits at the low end, and it still worked."
+    },
+    {
+     "type": "know",
+     "title": "What animation is",
+     "text": "Animation is a row of still pictures, each a little different from the one before, shown one after another quickly enough that the watcher sees movement.\n\nThe word comes from the Latin word anima, which means breath or life. To animate is to give something the look of life.\n\nAn animator decides three things. What changes from one picture to the next. How much it changes. And how quickly the pictures follow each other. Everything in this journey is about those three choices.\n\nThis is not only true of cartoons. A film of real people is also a row of still photographs, and so is everything that seems to move on a phone or a television. Here is what we know so far about why that works: the movement is put together inside the watcher. How that happens is the next sitting, and part of it is still being worked out.",
+     "unit": "sci.senses.perception"
+    },
+    {
+     "type": "math",
+     "title": "Flicks and pictures",
+     "text": "Each flick shows you two pictures: the top page, then the bottom page. So you can work out how many pictures you saw each second.",
+     "worked": [
+      {
+       "t": "Yazhini made 20 flicks in 10 seconds.",
+       "eq": "20 ÷ 10 = 2 flicks each second"
+      },
+      {
+       "t": "Each flick shows 2 pictures.",
+       "eq": "2 × 2 = 4 pictures each second"
+      },
+      {
+       "t": "Four pictures a second was enough for her ball to seem to jump."
+      }
+     ],
+     "ask": [
+      {
+       "q": "You made {flicks} flicks in 10 seconds. How many pictures did you show each second?",
+       "a": "Divide your flicks by 10, then double the answer. For 30 flicks: 30 ÷ 10 = 3, and 3 × 2 = 6 pictures each second.",
+       "hint": "First find the flicks in one second."
+      },
+      {
+       "q": "A cinema film shows 24 pictures each second. How many in 10 seconds?",
+       "a": "24 × 10 = 240 pictures.",
+       "hint": "Ten times a number: write a zero after it."
+      }
+     ],
+     "unit": "math.number-sense.counting"
+    },
+    {
+     "type": "history",
+     "title": "The book you flick",
+     "text": "Add more pages to your two and you have a flipbook: a little book with one drawing on each page, held at the spine and flicked with the thumb. In 1868 John Barnes Linnett, a printer in Birmingham in England, was granted a patent for it. He called it the kineograph, which means moving picture. It needs no lamp, no lens and no machine, only a thumb.\n\nThe wish behind it is far older than 1868. For hundreds of years storytellers in India have unrolled long painted scrolls, showing one scene and then the next while they sing the story. You will meet them in the ninth sitting.",
+     "when": "1868"
+    },
+    {
+     "type": "open",
+     "q": "Did somebody make an animation five thousand years ago?",
+     "views": [
+      {
+       "who": "Archaeologists working at Shahr-e Sukhteh, the Burnt City, in Iran, among them Mansur Sajjadi",
+       "view": "A clay bowl found there, about 5,000 years old, has five pictures of a goat painted round the outside. Looked at in order, they show the goat leaping up to reach the leaves of a tree. They call this the oldest animation known."
+      },
+      {
+       "who": "Other archaeologists and film historians",
+       "view": "The five pictures do make a sequence. But we know of no way the potter could have shown them quickly one after another, and we cannot ask what the potter meant. A sequence of pictures is not yet animation."
+      },
+      {
+       "who": "Marc Azéma, who studies cave paintings in France",
+       "view": "Painters more than 30,000 years ago sometimes gave an animal extra legs or heads, in caves such as Chauvet. He argues that these were ways of showing movement, and that the wish to make pictures move is as old as painting."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Page 1 of your animation book. Stick in your two-page flick, or draw its two pictures side by side. Write your number of flicks. Then finish this sentence in your own words: 'The ball looked as if it moved because…'",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "brain",
+   "n": 2,
+   "title": "Where the movement is made",
+   "question": "The pictures are still. So where does the movement come from?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Remember your two-page flick? Nothing on the paper moved, and yet you saw a jump. The movement was made inside your own body. Light from the page goes into your eye and lands on the retina, a thin sheet of living cells at the back. Those cells turn light into signals. The signals travel along a nerve to the back of your brain, and from there to many other parts of the brain. Some of those parts work on movement. Today you test them.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M4 28H22V52H4Z"
+       ],
+       [
+        "fill",
+        "M9 40A4 4 0 1 0 17 40A4 4 0 1 0 9 40Z"
+       ],
+       [
+        "paper",
+        "M34 40A10 10 0 1 0 54 40A10 10 0 1 0 34 40Z"
+       ],
+       [
+        "dark",
+        "M34 40A3 3 0 1 0 40 40A3 3 0 1 0 34 40Z"
+       ],
+       [
+        "red",
+        "M52 34L52 46"
+       ],
+       [
+        "thin",
+        "M54 40Q66 46 78 42"
+       ],
+       [
+        "soft",
+        "M76 38C76 29.7 85 23 96 23C107 23 116 29.7 116 38C116 46.3 107 53 96 53C85 53 76 46.3 76 38Z"
+       ],
+       [
+        "fill",
+        "M100.5 44A3.5 3.5 0 1 0 107.5 44A3.5 3.5 0 1 0 100.5 44Z"
+       ],
+       [
+        "fill",
+        "M109.5 40A2.5 2.5 0 1 0 114.5 40A2.5 2.5 0 1 0 109.5 40Z"
+       ],
+       [
+        "cut",
+        "M23 40L33 40M30.4 41.4L33 40L30.4 38.6"
+       ]
+      ],
+      "text": [
+       [
+        13,
+        22,
+        "picture"
+       ],
+       [
+        44,
+        22,
+        "eye"
+       ],
+       [
+        50,
+        58,
+        "retina"
+       ],
+       [
+        66,
+        52,
+        "nerve"
+       ],
+       [
+        94,
+        16,
+        "brain"
+       ],
+       [
+        96,
+        64,
+        "movement cells"
+       ]
+      ],
+      "caption": "Light from a picture enters the eye and lands on the retina at the back. A nerve carries signals to the back of the brain. A spot towards the side of the brain is marked as the movement cells."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The bird on the branch",
+     "need": "A piece of stiff card about the size of your palm (from a cereal box or an old greeting card), a pencil, sticky tape, and something to draw with.",
+     "steps": [
+      {
+       "t": "On one side of the card, draw a bird in the middle. Make the lines thick and dark."
+      },
+      {
+       "t": "Turn the card over, top to bottom. On this side draw a bare branch just below the middle, where the bird's feet would be."
+      },
+      {
+       "t": "Tape the card to the top of the pencil, so that the pencil is like the stem of a lollipop.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M4 22H36V54H4Z"
+         ],
+         [
+          "paper",
+          "M44 22H76V54H44Z"
+         ],
+         [
+          "paper",
+          "M84 22H116V54H84Z"
+         ],
+         [
+          "fill",
+          "M11 36C11 33.5 14.1 31.5 18 31.5C21.9 31.5 25 33.5 25 36C25 38.5 21.9 40.5 18 40.5C14.1 40.5 11 38.5 11 36Z"
+         ],
+         [
+          "fill",
+          "M22 32A3 3 0 1 0 28 32A3 3 0 1 0 22 32Z"
+         ],
+         [
+          "dark",
+          "M27.5 31L32 32L27.5 33Z"
+         ],
+         [
+          "dark",
+          "M12 35L5 32L6 38Z"
+         ],
+         [
+          "cut",
+          "M46 47L74 43"
+         ],
+         [
+          "thin",
+          "M66 44L72 36M52 46L48 53"
+         ],
+         [
+          "fill",
+          "M91 36C91 33.5 94.1 31.5 98 31.5C101.9 31.5 105 33.5 105 36C105 38.5 101.9 40.5 98 40.5C94.1 40.5 91 38.5 91 36Z"
+         ],
+         [
+          "fill",
+          "M102 32A3 3 0 1 0 108 32A3 3 0 1 0 102 32Z"
+         ],
+         [
+          "dark",
+          "M107.5 31L112 32L107.5 33Z"
+         ],
+         [
+          "dark",
+          "M92 35L85 32L86 38Z"
+         ],
+         [
+          "cut",
+          "M86 47L114 43"
+         ],
+         [
+          "thin",
+          "M106 44L112 36M92 46L88 53"
+         ],
+         [
+          "thin",
+          "M20 54L20 70"
+         ],
+         [
+          "thin",
+          "M60 54L60 70"
+         ],
+         [
+          "thin",
+          "M100 54L100 70"
+         ]
+        ],
+        "text": [
+         [
+          20,
+          16,
+          "front"
+         ],
+         [
+          60,
+          16,
+          "back"
+         ],
+         [
+          100,
+          16,
+          "spinning"
+         ],
+         [
+          60,
+          78,
+          "pencil taped to the card"
+         ]
+        ],
+        "caption": "Three cards on pencils. The front of the card has a bird. The back has a bare branch. When the card spins fast, the bird is seen sitting on the branch."
+       }
+      },
+      {
+       "t": "Hold the pencil upright between your two flat palms and rub them slowly, so the card turns. You see the bird, then the branch, then the bird."
+      },
+      {
+       "t": "Now rub fast. Look at the card, not at your hands. What do you see?"
+      },
+      {
+       "t": "A second test. Hold one hand in front of a plain wall and wag your fingers as fast as you can. Look at the edges of your fingers."
+      }
+     ],
+     "record": [
+      {
+       "k": "joined",
+       "label": "When the card spun fast, was the bird on the branch? (yes or no)",
+       "unit": ""
+      },
+      {
+       "k": "fingers",
+       "label": "How the edges of your wagging fingers looked",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "The bird is on one side of the card and the branch is on the other. They are never on the same side. So where were they put together?",
+     "options": [
+      "On the card, because the ink mixed",
+      "In the air, between the card and you",
+      "Inside you, in your eye and brain"
+     ],
+     "answer": 2,
+     "why": "Stop the card and look: bird on one side, branch on the other, exactly as you drew them. They met only inside you. If you chose the air, you were right that something happens between the card and the picture you see. That something is your own seeing."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Thousandths of a second between light one and light two",
+      "min": 10,
+      "max": 300,
+      "start": 200,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         10,
+         40
+        ],
+        "say": "Very short gap. Most people see both lights on at the same time."
+       },
+       {
+        "at": [
+         41,
+         120
+        ],
+        "say": "Middle gap. Most people see one light travelling across from the first place to the second."
+       },
+       {
+        "at": [
+         121,
+         300
+        ],
+        "say": "Long gap. Most people see the first light, then the second light, and no movement."
+       }
+      ]
+     },
+     "do": "Two small lights sit a little apart. First one glows, then the other. Slide the gap between them from long to short and read what people see.",
+     "see": "Around the middle, people see one light moving, although no light ever travelled. Max Wertheimer measured this in 1912 and found gaps near these. The numbers shift with how bright the lights are, how far apart they are and who is watching.",
+     "wish": "Two small soft dots, a little apart, that glow in turn, never a bright flash and never the whole screen. A slider sets the gap between them, so the child sees for themselves both dots together, then one dot travelling, then two separate dots. A note says: skip this if flickering lights make you unwell."
+    },
+    {
+     "type": "know",
+     "title": "The glow that stays",
+     "text": "When your fingers wagged, their edges smeared into a blur. The cells of your retina do not switch off the instant the light changes. Each picture stays with you for a short moment after it has gone. This is called persistence of vision.\n\nIt explains the bird on the branch. Bird and branch followed each other so quickly that both were still with you at once, one laid over the other.\n\nFor about a hundred and fifty years, most books said that this is also why films move: the pictures stay in the eye and melt together. Many books still say so. But think about it. Pictures laid on top of each other give a smear, like your fingers, or a bird and a branch seen at once. A smear is not a jump. Something else must be making the movement.",
+     "unit": "sci.light.how-we-see"
+    },
+    {
+     "type": "know",
+     "title": "The brain's movement cells",
+     "text": "In the brains of humans and of other animals who have been studied, such as monkeys, there are cells that answer to movement. Many of them sit in a small area towards the side and back of the brain, called MT or V5. One cell may answer most to things going left, another to things going up.\n\nWhen something is at one place, and a moment later a thing like it is at a place close by, these cells answer in much the same way as they do when a thing really slides across. So you see movement. This is called apparent motion.\n\nIt is not a mistake of the brain. In ordinary life you blink, you look away, things pass behind trees. Your brain is always building a steady moving world out of broken pieces of seeing. Animation hands your brain the kind of pieces it is good at joining.\n\nHere is what we know so far, and where it runs out. Scientists can record these cells answering. How the cells work the movement out, and how their signals become your experience of seeing a ball jump, is not settled.",
+     "unit": "sci.mind.brain-and-nerves"
+    },
+    {
+     "type": "people",
+     "who": "A woman known as L.M., and the doctors Josef Zihl, Detlev von Cramon and Norbert Mai",
+     "when": "She fell ill in 1978; the study was published in 1983",
+     "where": "Munich, Germany",
+     "text": "L.M. was 43 when an illness damaged a small part of her brain on both sides, in the region of the movement cells. Afterwards she could still see shapes, colours and faces, and she could read. But she could no longer see movement. Tea pouring into a cup looked frozen, like ice, and then the cup was suddenly full. People in a room were suddenly here, then suddenly there. Crossing a road was frightening, because a far-off car was suddenly near. She learned to judge cars by their sound.\n\nHer patient work with the doctors, test after test, showed that seeing movement is a job of its own in the brain, separate from seeing shape and colour.",
+     "credit": "The discovery is filed under the doctors' names. It rests on what L.M. herself noticed, described and was willing to be tested on for years. Her name was kept private, so she is known only by two letters."
+    },
+    {
+     "type": "people",
+     "who": "Max Wertheimer, with Mira Klein-Koffka, Kurt Koffka and Wolfgang Köhler",
+     "when": "1910 to 1912",
+     "where": "Frankfurt, Germany",
+     "text": "Max Wertheimer wanted to know when two still lights turn into one moving light. The story goes that the idea came to him on a train in 1910, and that he got off at Frankfurt and bought a toy picture-spinner to try it. At the university there he showed two lines or lights in turn and changed the gap between them. Three people did the watching, for many hours: Wolfgang Köhler, Kurt Koffka and Mira Klein-Koffka.\n\nWith some gaps the watchers saw pure movement, with nothing seen to move. Wertheimer gave it the Greek letter phi as a name. He argued that the brain does not add pictures up one by one. It sees the whole pattern at once.",
+     "credit": "The study is known by Wertheimer's name alone. Every result in it is something one of the three watchers saw and reported, and Mira Klein-Koffka is the one most often left out."
+    },
+    {
+     "type": "open",
+     "q": "Why do we see movement in a row of still pictures?",
+     "views": [
+      {
+       "who": "Peter Mark Roget (1824) and Joseph Plateau (1830s), and most books for the next 150 years",
+       "view": "Each picture stays in the eye for a moment, so the pictures join up into one flowing picture. This is persistence of vision."
+      },
+      {
+       "who": "Max Wertheimer (1912)",
+       "view": "Staying pictures cannot be the answer, because watchers can see movement even when they see no thing moving. Movement is something the brain makes."
+      },
+      {
+       "who": "Joseph Anderson and Barbara Anderson, film scholars in the United States (1978 and 1993)",
+       "view": "Persistence of vision as the reason films move is a myth, and film books should stop teaching it. Pictures that pile up would give a blur."
+      },
+      {
+       "who": "Scientists who study seeing today",
+       "view": "Two different things are going on. One is that fast flicker looks steady. The other is that movement cells answer to things that step from place to place. Both are real, and how the second one becomes the feeling of seeing movement is still being studied."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw the two sides of your card and what you saw when it spun. Then draw the path from a picture to your eye to your brain, and mark where the movement is made. Write one thing nobody knows yet.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "frames",
+   "n": 3,
+   "title": "Counting frames",
+   "question": "How many drawings does one second of cartoon need?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Each still picture in a film is called a frame. Cinema film shows 24 frames every second. People who draw animation by hand often make 12 drawings for a second and show each one for 2 frames. They call this working on twos. So before anyone draws, somebody counts: how long is the action, and how many drawings is that? Today you count, and you measure the speed of your own thumb.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M6 14H114V36H6Z"
+       ],
+       [
+        "paper",
+        "M6 46H114V68H6Z"
+       ],
+       [
+        "thin",
+        "M9 17H23V33H9Z"
+       ],
+       [
+        "thin",
+        "M9 49H23V65H9Z"
+       ],
+       [
+        "fill",
+        "M14.2 31A1.8 1.8 0 1 0 17.8 31A1.8 1.8 0 1 0 14.2 31Z"
+       ],
+       [
+        "fill",
+        "M14.2 57A1.8 1.8 0 1 0 17.8 57A1.8 1.8 0 1 0 14.2 57Z"
+       ],
+       [
+        "thin",
+        "M26.6 17H40.6V33H26.6Z"
+       ],
+       [
+        "thin",
+        "M26.6 49H40.6V65H26.6Z"
+       ],
+       [
+        "fill",
+        "M31.8 30A1.8 1.8 0 1 0 35.4 30A1.8 1.8 0 1 0 31.8 30Z"
+       ],
+       [
+        "fill",
+        "M31.8 56A1.8 1.8 0 1 0 35.4 56A1.8 1.8 0 1 0 31.8 56Z"
+       ],
+       [
+        "thin",
+        "M44.2 17H58.2V33H44.2Z"
+       ],
+       [
+        "thin",
+        "M44.2 49H58.2V65H44.2Z"
+       ],
+       [
+        "fill",
+        "M49.4 29A1.8 1.8 0 1 0 53 29A1.8 1.8 0 1 0 49.4 29Z"
+       ],
+       [
+        "fill",
+        "M49.4 55A1.8 1.8 0 1 0 53 55A1.8 1.8 0 1 0 49.4 55Z"
+       ],
+       [
+        "thin",
+        "M61.8 17H75.8V33H61.8Z"
+       ],
+       [
+        "thin",
+        "M61.8 49H75.8V65H61.8Z"
+       ],
+       [
+        "fill",
+        "M67 28A1.8 1.8 0 1 0 70.6 28A1.8 1.8 0 1 0 67 28Z"
+       ],
+       [
+        "fill",
+        "M67 54A1.8 1.8 0 1 0 70.6 54A1.8 1.8 0 1 0 67 54Z"
+       ],
+       [
+        "thin",
+        "M79.4 17H93.4V33H79.4Z"
+       ],
+       [
+        "thin",
+        "M79.4 49H93.4V65H79.4Z"
+       ],
+       [
+        "fill",
+        "M84.6 27A1.8 1.8 0 1 0 88.2 27A1.8 1.8 0 1 0 84.6 27Z"
+       ],
+       [
+        "fill",
+        "M84.6 53A1.8 1.8 0 1 0 88.2 53A1.8 1.8 0 1 0 84.6 53Z"
+       ],
+       [
+        "thin",
+        "M97 17H111V33H97Z"
+       ],
+       [
+        "thin",
+        "M97 49H111V65H97Z"
+       ],
+       [
+        "fill",
+        "M102.2 26A1.8 1.8 0 1 0 105.8 26A1.8 1.8 0 1 0 102.2 26Z"
+       ],
+       [
+        "fill",
+        "M102.2 52A1.8 1.8 0 1 0 105.8 52A1.8 1.8 0 1 0 102.2 52Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        9,
+        "one second on twos"
+       ],
+       [
+        60,
+        43,
+        "12 drawings"
+       ],
+       [
+        60,
+        76,
+        "each one is shown for 2 frames"
+       ]
+      ],
+      "caption": "Twelve small boxes in two rows of six. In each box a dot sits a little higher than in the box before. Together they are the twelve drawings of one second."
+     }
+    },
+    {
+     "type": "try",
+     "title": "How fast is your thumb?",
+     "need": "A pad of sticky notes, or the corner of an old notebook, with at least 24 pages. A pencil. A helper with a clock or phone that shows seconds.",
+     "steps": [
+      {
+       "t": "Count 24 pages from the back. Number them small in a corner: 1 on the last page, 2 on the page before it, up to 24."
+      },
+      {
+       "t": "On page 1 draw a dot near the bottom of the page. On page 2 draw the dot a tiny bit higher. Keep going, a tiny bit higher each page. You can see the last dot through the paper, which helps you place the next one."
+      },
+      {
+       "t": "Hold the pad at the stuck edge. Bend the pages back with your thumb and let them fall one by one, page 1 first. Watch the dot climb."
+      },
+      {
+       "t": "Now measure. Your helper says 'go' and watches the clock. Flick through all 24 pages, five times in a row, at the speed where the dot looks best. Your helper tells you how many seconds the five flicks took."
+      },
+      {
+       "t": "Flick once as slowly as you can, and once as fast as you can. Notice how the same drawings give a slow climb and a fast climb."
+      }
+     ],
+     "record": [
+      {
+       "k": "secs5",
+       "label": "Seconds for five flicks of 24 pages",
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "One second of film has 24 frames. An animator working on twos shows every drawing for 2 frames. How many new drawings does one second need?",
+     "options": [
+      "24",
+      "12",
+      "48"
+     ],
+     "answer": 1,
+     "why": "Twelve. Each drawing fills two frames, so 12 drawings fill all 24. If you said 48, you doubled where you needed to halve, which is easy to do. Showing each drawing twice means you need fewer drawings."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "🎞️",
+      "total": 24,
+      "pick": "These are the 24 frames of one second. Tap every frame that needs a new drawing when you work on twos: the 1st, the 3rd, the 5th, and so on."
+     },
+     "do": "Tap the 1st, 3rd, 5th frame and keep going to the end of the second.",
+     "see": "You crossed off 12. Every frame you skipped shows the drawing before it again. Half the drawing work, and the eye still sees movement."
+    },
+    {
+     "type": "know",
+     "title": "Two speeds in every film",
+     "text": "The number of frames shown each second is called the frame rate. More frames a second gives smoother movement and much more work.\n\nThe first film cameras were turned by hand, at roughly 16 frames a second, a little faster or slower depending on the person turning. When sound was added to films in the late 1920s, the speed had to be steady, or voices would wobble. Twenty-four frames a second became the usual speed, and it still is.\n\nThere is a second speed hidden in a cinema. A film projector covers the light while it pulls the next frame into place. If it did that only 24 times a second, the screen would seem to flicker. So the projector flashes each frame two or three times: 48 or 72 flashes a second. That is fast enough for the light to look steady to most people. The picture changes 24 times a second. The light flashes more often.\n\nNot everyone sees time in the same slices. Flies and many birds can tell apart flashes that come far too quickly for us. In 2013 Kevin Healy and colleagues in Ireland compared many kinds of animals and found that small, quick ones tend to see in finer slices of time. A fly watching our film might see a slow show of separate pictures. She is not seeing wrongly. She is seeing more finely than we do."
+    },
+    {
+     "type": "math",
+     "title": "Seconds into drawings",
+     "text": "Working on twos, one second needs 12 drawings. Count in twelves to find the drawings for any length of film.",
+     "worked": [
+      {
+       "t": "One second on twos.",
+       "eq": "24 ÷ 2 = 12 drawings"
+      },
+      {
+       "t": "A jump that lasts 5 seconds.",
+       "eq": "5 × 12 = 60 drawings"
+      },
+      {
+       "t": "One minute is 60 seconds.",
+       "eq": "60 × 12 = 720 drawings"
+      },
+      {
+       "t": "A long film of 80 minutes has 80 × 60 seconds.",
+       "eq": "80 × 60 = 4,800 seconds"
+      },
+      {
+       "t": "On twos, that is 12 drawings for each second.",
+       "eq": "4,800 × 12 = 57,600 drawings"
+      },
+      {
+       "t": "Yazhini flicked 24 pages five times. That is 120 pages. It took her 10 seconds.",
+       "eq": "120 ÷ 10 = 12 pages each second"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your five flicks took {secs5} seconds. How many pages a second did your thumb show?",
+       "a": "Divide 120 by your seconds. For 8 seconds: 120 ÷ 8 = 15 pages a second. For 12 seconds: 10 pages a second.",
+       "hint": "Five flicks of 24 pages is 120 pages."
+      },
+      {
+       "q": "How many drawings, on twos, for a 10-second film?",
+       "a": "10 × 12 = 120 drawings.",
+       "hint": "Count in twelves, or write a zero after 12."
+      },
+      {
+       "q": "You have 36 pages. On twos, how many seconds of film is that?",
+       "a": "36 ÷ 12 = 3 seconds.",
+       "hint": "How many twelves are in 36?"
+      }
+     ],
+     "unit": "math.patterns.number-patterns"
+    },
+    {
+     "type": "people",
+     "who": "Lillian Friedman Astor",
+     "when": "1912 to 1989; she became an animator in the early 1930s",
+     "where": "New York, United States",
+     "text": "With so many drawings to make, studios split the work. An animator drew the most important poses of a movement. An in-betweener drew all the drawings that go between those poses. Lillian Friedman began as an in-betweener at the Fleischer studio in New York, which made the Betty Boop and Popeye cartoons. Her drawings were so good that she was made an animator. She is thought to be the first woman to hold that job at an American studio.",
+     "credit": "Her name was put on the screen for only a few of the many cartoons she animated. In those years most studios let women trace and colour, and kept the drawing of movement for men. You will meet the tracers and painters in the eleventh sitting."
+    },
+    {
+     "type": "open",
+     "q": "Are more frames a second always better?",
+     "views": [
+      {
+       "who": "Peter Jackson, who made the film The Hobbit (2012) at 48 frames a second",
+       "view": "Twice as many frames gives a clearer, more lifelike picture, with less blur when things move fast."
+      },
+      {
+       "who": "Many people who watched it, and many film critics",
+       "view": "It looked too real, like a video of actors on a stage set, and the feeling of a story was weaker."
+      },
+      {
+       "who": "The animators of Spider-Man: Into the Spider-Verse (2018)",
+       "view": "They chose to move many characters on twos, on purpose, inside a film that could have been perfectly smooth. Fewer, stronger drawings gave it the snap of a comic book."
+      },
+      {
+       "who": "Many animators in Japan",
+       "view": "Television animation there has often used 8 drawings a second or fewer, with strong poses held still. A small number of well-chosen drawings can carry deep feeling."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write your thumb's speed in pages a second. Then plan one small action, such as a wave of the hand: how many seconds will it take, and how many drawings is that on twos? Act it out with a clock to check your seconds.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "spacing",
+   "n": 4,
+   "title": "Fast, slow and the gaps between",
+   "question": "How do I make something go fast or slow in a drawing?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Remember counting frames? The frames of a film tick past like a steady clock, always the same time apart. So an animator cannot make a thing go faster by hurrying the clock. The only thing left to change is where the thing is drawn on each frame. Big gaps from one drawing to the next make it fast. Small gaps make it slow. Animators call the number of frames an action takes its timing, and the gaps between the drawings its spacing.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M8 26L112 26"
+       ],
+       [
+        "thin",
+        "M8 58L112 58"
+       ],
+       [
+        "fill",
+        "M10 26A4 4 0 1 0 18 26A4 4 0 1 0 10 26Z"
+       ],
+       [
+        "fill",
+        "M40.7 26A4 4 0 1 0 48.7 26A4 4 0 1 0 40.7 26Z"
+       ],
+       [
+        "fill",
+        "M71.4 26A4 4 0 1 0 79.4 26A4 4 0 1 0 71.4 26Z"
+       ],
+       [
+        "fill",
+        "M102.1 26A4 4 0 1 0 110.1 26A4 4 0 1 0 102.1 26Z"
+       ],
+       [
+        "fill",
+        "M11.4 58A2.6 2.6 0 1 0 16.6 58A2.6 2.6 0 1 0 11.4 58Z"
+       ],
+       [
+        "fill",
+        "M19.1 58A2.6 2.6 0 1 0 24.3 58A2.6 2.6 0 1 0 19.1 58Z"
+       ],
+       [
+        "fill",
+        "M26.7 58A2.6 2.6 0 1 0 31.9 58A2.6 2.6 0 1 0 26.7 58Z"
+       ],
+       [
+        "fill",
+        "M34.4 58A2.6 2.6 0 1 0 39.6 58A2.6 2.6 0 1 0 34.4 58Z"
+       ],
+       [
+        "fill",
+        "M42.1 58A2.6 2.6 0 1 0 47.3 58A2.6 2.6 0 1 0 42.1 58Z"
+       ],
+       [
+        "fill",
+        "M49.8 58A2.6 2.6 0 1 0 55 58A2.6 2.6 0 1 0 49.8 58Z"
+       ],
+       [
+        "fill",
+        "M57.4 58A2.6 2.6 0 1 0 62.6 58A2.6 2.6 0 1 0 57.4 58Z"
+       ],
+       [
+        "fill",
+        "M65.1 58A2.6 2.6 0 1 0 70.3 58A2.6 2.6 0 1 0 65.1 58Z"
+       ],
+       [
+        "fill",
+        "M72.8 58A2.6 2.6 0 1 0 78 58A2.6 2.6 0 1 0 72.8 58Z"
+       ],
+       [
+        "fill",
+        "M80.4 58A2.6 2.6 0 1 0 85.6 58A2.6 2.6 0 1 0 80.4 58Z"
+       ],
+       [
+        "fill",
+        "M88.1 58A2.6 2.6 0 1 0 93.3 58A2.6 2.6 0 1 0 88.1 58Z"
+       ],
+       [
+        "fill",
+        "M95.8 58A2.6 2.6 0 1 0 101 58A2.6 2.6 0 1 0 95.8 58Z"
+       ],
+       [
+        "fill",
+        "M103.4 58A2.6 2.6 0 1 0 108.6 58A2.6 2.6 0 1 0 103.4 58Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        14,
+        "big gaps: fast"
+       ],
+       [
+        60,
+        46,
+        "small gaps: slow"
+       ],
+       [
+        60,
+        74,
+        "same track, same clock"
+       ]
+      ],
+      "caption": "Two tracks of the same length. On the top track a ball is drawn 4 times with big gaps between. On the bottom track a ball is drawn 13 times with small gaps between."
+     }
+    },
+    {
+     "type": "try",
+     "title": "You are the projector",
+     "need": "Two strips of paper about 30 cm long (cut a sheet into long strips and tape two together), a ruler, a pencil, and two coins or buttons.",
+     "steps": [
+      {
+       "t": "Track A. Rule a line 24 cm long on one strip. Make a mark every 4 cm, starting at 0. You get 7 marks."
+      },
+      {
+       "t": "Track C. Rule a line on the other strip. Mark 0. Make the next mark 1 cm further on, the next one 2 cm after that, then 3 cm, 4 cm, 5 cm and 6 cm.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "thin",
+          "M8 30L112 30"
+         ],
+         [
+          "thin",
+          "M8 60L112 60"
+         ],
+         [
+          "cut",
+          "M12 27L12 33"
+         ],
+         [
+          "cut",
+          "M28 27L28 33"
+         ],
+         [
+          "cut",
+          "M44 27L44 33"
+         ],
+         [
+          "cut",
+          "M60 27L60 33"
+         ],
+         [
+          "cut",
+          "M76 27L76 33"
+         ],
+         [
+          "cut",
+          "M92 27L92 33"
+         ],
+         [
+          "cut",
+          "M108 27L108 33"
+         ],
+         [
+          "cut",
+          "M12 57L12 63"
+         ],
+         [
+          "cut",
+          "M16.6 57L16.6 63"
+         ],
+         [
+          "cut",
+          "M25.7 57L25.7 63"
+         ],
+         [
+          "cut",
+          "M39.4 57L39.4 63"
+         ],
+         [
+          "cut",
+          "M57.7 57L57.7 63"
+         ],
+         [
+          "cut",
+          "M80.6 57L80.6 63"
+         ],
+         [
+          "cut",
+          "M108 57L108 63"
+         ],
+         [
+          "fill",
+          "M8 22A4 4 0 1 0 16 22A4 4 0 1 0 8 22Z"
+         ],
+         [
+          "fill",
+          "M8 52A4 4 0 1 0 16 52A4 4 0 1 0 8 52Z"
+         ],
+         [
+          "cut",
+          "M20 22L40 22M37.4 23.4L40 22L37.4 20.6"
+         ],
+         [
+          "cut",
+          "M20 52L30 52M27.4 53.4L30 52L27.4 50.6"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          12,
+          "track A: every 4 cm"
+         ],
+         [
+          60,
+          44,
+          "track C: 1, 2, 3, 4, 5, 6 cm"
+         ],
+         [
+          60,
+          74,
+          "one mark for each clap"
+         ]
+        ],
+        "caption": "Two paper tracks with a coin at the left end of each. Track A has marks at even gaps. Track C has marks whose gaps grow: one, two, three, four, five and six centimetres."
+       }
+      },
+      {
+       "t": "Put a coin on the first mark of track A. Clap slowly and steadily, or ask someone to clap. On every clap, move the coin to the next mark. Count the claps to the end."
+      },
+      {
+       "t": "Do the same on track C, with the same steady clap. Watch what the coin does."
+      },
+      {
+       "t": "Now turn a strip over and rule a 24 cm line with a mark every 1 cm. Move the coin one mark for each clap, and count the claps to the end."
+      }
+     ],
+     "record": [
+      {
+       "k": "clapsA",
+       "label": "Claps to cross track A (4 cm gaps)",
+       "unit": "claps"
+      },
+      {
+       "k": "clapsB",
+       "label": "Claps to cross the 1 cm track",
+       "unit": "claps"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "The clap stays perfectly steady. On track C each gap is bigger than the last. What does the coin do?",
+     "options": [
+      "It keeps one steady speed, because the clap is steady",
+      "It speeds up",
+      "It slows down"
+     ],
+     "answer": 1,
+     "why": "It speeds up. Each clap gives it more distance to cover in the same time, and more distance in the same time is more speed. A steady clap with steady gaps gives a steady speed. If you chose that, you had the right rule for track A."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "morph",
+      "w": 120,
+      "h": 80,
+      "label": "How gently it starts and stops",
+      "min": 0,
+      "max": 10,
+      "start": 0,
+      "unit": "",
+      "items": [
+       [
+        "thin",
+        "M8 48L112 48",
+        "M8 48L112 48"
+       ],
+       [
+        "fill",
+        "M10.6 40C10.6 38.1 12.1 36.6 14 36.6C15.9 36.6 17.4 38.1 17.4 40C17.4 41.9 15.9 43.4 14 43.4C12.1 43.4 10.6 41.9 10.6 40Z",
+        "M10.6 40C10.6 38.1 12.1 36.6 14 36.6C15.9 36.6 17.4 38.1 17.4 40C17.4 41.9 15.9 43.4 14 43.4C12.1 43.4 10.6 41.9 10.6 40Z"
+       ],
+       [
+        "fill",
+        "M22.1 40C22.1 38.1 23.6 36.6 25.5 36.6C27.4 36.6 28.9 38.1 28.9 40C28.9 41.9 27.4 43.4 25.5 43.4C23.6 43.4 22.1 41.9 22.1 40Z",
+        "M14.1 40C14.1 38.1 15.6 36.6 17.5 36.6C19.4 36.6 20.9 38.1 20.9 40C20.9 41.9 19.4 43.4 17.5 43.4C15.6 43.4 14.1 41.9 14.1 40Z"
+       ],
+       [
+        "fill",
+        "M33.6 40C33.6 38.1 35.1 36.6 37 36.6C38.9 36.6 40.4 38.1 40.4 40C40.4 41.9 38.9 43.4 37 43.4C35.1 43.4 33.6 41.9 33.6 40Z",
+        "M24.1 40C24.1 38.1 25.6 36.6 27.5 36.6C29.4 36.6 30.9 38.1 30.9 40C30.9 41.9 29.4 43.4 27.5 43.4C25.6 43.4 24.1 41.9 24.1 40Z"
+       ],
+       [
+        "fill",
+        "M45.1 40C45.1 38.1 46.6 36.6 48.5 36.6C50.4 36.6 51.9 38.1 51.9 40C51.9 41.9 50.4 43.4 48.5 43.4C46.6 43.4 45.1 41.9 45.1 40Z",
+        "M39 40C39 38.1 40.5 36.6 42.4 36.6C44.3 36.6 45.8 38.1 45.8 40C45.8 41.9 44.3 43.4 42.4 43.4C40.5 43.4 39 41.9 39 40Z"
+       ],
+       [
+        "fill",
+        "M56.6 40C56.6 38.1 58.1 36.6 60 36.6C61.9 36.6 63.4 38.1 63.4 40C63.4 41.9 61.9 43.4 60 43.4C58.1 43.4 56.6 41.9 56.6 40Z",
+        "M56.6 40C56.6 38.1 58.1 36.6 60 36.6C61.9 36.6 63.4 38.1 63.4 40C63.4 41.9 61.9 43.4 60 43.4C58.1 43.4 56.6 41.9 56.6 40Z"
+       ],
+       [
+        "fill",
+        "M68.1 40C68.1 38.1 69.6 36.6 71.5 36.6C73.4 36.6 74.9 38.1 74.9 40C74.9 41.9 73.4 43.4 71.5 43.4C69.6 43.4 68.1 41.9 68.1 40Z",
+        "M74.2 40C74.2 38.1 75.7 36.6 77.6 36.6C79.5 36.6 81 38.1 81 40C81 41.9 79.5 43.4 77.6 43.4C75.7 43.4 74.2 41.9 74.2 40Z"
+       ],
+       [
+        "fill",
+        "M79.6 40C79.6 38.1 81.1 36.6 83 36.6C84.9 36.6 86.4 38.1 86.4 40C86.4 41.9 84.9 43.4 83 43.4C81.1 43.4 79.6 41.9 79.6 40Z",
+        "M89.1 40C89.1 38.1 90.6 36.6 92.5 36.6C94.4 36.6 95.9 38.1 95.9 40C95.9 41.9 94.4 43.4 92.5 43.4C90.6 43.4 89.1 41.9 89.1 40Z"
+       ],
+       [
+        "fill",
+        "M91.1 40C91.1 38.1 92.6 36.6 94.5 36.6C96.4 36.6 97.9 38.1 97.9 40C97.9 41.9 96.4 43.4 94.5 43.4C92.6 43.4 91.1 41.9 91.1 40Z",
+        "M99.1 40C99.1 38.1 100.6 36.6 102.5 36.6C104.4 36.6 105.9 38.1 105.9 40C105.9 41.9 104.4 43.4 102.5 43.4C100.6 43.4 99.1 41.9 99.1 40Z"
+       ],
+       [
+        "fill",
+        "M102.6 40C102.6 38.1 104.1 36.6 106 36.6C107.9 36.6 109.4 38.1 109.4 40C109.4 41.9 107.9 43.4 106 43.4C104.1 43.4 102.6 41.9 102.6 40Z",
+        "M102.6 40C102.6 38.1 104.1 36.6 106 36.6C107.9 36.6 109.4 38.1 109.4 40C109.4 41.9 107.9 43.4 106 43.4C104.1 43.4 102.6 41.9 102.6 40Z"
+       ]
+      ],
+      "text": [
+       [
+        14,
+        62,
+        "start"
+       ],
+       [
+        106,
+        62,
+        "end"
+       ],
+       [
+        60,
+        20,
+        "9 drawings of one ball"
+       ]
+      ],
+      "caption": "Nine drawings of one ball along a track. As the slider moves, the drawings in the middle spread apart and the drawings near each end crowd together.",
+      "show": [
+       {
+        "at": [
+         0,
+         2
+        ],
+        "say": "Even gaps. The ball starts at full speed, keeps the same speed and stops dead, like a bead pushed along a ruler by a machine."
+       },
+       {
+        "at": [
+         3,
+         6
+        ],
+        "say": "The gaps near the ends are getting smaller. The ball now starts a little gently and stops a little gently."
+       },
+       {
+        "at": [
+         7,
+         10
+        ],
+        "say": "Small gaps at both ends, big gaps in the middle. The ball eases away, is fastest half-way and settles softly. A swing, a train and your own arm move like this."
+       }
+      ]
+     },
+     "do": "Slide from 0 to 10 and watch the nine drawings of the ball shift along the track. The first and the last never move.",
+     "see": "The ball takes 9 drawings to cross every time, so the timing is the same. Only the spacing changes. With even gaps it moves like a machine. With small gaps at the ends it starts gently and settles gently, the way things with weight really move.",
+     "wish": "Play the nine drawings as a real ball crossing the track at 12 drawings a second, again and again, so the child sees the movement that each spacing makes, with the nine positions shown faintly behind it."
+    },
+    {
+     "type": "know",
+     "title": "Why real things ease in and out",
+     "text": "Push a full bucket across the floor. It does not leap to full speed. You push, and it gathers speed. To stop, something has to slow it down again. Nothing that has mass can start or stop in no time at all. Mass is the amount of stuff in a thing.\n\nSo real movement nearly always begins with small gaps, grows to big gaps and ends with small gaps. Animators call this slow in and slow out. If you draw even gaps all the way, the thing looks as if a machine is driving it, or as if it weighs nothing.\n\nSpeed is how far a thing goes in a stretch of time. In a film the stretch of time is one frame. So the gap between two drawings is the speed, drawn on paper. A big gap is a high speed. No gap is a thing standing still.\n\nGrowing gaps mean the speed is going up. Shrinking gaps mean it is going down. With only a pencil and a row of dots, you can show everything a moving thing is doing.",
+     "unit": "sci.motion.speed"
+    },
+    {
+     "type": "math",
+     "title": "Speed from the gaps",
+     "text": "Speed is distance divided by time. At 12 drawings a second, 12 gaps go past in one second.",
+     "worked": [
+      {
+       "t": "Track A is 24 cm long with 6 gaps.",
+       "eq": "24 ÷ 6 = 4 cm for each gap"
+      },
+      {
+       "t": "At 12 drawings a second, 6 gaps take half a second. The coin crosses in half a second.",
+       "eq": "6 ÷ 12 = one half"
+      },
+      {
+       "t": "The 1 cm track has 24 gaps. They take 2 seconds.",
+       "eq": "24 ÷ 12 = 2 seconds"
+      },
+      {
+       "t": "A's gaps are 4 cm and B's are 1 cm. A is 4 times as fast.",
+       "eq": "4 ÷ 1 = 4"
+      },
+      {
+       "t": "Track C's gaps add up like this.",
+       "eq": "1 + 2 + 3 + 4 + 5 + 6 = 21 cm"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You counted {clapsA} claps on track A and {clapsB} on the 1 cm track. How many times as long did the second crossing take?",
+       "a": "Divide the bigger number by the smaller. With 6 and 24 claps it took 4 times as long, so the coin was 4 times as slow.",
+       "hint": "Bigger ÷ smaller."
+      },
+      {
+       "q": "A dot must cross 30 cm in 10 gaps at a steady speed. How big is each gap?",
+       "a": "30 ÷ 10 = 3 cm.",
+       "hint": "Share the distance equally among the gaps."
+      },
+      {
+       "q": "A toy car is drawn 3 cm further on in every drawing, at 12 drawings a second. How far does it go in one second?",
+       "a": "12 × 3 = 36 cm.",
+       "hint": "Twelve gaps in a second."
+      },
+      {
+       "q": "Add one more gap to track C: 7 cm. How long is the track now?",
+       "a": "21 + 7 = 28 cm.",
+       "hint": "You already know the first six add up to 21."
+      }
+     ],
+     "unit": "math.length.comparing-length"
+    },
+    {
+     "type": "people",
+     "who": "Evelyn Lambart and Norman McLaren",
+     "when": "Lambart 1914 to 1999; McLaren 1914 to 1987; they worked together from the 1940s to the 1960s",
+     "where": "The National Film Board of Canada, in Ottawa and then Montreal",
+     "text": "These two made films with no camera at all. They painted, drew and scratched straight onto the long clear strip of film, frame after tiny frame. In Begone Dull Care (1949) colours and lines dance to jazz played by the Oscar Peterson Trio. Working this way, they could feel the spacing under their fingers: a line that shifts a hair's width from frame to frame crawls, and one that shifts a finger's width flashes past. Norman McLaren, who was born in Scotland, used to say that what happens between the frames matters more than what is on each frame.\n\nEvelyn Lambart had been hard of hearing since she was a child. She is often called the first woman animator in Canada, and later she made her own films from cut paper.",
+     "credit": "For years these films were spoken of as McLaren's, with Evelyn Lambart remembered as his helper. She shared the making of several of them, and Begone Dull Care names them both as its makers."
+    },
+    {
+     "type": "open",
+     "q": "Should animation copy real movement exactly?",
+     "views": [
+      {
+       "who": "Max Fleischer, who patented the rotoscope in 1917",
+       "view": "Film a real actor, then trace over the film frame by frame. The drawings will move exactly as a person does."
+      },
+      {
+       "who": "Frank Thomas and Ollie Johnston, Disney animators who wrote down their studio's methods in 1981",
+       "view": "Traced movement looks stiff and floaty. To feel alive, a drawing must push real movement further: gentler starts, stronger poses."
+      },
+      {
+       "who": "Soundarya Rajinikanth and the makers of the Tamil film Kochadaiiyaan (2014)",
+       "view": "Record the movements of actors' bodies with special cameras and give them to characters made on a computer. This is called motion capture, and it keeps an actor's own way of moving."
+      },
+      {
+       "who": "Many hand-drawing animators, in Japan and elsewhere",
+       "view": "Watch living beings closely for a long time, then put the film away and draw from memory and feeling. What you remember is what matters in the movement."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Stick in or copy your track A and track C. Under each write 'steady' or 'speeding up'. Then draw a third track for a ball that starts slowly, goes fast in the middle and stops slowly, in 9 drawings.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "bounce",
+   "n": 5,
+   "title": "The bouncing ball",
+   "question": "Why is a ball slow at the top of its bounce and fast at the bottom?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A bouncing ball is the first thing nearly every animator learns to draw, anywhere in the world, because so much is inside it. Remember the gaps from last time? Look at the gaps here. Near the top of each arch the drawings crowd together. Near the ground they are far apart. And each arch is lower than the one before. Today you find out why, with a real ball.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M6 70L114 70"
+       ],
+       [
+        "thin",
+        "M8 70Q26 -46 44 70"
+       ],
+       [
+        "fill",
+        "M5.8 70A2.2 2.2 0 1 0 10.2 70A2.2 2.2 0 1 0 5.8 70Z"
+       ],
+       [
+        "fill",
+        "M10.3 44.6A2.2 2.2 0 1 0 14.7 44.6A2.2 2.2 0 1 0 10.3 44.6Z"
+       ],
+       [
+        "fill",
+        "M14.8 26.5A2.2 2.2 0 1 0 19.2 26.5A2.2 2.2 0 1 0 14.8 26.5Z"
+       ],
+       [
+        "fill",
+        "M19.3 15.6A2.2 2.2 0 1 0 23.7 15.6A2.2 2.2 0 1 0 19.3 15.6Z"
+       ],
+       [
+        "fill",
+        "M23.8 12A2.2 2.2 0 1 0 28.2 12A2.2 2.2 0 1 0 23.8 12Z"
+       ],
+       [
+        "fill",
+        "M28.3 15.6A2.2 2.2 0 1 0 32.7 15.6A2.2 2.2 0 1 0 28.3 15.6Z"
+       ],
+       [
+        "fill",
+        "M32.8 26.5A2.2 2.2 0 1 0 37.2 26.5A2.2 2.2 0 1 0 32.8 26.5Z"
+       ],
+       [
+        "fill",
+        "M37.3 44.6A2.2 2.2 0 1 0 41.7 44.6A2.2 2.2 0 1 0 37.3 44.6Z"
+       ],
+       [
+        "thin",
+        "M44 70Q60 0 76 70"
+       ],
+       [
+        "fill",
+        "M41.8 70A2.2 2.2 0 1 0 46.2 70A2.2 2.2 0 1 0 41.8 70Z"
+       ],
+       [
+        "fill",
+        "M47.1 50.6A2.2 2.2 0 1 0 51.5 50.6A2.2 2.2 0 1 0 47.1 50.6Z"
+       ],
+       [
+        "fill",
+        "M52.5 38.9A2.2 2.2 0 1 0 56.9 38.9A2.2 2.2 0 1 0 52.5 38.9Z"
+       ],
+       [
+        "fill",
+        "M57.8 35A2.2 2.2 0 1 0 62.2 35A2.2 2.2 0 1 0 57.8 35Z"
+       ],
+       [
+        "fill",
+        "M63.1 38.9A2.2 2.2 0 1 0 67.5 38.9A2.2 2.2 0 1 0 63.1 38.9Z"
+       ],
+       [
+        "fill",
+        "M68.5 50.6A2.2 2.2 0 1 0 72.9 50.6A2.2 2.2 0 1 0 68.5 50.6Z"
+       ],
+       [
+        "thin",
+        "M76 70Q88 28 100 70"
+       ],
+       [
+        "fill",
+        "M73.8 70A2.2 2.2 0 1 0 78.2 70A2.2 2.2 0 1 0 73.8 70Z"
+       ],
+       [
+        "fill",
+        "M78.6 56.6A2.2 2.2 0 1 0 83 56.6A2.2 2.2 0 1 0 78.6 56.6Z"
+       ],
+       [
+        "fill",
+        "M83.4 49.8A2.2 2.2 0 1 0 87.8 49.8A2.2 2.2 0 1 0 83.4 49.8Z"
+       ],
+       [
+        "fill",
+        "M88.2 49.8A2.2 2.2 0 1 0 92.6 49.8A2.2 2.2 0 1 0 88.2 49.8Z"
+       ],
+       [
+        "fill",
+        "M93 56.6A2.2 2.2 0 1 0 97.4 56.6A2.2 2.2 0 1 0 93 56.6Z"
+       ],
+       [
+        "thin",
+        "M100 70Q107 46 114 70"
+       ],
+       [
+        "fill",
+        "M97.8 70A2.2 2.2 0 1 0 102.2 70A2.2 2.2 0 1 0 97.8 70Z"
+       ],
+       [
+        "fill",
+        "M102.5 59.3A2.2 2.2 0 1 0 106.9 59.3A2.2 2.2 0 1 0 102.5 59.3Z"
+       ],
+       [
+        "fill",
+        "M107.1 59.3A2.2 2.2 0 1 0 111.5 59.3A2.2 2.2 0 1 0 107.1 59.3Z"
+       ],
+       [
+        "fill",
+        "M111.8 70A2.2 2.2 0 1 0 116.2 70A2.2 2.2 0 1 0 111.8 70Z"
+       ]
+      ],
+      "text": [
+       [
+        30,
+        7,
+        "close: slow"
+       ],
+       [
+        40,
+        78,
+        "far apart: fast"
+       ],
+       [
+        92,
+        40,
+        "each arch lower"
+       ]
+      ],
+      "caption": "The path of a bouncing ball: four arches, each lower than the one before. The ball is drawn at equal steps of time. Near the top of each arch the drawings are close together. Near the ground they are far apart."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Catch the bounce on a wall",
+     "need": "A ball that bounces well (a rubber ball or a tennis ball), a wall, a long strip of paper or some chalk, sticky tape, a ruler or measuring tape, and a helper.",
+     "steps": [
+      {
+       "t": "Tape the paper strip up the wall from the floor to a little over 100 cm, or ask before marking the wall with chalk. Make a clear mark at 100 cm."
+      },
+      {
+       "t": "Hold the ball beside the 100 cm mark and let go. Do not throw or push. Your helper crouches so that their eyes are about half-way up, and marks how high the ball came back on its first bounce."
+      },
+      {
+       "t": "Do it three times. Keep the middle one of the three marks and measure its height."
+      },
+      {
+       "t": "Now drop the ball from that first-bounce mark, three times, and measure how high it comes back."
+      },
+      {
+       "t": "Last, drop the ball from 100 cm, shut your eyes and listen to the taps on the floor until it stops."
+      }
+     ],
+     "record": [
+      {
+       "k": "b1",
+       "label": "Height of the bounce after a drop from 100 cm",
+       "unit": "cm"
+      },
+      {
+       "k": "b2",
+       "label": "Height of the bounce after a drop from that height",
+       "unit": "cm"
+      },
+      {
+       "k": "taps",
+       "label": "Did the taps come closer together, further apart, or stay the same?",
+       "unit": ""
+      }
+     ],
+     "safety": "Drop the ball in a clear space, away from glass, shelves and anyone small."
+    },
+    {
+     "type": "predict",
+     "q": "Kavya's ball, dropped from 100 cm, bounces back to 60 cm. She now drops it from 60 cm. About how high will it come back?",
+     "options": [
+      "60 cm again",
+      "About 36 cm",
+      "20 cm, because it lost 40 cm last time"
+     ],
+     "answer": 1,
+     "why": "About 36 cm. A ball does not lose the same number of centimetres on each bounce. It comes back to about the same fraction of the height it fell from. Kavya's ball kept 6 parts out of 10, and 6 tenths of 60 is 36. If you said 20, you spotted that it loses height each time, which is right. It loses a share, not a fixed amount."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "throw",
+      "angle": [
+       45,
+       85,
+       70
+      ],
+      "speed": [
+       5,
+       20,
+       14
+      ],
+      "drag": false
+     },
+     "do": "Throw at 70 degrees with speed 14 and keep the trail. Throw again at the same angle with speed 11, then speed 8.",
+     "see": "Every path is the same kind of arch, tall or small. This curve is called a parabola. A bouncing ball's path is a row of these arches, each one smaller, because the ball leaves the ground a little slower after every hit."
+    },
+    {
+     "type": "know",
+     "title": "Falling means speeding up",
+     "text": "Earth pulls the ball down all the time, in the air as well as on the ground. While the ball falls, that pull keeps adding speed: each second of falling adds nearly 10 metres a second. So a falling ball covers more distance in every frame than in the frame before. Big gaps near the ground.\n\nGoing up, the same pull takes speed away at the same rate. The ball slows, is still for an instant at the top, and comes down again. Small gaps near the top.\n\nSideways, almost nothing pushes on the ball, so it keeps drifting along at a steady speed. Steady sideways, with speeding up and slowing down in height: together they draw the arch.\n\nEach arch is lower because every hit on the floor turns some of the ball's movement into other things: the tap you heard, a little warmth, a shiver in the floor. The energy has not vanished. It has changed form and spread out.\n\nHere is where the knowing runs out. Isaac Newton described the pull exactly, but said he could not tell what causes it. Albert Einstein described it as the bending of space and time. Nobody has yet joined that picture to the science of the very small.",
+     "unit": "sci.gravity.falling"
+    },
+    {
+     "type": "math",
+     "title": "The odd-number rule",
+     "text": "Drop a ball and mark where it is after equal steps of time. The gaps grow as the odd numbers: 1, 3, 5, 7. Add them up and you get the square numbers.",
+     "worked": [
+      {
+       "t": "After 2 steps of time.",
+       "eq": "1 + 3 = 4 = 2 × 2"
+      },
+      {
+       "t": "After 3 steps.",
+       "eq": "1 + 3 + 5 = 9 = 3 × 3"
+      },
+      {
+       "t": "After 4 steps.",
+       "eq": "1 + 3 + 5 + 7 = 16 = 4 × 4"
+      },
+      {
+       "t": "At 12 drawings a second, the first gap of a falling ball is about 3 and a half centimetres. So the total fallen is about 3½ cm, then 14 cm, then 31 cm, then 54 cm, then 85 cm. A drop from 100 cm lasts between 5 and 6 drawings."
+      },
+      {
+       "t": "Kavya's ball keeps 6 tenths of its height.",
+       "eq": "60 ÷ 100 = 6 tenths"
+      },
+      {
+       "t": "From 60 cm it comes back to 6 tenths of 60.",
+       "eq": "60 × 6 ÷ 10 = 36 cm"
+      }
+     ],
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M40 6L40 76"
+       ],
+       [
+        "fill",
+        "M38 8A2 2 0 1 0 42 8A2 2 0 1 0 38 8Z"
+       ],
+       [
+        "fill",
+        "M38 12A2 2 0 1 0 42 12A2 2 0 1 0 38 12Z"
+       ],
+       [
+        "fill",
+        "M38 24A2 2 0 1 0 42 24A2 2 0 1 0 38 24Z"
+       ],
+       [
+        "fill",
+        "M38 44A2 2 0 1 0 42 44A2 2 0 1 0 38 44Z"
+       ],
+       [
+        "fill",
+        "M38 72A2 2 0 1 0 42 72A2 2 0 1 0 38 72Z"
+       ],
+       [
+        "cut",
+        "M48 8L52 8M50 8L50 12M48 12L52 12"
+       ],
+       [
+        "cut",
+        "M48 12L52 12M50 12L50 24M48 24L52 24"
+       ],
+       [
+        "cut",
+        "M48 24L52 24M50 24L50 44M48 44L52 44"
+       ],
+       [
+        "cut",
+        "M48 44L52 44M50 44L50 72M48 72L52 72"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        12,
+        "1"
+       ],
+       [
+        60,
+        22,
+        "3"
+       ],
+       [
+        60,
+        36,
+        "5"
+       ],
+       [
+        60,
+        60,
+        "7"
+       ],
+       [
+        90,
+        30,
+        "totals:"
+       ],
+       [
+        90,
+        40,
+        "1, 4, 9, 16"
+       ]
+      ],
+      "caption": "A ball falling, drawn at five equal steps of time. The gaps between the drawings grow: 1, 3, 5 and 7. The total fallen after each step is 1, 4, 9 and 16."
+     },
+     "ask": [
+      {
+       "q": "How far in total has the ball fallen after 5 steps of time, counted in first-gaps?",
+       "a": "5 × 5 = 25. Check: 1 + 3 + 5 + 7 + 9 = 25.",
+       "hint": "The total is the number of steps times itself."
+      },
+      {
+       "q": "Your ball came back to {b1} cm from 100 cm. What height does the rule give for the next bounce? Was your {b2} cm close?",
+       "a": "Multiply your first bounce by itself and divide by 100. For 60: 60 × 60 ÷ 100 = 36 cm. Real balls come out a little different, and that is worth writing down.",
+       "hint": "The second bounce keeps the same share of the first that the first kept of 100."
+      },
+      {
+       "q": "Why did the taps come closer together?",
+       "a": "Each arch is lower, and a lower arch takes less time to go up and come down.",
+       "hint": "Think how long a small hop takes compared with a high jump."
+      }
+     ],
+     "unit": "math.patterns.number-patterns"
+    },
+    {
+     "type": "people",
+     "who": "Émilie du Châtelet, and before her Galileo Galilei",
+     "when": "Du Châtelet 1706 to 1749; Galileo 1564 to 1642",
+     "where": "Cirey in France; Padua and Florence in Italy",
+     "text": "Galileo could not time a falling ball, because it falls too fast. So he slowed the fall down by rolling balls along a gentle slope, and found the odd-number rule in the early 1600s.\n\nA hundred years later, scholars were quarrelling about how much 'go' a moving thing carries. Émilie du Châtelet read of an experiment by Willem 's Gravesande, who dropped brass balls into soft clay. A ball that hit twice as fast sank four times as deep, not twice. In her physics book of 1740 she argued from this that the energy of movement grows as the speed times itself. That is why a ball falling from four times the height lands only twice as fast.",
+     "credit": "Galileo is usually given the rule of falling alone. Scholars at Merton College in Oxford and Nicole Oresme in Paris had worked out the arithmetic of steady speeding-up in the 1300s, and Domingo de Soto in Spain applied it to falling things around 1550. Émilie du Châtelet's part in the story of energy was left out of most books for two hundred years."
+    },
+    {
+     "type": "open",
+     "q": "Can physics say exactly how high a ball will bounce?",
+     "views": [
+      {
+       "who": "Isaac Newton (1687)",
+       "view": "Each pair of materials has its own fixed share of speed that is kept in a bounce. Measure it once and you know every bounce."
+      },
+      {
+       "who": "Physicists who measure bounces today, such as Rod Cross in Sydney",
+       "view": "The share is not fixed. It changes with how fast the ball hits, how warm it is and how it spins. What the rubber and the air inside do during those few thousandths of a second is complicated."
+      },
+      {
+       "who": "The people who write the rules of tennis",
+       "view": "They do not calculate. Every kind of ball is tested by dropping it from 254 cm onto a hard floor, and it must come back to between 135 and 147 cm."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your wall with the three heights: 100 cm, your first bounce and your second. Then draw one bounce as an animator would, with 6 drawings going up and 6 coming down: crowded at the top, spread out near the ground.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "squash",
+   "n": 6,
+   "title": "Squash, stretch and weight",
+   "question": "How can a flat drawing look heavy, or soft, or hard?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "You cannot pick up a drawing to feel how heavy it is. An animator has to show weight and softness only by how a shape changes and how it moves. Remember your bouncing ball? Here it is again, drawn the way many animators draw it: round at the top, stretched while it falls fast, squashed flat for one drawing when it lands. Today you test which parts of that are true of real things.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M6 68L114 68"
+       ],
+       [
+        "fill",
+        "M13 22C13 17 17 13 22 13C27 13 31 17 31 22C31 27 27 31 22 31C17 31 13 27 13 22Z"
+       ],
+       [
+        "fill",
+        "M53.6 40C53.6 33 56.5 27.3 60 27.3C63.5 27.3 66.4 33 66.4 40C66.4 47 63.5 52.7 60 52.7C56.5 52.7 53.6 47 53.6 40Z"
+       ],
+       [
+        "fill",
+        "M83 62.6C83 59.6 89.7 57.2 98 57.2C106.3 57.2 113 59.6 113 62.6C113 65.6 106.3 68 98 68C89.7 68 83 65.6 83 62.6Z"
+       ],
+       [
+        "cut",
+        "M22 36L22 46M20.6 43.4L22 46L23.4 43.4"
+       ],
+       [
+        "cut",
+        "M60 56L60 64M58.6 61.4L60 64L61.4 61.4"
+       ]
+      ],
+      "text": [
+       [
+        24,
+        8,
+        "top: round"
+       ],
+       [
+        60,
+        22,
+        "falling fast"
+       ],
+       [
+        98,
+        50,
+        "landing: squash"
+       ],
+       [
+        60,
+        77,
+        "the amount of ball stays the same"
+       ]
+      ],
+      "caption": "One ball drawn three times. At the top of its bounce it is round. Falling fast it is drawn stretched, tall and thin. Landing it is squashed, wide and flat. It is the same amount of ball each time."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The dough ball test",
+     "need": "A lump of atta dough or clay the size of a lemon, a ruler, a book, a ball that bounces, and two steel tumblers, one empty and one full of water.",
+     "steps": [
+      {
+       "t": "Roll the dough into a ball. Measure how wide it is and how tall it is. They should be nearly the same."
+      },
+      {
+       "t": "Press the book down gently on the ball until it is about half as tall as before. Measure how wide it is now."
+      },
+      {
+       "t": "Roll it into a ball again. Drop the dough ball and the bouncing ball from the height of your knee. Watch each one land, and listen."
+      },
+      {
+       "t": "Stand the two tumblers on a smooth table or floor. Give each a small push with one finger, as alike as you can. Which one is harder to get moving? Now slide each gently and stop it with one finger. Which is harder to stop?"
+      }
+     ],
+     "record": [
+      {
+       "k": "wide0",
+       "label": "Width of the dough ball before pressing",
+       "unit": "cm"
+      },
+      {
+       "k": "wide1",
+       "label": "Width after pressing it to half its height",
+       "unit": "cm"
+      },
+      {
+       "k": "heavy",
+       "label": "Which tumbler was harder to start and to stop (empty or full)",
+       "unit": ""
+      }
+     ],
+     "safety": "Do the tumbler test where a spill does not matter, and use steel, not glass."
+    },
+    {
+     "type": "predict",
+     "q": "You press the dough to half its height. No dough is added or taken away. What must happen to it?",
+     "options": [
+      "It gets smaller all over",
+      "It spreads wider",
+      "It gets heavier"
+     ],
+     "answer": 1,
+     "why": "It spreads wider. The same amount of dough has to go somewhere, so what it loses in height it gains sideways. Its weight does not change either. This is the first rule of squash and stretch in drawing: when a shape gets flatter it must get wider, or it will look as if part of it has disappeared."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "morph",
+      "w": 120,
+      "h": 80,
+      "label": "How soft the ball is",
+      "min": 0,
+      "max": 10,
+      "start": 0,
+      "unit": "",
+      "items": [
+       [
+        "thin",
+        "M8 66L112 66",
+        "M8 66L112 66"
+       ],
+       [
+        "fill",
+        "M44 50C44 41.2 51.2 34 60 34C68.8 34 76 41.2 76 50C76 58.8 68.8 66 60 66C51.2 66 44 58.8 44 50Z",
+        "M31.6 57C31.6 52 44.3 48 60 48C75.7 48 88.4 52 88.4 57C88.4 62 75.7 66 60 66C44.3 66 31.6 62 31.6 57Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        76,
+        "the moment of landing"
+       ]
+      ],
+      "caption": "A ball at the moment it lands. As the slider moves, the ball becomes wider and flatter, and stays the same amount of ball.",
+      "show": [
+       {
+        "at": [
+         0,
+         2
+        ],
+        "say": "Hardly any squash. This reads as a marble or a cricket ball: hard and heavy."
+       },
+       {
+        "at": [
+         3,
+         6
+        ],
+        "say": "Some squash. This reads as a rubber ball or a football."
+       },
+       {
+        "at": [
+         7,
+         10
+        ],
+        "say": "A great deal of squash: a water balloon, or a ball of wet dough. Width times height has stayed nearly the same all the way: 32 × 32 is 1,024, and 57 × 18 is 1,026."
+       }
+      ]
+     },
+     "do": "Slide from 0 to 10 and watch the ball at the moment it lands.",
+     "see": "The more a shape squashes, the softer it looks. A ball that hardly changes looks hard. In every position the ball is wider by as much as it is flatter, so your eye believes it is the same ball.",
+     "wish": "A ball that bounces across the picture, with two switches the child can turn on and off: squash and stretch, and heavy or light. Heavy gives lower bounces that die quickly. Light gives high, floating ones."
+    },
+    {
+     "type": "know",
+     "title": "What is true, and what is drawn",
+     "text": "Real balls really do squash. Photographs taken with very fast cameras show a tennis ball flattened against the ground for a few thousandths of a second. The rubber is pushed out of shape, stores that push like a spring, and springs back, which throws the ball up again. Your dough squashed too, but dough does not spring back. Its movement went into changing its shape and a little warmth, so it stayed where it landed.\n\nStretch is a different matter. A real ball does not grow long and thin while it falls. When something moves fast, your eye and any camera see it as a smear along its path. The animator's stretch is a drawing of that smear. It also fills the big gap between two drawings, so the eye can follow.\n\nSo squash is physics, pushed further than life. Stretch is a way of drawing speed. Both are choices, and it is honest to know which is which.",
+     "unit": "sci.forces.stretching-springs"
+    },
+    {
+     "type": "know",
+     "title": "How to show weight",
+     "text": "Your full tumbler was harder to start and harder to stop. A thing with more mass needs a bigger push, or a longer one, to change how it is moving. So a heavy thing in a film gets going over many drawings and takes many drawings to stop. A light thing can be off in two.\n\nBe careful with one idea. Heavy things do not fall much faster than light ones: a big stone and a small one dropped together land together. What shows weight is how hard a thing is to start, stop and turn, and what happens when it lands. The floor shakes. Knees bend deeply. Dust rises.\n\nLight things, such as a feather, a dupatta or a dry leaf, are pushed about by the air, so they drift, lag behind and settle late.",
+     "unit": "sci.motion.newtons-laws"
+    },
+    {
+     "type": "math",
+     "title": "Same amount, new shape",
+     "text": "Count squares to keep a shape the same amount when you squash or stretch it. Width times height should stay the same.",
+     "worked": [
+      {
+       "t": "A shape is 4 squares wide and 4 tall.",
+       "eq": "4 × 4 = 16 squares"
+      },
+      {
+       "t": "Squash it to 2 tall. To keep 16 squares it must be 8 wide.",
+       "eq": "8 × 2 = 16"
+      },
+      {
+       "t": "Stretch it to 8 tall. Now it must be 2 wide.",
+       "eq": "2 × 8 = 16"
+      }
+     ],
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M8 22H40V54H8Z"
+       ],
+       [
+        "thin",
+        "M8 22H40V54H8ZM16 22L16 54M24 22L24 54M32 22L32 54M8 30L40 30M8 38L40 38M8 46L40 46"
+       ],
+       [
+        "paper",
+        "M50 38H114V54H50Z"
+       ],
+       [
+        "thin",
+        "M50 38H114V54H50ZM58 38L58 54M66 38L66 54M74 38L74 54M82 38L82 54M90 38L90 54M98 38L98 54M106 38L106 54M50 46L114 46"
+       ],
+       [
+        "cut",
+        "M42 40L48 44M45 43.7L48 44L46.6 41.3"
+       ]
+      ],
+      "text": [
+       [
+        24,
+        16,
+        "4 × 4 = 16"
+       ],
+       [
+        82,
+        32,
+        "8 × 2 = 16"
+       ],
+       [
+        60,
+        70,
+        "squashed to half the height"
+       ]
+      ],
+      "caption": "A square 4 small squares wide and 4 tall, and beside it a rectangle 8 wide and 2 tall. Both hold 16 small squares."
+     },
+     "ask": [
+      {
+       "q": "A ball is drawn 6 squares wide and 6 tall. You squash it to 4 squares tall. How wide should you draw it?",
+       "a": "6 × 6 = 36, and 36 ÷ 4 = 9 squares wide.",
+       "hint": "Find how many squares it holds first."
+      },
+      {
+       "q": "The same ball is stretched to 12 squares tall. How wide now?",
+       "a": "36 ÷ 12 = 3 squares wide.",
+       "hint": "Width times height must still be 36."
+      },
+      {
+       "q": "Your dough went from {wide0} cm wide to {wide1} cm wide when it was pressed to half its height. Did the width double? Why not?",
+       "a": "It grew, but by less than double. On paper a shape can only spread left and right. Real dough also spreads towards you and away from you, so it needs less extra width.",
+       "hint": "Look at the pressed dough from above."
+      }
+     ],
+     "unit": "math.shapes-2d.recognising-shapes"
+    },
+    {
+     "type": "history",
+     "title": "Twelve rules written down",
+     "text": "In the 1930s the artists at the Walt Disney studio in California spent years working out why some drawings felt alive and others did not. They gave names to what they found: squash and stretch, slow in and slow out, movement along curves, and more. In 1981 two of them, Frank Thomas and Ollie Johnston, wrote the names down as twelve principles in a book called The Illusion of Life. Animation students all over the world still learn the list.\n\nThe list came out of one studio in one country. In those same years that studio kept nearly all its women artists in a separate building, tracing and colouring, and their part in finding out what works was not written down.",
+     "when": "1930s; written down in 1981"
+    },
+    {
+     "type": "open",
+     "q": "Do the twelve principles fit all animation?",
+     "views": [
+      {
+       "who": "Frank Thomas and Ollie Johnston (1981)",
+       "view": "These principles are what make a drawn character seem to think, feel and have weight."
+      },
+      {
+       "who": "Osamu Tezuka and the animators of Astro Boy in Japan (1963)",
+       "view": "With little money and one episode to finish every week, they used few drawings, held poses and strong design. Watchers cared about the characters just as much."
+      },
+      {
+       "who": "Shadow puppeteers in India and elsewhere, and Lotte Reiniger with her cut-paper films",
+       "view": "A stiff flat shape that never squashes can still seem alive. Life can come from the outline, the timing and the voice."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw a ball landing three times: as a marble, as a rubber ball and as a water balloon. Use squared paper if you have it, and keep each one the same number of squares. Write your dough widths underneath.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "loops",
+   "n": 7,
+   "title": "Round and round",
+   "question": "How can twelve drawings make a film that never ends?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Walking, a bird's wingbeats, a turning wheel, a swing, a skipping rope: a great many movements do the same thing over and over. One full round, back to where it began, is called a cycle. An animator draws one cycle and plays it again and again. The trick is in the join: the last drawing must lead straight into the first. A circle is the natural shape for that, because a circle has no end.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M30 42A30 30 0 1 0 90 42A30 30 0 1 0 30 42Z"
+       ],
+       [
+        "dark",
+        "M58.4 42A1.6 1.6 0 1 0 61.6 42A1.6 1.6 0 1 0 58.4 42Z"
+       ],
+       [
+        "thin",
+        "M60 42L67.8 13M60 42L81.2 20.8M60 42L89 34.2M60 42L89 49.8M60 42L81.2 63.2M60 42L67.8 71M60 42L52.2 71M60 42L38.8 63.2M60 42L31 49.8M60 42L31 34.2M60 42L38.8 20.8M60 42L52.2 13"
+       ],
+       [
+        "fill",
+        "M57.8 30A2.2 2.2 0 1 0 62.2 30A2.2 2.2 0 1 0 57.8 30Z"
+       ],
+       [
+        "fill",
+        "M65.8 28.1A2.2 2.2 0 1 0 70.2 28.1A2.2 2.2 0 1 0 65.8 28.1Z"
+       ],
+       [
+        "fill",
+        "M74.3 32.5A2.2 2.2 0 1 0 78.7 32.5A2.2 2.2 0 1 0 74.3 32.5Z"
+       ],
+       [
+        "fill",
+        "M79.8 42A2.2 2.2 0 1 0 84.2 42A2.2 2.2 0 1 0 79.8 42Z"
+       ],
+       [
+        "fill",
+        "M78.6 54A2.2 2.2 0 1 0 83 54A2.2 2.2 0 1 0 78.6 54Z"
+       ],
+       [
+        "fill",
+        "M70.3 63.7A2.2 2.2 0 1 0 74.7 63.7A2.2 2.2 0 1 0 70.3 63.7Z"
+       ],
+       [
+        "fill",
+        "M57.8 66A2.2 2.2 0 1 0 62.2 66A2.2 2.2 0 1 0 57.8 66Z"
+       ],
+       [
+        "fill",
+        "M46.8 61.1A2.2 2.2 0 1 0 51.2 61.1A2.2 2.2 0 1 0 46.8 61.1Z"
+       ],
+       [
+        "fill",
+        "M41.3 51.5A2.2 2.2 0 1 0 45.7 51.5A2.2 2.2 0 1 0 41.3 51.5Z"
+       ],
+       [
+        "fill",
+        "M41.8 42A2.2 2.2 0 1 0 46.2 42A2.2 2.2 0 1 0 41.8 42Z"
+       ],
+       [
+        "fill",
+        "M46.5 35.5A2.2 2.2 0 1 0 50.9 35.5A2.2 2.2 0 1 0 46.5 35.5Z"
+       ],
+       [
+        "fill",
+        "M51.8 31.6A2.2 2.2 0 1 0 56.2 31.6A2.2 2.2 0 1 0 51.8 31.6Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        8,
+        "slice 1"
+       ],
+       [
+        102,
+        16,
+        "12 slices"
+       ],
+       [
+        18,
+        76,
+        "30° each"
+       ]
+      ],
+      "caption": "A paper circle cut into 12 equal slices like a clock. In each slice a ball is drawn a little further from the centre than in the slice before, then closer again, so the last picture leads back to the first."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A twelve-step wheel",
+     "need": "A paper plate, or a circle drawn round a plate on paper and cut out. A pencil and a ruler. For the last step only: a grown-up with scissors and a pin, a pencil with a rubber on the end, and a mirror.",
+     "steps": [
+      {
+       "t": "Find the centre. Fold the circle in half, open it, and fold it in half the other way. The two folds cross at the centre and make 4 equal parts.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M8 40A22 22 0 1 0 52 40A22 22 0 1 0 8 40Z"
+         ],
+         [
+          "fold",
+          "M8 40L52 40M30 18L30 62"
+         ],
+         [
+          "paper",
+          "M68 40A22 22 0 1 0 112 40A22 22 0 1 0 68 40Z"
+         ],
+         [
+          "thin",
+          "M90 40L112 40M90 40L109.1 51M90 40L101 59.1M90 40L90 62M90 40L79 59.1M90 40L70.9 51M90 40L68 40M90 40L70.9 29M90 40L79 20.9M90 40L90 18M90 40L101 20.9M90 40L109.1 29"
+         ],
+         [
+          "dark",
+          "M28.6 40A1.4 1.4 0 1 0 31.4 40A1.4 1.4 0 1 0 28.6 40Z"
+         ],
+         [
+          "dark",
+          "M88.6 40A1.4 1.4 0 1 0 91.4 40A1.4 1.4 0 1 0 88.6 40Z"
+         ],
+         [
+          "cut",
+          "M55 40L65 40M62.4 41.4L65 40L62.4 38.6"
+         ]
+        ],
+        "text": [
+         [
+          30,
+          12,
+          "fold twice: 4 parts"
+         ],
+         [
+          90,
+          12,
+          "3 in each: 12"
+         ],
+         [
+          60,
+          74,
+          "the folds cross at the centre"
+         ]
+        ],
+        "caption": "Two paper circles. The first has two fold lines crossing at the centre, making 4 parts. The second has each of those parts split into 3, making 12 equal slices."
+       }
+      },
+      {
+       "t": "Split each of the 4 parts into 3 equal slices, as on a clock face. Rule the lines from the edge to the centre. Count your slices: 12."
+      },
+      {
+       "t": "Number the slices 1 to 12 round the edge. In slice 1 draw a small ball near the centre. In slice 2 draw the ball a little further out. Keep going outwards to slice 6, then bring the ball back in a little each slice, so that in slice 12 it is almost where slice 1 has it."
+      },
+      {
+       "t": "Test the loop by hand. Put the wheel flat. Clap steadily, and on every clap turn the wheel by one slice, looking only at the slice at the top. Go round twice. Does the ball flow from slice 12 into slice 1, or does it jump?"
+      },
+      {
+       "t": "The spinner, if you want it. A grown-up cuts a narrow slot, as long as your thumbnail, in from the edge on each of the 12 lines, and pins the centre of the wheel to the rubber on the pencil. Hold the pictures towards a mirror, look through the slots from behind, and spin slowly."
+      }
+     ],
+     "record": [
+      {
+       "k": "slices",
+       "label": "Slices on your wheel",
+       "unit": ""
+      },
+      {
+       "k": "jump",
+       "label": "Did the ball jump between slice 12 and slice 1? (yes or no)",
+       "unit": ""
+      }
+     ],
+     "safety": "A grown-up does the cutting and pushes the pin in. Spin slowly, in ordinary room light. The slots make what you see flicker. Anyone who has ever had a seizure, or who feels unwell or gets a headache from flickering light, should leave the spinner out. The clap-and-turn test shows the same thing."
+    },
+    {
+     "type": "predict",
+     "q": "A full turn is 360 degrees. Your wheel has 12 equal slices. How many degrees wide is each slice?",
+     "options": [
+      "12 degrees",
+      "30 degrees",
+      "36 degrees"
+     ],
+     "answer": 1,
+     "why": "Thirty, because 12 thirties make 360. A clock face is the same wheel: the hour hand moves 30 degrees every hour. If you chose 36, you were sharing 360 into 10. That is a good sum too, for a wheel of ten pictures."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "wheel",
+      "a": [
+       3,
+       16,
+       12
+      ],
+      "b": [
+       3,
+       16,
+       8
+      ],
+      "beat": 0.4
+     },
+     "do": "Set the outer ring to 12 and the inner ring to 8. Watch the two hands go round, and wait for both to be on beat one together.",
+     "see": "Each ring is a loop. The 12-loop and the 8-loop start together and only meet again on beat one after 24 beats. Animators lay loops of different lengths over each other, such as a walk of 12 drawings and a flag that flaps in 8, so that the whole picture takes longer to repeat and looks less like a machine."
+    },
+    {
+     "type": "know",
+     "title": "Cycles",
+     "text": "A walk is a cycle of two steps: left foot, right foot, and you are back in the pose you began with. Many people walk at about two steps a second, so one walk cycle lasts about a second. On twos, that is about 12 drawings. Draw those 12 well and the character can walk for an hour.\n\nA loop works only if the join is hidden. The gap from the last drawing to the first must be the same kind of gap as all the others. That is why you brought your ball back in before slice 12.\n\nMovements that repeat are everywhere, and each has its own length of cycle: a heartbeat, a breath, a day, a year. A swing or a pendulum is a cycle that slows at each end and is fastest in the middle. That is slow in and slow out again, made by the pull of Earth.",
+     "unit": "sci.motion.kinds-of-motion"
+    },
+    {
+     "type": "math",
+     "title": "Sharing a full turn",
+     "text": "To put pictures evenly round a wheel, share 360 degrees equally among them.",
+     "worked": [
+      {
+       "t": "12 pictures.",
+       "eq": "360 ÷ 12 = 30 degrees"
+      },
+      {
+       "t": "8 pictures.",
+       "eq": "360 ÷ 8 = 45 degrees"
+      },
+      {
+       "t": "10 pictures.",
+       "eq": "360 ÷ 10 = 36 degrees"
+      },
+      {
+       "t": "When do a 12-loop and an 8-loop start together again? Count in twelves: 12, 24, 36. Count in eights: 8, 16, 24. The first number in both lists is 24."
+      },
+      {
+       "t": "360 can be shared equally in 24 different ways: by 1, 2, 3, 4, 5, 6, 8, 9, 10, 12 and more. Sky-watchers in Babylon, in what is now Iraq, counted in sixties more than two thousand years ago, and the 360 parts of a circle are usually traced back to them."
+      }
+     ],
+     "ask": [
+      {
+       "q": "How wide is each slice of a wheel with 6 pictures?",
+       "a": "360 ÷ 6 = 60 degrees.",
+       "hint": "Half as many slices as 12, so each is twice as wide."
+      },
+      {
+       "q": "A wheel has slices 40 degrees wide. How many pictures does it hold?",
+       "a": "360 ÷ 40 = 9 pictures.",
+       "hint": "How many forties make 360?"
+      },
+      {
+       "q": "A 12-loop and a 9-loop start together. After how many drawings do they start together again?",
+       "a": "36. Twelves: 12, 24, 36. Nines: 9, 18, 27, 36.",
+       "hint": "Write out both lists until a number appears in both."
+      }
+     ],
+     "unit": "math.fractions.fractions-of-a-whole"
+    },
+    {
+     "type": "people",
+     "who": "Joseph Plateau",
+     "when": "1801 to 1883; his picture wheel dates from 1832",
+     "where": "Brussels and Ghent, Belgium",
+     "text": "Joseph Plateau studied what the eye does with light that comes and goes. In 1832 he made a card wheel with slots round the edge and a drawing beside each slot, looked at in a mirror, just like yours. It was the first device to give a real feeling of movement from drawings. In the same months Simon Stampfer in Vienna invented the same thing without knowing of Plateau.\n\nAs a young man Plateau had stared at the Sun for many seconds to study the glow it left in his eyes. By 1843 he was blind. For a long time people blamed the Sun, and doctors today think an illness of the eye is more likely. Either way: never look at the Sun. He went on doing science for forty more years, on soap films, with members of his family and his fellow scientists doing the looking and reporting to him.",
+     "credit": "The people who were Plateau's eyes for forty years, among them his son Félix and his son-in-law Gustaaf Van der Mensbrugghe, are seldom named beside the results they saw."
+    },
+    {
+     "type": "history",
+     "title": "Spinning picture toys",
+     "text": "1825: a card with a picture on each side, spun on strings, is sold in London by the doctor John Ayrton Paris. It is called the thaumatrope, the wonder-turner. You made one in the second sitting. Who thought of it first is not agreed.\n\n1832 and 1833: Joseph Plateau and Simon Stampfer, each alone, make the slotted picture wheel.\n\n1834: William George Horner in England describes a drum with slots in its side and a strip of pictures inside. From the 1860s it is sold in many countries as the zoetrope, the wheel of life.\n\n1877: Émile Reynaud in Paris replaces the slots with a ring of small mirrors, which gives a brighter picture with far less flicker. He calls it the praxinoscope.\n\n1892: Reynaud paints about 500 pictures on a long band, and shows them with a lantern to an audience in a Paris museum as a moving story, Pauvre Pierrot. That is three years before the Lumière brothers' first film show in 1895.",
+     "when": "1825 to 1892"
+    },
+    {
+     "type": "notebook",
+     "prompt": "Stick your wheel into your book with one pin or one dab of glue in the centre, so that it still turns. Beside it write: 360 ÷ 12 = 30. Then list five things in your life that go in cycles, and how long one round of each takes.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "stopmotion",
+   "n": 8,
+   "title": "Toys that move by themselves",
+   "question": "How do clay and toys move in a film when nobody is touching them?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "So far you have drawn every picture. There is another way: take real things and photograph them. Stand a toy on a table and take a photo. Move the toy a tiny bit and take another. Do that again and again, and play the photos quickly. The toy walks, and no hand is ever seen, because the hand only came in between the photos. This is called stop-motion. It works with clay, toys, cut paper, sand, grains of dal, and even people.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M6 62L114 62"
+       ],
+       [
+        "soft",
+        "M10 50H32V62H10Z"
+       ],
+       [
+        "soft",
+        "M12 40H30V50H12Z"
+       ],
+       [
+        "dark",
+        "M18 14H23V40H18Z"
+       ],
+       [
+        "fill",
+        "M19.2 20A1.3 1.3 0 1 0 21.8 20A1.3 1.3 0 1 0 19.2 20Z"
+       ],
+       [
+        "thin",
+        "M24 20L104 44M24 20L104 62"
+       ],
+       [
+        "fill",
+        "M70 50H78V62H70Z"
+       ],
+       [
+        "fill",
+        "M70 46A4 4 0 1 0 78 46A4 4 0 1 0 70 46Z"
+       ],
+       [
+        "cut",
+        "M60 60L60 64M66 60L66 64M72 60L72 64M78 60L78 64M84 60L84 64M90 60L90 64"
+       ],
+       [
+        "cut",
+        "M80 40L92 40M89.4 41.4L92 40L89.4 38.6"
+       ]
+      ],
+      "text": [
+       [
+        21,
+        9,
+        "phone"
+       ],
+       [
+        21,
+        72,
+        "books"
+       ],
+       [
+        76,
+        34,
+        "toy"
+       ],
+       [
+        76,
+        72,
+        "one mark for each photo"
+       ],
+       [
+        84,
+        12,
+        "what the camera sees"
+       ]
+      ],
+      "caption": "A phone propped upright on a pile of books, looking along a table at a small toy. Marks on the table show where the toy will stand for each photo."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A blink film, then a photo film",
+     "need": "A small toy, eraser or coin, a table, and a helper. If you have the use of a phone with a camera: the phone, a pile of books to lean it on, and a spoonful of dal or small buttons.",
+     "steps": [
+      {
+       "t": "The blink film needs no camera. Your helper sits facing the table and shuts their eyes. Put the toy at the left edge."
+      },
+      {
+       "t": "Say 'open'. Your helper opens their eyes for one moment and shuts them again. Move the toy two finger-widths to the right, then say 'open' again. Do this 12 times. Ask your helper what they saw the toy do. Then swap places."
+      },
+      {
+       "t": "The photo film. Lean the phone against the books so that it cannot slip, and do not touch it again except to tap the button. Take one photo of the toy."
+      },
+      {
+       "t": "Move the toy one finger-width and take the next photo. Keep your hands and your shadow out of the picture. Take 24 photos."
+      },
+      {
+       "t": "Open the photos and swipe through them quickly with your thumb, or hold the arrow key. Your toy moves."
+      },
+      {
+       "t": "Now scatter the dal on the table. Over 12 photos, nudge the grains a little each time until they spell the first letter of your name."
+      }
+     ],
+     "record": [
+      {
+       "k": "photos",
+       "label": "Photos in your longest film",
+       "unit": "photos"
+      },
+      {
+       "k": "saw",
+       "label": "What your helper said the toy did in the blink film",
+       "unit": ""
+      }
+     ],
+     "safety": "Use a phone only with a grown-up's permission, and lean it where it cannot fall. Swipe at a gentle speed and keep the room light steady, so that nothing flashes. Dal and buttons stay on the table, away from babies' mouths."
+    },
+    {
+     "type": "predict",
+     "q": "Half-way through your photo film a cloud covers the Sun, and the room is dimmer for six photos. What will you see when the film plays?",
+     "options": [
+      "Nothing different",
+      "The whole picture goes dark and bright again",
+      "The toy moves faster"
+     ],
+     "answer": 1,
+     "why": "The picture dips dark and comes back. The camera records everything that changes between photos, not only the thing you meant to move. That is why stop-motion animators cover the windows and work by lamps that stay the same all day."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How far the toy moves between photos",
+      "min": 1,
+      "max": 40,
+      "start": 5,
+      "unit": "mm",
+      "show": [
+       {
+        "at": [
+         1,
+         3
+        ],
+        "say": "A slow creep. Good for something heavy, sleepy or careful. Crossing a 60 cm table would take 200 photos or more."
+       },
+       {
+        "at": [
+         4,
+         10
+        ],
+        "say": "A gentle walk. The steps join easily into smooth movement."
+       },
+       {
+        "at": [
+         11,
+         25
+        ],
+        "say": "Quick. The toy dashes, and the movement begins to look jerky."
+       },
+       {
+        "at": [
+         26,
+         40
+        ],
+        "say": "Too far for a small toy. The steps stop joining. The toy seems to vanish from one place and appear in another."
+       }
+      ]
+     },
+     "do": "Slide the size of the move from 1 mm up to 40 mm and read what the film will look like.",
+     "see": "Remember the two lights in the second sitting? Your brain joins two pictures into one movement when the thing has stepped only a short way. Make the step too big and the joining stops. That is how film-makers make things pop from place to place."
+    },
+    {
+     "type": "know",
+     "title": "Everything that changes becomes movement",
+     "text": "In stop-motion the camera is a strict witness. If the toy moves between photos, the toy moves in the film. If the camera is nudged, the whole world jumps. If the light changes, the film flickers. If your sleeve drags a grain of dal, that grain comes alive. So the first skill is stillness: hold everything still except the one thing you mean to move.\n\nA camera stand with three legs helps. Three feet always all touch the ground, even where the ground is bumpy. A stool with four legs can rock.\n\nPuppets made for stop-motion films often have a wire or metal skeleton inside, with joints, so that they hold any pose. Clay holds a pose by itself and can change shape, so it can squash and stretch for real.\n\nIt is slow work. At 12 or 24 photos for every second, with each one set by hand, the makers of big clay films often finish only a few seconds in a day.",
+     "unit": "sci.motion.describing-motion"
+    },
+    {
+     "type": "math",
+     "title": "Planning the photos",
+     "text": "Plan a stop-motion film at 12 photos for every second.",
+     "worked": [
+      {
+       "t": "A film 10 seconds long.",
+       "eq": "10 × 12 = 120 photos"
+      },
+      {
+       "t": "If each photo takes 20 seconds to set up.",
+       "eq": "120 × 20 = 2,400 seconds"
+      },
+      {
+       "t": "Change seconds to minutes.",
+       "eq": "2,400 ÷ 60 = 40 minutes"
+      },
+      {
+       "t": "A toy must cross 60 cm of table in 2 seconds. That is 24 photos.",
+       "eq": "60 ÷ 24 = 2½ cm each move"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You took {photos} photos. Played at 12 a second, how long is your film?",
+       "a": "Divide your photos by 12. For 24 photos: 2 seconds. For 36: 3 seconds.",
+       "hint": "How many twelves?"
+      },
+      {
+       "q": "A film of 5 seconds at 12 photos a second: how many photos?",
+       "a": "5 × 12 = 60 photos.",
+       "hint": "Count in twelves five times."
+      },
+      {
+       "q": "A clay snail must cross 24 cm in 4 seconds at 12 photos a second. How far does the snail move each time?",
+       "a": "4 × 12 = 48 photos, and 24 ÷ 48 = half a centimetre.",
+       "hint": "Find the number of photos first."
+      }
+     ],
+     "unit": "math.number-sense.counting"
+    },
+    {
+     "type": "people",
+     "who": "Nina Sabnani with the artists of Kala Raksha; and Dhimant Vyas",
+     "when": "Tanko Bole Chhe, 2009; Taare Zameen Par, 2007",
+     "where": "Kutch in Gujarat; Mumbai",
+     "text": "Nina Sabnani is an animator and teacher who makes films together with traditional artists. For Tanko Bole Chhe, which means The Stitches Speak, she worked with women of Kutch who do appliqué and embroidery with the Kala Raksha trust. Their stitched cloth figures were moved and photographed a little at a time, and the women tell the story in their own voices: where they came from, what they lived through, and how they came to make their own designs.\n\nDhimant Vyas shaped the opening titles of the Hindi film Taare Zameen Par out of clay, photo by photo. About three minutes on the screen took him weeks of planning and making.",
+     "credit": "In most animated films only the director is remembered. In Tanko Bole Chhe the artists whose hands made the pictures are also the ones who speak."
+    },
+    {
+     "type": "history",
+     "title": "Matchsticks at play",
+     "text": "Dhundiraj Govind Phalke, known as Dadasaheb Phalke, made India's first long story film, Raja Harishchandra, in 1913. A few years later, somewhere between 1915 and 1917, he is said to have made a short film called Agkadyanchi Mouj, which is Marathi for matchsticks having fun, by moving matchsticks a little between each turn of the camera. If so, it was one of the first animated films made in India.\n\nNo copy of it is known to exist. We know of it only from what people wrote. A great many early films, from every country, have been lost in the same way, so the history of animation has holes in it that may never be filled.",
+     "when": "about 1915 to 1917"
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write how many photos you took and how long your film ran. Draw the setting from above: the table, the camera, the lamp or window, and the path your toy walked. Mark one thing you would hold stiller next time.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "shadows",
+   "n": 9,
+   "title": "Shadows that tell stories",
+   "question": "Who made pictures move before there were cameras?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Long before film, people in India sat in the dark and watched pictures move. A white cloth is stretched tight. Behind it burns a row of oil lamps. Between the lamps and the cloth, puppeteers hold flat puppets of leather, scraped so thin that lamplight glows through their colours. The audience, on the other side, sees large glowing shadows that walk, fight and speak, to singing and drums, sometimes all night.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M6 70L114 70"
+       ],
+       [
+        "fill",
+        "M10.5 44A3.5 3.5 0 1 0 17.5 44A3.5 3.5 0 1 0 10.5 44Z"
+       ],
+       [
+        "dark",
+        "M11 48H17V70H11Z"
+       ],
+       [
+        "cut",
+        "M52 30L52 58"
+       ],
+       [
+        "fill",
+        "M49 27A3 3 0 1 0 55 27A3 3 0 1 0 49 27Z"
+       ],
+       [
+        "cut",
+        "M52 36L59 31"
+       ],
+       [
+        "thin",
+        "M14 44L96 4M14 44L96 76"
+       ],
+       [
+        "paper",
+        "M95 2H98V78H95Z"
+       ],
+       [
+        "soft",
+        "M98 10H102V68H98Z"
+       ]
+      ],
+      "text": [
+       [
+        14,
+        36,
+        "lamp"
+       ],
+       [
+        52,
+        66,
+        "puppet"
+       ],
+       [
+        84,
+        40,
+        "cloth"
+       ],
+       [
+        108,
+        40,
+        "you"
+       ],
+       [
+        46,
+        8,
+        "light goes straight"
+       ]
+      ],
+      "caption": "A side view of a shadow theatre. A small lamp is on the left. A puppet on a stick stands between the lamp and a white cloth. Straight lines of light pass the top and bottom of the puppet and spread out, so the shadow on the cloth is taller than the puppet. The audience sits on the other side of the cloth."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A jointed shadow puppet",
+     "need": "Thin card from a cereal box, a pencil, thread, sticky tape, two thin sticks (ice-cream sticks, straws or old pencils), a torch or a phone light, a white wall or a bedsheet, a ruler, and a grown-up with scissors and a needle.",
+     "steps": [
+      {
+       "t": "Draw a figure on the card with the head and body in one piece. Draw one arm separately, in two pieces: shoulder to elbow, and elbow to hand."
+      },
+      {
+       "t": "A grown-up cuts the pieces out and pricks a small hole at the shoulder and at each end of the elbow. You join them: push thread through the two holes and tie a fat knot on each side, loose enough for the joint to swing.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "fill",
+          "M40 24L56 24L60 58L36 58Z"
+         ],
+         [
+          "fill",
+          "M42 16A6 6 0 1 0 54 16A6 6 0 1 0 42 16Z"
+         ],
+         [
+          "fill",
+          "M54 26L74 34L73 38L53 31Z"
+         ],
+         [
+          "fill",
+          "M74 34L90 22L92 25L76 38Z"
+         ],
+         [
+          "paper",
+          "M53.4 28A1.6 1.6 0 1 0 56.6 28A1.6 1.6 0 1 0 53.4 28Z"
+         ],
+         [
+          "paper",
+          "M72.4 36A1.6 1.6 0 1 0 75.6 36A1.6 1.6 0 1 0 72.4 36Z"
+         ],
+         [
+          "cut",
+          "M48 58L48 78"
+         ],
+         [
+          "cut",
+          "M90 24L104 78"
+         ],
+         [
+          "cut",
+          "M82 12A22 22 0 0 1 98 30"
+         ]
+        ],
+        "text": [
+         [
+          22,
+          28,
+          "shoulder knot"
+         ],
+         [
+          78,
+          50,
+          "elbow knot"
+         ],
+         [
+          34,
+          72,
+          "stick 1"
+         ],
+         [
+          110,
+          60,
+          "stick 2"
+         ],
+         [
+          100,
+          12,
+          "hand's arc"
+         ]
+        ],
+        "caption": "A card puppet with a head and body in one piece and an arm in two pieces. Thread knots join the arm at the shoulder and the elbow. One stick holds the body and a second stick moves the hand, which swings along a curve."
+       }
+      },
+      {
+       "t": "Tape one stick to the body and the other to the hand."
+      },
+      {
+       "t": "Dim the room. Stand the torch on a table, pointing at the wall, about 2 metres away from it. Hold your puppet between them and move the hand stick. Watch the path of the hand's shadow."
+      },
+      {
+       "t": "Measure your puppet's height. Hold the puppet one hand-span from the wall and ask someone to measure the height of the shadow. Then hold the puppet half-way between the torch and the wall and measure the shadow again."
+      }
+     ],
+     "record": [
+      {
+       "k": "tall",
+       "label": "Height of your puppet",
+       "unit": "cm"
+      },
+      {
+       "k": "near",
+       "label": "Height of the shadow, puppet close to the wall",
+       "unit": "cm"
+      },
+      {
+       "k": "half",
+       "label": "Height of the shadow, puppet half-way",
+       "unit": "cm"
+      }
+     ],
+     "safety": "A grown-up does the cutting and the pricking. Use a torch or a phone light, never a candle or an oil lamp. Do not shine the light into anyone's eyes."
+    },
+    {
+     "type": "predict",
+     "q": "Your puppet is exactly half-way between a small torch and the wall. How tall is the shadow?",
+     "options": [
+      "The same height as the puppet",
+      "About twice as tall as the puppet",
+      "About half as tall as the puppet"
+     ],
+     "answer": 1,
+     "why": "About twice as tall. The light fans out in straight lines from the torch. By the time it has gone twice as far, the fan is twice as wide. If your own measurement was not quite double, the size of the torch's front or a slanting hand will do that."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How far the puppet is from the torch (the wall is 200 cm from the torch)",
+      "min": 20,
+      "max": 200,
+      "start": 100,
+      "unit": "cm",
+      "show": [
+       {
+        "at": [
+         20,
+         39
+        ],
+        "say": "Very near the torch. At 20 cm a puppet 20 cm tall throws a shadow 200 cm tall, as tall as the wall. The shadow is huge and its edge is blurred."
+       },
+       {
+        "at": [
+         40,
+         79
+        ],
+        "say": "At 40 cm the shadow is 100 cm tall, five times the puppet. At 50 cm it is 80 cm, four times."
+       },
+       {
+        "at": [
+         80,
+         149
+        ],
+        "say": "At 100 cm, half-way, the shadow is 40 cm tall: twice the puppet."
+       },
+       {
+        "at": [
+         150,
+         200
+        ],
+        "say": "Near the wall. At 200 cm the puppet touches the wall and the shadow is 20 cm tall, the puppet's own size, with a sharp edge."
+       }
+      ]
+     },
+     "do": "Slide the puppet from near the torch to the wall and read how tall the shadow of a 20 cm puppet becomes.",
+     "see": "A puppeteer makes a character grow into a giant or shrink away only by stepping towards the lamp or towards the cloth. No lens is needed. It is the oldest zoom there is."
+    },
+    {
+     "type": "know",
+     "title": "Straight lines and swinging joints",
+     "text": "Light travels in straight lines. The puppet blocks some of the light, and the lines that just miss its edges carry on to the wall and mark the edge of the shadow. Because those lines spread apart as they go, the shadow is bigger than the puppet, and it is bigger still when the puppet is closer to the light.\n\nThe edge blurs near the torch because a torch is not one point. Light from one side of its front and light from the other side make two shadows that do not quite match.\n\nNow the joints. Your puppet's hand is tied to the elbow, and the elbow to the shoulder. A thing tied at one end can only swing round that end, so the hand's shadow moved along curves. Your own arm is the same: bones are stiff and turn at joints, so your hand, your foot and your head all travel in curves. Animators call these curves arcs. A hand drawn moving along a straight line looks like a machine. Along an arc, it looks alive.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M10 40L110 6M10 40L110 74"
+       ],
+       [
+        "fill",
+        "M7.5 40A2.5 2.5 0 1 0 12.5 40A2.5 2.5 0 1 0 7.5 40Z"
+       ],
+       [
+        "cut",
+        "M60 23L60 57"
+       ],
+       [
+        "red",
+        "M110 6L110 74"
+       ],
+       [
+        "cut",
+        "M10 78L60 78M10 76L10 80M60 76L60 80"
+       ]
+      ],
+      "text": [
+       [
+        12,
+        30,
+        "torch"
+       ],
+       [
+        60,
+        16,
+        "puppet"
+       ],
+       [
+        96,
+        40,
+        "shadow"
+       ],
+       [
+        35,
+        73,
+        "half-way"
+       ],
+       [
+        86,
+        78,
+        "wall"
+       ]
+      ],
+      "caption": "A torch on the left, a puppet half-way to the wall, and the wall on the right. Straight lines from the torch pass the top and bottom of the puppet and reach the wall twice as far apart. The shadow is twice as tall as the puppet."
+     },
+     "unit": "sci.light.shadows"
+    },
+    {
+     "type": "math",
+     "title": "Shadow sums",
+     "text": "The shadow's height is the puppet's height times a number. Find that number by dividing the torch-to-wall distance by the torch-to-puppet distance.",
+     "worked": [
+      {
+       "t": "The wall is 200 cm from the torch. The puppet is at 100 cm.",
+       "eq": "200 ÷ 100 = 2"
+      },
+      {
+       "t": "A 20 cm puppet throws a shadow 2 times as tall.",
+       "eq": "20 × 2 = 40 cm"
+      },
+      {
+       "t": "Move the puppet to 50 cm from the torch.",
+       "eq": "200 ÷ 50 = 4"
+      },
+      {
+       "t": "The shadow is now 4 times as tall.",
+       "eq": "20 × 4 = 80 cm"
+      }
+     ],
+     "ask": [
+      {
+       "q": "The same puppet is held 40 cm from the torch. How tall is the shadow?",
+       "a": "200 ÷ 40 = 5, and 20 × 5 = 100 cm.",
+       "hint": "First find how many times 40 goes into 200."
+      },
+      {
+       "q": "Your puppet is {tall} cm tall and its half-way shadow was {half} cm. How many times as tall is that?",
+       "a": "Divide the shadow by the puppet. It should come out close to 2.",
+       "hint": "Bigger ÷ smaller."
+      },
+      {
+       "q": "Where must you hold a 20 cm puppet to get a shadow 200 cm tall?",
+       "a": "The shadow is 10 times as tall, so the puppet is at 200 ÷ 10 = 20 cm from the torch.",
+       "hint": "How many times as tall is the shadow?"
+      }
+     ],
+     "unit": "math.length.comparing-length"
+    },
+    {
+     "type": "people",
+     "who": "Rajitha Ramachandra Pulavar and the women's troupe of Koonathara",
+     "when": "The first all-women show was on 25 December 2021",
+     "where": "Palakkad district, Kerala",
+     "text": "Tholpavakoothu is the shadow theatre of central Kerala. It tells the Ramayana in the words of the Tamil poet Kamban, in special long theatre houses beside temples of the goddess Bhadrakali, through many nights each year. By custom only men of the puppeteer families performed it. Rajitha Ramachandra Pulavar grew up in one of those families and learned the verses, the voices and the puppet-making from her father, Ramachandra Pulavar. She began to perform, trained other women, and formed a troupe in which women do everything: make the puppets, sing, speak and hold the shadows. Their shows tell new stories as well, about women's lives.",
+     "credit": "News reports call her the first woman to perform and to lead a troupe in this art. The women of puppeteer families were long kept behind the scenes, and their work there went unrecorded."
+    },
+    {
+     "type": "people",
+     "who": "Lotte Reiniger",
+     "when": "1899 to 1981; her long film was made from 1923 to 1926",
+     "where": "Berlin, Germany",
+     "text": "Lotte Reiniger cut figures out of black card with small scissors, astonishingly fast, and joined them at the shoulders, elbows, knees and wrists with tiny hinges, much like your puppet. She admired Chinese shadow theatre and wanted to bring that kind of picture to film. She laid her figures on a glass table lit from underneath, with a camera looking down, and moved them a little for every single frame. This joined shadow puppetry to stop-motion.\n\nWith a small team, among them her husband Carl Koch, she made The Adventures of Prince Achmed, finished in 1926. It is the oldest long animated film that still exists. To give depth, they put scenery on several sheets of glass at different heights, years before big studios built machines to do that.",
+     "credit": "For decades books said that the first long animated film was Walt Disney's Snow White of 1937. Prince Achmed is eleven years older. Older still were two long films by Quirino Cristiani in Argentina, the first in 1917, which have been lost."
+    },
+    {
+     "type": "history",
+     "title": "Shadow theatres and picture scrolls",
+     "text": "Shadow theatre lives in many parts of India. Tholu Bommalata in Andhra Pradesh and Telangana uses large painted puppets with many joints. Togalu Gombeyaata is its sister art in Karnataka, and Tolu Bommalattam in Tamil Nadu. Ravanachhaya in Odisha uses puppets with no joints and no colour, only bold black shadow. Beyond India there are wayang kulit in Java and Bali, shadow plays in China, and Karagöz in Turkey. Historians do not agree on where shadow theatre began. India, China and Central Asia have each been proposed.\n\nIndia also has storytellers who show pictures in order, with a voice. In Bengal, the patuas unroll a long painted scroll one scene at a time and sing what happens; in the village of Naya many of them today are women. In Telangana, Cheriyal scrolls are shown the same way. In Rajasthan a huge cloth called a phad is lit scene by scene with a lamp while the story is sung. Each scene in its turn, with words and music: an animator calls that a storyboard.",
+     "when": "many hundreds of years old; the beginnings are not known"
+    },
+    {
+     "type": "notebook",
+     "prompt": "Trace round your puppet, mark the knots, and draw the arc that the hand follows. Write your three measurements. Then draw one scene from a story you know as a shadow: only outlines, no faces. Which outline tells you who is who?",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "sound",
+   "n": 10,
+   "title": "Sound and picture together",
+   "question": "Why does a film feel real only when the sound fits?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Watch one minute of any cartoon with the sound turned off. Then play the same minute with your eyes shut. Each half feels thin on its own. Put together, a footstep lands, a door has weight, a joke works. Animators plan sound as carefully as drawings. Very often the voices are recorded first, and the mouths are drawn afterwards to fit them, frame by frame.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M6 20H114V60H6Z"
+       ],
+       [
+        "dark",
+        "M6 20H114V25H6Z"
+       ],
+       [
+        "dark",
+        "M6 55H114V60H6Z"
+       ],
+       [
+        "thin",
+        "M12 28H30V52H12Z"
+       ],
+       [
+        "fill",
+        "M18.5 46A2.5 2.5 0 1 0 23.5 46A2.5 2.5 0 1 0 18.5 46Z"
+       ],
+       [
+        "thin",
+        "M34 28H52V52H34Z"
+       ],
+       [
+        "fill",
+        "M40.5 42A2.5 2.5 0 1 0 45.5 42A2.5 2.5 0 1 0 40.5 42Z"
+       ],
+       [
+        "thin",
+        "M56 28H74V52H56Z"
+       ],
+       [
+        "fill",
+        "M62.5 38A2.5 2.5 0 1 0 67.5 38A2.5 2.5 0 1 0 62.5 38Z"
+       ],
+       [
+        "thin",
+        "M78 28H96V52H78Z"
+       ],
+       [
+        "fill",
+        "M84.5 34A2.5 2.5 0 1 0 89.5 34A2.5 2.5 0 1 0 84.5 34Z"
+       ],
+       [
+        "red",
+        "M100 28L102.4 29L101.7 30L97.4 31L96.5 32L100.8 33L103.2 34L100.8 35L98.6 36L98 37L101.4 38L103.8 39L100.4 40L96.5 41L98.1 42L101.4 43L101.7 44L99.7 45L96.5 46L98.4 47L103 48L103 49L99 50L97.9 51L99.6 52"
+       ],
+       [
+        "thin",
+        "M94 26L94 54"
+       ]
+      ],
+      "text": [
+       [
+        48,
+        14,
+        "pictures"
+       ],
+       [
+        101,
+        14,
+        "sound"
+       ],
+       [
+        60,
+        72,
+        "side by side on one strip of film"
+       ]
+      ],
+      "caption": "A strip of film. Four frames in a row show a ball rising. Along one edge of the same strip runs a thin wavy line. That line is the sound."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Be the sound-maker",
+     "need": "Two halves of a coconut shell or two steel tumblers, a tin with a spoonful of rice or dal, a cloth, a big sheet of stiff card or thin plastic, and a helper. For the last step: two steel plates or a drum, and a long open space such as a playground.",
+     "steps": [
+      {
+       "t": "Hooves: tap the two shells or tumblers on a table, one after the other, in a trotting beat. Rain: tilt the rice slowly round the tin. Wings: flap the cloth. Thunder: hold the big sheet by one edge and wobble it."
+      },
+      {
+       "t": "Your helper acts something without a sound: walking on the spot, knocking on a door, pouring water. You stand behind them and make each sound at exactly the right moment."
+      },
+      {
+       "t": "Now make every sound a little late, on purpose. Then a little early. Ask a watcher which felt worse."
+      },
+      {
+       "t": "Swap. Play your flipbook or your photo film from before while your helper makes the sounds for it."
+      },
+      {
+       "t": "The far bang. In a long open space, your helper walks about 100 big steps away, holds the two plates high and bangs them together once. Watch the plates and listen. Do it three times."
+      }
+     ],
+     "record": [
+      {
+       "k": "best",
+       "label": "The sound you made that fitted best",
+       "unit": ""
+      },
+      {
+       "k": "late",
+       "label": "From far away, did you hear the bang after you saw it? (yes or no)",
+       "unit": ""
+      },
+      {
+       "k": "worse",
+       "label": "Which felt worse: sound too early or sound too late?",
+       "unit": ""
+      }
+     ],
+     "safety": "Choose an open space away from roads, and keep the bangs few and not too loud for the people and other animals living nearby."
+    },
+    {
+     "type": "predict",
+     "q": "Your helper stands 170 metres away and bangs the plates. You see the plates meet. When does the sound reach you?",
+     "options": [
+      "At the same instant",
+      "About half a second later",
+      "About five seconds later"
+     ],
+     "answer": 1,
+     "why": "About half a second later. Sound in air covers roughly 340 metres every second, so 170 metres takes half of a second. The light from the plates reaches you almost at once. If you said the same instant, that is how it feels for everything close by, where the gap is too short to notice."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "wave",
+      "freq": [
+       1,
+       10,
+       3
+      ],
+      "amp": [
+       1,
+       10,
+       5
+      ]
+     },
+     "do": "Make the waves crowd together, then spread out. Then make them tall, then small.",
+     "see": "Sound is a wave of tiny pushes in the air. Crowded waves are a high note and spread-out waves a low note. Tall waves are loud and small ones are soft. On a strip of film, sound was stored as exactly this: a wavy line running beside the pictures, read by a beam of light."
+    },
+    {
+     "type": "know",
+     "title": "Two messengers and one moment",
+     "text": "When the plates bang, two messengers set out towards you. Light travels about 300,000 kilometres in a second. Sound in air travels about 340 metres in a second, a little more on a hot day. The light always wins.\n\nUp close, the gap between them is tiny, and your brain does something useful: sights and sounds that arrive within a small slice of time of each other are joined into one event. A film depends on this, because the picture comes from a screen and the sound from a speaker somewhere else.\n\nThe joining is kinder to late sound than to early sound. People who test television pictures have found that watchers notice a voice that comes too early sooner than one that comes equally late. In the world outside, sound never arrives before the sight, so early sound is something a brain never meets.\n\nSeeing can even change what you hear. In 1976 Harry McGurk and John MacDonald played the sound 'ba' over a film of a face saying 'ga'. Many people heard 'da', which is neither. Your brain builds one world out of everything it receives.",
+     "unit": "sci.sound.sound-moves"
+    },
+    {
+     "type": "math",
+     "title": "How far sound goes in one frame",
+     "text": "Film runs at 24 frames a second, and sound goes about 340 metres in a second. So you can measure a sound's lateness in frames.",
+     "worked": [
+      {
+       "t": "In one frame, sound travels 340 metres shared among 24 frames.",
+       "eq": "340 ÷ 24 = about 14 metres"
+      },
+      {
+       "t": "A drummer 14 metres from you is heard one frame late."
+      },
+      {
+       "t": "Your helper at 170 metres.",
+       "eq": "170 ÷ 340 = half a second"
+      },
+      {
+       "t": "Half a second of film.",
+       "eq": "24 ÷ 2 = 12 frames late"
+      },
+      {
+       "t": "Words too. Lakshmi says 'va-nak-kam', three beats, in one second. On twos she has 12 drawings.",
+       "eq": "12 ÷ 3 = 4 drawings for each beat"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You see lightning and count 3 seconds before the thunder. About how far away was the lightning?",
+       "a": "3 × 340 = 1,020 metres, which is about 1 kilometre.",
+       "hint": "Sound goes 340 metres every second."
+      },
+      {
+       "q": "A bell is rung 34 metres from you. What part of a second late is the sound?",
+       "a": "34 ÷ 340 = one tenth of a second. That is between 2 and 3 frames of film.",
+       "hint": "340 is ten times 34."
+      },
+      {
+       "q": "A character says a word of 2 beats in half a second. On twos, how many drawings for each beat?",
+       "a": "Half a second is 6 drawings, and 6 ÷ 2 = 3 drawings for each beat.",
+       "hint": "First find the drawings in half a second."
+      }
+     ],
+     "unit": "math.fractions.halves-and-quarters"
+    },
+    {
+     "type": "people",
+     "who": "Daphne Oram and Norman McLaren",
+     "when": "Oram 1925 to 2003; McLaren 1914 to 1987",
+     "where": "Kent in England; Montreal in Canada",
+     "text": "If sound on film is a wavy line, could a person draw the line and make a sound that no instrument ever played? Norman McLaren, whom you met in the fourth sitting, did exactly that. He drew and scratched marks along the sound edge of the film, and the projector played them as clicks, hums and tunes. Now sound and picture were both made by the same hand, frame by frame.\n\nDaphne Oram, a composer and sound engineer, went further. From the late 1950s she built a machine she called Oramics. She painted shapes on clear strips of film, and the machine turned them into music: one strip for how high, one for how loud, one for the kind of sound.",
+     "credit": "Daphne Oram helped to start a famous sound workshop at the BBC and left within a year to build her own machine. Her name was missing from most histories of electronic music until long after her death. Before both of them, experimenters in the Soviet Union and Rudolf Pfenninger in Germany had drawn sound on film around 1930."
+    },
+    {
+     "type": "history",
+     "title": "When pictures learned to make a noise",
+     "text": "The first films had no sound of their own. In India as elsewhere, musicians sat near the screen and played, with a harmonium, a tabla or a piano.\n\nIn the middle of the 1920s the Fleischer studio in New York made short sing-along cartoons with sound recorded on the film. In 1928 Walt Disney's studio released Steamboat Willie, in which every movement was matched to the music, beat for beat. It was not the first cartoon with sound, though it is often called that. It was the one that made everybody want sound.\n\nIn 1929 Jack Foley, at a studio in California, began performing footsteps, rustling cloth and closing doors while he watched the film, so that the sounds fitted the picture exactly. People who do this work, all over the world, are still called Foley artists. You were one today.",
+     "when": "1920s"
+    },
+    {
+     "type": "open",
+     "q": "Why does seeing a mouth change what we hear?",
+     "views": [
+      {
+       "who": "Harry McGurk and John MacDonald (1976)",
+       "view": "Hearing and seeing are blended early and without our choosing. We cannot switch the blending off, even when we know the trick."
+      },
+      {
+       "who": "Kaoru Sekiyama and Yoh'ichi Tohkura in Japan (early 1990s)",
+       "view": "The effect was weaker in the Japanese listeners they tested than in English-speaking ones. The language and habits a person grows up with may shape how much the eyes are trusted."
+      },
+      {
+       "who": "Researchers who have since tested very large groups",
+       "view": "People differ enormously. Some nearly always hear the blended sound and some almost never do, and nobody can yet fully say why."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make a sound list for your own film: every moment that needs a sound, and what in your home will make it. Write which felt worse, early sound or late sound, and how far sound travels during one frame of film.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "people",
+   "n": 11,
+   "title": "The hands behind the pictures",
+   "question": "Who made the cartoons I love, and whose names were left off?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "At the end of an animated film the names roll past for many minutes. For most of the last hundred years a drawn film was built in layers by many hands. One artist drew the movement in pencil on paper. Another traced each drawing in ink onto a clear sheet called a cel. A third turned the cel over and painted the colours on its back. Then each cel was laid over a painted background and photographed, one frame at a time. Today you do the two jobs whose workers were hardly ever named.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M14 60L74 60L94 74L34 74Z"
+       ],
+       [
+        "paper",
+        "M14 40L74 40L94 54L34 54Z"
+       ],
+       [
+        "paper",
+        "M14 20L74 20L94 34L34 34Z"
+       ],
+       [
+        "fill",
+        "M50 47A4 4 0 1 0 58 47A4 4 0 1 0 50 47Z"
+       ],
+       [
+        "thin",
+        "M50 27A4 4 0 1 0 58 27A4 4 0 1 0 50 27Z"
+       ],
+       [
+        "dark",
+        "M50 2H58V10H50Z"
+       ],
+       [
+        "cut",
+        "M54 11L54 17M52.6 14.4L54 17L55.4 14.4"
+       ]
+      ],
+      "text": [
+       [
+        104,
+        28,
+        "ink: lines"
+       ],
+       [
+        103,
+        48,
+        "paint: back"
+       ],
+       [
+        104,
+        68,
+        "background"
+       ],
+       [
+        72,
+        6,
+        "camera"
+       ]
+      ],
+      "caption": "Three flat sheets stacked with gaps between them, seen from the side, under a camera that looks straight down. The top clear sheet carries the inked outline. The colour is painted on its back. The painted background lies at the bottom."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Ink and paint a cel",
+     "need": "A clear plastic sheet (a clear file folder, or the clear lid of a sweet box), one of your drawings, a marker that writes on plastic, thick poster paint with one drop of dish soap mixed in so that it grips the plastic, a brush, and a sheet of paper for a background.",
+     "steps": [
+      {
+       "t": "Paint or colour a background on the paper: a sky and a hill will do. Put it aside to dry."
+      },
+      {
+       "t": "Ink. Lay the clear sheet over your drawing and trace the outline onto the top of the plastic. Keep the line even. Let it dry."
+      },
+      {
+       "t": "Paint. Turn the sheet over. On the back, fill in the colours inside the lines. Let it dry, and time how many minutes your inking and painting took together."
+      },
+      {
+       "t": "Turn the cel face up and lay it on your background. Slide it slowly across. Your character moves, and the background was painted only once."
+      },
+      {
+       "t": "Watch the end of any animated film or show. With a grown-up pausing it for you, count how many different jobs you can find among the names."
+      }
+     ],
+     "record": [
+      {
+       "k": "mins",
+       "label": "Minutes to ink and paint one cel",
+       "unit": "minutes"
+      },
+      {
+       "k": "jobs",
+       "label": "Different jobs you counted among the names",
+       "unit": "jobs"
+      }
+     ],
+     "safety": "Cover the table, and ask before using a marker that does not wash off."
+    },
+    {
+     "type": "predict",
+     "q": "Why were cels painted on the back and not on the front?",
+     "options": [
+      "Paint was cheaper on the back",
+      "From the front, the ink lines stay sharp on top and the brush marks are hidden",
+      "Paint dries faster on the back"
+     ],
+     "answer": 1,
+     "why": "Look at your cel from the front. The outline sits on top, crisp, and the colour behind it looks flat and smooth, even where the brush left ridges on the other side. If you thought of drying time, that mattered too in another way: studios needed racks for thousands of wet cels."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Year",
+      "min": 1915,
+      "max": 2025,
+      "start": 1974,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         1915,
+         1933
+        ],
+        "say": "About 1915 to 1917: Dadasaheb Phalke is said to animate matchsticks in a film that is now lost. 1917: Quirino Cristiani's long film in Argentina, also lost. 1926: Lotte Reiniger's Prince Achmed in Berlin."
+       },
+       {
+        "at": [
+         1934,
+         1955
+        ],
+        "say": "1934: The Pea Brothers, a short cartoon by Gunamoy Banerjee, is shown in a Calcutta cinema. It is the earliest Indian animated film known to have been shown in cinemas. 1941: the brothers Wan Laiming and Wan Guchan finish Princess Iron Fan in Shanghai, China's first long animated film."
+       },
+       {
+        "at": [
+         1956,
+         1973
+        ],
+        "say": "1956: the Government of India's Films Division starts a Cartoon Film Unit in Bombay. 1957: its film The Banyan Deer, from a Jataka tale. In the 1960s Moustapha Alassane of Niger makes some of the first animated films of West Africa."
+       },
+       {
+        "at": [
+         1974,
+         1991
+        ],
+        "say": "1974: Ek Anek Aur Ekta, by Vijaya Mulay and Bhimsain. 1985: Studio Ghibli begins in Tokyo. 1988: My Neighbour Totoro."
+       },
+       {
+        "at": [
+         1992,
+         2007
+        ],
+        "say": "1992: Ramayana: The Legend of Prince Rama, made by artists of India and Japan together. 1990s: Meena, a girl drawn for all of South Asia. 1999: Toonz Animation opens in Thiruvananthapuram. 2006: Gitanjali Rao's painted film Printed Rainbow."
+       },
+       {
+        "at": [
+         2008,
+         2025
+        ],
+        "say": "2008: Chhota Bheem, from Green Gold Animation in Hyderabad, begins on television. 2013: Shilpa Ranade's Goopi Gawaiya Bagha Bajaiya. 2014: the Tamil motion-capture film Kochadaiiyaan. 2019: Gitanjali Rao's Bombay Rose, painted frame by frame."
+       }
+      ]
+     },
+     "do": "Slide through the years from 1915 to today and read who was making animation, and where.",
+     "see": "Animation did not begin in one country and spread. People in many lands began close to the same time, each from their own stories and their own ways of drawing. Many of the earliest films are lost, so this timeline has gaps that nobody can fill."
+    },
+    {
+     "type": "people",
+     "who": "Vijaya Mulay and Bhimsain",
+     "when": "Vijaya Mulay 1921 to 2019; the film is from 1974",
+     "where": "New Delhi and Bombay",
+     "text": "Ask any grown-up who was a child in India in the 1970s or 1980s to sing 'Ek chidiya, anek chidiya'. The film is Ek Anek Aur Ekta: One, Many and Unity. A girl explains to her little brother what 'many' means. Many birds, caught together in a hunter's net, fly up all at once and carry the net away, and their friends the mice bite through it to free them. It lasts seven minutes and was shown on Doordarshan again and again for years.\n\nVijaya Mulay, an educator who led the Centre for Educational Technology, wrote it and directed it with the animator Bhimsain, who designed and animated it. It won the National Film Award for the best educational film.",
+     "credit": "People remember the song and often Bhimsain. Vijaya Mulay, who thought of the film and directed it with him, and who spent her life on films for children's learning, is seldom named."
+    },
+    {
+     "type": "people",
+     "who": "Ram Mohan",
+     "when": "1931 to 2019",
+     "where": "Born in Kerala; worked in Bombay",
+     "text": "Ram Mohan studied science and drew cartoons for fun. In 1956 he joined the new Cartoon Film Unit of the Films Division in Bombay and learned animation there. He stayed with animation for the rest of his life and taught so many others that he is often called the father of Indian animation.\n\nHe worked on The Banyan Deer in 1957. He was one of the directors of Ramayana: The Legend of Prince Rama, finished in 1992, which the Japanese film-maker Yugo Sako made with artists of both countries. In the 1990s, for the children's organisation UNICEF, he designed Meena: a girl of about nine with a parrot named Mithu, drawn so that children in India, Bangladesh, Nepal and Pakistan could each feel she lived nearby. Her stories ask why a girl should get less food or less school than her brother.",
+     "credit": "'Father of Indian animation' hides others. Gunamoy Banerjee's cartoon was in cinemas in 1934, when Ram Mohan was three. And at the Cartoon Film Unit there were tracers, painters and camera workers whose names are hard to find today."
+    },
+    {
+     "type": "people",
+     "who": "The inkers and painters, Retta Scott, and Bessie Mae Kelley",
+     "when": "1920s to 1940s",
+     "where": "California and New York, United States",
+     "text": "At the Walt Disney studio in the 1930s, the tracing and colouring of every cel was done by a department of women, more than a hundred of them, called Ink and Paint. A long film needed hundreds of thousands of cels. The inkers had to follow the animators' pencil lines exactly, with a steady line of ink. The painters mixed and matched hundreds of colours. Young women who wrote asking to train as animators were sent letters that said the creative work was done by young men, and that women could apply for inking and painting.\n\nRetta Scott got through. In Bambi (1942) she drew the fierce hunting dogs, and became the first woman to be named on the screen as an animator at that studio.",
+     "credit": "Almost none of the inkers and painters were named in the films. Bessie Mae Kelley was drawing animation in New York by about 1920, and was forgotten altogether until the historian Mindy Johnson found her films and papers and showed them in 2022. There may be others still to find."
+    },
+    {
+     "type": "people",
+     "who": "Michiyo Yasuda, Hayao Miyazaki and Isao Takahata",
+     "when": "Yasuda 1939 to 2016; Miyazaki born in 1941; Takahata 1935 to 2018",
+     "where": "Tokyo, Japan",
+     "text": "Studio Ghibli was founded in Tokyo in 1985. Its films, among them My Neighbour Totoro (1988) and Spirited Away (2001), are drawn by hand, and they are loved for wind in grass, rain on a bus stop, and children who are brave without being loud. Hayao Miyazaki draws the storyboards of his films himself, and looks at and corrects a great many of the animators' drawings. Spirited Away won the Academy Award for the best animated film.\n\nThe colours were chosen by Michiyo Yasuda. For nearly every Ghibli film over three decades she decided the exact colour of every sky, coat and leaf, in daylight, dusk and rain. Miyazaki and Takahata had worked with her since the 1960s.",
+     "credit": "A Ghibli film is usually spoken of as the work of one man. Michiyo Yasuda's colours are in almost every frame, and she is rarely mentioned outside Japan."
+    },
+    {
+     "type": "open",
+     "q": "Who is the author of an animated film?",
+     "views": [
+      {
+       "who": "Most film posters and prizes",
+       "view": "The director is the author. One person's vision holds the film together."
+      },
+      {
+       "who": "The artists at the Disney studio who went on strike in 1941",
+       "view": "Hundreds of people make a film. They should be paid fairly and have a union to speak for them."
+      },
+      {
+       "who": "Artists at studios in Thiruvananthapuram, Chennai, Hyderabad, Mumbai and other cities who draw for films and shows from abroad",
+       "view": "Much of the animation the world watches is drawn by people far from the company whose name is on it, and they are often listed at the very end, or not at all."
+      },
+      {
+       "who": "Nina Sabnani and others who make films together with communities",
+       "view": "The people whose story and whose art it is should be makers of the film and should speak in it."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make a page for one person or group from today who is seldom named. Write what they did and draw them at work. Then write your own credits for the film you will make next time: every job, and who will do each one.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "film",
+   "n": 12,
+   "title": "Your own film",
+   "question": "Can I tell a whole story with only drawings and time?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "You now have everything an animator has. A story needs three parts. A beginning: someone or something, and what they want or what happens to them. A middle: a difficulty, a wait, a surprise. An end: something has changed. Even four seconds can hold all three. Animators plan with a storyboard, a row of small sketches with one box for each important moment, like the scenes on a patua's scroll. Here is Yazhini's storyboard for a four-second film.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M4 18H36V58H4Z"
+       ],
+       [
+        "paper",
+        "M44 18H76V58H44Z"
+       ],
+       [
+        "paper",
+        "M84 18H116V58H84Z"
+       ],
+       [
+        "thin",
+        "M6 50L34 50M46 50L74 50M86 50L114 50"
+       ],
+       [
+        "fill",
+        "M17 30C17 27.8 18.3 26 20 26C21.7 26 23 27.8 23 30C23 32.2 21.7 34 20 34C18.3 34 17 32.2 17 30Z"
+       ],
+       [
+        "cut",
+        "M20 36L20 46M18.6 43.4L20 46L21.4 43.4"
+       ],
+       [
+        "fill",
+        "M57 53C57 51.6 58.3 50.5 60 50.5C61.7 50.5 63 51.6 63 53C63 54.4 61.7 55.5 60 55.5C58.3 55.5 57 54.4 57 53Z"
+       ],
+       [
+        "red",
+        "M52 22L50 28M60 22L58 28M68 22L66 28M56 32L54 38M64 32L62 38"
+       ],
+       [
+        "cut",
+        "M100 50L100 32"
+       ],
+       [
+        "fill",
+        "M96 28A4 4 0 1 0 104 28A4 4 0 1 0 96 28Z"
+       ],
+       [
+        "fill",
+        "M91 40C91 39.1 92.8 38.4 95 38.4C97.2 38.4 99 39.1 99 40C99 40.9 97.2 41.6 95 41.6C92.8 41.6 91 40.9 91 40Z"
+       ],
+       [
+        "fill",
+        "M101 44C101 43.1 102.8 42.4 105 42.4C107.2 42.4 109 43.1 109 44C109 44.9 107.2 45.6 105 45.6C102.8 45.6 101 44.9 101 44Z"
+       ],
+       [
+        "cut",
+        "M37 38L43 38M40.4 39.4L43 38L40.4 36.6"
+       ],
+       [
+        "cut",
+        "M77 38L83 38M80.4 39.4L83 38L80.4 36.6"
+       ]
+      ],
+      "text": [
+       [
+        20,
+        12,
+        "beginning"
+       ],
+       [
+        60,
+        12,
+        "middle"
+       ],
+       [
+        100,
+        12,
+        "end"
+       ],
+       [
+        20,
+        68,
+        "a seed falls"
+       ],
+       [
+        60,
+        68,
+        "rain, and a wait"
+       ],
+       [
+        100,
+        68,
+        "a flower"
+       ]
+      ],
+      "caption": "A storyboard of three boxes. In the first a seed falls to the ground. In the second the seed lies in the soil while rain falls. In the third a flower has grown."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Make the film",
+     "need": "For a flipbook: a pad of at least 36 sticky notes or a small notebook, and a pencil. For a photo film: toys or clay, a phone you are allowed to use, and books to lean it on. And your notebook pages from every sitting.",
+     "steps": [
+      {
+       "t": "Say your story in three sentences: beginning, middle, end. Draw the storyboard: three boxes, or up to six."
+      },
+      {
+       "t": "Budget your frames. Decide how many seconds each part lasts and multiply by 12. Write the page numbers on your storyboard."
+      },
+      {
+       "t": "Draw the main poses first, on the pages where they belong. Then draw the in-betweens. In a flipbook, start at the last page and work towards the front, so that you can see the drawing before through the paper.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "thin",
+          "M12 60Q60 -10 108 60"
+         ],
+         [
+          "fill",
+          "M7.6 60A4.4 4.4 0 1 0 16.4 60A4.4 4.4 0 1 0 7.6 60Z"
+         ],
+         [
+          "soft",
+          "M21 44.7A3 3 0 1 0 27 44.7A3 3 0 1 0 21 44.7Z"
+         ],
+         [
+          "soft",
+          "M33 33.8A3 3 0 1 0 39 33.8A3 3 0 1 0 33 33.8Z"
+         ],
+         [
+          "soft",
+          "M45 27.2A3 3 0 1 0 51 27.2A3 3 0 1 0 45 27.2Z"
+         ],
+         [
+          "fill",
+          "M55.6 25A4.4 4.4 0 1 0 64.4 25A4.4 4.4 0 1 0 55.6 25Z"
+         ],
+         [
+          "soft",
+          "M69 27.2A3 3 0 1 0 75 27.2A3 3 0 1 0 69 27.2Z"
+         ],
+         [
+          "soft",
+          "M81 33.8A3 3 0 1 0 87 33.8A3 3 0 1 0 81 33.8Z"
+         ],
+         [
+          "soft",
+          "M93 44.7A3 3 0 1 0 99 44.7A3 3 0 1 0 93 44.7Z"
+         ],
+         [
+          "fill",
+          "M103.6 60A4.4 4.4 0 1 0 112.4 60A4.4 4.4 0 1 0 103.6 60Z"
+         ]
+        ],
+        "text": [
+         [
+          12,
+          72,
+          "1"
+         ],
+         [
+          60,
+          13,
+          "5"
+         ],
+         [
+          108,
+          72,
+          "9"
+         ],
+         [
+          60,
+          76,
+          "dark ones first, pale ones after"
+         ]
+        ],
+        "caption": "Nine drawings of a ball along an arch. Drawings 1, 5 and 9 are dark: these main poses are drawn first. The six pale ones between them are drawn afterwards."
+       }
+      },
+      {
+       "t": "Use what you know. Small gaps for slow and big gaps for fast. Gentle starts and stops. Arcs for anything that swings. A squash where something lands. To make something wait, repeat the same drawing for several pages."
+      },
+      {
+       "t": "Flick or play it. Fix the two pages that bother you most. Then stop: every animator would like to fix everything for ever."
+      },
+      {
+       "t": "Add the sound. Make the sounds from your list while the film plays. Show it to someone, with a title and your credits."
+      }
+     ],
+     "record": [
+      {
+       "k": "pages",
+       "label": "Pages or photos in your finished film",
+       "unit": ""
+      },
+      {
+       "k": "parts",
+       "label": "Did your watcher understand the beginning, middle and end? (yes or no)",
+       "unit": ""
+      }
+     ],
+     "safety": "A phone only with permission. Flick and play at a gentle speed in steady light."
+    },
+    {
+     "type": "predict",
+     "q": "You want your character to stand perfectly still for half a second, at 12 drawings a second. How many pages does that need?",
+     "options": [
+      "None, because nothing is happening",
+      "One page",
+      "Six pages with the same drawing"
+     ],
+     "answer": 2,
+     "why": "Six. Film never stops running, so standing still uses up pages just as moving does. If you said one page, the character would be still for only one twelfth of a second, too short to see. Animators call a repeated drawing a hold. A hold before a surprise is what makes the surprise work."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Pages in your flipbook, at 12 pages a second",
+      "min": 12,
+      "max": 120,
+      "start": 48,
+      "unit": "pages",
+      "show": [
+       {
+        "at": [
+         12,
+         23
+        ],
+        "say": "1 second, or a little more. Room for one action: a jump, a wave, a blink."
+       },
+       {
+        "at": [
+         24,
+         47
+        ],
+        "say": "2 to nearly 4 seconds. Room for a beginning, a middle and an end of about one second each."
+       },
+       {
+        "at": [
+         48,
+         83
+        ],
+        "say": "4 to nearly 7 seconds. Room for a hold, a surprise and a soft ending."
+       },
+       {
+        "at": [
+         84,
+         120
+        ],
+        "say": "7 to 10 seconds. A real short film. Split the drawing over several days."
+       }
+      ]
+     },
+     "do": "Slide the number of pages and read how much story fits.",
+     "see": "Time is the animator's paint. Twelve pages buy one second. A short film is not a lesser film: Ek Anek Aur Ekta lasts seven minutes, and people remember it fifty years later."
+    },
+    {
+     "type": "know",
+     "title": "Everything in one flick",
+     "text": "When someone watches your film, all of this happens together.\n\nTheir brain joins your still pages into movement, as in the second sitting. Your thumb or your phone sets the frame rate. Your gaps set every speed, and your gentle starts and stops give things weight. Anything that falls in your film follows the odd-number rule, or looks wrong. Anything that lands squashes as much as its softness asks. Anything that repeats is a cycle. In a photo film, only what you chose to move has moved. Your sound arrives with the picture, and the watcher's brain makes one event of the two.\n\nAnd you have joined a very long line of people: the potter of the Burnt City, the patuas and the shadow puppeteers, Lotte Reiniger with her scissors, the inkers and painters, Vijaya Mulay, Ram Mohan, Michiyo Yasuda, and thousands whose names nobody wrote down.\n\nOne thing more. An animator is an actor who acts with a pencil. Before you draw a pose, stand up and do it yourself. Feel where your weight is. Then draw what you felt.",
+     "unit": "sci.senses.perception"
+    },
+    {
+     "type": "math",
+     "title": "Budget your frames",
+     "text": "Yazhini plans her four-second film at 12 pages a second.",
+     "worked": [
+      {
+       "t": "A seed falls. One second.",
+       "eq": "1 × 12 = 12 pages"
+      },
+      {
+       "t": "The seed waits in the rain. A hold of half a second, with only the rain changing.",
+       "eq": "12 ÷ 2 = 6 pages"
+      },
+      {
+       "t": "A shoot pushes up, slowly. Two seconds.",
+       "eq": "2 × 12 = 24 pages"
+      },
+      {
+       "t": "The flower opens. Half a second.",
+       "eq": "6 pages"
+      },
+      {
+       "t": "All together.",
+       "eq": "12 + 6 + 24 + 6 = 48 pages"
+      },
+      {
+       "t": "Check the length.",
+       "eq": "48 ÷ 12 = 4 seconds"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your film has {pages} pages or photos. At 12 a second, how many seconds long is it?",
+       "a": "Divide by 12. For 36: 3 seconds. For 60: 5 seconds.",
+       "hint": "How many twelves?"
+      },
+      {
+       "q": "If each drawing takes you 2 minutes, how long does a 48-page film take to draw?",
+       "a": "48 × 2 = 96 minutes, which is 1 hour and 36 minutes.",
+       "hint": "Double 48, then take away 60 for one hour."
+      },
+      {
+       "q": "Half of Yazhini's film is the shoot growing. Is that the right share for the most important part?",
+       "a": "24 out of 48 is one half. There is no single right answer: say what you would give more time to, and why.",
+       "hint": "24 is half of 48."
+      }
+     ],
+     "unit": "math.fractions.fractions-of-a-whole"
+    },
+    {
+     "type": "open",
+     "q": "Can a computer animate as a person does?",
+     "views": [
+      {
+       "who": "Studios and engineers who build animation programs",
+       "view": "Computers already draw the in-between frames, colour them and work out cloth, water and hair. Newer programs make moving pictures from a typed sentence. They say this saves years of repeated labour."
+      },
+      {
+       "who": "Hayao Miyazaki, shown such a program's work in 2016",
+       "view": "He said it disgusted him, that he would never use such a thing in his work, and that its makers had no idea what pain is."
+      },
+      {
+       "who": "Animators' unions and many artists today",
+       "view": "These programs learned from the drawings of thousands of artists who were not asked and not paid. Animators also worry about the jobs in which beginners learn their craft."
+      },
+      {
+       "who": "Some artists who use the new tools",
+       "view": "A pencil, a camera and a computer were each new once. What matters is that a person decides what the film is about and why."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Stick your storyboard into your book. Write the title, the length in pages and in seconds, and your credits. Draw the one drawing in the film that you are proudest of.",
+     "kind": "draw"
+    },
+    {
+     "type": "notebook",
+     "prompt": "The last page. Ask your first watcher what they saw and what they felt, and write it down. Then write three questions about animation, seeing or movement that you still have. Put a star beside any that nobody has answered yet.",
+     "kind": "write"
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Animation Book",
+  "closing": "By the end your child has a book of about twenty-five pages in their own hand: a two-page flick, a spinning card and a drawing of where movement is made, the speed of their own thumb in pages a second, tracks that show steady speed and speeding up, the heights of a real bounce set beside the rule that predicts them, a ball drawn as a marble, a rubber ball and a water balloon, a twelve-step wheel that still turns, the plan of a stop-motion film, a jointed shadow puppet with its measurements, a sound list, and a page for someone whose name was left off the screen. They also have one real thing they made at the end: a flipbook or photo film with a beginning, a middle and an end, with its storyboard, its frame budget, its sound and its credits, shown to an audience. And they have a list of questions about seeing and movement that science has not yet answered."
+ }
+}
