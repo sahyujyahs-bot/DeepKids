@@ -43,7 +43,8 @@
     }
    ],
    "art": "A magnified patch of wall with a swarm of small dots hitting it, and beside it a kitchen scale under a thin stream of sand.",
-   "context": "This card gives the picture the whole lesson stands on: a gas is flying particles, and its push is their hits."
+   "context": "This card gives the picture the whole lesson stands on: a gas is flying particles, and its push is their hits.",
+   "tier": "req"
   },
   {
    "concept": "Pressure is the push on each square centimetre, and the air pushes with about a kilogram's weight on every square centimetre",
@@ -58,7 +59,8 @@
    "perspectives": [],
    "one_view": "Pressure is measured and agreed. Only the units differ from one trade or country to another.",
    "art": "A thumb and a pencil point pressed on a table with the same arrow, and beside them a one-kilogram packet resting on a fingernail.",
-   "context": "This card says what pressure is, names its units and gives the size of the air's push."
+   "context": "This card says what pressure is, names its units and gives the size of the air's push.",
+   "tier": "req"
   },
   {
    "concept": "Four numbers describe a trapped gas: how much gas, how much room, how hard it pushes and how hot it is",
@@ -73,7 +75,8 @@
    "perspectives": [],
    "one_view": "The four numbers are measured and agreed. The different ways people have explained the ties between them come in later cards.",
    "art": "A bicycle tyre with four labels pointing to it: how much air, how much room, how hard it pushes, how hot.",
-   "context": "This card names the four numbers of a trapped gas, so that each later card can say which one it changes."
+   "context": "This card names the four numbers of a trapped gas, so that each later card can say which one it changes.",
+   "tier": "req"
   },
   {
    "concept": "Squeeze a gas into half the room and it pushes twice as hard: pressure times volume stays the same",
@@ -96,7 +99,8 @@
     }
    ],
    "art": "A syringe drawn three times with the plunger at 10, 5 and 2.5 millilitres, each with the same dots in a shrinking box and a longer arrow on the plunger.",
-   "context": "This card gives the first gas rule in exact numbers: the smaller the room, the harder the push."
+   "context": "This card gives the first gas rule in exact numbers: the smaller the room, the harder the push.",
+   "tier": "req"
   },
   {
    "concept": "Pull the plunger out and the gas pushes half as hard. Nothing sucks: the air outside does the pushing",
@@ -119,7 +123,8 @@
     }
    ],
    "art": "Two pictures of a drinking straw in a tumbler: one with an arrow pulling the drink up, crossed out, and one with arrows from the air pushing down on the drink and up the straw.",
-   "context": "This card turns the idea of sucking upside down: the low side does not pull, the high side pushes."
+   "context": "This card turns the idea of sucking upside down: the low side does not pull, the high side pushes.",
+   "tier": "req"
   },
   {
    "concept": "Squeeze slowly and the gas stays at room temperature. Squeeze very fast and it heats up and pushes harder",
@@ -134,7 +139,8 @@
    "perspectives": [],
    "one_view": "Both the slow case and the fast case are measured and agreed. The card on sound tells how missing this difference once gave Isaac Newton a wrong answer.",
    "art": "Two syringes side by side: a slow push with small arrows of heat leaving through the walls, and a fast push with the heat shown as a red haze inside the gas.",
-   "context": "This card says when Boyle's rule is exact and when it is not, so that the rule is used with care."
+   "context": "This card says when Boyle's rule is exact and when it is not, so that the rule is used with care.",
+   "tier": "rec"
   },
   {
    "concept": "Gas sums need a temperature scale that starts at the coldest possible cold: the kelvin scale",
@@ -157,7 +163,8 @@
     }
    ],
    "art": "A thermometer with two scales side by side, Celsius and kelvin, marked at absolute zero, melting ice and a room, with dots moving slowly at the bottom and fast at the top.",
-   "context": "This card explains kelvin before any sum uses it, because the two heat rules work only on a scale that starts at absolute zero."
+   "context": "This card explains kelvin before any sum uses it, because the two heat rules work only on a scale that starts at absolute zero.",
+   "tier": "req"
   },
   {
    "concept": "Heat a gas that cannot grow and its push rises as its kelvin temperature rises",
@@ -180,7 +187,8 @@
     }
    ],
    "art": "A bicycle tyre on a shaded road and on a sunny road, with a pressure dial at 300 and then at 330, and faster dots inside the sunny tyre.",
-   "context": "This card gives the second gas rule, which ties the push of a gas to its temperature. It also explains why a closed container must never be heated."
+   "context": "This card gives the second gas rule, which ties the push of a gas to its temperature. It also explains why a closed container must never be heated.",
+   "tier": "req"
   },
   {
    "concept": "A gas that is free to grow takes more room as it heats up: Charles's rule",
@@ -203,7 +211,8 @@
     }
    ],
    "art": "A balloon on a bottle drawn three times: shrunken in a freezer, at middle size in a room and swollen in a pair of hands, with the volumes written beneath.",
-   "context": "This card gives the third gas rule, which ties the room a gas takes to its temperature."
+   "context": "This card gives the third gas rule, which ties the room a gas takes to its temperature.",
+   "tier": "opt"
   },
   {
    "concept": "The three rules join into one: pressure times volume, divided by the kelvin temperature, stays the same",
@@ -218,7 +227,8 @@
    "perspectives": [],
    "one_view": "The joined rule is measured and agreed for gases in everyday conditions. A later card shows where it needs correcting.",
    "art": "A chips packet at the foot of a hill and at the top, with its size, the pressure and the temperature written under each.",
-   "context": "This card joins the three rules into one sum and uses it on a packet that really swells on a hill road."
+   "context": "This card joins the three rules into one sum and uses it on a packet that really swells on a hill road.",
+   "tier": "req"
   },
   {
    "concept": "More gas means more push: twice as many particles in the same room push twice as hard",
@@ -241,7 +251,8 @@
     }
    ],
    "art": "Two boxes of the same size: one with a few dots and a low dial, one with twice as many dots and a dial twice as high.",
-   "context": "This card adds the fourth number, the amount of gas, so that the rule covers a tyre being pumped as well as a blocked syringe."
+   "context": "This card adds the fourth number, the amount of gas, so that the rule covers a tyre being pumped as well as a blocked syringe.",
+   "tier": "opt"
   },
   {
    "concept": "Real gases follow the rules very closely in a room, and stop following them when squeezed or cooled until they turn liquid",
@@ -264,7 +275,8 @@
     }
    ],
    "art": "Three boxes: gas particles widely spaced, then crowded together, then a layer of liquid at the bottom.",
-   "context": "This card says where the simple gas rules stop working, and why."
+   "context": "This card says where the simple gas rules stop working, and why.",
+   "tier": "opt"
   },
   {
    "concept": "Air is a mixture, and each gas in it pushes with its own share, called a partial pressure",
@@ -287,7 +299,8 @@
     }
    ],
    "art": "A tall bar marked 101 kilopascals, split into a large nitrogen part, a medium oxygen part and thin argon and carbon dioxide slices.",
-   "context": "This card shows that the push of air is the sum of the pushes of its gases, which is the key to breathing at heights."
+   "context": "This card shows that the push of air is the sum of the pushes of its gases, which is the key to breathing at heights.",
+   "tier": "rec"
   },
   {
    "concept": "Lungs take in oxygen by oxygen's share of the push, so mountain air is hard to breathe though one fifth of it is still oxygen",
@@ -302,7 +315,8 @@
    "perspectives": [],
    "one_view": "That oxygen uptake follows oxygen's partial pressure is measured in hospitals and on mountains every day. How bodies respond to it differs, and that is the subject of the card on living in thin air.",
    "art": "A mountain with oxygen's share written at five heights: sea level 21, Bengaluru 19, Ooty 16, Leh 14 and the top of Everest 7, in kilopascals.",
-   "context": "This card uses partial pressure to explain why a high place is hard to breathe in, though the air's mixture is the same."
+   "context": "This card uses partial pressure to explain why a high place is hard to breathe in, though the air's mixture is the same.",
+   "tier": "rec"
   },
   {
    "concept": "Bodies answer thin air in more than one way: lowlanders adjust over days, and highland peoples carry changes built up over many generations",
@@ -329,7 +343,8 @@
     }
    ],
    "art": "Two climbers on one mountain path: a lowlander resting at a camp with a calendar showing several days, and a highland guide carrying a load with ease.",
-   "context": "This card shows what living bodies do about a low partial pressure of oxygen, and that different peoples and other animals cope in different ways."
+   "context": "This card shows what living bodies do about a low partial pressure of oxygen, and that different peoples and other animals cope in different ways.",
+   "tier": "opt"
   },
   {
    "concept": "The harder a gas pushes on a liquid, the more of that gas dissolves in it",
@@ -352,7 +367,8 @@
     }
    ],
    "art": "Two panels: a sealed fizzy bottle with dense dots in the liquid and a strong arrow pressing down on it, and the same bottle open with bubbles rising.",
-   "context": "This card joins gas pressure to dissolving, to explain where fizz comes from and why divers rise slowly."
+   "context": "This card joins gas pressure to dissolving, to explain where fizz comes from and why divers rise slowly.",
+   "tier": "opt"
   },
   {
    "concept": "A hotter liquid holds less dissolved gas, which is why fish struggle in hot, still ponds",
@@ -367,7 +383,8 @@
    "perspectives": [],
    "one_view": "This is measured and agreed, and tables of how much oxygen water holds at each temperature are used by every fish farmer and river scientist.",
    "art": "Two ponds: a cool one with many dots of oxygen and fish swimming low, and a hot one with few dots and fish gulping at the surface.",
-   "context": "This card adds heat to the rule for dissolved gases, and shows why it matters to the beings who breathe under water."
+   "context": "This card adds heat to the rule for dissolved gases, and shows why it matters to the beings who breathe under water.",
+   "tier": "opt"
   },
   {
    "concept": "A sound is a pattern of tiny, quick squeezes of the air that travels at about 343 metres each second",
@@ -394,7 +411,8 @@
     }
    ],
    "art": "A drum with bands of crowded and thin dots moving away from it in a line, and a small graph of pressure rising and falling beside it.",
-   "context": "This card shows that a sound is the gas rules at work: a small, fast squeeze that hands itself along through the air."
+   "context": "This card shows that a sound is the gas rules at work: a small, fast squeeze that hands itself along through the air.",
+   "tier": "opt"
   },
   {
    "concept": "Engineers put the gas rules to work in pumps, syringes, vacuum cleaners, train brakes and weather balloons",
@@ -417,7 +435,8 @@
     }
    ],
    "art": "A strip of four small drawings: a syringe drawing up medicine, a vacuum cleaner, a train with a brake pipe under the coaches, and a weather balloon rising.",
-   "context": "This card shows the gas rules in machines near you, and one design idea that grows from them: a failure should leave things safe."
+   "context": "This card shows the gas rules in machines near you, and one design idea that grows from them: a failure should leave things safe.",
+   "tier": "rec"
   },
   {
    "concept": "For more than a hundred years, most scientists did not accept that a gas is flying particles",
@@ -440,7 +459,8 @@
     }
    ],
    "art": "A timeline from 1738 to 1908 with four small pictures: Bernoulli's page, Waterston's rejected paper, the Maxwells' swinging disc and Perrin's jiggling grains.",
-   "context": "This card tells how long the particle picture was resisted, and what evidence finally settled it."
+   "context": "This card tells how long the particle picture was resisted, and what evidence finally settled it.",
+   "tier": "opt"
   },
   {
    "concept": "Long before the gas rules, thinkers in India and Greece asked what air is, and some tested their answers",
@@ -467,7 +487,8 @@
     }
    ],
    "art": "Three panels in the style of old manuscripts: a leaf bending in a line of wind, a Greek flask of air turning to cloud and stone, and a small piston pump beside a bellows.",
-   "context": "This card shows how people reasoned about air before anyone could measure its push, and which of their ideas lasted."
+   "context": "This card shows how people reasoned about air before anyone could measure its push, and which of their ideas lasted.",
+   "tier": "opt"
   },
   {
    "concept": "One particle alone has no pressure and no temperature. How many particles make a crowd is still being studied",
@@ -490,7 +511,8 @@
     }
    ],
    "art": "A strip of five squares, from a single dot to a dense crowd, with a jumpy push-meter at the left end and a steady one at the right end.",
-   "context": "This card leaves an open question about the words pressure and temperature: at what size of crowd do they start to mean something?"
+   "context": "This card leaves an open question about the words pressure and temperature: at what size of crowd do they start to mean something?",
+   "tier": "opt"
   }
  ],
  "agreed": [

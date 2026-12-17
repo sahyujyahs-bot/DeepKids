@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "This is a rule for naming forces clearly, and all of physics and engineering uses it.",
    "art": "A hand pushing a steel dabba, with one arrow on the dabba and a label that reads 'push of the hand on the dabba'.",
-   "context": "This card gives the naming rule that the whole lesson uses: a force is named by its giver and its receiver."
+   "context": "This card gives the naming rule that the whole lesson uses: a force is named by its giver and its receiver.",
+   "tier": "req"
   },
   {
    "concept": "Gravity is the pull of the Earth on a thing, and we can work out its size from the mass",
@@ -62,7 +63,8 @@
     }
    ],
    "art": "A packet of rice with a downward arrow from its middle labelled 'pull of the Earth on the packet, about 10 newtons', and a small Earth below.",
-   "context": "This card says what gravity is in a force diagram: the pull of the Earth, about 10 newtons for each kilogram."
+   "context": "This card says what gravity is in a force diagram: the pull of the Earth, about 10 newtons for each kilogram.",
+   "tier": "req"
   },
   {
    "concept": "The normal force is the push of a surface, and it points straight out of the surface",
@@ -77,7 +79,8 @@
    "perspectives": [],
    "one_view": "The direction of a surface's push is a matter of measurement and of how the word is defined. Where the push comes from is looked at later in this lesson.",
    "art": "Three small pictures: a book on a table with an arrow up, a hand on a wall with an arrow out of the wall, and a balloon under a ceiling with an arrow down.",
-   "context": "This card says what a normal force is and which way it points: straight out of the surface, which is not always up."
+   "context": "This card says what a normal force is and which way it points: straight out of the surface, which is not always up.",
+   "tier": "req"
   },
   {
    "concept": "An applied force is a push or pull that someone or something gives on purpose",
@@ -92,7 +95,8 @@
    "perspectives": [],
    "one_view": "'Applied force' is a label of convenience that school science and engineering use, and nobody disputes it.",
    "art": "A hand pressing down on a ball of dough, a rope pulling a bucket up and an elephant pushing a log, each with one arrow.",
-   "context": "This card names the third kind of force in this lesson: the push or pull that someone chooses to give."
+   "context": "This card names the third kind of force in this lesson: the push or pull that someone chooses to give.",
+   "tier": "req"
   },
   {
    "concept": "A force diagram shows one thing alone, with a labelled arrow for each force on it",
@@ -115,7 +119,8 @@
     }
    ],
    "art": "A plain box with two arrows, one down labelled 'pull of the Earth, 10 N' and one up labelled 'normal force of the table, 10 N', and a faint dotted table beside it that is crossed out.",
-   "context": "This card teaches what a force diagram is: one thing, and a labelled arrow for the name and direction of each force on it."
+   "context": "This card teaches what a force diagram is: one thing, and a labelled arrow for the name and direction of each force on it.",
+   "tier": "req"
   },
   {
    "concept": "How to find every force: gravity first, then go round the edge and stop at every touch",
@@ -130,7 +135,8 @@
    "perspectives": [],
    "one_view": "This is a working method. Different books order the steps differently, and all of them count the same forces.",
    "art": "A ladder against a wall with a dotted line running round its outline and two stars where it touches the floor and the wall.",
-   "context": "This card gives a step-by-step way to find every force for a force diagram, so that none is missed and none is invented."
+   "context": "This card gives a step-by-step way to find every force for a force diagram, so that none is missed and none is invented.",
+   "tier": "req"
   },
   {
    "concept": "There is no 'force of motion': a moving thing does not need an arrow pointing forward",
@@ -157,7 +163,8 @@
     }
    ],
    "art": "A coin sliding on a table with three arrows: down, up and a short one backward labelled friction, and a crossed-out dotted arrow pointing forward.",
-   "context": "This card deals with the most common mistake in force diagrams: drawing a forward force on a thing just because it is moving."
+   "context": "This card deals with the most common mistake in force diagrams: drawing a forward force on a thing just because it is moving.",
+   "tier": "opt"
   },
   {
    "concept": "For a still thing the arrows must balance, so a diagram can tell you a force nobody measured",
@@ -172,7 +179,8 @@
    "perspectives": [],
    "one_view": "This follows from Newton's laws and is used and checked in every weighing machine. How several forces add up is taught in the lesson on balanced forces.",
    "art": "Two pumpkins stacked on a shelf, and beside them the force diagram of the lower pumpkin with two arrows down of 20 newtons each and one arrow up of 40 newtons.",
-   "context": "This card shows how to use a force diagram of a still thing to find the size of a normal force."
+   "context": "This card shows how to use a force diagram of a still thing to find the size of a normal force.",
+   "tier": "req"
   },
   {
    "concept": "An applied force can make the normal force bigger or smaller than the weight",
@@ -187,7 +195,8 @@
    "perspectives": [],
    "one_view": "This is measured with any weighing scale: the reading rises when you press and falls when you lift.",
    "art": "Three diagrams of one box side by side: alone with 20 up and 20 down, pressed with 20 and 10 down and 30 up, and lifted by a thread with 20 down, 5 up from the thread and 15 up from the floor.",
-   "context": "This card shows with numbers that a push or pull from a hand changes how hard the surface pushes."
+   "context": "This card shows with numbers that a push or pull from a hand changes how hard the surface pushes.",
+   "tier": "rec"
   },
   {
    "concept": "A slanting push or pull has an up-or-down part, and that part changes the normal force",
@@ -202,7 +211,8 @@
    "perspectives": [],
    "one_view": "Splitting a slanting force into two parts is standard and well tested. It is taught in the lesson on the size and direction of forces.",
    "art": "A trunk pulled by a rope slanting up, with the pull drawn as a slanting arrow and two dotted arrows showing its forward part and its upward part.",
-   "context": "This card explains why pulling upward at a slant makes a load easier to drag, and pushing downward at a slant makes it harder."
+   "context": "This card explains why pulling upward at a slant makes a load easier to drag, and pushing downward at a slant makes it harder.",
+   "tier": "opt"
   },
   {
    "concept": "On a slope the normal force leans with the surface and is smaller than the weight",
@@ -217,7 +227,8 @@
    "perspectives": [],
    "one_view": "These figures come from geometry and have been measured many times.",
    "art": "Three tilted trays at 0, 30 and 60 degrees, each with a packet, a full-length arrow down for gravity and a shrinking arrow at a right angle to the tray for the normal force.",
-   "context": "This card gives the numbers for how a surface's push shrinks as the surface tilts. The main test of this lesson checks them."
+   "context": "This card gives the numbers for how a surface's push shrinks as the surface tilts. The main test of this lesson checks them.",
+   "tier": "rec"
   },
   {
    "concept": "On a slope gravity does two jobs: it presses the thing into the slope and it pulls the thing along the slope",
@@ -240,7 +251,8 @@
     }
    ],
    "art": "A packet on a slope with gravity drawn as a solid arrow straight down and two dotted arrows, one into the slope and one down along it, plus the normal force and friction as solid arrows.",
-   "context": "This card completes the force diagram of a thing on a slope: three forces, and two jobs for gravity."
+   "context": "This card completes the force diagram of a thing on a slope: three forces, and two jobs for gravity.",
+   "tier": "rec"
   },
   {
    "concept": "A diagram with unequal arrows shows that the motion is changing: the floor of a lift",
@@ -255,7 +267,8 @@
    "perspectives": [],
    "one_view": "This is Newton's second law, tested countless times. How a force changes speed is taught fully in the lesson on Newton's second law.",
    "art": "Three force diagrams of a child in a lift: starting up with a longer up arrow, steady with equal arrows, and slowing with a shorter up arrow.",
-   "context": "This card reads a force diagram whose arrows are not equal, using a lift to show the normal force changing while the weight does not."
+   "context": "This card reads a force diagram whose arrows are not equal, using a lift to show the normal force changing while the weight does not.",
+   "tier": "opt"
   },
   {
    "concept": "The normal force is spread over the touching area, and pressure says how crowded it is",
@@ -271,7 +284,8 @@
    "perspectives": [],
    "one_view": "Pressure is defined as force divided by area, and the definition is agreed.",
    "art": "A child's two footprints with many small upward arrows, and one toe print with the same number of arrows crowded together.",
-   "context": "This card explains what the single arrow of a normal force stands for, and why the same force can mark one surface and not another."
+   "context": "This card explains what the single arrow of a normal force stands for, and why the same force can mark one surface and not another.",
+   "tier": "opt"
   },
   {
    "concept": "The normal force can move its place under a thing, and when it reaches the edge the thing tips",
@@ -286,7 +300,8 @@
    "perspectives": [],
    "one_view": "The rule for tipping is agreed and is used in the design of every vehicle, crane and tall building.",
    "art": "A tall book in three stages: upright with the normal force under its middle, leaning with the normal force at the edge of its base, and tipping with the line from its centre of gravity falling outside the base.",
-   "context": "This card shows that the place of the normal force matters as well as its size, and uses this to explain why things topple."
+   "context": "This card shows that the place of the normal force matters as well as its size, and uses this to explain why things topple.",
+   "tier": "opt"
   },
   {
    "concept": "Living bodies sense the normal force, and they build themselves to match it",
@@ -309,7 +324,8 @@
     }
    ],
    "art": "A bare footprint with dots for pressure sensors, a cross-section of a thigh bone with its inner struts lined up along the load, and two trees, one staked and thin, one free and thick.",
-   "context": "This card follows the normal force into living bodies: how cells sense a push, and how bones and trunks grow to meet it."
+   "context": "This card follows the normal force into living bodies: how cells sense a push, and how bones and trunks grow to meet it.",
+   "tier": "opt"
   },
   {
    "concept": "Is the normal force a force of its own, or a name for countless tiny pushes?",
@@ -335,7 +351,8 @@
     }
    ],
    "art": "A zoom-in from a finger on a table, to two rough surfaces, to two rows of atoms with fuzzy outer clouds that do not overlap.",
-   "context": "This card asks what the normal-force arrow really stands for, and gives three honest answers."
+   "context": "This card asks what the normal-force arrow really stands for, and gives three honest answers.",
+   "tier": "opt"
   },
   {
    "concept": "Einstein's picture drops the gravity arrow: the push of the floor is the only force you feel",
@@ -361,7 +378,8 @@
     }
    ],
    "art": "Two drawings of one person on a floor: on the left Newton's diagram with two arrows, on the right Einstein's with one arrow up from the floor and a curved grid of space and time behind.",
-   "context": "This card shows that even the simplest force diagram depends on a picture of gravity, and that science has more than one."
+   "context": "This card shows that even the simplest force diagram depends on a picture of gravity, and that science has more than one.",
+   "tier": "opt"
   },
   {
    "concept": "What holds the floor up? Following the chain of givers to the end",
@@ -384,7 +402,8 @@
     }
    ],
    "art": "A cut-away drawing from a book on a table down through floor, beam, pillar, footing and rock to a small Earth circling the Sun.",
-   "context": "This card follows the chain of normal forces downward, from a book on a table to the Earth in its orbit."
+   "context": "This card follows the chain of normal forces downward, from a book on a table to the Earth in its orbit.",
+   "tier": "opt"
   }
  ],
  "agreed": [

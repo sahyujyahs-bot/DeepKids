@@ -47,7 +47,8 @@
     }
    ],
    "art": "A log with arrows of oxygen going in and arrows of carbon dioxide and water vapour going out, with heat and light drawn as rays and a small heap of ash below.",
-   "context": "This card says what burning is: a reaction with oxygen that makes new substances and gives out heat and light."
+   "context": "This card says what burning is: a reaction with oxygen that makes new substances and gives out heat and light.",
+   "tier": "req"
   },
   {
    "concept": "Burning needs three things together: a fuel, oxygen and heat",
@@ -62,7 +63,8 @@
    "perspectives": [],
    "one_view": "The three needs of a fire have been tested in every fire laboratory and are not in dispute. The next cards look at each need closely, and a later card gives the fourth side that fire fighters have added.",
    "art": "A triangle with its sides labelled fuel, oxygen and heat, a flame in the middle, and beside it three broken triangles each with one side missing and no flame.",
-   "context": "This card gives the fire triangle: the three things every fire needs at once."
+   "context": "This card gives the fire triangle: the three things every fire needs at once.",
+   "tier": "req"
   },
   {
    "concept": "Air is a mixture of gases, and only about one fifth of it is oxygen",
@@ -77,7 +79,8 @@
    "perspectives": [],
    "one_view": "The make-up of air has been measured many thousands of times and is agreed.",
    "art": "A row of 100 small circles: 78 grey for nitrogen, 21 red for oxygen and 1 yellow for the other gases, with a flame touching only the red ones.",
-   "context": "This card says which part of the air a fire uses, and how small that part is."
+   "context": "This card says which part of the air a fire uses, and how small that part is.",
+   "tier": "req"
   },
   {
    "concept": "Each fuel has its own starting heat, called its ignition temperature",
@@ -92,7 +95,8 @@
    "perspectives": [],
    "one_view": "Ignition temperatures are measured values. They shift a little with the size and dryness of the fuel, which is why this card says 'about'.",
    "art": "A thermometer scale with markers at about 200 degrees for paper, about 300 degrees for dry wood and above 400 degrees for cooking gas, and a thick log beside a thin shaving with one match held to each.",
-   "context": "This card explains why a fuel sitting in air does not burn until some part of it gets hot enough."
+   "context": "This card explains why a fuel sitting in air does not burn until some part of it gets hot enough.",
+   "tier": "opt"
   },
   {
    "concept": "Some reactions give out heat and some take heat in",
@@ -107,7 +111,8 @@
    "perspectives": [],
    "one_view": "Whether a reaction gives out or takes in heat can be measured with a thermometer, and chemists agree on the results.",
    "art": "Two cups side by side: one with a burning match above it and heat arrows going outward, one with fizzing vinegar and baking soda and heat arrows going inward from a hand.",
-   "context": "This card shows that a reaction can make heat or use heat, and why a fire needs only one match."
+   "context": "This card shows that a reaction can make heat or use heat, and why a fire needs only one match.",
+   "tier": "opt"
   },
   {
    "concept": "Take away any one of the three and the fire goes out",
@@ -122,7 +127,8 @@
    "perspectives": [],
    "one_view": "Every method of fire fighting works by removing a side of the triangle. The next card gives the one addition fire scientists have made.",
    "art": "Three small pictures: a hand closing a gas knob marked fuel, a lid going on a pan marked oxygen, and water falling on burning wood marked heat.",
-   "context": "This card turns the fire triangle into the three ways of putting a fire out."
+   "context": "This card turns the fire triangle into the three ways of putting a fire out.",
+   "tier": "req"
   },
   {
    "concept": "Fire fighters now draw a fourth side: the chain of reactions inside the flame",
@@ -144,7 +150,8 @@
     }
    ],
    "art": "A pyramid with four triangular faces labelled fuel, oxygen, heat and chain reaction, and a puff of powder knocking out the fourth face.",
-   "context": "This card adds what the fire triangle leaves out, and shows that a good picture in science can still be improved."
+   "context": "This card adds what the fire triangle leaves out, and shows that a good picture in science can still be improved.",
+   "tier": "opt"
   },
   {
    "concept": "With too little oxygen, burning is incomplete and makes soot and a poisonous gas",
@@ -159,7 +166,8 @@
    "perspectives": [],
    "one_view": "The products of complete and incomplete burning are measured and agreed. Doctors and fire services give the same warning about carbon monoxide.",
    "art": "Two stove flames: a blue one with arrows labelled carbon dioxide and water, and a yellow sooty one with arrows labelled soot and carbon monoxide, under a closed window with a red cross.",
-   "context": "This card shows that the amount of oxygen changes what a fire makes, and why a closed room is dangerous."
+   "context": "This card shows that the amount of oxygen changes what a fire makes, and why a closed room is dangerous.",
+   "tier": "req"
   },
   {
    "concept": "How fast a reaction goes depends on heat, on how finely the fuel is divided, and on how much oxygen reaches it",
@@ -174,7 +182,8 @@
    "perspectives": [],
    "one_view": "The effects of heat, surface and amount on reaction speed are measured in laboratories and are agreed.",
    "art": "One log, a pile of sticks and a cloud of sawdust in a row, with a clock under each showing one hour, ten minutes and one second.",
-   "context": "This card says what makes the same reaction fast or slow, which the next cards use."
+   "context": "This card says what makes the same reaction fast or slow, which the next cards use.",
+   "tier": "req"
   },
   {
    "concept": "Rusting is a reaction with oxygen too, and it gives out heat too slowly to feel",
@@ -197,7 +206,8 @@
     }
    ],
    "art": "A rusty gate and a burning match joined by a long arrow marked 'the same kind of reaction, slow to fast', with a hand-warmer packet in the middle of the arrow.",
-   "context": "This card shows that rusting and burning are the same kind of reaction at very different speeds."
+   "context": "This card shows that rusting and burning are the same kind of reaction at very different speeds.",
+   "tier": "rec"
   },
   {
    "concept": "Your cells run a slow reaction between food and oxygen, called respiration",
@@ -225,7 +235,8 @@
     }
    ],
    "art": "A child, a mango tree and a crow, each with an arrow of sugar and oxygen going in and an arrow of carbon dioxide, water and heat going out, and a small flame doing the same beside them.",
-   "context": "This card shows the reaction with oxygen that keeps every living cell going, and how it compares with a flame."
+   "context": "This card shows the reaction with oxygen that keeps every living cell going, and how it compares with a flame.",
+   "tier": "rec"
   },
   {
    "concept": "Catalysts and enzymes speed up a reaction and are not used up",
@@ -248,7 +259,8 @@
     }
    ],
    "art": "Two hills side by side with a ball rolling over each: a tall hill marked 'without a catalyst, needs much heat' and a low hill marked 'with an enzyme, needs little heat'.",
-   "context": "This card explains how living cells run at body temperature the reactions that otherwise need a flame."
+   "context": "This card explains how living cells run at body temperature the reactions that otherwise need a flame.",
+   "tier": "opt"
   },
   {
    "concept": "Green leaves run the reaction of burning backwards, using sunlight",
@@ -263,7 +275,8 @@
    "perspectives": [],
    "one_view": "The overall reaction of photosynthesis and its link with respiration have been measured in detail and are agreed.",
    "art": "A circle with a leaf on one side and a flame and a child on the other, arrows carrying oxygen and sugar one way and carbon dioxide and water back, and the Sun shining on the leaf.",
-   "context": "This card shows where fuel and oxygen come from, and that burning and photosynthesis are opposite reactions."
+   "context": "This card shows where fuel and oxygen come from, and that burning and photosynthesis are opposite reactions.",
+   "tier": "rec"
   },
   {
    "concept": "Useful reactions: cooking, curd, cement and medicines",
@@ -278,7 +291,8 @@
    "perspectives": [],
    "one_view": "These are well-known reactions with agreed chemistry. Whether a reaction counts as useful is a different kind of question, taken up two cards on.",
    "art": "Four small scenes: a pot of curd, a plate of idlis with bubbles drawn inside, a wall being watered, and a strip of tablets, each with a small label naming the reaction.",
-   "context": "This card gives reactions that people rely on every day and says what is reacting in each."
+   "context": "This card gives reactions that people rely on every day and says what is reacting in each.",
+   "tier": "opt"
   },
   {
    "concept": "Harmful reactions: rust, spoiled food, smoke and acid rain",
@@ -293,7 +307,8 @@
    "perspectives": [],
    "one_view": "The chemistry of these harms is measured and agreed. How to weigh them against the uses of the same reactions is argued, and the next card takes that up.",
    "art": "Four small scenes: a rusted bridge joint, a smoky wood stove with a person coughing, a factory chimney with rain falling on a marble dome, and a thermometer beside the Earth.",
-   "context": "This card gives reactions that damage health, buildings and the air, and says what is reacting in each."
+   "context": "This card gives reactions that damage health, buildings and the air, and says what is reacting in each.",
+   "tier": "opt"
   },
   {
    "concept": "The same reaction can be useful and harmful, and people disagree about fire in forests",
@@ -324,7 +339,8 @@
     }
    ],
    "art": "A low line of small flames under tall trees on one side and a wall of fire reaching the treetops on the other, with a question mark between them.",
-   "context": "This card asks who decides if a reaction is useful or harmful, and gives a real disagreement about fire in forests."
+   "context": "This card asks who decides if a reaction is useful or harmful, and gives a real disagreement about fire in forests.",
+   "tier": "opt"
   },
   {
    "concept": "What is a flame? Hot reacting gas, glowing soot, and an argument about a fourth state of matter",
@@ -354,7 +370,8 @@
     }
    ],
    "art": "A cut-away candle flame with the blue base labelled 'reacting gas', the yellow body labelled 'glowing soot', arrows of fuel and air flowing in and gases flowing out, and a round blue flame in a spacecraft window.",
-   "context": "This card looks inside a flame and gives the open argument about what state of matter a flame is."
+   "context": "This card looks inside a flame and gives the open argument about what state of matter a flame is.",
+   "tier": "opt"
   },
   {
    "concept": "Why do substances react at all? Electrons, energy, and where the explanation stops",
@@ -376,7 +393,8 @@
     }
    ],
    "art": "Two pairs of atoms drawn as circles with small dots for electrons, swapping partners, with heat and light rays coming out and a large question mark over the word energy.",
-   "context": "This card says what happens to atoms in a reaction, and marks the point where science has a working word and no final answer."
+   "context": "This card says what happens to atoms in a reaction, and marks the point where science has a working word and no final answer.",
+   "tier": "opt"
   },
   {
    "concept": "Did life begin as a chain of chemical reactions? Scientists think so and disagree about where",
@@ -402,7 +420,8 @@
     }
    ],
    "art": "A deep-sea vent with rising plumes on the left, a steaming pool beside a volcano on the right, and between them a flask with a spark, all three with question marks.",
-   "context": "This card follows reactions back to the start of life and shows what is known, what is argued, and what nobody knows."
+   "context": "This card follows reactions back to the start of life and shows what is known, what is argued, and what nobody knows.",
+   "tier": "opt"
   }
  ],
  "agreed": [

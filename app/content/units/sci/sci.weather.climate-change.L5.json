@@ -41,7 +41,8 @@
     }
    ],
    "art": "A globe with small thermometers dotted on land, on ships and on buoys, all feeding into one large thermometer that reads 15 degrees Celsius.",
-   "context": "This card gives the one number that climate change is measured by: the Earth's average temperature."
+   "context": "This card gives the one number that climate change is measured by: the Earth's average temperature.",
+   "tier": "req"
   },
   {
    "concept": "Sunlight comes in as light we can see, and the Earth sends heat out as light we cannot see",
@@ -64,7 +65,8 @@
     }
    ],
    "art": "The Sun sending yellow arrows down to a patch of ground with a house and a field, and the ground sending wavy red arrows upward, labelled 'infrared, which we cannot see'.",
-   "context": "This card explains how the Earth gets rid of the heat that sunlight brings, which is the first step to understanding the greenhouse effect."
+   "context": "This card explains how the Earth gets rid of the heat that sunlight brings, which is the first step to understanding the greenhouse effect.",
+   "tier": "req"
   },
   {
    "concept": "The Earth's temperature settles where the energy going out equals the energy coming in",
@@ -79,7 +81,8 @@
    "perspectives": [],
    "one_view": "That a planet's temperature settles where energy out equals energy in follows from the counting of energy, which has passed every test. The different views come in when we ask what changes the outflow.",
    "art": "A bucket with a tap above and a hole near the bottom, the water level marked '15 degrees', beside the Earth with sunlight arrows in and infrared arrows out.",
-   "context": "This card shows why a planet's temperature is a balance, using a bucket with a hole, so that later cards can show what moves the balance."
+   "context": "This card shows why a planet's temperature is a balance, using a bucket with a hole, so that later cards can show what moves the balance.",
+   "tier": "req"
   },
   {
    "concept": "With no heat-catching gases the Earth would be at about minus 18 degrees Celsius",
@@ -102,7 +105,8 @@
     }
    ],
    "art": "Three planets side by side with thermometers: the Moon with no air, the Earth with a thin blue layer of air at plus 15, and Venus with a thick yellow layer at 465.",
-   "context": "This card shows that the greenhouse effect is natural and needed, by comparing the Earth with a bare Earth, the Moon, Venus and Mars."
+   "context": "This card shows that the greenhouse effect is natural and needed, by comparing the Earth with a bare Earth, the Moon, Venus and Mars.",
+   "tier": "req"
   },
   {
    "concept": "The gases that catch infrared are a very small part of the air",
@@ -122,7 +126,8 @@
    ],
    "art": "A square of 10,000 tiny dots standing for air, nearly all grey for nitrogen and oxygen, with just 4 dots coloured red and labelled 'carbon dioxide'.",
    "context": "This card names the greenhouse gases and shows how little of the air they are, so the child sees why small additions count.",
-   "one_view": "That carbon dioxide and water vapour catch infrared, and nitrogen and oxygen let it pass, is a laboratory measurement. No scientist disputes it."
+   "one_view": "That carbon dioxide and water vapour catch infrared, and nitrogen and oxygen let it pass, is a laboratory measurement. No scientist disputes it.",
+   "tier": "req"
   },
   {
    "concept": "A greenhouse gas molecule takes in infrared, shakes, and sends it out again in every direction",
@@ -137,7 +142,8 @@
    "perspectives": [],
    "one_view": "How these molecules take in and give out infrared has been measured in laboratories for more than 150 years. The same physics is used to build gas sensors. No other account of it is held by scientists today.",
    "art": "A carbon dioxide molecule drawn as three balls joined by springs, with a wavy red arrow coming up from the ground into it and several wavy red arrows leaving it in all directions.",
-   "context": "This card zooms in to one molecule to show what 'catching heat' really means."
+   "context": "This card zooms in to one molecule to show what 'catching heat' really means.",
+   "tier": "req"
   },
   {
    "concept": "The name 'greenhouse effect' fits only partly, because a glasshouse works mostly in another way",
@@ -159,7 +165,8 @@
     }
    ],
    "art": "A small glasshouse with hot air trapped inside by its roof, beside the Earth with no roof and infrared arrows being caught by gas molecules.",
-   "context": "This card says honestly where the word 'greenhouse' fits the science and where it does not."
+   "context": "This card says honestly where the word 'greenhouse' fits the science and where it does not.",
+   "tier": "opt"
   },
   {
    "concept": "In 1856 Eunice Foote tested gases in sunlight and saw that carbon dioxide got hottest",
@@ -182,7 +189,8 @@
     }
    ],
    "art": "A woman in 1850s dress at a sunny window with two tall glass cylinders, each with a thermometer inside, writing numbers in a notebook.",
-   "context": "This card tells who first tested a greenhouse gas, what her experiment was, and why her name was missing for so long."
+   "context": "This card tells who first tested a greenhouse gas, what her experiment was, and why her name was missing for so long.",
+   "tier": "opt"
   },
   {
    "concept": "Carbon moves round between the air, living beings, the sea and the rocks",
@@ -197,7 +205,8 @@
    "perspectives": [],
    "one_view": "The paths carbon takes have been traced by measuring carbon in air, sea, soil and living bodies for many decades. Scientists differ on the sizes of some flows, but the cycle is not in doubt.",
    "art": "A loop of arrows joining the air, a coconut tree, a cow, a mushroom on a log and the sea, each arrow labelled 'carbon'.",
-   "context": "This card shows that carbon dioxide is part of a natural cycle that stayed in balance for thousands of years."
+   "context": "This card shows that carbon dioxide is part of a natural cycle that stayed in balance for thousands of years.",
+   "tier": "rec"
   },
   {
    "concept": "Coal, oil and gas hold carbon that was buried for millions of years, and burning them returns it in a few hundred",
@@ -213,7 +222,8 @@
    "perspectives": [],
    "one_view": "Where fossil fuels come from and what burning them releases are settled chemistry and geology. The differing views are about what to do, and they come in later cards.",
    "art": "A cut-away of the ground showing an ancient swamp forest at the bottom turning into a black coal layer, a mine shaft reaching it, and smoke from a chimney above carrying 'carbon' into the air.",
-   "context": "This card explains why burning coal, oil and gas adds carbon dioxide that the natural cycle had put away."
+   "context": "This card explains why burning coal, oil and gas adds carbon dioxide that the natural cycle had put away.",
+   "tier": "rec"
   },
   {
    "concept": "The carbon dioxide in the air has been measured every day since 1958, and it has risen by half since 1750",
@@ -233,7 +243,8 @@
    ],
    "art": "A rising zig-zag line graph from 315 in 1958 to above 420 in 2024, with a small drawing of a hut on a mountain top and a forest that breathes the yearly wave.",
    "context": "This card gives the measurement that shows carbon dioxide rising, and how scientists know where the extra comes from.",
-   "one_view": "The rise in carbon dioxide is measured directly at many stations round the world. The arguments are about what to do, not about whether the gas has risen."
+   "one_view": "The rise in carbon dioxide is measured directly at many stations round the world. The arguments are about what to do, not about whether the gas has risen.",
+   "tier": "rec"
   },
   {
    "concept": "Global warming: the Earth's average temperature has risen by a little over 1 degree Celsius",
@@ -256,7 +267,8 @@
     }
    ],
    "art": "A line graph of the Earth's average temperature from 1850 to today, flat with wiggles and then rising by a little over one degree, with a fever thermometer drawn beside it.",
-   "context": "This card says what global warming is, how big it is so far, and why one degree of a whole-planet average is a lot."
+   "context": "This card says what global warming is, how big it is so far, and why one degree of a whole-planet average is a lot.",
+   "tier": "req"
   },
   {
    "concept": "How much hotter for each doubling of carbon dioxide? Scientists agree on the direction and still argue about the exact number",
@@ -282,7 +294,8 @@
     }
    ],
    "art": "A dial like a kitchen scale marked from 1 to 6 degrees, with a wide green band from 2.5 to 4 and a needle at 3, and three small figures labelled 1896, 1967 and 2021 pointing at different marks.",
-   "context": "This card shows a real debate among scientists: the direction of the change is agreed, and the exact size is still being worked out."
+   "context": "This card shows a real debate among scientists: the direction of the change is agreed, and the exact size is still being worked out.",
+   "tier": "opt"
   },
   {
    "concept": "Hotter air holds more water, so India's monsoon rain is coming in heavier bursts with longer gaps",
@@ -305,7 +318,8 @@
     }
    ],
    "art": "Two rain calendars for the same month side by side: one with ten small rain drops spread over the days, one with a single huge drop and many dry days, above a paddy field.",
-   "context": "This card explains what a hotter Earth changes in the monsoon, the rain that most of India's farming depends on."
+   "context": "This card explains what a hotter Earth changes in the monsoon, the rain that most of India's farming depends on.",
+   "tier": "rec"
   },
   {
    "concept": "Most Himalayan glaciers are shrinking, and people in Ladakh have invented ways to store winter water as ice",
@@ -328,7 +342,8 @@
     }
    ],
    "art": "A tall cone of ice beside bare willow trees and brown fields in a Ladakhi valley, with a pipe spraying water at the top and snow peaks behind.",
-   "context": "This card shows what heating does to India's mountain ice, and an invention from Ladakh that helps farmers cope."
+   "context": "This card shows what heating does to India's mountain ice, and an invention from Ladakh that helps farmers cope.",
+   "tier": "opt"
   },
   {
    "concept": "The sea is rising for two reasons: hotter water takes more room, and ice on land is melting into the sea",
@@ -351,7 +366,8 @@
     }
    ],
    "art": "A cut-away of a coast showing mangrove trees with stilt roots in shallow water, small waves breaking among the roots, and a fishing village on calm ground behind them.",
-   "context": "This card explains why the sea is rising, how fast, and how mangroves help India's coasts."
+   "context": "This card explains why the sea is rising, how fast, and how mangroves help India's coasts.",
+   "tier": "opt"
   },
   {
    "concept": "Farmers and fishers keep climate records of their own, in calendars, sayings and seeds",
@@ -378,7 +394,8 @@
     }
    ],
    "art": "A group of women farmers in Telangana sitting round clay pots of different millet seeds, with one woman holding up a head of jowar, and a simple rain calendar drawn on the wall behind.",
-   "context": "This card shows that knowledge of climate also lives in farming calendars, seeds and fishing lore, and how it meets instrument science."
+   "context": "This card shows that knowledge of climate also lives in farming calendars, seeds and fishing lore, and how it meets instrument science.",
+   "tier": "opt"
   },
   {
    "concept": "Who put the extra gas in the air, and who should do how much? People disagree, and the question is about fairness",
@@ -404,7 +421,8 @@
     }
    ],
    "art": "Three stacks of grey blocks of very different heights, labelled 'one person in India: about 2 tonnes', 'world average: under 5' and 'one person in the United States: about 14'.",
-   "context": "This card looks at who has added the greenhouse gases and gives three honest views on how the work of cutting them should be shared."
+   "context": "This card looks at who has added the greenhouse gases and gives three honest views on how the work of cutting them should be shared.",
+   "tier": "opt"
   },
   {
    "concept": "People are doing two jobs at once: putting less greenhouse gas into the air, and getting ready for the changes",
@@ -428,7 +446,8 @@
     }
    ],
    "art": "A split picture: on one side solar panels beside an airport runway and an electric bus, on the other a woman painting a flat roof white and a notice board with a heat warning.",
-   "context": "This card names the two kinds of action on climate change and gives real examples of each from India."
+   "context": "This card names the two kinds of action on climate change and gives real examples of each from India.",
+   "tier": "opt"
   },
   {
    "concept": "Countries have repaired damage to the air before: the ozone layer is healing",
@@ -447,7 +466,8 @@
    ],
    "art": "A side view of the Earth with a thin blue band high in the air labelled 'ozone', a patch over Antarctica drawn thin in 1985 and nearly filled in a second, later picture.",
    "context": "This card tells a true story of countries agreeing to protect the air and succeeding, and says how that problem differs from global warming.",
-   "one_view": "Satellites and balloons both measure the ozone layer recovering. No scientist disputes it."
+   "one_view": "Satellites and balloons both measure the ozone layer recovering. No scientist disputes it.",
+   "tier": "opt"
   },
   {
    "concept": "How hot the Earth gets is not fixed: each bit of gas kept out of the air means less heating",
@@ -469,7 +489,8 @@
     }
    ],
    "art": "A fan of three dotted lines rising from today's temperature towards the year 2100: a steep one fading out labelled 'the old path', a middle one labelled 'today's plans', and a gentle one labelled 'the Paris goal'.",
-   "context": "This card shows that the amount of future heating depends on what people choose, and that choices already made have lowered it."
+   "context": "This card shows that the amount of future heating depends on what people choose, and that choices already made have lowered it.",
+   "tier": "opt"
   }
  ],
  "agreed": [

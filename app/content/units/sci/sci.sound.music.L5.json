@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "That every sound starts with a vibration is measured and agreed.",
    "art": "A rubber band stretched over an open box, drawn as a blur between two dotted outlines, with a ghungroo, a bell and a dholak beside it, each with small shake marks.",
-   "context": "This card starts with the simplest thing: the shake behind every sound in music."
+   "context": "This card starts with the simplest thing: the shake behind every sound in music.",
+   "tier": "req"
   },
   {
    "concept": "Frequency is the number of shakes each second, and it sets how high the note sounds",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "That a higher frequency is heard as a higher pitch is measured and agreed. Pitch is what a listener hears, so it is close to frequency and is not the same thing.",
    "art": "Two rubber bands on a box, a short tight one with many small wiggles marked 'high', a long loose one with few wide wiggles marked 'low', and a one-second stopwatch above them.",
-   "context": "This card gives the two words the lesson needs most: frequency, which is counted, and pitch, which is heard."
+   "context": "This card gives the two words the lesson needs most: frequency, which is counted, and pitch, which is heard.",
+   "tier": "req"
   },
   {
    "concept": "Halve the length of a string, and its frequency doubles",
@@ -65,7 +67,8 @@
    "perspectives": [],
    "one_view": "That halving a string doubles its frequency is measured and agreed. It was written down in ancient Greece and China, and instrument makers everywhere have used it for far longer.",
    "art": "A long string between two pegs with a finger pressing its middle, the plucked half drawn as a blur, and labels '60 cm: 220 hertz' and '30 cm: 440 hertz'.",
-   "context": "This card gives the rule for strings that the main test of the lesson checks."
+   "context": "This card gives the rule for strings that the main test of the lesson checks.",
+   "tier": "req"
   },
   {
    "concept": "Tightness and thickness also set a string's note",
@@ -88,7 +91,8 @@
     }
    ],
    "art": "A tuning peg being turned with an arrow marked 'tighter: higher', and beside it a thick string and a thin string of the same length marked 'low' and 'high'.",
-   "context": "This card completes the account of a string: length, tightness and weight together set the note."
+   "context": "This card completes the account of a string: length, tightness and weight together set the note.",
+   "tier": "req"
   },
   {
    "concept": "A ruler is different: halve its free length, and its frequency goes up four times",
@@ -103,7 +107,8 @@
    "perspectives": [],
    "one_view": "That a bar's frequency goes up four times when it is halved is measured and agreed. The reason is in the card on stiffness and weight.",
    "art": "A steel ruler pinned under a book at a table's edge, drawn three times with 20, 10 and 5 centimetres free, labelled '10', '40' and '160 shakes each second'.",
-   "context": "This card tests the halving rule on a ruler and finds that it fails."
+   "context": "This card tests the halving rule on a ruler and finds that it fails.",
+   "tier": "opt"
   },
   {
    "concept": "A shorter ruler is much stiffer for its weight, and that is why it rings four times faster",
@@ -118,7 +123,8 @@
    "perspectives": [],
    "one_view": "The rule for bars was worked out by Daniel Bernoulli and Leonhard Euler in the 1700s CE and has been checked ever since. No scientist disputes it.",
    "art": "A long ruler bending easily under one finger and a short stub of the same ruler refusing to bend, with '8 times stiffer' and 'half as heavy' written beside the stub.",
-   "context": "This card explains the ruler's rule of four, so that the two rules can be compared."
+   "context": "This card explains the ruler's rule of four, so that the two rules can be compared.",
+   "tier": "opt"
   },
   {
    "concept": "The ear measures pitch by multiplying, so every octave sounds like the same size of step",
@@ -141,7 +147,8 @@
     }
    ],
    "art": "A keyboard with three keys marked sa, each two times the frequency of the one before, and equal-length arrows between them labelled 'times 2'.",
-   "context": "This card shows how the ear measures a step of pitch, which every scale depends on."
+   "context": "This card shows how the ear measures a step of pitch, which every scale depends on.",
+   "tier": "req"
   },
   {
    "concept": "Twelve equal steps lead from one sa to the next",
@@ -164,7 +171,8 @@
     }
    ],
    "art": "A harmonium keyboard from one sa to the next with twelve small arrows, each labelled 'times 1.06', and the two end keys labelled '440' and '880'.",
-   "context": "This card gives the twelve steps that scales in every tradition in this lesson are chosen from."
+   "context": "This card gives the twelve steps that scales in every tradition in this lesson are chosen from.",
+   "tier": "req"
   },
   {
    "concept": "Indian music names the twelve positions with seven notes and their variants",
@@ -179,7 +187,8 @@
    "perspectives": [],
    "one_view": "The twelve positions are the same arithmetic in every tradition. The names come from each tradition's history. How exactly a note is sung within a raga varies between teachers.",
    "art": "A strip of twelve boxes from sa to ni, each box labelled with its Hindustani name above and its Carnatic name below, with sa and pa shaded as fixed.",
-   "context": "This card names the twelve positions, so that scales can be described."
+   "context": "This card names the twelve positions, so that scales can be described.",
+   "tier": "req"
   },
   {
    "concept": "A scale is a choice of notes with a pattern of gaps, and one pattern has three names",
@@ -194,7 +203,8 @@
    "perspectives": [],
    "one_view": "That one pattern of gaps is used under three names is agreed by musicians of all three traditions. What each tradition does with the pattern differs a great deal.",
    "art": "Twelve boxes in a row with seven shaded, curved arrows between the shaded boxes labelled 2, 2, 1, 2, 2, 2, 1, and three name tags: 'major scale', 'Bilawal', 'Sankarabharanam'.",
-   "context": "This card says what a scale is and shows the same scale in three traditions."
+   "context": "This card says what a scale is and shows the same scale in three traditions.",
+   "tier": "req"
   },
   {
    "concept": "Some scales have only five notes, and they turn up in folk songs across the world",
@@ -217,7 +227,8 @@
     }
    ],
    "art": "A harmonium keyboard with only the five black keys of one octave shaded and arrows between them labelled 2, 2, 3, 2, 3.",
-   "context": "This card shows that a scale can have five notes, and where such scales are found."
+   "context": "This card shows that a scale can have five notes, and where such scales are found.",
+   "tier": "opt"
   },
   {
    "concept": "The 72 parent scales of Carnatic music come from counting: 2 times 6 times 6",
@@ -240,7 +251,8 @@
     }
    ],
    "art": "A small tree diagram: two branches for ma, each splitting into six for ri and ga, each of those into six for dha and ni, with '2 x 6 x 6 = 72' beneath.",
-   "context": "This card shows counting used to list every possible seven-note scale."
+   "context": "This card shows counting used to list every possible seven-note scale.",
+   "tier": "opt"
   },
   {
    "concept": "Two notes sounded together can be smooth or rough, and people have argued for 2,500 years about why",
@@ -267,7 +279,8 @@
     }
    ],
    "art": "A tambura with two strings marked sa and pa and a smooth wave above, beside two side-by-side harmonium keys with a jagged, wobbling wave above.",
-   "context": "This card turns from single notes to notes sounded together, and gives the long debate about smoothness."
+   "context": "This card turns from single notes to notes sounded together, and gives the long debate about smoothness.",
+   "tier": "rec"
   },
   {
    "concept": "Rhythm is a count of beats that goes round and round",
@@ -282,7 +295,8 @@
    "perspectives": [],
    "one_view": "That music is organised in repeating counts of beats is agreed by musicians. The names, the hand signs and the feel of each cycle differ between traditions. A tala counts equal beats. What time itself is, science has not settled.",
    "art": "A circle of eight numbered dots for Adi tala with small hand pictures at each: a clap, three fingers, a clap, a wave, a clap, a wave.",
-   "context": "This card moves from pitch to time, and says what a beat and a cycle are."
+   "context": "This card moves from pitch to time, and says what a beat and a cycle are.",
+   "tier": "rec"
   },
   {
    "concept": "The same number of beats can be grouped in different ways, and each grouping feels different",
@@ -297,7 +311,8 @@
    "perspectives": [],
    "one_view": "That groups of 2 and 3 build the counts is arithmetic. How each grouping feels depends on the listener and the tradition.",
    "art": "Two rows of six dots: the first row bracketed as 3 and 3 with a swing beside it, the second bracketed as 2, 2 and 2 with marching feet beside it.",
-   "context": "This card shows that a rhythm is known by its grouping as well as by its count."
+   "context": "This card shows that a rhythm is known by its grouping as well as by its count.",
+   "tier": "opt"
   },
   {
    "concept": "Each beat can be split into 3, 4, 5, 7 or 9 quick strokes",
@@ -312,7 +327,8 @@
    "perspectives": [],
    "one_view": "Splitting a beat into 3, 4, 5, 7 or 9 is everyday practice in Carnatic music. Drummers in other traditions do the same under other names.",
    "art": "One beat drawn as a wide box, shown three times: cut into 4 parts labelled 'ta ka di mi', into 3 parts labelled 'ta ki ta', and into 5 parts labelled 'ta ka ta ki ta'.",
-   "context": "This card looks inside one beat, the smallest level of pattern in rhythm."
+   "context": "This card looks inside one beat, the smallest level of pattern in rhythm.",
+   "tier": "opt"
   },
   {
    "concept": "A phrase played three times can be made to end exactly on the first beat of the cycle",
@@ -327,7 +343,8 @@
    "perspectives": [],
    "one_view": "That a tihai fits its cycle by a sum is arithmetic. How long and how surprising to make it is a matter of each player's style.",
    "art": "A row of 17 dots with the first 16 in one box and the 17th in the next box marked 'sam', and brackets below showing 5, a gap of 1, 5, a gap of 1, and 5.",
-   "context": "This card shows arithmetic used inside a performance, to land a phrase on the first beat."
+   "context": "This card shows arithmetic used inside a performance, to land a phrase on the first beat.",
+   "tier": "opt"
   },
   {
    "concept": "Most songs have a part that keeps coming back",
@@ -350,7 +367,8 @@
     }
    ],
    "art": "A song drawn as a path: a box marked 'pallavi' at the centre, with three loops going out to boxes marked 'anupallavi', 'charanam 1', 'charanam 2' and each returning to the centre.",
-   "context": "This card gives the largest pattern in a song: the part that returns."
+   "context": "This card gives the largest pattern in a song: the part that returns.",
+   "tier": "opt"
   },
   {
    "concept": "Four questions sort sounds, and loudness is not one of them",
@@ -365,7 +383,8 @@
    "perspectives": [],
    "one_view": "That sounds differ in steadiness, roughness, sharpness and clearness can be measured. Which of them a person likes is taken up in the cards on roughness and on the listener.",
    "art": "A grid with four rows, each a pair of small wave pictures: steady and jagged, smooth and rough, soft-edged and piercing, clear and muddled.",
-   "context": "This card begins the second half of the lesson by giving a way to describe any sound."
+   "context": "This card begins the second half of the lesson by giving a way to describe any sound.",
+   "tier": "rec"
   },
   {
    "concept": "Rough, piercing sounds are hard to ignore, and alarms use that on purpose",
@@ -380,7 +399,8 @@
    "perspectives": [],
    "one_view": "That rough and piercing sounds grab attention is measured. Why the brain reacts so strongly, and whether other animals react the same way, is still studied.",
    "art": "A graph of ear sensitivity with a hump shaded between 2,000 and 5,000 hertz, and beside it a smoke alarm and a pressure cooker whistle with jagged sound lines.",
-   "context": "This card gives two reasons, found in the sound itself, why some sounds are unpleasant."
+   "context": "This card gives two reasons, found in the sound itself, why some sounds are unpleasant.",
+   "tier": "opt"
   },
   {
    "concept": "The same sound can be pleasant to one listener and a nuisance to another",
@@ -395,7 +415,8 @@
    "perspectives": [],
    "one_view": "That meaning and a sense of control change how a sound feels is shown in studies of noise. How much each one counts for a given person is not settled.",
    "art": "One school bell drawn twice: with children running out happily under a clock at half past three, and with a sleepy child covering their ears under a clock at eight.",
-   "context": "This card gives the reason that lies in the listener, to set beside the two that lie in the sound."
+   "context": "This card gives the reason that lies in the listener, to set beside the two that lie in the sound.",
+   "tier": "opt"
   },
   {
    "concept": "Why do patterns in sound please us? There are several answers and no agreement",
@@ -426,7 +447,8 @@
     }
    ],
    "art": "A listener with a thought bubble holding a dotted note where the next note is expected, and four small pictures around: a lullaby, a courting bird, a dancing group, a slice of cake.",
-   "context": "This card asks why musical patterns please at all, and sets out the main answers."
+   "context": "This card asks why musical patterns please at all, and sets out the main answers.",
+   "tier": "opt"
   },
   {
    "concept": "Keeping a beat is found in newborn babies and in a few other animals",
@@ -453,7 +475,8 @@
     }
    ],
    "art": "A sleeping newborn with a soft cap of sensors and a row of beat marks with one missing, beside a cockatoo lifting one foot in time to notes from a speaker.",
-   "context": "This card looks at where the sense of a beat comes from, in humans and other animals."
+   "context": "This card looks at where the sense of a beat comes from, in humans and other animals.",
+   "tier": "opt"
   },
   {
    "concept": "What is music? Nobody has an agreed definition",
@@ -484,7 +507,8 @@
     }
    ],
    "art": "A circle marked 'music?' with a veena and a singer clearly inside it, and a magpie-robin, a rain cloud, a train and a silent piano placed on its dotted edge.",
-   "context": "This card ends the ladder with the question the whole lesson leads to, which has no agreed answer."
+   "context": "This card ends the ladder with the question the whole lesson leads to, which has no agreed answer.",
+   "tier": "opt"
   }
  ],
  "agreed": [

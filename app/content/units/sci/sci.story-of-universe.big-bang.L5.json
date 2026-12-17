@@ -33,7 +33,8 @@
    "perspectives": [],
    "one_view": "Spectral lines have been measured in laboratories and in the sky for about 200 years, and their places are agreed.",
    "art": "A band of rainbow colours crossed by thin dark lines, with a small bar code drawn beside it and an arrow labelled 'hydrogen'.",
-   "context": "This card explains the marks in starlight that all the red shift evidence depends on."
+   "context": "This card explains the marks in starlight that all the red shift evidence depends on.",
+   "tier": "req"
   },
   {
    "concept": "Red shift: the whole set of lines arrives moved towards red, by the same fraction",
@@ -47,7 +48,8 @@
    "perspectives": [],
    "one_view": "The shifts are direct measurements and nobody disputes them. What causes them is taken up in a later card.",
    "art": "Two spectra one above the other: the top with dark lines in their laboratory places, the bottom with the same pattern of lines all moved to the right, towards red.",
-   "context": "This card shows what was actually measured when people say that galaxies are moving away."
+   "context": "This card shows what was actually measured when people say that galaxies are moving away.",
+   "tier": "req"
   },
   {
    "concept": "Hubble's graph of 1929: farther galaxies have greater red shift",
@@ -61,7 +63,8 @@
    "perspectives": [],
    "one_view": "That red shift grows with distance has been confirmed for lakhs of galaxies. The value of the slope is a different matter, and the next cards follow its troubled history.",
    "art": "A hand-drawn graph with about two dozen scattered dots rising to the right and a straight line ruled through them, axes labelled 'distance' and 'speed'.",
-   "context": "This card describes the graph that first showed the universe expanding, and the number read from it."
+   "context": "This card describes the graph that first showed the universe expanding, and the number read from it.",
+   "tier": "req"
   },
   {
    "concept": "Georges Lemaître found the law two years earlier, and the key paragraph vanished in translation",
@@ -83,7 +86,8 @@
     }
    ],
    "art": "Two journal pages side by side, one in French with a paragraph outlined, one in English with a blank gap where that paragraph would be.",
-   "context": "This card tells who first found the law of expansion, and solves an old suspicion about lost credit."
+   "context": "This card tells who first found the law of expansion, and solves an old suspicion about lost credit.",
+   "tier": "opt"
   },
   {
    "concept": "The age crisis: for twenty years the universe seemed younger than the Earth",
@@ -105,7 +109,8 @@
     }
    ],
    "art": "A balance with a small glowing galaxy on one pan and a grey rock on the other, the rock's pan lower, and a label on each giving its age.",
-   "context": "This card describes the time when the Big Bang theory's own numbers contradicted it."
+   "context": "This card describes the time when the Big Bang theory's own numbers contradicted it.",
+   "tier": "rec"
   },
   {
    "concept": "The ruler was wrong: distances to galaxies had to be stretched about seven times",
@@ -119,7 +124,8 @@
    "perspectives": [],
    "one_view": "The corrections are confirmed by several separate methods. The small remaining gap is a live puzzle and is listed among the open questions.",
    "art": "A ruler being stretched like elastic with galaxies marked along it, each sliding farther out, and a row of falling numbers: 500, 250, 75, 72.",
-   "context": "This card explains how the age crisis was solved by correcting how distances are measured."
+   "context": "This card explains how the age crisis was solved by correcting how distances are measured.",
+   "tier": "req"
   },
   {
    "concept": "Are the galaxies moving through space, or is space stretching? Physicists use both pictures",
@@ -145,7 +151,8 @@
     }
    ],
    "art": "Two panels: on the left a grid with fixed galaxies and the grid lines spreading. On the right the same galaxies with small arrows pointing away from each other on a plain background.",
-   "context": "This card asks what red shift means, and shows that two pictures of it give the same measurements."
+   "context": "This card asks what red shift means, and shows that two pictures of it give the same measurements.",
+   "tier": "opt"
   },
   {
    "concept": "The leftover glow passes a test: galaxy clusters cast shadows in it",
@@ -159,7 +166,8 @@
    "perspectives": [],
    "one_view": "The patches are seen at the predicted strength and change with wavelength as predicted. No nearby source of the glow could produce them.",
    "art": "A smooth glowing background with a cluster of small galaxies in front, and a slightly darker patch on the glow exactly behind the cluster.",
-   "context": "This card gives a lesser-known check showing that the leftover glow really comes from the far universe."
+   "context": "This card gives a lesser-known check showing that the leftover glow really comes from the far universe.",
+   "tier": "req"
   },
   {
    "concept": "The size of the spots in the glow says that space is flat",
@@ -181,7 +189,8 @@
     }
    ],
    "art": "Three long thin triangles ending on the same spot: one on a flat sheet, one on a ball where the spot looks wider, one on a saddle where it looks narrower.",
-   "context": "This card shows how the pattern in the leftover glow is used to measure the shape of space."
+   "context": "This card shows how the pattern in the leftover glow is used to measure the shape of space.",
+   "tier": "rec"
   },
   {
    "concept": "A race in the first minutes: neutrons had to find partners before they fell apart",
@@ -195,7 +204,8 @@
    "perspectives": [],
    "one_view": "The neutron's lifetime is measured in laboratories and the helium share is measured in old gas clouds. The sum that joins them has only one accepted form.",
    "art": "A stopwatch showing three minutes, with small grey neutrons and red protons, some neutrons fading and others clicking into groups of four.",
-   "context": "This card explains why the amount of helium depends on a race between cooling and the decay of neutrons."
+   "context": "This card explains why the amount of helium depends on a race between cooling and the decay of neutrons.",
+   "tier": "req"
   },
   {
    "concept": "Heavy hydrogen is the most delicate gauge of the first minutes",
@@ -209,7 +219,8 @@
    "perspectives": [],
    "one_view": "The deuterium measurement and the glow measurement agree within their small uncertainties. The one light atom that does not fit, lithium, is listed among the open questions.",
    "art": "A dial like a pressure gauge labelled 'how crowded was matter?' with its needle set by a tiny deuterium atom, and a second needle from a speckled sky map pointing to the same mark.",
-   "context": "This card shows how a trace of heavy hydrogen measures how much ordinary matter the universe holds."
+   "context": "This card shows how a trace of heavy hydrogen measures how much ordinary matter the universe holds.",
+   "tier": "opt"
   },
   {
    "concept": "The first minutes could not build carbon, so carbon had to wait for stars",
@@ -223,7 +234,8 @@
    "perspectives": [],
    "one_view": "The two gaps are measured facts of nuclear physics, and the making of carbon in stars is confirmed in laboratories.",
    "art": "A staircase of atom centres with steps numbered 1 to 12, the steps numbered 5 and 8 missing, and three helium centres leaping the gaps together inside a star.",
-   "context": "This card explains why the Big Bang made only the lightest atoms, and where the rest come from."
+   "context": "This card explains why the Big Bang made only the lightest atoms, and where the rest come from.",
+   "tier": "opt"
   },
   {
    "concept": "Three separate clocks now give ages that fit together",
@@ -237,7 +249,8 @@
    "perspectives": [],
    "one_view": "The three methods are separate and their results overlap. Each has its own uncertainty, which is why the numbers are given as ranges.",
    "art": "Three different clocks on one shelf, a star cluster, a glowing atom and a stretching grid, all showing nearly the same time.",
-   "context": "This card shows why the age of the universe is trusted: three unrelated methods agree."
+   "context": "This card shows why the age of the universe is trusted: three unrelated methods agree.",
+   "tier": "req"
   },
   {
    "concept": "The horizon puzzle: parts of the sky that never met are at the same temperature",
@@ -259,7 +272,8 @@
     }
    ],
    "art": "A round sky map divided into many small patches all the same colour, with two patches on opposite sides joined by a dotted line marked with a cross.",
-   "context": "This card states a puzzle that the three kinds of evidence left unsolved: why the whole sky matches."
+   "context": "This card states a puzzle that the three kinds of evidence left unsolved: why the whole sky matches.",
+   "tier": "opt"
   },
   {
    "concept": "The flatness puzzle: a balance that had to be set almost perfectly at the start",
@@ -281,7 +295,8 @@
     }
    ],
    "art": "A pencil balanced on its point on a table with a tiny clock beside it reading '1,380 crore years', and faint ghost pencils leaning left and right.",
-   "context": "This card states the second puzzle: why the amount of matter was so exactly right for flat space."
+   "context": "This card states the second puzzle: why the amount of matter was so exactly right for flat space.",
+   "tier": "opt"
   },
   {
    "concept": "Inflation answers both puzzles, and one test of it is still to come",
@@ -307,7 +322,8 @@
     }
    ],
    "art": "A speck expanding into a huge smooth sheet inside a cone, with a small satellite at the wide end looking back at a faint swirling pattern.",
-   "context": "This card shows how inflation would solve the horizon and flatness puzzles, and what measurement could support or weaken it."
+   "context": "This card shows how inflation would solve the horizon and flatness puzzles, and what measurement could support or weaken it.",
+   "tier": "rec"
   },
   {
    "concept": "After the glow came a long dark age, and a radio on a lake in Karnataka tested a claim about its end",
@@ -333,7 +349,8 @@
     }
    ],
    "art": "A small cone-shaped antenna on a square raft floating on a still lake ringed by forested hills, under a starry sky.",
-   "context": "This card describes the dark time before the first stars, and how an Indian experiment checked a surprising claim about it."
+   "context": "This card describes the dark time before the first stars, and how an Indian experiment checked a surprising claim about it.",
+   "tier": "rec"
   },
   {
    "concept": "An older glow that nobody has caught: neutrinos from the first second",
@@ -347,7 +364,8 @@
    "perspectives": [],
    "one_view": "The prediction follows directly from tested physics and has indirect support. It is marked as an idea only because no one has detected these neutrinos directly.",
    "art": "A child's thumb held up with countless faint dotted lines passing straight through it, and a small label '340 in every cubic centimetre'.",
-   "context": "This card describes a prediction of the Big Bang theory that has not yet been tested directly."
+   "context": "This card describes a prediction of the Big Bang theory that has not yet been tested directly.",
+   "tier": "opt"
   },
   {
    "concept": "What came before is unknown, and here is how people have tried to test it",
@@ -373,7 +391,8 @@
     }
    ],
    "art": "A timeline running left from 'today' to a hazy wall marked 'one second', with four faint dotted paths continuing behind the wall, each ending in a question mark.",
-   "context": "This card says plainly that nobody knows what preceded the Big Bang, and reports the tests tried so far."
+   "context": "This card says plainly that nobody knows what preceded the Big Bang, and reports the tests tried so far.",
+   "tier": "opt"
   },
   {
    "concept": "Can the past be endless? Thinkers argued this by reason alone, long before any evidence",
@@ -403,7 +422,8 @@
     }
    ],
    "art": "Four figures from different lands and centuries seated in a circle, each holding out a hand as if making a point, with a night sky above them.",
-   "context": "This card shows that the argument over a beginning is far older than the evidence, and that reason alone left it open."
+   "context": "This card shows that the argument over a beginning is far older than the evidence, and that reason alone left it open.",
+   "tier": "opt"
   }
  ],
  "agreed": [

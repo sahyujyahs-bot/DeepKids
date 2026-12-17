@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "This is how physicists define the strength of a field, and it is agreed. What a field is comes later in the lesson.",
    "art": "Two rice bags, 1 kilogram and 2 kilograms, hanging from spring scales that read about 9.8 and 19.6 newtons, with the same small label '9.8 newtons on each kilogram' under both.",
-   "context": "This card shows how to turn a pull into a number that belongs to a place and not to the thing being pulled."
+   "context": "This card shows how to turn a pull into a number that belongs to a place and not to the thing being pulled.",
+   "tier": "req"
   },
   {
    "concept": "Some fields give each point a number, and some give each point an arrow",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "The two kinds of field are a matter of definition in mathematics and physics, and nobody disputes them.",
    "art": "Two small maps of South India side by side: one coloured by temperature with numbers on towns, one covered in small wind arrows of different lengths.",
-   "context": "This card sorts fields into two kinds, because force fields are fields of arrows and behave like arrows."
+   "context": "This card sorts fields into two kinds, because force fields are fields of arrows and behave like arrows.",
+   "tier": "req"
   },
   {
    "concept": "An arrow can be written as three numbers, and the three numbers depend on how you face",
@@ -64,7 +66,8 @@
    "perspectives": [],
    "one_view": "That an arrow's parts change with the chosen directions while its length stays the same is settled mathematics, and the phone test shows it.",
    "art": "A phone on a table drawn twice, turned a quarter turn, with the same slanted arrow through both and different small numbers on each screen.",
-   "context": "This card uses a phone's sensor to show which numbers belong to the field and which belong to the way we look at it."
+   "context": "This card uses a phone's sensor to show which numbers belong to the field and which belong to the way we look at it.",
+   "tier": "opt"
   },
   {
    "concept": "The electric field is measured in newtons on each coulomb of charge",
@@ -79,7 +82,8 @@
    "perspectives": [],
    "one_view": "The definition and the measured values are agreed. How the Earth's fair-weather field is kept going is described in a later card.",
    "art": "A flat landscape under a clear sky with small down-pointing arrows in the air labelled 'about 100', and a storm cloud at the side with much longer arrows and a lightning stroke.",
-   "context": "This card gives the electric field its unit and two real sizes: the quiet field of a clear day and the field that makes a spark."
+   "context": "This card gives the electric field its unit and two real sizes: the quiet field of a clear day and the field that makes a spark.",
+   "tier": "req"
   },
   {
    "concept": "Magnetic field strength is measured in tesla, from the Earth's faint field to a dead star's",
@@ -94,7 +98,8 @@
    "perspectives": [],
    "one_view": "These are measured values with an agreed unit. Small magnets are a swallowing danger for young children, so the lesson's test uses the Earth's field and a phone.",
    "art": "A ladder of five rungs labelled Earth, fridge magnet, MRI scanner, strongest laboratory magnet and magnetar, each with its field in tesla.",
-   "context": "This card puts numbers on magnetic fields, so that 'weak' and 'strong' mean something."
+   "context": "This card puts numbers on magnetic fields, so that 'weak' and 'strong' mean something.",
+   "tier": "req"
   },
   {
    "concept": "The shape of a field tells you what kind of source made it",
@@ -109,7 +114,8 @@
    "perspectives": [],
    "one_view": "The shapes are measured and agreed. Why single magnetic poles are missing is an open question, listed with the open questions.",
    "art": "Three small pictures: arrows pointing straight in to a planet, arrows pointing straight out from a plus charge, and looped arrows running out of one end of a bar magnet and into the other.",
-   "context": "This card compares the three fields by the pattern of their arrows, and shows that the pattern gives away the source."
+   "context": "This card compares the three fields by the pattern of their arrows, and shows that the pattern gives away the source.",
+   "tier": "req"
   },
   {
    "concept": "Fields add as arrows, and opposite electric charges let a metal shell cancel an outside field",
@@ -124,7 +130,8 @@
    "perspectives": [],
    "one_view": "Adding fields as arrows is tested every day in engineering. The Class 4 lesson on fields tells why nothing known stops gravity.",
    "art": "A child-sized foil-covered box with sparks striking the outside and calm, empty space inside, beside a planet whose in-pointing arrows pass straight through a wall.",
-   "context": "This card explains shielding: why a metal box can make a place free of electric field, and why nothing does that for gravity."
+   "context": "This card explains shielding: why a metal box can make a place free of electric field, and why nothing does that for gravity.",
+   "tier": "req"
   },
   {
    "concept": "A field holds energy",
@@ -147,7 +154,8 @@
     }
    ],
    "art": "Two hands pulling a pair of magnets apart with a glow filling the widening gap, and beside it a beam of sunlight crossing black space towards a solar panel.",
-   "context": "This card gives the first piece of evidence that a field is more than a map: it holds energy."
+   "context": "This card gives the first piece of evidence that a field is more than a map: it holds energy.",
+   "tier": "req"
   },
   {
    "concept": "A field carries push: sunlight presses on whatever it lands on",
@@ -162,7 +170,8 @@
    "perspectives": [],
    "one_view": "Radiation pressure has been measured in laboratories and used to drive a spacecraft, and no physicist disputes it.",
    "art": "A thin square silver sail in space with sunlight striking it and a small arrow showing the sail being pushed away from the Sun.",
-   "context": "This card gives the second piece of evidence that a field is more than a map: it can push."
+   "context": "This card gives the second piece of evidence that a field is more than a map: it can push.",
+   "tier": "rec"
   },
   {
    "concept": "Michael Faraday pictured lines of force, with almost no mathematics",
@@ -185,7 +194,8 @@
     }
    ],
    "art": "A young man in a bookbinder's workshop reading an open book by a window, with faint curved lines drawn in the air around a magnet on his bench.",
-   "context": "This card tells where the idea of a field came from: a self-taught experimenter who pictured the space between things as full."
+   "context": "This card tells where the idea of a field came from: a self-taught experimenter who pictured the space between things as full.",
+   "tier": "rec"
   },
   {
    "concept": "James Clerk Maxwell turned Faraday's lines into equations, and added one missing term",
@@ -200,7 +210,8 @@
    "perspectives": [],
    "one_view": "Maxwell's equations have been tested for over 150 years in everything from motors to radio telescopes. The argument about what they mean comes in the cards that follow.",
    "art": "A page of handwritten equations with one term circled, and behind it two linked ripples, one upright and one flat, travelling together.",
-   "context": "This card shows how a picture became a theory that could be tested, through one term added for the sake of balance."
+   "context": "This card shows how a picture became a theory that could be tested, through one term added for the sake of balance.",
+   "tier": "rec"
   },
   {
    "concept": "Light's speed fell out of two measurements made on a table with wires",
@@ -215,7 +226,8 @@
    "perspectives": [],
    "one_view": "That light is an electromagnetic wave is settled. It was confirmed when such waves were made and caught in a laboratory, as the next card tells.",
    "art": "A laboratory bench with glass jars, coiled wires and a scale, an arrow leading to the number '310,000', and beside it a lighthouse beam labelled '315,000'.",
-   "context": "This card tells how a number measured with wires and jars turned out to be the speed of light."
+   "context": "This card tells how a number measured with wires and jars turned out to be the speed of light.",
+   "tier": "opt"
   },
   {
    "concept": "Oliver Heaviside, Heinrich Hertz and Jagadish Chandra Bose made the field theory usable and tested it",
@@ -230,7 +242,8 @@
    "perspectives": [],
    "one_view": "The experiments are well recorded and have been repeated countless times. The details of Bose's public demonstration come from reports of the time.",
    "art": "Three small portraits in a row: a man at a telegraph desk writing four short lines, a man beside two wire loops with sparks, and a man in Kolkata beside a small horn-shaped aerial pointing at a wall.",
-   "context": "This card credits three people who turned Maxwell's theory into something tested and useful, two of them outsiders."
+   "context": "This card credits three people who turned Maxwell's theory into something tested and useful, two of them outsiders.",
+   "tier": "opt"
   },
   {
    "concept": "The rival view at its strongest: there are only objects acting on each other across a distance",
@@ -257,7 +270,8 @@
     }
    ],
    "art": "A split picture: on the left two charges joined by a straight dashed line with a small clock on it, on the right the same two charges in a space filled with arrows.",
-   "context": "This card gives the best case against fields being real, because a view should be met at its strongest before you judge it."
+   "context": "This card gives the best case against fields being real, because a view should be met at its strongest before you judge it.",
+   "tier": "opt"
   },
   {
    "concept": "One watcher's magnetic field is partly another watcher's electric field",
@@ -272,7 +286,8 @@
    "perspectives": [],
    "one_view": "This follows from Einstein's special relativity, which has passed every test for more than a century.",
    "art": "Two cartoon panels of the same magnet and coil: in one a girl walks with the magnet, in the other she walks with the coil, and the arrows in the space between are coloured differently in each.",
-   "context": "This card shows that 'electric' and 'magnetic' are two views of one field, in the way the phone's three numbers are views of one arrow."
+   "context": "This card shows that 'electric' and 'magnetic' are two views of one field, in the way the phone's three numbers are views of one arrow.",
+   "tier": "opt"
   },
   {
    "concept": "A field can stay tied to its source, or be cut loose and travel",
@@ -287,7 +302,8 @@
    "perspectives": [],
    "one_view": "The two parts of a field are worked out from Maxwell's equations and used in the design of every aerial.",
    "art": "A hand shaking a small charged ball, with tight arrows close around the ball and widening ripples leaving it and travelling off the edge of the picture.",
-   "context": "This card separates the field that stays with its source from the field that leaves, which explains both tap cards and starlight."
+   "context": "This card separates the field that stays with its source from the field that leaves, which explains both tap cards and starlight.",
+   "tier": "opt"
   },
   {
    "concept": "The Earth's fields have a geography: the magnetic equator over southern India and the electric circuit of the sky",
@@ -302,7 +318,8 @@
    "perspectives": [],
    "one_view": "The magnetic equator, the electrojet and the global circuit are measured by observatories, rockets and satellites.",
    "art": "A map of India with a wavy line passing close to its southern tip, a thin glowing band drawn high above the line, and small thunderclouds dotted round a globe in the corner.",
-   "context": "This card shows that fields are part of the Earth's geography, and that southern India sits under a special line of one of them."
+   "context": "This card shows that fields are part of the Earth's geography, and that southern India sits under a special line of one of them.",
+   "tier": "opt"
   },
   {
    "concept": "Bodies make faint fields of their own, and reading them is an engineering feat",
@@ -317,7 +334,8 @@
    "perspectives": [],
    "one_view": "The measurements are routine in hospitals and laboratories. How much the spider result explains about spiders' flights is still being studied.",
    "art": "A person seated under a helmet-shaped detector inside a thick-walled room, with very faint looped arrows around the head and a much larger faint arrow passing through the whole room.",
-   "context": "This card shows fields of living bodies being measured, and how faint they are beside the Earth's field."
+   "context": "This card shows fields of living bodies being measured, and how faint they are beside the Earth's field.",
+   "tier": "opt"
   },
   {
    "concept": "Is empty space free of fields? The Casimir effect and an argument about what it shows",
@@ -340,7 +358,8 @@
     }
    ],
    "art": "Two thin metal plates very close together in a dark chamber, with many small wavy lines outside them and only a few short ones in the narrow gap.",
-   "context": "This card asks whether a place with nothing in it still has fields, and shows why one famous experiment has not closed the question."
+   "context": "This card asks whether a place with nothing in it still has fields, and shows why one famous experiment has not closed the question.",
+   "tier": "opt"
   },
   {
    "concept": "Is gravity a field in space, or the shape of space and time?",
@@ -363,7 +382,8 @@
     }
    ],
    "art": "The same planet drawn twice: once sitting in a grid of straight lines with arrows pointing in, and once sitting in a grid whose lines bend inward around it.",
-   "context": "This card shows that even the best-tested theory of gravity can be read in two ways, and that nobody has found the test to choose between them."
+   "context": "This card shows that even the best-tested theory of gravity can be read in two ways, and that nobody has found the test to choose between them.",
+   "tier": "opt"
   }
  ],
  "agreed": [

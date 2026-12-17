@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "This is the meaning of the word in everyday use and in food law. What exactly counts as 'worse' is argued over, and that argument has its own card.",
    "art": "Three small pictures labelled adding, removing and swapping: water going into a milk can, cream being skimmed off, and papaya seeds beside peppercorns.",
-   "context": "This card says what adulteration is and names its three forms."
+   "context": "This card says what adulteration is and names its three forms.",
+   "tier": "req"
   },
   {
    "concept": "Why it is done: food is sold by weight and by looks",
@@ -48,7 +49,8 @@
    "perspectives": [],
    "one_view": "The profit sum is plain arithmetic. Who in the chain does the adulterating, and why, is a matter of different views in the next card.",
    "art": "A milk can with 100 litres marked, a bucket of 25 litres of water being poured in, and two piles of rupee notes, the second taller than the first.",
-   "context": "This card shows with one sum why adulteration is tempting, and which foods it strikes most."
+   "context": "This card shows with one sum why adulteration is tempting, and which foods it strikes most.",
+   "tier": "req"
   },
   {
    "concept": "The buyer cannot see inside the packet, and the chain from farm to kitchen is long",
@@ -74,7 +76,8 @@
     }
    ],
    "art": "A chain of six hands passing a sack from a field to a kitchen, with a small question mark over each hand and a child at the end looking at a sealed packet.",
-   "context": "This card explains why adulteration is so hard to see and to stop: knowledge is hidden, and the chain is long."
+   "context": "This card explains why adulteration is so hard to see and to stop: knowledge is hidden, and the chain is long.",
+   "tier": "req"
   },
   {
    "concept": "Two kinds of harm: some adulterants cheat you, and some poison you",
@@ -89,7 +92,8 @@
    "perspectives": [],
    "one_view": "The division between economic harm and harm to health is used in food law everywhere. Where to place a few substances is argued over, and one such case, kesari dal, has its own card.",
    "art": "Two columns headed 'cheats you' and 'poisons you', with a watered milk tumbler under the first and a bright yellow turmeric heap with a warning sign under the second.",
-   "context": "This card sorts adulterants by the kind of harm they do."
+   "context": "This card sorts adulterants by the kind of harm they do.",
+   "tier": "req"
   },
   {
    "concept": "A slow poison: lead in turmeric, stored in a child's bones",
@@ -103,7 +107,8 @@
    "perspectives": [],
    "one_view": "The harm done by lead and its storage in bone are among the best-established facts in medicine. How common the adulteration is in each region is still being measured.",
    "art": "A turmeric root being rubbed with bright yellow powder, and beside it an outline of a child with small dots gathered in the bones.",
-   "context": "This card follows one poisonous adulterant, lead chromate, from the spice mill into the body."
+   "context": "This card follows one poisonous adulterant, lead chromate, from the spice mill into the body.",
+   "tier": "rec"
   },
   {
    "concept": "A fast poison: argemone oil in mustard oil, Delhi, 1998",
@@ -117,7 +122,8 @@
    "perspectives": [],
    "one_view": "The cause of epidemic dropsy was established by Indian medical researchers and has been confirmed in every outbreak since.",
    "art": "A thorny plant with yellow poppy flowers and a seed pod, and a magnified circle comparing a smooth mustard seed with a rough, pitted argemone seed.",
-   "context": "This card tells how one look-alike seed poisoned a city, and how the seeds can be told apart."
+   "context": "This card tells how one look-alike seed poisoned a city, and how the seeds can be told apart.",
+   "tier": "rec"
   },
   {
    "concept": "Not every addition is adulteration: additives and fortified foods are declared on the label",
@@ -143,7 +149,8 @@
     }
    ],
    "art": "A salt packet with a blue '+F' mark and an ingredient list, beside a stick of bright pink cotton candy with a crossed-out dye bottle.",
-   "context": "This card draws the line between open, permitted additions and hidden ones."
+   "context": "This card draws the line between open, permitted additions and hidden ones.",
+   "tier": "rec"
   },
   {
    "concept": "'Pure' has no single meaning: even pure milk is a mixture",
@@ -174,7 +181,8 @@
     }
    ],
    "art": "A tumbler of milk with a magnified circle showing water, fat droplets, protein and sugar as different shapes, and three speech bubbles each defining 'pure' differently.",
-   "context": "This card shows that the main word of the lesson, 'pure', means different things to a chemist, the law and a shopper."
+   "context": "This card shows that the main word of the lesson, 'pure', means different things to a chemist, the law and a shopper.",
+   "tier": "opt"
   },
   {
    "concept": "How any simple test works: find one way the food and the adulterant behave differently",
@@ -189,7 +197,8 @@
    "perspectives": [],
    "one_view": "This is the logic of all testing, from the kitchen to the laboratory, so there is only one honest view.",
    "art": "A table with three pairs: sugar and chalk in water, tea and iron filings near a magnet, and two drops of milk with iodine, one white and one blue-black.",
-   "context": "This card gives the one idea behind every purity test, before the tests themselves."
+   "context": "This card gives the one idea behind every purity test, before the tests themselves.",
+   "tier": "req"
   },
   {
    "concept": "Tests with a glass of water: turmeric, chilli powder, sugar and tea",
@@ -204,7 +213,8 @@
    "perspectives": [],
    "one_view": "These tests come from the food authority's own booklet. Their limits are real and are the subject of a later card.",
    "art": "Four glasses in a row labelled turmeric, chilli, sugar and tea paper, each showing a 'looks like this if pure' side and a 'looks like this if not' side.",
-   "context": "This card gives four tests a family can do with a glass of water, and says why each one works."
+   "context": "This card gives four tests a family can do with a glass of water, and says why each one works.",
+   "tier": "req"
   },
   {
    "concept": "Tests for milk: a slanting plate, a shake, and a drop of iodine",
@@ -218,7 +228,8 @@
    "perspectives": [],
    "one_view": "These tests are in the food authority's booklet and rest on simple properties. The iodine and starch reaction has been known since 1814.",
    "art": "A steel plate held at a slant with two drops running down, one slow with a white trail and one fast with none, beside a small bottle of frothy milk.",
-   "context": "This card gives three home tests for the food most often named when people talk of adulteration: milk."
+   "context": "This card gives three home tests for the food most often named when people talk of adulteration: milk.",
+   "tier": "req"
   },
   {
    "concept": "Colours that run: separating a dye from a food on wet paper",
@@ -232,7 +243,8 @@
    "perspectives": [],
    "one_view": "Chromatography is a standard, well-understood method used in every food laboratory.",
    "art": "A strip of white paper standing in a shallow dish of water with a green dot near the bottom that has spread upward into a yellow band and a blue band.",
-   "context": "This card names the method behind the colour tests and shows how a dye can be pulled apart on paper."
+   "context": "This card names the method behind the colour tests and shows how a dye can be pulled apart on paper.",
+   "tier": "opt"
   },
   {
    "concept": "What a home test cannot tell: passing a test is not proof of purity",
@@ -246,7 +258,8 @@
    "perspectives": [],
    "art": "Three test gates in a row: a magnet gate that holds back only iron filings while a dye, a chalk powder and a little added water slip through, and a lab gate at the end that catches more.",
    "context": "This card gives the most important limit of all testing: a pass means 'not found', which is weaker than 'not there'.",
-   "one_view": "No serious view disagrees with this, because it follows from how a test works. The argument is about which tests the law should require, and the next card shows it."
+   "one_view": "No serious view disagrees with this, because it follows from how a test works. The argument is about which tests the law should require, and the next card shows it.",
+   "tier": "req"
   },
   {
    "concept": "Honey: a test for thickness lets a thick syrup pass",
@@ -268,7 +281,8 @@
     }
    ],
    "art": "A jar of honey passing through a row of test gates, each gate catching one kind of adulterant, with a syrup-shaped shadow slipping through all but the last, most complex gate.",
-   "context": "Honey shows the limit of a test most clearly. A cheat can design a syrup to pass the usual tests."
+   "context": "Honey shows the limit of a test most clearly. A cheat can design a syrup to pass the usual tests.",
+   "tier": "opt"
   },
   {
    "concept": "Cheats aim at the test: the lactometer, and the melamine milk of 2008",
@@ -282,7 +296,8 @@
    "perspectives": [],
    "one_view": "The events of 2008 and the weakness of stand-in measurements are fully documented. The general pattern is also known outside food, and it appears in the big questions.",
    "art": "A lactometer floating in a jar of milk reading 'normal', with small sacks labelled water, sugar and starch tipped in behind the jar.",
-   "context": "This card shows that testing is a contest, and tells the worst known case of a test being fooled."
+   "context": "This card shows that testing is a contest, and tells the worst known case of a test being fooled.",
+   "tier": "opt"
   },
   {
    "concept": "Density and the microscope: two old ways to tell one thing from another",
@@ -296,7 +311,8 @@
    "perspectives": [],
    "one_view": "These are old, established methods, and nobody disputes how they work.",
    "art": "Two panels: a crown on a balance beside a tub of water, and starch grains of three shapes under a microscope.",
-   "context": "This card follows testing from the kitchen into the laboratory, with two methods that need no big machine."
+   "context": "This card follows testing from the kitchen into the laboratory, with two methods that need no big machine.",
+   "tier": "opt"
   },
   {
    "concept": "Fingerprints of molecules and DNA: how modern laboratories name an adulterant",
@@ -311,7 +327,8 @@
    "perspectives": [],
    "one_view": "These are established methods. Which of them should be written into legal standards, and how fast, is argued over, as the honey card showed.",
    "art": "Two panels: a wavy fingerprint graph beside a jar of honey, and a short DNA ladder beside two rice grains.",
-   "context": "This card follows testing from a kitchen to the most powerful laboratory methods, and ends with how DNA names a species."
+   "context": "This card follows testing from a kitchen to the most powerful laboratory methods, and ends with how DNA names a species.",
+   "tier": "opt"
   },
   {
    "concept": "How common is adulteration? The answer depends on what is counted",
@@ -333,7 +350,8 @@
     }
    ],
    "art": "The same row of 100 milk tumblers drawn twice: once with 68 shaded 'did not meet the standard', once with only a few shaded 'unsafe'.",
-   "context": "This card shows how two honest surveys can give opposite-sounding answers, and how to read such numbers."
+   "context": "This card shows how two honest surveys can give opposite-sounding answers, and how to read such numbers.",
+   "tier": "opt"
   },
   {
    "concept": "Ripening fruit: a banned shortcut that copies the fruit's own signal",
@@ -348,7 +366,8 @@
    "perspectives": [],
    "one_view": "The role of ethylene in ripening and the hazards of industrial carbide are established. Enforcement of the ban varies from market to market.",
    "art": "A crate of green mangoes with one ripe mango in the middle giving off small wavy lines labelled 'ethylene', and a crossed-out paper packet of grey stones tucked in a corner.",
-   "context": "This card shows adulteration by a process and not by an ingredient: forcing fruit to ripen with a banned chemical."
+   "context": "This card shows adulteration by a process and not by an ingredient: forcing fruit to ripen with a banned chemical.",
+   "tier": "opt"
   },
   {
    "concept": "Kesari dal: a banned adulterant, or a drought food wrongly blamed?",
@@ -374,7 +393,8 @@
     }
    ],
    "art": "A hardy pea plant with blue flowers standing in cracked dry soil, and a magnified circle comparing a wedge-shaped kesari dal grain with a rounded toor dal grain.",
-   "context": "This card presents a case where science and fairness pull in different directions, and the question is still open."
+   "context": "This card presents a case where science and fairness pull in different directions, and the question is still open.",
+   "tier": "opt"
   },
   {
    "concept": "Rules against adulteration are ancient, and India's present law dates from 2006",
@@ -400,7 +420,8 @@
     }
    ],
    "art": "A timeline with an ancient market scene and a balance at one end, a medieval inspector in the middle, and a modern food packet with a 14-digit licence number at the other end.",
-   "context": "This card gives India's present food law and shows that rules against food fraud are as old as markets."
+   "context": "This card gives India's present food law and shows that rules against food fraud are as old as markets.",
+   "tier": "opt"
   },
   {
    "concept": "What a family can do: buy whole, look closely, test, keep the packet, and report",
@@ -414,7 +435,8 @@
    "perspectives": [],
    "one_view": "These are the steps advised by the food authority and by consumer groups alike. They differ on how much of the burden should fall on families at all, which is taken up in the views that challenge.",
    "art": "A kitchen counter with whole turmeric roots and peppercorns in jars, a packet turned to show its licence number, a glass of water for testing, and a phone showing a complaint form.",
-   "context": "This card turns the lesson into a short list of things a family can do this month."
+   "context": "This card turns the lesson into a short list of things a family can do this month.",
+   "tier": "rec"
   }
  ],
  "agreed": [

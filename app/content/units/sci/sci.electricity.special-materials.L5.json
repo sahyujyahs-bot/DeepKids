@@ -33,7 +33,8 @@
    "perspectives": [],
    "one_view": "Felix Bloch in 1928 and Alan Wilson in 1931 worked out this picture. It predicts which elements are metals and which are insulators, and the bands can be mapped directly by knocking electrons out of a solid with light. It is agreed.",
    "art": "Three pairs of horizontal bands: a half-filled band for a metal, a full band with a wide gap and an empty band above for an insulator, and a full band with a narrow gap for a semiconductor.",
-   "context": "This card gives the picture of bands and gaps that the rest of the lesson uses."
+   "context": "This card gives the picture of bands and gaps that the rest of the lesson uses.",
+   "tier": "req"
   },
   {
    "concept": "A semiconductor has a small gap, so heat or light can lift a few electrons across and let it conduct",
@@ -55,7 +56,8 @@
     }
    ],
    "art": "A narrow gap between a full lower band and an empty upper band, with a few electrons hopping up, pushed by small wavy arrows of heat and a ray of light.",
-   "context": "This card explains what makes a semiconductor conduct only sometimes."
+   "context": "This card explains what makes a semiconductor conduct only sometimes.",
+   "tier": "req"
   },
   {
    "concept": "When an electron jumps the gap it leaves a hole, and the hole moves like a positive charge",
@@ -77,7 +79,8 @@
     }
    ],
    "art": "A row of dots with one gap, drawn three times, the gap one step further right each time and a small arrow showing each dot stepping left.",
-   "context": "This card introduces the hole, an absence that behaves like a moving positive charge."
+   "context": "This card introduces the hole, an absence that behaves like a moving positive charge.",
+   "tier": "req"
   },
   {
    "concept": "Doping: one foreign atom in a million changes how silicon conducts by lakhs of times",
@@ -91,7 +94,8 @@
    "perspectives": [],
    "one_view": "Doping is measured and controlled atom by atom in every chip factory. There is one account of how it works.",
    "art": "A grid of silicon atoms each with four links, with one atom marked P that has a spare electron drifting away, and beside it a grid with one atom marked B that has one link missing.",
-   "context": "This card explains why chip silicon is made slightly impure on purpose."
+   "context": "This card explains why chip silicon is made slightly impure on purpose.",
+   "tier": "req"
   },
   {
    "concept": "Where p-type meets n-type, current can pass one way only, and that border is what a diode and an LED are",
@@ -105,7 +109,8 @@
    "perspectives": [],
    "one_view": "The behaviour of a p-n junction was explained by William Shockley in 1949 and has been confirmed in billions of devices.",
    "art": "A bar split into a p half with holes and an n half with electrons, a thin clear layer at the border, and two small pictures below: cells one way with arrows flowing, cells the other way with the clear layer grown wide.",
-   "context": "This card explains the one-way gate that the main investigation tests."
+   "context": "This card explains the one-way gate that the main investigation tests.",
+   "tier": "req"
   },
   {
    "concept": "The first semiconductor devices: Jagadish Chandra Bose's crystal detector, and the LED that was found three times",
@@ -127,7 +132,8 @@
     }
    ],
    "art": "A small rough grey crystal in a brass holder with a fine wire touching it, beside a sketch of a laboratory bench with brass radio apparatus of the 1890s.",
-   "context": "This card credits early workers on semiconductor devices, including one in Calcutta and one in Russia."
+   "context": "This card credits early workers on semiconductor devices, including one in Calcutta and one in Russia.",
+   "tier": "opt"
   },
   {
    "concept": "A transistor is a switch with no moving parts: a small voltage decides whether current can cross",
@@ -149,7 +155,8 @@
     }
    ],
    "art": "A cross-section of a transistor: two n regions in a p base, a thin insulating layer and a metal gate on top, with a thin channel of electrons drawn under the gate joining the two ends.",
-   "context": "This card explains how a transistor switches, and who is left out of its usual story."
+   "context": "This card explains how a transistor switches, and who is left out of its usual story.",
+   "tier": "req"
   },
   {
    "concept": "A chip is billions of transistors drawn on one piece of silicon with light",
@@ -163,7 +170,8 @@
    "perspectives": [],
    "one_view": "How chips are made is engineering fact, and the records of Kilby, Noyce, Conway and Mead are published.",
    "art": "A round shiny wafer covered in a grid of tiny squares, with a zoom circle showing criss-crossing lines, and a second zoom showing a few rows of atoms.",
-   "context": "This card explains what a chip is and how so many transistors are made at once."
+   "context": "This card explains what a chip is and how so many transistors are made at once.",
+   "tier": "rec"
   },
   {
    "concept": "Chips kept shrinking for sixty years, and now the electrons leak through walls that are only a few atoms thick",
@@ -185,7 +193,8 @@
     }
    ],
    "art": "A staircase of chips shrinking step by step from left to right, ending at a wall a few atoms thick with a faint electron shown on both sides of it at once.",
-   "context": "This card shows the limit that the size of atoms sets on chips, and a live argument among engineers."
+   "context": "This card shows the limit that the size of atoms sets on chips, and a live argument among engineers.",
+   "tier": "opt"
   },
   {
    "concept": "A superconductor carries current with no resistance at all, and the man who made the measurement is seldom named",
@@ -207,7 +216,8 @@
     }
    ],
    "art": "A graph with temperature along the bottom and resistance up the side: a line sloping gently down and then dropping straight to zero at 4.2 kelvins.",
-   "context": "This card says what a superconductor is and credits the people who took the readings."
+   "context": "This card says what a superconductor is and credits the people who took the readings.",
+   "tier": "req"
   },
   {
    "concept": "A superconductor also pushes magnetic fields out of itself, which is why a magnet floats above it",
@@ -221,7 +231,8 @@
    "perspectives": [],
    "one_view": "The pushing out of magnetic fields is a standard test for superconductivity, and every claimed superconductor is expected to pass it. Science uses the word 'matter' for whatever has mass and takes up room, and has no final definition of it.",
    "art": "A dark disc sitting in a shallow dish of cold mist with a small cube magnet floating a finger-width above it, and curved field lines bending round the disc.",
-   "context": "This card gives the second mark of a superconductor, and why it counts as a separate state of matter."
+   "context": "This card gives the second mark of a superconductor, and why it counts as a separate state of matter.",
+   "tier": "opt"
   },
   {
    "concept": "Why resistance vanishes: electrons join in pairs, and all the pairs move as one wave",
@@ -235,7 +246,8 @@
    "perspectives": [],
    "one_view": "The theory of Bardeen, Cooper and Schrieffer predicts measured values for metals such as lead and tin closely and is accepted for them. Bardeen is the only person to have received the Nobel Prize in physics twice, for the transistor and for this. The lesson 'Strange states of matter' describes the same kind of shared wave in helium and in cold gases.",
    "art": "A lattice of plus ions with one electron leaving a slightly bunched trail behind it and a second electron following the trail, and above, many such pairs joined by one long smooth wave.",
-   "context": "This card explains why a superconductor has no resistance."
+   "context": "This card explains why a superconductor has no resistance.",
+   "tier": "opt"
   },
   {
    "concept": "In 1986 a ceramic became a superconductor at a temperature nobody expected, and there is still no agreed explanation",
@@ -257,7 +269,8 @@
     }
    ],
    "art": "A thermometer with marks at 4, 23, 35, 77 and 93 kelvins, a jug labelled liquid nitrogen at 77, and a small black ceramic tablet beside the 93 mark.",
-   "context": "This card tells of a discovery that broke a believed limit, and of a theory that is still missing."
+   "context": "This card tells of a discovery that broke a believed limit, and of a theory that is still missing.",
+   "tier": "rec"
   },
   {
    "concept": "Claims of superconductors at room temperature are tested by other laboratories, and several have not survived",
@@ -279,7 +292,8 @@
     }
    ],
    "art": "A small dark flake between the tips of two diamonds pressed together, and beside it a row of laboratory benches in different countries each holding the same small grey pellet.",
-   "context": "This card shows how science checks an exciting claim, with examples from Korea, India and the United States."
+   "context": "This card shows how science checks an exciting claim, with examples from Korea, India and the United States.",
+   "tier": "opt"
   },
   {
    "concept": "Superconductors at work: scanners, particle rings, fusion magnets and floating trains",
@@ -293,7 +307,8 @@
    "perspectives": [],
    "one_view": "These uses are everyday engineering. The lessons on electromagnets explain how a coil makes a magnetic field.",
    "art": "Four small pictures: a hospital scanner with a person lying in its tunnel, a curved row of long blue magnets in a tunnel, a train floating above a track, and a helmet of sensors on a child's head.",
-   "context": "This card lists what superconductors are used for today."
+   "context": "This card lists what superconductors are used for today.",
+   "tier": "rec"
   },
   {
    "concept": "At a few nanometres across, a material's colour depends on its size: red gold, and quantum dots",
@@ -307,7 +322,8 @@
    "perspectives": [],
    "one_view": "The link between the size of a particle and its colour is measured and is used in factories. It follows from the same wave rule that gives atoms their energy levels.",
    "art": "A row of five small glass tubes glowing blue, green, yellow, orange and red, with a dot under each growing from very small to larger.",
-   "context": "This card says what 'nano' means and shows that colour can depend on size alone."
+   "context": "This card says what 'nano' means and shows that colour can depend on size alone.",
+   "tier": "opt"
   },
   {
    "concept": "Graphene: one layer of the carbon in a pencil, peeled off with sticky tape",
@@ -329,7 +345,8 @@
     }
    ],
    "art": "A strip of sticky tape with a grey smudge being peeled from a second strip, and a zoom circle showing a flat honeycomb of atoms one layer thick.",
-   "context": "This card explains what graphene is, how it was first isolated and who else had a part in it."
+   "context": "This card explains what graphene is, how it was first isolated and who else had a part in it.",
+   "tier": "opt"
   },
   {
    "concept": "The same sheets, twisted by about one degree, become a superconductor",
@@ -343,7 +360,8 @@
    "perspectives": [],
    "one_view": "The result has been repeated in several laboratories. Why the twisted sheets superconduct is not yet agreed, and it is listed under open questions.",
    "art": "Two honeycomb sheets laid one over the other with a small twist, making a larger flower-like pattern of light and dark patches.",
-   "context": "This card shows a material's electrical state being changed by arrangement alone."
+   "context": "This card shows a material's electrical state being changed by arrangement alone.",
+   "tier": "opt"
   },
   {
    "concept": "South India's wootz steel had nano-structures in it centuries before the word existed",
@@ -365,7 +383,8 @@
     }
    ],
    "art": "A small clay crucible broken open to show a round cake of steel, a curved blade with a wavy watered pattern beside it, and a zoom circle showing fine threads.",
-   "context": "This card credits South Indian steel-makers with a nano-structured material, and gives the argument about what made it special."
+   "context": "This card credits South Indian steel-makers with a nano-structured material, and gives the argument about what made it special.",
+   "tier": "opt"
   },
   {
    "concept": "Living beings built nano-materials long before people did",
@@ -379,7 +398,8 @@
    "perspectives": [],
    "one_view": "These structures have been photographed with electron microscopes and measured. Scientists agree on how each one works.",
    "art": "Four zoom circles: rows of tiny rods in a peacock feather, the split hair tips of a gecko's toe, a water drop sitting on a bumpy lotus leaf, and a bacterium with a chain of dark crystals inside.",
-   "context": "This card shows that nano-materials are common in the living world."
+   "context": "This card shows that nano-materials are common in the living world.",
+   "tier": "opt"
   },
   {
    "concept": "Are nano-materials safe for bodies, rivers and soil? The evidence is incomplete",
@@ -401,7 +421,8 @@
     }
    ],
    "art": "A sock in a washing machine with tiny specks flowing out through a pipe into a river, where small fish and a zoom circle of bacteria are shown.",
-   "context": "This card asks what happens to nano-materials after use, with the views of those who make them and those who study rivers."
+   "context": "This card asks what happens to nano-materials after use, with the views of those who make them and those who study rivers.",
+   "tier": "opt"
   }
  ],
  "agreed": [

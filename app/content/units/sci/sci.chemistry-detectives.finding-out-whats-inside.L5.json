@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "That a substance is identified by measured properties is the working rule of all chemistry. The different views are about which properties count as enough, and they come in later cards.",
    "art": "Four small steel bowls of white grains labelled with question marks, and beside them a notebook table with columns for 'measured' and 'matches'.",
-   "context": "This card says what identifying a substance means, and why chemists measure and do not taste."
+   "context": "This card says what identifying a substance means, and why chemists measure and do not taste.",
+   "tier": "req"
   },
   {
    "concept": "Density is the mass packed into each cubic centimetre, and it narrows the list",
@@ -61,7 +62,8 @@
     }
    ],
    "art": "Three equal cubes labelled water 1 g, copper 9 g and gold 19.3 g on a balance, with the gold side lowest.",
-   "context": "This card explains density, the first number a chemist uses to narrow down what a substance could be."
+   "context": "This card explains density, the first number a chemist uses to narrow down what a substance could be.",
+   "tier": "req"
   },
   {
    "concept": "The temperature at which a solid melts is a second number, and it also tells how pure the solid is",
@@ -75,7 +77,8 @@
    "perspectives": [],
    "one_view": "Melting points are measured and agreed, and tables of them are checked between laboratories around the world.",
    "art": "Two thin tubes beside a thermometer: one powder melting all at once at a marked line, the other melting bit by bit over a shaded band.",
-   "context": "This card adds melting point to density, and shows that one measurement can test purity as well as identity."
+   "context": "This card adds melting point to density, and shows that one measurement can test purity as well as identity.",
+   "tier": "req"
   },
   {
    "concept": "Two different substances can give the same result in one test, so chemists gather clues that fail in different ways",
@@ -89,7 +92,8 @@
    "perspectives": [],
    "one_view": "That one property can be shared by different substances is a measured fact. How many independent tests are enough is a matter of judgement, taken up in the card on honey.",
    "art": "A gold bar and a grey tungsten bar on two balances showing nearly the same reading, with a thermometer and a colour patch beside each that differ clearly.",
-   "context": "This card shows why one measurement is never the whole answer, using gold and tungsten."
+   "context": "This card shows why one measurement is never the whole answer, using gold and tungsten.",
+   "tier": "opt"
   },
   {
    "concept": "A mixture is taken apart before its parts are named, and each part comes out at its own time",
@@ -111,7 +115,8 @@
     }
    ],
    "art": "A long coiled thin tube with three coloured groups of dots entering together at one end and leaving one after another at the other, above a line graph with three peaks.",
-   "context": "This card explains why chemists separate a mixture first, and how the time a substance takes to pass through a tube becomes a clue."
+   "context": "This card explains why chemists separate a mixture first, and how the time a substance takes to pass through a tube becomes a clue.",
+   "tier": "req"
   },
   {
    "concept": "Before the machines, chemists found what was inside a molecule by breaking it apart with reactions",
@@ -125,7 +130,8 @@
    "perspectives": [],
    "one_view": "This is settled history of how chemistry was done. It is here so that the speed of the newer instruments can be judged.",
    "art": "A woman chemist in a sari at a wooden laboratory bench with flasks and dried plants, and on the board behind her a molecule drawn as pieces with arrows joining them.",
-   "context": "This card tells how the structure of a molecule was worked out before modern instruments, and credits Asima Chatterjee."
+   "context": "This card tells how the structure of a molecule was worked out before modern instruments, and credits Asima Chatterjee.",
+   "tier": "req"
   },
   {
    "concept": "Infrared light makes the bonds in a molecule shake, and each kind of bond takes in its own colours",
@@ -139,7 +145,8 @@
    "perspectives": [],
    "one_view": "Which bonds take in which infrared waves has been measured for a great many substances since about 1905, and laboratories agree on the charts.",
    "art": "A molecule drawn as balls joined by springs, with a wavy red beam passing through and one spring shaking, and a chart below with dips at two places.",
-   "context": "This card shows how invisible infrared light tells a chemist which kinds of bond a molecule holds."
+   "context": "This card shows how invisible infrared light tells a chemist which kinds of bond a molecule holds.",
+   "tier": "req"
   },
   {
    "concept": "A mass spectrometer weighs single molecules by seeing how sharply a magnet bends their path",
@@ -153,7 +160,8 @@
    "perspectives": [],
    "one_view": "How a magnet sorts charged particles by mass is agreed physics, used daily in hospitals, food laboratories and spacecraft.",
    "art": "A curved tube passing between the poles of a magnet, with three streams of dots bending by different amounts and landing at three places on a strip.",
-   "context": "This card explains how a mass spectrometer sorts molecules by mass, by bending their path with a magnet."
+   "context": "This card explains how a mass spectrometer sorts molecules by mass, by bending their path with a magnet.",
+   "tier": "req"
   },
   {
    "concept": "Weighing atoms showed that one element can have atoms of different masses, called isotopes",
@@ -167,7 +175,8 @@
    "perspectives": [],
    "one_view": "That elements have isotopes has been measured countless times and is not disputed.",
    "art": "A beam of neon atoms splitting into two landing spots labelled 20 and 22 on a photographic plate.",
-   "context": "This card tells how weighing atoms overturned the belief that all atoms of an element are alike."
+   "context": "This card tells how weighing atoms overturned the belief that all atoms of an element are alike.",
+   "tier": "rec"
   },
   {
    "concept": "A molecule breaks into pieces inside the instrument, and the pattern of pieces is matched against a library",
@@ -181,7 +190,8 @@
    "perspectives": [],
    "one_view": "That fragment patterns repeat is measured fact. The limits of matching against a library are also agreed, and chemists report a match as a level of confidence.",
    "art": "A molecule drawn as a chain snapping into three pieces, above a bar chart of the pieces' masses, next to a shelf of similar charts with one glowing as the match.",
-   "context": "This card explains how the pieces a molecule breaks into become a fingerprint, and where matching against a library can go wrong."
+   "context": "This card explains how the pieces a molecule breaks into become a fingerprint, and where matching against a library can go wrong.",
+   "tier": "opt"
   },
   {
    "concept": "The centres of some atoms act as tiny magnets, and their answers to radio waves show which atoms are neighbours",
@@ -195,7 +205,8 @@
    "perspectives": [],
    "one_view": "The physics of this method is settled. Disagreement arises over what a result should be allowed to prove, which is the subject of the card on honey.",
    "art": "A glass tube of liquid standing inside a large ring magnet, with small arrows in the liquid tipping over and tiny radio waves leaving at different pitches.",
-   "context": "This card explains how magnetism and radio waves show which atoms in a molecule are neighbours."
+   "context": "This card explains how magnetism and radio waves show which atoms in a molecule are neighbours.",
+   "tier": "opt"
   },
   {
    "concept": "X-rays bounced off a crystal make a pattern of spots, and the positions of the atoms can be worked out from the spots",
@@ -217,7 +228,8 @@
     }
    ],
    "art": "A beam of X-rays entering a cube-shaped crystal and fanning out into a pattern of dots on a plate, with a small drawing of the salt grid beside it.",
-   "context": "This card explains how X-rays and a crystal show where atoms sit, and how the first result upset what chemists believed about salt."
+   "context": "This card explains how X-rays and a crystal show where atoms sit, and how the first result upset what chemists believed about salt.",
+   "tier": "rec"
   },
   {
    "concept": "Crystallographers mapped the molecules of life, and several of the leaders were women and Indians",
@@ -239,7 +251,8 @@
     }
    ],
    "art": "Four small portraits in a row, of Kathleen Lonsdale, Dorothy Hodgkin, G. N. Ramachandran and Venkatraman Ramakrishnan, each beside the molecule they mapped.",
-   "context": "This card names the people who used X-rays to map the molecules of living things, and a dispute over credit."
+   "context": "This card names the people who used X-rays to map the molecules of living things, and a dispute over credit.",
+   "tier": "opt"
   },
   {
    "concept": "A light microscope cannot show atoms, because a wave cannot show detail much smaller than itself",
@@ -253,7 +266,8 @@
    "perspectives": [],
    "one_view": "This limit follows from light being a wave and was worked out by Ernst Abbe in 1873. Newer tricks with glowing molecules get round it for some jobs, and they do not reach single atoms.",
    "art": "A thick rope lying across pebbles and rice grains, bulging over the pebbles and flat over the grains, beside a wave of light passing over a tiny atom.",
-   "context": "This card explains why no light microscope, however good, can show an atom."
+   "context": "This card explains why no light microscope, however good, can show an atom.",
+   "tier": "opt"
   },
   {
    "concept": "An electron microscope uses a beam of electrons, whose waves are thousands of times shorter than light's",
@@ -267,7 +281,8 @@
    "perspectives": [],
    "one_view": "That electrons can form images far finer than light can is shown every day in thousands of laboratories.",
    "art": "A tall metal column with a beam passing down through ring-shaped magnets onto a thin sample, and a screen below showing neat rows of dots.",
-   "context": "This card tells how electrons replaced light in microscopes, so that atoms came within reach."
+   "context": "This card tells how electrons replaced light in microscopes, so that atoms came within reach.",
+   "tier": "rec"
   },
   {
    "concept": "Freezing molecules in a film of glassy ice lets an electron microscope map a protein that will not form a crystal",
@@ -281,7 +296,8 @@
    "perspectives": [],
    "one_view": "The method is in daily use and its results agree with X-ray results where both can be done.",
    "art": "A tiny grid being plunged into a cup of cold liquid, then a computer screen where many fuzzy blobs are stacked into one sharp folded-ribbon shape.",
-   "context": "This card explains how freezing and adding up many faint pictures lets chemists map molecules that will not form crystals."
+   "context": "This card explains how freezing and adding up many faint pictures lets chemists map molecules that will not form crystals.",
+   "tier": "opt"
   },
   {
    "concept": "Chemists can name what a far-off rock is made of without touching it",
@@ -295,7 +311,8 @@
    "perspectives": [],
    "one_view": "Both findings were reported by the teams and checked against other instruments. How much water the Moon holds, and where, is still being worked out.",
    "art": "A small six-wheeled rover on grey lunar soil with a thin beam touching the ground and a bright speck of light, and a strip of coloured lines above it labelled with element names.",
-   "context": "This card shows the same methods working at a distance, on India's Moon missions."
+   "context": "This card shows the same methods working at a distance, on India's Moon missions.",
+   "tier": "opt"
   },
   {
    "concept": "Careful scientists have named substances wrongly, and independent tests caught the mistakes",
@@ -309,7 +326,8 @@
    "perspectives": [],
    "one_view": "Both claims have been withdrawn or set aside by almost everyone who has studied them. They are told here as examples of how checking works.",
    "art": "A thin glass tube with a drop inside under a magnifying lens, and a fingerprint smudge on the outside of the glass circled in red.",
-   "context": "This card tells two true stories of wrong identifications and the checks that corrected them."
+   "context": "This card tells two true stories of wrong identifications and the checks that corrected them.",
+   "tier": "opt"
   },
   {
    "concept": "Which tests are enough? The honey argument in India",
@@ -335,7 +353,8 @@
     }
    ],
    "art": "A jar of honey in the centre with three arrows to three different laboratory instruments, two showing a tick and one showing a cross.",
-   "context": "This card uses a real argument about honey to ask which tests count as proof, and who decides."
+   "context": "This card uses a real argument about honey to ask which tests count as proof, and who decides.",
+   "tier": "rec"
   },
   {
    "concept": "Is a picture of atoms something we see, or something we work out?",
@@ -361,7 +380,8 @@
     }
    ],
    "art": "A photographic plate of scattered dots on the left, a computer in the middle, and a ball-and-stick molecule on the right, joined by arrows marked 'worked out'.",
-   "context": "This card asks what kind of knowledge an image of atoms is, and gives three views."
+   "context": "This card asks what kind of knowledge an image of atoms is, and gives three views.",
+   "tier": "opt"
   },
   {
    "concept": "'What is inside?' has a different answer at each depth, and science has no final definition of matter",
@@ -387,7 +407,8 @@
     }
    ],
    "art": "A grain of salt at the top with four zoom circles below it in a line: a grid of atoms, a single atom, a proton with three dots, and a final circle left empty with a question mark.",
-   "context": "This card shows that 'what is inside' depends on how deep you ask, and says plainly that matter has no final definition."
+   "context": "This card shows that 'what is inside' depends on how deep you ask, and says plainly that matter has no final definition.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "That air is a mixture and not a single substance has been agreed since the late 1700s. It is confirmed whenever air is separated into its gases.",
    "art": "A jar of mixed rice, dal and mustard seeds beside a zoomed-in bubble of air showing three kinds of tiny particles in different colours, evenly scattered.",
-   "context": "This card says what a mixture is and why air is one, so that the cards on each gas make sense."
+   "context": "This card says what a mixture is and why air is one, so that the cards on each gas make sense.",
+   "tier": "req"
   },
   {
    "concept": "The recipe of dry air: in every 100 parts, 78 are nitrogen, 21 are oxygen and about 1 is argon",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "The make-up of dry air has been measured very exactly, many times, in many places.",
    "art": "A bar divided into 100 small squares: 78 in one colour marked nitrogen, 21 in another marked oxygen, 1 marked argon, with a tiny sliver marked carbon dioxide and others.",
-   "context": "This card gives the shares of the main gases in air, with numbers to remember."
+   "context": "This card gives the shares of the main gases in air, with numbers to remember.",
+   "tier": "req"
   },
   {
    "concept": "Air can be pulled apart into its gases without changing them, by cooling it until it turns liquid",
@@ -64,7 +66,8 @@
    "perspectives": [],
    "one_view": "Separating air by cooling is a working industry, and the boiling temperatures are measured facts.",
    "art": "A tall column with pale blue liquid at the bottom and three pipes leaving at different heights, labelled nitrogen −196, argon −186 and oxygen −183 degrees Celsius.",
-   "context": "This card gives the proof that air is a mixture: its gases can be separated and come out unchanged."
+   "context": "This card gives the proof that air is a mixture: its gases can be separated and come out unchanged.",
+   "tier": "req"
   },
   {
    "concept": "Nitrogen, the largest part of air, is needed by every living being and can be taken from the air only by certain microbes",
@@ -79,7 +82,8 @@
    "perspectives": [],
    "one_view": "The chemistry of nitrogen and the work of nitrogen-fixing bacteria are measured and agreed.",
    "art": "The roots of a groundnut plant with small round lumps on them, a zoomed-in view of bacteria inside one lump, and arrows showing nitrogen from the air going in and sugar from the plant coming down.",
-   "context": "This card looks at the biggest part of air and the puzzle of why living beings cannot simply use it."
+   "context": "This card looks at the biggest part of air and the puzzle of why living beings cannot simply use it.",
+   "tier": "opt"
   },
   {
    "concept": "Oxygen, one-fifth of air, was put there by living beings",
@@ -102,7 +106,8 @@
     }
    ],
    "art": "A split picture: on the left a young Earth with a dull orange sky and green mats of microbes in shallow water releasing bubbles, and on the right today's blue sky over a forest and sea.",
-   "context": "This card looks at oxygen and asks where it came from."
+   "context": "This card looks at oxygen and asks where it came from.",
+   "tier": "req"
   },
   {
    "concept": "Argon was found because nitrogen from air weighed a tiny bit too much",
@@ -117,7 +122,8 @@
    "perspectives": [],
    "one_view": "The discovery of argon is well recorded, and its share in air is measured.",
    "art": "Two glass globes on a balance, one marked 'nitrogen from air' sitting very slightly lower than one marked 'nitrogen from chemicals'.",
-   "context": "This card tells how a tiny difference in a measurement uncovered a gas nobody had suspected."
+   "context": "This card tells how a tiny difference in a measurement uncovered a gas nobody had suspected.",
+   "tier": "rec"
   },
   {
    "concept": "Carbon dioxide is only 4 parts in 10,000 of air, and plants build their bodies from it",
@@ -132,7 +138,8 @@
    "perspectives": [],
    "one_view": "The amount of carbon dioxide in air, its rise and its part in holding heat are measured and agreed by scientists.",
    "art": "A large banyan tree with arrows of carbon dioxide going into the leaves, and a small graph beside it of a line rising from 1958 to today.",
-   "context": "This card shows how a very small part of the air mixture can matter a great deal."
+   "context": "This card shows how a very small part of the air mixture can matter a great deal.",
+   "tier": "opt"
   },
   {
    "concept": "Water vapour and floating particles are the parts of air that change from hour to hour",
@@ -147,7 +154,8 @@
    "perspectives": [],
    "one_view": "The changing amount of water vapour and the presence of aerosols are measured every day by weather services.",
    "art": "A steel tumbler of iced water covered in drops, beside a sunbeam from a window lit up with floating dust specks.",
-   "context": "This card adds the changeable parts of air that the standard recipe leaves out."
+   "context": "This card adds the changeable parts of air that the standard recipe leaves out.",
+   "tier": "opt"
   },
   {
    "concept": "The gases stay mixed because their molecules never stop moving and colliding",
@@ -167,7 +175,8 @@
    ],
    "art": "A zoomed-in box of air with particles of three colours flying in straight lines with motion trails, bouncing off each other and the walls.",
    "context": "This card explains why air stays evenly mixed, and introduces the moving molecules that cause pressure.",
-   "one_view": "Many experiments show that gases mix because their molecules keep moving. One example is the smell of perfume crossing a room. Only the old debate about whether atoms are real is covered above."
+   "one_view": "Many experiments show that gases mix because their molecules keep moving. One example is the smell of perfume crossing a room. Only the old debate about whether atoms are real is covered above.",
+   "tier": "req"
   },
   {
    "concept": "Air pressure is the push of countless molecules hitting a surface",
@@ -182,7 +191,8 @@
    "perspectives": [],
    "one_view": "That gas pressure comes from moving molecules is the accepted account, and it predicts measured pressures correctly.",
    "art": "A zoomed-in patch of skin with many tiny particles bouncing off it, each with a small arrow, and one large arrow showing the total push.",
-   "context": "This card explains what causes air pressure, using the moving molecules from the card before."
+   "context": "This card explains what causes air pressure, using the moving molecules from the card before.",
+   "tier": "req"
   },
   {
    "concept": "At sea level the air presses with about one kilogram's weight on every square centimetre",
@@ -197,7 +207,8 @@
    "perspectives": [],
    "one_view": "The size of sea-level air pressure is measured continuously around the world.",
    "art": "A fingernail-sized square on the back of a hand with a one-kilogram weight drawn on it, and a table top with two elephants standing on it drawn faintly.",
-   "context": "This card puts numbers on air pressure, in numbers a child can picture."
+   "context": "This card puts numbers on air pressure, in numbers a child can picture.",
+   "tier": "req"
   },
   {
    "concept": "The air does not crush us, because the push is the same from every side and from inside",
@@ -212,7 +223,8 @@
    "perspectives": [],
    "one_view": "The balance of pressures is an agreed part of physics and can be shown with simple apparatus.",
    "art": "A child standing with equal arrows pressing in from all sides and matching arrows pressing out from inside the body, and beside them a crushed metal can with arrows only pointing in.",
-   "context": "This card answers the question that the large numbers on the last card raise."
+   "context": "This card answers the question that the large numbers on the last card raise.",
+   "tier": "req"
   },
   {
    "concept": "We live at the bottom of an ocean of air, and its pressure is the weight of all the air above",
@@ -235,7 +247,8 @@
     }
    ],
    "art": "A cut-away view of the Earth's surface with a thick blue layer of air above it drawn like a sea, a child standing on the 'sea floor', and a diver in real water beside them for comparison.",
-   "context": "This card gives the reason for air pressure on the large scale: the weight of the air overhead."
+   "context": "This card gives the reason for air pressure on the large scale: the weight of the air overhead.",
+   "tier": "opt"
   },
   {
    "concept": "Climb, and the pressure falls: half of all the air lies below about 5.5 kilometres",
@@ -251,7 +264,8 @@
    "perspectives": [],
    "one_view": "How pressure falls with height is measured by weather balloons every day and is agreed.",
    "art": "A mountain profile with Chennai at sea level, Ooty, Leh and Everest marked at their heights, each with a column showing air pressure as a fraction: 1, three-quarters, two-thirds, one-third.",
-   "context": "This card shows how pressure changes with height, with Indian places and the bodies that live there."
+   "context": "This card shows how pressure changes with height, with Indian places and the bodies that live there.",
+   "tier": "rec"
   },
   {
    "concept": "Lower air pressure makes water boil at a lower temperature, and a pressure cooker uses this in reverse",
@@ -266,7 +280,8 @@
    "perspectives": [],
    "one_view": "The link between pressure and boiling temperature is measured and agreed.",
    "art": "Three pots of boiling water with thermometers: one by the sea reading 100, one in the hills reading 93, one in Leh reading 88, and a pressure cooker reading 120 degrees Celsius.",
-   "context": "This card connects air pressure to the kitchen and to an everyday piece of engineering."
+   "context": "This card connects air pressure to the kitchen and to an everyday piece of engineering.",
+   "tier": "rec"
   },
   {
    "concept": "The atmosphere has layers, marked off by how temperature changes with height. The lowest is the troposphere, where weather happens",
@@ -281,7 +296,8 @@
    "perspectives": [],
    "one_view": "The layers and their temperatures are measured by balloons, aircraft and satellites and are agreed.",
    "art": "A cross-section from the ground to 17 km with clouds, rain and a jet inside a band labelled troposphere, and a thermometer line sloping colder with height.",
-   "context": "This card begins the climb through the atmosphere with the layer we live in."
+   "context": "This card begins the climb through the atmosphere with the layer we live in.",
+   "tier": "rec"
   },
   {
    "concept": "Above the weather lies the stratosphere, which gets hotter with height because its ozone absorbs ultraviolet light",
@@ -297,7 +313,8 @@
    "perspectives": [],
    "one_view": "The structure of the stratosphere and the cause of ozone loss are measured and agreed.",
    "art": "A band above the clouds labelled stratosphere with a thin glowing layer marked ozone, arrows of ultraviolet light from the Sun stopping in it, and a balloon with instruments rising.",
-   "context": "This card describes the second layer and the ozone that shields living beings below."
+   "context": "This card describes the second layer and the ozone that shields living beings below.",
+   "tier": "opt"
   },
   {
    "concept": "The mesosphere, from 50 to about 85 kilometres, is the coldest place in the atmosphere",
@@ -312,7 +329,8 @@
    "perspectives": [],
    "one_view": "The temperatures and heights of the mesosphere are measured, though it is the least studied layer.",
    "art": "A dark band labelled mesosphere with a meteor streaking through it and a thermometer showing 90 degrees below zero at the top.",
-   "context": "This card describes the third layer, where meteors burn."
+   "context": "This card describes the third layer, where meteors burn.",
+   "tier": "opt"
   },
   {
    "concept": "The thermosphere is the hottest layer by the thermometer, and you would freeze in it",
@@ -328,7 +346,8 @@
    "perspectives": [],
    "one_view": "The properties of the thermosphere and ionosphere are measured by rockets and satellites and are agreed.",
    "art": "A dark band labelled thermosphere with the space station, a green aurora and a few widely spaced fast-moving particles, and a radio wave bouncing off the layer back to a ground aerial.",
-   "context": "This card describes the fourth layer and uses it to separate temperature from heat."
+   "context": "This card describes the fourth layer and uses it to separate temperature from heat.",
+   "tier": "opt"
   },
   {
    "concept": "Where does the air end? It has no edge, and people disagree about where to draw the line",
@@ -355,7 +374,8 @@
     }
    ],
    "art": "The Earth with its blue haze fading smoothly outward into black, a dotted line at 80 km, another at 100 km, and a very faint glow reaching past a small Moon.",
-   "context": "This card asks where the atmosphere stops and shows that the answer depends on who is drawing the line."
+   "context": "This card asks where the atmosphere stops and shows that the answer depends on who is drawing the line.",
+   "tier": "opt"
   },
   {
    "concept": "Earth's air is unusual: Venus and Mars have atmospheres of almost pure carbon dioxide",
@@ -370,7 +390,8 @@
    "perspectives": [],
    "one_view": "The atmospheres of Venus, Mars and Titan have been measured by spacecraft.",
    "art": "Three planets side by side, Venus, Earth and Mars, each with a small bar showing the main gases of its air and a gauge showing its pressure: 90, 1 and less than one-hundredth.",
-   "context": "This card compares the Earth's air with that of other worlds, to show what is special about ours."
+   "context": "This card compares the Earth's air with that of other worlds, to show what is special about ours.",
+   "tier": "opt"
   },
   {
    "concept": "Old accounts of air: an element, a body you can trap, and the breath of life",
@@ -400,7 +421,8 @@
     }
    ],
    "art": "Four small panels: a hand feeling wind, five symbols for earth, fire, water, wind and sky in a ring, an old water vessel with a finger over the hole, and a seated figure breathing.",
-   "context": "This card gives four old accounts of air from India and Greece, and what each one noticed correctly."
+   "context": "This card gives four old accounts of air from India and Greece, and what each one noticed correctly.",
+   "tier": "opt"
   }
  ],
  "agreed": [

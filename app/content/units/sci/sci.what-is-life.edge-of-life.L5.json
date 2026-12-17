@@ -157,7 +157,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away virus particle showing three labelled layers: a coiled genome in the middle, a capsid of repeating blocks, and an outer envelope with spikes.",
-   "context": "This card explains the parts of a virus: the genome, the capsid and, in some viruses, an envelope."
+   "context": "This card explains the parts of a virus: the genome, the capsid and, in some viruses, an envelope.",
+   "tier": "req"
   },
   {
    "concept": "What a cell has that a virus particle does not",
@@ -172,7 +173,8 @@
    ],
    "perspectives": [],
    "art": "A bacterium with a labelled membrane, ribosomes and an energy symbol, beside a virus particle with only a genome and a coat labelled.",
-   "context": "This card compares a virus particle with a living cell, part by part."
+   "context": "This card compares a virus particle with a living cell, part by part.",
+   "tier": "req"
   },
   {
    "concept": "How a cell copies a virus",
@@ -186,7 +188,8 @@
    ],
    "perspectives": [],
    "art": "Six small numbered pictures in a circle around a cell: a virus attaching, entering, shedding the coat, being copied, new particles forming, and the particles leaving.",
-   "context": "This card explains the six steps by which a cell copies a virus, and why each virus has only certain hosts."
+   "context": "This card explains the six steps by which a cell copies a virus, and why each virus has only certain hosts.",
+   "tier": "req"
   },
   {
    "concept": "Why viruses evolve, and why some evolve fast",
@@ -200,7 +203,8 @@
    ],
    "perspectives": [],
    "art": "A row of virus genomes drawn as strips of letters, each with one or two changed letters, and one changed strip that becomes common in the row below.",
-   "context": "This card explains why viruses change over the years, using the three things that evolution needs."
+   "context": "This card explains why viruses change over the years, using the three things that evolution needs.",
+   "tier": "req"
   },
   {
    "concept": "NASA's working definition of life, word by word",
@@ -226,7 +230,8 @@
     }
    ],
    "art": "The sentence 'Life is a self-sustaining chemical system capable of Darwinian evolution' written on a board, with its three parts underlined in three colours.",
-   "context": "This card takes NASA's definition of life apart, one part at a time, and shows where it runs into trouble."
+   "context": "This card takes NASA's definition of life apart, one part at a time, and shows where it runs into trouble.",
+   "tier": "req"
   },
   {
    "concept": "The great debate: is a virus alive?",
@@ -252,7 +257,8 @@
     }
    ],
    "art": "One virus particle in the middle of the page with three speech bubbles around it, reading 'a chemical', 'alive when inside a cell' and 'the word has no sharp edge'.",
-   "context": "This card sets out the three main answers scientists give to the question 'Is a virus alive?'"
+   "context": "This card sets out the three main answers scientists give to the question 'Is a virus alive?'",
+   "tier": "rec"
   },
   {
    "concept": "Giant viruses, tiny cells, viroids and prions: the cases in between",
@@ -266,7 +272,8 @@
    ],
    "perspectives": [],
    "art": "A long slope with seven things placed along it from left to right: a stone, a prion, a viroid, a small virus, a giant virus, a tiny bacterium inside another cell, and a free-living bacterium.",
-   "context": "This card is about the things that sit between viruses and cells, and below viruses, which make a sharp line hard to draw."
+   "context": "This card is about the things that sit between viruses and cells, and below viruses, which make a sharp line hard to draw.",
+   "tier": "rec"
   },
   {
    "concept": "Viruses sense, signal and wait",
@@ -288,7 +295,8 @@
     }
    ],
    "art": "Phages around a group of bacteria with small dots of signal drifting between them, and one phage curled up asleep inside a bacterium's genome.",
-   "context": "This card is about viruses that send and read signals, and about bacteria that keep a record of the viruses they have met."
+   "context": "This card is about viruses that send and read signals, and about bacteria that keep a record of the viruses they have met.",
+   "tier": "opt"
   },
   {
    "concept": "Where did viruses come from?",
@@ -314,7 +322,8 @@
     }
    ],
    "art": "Three small picture-stories side by side: a piece of genome leaving a cell in a coat, a small cell shrinking inside a big one, and loose strands being copied in an ancient pool.",
-   "context": "This card gives the three main ideas about where viruses came from. Nobody knows which is right."
+   "context": "This card gives the three main ideas about where viruses came from. Nobody knows which is right.",
+   "tier": "opt"
   },
   {
    "concept": "What viruses do in the living world",
@@ -328,7 +337,8 @@
    ],
    "perspectives": [],
    "art": "A sea scene in cross-section with bacteria bursting open in the water, tiny phages drifting out, and small arrows showing nutrients passing to other microbes.",
-   "context": "This card is about what viruses do in the sea, on farms and in our own genomes, apart from causing illness."
+   "context": "This card is about what viruses do in the sea, on farms and in our own genomes, apart from causing illness.",
+   "tier": "opt"
   },
   {
    "concept": "Life as we do not know it: what could be different on another world?",
@@ -341,7 +351,8 @@
    ],
    "perspectives": [],
    "art": "Two imagined cells side by side: one in blue water with a familiar membrane, and one in an orange methane lake under a hazy sky with a differently built membrane.",
-   "context": "This card asks which features of Earth's life are truly needed, and which could be different on another world."
+   "context": "This card asks which features of Earth's life are truly needed, and which could be different on another world.",
+   "tier": "opt"
   },
   {
    "concept": "How could we recognise life that is not like ours?",
@@ -363,7 +374,8 @@
     }
    ],
    "art": "A Viking lander on red soil with a small scoop, and above it a thought bubble showing a simple molecule and a very complicated one with a question mark.",
-   "context": "This card is about how scientists try to test for life without assuming it is built like life on Earth."
+   "context": "This card is about how scientists try to test for life without assuming it is built like life on Earth.",
+   "tier": "opt"
   },
   {
    "concept": "Why the definition matters in practice",
@@ -377,7 +389,8 @@
    ],
    "perspectives": [],
    "art": "Three small scenes: a doctor with a vaccine vial, a technician in a clean suit wiping a space lander, and a scientist reading a genome on a screen.",
-   "context": "This card explains why the definition of life changes real decisions in medicine, in space science and in laboratories."
+   "context": "This card explains why the definition of life changes real decisions in medicine, in space science and in laboratories.",
+   "tier": "opt"
   }
  ],
  "agreed": [

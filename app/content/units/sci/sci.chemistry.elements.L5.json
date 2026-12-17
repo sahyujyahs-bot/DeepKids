@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "That there are 118 kinds of atom is agreed. The word 'element' has had other meanings, which the last card tells.",
    "art": "A gold ring, an iron nail and a pinch of salt on a table, each labelled with the kind of atom or atoms in it.",
-   "context": "This card says what an element is and what a compound is. The whole table is a list of elements."
+   "context": "This card says what an element is and what a compound is. The whole table is a list of elements.",
+   "tier": "req"
   },
   {
    "concept": "The pattern comes back",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "The repeat is a plain observation that anyone can make from the list. The reason for it comes in the later cards.",
    "art": "A row of twenty small element cards, with arrows jumping eight places from lithium to sodium to potassium, and from fluorine to chlorine.",
-   "context": "This card shows the repeat that the whole table is built on. Anyone can see it in a list of twenty elements."
+   "context": "This card shows the repeat that the whole table is built on. Anyone can see it in a list of twenty elements.",
+   "tier": "req"
   },
   {
    "concept": "Periods and groups",
@@ -65,7 +67,8 @@
    "perspectives": [],
    "one_view": "The grid is a convention for a pattern that is real. How people argue about the layout is told in a later card.",
    "art": "A periodic table with the seven rows labelled 1 to 7, the 18 columns numbered, and sodium and chlorine marked in the same row.",
-   "context": "This card turns the list into the table, and names its rows and columns."
+   "context": "This card turns the list into the table, and names its rows and columns.",
+   "tier": "req"
   },
   {
    "concept": "Outer electrons decide",
@@ -81,7 +84,8 @@
    "perspectives": [],
    "one_view": "That outer electrons decide the family is the central idea of chemistry, and is agreed.",
    "art": "Three atoms drawn as circles with their outer electrons as dots, sodium with one, chlorine with seven and argon with a full ring of eight.",
-   "context": "This card gives the reason for the repeat: the number of outer electrons comes round again."
+   "context": "This card gives the reason for the repeat: the number of outer electrons comes round again.",
+   "tier": "req"
   },
   {
    "concept": "Reading the map",
@@ -96,7 +100,8 @@
    "perspectives": [],
    "one_view": "The trends are measured and agreed. The exact sizes depend on how the edge of an atom is defined, since an atom has no sharp edge.",
    "art": "A periodic table with arrows labelled smaller to the right and bigger downwards, and a few atoms drawn as circles of different sizes.",
-   "context": "This card shows how much a place in the table tells: size, metal or non-metal, and how strongly an atom reacts."
+   "context": "This card shows how much a place in the table tells: size, metal or non-metal, and how strongly an atom reacts.",
+   "tier": "req"
   },
   {
    "concept": "The alkali metals",
@@ -112,7 +117,8 @@
    "perspectives": [],
    "one_view": "The behaviour of this family is measured and agreed. Humphry Davy first made sodium and potassium in 1807, by passing electricity through their melted compounds.",
    "art": "A column of five metals from lithium at the top to caesium at the bottom, with a knife cutting a soft piece, and a thermometer beside each showing its melting point.",
-   "context": "This card describes the most reactive family of metals, and why they react."
+   "context": "This card describes the most reactive family of metals, and why they react.",
+   "tier": "req"
   },
   {
    "concept": "The halogens",
@@ -128,7 +134,8 @@
    "perspectives": [],
    "one_view": "The properties are measured and agreed. Astatine is so rare that no visible amount has ever been made, so its properties are mostly guessed from its neighbours.",
    "art": "Four glass containers in a row, a pale gas, a pale green gas, a dark red-brown liquid and a dark grey solid with purple vapour, labelled fluorine, chlorine, bromine and iodine.",
-   "context": "This card describes the family of salt-makers, the most reactive non-metals."
+   "context": "This card describes the family of salt-makers, the most reactive non-metals.",
+   "tier": "req"
   },
   {
    "concept": "The noble gases",
@@ -151,7 +158,8 @@
     }
    ],
    "art": "A column of six glowing glass tubes, helium, neon, argon, krypton, xenon and radon, each shining in a different colour, beside a drawing of a solar eclipse with a bright yellow line.",
-   "context": "This card describes the family that reacts least, and tells how a whole column was missed and then found."
+   "context": "This card describes the family that reacts least, and tells how a whole column was missed and then found.",
+   "tier": "req"
   },
   {
    "concept": "Columns predict formulas",
@@ -166,7 +174,8 @@
    "perspectives": [],
    "one_view": "That a column predicts formulas is measured over thousands of compounds. Exceptions are rare and are studied one by one.",
    "art": "Three lines of formulas, NaCl, KCl, LiCl, then MgCl2, CaCl2, then H2O and H2S, each with the matching columns of the table drawn above them.",
-   "context": "This card uses the families to predict what compounds elements make."
+   "context": "This card uses the families to predict what compounds elements make.",
+   "tier": "rec"
   },
   {
    "concept": "Why rows have those lengths",
@@ -181,7 +190,8 @@
    "perspectives": [],
    "one_view": "That the row lengths follow from the places for electrons is agreed. The exact order in which the sets fill comes from long sums that are still being improved.",
    "art": "A hall with four kinds of seat rows holding 2, 6, 10 and 14, filled in order, beside the first rows of the table.",
-   "context": "This card explains the shape of the table: the row lengths come from how electrons fill their places."
+   "context": "This card explains the shape of the table: the row lengths come from how electrons fill their places.",
+   "tier": "opt"
   },
   {
    "concept": "Rows are twice the squares",
@@ -195,7 +205,8 @@
    "perspectives": [],
    "one_view": "This is arithmetic on the row lengths, and anyone can check it. Why electrons follow rules that give these numbers belongs to the lessons on the very small.",
    "art": "Dots laid out in squares of 1, 4, 9 and 16, each grown from the one before by an L-shaped layer of 3, 5 and 7.",
-   "context": "This card finds square numbers inside the periodic table."
+   "context": "This card finds square numbers inside the periodic table.",
+   "tier": "opt"
   },
   {
    "concept": "Elements known long ago",
@@ -215,7 +226,8 @@
    ],
    "art": "A row of old objects: a gold ornament, a bronze lamp, an iron sickle, a lump of yellow sulphur and a piece of charcoal, each with a small label.",
    "context": "This card begins the history: people handled many elements long before the idea of a table.",
-   "one_view": "That these materials were known and worked in ancient times is shown by objects dug up on every continent. How each people thought about them differed, and one Indian tradition is given here."
+   "one_view": "That these materials were known and worked in ancient times is shown by objects dug up on every continent. How each people thought about them differed, and one Indian tradition is given here.",
+   "tier": "opt"
   },
   {
    "concept": "Wootz steel and zinc",
@@ -235,7 +247,8 @@
    ],
    "art": "A small sealed clay crucible glowing in a furnace, beside a row of clay zinc vessels from Zawar with drops of metal collecting below.",
    "context": "This card credits two Indian ways of working with elements that were ahead of the rest of the world.",
-   "one_view": "The furnaces, crucibles and waste heaps at these sites have been dug up and dated, so the skills are not in doubt. The exact dates are still being worked out."
+   "one_view": "The furnaces, crucibles and waste heaps at these sites have been dug up and dated, so the skills are not in doubt. The exact dates are still being worked out.",
+   "tier": "opt"
   },
   {
    "concept": "How metals are won",
@@ -250,7 +263,8 @@
    "perspectives": [],
    "one_view": "This is a rough rule that has exceptions. The Class 4 lesson on batteries and electrolysis explains how electricity frees metals.",
    "art": "A line of metals from gold on the left, through copper and iron, to aluminium and sodium on the right, with a picture of a hand, a fire and a battery beneath each group.",
-   "context": "This card links reactivity, which the table shows, to the order in which people learned to use metals."
+   "context": "This card links reactivity, which the table shows, to the order in which people learned to use metals.",
+   "tier": "opt"
   },
   {
    "concept": "Before Mendeleev",
@@ -277,7 +291,8 @@
     }
    ],
    "art": "Four small drawings in a row, a triad of three elements, a cylinder with elements wound round it, a row of octaves and a laid-out table, each labelled with a name and a year.",
-   "context": "This card shows that the table was reached step by step, by many people who each saw a part."
+   "context": "This card shows that the table was reached step by step, by many people who each saw a part.",
+   "tier": "opt"
   },
   {
    "concept": "Mendeleev's empty boxes",
@@ -301,7 +316,8 @@
     }
    ],
    "art": "A section of Mendeleev's table with a box marked eka-silicon and a list of its predicted weight, density and chloride, beside a real piece of grey germanium with its measured values.",
-   "context": "This card tells how empty boxes in the table became predictions, and how the predictions were tested."
+   "context": "This card tells how empty boxes in the table became predictions, and how the predictions were tested.",
+   "tier": "rec"
   },
   {
    "concept": "Order by protons",
@@ -324,7 +340,8 @@
     }
    ],
    "art": "Two small cards, tellurium and iodine, with weights printed above and proton counts below, and an arrow showing the order by protons.",
-   "context": "This card gives the real order behind the table, and how it was found."
+   "context": "This card gives the real order behind the table, and how it was found.",
+   "tier": "rec"
   },
   {
    "concept": "Isotopes and averages",
@@ -339,7 +356,8 @@
    "perspectives": [],
    "one_view": "Isotope shares are measured by a mass spectrometer and are agreed. The Class 5 lesson on atoms tells more about isotopes.",
    "art": "A bag of 100 chlorine atoms, 76 marked with 35 and 24 marked with 37, and a calculator showing the average 35.5.",
-   "context": "This card explains the odd-looking weights in the table, and why weight sometimes gives the wrong order."
+   "context": "This card explains the odd-looking weights in the table, and why weight sometimes gives the wrong order.",
+   "tier": "opt"
   },
   {
    "concept": "The last gaps filled",
@@ -355,7 +373,8 @@
    "perspectives": [],
    "one_view": "Which team made which element first has sometimes been argued, but all the places in the table are now filled and confirmed.",
    "art": "A periodic table with the filled-in gaps marked in colour, and small portraits of Marguerite Perey and Ida Tacke beside elements 87 and 75.",
-   "context": "This card tells how the last empty boxes were filled, and by whom."
+   "context": "This card tells how the last empty boxes were filled, and by whom.",
+   "tier": "opt"
   },
   {
    "concept": "Drawing the table",
@@ -382,7 +401,8 @@
     }
    ],
    "art": "Three small tables side by side, with hydrogen, helium and group 3 drawn in different places in each, and arrows showing the differences.",
-   "context": "This card shows that the table is a map, and that map-makers still disagree about parts of it."
+   "context": "This card shows that the table is a map, and that map-makers still disagree about parts of it.",
+   "tier": "opt"
   },
   {
    "concept": "Where the pattern bends",
@@ -405,7 +425,8 @@
     }
    ],
    "art": "A gold ring and a drop of mercury side by side, with a faint picture of a fast electron circling close to a gold nucleus, and a question mark beyond element 118.",
-   "context": "This card shows where the neat pattern of the table starts to fail, and where the table is still being extended."
+   "context": "This card shows where the neat pattern of the table starts to fail, and where the table is still being extended.",
+   "tier": "opt"
   },
   {
    "concept": "Meanings of 'element'",
@@ -432,7 +453,8 @@
     }
    ],
    "art": "Four pictures in a row, the five great elements, Empedocles's four roots, Lavoisier's list of 33 with light and heat on it, and a modern periodic table.",
-   "context": "This card shows that the idea of an element has a long history in many cultures, and is still discussed."
+   "context": "This card shows that the idea of an element has a long history in many cultures, and is still discussed.",
+   "tier": "opt"
   }
  ],
  "agreed": [

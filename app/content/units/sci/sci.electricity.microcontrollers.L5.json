@@ -33,7 +33,8 @@
    "perspectives": [],
    "art": "A washing machine cut open to show a small green board, with a zoom circle showing a black chip on it.",
    "context": "This card says what a microcontroller is. Every later card builds on it.",
-   "one_view": "Engineers agree on this meaning. How it differs from the computer in a phone comes in a later card, where the line turns out to be blurred."
+   "one_view": "Engineers agree on this meaning. How it differs from the computer in a phone comes in a later card, where the line turns out to be blurred.",
+   "tier": "req"
   },
   {
    "concept": "A microcontroller has three working parts: a processor, memory and pins",
@@ -47,7 +48,8 @@
    "perspectives": [],
    "art": "A chip drawn as three blocks, processor, memory and pins, with the pins running out to a button, a buzzer and a lamp.",
    "context": "This card names the three parts that a microcontroller needs and shows how the chip reaches the world.",
-   "one_view": "Every maker of these chips builds them from these three parts. The details differ, but the plan is the same."
+   "one_view": "Every maker of these chips builds them from these three parts. The details differ, but the plan is the same.",
+   "tier": "req"
   },
   {
    "concept": "A laptop or phone does many jobs, and a microcontroller does one job from the moment it gets power",
@@ -69,7 +71,8 @@
     }
    ],
    "art": "Two columns, a phone with a game, a map and a camera app, and a rice cooker with a single arrow labelled 'its one program'.",
-   "context": "This card sets the microcontroller against the computer in a laptop or phone, and shows where the difference blurs."
+   "context": "This card sets the microcontroller against the computer in a laptop or phone, and shows where the difference blurs.",
+   "tier": "opt"
   },
   {
    "concept": "A program is a list of instructions that the chip follows one step after another",
@@ -83,7 +86,8 @@
    "perspectives": [],
    "art": "A paper strip with five numbered instructions, and a pencil tip pointing to the third line.",
    "context": "This card says what a program is and shows how small and fast its steps are.",
-   "one_view": "A program is a list of exact instructions, in every kind of computer. Whether following such a list can ever be called thinking is asked in a later card."
+   "one_view": "A program is a list of exact instructions, in every kind of computer. Whether following such a list can ever be called thinking is asked in a later card.",
+   "tier": "req"
   },
   {
    "concept": "A loop and an 'if' turn a list into a controller",
@@ -97,7 +101,8 @@
    "perspectives": [],
    "art": "A circle of three boxes, sense, decide and act, with a washing machine door and a drum drawn inside it.",
    "context": "This card shows the two instructions, loop and 'if', that every machine controller is built from.",
-   "one_view": "Every programming language, from the smallest chip to the largest computer, has loops and 'if' questions in some form."
+   "one_view": "Every programming language, from the smallest chip to the largest computer, has loops and 'if' questions in some form.",
+   "tier": "req"
   },
   {
    "concept": "A chip reaches the world through sensors, and a sensor gives it only a signal",
@@ -119,7 +124,8 @@
     }
    ],
    "art": "A cycle wheel with a magnet on a spoke and a small box on the fork, and a trace of on-and-off pulses drawn beside it.",
-   "context": "This card shows how a chip gets its information, and what a sensor can and cannot tell it."
+   "context": "This card shows how a chip gets its information, and what a sensor can and cannot tell it.",
+   "tier": "req"
   },
   {
    "concept": "A chip acts through pins that switch bigger parts on and off",
@@ -133,7 +139,8 @@
    "perspectives": [],
    "art": "A chip with a thin wire to a small switch, and the switch joined to a motor with a thicker wire.",
    "context": "This card explains how a small chip can control something much stronger than itself.",
-   "one_view": "This is how every electronic controller is built, so there is only one way to describe it. The same idea appears in living bodies, where a small nerve signal can set a large muscle going."
+   "one_view": "This is how every electronic controller is built, so there is only one way to describe it. The same idea appears in living bodies, where a small nerve signal can set a large muscle going.",
+   "tier": "rec"
   },
   {
    "concept": "A chip believes its sensors, so a dirty or faulty sensor makes it act on a wrong picture",
@@ -155,7 +162,8 @@
     }
    ],
    "art": "A washing machine drum full of water, with a thin tube blocked by a ball of lint, and a display showing 'water level low'.",
-   "context": "This card shows that the weak point of a controller is often its sensor, and not its program."
+   "context": "This card shows that the weak point of a controller is often its sensor, and not its program.",
+   "tier": "rec"
   },
   {
    "concept": "A chip follows its list exactly, so a list with a gap has a bug",
@@ -169,7 +177,8 @@
    "perspectives": [],
    "art": "A list of instructions with one line circled in red and a small beetle sitting on it, and a stopped crossing light beside it.",
    "context": "This card shows why a chip does exactly what the list says, and what that means for the person who writes the list.",
-   "one_view": "Nobody disputes that programs have mistakes. People do disagree about how much testing is enough, which is an open question for the end of the lesson."
+   "one_view": "Nobody disputes that programs have mistakes. People do disagree about how much testing is enough, which is an open question for the end of the lesson.",
+   "tier": "opt"
   },
   {
    "concept": "The decision is made when the list is written, and the chip carries it out later",
@@ -195,7 +204,8 @@
     }
    ],
    "art": "A person at a desk writing a long list, and many years later a lift following that list with nobody in the room.",
-   "context": "This card says where the judgement of a machine really sits, and where views differ about what following a list means."
+   "context": "This card says where the judgement of a machine really sits, and where views differ about what following a list means.",
+   "tier": "opt"
   },
   {
    "concept": "The idea of a program is much older than chips, and many people who made it are left out of the story",
@@ -217,7 +227,8 @@
     }
    ],
    "art": "A timeline strip with a punched loom card, a handwritten page of notes, a drum with pegs, and two women at a wall of cables.",
-   "context": "This card shows that the idea in a chip's program is old, and who took part in it."
+   "context": "This card shows that the idea in a chip's program is old, and who took part in it.",
+   "tier": "opt"
   },
   {
    "concept": "The first microcontrollers came in the 1970s, and the Arduino made them easy for everyone in the 2000s",
@@ -239,7 +250,8 @@
     }
    ],
    "art": "A short timeline with a calculator, a toy, a classroom of children holding small blue boards and wires.",
-   "context": "This card sets out the history of the chip and who is credited in it, so the idea does not seem to come from nowhere."
+   "context": "This card sets out the history of the chip and who is credited in it, so the idea does not seem to come from nowhere.",
+   "tier": "opt"
   },
   {
    "concept": "India designs its own chips, and its older science helped begin the age of the semiconductor",
@@ -253,7 +265,8 @@
    "perspectives": [],
    "art": "A galena crystal on a wooden bench at left, and a modern chip designed at a university at right, with a line between them.",
    "context": "This card puts Indian makers into the story of the chip, with only the facts we can check.",
-   "one_view": "This card only reports who did what. People differ on how much a country should spend to make its own chips, which is an open question below."
+   "one_view": "This card only reports who did what. People differ on how much a country should spend to make its own chips, which is an open question below.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -43,7 +43,8 @@
     }
    ],
    "art": "Three fingers and thumbs rubbing three wet soils: one showing loose grains, one a smooth smear, and one a long thin ribbon of clay.",
-   "context": "This card gives the words for soil texture, which every later card on crops and erosion uses."
+   "context": "This card gives the words for soil texture, which every later card on crops and erosion uses.",
+   "tier": "req"
   },
   {
    "concept": "India's soils differ because the rock below and the rain above differ",
@@ -70,7 +71,8 @@
     }
    ],
    "art": "An outline map of India shaded in four colours for alluvial, black, red and laterite soils, with a small jar of each soil drawn beside its region.",
-   "context": "This card names India's main soils and says where each lies and why."
+   "context": "This card names India's main soils and says where each lies and why.",
+   "tier": "req"
   },
   {
    "concept": "Each crop needs her own soil, rainfall and temperature",
@@ -94,7 +96,8 @@
     }
    ],
    "art": "Five small panels, each with a crop and three little signs for temperature, rain and soil: rice, wheat, cotton, tea and ragi.",
-   "context": "This card links crops to the soils and climates of the card before."
+   "context": "This card links crops to the soils and climates of the card before.",
+   "tier": "req"
   },
   {
    "concept": "Crops are sorted by what people do with them: food, cash, plantation and horticulture crops",
@@ -117,7 +120,8 @@
     }
    ],
    "art": "Four baskets in a row labelled food, cash, plantation and horticulture, each holding its crops, with a coconut placed on the edge between two baskets.",
-   "context": "This card gives the four groups of crops used in India's school books and crop reports."
+   "context": "This card gives the four groups of crops used in India's school books and crop reports.",
+   "tier": "opt"
   },
   {
    "concept": "India has three crop seasons: kharif with the monsoon, rabi in the cool months, and zaid in between",
@@ -140,7 +144,8 @@
     }
    ],
    "art": "A circle divided into twelve months with three coloured bands for kharif, rabi and zaid, and small pictures of rice, wheat and watermelon on the bands.",
-   "context": "This card gives the three crop seasons and shows that the calendar shifts from region to region."
+   "context": "This card gives the three crop seasons and shows that the calendar shifts from region to region.",
+   "tier": "req"
   },
   {
    "concept": "Harvest festivals fall where the crop seasons end",
@@ -163,7 +168,8 @@
     }
    ],
    "art": "A crop calendar strip along the bottom with ripe rice in January and ripe wheat in April, and above it a Pongal pot, a Bihu straw house and a Baisakhi dance.",
-   "context": "This card shows how the crop seasons shape the festival year."
+   "context": "This card shows how the crop seasons shape the festival year.",
+   "tier": "opt"
   },
   {
    "concept": "Growing a crop is a fixed order of jobs, from preparing the field to storing the grain",
@@ -178,7 +184,8 @@
    "perspectives": [],
    "one_view": "The order of farm jobs follows from how a plant grows, and farmers and scientists describe it in the same way.",
    "art": "A winding path through a field with eight signposts in order: plough, seed, manure basket, water channel, weeding hoe, sickle, threshing board and grain bin.",
-   "context": "This card lists the jobs of the farming year in order. The next cards take them one at a time."
+   "context": "This card lists the jobs of the farming year in order. The next cards take them one at a time.",
+   "tier": "req"
   },
   {
    "concept": "Preparing the field: tilling loosens soil, and a squeezed lump tells the farmer when to start",
@@ -201,7 +208,8 @@
     }
    ],
    "art": "Three open hands side by side: one holding a wet smeared ball marked 'too wet', one holding crumbs marked 'ready', and one holding dust marked 'too dry'.",
-   "context": "This card covers the first job, preparing the soil, and the farmer's squeeze test for the right day to till."
+   "context": "This card covers the first job, preparing the soil, and the farmer's squeeze test for the right day to till.",
+   "tier": "req"
   },
   {
    "concept": "To plough or not to plough: farmers and scientists disagree",
@@ -227,7 +235,8 @@
     }
    ],
    "art": "A field split down the middle: one half freshly ploughed and bare, the other half with standing stubble and young green rows growing through it.",
-   "context": "This card presents an open debate about the oldest job in farming."
+   "context": "This card presents an open debate about the oldest job in farming.",
+   "tier": "opt"
   },
   {
    "concept": "Choosing and treating seed: good seeds are picked out and coated to protect them",
@@ -250,7 +259,8 @@
     }
    ],
    "art": "A vessel of salt water with empty seeds floating on top and heavy seeds resting at the bottom, beside a tray of seeds being mixed with a dark coating by gloved hands.",
-   "context": "This card covers seed selection and seed treatment, which come just before sowing."
+   "context": "This card covers seed selection and seed treatment, which come just before sowing.",
+   "tier": "opt"
   },
   {
    "concept": "Sowing: each seed needs the right depth and enough room",
@@ -265,7 +275,8 @@
    "perspectives": [],
    "one_view": "The effect of depth and spacing on a seedling is measured in field trials and agreed. The tools differ from place to place.",
    "art": "A cutaway of soil showing three seeds: one too deep with a weak pale shoot, one on the surface with a bird nearby, and one at the right depth with a strong shoot and root.",
-   "context": "This card covers sowing, the second job of the farming year."
+   "context": "This card covers sowing, the second job of the farming year.",
+   "tier": "opt"
   },
   {
    "concept": "Manure feeds the soil's living community, and fertiliser feeds the plant directly",
@@ -292,7 +303,8 @@
     }
    ],
    "art": "Two roots side by side: one in dark crumbly soil with worms and specks of manure, one in pale soil with white fertiliser grains dissolving near it.",
-   "context": "This card covers the third job, adding manure and fertiliser, and how the two differ."
+   "context": "This card covers the third job, adding manure and fertiliser, and how the two differ.",
+   "tier": "req"
   },
   {
    "concept": "Irrigation: giving a crop water at the right time, from wells, canals, tanks or drip pipes",
@@ -315,7 +327,8 @@
     }
    ],
    "art": "A field in four strips, each watered a different way: a flooded strip, a sprinkler, a line of drip pipes with drops at each plant, and bamboo channels on a slope.",
-   "context": "This card covers irrigation, the fourth job of the farming year."
+   "context": "This card covers irrigation, the fourth job of the farming year.",
+   "tier": "req"
   },
   {
    "concept": "Weeding: a 'weed' is the farmer's word for a plant growing where the crop was meant to grow",
@@ -338,7 +351,8 @@
     }
    ],
    "art": "Rows of young wheat with broad-leaved bathua plants growing between them, a woman cutting some with a hoe and putting others in a basket to cook.",
-   "context": "This card covers weeding, and questions the label 'weed' while teaching what farmers mean by it."
+   "context": "This card covers weeding, and questions the label 'weed' while teaching what farmers mean by it.",
+   "tier": "opt"
   },
   {
    "concept": "Protecting the crop: insects, fungi, birds and rats also eat it, and farmers have many ways to share less",
@@ -365,7 +379,8 @@
     }
    ],
    "art": "A crop field with a perch holding an owl, a spider's web between stalks, a border of marigolds, and at the far edge an adult in gloves, mask and boots with a sprayer.",
-   "context": "This card covers crop protection, including why farm chemicals are never for children to handle."
+   "context": "This card covers crop protection, including why farm chemicals are never for children to handle.",
+   "tier": "opt"
   },
   {
    "concept": "Harvesting, threshing, winnowing and storing: the last jobs decide how much of the crop is kept",
@@ -380,7 +395,8 @@
    "perspectives": [],
    "one_view": "These last jobs and their order are the same in every grain-growing region, and their effect on losses is measured and agreed.",
    "art": "A harvested field with bundled sheaves, a threshing floor with bullocks walking in a circle, a person winnowing, and a row of grain bins.",
-   "context": "This card completes the list of jobs in the farming year."
+   "context": "This card completes the list of jobs in the farming year.",
+   "tier": "rec"
   },
   {
    "concept": "Soil erosion: moving water and wind carry away the topsoil far faster than it forms",
@@ -403,7 +419,8 @@
     }
    ],
    "art": "A bare slope in three stages from left to right: a smooth surface with muddy water, the same slope cut by small rills, and then a deep gully with exposed roots at its edge.",
-   "context": "This card explains what soil erosion is and how fast it works compared with soil forming."
+   "context": "This card explains what soil erosion is and how fast it works compared with soil forming.",
+   "tier": "rec"
   },
   {
    "concept": "Keeping soil in place: cover it, hold it with roots, and slow the water down",
@@ -426,7 +443,8 @@
     }
    ],
    "art": "One hillside showing four methods at once: a tree belt on top, grass hedges across the slope, terraces in the middle and a small stone check dam in the gully at the bottom.",
-   "context": "This card gives the methods that prevent erosion, and the one idea behind them."
+   "context": "This card gives the methods that prevent erosion, and the one idea behind them.",
+   "tier": "rec"
   },
   {
    "concept": "Shifting cultivation, called jhum: damage to forest soil, or old wisdom?",
@@ -452,7 +470,8 @@
     }
    ],
    "art": "A forested hill with three patches: one freshly burnt and sown, one with tall mixed crops, and one covered in young regrowing trees.",
-   "context": "This card presents a debate about a kind of farming practised by many Adivasi and hill communities."
+   "context": "This card presents a debate about a kind of farming practised by many Adivasi and hill communities.",
+   "tier": "opt"
   },
   {
    "concept": "Is soil alive? A handful holds billions of living beings, and 'life' has no final definition",
@@ -479,7 +498,8 @@
     }
    ],
    "art": "A magnifying glass over a crumb of soil showing bacteria as dots, fungal threads, a tiny worm and a mite, with roots passing through.",
-   "context": "This card says honestly that whether soil counts as alive depends on a definition science has not settled."
+   "context": "This card says honestly that whether soil counts as alive depends on a definition science has not settled.",
+   "tier": "opt"
   }
  ],
  "agreed": [

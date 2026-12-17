@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "That energy moves in every reaction has been measured in many thousands of reactions and no chemist disputes it. What energy is comes in a later card.",
    "art": "Two pairs of dancers swapping partners in the middle of a circle, with small heat arrows leaving the circle on one side and entering on the other.",
-   "context": "This card says what a chemical reaction is and adds the fact the rest of the lesson stands on: energy always moves when atoms change partners."
+   "context": "This card says what a chemical reaction is and adds the fact the rest of the lesson stands on: energy always moves when atoms change partners.",
+   "tier": "req"
   },
   {
    "concept": "Exothermic reactions give out heat",
@@ -51,7 +52,8 @@
    "perspectives": [],
    "one_view": "Whether a reaction gives out heat can be measured with a thermometer, and the measurements agree.",
    "art": "A row of four pictures with red arrows pointing outward: a gas flame under a dosa tawa, a rusting gate, a compost heap with steam, and a child with rosy cheeks.",
-   "context": "This card names the reactions that give out heat and shows that most of them have no flame."
+   "context": "This card names the reactions that give out heat and shows that most of them have no flame.",
+   "tier": "req"
   },
   {
    "concept": "Endothermic reactions take heat in",
@@ -66,7 +68,8 @@
    "perspectives": [],
    "one_view": "Whether a reaction takes heat in can be measured with a thermometer, and the measurements agree.",
    "art": "A fizzing steel tumbler with blue arrows pointing inward from a hand, beside a cake rising in an oven with heat arrows going into the batter.",
-   "context": "This card names the reactions that take heat in, which most people have never noticed because nothing looks cold."
+   "context": "This card names the reactions that take heat in, which most people have never noticed because nothing looks cold.",
+   "tier": "req"
   },
   {
    "concept": "Cold is heat leaving",
@@ -89,7 +92,8 @@
     }
    ],
    "art": "A dotted box labelled 'system' around the fizzing liquid, with everything outside labelled 'surroundings', and equal arrows showing heat leaving a hand and entering the box.",
-   "context": "This card shows that the heat of a reaction always comes from somewhere or goes somewhere, and introduces the words system and surroundings."
+   "context": "This card shows that the heat of a reaction always comes from somewhere or goes somewhere, and introduces the words system and surroundings.",
+   "tier": "req"
   },
   {
    "concept": "Hot and cold changes that are not reactions",
@@ -112,7 +116,8 @@
     }
    ],
    "art": "Three small scenes with blue arrows going in: an ice cube on a palm, a clay water pot with tiny drops on the outside, and a sealed cold pack being squeezed.",
-   "context": "This card shows that not every hot or cold change is a reaction. It also shows where chemists argue about the line."
+   "context": "This card shows that not every hot or cold change is a reaction. It also shows where chemists argue about the line.",
+   "tier": "opt"
   },
   {
    "concept": "What is energy?",
@@ -134,7 +139,8 @@
     }
    ],
    "art": "A child holding a balance scale with a flame on one pan and a lump of sugar on the other, and a large question mark drawn in the space between them.",
-   "context": "This card stops to say plainly that energy is a number science counts very well and cannot yet define."
+   "context": "This card stops to say plainly that energy is a number science counts very well and cannot yet define.",
+   "tier": "opt"
   },
   {
    "concept": "Breaking and making bonds",
@@ -148,7 +154,8 @@
    "perspectives": [],
    "one_view": "Bond energies have been measured for thousands of bonds, and every one costs energy to break. Chemistry teachers list the opposite belief among the most common mistakes students make.",
    "art": "Two magnets being pulled apart by straining hands with an arrow 'energy in', and beside them two magnets snapping together with a small spark and an arrow 'energy out'.",
-   "context": "This card gives the one rule about bonds and energy, and corrects the very common saying that breaking bonds releases energy."
+   "context": "This card gives the one rule about bonds and energy, and corrects the very common saying that breaking bonds releases energy.",
+   "tier": "req"
   },
   {
    "concept": "Adding up the bond energies",
@@ -162,7 +169,8 @@
    "perspectives": [],
    "one_view": "These amounts are measured, and the sum of bonds broken and bonds made matches the heat that comes out to within a few percent.",
    "art": "A simple account book with two columns, 'paid to break bonds: 1,370' and 'got back from new bonds: 1,850', and a flame labelled 'left over as heat: 480'.",
-   "context": "This card does the sum for one real reaction, so the child sees heat as the difference between two amounts."
+   "context": "This card does the sum for one real reaction, so the child sees heat as the difference between two amounts.",
+   "tier": "opt"
   },
   {
    "concept": "A fuel and oxygen together",
@@ -185,7 +193,8 @@
     }
    ],
    "art": "A candle under an upturned steel tumbler, flame gone, most of the candle still standing, with a small label 'oxygen used up' inside the tumbler.",
-   "context": "This card corrects the picture of fuel and food as tanks of energy, and gives oxygen its share of the credit."
+   "context": "This card corrects the picture of fuel and food as tanks of energy, and gives oxygen its share of the credit.",
+   "tier": "rec"
   },
   {
    "concept": "The energy hill",
@@ -199,7 +208,8 @@
    "perspectives": [],
    "one_view": "This is a way of drawing measured numbers, and chemists everywhere draw it the same way.",
    "art": "Two side-by-side hill drawings: on the left a high ledge 'reactants' and a low ledge 'products' with a downward arrow 'heat out', on the right the ledges reversed with an upward arrow 'heat in'.",
-   "context": "This card teaches the picture chemists use for reaction energy, which the next cards need."
+   "context": "This card teaches the picture chemists use for reaction energy, which the next cards need.",
+   "tier": "req"
   },
   {
    "concept": "Activation energy",
@@ -214,7 +224,8 @@
    "perspectives": [],
    "one_view": "Activation energies are measured from how reactions speed up with heating, and the idea is accepted across chemistry.",
    "art": "An energy hill drawing with a hump between a high ledge and a low ledge, a ball waiting in a dip before the hump, and a small spark giving the ball a push.",
-   "context": "This card explains why reactions that give out a lot of heat can still sit and wait until something starts them."
+   "context": "This card explains why reactions that give out a lot of heat can still sit and wait until something starts them.",
+   "tier": "req"
   },
   {
    "concept": "A fire keeps itself going",
@@ -229,7 +240,8 @@
    "perspectives": [],
    "one_view": "This follows directly from the measured heat and the measured activation energy of burning reactions.",
    "art": "A row of dominoes on an energy hill, the first one tipped by a small spark and each falling domino giving a red heat arrow to the next.",
-   "context": "This card answers why some reactions need only one push and then run alone."
+   "context": "This card answers why some reactions need only one push and then run alone.",
+   "tier": "rec"
   },
   {
    "concept": "Low humps and enzymes",
@@ -243,7 +255,8 @@
    "perspectives": [],
    "one_view": "How catalysts and enzymes lower activation energy has been measured for many reactions and is accepted.",
    "art": "One energy hill drawn twice over the same two ledges: a tall dotted hump labelled 'without enzyme' and a low solid hump labelled 'with enzyme', with a folded protein standing beside the low path.",
-   "context": "This card explains why rusting and fizzing start alone, and how living cells run reactions that would otherwise need a flame."
+   "context": "This card explains why rusting and fizzing start alone, and how living cells run reactions that would otherwise need a flame.",
+   "tier": "req"
   },
   {
    "concept": "Respiration",
@@ -266,7 +279,8 @@
     }
    ],
    "art": "On the left a lump of sugar falling down one tall cliff into a flame, on the right the same lump walking down a staircase of small steps inside a cell, with small ATP tokens collected on the way.",
-   "context": "This card shows that body heat comes from an exothermic reaction, the same one as burning, run slowly by enzymes."
+   "context": "This card shows that body heat comes from an exothermic reaction, the same one as burning, run slowly by enzymes.",
+   "tier": "rec"
   },
   {
    "concept": "Photosynthesis",
@@ -281,7 +295,8 @@
    "perspectives": [],
    "one_view": "The energy taken in by photosynthesis and given out by respiration has been measured and the two match.",
    "art": "A loop drawing: a leaf under the Sun lifting a ball up a slope to a ledge marked 'sugar and oxygen', and a child and a cow on the other side letting the ball roll back down to 'carbon dioxide and water'.",
-   "context": "This card sets photosynthesis beside respiration as the same reaction run uphill, and traces body heat back to sunlight."
+   "context": "This card sets photosynthesis beside respiration as the same reaction run uphill, and traces body heat back to sunlight.",
+   "tier": "opt"
   },
   {
    "concept": "The puzzle of cold reactions",
@@ -295,7 +310,8 @@
    "perspectives": [],
    "one_view": "Thomsen and Berthelot's rule was tested and found to have many exceptions, and chemists gave it up. The next cards give what replaced it.",
    "art": "A ball rolling up a gentle slope by itself with a puzzled child watching, and a fizzing tumbler with frost on the outside in the corner.",
-   "context": "This card sets out the puzzle that the fizzing tumbler raises: why would anything go uphill in energy with no help?"
+   "context": "This card sets out the puzzle that the fizzing tumbler raises: why would anything go uphill in energy with no help?",
+   "tier": "opt"
   },
   {
    "concept": "Entropy: the spreading",
@@ -318,7 +334,8 @@
     }
    ],
    "art": "A bottle of perfume in the corner of a room with dots spreading to fill the whole room, beside a fizzing tumbler with bubbles of gas rising and spreading the same way.",
-   "context": "This card gives the second thing that drives changes, the spreading out of matter and energy, and names it entropy."
+   "context": "This card gives the second thing that drives changes, the spreading out of matter and energy, and names it entropy.",
+   "tier": "opt"
   },
   {
    "concept": "Free energy",
@@ -333,7 +350,8 @@
    "perspectives": [],
    "one_view": "Free energy predicts correctly which way reactions go, and is used every day in chemistry, biology and engineering.",
    "art": "A see-saw with a flame labelled 'heat given out' on one end and a cloud of spreading dots labelled 'spreading' on the other, and a thermometer as the pivot that can slide left or right.",
-   "context": "This card joins heat and spreading into one score, free energy, and shows that temperature decides which side wins."
+   "context": "This card joins heat and spreading into one score, free energy, and shows that temperature decides which side wins.",
+   "tier": "opt"
   },
   {
    "concept": "'Can go by itself' does not mean 'goes fast'",
@@ -347,7 +365,8 @@
    "perspectives": [],
    "one_view": "The difference between whether a reaction can go and how fast it goes is basic to chemistry and is not disputed.",
    "art": "A book and a diamond ring each sitting calmly on a high ledge behind a very tall hump, with a lower ledge on the far side labelled 'ash and gases' and 'graphite'.",
-   "context": "This card separates two questions that are easy to mix up: can this reaction happen, and how soon?"
+   "context": "This card separates two questions that are easy to mix up: can this reaction happen, and how soon?",
+   "tier": "opt"
   },
   {
    "concept": "Joining uphill to downhill",
@@ -370,7 +389,8 @@
     }
    ],
    "art": "A water wheel in a stream: a wide flow falling on one side labelled 'ATP and water' and a small bucket being lifted on the other side labelled 'building a protein'.",
-   "context": "This card shows how life gets uphill reactions done, and fixes the common wrong saying about ATP's bond."
+   "context": "This card shows how life gets uphill reactions done, and fixes the common wrong saying about ATP's bond.",
+   "tier": "opt"
   },
   {
    "concept": "Choosing reactions for heat",
@@ -385,7 +405,8 @@
    "perspectives": [],
    "one_view": "These are working uses whose chemistry is well measured.",
    "art": "Three panels: a child holding a hand warmer pouch on a cold hill morning, two rail ends with a glowing mould between them and a shielded worker standing back, and a cold pack on a cricket player's ankle.",
-   "context": "This card shows where people use heat-giving and heat-taking changes on purpose."
+   "context": "This card shows where people use heat-giving and heat-taking changes on purpose.",
+   "tier": "opt"
   },
   {
    "concept": "A clay pot turning red",
@@ -411,7 +432,8 @@
     }
    ],
    "art": "A potter's kiln with a row of grey pots going in on one side and red pots coming out on the other, and a zoom circle on one pot showing tiny particles changing from grey to red.",
-   "context": "This card brings in an old Indian debate about heat and change, and sets it honestly beside today's chemistry."
+   "context": "This card brings in an old Indian debate about heat and change, and sets it honestly beside today's chemistry.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -42,7 +42,8 @@
     }
    ],
    "art": "A zoom-in drawing: a salt grain, then a small part of it enlarged to show balls in neat rows going left, back and up.",
-   "context": "This card says what scientists mean by the word crystal, which is different from what the word means in a shop."
+   "context": "This card says what scientists mean by the word crystal, which is different from what the word means in a shop.",
+   "tier": "req"
   },
   {
    "concept": "The repeating pattern is called a lattice, and one small block of it builds the whole crystal",
@@ -65,7 +66,8 @@
     }
    ],
    "art": "A kolam dot grid with one small square shaded and arrows showing it sliding to cover the grid, beside a see-through cube of stacked small cubes.",
-   "context": "This card gives the two words used for the pattern inside a crystal: lattice and unit cell."
+   "context": "This card gives the two words used for the pattern inside a crystal: lattice and unit cell.",
+   "tier": "req"
   },
   {
    "concept": "In salt, sodium and chlorine take turns in all three directions, and that makes cubes",
@@ -88,7 +90,8 @@
     }
    ],
    "art": "A cube of alternating small and large balls in two colours, with one ball marked and lines to its six neighbours.",
-   "context": "This card shows how the atoms of salt are stacked, and why that stacking gives a grain its square corners."
+   "context": "This card shows how the atoms of salt are stacked, and why that stacking gives a grain its square corners.",
+   "tier": "req"
   },
   {
    "concept": "Many crystals split along flat sheets of the lattice",
@@ -103,7 +106,8 @@
    "perspectives": [],
    "one_view": "Cleavage is measured the same way by every mineral scientist. The different ideas about crystals come with the cards on glass and on patterns that never repeat.",
    "art": "Three breaks side by side: a salt cube splitting into smaller cubes, a book of mica peeling into sheets, and a piece of quartz with a curved shell-like break.",
-   "context": "This card explains why some crystals break into flat-faced pieces, which is what you test in the main investigation."
+   "context": "This card explains why some crystals break into flat-faced pieces, which is what you test in the main investigation.",
+   "tier": "req"
   },
   {
    "concept": "The same atoms stacked in two different patterns make two different materials",
@@ -118,7 +122,8 @@
    "perspectives": [],
    "one_view": "That diamond and graphite are both carbon has been shown by burning each one and finding only carbon dioxide, and by X-ray pictures of both lattices.",
    "art": "Left: flat honeycomb sheets of balls with a pencil tip above. Right: balls each joined to four others in a rigid frame with a cut diamond above.",
-   "context": "This card shows that the pattern matters as much as the kind of atom: pencil graphite and diamond are the same carbon."
+   "context": "This card shows that the pattern matters as much as the kind of atom: pencil graphite and diamond are the same carbon.",
+   "tier": "req"
   },
   {
    "concept": "No real crystal is perfect, and a few stray atoms can give a gem its colour",
@@ -133,7 +138,8 @@
    "perspectives": [],
    "one_view": "Defects can be counted and seen with modern microscopes, so scientists agree about them.",
    "art": "A neat grid of pale balls with one red ball sitting in the place of a pale one and one empty place, beside a red ruby and a blue sapphire.",
-   "context": "This card corrects the tidy picture of a lattice: every real crystal has faults, and the faults matter."
+   "context": "This card corrects the tidy picture of a lattice: every real crystal has faults, and the faults matter.",
+   "tier": "opt"
   },
   {
    "concept": "Metals are crystals too, made of many small grains",
@@ -148,7 +154,8 @@
    "perspectives": [],
    "one_view": "Grains in metals are seen directly under a microscope after the surface is polished and treated with acid.",
    "art": "A galvanised bucket with large feathery patches, and a zoom-in showing three grains whose rows of atoms point in different directions.",
-   "context": "This card shows that everyday metal is crystal, in grains too small or too crowded to show flat faces."
+   "context": "This card shows that everyday metal is crystal, in grains too small or too crowded to show flat faces.",
+   "tier": "rec"
   },
   {
    "concept": "Glass is a solid whose atoms have no repeating pattern",
@@ -171,7 +178,8 @@
     }
    ],
    "art": "Two drawings of the same balls: on the left joined in an even honeycomb, on the right joined in rings of many sizes with no repeat.",
-   "context": "This card explains why glass is hard like a crystal and still is not one."
+   "context": "This card explains why glass is hard like a crystal and still is not one.",
+   "tier": "rec"
   },
   {
    "concept": "What glass really is remains an unsolved problem",
@@ -193,7 +201,8 @@
     }
    ],
    "art": "A thermometer falling beside a jar of liquid that grows thicker in four steps, the atoms inside drawn the same jumbled way in every step.",
-   "context": "This card says honestly where the science of glass runs out."
+   "context": "This card says honestly where the science of glass runs out.",
+   "tier": "opt"
   },
   {
    "concept": "Liquid crystals flow like a liquid and still keep some order",
@@ -208,7 +217,8 @@
    "perspectives": [],
    "one_view": "Liquid crystals are measured and used in factories every day. Scientists agree on what they are.",
    "art": "Three boxes of small rods: all in rows and all upright (crystal), scattered in place but all upright (liquid crystal), scattered and pointing every way (liquid).",
-   "context": "This card shows a state between crystal and liquid, which is inside most screens."
+   "context": "This card shows a state between crystal and liquid, which is inside most screens.",
+   "tier": "opt"
   },
   {
    "concept": "Atoms are too small for light to show, because light waves are far longer than the gaps between atoms",
@@ -223,7 +233,8 @@
    "perspectives": [],
    "one_view": "The limit set by wavelength is measured and agreed. Newer microscopes that use electrons or a fine moving needle get round it in other ways.",
    "art": "A long wavy line passing over a row of tiny dots without noticing them, and below it a very short wavy line whose waves fit the gaps between the dots.",
-   "context": "This card explains why no ordinary microscope can show a lattice, and why X-rays were needed."
+   "context": "This card explains why no ordinary microscope can show a lattice, and why X-rays were needed.",
+   "tier": "req"
   },
   {
    "concept": "A wave passing through a regular pattern comes out as a pattern of spots",
@@ -238,7 +249,8 @@
    "perspectives": [],
    "one_view": "Diffraction has been measured since the early 1800s and is agreed. Francesco Maria Grimaldi in Italy first described it in a book printed in 1665.",
    "art": "A child in a dark room holding a square of cloth before one eye, a small torch far away, and in a bubble the view: a cross of bright dots.",
-   "context": "This card shows, with cloth and a torch, the effect that X-ray scientists use on crystals."
+   "context": "This card shows, with cloth and a torch, the effect that X-ray scientists use on crystals.",
+   "tier": "req"
   },
   {
    "concept": "X-rays passed through a crystal make spots, and the spots tell how the atoms are stacked",
@@ -257,7 +269,8 @@
     }
    ],
    "art": "An X-ray tube on the left, a small blue crystal in the middle, and a dark plate on the right with a ring of sharp white spots.",
-   "context": "This card tells how X-rays and crystals were first put together in 1912, and what the spots mean."
+   "context": "This card tells how X-rays and crystals were first put together in 1912, and what the spots mean.",
+   "tier": "rec"
   },
   {
    "concept": "Dorothy Hodgkin worked out the shapes of penicillin, vitamin B12 and insulin",
@@ -276,7 +289,8 @@
     }
    ],
    "art": "A woman with bent hands at a desk covered in contour-map drawings, a wire-and-ball model beside her and a photographic plate of spots in her hand.",
-   "context": "This card tells what Dorothy Hodgkin found with X-rays and why it mattered for medicine."
+   "context": "This card tells what Dorothy Hodgkin found with X-rays and why it mattered for medicine.",
+   "tier": "rec"
   },
   {
    "concept": "X-ray patterns showed the shapes of DNA, of the body's ropes and of the cell's protein makers",
@@ -299,7 +313,8 @@
     }
    ],
    "art": "Four small framed pictures in a row: a flat six-sided ring, an X of dark smears labelled Photo 51, a three-strand rope and a knobbly ribosome, each with a name below.",
-   "context": "This card credits the people who used X-rays to find the shapes of life's molecules, including scientists in Madras."
+   "context": "This card credits the people who used X-rays to find the shapes of life's molecules, including scientists in Madras.",
+   "tier": "opt"
   },
   {
    "concept": "Viruses can be stacked into crystals, and that sharpened an old question about life",
@@ -325,7 +340,8 @@
     }
    ],
    "art": "A bottle of fine needle crystals on a shelf, an arrow to a tobacco leaf with pale mottled patches, and a zoom-in of rod-shaped viruses packed in rows.",
-   "context": "This card tells what happened when a virus was first made into crystals, and the question that followed."
+   "context": "This card tells what happened when a virus was first made into crystals, and the question that followed.",
+   "tier": "opt"
   },
   {
    "concept": "Living beings build crystals of their own",
@@ -340,7 +356,8 @@
    "perspectives": [],
    "one_view": "These crystals have been seen under microscopes and measured with X-rays. How exactly cells control their growth is still being worked out.",
    "art": "Four panels: a bone with tiny plates along fibres, a snail with a layered shell, a rod-shaped bacterium with a chain of dark dots inside, and a colocasia leaf with a bundle of needles.",
-   "context": "This card shows crystals made by bodies, shells, bacteria and plants."
+   "context": "This card shows crystals made by bodies, shells, bacteria and plants.",
+   "tier": "opt"
   },
   {
    "concept": "A pattern can be ordered and still never repeat: quasicrystals",
@@ -363,7 +380,8 @@
     }
    ],
    "art": "A photographic plate with ten bright spots in a ring, beside a floor of two kinds of diamond-shaped tiles making star shapes that never line up into a repeat.",
-   "context": "This card tells how one discovery in 1982 forced scientists to change the definition of a crystal."
+   "context": "This card tells how one discovery in 1982 forced scientists to change the definition of a crystal.",
+   "tier": "opt"
   },
   {
    "concept": "Engineers grow crystals to order for chips, watches, lamps and solar panels",
@@ -378,7 +396,8 @@
    "perspectives": [],
    "one_view": "These are working factory methods, and every engineer describes them in the same way.",
    "art": "A tall shiny cylinder of silicon being pulled up from a glowing pot by a thin rod, with a wristwatch and a small tuning-fork-shaped quartz crystal beside it.",
-   "context": "This card shows where grown crystals work in things a family uses every day."
+   "context": "This card shows where grown crystals work in things a family uses every day.",
+   "tier": "opt"
   },
   {
    "concept": "Long before atoms were known, people in India and elsewhere judged stones by their crystal shapes",
@@ -400,7 +419,8 @@
     }
    ],
    "art": "A palm-leaf page with drawings of gem shapes, a small balance with a stone in one pan, and an eight-faced diamond crystal.",
-   "context": "This card shows how carefully crystals were studied before atoms were known, and how the old aims differed from today's."
+   "context": "This card shows how carefully crystals were studied before atoms were known, and how the old aims differed from today's.",
+   "tier": "opt"
   }
  ],
  "agreed": [

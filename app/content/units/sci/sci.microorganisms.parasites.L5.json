@@ -161,7 +161,8 @@
     "Bacteria are attacked by viruses. Many bacteria keep small pieces of old viruses in their own genes, and use them to recognise and cut the same virus next time. Emmanuelle Charpentier and Jennifer Doudna turned this defence, called CRISPR, into a tool for changing genes."
    ],
    "perspectives": [],
-   "art": "A zigzag path climbing a hill, with a small snail drawn at each turn on the left and a small fluke at each turn on the right."
+   "art": "A zigzag path climbing a hill, with a small snail drawn at each turn on the left and a small fluke at each turn on the right.",
+   "tier": "req"
   },
   {
    "concept": "How a change spreads without anyone planning it",
@@ -173,7 +174,8 @@
     "In your Pond Race, the fluke who fitted the commonest snail took four squares of the card after one generation."
    ],
    "perspectives": [],
-   "art": "Three bowls in a row showing the same mix of seeds changing: mostly red, then half red and half green, then mostly green."
+   "art": "Three bowls in a row showing the same mix of seeds changing: mostly red, then half red and half green, then mostly green.",
+   "tier": "req"
   },
   {
    "concept": "Lock and key: why a parasite fits some hosts and not others",
@@ -185,7 +187,8 @@
     "A dog flea and a cat flea can each bite a person, but a head louse from a person cannot live on a dog. The fit is close."
    ],
    "perspectives": [],
-   "art": "A zoomed-in drawing of the surface of a round cell with three differently shaped notches, and a parasite whose bump fits only one notch."
+   "art": "A zoomed-in drawing of the surface of a round cell with three differently shaped notches, and a parasite whose bump fits only one notch.",
+   "tier": "req"
   },
   {
    "concept": "Why the commonest kind does not stay on top",
@@ -197,7 +200,8 @@
     "Farmers who plant one variety of a crop over a huge area sometimes lose the whole crop to one disease. Mixed fields usually lose less."
    ],
    "perspectives": [],
-   "art": "A line graph with three coloured lines that rise and fall in turn, each line peaking just after another has fallen."
+   "art": "A line graph with three coloured lines that rise and fall in turn, each line peaking just after another has fallen.",
+   "tier": "opt"
   },
   {
    "concept": "The Red Queen: is this why living beings mix their genes?",
@@ -222,7 +226,8 @@
      "explanation": "Both matter, and their share differs from one kind of living being to another. Some clones have lasted a very long time, and nobody is sure how."
     }
    ],
-   "art": "Two ponds side by side, one with snails of many shell patterns and one with snails that all look the same, with small flukes swimming in both."
+   "art": "Two ponds side by side, one with snails of many shell patterns and one with snails that all look the same, with small flukes swimming in both.",
+   "tier": "opt"
   },
   {
    "concept": "How a body learns to know a parasite",
@@ -234,7 +239,8 @@
     "People who grow up where malaria is common get milder malaria as adults, because their bodies have met many coats of the parasite."
    ],
    "perspectives": [],
-   "art": "A row of white blood cells each holding up a differently shaped Y, with one Y fitting the bump on a parasite and that cell splitting into many copies."
+   "art": "A row of white blood cells each holding up a differently shaped Y, with one Y fitting the bump on a parasite and that cell splitting into many copies.",
+   "tier": "req"
   },
   {
    "concept": "Coat changers: parasites who cannot be learned",
@@ -246,7 +252,8 @@
     "The flu virus also changes surface proteins from year to year. That is why a flu vaccine is made new each year."
    ],
    "perspectives": [],
-   "art": "A graph with five humps in a row, each hump in a different colour, and above each hump a small parasite wearing a coat of that colour."
+   "art": "A graph with five humps in a row, each hump in a different colour, and above each hump a small parasite wearing a coat of that colour.",
+   "tier": "req"
   },
   {
    "concept": "Medicines join the race",
@@ -258,7 +265,8 @@
     "Head lice in many countries now survive lotions that killed them thirty years ago. A fine comb still works, because no louse egg can become too small for the comb quickly."
    ],
    "perspectives": [],
-   "art": "A strip of two different coloured tablets side by side, with a ring-shaped parasite facing two locked doors instead of one."
+   "art": "A strip of two different coloured tablets side by side, with a ring-shaped parasite facing two locked doors instead of one.",
+   "tier": "opt"
   },
   {
    "concept": "Egg tricks: cuckoos, koels and their hosts",
@@ -270,7 +278,8 @@
     "The pied cuckoo, who arrives in North India before the monsoon, lays in the nests of babblers."
    ],
    "perspectives": [],
-   "art": "A female koel with spotted brown feathers slipping into a crow's stick nest while two crows chase a glossy black male koel in the distance."
+   "art": "A female koel with spotted brown feathers slipping into a crow's stick nest while two crows chase a glossy black male koel in the distance.",
+   "tier": "rec"
   },
   {
    "concept": "Hosts fight back with what they do",
@@ -282,7 +291,8 @@
     "A fever is a defence that the whole body takes part in. Many microbes grow more slowly when the body is hotter."
    ],
    "perspectives": [],
-   "art": "Four small scenes: a crow preening a wing feather, a cow swishing her tail, two monkeys grooming, and a child being combed by her grandmother."
+   "art": "Four small scenes: a crow preening a wing feather, a cow swishing her tail, two monkeys grooming, and a child being combed by her grandmother.",
+   "tier": "opt"
   },
   {
    "concept": "Parasites who change a host so that the host is eaten",
@@ -294,7 +304,8 @@
     "Nobody has yet measured how many more infected rats are really caught by cats outdoors."
    ],
    "perspectives": [],
-   "art": "A split picture: on the left dark pill bugs hiding under a damp leaf, on the right one pill bug walking across pale dry soil with a starling looking down at her."
+   "art": "A split picture: on the left dark pill bugs hiding under a damp leaf, on the right one pill bug walking across pale dry soil with a starling looking down at her.",
+   "tier": "rec"
   },
   {
    "concept": "Parasites who change a host to reach the right place",
@@ -306,7 +317,8 @@
     "In India, hairworms have been recorded from praying mantises. About twenty kinds of hairworm are known from the country so far, most from the east and north-east."
    ],
    "perspectives": [],
-   "art": "An ant gripping the underside of a leaf with her jaws, a thin stalk growing up from behind her head, and tiny dots falling to the forest floor."
+   "art": "An ant gripping the underside of a leaf with her jaws, a thin stalk growing up from behind her head, and tiny dots falling to the forest floor.",
+   "tier": "opt"
   },
   {
    "concept": "Rabies: a virus who changes how a dog behaves",
@@ -318,7 +330,8 @@
     "Putting chilli, oil or turmeric on a bite does not stop the virus. Soap and water, and then the vaccine, do."
    ],
    "perspectives": [],
-   "art": "A three-part strip: a child washing a bite on the calf under a tap with soap, the child telling her mother, and a nurse giving an injection in the upper arm."
+   "art": "A three-part strip: a child washing a bite on the calf under a tap with soap, the child telling her mother, and a nurse giving an injection in the upper arm.",
+   "tier": "opt"
   },
   {
    "concept": "Trick, defence or side effect? How to tell",
@@ -343,7 +356,8 @@
      "explanation": "Some changes are the host's own answer. An infected bumblebee who stays out of the nest in the cold slows the parasite down and may protect her sisters."
     }
    ],
-   "art": "A page with three columns headed Helps the parasite, Helps the host and Helps nobody, with a sneezing child drawn across the line between the first two."
+   "art": "A page with three columns headed Helps the parasite, Helps the host and Helps nobody, with a sneezing child drawn across the line between the first two.",
+   "tier": "opt"
   },
   {
    "concept": "Does Toxoplasma change people?",
@@ -364,7 +378,8 @@
      "explanation": "Large studies have not found the same differences. People who are infected may differ in other ways, such as where they live and what they eat."
     }
    ],
-   "art": "A child washing soil off carrots at a kitchen sink while a cat sits on the windowsill behind her."
+   "art": "A child washing soil off carrots at a kitchen sink while a cat sits on the windowsill behind her.",
+   "tier": "opt"
   },
   {
    "concept": "How can a parasite reach into behaviour at all?",
@@ -376,7 +391,8 @@
     "The rabies virus travels inside nerve cells, which is how the virus reaches the brain without being met by antibodies in the blood."
    ],
    "perspectives": [],
-   "art": "A zoomed-in view of the gap between two nerve cells with small dots crossing it, and a second kind of dot, coloured differently, arriving from a parasite and fitting the same slots."
+   "art": "A zoomed-in view of the gap between two nerve cells with small dots crossing it, and a second kind of dot, coloured differently, arriving from a parasite and fitting the same slots.",
+   "tier": "opt"
   },
   {
    "concept": "Do parasites sense and decide?",
@@ -397,7 +413,8 @@
      "explanation": "They call these automatic responses. In their view, genes that happened to produce the right response were kept by natural selection, and nothing is chosen."
     }
    ],
-   "art": "A crowd of long thin single-celled parasites in a blood vessel, a few of them changing into a shorter, stouter shape."
+   "art": "A crowd of long thin single-celled parasites in a blood vessel, a few of them changing into a shorter, stouter shape.",
+   "tier": "opt"
   },
   {
    "concept": "Parasites hold the web of life together",
@@ -409,7 +426,8 @@
     "Gut worms take food, but people with no worms at all seem to get more allergies. Scientists are still working out why."
    ],
    "perspectives": [],
-   "art": "A food web drawn with solid arrows between a leaf, a cricket, a trout and a kingfisher, and thin dotted arrows from small worms to every one of them."
+   "art": "A food web drawn with solid arrows between a leaf, a cricket, a trout and a kingfisher, and thin dotted arrows from small worms to every one of them.",
+   "tier": "rec"
   }
  ],
  "agreed": [

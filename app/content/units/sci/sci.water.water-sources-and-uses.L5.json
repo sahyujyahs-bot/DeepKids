@@ -164,7 +164,8 @@
     "The Dead Sea, between Jordan and Israel, holds about 340 grams of salts in a litre."
    ],
    "perspectives": [],
-   "art": "Five tumblers in a row labelled rain, river, lagoon, sea and Dead Sea, with a larger heap of salt drawn under each one."
+   "art": "Five tumblers in a row labelled rain, river, lagoon, sea and Dead Sea, with a larger heap of salt drawn under each one.",
+   "tier": "req"
   },
   {
    "concept": "How Earth's water is shared out",
@@ -178,7 +179,8 @@
     "Lake Baikal in Russia alone holds about a fifth of the fresh water in all the world's lakes and rivers."
    ],
    "perspectives": [],
-   "art": "A one-litre bottle beside three small katoris labelled ice, groundwater, and lakes and rivers, holding three and a half teaspoons, one and a half teaspoons and one drop."
+   "art": "A one-litre bottle beside three small katoris labelled ice, groundwater, and lakes and rivers, holding three and a half teaspoons, one and a half teaspoons and one drop.",
+   "tier": "req"
   },
   {
    "concept": "The three forms of water, and where each is found",
@@ -192,7 +194,8 @@
     "A cloud is tiny drops of liquid water or tiny bits of ice. A cloud is water that has condensed from vapour."
    ],
    "perspectives": [],
-   "art": "A mountain glacier, a river flowing from the glacier to the sea, and faint wavy lines rising from the sea into clear air."
+   "art": "A mountain glacier, a river flowing from the glacier to the sea, and faint wavy lines rising from the sea into clear air.",
+   "tier": "req"
   },
   {
    "concept": "What changes water from one form to another",
@@ -206,7 +209,8 @@
     "Drops form on a cold bottle taken from the fridge. Water vapour in the air turns back into liquid on it. That is condensing."
    ],
    "perspectives": [],
-   "art": "A plastic bottle of ice with the ice standing above a band that marks where the water level was."
+   "art": "A plastic bottle of ice with the ice standing above a band that marks where the water level was.",
+   "tier": "req"
   },
   {
    "concept": "Why freezing and evaporation leave the salt behind",
@@ -220,7 +224,8 @@
     "Salt pans at Thoothukudi in Tamil Nadu use evaporation. The water leaves and the salt stays."
    ],
    "perspectives": [],
-   "art": "A magnified view of ice growing into salty water, with water molecules in a neat six-sided pattern and salt particles pushed into the liquid."
+   "art": "A magnified view of ice growing into salty water, with water molecules in a neat six-sided pattern and salt particles pushed into the liquid.",
+   "tier": "req"
   },
   {
    "concept": "Ice on Earth: glaciers, ice sheets, icebergs and sea ice",
@@ -235,7 +240,8 @@
     "In Ice on Land, Ice on Sea, the water level rose when ice above the water melted into it. The level stayed the same when ice that was already floating melted."
    ],
    "perspectives": [],
-   "art": "A glacier ending in an ice cave with a stream flowing out, and two small figures in warm clothes looking at the cave from a safe distance."
+   "art": "A glacier ending in an ice cave with a stream flowing out, and two small figures in warm clothes looking at the cave from a safe distance.",
+   "tier": "opt"
   },
   {
    "concept": "Groundwater: the largest store of liquid fresh water",
@@ -248,7 +254,8 @@
     "Water pumped from deep wells in the Thar desert is often too salty to drink."
    ],
    "perspectives": [],
-   "art": "A cut-away view of land showing rain soaking down through soil into a layer of wet sand, with a borewell pipe reaching into that layer."
+   "art": "A cut-away view of land showing rain soaking down through soil into a layer of wet sand, with a borewell pipe reaching into that layer.",
+   "tier": "rec"
   },
   {
    "concept": "Rivers and lakes, and why some lakes are salty",
@@ -262,7 +269,8 @@
     "Lonar Lake in Maharashtra fills a crater made by a meteorite. The lake has no outlet, and the water is salty."
    ],
    "perspectives": [],
-   "art": "Two lakes side by side: one with a river flowing in and out, and one with a river flowing in only, with a white crust of salt on the shore."
+   "art": "Two lakes side by side: one with a river flowing in and out, and one with a river flowing in only, with a white crust of salt on the shore.",
+   "tier": "opt"
   },
   {
    "concept": "Why we cannot drink sea water",
@@ -275,7 +283,8 @@
     "Sailors in lifeboats are told never to drink sea water."
    ],
    "perspectives": [],
-   "art": "A person's outline with a tumbler of sea water going in, and a larger amount of water shown leaving through the kidneys."
+   "art": "A person's outline with a tumbler of sea water going in, and a larger amount of water shown leaving through the kidneys.",
+   "tier": "rec"
   },
   {
    "concept": "Animals and plants who can drink the sea",
@@ -289,7 +298,8 @@
     "A camel can drink water that is a little salty. A person would find that water too salty to drink."
    ],
    "perspectives": [],
-   "art": "An albatross gliding low over waves with a drop falling from the tip of her beak, and a mangrove leaf with tiny white crystals on the surface."
+   "art": "An albatross gliding low over waves with a drop falling from the tip of her beak, and a mangrove leaf with tiny white crystals on the surface.",
+   "tier": "opt"
   },
   {
    "concept": "Where fresh water meets salt water",
@@ -302,7 +312,8 @@
     "At Minjur, north of Chennai, groundwater has turned salty up to about 16 kilometres from the shore."
    ],
    "perspectives": [],
-   "art": "A cut-away view of a small coral island with a thin layer of fresh water floating on sea water under the sand, and a shallow well reaching the fresh layer."
+   "art": "A cut-away view of a small coral island with a thin layer of fresh water floating on sea water under the sand, and a shallow well reaching the fresh layer.",
+   "tier": "opt"
   },
   {
    "concept": "What people use fresh water for",
@@ -315,7 +326,8 @@
     "A family in a flat fills the overhead tank each morning for cooking, washing and the toilet."
    ],
    "perspectives": [],
-   "art": "Three taps drawn side by side, one over a green field, one over a factory and one over a house, with the biggest stream going to the field."
+   "art": "Three taps drawn side by side, one over a green field, one over a factory and one over a house, with the biggest stream going to the field.",
+   "tier": "rec"
   },
   {
    "concept": "Should cities make their drinking water from the sea?",
@@ -341,7 +353,8 @@
      "explanation": "Saving rain, cleaning used water and mending leaking pipes cost far less energy for each litre. A city should do these first, and use the sea last."
     }
    ],
-   "art": "A desalination plant on a coast with a pipe bringing sea water in, a pipe taking fresh water to a city and a pipe returning salty waste to the sea."
+   "art": "A desalination plant on a coast with a pipe bringing sea water in, a pipe taking fresh water to a city and a pipe returning salty waste to the sea.",
+   "tier": "opt"
   },
   {
    "concept": "Is there water deep inside the Earth?",
@@ -353,7 +366,8 @@
     "Volcanoes give off steam, so some water does come up from deep rock."
    ],
    "perspectives": [],
-   "art": "A cut-away view of the Earth with the thin blue ocean at the surface and a band of rock deep below marked with a question mark."
+   "art": "A cut-away view of the Earth with the thin blue ocean at the surface and a band of rock deep below marked with a question mark.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "That feeding costs time, energy and safety is agreed and has been measured in many animals. Physicists have no final definition of energy. Here the word means the fuel in food, which can be measured.",
    "art": "A sunbird at a hibiscus with three small signs beside her: a clock, a fuel gauge and a pair of watching cat's eyes in a bush.",
-   "context": "This card says what foraging is and what food costs, and gives the words predator and prey."
+   "context": "This card says what foraging is and what food costs, and gives the words predator and prey.",
+   "tier": "req"
   },
   {
    "concept": "To compare ways of feeding, work out a rate: how much food for each minute",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "A rate is plain arithmetic and nobody disputes it. What scientists argue about is whether rate is the thing animals are really getting the most of.",
    "art": "Two bowls of pea pods with a timer beside each, labelled '30 peas in 3 minutes' and '30 peas in 5 minutes', and a dotted path to a distant shop.",
-   "context": "This card explains a rate, the one number that the next cards use to compare feeding choices."
+   "context": "This card explains a rate, the one number that the next cards use to compare feeding choices.",
+   "tier": "req"
   },
   {
    "concept": "Scientists ask what the best feeding choice would be, and then check real animals",
@@ -65,7 +67,8 @@
    "perspectives": [],
    "one_view": "Natural selection is agreed among biologists. How closely real animals match the 'best' choice is argued, and has a card of its own later.",
    "art": "A notepad with a rule written at the top and a small graph below, beside a person watching a sunbird through binoculars.",
-   "context": "This card explains natural selection and the word optimal, and how scientists turn feeding into predictions that can be tested."
+   "context": "This card explains natural selection and the word optimal, and how scientists turn feeding into predictions that can be tested.",
+   "tier": "opt"
   },
   {
    "concept": "What to eat: a big meal that takes long to open can pay less than a smaller, quicker one",
@@ -88,7 +91,8 @@
     }
    ],
    "art": "A shore crab with three mussels of different sizes, each with a small energy bar and a stopwatch beside it.",
-   "context": "This card shows how a forager can choose among foods by the energy each gives for the time each takes."
+   "context": "This card shows how a forager can choose among foods by the energy each gives for the time each takes.",
+   "tier": "req"
   },
   {
    "concept": "When to leave: go while some food is left, at the moment your rate would start to fall",
@@ -111,7 +115,8 @@
     }
    ],
    "art": "A line chart of nectar collected against minutes, rising fast and then flattening, with a straight line drawn from the travel time and touching the curve at 2 minutes.",
-   "context": "This card gives the rule for when to leave a patch, with numbers that show how leaving early can beat staying to the end."
+   "context": "This card gives the rule for when to leave a patch, with numbers that show how leaving early can beat staying to the end.",
+   "tier": "req"
   },
   {
    "concept": "The longer the journey to the next patch, the longer it pays to stay",
@@ -126,7 +131,8 @@
    "perspectives": [],
    "one_view": "The prediction has been tested with birds, bees and people, and usually holds in direction. The exact minutes rarely match.",
    "art": "Two rows of flower heads, one row close together with a bee leaving after 2 minutes and one row far apart with a bee leaving after 3 minutes.",
-   "context": "This card shows how travel time changes the best time to leave, which is the second part of the Patch Test."
+   "context": "This card shows how travel time changes the best time to leave, which is the second part of the Patch Test.",
+   "tier": "req"
   },
   {
    "concept": "Bumblebees learn a short route around many flowers",
@@ -141,7 +147,8 @@
    "perspectives": [],
    "one_view": "The improvement with practice was measured flower by flower and is agreed. How a bee stores and compares routes is still being studied.",
    "art": "A top view of five flowers with a bee's early zigzag path in one colour and a later, shorter loop in another.",
-   "context": "This card shows that finding food includes choosing a route, and that a bee improves a route by trying and remembering."
+   "context": "This card shows that finding food includes choosing a route, and that a bee improves a route by trying and remembering.",
+   "tier": "opt"
   },
   {
    "concept": "Food against safety: an animal leaves more food behind where the danger is greater",
@@ -164,7 +171,8 @@
     }
    ],
    "art": "Three trays of seeds: one under a bush with few seeds left, one in the open with many left, and one in moonlight with the most left.",
-   "context": "This card shows how a forager's need for food is weighed against safety, as the Giving-Up Test tries out."
+   "context": "This card shows how a forager's need for food is weighed against safety, as the Giving-Up Test tries out.",
+   "tier": "req"
   },
   {
    "concept": "Many eyes: feeding in a group makes each feeder safer",
@@ -179,7 +187,8 @@
    "perspectives": [],
    "one_view": "That larger groups notice predators sooner has been measured in many birds and mammals and is agreed.",
    "art": "Chital deer feeding under a tree with langurs sitting in the branches, one langur looking into the distance, and a leopard far off in the grass.",
-   "context": "This card shows a way to feed more safely, by sharing the watching with others."
+   "context": "This card shows a way to feed more safely, by sharing the watching with others.",
+   "tier": "rec"
   },
   {
    "concept": "Do real animals follow the best choice? Scientists argue about what the models are worth",
@@ -206,7 +215,8 @@
     }
    ],
    "art": "A bee on a flower beside a notepad showing a curve, with a tick, a cross and a question mark around the notepad.",
-   "context": "This card says honestly that models of the best choice are tools, and gives the argument about how far to trust them."
+   "context": "This card says honestly that models of the best choice are tools, and gives the argument about how far to trust them.",
+   "tier": "opt"
   },
   {
    "concept": "A slime mould, one giant cell, joins food by short paths",
@@ -229,7 +239,8 @@
     }
    ],
    "art": "A yellow slime mould spread through a small maze, and the same maze later with one thick yellow tube joining two oat flakes.",
-   "context": "This card shows that finding short routes to food does not need a brain, and that scientists argue about what to call it."
+   "context": "This card shows that finding short routes to food does not need a brain, and that scientists argue about what to call it.",
+   "tier": "opt"
   },
   {
    "concept": "People forage too, and the food women gather was long undercounted",
@@ -252,7 +263,8 @@
     }
    ],
    "art": "A group of women with digging sticks carrying roots and berries to a camp, with two men carrying one large animal on a pole in the distance.",
-   "context": "This card applies the study of food choices to people, and credits a woman who corrected an old picture."
+   "context": "This card applies the study of food choices to people, and credits a woman who corrected an old picture.",
+   "tier": "opt"
   },
   {
    "concept": "Staying alive: most prey hide, and some do the opposite with warning colours",
@@ -275,7 +287,8 @@
     }
    ],
    "art": "A bird turning away from an orange butterfly on a milkweed plant, with a striped caterpillar on a leaf below.",
-   "context": "This card explains camouflage and warning colours, and how a predator learns which colour to avoid."
+   "context": "This card explains camouflage and warning colours, and how a predator learns which colour to avoid.",
+   "tier": "req"
   },
   {
    "concept": "A harmless copy: the female Common Mormon looks like a poisonous Rose",
@@ -298,7 +311,8 @@
     }
    ],
    "art": "A male Common Mormon, a female in the male-like form, and two females in Rose-like forms, with a Common Rose and a Crimson Rose beside them.",
-   "context": "This card shows a harmless butterfly of India who gains from looking like a poisonous one, and the gene that switches her pattern."
+   "context": "This card shows a harmless butterfly of India who gains from looking like a poisonous one, and the gene that switches her pattern.",
+   "tier": "rec"
   },
   {
    "concept": "A false warning works only while true warnings are common",
@@ -321,7 +335,8 @@
     }
    ],
    "art": "Two rows of ten butterflies, one with nine Roses and one mimic and the other with one Rose and nine mimics, and a young bird under each row marked 'avoid' or 'eat'.",
-   "context": "This card shows with numbers why a mimic needs the real warning to stay common."
+   "context": "This card shows with numbers why a mimic needs the real warning to stay common.",
+   "tier": "opt"
   },
   {
    "concept": "Two bad-tasting kinds can share one warning, and share the cost of teaching it",
@@ -344,7 +359,8 @@
     }
    ],
    "art": "Two pairs of butterflies, one pair with different patterns and one pair alike, with a young bird and the numbers 10 and 5 beside them.",
-   "context": "This card shows how bad-tasting look-alikes help one another, and gives Müller's sum."
+   "context": "This card shows how bad-tasting look-alikes help one another, and gives Müller's sum.",
+   "tier": "opt"
   },
   {
    "concept": "A copy that hunts: the firefly who answers another firefly's signal",
@@ -367,7 +383,8 @@
     }
    ],
    "art": "A dark field with a male firefly flying down towards a flash on a leaf, where a larger firefly waits.",
-   "context": "This card shows a predator who copies a trusted signal, the reverse of a harmless prey who copies a warning."
+   "context": "This card shows a predator who copies a trusted signal, the reverse of a harmless prey who copies a warning.",
+   "tier": "opt"
   },
   {
    "concept": "Tricks for the moment of danger: sudden eyespots, a tail that drops, a high leap",
@@ -394,7 +411,8 @@
     }
    ],
    "art": "A peacock butterfly with open eyespots facing a small bird, a house gecko running from a wriggling tail, and a blackbuck in mid-leap.",
-   "context": "This card gives three tricks that prey use at the moment of danger, and says which reasons are still argued."
+   "context": "This card gives three tricks that prey use at the moment of danger, and says which reasons are still argued.",
+   "tier": "rec"
   },
   {
    "concept": "A parent bird leads a predator away from her nest, and scientists argue about how much she intends",
@@ -417,7 +435,8 @@
     }
    ],
    "art": "A plover dragging one wing and leading a fox away, with a nest of speckled eggs in the foreground.",
-   "context": "This card shows a parent's trick for guarding a nest, and a debate about how much purpose lies behind it."
+   "context": "This card shows a parent's trick for guarding a nest, and a debate about how much purpose lies behind it.",
+   "tier": "opt"
   },
   {
    "concept": "Predators and prey change each other over many generations, and prey have more to lose",
@@ -440,7 +459,8 @@
     }
    ],
    "art": "A fox chasing a rabbit, and below them a garter snake facing a newt, with two matching bars labelled 'poison' and 'resistance'.",
-   "context": "This card shows why predators and prey keep changing each other, and why the two sides are not pushed equally."
+   "context": "This card shows why predators and prey keep changing each other, and why the two sides are not pushed equally.",
+   "tier": "rec"
   },
   {
    "concept": "When is a look-alike really mimicry? The mimic octopus is still being tested",
@@ -463,7 +483,8 @@
     }
    ],
    "art": "An octopus swimming with arms trailing like a lionfish above a muddy sea floor, and a second picture with two banded arms stretched out of a hole.",
-   "context": "This card shows what scientists ask before they call a likeness mimicry, using a case that is still open."
+   "context": "This card shows what scientists ask before they call a likeness mimicry, using a case that is still open.",
+   "tier": "opt"
   },
   {
    "concept": "People who share a patch make rules so that some is left",
@@ -490,7 +511,8 @@
     }
    ],
    "art": "A village forest with one small grove marked by a stone, and people with baskets gathering fruit only outside the grove.",
-   "context": "This card connects 'leave some behind' to how people manage shared land and water, and credits a woman who won a Nobel Prize for studying it."
+   "context": "This card connects 'leave some behind' to how people manage shared land and water, and credits a woman who won a Nobel Prize for studying it.",
+   "tier": "opt"
   }
  ],
  "agreed": [

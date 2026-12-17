@@ -169,7 +169,8 @@
     "Level 4 is an organ system. The heart, the blood vessels and the blood together form the circulatory system."
    ],
    "perspectives": [],
-   "art": "Four drawings in a row joined by arrows: one muscle cell, a patch of muscle tissue, a heart, and a body outline with the heart and blood vessels."
+   "art": "Four drawings in a row joined by arrows: one muscle cell, a patch of muscle tissue, a heart, and a body outline with the heart and blood vessels.",
+   "tier": "req"
   },
   {
    "concept": "The skeletal and muscular systems: frame and movement",
@@ -183,7 +184,8 @@
     "A fixed joint is one that does not move. The wavy lines where the bones of your skull meet are fixed joints."
    ],
    "perspectives": [],
-   "art": "A child bending her elbow to lift a bag, with the bones of the arm drawn inside and the front muscle shown short and fat, the back muscle long and thin."
+   "art": "A child bending her elbow to lift a bag, with the bones of the arm drawn inside and the front muscle shown short and fat, the back muscle long and thin.",
+   "tier": "opt"
   },
   {
    "concept": "The digestive system: from food to blood",
@@ -196,7 +198,8 @@
     "The skin of a sweetcorn kernel is not digested. It leaves the body as it came in."
    ],
    "perspectives": [],
-   "art": "A body outline with one continuous tube from mouth to bottom, the liver and pancreas drawn beside it with small arrows sending juices into the tube."
+   "art": "A body outline with one continuous tube from mouth to bottom, the liver and pancreas drawn beside it with small arrows sending juices into the tube.",
+   "tier": "req"
   },
   {
    "concept": "The respiratory system: air in, air out",
@@ -209,7 +212,8 @@
     "The urge to breathe after a run comes mainly from extra carbon dioxide in the blood."
    ],
    "perspectives": [],
-   "art": "A chest with the windpipe dividing into two branching trees inside the lungs, and one zoom-in circle showing a tiny air bag wrapped in fine blood vessels."
+   "art": "A chest with the windpipe dividing into two branching trees inside the lungs, and one zoom-in circle showing a tiny air bag wrapped in fine blood vessels.",
+   "tier": "req"
   },
   {
    "concept": "The circulatory system: one pump, two loops",
@@ -222,7 +226,8 @@
     "The 'lub-dub' a doctor hears is the sound of heart valves closing."
    ],
    "perspectives": [],
-   "art": "A simple diagram of a four-chambered heart with a small loop going up to the lungs and a large loop going down to the body, low-oxygen blood in blue and oxygen-rich blood in red."
+   "art": "A simple diagram of a four-chambered heart with a small loop going up to the lungs and a large loop going down to the body, low-oxygen blood in blue and oxygen-rich blood in red.",
+   "tier": "req"
   },
   {
    "concept": "The excretory system: taking wastes out of the blood",
@@ -235,7 +240,8 @@
     "A person can live well with one healthy kidney."
    ],
    "perspectives": [],
-   "art": "A body outline seen from the back with two kidneys, two thin tubes leading down to a bladder, and a short tube leaving it."
+   "art": "A body outline seen from the back with two kidneys, two thin tubes leading down to a bladder, and a short tube leaving it.",
+   "tier": "opt"
   },
   {
    "concept": "The nervous system and the hormone system: two ways to send messages",
@@ -249,7 +255,8 @@
     "Adrenaline is a hormone made by the adrenal glands. It makes your heart beat faster when you get a fright."
    ],
    "perspectives": [],
-   "art": "A side view of a head showing the brain in three colours, top, lower back and stalk, with the spinal cord running down and small glands marked in the neck and above the kidneys."
+   "art": "A side view of a head showing the brain in three colours, top, lower back and stalk, with the spinal cord running down and small glands marked in the neck and above the kidneys.",
+   "tier": "opt"
   },
   {
    "concept": "The reproductive system: how a new person begins",
@@ -262,7 +269,8 @@
     "The ovaries and the testes also make hormones, so they belong to the hormone system as well."
    ],
    "perspectives": [],
-   "art": "Two plain, labelled outline diagrams side by side: the female organs with ovaries, tubes, uterus and vagina, and the male organs with testes and penis."
+   "art": "Two plain, labelled outline diagrams side by side: the female organs with ovaries, tubes, uterus and vagina, and the male organs with testes and penis.",
+   "tier": "opt"
   },
   {
    "concept": "One organ, two systems: parts that are shared",
@@ -276,7 +284,8 @@
     "The ovaries and the testes work for the reproductive system and for the hormone system."
    ],
    "perspectives": [],
-   "art": "A body outline with five organs circled, throat, pancreas, thigh bone, diaphragm and kidney, each circle drawn half in one colour and half in another."
+   "art": "A body outline with five organs circled, throat, pancreas, thigh bone, diaphragm and kidney, each circle drawn half in one colour and half in another.",
+   "tier": "opt"
   },
   {
    "concept": "Systems working together: handing things over",
@@ -289,7 +298,8 @@
     "When you get a fright, the adrenal glands send adrenaline, your heart speeds up, and your muscles get ready to move."
    ],
    "perspectives": [],
-   "art": "A girl climbing stairs with small labelled arrows inside her outline: oxygen from lungs to blood, sugar from liver to blood, blood to leg muscles, carbon dioxide back to lungs, heat to skin."
+   "art": "A girl climbing stairs with small labelled arrows inside her outline: oxygen from lungs to blood, sugar from liver to blood, blood to leg muscles, carbon dioxide back to lungs, heat to skin.",
+   "tier": "req"
   },
   {
    "concept": "Organs send each other chemical messages",
@@ -311,7 +321,8 @@
      "explanation": "Finding a chemical in the blood does not show that it carries a message. Each one must be tested, and some early claims have not held up."
     }
    ],
-   "art": "A body outline with thin dotted arrows running between heart and kidneys, fat and brain, stomach and brain, and bone and pancreas, each arrow a different colour."
+   "art": "A body outline with thin dotted arrows running between heart and kidneys, fat and brain, stomach and brain, and bone and pancreas, each arrow a different colour.",
+   "tier": "rec"
   },
   {
    "concept": "How many organs are there?",
@@ -332,7 +343,8 @@
      "explanation": "The body does not come divided into pieces. 'Organ' is a useful word that people apply in different ways, so there is no one true number."
     }
    ],
-   "art": "A page of a notebook with a list of organs, some ticked firmly and some marked with a question mark."
+   "art": "A page of a notebook with a list of organs, some ticked firmly and some marked with a question mark.",
+   "tier": "rec"
   },
   {
    "concept": "Other animals arrange the same jobs differently",
@@ -346,7 +358,8 @@
     "An earthworm breathes through their skin, so the skin does the work of lungs."
    ],
    "perspectives": [],
-   "art": "Four small panels: a dolphin with an arrow to the blowhole, a fish with a one-loop blood path, a grasshopper with dots along the side, and an earthworm on damp soil."
+   "art": "Four small panels: a dolphin with an arrow to the blowhole, a fish with a one-loop blood path, a grasshopper with dots along the side, and an earthworm on damp soil.",
+   "tier": "opt"
   }
  ],
  "agreed": [

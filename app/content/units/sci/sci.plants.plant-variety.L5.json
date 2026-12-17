@@ -132,7 +132,8 @@
     "Mosses and their relatives include the green velvet on monsoon walls, and the flat green liverwort called Marchantia that grows on wet nursery pots."
    ],
    "perspectives": [],
-   "art": "Four panels: moss on a wall, a fern frond with brown dots, a pine branch with cones, and a mango tree in flower and fruit."
+   "art": "Four panels: moss on a wall, a fern frond with brown dots, a pine branch with cones, and a mango tree in flower and fruit.",
+   "tier": "req"
   },
   {
    "concept": "Spores and seeds",
@@ -145,7 +146,8 @@
     "Aak (madar) seeds are light and have silky hairs, so the wind carries them far even though they are seeds."
    ],
    "perspectives": [],
-   "art": "A scale picture: a fern spore as a dot, a mustard seed, a rajma bean and a coconut, each labelled with what they carry."
+   "art": "A scale picture: a fern spore as a dot, a mustard seed, a rajma bean and a coconut, each labelled with what they carry.",
+   "tier": "req"
   },
   {
    "concept": "Why mosses stay small and damp",
@@ -167,7 +169,8 @@
      "explanation": "A moss senses drying, prepares for dry days and recovers when water returns. That is sensing and responding, which is what a mind does in every living being."
     }
    ],
-   "art": "A moss cushion in two halves: one brown and curled in the sun, the other green and open after rain."
+   "art": "A moss cushion in two halves: one brown and curled in the sun, the other green and open after rain.",
+   "tier": "rec"
   },
   {
    "concept": "How scientists group plants",
@@ -180,7 +183,8 @@
     "Azolla, a tiny floating plant, looks nothing like a tall fern, but her spores and DNA show she is a fern."
    ],
    "perspectives": [],
-   "art": "Two family trees side by side, one drawn from features and one from DNA, matching branch for branch."
+   "art": "Two family trees side by side, one drawn from features and one from DNA, matching branch for branch.",
+   "tier": "req"
   },
   {
    "concept": "Where did flowering plants come from?",
@@ -206,7 +210,8 @@
      "explanation": "Both may be partly right: flowering plants may have begun early but spread only when insects, climate and soils changed."
     }
    ],
-   "art": "A timeline with a gap marked 'a question mark' between the first seed plants and the first flower fossils."
+   "art": "A timeline with a gap marked 'a question mark' between the first seed plants and the first flower fossils.",
+   "tier": "opt"
   },
   {
    "concept": "Are mosses and ferns 'lower plants'?",
@@ -228,7 +233,8 @@
      "explanation": "Every plant alive today has an equally long history. A moss is not an unfinished fern. Each group is very good at living in its own way, so 'lower' is a misleading word."
     }
    ],
-   "art": "A ladder crossed out, and next to it a branching bush with a moss, a fern, a pine and a lotus all at the tips of branches."
+   "art": "A ladder crossed out, and next to it a branching bush with a moss, a fern, a pine and a lotus all at the tips of branches.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "The first law has held in every measurement for about 180 years, so there is one view to give here. The question of what energy is comes in a later card.",
    "art": "A bar marked '100 joules of fuel' on the left, and on the right two bars marked 'about 30 movement' and 'about 70 heat', joined by an equals sign.",
-   "context": "This card states the first law of energy and shows the count for a petrol engine."
+   "context": "This card states the first law of energy and shows the count for a petrol engine.",
+   "tier": "req"
   },
   {
    "concept": "Heat is a form of energy: a falling weight can heat water",
@@ -62,7 +63,8 @@
     }
    ],
    "art": "A weight falling on a string that runs over a pulley and turns a paddle inside a tub of water, with a thermometer in the tub.",
-   "context": "This card shows how people learned that heat belongs in the energy count."
+   "context": "This card shows how people learned that heat belongs in the energy count.",
+   "tier": "req"
   },
   {
    "concept": "Temperature tells how hard the particles are jiggling. Heat is the energy that moves between things",
@@ -77,7 +79,8 @@
    "perspectives": [],
    "one_view": "The particle picture of temperature has been confirmed in many ways since about 1900, so there is one view to give.",
    "art": "Two boxes of dots: one with dots moving fast with long motion lines marked 'hot', one with dots moving slowly with short lines marked 'cold'.",
-   "context": "This card says what temperature and heat each mean in terms of moving particles."
+   "context": "This card says what temperature and heat each mean in terms of moving particles.",
+   "tier": "req"
   },
   {
    "concept": "Things that touch end up at the same temperature: the 'zeroth' law",
@@ -92,7 +95,8 @@
    "perspectives": [],
    "one_view": "Thermal equilibrium is observed every time and is the basis of all temperature measurement, so there is one view to give.",
    "art": "A hot spoon in cold water at the start with two different thermometer readings, and later the same spoon and water with two equal readings.",
-   "context": "This card gives the zeroth law, which is the reason a thermometer can be trusted."
+   "context": "This card gives the zeroth law, which is the reason a thermometer can be trusted.",
+   "tier": "opt"
   },
   {
    "concept": "The second law: by itself, heat flows only from hot to cold",
@@ -107,7 +111,8 @@
    "perspectives": [],
    "one_view": "No exception to this direction of heat flow has ever been seen in everyday amounts of matter, so there is one view to give. Later cards explain why, and how sure 'never' is.",
    "art": "A hot block and a cold block touching, with fast dots on the hot side striking slow dots on the cold side, and one wide arrow marked 'heat' from hot to cold.",
-   "context": "This card states the second law and shows the particle collisions behind it."
+   "context": "This card states the second law and shows the particle collisions behind it.",
+   "tier": "req"
   },
   {
    "concept": "There are far more mixed-up arrangements than neat ones, so shaking leads to a mix",
@@ -122,7 +127,8 @@
    "perspectives": [],
    "one_view": "This is counting, and anyone can check the counts, so there is one view to give.",
    "art": "A tray of 10 coins all heads up beside a tray of the same coins after a shake showing a mix, with the labels '1 way' and '252 ways for five and five'.",
-   "context": "This card uses coins to show why random shaking leads from a neat arrangement to a mixed one."
+   "context": "This card uses coins to show why random shaking leads from a neat arrangement to a mixed one.",
+   "tier": "req"
   },
   {
    "concept": "Entropy is a number for how many ways the particles and their energy can be arranged",
@@ -149,7 +155,8 @@
     }
    ],
    "art": "A cup of hot tea drawn with all its 'energy dots' crowded inside the cup, and beside it the same number of dots spread evenly through cup and room.",
-   "context": "This card names entropy and explains it as a count of arrangements."
+   "context": "This card names entropy and explains it as a count of arrangements.",
+   "tier": "req"
   },
   {
    "concept": "'Spreading out' and 'disorder' are helpful pictures of entropy, and both have limits",
@@ -176,7 +183,8 @@
     }
    ],
    "art": "A bottle of shaken oil and water as a cloudy mix, then the same bottle with two clear layers, with a label 'looks tidier, total entropy is higher'.",
-   "context": "This card says plainly where the pictures of 'disorder' and 'spreading out' are simplifications."
+   "context": "This card says plainly where the pictures of 'disorder' and 'spreading out' are simplifications.",
+   "tier": "opt"
   },
   {
    "concept": "The second law is a law of chance: 'never' means 'so unlikely that you will not see it'",
@@ -192,7 +200,8 @@
    "perspectives": [],
    "one_view": "Since Boltzmann's time physicists have agreed that the second law is statistical. Experiments on very small things confirm it, so there is one view to give.",
    "art": "Three trays with 2, 10 and 100 coins, each labelled with the chance of all heads: 1 in 4, 1 in 1,024, and 1 in a number with 30 zeros.",
-   "context": "This card shows that the second law rests on chance, and why it is still safe to rely on for anything large."
+   "context": "This card shows that the second law rests on chance, and why it is still safe to rely on for anything large.",
+   "tier": "opt"
   },
   {
    "concept": "An engine needs a hot place and a cold place, and must always throw some heat away",
@@ -207,7 +216,8 @@
    "perspectives": [],
    "one_view": "Carnot's limit has been tested against every kind of engine for two centuries, so there is one view to give.",
    "art": "A box marked 'engine' between a red block marked 'hot' and a blue block marked 'cold', with a wide arrow of heat entering, a medium arrow marked 'work' leaving sideways and a medium arrow of heat going on to the cold block.",
-   "context": "This card explains why every engine wastes some heat, however well it is built."
+   "context": "This card explains why every engine wastes some heat, however well it is built.",
+   "tier": "req"
   },
   {
    "concept": "Energy that has spread out is all still there, but it can do less",
@@ -222,7 +232,8 @@
    "perspectives": [],
    "one_view": "The difference between gathered and spread-out energy is measured exactly by entropy, so there is one view to give.",
    "art": "A full petrol can marked 'gathered: can do work' beside a street scene with faint heat shimmer everywhere marked 'spread out: same joules, little use'.",
-   "context": "This card answers a fair question: if energy is conserved, what do we use up?"
+   "context": "This card answers a fair question: if energy is conserved, what do we use up?",
+   "tier": "req"
   },
   {
    "concept": "A fridge moves heat from a cold place to a hotter place, and pays for it with work",
@@ -237,7 +248,8 @@
    "perspectives": [],
    "one_view": "How a fridge works is engineering that is built and measured daily, so there is one view to give.",
    "art": "A cut-away fridge with a loop of pipe: blue inside where heat enters from food, red at the back where heat leaves into the room, and a small motor on the loop.",
-   "context": "This card shows how a fridge makes its inside cold without breaking the second law."
+   "context": "This card shows how a fridge makes its inside cold without breaking the second law.",
+   "tier": "rec"
   },
   {
    "concept": "A clay pot cools water with no electricity, because the fastest water particles leave",
@@ -252,7 +264,8 @@
    "perspectives": [],
    "one_view": "Evaporative cooling is well measured and explained by particle motion, so there is one view to give.",
    "art": "A clay pot with a damp outer surface, small wavy arrows of vapour leaving it into dry air, and a zoom-in showing fast molecules escaping through pores.",
-   "context": "This card explains how a clay pot, used across India for thousands of years, cools water within the laws of energy."
+   "context": "This card explains how a clay pot, used across India for thousands of years, cools water within the laws of energy.",
+   "tier": "opt"
   },
   {
    "concept": "A machine that runs for ever by itself has been tried for about 900 years, and none has worked",
@@ -275,7 +288,8 @@
     }
    ],
    "art": "A wheel with curved spokes holding blobs of mercury, drawn as in old manuscripts, with a small note showing more weights on one side balanced by greater distance on the other.",
-   "context": "This card tells why no machine can run for ever by itself, and treats the people who tried with fairness."
+   "context": "This card tells why no machine can run for ever by itself, and treats the people who tried with fairness.",
+   "tier": "opt"
   },
   {
    "concept": "Living beings stay ordered by taking in gathered energy and giving out spread-out heat",
@@ -302,7 +316,8 @@
     }
    ],
    "art": "A neem tree with a wide yellow arrow of sunlight coming in and many small wavy red arrows of heat and vapour going out from the leaves.",
-   "context": "This card shows that living order and the second law fit together, because energy flows through every living being."
+   "context": "This card shows that living order and the second law fit together, because energy flows through every living being.",
+   "tier": "rec"
   },
   {
    "concept": "The second law does not rule out evolution, because the Earth is an open system",
@@ -316,7 +331,8 @@
    "perspectives": [],
    "one_view": "Physicists and biologists agree that the second law counts the whole flow of energy, including the Sun's, so only one honest view exists.",
    "art": "The Earth as a small round shape, with a broad yellow arrow of sunlight coming in and many thin red arrows of heat going out into dark space.",
-   "context": "This card answers a common claim that the second law rules out evolution, and shows that it does not."
+   "context": "This card answers a common claim that the second law rules out evolution, and shows that it does not.",
+   "tier": "opt"
   },
   {
    "concept": "The Earth gives back as much energy as the Sun sends, but more spread out",
@@ -332,7 +348,8 @@
    "perspectives": [],
    "one_view": "Satellites measure the sunlight arriving and the heat rays leaving, so there is one view to give.",
    "art": "The Earth with a few thick yellow arrows arriving from the Sun on one side and many thin red arrows leaving into dark space on the other.",
-   "context": "This card follows the energy of sunlight in and out of the Earth and shows what the Earth actually uses."
+   "context": "This card follows the energy of sunlight in and out of the Earth and shows what the Earth actually uses.",
+   "tier": "rec"
   },
   {
    "concept": "Absolute zero is the coldest possible temperature: about minus 273 degrees Celsius",
@@ -347,7 +364,8 @@
    "perspectives": [],
    "one_view": "The value of absolute zero is measured and agreed across the world, so there is one view to give.",
    "art": "A tall thermometer with two scales side by side, Celsius and kelvin, marked at boiling water, a room, melting ice, Antarctica's record and the bottom at 0 kelvin.",
-   "context": "This card gives absolute zero and the kelvin scale that starts from it."
+   "context": "This card gives absolute zero and the kelvin scale that starts from it.",
+   "tier": "opt"
   },
   {
    "concept": "The third law: you can come as close to absolute zero as you like, but never reach it",
@@ -362,7 +380,8 @@
    "perspectives": [],
    "one_view": "The third law fits every cooling experiment done so far, so there is one view to give.",
    "art": "A staircase going down towards a floor marked '0 kelvin', with each step half the height of the one before, and a tiny cloud of atoms on the lowest drawn step.",
-   "context": "This card gives the third law and corrects the common statement that all motion stops at absolute zero."
+   "context": "This card gives the third law and corrects the common statement that all motion stops at absolute zero.",
+   "tier": "rec"
   },
   {
    "concept": "Maxwell's demon: could a tiny gatekeeper sort fast particles from slow ones and beat the second law?",
@@ -388,7 +407,8 @@
     }
    ],
    "art": "A box divided in two with a small door and a tiny figure beside it, fast red dots collected on the right, slow blue dots on the left, and a small notebook in the figure's hand giving off heat.",
-   "context": "This card presents the most famous challenge to the second law and how it tied heat to information."
+   "context": "This card presents the most famous challenge to the second law and how it tied heat to information.",
+   "tier": "opt"
   },
   {
    "concept": "Why does time seem to run one way? The second law is the main law that tells past from future",
@@ -414,7 +434,8 @@
     }
    ],
    "art": "Two film strips: carrom coins colliding, looking the same forward and backward, and an egg breaking, with the backward strip crossed by a question mark.",
-   "context": "This card connects the second law to the direction of time and says what is not known."
+   "context": "This card connects the second law to the direction of time and says what is not known.",
+   "tier": "opt"
   },
   {
    "concept": "What is energy, really? Science can count it but cannot say what it is",
@@ -440,7 +461,8 @@
     }
    ],
    "art": "A child counting building blocks into a box, with the last few blocks drawn only as dotted outlines and a question mark where the blocks should be.",
-   "context": "This card admits that energy, the main word of the lesson, has no final definition in science."
+   "context": "This card admits that energy, the main word of the lesson, has no final definition in science.",
+   "tier": "opt"
   },
   {
    "concept": "Will the whole universe run down? Scientists have a likely answer and real disagreements",
@@ -470,7 +492,8 @@
     }
    ],
    "art": "A timeline from a bright young universe full of stars to a dim, thin, far future, ending in a fork with three question-marked branches.",
-   "context": "This card follows the second law to the far future of the universe and gives four views of what happens."
+   "context": "This card follows the second law to the far future of the universe and gives four views of what happens.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -41,7 +41,8 @@
     }
    ],
    "art": "A sealed glass flask on an old two-pan balance, level, with a small flame drawn inside the flask, and beside it a paddle wheel in a tub of water with a thermometer.",
-   "context": "This card gives the two laws that everyone believed were separate before Einstein."
+   "context": "This card gives the two laws that everyone believed were separate before Einstein.",
+   "tier": "req"
   },
   {
    "concept": "Einstein's argument of 1905: a body that gives off light must lose mass",
@@ -63,7 +64,8 @@
     }
    ],
    "art": "A small glowing ball at rest sending two equal wavy arrows of light left and right, and a person on a moving cart watching it go by.",
-   "context": "This card gives the thought experiment from which Einstein drew the rule."
+   "context": "This card gives the thought experiment from which Einstein drew the rule.",
+   "tier": "req"
   },
   {
    "concept": "What the letters mean: E is energy, m is mass, and c² is the exchange rate between them",
@@ -77,7 +79,8 @@
    "perspectives": [],
    "one_view": "The value of c is fixed by definition, and the form of the equation is agreed. What the equation means is taken up in the cards that follow.",
    "art": "A money-changer's board showing '1 kilogram = 90,000,000,000,000,000 joules', with a small weight on one side of the counter and a very tall stack of coins on the other.",
-   "context": "This card reads the equation letter by letter and shows why the link between mass and energy stayed hidden."
+   "context": "This card reads the equation letter by letter and shows why the link between mass and energy stayed hidden.",
+   "tier": "req"
   },
   {
    "concept": "One gram of mass goes with enough energy to run about 20,000 homes for a year",
@@ -91,7 +94,8 @@
    "perspectives": [],
    "one_view": "This is arithmetic from the equation, and every physicist gets the same number.",
    "art": "A single paper clip on one pan of a balance and, on the other pan, a small town of houses with lit windows.",
-   "context": "This card puts a real number on the exchange rate, and warns that most of the energy cannot be released."
+   "context": "This card puts a real number on the exchange rate, and warns that most of the energy cannot be released.",
+   "tier": "req"
   },
   {
    "concept": "The rule holds for every kind of energy: a hot tumbler, a charged cell and a stretched band all gain a little mass",
@@ -105,7 +109,8 @@
    "perspectives": [],
    "one_view": "The rule has been tested for heat, light, electrical energy, motion and the energy that binds atoms and nuclei. No kind of energy has been found that fails to add to mass.",
    "art": "Three pairs of pictures: a cold and a steaming tumbler, a flat and a full battery, a slack and a stretched band, each pair on a tiny balance tipped by a hair's width.",
-   "context": "This card shows that the rule covers every kind of energy, with a number for a tumbler of hot water."
+   "context": "This card shows that the rule covers every kind of energy, with a number for a tumbler of hot water.",
+   "tier": "req"
   },
   {
    "concept": "Chemical reactions change mass too, by an amount far too small for Lavoisier's balance",
@@ -119,7 +124,8 @@
    "perspectives": [],
    "one_view": "The size of the change follows from the measured heat of burning and the equation. It is too small to weigh directly even today, and it is confirmed by the far larger changes in nuclear reactions.",
    "art": "A lump of coal and a cloud of oxygen on one pan of a very fine balance, a cloud of gas and a little ash on the other, with the pointer off level by a barely visible hair.",
-   "context": "This card shows that an old law is a very close approximation, and why careful tests could not catch the difference."
+   "context": "This card shows that an old law is a very close approximation, and why careful tests could not catch the difference.",
+   "tier": "req"
   },
   {
    "concept": "'Mass turns into energy' is loose talk: when energy leaves a thing, that much mass leaves with it",
@@ -141,7 +147,8 @@
     }
    ],
    "art": "A sealed box on a balance with a small explosion drawn inside it, the balance perfectly level, and beside it an open box with light streaming out and the balance tipping slightly up.",
-   "context": "This card corrects the most common misstatement of the equation."
+   "context": "This card corrects the most common misstatement of the equation.",
+   "tier": "req"
   },
   {
    "concept": "The mass of a whole is not the sum of the masses of its parts",
@@ -155,7 +162,8 @@
    "perspectives": [],
    "one_view": "The masses of atoms and nuclei have been measured to many decimal places, and the differences match the measured binding energies.",
    "art": "A balance with two protons and two neutrons loose on one pan and a tightly packed helium nucleus on the other, the loose side slightly lower, and a small flash of light escaping above.",
-   "context": "This card shows that weighing a whole tells you about how its parts are held together, as well as what they are."
+   "context": "This card shows that weighing a whole tells you about how its parts are held together, as well as what they are.",
+   "tier": "opt"
   },
   {
    "concept": "The Sun's age was a serious puzzle: no known source could keep it shining long enough",
@@ -177,7 +185,8 @@
     }
    ],
    "art": "A shrinking Sun drawn in three sizes with a timeline below reading 'a few crore years', and above it a cliff of many rock layers with a far longer timeline.",
-   "context": "This card sets out the puzzle of the Sun's age, in which careful physics and careful geology disagreed."
+   "context": "This card sets out the puzzle of the Sun's age, in which careful physics and careful geology disagreed.",
+   "tier": "rec"
   },
   {
    "concept": "The clue: Francis Aston found that helium weighs less than the four hydrogens that could make it",
@@ -191,7 +200,8 @@
    "perspectives": [],
    "one_view": "Aston's masses have been confirmed to many more decimal places, and the source of the Sun's energy is not in dispute today.",
    "art": "A curved path of atoms through a magnet landing at two marks on a photographic plate, one for hydrogen and one for helium, with a small sum beside it showing the difference.",
-   "context": "This card shows how one careful weighing of atoms pointed to the source of the Sun's energy."
+   "context": "This card shows how one careful weighing of atoms pointed to the source of the Sun's energy.",
+   "tier": "rec"
   },
   {
    "concept": "The Sun's account: it loses about 42 lakh tonnes of mass every second, and has lost very little of itself",
@@ -205,7 +215,8 @@
    "perspectives": [],
    "one_view": "The Sun's output is measured by satellites to better than one part in a thousand, and the division by c² is arithmetic.",
    "art": "The Sun with a small tag reading 'minus 42 lakh tonnes each second', and thin rays reaching a small Earth with a tag reading 'about 2 kilograms each second'.",
-   "context": "This card applies the equation to the Sun and shows where the Sun's lost mass goes."
+   "context": "This card applies the equation to the Sun and shows where the Sun's lost mass goes.",
+   "tier": "rec"
   },
   {
    "concept": "The first direct test, 1932: Cockcroft and Walton split lithium and the missing mass matched the energy",
@@ -219,7 +230,8 @@
    "perspectives": [],
    "one_view": "The equation has been tested many times since 1932, and every test has agreed with it within its accuracy.",
    "art": "A small proton striking a lithium nucleus, two helium nuclei flying off in opposite directions leaving short tracks, and a slate with the subtraction 8.0238 minus 8.0052.",
-   "context": "This card tells how the equation was first checked by experiment, and how closely it has been checked since."
+   "context": "This card tells how the equation was first checked by experiment, and how closely it has been checked since.",
+   "tier": "opt"
   },
   {
    "concept": "Fission: Lise Meitner and Otto Frisch used the equation to explain a split nucleus, and the prize went to someone else",
@@ -241,7 +253,8 @@
     }
    ],
    "art": "A large nucleus splitting into two unequal pieces with small neutrons flying off, and beside it a hand writing a short sum on a scrap of paper.",
-   "context": "This card shows the equation used to explain fission, and a credit dispute that is still discussed."
+   "context": "This card shows the equation used to explain fission, and a credit dispute that is still discussed.",
+   "tier": "opt"
   },
   {
    "concept": "The equation keeps the accounts for a bomb and for a power station alike, and people disagree about using either",
@@ -267,7 +280,8 @@
     }
    ],
    "art": "A balance with a tiny weight marked '0.7 gram' on one pan, and on the other pan two pictures side by side: a ruined city and a lit town beside a power station.",
-   "context": "This card shows the same piece of physics behind a weapon and a power source, with the main views about each."
+   "context": "This card shows the same piece of physics behind a weapon and a power source, with the main views about each.",
+   "tier": "opt"
   },
   {
    "concept": "A ladder of how much mass can leave: almost none in burning, a little in fission and fusion, all of it when matter meets antimatter",
@@ -281,7 +295,8 @@
    "perspectives": [],
    "one_view": "These shares follow from measured masses and are not disputed.",
    "art": "A ladder with four rungs labelled burning, fission, fusion and antimatter, with a bar beside each rung: almost invisible, short, a little longer, and full length.",
-   "context": "This card compares how much of the mass-energy each kind of process can release."
+   "context": "This card compares how much of the mass-energy each kind of process can release.",
+   "tier": "opt"
   },
   {
    "concept": "The rule works in the other direction too: energy of motion can appear as new particles with mass",
@@ -295,7 +310,8 @@
    "perspectives": [],
    "one_view": "The creation of heavy particles from the energy of collisions is observed millions of times a second at colliders.",
    "art": "Two small protons rushing together from left and right, and at the meeting point a burst of tracks with one large particle drawn bigger than both protons.",
-   "context": "This card shows the equation running backwards: energy of motion appearing as mass."
+   "context": "This card shows the equation running backwards: energy of motion appearing as mass.",
+   "tier": "opt"
   },
   {
    "concept": "Does mass grow with speed? Physicists argue about the words, and the full equation has a second part for motion",
@@ -317,7 +333,8 @@
     }
    ],
    "art": "A rocket nearing a finish line marked 'speed of light' with two speech-free labels above it, one reading 'mass grows' crossed lightly, one reading 'energy grows', and a shiny square sail being pushed by sunbeams.",
-   "context": "This card says what E = mc² leaves out about moving things, and gives both sides of an argument about wording."
+   "context": "This card says what E = mc² leaves out about moving things, and gives both sides of an argument about wording.",
+   "tier": "opt"
   },
   {
    "concept": "Einstein was not the first to connect mass with energy, and historians still weigh who did what",
@@ -339,7 +356,8 @@
     }
    ],
    "art": "A row of four portraits in simple frames with dates beneath, 1881, 1900, 1904 and 1905, each with a small sketch: a charged ball, a beam of light, a box of heat, and two flashes leaving a body.",
-   "context": "This card credits the people who had parts of the idea before Einstein and says what was new in his."
+   "context": "This card credits the people who had parts of the idea before Einstein and says what was new in his.",
+   "tier": "opt"
   },
   {
    "concept": "What are mass and energy? Science can measure both exactly and has no final answer to what either is",
@@ -365,7 +383,8 @@
     }
    ],
    "art": "A balance with a question mark on each pan and a child looking at it, with the faint outline of stars and galaxies in the background.",
-   "context": "This card says plainly where science runs out on mass and energy, and names one unsolved puzzle."
+   "context": "This card says plainly where science runs out on mass and energy, and names one unsolved puzzle.",
+   "tier": "opt"
   }
  ],
  "agreed": [

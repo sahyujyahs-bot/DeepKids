@@ -199,7 +199,8 @@
    "perspectives": [],
    "one_view": "Both directions have been measured separately for hundreds of reactions, so no chemist disputes that reactions can run both ways.",
    "art": "One closed container with two arrows inside it, one pointing each way.",
-   "context": "This card says what a reversible reaction is. Every later card is about what such reactions do."
+   "context": "This card says what a reversible reaction is. Every later card is about what such reactions do.",
+   "tier": "req"
   },
   {
    "concept": "Settled is not stopped",
@@ -214,7 +215,8 @@
    "perspectives": [],
    "one_view": "That a balance means equal rates, and not zero rates, has been tested directly. The card on marked atoms tells how.",
    "art": "Two graphs on one grid, one line falling and one rising, meeting and then running flat together.",
-   "context": "This card gives the main idea of the lesson: steady amounts come from equal speeds, and not from stopping."
+   "context": "This card gives the main idea of the lesson: steady amounts come from equal speeds, and not from stopping.",
+   "tier": "req"
   },
   {
    "concept": "Two tumblers and two straws",
@@ -229,7 +231,8 @@
    "perspectives": [],
    "one_view": "This is a model made of water, and it copies only one feature of a real reaction: the rate follows the amount. Cato Guldberg and Peter Waage in Norway stated that feature for reactions in 1864.",
    "art": "Two tumblers side by side with a wide straw carrying water one way and a thin straw carrying water the other way, and the water levels marked on tape.",
-   "context": "This card explains, with the lesson's own investigation, why a reversible reaction settles."
+   "context": "This card explains, with the lesson's own investigation, why a reversible reaction settles.",
+   "tier": "req"
   },
   {
    "concept": "Marked atoms",
@@ -244,7 +247,8 @@
    "perspectives": [],
    "one_view": "Marked-atom tests have been repeated on many reactions and always show both directions running. No other account is in use.",
    "art": "A settled pair of tumblers with a drop of ink in one, and a second picture showing both tumblers tinted while the levels are unchanged.",
-   "context": "This card gives the evidence that a balance is busy, which the eye alone cannot give."
+   "context": "This card gives the evidence that a balance is busy, which the eye alone cannot give.",
+   "tier": "opt"
   },
   {
    "concept": "Where a reaction settles",
@@ -267,7 +271,8 @@
     }
    ],
    "art": "Three bars side by side, each with a marker at a different place along it, and two tumblers below with water levels in the ratio one to four.",
-   "context": "This card shows that 'reversible' tells you how a reaction behaves, and not how much product you will get."
+   "context": "This card shows that 'reversible' tells you how a reaction behaves, and not how much product you will get.",
+   "tier": "req"
   },
   {
    "concept": "Saturated means balanced",
@@ -282,7 +287,8 @@
    "perspectives": [],
    "one_view": "No chemist disputes this account. Disagreements are only about how to measure the figure for each substance accurately.",
    "art": "A glass with grains leaving a heap along one arrow and returning along another.",
-   "context": "This card shows that dissolving until no more will dissolve is a balance of two speeds."
+   "context": "This card shows that dissolving until no more will dissolve is a balance of two speeds.",
+   "tier": "rec"
   },
   {
    "concept": "A crystal that changes shape",
@@ -297,7 +303,8 @@
    "perspectives": [],
    "one_view": "Crystal growers rely on this every day, so the main account is settled. Which face of a crystal grows fastest, and why, is still studied.",
    "art": "One rough crystal and the same crystal days later with straighter faces, with a weighing scale reading the same both times.",
-   "context": "This card gives a slow kitchen test that shows a saturated solution is still busy."
+   "context": "This card gives a slow kitchen test that shows a saturated solution is still busy.",
+   "tier": "opt"
   },
   {
    "concept": "Le Chatelier's rule",
@@ -312,7 +319,8 @@
    "perspectives": [],
    "one_view": "The rule is a guide that every chemist knows. How it should be worded, and where it fails, is argued about, and a later card gives the argument.",
    "art": "A see-saw at rest, then a hand pushing one end down, then the plank settled at a new tilt, a little less than the push.",
-   "context": "This card gives the rule for tipping a balance. The next three cards use it on the three kinds of push."
+   "context": "This card gives the rule for tipping a balance. The next three cards use it on the three kinds of push.",
+   "tier": "req"
   },
   {
    "concept": "Push one: change the amounts",
@@ -327,7 +335,8 @@
    "perspectives": [],
    "one_view": "This push behaves as the rule predicts in every measured case, which is why it is taught first.",
    "art": "A jar with a spoon adding grains on one side and a tap draining liquid on the other.",
-   "context": "This card explains the first kind of push with the two rates, and shows how to stop a reaction from settling."
+   "context": "This card explains the first kind of push with the two rates, and shows how to stop a reaction from settling.",
+   "tier": "req"
   },
   {
    "concept": "Push two: heat or cool",
@@ -342,7 +351,8 @@
    "perspectives": [],
    "one_view": "The behaviour is measured and agreed. The usual wording of the rule for this push is what some teachers criticise.",
    "art": "A thermometer beside a bar, with the settling-point marker on the bar sliding as the reading on the thermometer changes.",
-   "context": "This card explains the second kind of push, and the trade between how much product and how long the wait."
+   "context": "This card explains the second kind of push, and the trade between how much product and how long the wait.",
+   "tier": "opt"
   },
   {
    "concept": "Push three: squeeze the gases",
@@ -358,7 +368,8 @@
    "perspectives": [],
    "one_view": "The direction of this shift is measured and agreed for reactions among gases.",
    "art": "A syringe with gas in it being pressed, with the molecules inside drawn fewer and closer afterwards.",
-   "context": "This card explains the third kind of push, by counting gas molecules on each side."
+   "context": "This card explains the third kind of push, by counting gas molecules on each side.",
+   "tier": "opt"
   },
   {
    "concept": "Catalysts change speed, not the end point",
@@ -374,7 +385,8 @@
    "perspectives": [],
    "one_view": "This follows from measured rates in both directions, and no working chemist disputes it.",
    "art": "Two graphs side by side reaching the same flat level, one sooner than the other.",
-   "context": "This card clears up the commonest mistake about balances: faster does not mean more."
+   "context": "This card clears up the commonest mistake about balances: faster does not mean more.",
+   "tier": "opt"
   },
   {
    "concept": "Making ammonia in a factory",
@@ -397,7 +409,8 @@
     }
    ],
    "art": "A loop of pipe with a reactor in it, a cooler, and a small tap drawing liquid ammonia off at the bottom.",
-   "context": "This card shows the three pushes and the catalyst working together in one real factory."
+   "context": "This card shows the three pushes and the catalyst working together in one real factory.",
+   "tier": "rec"
   },
   {
    "concept": "Caves and stalactites",
@@ -412,7 +425,8 @@
    "perspectives": [],
    "one_view": "The chemistry of limestone, water and carbon dioxide is measured and agreed. How fast a given cave formed is worked out case by case.",
    "art": "A cross-section of a limestone hill with rain soaking in at the top, a cave inside, and a drop falling from a stone icicle on the cave roof.",
-   "context": "This card shows one reversible reaction dissolving rock in one place and building rock in another."
+   "context": "This card shows one reversible reaction dissolving rock in one place and building rock in another.",
+   "tier": "opt"
   },
   {
    "concept": "Blood and oxygen",
@@ -427,7 +441,8 @@
    "perspectives": [],
    "one_view": "The effect is measured and agreed. How much it matters in different animals and at different heights is still studied.",
    "art": "A muscle and a lung joined by a loop of blood vessel, with small circles of oxygen leaving at the muscle and joining at the lung.",
-   "context": "This card shows a balance inside the child's own body being pushed in two places, in opposite ways."
+   "context": "This card shows a balance inside the child's own body being pushed in two places, in opposite ways.",
+   "tier": "opt"
   },
   {
    "concept": "The sea and carbon dioxide",
@@ -442,7 +457,8 @@
    "perspectives": [],
    "one_view": "The measurements and the chemistry are agreed. What the change will do to each kind of shell-building animal is still being worked out.",
    "art": "A cross-section of sea with arrows of gas going in from the air, and a thin shell drawn on the sea floor.",
-   "context": "This card shows Le Chatelier's rule at the scale of the whole ocean."
+   "context": "This card shows Le Chatelier's rule at the scale of the whole ocean.",
+   "tier": "opt"
   },
   {
    "concept": "Steady state is not balance",
@@ -465,7 +481,8 @@
     }
    ],
    "art": "A settled pair of tumblers on the left, and on the right a bucket with a hole, fed by a tap, with its level marked steady.",
-   "context": "This card stops a wrong conclusion: that because a balance looks calm, living beings must be at balance."
+   "context": "This card stops a wrong conclusion: that because a balance looks calm, living beings must be at balance.",
+   "tier": "rec"
   },
   {
    "concept": "The limits of Le Chatelier's rule",
@@ -488,7 +505,8 @@
     }
    ],
    "art": "A signpost with one clear arrow and one arrow blurred into a question mark.",
-   "context": "This card is honest about the lesson's main rule: a useful guide with known weak spots."
+   "context": "This card is honest about the lesson's main rule: a useful guide with known weak spots.",
+   "tier": "opt"
   }
  ],
  "agreed": [

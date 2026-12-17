@@ -43,7 +43,8 @@
     }
    ],
    "art": "Ripples spreading on a tank with the distance between two ridges marked 'wavelength', and below them a long red wave and a short violet wave drawn to the same scale.",
-   "context": "This card gives the one measure, wavelength, that sorts every kind of light in the lesson."
+   "context": "This card gives the one measure, wavelength, that sorts every kind of light in the lesson.",
+   "tier": "req"
   },
   {
    "concept": "Just beyond the red and the violet of a rainbow there is light that our eyes cannot see",
@@ -58,7 +59,8 @@
    "perspectives": [],
    "one_view": "Both experiments have been repeated countless times, and infrared and ultraviolet are measured every day.",
    "art": "A prism spreading sunlight into colours on a table, with one thermometer in the red, one in the dark space just past the red showing the highest reading, and a darkened strip of paper past the violet.",
-   "context": "This card shows how people first learnt that there is light beyond what eyes can see."
+   "context": "This card shows how people first learnt that there is light beyond what eyes can see.",
+   "tier": "req"
   },
   {
    "concept": "Visible light is one small part of a huge family, the electromagnetic spectrum, that runs from radio waves to gamma rays",
@@ -81,7 +83,8 @@
     }
    ],
    "art": "A long ladder of rungs from radio at the bottom to gamma rays at the top, each with its wavelength, an everyday object of the same size and a space object that glows in it.",
-   "context": "This card lays out the whole spectrum with sizes, so that each telescope in later cards can be placed on it."
+   "context": "This card lays out the whole spectrum with sizes, so that each telescope in later cards can be placed on it.",
+   "tier": "req"
   },
   {
    "concept": "Every kind of light crosses empty space at the same speed, so looking far away means looking back in time",
@@ -96,7 +99,8 @@
    "perspectives": [],
    "one_view": "The speed of light has been measured to great precision and is the same for every wavelength in empty space. What time itself is has no final definition in science. Clocks measure it, and physicists still argue about whether it is basic.",
    "art": "The Sun and the Earth with a beam between them labelled '8 minutes', and a distant star with a beam labelled '100 years' reaching a telescope.",
-   "context": "This card explains light-years and why distant things are seen as they were long ago, which later cards rely on."
+   "context": "This card explains light-years and why distant things are seen as they were long ago, which later cards rely on.",
+   "tier": "req"
   },
   {
    "concept": "The hotter a thing is, the shorter the wavelength of the light it mostly gives out",
@@ -119,7 +123,8 @@
     }
    ],
    "art": "A row of five glowing things from left to right: a dark cold dust cloud, a person, a red-hot iron rod, the yellow Sun and a blue-white star, each with a wave underneath that gets shorter along the row.",
-   "context": "This card explains why different objects in the sky send out different kinds of light."
+   "context": "This card explains why different objects in the sky send out different kinds of light.",
+   "tier": "opt"
   },
   {
    "concept": "The air lets visible light and most radio waves through, and stops most of the rest",
@@ -134,7 +139,8 @@
    "perspectives": [],
    "one_view": "How much of each wavelength the air absorbs has been measured from the ground, from balloons and from satellites, and is agreed.",
    "art": "A band of air above the ground with two gaps labelled 'visible' and 'radio' where waves pass through to a telescope and a dish, and other waves stopped higher up, with a satellite above the air.",
-   "context": "This card explains why each kind of telescope has to be built where it is."
+   "context": "This card explains why each kind of telescope has to be built where it is.",
+   "tier": "req"
   },
   {
    "concept": "A wave spreads out when it passes through an opening, so a narrow opening gives a blurred view",
@@ -149,7 +155,8 @@
    "perspectives": [],
    "one_view": "Diffraction follows from light being a wave and has been tested for two hundred years. It limits every instrument that forms a picture.",
    "art": "Two pictures of the same pair of stars: through a wide opening they are two sharp points, and through a narrow opening they smear into one blob, with waves drawn fanning out from the narrow gap.",
-   "context": "This card gives the result of the Wide Window Test: the width of the opening limits the detail."
+   "context": "This card gives the result of the Wide Window Test: the width of the opening limits the detail.",
+   "tier": "req"
   },
   {
    "concept": "The longer the wavelength, the wider the opening must be, which is why radio dishes are enormous",
@@ -172,7 +179,8 @@
     }
    ],
    "art": "An eye with its pupil marked '4 mm' and a huge dish marked '900 m for the same sharpness with 21 cm waves', with a small 45 metre dish beside it.",
-   "context": "This card turns the pinhole result into numbers and explains why a radio telescope has to be so large."
+   "context": "This card turns the pinhole result into numbers and explains why a radio telescope has to be so large.",
+   "tier": "opt"
   },
   {
    "concept": "Radio astronomy began with a hiss on a telephone line, a dish in a back garden, and a physicist who was made to leave her job",
@@ -195,7 +203,8 @@
     }
    ],
    "art": "A man in a back garden beside a nine-metre dish, a woman at a radio receiver with a chart of bursts from the Sun, and a telephone with jagged lines for a hiss.",
-   "context": "This card tells how the radio sky was first noticed, and who is often left out of the story."
+   "context": "This card tells how the radio sky was first noticed, and who is often left out of the story.",
+   "tier": "req"
   },
   {
    "concept": "A radio dish gathers faint waves and bounces them to an aerial, where they make a tiny electric current",
@@ -210,7 +219,8 @@
    "perspectives": [],
    "one_view": "How aerials and dishes work is standard engineering and is agreed.",
    "art": "A mesh dish with curved lines of incoming waves bouncing to a small aerial on a stalk, and a close-up of electrons moving to and fro in a piece of wire.",
-   "context": "This card explains how a radio telescope turns a wave from space into something that can be recorded."
+   "context": "This card explains how a radio telescope turns a wave from space into something that can be recorded.",
+   "tier": "req"
   },
   {
    "concept": "Cold hydrogen gas, invisible to every ordinary telescope, gives out radio waves exactly 21 centimetres long",
@@ -225,7 +235,8 @@
    "perspectives": [],
    "one_view": "The 21 centimetre signal is measured every day and is a standard tool of astronomy.",
    "art": "The Milky Way seen from above with spiral arms of hydrogen glowing in a radio colour, and a single hydrogen atom giving out a 21 centimetre wave.",
-   "context": "This card gives the first example of something only a radio telescope can see."
+   "context": "This card gives the first example of something only a radio telescope can see.",
+   "tier": "rec"
   },
   {
    "concept": "India built two of the world's great radio telescopes: a long trough on a hill at Ooty and thirty mesh dishes near Pune",
@@ -240,7 +251,8 @@
    "perspectives": [],
    "one_view": "Both telescopes and their designs are fully documented. Their discoveries are shared among many teams.",
    "art": "A long trough of wires on a green hillside at Ooty, and a Y-shaped spread of thirty white mesh dishes near Pune.",
-   "context": "This card shows how the rule about large openings was met in India, with new designs."
+   "context": "This card shows how the rule about large openings was met in India, with new designs.",
+   "tier": "opt"
   },
   {
    "concept": "Dishes placed far apart can work together as one telescope as wide as the distance between them",
@@ -260,7 +272,8 @@
    ],
    "one_view": "Interferometry has been used since the 1940s and its results are checked against single large dishes, so no rival account exists.",
    "art": "Thirty dishes in a Y shape with dotted lines to one central computer, and a globe with small dishes on several continents linked by arcs.",
-   "context": "This card shows how many separate telescopes can see as one, which gives radio astronomy sharp pictures."
+   "context": "This card shows how many separate telescopes can see as one, which gives radio astronomy sharp pictures.",
+   "tier": "opt"
   },
   {
    "concept": "A student found a star that ticks like a clock, and the Nobel Prize went to her supervisor",
@@ -287,7 +300,8 @@
     }
    ],
    "art": "A strip of paper chart with a small repeating bump circled in red, and a spinning neutron star with a beam sweeping round like a lighthouse.",
-   "context": "This card describes a great discovery of radio astronomy and keeps open the question of who should be credited."
+   "context": "This card describes a great discovery of radio astronomy and keeps open the question of who should be credited.",
+   "tier": "rec"
   },
   {
    "concept": "Infrared telescopes see through dust to where stars are being born, and must themselves be kept very cold",
@@ -302,7 +316,8 @@
    "perspectives": [],
    "one_view": "How infrared telescopes work is agreed. What Webb's pictures of the earliest galaxies mean is still being studied.",
    "art": "A gold mirror of 18 hexagons behind a layered silver sunshield, and beside it a dust cloud shown black in visible light and full of glowing young stars in infrared.",
-   "context": "This card shows what infrared reveals and why an infrared telescope must be cold."
+   "context": "This card shows what infrared reveals and why an infrared telescope must be cold.",
+   "tier": "rec"
   },
   {
    "concept": "Ultraviolet shows the hottest young stars, and India's AstroSat watches in ultraviolet, visible light and X-rays at the same moment",
@@ -317,7 +332,8 @@
    "perspectives": [],
    "one_view": "AstroSat's instruments and launch are a matter of public record. Each discovery is credited to the team that reports it.",
    "art": "A satellite with five instruments pointing at one galaxy, and next to it small pictures of the galaxy in visible, ultraviolet and X-ray colours.",
-   "context": "This card covers ultraviolet astronomy and shows why watching in several kinds of light at once is useful."
+   "context": "This card covers ultraviolet astronomy and shows why watching in several kinds of light at once is useful.",
+   "tier": "opt"
   },
   {
    "concept": "X-rays pass straight into an ordinary mirror, so an X-ray telescope lets them skim along polished tubes",
@@ -332,7 +348,8 @@
    "perspectives": [],
    "one_view": "The design of skimming-angle X-ray telescopes is agreed engineering, first proposed by Hans Wolter in 1952.",
    "art": "Polished tubes one inside another seen from the side, with a ray skimming along an inner wall to a detector, and an X-ray picture of a galaxy cluster in purple.",
-   "context": "This card explains how an X-ray telescope can form a picture, and what X-rays show."
+   "context": "This card explains how an X-ray telescope can form a picture, and what X-rays show.",
+   "tier": "opt"
   },
   {
    "concept": "Gamma rays come from the most violent events, and a telescope in Ladakh catches them by the blue flash they make in the air",
@@ -347,7 +364,8 @@
    "perspectives": [],
    "one_view": "Gamma-ray bursts and the blue-flash method are well established. Exactly what happens inside each kind of burst is still being worked out.",
    "art": "A flash in a far galaxy, a streak entering the air, a spreading cone of blue light, and a large telescope on a Himalayan ridge catching it.",
-   "context": "This card completes the spectrum at its short end, and shows how a telescope on the ground can study rays that never reach the ground."
+   "context": "This card completes the spectrum at its short end, and shows how a telescope on the ground can study rays that never reach the ground.",
+   "tier": "opt"
   },
   {
    "concept": "One exploded star seen in five kinds of light shows five different things",
@@ -370,7 +388,8 @@
     }
    ],
    "art": "Five pictures of the same cloud in radio, infrared, visible light, ultraviolet and X-rays, laid side by side, each with a bright dot at the centre.",
-   "context": "This card brings all the kinds of light together on one object, to show why astronomers need every one."
+   "context": "This card brings all the kinds of light together on one object, to show why astronomers need every one.",
+   "tier": "rec"
   },
   {
    "concept": "Not every messenger from space is light: ripples in space itself, and tiny particles, also bring news",
@@ -385,7 +404,8 @@
    "perspectives": [],
    "one_view": "Gravitational waves have now been detected many times and are accepted. The Indian detector is planned and not yet built.",
    "art": "Two black holes spiralling together with ripples spreading out, and a ring of telescopes of different kinds all turned towards the same spot.",
-   "context": "This card shows that the sky can be read by messengers other than light."
+   "context": "This card shows that the sky can be read by messengers other than light.",
+   "tier": "opt"
   },
   {
    "concept": "Two careful ways of measuring how fast the universe is growing give two different answers",
@@ -411,7 +431,8 @@
     }
    ],
    "art": "Two measuring tapes side by side, one marked 67 and one marked 73, over a picture of galaxies spreading apart, with a question mark between them.",
-   "context": "This card describes an open disagreement that has come from telescopes reading different kinds of light."
+   "context": "This card describes an open disagreement that has come from telescopes reading different kinds of light.",
+   "tier": "opt"
   },
   {
    "concept": "Older views of light: one element behind both light and heat, rays that enter the eye, and light that travels straight",
@@ -437,7 +458,8 @@
     }
    ],
    "art": "Three small drawings in a row: a lamp with a hand held near it, a dark room with a small hole throwing an upside-down picture, and a diagram of light going from a tree into an eye.",
-   "context": "This card gives older accounts of light from India, China and the Arab world, and what each got right."
+   "context": "This card gives older accounts of light from India, China and the Arab world, and what each got right.",
+   "tier": "opt"
   },
   {
    "concept": "Who decides where a telescope stands? A giant telescope planned for a sacred mountain has divided people",
@@ -463,7 +485,8 @@
     }
    ],
    "art": "A snow-topped volcano with white domes on its summit, people sitting together on the road below, and a model of a very large telescope.",
-   "context": "This card shows that where we look at the sky from is a question about people and land as well as about science."
+   "context": "This card shows that where we look at the sky from is a question about people and land as well as about science.",
+   "tier": "opt"
   }
  ],
  "agreed": [

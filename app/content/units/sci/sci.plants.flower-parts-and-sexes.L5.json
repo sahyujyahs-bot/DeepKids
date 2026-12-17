@@ -47,7 +47,8 @@
     }
    ],
    "art": "A hibiscus drawn from the side with four labelled rings: sepals, petals, the stamen tube with yellow dots, and the carpel ending in five red pads.",
-   "context": "This card says what a flower is for and names its four kinds of parts, from the outside in."
+   "context": "This card says what a flower is for and names its four kinds of parts, from the outside in.",
+   "tier": "req"
   },
   {
    "concept": "The two outer rings: sepals cover the bud, and petals signal to visitors",
@@ -63,7 +64,8 @@
    "perspectives": [],
    "one_view": "What sepals and petals do has been watched and tested many times, and botanists agree on it. The different views come with the question of who the signals are for, on a later card.",
    "art": "A closed green hibiscus bud beside an open flower, with lines on the petals pointing to the centre and a moth near a white jasmine.",
-   "context": "This card explains the two outer rings of a flower, which protect and signal but do not make seeds."
+   "context": "This card explains the two outer rings of a flower, which protect and signal but do not make seeds.",
+   "tier": "req"
   },
   {
    "concept": "Stamens make pollen, and each pollen grain carries male cells",
@@ -87,7 +89,8 @@
     }
    ],
    "art": "A zoom-in from a hibiscus anther to a strip of sticky tape covered in round spiky pollen grains, with one grain cut open to show cells inside.",
-   "context": "This card explains the third ring of a flower, the stamens, and what a pollen grain is."
+   "context": "This card explains the third ring of a flower, the stamens, and what a pollen grain is.",
+   "tier": "req"
   },
   {
    "concept": "The carpel in the centre holds the ovules, which can become seeds",
@@ -103,7 +106,8 @@
    "perspectives": [],
    "one_view": "The parts of the carpel can be seen with a blade and a magnifying glass, and botanists agree on them.",
    "art": "A hibiscus carpel drawn alone: five stigma pads, a long style, and a cut ovary at the base showing rows of small ovules.",
-   "context": "This card explains the innermost part of a flower, the carpel, where seeds begin."
+   "context": "This card explains the innermost part of a flower, the carpel, where seeds begin.",
+   "tier": "req"
   },
   {
    "concept": "Most flowers have both stamens and a carpel: hibiscus, mustard, brinjal, rice",
@@ -118,7 +122,8 @@
    "perspectives": [],
    "one_view": "Whether a flower has both parts can be checked by opening the flower, so there is one view. The share of 'more than seven in ten' is an estimate from counts of plant species.",
    "art": "Three open flowers side by side, hibiscus, mustard and brinjal, each with stamens coloured yellow and the carpel coloured red.",
-   "context": "This card describes flowers that hold both the pollen-making and the seed-making parts, which is the most common kind."
+   "context": "This card describes flowers that hold both the pollen-making and the seed-making parts, which is the most common kind.",
+   "tier": "req"
   },
   {
    "concept": "Some flowers have only stamens or only a carpel: pumpkin, coconut, papaya",
@@ -142,7 +147,8 @@
     }
    ],
    "art": "A pumpkin vine with two flowers labelled: one on a thin stalk with a pollen column, one with a small round pumpkin under the petals.",
-   "context": "This card describes flowers that have only one of the two inner parts, on one plant or on separate plants."
+   "context": "This card describes flowers that have only one of the two inner parts, on one plant or on separate plants.",
+   "tier": "rec"
   },
   {
    "concept": "Pollination is a delivery: a carrier brings pollen to a stigma",
@@ -157,7 +163,8 @@
    "perspectives": [],
    "one_view": "Pollination is a definition that botanists share, so there is one view of what the word means.",
    "art": "Two plants with a dotted path from the anther of one flower to the stigma of another, with small pictures of a bee, a bird, a bat and wind along the path.",
-   "context": "This card defines pollination and separates it from the making of the seed, which comes later."
+   "context": "This card defines pollination and separates it from the making of the seed, which comes later.",
+   "tier": "req"
   },
   {
    "concept": "Bees carry pollen while collecting food, and many kinds of bee do this work in India",
@@ -180,7 +187,8 @@
     }
    ],
    "art": "A bee dusted with yellow pollen pushing into a mustard flower, and a large black carpenter bee gripping a purple brinjal flower.",
-   "context": "This card explains how bees pollinate flowers, and that different bees do different work."
+   "context": "This card explains how bees pollinate flowers, and that different bees do different work.",
+   "tier": "req"
   },
   {
    "concept": "Birds, bats, moths, flies and beetles carry pollen too",
@@ -196,7 +204,8 @@
    "perspectives": [],
    "one_view": "Which animals visit which flowers has been watched directly, and these examples are agreed. The debate about how well a flower's shape predicts the visitor comes two cards later.",
    "art": "A night-and-day picture: a sunbird at a red tube flower in sunlight on the left, and a fruit bat at a pale kapok flower under a moon on the right.",
-   "context": "This card shows that bees are only one group among many animals who pollinate."
+   "context": "This card shows that bees are only one group among many animals who pollinate.",
+   "tier": "opt"
   },
   {
    "concept": "Wind and water carry pollen for plants that need no visitor",
@@ -212,7 +221,8 @@
    "perspectives": [],
    "one_view": "How wind and water pollination work has been measured and is agreed among botanists.",
    "art": "A maize plant with dots of pollen blowing from the tassel towards the silk threads of a cob, and a pond with small flowers floating to a larger one.",
-   "context": "This card explains pollination with no animal carrier, which is how most of our grain is made."
+   "context": "This card explains pollination with no animal carrier, which is how most of our grain is made.",
+   "tier": "opt"
   },
   {
    "concept": "Can you tell a flower's visitor from the flower's shape and colour? Botanists disagree",
@@ -234,7 +244,8 @@
     }
    ],
    "art": "A hibiscus with a tally chart beside it showing marks for sunbird, bee, butterfly and ant.",
-   "context": "This card questions the tidy matching of flowers to visitors, and gives the evidence on both sides."
+   "context": "This card questions the tidy matching of flowers to visitors, and gives the evidence on both sides.",
+   "tier": "opt"
   },
   {
    "concept": "Many plants have ways to keep their own pollen from making their seeds",
@@ -254,7 +265,8 @@
    ],
    "art": "Three small pictures: a pumpkin vine with separate flowers, a flower with anthers open while the stigma is still closed, and a stigma with one pollen grain growing and one stopped.",
    "context": "This card answers why separate flowers exist, and lists the other ways plants avoid their own pollen.",
-   "one_view": "Darwin's long growing tests are the main evidence that mixing helps. The next card gives the other side."
+   "one_view": "Darwin's long growing tests are the main evidence that mixing helps. The next card gives the other side.",
+   "tier": "opt"
   },
   {
    "concept": "Yet peas, groundnut and rice mostly use their own pollen. Is mixing better, or is certainty better?",
@@ -280,7 +292,8 @@
     }
    ],
    "art": "A groundnut plant with a yellow flower above ground and a stalk pushing a young pod into the soil, beside a lone plant on a small island.",
-   "context": "This card shows that many plants use their own pollen, and gives the scientists' arguments about mixing and certainty."
+   "context": "This card shows that many plants use their own pollen, and gives the scientists' arguments about mixing and certainty.",
+   "tier": "opt"
   },
   {
    "concept": "After landing, a pollen grain grows a tube down the style to an ovule",
@@ -303,7 +316,8 @@
     }
    ],
    "art": "A cut-away carpel with a pollen grain on the stigma and a long thin tube growing down the style to one ovule, with two small cells inside the tube tip.",
-   "context": "This card explains what a pollen grain does after pollination: the grain grows a tube to carry the male cells to the ovule."
+   "context": "This card explains what a pollen grain does after pollination: the grain grows a tube to carry the male cells to the ovule.",
+   "tier": "req"
   },
   {
    "concept": "Fertilisation: one male cell joins the egg cell, and the second starts the seed's food store",
@@ -318,7 +332,8 @@
    "perspectives": [],
    "one_view": "The two joinings were first seen under the microscope by Sergei Nawaschin in 1898, in lilies, and have been confirmed in flowering plants many times since.",
    "art": "A zoom-in on one ovule: a tube tip releasing two small cells, one joining the egg cell marked 'embryo', one joining a large central cell marked 'food store'.",
-   "context": "This card explains fertilisation, the moment when a new plant begins inside the ovule."
+   "context": "This card explains fertilisation, the moment when a new plant begins inside the ovule.",
+   "tier": "rec"
   },
   {
    "concept": "The ovule becomes the seed and the ovary becomes the fruit",
@@ -339,7 +354,8 @@
    ],
    "art": "Four stages in a row: a brinjal flower, the flower with petals falling, a small green swelling with the sepal cap, and a full brinjal cut to show seeds.",
    "context": "This card explains how a flower turns into a fruit with seeds, and what the word fruit means to a botanist.",
-   "one_view": "Where a fruit grows from is settled by cutting it open. Cooks sort fruits differently because they ask a different question."
+   "one_view": "Where a fruit grows from is settled by cutting it open. Cooks sort fruits differently because they ask a different question.",
+   "tier": "rec"
   },
   {
    "concept": "Some fruits grow with no fertilisation, which is why a banana has no seeds",
@@ -354,7 +370,8 @@
    "perspectives": [],
    "one_view": "That these fruits form without fertilisation can be seen by cutting them, and is agreed among botanists.",
    "art": "A shop banana cut across showing tiny black specks, beside a wild banana cut across showing large hard seeds.",
-   "context": "This card shows an exception: a fruit that forms without fertilisation and so has no seeds."
+   "context": "This card shows an exception: a fruit that forms without fertilisation and so has no seeds.",
+   "tier": "opt"
   },
   {
    "concept": "A fig tree and the fig wasp need each other completely",
@@ -373,7 +390,8 @@
    ],
    "art": "A fig cut in half showing the hollow lined with tiny flowers, with a very small wasp entering through the hole at the end.",
    "context": "This card gives one example of a plant and a pollinator who depend on each other entirely.",
-   "one_view": "The wasp's life inside the fig has been watched and counted many times, so botanists agree on how it works."
+   "one_view": "The wasp's life inside the fig has been watched and counted many times, so botanists agree on how it works.",
+   "tier": "rec"
   },
   {
    "concept": "In plants, 'male' and 'female' are not two fixed boxes",
@@ -396,7 +414,8 @@
     }
    ],
    "art": "Three papaya plants labelled 'pollen flowers only', 'seed-making flowers only' and 'flowers with both', and a small cobra lily beside a large one.",
-   "context": "This card looks again at the words male and female, and shows how plants stretch them."
+   "context": "This card looks again at the words male and female, and shows how plants stretch them.",
+   "tier": "opt"
   },
   {
    "concept": "People pollinate by hand: vanilla, pumpkins and new crop varieties",
@@ -417,7 +436,8 @@
    ],
    "art": "A child's hand holding a thin stick to a pale green vanilla flower, and beside it a hand dabbing a pumpkin pollen flower onto another pumpkin flower.",
    "context": "This card shows how people do the pollinator's work by hand, and credits the boy who worked out how to pollinate vanilla.",
-   "one_view": "That hand pollination works has been seen many times. Whether people can replace bees is argued in the challenging views."
+   "one_view": "That hand pollination works has been seen many times. Whether people can replace bees is argued in the challenging views.",
+   "tier": "opt"
   },
   {
    "concept": "Flowering all together: the kurinji that blooms once in 12 years",
@@ -440,7 +460,8 @@
     }
    ],
    "art": "A hillside in the Western Ghats covered in blue kurinji flowers, with a small timeline marked 2006, 2018 and 2030.",
-   "context": "This card adds timing to the story: flowers need partners open at the same time, and some plants wait years to flower together."
+   "context": "This card adds timing to the story: flowers need partners open at the same time, and some plants wait years to flower together.",
+   "tier": "opt"
   },
   {
    "concept": "Does a flower choose? Stigmas sort pollen, and flowers respond to visitors",
@@ -466,7 +487,8 @@
     }
    ],
    "art": "A stigma seen close up with three pollen grains: one growing a long tube, one with a short blocked tube, and one of a different shape not growing at all.",
-   "context": "This card asks whether a flower's sorting of pollen and response to visitors is a kind of choosing, and gives the views on each side."
+   "context": "This card asks whether a flower's sorting of pollen and response to visitors is a kind of choosing, and gives the views on each side.",
+   "tier": "opt"
   }
  ],
  "agreed": [

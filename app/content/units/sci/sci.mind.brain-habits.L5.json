@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "The fuel figures come from many laboratories and agree. The neuroscientist Marcus Raichle drew attention to them in the 1990s. What the brain does with all that fuel is still being worked out.",
    "art": "Two brains side by side, one labelled 'resting' and one labelled 'solving a puzzle', each with a bar of fuel use, the two bars almost the same height.",
-   "context": "This card shows with numbers that a resting brain is busy, which is the starting point of the lesson."
+   "context": "This card shows with numbers that a resting brain is busy, which is the starting point of the lesson.",
+   "tier": "req"
   },
   {
    "concept": "A brain scan shows which areas are using more blood, and so which are working harder",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "How scanners work is agreed physics and medicine. How much a scan can tell us about thoughts is argued, as the card on what scientists still argue about explains.",
    "art": "A child lying in a scanner ring with a parent standing beside her, and a screen showing two brain pictures labelled 'reading' and 'resting' with different coloured patches.",
-   "context": "This card explains what a brain scan measures, so that the findings in later cards can be judged."
+   "context": "This card explains what a brain scan measures, so that the findings in later cards can be judged.",
+   "tier": "req"
   },
   {
    "concept": "The default network was found by accident, in the 'resting' scans",
@@ -77,7 +79,8 @@
     }
    ],
    "art": "Two brain scans with coloured patches, one labelled 'doing a task' with the patches in the reading area and one labelled 'resting' with different patches along the middle.",
-   "context": "This card tells how the default network was found, and by whom."
+   "context": "This card tells how the default network was found, and by whom.",
+   "tier": "rec"
   },
   {
    "concept": "A brain network is a set of areas that become active together",
@@ -100,7 +103,8 @@
     }
    ],
    "art": "A head drawn in outline with three coloured networks, one for focus, one for default and one for noticing, and thin lines joining them.",
-   "context": "This card says what a brain network is, and how three networks work with one another."
+   "context": "This card says what a brain network is, and how three networks work with one another.",
+   "tier": "req"
   },
   {
    "concept": "The default network seems to help us remember, imagine, and think about other people and ourselves",
@@ -123,7 +127,8 @@
     }
    ],
    "art": "A child's head with a thought bubble divided into four small pictures: a remembered festival, a picture of tomorrow, a friend's face and a mirror.",
-   "context": "This card lists the jobs the default network seems to do, and says where the evidence stops."
+   "context": "This card lists the jobs the default network seems to do, and says where the evidence stops.",
+   "tier": "req"
   },
   {
    "concept": "People's minds are away from what they are doing nearly half the time",
@@ -146,7 +151,8 @@
     }
    ],
    "art": "A bar showing a day with 47 coloured segments out of 100 marked 'mind elsewhere', beside a phone with a small beep sound.",
-   "context": "This card gives a number for how often minds wander, and what that number does and does not show."
+   "context": "This card gives a number for how often minds wander, and what that number does and does not show.",
+   "tier": "opt"
   },
   {
    "concept": "A habit is something you do without deciding, set off by a cue",
@@ -161,7 +167,8 @@
    "perspectives": [],
    "one_view": "That repeated actions become automatic is agreed and has been measured in people and in other animals. How best to change a habit is argued, and later cards take that up.",
    "art": "Three linked pictures in a loop: a school bell, a child's hands packing a bag, and children running out to play, with arrows going round.",
-   "context": "This card explains what a habit is, which is needed to see why practised tasks free the mind to wander."
+   "context": "This card explains what a habit is, which is needed to see why practised tasks free the mind to wander.",
+   "tier": "req"
   },
   {
    "concept": "A task you have practised leaves more room for the mind to wander",
@@ -184,7 +191,8 @@
     }
    ],
    "art": "Two columns of a child's face, one writing a new word with a frown and one copying a practised word with a faraway look and a small cloud above the head.",
-   "context": "This card links habits to wandering: a habit saves attention, and the mind fills the gap."
+   "context": "This card links habits to wandering: a habit saves attention, and the mind fills the gap.",
+   "tier": "req"
   },
   {
    "concept": "Mind-wandering is useful: it plans ahead, and it helps new ideas to come",
@@ -207,7 +215,8 @@
     }
    ],
    "art": "A child on a long walk with a small light bulb appearing over her head, beside a desk with a closed book.",
-   "context": "This card shows what wandering is good for, and when it costs something."
+   "context": "This card shows what wandering is good for, and when it costs something.",
+   "tier": "req"
   },
   {
    "concept": "The brain builds a story of 'me' out of memories, a little differently each time",
@@ -230,7 +239,8 @@
     }
    ],
    "art": "A girl looking into a hand mirror that shows a drawing of several small scenes from her day, and a friend's mirror beside it showing slightly different scenes.",
-   "context": "This card shows how a brain builds a story of the self from memory, and why the story can change."
+   "context": "This card shows how a brain builds a story of the self from memory, and why the story can change.",
+   "tier": "opt"
   },
   {
    "concept": "Is the 'me' only a story? Philosophers and traditions disagree",
@@ -261,7 +271,8 @@
     }
    ],
    "art": "A central figure with four thought bubbles around it, one with a story book, one with a flowing river, one with a lamp and one with a blank square.",
-   "context": "This card gives four serious views on whether the self is a story, and says that the question is open."
+   "context": "This card gives four serious views on whether the self is a story, and says that the question is open.",
+   "tier": "opt"
   },
   {
    "concept": "A thought can be a habit too, with its own cue and its own loop",
@@ -284,7 +295,8 @@
     }
    ],
    "art": "A looping arrow going from a test paper to a thought cloud to a worried face and back to the paper, with a small hand holding a pencil near the arrow.",
-   "context": "This card shows that a habit can be a way of thinking, and that telling a trusted grown-up helps when a loop feels heavy."
+   "context": "This card shows that a habit can be a way of thinking, and that telling a trusted grown-up helps when a loop feels heavy.",
+   "tier": "rec"
   },
   {
    "concept": "Three kind tools for noticing a habit: a diary, a pause and a helper",
@@ -307,7 +319,8 @@
     }
    ],
    "art": "A small notebook with three columns headed cue, action and feeling, three lines filled in with pictures, and a pencil beside it.",
-   "context": "This card gives three plain ways to notice a habit, and says why noticing comes first."
+   "context": "This card gives three plain ways to notice a habit, and says why noticing comes first.",
+   "tier": "rec"
   },
   {
    "concept": "Putting a name to a feeling can calm the feeling a little",
@@ -330,7 +343,8 @@
     }
    ],
    "art": "A child with a stormy cloud above her head, then the same child saying a feeling word, with the cloud smaller.",
-   "context": "This card shows how naming a feeling may help in noticing it, and why scientists are careful about the claim."
+   "context": "This card shows how naming a feeling may help in noticing it, and why scientists are careful about the claim.",
+   "tier": "opt"
   },
   {
    "concept": "Thinkers in India and elsewhere described the wandering mind long ago",
@@ -357,7 +371,8 @@
     }
    ],
    "art": "A line of three seated figures, one with a lamp, one with a bow and arrow, and one beside a flowing stream, each with a thought cloud calming above them.",
-   "context": "This card shows that people noticed the wandering mind, and worked with it, long before brain scans."
+   "context": "This card shows that people noticed the wandering mind, and worked with it, long before brain scans.",
+   "tier": "opt"
   },
   {
    "concept": "Does mindfulness help? The results so far are mixed",
@@ -384,7 +399,8 @@
     }
    ],
    "art": "A child sitting cross-legged with a hand on her tummy and a small wave drawn rising and falling over her, beside a graph with a flat line labelled 'school trial'.",
-   "context": "This card gives the evidence for and against mindfulness, and says that the question is open."
+   "context": "This card gives the evidence for and against mindfulness, and says that the question is open.",
+   "tier": "opt"
   },
   {
    "concept": "A child's default network is still being joined up",
@@ -399,7 +415,8 @@
    "perspectives": [],
    "one_view": "The result has been found in several groups of children. How much the changes matter for daily life is still being studied.",
    "art": "Two head outlines side by side, a child's with a network of dotted lines and gaps, and an adult's with the lines joined.",
-   "context": "This card says that a child's brain is still being built, so a wandering mind is no fault."
+   "context": "This card says that a child's brain is still being built, so a wandering mind is no fault.",
+   "tier": "opt"
   },
   {
    "concept": "People differ in how much their minds wander, and nobody should diagnose themselves or a friend",
@@ -422,7 +439,8 @@
     }
    ],
    "art": "A calm classroom with children sitting in different ways, one gazing at the window, one drawing, one writing and one asking a teacher a question, with a trusted grown-up kneeling beside one of them.",
-   "context": "This card says that people differ, that nobody is to blame, and that the first step is to tell a trusted grown-up."
+   "context": "This card says that people differ, that nobody is to blame, and that the first step is to tell a trusted grown-up.",
+   "tier": "opt"
   },
   {
    "concept": "Rats, monkeys and dogs have networks like the default network, and whether they daydream is not known",
@@ -445,7 +463,8 @@
     }
    ],
    "art": "A rat in a maze with a faint dotted path glowing ahead of her, and beside it a sleeping rat with the same path drawn in light above her head.",
-   "context": "This card shows that always-active brain networks are found in other animals, and says plainly what is not known."
+   "context": "This card shows that always-active brain networks are found in other animals, and says plainly what is not known.",
+   "tier": "opt"
   },
   {
    "concept": "Scientists still argue about what to call this network and what it does",
@@ -472,7 +491,8 @@
     }
    ],
    "art": "A brain map drawn as a rough sketch with pencil lines and rubber marks, with a label 'first draft' and a magnifying glass over one blurry border.",
-   "context": "This card says why scientists treat today's picture of the default network as unfinished."
+   "context": "This card says why scientists treat today's picture of the default network as unfinished.",
+   "tier": "opt"
   },
   {
    "concept": "A resting scan needs no task, so it can be used with babies and with people who are ill",
@@ -495,7 +515,8 @@
     }
    ],
    "art": "A sleeping baby on a small bed that slides into a scanner with a parent's hand resting on her foot, and a coloured map of the brain on a screen.",
-   "context": "This card shows how resting scans are used, and what they cannot do."
+   "context": "This card shows how resting scans are used, and what they cannot do.",
+   "tier": "opt"
   }
  ],
  "agreed": [

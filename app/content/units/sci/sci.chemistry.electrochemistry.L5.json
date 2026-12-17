@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "This is how every cell works, and chemists agree on it.",
    "art": "On the left, zinc dropped straight into blue liquid giving off heat. On the right, zinc and copper in separate parts of a cell joined by a wire with a small glowing bulb.",
-   "context": "This card says what a cell is: a reaction split in two, with the electrons sent the long way round."
+   "context": "This card says what a cell is: a reaction split in two, with the electrons sent the long way round.",
+   "tier": "req"
   },
   {
    "concept": "Anode, cathode and electrolyte",
@@ -55,7 +56,8 @@
    ],
    "art": "A labelled diagram of a lemon cell: zinc nail marked 'anode, loses electrons', copper wire marked 'cathode, gains electrons', juice marked 'electrolyte, ions move', and arrows for electrons in the outside wire.",
    "context": "This card names the three parts of every cell and says what each one does.",
-   "one_view": "The jobs of anode, cathode and electrolyte are measured in school and research laboratories, and chemists agree on them."
+   "one_view": "The jobs of anode, cathode and electrolyte are measured in school and research laboratories, and chemists agree on them.",
+   "tier": "req"
   },
   {
    "concept": "Voltage: the push of a pair",
@@ -70,7 +72,8 @@
    "perspectives": [],
    "one_view": "Voltages of metal pairs are measured values, and the explanation is agreed.",
    "art": "A see-saw-like bar chart with pairs of metals on the bottom and volts up the side: zinc with zinc at 0, zinc with copper at 1.1, a lithium-ion pair at 3.7.",
-   "context": "This card explains voltage as the push of a pair of materials, and why cell size does not change it."
+   "context": "This card explains voltage as the push of a pair of materials, and why cell size does not change it.",
+   "tier": "req"
   },
   {
    "concept": "Galvani, Volta and the first battery",
@@ -97,7 +100,8 @@
     }
    ],
    "art": "A tall stack of alternating zinc discs, silver discs and wet card held between three rods, with a wire from the top and a wire from the bottom, and a small frog drawn to one side.",
-   "context": "This card tells how an argument about a frog's leg led to the first battery."
+   "context": "This card tells how an argument about a frog's leg led to the first battery.",
+   "tier": "rec"
   },
   {
    "concept": "Why a dry cell runs down",
@@ -112,7 +116,8 @@
    "perspectives": [],
    "one_view": "The reactions in these cells are well known and agreed.",
    "art": "A cut-away drawing of a dry cell: zinc outer can, damp paste, black powder and a carbon rod in the centre, with the zinc wall drawn thinner in a second 'used' picture. Labelled as a drawing only, never to be cut open.",
-   "context": "This card explains why a single-use cell runs down: its zinc is used up."
+   "context": "This card explains why a single-use cell runs down: its zinc is used up.",
+   "tier": "req"
   },
   {
    "concept": "Recharging runs the reaction backwards",
@@ -127,7 +132,8 @@
    "perspectives": [],
    "one_view": "The working of rechargeable cells is measured and agreed.",
    "art": "Two pictures of the same cell: in the first, electrons flow out to a fan, marked 'discharging'. In the second, a charger pushes electrons the other way, marked 'charging'.",
-   "context": "This card explains recharging as running a cell's reaction in reverse."
+   "context": "This card explains recharging as running a cell's reaction in reverse.",
+   "tier": "req"
   },
   {
    "concept": "How a lithium-ion cell works",
@@ -150,7 +156,8 @@
     }
    ],
    "art": "A cut-away cell with two layered electrodes like stacks of pages, small lithium ions moving between them through the electrolyte, and electrons going round an outside wire through a phone.",
-   "context": "This card explains the lithium-ion cell found in phones, laptops and electric vehicles."
+   "context": "This card explains the lithium-ion cell found in phones, laptops and electric vehicles.",
+   "tier": "rec"
   },
   {
    "concept": "Wear, fire risk and hidden cost",
@@ -173,7 +180,8 @@
     }
    ],
    "art": "A swollen phone battery with a red cross over a charger, an arrow to an e-waste collection bin, and a small world map with a line from a mine in central Africa to a phone.",
-   "context": "This card covers how lithium-ion cells age, why they need care, and who pays for their materials."
+   "context": "This card covers how lithium-ion cells age, why they need care, and who pays for their materials.",
+   "tier": "opt"
   },
   {
    "concept": "Electrolysis: electricity forces a reaction",
@@ -188,7 +196,8 @@
    "perspectives": [],
    "one_view": "Electrolysis is measured and agreed chemistry.",
    "art": "Two electrodes in a liquid joined to a battery, with metal collecting on one and bubbles rising from the other, and an arrow marked 'energy pushed in'.",
-   "context": "This card explains electrolysis as a cell run in reverse, with energy pushed in from outside."
+   "context": "This card explains electrolysis as a cell run in reverse, with energy pushed in from outside.",
+   "tier": "req"
   },
   {
    "concept": "Faraday's laws of electrolysis",
@@ -211,7 +220,8 @@
     }
    ],
    "art": "Three beakers in a row joined to one battery so the same current passes through all, with different-sized heaps on three balances marked hydrogen 1 gram, copper 32 grams and silver 108 grams.",
-   "context": "This card gives Faraday's laws and shows how they hinted that electric charge comes in units."
+   "context": "This card gives Faraday's laws and shows how they hinted that electric charge comes in units.",
+   "tier": "opt"
   },
   {
    "concept": "Electroplating: a thin metal coat",
@@ -231,7 +241,8 @@
    ],
    "art": "A tank with a steel spoon on one wire and a silver bar on the other, small silver ions drifting towards the spoon, and a battery joined across them.",
    "context": "This card explains electroplating, a use of electrolysis to coat one metal with another.",
-   "one_view": "Electroplating is a daily industrial process, and no rival explanation of how it works is held."
+   "one_view": "Electroplating is a daily industrial process, and no rival explanation of how it works is held.",
+   "tier": "opt"
   },
   {
    "concept": "Rust: a cell on wet iron",
@@ -251,7 +262,8 @@
    ],
    "art": "A cut-away of a water drop on iron, with 'iron atoms leave here' under the centre, electrons flowing through the metal to the rim, 'oxygen takes electrons here' at the edge, and brown rust forming between.",
    "context": "This card explains rusting as a cell whose anode and cathode are two spots on the same piece of iron.",
-   "one_view": "The rust cell has been mapped with dyes and electrical measurements, and corrosion scientists agree on it."
+   "one_view": "The rust cell has been mapped with dyes and electrical measurements, and corrosion scientists agree on it.",
+   "tier": "req"
   },
   {
    "concept": "Barriers against rust",
@@ -266,7 +278,8 @@
    "perspectives": [],
    "one_view": "How barriers work and fail is well understood.",
    "art": "A painted iron bar in cross-section with one scratch, water entering at the scratch and rust spreading under the paint on both sides.",
-   "context": "This card gives the first way to stop rust, a coating that keeps water and air out, and its weakness."
+   "context": "This card gives the first way to stop rust, a coating that keeps water and air out, and its weakness.",
+   "tier": "opt"
   },
   {
    "concept": "A sacrificial metal",
@@ -286,7 +299,8 @@
    ],
    "art": "A steel ship's hull under water with a grey zinc block bolted on, arrows showing electrons flowing from the block into the hull, and the block drawn pitted and half eaten.",
    "context": "This card gives the second way to stop rust: a more reactive metal that is eaten in place of the iron.",
-   "one_view": "Sacrificial protection is measured and used on ships and pipelines, and engineers agree on how it works."
+   "one_view": "Sacrificial protection is measured and used on ships and pipelines, and engineers agree on how it works.",
+   "tier": "opt"
   },
   {
    "concept": "Fed electrons, and stainless steel",
@@ -301,7 +315,8 @@
    "perspectives": [],
    "one_view": "These methods are standard engineering and agreed.",
    "art": "A buried pipeline joined by a wire to a small power box and a buried electrode, with electrons flowing into the pipe, beside a shining stainless steel tumbler with a zoom showing a thin surface layer.",
-   "context": "This card gives two more ways to stop rust: an electric supply of electrons, and stainless steel."
+   "context": "This card gives two more ways to stop rust: an electric supply of electrons, and stainless steel.",
+   "tier": "opt"
   },
   {
    "concept": "Living cells are batteries",
@@ -321,7 +336,8 @@
    ],
    "art": "A long eel with a zoom showing rows of flat cells stacked like coins, each marked with a small plus and minus, beside Volta's pile drawn to look alike.",
    "context": "This card shows that living cells separate charge as batteries do, and that Volta copied an electric fish.",
-   "one_view": "Voltages across living membranes have been measured directly, and physiologists agree on the account."
+   "one_view": "Voltages across living membranes have been measured directly, and physiologists agree on the account.",
+   "tier": "opt"
   },
   {
    "concept": "A fuel cell is fed from outside",
@@ -336,7 +352,8 @@
    "perspectives": [],
    "one_view": "How a fuel cell works is agreed. Whether fuel cells or batteries are the better choice for vehicles is debated, and is described under the challenging views.",
    "art": "A flat cell with hydrogen entering on one side, air on the other, a wire with a small motor between them, and drops of water leaving.",
-   "context": "This card describes the fuel cell, a cell supplied with fuel from outside."
+   "context": "This card describes the fuel cell, a cell supplied with fuel from outside.",
+   "tier": "opt"
   },
   {
    "concept": "Ancient batteries? Two claims",
@@ -363,7 +380,8 @@
     }
    ],
    "art": "A cut-away clay jar with a copper tube and an iron rod inside, a question mark beside it, and a palm-leaf manuscript page drawn next to it with another question mark.",
-   "context": "This card looks at two claims of ancient batteries and what evidence each has."
+   "context": "This card looks at two claims of ancient batteries and what evidence each has.",
+   "tier": "opt"
   },
   {
    "concept": "What electric charge is",
@@ -390,7 +408,8 @@
     }
    ],
    "art": "A single electron drawn as a small dot with a minus sign and a large question mark, with arrows showing it repelling another electron and attracting a proton.",
-   "context": "This card says plainly that science can describe how charge behaves but cannot say what charge is."
+   "context": "This card says plainly that science can describe how charge behaves but cannot say what charge is.",
+   "tier": "opt"
   }
  ],
  "agreed": [

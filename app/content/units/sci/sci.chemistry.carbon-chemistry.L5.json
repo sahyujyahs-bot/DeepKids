@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "Sorting carbon compounds by functional group is the agreed method of organic chemistry.",
    "art": "One wooden handle with three different heads beside it: a brush, a spoon and a blade, each labelled with a small group of atoms.",
-   "context": "This card gives the idea that lets chemists sort millions of carbon molecules into a few families."
+   "context": "This card gives the idea that lets chemists sort millions of carbon molecules into a few families.",
+   "tier": "req"
   },
   {
    "concept": "Families that grow by one carbon",
@@ -48,7 +49,8 @@
    "perspectives": [],
    "one_view": "These boiling points are measured and the pattern is agreed.",
    "art": "A staircase of four steps, each holding a chain one carbon longer than the last, with a thermometer beside each showing a higher boiling point.",
-   "context": "This card explains what chemists mean by a family of carbon compounds."
+   "context": "This card explains what chemists mean by a family of carbon compounds.",
+   "tier": "req"
   },
   {
    "concept": "Alcohols and the -OH group",
@@ -63,7 +65,8 @@
    "perspectives": [],
    "one_view": "The alcohol family and its naming are agreed.",
    "art": "A two-carbon chain with one hydrogen ball being lifted off and an O-H pair being clipped on in its place.",
-   "context": "This card introduces the first family, the alcohols."
+   "context": "This card introduces the first family, the alcohols.",
+   "tier": "req"
   },
   {
    "concept": "Why -OH loves water",
@@ -77,7 +80,8 @@
    "perspectives": [],
    "one_view": "This follows from the measured attraction between -OH groups, which the lesson on shapes of molecules calls a hydrogen bond.",
    "art": "An ethanol molecule with water molecules crowding around its O-H end and none around its carbon end.",
-   "context": "This card explains why adding an -OH group changes a molecule so much."
+   "context": "This card explains why adding an -OH group changes a molecule so much.",
+   "tier": "rec"
   },
   {
    "concept": "Carboxylic acids and -COOH",
@@ -92,7 +96,8 @@
    "perspectives": [],
    "one_view": "The acid family and its members are agreed.",
    "art": "A lemon, a bowl of curd, a pod of tamarind and a bottle of vinegar, each with a small -COOH tag.",
-   "context": "This card introduces the second family, the carboxylic acids, with examples from the kitchen."
+   "context": "This card introduces the second family, the carboxylic acids, with examples from the kitchen.",
+   "tier": "req"
   },
   {
    "concept": "From alcohol to acid",
@@ -106,7 +111,8 @@
    "perspectives": [],
    "one_view": "This change and the bacteria who carry out this change are well studied and agreed.",
    "art": "A clay jar of toddy with a thin cloudy layer floating on top, and an arrow showing an -OH group becoming a -COOH group.",
-   "context": "This card shows that the alcohol and acid families are joined by one change, which living beings carry out."
+   "context": "This card shows that the alcohol and acid families are joined by one change, which living beings carry out.",
+   "tier": "req"
   },
   {
    "concept": "Esters: acid plus alcohol",
@@ -121,7 +127,8 @@
    "perspectives": [],
    "one_view": "Ester formation is one of the best-studied reactions in chemistry.",
    "art": "An acid molecule and an alcohol molecule moving together, a drop of water leaving, and a banana beside the joined molecule.",
-   "context": "This card shows how two families combine into a third, the esters."
+   "context": "This card shows how two families combine into a third, the esters.",
+   "tier": "req"
   },
   {
    "concept": "Amines and amino acids",
@@ -135,7 +142,8 @@
    "perspectives": [],
    "one_view": "These families are agreed. How amino acids build proteins is taken up in the lessons on the molecules of life.",
    "art": "A short chain with an -NH₂ group at one end and a -COOH group at the other, and three such chains linking hand to hand.",
-   "context": "This card adds the nitrogen family and shows that one molecule can belong to two families at once."
+   "context": "This card adds the nitrogen family and shows that one molecule can belong to two families at once.",
+   "tier": "rec"
   },
   {
    "concept": "Same atoms, different order",
@@ -149,7 +157,8 @@
    "perspectives": [],
    "one_view": "Structural isomers are measured and agreed.",
    "art": "Nine atom balls in a tray, with two arrows leading to two different built models, one labelled ethanol and one labelled dimethyl ether.",
-   "context": "This card recalls that the order of joining matters, before the next card shows a subtler kind of difference."
+   "context": "This card recalls that the order of joining matters, before the next card shows a subtler kind of difference.",
+   "tier": "req"
   },
   {
    "concept": "Mirror-image molecules",
@@ -163,7 +172,8 @@
    "perspectives": [],
    "one_view": "That such mirror pairs exist is a fact of geometry, confirmed by X-ray pictures of molecules.",
    "art": "Two ball-and-stick models with four differently coloured balls around a centre, facing each other across a mirror line.",
-   "context": "This card introduces left- and right-handed molecules."
+   "context": "This card introduces left- and right-handed molecules.",
+   "tier": "req"
   },
   {
    "concept": "How mirror twins differ",
@@ -177,7 +187,8 @@
    "perspectives": [],
    "one_view": "These behaviours are measured and agreed.",
    "art": "A left hand sliding easily into a left glove and jamming in a right glove, with a small mint leaf and caraway seed beside the two gloves.",
-   "context": "This card explains when the two hands of a molecule behave differently, and why your nose can tell."
+   "context": "This card explains when the two hands of a molecule behave differently, and why your nose can tell.",
+   "tier": "opt"
   },
   {
    "concept": "Life uses one hand",
@@ -191,7 +202,8 @@
    "perspectives": [],
    "one_view": "That life uses one hand is measured in every organism tested. Why this is so is a different matter, and the next card takes it up.",
    "art": "A spiral staircase in which every step turns the same way, beside a broken staircase with steps turning both ways.",
-   "context": "This card states one of the most striking facts about the chemistry of living things."
+   "context": "This card states one of the most striking facts about the chemistry of living things.",
+   "tier": "opt"
   },
   {
    "concept": "Why one hand? Nobody knows",
@@ -217,7 +229,8 @@
     }
    ],
    "art": "A balance with a left hand and a right hand on its pans, almost level, and a meteorite, a dice and an atom drawn above with question marks.",
-   "context": "This card sets out an unsolved question and the main ideas about it."
+   "context": "This card sets out an unsolved question and the main ideas about it.",
+   "tier": "opt"
   },
   {
    "concept": "Handedness in medicine",
@@ -240,7 +253,8 @@
     }
    ],
    "art": "A reviewer at a desk stacked with folders, stamping a page 'more evidence needed', with two mirror-image molecule drawings pinned on the wall.",
-   "context": "This card shows why handedness matters for medicines, and corrects a version of the story that is often told wrongly."
+   "context": "This card shows why handedness matters for medicines, and corrects a version of the story that is often told wrongly.",
+   "tier": "rec"
   },
   {
    "concept": "Synthesis and yield",
@@ -254,7 +268,8 @@
    "perspectives": [],
    "one_view": "Planning a recipe is a count of steps and of what each step loses, so there is one honest account of the arithmetic. What differs between chemists is the choice of route, and a route is chosen by its steps and its yield.",
    "art": "A staircase of ten steps with a heap of powder on the top step and a smaller heap on each lower step, the last one tiny.",
-   "context": "This card explains how chemists build molecules and why the number of steps matters so much."
+   "context": "This card explains how chemists build molecules and why the number of steps matters so much.",
+   "tier": "opt"
   },
   {
    "concept": "Named reactions",
@@ -276,7 +291,8 @@
     }
    ],
    "art": "A tool rack on a wall, each tool with a name tag: Grignard, Diels-Alder, Baker-Venkataraman, Suzuki, Goldberg.",
-   "context": "This card explains what named reactions are and asks who gets remembered in them."
+   "context": "This card explains what named reactions are and asks who gets remembered in them.",
+   "tier": "opt"
   },
   {
    "concept": "Making only one hand",
@@ -290,7 +306,8 @@
    "perspectives": [],
    "one_view": "That a handed helper is needed to make one hand is agreed and follows from the previous cards.",
    "art": "A hand-shaped mould pressing out a row of identical left-hand shapes, with no right-hand shapes among them.",
-   "context": "This card shows how chemists and living cells make one mirror form and not the other."
+   "context": "This card shows how chemists and living cells make one mirror form and not the other.",
+   "tier": "opt"
   },
   {
    "concept": "Planning backwards",
@@ -304,7 +321,8 @@
    "perspectives": [],
    "one_view": "Retrosynthesis is a standard planning method.",
    "art": "A finished molecule at the top of a page, with branching arrows pointing down to simpler and simpler pieces, ending in bottles on a shelf.",
-   "context": "This card explains how chemists plan the route to a new molecule."
+   "context": "This card explains how chemists plan the route to a new molecule.",
+   "tier": "opt"
   },
   {
    "concept": "Indigo and India's fields",
@@ -326,7 +344,8 @@
     }
    ],
    "art": "A split picture: on one side farmers cutting indigo plants by a brick vat, on the other a chemist holding a flask of the same deep blue.",
-   "context": "This card shows that building a natural molecule in a factory changes more than chemistry, with an example from Indian history."
+   "context": "This card shows that building a natural molecule in a factory changes more than chemistry, with an example from Indian history.",
+   "tier": "opt"
   },
   {
    "concept": "Could there be mirror life?",
@@ -348,7 +367,8 @@
     }
    ],
    "art": "A bacterium and a faint mirror-image bacterium on either side of a pane of glass, with a group of scientists standing in front, hands raised in a 'wait' gesture.",
-   "context": "This card describes a question at the edge of today's science, and shows scientists choosing caution."
+   "context": "This card describes a question at the edge of today's science, and shows scientists choosing caution.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -33,7 +33,8 @@
    "perspectives": [],
    "one_view": "That the force between charges acts across a distance is a measured law, and the collective behaviour that follows from it is seen in every laboratory plasma.",
    "art": "On the left a gas: small balls with short straight arrows, two of them bumping. On the right a plasma: one plus particle with faint lines reaching to many plus and minus particles all around.",
-   "context": "This card gives the one idea that sets a plasma apart from a gas: its particles act on each other from far away."
+   "context": "This card gives the one idea that sets a plasma apart from a gas: its particles act on each other from far away.",
+   "tier": "req"
   },
   {
    "concept": "A plasma keeps its charges balanced, and hides any clump of charge within a tiny distance",
@@ -47,7 +48,8 @@
    "perspectives": [],
    "one_view": "Shielding has been measured with small metal probes pushed into laboratory plasmas since the 1920s, and the sums match the measurements.",
    "art": "A large plus sign with a tight ring of small minus signs crowding round it, and outside the ring an even, calm mixture of plus and minus.",
-   "context": "This card shows the first thing that the charges of a plasma do together: they cover up any imbalance."
+   "context": "This card shows the first thing that the charges of a plasma do together: they cover up any imbalance.",
+   "tier": "req"
   },
   {
    "concept": "Push the electrons of a plasma aside and they swing back and overshoot, and this is why radio waves bounce off the sky",
@@ -62,7 +64,8 @@
    "perspectives": [],
    "one_view": "The plasma frequency is measured every day by stations that send radio pulses upward and time the echo. No scientist disputes it.",
    "art": "A radio mast on the ground sending a wave up to a glowing layer high in the sky, where it bends back down to a small radio set far away.",
-   "context": "This card shows a second thing the charges of a plasma do together, and how it lets radio travel round the curve of the Earth."
+   "context": "This card shows a second thing the charges of a plasma do together, and how it lets radio travel round the curve of the Earth.",
+   "tier": "req"
   },
   {
    "concept": "Meghnad Saha's equation, 1920: how much of a gas is ionised depends on its temperature and also on its pressure",
@@ -88,7 +91,8 @@
     }
    ],
    "art": "Two jars of the same glowing gas at the same temperature, one crowded and one thin. In the thin jar far more atoms are drawn split into a plus dot and a minus dot.",
-   "context": "This card gives the rule for when a gas turns into a plasma, and the argument over the credit for it."
+   "context": "This card gives the rule for when a gas turns into a plasma, and the argument over the credit for it.",
+   "tier": "req"
   },
   {
    "concept": "A charged particle cannot cross a magnetic field in a straight line: it circles the field line and slides along it",
@@ -102,7 +106,8 @@
    "perspectives": [],
    "one_view": "The sideways force on a moving charge is one of the best-tested laws in physics. Every particle accelerator is built on it.",
    "art": "A straight magnetic field line drawn as an arrow, with a small particle's path winding round it like a spring, and a second particle winding the opposite way.",
-   "context": "This card gives the rule that links plasma to magnets: charges are tied to field lines like beads on a wire."
+   "context": "This card gives the rule that links plasma to magnets: charges are tied to field lines like beads on a wire.",
+   "tier": "req"
   },
   {
    "concept": "Plasma and magnetic field move together, and Hannes Alfvén's waves on field lines were dismissed for years",
@@ -124,7 +129,8 @@
     }
    ],
    "art": "A magnetic field line drawn as a taut string with glowing beads on it, and a sideways kink travelling along the string.",
-   "context": "This card shows that plasma and magnetism are bound together, and tells of a correct idea that waited years to be accepted."
+   "context": "This card shows that plasma and magnetism are bound together, and tells of a correct idea that waited years to be accepted.",
+   "tier": "req"
   },
   {
    "concept": "The solar wind: Eugene Parker predicted it in 1958, and the editor who doubted him printed the paper anyway",
@@ -146,7 +152,8 @@
     }
    ],
    "art": "The Sun with thin streams flowing out in every direction, a comet whose tail points straight away from the Sun, and a small spacecraft in the stream.",
-   "context": "This card tells how the solar wind was predicted against the leading view, and how an editor's fairness let the idea be tested."
+   "context": "This card tells how the solar wind was predicted against the leading view, and how an editor's fairness let the idea be tested.",
+   "tier": "req"
   },
   {
    "concept": "The Earth's magnetic field carves a bubble in the solar wind, called the magnetosphere",
@@ -160,7 +167,8 @@
    "perspectives": [],
    "one_view": "The shape of the magnetosphere has been mapped by dozens of spacecraft since 1958, and its outline is agreed.",
    "art": "The Earth with its field lines squeezed on the sunward side and drawn out into a long tail on the night side, with wind arrows flowing round the whole shape.",
-   "context": "This card shows what the Earth's magnetism does to the solar wind, and sets the scene for the aurora."
+   "context": "This card shows what the Earth's magnetism does to the solar wind, and sets the scene for the aurora.",
+   "tier": "rec"
   },
   {
    "concept": "The solar wind gets in when its magnetic field and the Earth's field join, a process called reconnection",
@@ -179,7 +187,8 @@
    ],
    "art": "Two sets of field lines pointing opposite ways meeting at a small cross-shaped spot, with new bent lines springing away from the spot on both sides.",
    "context": "This card explains how energy from the solar wind is let into the Earth's magnetic bubble and stored there.",
-   "one_view": "Spacecraft and laboratories have measured reconnection, and no scientist doubts that it happens. The only open argument is about its speed, which is set out in the open questions at the end."
+   "one_view": "Spacecraft and laboratories have measured reconnection, and no scientist doubts that it happens. The only open argument is about its speed, which is set out in the open questions at the end.",
+   "tier": "opt"
   },
   {
    "concept": "The aurora: electrons guided down field lines make the air glow in two rings round the magnetic poles",
@@ -205,7 +214,8 @@
     }
    ],
    "art": "The Earth seen from above its north pole, with a glowing green ring round the pole and thin spiral paths coming down the field lines onto the ring.",
-   "context": "This card explains where the aurora appears and why, and tells of fifty years in which the right account was set aside."
+   "context": "This card explains where the aurora appears and why, and tells of fifty years in which the right account was set aside.",
+   "tier": "rec"
   },
   {
    "concept": "The colours of the aurora tell which gas is glowing and how high it is",
@@ -219,7 +229,8 @@
    "perspectives": [],
    "one_view": "The lines of the aurora have been matched to oxygen and nitrogen in the laboratory. The lesson 'Light fingerprints' shows how such matching is done.",
    "art": "A tall curtain of light above a snowy ground with a height scale beside it: pink at 90 kilometres, green from 100 to 150, and red from 200 upward.",
-   "context": "This card reads the aurora's colours as a record of which atoms are glowing and at what height."
+   "context": "This card reads the aurora's colours as a record of which atoms are glowing and at what height.",
+   "tier": "opt"
   },
   {
    "concept": "The aurora is seen from India only in the greatest storms, and then as a red glow on the northern horizon",
@@ -233,7 +244,8 @@
    "perspectives": [],
    "one_view": "The photographs of May 2024 were taken by the observatory's own sky cameras and published. The 1872 sighting rests on newspaper and observatory reports of the time and is listed as reported.",
    "art": "A side view of the curved Earth with a tall aurora curtain far to the north, green low down and red on top, and a sight line from Ladakh that just catches the red top over the horizon.",
-   "context": "This card explains the rare red auroras seen from India, and how India watches the solar wind."
+   "context": "This card explains the rare red auroras seen from India, and how India watches the solar wind.",
+   "tier": "opt"
   },
   {
    "concept": "Amateur sky-watchers found a purple ribbon that is not an ordinary aurora, and named it Steve",
@@ -255,7 +267,8 @@
     }
    ],
    "art": "A night sky over a prairie with a green aurora low in the north and, apart from it, a thin purple ribbon arching overhead, with two people and a camera on a tripod.",
-   "context": "This card shows people outside science finding something new in the sky, and scientists disagreeing about what it is."
+   "context": "This card shows people outside science finding something new in the sky, and scientists disagreeing about what it is.",
+   "tier": "opt"
   },
   {
    "concept": "Most ordinary matter is not in stars at all: it is thin plasma spread between the galaxies",
@@ -269,7 +282,8 @@
    "perspectives": [],
    "one_view": "The count from radio bursts agrees with the amount predicted from the young universe. All of this concerns ordinary matter only. Astronomers find that most of what the universe holds is something else, called dark matter and dark energy, and science has no final account of what those are. The words 'matter' and 'space' are used here in their working senses, and science has no final definition of either.",
    "art": "Two distant galaxies with a faint web of thin glowing gas between them, and a wavy radio signal crossing the web with its long waves lagging behind its short ones.",
-   "context": "This card corrects a common saying about plasma, and shows how the thin plasma between galaxies was weighed."
+   "context": "This card corrects a common saying about plasma, and shows how the thin plasma between galaxies was weighed.",
+   "tier": "opt"
   },
   {
    "concept": "Fusion on Earth needs three things at once: very hot, dense enough, and held for long enough",
@@ -283,7 +297,8 @@
    "perspectives": [],
    "one_view": "Lawson's condition is plain bookkeeping of energy in and energy out, and every fusion project uses it. The lesson 'The Sun' for Class 5 explains how nuclei join inside the Sun.",
    "art": "Three dials side by side marked 'hot', 'dense' and 'held', each needle needing to pass a red mark, with a small glowing ring of plasma below them.",
-   "context": "This card says what a fusion plasma must achieve, and why a machine on Earth has to be hotter than the Sun's centre."
+   "context": "This card says what a fusion plasma must achieve, and why a machine on Earth has to be hotter than the Sun's centre.",
+   "tier": "rec"
   },
   {
    "concept": "No wall can hold such a plasma, so it is held by magnets in a twisted ring: the tokamak and the stellarator",
@@ -305,7 +320,8 @@
     }
    ],
    "art": "A ring-shaped glowing plasma inside a ring of coils, with one field line drawn winding round the ring like the stripe on a twisted rope.",
-   "context": "This card explains the shape of a magnetic bottle, and the two main ways of building one."
+   "context": "This card explains the shape of a magnetic bottle, and the two main ways of building one.",
+   "tier": "opt"
   },
   {
    "concept": "A plasma fights its bottle: it kinks, bulges and bursts, and that has been the hard part for seventy years",
@@ -319,7 +335,8 @@
    "perspectives": [],
    "one_view": "Instabilities are measured in every machine and are well described by theory. The engineering question of how to live with them is part of the debate in the next card.",
    "art": "Three glowing columns of plasma: one straight, one pinched into a chain of bulges, and one bent into a corkscrew, each with rings of magnetic field round it.",
-   "context": "This card explains why holding a plasma has proved so much harder than heating one."
+   "context": "This card explains why holding a plasma has proved so much harder than heating one.",
+   "tier": "opt"
   },
   {
    "concept": "Where fusion stands: records are being broken, and no machine has yet made electricity",
@@ -341,7 +358,8 @@
     }
    ],
    "art": "A cutaway of a very large ring-shaped machine with tiny human figures beside it for scale, and a pink glowing ring of plasma inside.",
-   "context": "This card gives the present state of fusion with real numbers. The Class 4 lesson gives the debate about how soon in more detail."
+   "context": "This card gives the present state of fusion with real numbers. The Class 4 lesson gives the debate about how soon in more detail.",
+   "tier": "opt"
   },
   {
    "concept": "Plasma on other worlds: Mars is losing its air to the solar wind, and Voyager 1 heard the plasma between the stars",
@@ -355,7 +373,8 @@
    "perspectives": [],
    "one_view": "The loss of air from Mars and the crossing by Voyager 1 are direct measurements by spacecraft. How to read them for the history of Mars is part of the next card.",
    "art": "A small red planet with a thin stream of its air trailing away from the Sun, and far off a tiny spacecraft crossing the edge of a large faint bubble.",
-   "context": "This card follows the solar wind to Mars and to its outer edge, where an old spacecraft used the plasma's own swinging to measure it."
+   "context": "This card follows the solar wind to Mars and to its outer edge, where an old spacecraft used the plasma's own swinging to measure it.",
+   "tier": "opt"
   },
   {
    "concept": "Does a planet need a magnetic shield for its air and its living beings? Scientists disagree",
@@ -377,7 +396,8 @@
     }
    ],
    "art": "Venus, Earth and Mars in a row, each with a thin trail of gas leaving it. Only the Earth has field lines, and its gas is drawn leaving from the two poles.",
-   "context": "This card tests a popular claim about magnetic shields against measurements from three planets."
+   "context": "This card tests a popular claim about magnetic shields against measurements from three planets.",
+   "tier": "opt"
   }
  ],
  "agreed": [

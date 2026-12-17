@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "This is the working definition used across biology and engineering. The disagreements are about how far it explains living things, and they come in later cards.",
    "art": "On the left, all the parts of a bicycle laid out neatly on a floor. On the right, the same parts joined, with a child riding.",
-   "context": "This card says what a system is, so that the rest of the lesson can ask what connections do."
+   "context": "This card says what a system is, so that the rest of the lesson can ask what connections do.",
+   "tier": "req"
   },
   {
    "concept": "Balancing feedback holds a quantity near one level: the teaspoon of sugar in your blood",
@@ -48,7 +49,8 @@
    "perspectives": [],
    "one_view": "How insulin and its partner messenger steady the blood's sugar has been measured for a century and is agreed. The lesson on the levels of life shows the same kind of loop in whole ecosystems.",
    "art": "A loop diagram with a teaspoon of sugar at the top, an arrow to a pancreas, an arrow to a drop labelled insulin, an arrow to muscle cells taking in sugar, and an arrow back to the teaspoon.",
-   "context": "This card explains balancing feedback with the body's control of sugar in the blood."
+   "context": "This card explains balancing feedback with the body's control of sugar in the blood.",
+   "tier": "req"
   },
   {
    "concept": "The level a body holds is not fixed: is the body correcting errors, or predicting needs?",
@@ -74,7 +76,8 @@
     }
    ],
    "art": "A wavy line showing body temperature across one day, low before dawn and high in the evening, with a second, higher wavy line labelled 'fever'.",
-   "context": "This card shows that the body's steady levels move, and gives two scientific views and one old Indian view of what the body is doing."
+   "context": "This card shows that the body's steady levels move, and gives two scientific views and one old Indian view of what the body is doing.",
+   "tier": "opt"
   },
   {
    "concept": "A delay in a balancing loop turns steadiness into a swing, and living clocks are built this way",
@@ -88,7 +91,8 @@
    "perspectives": [],
    "one_view": "The clock loop was worked out in fruit flies from the 1970s to the 1990s and earned a Nobel Prize in 2017. The lessons on sleep and on the rhythms of nature tell that story in full.",
    "art": "A loop with a gene, an arrow to a slowly filling jar of protein, and a blocking arrow from the full jar back to the gene, beside a wave that rises and falls once over 24 hours.",
-   "context": "This card explains how a delay inside a loop makes a rhythm, and how cells use it to keep time."
+   "context": "This card explains how a delay inside a loop makes a rhythm, and how cells use it to keep time.",
+   "tier": "req"
   },
   {
    "concept": "Reinforcing feedback pushes a change onward, and living things use it to make decisions that cannot be half made",
@@ -102,7 +106,8 @@
    "perspectives": [],
    "one_view": "These loops are measured chemistry and agreed. What matters for the next cards is that bodies combine both kinds of loop.",
    "art": "A bunch of bananas with one yellow fruit sending small wavy lines of gas to its green neighbours, which are beginning to turn yellow at the tips.",
-   "context": "This card explains reinforcing feedback, the kind of loop that flips a system from one state to another."
+   "context": "This card explains reinforcing feedback, the kind of loop that flips a system from one state to another.",
+   "tier": "req"
   },
   {
    "concept": "When one link of a loop fails, the whole loop fails: diabetes, and loops that engineers build",
@@ -116,7 +121,8 @@
    "perspectives": [],
    "one_view": "The two main kinds of diabetes and their causes are well studied. This card describes them as breaks in a loop, which is how doctors and engineers think about treatment.",
    "art": "The sugar loop from the earlier card drawn twice: once with the insulin arrow missing, once with the arrow present but the muscle cell's door half shut.",
-   "context": "This card shows what happens when one link of a body loop breaks, and how people rebuild the link."
+   "context": "This card shows what happens when one link of a body loop breaks, and how people rebuild the link.",
+   "tier": "req"
   },
   {
    "concept": "Thousands of loops join into networks, and a few very busy members may hold a network together",
@@ -138,7 +144,8 @@
     }
    ],
    "art": "A web of dots and lines in which most dots have one or two lines and three large dots have dozens, with one large dot being lifted out and the web breaking into pieces.",
-   "context": "This card moves from single loops to networks, and gives a live argument about how networks are shaped."
+   "context": "This card moves from single loops to networks, and gives a live argument about how networks are shaped.",
+   "tier": "req"
   },
   {
    "concept": "Living systems are robust: remove a part and often nothing seems to happen",
@@ -152,7 +159,8 @@
    "perspectives": [],
    "one_view": "The yeast counts have been repeated by several groups and are agreed. Why so many genes can be lost without visible effect is still being worked out, and is listed under the open questions.",
    "art": "A row of yeast cells each with one small part crossed out, most still budding happily, and one in five shrivelled.",
-   "context": "This card explains robustness, and why a system that hides damage can fail without warning."
+   "context": "This card explains robustness, and why a system that hides damage can fail without warning.",
+   "tier": "rec"
   },
   {
    "concept": "The workers in every loop are proteins, and a protein chain folds unaided into a working shape",
@@ -166,7 +174,8 @@
    "perspectives": [],
    "one_view": "That the order of amino acids decides the folded shape is agreed for most proteins. The complications are in the next card.",
    "art": "A long wiggly chain of coloured beads on the left, a half-collapsed chain in the middle, and a compact folded knot of the same beads on the right, with small arrows showing pulls between beads.",
-   "context": "This card explains protein folding as many small pulls settling at once, with no outside plan."
+   "context": "This card explains protein folding as many small pulls settling at once, with no outside plan.",
+   "tier": "opt"
   },
   {
    "concept": "Shape decides the job, mostly: helpers, misfolded proteins, and proteins with no fixed shape",
@@ -188,7 +197,8 @@
     }
    ],
    "art": "A crowded cell interior packed with shapes, a barrel-shaped helper protein sheltering a half-folded chain, and a floppy ribbon protein wrapping around a partner.",
-   "context": "This card shows where the rule 'shape decides the job' holds and where newer findings have stretched it."
+   "context": "This card shows where the rule 'shape decides the job' holds and where newer findings have stretched it.",
+   "tier": "opt"
   },
   {
    "concept": "Some proteins gather into liquid droplets inside a cell, like oil in water, with no wall around them",
@@ -210,7 +220,8 @@
     }
    ],
    "art": "A cell drawn with a few membrane-wrapped compartments and several round droplets with no outline, two of the droplets merging into one.",
-   "context": "This card introduces a newer idea about how cells organise their insides, and the doubts about it."
+   "context": "This card introduces a newer idea about how cells organise their insides, and the doubts about it.",
+   "tier": "opt"
   },
   {
    "concept": "A cell is built of struts that push and cables that pull, and scientists disagree on the best model for that",
@@ -232,7 +243,8 @@
     }
    ],
    "art": "A cell drawn like a tent, with thin cables pulling inward and thicker poles pushing outward, pinned to the ground at four anchor spots.",
-   "context": "This card looks at a cell as a structure under force, and gives two models that scientists use."
+   "context": "This card looks at a cell as a structure under force, and gives two models that scientists use.",
+   "tier": "opt"
   },
   {
    "concept": "Cells sense how stiff their surroundings are, and it changes what the cells become",
@@ -246,7 +258,8 @@
    "perspectives": [],
    "one_view": "The experiment has been repeated and extended by many laboratories. How large a part stiffness plays inside a growing body, beside chemical signals, is still being measured.",
    "art": "Three dishes side by side holding soft, medium and stiff gel, with a branching cell on the first, a spindle-shaped cell on the second and a broad flat cell on the third.",
-   "context": "This card gives the evidence that cells read mechanical forces as signals."
+   "context": "This card gives the evidence that cells read mechanical forces as signals.",
+   "tier": "opt"
   },
   {
    "concept": "Forces shape whole bodies: bones thicken under load and plants grow sturdier when shaken",
@@ -260,7 +273,8 @@
    "perspectives": [],
    "one_view": "These effects are measured and agreed. They show a feedback loop between a body's form and the forces on that body.",
    "art": "Two seedlings in pots, one tall and thin, one short and thick with a hand gently brushing the top, beside a drawing of a dense leg bone and a thin one.",
-   "context": "This card follows cell mechanics up to bones and plants, where form and force shape each other."
+   "context": "This card follows cell mechanics up to bones and plants, where form and force shape each other.",
+   "tier": "opt"
   },
   {
    "concept": "The heartbeat belongs to no single part of a heart cell: an example of emergence that can be calculated",
@@ -274,7 +288,8 @@
    "perspectives": [],
    "one_view": "The heart-cell model has been confirmed and refined for sixty years. What emergence means more widely is debated, and that argument is the next card.",
    "art": "A single heart cell with small gates in the outer skin, a loop arrow joining 'gates' and 'voltage', and a regular beat trace above that goes flat when the loop is cut.",
-   "context": "This card shows emergence in one well-understood case, where the whole's behaviour can be calculated from the loop."
+   "context": "This card shows emergence in one well-understood case, where the whole's behaviour can be calculated from the loop.",
+   "tier": "rec"
   },
   {
    "concept": "Can a whole be fully explained from its parts? Physicists and biologists have argued both sides",
@@ -300,7 +315,8 @@
     }
    ],
    "art": "A ladder with rungs labelled particles, atoms, molecules, cells, bodies and forests, with arrows pointing down along one side and arrows pointing both ways along the other.",
-   "context": "This card gives the strongest forms of the argument over whether wholes can be explained from parts."
+   "context": "This card gives the strongest forms of the argument over whether wholes can be explained from parts.",
+   "tier": "opt"
   },
   {
    "concept": "Could a whole cell be calculated on a computer? A first attempt was made in 2012",
@@ -322,7 +338,8 @@
     }
    ],
    "art": "A computer screen showing a simple bacterium built from 28 jigsaw pieces, several of them marked with question marks.",
-   "context": "This card asks how far calculating can go, using the first computer model of a whole cell."
+   "context": "This card asks how far calculating can go, using the first computer model of a whole cell.",
+   "tier": "rec"
   },
   {
    "concept": "Is a living being a machine, or a system that makes itself? Science has no final definition of life",
@@ -348,7 +365,8 @@
     }
    ],
    "art": "On the left a clock with a hand reaching in to wind it. On the right a cell with arrows looping from the cell's parts back to those parts and to the cell's outer skin.",
-   "context": "This card asks what kind of system a living being is, and says plainly that life has no final definition."
+   "context": "This card asks what kind of system a living being is, and says plainly that life has no final definition.",
+   "tier": "opt"
   },
   {
    "concept": "Old traditions thought hard about wholes and parts, and their answers are views to weigh, not findings of science",
@@ -374,7 +392,8 @@
     }
    ],
    "art": "An elephant drawn in outline, seen through three differently shaped windows that each show a different part, with a seated thinker beside each window.",
-   "context": "This card sets Indian and other old ideas about wholes beside the science, and keeps the two kinds of statement apart."
+   "context": "This card sets Indian and other old ideas about wholes beside the science, and keeps the two kinds of statement apart.",
+   "tier": "opt"
   },
   {
    "concept": "A sacred grove is a system that includes people and their rules, and so was the forest that Chipko defended",
@@ -400,7 +419,8 @@
     }
    ],
    "art": "A loop drawn over a small dense grove on a hillside: a 'no cutting' sign, tall trees, leaf litter, rain soaking in, a well downhill, and villagers drawing water and looking up at the grove.",
-   "context": "This card applies loops and feedback to forests that include people, and gives several readings of the Chipko movement."
+   "context": "This card applies loops and feedback to forests that include people, and gives several readings of the Chipko movement.",
+   "tier": "rec"
   }
  ],
  "agreed": [

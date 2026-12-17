@@ -43,7 +43,8 @@
     }
    ],
    "art": "A cricket ball rolling towards stumps labelled energy of movement, and the same ball held high in a hand labelled stored energy.",
-   "context": "This card says what the words energy and stored energy mean here, and admits plainly what science does not know about energy."
+   "context": "This card says what the words energy and stored energy mean here, and admits plainly what science does not know about energy.",
+   "tier": "req"
   },
   {
    "concept": "Energy is measured in joules. You store one joule when you lift a small apple one metre",
@@ -58,7 +59,8 @@
    "perspectives": [],
    "one_view": "The newton and the joule are agreed units, used the same way in every country. The joule is named after James Joule, a brewer in England who measured energy in the 1840s.",
    "art": "A hand lifting an apple one metre beside a ruler, with the labels 1 newton, 1 metre and 1 joule, and a packet of rice lifted beside it with 10 newtons and 10 joules.",
-   "context": "This card explains the newton and the joule before any sum uses them."
+   "context": "This card explains the newton and the joule before any sum uses them.",
+   "tier": "req"
   },
   {
    "concept": "Every store of energy has a force behind it. The energy is stored in how things are arranged against that force",
@@ -81,7 +83,8 @@
     }
    ],
    "art": "Three pictures side by side: a stone held above the Earth, a stretched spring and a spoon of sugar, each with an arrow labelled with its force.",
-   "context": "This card gives the main idea of the lesson: a store is an arrangement held against a force."
+   "context": "This card gives the main idea of the lesson: a store is an arrangement held against a force.",
+   "tier": "req"
   },
   {
    "concept": "Lifting stores about 10 joules for every kilogram and every metre of height",
@@ -96,7 +99,8 @@
    "perspectives": [],
    "one_view": "The rule for height is measured and agreed near the ground. How to count the store far from the Earth is the subject of the card on leaving the Earth.",
    "art": "A 5-kilogram bag on a shelf 2 metres up, a child on a staircase 3 metres up and a tank on a tower 100 metres up, each with its joules written beside it.",
-   "context": "This card gives the first sum for a store, so that later cards can compare stores in joules."
+   "context": "This card gives the first sum for a store, so that later cards can compare stores in joules.",
+   "tier": "req"
   },
   {
    "concept": "Where you count the height from is your choice. Only the change in a store is fixed by nature",
@@ -119,7 +123,8 @@
     }
    ],
    "art": "A book on a desk with three rulers beside it, starting from the floor, the street and the sea, showing three different numbers and one equal drop.",
-   "context": "This card says that a number for stored energy depends on a chosen zero, and that only changes are fixed."
+   "context": "This card says that a number for stored energy depends on a chosen zero, and that only changes are fixed.",
+   "tier": "opt"
   },
   {
    "concept": "Only the height counts, and not the road: a pendulum climbs back to its starting height whichever way it swings",
@@ -142,7 +147,8 @@
     }
    ],
    "art": "A bob released from a tape mark on a wall, with three dotted arcs for three pencil positions, all ending at the same height.",
-   "context": "This card shows that the store of height belongs to the place and not to the road, with a pendulum anyone can hang."
+   "context": "This card shows that the store of height belongs to the place and not to the road, with a pendulum anyone can hang.",
+   "tier": "opt"
   },
   {
    "concept": "Friction cannot store energy. A longer road costs more, and none of it comes back",
@@ -157,7 +163,8 @@
    "perspectives": [],
    "one_view": "The difference between forces that store and forces that do not is measured and agreed. Why spread-out heat does not gather itself again is the subject of the lesson on the laws of energy.",
    "art": "Two paths for a book on a table, one straight and one wiggly, with joules written for each, and beside them a book lifted and dropped with the same joules both ways.",
-   "context": "This card marks the limit of the idea: only a force that gives everything back can store energy."
+   "context": "This card marks the limit of the idea: only a force that gives everything back can store energy.",
+   "tier": "opt"
   },
   {
    "concept": "A spring pulls back harder the more it is stretched, so twice the stretch stores four times the energy",
@@ -180,7 +187,8 @@
     }
    ],
    "art": "A graph with stretch along the bottom and force up the side, a straight sloping line, and a shaded triangle under it labelled stored energy.",
-   "context": "This card gives the sum for a spring, and shows why a spring's store grows faster than its stretch."
+   "context": "This card gives the sum for a spring, and shows why a spring's store grows faster than its stretch.",
+   "tier": "req"
   },
   {
    "concept": "A steel spring stores energy in the gaps between its atoms, which electric forces hold at a set spacing",
@@ -203,7 +211,8 @@
     }
    ],
    "art": "A magnified piece of steel with atoms in rows joined by little springs, shown at rest and then stretched with every gap a little wider.",
-   "context": "This card traces the store of a spring down to electric forces between atoms."
+   "context": "This card traces the store of a spring down to electric forces between atoms.",
+   "tier": "opt"
   },
   {
    "concept": "Living bodies use springs too: a flea's jump, a kangaroo's hop and your own running step",
@@ -226,7 +235,8 @@
     }
    ],
    "art": "A flea crouched with a glowing pad at the base of the back leg, and beside it a kangaroo in mid-hop with the leg tendon drawn as a stretched spring.",
-   "context": "This card shows the spring store at work in living bodies, where it gives speed or saves effort."
+   "context": "This card shows the spring store at work in living bodies, where it gives speed or saves effort.",
+   "tier": "opt"
   },
   {
    "concept": "A chemical store is energy held in the way atoms are joined. Food and fuel are chemical stores",
@@ -249,7 +259,8 @@
     }
    ],
    "art": "A sugar molecule and oxygen molecules drawn as balls joined by sticks on the left, an arrow, and carbon dioxide and water on the right, with a burst labelled energy out.",
-   "context": "This card shows that food and fuel are stores of arrangement, like a lifted stone and a stretched spring."
+   "context": "This card shows that food and fuel are stores of arrangement, like a lifted stone and a stretched spring.",
+   "tier": "req"
   },
   {
    "concept": "Chemical stores can be counted: a gram of sugar holds about 17 kilojoules, and a gram of ghee about 37",
@@ -264,7 +275,8 @@
    "perspectives": [],
    "one_view": "These energies are measured to within a small part of one per cent and are agreed. How much of the energy a living body can actually use differs from food to food and from being to being.",
    "art": "A spoon of sugar, a spoon of ghee and a small can of petrol with kilojoules for each gram written on them, and a tiny person beside a tall building to show the lift.",
-   "context": "This card gives the numbers for food and fuel, and compares a spoon of sugar with a climb."
+   "context": "This card gives the numbers for food and fuel, and compares a spoon of sugar with a climb.",
+   "tier": "opt"
   },
   {
    "concept": "Kilogram for kilogram, a chemical store holds thousands of times more than a store of height",
@@ -279,7 +291,8 @@
    "perspectives": [],
    "one_view": "The numbers for each store are measured and agreed. Which store suits which job is a matter of engineering, cost and care for the living world.",
    "art": "A balance with a tiny pinch of sugar on one pan and a large tank of water on a hill on the other, tipping towards the sugar.",
-   "context": "This card compares stores by the energy in each kilogram, which explains why different jobs use different stores."
+   "context": "This card compares stores by the energy in each kilogram, which explains why different jobs use different stores.",
+   "tier": "opt"
   },
   {
    "concept": "Draw stored energy against position and you get a landscape of hills and dips. Things are pushed downhill on it",
@@ -294,7 +307,8 @@
    "perspectives": [],
    "one_view": "The link between force and the slope of stored energy is agreed and is used across physics and chemistry. The landscape is a drawing, a tool for thinking, and not a real hill.",
    "art": "Three small graphs: a straight sloping line for a lifted weight, a bowl for a spring and a dip for two joined atoms, each with a marble resting or rolling on it.",
-   "context": "This card turns stored energy into a picture of hills and dips, which the next cards use to explain why some stores wait."
+   "context": "This card turns stored energy into a picture of hills and dips, which the next cards use to explain why some stores wait.",
+   "tier": "req"
   },
   {
    "concept": "A thing can rest in a valley, balance on a hilltop, or sit in a small dip high on a slope",
@@ -309,7 +323,8 @@
    "perspectives": [],
    "one_view": "The kinds of balance are measured and agreed. Whether one particular boulder will ever move depends on its shape, its weight and the rock under it.",
    "art": "Four small pictures: a marble in a bowl, a pencil on its point, a marble on a flat table and a round boulder in a small dip on a sloping rock with a deep valley beyond.",
-   "context": "This card says where things can rest on an energy landscape, and introduces the small dip high up, where stores wait."
+   "context": "This card says where things can rest on an energy landscape, and introduces the small dip high up, where stores wait.",
+   "tier": "opt"
   },
   {
    "concept": "A store waits because a small hill stands between it and the lower valley. A trigger pushes it over",
@@ -332,7 +347,8 @@
     }
    ],
    "art": "A ball in a small high dip with a hill to its right and a deep valley beyond, and a match giving the ball a small push up the hill.",
-   "context": "This card explains why a store can wait for years, and what a trigger does."
+   "context": "This card explains why a store can wait for years, and what a trigger does.",
+   "tier": "req"
   },
   {
    "concept": "Living cells lower the hill with enzymes, so food gives up its store gently at body temperature",
@@ -355,7 +371,8 @@
     }
    ],
    "art": "The same ball and hill drawn twice: a high hill with a flame beside it, and a lower hill with a pocket-shaped enzyme holding the ball.",
-   "context": "This card shows how living beings unlock chemical stores without fire, by lowering the hill."
+   "context": "This card shows how living beings unlock chemical stores without fire, by lowering the hill.",
+   "tier": "rec"
   },
   {
    "concept": "Leaving the Earth for good costs about 62 million joules for every kilogram",
@@ -370,7 +387,8 @@
    "perspectives": [],
    "one_view": "The escape speed follows from the Earth's measured mass and size, and every spacecraft that has left the Earth confirms it.",
    "art": "The Earth at the bottom of a deep curved dip, with a stone on its surface labelled minus 62 million joules and the dip flattening out to zero far away.",
-   "context": "This card takes the store of height out to its limit, and shows why leaving the Earth costs so much."
+   "context": "This card takes the store of height out to its limit, and shows why leaving the Earth costs so much.",
+   "tier": "opt"
   },
   {
    "concept": "Electric stores: pulling opposite charges apart stores energy, in a rubbed comb and in a thundercloud",
@@ -393,7 +411,8 @@
     }
    ],
    "art": "A comb lifting scraps of paper with plus and minus signs marked, and a thundercloud with plus signs at the top, minus signs at the bottom and a lightning flash below.",
-   "context": "This card adds the electric store, which reaches from a rubbed comb to a thundercloud."
+   "context": "This card adds the electric store, which reaches from a rubbed comb to a thundercloud.",
+   "tier": "opt"
   },
   {
    "concept": "Every living cell carries a tiny rechargeable store called ATP, and uses it for almost everything it does",
@@ -416,7 +435,8 @@
     }
    ],
    "art": "A small molecule with a tail of three beads labelled ATP, the last bead popping off with a burst of energy to give ADP, and an arrow looping back labelled recharged from food.",
-   "context": "This card introduces the small store that every cell spends and refills all day long."
+   "context": "This card introduces the small store that every cell spends and refills all day long.",
+   "tier": "rec"
   },
   {
    "concept": "A cell recharges ATP with a dam: it crowds charged particles behind a thin skin and lets them run back through a tiny turbine",
@@ -439,7 +459,8 @@
     }
    ],
    "art": "A membrane with protons crowded on one side like water behind a dam, and a small turbine-shaped molecule in the membrane spinning as protons pass through and ATP comes out.",
-   "context": "This card shows that a living cell stores energy the way a dam does, and how that store refills ATP."
+   "context": "This card shows that a living cell stores energy the way a dam does, and how that store refills ATP.",
+   "tier": "opt"
   },
   {
    "concept": "Engineers save effort by moving energy from one store to another: lift counterweights, train brakes and water pumped uphill",
@@ -454,7 +475,8 @@
    "perspectives": [],
    "one_view": "These machines are standard engineering. No machine gives back everything, because friction always takes a share that cannot be returned.",
    "art": "Three drawings: a lift with its counterweight, a metro train sending current back to the overhead wire, and two lakes on a hill joined by a pipe with a pump and turbine.",
-   "context": "This card shows how engineers use the swap between stores to save energy."
+   "context": "This card shows how engineers use the swap between stores to save energy.",
+   "tier": "opt"
   },
   {
    "concept": "Before the sums existed, thinkers in India, Greece and Europe had their own accounts of a thing that waits",
@@ -481,7 +503,8 @@
     }
    ],
    "art": "Three panels in the style of old manuscripts: a bent bamboo, a stone falling to a marked place on the ground and a hanging weight held by a cord.",
-   "context": "This card shows how people described waiting energy before the sums, and what each account saw and missed."
+   "context": "This card shows how people described waiting energy before the sums, and what each account saw and missed.",
+   "tier": "rec"
   }
  ],
  "agreed": [

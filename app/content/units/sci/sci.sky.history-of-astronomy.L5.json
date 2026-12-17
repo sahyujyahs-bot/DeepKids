@@ -41,7 +41,8 @@
     }
    ],
    "art": "A sailing ship with a weight falling from the mast-top along a dotted line to the foot of the mast, and a ghost dotted line to the stern marked 'expected?'.",
-   "context": "This card gives the real reasons careful people once had for rejecting a moving Earth."
+   "context": "This card gives the real reasons careful people once had for rejecting a moving Earth.",
+   "tier": "req"
   },
   {
    "concept": "Aryabhata's turning Earth was rejected, and then quietly explained away",
@@ -67,7 +68,8 @@
     }
    ],
    "art": "A palm-leaf manuscript with one line of verse, and round it three smaller leaves of commentary, one of which has the key word crossed and rewritten.",
-   "context": "This card follows Aryabhata's idea for the thousand years after he wrote it."
+   "context": "This card follows Aryabhata's idea for the thousand years after he wrote it.",
+   "tier": "req"
   },
   {
    "concept": "Al-Biruni weighed the turning Earth fairly and left it open",
@@ -81,7 +83,8 @@
    "perspectives": [],
    "one_view": "This is a report of what one scholar wrote. It is here as a model of how to treat an idea that cannot yet be tested.",
    "art": "A scholar at a low desk with a Sanskrit manuscript on one side and an Arabic one on the other, and a brass astrolabe between them.",
-   "context": "This card shows a third response to an untested idea: neither accepting nor rejecting it."
+   "context": "This card shows a third response to an untested idea: neither accepting nor rejecting it.",
+   "tier": "opt"
   },
   {
    "concept": "In 1651 the evidence still favoured a still Earth: Riccioli's 126 arguments",
@@ -107,7 +110,8 @@
     }
    ],
    "art": "A balance with two pans piled with small scrolls, 49 on one side and 77 on the other, and a figure in a study weighing them.",
-   "context": "This card shows that, for a century after Copernicus, rejecting his system was a reasonable scientific position."
+   "context": "This card shows that, for a century after Copernicus, rejecting his system was a reasonable scientific position.",
+   "tier": "req"
   },
   {
    "concept": "Madhava of Kerala found endless sums for curves about 250 years before Europe did",
@@ -121,7 +125,8 @@
    "perspectives": [],
    "one_view": "The texts survive and their dates are agreed by historians. Whether this work reached Europe is argued, and the next card gives the sides.",
    "art": "A palm-leaf page beside a circle, with a row of fractions marching off to the right and growing smaller, and a small map of Kerala.",
-   "context": "This card describes a major discovery made for astronomy in Kerala, long before it was made again in Europe."
+   "context": "This card describes a major discovery made for astronomy in Kerala, long before it was made again in Europe.",
+   "tier": "rec"
   },
   {
    "concept": "Why did the world not hear of the Kerala work, and did any of it reach Europe?",
@@ -143,7 +148,8 @@
     }
    ],
    "art": "A sailing ship between a palm-fringed coast and a domed city, with a rolled palm-leaf manuscript on deck drawn in dotted outline and a question mark above it.",
-   "context": "This card asks why a great discovery stayed local, and whether it travelled at all."
+   "context": "This card asks why a great discovery stayed local, and whether it travelled at all.",
+   "tier": "opt"
   },
   {
    "concept": "Copernicus held his book back for about thirty years, and it was printed with a preface he never wrote",
@@ -165,7 +171,8 @@
     }
    ],
    "art": "An open old book with a title page on the right and, on the left, a page headed 'To the Reader' with a shadowy hand slipping it in.",
-   "context": "This card tells how the most famous book in astronomy was delayed by fear and altered by its editor."
+   "context": "This card tells how the most famous book in astronomy was delayed by fear and altered by its editor.",
+   "tier": "req"
   },
   {
    "concept": "Galileo ignored Kepler's ellipses, and his own favourite proof was wrong",
@@ -179,7 +186,8 @@
    "perspectives": [],
    "one_view": "What each man wrote is on record and historians agree on it. The card is here because it shows a correct thinker ignoring a correct idea.",
    "art": "Two portraits facing each other with a letter passing between them: under one an ellipse, under the other a circle and a sloshing basin of water.",
-   "context": "This card shows that the people we remember as right also ignored good ideas and held wrong ones."
+   "context": "This card shows that the people we remember as right also ignored good ideas and held wrong ones.",
+   "tier": "req"
   },
   {
    "concept": "Seeing first is not enough: Harriot and others who did not publish",
@@ -201,7 +209,8 @@
     }
    ],
    "art": "A hand-drawn sketch of the Moon's craters dated 1609 lying in a closed drawer, beside a printed booklet with a similar picture held up in a crowded square.",
-   "context": "This card explains why discoveries that were not published, or were published where few could read them, went uncredited."
+   "context": "This card explains why discoveries that were not published, or were published where few could read them, went uncredited.",
+   "tier": "rec"
   },
   {
    "concept": "Galileo's trial was about more than the Earth's motion",
@@ -223,7 +232,8 @@
     }
    ],
    "art": "An elderly man standing before a long bench of seated judges, with a small open book on a table between them.",
-   "context": "This card gives the fuller account of the best-known case of an idea being suppressed."
+   "context": "This card gives the fuller account of the best-known case of an idea being suppressed.",
+   "tier": "opt"
   },
   {
    "concept": "Guo Shoujing measured the year in 1281 CE as exactly as the calendar Europe adopted 300 years later",
@@ -237,7 +247,8 @@
    "perspectives": [],
    "one_view": "Guo Shoujing's value and instruments are documented, and part of his tower still stands at Dengfeng. The card shows knowledge ignored because of distance and language.",
    "art": "A tall stone tower with a long low wall stretching north from its foot, a shadow falling along the wall, and a figure reading its tip.",
-   "context": "This card shows precise astronomy done in China that the rest of the world was slow to learn of."
+   "context": "This card shows precise astronomy done in China that the rest of the world was slow to learn of.",
+   "tier": "opt"
   },
   {
    "concept": "Why did Jai Singh build in stone when telescopes already existed? Historians disagree",
@@ -263,7 +274,8 @@
     }
    ],
    "art": "A huge stone sundial with a staircase up its sloping edge, and in the foreground a small brass telescope lying on a table beside rolled charts.",
-   "context": "This card asks why a great observatory-builder did not take up the newest European ideas, and gives three answers."
+   "context": "This card asks why a great observatory-builder did not take up the newest European ideas, and gives three answers.",
+   "tier": "opt"
   },
   {
    "concept": "Women at the telescope were written out: Maria Cunitz and Maria Kirch",
@@ -277,7 +289,8 @@
    "perspectives": [],
    "one_view": "These cases are documented in letters and academy records. There is no serious other side to the facts.",
    "art": "A woman at a telescope on a rooftop at night, and below, a printed report of a comet with a man's name on it.",
-   "context": "This card gives two cases of women whose astronomy was credited to others or refused a place."
+   "context": "This card gives two cases of women whose astronomy was credited to others or refused a place.",
+   "tier": "opt"
   },
   {
    "concept": "Astronomers under colonial rule: Raghunathachari of Madras and Samanta Chandrasekhar of Odisha",
@@ -299,7 +312,8 @@
     }
    ],
    "art": "Two scenes side by side: a man in a turban at a brass telescope under a dome, and a man on a hillside sighting along a T-shaped bamboo rod.",
-   "context": "This card tells of two Indian astronomers of the 1800s, one inside the colonial system and one wholly outside it."
+   "context": "This card tells of two Indian astronomers of the 1800s, one inside the colonial system and one wholly outside it.",
+   "tier": "opt"
   },
   {
    "concept": "Radha Gobinda Chandra, a coin tester, sent thousands of star measurements to the world",
@@ -313,7 +327,8 @@
    "perspectives": [],
    "one_view": "His records are held by the Association he reported to. Some details of his life come from later accounts and are marked as reported.",
    "art": "A man at a small telescope on a flat village roof at night, with a ledger and an oil lamp shaded in red cloth beside him.",
-   "context": "This card tells of a man with no degree and no post whose careful numbers were welcomed by astronomers abroad."
+   "context": "This card tells of a man with no degree and no post whose careful numbers were welcomed by astronomers abroad.",
+   "tier": "opt"
   },
   {
    "concept": "A theory with no telescope to test it: Meghnad Saha, and why Vainu Bappu built Kavalur",
@@ -327,7 +342,8 @@
    "perspectives": [],
    "one_view": "These events are well recorded. The card shows an idea held back for want of equipment, with no one opposing it.",
    "art": "A young man at a desk with an equation on paper and an empty window behind him, and beside it a white dome on a forested hill.",
-   "context": "This card shows that an idea can be neglected simply because its author lacks the instruments to follow it up."
+   "context": "This card shows that an idea can be neglected simply because its author lacks the instruments to follow it up.",
+   "tier": "opt"
   },
   {
    "concept": "Being ignored does not make an idea right, and telling the difference is hard",
@@ -353,7 +369,8 @@
     }
    ],
    "art": "A large sieve with many small paper scrolls falling through and a few staying in the mesh, and a child peering at one that stayed.",
-   "context": "This card guards against the wrong conclusion from this lesson, and offers ways to judge an unpopular claim."
+   "context": "This card guards against the wrong conclusion from this lesson, and offers ways to judge an unpopular claim.",
+   "tier": "opt"
   },
   {
    "concept": "Who is being left out today? Volunteers, languages and a mountain",
@@ -379,7 +396,8 @@
     }
    ],
    "art": "A high bare summit above the clouds with white domes on one side and a line of people standing across the road on the other.",
-   "context": "This card brings the lesson's question to the present, where the answers are still being argued."
+   "context": "This card brings the lesson's question to the present, where the answers are still being argued.",
+   "tier": "opt"
   }
  ],
  "agreed": [

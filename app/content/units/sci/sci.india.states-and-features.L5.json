@@ -41,7 +41,8 @@
     }
    ],
    "art": "A map of India in 1956 with 14 states beside a map of 2024 with 28 states, the coastline identical in both.",
-   "context": "This card says what a state is and warns that any count of states is true only for its year."
+   "context": "This card says what a state is and warns that any count of states is true only for its year.",
+   "tier": "req"
   },
   {
    "concept": "In 1947 the map held British provinces and over 500 kingdoms, and joining them took talks, threats and in places soldiers",
@@ -63,7 +64,8 @@
     }
    ],
    "art": "An old map of India in 1947 with British provinces in one colour and hundreds of princely states as a patchwork in another.",
-   "context": "This card shows the patchwork that the first makers of India's state map started with."
+   "context": "This card shows the patchwork that the first makers of India's state map started with.",
+   "tier": "req"
   },
   {
    "concept": "Should each large language have a state? A fast unto death in 1952 forced the answer",
@@ -89,7 +91,8 @@
     }
    ],
    "art": "A crowd at a railway station in 1952 holding placards in Telugu script, with a garlanded portrait of Potti Sriramulu.",
-   "context": "This card tells how most of today's state lines came to follow languages, and what leaders feared."
+   "context": "This card tells how most of today's state lines came to follow languages, and what leaders feared.",
+   "tier": "req"
   },
   {
    "concept": "Every language line leaves some people on the other side of it",
@@ -115,7 +118,8 @@
     }
    ],
    "art": "A street of houses along a dotted state border, with speech bubbles in four different scripts rising from neighbouring houses on both sides.",
-   "context": "This card shows the cost of the language rule: borders that some people still dispute."
+   "context": "This card shows the cost of the language rule: borders that some people still dispute.",
+   "tier": "opt"
   },
   {
    "concept": "Language is not the only reason: states have also been made for hill peoples, adivasi regions and neglected areas",
@@ -137,7 +141,8 @@
     }
    ],
    "art": "A timeline ribbon from 1956 to 2014 with small state outlines appearing along it, each labelled with a year.",
-   "context": "This card shows that the map did not freeze in 1956 and that language is one reason among several."
+   "context": "This card shows that the map did not freeze in 1956 and that language is one reason among several.",
+   "tier": "opt"
   },
   {
    "concept": "A Union Territory is run more directly from New Delhi, and each of the eight has its own reason",
@@ -159,7 +164,8 @@
     }
    ],
    "art": "A map of south India with the four separate pieces of Puducherry marked as dots on two coasts and joined by a thin dotted line.",
-   "context": "This card explains the eight places on the map that are not states."
+   "context": "This card explains the eight places on the map that are not states.",
+   "tier": "opt"
   },
   {
    "concept": "In 2019 the state of Jammu and Kashmir was made into two Union Territories, and people judge this very differently",
@@ -185,7 +191,8 @@
     }
    ],
    "art": "A plain outline of the two Union Territories, Jammu and Kashmir and Ladakh, with mountains drawn across both and no flags.",
-   "context": "This card tells a recent and disputed change to the map in plain words, with the main views."
+   "context": "This card tells a recent and disputed change to the map in plain words, with the main views.",
+   "tier": "opt"
   },
   {
    "concept": "The 28 states and their capitals, as the map stood in 2024",
@@ -201,7 +208,8 @@
    "perspectives": [],
    "one_view": "The list of states and capitals is a matter of public record for its date. The arguments about capitals come in the next card.",
    "art": "An outline map of India with each state's capital marked by a dot, and the nine coastal states edged in blue.",
-   "context": "This card is the reference list of states and capitals for map work, true for 2024."
+   "context": "This card is the reference list of states and capitals for map work, true for 2024.",
+   "tier": "opt"
   },
   {
    "concept": "The 8 Union Territories and their capitals, and why capitals and names keep moving",
@@ -223,7 +231,8 @@
     }
    ],
    "art": "A school atlas page with an old city name crossed out by hand and a new name written above it, and the atlas's printing year circled.",
-   "context": "This card completes the reference list and teaches the habit of checking a map's date."
+   "context": "This card completes the reference list and teaches the habit of checking a map's date.",
+   "tier": "opt"
   },
   {
    "concept": "States differ hugely in size and people, and size says nothing about worth",
@@ -245,7 +254,8 @@
     }
    ],
    "art": "Two outline shapes drawn to the same scale, large Rajasthan and tiny Goa, and beside them two crowds of dots for Uttar Pradesh and Sikkim.",
-   "context": "This card compares states by area and people, and asks if big states should be split."
+   "context": "This card compares states by area and people, and asks if big states should be split.",
+   "tier": "opt"
   },
   {
    "concept": "India's land has six physical divisions",
@@ -267,7 +277,8 @@
     }
    ],
    "art": "A map of India in six flat colours for the six physical divisions, with a small key.",
-   "context": "This card names and describes the six physical divisions in one place."
+   "context": "This card names and describes the six physical divisions in one place.",
+   "tier": "req"
   },
   {
    "concept": "State lines and land divisions do not match, so states share rivers, forests and minerals",
@@ -289,7 +300,8 @@
     }
    ],
    "art": "A see-through sheet with state lines laid over a coloured map of the six physical divisions, the Kaveri drawn in blue across one border.",
-   "context": "This card lays the political map over the physical one and shows what crosses the borders."
+   "context": "This card lays the political map over the physical one and shows what crosses the borders.",
+   "tier": "opt"
   },
   {
    "concept": "Climate is the usual pattern of weather over many years, and India holds very different climates",
@@ -311,7 +323,8 @@
     }
    ],
    "art": "Four small scenes in a row: snow in Leh, dunes near Jaisalmer, heavy rain on the Meghalaya hills, and coconut palms in Thiruvananthapuram.",
-   "context": "This card separates climate from weather and shows how wide India's range is."
+   "context": "This card separates climate from weather and shows how wide India's range is.",
+   "tier": "req"
   },
   {
    "concept": "Factor one, latitude: places nearer the Equator receive the Sun's rays more directly",
@@ -325,7 +338,8 @@
    "perspectives": [],
    "one_view": "How the angle of sunlight changes with latitude is measured and agreed. The other four factors show where latitude alone fails.",
    "art": "A torch shining straight down on a table making a small bright circle, and the same torch tilted making a long dim oval.",
-   "context": "This card gives the first climate factor and warns that it never acts alone."
+   "context": "This card gives the first climate factor and warns that it never acts alone.",
+   "tier": "req"
   },
   {
    "concept": "Factor two, altitude: higher places are cooler",
@@ -339,7 +353,8 @@
    "perspectives": [],
    "one_view": "The fall of temperature with height is measured daily by weather balloons and is agreed. The size of the fall varies with how damp the air is.",
    "art": "A side view of a slope from Chennai at sea level up to Bengaluru and then up to Udhagamandalam, with a thermometer at each showing a lower reading.",
-   "context": "This card gives the second factor and the first clear failure of 'the south is hot'."
+   "context": "This card gives the second factor and the first clear failure of 'the south is hot'.",
+   "tier": "req"
   },
   {
    "concept": "Factor three, distance from the sea: the sea keeps nearby places from getting very hot or very cold",
@@ -353,7 +368,8 @@
    "perspectives": [],
    "one_view": "The evening effect of large water bodies on nearby land is measured and agreed.",
    "art": "Two bar pairs side by side: short bars close together for Mumbai's January and May, and bars far apart for Nagpur's.",
-   "context": "This card gives the third factor: the sea as a steadying neighbour."
+   "context": "This card gives the third factor: the sea as a steadying neighbour.",
+   "tier": "req"
   },
   {
    "concept": "Factor four, winds: they carry heat, cold and rain from other places",
@@ -367,7 +383,8 @@
    "perspectives": [],
    "one_view": "The seasonal winds over India are tracked by weather stations, ships and satellites and are agreed. What drives changes in the monsoon from year to year is treated in the monsoon lesson.",
    "art": "A map of India with curved arrows from the south-west over the Arabian Sea in one colour and arrows from the north-east over the Bay of Bengal in another.",
-   "context": "This card gives the fourth factor and explains why Tamil Nadu's rainy season is different."
+   "context": "This card gives the fourth factor and explains why Tamil Nadu's rainy season is different.",
+   "tier": "rec"
   },
   {
    "concept": "Factor five, mountains: they block winds, force rain out of them and leave dry land behind",
@@ -381,7 +398,8 @@
    "perspectives": [],
    "one_view": "Rain shadows are measured by rain gauges on both sides of a range and are agreed. The lesson on landforms shows how the ranges were built.",
    "art": "A cross-section of the Western Ghats with wet wind rising from the sea, heavy rain on the western slope and thin dry air descending to the plateau.",
-   "context": "This card gives the fifth factor and shows two places a short drive apart with very different rain."
+   "context": "This card gives the fifth factor and shows two places a short drive apart with very different rain.",
+   "tier": "rec"
   },
   {
    "concept": "The five factors act together, and lists of factors are a choice too",
@@ -403,7 +421,8 @@
     }
    ],
    "art": "Five arrows labelled latitude, altitude, sea, winds and mountains all pointing at one small town, with a thermometer and a rain gauge beside the town.",
-   "context": "This card joins the five factors and explains why one-cause rules keep failing."
+   "context": "This card joins the five factors and explains why one-cause rules keep failing.",
+   "tier": "opt"
   },
   {
    "concept": "Natural vegetation and crops follow the rain and the heat, so they ignore state borders",
@@ -425,7 +444,8 @@
     }
    ],
    "art": "A strip map from the Kerala coast across the Western Ghats to the dry Deccan, showing evergreen forest, leaf-dropping forest and thorn scrub in turn, with rice and ragi fields below.",
-   "context": "This card links climate to forests and crops and shows that the same crop joins distant states."
+   "context": "This card links climate to forests and crops and shows that the same crop joins distant states.",
+   "tier": "rec"
   },
   {
    "concept": "Does climate decide what a people are like? An old claim, tested and rejected",
@@ -451,7 +471,8 @@
     }
    ],
    "art": "A village tank bund in Karnataka with sluice stones, and beside it a Ladakhi water channel running beside barley fields.",
-   "context": "This card names a biased idea about climate and people, and shows why scientists dropped it."
+   "context": "This card names a biased idea about climate and people, and shows why scientists dropped it.",
+   "tier": "opt"
   }
  ],
  "agreed": [

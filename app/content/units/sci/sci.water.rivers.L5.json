@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "That water flows downhill under gravity is not disputed. What gravity itself is has no final explanation, but that question belongs to another lesson.",
    "art": "A side view of land from a mountain to the sea with a blue line running down it, labelled 'source' at the top and 'mouth' at the sea, and a small arrow labelled 'gravity'.",
-   "context": "This card says what a river is and why every river starts high and runs down the slope."
+   "context": "This card says what a river is and why every river starts high and runs down the slope.",
+   "tier": "req"
   },
   {
    "concept": "Rain, melting ice and water stored underground feed a river, so a river can flow in weeks with no rain",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "The three sources of river water have been measured in many river basins and are agreed. How people worked this out is told in the discovery story.",
    "art": "A cut-away hillside showing rain running over the surface into a stream, snow melting at the top, and blue dotted lines of groundwater seeping through rock into the same stream.",
-   "context": "This card answers the opening puzzle: what keeps a river supplied when no rain is falling."
+   "context": "This card answers the opening puzzle: what keeps a river supplied when no rain is falling.",
+   "tier": "req"
   },
   {
    "concept": "Perennial rivers flow all year, and seasonal rivers flow only after rain",
@@ -73,7 +75,8 @@
     }
    ],
    "art": "The same river bend drawn twice: full and brown in August, and in April a bed of sand with a few pools and a person scooping water from a pit in the sand.",
-   "context": "This card explains the two kinds of river by how they flow through the year."
+   "context": "This card explains the two kinds of river by how they flow through the year.",
+   "tier": "opt"
   },
   {
    "concept": "Small streams join to make a big river, and all the land that drains into one river is its basin",
@@ -88,7 +91,8 @@
    "perspectives": [],
    "one_view": "Tributary, confluence and basin are mapping terms that all geographers share.",
    "art": "A map-like drawing of a river shaped like a tree, many thin branches joining a thick trunk that reaches the sea, with a dotted line around the whole basin.",
-   "context": "This card gives the words for how streams join into a river, and for the land a river drains."
+   "context": "This card gives the words for how streams join into a river, and for the land a river drains.",
+   "tier": "req"
   },
   {
    "concept": "The Godavari: from a spring in the Western Ghats to the Bay of Bengal",
@@ -103,7 +107,8 @@
    "perspectives": [],
    "one_view": "These are map facts on which surveys agree. The exact length depends on how the bends are measured, which is why the lesson says 'about'.",
    "art": "A simple map of peninsular India with the Godavari drawn from Trimbak near the west coast across to the east coast, with Nashik, Nanded, Bhadrachalam and Rajamahendravaram marked and six tributaries joining.",
-   "context": "This card follows the Godavari's whole course, with the states, towns and tributaries on the way."
+   "context": "This card follows the Godavari's whole course, with the states, towns and tributaries on the way.",
+   "tier": "req"
   },
   {
    "concept": "The Godavari flows away from the nearer sea because the peninsula tilts to the east",
@@ -118,7 +123,8 @@
    "perspectives": [],
    "one_view": "The eastward tilt of the plateau is measured by surveys. Geologists still study how and when the plateau came to tilt, but the tilt itself is agreed.",
    "art": "A side view across peninsular India from west to east: a steep rise from the Arabian Sea to the Western Ghats, then a long gentle slope down to the Bay of Bengal, with a river running along the slope.",
-   "context": "This card answers the lesson's puzzle: why the Godavari travels to the far sea and not the near one."
+   "context": "This card answers the lesson's puzzle: why the Godavari travels to the far sea and not the near one.",
+   "tier": "opt"
   },
   {
    "concept": "In the hills a river cuts downward, making deep valleys, gorges and waterfalls",
@@ -141,7 +147,8 @@
     }
    ],
    "art": "A steep V-shaped valley with a stream tumbling over boulders and a waterfall dropping over a step of dark hard rock onto lighter soft rock.",
-   "context": "This card shows how a river shapes land in the steep first part of the journey, by cutting down."
+   "context": "This card shows how a river shapes land in the steep first part of the journey, by cutting down.",
+   "tier": "req"
   },
   {
    "concept": "A river carries the land it wears away, and lays it down wherever the water slows",
@@ -156,7 +163,8 @@
    "perspectives": [],
    "one_view": "Erosion, transport and deposition are measured processes. Rivers differ in amounts, not in the rule.",
    "art": "A river drawn from hills to sea with the bed shown in four stretches: boulders, rounded pebbles, sand and fine silt, each with a magnified circle.",
-   "context": "This card explains how a river moves land from one place to another, and sorts it by size."
+   "context": "This card explains how a river moves land from one place to another, and sorts it by size.",
+   "tier": "req"
   },
   {
    "concept": "In the plains a river swings from side to side in bends called meanders",
@@ -179,7 +187,8 @@
     }
    ],
    "art": "A top view of a looping river with arrows showing fast water on the outer bends and sand on the inner bends, and one loop cut off as a curved lake.",
-   "context": "This card explains why rivers wind across the plains and how the bends move."
+   "context": "This card explains why rivers wind across the plains and how the bends move.",
+   "tier": "req"
   },
   {
    "concept": "Near the sea a river spreads out, splits and builds new land called a delta",
@@ -194,7 +203,8 @@
    "perspectives": [],
    "one_view": "How deltas form has been watched and measured as they grow. The word comes from the Greek letter delta, shaped like a triangle, which Greek writers used for the mouth of the Nile.",
    "art": "A top view of a river reaching the sea and splitting into several branches across a fan of green land, with brown sediment clouding the sea at the edges.",
-   "context": "This card covers the last part of a river's journey: the floodplain, the splitting channels and the delta."
+   "context": "This card covers the last part of a river's journey: the floodplain, the splitting channels and the delta.",
+   "tier": "rec"
   },
   {
    "concept": "The Himalayan rivers built the northern plains and feed them all year",
@@ -217,7 +227,8 @@
     }
    ],
    "art": "A map of northern India showing the Indus, Ganga and Brahmaputra coming out of the Himalayas onto a wide green plain, with their main tributaries.",
-   "context": "This card covers the Himalayan rivers and how they made and feed the northern plains."
+   "context": "This card covers the Himalayan rivers and how they made and feed the northern plains.",
+   "tier": "rec"
   },
   {
    "concept": "The rivers of the south water the peninsula through dams, canals and tanks",
@@ -244,7 +255,8 @@
     }
    ],
    "art": "A long low curved stone dam across a wide river with water spilling over it and a canal leading off to green paddy fields, palms in the distance.",
-   "context": "This card covers the southern rivers and the old and new works that spread their water over the peninsula."
+   "context": "This card covers the southern rivers and the old and new works that spread their water over the peninsula.",
+   "tier": "opt"
   },
   {
    "concept": "A river is a home: many beings live in the water, on the bed and along the banks",
@@ -267,7 +279,8 @@
     }
    ],
    "art": "A cut-away of a river from bank to bank: a kingfisher on a reed, an otter family, a dolphin in muddy water, fish at different depths and insects under a stone.",
-   "context": "This card shows the river as a home for many living beings, each suited to a part of the journey."
+   "context": "This card shows the river as a home for many living beings, each suited to a part of the journey.",
+   "tier": "opt"
   },
   {
    "concept": "People depend on rivers for water, food, work and travel, which is why towns grew on river banks",
@@ -282,7 +295,8 @@
    "perspectives": [],
    "one_view": "The link between rivers and settlements is shown by the map of almost every country. Historians differ only on which need mattered most in which place.",
    "art": "A riverside town scene with a boat carrying goods, a potter at a wheel, people washing on steps, a farmer in a field, a fisher casting a net and a factory in the distance.",
-   "context": "This card explains how people use a river and why so many towns stand on river banks."
+   "context": "This card explains how people use a river and why so many towns stand on river banks.",
+   "tier": "rec"
   },
   {
    "concept": "A flood is a river using its floodplain: a danger to those in the way, and the source of the plain's rich soil",
@@ -305,7 +319,8 @@
     }
    ],
    "art": "A wide river spread over fields with houses on stilts standing above the water, a boat moving between them, and in a corner the same fields later, green with new crops.",
-   "context": "This card explains floods calmly: what they are, what they give, when they harm and how people stay safe."
+   "context": "This card explains floods calmly: what they are, what they give, when they harm and how people stay safe.",
+   "tier": "opt"
   },
   {
    "concept": "A river can run dry when rain fails, or when more water is taken than the river can give",
@@ -320,7 +335,8 @@
    "perspectives": [],
    "one_view": "The causes of shrinking rivers are measured with rain gauges, flow gauges and well levels. How to share a shrinking river is a debate, taken up in the cards on dams and in the challenging views.",
    "art": "A dry cracked river bed with a small earth dam holding a pool of rainwater on a hillside above it, and thin blue dotted lines showing water soaking down towards the river.",
-   "context": "This card explains why rivers dry up, and gives a real case of a river brought back."
+   "context": "This card explains why rivers dry up, and gives a real case of a river brought back.",
+   "tier": "opt"
   },
   {
    "concept": "A dam stores a river's water for drinking, farming and electricity",
@@ -335,7 +351,8 @@
    "perspectives": [],
    "one_view": "What a dam stores and supplies can be counted in litres and units of electricity. Whether that is worth the cost is debated, and is the subject of the next card.",
    "art": "A cut-away of a dam with a reservoir behind it, a pipe leading water down to a turbine wheel, a canal leading to fields and a pipeline leading to a town.",
-   "context": "This card explains what a dam is and the three things a dam's stored water is used for."
+   "context": "This card explains what a dam is and the three things a dam's stored water is used for.",
+   "tier": "opt"
   },
   {
    "concept": "A dam also drowns land and moves people and other animals, and those who gain are often not those who lose",
@@ -366,7 +383,8 @@
     }
    ],
    "art": "One river in two halves: downstream, green canal-fed fields and a lit town, and upstream, a wide reservoir with treetops and a rooftop showing above the water and a family carrying bundles uphill.",
-   "context": "This card gives the costs of a dam and the voices of those who gain and those who lose."
+   "context": "This card gives the costs of a dam and the voices of those who gain and those who lose.",
+   "tier": "opt"
   },
   {
    "concept": "A flowing river can clean a small amount of waste, and a river with too little flow cannot",
@@ -381,7 +399,8 @@
    "perspectives": [],
    "one_view": "That flow and oxygen govern a river's self-cleaning is well measured. How much flow each river should be left with is argued case by case.",
    "art": "A stream running over stones with small bubbles of air mixing in, tiny dots representing bacteria on the stones and a leaf breaking into pieces as it drifts.",
-   "context": "This card links river pollution to river flow, without repeating how each pollutant works."
+   "context": "This card links river pollution to river flow, without repeating how each pollutant works.",
+   "tier": "opt"
   },
   {
    "concept": "A river is stronger than it looks: how to be safe on the bank",
@@ -396,7 +415,8 @@
    "perspectives": [],
    "one_view": "These are safety rules based on how moving water behaves, and lifeguards and river communities agree on them.",
    "art": "A child standing well back on a river bank holding a grown-up's hand, a warning board and siren post nearby, and a boat with passengers wearing life jackets.",
-   "context": "This card gives the rules for staying safe near a river and what to do if someone is in trouble."
+   "context": "This card gives the rules for staying safe near a river and what to do if someone is in trouble.",
+   "tier": "opt"
   },
   {
    "concept": "Is a river alive? Many peoples say yes, the law in some places agrees, and science sorts things differently",
@@ -427,7 +447,8 @@
     }
    ],
    "art": "A river bank at dusk with small leaf boats carrying lamps floating on the water, people of different ages on the steps, and a heron standing in the shallows.",
-   "context": "This card sets the view of rivers as living and sacred beside the views of biology and of law."
+   "context": "This card sets the view of rivers as living and sacred beside the views of biology and of law.",
+   "tier": "opt"
   },
   {
    "concept": "Where does a river begin, and how long is it? The answer depends on a choice",
@@ -454,7 +475,8 @@
     }
    ],
    "art": "A mountain side with many thin streams joining, three of them marked with different flags labelled 'farthest', 'most water' and 'tradition'.",
-   "context": "This card shows that the source and length of a river are not simple facts, and why."
+   "context": "This card shows that the source and length of a river are not simple facts, and why.",
+   "tier": "opt"
   }
  ],
  "agreed": [

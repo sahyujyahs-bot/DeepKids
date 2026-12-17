@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "The link between glow colour and temperature has been measured exactly and is used daily in industry and astronomy.",
    "art": "An iron rod drawn four times, dark, dull red, orange and yellow-white, with a thermometer scale beside it marked at about 500, 1,000 and 1,200 degrees Celsius.",
-   "context": "This card starts from something a family can see in any fire: hot things glow, and hotter means a different colour."
+   "context": "This card starts from something a family can see in any fire: hot things glow, and hotter means a different colour.",
+   "tier": "req"
   },
   {
    "concept": "Every warm thing glows, mostly in light we cannot see, and the glow has a peak",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "The hump-shaped glow of hot objects is one of the most exactly measured curves in physics.",
    "art": "A graph with wavelength along the bottom and brightness up the side, showing three humps for three temperatures, the hottest tallest and with its peak farthest to the short-wavelength side.",
-   "context": "This card describes the measured shape of the glow, which the old physics then had to explain."
+   "context": "This card describes the measured shape of the glow, which the old physics then had to explain.",
+   "tier": "req"
   },
   {
    "concept": "The wave sums predicted endless ultraviolet from any warm object",
@@ -63,7 +65,8 @@
    "perspectives": [],
    "one_view": "That the old sums fail at short wavelengths is agreed by everyone. The dispute was over how to repair them.",
    "art": "The same hump graph with a second, dashed line that follows the hump on the long-wavelength side and then shoots straight up off the top of the graph on the short-wavelength side.",
-   "context": "This card shows the exact place where the old physics broke, so the reader can see what Planck had to fix."
+   "context": "This card shows the exact place where the old physics broke, so the reader can see what Planck had to fix.",
+   "tier": "req"
   },
   {
    "concept": "Planck's fix in 1900: energy is given and taken only in whole steps",
@@ -78,7 +81,8 @@
    "perspectives": [],
    "one_view": "Planck's formula has matched every measurement of glowing bodies for more than 120 years. What the steps mean is the subject of the cards that follow.",
    "art": "Two staircases side by side: one with many tiny steps labelled 'long waves' that a small figure climbs easily, and one with very tall steps labelled 'short waves' that the same figure cannot reach.",
-   "context": "This card gives the idea that started quantum physics: energy in steps, larger for higher frequency."
+   "context": "This card gives the idea that started quantum physics: energy in steps, larger for higher frequency.",
+   "tier": "req"
   },
   {
    "concept": "Planck's constant is so small that the steps hide in everyday life",
@@ -93,7 +97,8 @@
    "perspectives": [],
    "one_view": "The value of Planck's constant is measured and now fixed by international agreement. Why it has this value is an open question, taken up in the last card.",
    "art": "A sand dune seen from far away as a smooth curve, with a magnifying circle showing separate grains, and the number 6.626 × 10⁻³⁴ written beneath.",
-   "context": "This card gives the size of the steps and explains why nobody had noticed them."
+   "context": "This card gives the size of the steps and explains why nobody had noticed them.",
+   "tier": "opt"
   },
   {
    "concept": "Planck did not believe his own steps were real",
@@ -119,7 +124,8 @@
     }
    ],
    "art": "A man at a desk in 1900 holding a page of sums at arm's length and frowning at it, with a small staircase drawn on the page.",
-   "context": "This card shows that the person who proposed the idea doubted it, which is common in science and worth knowing."
+   "context": "This card shows that the person who proposed the idea doubted it, which is common in science and worth knowing.",
+   "tier": "opt"
   },
   {
    "concept": "Light can knock electrons out of a metal",
@@ -134,7 +140,8 @@
    "perspectives": [],
    "one_view": "That light frees electrons from metals is a measured fact, agreed since the 1890s.",
    "art": "A metal plate with rays of ultraviolet light arriving from the left and small electrons flying off the surface to the right.",
-   "context": "This card introduces the experiment that Einstein used to argue that light itself comes in packets."
+   "context": "This card introduces the experiment that Einstein used to argue that light itself comes in packets.",
+   "tier": "req"
   },
   {
    "concept": "Lenard's measurements of 1902: three results a wave cannot explain",
@@ -156,7 +163,8 @@
     }
    ],
    "art": "Two metal plates: under dim violet light a few fast electrons leave at once, and under very bright red light a clock shows time passing and no electrons leave.",
-   "context": "This card sets out the exact results that the wave picture could not account for."
+   "context": "This card sets out the exact results that the wave picture could not account for.",
+   "tier": "rec"
   },
   {
    "concept": "Einstein, 1905: light itself travels as packets, and one electron takes one packet",
@@ -171,7 +179,8 @@
    "perspectives": [],
    "one_view": "Einstein's rule for the photoelectric effect has been confirmed for every metal tested. Whether it proves that light is made of packets was argued for decades, as later cards show.",
    "art": "A packet of light entering a metal surface, an electron rising out, and a simple bar split in two parts labelled 'cost of leaving' and 'left over as motion'.",
-   "context": "This card gives Einstein's explanation and shows with numbers why colour, not brightness, decides the result."
+   "context": "This card gives Einstein's explanation and shows with numbers why colour, not brightness, decides the result.",
+   "tier": "req"
   },
   {
    "concept": "Millikan spent ten years trying to prove Einstein wrong and proved him right",
@@ -185,7 +194,8 @@
    "perspectives": [],
    "one_view": "Millikan's result has been repeated many times with better equipment and is not disputed.",
    "art": "A graph with frequency along the bottom and electron energy up the side, showing a straight rising line that starts at a threshold frequency, with small dots for measurements lying on the line.",
-   "context": "This card shows a scientist testing an idea he disliked and reporting honestly what he found."
+   "context": "This card shows a scientist testing an idea he disliked and reporting honestly what he found.",
+   "tier": "rec"
   },
   {
    "concept": "Compton, 1923: a packet of light bounces off an electron as one ball bounces off another",
@@ -200,7 +210,8 @@
    "perspectives": [],
    "one_view": "The Compton effect is measured exactly and used in hospitals and astronomy. Its meaning was disputed for two years, as the next card tells.",
    "art": "A carrom board view: a wavy packet labelled 'X-ray' strikes a small electron, the electron moves off one way and a longer-wavelength wavy packet leaves at an angle the other way.",
-   "context": "This card gives the evidence that persuaded most physicists: light packets collide with electrons one to one."
+   "context": "This card gives the evidence that persuaded most physicists: light packets collide with electrons one to one.",
+   "tier": "opt"
   },
   {
    "concept": "The hold-outs: Bohr tried to keep light a pure wave",
@@ -222,7 +233,8 @@
     }
    ],
    "art": "Two detectors on either side of a target, each with a small bell, both bells ringing at the same instant, and a clock showing one shared moment.",
-   "context": "This card shows a real scientific dispute being settled by an experiment that both sides agreed would decide it."
+   "context": "This card shows a real scientific dispute being settled by an experiment that both sides agreed would decide it.",
+   "tier": "opt"
   },
   {
    "concept": "Bose, 1924: count photons as things with no name tags, and Planck's formula follows",
@@ -245,7 +257,8 @@
     }
    ],
    "art": "A table with two boxes drawn four ways for two marked coins and three ways for two unmarked dots, with the middle two coin arrangements joined by a bracket into one.",
-   "context": "This card gives the Indian contribution that completed the packet theory: photons are counted without identities."
+   "context": "This card gives the Indian contribution that completed the packet theory: photons are counted without identities.",
+   "tier": "opt"
   },
   {
    "concept": "What Bose's counting leads to: photons crowd into the same state",
@@ -260,7 +273,8 @@
    "perspectives": [],
    "one_view": "The crowding of bosons is measured and is the working basis of every laser.",
    "art": "One photon passing an atom and two identical photons leaving side by side, then four, then eight, forming a narrow beam.",
-   "context": "This card shows what Bose's counting made possible: the laser, and a new state of matter."
+   "context": "This card shows what Bose's counting made possible: the laser, and a new state of matter.",
+   "tier": "opt"
   },
   {
    "concept": "Raman and Krishnan, 1928: scattered light changes colour by exact steps, and gains energy less often than it loses it",
@@ -280,7 +294,8 @@
    ],
    "art": "A beam of one colour entering a liquid, three outgoing rays labelled 'same colour (nearly all)', 'a little redder (rare)' and 'a little bluer (rarer still)', and a molecule drawn shaking.",
    "context": "This card adds evidence from India that light trades energy with matter in whole steps, in a way waves cannot match.",
-   "one_view": "Only one honest view exists about what was measured: the changed colours and the weaker bluer light are not disputed. The second view above is about credit, not about the science."
+   "one_view": "Only one honest view exists about what was measured: the changed colours and the weaker bluer light are not disputed. The second view above is about credit, not about the science.",
+   "tier": "rec"
   },
   {
    "concept": "'Each photon works alone' has an exception, predicted by Maria Goeppert Mayer",
@@ -295,7 +310,8 @@
    "perspectives": [],
    "one_view": "Two-photon absorption was predicted from quantum theory and then measured. It refines Einstein's rule and does not overturn it.",
    "art": "An atom with one large step drawn beside it: a single small red photon fails to reach the step, and two small red photons arriving together reach it.",
-   "context": "This card corrects a simple rule honestly and credits the woman who predicted the exception."
+   "context": "This card corrects a simple rule honestly and credits the woman who predicted the exception.",
+   "tier": "opt"
   },
   {
    "concept": "Can the famous experiments be explained without photons? Partly, yes",
@@ -317,7 +333,8 @@
     }
    ],
    "art": "A half-silvered mirror with one photon arriving, two detectors beyond it, and only one detector lit, with a faint crossed-out drawing of a wave splitting towards both.",
-   "context": "This card is honest about which evidence really proves light packets and which only suggests them."
+   "context": "This card is honest about which evidence really proves light packets and which only suggests them.",
+   "tier": "opt"
   },
   {
    "concept": "A photon is a whole step of energy handed over, not a tiny ball",
@@ -339,7 +356,8 @@
     }
    ],
    "art": "A lamp on the left and a leaf on the right with a dotted gap between them, a small tick mark at the lamp labelled 'one step given' and one at the leaf labelled 'one step taken', and a question mark in the gap.",
-   "context": "This card says what the word 'photon' can honestly claim, and where the science runs out."
+   "context": "This card says what the word 'photon' can honestly claim, and where the science runs out.",
+   "tier": "rec"
   },
   {
    "concept": "Living cells have been dealing in single photons for billions of years",
@@ -354,7 +372,8 @@
    "perspectives": [],
    "one_view": "These effects are measured in biology and medicine, and they follow directly from the photon energies.",
    "art": "Three zoom-in circles: a chlorophyll molecule taking a red photon, a rod cell taking one photon, and a strand of DNA struck by an ultraviolet photon with a repair molecule nearby.",
-   "context": "This card shows that the packet rule matters for every leaf, eye and skin cell, not only in laboratories."
+   "context": "This card shows that the packet rule matters for every leaf, eye and skin cell, not only in laboratories.",
+   "tier": "opt"
   },
   {
    "concept": "Where the science runs out: why steps, and what is energy?",
@@ -376,7 +395,8 @@
     }
    ],
    "art": "A staircase rising into mist, each step labelled h, with a child at the bottom looking up and a question mark where the stairs vanish.",
-   "context": "This card says plainly what nobody knows: why energy comes in steps, and what energy is."
+   "context": "This card says plainly what nobody knows: why energy comes in steps, and what energy is.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -46,7 +46,8 @@
     }
    ],
    "art": "A mango on the left, an eye and a nerve carrying small identical pulses in the middle, and on the right a thought bubble with the mango in it, labelled 'best guess'.",
-   "context": "This card separates sensing from perceiving, and gives three views on how much guessing is involved."
+   "context": "This card separates sensing from perceiving, and gives three views on how much guessing is involved.",
+   "tier": "req"
   },
   {
    "concept": "The brain has to guess, because the same signals fit many different worlds",
@@ -66,7 +67,8 @@
    ],
    "art": "A side view of an eye with two different objects, a small near coin and a large far Moon, sending light along the same pair of lines to the same spot on the retina.",
    "context": "This card shows why the brain cannot simply copy the eye's picture: one picture fits many worlds.",
-   "one_view": "That a flat picture on the retina fits many different scenes is a matter of simple geometry, and nobody disputes it. How much of the choosing is learned, and how much is built in, is taken up in the next card."
+   "one_view": "That a flat picture on the retina fits many different scenes is a matter of simple geometry, and nobody disputes it. How much of the choosing is learned, and how much is built in, is taken up in the next card.",
+   "tier": "req"
   },
   {
    "concept": "The brain settles the guess using what it has learned, such as 'light comes from above'",
@@ -89,7 +91,8 @@
     }
    ],
    "art": "The same photo of an idli plate shown twice, right way up with hollows and upside down looking like domes, with a small Sun drawn above each.",
-   "context": "This card shows one rule the brain uses to settle its guess, with a test you can do with a photo."
+   "context": "This card shows one rule the brain uses to settle its guess, with a test you can do with a photo.",
+   "tier": "req"
   },
   {
    "concept": "A leading idea: the brain predicts first, and the senses mainly report the surprise",
@@ -116,7 +119,8 @@
     }
    ],
    "art": "A brain and an eye joined by two arrows: a thick arrow going down from brain to eye marked 'prediction', and a thin arrow going up marked 'surprise only'.",
-   "context": "This card gives the main current hypothesis about how perceiving works, and says honestly that it is not settled."
+   "context": "This card gives the main current hypothesis about how perceiving works, and says honestly that it is not settled.",
+   "tier": "req"
   },
   {
    "concept": "You can feel your own prediction: of two boxes of equal weight, the smaller feels heavier",
@@ -139,7 +143,8 @@
     }
    ],
    "art": "Two boxes, one small and one large, on a two-pan balance that sits level, and two hands lifting them with the small box drawn pulling the hand lower.",
-   "context": "This card gives a test in which you feel, in your hands, the brain's prediction at work."
+   "context": "This card gives a test in which you feel, in your hands, the brain's prediction at work.",
+   "tier": "rec"
   },
   {
    "concept": "Predictions fill gaps and can supply things that are not there",
@@ -154,7 +159,8 @@
    "perspectives": [],
    "one_view": "That expectation fills gaps in what we see and hear has been shown in many repeated experiments, and researchers agree on the finding.",
    "art": "A sentence with one word hidden under an ink blot and the missing word floating faintly above it.",
-   "context": "This card shows prediction filling in missing signals, in reading, hearing and touch."
+   "context": "This card shows prediction filling in missing signals, in reading, hearing and touch.",
+   "tier": "req"
   },
   {
    "concept": "The senses are judged together: what you see can change what you hear",
@@ -169,7 +175,8 @@
    "perspectives": [],
    "one_view": "The blending of seen and heard speech has been repeated in many languages and laboratories. How strongly it happens differs from person to person.",
    "art": "A face with the mouth shaped for 'ga', a loudspeaker giving 'ba', and a listener's thought bubble holding 'da'.",
-   "context": "This card shows that perception is one combined guess from several senses, not a separate report from each."
+   "context": "This card shows that perception is one combined guess from several senses, not a separate report from each.",
+   "tier": "req"
   },
   {
    "concept": "Even your sense of your own body is a prediction: the rubber hand and the mirror box",
@@ -184,7 +191,8 @@
    "perspectives": [],
    "one_view": "Both findings have been repeated many times. How well mirror therapy works for different people is still being measured.",
    "art": "A person at a table with their real hand hidden behind a screen, a rubber hand in front of them, and two brushes stroking both hands at once.",
-   "context": "This card extends prediction from the outside world to the body: even 'my hand' is a guess the brain makes."
+   "context": "This card extends prediction from the outside world to the body: even 'my hand' is a guess the brain makes.",
+   "tier": "rec"
   },
   {
    "concept": "One hypothesis: the brain also predicts the inside of your body, and feelings are part of that guess",
@@ -207,7 +215,8 @@
     }
    ],
    "art": "A child's outline with a small heart, stomach and lungs sending arrows up to the brain, and the brain sending one arrow back marked 'what does this mean?'.",
-   "context": "This card gives a current hypothesis that takes prediction inward, to feelings, and gives the opposing view."
+   "context": "This card gives a current hypothesis that takes prediction inward, to feelings, and gives the opposing view.",
+   "tier": "opt"
   },
   {
    "concept": "One picture, different colours: the dress of 2015",
@@ -230,7 +239,8 @@
     }
    ],
    "art": "The same striped dress drawn twice from one photo, once in blue and black under a yellow lamp and once in white and gold in blue shadow.",
-   "context": "This card shows that different people can perceive one picture differently, because their brains make different guesses about the light."
+   "context": "This card shows that different people can perceive one picture differently, because their brains make different guesses about the light.",
+   "tier": "req"
   },
   {
    "concept": "Bodies differ, so the signals differ: cones, taste sensors and the worlds they give",
@@ -246,7 +256,8 @@
    "perspectives": [],
    "one_view": "These differences in sensors have been measured directly, with colour tests, taste tests and genes.",
    "art": "Three eyes side by side with two, three and four kinds of coloured cone drawn inside, each looking at the same bunch of flowers shown in slightly different colours.",
-   "context": "This card gives the first reason people perceive differently: their sensors are not the same."
+   "context": "This card gives the first reason people perceive differently: their sensors are not the same.",
+   "tier": "opt"
   },
   {
    "concept": "Inner pictures differ too: some people see nothing in the 'mind's eye'",
@@ -261,7 +272,8 @@
    "perspectives": [],
    "one_view": "That people differ in inner imagery is well recorded. Why they differ is still being studied.",
    "art": "Five thought bubbles above five heads, holding a sharp hibiscus, a faint one, an outline, the word 'hibiscus' and an empty bubble.",
-   "context": "This card shows that people differ in private experience in ways nobody can see from outside."
+   "context": "This card shows that people differ in private experience in ways nobody can see from outside.",
+   "tier": "opt"
   },
   {
    "concept": "Does where you grow up change what you see? Scientists disagree",
@@ -288,7 +300,8 @@
     }
    ],
    "art": "A curved Toda house on a hillside and a square city room side by side, each with the arrow illusion drawn above it and a question mark between them.",
-   "context": "This card presents a live debate, with evidence from the Nilgiris and from Delhi, about how far upbringing shapes seeing."
+   "context": "This card presents a live debate, with evidence from the Nilgiris and from Delhi, about how far upbringing shapes seeing.",
+   "tier": "opt"
   },
   {
    "concept": "Other animals guess too, and each kind of animal builds a world of their own",
@@ -308,7 +321,8 @@
    ],
    "art": "A cat sitting neatly inside a square suggested by four 'pac-man' shapes on a floor, and a bee approaching a flower with glowing lines on its petals.",
    "context": "This card places human perception among that of other animals, who also guess and who each perceive a different world.",
-   "one_view": "That other animals fill gaps and respond to illusions has been shown in experiments on bees, cats, fish and birds. What their perceiving is like from inside is not known to anyone."
+   "one_view": "That other animals fill gaps and respond to illusions has been shown in experiments on bees, cats, fish and birds. What their perceiving is like from inside is not known to anyone.",
+   "tier": "opt"
   },
   {
    "concept": "Illusions are rare slips of a system that is right nearly all the time",
@@ -323,7 +337,8 @@
    "perspectives": [],
    "one_view": "That everyday perception is highly accurate for everyday tasks is measured and agreed. Whether it shows the world as it is in a deeper sense is taken up in a later card.",
    "art": "A child catching a ball cleanly on the left with many small ticks around, and one small illusion picture on the right with a single cross.",
-   "context": "This card keeps illusions in proportion: the brain's guesses are right far more often than wrong."
+   "context": "This card keeps illusions in proportion: the brain's guesses are right far more often than wrong.",
+   "tier": "rec"
   },
   {
    "concept": "Engineers build on the brain's guesses: screens, films, music files and painted crossings",
@@ -339,7 +354,8 @@
    "perspectives": [],
    "one_view": "How these devices work is a matter of engineering record.",
    "art": "A close-up of a phone screen showing red, green and blue dots, with a zoomed-out view where the same patch looks yellow.",
-   "context": "This card shows where the science of perception is used in things a child handles every day."
+   "context": "This card shows where the science of perception is used in things a child handles every day.",
+   "tier": "opt"
   },
   {
    "concept": "Three ways to check a perception: another sense, another person, an instrument",
@@ -354,7 +370,8 @@
    "perspectives": [],
    "one_view": "These are the working methods of everyday checking and of science, and they are widely agreed.",
    "art": "A child comparing two lines by eye, then with a friend, then with a ruler laid along them.",
-   "context": "This card answers the practical side of 'can we trust our senses?': trust them, and check them in three ways."
+   "context": "This card answers the practical side of 'can we trust our senses?': trust them, and check them in three ways.",
+   "tier": "opt"
   },
   {
    "concept": "Indian thinkers argued for centuries about when a perception counts as knowledge",
@@ -384,7 +401,8 @@
     }
    ],
    "art": "Four thinkers seated in a circle around a shell on the sand, each pointing at it with a different gesture.",
-   "context": "This card brings in four Indian schools of thought on how far perception can be trusted."
+   "context": "This card brings in four Indian schools of thought on how far perception can be trusted.",
+   "tier": "opt"
   },
   {
    "concept": "The rope taken for a snake: what one mistake might say about all perceiving",
@@ -414,7 +432,8 @@
     }
    ],
    "art": "A path at dusk with a coiled rope lying on it, and a faint snake drawn over the rope in dotted lines.",
-   "context": "This card asks the widest form of 'can we trust our senses?', with four thinkers from India, China and Europe."
+   "context": "This card asks the widest form of 'can we trust our senses?', with four thinkers from India, China and Europe.",
+   "tier": "opt"
   },
   {
    "concept": "Does perception show the world as it is, or only what is useful? Scientists disagree",
@@ -437,7 +456,8 @@
     }
    ],
    "art": "A phone screen with simple icons on the left, and on the right the same phone opened to show its chips and wires, with a question mark over a small tree drawn both ways.",
-   "context": "This card presents a current scientific argument about whether useful perception is also true perception."
+   "context": "This card presents a current scientific argument about whether useful perception is also true perception.",
+   "tier": "opt"
   },
   {
    "concept": "Why is there an inner experience at all? Science has no answer yet",
@@ -459,7 +479,8 @@
     }
    ],
    "art": "A brain drawn as a busy network of arrows, with one small glowing spot beside it marked only with a question mark.",
-   "context": "This card says plainly where the science of perception runs out, and keeps apart two meanings of the word 'consciousness'."
+   "context": "This card says plainly where the science of perception runs out, and keeps apart two meanings of the word 'consciousness'.",
+   "tier": "opt"
   }
  ],
  "agreed": [

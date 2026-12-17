@@ -33,7 +33,8 @@
    "perspectives": [],
    "one_view": "Every chemical measurement agrees with this, so chemists hold one view. The next card gives the history and one small correction from physics.",
    "art": "Dancers in three colours of shirt changing partners, with the same number of each colour before and after.",
-   "context": "This card states the rule that the whole lesson rests on: atoms are kept in every chemical reaction."
+   "context": "This card states the rule that the whole lesson rests on: atoms are kept in every chemical reaction.",
+   "tier": "req"
   },
   {
    "concept": "Mass stays the same",
@@ -59,7 +60,8 @@
     }
    ],
    "art": "A sealed glass flask on an old two-pan balance, with a small flame drawn inside and the pans level before and after.",
-   "context": "This card explains why burnt things seem to lose mass, and how sealed vessels showed that they do not."
+   "context": "This card explains why burnt things seem to lose mass, and how sealed vessels showed that they do not.",
+   "tier": "req"
   },
   {
    "concept": "An equation is a sentence",
@@ -73,7 +75,8 @@
    "perspectives": [],
    "one_view": "This is an agreed way of writing, used in every country.",
    "art": "A sentence strip reading 'H₂ + O₂ → H₂O' with small atom balls drawn under each formula and one red ball left over on the left.",
-   "context": "This card shows how a reaction is written down and what it means for the sentence to be unbalanced."
+   "context": "This card shows how a reaction is written down and what it means for the sentence to be unbalanced.",
+   "tier": "req"
   },
   {
    "concept": "How to balance an equation",
@@ -87,7 +90,8 @@
    "perspectives": [],
    "one_view": "Balancing is counting, and a count has one right answer for the smallest whole numbers.",
    "art": "Two water molecules and two hydrogen molecules and one oxygen molecule as ball drawings on a see-saw that sits level.",
-   "context": "This card teaches the one rule of balancing: change how many molecules, never what the molecule is."
+   "context": "This card teaches the one rule of balancing: change how many molecules, never what the molecule is.",
+   "tier": "req"
   },
   {
    "concept": "An equation is a recipe",
@@ -101,7 +105,8 @@
    "perspectives": [],
    "one_view": "Fixed proportions in reactions have been measured since the 1790s and are agreed.",
    "art": "A recipe card that reads '2 H₂ + 1 O₂ makes 2 H₂O' pinned beside a cook's card that reads '1 dosa + 1 scoop makes 1 masala dosa'.",
-   "context": "This card shows that a balanced equation can be read as a recipe."
+   "context": "This card shows that a balanced equation can be read as a recipe.",
+   "tier": "req"
   },
   {
    "concept": "The limiting reactant",
@@ -115,7 +120,8 @@
    "perspectives": [],
    "one_view": "This follows directly from fixed proportions.",
    "art": "A row of 50 plain dosas and 40 scoops of filling, with 40 finished masala dosas and 10 dosas left plain.",
-   "context": "This card explains what happens when the ingredients of a reaction are not in the recipe's proportions."
+   "context": "This card explains what happens when the ingredients of a reaction are not in the recipe's proportions.",
+   "tier": "rec"
   },
   {
    "concept": "Equations from daily life",
@@ -129,7 +135,8 @@
    "perspectives": [],
    "one_view": "These equations are measured and agreed. Real rust and real leaves take many small steps, which the next card explains.",
    "art": "Three panels: a blue gas flame, a rusty gate and a leaf in sunlight, each with its balanced equation written beneath.",
-   "context": "This card applies balancing to three reactions a child sees every day."
+   "context": "This card applies balancing to three reactions a child sees every day.",
+   "tier": "opt"
   },
   {
    "concept": "What equations leave out",
@@ -143,7 +150,8 @@
    "perspectives": [],
    "one_view": "What an equation shows and leaves out is a matter of definition.",
    "art": "A balanced equation on a blackboard with three sticky notes beside it reading 'How fast?', 'What steps?' and 'How much heat?'",
-   "context": "This card sets the limits of what a balanced equation can say."
+   "context": "This card sets the limits of what a balanced equation can say.",
+   "tier": "opt"
   },
   {
    "concept": "Counting by weighing",
@@ -157,7 +165,8 @@
    "perspectives": [],
    "one_view": "Counting by weighing is ordinary arithmetic.",
    "art": "A bank clerk pouring coins onto a scale, and beside her a chemist pouring black powder onto a balance in the same way.",
-   "context": "This card explains why chemists weigh substances in order to count atoms."
+   "context": "This card explains why chemists weigh substances in order to count atoms.",
+   "tier": "rec"
   },
   {
    "concept": "Relative atomic mass",
@@ -172,7 +181,8 @@
    "perspectives": [],
    "one_view": "Relative atomic masses are measured very precisely and agreed, and IUPAC publishes them.",
    "art": "A balance with one black ball marked C on one pan and twelve tiny white balls marked H on the other, level.",
-   "context": "This card gives the atomic masses that turn a weighing into a count."
+   "context": "This card gives the atomic masses that turn a weighing into a count.",
+   "tier": "opt"
   },
   {
    "concept": "The mole",
@@ -194,7 +204,8 @@
     }
    ],
    "art": "A row of counting words on jars: 'pair 2', 'dozen 12', 'gross 144', and a huge jar labelled 'mole' with a number that runs off the label.",
-   "context": "This card introduces the mole as the chemist's counting word."
+   "context": "This card introduces the mole as the chemist's counting word.",
+   "tier": "req"
   },
   {
    "concept": "How big is a mole?",
@@ -208,7 +219,8 @@
    "perspectives": [],
    "one_view": "These are sums done from a measured number.",
    "art": "A tumbler with a small pool of water at the bottom, and a thought-bubble showing the whole Earth crowded with people counting.",
-   "context": "This card gives a feel for how large the mole is and what that says about atoms."
+   "context": "This card gives a feel for how large the mole is and what that says about atoms.",
+   "tier": "rec"
   },
   {
    "concept": "How the number was found",
@@ -230,7 +242,8 @@
     }
    ],
    "art": "A microscope view of specks in water with zig-zag paths drawn behind them, and a notebook with the same number circled several times.",
-   "context": "This card tells how the size of the mole was measured and how that settled an argument about atoms."
+   "context": "This card tells how the size of the mole was measured and how that settled an argument about atoms.",
+   "tier": "opt"
   },
   {
    "concept": "Equations in moles and grams",
@@ -245,7 +258,8 @@
    "perspectives": [],
    "one_view": "This is arithmetic built on measured atomic masses.",
    "art": "A kitchen scale showing 4 g and another showing 32 g, with an arrow to a third showing 36 g and a drop of water above it.",
-   "context": "This card joins the balanced equation and the mole, so that a recipe in atoms becomes a recipe in grams."
+   "context": "This card joins the balanced equation and the mole, so that a recipe in atoms becomes a recipe in grams.",
+   "tier": "req"
   },
   {
    "concept": "Concentration",
@@ -260,7 +274,8 @@
    "perspectives": [],
    "one_view": "Concentration is a count of how much is dissolved in how much, so there is only one honest way to state it. Only the unit changes, such as grams in a litre, per cent or moles in a litre.",
    "art": "A small tumbler and a bucket, each with the same pinch of salt drawn as dots, crowded in the tumbler and scattered in the bucket.",
-   "context": "This card explains what it means for a solution to be strong or weak."
+   "context": "This card explains what it means for a solution to be strong or weak.",
+   "tier": "rec"
   },
   {
    "concept": "Parts per million",
@@ -274,7 +289,8 @@
    "perspectives": [],
    "one_view": "Parts per million is a defined way of writing a proportion.",
    "art": "A calendar with eleven and a half days shaded and one tiny tick mark labelled 'one second = 1 ppm'.",
-   "context": "This card introduces parts per million and gives a way to picture it."
+   "context": "This card introduces parts per million and gives a way to picture it.",
+   "tier": "opt"
   },
   {
    "concept": "Tiny amounts, big effects",
@@ -296,7 +312,8 @@
     }
    ],
    "art": "A hand pump with a small test strip held beside a colour chart, and a graph of a rising line labelled 280 to 420 ppm.",
-   "context": "This card shows why such small concentrations are worth measuring, with examples from India."
+   "context": "This card shows why such small concentrations are worth measuring, with examples from India.",
+   "tier": "opt"
   },
   {
    "concept": "Dilution has a floor",
@@ -310,7 +327,8 @@
    "perspectives": [],
    "one_view": "This is arithmetic that follows from the measured Avogadro number. What it means for remedies made by extreme dilution is argued, and that argument is given under 'Challenging views'.",
    "art": "A staircase of 24 small cups going down, with dots thinning out step by step until the last cup holds a single dot or none.",
-   "context": "This card shows that dilution cannot go on for ever, because molecules come in whole numbers."
+   "context": "This card shows that dilution cannot go on for ever, because molecules come in whole numbers.",
+   "tier": "opt"
   },
   {
    "concept": "Detection limits",
@@ -324,7 +342,8 @@
    "perspectives": [],
    "one_view": "Detection limits are a standard and agreed part of measurement.",
    "art": "A lab report with the line 'Arsenic: below 1 ppb' circled, beside a glass of clear water.",
-   "context": "This card explains what a laboratory really means when it reports that nothing was found."
+   "context": "This card explains what a laboratory really means when it reports that nothing was found.",
+   "tier": "opt"
   },
   {
    "concept": "Seeing single atoms",
@@ -338,7 +357,8 @@
    "perspectives": [],
    "one_view": "These instruments and their results are well established.",
    "art": "A sharp needle tip hovering over a flat surface on which small bumps spell three letters.",
-   "context": "This card shows that atoms, once counted only by weighing, are now also counted one at a time."
+   "context": "This card shows that atoms, once counted only by weighing, are now also counted one at a time.",
+   "tier": "opt"
   }
  ],
  "agreed": [

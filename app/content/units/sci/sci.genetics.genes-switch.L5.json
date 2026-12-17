@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "That grown cells keep their full DNA has been shown in plants and animals many times. The exceptions are given in the next card.",
    "art": "A carrot with one tiny cell lifted out of the root, an arrow to a dish, and an arrow from the dish to a whole leafy carrot plant.",
-   "context": "This card gives the proof that a cell doing one job still carries the instructions for every other job."
+   "context": "This card gives the proof that a cell doing one job still carries the instructions for every other job.",
+   "tier": "req"
   },
   {
    "concept": "'The same DNA in every cell' is nearly true, and the exceptions are worth knowing",
@@ -48,7 +49,8 @@
    "perspectives": [],
    "one_view": "These exceptions are measured facts. They are given here so that the simple rule is not taught as if it had no edges.",
    "art": "Three small cells in a row: a red blood cell with no nucleus, a defence cell with scissors beside one gene, and two skin cells with one differing letter marked.",
-   "context": "This card names the cells that do not carry the same DNA as the rest, so that the main rule is stated honestly."
+   "context": "This card names the cells that do not carry the same DNA as the rest, so that the main rule is stated honestly.",
+   "tier": "req"
   },
   {
    "concept": "A gene is 'on' when the cell is copying that gene into RNA",
@@ -62,7 +64,8 @@
    "perspectives": [],
    "one_view": "Which genes are copied in which cells can be measured directly, and scientists agree on the method.",
    "art": "Two cells with the same row of numbered genes, different genes lit up in each, and small RNA strands rising from the lit genes.",
-   "context": "This card says exactly what 'on' and 'off' mean for a gene."
+   "context": "This card says exactly what 'on' and 'off' mean for a gene.",
+   "tier": "req"
   },
   {
    "concept": "Switches sit on the DNA beside a gene, and some sit far away",
@@ -76,7 +79,8 @@
    "perspectives": [],
    "one_view": "Distant switches and DNA loops have been mapped in many labs. The lactase switch is one of the best studied.",
    "art": "A DNA thread bent into a loop so that a small marked switch touches a gene far along the thread, with a protein clamp holding the two together.",
-   "context": "This card shows that the control of a gene can lie far from the gene, using the gene that digests milk."
+   "context": "This card shows that the control of a gene can lie far from the gene, using the gene that digests milk.",
+   "tier": "req"
   },
   {
    "concept": "DNA is wound on spools, and a tightly wound gene cannot be read",
@@ -90,7 +94,8 @@
    "perspectives": [],
    "one_view": "The spools and their tags have been seen with X-rays and microscopes, and their effects on genes are measured.",
    "art": "A thread wound around a row of small round spools, tightly bunched on the left with a closed lock, and loosely spaced on the right with an open book.",
-   "context": "This card explains the first way a cell keeps genes closed: by packing the DNA."
+   "context": "This card explains the first way a cell keeps genes closed: by packing the DNA.",
+   "tier": "req"
   },
   {
    "concept": "Small marks on the DNA letters themselves keep a gene shut, and the marks are copied when the cell divides",
@@ -104,7 +109,8 @@
    "perspectives": [],
    "one_view": "That methyl marks are copied at cell division and keep genes closed is well measured. What the word 'epigenetics' should cover is a matter of usage.",
    "art": "A short stretch of DNA letters with small flags stuck on several C letters near a gene, and below it two daughter strands each carrying the same flags.",
-   "context": "This card explains the second way a cell keeps genes closed, and how the cell's kind is remembered through divisions."
+   "context": "This card explains the second way a cell keeps genes closed, and how the cell's kind is remembered through divisions.",
+   "tier": "req"
   },
   {
    "concept": "In female mammals each cell shuts down one whole X chromosome, and a tortoiseshell cat's coat shows this",
@@ -119,7 +125,8 @@
    "perspectives": [],
    "one_view": "Mary Lyon's proposal has been confirmed in many mammals, including people. Many textbooks still call it 'lyonisation' in her honour.",
    "art": "A tortoiseshell cat with orange and black patches, and beside her two magnified cells, one with the 'orange' X open and the 'black' X bundled shut, the other the opposite way.",
-   "context": "This card shows gene switching that you can see with your own eyes on a cat's coat."
+   "context": "This card shows gene switching that you can see with your own eyes on a cat's coat.",
+   "tier": "req"
   },
   {
    "concept": "Food can work the switches: the yellow mice and their brown pups",
@@ -133,7 +140,8 @@
    "perspectives": [],
    "one_view": "The mouse result has been repeated. How much the same thing happens in people is less clear, and comes in a later card.",
    "art": "Two mouse families: one with a yellow, round pup, the other with a brown, slim pup, and a small label showing that both pups carry the same gene.",
-   "context": "This card gives the clearest experiment showing that food can change which genes are marked shut."
+   "context": "This card gives the clearest experiment showing that food can change which genes are marked shut.",
+   "tier": "rec"
   },
   {
    "concept": "Heat can work the switches: for many turtles the nest decides the sex",
@@ -147,7 +155,8 @@
    "perspectives": [],
    "one_view": "Nest temperature and sex have been measured in many kinds of turtle. The gene that senses temperature is known in a few kinds only.",
    "art": "A cut-away view of a sandy beach with two nests of round eggs, one in sun marked with a thermometer reading high, one in shade reading lower.",
-   "context": "This card shows temperature switching genes, using turtles who nest on India's coast."
+   "context": "This card shows temperature switching genes, using turtles who nest on India's coast.",
+   "tier": "rec"
   },
   {
    "concept": "Plants remember winter by closing one gene for months",
@@ -169,7 +178,8 @@
     }
    ],
    "art": "A small plant shown in four seasons: leafy in autumn, under frost in winter with a tiny lock closing on a gene, and flowering in spring with the lock still closed.",
-   "context": "This card shows a plant storing a memory of cold by closing a gene, and gives two ways of describing that."
+   "context": "This card shows a plant storing a memory of cold by closing a gene, and gives two ways of describing that.",
+   "tier": "opt"
   },
   {
    "concept": "A crowd can work the switches: one locust, two bodies",
@@ -183,7 +193,8 @@
    "perspectives": [],
    "one_view": "That the two forms are one kind of locust, changed by crowding, is settled. Exactly which marks on the DNA take part is still being worked out.",
    "art": "A single green locust on a twig on the left, and on the right a dense group of black-and-yellow locusts, with an equals sign between their DNA ladders.",
-   "context": "This card shows crowding changing gene use so strongly that one insect was once taken for two."
+   "context": "This card shows crowding changing gene use so strongly that one insect was once taken for two.",
+   "tier": "opt"
   },
   {
    "concept": "Care can work the switches in rat pups, and people should be slow to apply this to human families",
@@ -204,7 +215,8 @@
     }
    ],
    "art": "Two rat mothers with pups, an arrow showing two pups being swapped between the nests, and a small brain diagram with a gene marked open or shut.",
-   "context": "This card gives a famous rat experiment on care and genes, and the reasons to be careful before applying it to people."
+   "context": "This card gives a famous rat experiment on care and genes, and the reasons to be careful before applying it to people.",
+   "tier": "rec"
   },
   {
    "concept": "Food before birth leaves traces that can be read sixty years later",
@@ -226,7 +238,8 @@
     }
    ],
    "art": "A time line from 1944 to 2008 with a pregnant woman at one end, a sixty-year-old person at the other, and a strand of DNA with one mark missing drawn above the line.",
-   "context": "This card gives the human evidence that conditions before birth leave lasting marks, and says what that evidence cannot prove."
+   "context": "This card gives the human evidence that conditions before birth leave lasting marks, and says what that evidence cannot prove.",
+   "tier": "opt"
   },
   {
    "concept": "Identical twins begin with the same marks and drift apart, and the drift is steady enough to tell age",
@@ -240,7 +253,8 @@
    "perspectives": [],
    "one_view": "The drift between twins and the age pattern in marks have both been measured many times. What sets the pace of the age pattern is not known.",
    "art": "Two identical babies with matching rows of flags on their DNA, and the same pair as older adults with several flags now different.",
-   "context": "This card shows that marks change through a whole lifetime, by comparing identical twins."
+   "context": "This card shows that marks change through a whole lifetime, by comparing identical twins.",
+   "tier": "opt"
   },
   {
    "concept": "Before a new generation begins, most marks are wiped away",
@@ -254,7 +268,8 @@
    "perspectives": [],
    "one_view": "The two rounds of wiping in mammals have been measured directly. How a few genes escape is partly understood.",
    "art": "A strand of DNA covered in small flags passing through a doorway marked 'wipe', and coming out nearly bare with only two or three flags left.",
-   "context": "This card explains why most marks made during an animal's lifetime are not passed on."
+   "context": "This card explains why most marks made during an animal's lifetime are not passed on.",
+   "tier": "opt"
   },
   {
    "concept": "Three generations can be inside one body, so only the fourth can prove that a mark was inherited",
@@ -268,7 +283,8 @@
    "perspectives": [],
    "one_view": "This is a matter of counting who was present, and scientists on every side of the argument accept it.",
    "art": "A pregnant mouse drawn in outline, with a pup inside her, and inside the pup a few tiny dots labelled 'future eggs', numbered 1, 2 and 3, and a fourth mouse outside numbered 4.",
-   "context": "This card gives the counting rule needed to tell a direct effect from real inheritance of marks."
+   "context": "This card gives the counting rule needed to tell a direct effect from real inheritance of marks.",
+   "tier": "opt"
   },
   {
    "concept": "Do marks pass to later generations? In plants yes, in small worms yes, in mammals scientists disagree",
@@ -294,7 +310,8 @@
     }
    ],
    "art": "Three columns headed with a flower, a small worm and a mouse, each showing a chain of generations, with the marks drawn firmly in the first two columns and fading with a question mark in the third.",
-   "context": "This card lays out the evidence, kingdom by kingdom, on whether gene marks can be inherited."
+   "context": "This card lays out the evidence, kingdom by kingdom, on whether gene marks can be inherited.",
+   "tier": "opt"
   },
   {
    "concept": "An old idea, a tail-cutting test and a warning from history",
@@ -308,7 +325,8 @@
    "perspectives": [],
    "one_view": "These events are well recorded. They are given because the history shows what happens when an idea about inheritance is decided by power and not by tests.",
    "art": "An old drawing of a giraffe reaching for leaves on one side, a row of mice with tails on the other, and between them a shelf of labelled seed jars.",
-   "context": "This card gives the history behind the argument about inherited changes, and a warning about deciding science by force."
+   "context": "This card gives the history behind the argument about inherited changes, and a warning about deciding science by force.",
+   "tier": "opt"
   },
   {
    "concept": "Doctors are learning to read and change the marks",
@@ -321,7 +339,8 @@
    "perspectives": [],
    "one_view": "The medicines and maps are established. The warning about tests sold to the public is shared by the scientists who built the age clocks.",
    "art": "A hospital drip bag beside a strand of DNA, with small flags lifting off a gene and the gene lighting up.",
-   "context": "This card shows how knowledge of gene marks is used in medicine, and warns about tests that claim too much."
+   "context": "This card shows how knowledge of gene marks is used in medicine, and warns about tests that claim too much.",
+   "tier": "opt"
   }
  ],
  "agreed": [

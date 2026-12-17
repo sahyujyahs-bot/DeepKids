@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "The places of rods and cones in the eye have been mapped under the microscope, and the effect is measured. There is one view.",
    "art": "A cut-away eye with a small central spot marked 'cones only' and the area round it marked 'rods', and two rays from a star, one landing on each.",
-   "context": "This card explains the trick you test in this lesson: why looking away helps you see a faint light."
+   "context": "This card explains the trick you test in this lesson: why looking away helps you see a faint light.",
+   "tier": "req"
   },
   {
    "concept": "The magnitude scale gives each star a number for brightness, and it runs backwards",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "The scale is an agreed convention with an exact rule. There is one view.",
    "art": "A row of six dots from large to tiny labelled 1 to 6, with Sirius and Venus drawn larger to the left and labelled with minus numbers.",
-   "context": "This card gives the number scale for brightness and shows how to rate your own sky with it."
+   "context": "This card gives the number scale for brightness and shows how to rate your own sky with it.",
+   "tier": "req"
   },
   {
    "concept": "City lights hide most of the stars, and the sky is getting brighter each year",
@@ -63,7 +65,8 @@
    "perspectives": [],
    "one_view": "The measurements are published and agreed. What to do about street lighting is a matter of choices, which towns make differently.",
    "art": "Two views of the same patch of sky: over a lit city with a dozen stars, and over a dark hill with hundreds of stars and the Milky Way.",
-   "context": "This card explains why a city sky shows few stars, and gives the measurements of how fast the glow is growing."
+   "context": "This card explains why a city sky shows few stars, and gives the measurements of how fast the glow is growing.",
+   "tier": "req"
   },
   {
    "concept": "The Sun, the Moon and every planet keep to one band across the sky",
@@ -78,7 +81,8 @@
    "perspectives": [],
    "one_view": "That the planets keep to this band is observed every night and explained by the flat shape of the solar system. There is one view.",
    "art": "A side view of the solar system as a flat plate with marbles on it, and beside it the night sky with the Moon and three planets lying on one curved dotted line.",
-   "context": "This card gives the first rule for finding any planet: look along one band of the sky."
+   "context": "This card gives the first rule for finding any planet: look along one band of the sky.",
+   "tier": "req"
   },
   {
    "concept": "Five planets can be seen without a telescope, and each has an old Indian name",
@@ -92,7 +96,8 @@
    "perspectives": [],
    "one_view": "Which points of light are planets is settled, and anyone can check it over a few weeks. There is one view.",
    "art": "A dusk sky over rooftops with the Moon and two labelled planets on a dotted band, and ordinary stars scattered away from the band.",
-   "context": "This card names the five planets you can see by eye and gives three checks for telling a planet from a star."
+   "context": "This card names the five planets you can see by eye and gives three checks for telling a planet from a star.",
+   "tier": "req"
   },
   {
    "concept": "Venus and Mercury never go far from the Sun in the sky, because their paths lie inside ours",
@@ -106,7 +111,8 @@
    "perspectives": [],
    "one_view": "The limits follow from the sizes of the orbits and match what is seen. There is one view.",
    "art": "A top view of the Sun with the small orbits of Mercury and Venus inside the Earth's orbit, and two sight lines from the Earth touching the edges of Venus's orbit.",
-   "context": "This card explains why Venus and Mercury are only seen near sunset or sunrise."
+   "context": "This card explains why Venus and Mercury are only seen near sunset or sunrise.",
+   "tier": "rec"
   },
   {
    "concept": "Mars, Jupiter and Saturn are brightest when they are opposite the Sun and up all night",
@@ -120,7 +126,8 @@
    "perspectives": [],
    "one_view": "Oppositions are predicted years ahead and seen on time. There is one view.",
    "art": "A top view with the Sun, the Earth and Mars in a straight row, the Earth in the middle, and an arrow showing Mars rising as the Sun sets.",
-   "context": "This card tells when the outer planets are easiest to see, and why."
+   "context": "This card tells when the outer planets are easiest to see, and why.",
+   "tier": "req"
   },
   {
    "concept": "A shooting star is a grain of dust or rock hitting the air at great speed",
@@ -135,7 +142,8 @@
    "perspectives": [],
    "one_view": "The heights and speeds of meteors are measured with cameras and radar from two places at once. There is one view.",
    "art": "A thin curved layer of air above the ground with a tiny grain entering at a slant and a bright streak behind it, with a height label of about 100 kilometres.",
-   "context": "This card says what a shooting star really is, and how high and how fast it is."
+   "context": "This card says what a shooting star really is, and how high and how fast it is.",
+   "tier": "req"
   },
   {
    "concept": "A meteor shower comes on the same dates each year, when the Earth crosses the dust trail of a comet",
@@ -150,7 +158,8 @@
    "perspectives": [],
    "one_view": "The link between showers and the orbits of comets is measured for each main shower. There is one view.",
    "art": "The Earth's round orbit crossing a long oval comet orbit dotted with dust, with the crossing point marked with a date.",
-   "context": "This card explains why meteor showers return on fixed dates and which ones suit India."
+   "context": "This card explains why meteor showers return on fixed dates and which ones suit India.",
+   "tier": "rec"
   },
   {
    "concept": "The meteors of a shower seem to spread from one point, which shows that the grains travel side by side",
@@ -164,7 +173,8 @@
    "perspectives": [],
    "one_view": "The radiant is an effect of perspective, and the side-by-side paths are confirmed by cameras. There is one view.",
    "art": "A night sky with six short meteor trails all pointing back to one marked point, and beside it railway tracks meeting at a far point.",
-   "context": "This card explains why all the meteors of a shower point back to one spot."
+   "context": "This card explains why all the meteors of a shower point back to one spot.",
+   "tier": "rec"
   },
   {
    "concept": "More meteors are seen after midnight, because by then you are on the front of the moving Earth",
@@ -178,7 +188,8 @@
    "perspectives": [],
    "one_view": "The rise in counts through the night is seen in every long record and follows from the Earth's motion. There is one view.",
    "art": "The Earth seen from above with an arrow for its motion along its orbit, dust grains ahead, and two small figures: one on the back side marked evening and one on the front side marked before dawn.",
-   "context": "This card explains why the hours after midnight give the most shooting stars."
+   "context": "This card explains why the hours after midnight give the most shooting stars.",
+   "tier": "opt"
   },
   {
    "concept": "A person with a notebook can still add to the science of meteors",
@@ -192,7 +203,8 @@
    "perspectives": [],
    "one_view": "This is how meteor counts are gathered and corrected today. There is one view.",
    "art": "A child lying on a mat on a terrace with a notebook, a dim red torch and a grown-up beside them, and a meteor trail overhead.",
-   "context": "This card shows how to make a count of meteors that scientists can use."
+   "context": "This card shows how to make a count of meteors that scientists can use.",
+   "tier": "opt"
   },
   {
    "concept": "The Sun burns the back of the eye without any pain, so eclipses are watched only by safe methods",
@@ -215,7 +227,8 @@
     }
    ],
    "art": "A child with their back to the Sun holding a card with a small hole, and a small crescent-shaped spot of light on white paper on the ground.",
-   "context": "This card says why the Sun harms the eye and gives the safe ways to watch an eclipse."
+   "context": "This card says why the Sun harms the eye and gives the safe ways to watch an eclipse.",
+   "tier": "opt"
   },
   {
    "concept": "Why is the sky dark at night? The answer is that the stars have not been shining forever",
@@ -238,7 +251,8 @@
     }
    ],
    "art": "A forest where every sight line ends on a trunk, beside a night sky drawn as shells of stars with the outermost shells left blank and marked 'light not yet arrived'.",
-   "context": "This card takes up an old puzzle about the dark sky and shows what the darkness tells us about the age of the universe."
+   "context": "This card takes up an old puzzle about the dark sky and shows what the darkness tells us about the age of the universe.",
+   "tier": "opt"
   },
   {
    "concept": "The Milky Way is our own galaxy seen from inside, and the farthest thing an eye can see is another galaxy",
@@ -252,7 +266,8 @@
    "perspectives": [],
    "one_view": "That the Milky Way is a galaxy seen from inside, and that Andromeda is another, has been settled since the 1920s. There is one view.",
    "art": "A flat disc galaxy seen edge-on with a small dot marked 'we are here', and beside it a night sky with the pale band of the Milky Way.",
-   "context": "This card explains the pale band of the Milky Way and names the farthest thing a bare eye can see."
+   "context": "This card explains the pale band of the Milky Way and names the farthest thing a bare eye can see.",
+   "tier": "opt"
   },
   {
    "concept": "A constellation need not be made of stars: some peoples read the dark patches",
@@ -274,7 +289,8 @@
     }
    ],
    "art": "The bright band of the Milky Way with a dark shape along it outlined as an emu, her head beside four stars in a cross.",
-   "context": "This card shows that some cultures make sky pictures from dark patches, and use them as a calendar."
+   "context": "This card shows that some cultures make sky pictures from dark patches, and use them as a calendar.",
+   "tier": "opt"
   },
   {
    "concept": "Sailors have crossed open sea by the stars, in the Pacific and off India's coasts",
@@ -288,7 +304,8 @@
    "perspectives": [],
    "one_view": "The methods are recorded by sailors and historians and have been tested on modern voyages. There is one view.",
    "art": "A sailor on a wooden boat at night holding a small board at arm's length on a knotted string, lining it up between the horizon and a star.",
-   "context": "This card shows how sailors of the Indian Ocean and the Pacific used the stars to find their way."
+   "context": "This card shows how sailors of the Indian Ocean and the Pacific used the stars to find their way.",
+   "tier": "opt"
   },
   {
    "concept": "Other animals read the stars too",
@@ -310,7 +327,8 @@
     }
    ],
    "art": "A dung beetle rolling a ball in a straight line under the band of the Milky Way, and a small bird in a round planetarium dome with stars projected above.",
-   "context": "This card shows that birds, beetles and seals have been found to steer by the night sky."
+   "context": "This card shows that birds, beetles and seals have been found to steer by the night sky.",
+   "tier": "opt"
   },
   {
    "concept": "Once in a while a 'new star' appears, and bare eyes have caught it first",
@@ -324,7 +342,8 @@
    "perspectives": [],
    "one_view": "These events are recorded and dated. There is one view.",
    "art": "A man standing outside a telescope dome at night looking up at a faint fuzzy patch of sky with one bright new point in it.",
-   "context": "This card tells of exploding stars that were first noticed by people simply looking up."
+   "context": "This card tells of exploding stars that were first noticed by people simply looking up.",
+   "tier": "opt"
   },
   {
    "concept": "Thousands of new satellites now cross the night sky, and people disagree about whose sky it is",
@@ -350,7 +369,8 @@
     }
    ],
    "art": "A dusk sky with one steady moving point leaving a dotted path, and below it a telescope picture crossed by several straight white streaks.",
-   "context": "This card explains the moving lights seen after dusk and the disagreement about filling the sky with satellites."
+   "context": "This card explains the moving lights seen after dusk and the disagreement about filling the sky with satellites.",
+   "tier": "opt"
   }
  ],
  "agreed": [

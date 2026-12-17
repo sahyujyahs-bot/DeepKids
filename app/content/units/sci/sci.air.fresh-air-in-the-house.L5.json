@@ -42,7 +42,8 @@
     }
    ],
    "art": "A child breathing, with a bar going in marked '21 oxygen, 0.04 carbon dioxide' and a bar coming out marked '16 oxygen, 4 carbon dioxide, water vapour, warmth'.",
-   "context": "This card says what air is made of and how each breath changes it, which is the reason a room needs fresh air."
+   "context": "This card says what air is made of and how each breath changes it, which is the reason a room needs fresh air.",
+   "tier": "req"
   },
   {
    "concept": "Stuffy air is not air that has run out of oxygen",
@@ -65,7 +66,8 @@
     }
    ],
    "art": "Two gauges side by side for a closed bedroom in the morning: an oxygen gauge that has barely moved, and a carbon dioxide gauge that has climbed to five times its starting mark.",
-   "context": "This card corrects a common belief about closed rooms and says what really builds up in the air."
+   "context": "This card corrects a common belief about closed rooms and says what really builds up in the air.",
+   "tier": "req"
   },
   {
    "concept": "Ventilation means swapping the air inside for air from outside",
@@ -80,7 +82,8 @@
    "perspectives": [],
    "one_view": "Ventilation and air changes are agreed measures used by engineers everywhere. How many air changes are enough is argued, and comes up on later cards.",
    "art": "A room shown as a box of grey dots with a stream of blue dots entering one side and a mix of blue and grey leaving the other.",
-   "context": "This card defines ventilation and shows how it is counted."
+   "context": "This card defines ventilation and shows how it is counted.",
+   "tier": "req"
   },
   {
    "concept": "Wind moves air through a room only when there is a way in and a way out",
@@ -95,7 +98,8 @@
    "perspectives": [],
    "one_view": "That air needs both an inlet and an outlet follows from measurements of air pressure, and is agreed.",
    "art": "A house seen from above with wind arrows striking one wall, entering a window, crossing the room and leaving by a window on the opposite wall.",
-   "context": "This card explains why windows are useful, and why two openings do far more than one."
+   "context": "This card explains why windows are useful, and why two openings do far more than one.",
+   "tier": "req"
   },
   {
    "concept": "Warm air rises because the cooler, heavier air around it pushes it up",
@@ -110,7 +114,8 @@
    "perspectives": [],
    "one_view": "The weight of air at different temperatures has been measured precisely, and there is one view on this.",
    "art": "A room in cut-away coloured red near the ceiling and blue near the floor, with a child on a stool reaching up into the red layer.",
-   "context": "This card explains why warm air rises, which the next card uses to explain where ventilators are placed."
+   "context": "This card explains why warm air rises, which the next card uses to explain where ventilators are placed.",
+   "tier": "req"
   },
   {
    "concept": "A ventilator sits high on the wall because that is where the warm, used air collects",
@@ -125,7 +130,8 @@
    "perspectives": [],
    "one_view": "The stack effect is measured and used by building engineers, and there is one view on how it works.",
    "art": "A tall room with a low window and a high ventilator, with cool blue arrows entering low and warm red arrows leaving high.",
-   "context": "This card explains why ventilators are useful in houses and why they are placed near the ceiling."
+   "context": "This card explains why ventilators are useful in houses and why they are placed near the ceiling.",
+   "tier": "req"
   },
   {
    "concept": "A ceiling fan does not cool the air. It cools you",
@@ -148,7 +154,8 @@
     }
    ],
    "art": "A child under a ceiling fan with a thin wavy layer of warm air being swept off the skin, and a wall thermometer showing the same reading with the fan on and off.",
-   "context": "This card explains what a fan really does, and why fans are useful in houses."
+   "context": "This card explains what a fan really does, and why fans are useful in houses.",
+   "tier": "opt"
   },
   {
    "concept": "An exhaust fan pushes used air out, so that other air must come in",
@@ -163,7 +170,8 @@
    "perspectives": [],
    "one_view": "What an exhaust fan does to the air of a room is measured and agreed.",
    "art": "A kitchen with an exhaust fan high in the wall pushing grey air out, and blue arrows entering under the door and through a window.",
-   "context": "This card separates the fan that stirs air from the fan that removes it."
+   "context": "This card separates the fan that stirs air from the fan that removes it.",
+   "tier": "opt"
   },
   {
    "concept": "Burning adds tiny particles to the air, small enough to reach deep into the lungs",
@@ -178,7 +186,8 @@
    "perspectives": [],
    "one_view": "The size of smoke particles and where they go in the body have been measured, and health scientists agree on the main facts.",
    "art": "A human hair drawn very large with about thirty tiny dots lined across its width, and an inset of lungs with dots reaching the smallest branches.",
-   "context": "This card explains what smoke is and why the smallest particles in it matter most."
+   "context": "This card explains what smoke is and why the smallest particles in it matter most.",
+   "tier": "req"
   },
   {
    "concept": "The chulha: the person who cooks breathes the most smoke",
@@ -201,7 +210,8 @@
     }
    ],
    "art": "A village kitchen in cut-away with a clay chulha, smoke filling the upper half of the room, and beside it the same kitchen with a chimney pipe carrying the smoke out through the roof.",
-   "context": "This card looks at cooking smoke from chulhas, who breathes it, and the Indian scientists and engineers who worked on it."
+   "context": "This card looks at cooking smoke from chulhas, who breathes it, and the Indian scientists and engineers who worked on it.",
+   "tier": "rec"
   },
   {
    "concept": "Carbon monoxide: a gas from burning that has no smell and takes the place of oxygen in the blood",
@@ -216,7 +226,8 @@
    "perspectives": [],
    "one_view": "How carbon monoxide acts on the blood has been measured since the work of Claude Bernard in the 1850s, and there is one view.",
    "art": "A closed room with a glowing coal sigri and no smoke visible, with a small picture of a red blood cell where grey dots have taken the seats meant for blue oxygen dots.",
-   "context": "This card names the most dangerous gas from burning indoors and gives the safety rule that follows from it."
+   "context": "This card names the most dangerous gas from burning indoors and gives the safety rule that follows from it.",
+   "tier": "opt"
   },
   {
    "concept": "Small fires count too: incense, mosquito coils and the gas flame",
@@ -239,7 +250,8 @@
     }
    ],
    "art": "A bedroom at night with a glowing mosquito coil on the floor and shut windows, beside the same room with a mosquito net over the bed and the window open.",
-   "context": "This card shows that small things burning indoors add to the air as well, and how to keep using them with less harm."
+   "context": "This card shows that small things burning indoors add to the air as well, and how to keep using them with less harm.",
+   "tier": "opt"
   },
   {
    "concept": "Damp air that cannot leave feeds mould and dust mites",
@@ -254,7 +266,8 @@
    "perspectives": [],
    "one_view": "The link between damp, mould and mites has been measured in many homes, and scientists agree on it.",
    "art": "A bathroom ceiling corner with a dark mould patch, and a balcony with mattresses and pillows spread out in bright sunshine.",
-   "context": "This card adds water vapour to the list of things ventilation removes, and shows who grows when it stays."
+   "context": "This card adds water vapour to the list of things ventilation removes, and shows who grows when it stays.",
+   "tier": "opt"
   },
   {
    "concept": "Germs float in room air, and fresh air thins them out",
@@ -277,7 +290,8 @@
     }
    ],
    "art": "Two classrooms: one with shut windows and a cloud of tiny dots hanging in the air, one with windows open on two sides and only a few dots left.",
-   "context": "This card shows that ventilation also thins out germs, and tells how scientists argued about this very recently."
+   "context": "This card shows that ventilation also thins out germs, and tells how scientists argued about this very recently.",
+   "tier": "rec"
   },
   {
    "concept": "A courtyard moves air through a traditional house: hot air rises out by day, and cool air sinks in at night",
@@ -300,7 +314,8 @@
     }
    ],
    "art": "A Kerala house in cut-away with four tiled roofs sloping to a central open courtyard, red arrows rising from the courtyard by day and blue arrows sinking into it by night.",
-   "context": "This card describes how a courtyard keeps air moving through a traditional Indian house."
+   "context": "This card describes how a courtyard keeps air moving through a traditional Indian house.",
+   "tier": "rec"
   },
   {
    "concept": "A jaali lets air through and keeps sun and glare out",
@@ -323,7 +338,8 @@
     }
    ],
    "art": "A carved stone jaali with sunlight breaking into small patches on the floor behind it and thin streams of air passing through the holes.",
-   "context": "This card explains what a jaali does, and corrects a popular claim about how it cools."
+   "context": "This card explains what a jaali does, and corrects a popular claim about how it cools.",
+   "tier": "opt"
   },
   {
    "concept": "A wind catcher is a tower that turns wind down into the house",
@@ -338,7 +354,8 @@
    "perspectives": [],
    "one_view": "How wind towers work has been measured in standing buildings in Iran and the Gulf, and engineers agree on it.",
    "art": "A flat-roofed desert house with a tall slotted tower, blue arrows entering one side of the tower and flowing down into a room, red arrows rising out the other side.",
-   "context": "This card describes the wind catcher, a ventilation tower used from Iran to Sindh, and India's own khus mats."
+   "context": "This card describes the wind catcher, a ventilation tower used from Iran to Sindh, and India's own khus mats.",
+   "tier": "opt"
   },
   {
    "concept": "Termites and honeybees ventilate their homes too",
@@ -361,7 +378,8 @@
     }
    ],
    "art": "A tall ridged termite mound in cut-away with a thick central shaft and thin outer ridges, with arrows rising in the ridges and sinking in the centre, and bees fanning at a hive entrance.",
-   "context": "This card shows that other animals solve the same problem of stale air, and how scientists changed their minds about termite mounds."
+   "context": "This card shows that other animals solve the same problem of stale air, and how scientists changed their minds about termite mounds.",
+   "tier": "opt"
   },
   {
    "concept": "Is outdoor air always fresh? When the street is smokier than the room, experts disagree about opening windows",
@@ -387,7 +405,8 @@
     }
    ],
    "art": "A window drawn in the middle with a smoggy street on one side and a room with people and a cooking pot on the other, and a question mark on the window handle.",
-   "context": "This card questions the lesson's own word 'fresh', and gives the different advice experts offer when outdoor air is polluted."
+   "context": "This card questions the lesson's own word 'fresh', and gives the different advice experts offer when outdoor air is polluted.",
+   "tier": "opt"
   },
   {
    "concept": "Do houseplants clean the air of a room? A famous test said yes, and later sums said hardly at all",
@@ -409,7 +428,8 @@
     }
    ],
    "art": "A sealed glass box with one plant and a falling line on a small graph, beside an ordinary room where a hundred potted plants cover the floor and a single open window is circled.",
-   "context": "This card tests a popular belief about indoor plants against the measurements."
+   "context": "This card tests a popular belief about indoor plants against the measurements.",
+   "tier": "opt"
   }
  ],
  "agreed": [

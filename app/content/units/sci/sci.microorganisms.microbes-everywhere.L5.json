@@ -160,7 +160,8 @@
     "A dog who lives in your home leaves visitors on your skin every day. Some of them may settle."
    ],
    "perspectives": [],
-   "art": "A zoomed-in patch of skin with dots living deep in a pore, labelled residents, and loose dots on the surface, labelled visitors."
+   "art": "A zoomed-in patch of skin with dots living deep in a pore, labelled residents, and loose dots on the surface, labelled visitors.",
+   "tier": "req"
   },
   {
    "concept": "Your skin is three kinds of land: dry, damp and oily",
@@ -173,7 +174,8 @@
     "Your forearm is dry. Fewer bacteria live there, but they are of many different kinds."
    ],
    "perspectives": [],
-   "art": "A body outline coloured in three colours: yellow for oily places, blue for damp places and brown for dry places."
+   "art": "A body outline coloured in three colours: yellow for oily places, blue for damp places and brown for dry places.",
+   "tier": "req"
   },
   {
    "concept": "Children's skin and grown-ups' skin hold different residents",
@@ -186,7 +188,8 @@
     "A baby, a ten-year-old and a grandmother in one home each carry a different skin community."
    ],
    "perspectives": [],
-   "art": "Three faces side by side, a small child, a teenager and a grown-up, with more and more shine drawn on the forehead."
+   "art": "Three faces side by side, a small child, a teenager and a grown-up, with more and more shine drawn on the forehead.",
+   "tier": "opt"
   },
   {
    "concept": "Why the potato slice shows only some of them",
@@ -199,7 +202,8 @@
     "About three in ten of the kinds of microbes known from the human mouth have never been grown in a laboratory."
    ],
    "perspectives": [],
-   "art": "A potato slice with a few spots beside a strip of DNA letters listing many more names, with a question mark between them."
+   "art": "A potato slice with a few spots beside a strip of DNA letters listing many more names, with a question mark between them.",
+   "tier": "opt"
   },
   {
    "concept": "The mouth: several habitats within one hand's width",
@@ -212,7 +216,8 @@
     "Bacteria on the cheek are swallowed as the cheek cells they sit on come loose."
    ],
    "perspectives": [],
-   "art": "A cut-away of a mouth with the tongue, a tooth, the cheek and the gum edge each labelled, and a different pattern of dots on each."
+   "art": "A cut-away of a mouth with the tongue, a tooth, the cheek and the gum edge each labelled, and a different pattern of dots on each.",
+   "tier": "req"
   },
   {
    "concept": "From the stomach to the large intestine: acid, speed and no oxygen",
@@ -225,7 +230,8 @@
     "Much of the gas a person passes is made by gut microbes as they break down fibre."
    ],
    "perspectives": [],
-   "art": "A food tube drawn from mouth to large intestine, with very few dots in the stomach, more in the small intestine and a dense crowd in the large intestine."
+   "art": "A food tube drawn from mouth to large intestine, with very few dots in the stomach, more in the small intestine and a dense crowd in the large intestine.",
+   "tier": "opt"
   },
   {
    "concept": "Places with few microbes, or none",
@@ -238,7 +244,8 @@
     "The inside of a healthy muscle has no microbes at all."
    ],
    "perspectives": [],
-   "art": "An outline of a body with the skin and food tube marked with dots, and the heart, muscles and brain left clear."
+   "art": "An outline of a body with the skin and food tube marked with dots, and the heart, muscles and brain left clear.",
+   "tier": "opt"
   },
   {
    "concept": "A newborn is new land: where your microbes came from",
@@ -251,7 +258,8 @@
     "By about three years old, a child's gut community looks much like a grown-up's."
    ],
    "perspectives": [],
-   "art": "A strip of four panels: a newborn with one kind of dot all over, a baby drinking milk, a baby eating rice, and a three-year-old with many kinds of dots in the belly."
+   "art": "A strip of four panels: a newborn with one kind of dot all over, a baby drinking milk, a baby eating rice, and a three-year-old with many kinds of dots in the belly.",
+   "tier": "req"
   },
   {
    "concept": "Holding the space: how residents keep newcomers out",
@@ -264,7 +272,8 @@
     "After a course of antibiotics some people get a sore white coating in the mouth. A yeast who was already there has multiplied, because the bacteria around the yeast were killed."
    ],
    "perspectives": [],
-   "art": "Two grids side by side: one full of small grains with a bean bouncing off, and one nearly empty with beans spreading across."
+   "art": "Two grids side by side: one full of small grains with a bean bouncing off, and one nearly empty with beans spreading across.",
+   "tier": "req"
   },
   {
    "concept": "Most microbes are harmless: counting the kinds",
@@ -277,7 +286,8 @@
     "Of the microbes who do live on us, a few are helpers, a few are sometimes harmful, and many are passengers who neither help nor harm."
    ],
    "perspectives": [],
-   "art": "A long row of small squares coloured green with a short row of red squares beside it, to compare harmless kinds with harmful kinds."
+   "art": "A long row of small squares coloured green with a short row of red squares beside it, to compare harmless kinds with harmful kinds.",
+   "tier": "req"
   },
   {
    "concept": "Helper, passenger or trouble: the same microbe in a different place",
@@ -290,7 +300,8 @@
     "The bacteria who make acid on teeth do little harm in a thin film. In a thick film fed with sweets all day, they cause holes."
    ],
    "perspectives": [],
-   "art": "The same rod-shaped bacterium drawn twice, once in a gut marked with a green tick and once in a bladder marked with a red cross."
+   "art": "The same rod-shaped bacterium drawn twice, once in a gut marked with a green tick and once in a bladder marked with a red cross.",
+   "tier": "rec"
   },
   {
    "concept": "What an antibiotic does to the residents",
@@ -303,7 +314,8 @@
     "An antibiotic cream on a small skin infection reaches far fewer residents than a tablet that travels through the whole gut."
    ],
    "perspectives": [],
-   "art": "Three drawings of the same gut: crowded with many kinds of dots, thinned out during the medicine, and nearly full again four weeks later with a few kinds missing."
+   "art": "Three drawings of the same gut: crowded with many kinds of dots, thinned out during the medicine, and nearly full again four weeks later with a few kinds missing.",
+   "tier": "rec"
   },
   {
    "concept": "People who live together share microbes, and so do their dogs",
@@ -316,7 +328,8 @@
     "When you leave a room, some of your bacteria stay behind on the chair and in the dust."
    ],
    "perspectives": [],
-   "art": "A family of four and a dog on a sofa, with thin dotted lines linking their hands, the dog's fur and the cushions."
+   "art": "A family of four and a dog on a sofa, with thin dotted lines linking their hands, the dog's fur and the cushions.",
+   "tier": "opt"
   },
   {
    "concept": "Other animals and their partners",
@@ -329,7 +342,8 @@
     "A bobtail squid without her light-making bacteria casts a shadow on a moonlit night."
    ],
    "perspectives": [],
-   "art": "An elephant calf reaching with her trunk towards fresh dung beside her mother, and a small glowing squid in a corner of the picture."
+   "art": "An elephant calf reaching with her trunk towards fresh dung beside her mother, and a small glowing squid in a corner of the picture.",
+   "tier": "rec"
   },
   {
    "concept": "Bacteria sense their neighbours and act together",
@@ -342,7 +356,8 @@
     "A bacterium in the gut swims towards a sugar and away from an acid."
    ],
    "perspectives": [],
-   "art": "Many small bacteria in a pouch passing tiny dots to each other, with a light bulb drawn above the whole crowd."
+   "art": "Many small bacteria in a pouch passing tiny dots to each other, with a light bulb drawn above the whole crowd.",
+   "tier": "opt"
   },
   {
    "concept": "Animals have always lived among bacteria",
@@ -355,7 +370,8 @@
     "A human baby, an elephant calf and a squid hatchling each gather microbes in the first hours and days of life."
    ],
    "perspectives": [],
-   "art": "A long timeline with bacteria along almost all of it and a small section at the end where animals appear, each animal carrying dots."
+   "art": "A long timeline with bacteria along almost all of it and a small section at the end where animals appear, each animal carrying dots.",
+   "tier": "opt"
   },
   {
    "concept": "Is the stomach bacterium an enemy or an old companion?",
@@ -381,7 +397,8 @@
      "explanation": "The asthma finding is a link between two things, which is not proof that one causes the other. Children who carry the bacterium may differ in other ways, such as growing up in larger families. More careful studies are needed before anyone is left untreated."
     }
    ],
-   "art": "A spiral-shaped bacterium tucked into the mucus layer of a stomach wall, with a question mark above."
+   "art": "A spiral-shaped bacterium tucked into the mucus layer of a stomach wall, with a question mark above.",
+   "tier": "opt"
   }
  ],
  "agreed": [

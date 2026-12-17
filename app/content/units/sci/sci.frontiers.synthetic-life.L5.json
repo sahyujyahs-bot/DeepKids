@@ -178,7 +178,8 @@
    "perspectives": [],
    "art": "Four small drawings in a row: a neem tree, a cow, a mushroom and a round bacterium, with a stone drawn apart from them.",
    "context": "This is the first card, and it says what life means in this lesson, before anything is built.",
-   "one_view": "There is no second view about what living things do. Where views differ is the exact definition of life, and this card says plainly that science has none."
+   "one_view": "There is no second view about what living things do. Where views differ is the exact definition of life, and this card says plainly that science has none.",
+   "tier": "req"
   },
   {
    "concept": "Every living being is made of cells",
@@ -192,7 +193,8 @@
    "art": "A large round cell drawn in cross-section: the membrane as a ring, water inside, and small machine shapes working.",
    "context": "This card gives the cell, which every later card needs.",
    "definition": "A cell is a tiny bag with a skin around it, and is the smallest part of a living being that is alive by itself.",
-   "one_view": "Biologists agree that living beings are made of cells, so there is one view here."
+   "one_view": "Biologists agree that living beings are made of cells, so there is one view here.",
+   "tier": "req"
   },
   {
    "concept": "DNA, a gene and a genome",
@@ -206,7 +208,8 @@
    "art": "A long twisted ladder of DNA with the letters A, C, G and T along it, one short stretch marked gene, and the whole loop marked genome.",
    "context": "This card gives the three words, DNA, gene and genome, that the rest of the lesson uses.",
    "definition": "DNA is the long molecule that carries a living being's instructions; one instruction is a gene, and all of them together are the genome.",
-   "one_view": "These meanings are agreed by all biologists, so there is one view here."
+   "one_view": "These meanings are agreed by all biologists, so there is one view here.",
+   "tier": "req"
   },
   {
    "concept": "What synthetic means, and three jobs that go by one name",
@@ -220,7 +223,8 @@
    "art": "Three panels: a single gene moving between two cells, a genome being rewritten letter by letter, and a machine making a long DNA strand.",
    "context": "This card sorts the jobs that news reports mix up, so the next cards can take them one at a time.",
    "definition": "Synthetic biology covers three jobs: moving a gene, rewriting a genome, and making a genome from chemicals.",
-   "one_view": "This card only sorts the work into kinds. The arguments come later, over what each kind should be allowed to do."
+   "one_view": "This card only sorts the work into kinds. The arguments come later, over what each kind should be allowed to do.",
+   "tier": "req"
   },
   {
    "concept": "Job one, moving a gene: insulin, and a factory in Bengaluru",
@@ -234,7 +238,8 @@
    "art": "A tall steel tank in a factory beside a drawing of an insulin pen, with a single yeast cell drawn large on a label.",
    "context": "This card shows the oldest and plainest of the three jobs, and a place in India where it is done.",
    "definition": "A living factory is a tank of bacteria or yeast carrying an added gene, so that they make something useful.",
-   "one_view": "The history of insulin from bacteria is well recorded, so there is one view here. Arguments about price and access come in the card on who decides."
+   "one_view": "The history of insulin from bacteria is well recorded, so there is one view here. Arguments about price and access come in the card on who decides.",
+   "tier": "req"
   },
   {
    "concept": "Job two, rewriting a genome: the sixteen pieces of yeast DNA",
@@ -248,7 +253,8 @@
    "art": "Sixteen coloured rods of different lengths laid in order, with a seventeenth shorter rod drawn in a new colour beside them.",
    "context": "This card shows the middle job, rewriting, on a living being far more complicated than a bacterium.",
    "definition": "Rewriting a genome means redesigning and rebuilding the DNA a living being already has, instead of adding one gene.",
-   "one_view": "The published chromosomes can be checked letter by letter. Views differ about what the work should be used for, as later cards show."
+   "one_view": "The published chromosomes can be checked letter by letter. Views differ about what the work should be used for, as later cards show.",
+   "tier": "req"
   },
   {
    "concept": "Job three, making a whole genome from chemicals",
@@ -262,7 +268,8 @@
    "art": "A three-level diagram: many short strips joining into fewer medium strips, then into large ones, then into a closed loop.",
    "context": "This card explains the third job, and the idea of matching overlaps that you copy in the Ten Strips activity.",
    "definition": "A whole genome is made by printing short pieces of DNA and joining them in rounds, from short to medium to long.",
-   "one_view": "Nobody argues about this way of working. The idea of short pieces with matching ends, joined in rounds, is written down in the published paper."
+   "one_view": "Nobody argues about this way of working. The idea of short pieces with matching ends, joined in rounds, is written down in the published paper.",
+   "tier": "req"
   },
   {
    "concept": "The first printed genome grew nothing, and why",
@@ -276,7 +283,8 @@
    "art": "A long letter sequence with one tiny gap circled in red, and a plain circle beside it marked no growth.",
    "context": "This card shows how carefully the DNA letters must match, and why you plant a missing letter in the Ten Strips activity.",
    "definition": "A single missing DNA letter, in a gene the cell needs, can stop a whole printed genome from working.",
-   "one_view": "There is one view here, because the team published exactly where the fault was and what putting the letter back did."
+   "one_view": "There is one view here, because the team published exactly where the fault was and what putting the letter back did.",
+   "tier": "opt"
   },
   {
    "concept": "What really happened in 2010",
@@ -297,7 +305,8 @@
     }
    ],
    "art": "A living round cell on the left and a loop of printed DNA on the right, with an arrow between them and a question mark above.",
-   "context": "This is the experiment the whole lesson argues about, so read it slowly and notice what the team started from."
+   "context": "This is the experiment the whole lesson argues about, so read it slowly and notice what the team started from.",
+   "tier": "req"
   },
   {
    "concept": "The word life is used in two ways",
@@ -319,7 +328,8 @@
     }
    ],
    "art": "Two labels over the same drawing of a round cell, one reading built life and the other reading swapped the instructions.",
-   "context": "This card is about one word, and it makes the news reports in the rest of the lesson easier to judge."
+   "context": "This card is about one word, and it makes the news reports in the rest of the lesson easier to judge.",
+   "tier": "opt"
   },
   {
    "concept": "Is a made cell a living being? Many views",
@@ -348,7 +358,8 @@
     }
    ],
    "art": "A circle of people of different ages around a drawing of a single cell, each holding a card with a different word on it.",
-   "context": "This card gathers the many views on the question the lesson keeps coming back to, so no single view is taken for granted."
+   "context": "This card gathers the many views on the question the lesson keeps coming back to, so no single view is taken for granted.",
+   "tier": "rec"
   },
   {
    "concept": "The cut-down cell, and the genes nobody understands",
@@ -362,7 +373,8 @@
    "art": "A small round cell with a short ring of DNA inside, some sections coloured and others left blank with question marks.",
    "context": "This card is the lesson's sharpest surprise: a cell can be built and still not be understood.",
    "definition": "A minimal cell is a living cell carrying the smallest set of genes its builders could leave in place.",
-   "one_view": "The gene counts are agreed by everyone. What the unknown genes do is an open question rather than a disagreement."
+   "one_view": "The gene counts are agreed by everyone. What the unknown genes do is an open question rather than a disagreement.",
+   "tier": "opt"
   },
   {
    "concept": "Why the first designs of the small cell failed",
@@ -376,7 +388,8 @@
    "art": "A wastepaper basket full of crumpled design sheets beside a bench with rows of small labelled jars.",
    "context": "This card follows the last one and says why the small cell took so many tries.",
    "definition": "A quasi-essential gene is one a cell can live without for a short time, but needs in order to grow well.",
-   "one_view": "The builders themselves reported their failures, so nobody disputes them."
+   "one_view": "The builders themselves reported their failures, so nobody disputes them.",
+   "tier": "opt"
   },
   {
    "concept": "A malaria medicine brewed in tanks, and why the tanks stood idle",
@@ -398,7 +411,8 @@
     }
    ],
    "art": "A field of feathery green plants on one side and a row of steel tanks on the other, with a price board between them.",
-   "context": "This card puts a real price on this science, and shows why a working factory can still stand empty."
+   "context": "This card puts a real price on this science, and shows why a working factory can still stand empty.",
+   "tier": "rec"
   },
   {
    "concept": "Living sensors, fuels, and laboratories in India",
@@ -412,7 +426,8 @@
    "art": "A map of India with three small icons: a yeast tank, a water sample and a robot arm.",
    "context": "This card widens the picture from one medicine to many jobs, and shows where the work happens in India.",
    "definition": "A biosensor is a living being, or a part of one, designed to give a signal when they meet a chosen chemical.",
-   "one_view": "The work in India is described by the institutes themselves, so there is one view of what is being done. Views on safety come in the later cards."
+   "one_view": "The work in India is described by the institutes themselves, so there is one view of what is being done. Views on safety come in the later cards.",
+   "tier": "opt"
   },
   {
    "concept": "DNA as a library: a book written in letters",
@@ -426,7 +441,8 @@
    "art": "A book beside a tiny speck of DNA on a fingertip, with a line of A, C, G and T letters between them.",
    "context": "This card shows that writing DNA is not only about making living beings.",
    "definition": "DNA storage means writing information as DNA letters, then reading the letters back with a machine.",
-   "one_view": "The books and the way they were read back are in the published papers, so there is one view here."
+   "one_view": "The books and the way they were read back are in the published papers, so there is one view here.",
+   "tier": "opt"
   },
   {
    "concept": "Life-like programs inside a computer",
@@ -447,7 +463,8 @@
     }
    ],
    "art": "A grid of small coloured blocks on a computer screen, some copying themselves, with a tiny block living off one of them.",
-   "context": "This card is the computer branch of building life, and it shows again how far the word life is stretched."
+   "context": "This card is the computer branch of building life, and it shows again how far the word life is stretched.",
+   "tier": "opt"
   },
   {
    "concept": "Keeping a made microbe from living outside the laboratory",
@@ -461,7 +478,8 @@
    "art": "A drawing of bacteria beside a small bottle labelled with a special chemical, and a second drawing with no bottle and nothing growing.",
    "context": "This card answers the first question most people ask about building living beings: what if they escape?",
    "definition": "Biocontainment is any method that stops a made living being from surviving outside the laboratory.",
-   "one_view": "Two separate teams got a similar result. Even the builders say this lowers the chance of escape and cannot make the chance zero."
+   "one_view": "Two separate teams got a similar result. Even the builders say this lowers the chance of escape and cannot make the chance zero.",
+   "tier": "rec"
   },
   {
    "concept": "A line that builders have asked each other not to cross",
@@ -482,7 +500,8 @@
     }
    ],
    "art": "A bacterium drawn twice, each one the mirror image of the other, with a red line down the middle.",
-   "context": "This card shows scientists trying to stop a piece of work before it starts, which is rare in science."
+   "context": "This card shows scientists trying to stop a piece of work before it starts, which is rare in science.",
+   "tier": "opt"
   },
   {
    "concept": "Who owns, who gains, who decides",
@@ -503,7 +522,8 @@
     }
    ],
    "art": "Three desks in a row labelled institute, DBT committee and GEAC, with a paper passing along them, and a family watching.",
-   "context": "This card moves from what can be built to who owns it, who gains from it and who decides, and shows that India has rules."
+   "context": "This card moves from what can be built to who owns it, who gains from it and who decides, and shows that India has rules.",
+   "tier": "opt"
   },
   {
    "concept": "Why this work belongs only in approved laboratories",
@@ -517,7 +537,8 @@
    "art": "A laboratory door with a sealed window and an approval notice beside it, and a child at a table outside with paper strips and a notebook.",
    "context": "This card says plainly where this work may be done, and what you do at home instead.",
    "definition": "Making, changing or growing microbes is laboratory work that needs training, approved rooms and permission from the authorities.",
-   "one_view": "Scientists, governments and safety committees all agree on this, so there is one view here."
+   "one_view": "Scientists, governments and safety committees all agree on this, so there is one view here.",
+   "tier": "opt"
   },
   {
    "concept": "A signature inside the DNA, and a misprint that stayed",
@@ -538,7 +559,8 @@
     }
    ],
    "art": "A blackboard with a line of handwriting, beside a page of DNA letters where a few letters are picked out in colour.",
-   "context": "This last card is a good way into the lesson's deepest question, about making and understanding."
+   "context": "This last card is a good way into the lesson's deepest question, about making and understanding.",
+   "tier": "opt"
   }
  ],
  "agreed": [

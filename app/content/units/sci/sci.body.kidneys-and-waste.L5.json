@@ -168,7 +168,8 @@
     "A camel, a hilsa and a house gecko all have to remove nitrogen waste. Each uses a different amount of water to do it."
    ],
    "perspectives": [],
-   "art": "A child's body outline with the two kidneys coloured in, and two labels beside them: remove the waste, and keep water and salt steady."
+   "art": "A child's body outline with the two kidneys coloured in, and two labels beside them: remove the waste, and keep water and salt steady.",
+   "tier": "req"
   },
   {
    "concept": "Osmosis: water moves towards the side with more dissolved in it",
@@ -181,7 +182,8 @@
     "Salt keeps lime pickle and dried fish from rotting. It draws water out of the cells of microbes by osmosis, so the microbes cannot grow."
    ],
    "perspectives": [],
-   "art": "A box divided by a dotted membrane, with plain water on the left and water crowded with salt dots on the right, and a thick arrow of water going from left to right."
+   "art": "A box divided by a dotted membrane, with plain water on the left and water crowded with salt dots on the right, and a thick arrow of water going from left to right.",
+   "tier": "req"
   },
   {
    "concept": "No cell pumps water: a body moves salt, and the water follows",
@@ -194,7 +196,8 @@
     "In a sweat gland, salt is moved into the tube of the gland first. Water follows it, and that water is your sweat."
    ],
    "perspectives": [],
-   "art": "A cell membrane with a pump protein pushing salt particles across, and beside it an open water door with water particles drifting through after the salt."
+   "art": "A cell membrane with a pump protein pushing salt particles across, and beside it an open water door with water particles drifting through after the salt.",
+   "tier": "req"
   },
   {
    "concept": "How a kidney makes urine stronger than blood",
@@ -207,7 +210,8 @@
     "A beaver lives in fresh water and has short loops. A beaver's strongest urine is weaker than a human's."
    ],
    "perspectives": [],
-   "art": "A cross-section of a kidney shaded from pale at the outside to dark at the centre, with one hairpin loop dipping into the dark zone and a straight collecting duct beside it."
+   "art": "A cross-section of a kidney shaded from pale at the outside to dark at the centre, with one hairpin loop dipping into the dark zone and a straight collecting duct beside it.",
+   "tier": "req"
   },
   {
    "concept": "The water-saving hormone sets how much water goes back",
@@ -220,7 +224,8 @@
     "Urine is usually darker first thing in the morning. ADH stays high during sleep, when you are not drinking."
    ],
    "perspectives": [],
-   "art": "A side view of a head showing a small region low in the brain and a pea-sized gland under it, with a dotted arrow through the bloodstream to a kidney whose collecting duct has small doors opening."
+   "art": "A side view of a head showing a small region low in the brain and a pea-sized gland under it, with a dotted arrow through the bloodstream to a kidney whose collecting duct has small doors opening.",
+   "tier": "req"
   },
   {
    "concept": "Why sea water cannot quench thirst",
@@ -233,7 +238,8 @@
     "Ships and coastal cities make fresh water from sea water with machines. Chennai has large plants that do this."
    ],
    "perspectives": [],
-   "art": "Three measuring jugs in a row: one litre of sea water going in, a jug labelled 35 grams of salt, and a larger jug of one and three quarter litres of urine coming out."
+   "art": "Three measuring jugs in a row: one litre of sea water going in, a jug labelled 35 grams of salt, and a larger jug of one and three quarter litres of urine coming out.",
+   "tier": "rec"
   },
   {
    "concept": "Three nitrogen wastes: ammonia, urea and uric acid",
@@ -247,7 +253,8 @@
     "Humans also make a little uric acid, from worn-out DNA. If too much builds up, it can form sharp crystals in a joint. That illness is called gout."
    ],
    "perspectives": [],
-   "art": "Three animals in a row with what each sends out: a fish with dots leaving her gills, a girl with a drop of urine, and a crow with a white-and-dark dropping."
+   "art": "Three animals in a row with what each sends out: a fish with dots leaving her gills, a girl with a drop of urine, and a crow with a white-and-dark dropping.",
+   "tier": "opt"
   },
   {
    "concept": "A river fish has too much water coming in",
@@ -260,7 +267,8 @@
     "A frog sitting in a pond takes in water through her skin, and does not need to drink with her mouth."
    ],
    "perspectives": [],
-   "art": "A rohu in green pond water with thin blue arrows of water entering at her gills, a large pale stream of urine leaving, and tiny salt dots being pulled in at the gills."
+   "art": "A rohu in green pond water with thin blue arrows of water entering at her gills, a large pale stream of urine leaving, and tiny salt dots being pulled in at the gills.",
+   "tier": "rec"
   },
   {
    "concept": "A sea fish has water leaking out all day",
@@ -273,7 +281,8 @@
     "A river fish put into sea water loses water and shrivels. Her gills are still pumping salt in."
    ],
    "perspectives": [],
-   "art": "A mackerel in blue sea water with her mouth open swallowing water, blue arrows of water leaving at her gills, and salt dots being pushed out from the gills."
+   "art": "A mackerel in blue sea water with her mouth open swallowing water, blue arrows of water leaving at her gills, and salt dots being pushed out from the gills.",
+   "tier": "opt"
   },
   {
    "concept": "Sharks, hilsa and the fish who change waters",
@@ -286,7 +295,8 @@
     "Mudskippers on the mudflats of the Sundarbans cope with river water, sea water and air on the same day."
    ],
    "perspectives": [],
-   "art": "A silver hilsa swimming from blue sea water on the left, through a mixed green-blue estuary, into a brown monsoon river on the right."
+   "art": "A silver hilsa swimming from blue sea water on the left, through a mixed green-blue estuary, into a brown monsoon river on the right.",
+   "tier": "opt"
   },
   {
    "concept": "Desert animals spend almost no water",
@@ -299,7 +309,8 @@
     "Darkling beetles and other desert insects send out nitrogen waste as dry uric acid and take back water from their droppings before these leave."
    ],
    "perspectives": [],
-   "art": "A split picture of the Thar at noon: a camel standing on a dune above ground, and below ground a small rodent curled in a cool burrow with the entrance plugged with sand."
+   "art": "A split picture of the Thar at noon: a camel standing on a dune above ground, and below ground a small rodent curled in a cool burrow with the entrance plugged with sand.",
+   "tier": "opt"
   },
   {
    "concept": "Salt glands: how seabirds and sea turtles drink the sea",
@@ -312,7 +323,8 @@
     "Sharks have a salt gland too, near the end of the gut."
    ],
    "perspectives": [],
-   "art": "A cormorant on a rock by the sea with a clear drop hanging from the tip of her beak, and a small cut-away drawing showing a gland above her eye."
+   "art": "A cormorant on a rock by the sea with a clear drop hanging from the tip of her beak, and a small cut-away drawing showing a gland above her eye.",
+   "tier": "opt"
   },
   {
    "concept": "Other bodies have other answers",
@@ -326,7 +338,8 @@
     "Grey mangrove: glands on the leaf that push out salt."
    ],
    "perspectives": [],
-   "art": "Four small drawings in a row: a Paramecium with a star-shaped vacuole, one ring of an earthworm with a coiled tube, a cockroach's gut with thin threads attached, and a mangrove leaf with salt crystals on it."
+   "art": "Four small drawings in a row: a Paramecium with a star-shaped vacuole, one ring of an earthworm with a coiled tube, a cockroach's gut with thin threads attached, and a mangrove leaf with salt crystals on it.",
+   "tier": "opt"
   },
   {
    "concept": "Losing water and salt together: why ORS has sugar in it",
@@ -339,7 +352,8 @@
     "For anyone ill with loose motions, a packet of ORS from a chemist or a health centre is the right choice, and a doctor should be asked."
    ],
    "perspectives": [],
-   "art": "A health worker in a cotton sari stirring salt and sugar into a large steel pot of water, with a mother and child waiting with a tumbler."
+   "art": "A health worker in a cotton sari stirring salt and sugar into a large steel pot of water, with a mother and child waiting with a tumbler.",
+   "tier": "rec"
   },
   {
    "concept": "Did the kidney's filter first appear in fresh water?",
@@ -365,7 +379,8 @@
      "explanation": "A filter is useful in any water. It lets the body throw out everything small and take back only what is wanted, including wastes the body has never met before. It did not need fresh water as a reason."
     }
    ],
-   "art": "An ancient jawless armoured fish drawn twice, once in a river and once in the sea, with a question mark between the two."
+   "art": "An ancient jawless armoured fish drawn twice, once in a river and once in the sea, with a question mark between the two.",
+   "tier": "opt"
   }
  ],
  "agreed": [

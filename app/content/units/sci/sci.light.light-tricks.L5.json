@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "That light bends a little past an edge has been measured for more than 350 years, and nobody disputes it. What it tells us about light was argued over, and the later cards give that argument.",
    "art": "A thin rod in a narrow light beam, with its shadow on a wall shown slightly wider than the straight lines and edged with faint bands.",
-   "context": "This card shows that light bends slightly into a shadow, and gives the word diffraction."
+   "context": "This card shows that light bends slightly into a shadow, and gives the word diffraction.",
+   "tier": "req"
   },
   {
    "concept": "Every wave spreads after a gap, and the spreading is large only when the gap is about as small as the wave",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "The link between gap size, wavelength and spreading holds for water, sound, radio and light, and has been measured for each. There is one view.",
    "art": "Two drawings side by side: long water waves spreading in wide curves after a narrow gap, and short waves going almost straight through a wide gap.",
-   "context": "This card explains why sound bends round a door and light seems not to: the gap must be near the size of the wave."
+   "context": "This card explains why sound bends round a door and light seems not to: the gap must be near the size of the wave.",
+   "tier": "req"
   },
   {
    "concept": "A narrower gap spreads light more, not less",
@@ -64,7 +66,8 @@
    "perspectives": [],
    "one_view": "This rule is measured in every optics laboratory and follows from the sums for waves. There is one view.",
    "art": "A wide slit with a narrow fan of light behind it, and a narrow slit with a wide fan of light behind it.",
-   "context": "This card states the surprise of the cloth test: smaller gaps spread light wider, and red spreads more than blue."
+   "context": "This card states the surprise of the cloth test: smaller gaps spread light wider, and red spreads more than blue.",
+   "tier": "req"
   },
   {
    "concept": "Two waves add where they are in step and cancel where they are out of step",
@@ -79,7 +82,8 @@
    "perspectives": [],
    "one_view": "Adding and cancelling is measured for every kind of wave. What it means when light arrives one small portion at a time is a different question, and a later card takes it up.",
    "art": "Two wavy lines meeting twice: once crest on crest giving a tall wave, and once crest on trough giving a flat line.",
-   "context": "This card explains how light added to light can give more light in one place and darkness in another."
+   "context": "This card explains how light added to light can give more light in one place and darkness in another.",
+   "tier": "req"
   },
   {
    "concept": "Thomas Young let one light through two openings and measured the wavelength of light",
@@ -105,7 +109,8 @@
     }
    ],
    "art": "A lamp, a card with two narrow openings, and a screen showing a row of bright and dark bands, with two paths drawn to one dark band.",
-   "context": "This card tells how two openings gave bright and dark bands, and how those bands gave the first measurement of a light wave."
+   "context": "This card tells how two openings gave bright and dark bands, and how those bands gave the first measurement of a light wave.",
+   "tier": "req"
   },
   {
    "concept": "Many evenly spaced gaps send each colour in its own sharp direction",
@@ -120,7 +125,8 @@
    "perspectives": [],
    "one_view": "How a grating works is settled and is used in every instrument that sorts light by colour. There is one view.",
    "art": "A side view of a disc surface with evenly spaced ridges, white light coming in, and red, green and blue rays leaving at three different angles.",
-   "context": "This card explains why a disc shows rainbows: its evenly spaced track sends each colour a different way."
+   "context": "This card explains why a disc shows rainbows: its evenly spaced track sends each colour a different way.",
+   "tier": "req"
   },
   {
    "concept": "A feather and a cloth were the first gratings, and a question about a silk handkerchief led to the first one made on purpose",
@@ -135,7 +141,8 @@
    "perspectives": [],
    "one_view": "These are recorded observations and anyone can repeat them at home. There is one view.",
    "art": "A feather held before a small lamp with a row of coloured spots beside it, and next to it a square of cloth with a cross of spots.",
-   "context": "This card gives the history of the cloth and feather patterns that you test in this lesson."
+   "context": "This card gives the history of the cloth and feather patterns that you test in this lesson.",
+   "tier": "opt"
   },
   {
    "concept": "A thin film gives colours because light reflects from its front and its back",
@@ -150,7 +157,8 @@
    "perspectives": [],
    "one_view": "Thin-film colours are measured and used to check the thickness of coatings in factories. There is one view.",
    "art": "A cross-section of a soap film with one ray splitting into a reflection from the top surface and a reflection from the bottom surface.",
-   "context": "This card explains the colours of bubbles and oil as two reflections adding or cancelling."
+   "context": "This card explains the colours of bubbles and oil as two reflections adding or cancelling.",
+   "tier": "req"
   },
   {
    "concept": "Many living beings build gratings and thin layers in their bodies, and their colours change with the angle of view",
@@ -173,7 +181,8 @@
     }
    ],
    "art": "A peacock feather beside a zoomed-in drawing of even rows of tiny rods inside one fine branch, with arrows of light reflecting from each row.",
-   "context": "This card shows that feathers, shells and beetle wings make colour by interference, and that the birds grow these structures."
+   "context": "This card shows that feathers, shells and beetle wings make colour by interference, and that the birds grow these structures.",
+   "tier": "opt"
   },
   {
    "concept": "A bright spot in the middle of a round shadow settled the argument for waves",
@@ -187,7 +196,8 @@
    "perspectives": [],
    "one_view": "The spot is real and is still shown to students. That it supports the wave picture is agreed. A later card shows that the wave picture is not the whole story.",
    "art": "A round disc in a beam of light and its round shadow on a screen, with one small bright dot at the centre of the shadow.",
-   "context": "This card tells how a strange prediction, meant to disprove the wave idea, was tested and found true."
+   "context": "This card tells how a strange prediction, meant to disprove the wave idea, was tested and found true.",
+   "tier": "rec"
   },
   {
    "concept": "Interference is a ruler that counts in wavelengths",
@@ -201,7 +211,8 @@
    "perspectives": [],
    "one_view": "Measuring by fringes is standard practice in science and industry. There is one view.",
    "art": "A light beam split by a slanted glass plate into two paths at right angles, each with a mirror at its end, and the joined beams making rings on a screen.",
-   "context": "This card shows how counting bright and dark bands measures lengths, and that the metre was once defined this way."
+   "context": "This card shows how counting bright and dark bands measures lengths, and that the metre was once defined this way.",
+   "tier": "rec"
   },
   {
    "concept": "Diffraction sets a limit on the smallest thing a light microscope can show",
@@ -216,7 +227,8 @@
    "perspectives": [],
    "one_view": "The limit and the ways round it are both measured facts. There is one view.",
    "art": "Two glowing points drawn three times: far apart as two clear spots, closer as two overlapping blurs, and closest as one single blur.",
-   "context": "This card explains why light itself limits how small a thing we can see, and how that limit was passed."
+   "context": "This card explains why light itself limits how small a thing we can see, and how that limit was passed.",
+   "tier": "opt"
   },
   {
    "concept": "X-rays passing through a crystal make a pattern of spots that tells how its atoms are arranged",
@@ -239,7 +251,8 @@
     }
    ],
    "art": "A beam passing through a small crystal onto a film that shows a cross-shaped pattern of dark spots, with a spiral staircase shape drawn beside it.",
-   "context": "This card shows the cloth pattern again at the size of atoms, and names the people whose X-ray pictures showed the shapes of crystals, collagen and DNA."
+   "context": "This card shows the cloth pattern again at the size of atoms, and names the people whose X-ray pictures showed the shapes of crystals, collagen and DNA.",
+   "tier": "rec"
   },
   {
    "concept": "Light also arrives in separate portions, and each portion alone still helps to build the bands",
@@ -266,7 +279,8 @@
     }
    ],
    "art": "Three screens in a row: a few scattered dots, then many dots starting to gather in stripes, then clear bright and dark bands made of dots.",
-   "context": "This card shows that single portions of light, and even large molecules, build the same bands, and gives the three main views of what that means."
+   "context": "This card shows that single portions of light, and even large molecules, build the same bands, and gives the three main views of what that means.",
+   "tier": "opt"
   },
   {
    "concept": "What is waving when light waves? Physics has a name for it and no final answer",
@@ -288,7 +302,8 @@
     }
    ],
    "art": "An empty space between a Sun and an Earth filled with faint arrows of different lengths, and one wavy line passing through them.",
-   "context": "This card asks what light is a wave in, and says plainly that the answer is a name and sums, with no final picture."
+   "context": "This card asks what light is a wave in, and says plainly that the answer is a name and sums, with no final picture.",
+   "tier": "opt"
   },
   {
    "concept": "A photograph stores how bright the light was. A hologram also stores which part of the wave arrived",
@@ -303,7 +318,8 @@
    "perspectives": [],
    "one_view": "How a hologram records and rebuilds a wave is fully understood and used in industry. There is one view.",
    "art": "A laser beam split in two, one part bouncing off a mango onto a film and the other going straight to the film, with fine stripes shown on the film.",
-   "context": "This card explains what a hologram stores that a photograph does not, and how it gives back a picture with depth."
+   "context": "This card explains what a hologram stores that a photograph does not, and how it gives back a picture with depth.",
+   "tier": "opt"
   },
   {
    "concept": "Every piece of a hologram holds the whole scene",
@@ -317,7 +333,8 @@
    "perspectives": [],
    "one_view": "This follows directly from how the film is exposed, and anyone with a hologram on film can check it. There is one view.",
    "art": "A hologram plate showing a mango, and beside it a small broken piece of the plate showing the same whole mango, smaller and less sharp.",
-   "context": "This card explains why a piece of a hologram still shows the whole picture."
+   "context": "This card explains why a piece of a hologram still shows the whole picture.",
+   "tier": "opt"
   },
   {
    "concept": "Holograms became possible only with lasers, and most things called holograms today are something else",
@@ -332,7 +349,8 @@
    "perspectives": [],
    "one_view": "The difference between a diffraction hologram and a reflection trick is a matter of how each is made. There is one view.",
    "art": "On the left a foil hologram sticker under a lamp with colours fanning from it, and on the right a stage with a tilted clear sheet reflecting a picture from below.",
-   "context": "This card tells who made holograms work and how to tell a real hologram from a stage trick."
+   "context": "This card tells who made holograms work and how to tell a real hologram from a stage trick.",
+   "tier": "opt"
   },
   {
    "concept": "Some physicists think the whole universe may store its information in the way a hologram does",
@@ -354,7 +372,8 @@
     }
    ],
    "art": "A sphere with a pattern of small squares on its surface, and inside it faint galaxies, with an arrow from the surface pattern to the inside.",
-   "context": "This card gives a modern idea that borrows the hologram as a picture of the universe, and says clearly that it is untested."
+   "context": "This card gives a modern idea that borrows the hologram as a picture of the universe, and says clearly that it is untested.",
+   "tier": "opt"
   }
  ],
  "agreed": [

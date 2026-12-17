@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "Stretch is a measuring word that everyone who tests springs uses in the same way.",
    "art": "A rubber band on a hook drawn twice beside a ruler: 10 centimetres long with nothing on it, and 13 centimetres long with a water bag, with the extra 3 centimetres marked 'stretch'.",
-   "context": "This card gives the first measuring word of the lesson: the stretch is the extra length, counted from the unloaded length."
+   "context": "This card gives the first measuring word of the lesson: the stretch is the extra length, counted from the unloaded length.",
+   "tier": "req"
   },
   {
    "concept": "A pull is a force, and forces are counted in newtons",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "The newton is an agreed unit, fixed by international standards. What a force finally is stays open, and the last card of this lesson returns to it.",
    "art": "A hand holding a 100 gram tomato with a short down arrow marked '1 newton', beside a small bag of water marked '100 millilitres, 1 newton' and a litre bottle marked '10 newtons'.",
-   "context": "This card gives the unit for a pull, and a way to make known pulls from measured water."
+   "context": "This card gives the unit for a pull, and a way to make known pulls from measured water.",
+   "tier": "req"
   },
   {
    "concept": "Hooke's law: twice the pull makes twice the stretch",
@@ -72,7 +74,8 @@
     }
    ],
    "art": "Four springs side by side hanging from a bar, loaded with 0, 1, 2 and 3 water bags, with a ruler showing 0, 2, 4 and 6 centimetres of stretch.",
-   "context": "This card states the rule the whole lesson uses: equal extra pulls give equal extra stretches."
+   "context": "This card states the rule the whole lesson uses: equal extra pulls give equal extra stretches.",
+   "tier": "req"
   },
   {
    "concept": "Drawn as a graph, Hooke's law is a straight line that starts at zero",
@@ -87,7 +90,8 @@
    "perspectives": [],
    "one_view": "How to draw and read a straight-line graph is agreed. Why springs give a straight line at all is the subject of a later card about atoms.",
    "art": "A graph with pull in newtons across the bottom, stretch in centimetres up the side, five dots on a straight line from the corner, and a dotted path from 2.5 newtons up to the line and across to 5 centimetres.",
-   "context": "This card shows the rule as a picture, so that a failure of the rule can be seen as a bend."
+   "context": "This card shows the rule as a picture, so that a failure of the rule can be seen as a bend.",
+   "tier": "req"
   },
   {
    "concept": "The rule works both ways: from a pull to a stretch, and from a stretch to a pull",
@@ -102,7 +106,8 @@
    "perspectives": [],
    "one_view": "This is arithmetic on a measured rule, so there is one honest view of it.",
    "art": "A spring stretched 7 centimetres by an unknown bag, with a calculation beside it: 7 divided by 2 equals 3.5 newtons.",
-   "context": "This card turns the rule round, which is what makes weighing with a spring possible."
+   "context": "This card turns the rule round, which is what makes weighing with a spring possible.",
+   "tier": "opt"
   },
   {
    "concept": "A spring balance turns a pull you cannot see into a length you can read",
@@ -117,7 +122,8 @@
    "perspectives": [],
    "one_view": "A spring balance is a tool, and how it works is measured and agreed.",
    "art": "A tube scale with a hook, a hanging bag of sardines and a pointer between the marks 2 and 3 kilograms.",
-   "context": "This card names the tool that uses Hooke's law, the one you will build from a rubber band."
+   "context": "This card names the tool that uses Hooke's law, the one you will build from a rubber band.",
+   "tier": "req"
   },
   {
    "concept": "Making a scale: known weights give the marks, and equal gaps let you fill in the rest",
@@ -137,7 +143,8 @@
    ],
    "art": "A paper strip with marks 0, 1, 2, 3 newtons drawn beside a rubber band, a cup of water hanging, and small drawn halfway marks at 0.5, 1.5 and 2.5.",
    "context": "This card shows how the marks get onto a scale, and why equal gaps matter.",
-   "one_view": "Every maker of scales marks them against known weights, so the method has one honest account."
+   "one_view": "Every maker of scales marks them against known weights, so the method has one honest account.",
+   "tier": "req"
   },
   {
    "concept": "A home-made scale is trusted only after you check it with a weight you know",
@@ -152,7 +159,8 @@
    "perspectives": [],
    "one_view": "Checking an instrument against a known amount is agreed practice in every laboratory and market.",
    "art": "A child at eye level with a rubber band scale, a pen mark on the pointer and a small table of three readings for the same load.",
-   "context": "This card says how far to trust a scale you have made, and how to state its error honestly."
+   "context": "This card says how far to trust a scale you have made, and how to state its error honestly.",
+   "tier": "opt"
   },
   {
    "concept": "A stretched spring pulls back, and the pointer rests where the two pulls are equal",
@@ -167,7 +175,8 @@
    "perspectives": [],
    "one_view": "The direction and size of a spring's force are measured and agreed.",
    "art": "Two springs: one stretched with an arrow pulling inwards, one squashed with an arrow pushing outwards, each with the label 'back towards the unloaded length'.",
-   "context": "This card explains why the pointer stops where it does, and why a swinging bag gives a false reading."
+   "context": "This card explains why the pointer stops where it does, and why a swinging bag gives a false reading.",
+   "tier": "req"
   },
   {
    "concept": "Every scale has a maximum, because a spring pulled too far stays longer",
@@ -187,7 +196,8 @@
    ],
    "art": "A graph of pull against stretch with a straight section, a bend and a dotted return line that ends above zero, with the label 'stays stretched'.",
    "context": "This card gives the first place where Hooke's law stops: the spring no longer returns.",
-   "one_view": "The elastic limit of each spring is a measured fact, found by test."
+   "one_view": "The elastic limit of each spring is a measured fact, found by test.",
+   "tier": "rec"
   },
   {
    "concept": "Pulled far past the limit, a spring, a wire or a band breaks",
@@ -202,7 +212,8 @@
    "perspectives": [],
    "one_view": "Breaking strengths are measured by test, and tests in different laboratories agree closely.",
    "art": "A steel wire drawn three times under growing loads: straight, with a thin neck, and snapped at the neck.",
-   "context": "This card finishes the account of a growing pull: return, stay stretched, break."
+   "context": "This card finishes the account of a growing pull: return, stay stretched, break.",
+   "tier": "opt"
   },
   {
    "concept": "A rubber band does not obey Hooke's law, so a band scale has uneven marks",
@@ -222,7 +233,8 @@
    ],
    "art": "A graph with two lines on the same axes: a straight line for a steel spring and an S-shaped curve for a rubber band.",
    "context": "This card gives the second place where Hooke's law stops: some materials never follow it closely.",
-   "one_view": "That a rubber band gives a curve is found by test, and anyone can repeat the test at home."
+   "one_view": "That a rubber band gives a curve is found by test, and anyone can repeat the test at home.",
+   "tier": "rec"
   },
   {
    "concept": "A load left hanging on rubber or plastic keeps stretching slowly",
@@ -242,7 +254,8 @@
    ],
    "art": "A rubber band with a bag hanging on it, drawn at three times: just hung, after a minute and after an hour, each longer, with chalk marks showing the end.",
    "context": "This card gives the third place where Hooke's law stops: for some materials the stretch also depends on time.",
-   "one_view": "That rubber and plastics creep under a steady load is measured, and the measurements agree."
+   "one_view": "That rubber and plastics creep under a steady load is measured, and the measurements agree.",
+   "tier": "opt"
   },
   {
    "concept": "A spring balance measures weight, so on the Moon it would read less",
@@ -265,7 +278,8 @@
     }
    ],
    "art": "Two scales side by side: a spring balance showing 1 kilogram on Earth, and the same bag on a spring balance on the Moon showing about one-sixth of a kilogram.",
-   "context": "This card says what a spring balance really measures, and how that differs from the amount of matter."
+   "context": "This card says what a spring balance really measures, and how that differs from the amount of matter.",
+   "tier": "opt"
   },
   {
    "concept": "A longer wire stretches more, and a thicker wire stretches less",
@@ -288,7 +302,8 @@
     }
    ],
    "art": "Three steel wires hanging side by side with the same weight: a 1 metre thin wire stretched half a millimetre, a 2 metre thin wire stretched 1 millimetre and a thick 1 metre wire stretched a quarter of a millimetre.",
-   "context": "This card separates the two things that set a stretch: the shape of the piece and the material."
+   "context": "This card separates the two things that set a stretch: the shape of the piece and the material.",
+   "tier": "opt"
   },
   {
    "concept": "Every solid thing is a very stiff spring: a table dips under a book",
@@ -308,7 +323,8 @@
    ],
    "art": "A side view of a table with a book on it, with the table top drawn as a very slightly bent line and a small arrow showing the table's push up.",
    "context": "This card carries Hooke's law from springs to all solid things, and explains how a table can push.",
-   "one_view": "That solids dip under a load is measured with gauges on real bridges and buildings."
+   "one_view": "That solids dip under a load is measured with gauges on real bridges and buildings.",
+   "tier": "opt"
   },
   {
    "concept": "Why a straight line? A small piece of any smooth curve looks straight",
@@ -331,7 +347,8 @@
     }
    ],
    "art": "A smooth curve with a small piece magnified into a straight line, and beside it two atoms joined by a drawn spring.",
-   "context": "This card gives the reason behind Hooke's law, and the reason it must fail for large stretches."
+   "context": "This card gives the reason behind Hooke's law, and the reason it must fail for large stretches.",
+   "tier": "opt"
   },
   {
    "concept": "A stretched spring stores energy, and twice the stretch stores four times as much",
@@ -354,7 +371,8 @@
     }
    ],
    "art": "A graph of pull against stretch with the triangle under the line shaded, and a small and a large triangle side by side showing one and four times the area.",
-   "context": "This card follows the pull into the spring: the work of stretching is stored, and it grows faster than the stretch."
+   "context": "This card follows the pull into the spring: the work of stretching is stored, and it grows faster than the stretch.",
+   "tier": "rec"
   },
   {
    "concept": "Robert Hooke first printed his rule as a puzzle of scrambled letters",
@@ -369,7 +387,8 @@
    "perspectives": [],
    "one_view": "The dates and the letters are in Hooke's own printed books, so there is one honest account of them.",
    "art": "A card with the letters 'ceiiinosssttuv' written on it, and below it the same letters rearranged as 'ut tensio sic vis', beside a coiled spring with a weight.",
-   "context": "This card tells where the rule's name comes from, and how scientists once guarded an idea."
+   "context": "This card tells where the rule's name comes from, and how scientists once guarded an idea.",
+   "tier": "rec"
   },
   {
    "concept": "Hooke and Huygens quarrelled over who first put a spring inside a watch",
@@ -396,7 +415,8 @@
     }
    ],
    "art": "The inside of a watch with a coiled hairspring on a small wheel, and two men in seventeenth-century coats each pointing at it.",
-   "context": "This card shows the rule at work in the first accurate watches, and a real quarrel about credit."
+   "context": "This card shows the rule at work in the first accurate watches, and a real quarrel about credit.",
+   "tier": "opt"
   },
   {
    "concept": "Sthitisthapaka: an old Indian name for the power to spring back",
@@ -419,7 +439,8 @@
     }
    ],
    "art": "A bamboo stalk bending in the wind in three drawings, with a bow drawn and a bow at rest beside it.",
-   "context": "This card gives an Indian account of springiness that is older than Hooke's, and says fairly what it does and does not explain."
+   "context": "This card gives an Indian account of springiness that is older than Hooke's, and says fairly what it does and does not explain.",
+   "tier": "opt"
   },
   {
    "concept": "A scale shows a stretch: do we ever measure a force directly?",
@@ -441,7 +462,8 @@
     }
    ],
    "art": "A rubber band stretched by a hidden hand, with a question mark where the pull would be and a ruler measuring only the stretch.",
-   "context": "This card asks what the whole lesson has really been measuring, and says honestly where science has no final answer."
+   "context": "This card asks what the whole lesson has really been measuring, and says honestly where science has no final answer.",
+   "tier": "opt"
   }
  ],
  "agreed": [

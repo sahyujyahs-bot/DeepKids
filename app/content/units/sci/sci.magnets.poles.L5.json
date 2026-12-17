@@ -34,7 +34,8 @@
    ],
    "perspectives": [],
    "one_view": "That magnetic force acts through non-magnetic materials and through empty space is measured and agreed. How this is possible has been explained in several ways, described in later cards.",
-   "art": "A magnet outside a plastic tumbler of water lifting a paper clip up the inside wall."
+   "art": "A magnet outside a plastic tumbler of water lifting a paper clip up the inside wall.",
+   "tier": "req"
   },
   {
    "concept": "Magnets have different strengths, and 'strong' can mean strong at holding or strong at reaching",
@@ -49,7 +50,8 @@
    ],
    "perspectives": [],
    "one_view": "That magnets differ in strength, and that holding force and reach are different measures, are plain measured facts.",
-   "art": "Two magnets side by side: a small one gripping a heavy spanner, and a larger one making a clip slide towards it from a distance."
+   "art": "Two magnets side by side: a small one gripping a heavy spanner, and a larger one making a clip slide towards it from a distance.",
+   "tier": "req"
   },
   {
    "concept": "A fair test of strength changes only the magnet and keeps everything else the same",
@@ -64,7 +66,8 @@
    ],
    "perspectives": [],
    "one_view": "Changing one thing at a time is the agreed method for any comparison in science.",
-   "art": "A table with a checklist: same clips, same pole, same surface, other magnets far away, three tries, with a tick beside each."
+   "art": "A table with a checklist: same clips, same pole, same surface, other magnets far away, three tries, with a tick beside each.",
+   "tier": "req"
   },
   {
    "concept": "The clip chain method: each clip becomes a weaker magnet than the one above, so the chain has an end",
@@ -79,7 +82,8 @@
    ],
    "perspectives": [],
    "one_view": "Induced magnetism in iron is well understood, and the chain method is a standard school measure.",
-   "art": "A bar magnet held upright with a chain of five clips hanging from one pole, each clip marked with small N and S letters."
+   "art": "A bar magnet held upright with a chain of five clips hanging from one pole, each clip marked with small N and S letters.",
+   "tier": "req"
   },
   {
    "concept": "The reach method: measure the distance at which a clip first jumps, and know that reach grows slowly with strength",
@@ -94,7 +98,8 @@
    ],
    "perspectives": [],
    "one_view": "How the field of a small magnet falls with distance has been measured since the 1700s and is agreed.",
-   "art": "A ruler on paper with a clip at zero and a magnet sliding in, and a small graph beside it showing a line that drops steeply and then flattens."
+   "art": "A ruler on paper with a clip at zero and a magnet sliding in, and a small graph beside it showing a line that drops steeply and then flattens.",
+   "tier": "rec"
   },
   {
    "concept": "The pages method: count how many sheets of paper can sit in the gap before the clip falls",
@@ -109,7 +114,8 @@
    ],
    "perspectives": [],
    "one_view": "That non-magnetic materials do not block a steady magnetic field is measured and agreed.",
-   "art": "A magnet on top of a notebook with a clip hanging under a bundle of pages, and the number of pages written beside it."
+   "art": "A magnet on top of a notebook with a clip hanging under a bundle of pages, and the number of pages written beside it.",
+   "tier": "opt"
   },
   {
    "concept": "The three methods can put the same magnets in a different order, because shape and pole layout matter",
@@ -124,7 +130,8 @@
    ],
    "perspectives": [],
    "one_view": "The effect of a magnet's shape and pole spacing on its field is calculated and measured routinely by engineers.",
-   "art": "Two cut-away magnets: a long bar with wide field loops reaching far, and a striped sheet with many tight small loops hugging its surface."
+   "art": "Two cut-away magnets: a long bar with wide field loops reaching far, and a striped sheet with many tight small loops hugging its surface.",
+   "tier": "opt"
   },
   {
    "concept": "Scientists measure the pull in newtons and the field in teslas, and a kitchen scale can measure a magnet's pull",
@@ -139,7 +146,8 @@
    ],
    "perspectives": [],
    "one_view": "The newton, the tesla and the gauss are agreed international measures.",
-   "art": "A kitchen scale with a steel spoon on it and a hand holding a magnet above, resting on a stack of books, with the display showing a lower number."
+   "art": "A kitchen scale with a steel spoon on it and a hand holding a magnet above, resting on a stack of books, with the display showing a lower number.",
+   "tier": "opt"
   },
   {
    "concept": "A magnet's strength comes from its material and from how fully its tiny inner magnets are lined up",
@@ -154,7 +162,8 @@
    ],
    "perspectives": [],
    "one_view": "The link between a magnet's strength and the alignment of its inner regions is established by a century of measurement.",
-   "art": "Four magnets in a row from a rough dark stone to a shiny silver disc, each with a bar underneath showing how much it can lift."
+   "art": "Four magnets in a row from a rough dark stone to a shiny silver disc, each with a bar underneath showing how much it can lift.",
+   "tier": "req"
   },
   {
    "concept": "A magnet's strength is not fixed for life: heat, hard knocks and bad storage weaken it",
@@ -169,7 +178,8 @@
    ],
    "perspectives": [],
    "one_view": "How heat, shock and opposing fields weaken magnets is measured and is part of every magnet maker's data.",
-   "art": "Two bar magnets stored side by side with N beside S and a small iron strip across each end, next to a magnet lying in hot sunlight with a warning mark."
+   "art": "Two bar magnets stored side by side with N beside S and a small iron strip across each end, next to a magnet lying in hot sunlight with a warning mark.",
+   "tier": "opt"
   },
   {
    "concept": "Iron filings near a magnet each become a tiny magnet, turn to face along the field and join up in chains",
@@ -184,7 +194,8 @@
    ],
    "perspectives": [],
    "one_view": "Why filings line up follows from induced magnetism and is not disputed. What the lines mean is discussed in the cards that follow.",
-   "art": "A zoom-in on three iron filings, each marked N and S, linked end to end along a curved arrow, above a wider view of the whole curved pattern round a bar magnet."
+   "art": "A zoom-in on three iron filings, each marked N and S, linked end to end along a curved arrow, above a wider view of the whole curved pattern round a bar magnet.",
+   "tier": "req"
   },
   {
    "concept": "Reading a filings pattern: crowded lines mean a strong field, and the curve shows the field's direction",
@@ -199,7 +210,8 @@
    ],
    "perspectives": [],
    "one_view": "The reading of field direction and strength from filings is standard and agrees with compass and instrument measurements.",
-   "art": "A filings pattern round a bar magnet with the thick tufts at the poles circled and labelled 'strong', the thin sides labelled 'weaker' and a small compass sitting on one chain."
+   "art": "A filings pattern round a bar magnet with the thick tufts at the poles circled and labelled 'strong', the thin sides labelled 'weaker' and a small compass sitting on one chain.",
+   "tier": "opt"
   },
   {
    "concept": "What the filings picture leaves out: the real field is smooth, fills all of space and has no separate lines",
@@ -222,7 +234,8 @@
      "explanation": "The field is real and smooth, with a value at every point. The lines are a drawing tool. Faraday's threads gave the right answers because the smooth field does pull along its direction and press outwards sideways."
     }
    ],
-   "art": "The same magnet drawn three ways: with filings, with a few neat drawn lines, and with a smooth shading that is dark near the poles and fades away."
+   "art": "The same magnet drawn three ways: with filings, with a few neat drawn lines, and with a smooth shading that is dark near the poles and fades away.",
+   "tier": "opt"
   },
   {
    "concept": "Other ways to see a field: a small compass, a dark liquid full of iron dust, and the sensor inside a phone",
@@ -237,7 +250,8 @@
    ],
    "perspectives": [],
    "one_view": "These are established ways of detecting and measuring magnetic fields.",
-   "art": "Three small pictures: a compass being stepped round a magnet leaving a trail of arrows, a dark liquid with spikes above a magnet, and a phone showing a compass dial pointing north."
+   "art": "Three small pictures: a compass being stepped round a magnet leaving a trail of arrows, a dark liquid with spikes above a magnet, and a phone showing a compass dial pointing north.",
+   "tier": "opt"
   },
   {
    "concept": "How can one thing move another without touching? Old answers from India, Greece, China and England",
@@ -264,7 +278,8 @@
      "explanation": "The lodestone is surrounded by an 'orb of virtue', a region of invisible power that reaches a certain distance and acts on iron inside it. This was close to the later idea of a field."
     }
    ],
-   "art": "A lodestone at the centre with four thought-bubbles round it holding a Sanskrit manuscript, a Greek thinker, a Chinese book and an English doctor with a round stone."
+   "art": "A lodestone at the centre with four thought-bubbles round it holding a Sanskrit manuscript, a Greek thinker, a Chinese book and an English doctor with a round stone.",
+   "tier": "rec"
   },
   {
    "concept": "Today's answer is the field, and physicists still argue about how real a field is",
@@ -291,7 +306,8 @@
      "explanation": "The electrons respond where the field is zero. So something deeper than the field, a quantity called the potential, may be the real thing. Others reply that the effect can be explained by fields acting in a spread-out way."
     }
    ],
-   "art": "A magnet and a clip with a shaded field between them, and a small clock showing a tiny delay between the magnet's wobble and the clip's wobble."
+   "art": "A magnet and a clip with a shaded field between them, and a small clock showing a tiny delay between the magnet's wobble and the clip's wobble.",
+   "tier": "rec"
   },
   {
    "concept": "Touching is also a force across a gap: your finger and the table never meet atom to atom",
@@ -314,7 +330,8 @@
      "explanation": "Pushing, friction and the hardness of solids are all the electromagnetic force between atoms at very short range. Magnetism between two bar magnets is the same force at long range. There is one force here, and the difference is distance."
     }
    ],
-   "art": "A zoom-in on a fingertip pressing a table that shows two fuzzy layers of electrons facing each other across a tiny gap, beside two like poles held apart by an invisible cushion."
+   "art": "A zoom-in on a fingertip pressing a table that shows two fuzzy layers of electrons facing each other across a tiny gap, beside two like poles held apart by an invisible cushion.",
+   "tier": "opt"
   },
   {
    "concept": "Strong magnets are kept away from phones, bank cards, pacemakers and small children, and here is why",
@@ -329,7 +346,8 @@
    ],
    "perspectives": [],
    "one_view": "These precautions come from how the devices work and from medical advice, and are not in dispute.",
-   "art": "A magnet in the centre with four crossed-out pictures round it at a distance: a phone, a card with a dark stripe, a chest with a small device and a toddler's hand."
+   "art": "A magnet in the centre with four crossed-out pictures round it at a distance: a phone, a card with a dark stripe, a chest with a small device and a toddler's hand.",
+   "tier": "opt"
   },
   {
    "concept": "Engineers use force without touching to sort, to lift and to float: from atta mills to floating trains",
@@ -344,7 +362,8 @@
    ],
    "perspectives": [],
    "one_view": "These are working machines whose design rests on agreed physics.",
-   "art": "A conveyor of flour passing under a magnet that holds a few dark specks, a beach with dark sand and a sorting drum, and a sleek train floating a finger-width above its track."
+   "art": "A conveyor of flour passing under a magnet that holds a few dark specks, a beach with dark sand and a sorting drum, and a sleek train floating a finger-width above its track.",
+   "tier": "opt"
   }
  ],
  "agreed": [

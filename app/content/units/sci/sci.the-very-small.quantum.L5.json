@@ -43,7 +43,8 @@
     }
    ],
    "art": "A beam of green light drawn two ways side by side: as a smooth wave, and as a stream of small equal dots each labelled 'one photon'.",
-   "context": "This card says what the word 'quantum' means, using light as the first example."
+   "context": "This card says what the word 'quantum' means, using light as the first example.",
+   "tier": "req"
   },
   {
    "concept": "The smallest amounts are far too small to notice, which is why the everyday world looks smooth",
@@ -58,7 +59,8 @@
    "perspectives": [],
    "one_view": "The size of Planck's constant is measured and agreed. Since 2019 the kilogram itself is defined from this number.",
    "art": "A sand dune seen from far away as a smooth curve, with a magnifying circle showing single grains.",
-   "context": "This card explains why nobody noticed quantum amounts until about 1900: they are extremely small."
+   "context": "This card explains why nobody noticed quantum amounts until about 1900: they are extremely small.",
+   "tier": "req"
   },
   {
    "concept": "Light spreads out like a wave and arrives as single packets",
@@ -84,7 +86,8 @@
     }
    ],
    "art": "Three screens in a row showing 10 dots, 1,000 dots and 100,000 dots, with stripes growing clearer from left to right.",
-   "context": "This card gives a short tour of what is measured when light is tested, and points to the lessons that go deeper."
+   "context": "This card gives a short tour of what is measured when light is tested, and points to the lessons that go deeper.",
+   "tier": "req"
   },
   {
    "concept": "Matter does the same: electrons, atoms and large molecules also make wave patterns",
@@ -98,7 +101,8 @@
    "perspectives": [],
    "one_view": "That matter makes wave patterns is measured and agreed. What the wave is, is argued in a later card.",
    "art": "An electron gun, a thin crystal and a screen with rings of dots, beside a large molecule drawn as a cluster of balls making the same rings.",
-   "context": "This card shows that the wave-and-packet behaviour of light is shared by matter, and points to the lesson 'Particles that behave like waves'."
+   "context": "This card shows that the wave-and-packet behaviour of light is shared by matter, and points to the lesson 'Particles that behave like waves'.",
+   "tier": "req"
   },
   {
    "concept": "Quantum rules give exact chances, and no certainty about a single event",
@@ -124,7 +128,8 @@
     }
    ],
    "art": "A photon drawn as a small arrow tilted at 45 degrees reaching a lens with upright bars, with two faint paths marked 'passes: 1 in 2' and 'stopped: 1 in 2'.",
-   "context": "This card says what kind of prediction quantum theory makes, and who was unhappy with that."
+   "context": "This card says what kind of prediction quantum theory makes, and who was unhappy with that.",
+   "tier": "req"
   },
   {
    "concept": "Before a measurement, the maths lists several possible results together",
@@ -146,7 +151,8 @@
     }
    ],
    "art": "A coin hidden under a steel tumbler labelled 'already heads or tails', beside a photon drawn as two overlapping faint arrows labelled 'a mix that can add and cancel'.",
-   "context": "This card explains the word 'superposition' and how it differs from plain not-knowing."
+   "context": "This card explains the word 'superposition' and how it differs from plain not-knowing.",
+   "tier": "req"
   },
   {
    "concept": "A measurement gives one result, and nobody agrees on what counts as a measurement",
@@ -176,7 +182,8 @@
     }
    ],
    "art": "A photon meeting a detector, with four thought bubbles above showing four different cartoons of what happened, each labelled with a name.",
-   "context": "This card says where the science runs out: what a 'measurement' is. It also deals with the myth that minds make the results."
+   "context": "This card says where the science runs out: what a 'measurement' is. It also deals with the myth that minds make the results.",
+   "tier": "req"
   },
   {
    "concept": "Entanglement: two particles made together can share one description",
@@ -190,7 +197,8 @@
    "perspectives": [],
    "one_view": "That entangled pairs give linked results is measured and agreed. What the link is comes in the next cards, where the views differ.",
    "art": "A laser beam entering a small crystal, two photons leaving in a V shape, and a lens with a detector on each side showing matching ticks.",
-   "context": "This card says what entanglement is and how an entangled pair is made."
+   "context": "This card says what entanglement is and how an entangled pair is made.",
+   "tier": "rec"
   },
   {
    "concept": "Einstein's doubt: the answers must have been fixed at the start, like a pair of chappals",
@@ -212,7 +220,8 @@
     }
    ],
    "art": "Two boxes on a map of India, one in Kochi holding a left chappal and one in Guwahati holding a right chappal, with a packing table between them.",
-   "context": "This card gives the everyday explanation of linked results that Einstein expected to be true."
+   "context": "This card gives the everyday explanation of linked results that Einstein expected to be true.",
+   "tier": "opt"
   },
   {
    "concept": "Bell's test: fixed answers can win a certain game only 3 times in 4",
@@ -226,7 +235,8 @@
    "perspectives": [],
    "one_view": "Bell's result is a piece of mathematics that can be checked by listing the plans, so there is one view of it. What it means for the world is in the cards that follow.",
    "art": "Two children in separate rooms, each shown one coin and holding a red card or a blue card, with a scoreboard reading 'best plan: 3 in 4' and 'entangled photons: about 85 in 100'.",
-   "context": "This card explains the test that turned Einstein's doubt into something that can be measured."
+   "context": "This card explains the test that turned Einstein's doubt into something that can be measured.",
+   "tier": "rec"
   },
   {
    "concept": "The experiments were done, and nature scored above the limit",
@@ -249,7 +259,8 @@
     }
    ],
    "art": "A timeline with four markers, 1972, 1982, 1998 and 2015, each with a small lab sketch, ending in a medal marked 2022.",
-   "context": "This card tells what happened when Bell's test was run, and who did the work."
+   "context": "This card tells what happened when Bell's test was run, and who did the work.",
+   "tier": "rec"
   },
   {
    "concept": "Entanglement links results, and it cannot carry a message",
@@ -263,7 +274,8 @@
    "perspectives": [],
    "one_view": "That entanglement sends no usable signal is proved within the theory and agreed by every interpretation.",
    "art": "Two notebooks far apart, each with a random column of ticks and crosses, and a phone line between them along which one list is being read out.",
-   "context": "This card deals with the common belief that entangled particles could be used to send messages faster than light."
+   "context": "This card deals with the common belief that entangled particles could be used to send messages faster than light.",
+   "tier": "opt"
   },
   {
    "concept": "What the link is: four pictures, and no experiment yet chooses between them",
@@ -285,7 +297,8 @@
     }
    ],
    "art": "One table of experimental results in the centre, with four arrows leading to four different small drawings of the world, each labelled with a view.",
-   "context": "This card lays out the main views of what entanglement and quantum theory mean. The lesson 'Particles that behave like waves' treats each view in more depth."
+   "context": "This card lays out the main views of what entanglement and quantum theory mean. The lesson 'Particles that behave like waves' treats each view in more depth.",
+   "tier": "opt"
   },
   {
    "concept": "Why a cricket ball shows none of this: quantum links leak away",
@@ -307,7 +320,8 @@
     }
    ],
    "art": "A single photon in an empty tube with a neat wave around it, beside a cricket ball surrounded by a swarm of tiny dots bouncing off it.",
-   "context": "This card explains why big things do not seem to follow quantum rules."
+   "context": "This card explains why big things do not seem to follow quantum rules.",
+   "tier": "opt"
   },
   {
    "concept": "Quantum rules at work: lasers, phone chips, hospital scanners and secret keys",
@@ -322,7 +336,8 @@
    "perspectives": [],
    "one_view": "That these machines rely on quantum rules is plain engineering fact. How useful quantum computers will become is argued, and that argument is listed under the debates.",
    "art": "A phone, an LED bulb, an MRI scanner and a wall clock, each joined by a line to the words 'energy levels'.",
-   "context": "This card shows where quantum rules are used in machines that families meet."
+   "context": "This card shows where quantum rules are used in machines that families meet.",
+   "tier": "opt"
   },
   {
    "concept": "Living beings and quantum rules: some findings, and some claims still argued",
@@ -344,7 +359,8 @@
     }
    ],
    "art": "A robin with a small compass needle drawn beside their eye, and a zoom-in to a protein holding two linked electrons.",
-   "context": "This card asks whether living beings use quantum effects, and separates what is supported from what is guessed."
+   "context": "This card asks whether living beings use quantum effects, and separates what is supported from what is guessed.",
+   "tier": "opt"
   },
   {
    "concept": "Antimatter came out of joining quantum theory with Einstein's rules for fast motion",
@@ -358,7 +374,8 @@
    "perspectives": [],
    "one_view": "The existence of antimatter is measured and agreed. The open question, why there is so little of it, belongs to the lesson on antimatter.",
    "art": "An equation on a blackboard with two arrows leading from it, one to an electron marked with a minus sign and one to a positron marked with a plus sign.",
-   "context": "This card gives a short pointer to antimatter, which quantum theory predicted."
+   "context": "This card gives a short pointer to antimatter, which quantum theory predicted.",
+   "tier": "opt"
   },
   {
    "concept": "String theory: an untested idea that every particle is a tiny vibrating string",
@@ -380,7 +397,8 @@
     }
    ],
    "art": "A veena string shown vibrating in three different shapes, each shape labelled with a different particle name and a large question mark.",
-   "context": "This card says what string theory proposes and that it is unproven, and points to the lesson on unfinished theories."
+   "context": "This card says what string theory proposes and that it is unproven, and points to the lesson on unfinished theories.",
+   "tier": "opt"
   },
   {
    "concept": "What quantum physics does not show: that minds make the world, or that old texts predicted it",
@@ -410,7 +428,8 @@
     }
    ],
    "art": "A shop shelf with a bottle labelled 'quantum water' and a plain glass of tap water beside it, with identical test readings shown under both.",
-   "context": "This card separates quantum physics from claims about minds, healing and ancient predictions, and gives the honest version of the parallels."
+   "context": "This card separates quantum physics from claims about minds, healing and ancient predictions, and gives the honest version of the parallels.",
+   "tier": "opt"
   },
   {
    "concept": "The best-tested theory in science, and nobody agrees on what it says the world is",
@@ -432,7 +451,8 @@
     }
    ],
    "art": "A ruler stretching the length of India with a tiny mark at the end labelled 'the error', and beside it three boxes labelled 'particle?', 'wave?' and 'measurement?' each holding a question mark.",
-   "context": "This card says plainly how well the theory works and how much about it is still not understood."
+   "context": "This card says plainly how well the theory works and how much about it is still not understood.",
+   "tier": "opt"
   }
  ],
  "agreed": [

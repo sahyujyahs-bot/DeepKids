@@ -33,7 +33,8 @@
    "perspectives": [],
    "one_view": "How to draw such a graph is an agreed convention. There is one view.",
    "art": "A graph with minutes along the bottom and kilometres up the side, a rising line of joined dots, and a small bus drawn beside the line.",
-   "context": "This card shows how to put a journey on paper as a line."
+   "context": "This card shows how to put a journey on paper as a line.",
+   "tier": "req"
   },
   {
    "concept": "The steepness of the line is the speed, and a flat line means standing still",
@@ -48,7 +49,8 @@
    "perspectives": [],
    "one_view": "That slope means speed follows from how the graph is drawn. There is one view.",
    "art": "One graph with three lines from the same starting point: a steep line labelled fast, a gentle line labelled slow and a flat line labelled at rest.",
-   "context": "This card explains how to read speed from the slant of the line."
+   "context": "This card explains how to read speed from the slant of the line.",
+   "tier": "req"
   },
   {
    "concept": "A line that comes back down shows a return, and where two lines cross, two movers meet",
@@ -63,7 +65,8 @@
    "perspectives": [],
    "one_view": "These readings follow from the way the graph is drawn. There is one view.",
    "art": "A graph with one line that climbs, runs flat and comes back down to zero, and a second line from the other side crossing it, with the crossing point circled.",
-   "context": "This card shows how a graph gives direction and meeting points."
+   "context": "This card shows how a graph gives direction and meeting points.",
+   "tier": "req"
   },
   {
    "concept": "A curved line means the speed is changing, and the steepness at one point is the speed at that moment",
@@ -77,7 +80,8 @@
    "perspectives": [],
    "one_view": "Reading changing speed from a curve is standard in every science. A later card asks what 'speed at one moment' can mean.",
    "art": "A distance-time graph with an S-shaped curve and a ruler laid against it at one point, touching the curve there.",
-   "context": "This card explains what a bend in the line means, and how to read the speed at one moment."
+   "context": "This card explains what a bend in the line means, and how to read the speed at one moment.",
+   "tier": "req"
   },
   {
    "concept": "A velocity-time graph shows how fast the mover is going at each moment, and its steepness is the acceleration",
@@ -91,7 +95,8 @@
    "perspectives": [],
    "one_view": "This is the agreed way to draw and read the graph. There is one view.",
    "art": "Two small graphs side by side for the same bus trip: a curved distance-time graph and, beside it, a velocity-time graph made of a rising line, a flat line and a falling line.",
-   "context": "This card introduces a second graph, of velocity against time, and shows that its slant is the acceleration."
+   "context": "This card introduces a second graph, of velocity against time, and shows that its slant is the acceleration.",
+   "tier": "req"
   },
   {
    "concept": "The area under a velocity-time graph is the distance covered, an idea drawn in Paris about 1350 CE",
@@ -113,7 +118,8 @@
     }
    ],
    "art": "A velocity-time graph with a shaded rectangle and, beside it, a second graph with a shaded triangle of half the area, each labelled with its distance.",
-   "context": "This card shows how to get distance from a velocity-time graph, and credits the scholars of the 1300s who found the rule."
+   "context": "This card shows how to get distance from a velocity-time graph, and credits the scholars of the 1300s who found the rule.",
+   "tier": "req"
   },
   {
    "concept": "A thing that speeds up steadily from rest covers 1, 3, 5 and 7 parts in equal times",
@@ -128,7 +134,8 @@
    "perspectives": [],
    "one_view": "The pattern follows from steady acceleration and is confirmed by measurement, when air slows the falling thing very little. There is one view.",
    "art": "A vertical string with four nuts at heights marked 1, 4, 9 and 16, and beside it the gaps between them marked 1, 3, 5 and 7.",
-   "context": "This card gives the pattern of distances for steady speeding-up, which you hear in the string test."
+   "context": "This card gives the pattern of distances for steady speeding-up, which you hear in the string test.",
+   "tier": "req"
   },
   {
    "concept": "Two short rules give the velocity and the distance for any steady acceleration",
@@ -143,7 +150,8 @@
    "perspectives": [],
    "one_view": "These rules are arithmetic that follows from the definition of steady acceleration. There is one view.",
    "art": "A velocity-time graph with a sloping line starting above zero, the height at the end labelled v, the starting height labelled u, and the area under the line shaded in two parts, a rectangle and a triangle.",
-   "context": "This card gives the two rules for steady acceleration, in words and in symbols, with worked examples."
+   "context": "This card gives the two rules for steady acceleration, in words and in symbols, with worked examples.",
+   "tier": "rec"
   },
   {
    "concept": "On a flat surface a velocity is an arrow, and any arrow can be split into two parts at right angles",
@@ -158,7 +166,8 @@
    "perspectives": [],
    "one_view": "Splitting arrows into components is mathematics that every branch of physics uses. There is one view.",
    "art": "A playground seen from above with one slanted arrow from a child, and two dotted arrows, one pointing east and one north, forming a right-angled triangle with it.",
-   "context": "This card moves from a line to a flat surface, where velocity needs an arrow and two numbers."
+   "context": "This card moves from a line to a flat surface, where velocity needs an arrow and two numbers.",
+   "tier": "opt"
   },
   {
    "concept": "A mover going round a bend at steady speed is accelerating towards the centre, and doubling the speed needs four times as much",
@@ -173,7 +182,8 @@
    "perspectives": [],
    "one_view": "The rule is derived from geometry and confirmed in every measurement of circular motion. There is one view.",
    "art": "A car on a curved road seen from above, with an arrow along the road for velocity and a second arrow from the car pointing to the centre of the curve.",
-   "context": "This card gives the size of the acceleration in a turn and shows why speed matters so much on a bend."
+   "context": "This card gives the size of the acceleration in a turn and shows why speed matters so much on a bend.",
+   "tier": "rec"
   },
   {
    "concept": "It takes one number to say where you are on a line, two on a surface and three in space, and a solid body needs six",
@@ -188,7 +198,8 @@
    "perspectives": [],
    "one_view": "Counting coordinates is agreed mathematics. Why space has three directions is an open question, listed below.",
    "art": "Three small drawings in a row: a train on a line with one arrow, a coin on a board with two arrows, and a kite in the air with three arrows, and a drone with three curved turning arrows.",
-   "context": "This card counts the numbers needed to describe position and motion on a line, a surface and in space."
+   "context": "This card counts the numbers needed to describe position and motion on a line, a surface and in space.",
+   "tier": "opt"
   },
   {
    "concept": "The same motion traces different paths for different watchers",
@@ -203,7 +214,8 @@
    "perspectives": [],
    "one_view": "That paths depend on the frame is agreed. Whether any frame is special is a deeper question, which the lessons on speed and on the history of astronomy take up.",
    "art": "A cycle wheel with a dot on its rim, shown twice: from the rider's view as a circle, and from the roadside as a row of arches along the ground.",
-   "context": "This card shows that a path is always a path as seen from some chosen frame."
+   "context": "This card shows that a path is always a path as seen from some chosen frame.",
+   "tier": "rec"
   },
   {
    "concept": "Photographs taken in quick rows settled what eyes could not, and cameras now track balls and birds in three directions",
@@ -218,7 +230,8 @@
    "perspectives": [],
    "one_view": "These are recorded results from photographs and measurements. There is one view.",
    "art": "A strip of six frames showing a galloping horse, with one frame where all four hooves are off the ground and tucked under the body circled.",
-   "context": "This card shows how rows of photographs turned fast motion into something that can be measured."
+   "context": "This card shows how rows of photographs turned fast motion into something that can be measured.",
+   "tier": "opt"
   },
   {
    "concept": "Living bodies describe motion too, and catch things without doing the sums",
@@ -241,7 +254,8 @@
     }
    ],
    "art": "A frog watching a small dark dot cross their view, a dragonfly flying to a point ahead of a mosquito, and a fielder running under a high ball.",
-   "context": "This card shows how frogs, dragonflies and cricket fielders deal with motion in their own ways."
+   "context": "This card shows how frogs, dragonflies and cricket fielders deal with motion in their own ways.",
+   "tier": "opt"
   },
   {
    "concept": "Describing a motion is not the same as explaining it, and a good description can come first",
@@ -267,7 +281,8 @@
     }
    ],
    "art": "On the left a planet on an oval path with only measuring marks round it, and on the right the same path with an arrow of pull drawn from the planet to the Sun.",
-   "context": "This card separates describing motion from explaining it, and shows the strength and the risk of description alone."
+   "context": "This card separates describing motion from explaining it, and shows the strength and the risk of description alone.",
+   "tier": "opt"
   },
   {
    "concept": "Endless steps can add up to a finite distance, which answers the first part of Zeno's puzzle",
@@ -282,7 +297,8 @@
    "perspectives": [],
    "one_view": "That such sums have limits is proved mathematics. Whether this fully answers Zeno is argued over, and the next card gives the sides.",
    "art": "A bar divided into a half, a quarter, an eighth and ever smaller pieces up to its end, with a walker above it and a clock showing matching shrinking slices.",
-   "context": "This card shows how endless shrinking steps can add up to a fixed total."
+   "context": "This card shows how endless shrinking steps can add up to a fixed total.",
+   "tier": "opt"
   },
   {
    "concept": "Is motion made of moments? Zeno's arrow is still argued over",
@@ -312,7 +328,8 @@
     }
    ],
    "art": "A row of five still frames of an arrow in flight, each frame showing the arrow at rest in a slightly different place, and a question mark between two frames.",
-   "context": "This card gives a 2,500-year-old puzzle about motion at an instant, and four ways of answering it."
+   "context": "This card gives a 2,500-year-old puzzle about motion at an instant, and four ways of answering it.",
+   "tier": "opt"
   },
   {
    "concept": "If you knew every position and velocity now, could you work out all the future? For many motions, not in practice",
@@ -338,7 +355,8 @@
     }
    ],
    "art": "Two pendulums, each hanging from another pendulum, started from almost the same position, with their two tangled paths drawn in different shades and ending far apart.",
-   "context": "This card asks how far a complete description of motion now can tell the future, and gives three views."
+   "context": "This card asks how far a complete description of motion now can tell the future, and gives three views.",
+   "tier": "opt"
   }
  ],
  "agreed": [

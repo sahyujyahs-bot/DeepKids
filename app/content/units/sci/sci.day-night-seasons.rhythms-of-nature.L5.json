@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "This card only defines the two words, rhythm and period, that the rest of the lesson uses. The different views come with the rhythms themselves.",
    "art": "A row of loops of growing size, from a small one labelled 'heartbeat: under a second' through 'day', 'tide', 'month' and 'year' to a very large one labelled 'kurinji: 12 years'.",
-   "context": "This card gives the two words, rhythm and period, that are needed to compare every rhythm in the lesson."
+   "context": "This card gives the two words, rhythm and period, that are needed to compare every rhythm in the lesson.",
+   "tier": "req"
   },
   {
    "concept": "Four great outer rhythms come from the movements of the Earth and the Moon",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "The causes of day, year, month and tide are settled astronomy and are taught in the lessons on day and night, the seasons and the Moon.",
    "art": "The Earth spinning with a curved arrow, the Moon circling it, and both on a path round the Sun, with four labels: day, tide, month, year.",
-   "context": "This card names the four outer rhythms, day, tide, month and year, that living beings have to keep time with."
+   "context": "This card names the four outer rhythms, day, tide, month and year, that living beings have to keep time with.",
+   "tier": "req"
   },
   {
    "concept": "Living beings share one place by using different hours of the day",
@@ -73,7 +75,8 @@
     }
    ],
    "art": "One neem tree drawn twice, in daylight with a myna, a squirrel and bees, and at night with an owlet, a bat and moths, joined by a ring marked with the 24 hours.",
-   "context": "This card shows that the day is divided among living beings, so one place holds a day shift and a night shift."
+   "context": "This card shows that the day is divided among living beings, so one place holds a day shift and a night shift.",
+   "tier": "opt"
   },
   {
    "concept": "The inner clock keeps running without the Sun, at about a day and not exactly 24 hours",
@@ -93,7 +96,8 @@
    ],
    "art": "A row of seven bars showing a volunteer's sleep times over a week in a windowless room, each bar starting a little later than the one above.",
    "context": "This card shows that the body's daily clock is made inside the body, because without sunlight it runs slightly off 24 hours.",
-   "one_view": "Many tests since the 1960s, in people, plants, flies and moulds, show the inner clock, and scientists agree on it. The outside-signal idea of Frank Brown did not hold up."
+   "one_view": "Many tests since the 1960s, in people, plants, flies and moulds, show the inner clock, and scientists agree on it. The outside-signal idea of Frank Brown did not hold up.",
+   "tier": "req"
   },
   {
    "concept": "Light resets the inner clock each morning, through cells in the eye that are not used for seeing pictures",
@@ -113,7 +117,8 @@
    ],
    "art": "A cut-away of an eye with morning light entering, a few cells at the back coloured differently from the rest, and a thin line running from them to a small spot deep in the brain.",
    "context": "This card explains how the slightly wrong inner clock is put right each day by light, and which cells carry the signal.",
-   "one_view": "That light resets the clock through special cells in the eye is shown in many experiments, and scientists agree on it."
+   "one_view": "That light resets the clock through special cells in the eye is shown in many experiments, and scientists agree on it.",
+   "tier": "req"
   },
   {
    "concept": "A small group of cells in the brain is the main clock, and almost every other cell in the body keeps time too",
@@ -127,7 +132,8 @@
    "perspectives": [],
    "one_view": "The place and the role of these cells have been shown by many experiments since 1972. These include moving the cells from one animal to another. The findings agree.",
    "art": "An outline of a child's body with small clock faces on the brain, heart, liver, gut and skin, and thin lines running from a larger clock face in the brain to each of the others.",
-   "context": "This card says where the body's main clock is and shows that nearly every organ keeps time as well."
+   "context": "This card says where the body's main clock is and shows that nearly every organ keeps time as well.",
+   "tier": "req"
   },
   {
    "concept": "A cell keeps time with a loop: a gene makes proteins, and the proteins switch that gene off for a while",
@@ -150,7 +156,8 @@
     }
    ],
    "art": "A circle of four small scenes inside a cell: a gene being read, PER proteins piling up, the proteins blocking the gene, the proteins being broken down, with arrows running round the circle and a sun and moon marking day and night.",
-   "context": "This card zooms in to show how one cell measures a day, using a gene and the protein made from that gene."
+   "context": "This card zooms in to show how one cell measures a day, using a gene and the protein made from that gene.",
+   "tier": "req"
   },
   {
    "concept": "Clocks are very old and very widespread, because a being with a clock can get ready before the change comes",
@@ -173,7 +180,8 @@
     }
    ],
    "art": "A pond with tiny round green cells drawn large in a magnified circle, a test tube beside it holding three kinds of protein shapes, and a small wave line above the tube showing a 24-hour rise and fall.",
-   "context": "This card shows how widespread inner clocks are, down to bacteria, and gives the reason they are so useful: getting ready early."
+   "context": "This card shows how widespread inner clocks are, down to bacteria, and gives the reason they are so useful: getting ready early.",
+   "tier": "rec"
   },
   {
    "concept": "Your body is a different body at different hours: temperature, sleep signals and alertness rise and fall each day",
@@ -188,7 +196,8 @@
    "perspectives": [],
    "one_view": "These daily curves have been measured in thousands of people kept awake in steady dim light with small equal meals, and the shapes are agreed. People differ in the timing, which the next card takes up.",
    "art": "A 24-hour ring round a sleeping and then waking child, with a line for body temperature dipping before dawn and peaking in the evening, and a second line for melatonin rising after dark.",
-   "context": "This card describes how the human body changes over 24 hours, which is what the child's own journal measures."
+   "context": "This card describes how the human body changes over 24 hours, which is what the child's own journal measures.",
+   "tier": "opt"
   },
   {
    "concept": "People's clocks are set earlier or later, and crossing time zones or working at night puts the clock out of step",
@@ -214,7 +223,8 @@
     }
    ],
    "art": "Two children side by side under one clock showing 6 in the morning: one sitting up bright-eyed, one still half asleep, and beside them a small aeroplane flying from Chennai to London with two clocks showing different times.",
-   "context": "This card explains why people differ in their natural hours, and what happens when the body's clock and the local time disagree."
+   "context": "This card explains why people differ in their natural hours, and what happens when the body's clock and the local time disagree.",
+   "tier": "opt"
   },
   {
    "concept": "Shore animals keep time with the tide and the Moon. Whether the Moon also sets human rhythms is still argued",
@@ -241,7 +251,8 @@
     }
    ],
    "art": "A mudflat at low tide with small crabs feeding beside their burrows, a full Moon above the sea, and in a corner a coral releasing a cloud of tiny round eggs.",
-   "context": "This card moves from the daily clock to tidal and Moon rhythms, and presents an open debate about the Moon and people."
+   "context": "This card moves from the daily clock to tidal and Moon rhythms, and presents an open debate about the Moon and people.",
+   "tier": "opt"
   },
   {
    "concept": "Plants tell the season mostly by measuring the length of the night",
@@ -261,7 +272,8 @@
    ],
    "art": "Two pots of the same plant under two day-and-night bars: one with a long unbroken night and flowers, one with the same night broken by a flash of light and no flowers.",
    "context": "This card explains how plants tell the time of year, and why they need their daily clock to do it.",
-   "one_view": "That plants measure the length of the night is shown by the night-break test in many kinds of plants, and scientists agree on it."
+   "one_view": "That plants measure the length of the night is shown by the night-break test in many kinds of plants, and scientists agree on it.",
+   "tier": "rec"
   },
   {
    "concept": "Animals follow the year too: they travel, breed, shed and sleep by season, and some carry a yearly clock inside",
@@ -281,7 +293,8 @@
    ],
    "art": "A sky over a hill reservoir at dusk filled with thousands of small falcons, with a faint map line in the corner running from eastern Asia through Nagaland to southern Africa.",
    "context": "This card gives the yearly rhythms of animals, with Indian examples, and the evidence that some animals carry a yearly clock.",
-   "one_view": "That animals follow the year by day length is measured in many birds and mammals. Some also use an inner yearly clock. Scientists agree on both."
+   "one_view": "That animals follow the year by day length is measured in many birds and mammals. Some also use an inner yearly clock. Scientists agree on both.",
+   "tier": "opt"
   },
   {
    "concept": "Some living beings count many years between flowerings or hatchings, and nobody knows how they count",
@@ -304,7 +317,8 @@
     }
    ],
    "art": "A hillside in the Western Ghats covered in blue kurinji flowers, with a small row of twelve boxes below it, eleven empty and the twelfth coloured blue.",
-   "context": "This card presents rhythms many years long, from Munnar, Mizoram and Meghalaya, and says plainly that science cannot yet explain the counting."
+   "context": "This card presents rhythms many years long, from Munnar, Mizoram and Meghalaya, and says plainly that science cannot yet explain the counting.",
+   "tier": "opt"
   },
   {
    "concept": "A whole place has a rhythm, made by its water and by all the beings who come and go",
@@ -319,7 +333,8 @@
    "perspectives": [],
    "one_view": "That places change with the seasons is plain observation. What a nature journal adds is the exact order and timing, which the last cards take up.",
    "art": "The same flat landscape of the Rann of Kutch drawn twice: in the monsoon as shallow water with flamingos on mud nests, and in winter as a cracked white salt plain under a clear sky.",
-   "context": "This card shows how the rhythms of many beings and of water add up to the rhythm of a whole place, with three Indian examples."
+   "context": "This card shows how the rhythms of many beings and of water add up to the rhythm of a whole place, with three Indian examples.",
+   "tier": "opt"
   },
   {
    "concept": "People's calendars are built from nature's rhythms, and different peoples have chosen different signs",
@@ -342,7 +357,8 @@
     }
    ],
    "art": "A wheel divided into six coloured parts for the six seasons, each with a small picture: rain clouds, a cool misty morning, a harvest, bare branches, new leaves and flowers, a blazing sun.",
-   "context": "This card shows how people turned nature's rhythms into calendars, in several Indian traditions and on the Andaman Islands."
+   "context": "This card shows how people turned nature's rhythms into calendars, in several Indian traditions and on the Andaman Islands.",
+   "tier": "opt"
   },
   {
    "concept": "Phenology is the science of when things happen in nature, and its long records show that timings are shifting",
@@ -362,7 +378,8 @@
    ],
    "art": "A long scatter of dots across 1,200 years showing the date of cherry blossom in Kyoto, wobbling level for most of its length and sloping earlier at the far right, with a cherry branch in flower above it.",
    "context": "This card names the science of nature's timing, phenology, and shows what very long written records have revealed.",
-   "one_view": "That timings in nature are shifting earlier is shown in many long records, and scientists agree on it. How much each being shifts differs."
+   "one_view": "That timings in nature are shifting earlier is shown in many long records, and scientists agree on it. How much each being shifts differs.",
+   "tier": "rec"
   },
   {
    "concept": "A nature journal turns noticing into a record when it has the date, time, place and weather, with drawings, numbers and questions",
@@ -385,7 +402,8 @@
     }
    ],
    "art": "An open notebook page with the date, time, place and weather at the top, a careful pencil drawing of a tamarind twig with pods, a small count table, and three lines starting 'I notice', 'I wonder' and 'It reminds me of'.",
-   "context": "This card teaches how to keep a nature journal entry that can be compared with others and used as evidence."
+   "context": "This card teaches how to keep a nature journal entry that can be compared with others and used as evidence.",
+   "tier": "rec"
   },
   {
    "concept": "A pattern in a journal is a question. To find the cause, someone has to change one thing and watch again",
@@ -404,7 +422,8 @@
    ],
    "art": "Two notebook pages side by side: on the left 'What I saw' with a daily tally of sparrows at seven, on the right 'What I changed' with a sketch of a covered window and a new tally.",
    "context": "This card explains what a journal can and cannot prove, and why a pattern needs a test to find its cause.",
-   "one_view": "That an observation shows what goes together and an experiment shows what causes what is the basic rule of testing, and scientists agree on it."
+   "one_view": "That an observation shows what goes together and an experiment shows what causes what is the basic rule of testing, and scientists agree on it.",
+   "tier": "opt"
   },
   {
    "concept": "Every clock people have ever used is a rhythm, and science has no final answer to what time is",
@@ -430,7 +449,8 @@
     }
    ],
    "art": "A row of clocks from different ages: a shadow stick, a Moon in phases, a pendulum, a wristwatch and a child's own chest with a small heart, each with a looping arrow beside it.",
-   "context": "This card points out that all clocks are rhythms and says honestly that science has not settled what time itself is."
+   "context": "This card points out that all clocks are rhythms and says honestly that science has not settled what time itself is.",
+   "tier": "opt"
   }
  ],
  "agreed": [

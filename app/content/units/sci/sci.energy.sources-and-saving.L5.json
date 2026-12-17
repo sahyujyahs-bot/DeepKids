@@ -43,7 +43,8 @@
     }
    ],
    "art": "A gas stove, a wind turbine and a child on a cycle, each with an arrow pointing back to where the energy was before.",
-   "context": "This card says what an energy source is: a place where energy already was before we collected it."
+   "context": "This card says what an energy source is: a place where energy already was before we collected it.",
+   "tier": "req"
   },
   {
    "concept": "A fuel is a material that stores energy, and a home in India runs on several fuels and flows",
@@ -58,7 +59,8 @@
    "perspectives": [],
    "one_view": "Calling stored sources fuels and arriving sources flows is a plain way of sorting. Scientists and engineers use the same two groups.",
    "art": "A kitchen and a street scene with labels: gas cylinder, firewood, petrol pump, a plate of food, and outside the Sun, the wind and a river.",
-   "context": "This card names the fuels and flows that a home and a street use every day."
+   "context": "This card names the fuels and flows that a home and a street use every day.",
+   "tier": "req"
   },
   {
    "concept": "Coal, petrol, diesel, kerosene and cooking gas are non-renewable: they finish once they are used",
@@ -81,7 +83,8 @@
     }
    ],
    "art": "A cut-away of the ground: an ancient swamp forest at the bottom turning, layer by layer, into a black coal seam under a modern mine.",
-   "context": "This card explains why fossil fuels cannot be used again and again: burning breaks them, and the Earth makes them far too slowly."
+   "context": "This card explains why fossil fuels cannot be used again and again: burning breaks them, and the Earth makes them far too slowly.",
+   "tier": "req"
   },
   {
    "concept": "Sunlight, wind, flowing water and biogas are renewable: they keep coming back",
@@ -104,7 +107,8 @@
     }
    ],
    "art": "The Sun in the centre with three arrows: one to a windy hill, one lifting water to clouds over a river, one to a green field.",
-   "context": "This card names the renewable sources and shows that wind and river water are sunlight in another form."
+   "context": "This card names the renewable sources and shows that wind and river water are sunlight in another form.",
+   "tier": "req"
   },
   {
    "concept": "Electricity is a carrier of energy, made from other sources",
@@ -119,7 +123,8 @@
    "perspectives": [],
    "one_view": "That electricity is made from other sources is how every power station works. The open questions are about which sources to use, and they come in later cards.",
    "art": "A chain drawn left to right: coal heap, boiler, turbine, generator, tall wires, a ceiling fan.",
-   "context": "This card shows that electricity is not a source itself. It carries energy from a source to your home."
+   "context": "This card shows that electricity is not a source itself. It carries energy from a source to your home.",
+   "tier": "req"
   },
   {
    "concept": "A coal power station turns only about one third of the coal's energy into electricity",
@@ -142,7 +147,8 @@
     }
    ],
    "art": "Three sacks of coal entering a power station. One sack's worth leaves as a lightning-bolt arrow on wires, and two sacks' worth leave as wavy heat arrows from a cooling tower.",
-   "context": "This card follows coal through a power station to show how much energy is lost before electricity reaches a home."
+   "context": "This card follows coal through a power station to show how much energy is lost before electricity reaches a home.",
+   "tier": "req"
   },
   {
    "concept": "Burning fuels makes smoke and gases that harm lungs and heat the Earth",
@@ -165,7 +171,8 @@
     }
    ],
    "art": "A chimney with three labelled puffs: black soot, yellow sulphur dioxide and an invisible dotted cloud marked carbon dioxide rising to form a thin blanket round the Earth.",
-   "context": "This card says what leaves the chimney when a fuel burns, and why each part matters."
+   "context": "This card says what leaves the chimney when a fuel burns, and why each part matters.",
+   "tier": "rec"
   },
   {
    "concept": "Sun, wind and flowing water make electricity with no smoke while they run",
@@ -188,7 +195,8 @@
     }
    ],
    "art": "Three panels side by side: a solar panel with light arrows, a wind turbine with wind arrows, a dam with water falling through a turbine. A wire leaves each one.",
-   "context": "This card explains how sun, wind and water make electricity without burning, with places in India where it is done."
+   "context": "This card explains how sun, wind and water make electricity without burning, with places in India where it is done.",
+   "tier": "rec"
   },
   {
    "concept": "No energy source is free of cost: dams, panels and turbines have costs too",
@@ -215,7 +223,8 @@
     }
    ],
    "art": "A balance scale: on one pan a glowing bulb and a green field with a canal, on the other a drowned village roof, a bustard near a power line and a heap of old panels.",
-   "context": "This card shows the costs of sources that are called clean, and the people and other animals who bear them."
+   "context": "This card shows the costs of sources that are called clean, and the people and other animals who bear them.",
+   "tier": "opt"
   },
   {
    "concept": "Firewood and dung are renewable, but their smoke harms the people who cook",
@@ -238,7 +247,8 @@
     }
    ],
    "art": "A kitchen with a chulha, grey smoke filling the upper half of the room, and beside it the same kitchen with a gas stove and clear air.",
-   "context": "This card shows that a renewable fuel can still do harm, and that cost decides what many families burn."
+   "context": "This card shows that a renewable fuel can still do harm, and that cost decides what many families burn.",
+   "tier": "opt"
   },
   {
    "concept": "Biogas: tiny living beings turn dung and kitchen waste into cooking gas",
@@ -261,7 +271,8 @@
     }
    ],
    "art": "A cut-away of a dome-shaped biogas tank in the ground: dung and water going in, bubbles collecting under the dome, a pipe to a blue flame, and slurry flowing out to a field.",
-   "context": "This card explains how microbes make a clean cooking gas from waste, and what can go wrong."
+   "context": "This card explains how microbes make a clean cooking gas from waste, and what can go wrong.",
+   "tier": "rec"
   },
   {
    "concept": "Nuclear energy makes no smoke, and people disagree strongly about it",
@@ -288,7 +299,8 @@
     }
    ],
    "art": "A uranium atom splitting into two smaller parts with heat rays, beside a reactor dome on a sea coast with fishing boats in front.",
-   "context": "This card explains nuclear energy and sets out the reasons people give for it and against it."
+   "context": "This card explains nuclear energy and sets out the reasons people give for it and against it.",
+   "tier": "opt"
   },
   {
    "concept": "A unit of electricity is one kilowatt-hour, and watts tell how fast an appliance uses energy",
@@ -303,7 +315,8 @@
    "perspectives": [],
    "one_view": "The watt and the kilowatt-hour are agreed units of measurement, so there is one view of what they mean.",
    "art": "A fan labelled 75 W and an air conditioner labelled 1,500 W, each with a clock showing how long one unit lasts.",
-   "context": "This card teaches how to read watts and units, which is needed to compare ways of saving energy."
+   "context": "This card teaches how to read watts and units, which is needed to compare ways of saving energy.",
+   "tier": "req"
   },
   {
    "concept": "An efficient appliance gives the same result with less energy: bulb, tube light, CFL and LED",
@@ -327,7 +340,8 @@
     }
    ],
    "art": "Four lamps in a row, filament bulb, tube light, CFL and LED, each with a bar showing how much of its electricity becomes light and how much becomes heat.",
-   "context": "This card explains efficiency by comparing four kinds of lamp that give the same light."
+   "context": "This card explains efficiency by comparing four kinds of lamp that give the same light.",
+   "tier": "req"
   },
   {
    "concept": "Sharing a vehicle shares its fuel: buses, trains and cycles against personal vehicles",
@@ -350,7 +364,8 @@
     }
    ],
    "art": "A bus with 40 small faces at the windows beside a long line of 40 cars, each with one face, and a fuel can drawn above each group.",
-   "context": "This card shows with a sum why public transport saves fuel, and when it does not."
+   "context": "This card shows with a sum why public transport saves fuel, and when it does not.",
+   "tier": "opt"
   },
   {
    "concept": "Ways to save energy at home and at school, and why each one works",
@@ -374,7 +389,8 @@
     }
    ],
    "art": "A home drawn in cut-away with small tags: lid on pot, soaked dal, LED lamp, fan on and air conditioner off, clothes on a sunny line, switch off at the door.",
-   "context": "This card lists ways to save energy and sorts them by the reason each one works."
+   "context": "This card lists ways to save energy and sorts them by the reason each one works.",
+   "tier": "opt"
   },
   {
    "concept": "Buildings that need less energy: courtyards, jaalis, thick walls and termite mounds",
@@ -397,7 +413,8 @@
     }
    ],
    "art": "A cut-away courtyard house with arrows of cool air entering through a jaali and warm air rising out of the courtyard, and beside it a termite mound with the same arrows.",
-   "context": "This card shows how the shape of a building can save energy all day, with examples from India and from termites."
+   "context": "This card shows how the shape of a building can save energy all day, with examples from India and from termites.",
+   "tier": "opt"
   },
   {
    "concept": "A unit saved is a unit that never had to be made",
@@ -420,7 +437,8 @@
     }
    ],
    "art": "Two pictures of the same lit-up town: in one a second power station is being built, in the other workers are changing bulbs and no new station is needed.",
-   "context": "This card explains why saving energy can be counted as an energy source in its own right."
+   "context": "This card explains why saving energy can be counted as an energy source in its own right.",
+   "tier": "rec"
   },
   {
    "concept": "Do efficient machines really make us use less? Scientists disagree",
@@ -447,7 +465,8 @@
     }
    ],
    "art": "An old steam engine labelled 'burns less coal' with, behind it, many more new engines appearing, and a pile of coal that grows.",
-   "context": "This card presents a real debate: whether efficient machines lower the total energy people use."
+   "context": "This card presents a real debate: whether efficient machines lower the total energy people use.",
+   "tier": "opt"
   },
   {
    "concept": "The Sun sets and the wind drops, so clean electricity must be stored",
@@ -470,7 +489,8 @@
     }
    ],
    "art": "Two lakes on a hillside joined by a pipe: by day a Sun and an arrow pumping water up, by night a Moon and water running down through a turbine to a lit village.",
-   "context": "This card explains why solar and wind power need storage, and how water and batteries store energy."
+   "context": "This card explains why solar and wind power need storage, and how water and batteries store energy.",
+   "tier": "opt"
   },
   {
    "concept": "Who uses how much: energy is shared very unequally",
@@ -493,7 +513,8 @@
     }
    ],
    "art": "A row of bars of very different heights showing units of electricity per person in a year, with a small house with one bulb under the shortest bar.",
-   "context": "This card looks at who uses the most energy and who bears the most harm."
+   "context": "This card looks at who uses the most energy and who bears the most harm.",
+   "tier": "opt"
   },
   {
    "concept": "Almost every source is sunlight of a different age, and the Sun runs on fusion",
@@ -516,7 +537,8 @@
     }
    ],
    "art": "A time line of sunlight: a solar panel at 8 minutes, a windmill at days, a river at months, a rice plant, a tree, and far to the left a swamp forest turning into coal.",
-   "context": "This card traces nearly all sources back to the Sun and says where the Sun's energy comes from."
+   "context": "This card traces nearly all sources back to the Sun and says where the Sun's energy comes from.",
+   "tier": "opt"
   }
  ],
  "agreed": [

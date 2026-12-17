@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "Chemists agree that particles must meet to react. The cards that follow say what else is needed.",
    "art": "A box of fast-moving dots of two colours with short motion lines, and star marks where two dots of different colour meet.",
-   "context": "This card gives the first condition for any reaction: the particles must collide."
+   "context": "This card gives the first condition for any reaction: the particles must collide.",
+   "tier": "req"
   },
   {
    "concept": "Hard enough, right way round",
@@ -55,7 +56,8 @@
    ],
    "art": "Three pairs of molecules: one pair meeting gently and bouncing apart, one pair meeting hard but wrong way round, and one pair meeting hard with the right ends together and changing.",
    "context": "This card explains why only a tiny share of collisions lead to a reaction.",
-   "one_view": "That only some collisions lead to a reaction is measured for many reactions, and no chemist argues for another picture."
+   "one_view": "That only some collisions lead to a reaction is measured for many reactions, and no chemist argues for another picture.",
+   "tier": "req"
   },
   {
    "concept": "Activation energy: the hill",
@@ -75,7 +77,8 @@
    ],
    "art": "A side view of a hillside with a ball in an upper hollow, a ridge marked 'activation energy' and a deeper hollow below marked 'products'.",
    "context": "This card introduces activation energy with the picture of a ridge between two hollows.",
-   "one_view": "Activation energy is measured for thousands of reactions, and chemists agree on what it means."
+   "one_view": "Activation energy is measured for thousands of reactions, and chemists agree on what it means.",
+   "tier": "req"
   },
   {
    "concept": "Why heat speeds reactions",
@@ -90,7 +93,8 @@
    "perspectives": [],
    "one_view": "The spread of molecular speeds has been measured directly, and chemists agree on this explanation.",
    "art": "Two hump-shaped curves of 'number of molecules' against 'energy', one for cool and one for hot, with a line marked 'activation energy' and the shaded area beyond it much larger for the hot curve.",
-   "context": "This card explains why heat speeds reactions so strongly: the share of molecules with enough energy grows fast."
+   "context": "This card explains why heat speeds reactions so strongly: the share of molecules with enough energy grows fast.",
+   "tier": "req"
   },
   {
    "concept": "The transition state",
@@ -110,7 +114,8 @@
    ],
    "art": "The energy hill again, with three small pictures along it: two separate molecules at the start, a loose cluster with dotted bonds at the top, and two new molecules at the end.",
    "context": "This card describes the in-between arrangement of atoms at the top of the energy hill.",
-   "one_view": "The transition state has been watched with laser flashes, and chemists agree that it exists."
+   "one_view": "The transition state has been watched with laser flashes, and chemists agree that it exists.",
+   "tier": "opt"
   },
   {
    "concept": "Catalysts lower the hill",
@@ -133,7 +138,8 @@
     }
    ],
    "art": "The energy hill with two paths drawn: a high one over the top, and a lower dotted one marked 'with catalyst', both starting and ending at the same levels.",
-   "context": "This card explains what a catalyst does: a lower path, the same end, and nothing used up."
+   "context": "This card explains what a catalyst does: a lower path, the same end, and nothing used up.",
+   "tier": "req"
   },
   {
    "concept": "Enzymes: living catalysts",
@@ -156,7 +162,8 @@
     }
    ],
    "art": "A zoom into a drop of saliva: a long starch chain, a folded enzyme sitting on it, and small sugar units coming off.",
-   "context": "This card introduces enzymes, the protein catalysts made by living cells."
+   "context": "This card introduces enzymes, the protein catalysts made by living cells.",
+   "tier": "req"
   },
   {
    "concept": "How an enzyme fits its molecule",
@@ -183,7 +190,8 @@
     }
    ],
    "art": "A folded enzyme with a pocket, a substrate molecule entering, the enzyme closing slightly round it, and two product pieces leaving.",
-   "context": "This card explains how an enzyme works, through a pocket whose shape fits one molecule."
+   "context": "This card explains how an enzyme works, through a pocket whose shape fits one molecule.",
+   "tier": "opt"
   },
   {
    "concept": "Enzymes and temperature",
@@ -203,7 +211,8 @@
    ],
    "art": "A hill-shaped graph of 'speed of enzyme' against 'temperature', rising to a peak near 40 degrees and dropping steeply after, with a folded enzyme drawn at the peak and an unfolded chain at the hot end.",
    "context": "This card explains why enzymes are slow when cold, fastest at one temperature and stopped by too much heat.",
-   "one_view": "Enzymes tested in laboratories show a best temperature, and biochemists agree on the cause."
+   "one_view": "Enzymes tested in laboratories show a best temperature, and biochemists agree on the cause.",
+   "tier": "rec"
   },
   {
    "concept": "Slowing reactions on purpose",
@@ -218,7 +227,8 @@
    "perspectives": [],
    "one_view": "How these methods and medicines slow enzymes has been measured, and scientists agree on it.",
    "art": "An enzyme pocket with a small blocker molecule sitting in it and the real substrate unable to enter, beside a jar of pickle with a layer of oil on top.",
-   "context": "This card shows the other side of speed: slowing a reaction by blocking the enzymes behind it."
+   "context": "This card shows the other side of speed: slowing a reaction by blocking the enzymes behind it.",
+   "tier": "opt"
   },
   {
    "concept": "Light starts reactions",
@@ -241,7 +251,8 @@
     }
    ],
    "art": "A white cloth with a yellow turmeric stain, half covered by a book, on a sunny sill, with the uncovered half faded.",
-   "context": "This card explains how light starts a reaction: one photon gives one molecule the whole activation energy."
+   "context": "This card explains how light starts a reaction: one photon gives one molecule the whole activation energy.",
+   "tier": "opt"
   },
   {
    "concept": "Photosynthesis",
@@ -256,7 +267,8 @@
    "perspectives": [],
    "one_view": "The overall reaction and its first fast step are well measured. Whether a quantum effect helps the energy move is debated, and is described under the challenging views.",
    "art": "A leaf in sunlight with red and blue arrows going in, a green arrow bouncing off, and a zoom to a chlorophyll molecule passing on an electron.",
-   "context": "This card shows photosynthesis as a reaction driven uphill by light, starting with one very fast step."
+   "context": "This card shows photosynthesis as a reaction driven uphill by light, starting with one very fast step.",
+   "tier": "rec"
   },
   {
    "concept": "Seeing is a light reaction",
@@ -279,7 +291,8 @@
     }
    ],
    "art": "An eye with a zoom to one light-sensing cell, then to a protein with a bent molecule in its pocket, and beside it the same molecule straightened after a photon arrives.",
-   "context": "This card shows that vision starts with a shape change in one molecule, triggered by light."
+   "context": "This card shows that vision starts with a shape change in one molecule, triggered by light.",
+   "tier": "opt"
   },
   {
    "concept": "The femtosecond scale",
@@ -294,7 +307,8 @@
    "perspectives": [],
    "one_view": "These are measured times and a defined unit.",
    "art": "A long time-line with marks from 'years' on the left through hours, seconds and thousandths of a second to 'femtoseconds' on the right, with a picture above each: a gate, a katori of curd, a fizzing tumbler, a firecracker shape and two atoms parting.",
-   "context": "This card sets out the range of reaction times and says what a femtosecond is."
+   "context": "This card sets out the range of reaction times and says what a femtosecond is.",
+   "tier": "opt"
   },
   {
    "concept": "Filming a reaction with lasers",
@@ -317,7 +331,8 @@
     }
    ],
    "art": "A molecule of two parts drawn four times in a row like film frames, the bond a little longer in each, with two laser flashes marked 'start' and 'look' above the strip.",
-   "context": "This card tells how two very short laser flashes are used to film atoms during a reaction."
+   "context": "This card tells how two very short laser flashes are used to film atoms during a reaction.",
+   "tier": "rec"
   },
   {
    "concept": "Attosecond flashes and electrons",
@@ -332,7 +347,8 @@
    "perspectives": [],
    "one_view": "The flashes and the first measurements made with them are established. What they will let chemists do is still being worked out.",
    "art": "A staircase of time units stepping down from second to femtosecond to attosecond, with an atom at the bottom and one electron shown as a blur leaving it.",
-   "context": "This card goes one step shorter than femtoseconds, to the time scale on which electrons move."
+   "context": "This card goes one step shorter than femtoseconds, to the time scale on which electrons move.",
+   "tier": "opt"
   },
   {
    "concept": "Tunnelling and enzymes: a debate",
@@ -359,7 +375,8 @@
     }
    ],
    "art": "An energy hill with one arrow going over the top and a second, dotted arrow passing straight through the hill near its base, with a small hydrogen nucleus on the dotted arrow.",
-   "context": "This card presents an open debate on how much a quantum effect adds to the speed of enzymes."
+   "context": "This card presents an open debate on how much a quantum effect adds to the speed of enzymes.",
+   "tier": "opt"
   },
   {
    "concept": "RNA as the first catalyst?",
@@ -382,7 +399,8 @@
     }
    ],
    "art": "A single strand of RNA folded into a shape with a pocket, cutting another RNA strand, against a background of an early sea.",
-   "context": "This card links catalysts to the unanswered question of how life began."
+   "context": "This card links catalysts to the unanswered question of how life began.",
+   "tier": "opt"
   },
   {
    "concept": "Agni and enzymes",
@@ -409,7 +427,8 @@
     }
    ],
    "art": "An outline of a seated body with one larger flame symbol at the belly and several smaller flame symbols at other places, drawn as a diagram of an idea.",
-   "context": "This card gives the Ayurvedic account of how the body transforms food, and how far it meets the idea of enzymes."
+   "context": "This card gives the Ayurvedic account of how the body transforms food, and how far it meets the idea of enzymes.",
+   "tier": "opt"
   }
  ],
  "agreed": [

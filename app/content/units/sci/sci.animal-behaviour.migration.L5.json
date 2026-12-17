@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "Scientists agree on this list of clues. How an animal combines them, and which clue is trusted first, is argued in a later card.",
    "art": "A bird in the middle with arrows to a Sun, a star, a patch of blue sky, a globe with magnet lines, a drifting smell and a hill.",
-   "context": "This card says what migration and navigation are, and names the clues that the later cards take one at a time."
+   "context": "This card says what migration and navigation are, and names the clues that the later cards take one at a time.",
+   "tier": "req"
   },
   {
    "concept": "Directions and turns are measured in degrees",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "Measuring turns in 360 degrees is a very old agreement, used by astronomers in ancient Babylon and India and by every navigator since.",
    "art": "A child seen from above with a circle around the feet marked N, E, S, W and 0, 90, 180, 270 degrees, and a side view of a fist held up against the sky.",
-   "context": "This card explains degrees, which the cards on the Sun, the Pole Star and the tilt of the Earth's magnetism all use."
+   "context": "This card explains degrees, which the cards on the Sun, the Pole Star and the tilt of the Earth's magnetism all use.",
+   "tier": "req"
   },
   {
    "concept": "Starlings steer by the Sun, as mirrors showed",
@@ -65,7 +67,8 @@
    "perspectives": [],
    "one_view": "Kramer's result has been repeated with many birds, and with fish, turtles and insects. It is agreed.",
    "art": "A round cage with windows and mirrors outside them, a starling fluttering towards one side, and the Sun above.",
-   "context": "This card gives the first proof that birds use the Sun to find direction."
+   "context": "This card gives the first proof that birds use the Sun to find direction.",
+   "tier": "req"
   },
   {
    "concept": "The Sun moves across the sky, so a Sun compass needs a clock",
@@ -80,7 +83,8 @@
    "perspectives": [],
    "one_view": "The Sun's movement is simple arithmetic, and the clock-shift result has been repeated in several kinds of bird. What time itself is, science has not settled. A clock, including the clock inside a body, only counts regular changes.",
    "art": "A clock beside the Sun's path across the sky, with a pigeon flying off at a right angle to the dotted line marked 'home'.",
-   "context": "This card shows that steering by the Sun needs a sense of time, and gives the number: 15 degrees an hour."
+   "context": "This card shows that steering by the Sun needs a sense of time, and gives the number: 15 degrees an hour.",
+   "tier": "req"
   },
   {
    "concept": "Monarch butterflies keep the clock for their Sun compass in their antennae",
@@ -103,7 +107,8 @@
     }
    ],
    "art": "A monarch butterfly with a small clock drawn on each antenna, the Sun above, and an arrow pointing south-west on a small map.",
-   "context": "This card shows where one insect keeps the clock for a Sun compass, and notes how little is known about butterflies in India."
+   "context": "This card shows where one insect keeps the clock for a Sun compass, and notes how little is known about butterflies in India.",
+   "tier": "rec"
   },
   {
    "concept": "The blue sky holds a pattern of light that many insects and birds can read",
@@ -118,7 +123,8 @@
    "perspectives": [],
    "one_view": "The sky's pattern is measured with instruments and is agreed. Exactly how each animal's eye reads the pattern is still being worked out.",
    "art": "A blue sky with the Sun low at one side and short lines arranged in arcs around it, and an ant below looking up.",
-   "context": "This card shows a compass hidden in the blue sky, which works even when the Sun itself is out of sight."
+   "context": "This card shows a compass hidden in the blue sky, which works even when the Sun itself is out of sight.",
+   "tier": "req"
   },
   {
    "concept": "At night, young indigo buntings learn where the sky turns",
@@ -133,7 +139,8 @@
    "perspectives": [],
    "one_view": "Emlen's tests have been repeated with other night-flying birds and are agreed. They also show an inborn readiness meeting a learned sky.",
    "art": "A planetarium dome with stars drawn as arcs around a centre point, and a small bird in a paper funnel leaving ink marks on one side.",
-   "context": "This card shows how a young bird learns a compass from the turning of the night sky."
+   "context": "This card shows how a young bird learns a compass from the turning of the night sky.",
+   "tier": "rec"
   },
   {
    "concept": "The Pole Star sits near the still point of the sky, and its height tells how far north you are",
@@ -156,7 +163,8 @@
     }
    ],
    "art": "A night sky with stars drawn as arcs around a bright point labelled 'Dhruva', and a hand holding one fist up from the horizon.",
-   "context": "This card explains the one star that hardly moves, and how its height gives latitude."
+   "context": "This card explains the one star that hardly moves, and how its height gives latitude.",
+   "tier": "opt"
   },
   {
    "concept": "Dung beetles keep a straight line by the glow of the Milky Way",
@@ -179,7 +187,8 @@
     }
    ],
    "art": "A dung beetle rolling a ball in a straight line under the band of the Milky Way, and a second beetle wearing a tiny cap and rolling in a curve.",
-   "context": "This card shows a small insect steering by the Milky Way, and credits the scientist who found it."
+   "context": "This card shows a small insect steering by the Milky Way, and credits the scientist who found it.",
+   "tier": "opt"
   },
   {
    "concept": "A magnet, and the needle that answers to it",
@@ -202,7 +211,8 @@
     }
    ],
    "art": "A bowl of water with a needle on a slice of cork, a fridge magnet stroking a second needle beside it, and faint curved lines around the magnet.",
-   "context": "This card explains magnets, magnetic fields and the floating needle, which the next four cards depend on."
+   "context": "This card explains magnets, magnetic fields and the floating needle, which the next four cards depend on.",
+   "tier": "req"
   },
   {
    "concept": "The Earth is a giant magnet, and its field changes in strength and tilt from place to place",
@@ -217,7 +227,8 @@
    "perspectives": [],
    "one_view": "The Earth's field is measured all over the world, on land, at sea and from satellites, and these facts are agreed.",
    "art": "A globe with curved field lines looping from pole to pole, with small arrows level at the equator and steep near the poles.",
-   "context": "This card gives the plain facts about the Earth's magnetic field, and shows how strength and tilt differ with place."
+   "context": "This card gives the plain facts about the Earth's magnetic field, and shows how strength and tilt differ with place.",
+   "tier": "req"
   },
   {
    "concept": "European robins find their direction from the Earth's field alone",
@@ -232,7 +243,8 @@
    "perspectives": [],
    "one_view": "The Wiltschkos' findings have been repeated in many laboratories and with many kinds of bird. How the body does it is the next card.",
    "art": "A funnel cage inside a ring of wire coils, a robin hopping towards one side, and a small diagram of field lines dipping into the ground.",
-   "context": "This card shows how scientists proved that a bird has a magnetic compass, and what kind of compass it is."
+   "context": "This card shows how scientists proved that a bird has a magnetic compass, and what kind of compass it is.",
+   "tier": "rec"
   },
   {
    "concept": "How does a body sense a magnetic field? Three ideas, and none is settled",
@@ -259,7 +271,8 @@
     }
    ],
    "art": "Three small drawings: a robin's eye with a tiny protein inside, a row of iron crystals like beads, and a shark's head with pores.",
-   "context": "This card says honestly that nobody yet knows how a body senses the Earth's field, and gives the three leading ideas."
+   "context": "This card says honestly that nobody yet knows how a body senses the Earth's field, and gives the three leading ideas.",
+   "tier": "opt"
   },
   {
    "concept": "A compass is not a map: young starlings carried off course kept flying the old direction",
@@ -282,7 +295,8 @@
     }
    ],
    "art": "A map of western Europe with a dotted arrow from the Netherlands to Switzerland, then two arrows from Switzerland: one to Spain marked 'young' and one to northern France marked 'old'.",
-   "context": "This card separates a compass from a map, and shows which one a young bird has on a first journey."
+   "context": "This card separates a compass from a map, and shows which one a young bird has on a first journey.",
+   "tier": "req"
   },
   {
    "concept": "Young sea turtles seem to use the Earth's field as a map of signposts",
@@ -305,7 +319,8 @@
     }
    ],
    "art": "A loggerhead hatchling in a round tank surrounded by coils, beside a map of the Atlantic with a ring of arrows and three marked spots.",
-   "context": "This card shows the Earth's field working as a map as well as a compass, and how that was tested."
+   "context": "This card shows the Earth's field working as a map as well as a compass, and how that was tested.",
+   "tier": "rec"
   },
   {
    "concept": "Smell can be a map, in rivers and over the sea",
@@ -328,7 +343,8 @@
     }
    ],
    "art": "A salmon swimming up a stream with a faint scent drifting down, and a shearwater over the sea with trails of smell on the wind.",
-   "context": "This card shows that an animal can find the way by smell, and that the evidence differs from one kind of animal to another."
+   "context": "This card shows that an animal can find the way by smell, and that the evidence differs from one kind of animal to another.",
+   "tier": "opt"
   },
   {
    "concept": "Close to home, pigeons follow the roads and landmarks they have learned",
@@ -343,7 +359,8 @@
    "perspectives": [],
    "one_view": "The GPS tracks are clear and agreed. How a pigeon chooses and stores a route is still being studied.",
    "art": "A pigeon's track drawn on a map of fields and roads, following a main road and turning at a junction, with a straight dotted line marked 'shortest way'.",
-   "context": "This card shows that a learned map of the land is one more way to find the way, and that it works only in known places."
+   "context": "This card shows that a learned map of the land is one more way to find the way, and that it works only in known places.",
+   "tier": "opt"
   },
   {
    "concept": "When two clues disagree, which does a bird trust? Scientists argue",
@@ -366,7 +383,8 @@
     }
    ],
    "art": "A thrush wearing a tiny radio tag, a car with an aerial below, and two arrows labelled 'sunset sky' and 'magnet' pointing different ways.",
-   "context": "This card follows an argument about which compass a bird trusts first when her clues do not agree."
+   "context": "This card follows an argument about which compass a bird trusts first when her clues do not agree.",
+   "tier": "opt"
   },
   {
    "concept": "People crossed oceans by the same clues, without instruments",
@@ -389,7 +407,8 @@
     }
    ],
    "art": "A double-hulled canoe under stars with a navigator at the steering paddle, and an old Indian sailing ship with a small iron fish floating in a bowl.",
-   "context": "This card shows people reading the same clues as other animals, and credits navigators of the Pacific and of India."
+   "context": "This card shows people reading the same clues as other animals, and credits navigators of the Pacific and of India.",
+   "tier": "opt"
   },
   {
    "concept": "Bright lights and radio noise send travellers the wrong way",
@@ -412,7 +431,8 @@
     }
    ],
    "art": "A beach at night with hatchlings crawling towards a bright signboard behind them, and the dark sea with a faint horizon ahead.",
-   "context": "This card shows how lights and radio noise mislead travelling animals, and what people can do about it."
+   "context": "This card shows how lights and radio noise mislead travelling animals, and what people can do about it.",
+   "tier": "opt"
   },
   {
    "concept": "What sensing a magnetic field is like for the one who senses it is not known",
@@ -435,7 +455,8 @@
     }
    ],
    "art": "A robin on a branch at night with two small pictures beside the head: a dark view with a faint shaded band across it, and a small arrow tugging at the beak.",
-   "context": "This card says plainly where science stops: we know what navigating animals do, and not what it is like for them."
+   "context": "This card says plainly where science stops: we know what navigating animals do, and not what it is like for them.",
+   "tier": "opt"
   }
  ],
  "agreed": [

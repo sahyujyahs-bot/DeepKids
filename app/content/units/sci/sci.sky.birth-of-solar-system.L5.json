@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "The distances are measured by radar and spacecraft and are agreed.",
    "art": "A strip with the Sun at one end and eight planets placed by distance, small rocky ones in a group on the left and four large ones on the right, with the asteroid belt marked between.",
-   "context": "This card names the parts of the solar system and gives the ruler, the AU, that every later card uses."
+   "context": "This card names the parts of the solar system and gives the ruler, the AU, that every later card uses.",
+   "tier": "req"
   },
   {
    "concept": "The planets come in two kinds: four small rocky ones near the Sun and four giants far away",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "The masses and densities are measured and agreed. Why the planets are sorted this way is the question for the rest of the lesson.",
    "art": "Eight planets in a row drawn to scale, four small grey-brown ones on the left and four large pale ones on the right, each with its density written below.",
-   "context": "This card sets out the puzzle of the lesson: the planets are sorted into two kinds by distance."
+   "context": "This card sets out the puzzle of the lesson: the planets are sorted into two kinds by distance.",
+   "tier": "req"
   },
   {
    "concept": "All the planets go round the Sun the same way, in nearly one flat plane",
@@ -65,7 +67,8 @@
    "perspectives": [],
    "one_view": "These are measured facts, so there is one honest view of them. The ideas that explain them come in later cards.",
    "art": "The solar system drawn from above and from the side, with arrows for the direction of each orbit and a thin flat plane marked.",
-   "context": "This card gives the clue from motion: the solar system is flat and all turns one way."
+   "context": "This card gives the clue from motion: the solar system is flat and all turns one way.",
+   "tier": "req"
   },
   {
    "concept": "The Sun, the planets and the meteorites are all the same age, about 4.6 billion years",
@@ -80,7 +83,8 @@
    "perspectives": [],
    "one_view": "Radioactive dating has been checked with several different kinds of atom, and they agree.",
    "art": "A meteorite cut open with a small clock face drawn inside, and a time line ending at today with a mark at 4.567 billion years ago.",
-   "context": "This card gives the clue from age, and explains the clocks in rocks that later cards use."
+   "context": "This card gives the clue from age, and explains the clocks in rocks that later cards use.",
+   "tier": "req"
   },
   {
    "concept": "The nebular theory says the Sun and planets formed together from one turning cloud of gas and dust",
@@ -95,7 +99,8 @@
    "perspectives": [],
    "one_view": "The theory is supported by discs seen round hundreds of young stars. A scientific theory is an explanation that has been tested many times. Parts of this one are still being worked out, as later cards show.",
    "art": "Four pictures in order: a large ragged cloud, a smaller rounder cloud with a bright centre, a flat disc round a young Sun, and the Sun with planets on orbits in the same plane.",
-   "context": "This card states the nebular theory, the main idea of the lesson, and shows how it explains the clues."
+   "context": "This card states the nebular theory, the main idea of the lesson, and shows how it explains the clues.",
+   "tier": "req"
   },
   {
    "concept": "A shrinking cloud turns faster and flattens into a disc",
@@ -110,7 +115,8 @@
    "perspectives": [],
    "one_view": "This follows from the laws of motion and is seen in discs round young stars.",
    "art": "A skater with arms out and then pulled in, and below her a ball of cloud with arrows pressing down from the top and up from the bottom until it becomes a flat disc.",
-   "context": "This card explains why the cloud became a flat disc, which is why the planets lie in one plane."
+   "context": "This card explains why the cloud became a flat disc, which is why the planets lie in one plane.",
+   "tier": "req"
   },
   {
    "concept": "The Sun has nearly all the mass but very little of the spin, and that nearly sank the cloud idea",
@@ -137,7 +143,8 @@
     }
    ],
    "art": "A skater with arms out and then in, and a young Sun with a disc, arrows of spin carried outward along magnetic lines.",
-   "context": "This card explains the hardest problem the nebular theory faced, and the ideas that answer it."
+   "context": "This card explains the hardest problem the nebular theory faced, and the ideas that answer it.",
+   "tier": "rec"
   },
   {
    "concept": "Rival stories were tried for 200 years before the turning cloud won",
@@ -168,7 +175,8 @@
     }
    ],
    "art": "A row of four sketches: a swirling cloud, a comet hitting the Sun, a star passing and a flat disc with a bright centre.",
-   "context": "This card tells how the nebular idea was doubted, replaced and then restored. It also gives older ways of thinking about how the world came to be."
+   "context": "This card tells how the nebular idea was doubted, replaced and then restored. It also gives older ways of thinking about how the world came to be.",
+   "tier": "opt"
   },
   {
    "concept": "The disc round the young Sun was hot near the Sun and very cold far away",
@@ -183,7 +191,8 @@
    "perspectives": [],
    "one_view": "The temperatures are model values. Real discs also have heat from falling gas and from their own thick layers, so the exact numbers are debated, though the pattern is not.",
    "art": "A bar from hot red near a young Sun to cold blue far from it, with temperatures marked at the distances of the Earth, Jupiter and Neptune.",
-   "context": "This card gives the first step of the answer: temperature in the disc fell with distance from the Sun."
+   "context": "This card gives the first step of the answer: temperature in the disc fell with distance from the Sun.",
+   "tier": "req"
   },
   {
    "concept": "At about 3 AU it was cold enough for water to freeze, and that distance is called the frost line",
@@ -207,7 +216,8 @@
     }
    ],
    "art": "The Sun with a dotted circle at 3 AU, rock grains inside and rock grains coated in white ice outside, with the asteroid belt on the circle.",
-   "context": "This card introduces the frost line, the idea at the centre of the lesson."
+   "context": "This card introduces the frost line, the idea at the centre of the lesson.",
+   "tier": "req"
   },
   {
    "concept": "Each kind of ice had its own line, farther and farther from the Sun",
@@ -222,7 +232,8 @@
    "perspectives": [],
    "one_view": "The freezing temperatures are measured in laboratories, and ALMA has located one line, through a tracer molecule. The exact distances in our own disc are model values.",
    "art": "A series of circles round a star, labelled water, carbon dioxide and carbon monoxide at increasing distance, with an arrow pointing outward.",
-   "context": "This card shows that the frost line for water was the first of several lines."
+   "context": "This card shows that the frost line for water was the first of several lines.",
+   "tier": "opt"
   },
   {
    "concept": "Beyond the frost line there was about three times as much solid material to build with",
@@ -237,7 +248,8 @@
    "perspectives": [],
    "one_view": "The shares of rock, metal and ice come from the make-up of the Sun and meteorites, and agree within some tens of percent. How far this alone explains the giants is argued in later cards.",
    "art": "Two piles of building blocks: a small pile of rock and metal for inside the line, and a pile about three times as tall of rock, metal and white ice for outside.",
-   "context": "This card shows what the frost line changed: the supply of solid building material."
+   "context": "This card shows what the frost line changed: the supply of solid building material.",
+   "tier": "opt"
   },
   {
    "concept": "Dust grains stuck together into pebbles, and pebbles gathered into bodies kilometres wide",
@@ -260,7 +272,8 @@
     }
    ],
    "art": "A row of growing sizes: fine dust, fluffy crumbs, pebbles, a swarm of pebbles drawing together, and a lumpy body marked 10 kilometres.",
-   "context": "This card explains how solid grains began to grow, so that the next cards can describe what helped and hindered them."
+   "context": "This card explains how solid grains began to grow, so that the next cards can describe what helped and hindered them.",
+   "tier": "rec"
   },
   {
    "concept": "The gas of the disc acted as a headwind that made pebbles and boulders spiral towards the Sun",
@@ -275,7 +288,8 @@
    "perspectives": [],
    "one_view": "The headwind follows from simple physics, and many teams have worked it out since Stuart Weidenschilling in 1977. How bodies survive it and grow is still an open question.",
    "art": "A cyclist leaning into a wind, and beside it a pebble in a disc with arrows for gas speed and pebble speed, the pebble spiralling in.",
-   "context": "This card explains a danger to growing pebbles, and why growth had to be quick."
+   "context": "This card explains a danger to growing pebbles, and why growth had to be quick.",
+   "tier": "opt"
   },
   {
    "concept": "At the frost line, drifting ice turned to vapour and froze again, which may have piled up material there",
@@ -298,7 +312,8 @@
     }
    ],
    "art": "A line across a disc, ice grains drifting in from the right, melting to vapour at the line and a bank of new ice growing just outside it.",
-   "context": "This card gives one idea for why the biggest planet lies just beyond the frost line."
+   "context": "This card gives one idea for why the biggest planet lies just beyond the frost line.",
+   "tier": "opt"
   },
   {
    "concept": "A giant planet starts as a solid core of about ten Earths, and then pulls in gas before the gas is gone",
@@ -313,7 +328,8 @@
    "perspectives": [],
    "one_view": "This picture is called core accretion, and it is the most widely used idea. It has a rival, which a later card describes.",
    "art": "A bar showing a core growing in steps from 1 to 10 Earth masses, then a thick cloud of gas piling on, with a clock running down beside it.",
-   "context": "This card explains how a giant planet gets its gas, and why the frost line decided who could."
+   "context": "This card explains how a giant planet gets its gas, and why the frost line decided who could.",
+   "tier": "rec"
   },
   {
    "concept": "Uranus and Neptune grew too slowly to catch much gas, so they are smaller giants made mostly of ices",
@@ -328,7 +344,8 @@
    "perspectives": [],
    "one_view": "The sizes and orbit times are measured. How Uranus and Neptune formed so far out, in so thin a disc, is a known difficulty. It is listed among the open questions.",
    "art": "Four giants in a row with their orbit times marked and the thickness of their gas layers drawn, thick for Jupiter and Saturn, thin for Uranus and Neptune.",
-   "context": "This card explains why the two farthest planets are smaller and icier than Jupiter and Saturn."
+   "context": "This card explains why the two farthest planets are smaller and icier than Jupiter and Saturn.",
+   "tier": "opt"
   },
   {
    "concept": "Are giant planets built up from a core, or do they collapse straight out of the gas? Scientists disagree",
@@ -355,7 +372,8 @@
     }
    ],
    "art": "Two columns: a core growing from small to large and then catching gas, and a disc breaking into a few bright clumps that shrink into planets.",
-   "context": "This card sets out the main disagreement about how giant planets form, with the evidence on each side."
+   "context": "This card sets out the main disagreement about how giant planets form, with the evidence on each side.",
+   "tier": "opt"
   },
   {
    "concept": "The rocky planets were built slowly, by collisions, over tens of millions of years",
@@ -378,7 +396,8 @@
     }
    ],
    "art": "A line of time marks from zero to 100 million years, with Jupiter's core, Mars, the Earth and the Moon's crash placed along it.",
-   "context": "This card explains how the small inner planets were made, and why they took far longer than the giants."
+   "context": "This card explains how the small inner planets were made, and why they took far longer than the giants.",
+   "tier": "rec"
   },
   {
    "concept": "Meteorites fall into two families that did not mix, and Jupiter may have kept them apart",
@@ -401,7 +420,8 @@
     }
    ],
    "art": "A disc with a wall drawn as a gap at Jupiter's place, inner rocky grains in blue on one side and outer carbon-rich grains in brown on the other.",
-   "context": "This card shows how meteorites record two separate regions of the disc, and one idea for what divided them."
+   "context": "This card shows how meteorites record two separate regions of the disc, and one idea for what divided them.",
+   "tier": "opt"
   },
   {
    "concept": "Jupiter's four big moons are sorted like a small solar system, rocky near and icy far",
@@ -424,7 +444,8 @@
     }
    ],
    "art": "Jupiter in the middle with four moons at increasing distance, the first dark and rocky, the last pale with ice, and densities marked.",
-   "context": "This card tests the frost line idea on a second system, the moons of Jupiter."
+   "context": "This card tests the frost line idea on a second system, the moons of Jupiter.",
+   "tier": "opt"
   },
   {
    "concept": "Venus spins backwards and Uranus lies on its side, and these exceptions are clues too",
@@ -451,7 +472,8 @@
     }
    ],
    "art": "Venus with an arrow spinning the wrong way, Uranus tipped on its side with rings like a bull's eye, and a small crash drawn between them.",
-   "context": "This card looks at the planets that break the pattern, and what their oddness tells us."
+   "context": "This card looks at the planets that break the pattern, and what their oddness tells us.",
+   "tier": "opt"
   },
   {
    "concept": "Most planet families round other stars do not look like ours",
@@ -478,7 +500,8 @@
     }
    ],
    "art": "A row of small star systems, a hot Jupiter close to its star, a tight row of seven Earth-size planets and the Sun's family drawn for comparison.",
-   "context": "This card tests the lesson's answer against other planet families, and shows where it may fail."
+   "context": "This card tests the lesson's answer against other planet families, and shows where it may fail.",
+   "tier": "opt"
   }
  ],
  "agreed": [

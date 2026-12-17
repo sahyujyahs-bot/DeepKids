@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "The make-up of stars is measured from their light and has been checked in many ways. The open part, what the unseen 95 parts are, is listed in the open questions.",
    "art": "A large jar of 1,000 grains with 920 coloured pale blue, 79 yellow and a single red grain, beside a small ball marked Earth coloured mostly red and grey.",
-   "context": "This card compares what the universe is made of with what the Earth is made of."
+   "context": "This card compares what the universe is made of with what the Earth is made of.",
+   "tier": "req"
   },
   {
    "concept": "Made in the first minutes",
@@ -58,7 +59,8 @@
     }
    ],
    "art": "A timeline strip: a bright hot flash at the left, small paired and four-part clusters forming in the first minutes, then a long dark stretch.",
-   "context": "This card says where hydrogen and helium came from, and tells how one discoverer's credit was hidden."
+   "context": "This card says where hydrogen and helium came from, and tells how one discoverer's credit was hidden.",
+   "tier": "req"
   },
   {
    "concept": "Stars build elements up to iron",
@@ -81,7 +83,8 @@
     }
    ],
    "art": "A cut-away of a huge star with rings like an onion labelled from the outside in: hydrogen, helium, carbon, oxygen, silicon, and an iron centre.",
-   "context": "This card explains how stars build elements up to iron, and who was and was not credited."
+   "context": "This card explains how stars build elements up to iron, and who was and was not credited.",
+   "tier": "req"
   },
   {
    "concept": "Technetium proves stars build now",
@@ -96,7 +99,8 @@
    "perspectives": [],
    "one_view": "Merrill's observation has been repeated in many stars and is accepted as direct evidence that stars build elements.",
    "art": "A red giant star with a strip of its light spread into colours, and three dark lines on the strip circled and labelled technetium.",
-   "context": "This card gives the observation that showed stars are making new elements today."
+   "context": "This card gives the observation that showed stars are making new elements today.",
+   "tier": "rec"
   },
   {
    "concept": "Where gold comes from",
@@ -119,7 +123,8 @@
     }
    ],
    "art": "Two small bright balls spiralling together and a burst of glowing cloud, with a few yellow specks in the cloud labelled gold.",
-   "context": "This card tells how the 2017 collision of two neutron stars was observed, and what is still argued about the making of gold."
+   "context": "This card tells how the 2017 collision of two neutron stars was observed, and what is still argued about the making of gold.",
+   "tier": "req"
   },
   {
    "concept": "Even elements are commoner",
@@ -134,7 +139,8 @@
    "perspectives": [],
    "one_view": "The saw-tooth pattern is measured in the Sun, in meteorites and in other stars, and its cause in the nucleus is agreed.",
    "art": "A zigzag line graph of element amounts against proton number, with even-numbered points high and odd-numbered points low, and a deep dip at lithium, beryllium and boron.",
-   "context": "This card shows the saw-tooth pattern in the amounts of the elements and what it reveals about how they were made."
+   "context": "This card shows the saw-tooth pattern in the amounts of the elements and what it reveals about how they were made.",
+   "tier": "opt"
   },
   {
    "concept": "Molecules between the stars",
@@ -149,7 +155,8 @@
    "perspectives": [],
    "one_view": "The radio fingerprints of these molecules are matched against laboratory measurements, and the detections are accepted. How the molecules form is less settled, and the next card takes that up.",
    "art": "A large radio dish pointed at a dark cloud among stars, with small drawings of a water molecule, an ammonia molecule and a carbon ball floating in the cloud.",
-   "context": "This card tells how molecules were found in the gas between the stars, and how many are now known."
+   "context": "This card tells how molecules were found in the gas between the stars, and how many are now known.",
+   "tier": "opt"
   },
   {
    "concept": "Dust grains and cold chemistry",
@@ -172,7 +179,8 @@
     }
    ],
    "art": "A greatly enlarged dust grain with a coat of ice, and single atoms landing on it, sliding about and joining into small molecules.",
-   "context": "This card gives the main ideas for how molecules form in space, and the unexplained bands found by Mary Lea Heger."
+   "context": "This card gives the main ideas for how molecules form in space, and the unexplained bands found by Mary Lea Heger.",
+   "tier": "opt"
   },
   {
    "concept": "Carbon chemistry from meteorites",
@@ -199,7 +207,8 @@
     }
    ],
    "art": "A black, crusted stone cut open to show pale specks inside, with a magnified circle showing small molecule drawings.",
-   "context": "This card describes the carbon molecules found in meteorites and in samples fetched from asteroids, and what they do and do not show."
+   "context": "This card describes the carbon molecules found in meteorites and in samples fetched from asteroids, and what they do and do not show.",
+   "tier": "rec"
   },
   {
    "concept": "The sorted Earth",
@@ -222,7 +231,8 @@
     }
    ],
    "art": "A cut-away Earth with a thin brown crust, a thick orange layer and a large grey-yellow core, with small gold specks drawn only in the core.",
-   "context": "This card explains why the rocks at the surface give a misleading picture of what the whole Earth is made of."
+   "context": "This card explains why the rocks at the surface give a misleading picture of what the whole Earth is made of.",
+   "tier": "req"
   },
   {
    "concept": "Earth's recipe from meteorites",
@@ -237,7 +247,8 @@
    "perspectives": [],
    "one_view": "The match between the Sun and the chondrites is measured for dozens of elements. Which exact kind of chondrite the Earth was built from is still discussed by specialists.",
    "art": "Three bar charts side by side labelled Sun, chondrite and Earth's crust: the first two alike, the third clearly different, with far less iron.",
-   "context": "This card says how scientists know the make-up of the whole Earth without reaching its core."
+   "context": "This card says how scientists know the make-up of the whole Earth without reaching its core.",
+   "tier": "opt"
   },
   {
    "concept": "Atoms as clocks: zircon",
@@ -252,7 +263,8 @@
    "perspectives": [],
    "one_view": "Half-lives are measured in laboratories and do not change with heat, pressure or chemistry. The dating method is checked by its two clocks and by other isotope pairs.",
    "art": "A small glassy crystal cut open, with two sand timers drawn inside, one running fast and one slow, both showing the same hour on a clock face behind them.",
-   "context": "This card explains radioactive clocks and why a zircon crystal, with two kinds of uranium, can check its own answer."
+   "context": "This card explains radioactive clocks and why a zircon crystal, with two kinds of uranium, can check its own answer.",
+   "tier": "req"
   },
   {
    "concept": "Earth's age from a meteorite",
@@ -267,7 +279,8 @@
    "perspectives": [],
    "one_view": "Several isotope clocks in many meteorites give the same age within about one part in a hundred. No rival figure has scientific support.",
    "art": "A lump of dark iron meteorite on a laboratory bench beside a globe of the Earth, joined by a dotted line marked 'same batch'.",
-   "context": "This card explains why Earth rocks cannot give the Earth's age and meteorites can."
+   "context": "This card explains why Earth rocks cannot give the Earth's age and meteorites can.",
+   "tier": "rec"
   },
   {
    "concept": "The Moon's oxygen puzzle",
@@ -294,7 +307,8 @@
     }
    ],
    "art": "The young Earth being struck by a smaller glowing body, with a ring of hot debris and a small Moon forming in the ring.",
-   "context": "This card tells what Moon samples and India's Moon missions found, and why the Moon's origin is still argued about."
+   "context": "This card tells what Moon samples and India's Moon missions found, and why the Moon's origin is still argued about.",
+   "tier": "opt"
   },
   {
    "concept": "The sea in balance",
@@ -309,7 +323,8 @@
    "perspectives": [],
    "one_view": "That the sea's salt is in near balance is shown by old sea-floor sediments. The exact size of each way out is still being measured.",
    "art": "A sea in cross-section with arrows bringing salt in from a river, and arrows taking it out as spray, as a buried salt bed, and into a hot spring on the sea floor.",
-   "context": "This card explains why the sea's saltiness stays steady, and why an early attempt to date the ocean by its salt failed."
+   "context": "This card explains why the sea's saltiness stays steady, and why an early attempt to date the ocean by its salt failed.",
+   "tier": "opt"
   },
   {
    "concept": "The sea takes up carbon dioxide",
@@ -324,7 +339,8 @@
    "perspectives": [],
    "one_view": "The fall in pH is measured directly at long-running ocean stations. How each kind of sea being will respond over many generations is an open question, listed below.",
    "art": "A cross-section of sea surface with carbon dioxide molecules crossing from air to water, a pH strip showing 8.2 and 8.1, and a small spiral-shelled snail swimming.",
-   "context": "This card explains what happens to sea water as it takes up carbon dioxide, with the measured numbers and without alarm."
+   "context": "This card explains what happens to sea water as it takes up carbon dioxide, with the measured numbers and without alarm.",
+   "tier": "opt"
   },
   {
    "concept": "Argon and the one-second cleaner",
@@ -339,7 +355,8 @@
    "perspectives": [],
    "one_view": "The sources of argon and the role of hydroxyl are measured and agreed. How hydroxyl levels are changing is harder to measure and is still studied.",
    "art": "A slice of rock with small arrows of argon rising from it into the sky, and high above, a tiny two-atom fragment bumping into a methane molecule.",
-   "context": "This card shows two surprising parts of the air's chemistry: argon that leaked from rocks, and the short-lived cleaner called hydroxyl."
+   "context": "This card shows two surprising parts of the air's chemistry: argon that leaked from rocks, and the short-lived cleaner called hydroxyl.",
+   "tier": "opt"
   },
   {
    "concept": "Reading far worlds, and errors",
@@ -362,7 +379,8 @@
     }
    ],
    "art": "A radio dish aimed at a pale cloudy planet, and beside it a wiggly graph with one small dip circled and a question mark.",
-   "context": "This card gives two recent disputed claims about the chemistry of Venus and Mars, to show how remote readings are tested."
+   "context": "This card gives two recent disputed claims about the chemistry of Venus and Mars, to show how remote readings are tested.",
+   "tier": "opt"
   }
  ],
  "agreed": [

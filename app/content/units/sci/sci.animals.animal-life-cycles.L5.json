@@ -156,7 +156,8 @@
     "In Life Bars, the adult part of the cicada's bar was only about one millimetre long."
    ],
    "perspectives": [],
-   "art": "Five bars of equal length for five animals, each split into a 'young' part and an 'adult' part of very different sizes."
+   "art": "Five bars of equal length for five animals, each split into a 'young' part and an 'adult' part of very different sizes.",
+   "tier": "req"
   },
   {
    "concept": "The periodical cicada: seventeen years underground",
@@ -169,7 +170,8 @@
     "In a big emergence there can be more than 300 cicadas for every square metre of ground under the trees."
    ],
    "perspectives": [],
-   "art": "A cutaway of soil under a tree: nymphs of different sizes drinking from roots at different depths, and one nymph digging up towards the surface."
+   "art": "A cutaway of soil under a tree: nymphs of different sizes drinking from roots at different depths, and one nymph digging up towards the surface.",
+   "tier": "req"
   },
   {
    "concept": "How does a cicada count the years?",
@@ -182,7 +184,8 @@
     "The last signal is warmth. The nymphs wait just below the surface until the soil reaches about 18 degrees Celsius."
    ],
    "perspectives": [],
-   "art": "A nymph on a root with a small tally of marks beside them, and above the ground a tree shown four times: in leaf, bare, in leaf, bare."
+   "art": "A nymph on a root with a small tally of marks beside them, and above the ground a tree shown four times: in leaf, bare, in leaf, bare.",
+   "tier": "req"
   },
   {
    "concept": "Safety in a crowd: predator satiation",
@@ -195,7 +198,8 @@
     "Many bamboos flower and seed together once in many years. Rats and birds cannot eat all the seed."
    ],
    "perspectives": [],
-   "art": "A tree trunk covered with hundreds of cicadas, and three birds on a branch with full bellies, not looking at them."
+   "art": "A tree trunk covered with hundreds of cicadas, and three birds on a branch with full bellies, not looking at them.",
+   "tier": "req"
   },
   {
    "concept": "Why 13 and 17, and not 12 or 16?",
@@ -221,7 +225,8 @@
      "explanation": "The cycles seem to change in jumps of four years. Cold periods in the past may have slowed growth and stretched the cycles step by step. On this view, 13 and 17 need no special reason. They may simply be where the jumps happened to stop."
     }
    ],
-   "art": "A number line from 12 to 18 with 13 and 17 circled, and small predator faces under the numbers that 2 or 3 divide exactly."
+   "art": "A number line from 12 to 18 with 13 and 17 circled, and small predator faces under the numbers that 2 or 3 divide exactly.",
+   "tier": "rec"
   },
   {
    "concept": "The salmon: river, sea and home again",
@@ -234,7 +239,8 @@
     "Eels do the opposite. An Indian mottled eel grows up in rivers and ponds, then swims to the sea to spawn once and die."
    ],
    "perspectives": [],
-   "art": "A loop drawn on a map: a stream with eggs in gravel, a lake with small fish, a river to the sea, a big silver fish in the ocean, and a red fish swimming back up the same river."
+   "art": "A loop drawn on a map: a stream with eggs in gravel, a lake with small fish, a river to the sea, a big silver fish in the ocean, and a red fish swimming back up the same river.",
+   "tier": "req"
   },
   {
    "concept": "How a salmon finds home",
@@ -247,7 +253,8 @@
     "Olive ridley turtles also return to the coast where they hatched. They seem to use the Earth's magnetism."
    ],
    "perspectives": [],
-   "art": "A river that forks into two branches, with fish with open noses turning into one branch and fish with small cotton plugs in their noses spreading into both."
+   "art": "A river that forks into two branches, with fish with open noses turning into one branch and fish with small cotton plugs in their noses spreading into both.",
+   "tier": "req"
   },
   {
    "concept": "From fresh water to salt water: the body's salt switch",
@@ -260,7 +267,8 @@
     "Hilsa, salmon and eels can make the switch. Most of the fish in a pond or in the open sea cannot."
    ],
    "perspectives": [],
-   "art": "The same fish drawn twice: in a river with arrows of water going in and drops of urine going out, and in the sea with a small arrow of water going out and salt being pushed out at the gills."
+   "art": "The same fish drawn twice: in a river with arrows of water going in and drops of urine going out, and in the sea with a small arrow of water going out and salt being pushed out at the gills.",
+   "tier": "opt"
   },
   {
    "concept": "Breed once, or breed many times",
@@ -273,7 +281,8 @@
     "Crows, hens, cats, hilsa and humans are iteroparous."
    ],
    "perspectives": [],
-   "art": "Two time lines: one with a single very tall bar at the end labelled 'salmon', one with many small bars spread out labelled 'elephant'."
+   "art": "Two time lines: one with a single very tall bar at the end labelled 'salmon', one with many small bars spread out labelled 'elephant'.",
+   "tier": "rec"
   },
   {
    "concept": "A dead salmon feeds a forest",
@@ -286,7 +295,8 @@
     "Olive ridley eggs that fail to hatch feed crabs, ants and the plants of the dune."
    ],
    "perspectives": [],
-   "art": "A bear dropping a half-eaten salmon under tall trees beside a stream, with small arrows from the fish into the soil and up into the tree roots."
+   "art": "A bear dropping a half-eaten salmon under tall trees beside a stream, with small arrows from the fish into the soil and up into the tree roots.",
+   "tier": "opt"
   },
   {
    "concept": "Why so many young? The egg budget",
@@ -299,7 +309,8 @@
     "A hilsa may lay more than a million eggs in a season and gives them no care."
    ],
    "perspectives": [],
-   "art": "A ball of dough beside two plates: one with four large dough eggs and one with about fifty tiny ones."
+   "art": "A ball of dough beside two plates: one with four large dough eggs and one with about fifty tiny ones.",
+   "tier": "opt"
   },
   {
    "concept": "If every egg lived",
@@ -312,7 +323,8 @@
     "Bacteria in warm milk can double every half hour or so. That is how a spoon of curd sets a whole pot overnight."
    ],
    "perspectives": [],
-   "art": "A drawing of two frogs, then a pond full of frogs, then a whole map covered in frogs, with a large question mark."
+   "art": "A drawing of two frogs, then a pond full of frogs, then a whole map covered in frogs, with a large question mark.",
+   "tier": "opt"
   },
   {
    "concept": "The immortal jellyfish: a life cycle that can run backwards",
@@ -325,7 +337,8 @@
     "The Life Bars drawing has no bar for this jellyfish, because their life has no fixed end to measure to."
    ],
    "perspectives": [],
-   "art": "A circle of stages: egg, swimming larva, polyp on a rock, small medusa, adult medusa, with one extra arrow curving back from the adult medusa to the polyp."
+   "art": "A circle of stages: egg, swimming larva, polyp on a rock, small medusa, adult medusa, with one extra arrow curving back from the adult medusa to the polyp.",
+   "tier": "rec"
   },
   {
    "concept": "Cells that change jobs",
@@ -338,7 +351,8 @@
     "A newt can grow back a lost leg. Cells near the wound go back to a simpler state and then build the new leg."
    ],
    "perspectives": [],
-   "art": "A muscle cell and a nerve cell, each with the same row of switches inside, but with different switches turned on."
+   "art": "A muscle cell and a nerve cell, each with the same row of switches inside, but with different switches turned on.",
+   "tier": "opt"
   },
   {
    "concept": "Why do most bodies wear out?",
@@ -364,7 +378,8 @@
      "explanation": "Animals built like hydra and some jellyfish keep cells that can renew every part of the body. For them, wearing out may not be built in. Other scientists reply that we have not watched these animals for long enough to be sure."
     }
    ],
-   "art": "Three animals on a line marked 'wears out fast' at one end and 'hardly wears out' at the other: a salmon, an elephant and a tiny hydra."
+   "art": "Three animals on a line marked 'wears out fast' at one end and 'hardly wears out' at the other: a salmon, an elephant and a tiny hydra.",
+   "tier": "opt"
   },
   {
    "concept": "More strange timetables",
@@ -377,7 +392,8 @@
     "The purple frog of the Western Ghats lives underground nearly all year. They come up for a few days in the first monsoon rains to breed."
    ],
    "perspectives": [],
-   "art": "Four small pictures: an axolotl with feathery gills, a green aphid giving birth to a tiny aphid, a clownfish in a sea anemone, and fish eggs in cracked dry mud."
+   "art": "Four small pictures: an axolotl with feathery gills, a green aphid giving birth to a tiny aphid, a clownfish in a sea anemone, and fish eggs in cracked dry mud.",
+   "tier": "opt"
   }
  ],
  "agreed": [

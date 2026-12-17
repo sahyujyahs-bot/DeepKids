@@ -131,7 +131,8 @@
     "Our own species, Homo sapiens, is about 300,000 years old. That is young for a species."
    ],
    "perspectives": [],
-   "art": "A branching bush drawn sideways, with most twigs ending in a small cross and a few reaching the right edge."
+   "art": "A branching bush drawn sideways, with most twigs ending in a small cross and a few reaching the right edge.",
+   "tier": "req"
   },
   {
    "concept": "Mass extinctions: the five great ones",
@@ -146,7 +147,8 @@
     "End of the Cretaceous, about 66 million years ago. An asteroid struck, and the Deccan volcanoes were erupting. About 3 out of 4 species ended."
    ],
    "perspectives": [],
-   "art": "A line graph of the number of kinds of sea animals over 540 million years, rising overall with five sharp dips marked by small red arrows."
+   "art": "A line graph of the number of kinds of sea animals over 540 million years, rising overall with five sharp dips marked by small red arrows.",
+   "tier": "req"
   },
   {
    "concept": "The worst one: the end of the Permian",
@@ -159,7 +161,8 @@
     "Sea life took about 10 million years to become rich again. Land animals with backbones took even longer."
    ],
    "perspectives": [],
-   "art": "A dry, cracked plain under a hazy orange sky, with a stout tusked animal the size of a pig digging at the foot of a dead tree."
+   "art": "A dry, cracked plain under a hazy orange sky, with a stout tusked animal the size of a pig digging at the foot of a dead tree.",
+   "tier": "req"
   },
   {
    "concept": "The end of the Cretaceous: the asteroid and the Deccan volcanoes",
@@ -185,7 +188,8 @@
      "explanation": "The eruptions had already put life under strain, and the asteroid then did most of the killing. Many scientists think both mattered and still argue about the shares."
     }
    ],
-   "art": "A split picture: on the left a glowing streak falling towards a blue sea, on the right long cracks in dark ground pouring out red lava under a smoky sky."
+   "art": "A split picture: on the left a glowing streak falling towards a blue sea, on the right long cracks in dark ground pouring out red lava under a smoky sky.",
+   "tier": "req"
   },
   {
    "concept": "Who lived through the asteroid strike, and why",
@@ -199,7 +203,8 @@
     "The first plants to cover the bare ground were ferns. Fern spores are so common in the rock just above the clay layer that scientists call it the fern spike."
    ],
    "perspectives": [],
-   "art": "A dark, smoky forest floor with fallen trunks, where a small furry mammal looks out of a burrow, a millipede crosses a dead leaf and fern shoots uncurl."
+   "art": "A dark, smoky forest floor with fallen trunks, where a small furry mammal looks out of a burrow, a millipede crosses a dead leaf and fern shoots uncurl.",
+   "tier": "rec"
   },
   {
    "concept": "Recovery: how a nearly empty world fills up again",
@@ -213,7 +218,8 @@
     "Some groups survive a mass extinction and then fade away in the next few million years. Scientists call such a group a 'dead clade walking'. A clade is one branch of the family tree of life."
    ],
    "perspectives": [],
-   "art": "Three panels left to right: a grey plain with ferns and one rat-sized mammal, then young forest with a raccoon-sized mammal, then tall forest with a calf-sized mammal."
+   "art": "Three panels left to right: a grey plain with ferns and one rat-sized mammal, then young forest with a raccoon-sized mammal, then tall forest with a calf-sized mammal.",
+   "tier": "opt"
   },
   {
    "concept": "The last fossil is not the last animal",
@@ -226,7 +232,8 @@
     "The fix is to search more rock, in more places, and to use maths to estimate the likely gap."
    ],
    "perspectives": [],
-   "art": "A cliff of twenty layers with a red line at the top, and five columns of fossil symbols that stop at different heights below the line."
+   "art": "A cliff of twenty layers with a red line at the top, and five columns of fossil symbols that stop at different heights below the line.",
+   "tier": "opt"
   },
   {
    "concept": "Lost and found: Lazarus species",
@@ -239,7 +246,8 @@
     "The dodo is not a Lazarus species. People have searched the small island of Mauritius for more than 300 years. In about 1625, the Mughal court painter Ustad Mansur painted a living dodo. That painting is among the best pictures we have of the bird. DNA from a museum dodo shows that the Nicobar pigeon of India's Nicobar Islands is the closest living relative."
    ],
    "perspectives": [],
-   "art": "A woman in 1930s clothes on a fishing dock lifting a pile of small sharks to show a large blue fish with fleshy fins underneath."
+   "art": "A woman in 1930s clothes on a fishing dock lifting a pile of small sharks to show a large blue fish with fleshy fins underneath.",
+   "tier": "opt"
   },
   {
    "concept": "Extinction today: measuring the rate",
@@ -252,7 +260,8 @@
     "Most of the millions of species on Earth have never been checked. Most insects have not even been named."
    ],
    "perspectives": [],
-   "art": "Two bars side by side on a notebook page: a very short bar labelled 'normal' and a bar about fifty times taller labelled 'since 1900'."
+   "art": "Two bars side by side on a notebook page: a very short bar labelled 'normal' and a bar about fifty times taller labelled 'since 1900'.",
+   "tier": "rec"
   },
   {
    "concept": "Are we in a sixth mass extinction?",
@@ -277,7 +286,8 @@
      "explanation": "The fossil record mostly shows sea animals with shells, counted over millions of years. Today's counts are mostly of birds and mammals over a few hundred years. The two are hard to compare fairly."
     }
    ],
-   "art": "A staircase going down with five deep steps labelled with ancient dates, and a sixth step only just begun, with people standing at its edge holding it up."
+   "art": "A staircase going down with five deep steps labelled with ancient dates, and a sixth step only just begun, with people standing at its edge holding it up.",
+   "tier": "opt"
   },
   {
    "concept": "If life's history ran again, would the same beings appear?",
@@ -298,7 +308,8 @@
      "explanation": "There are only so many good ways to make a living. Eyes, wings and large brains have arisen many times, so something like them would arise again."
     }
    ],
-   "art": "Two branching trees growing from the same seed, the same height but with their branches going different ways."
+   "art": "Two branching trees growing from the same seed, the same height but with their branches going different ways.",
+   "tier": "opt"
   },
   {
    "concept": "Following the idea further: atoms, the sky and what nobody knows",
@@ -310,7 +321,8 @@
     "Soda water turns blue litmus paper red, because dissolved carbon dioxide makes carbonic acid."
    ],
    "perspectives": [],
-   "art": "A zoom from a carbon dioxide molecule beside a water molecule, out to a sea snail shell, out to the Earth with a small rock passing by."
+   "art": "A zoom from a carbon dioxide molecule beside a water molecule, out to a sea snail shell, out to the Earth with a small rock passing by.",
+   "tier": "opt"
   }
  ],
  "agreed": [

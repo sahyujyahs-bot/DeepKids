@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "These three gaps in Newton's law are a matter of historical record and are not disputed.",
    "art": "A Sun and an Earth joined by a dashed line with a question mark on it, a feather and a hammer falling side by side, and a small planet on an orbit that does not quite close.",
-   "context": "This card lists what Newton's law could not explain, because Einstein's theory grew out of exactly these gaps."
+   "context": "This card lists what Newton's law could not explain, because Einstein's theory grew out of exactly these gaps.",
+   "tier": "req"
   },
   {
    "concept": "Einstein's first clue: a falling person does not feel their own weight",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "That freely falling things are weightless is observed daily in orbit. What it means is taken up in the next cards.",
    "art": "A person falling beside a cup, a pen and a mango that all float at the same height relative to the person.",
-   "context": "This card gives the observation that started Einstein on a new theory of gravity."
+   "context": "This card gives the observation that started Einstein on a new theory of gravity.",
+   "tier": "req"
   },
   {
    "concept": "The sealed-room test: gravity and steady speeding-up cannot be told apart",
@@ -64,7 +66,8 @@
    "perspectives": [],
    "one_view": "The equivalence principle has passed every test so far, to very high precision. Physicists keep testing it because some theories that join gravity with quantum physics predict tiny failures.",
    "art": "Two identical windowless rooms, one standing on the ground and one on top of a rocket in space, each with a girl inside dropping a ball that lands the same way.",
-   "context": "This card states the principle on which Einstein built his theory, in the form of a test you can imagine doing."
+   "context": "This card states the principle on which Einstein built his theory, in the form of a test you can imagine doing.",
+   "tier": "req"
   },
   {
    "concept": "From the sealed room, two predictions: light must bend, and clocks at different heights must disagree",
@@ -79,7 +82,8 @@
    "perspectives": [],
    "one_view": "Both predictions follow by plain reasoning from the equivalence principle, and both have been confirmed by measurement.",
    "art": "A rocket room with a torch beam that sags slightly across it, and beside it the same room with light flashes climbing from a floor clock to a ceiling clock and spreading apart.",
-   "context": "This card draws two testable predictions out of the sealed-room idea, using only a torch and two clocks."
+   "context": "This card draws two testable predictions out of the sealed-room idea, using only a torch and two clocks.",
+   "tier": "req"
   },
   {
    "concept": "What falling cannot remove: two falling mangoes drift together, and that is the mark of curvature",
@@ -94,7 +98,8 @@
    "perspectives": [],
    "one_view": "Tidal effects are measured and agreed. Identifying them with curvature is how Einstein's theory is defined.",
    "art": "A very wide falling lift above a curved Earth with a mango at each side, their dotted paths both aimed at the Earth's centre and slowly closing in.",
-   "context": "This card finds the part of gravity that never goes away when you fall, which is the part Einstein's geometry is about."
+   "context": "This card finds the part of gravity that never goes away when you fall, which is the part Einstein's geometry is about.",
+   "tier": "opt"
   },
   {
    "concept": "What 'curved' means for space and time, when there is nothing to curve into",
@@ -121,7 +126,8 @@
     }
    ],
    "art": "A huge triangle drawn between three stars with its corner angles marked, and two clocks at different heights showing slightly different times.",
-   "context": "This card says honestly what scientists mean by curved spacetime: a result of measuring, not a picture of something bent."
+   "context": "This card says honestly what scientists mean by curved spacetime: a result of measuring, not a picture of something bent.",
+   "tier": "req"
   },
   {
    "concept": "The stretched-blanket model shows one true thing and misleads in three ways",
@@ -136,7 +142,8 @@
    "perspectives": [],
    "one_view": "Physicists agree on both the use and the faults of this model. It is a teaching aid, not part of the theory.",
    "art": "A bedsheet held tight by four hands with an orange in a dip at the centre and a marble's curved track around it, with three small warning labels at the side.",
-   "context": "This card gives the well-known blanket picture of gravity and says plainly where it goes wrong."
+   "context": "This card gives the well-known blanket picture of gravity and says plainly where it goes wrong.",
+   "tier": "opt"
   },
   {
    "concept": "For slow things, the uneven ticking of clocks does almost all the work of gravity",
@@ -151,7 +158,8 @@
    "perspectives": [],
    "one_view": "This is how Einstein's theory works for slow things and weak gravity, and the clock rates have been measured. The joined wheels are a comparison, not the theory.",
    "art": "Two joined wheels crossing at a slant from a smooth floor onto a towel and turning, drawn beside a mango whose path curves down past a column of clocks that tick slower towards the ground.",
-   "context": "This card gives the least-known part of Einstein's gravity: that falling comes mainly from time running at different rates."
+   "context": "This card gives the least-known part of Einstein's gravity: that falling comes mainly from time running at different rates.",
+   "tier": "req"
   },
   {
    "concept": "Einstein's equation of 1915, in words",
@@ -166,7 +174,8 @@
    "perspectives": [],
    "one_view": "The equation is agreed, and it has passed every test made so far. The later cards give the tests and the known limits.",
    "art": "A balance with a planet and a beam of light on one pan and a bent grid on the other, drawn level.",
-   "context": "This card states what Einstein's theory of gravity says, without the mathematics."
+   "context": "This card states what Einstein's theory of gravity says, without the mathematics.",
+   "tier": "req"
   },
   {
    "concept": "Who built the theory: Einstein, with Grossmann, Hilbert, Noether and Levi-Civita",
@@ -193,7 +202,8 @@
     }
    ],
    "art": "A round table with five people and their name cards: Einstein, Grossmann, Hilbert, Noether and Levi-Civita, passing pages of mathematics to one another.",
-   "context": "This card names the people behind a theory usually credited to one, and lays out a real dispute among historians."
+   "context": "This card names the people behind a theory usually credited to one, and lays out a real dispute among historians.",
+   "tier": "opt"
   },
   {
    "concept": "Test one: Mercury's orbit turns by 43 arcseconds a century more than Newton's law allows",
@@ -208,7 +218,8 @@
    "perspectives": [],
    "one_view": "Mercury's extra turning and Einstein's explanation of it are agreed. It was a test the theory passed with a number already known and not fitted.",
    "art": "An oval orbit round the Sun drawn several times, each copy turned slightly from the last so that they make a flower pattern, with a small planet on one of them.",
-   "context": "This card gives the first test Einstein's theory passed: a small misfit in Mercury's path that had puzzled astronomers for over fifty years."
+   "context": "This card gives the first test Einstein's theory passed: a small misfit in Mercury's path that had puzzled astronomers for over fifty years.",
+   "tier": "rec"
   },
   {
    "concept": "Test two: starlight bends at the Sun's edge by twice what Newton's ideas give, and the 1919 data were argued over",
@@ -231,7 +242,8 @@
     }
    ],
    "art": "A darkened Sun in eclipse with a star's light bending past its edge, the star's true place and its shifted place both marked, and an old glass photographic plate beside it.",
-   "context": "This card gives the most famous test of Einstein's theory, with the number that mattered and the honest argument about the first data."
+   "context": "This card gives the most famous test of Einstein's theory, with the number that mattered and the honest argument about the first data.",
+   "tier": "rec"
   },
   {
    "concept": "Test three: radar echoes from the planets come back late",
@@ -246,7 +258,8 @@
    "perspectives": [],
    "one_view": "The delay has been measured many times with rising precision and agrees with Einstein's theory.",
    "art": "The Earth and Venus on opposite sides of the Sun, with a radar pulse grazing the Sun on its way out and back, and a stopwatch showing a small extra time.",
-   "context": "This card gives a test that uses a stopwatch and a radar pulse instead of a photograph."
+   "context": "This card gives a test that uses a stopwatch and a radar pulse instead of a photograph.",
+   "tier": "rec"
   },
   {
    "concept": "Gravity as a lens: bent light makes arcs, rings and double images",
@@ -261,7 +274,8 @@
    "perspectives": [],
    "one_view": "Gravitational lensing is observed routinely and used as a tool. The sums follow directly from Einstein's theory.",
    "art": "A far galaxy, a cluster of galaxies in the middle and the Earth, with light taking two bent paths round the cluster, and an inset showing a thin bright ring around a yellow galaxy.",
-   "context": "This card shows bent light at work on the largest scale, as a tool astronomers now use every day."
+   "context": "This card shows bent light at work on the largest scale, as a tool astronomers now use every day.",
+   "tier": "opt"
   },
   {
    "concept": "A spinning mass drags spacetime round with it",
@@ -276,7 +290,8 @@
    "perspectives": [],
    "one_view": "The effect has been measured by two separate methods. Both agree with the prediction within their errors.",
    "art": "The Earth spinning inside a grid that is twisted slightly in the direction of the spin, with a small satellite carrying a spinning ball whose axis has shifted by a tiny angle.",
-   "context": "This card gives a prediction of Einstein's theory that Newton's law does not make at all, and the patient experiment that checked it."
+   "context": "This card gives a prediction of Einstein's theory that Newton's law does not make at all, and the patient experiment that checked it.",
+   "tier": "opt"
   },
   {
    "concept": "Gravitational waves: fifty years of doubt before anyone agreed they were real",
@@ -291,7 +306,8 @@
    "perspectives": [],
    "one_view": "The waves are now detected many times a year. The long doubt is a matter of record, and it shows that a prediction can be argued over for decades by the person who made it.",
    "art": "A timeline from 1916 to 2015 with five markers: a page of equations, a crossed-out paper, beads on a rod, a metal bar on wires, and two stars circling with ripples.",
-   "context": "This card tells how unsure physicists were about ripples in spacetime, and what changed their minds before any detector worked."
+   "context": "This card tells how unsure physicists were about ripples in spacetime, and what changed their minds before any detector worked.",
+   "tier": "rec"
   },
   {
    "concept": "LIGO-India at Aundha, and the Indian work behind the detections",
@@ -306,7 +322,8 @@
    "perspectives": [],
    "one_view": "The plan and the Indian contributions are on record. The date when LIGO-India will begin observing is not yet certain.",
    "art": "A map of the world with four L-shaped detectors marked, the one in Maharashtra highlighted, and lines from all four crossing at one small patch of sky.",
-   "context": "This card shows where India stands in the newest way of observing the universe, and why a fourth detector far from the others matters."
+   "context": "This card shows where India stands in the newest way of observing the universe, and why a fourth detector far from the others matters.",
+   "tier": "opt"
   },
   {
    "concept": "Amal Kumar Raychaudhuri's equation: gravity makes paths crowd together",
@@ -321,7 +338,8 @@
    "perspectives": [],
    "one_view": "The equation is a proven result within Einstein's theory, and its use by Penrose and Hawking is on record.",
    "art": "A bundle of thin lines starting side by side and slowly closing in to a point, with a small portrait of a man at a desk in Kolkata beside it.",
-   "context": "This card credits an Indian physicist whose equation, written far from the centres of research, became the key to proving where Einstein's theory fails."
+   "context": "This card credits an Indian physicist whose equation, written far from the centres of research, became the key to proving where Einstein's theory fails.",
+   "tier": "opt"
   },
   {
    "concept": "Where the theory predicts its own failure",
@@ -344,7 +362,8 @@
     }
    ],
    "art": "A funnel-shaped grid narrowing to a point that is covered by a large question mark.",
-   "context": "This card says where the best theory of gravity is known to break down, and why physicists take that as a clue."
+   "context": "This card says where the best theory of gravity is known to break down, and why physicists take that as a clue.",
+   "tier": "opt"
   },
   {
    "concept": "The rivals at their strongest: other theories of gravity that have been tried or are still alive",
@@ -371,7 +390,8 @@
     }
    ],
    "art": "A row of five doors labelled Nordström, Brans and Dicke, Hoyle and Narlikar, Milgrom and Padmanabhan, the first one shut with a cross and the others ajar.",
-   "context": "This card lists the serious rivals to Einstein's theory, what each got right, and why most physicists still keep Einstein's."
+   "context": "This card lists the serious rivals to Einstein's theory, what each got right, and why most physicists still keep Einstein's.",
+   "tier": "opt"
   }
  ],
  "agreed": [

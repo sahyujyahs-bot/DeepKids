@@ -34,7 +34,8 @@
    "one_view": "That water is H2O with a bent shape has been measured in many ways for over a hundred years. Older views of water as a basic element are given in the last card.",
    "art": "A zoom from a drop on a leaf into one water molecule: a larger red ball with two smaller white balls on one side, set at a wide angle.",
    "context": "This card names the smallest piece of water, because every property in this lesson is explained by it.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "A water molecule has a slightly positive side and a slightly negative side, so water molecules cling to each other",
@@ -56,7 +57,8 @@
     }
    ],
    "art": "Five water molecules, each with a plus sign on its hydrogen side and a minus sign on its oxygen side, joined by dotted lines from plus to minus.",
-   "context": "This card gives the one cause behind water's odd behaviour: its molecules attract each other by their charged sides."
+   "context": "This card gives the one cause behind water's odd behaviour: its molecules attract each other by their charged sides.",
+   "tier": "req"
   },
   {
    "concept": "Because its molecules cling, water boils at a far higher temperature than its size predicts",
@@ -70,7 +72,8 @@
    "one_view": "These boiling points are measured values, and chemists agree that hydrogen bonds explain the gap.",
    "art": "A thermometer scale from minus 180 to 120 degrees with methane, hydrogen sulphide, ammonia and water marked at their boiling points, water far above the rest.",
    "context": "This card uses the clinging of molecules to explain the first property: water's high boiling point.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The marks 0 and 100 on the Celsius scale were chosen from water",
@@ -93,7 +96,8 @@
     }
    ],
    "art": "Three thermometers side by side marked Celsius, Fahrenheit and Kelvin, with one dotted line across all three at freezing and another at boiling.",
-   "context": "This card shows that the famous numbers for water are human choices built on water's behaviour."
+   "context": "This card shows that the famous numbers for water are human choices built on water's behaviour.",
+   "tier": "rec"
   },
   {
    "concept": "The boiling point falls on a mountain and rises in a pressure cooker",
@@ -108,7 +112,8 @@
    "one_view": "The link between pressure and boiling point is measured exactly and used daily in kitchens and factories.",
    "art": "Three pots: one on a mountain marked 88 degrees, one at the seaside marked 100, and a pressure cooker marked 120, with air arrows of different thickness pressing down.",
    "context": "This card shows that 100 degrees holds only at sea level, and explains the pressure cooker.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Water freezes at 0 degrees Celsius, but very clean, still water can stay liquid well below that",
@@ -123,7 +128,8 @@
    "one_view": "Freezing points and supercooling are measured facts. Why water behaves strangely when it is deeply supercooled is argued over, and a later card gives that debate.",
    "art": "A beaker at 0 degrees with ice and water together, and beside it a clear bottle marked minus 10 degrees turning to slush from the point where a finger taps it.",
    "context": "This card gives the freezing point, and shows that freezing needs a starting place as well as cold.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Water swells by about 9 per cent when it freezes, because its molecules lock into open six-sided rings",
@@ -138,7 +144,8 @@
    "one_view": "The pattern of ice has been mapped with X-rays since the 1920s, and the 9 per cent swelling is measured.",
    "art": "Left: water molecules crowded close in a jumble. Right: the same number of molecules in a honeycomb of six-sided rings, filling a larger box.",
    "context": "This card explains the second property: ice takes more room than the water it came from.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Ice floats, with about nine-tenths of it under the water",
@@ -153,7 +160,8 @@
    "one_view": "The densities are measured, and floating follows from them directly.",
    "art": "An iceberg cut by the water line, with a small tenth above and nine-tenths below, and a scale bar on the side.",
    "context": "This card turns the swelling of ice into its best-known result: ice floats.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Water is heaviest at 4 degrees Celsius, so a lake freezes from the top down",
@@ -176,7 +184,8 @@
     }
    ],
    "art": "A winter lake cut open: a white ice lid, water at 0 degrees just under it, 4 degrees at the bottom, and fish swimming low.",
-   "context": "This card follows the swelling of cold water into a lake, and shows why life survives under ice."
+   "context": "This card follows the swelling of cold water into a lake, and shows why life survives under ice.",
+   "tier": "req"
   },
   {
    "concept": "Freezing water breaks pipes and rocks, and engineers plan for it",
@@ -191,7 +200,8 @@
    "one_view": "Frost damage to pipes and rock is observed and measured. How much of mountain erosion it causes compared with other processes varies from place to place.",
    "art": "A cracked cliff with ice in the cracks and a slope of broken stones below, and beside it a tall cone of ice standing in a dry Ladakh valley.",
    "context": "This card shows the force of freezing water at work on pipes and mountains, and two Indian uses of it.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Surface tension: the molecules at the top of water are pulled inwards, so the surface acts like a stretched skin",
@@ -206,7 +216,8 @@
    "one_view": "Surface tension is measured to high accuracy, and its cause in the pull between molecules is agreed.",
    "art": "A cut-away of water with one molecule deep down pulled by arrows on all sides and one molecule at the surface pulled only sideways and down.",
    "context": "This card explains the third property, the skin on water, by what happens to molecules at the top.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Soap weakens the skin of water, and that is how washing works",
@@ -229,7 +240,8 @@
     }
    ],
    "art": "Soap molecules drawn as pins standing in the surface of water, heads down and tails up, and other pins surrounding a blob of grease on a thread of cloth.",
-   "context": "This card shows how to change water's skin, and credits the woman who first measured it at home."
+   "context": "This card shows how to change water's skin, and credits the woman who first measured it at home.",
+   "tier": "rec"
   },
   {
    "concept": "For small living beings, the skin of water is a floor, a ceiling or a trap",
@@ -249,7 +261,8 @@
    ],
    "art": "A pond surface seen from the side with a pond skater standing in six dimples above, a mosquito larva hanging below by a tube, and a hand passing through with no resistance.",
    "context": "This card looks at surface tension from the size of an insect, where surface tension is one of the strongest forces in daily life.",
-   "one_view": "The pull of the surface on small bodies is measured and agreed. The one named view is a credit to a biologist whose essay explained why size matters, not a rival idea."
+   "one_view": "The pull of the surface on small bodies is measured and agreed. The one named view is a credit to a biologist whose essay explained why size matters, not a rival idea.",
+   "tier": "opt"
   },
   {
    "concept": "Water climbs narrow gaps, and this helps to lift water to the top of a tree",
@@ -272,7 +285,8 @@
     }
    ],
    "art": "Three glass tubes of different widths standing in water with the water highest in the thinnest, beside a tall tree with a single blue line running from root to leaf.",
-   "context": "This card joins clinging to walls and clinging to itself, and shows the work they do inside a tree."
+   "context": "This card joins clinging to walls and clinging to itself, and shows the work they do inside a tree.",
+   "tier": "rec"
   },
   {
    "concept": "Why is ice slippery? Scientists have changed their answer more than once",
@@ -298,7 +312,8 @@
     }
    ],
    "art": "A skate blade on ice with a magnified strip showing a thin layer of loose molecules lying on an ordered ice pattern.",
-   "context": "This card takes an everyday fact about ice and shows that its explanation is still being worked out."
+   "context": "This card takes an everyday fact about ice and shows that its explanation is still being worked out.",
+   "tier": "opt"
   },
   {
    "concept": "Can hot water freeze faster than cold water? The Mpemba effect",
@@ -324,7 +339,8 @@
     }
    ],
    "art": "Two beakers in a freezer, one labelled 'started hot' and one 'started cool', each with a thermometer, and a question mark above them.",
-   "context": "This card tells how a schoolboy's stubborn question became a debate that physicists have not closed."
+   "context": "This card tells how a schoolboy's stubborn question became a debate that physicists have not closed.",
+   "tier": "opt"
   },
   {
    "concept": "The ice we know is one of about twenty kinds, and most of the others would sink",
@@ -339,7 +355,8 @@
    "one_view": "The forms of ice are made and measured in laboratories. The exact count rises as new forms are found.",
    "art": "A row of three ice patterns: open six-sided rings labelled 'ice in your freezer', a tight dense pattern labelled 'ice under great pressure', and a jumble labelled 'glassy ice in space'.",
    "context": "This card widens the word ice, and shows that 'ice floats' is a fact about one form of ice at everyday pressure.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Is very cold liquid water two liquids mixed together?",
@@ -365,7 +382,8 @@
     }
    ],
    "art": "A drop of water magnified into patches of two shades, one with open rings and one with crowded molecules, shifting into each other.",
-   "context": "This card shows that even liquid water at the molecular level is not fully understood."
+   "context": "This card shows that even liquid water at the molecular level is not fully understood.",
+   "tier": "opt"
   },
   {
    "concept": "Every living being we know needs liquid water, and nobody knows if that must be so everywhere",
@@ -388,7 +406,8 @@
     }
    ],
    "art": "A row of beings with a water level drawn inside each to show how much of them is water: a bacterium, a banyan leaf, a fish, a child, with a small ice-covered moon at the end.",
-   "context": "This card asks how far water's link with life reaches, and marks where knowledge ends."
+   "context": "This card asks how far water's link with life reaches, and marks where knowledge ends.",
+   "tier": "opt"
   },
   {
    "concept": "Old sciences in India, Greece and China listed water's properties long before anyone knew of molecules",
@@ -418,7 +437,8 @@
     }
    ],
    "art": "Three panels: a palm-leaf page with a water pot, a Greek coast with a wave, and a Chinese brush painting of a stream running downhill, with a small H2O drawing below all three.",
-   "context": "This card gives the old views of water as an element, and what was kept and what was dropped from them."
+   "context": "This card gives the old views of water as an element, and what was kept and what was dropped from them.",
+   "tier": "opt"
   }
  ],
  "agreed": [

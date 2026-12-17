@@ -144,7 +144,8 @@
     "A human embryo is fed through the placenta. So a human egg cell needs to carry food for only the first week or so."
    ],
    "perspectives": [],
-   "art": "A large round egg cell and, at the same scale, a tiny sperm cell with a long tail, with a ruler mark showing one tenth of a millimetre."
+   "art": "A large round egg cell and, at the same scale, a tiny sperm cell with a long tail, with a ruler mark showing one tenth of a millimetre.",
+   "tier": "req"
   },
   {
    "concept": "Half and half: why each sex cell carries 23 chromosomes",
@@ -157,7 +158,8 @@
     "Identical twins are the exception. They began as one zygote, which split into two embryos."
    ],
    "perspectives": [],
-   "art": "Two half-sets of coloured threads, one set in an egg cell and one in a sperm cell, with an arrow to a single cell holding the full set in matched pairs."
+   "art": "Two half-sets of coloured threads, one set in an egg cell and one in a sperm cell, with an arrow to a single cell holding the full set in matched pairs.",
+   "tier": "req"
   },
   {
    "concept": "Where egg cells are made, and why they are older than they look",
@@ -179,7 +181,8 @@
      "explanation": "They reported cells in adult ovaries of mice that may be able to make new egg cells. Other laboratories have not been able to show that this happens in a woman's body. The question is still argued over."
     }
    ],
-   "art": "Three nested outlines, a grandmother, an unborn baby girl inside her, and a tiny dot inside the baby's ovary, with the dot labelled as an egg cell."
+   "art": "Three nested outlines, a grandmother, an unborn baby girl inside her, and a tiny dot inside the baby's ovary, with the dot labelled as an egg cell.",
+   "tier": "rec"
   },
   {
    "concept": "Where sperm cells are made",
@@ -192,7 +195,8 @@
     "Elephants and whales keep their testes inside the body. Scientists are still working out how their sperm cells cope with the warmth."
    ],
    "perspectives": [],
-   "art": "A plain cut-away diagram of a testis showing coiled tubes inside, with tiny sperm cells at different stages along one tube."
+   "art": "A plain cut-away diagram of a testis showing coiled tubes inside, with tiny sperm cells at different stages along one tube.",
+   "tier": "opt"
   },
   {
    "concept": "How the sperm cells reach the egg cell",
@@ -205,7 +209,8 @@
     "Some couples have sex and no baby begins for many months, or ever. This is common, and it is nobody's fault."
    ],
    "perspectives": [],
-   "art": "A plain diagram of the womb and two egg tubes with a dotted path from the neck of the womb up into one tube, and the number of sperm cells written smaller and smaller along the path."
+   "art": "A plain diagram of the womb and two egg tubes with a dotted path from the neck of the womb up into one tube, and the number of sperm cells written smaller and smaller along the path.",
+   "tier": "opt"
   },
   {
    "concept": "Fertilisation: what happens when the two cells meet",
@@ -218,7 +223,8 @@
     "A pea flower does the same thing. A sperm cell from a pollen grain joins an egg cell, and that first cell grows into the baby plant inside a pea."
    ],
    "perspectives": [],
-   "art": "A large round egg cell joined by one sperm cell, a ring of small bright dots bursting outward from the egg cell's surface, and other sperm cells stopped at the coat."
+   "art": "A large round egg cell joined by one sperm cell, a ring of small bright dots bursting outward from the egg cell's surface, and other sperm cells stopped at the coat.",
+   "tier": "req"
   },
   {
    "concept": "The first week: from one cell to an embryo attached in the womb",
@@ -231,7 +237,8 @@
     "Doctors count a pregnancy from the first day of the mother's last period. That is about two weeks before fertilisation. So '40 weeks pregnant' means the baby has been growing for about 38 weeks."
    ],
    "perspectives": [],
-   "art": "A row of six small pictures along an egg tube: one cell, two cells, four cells, a solid ball, a hollow ball, and the hollow ball settling into the womb lining."
+   "art": "A row of six small pictures along an egg tube: one cell, two cells, four cells, a solid ball, a hollow ball, and the hollow ball settling into the womb lining.",
+   "tier": "req"
   },
   {
    "concept": "XX or XY: how it is settled",
@@ -244,7 +251,8 @@
     "In sea turtles there is no sex chromosome at all. Warmer nests in the sand hatch mostly females, and cooler nests hatch mostly males."
    ],
    "perspectives": [],
-   "art": "One egg cell labelled X in the middle, with two sperm cells approaching, one labelled X and one labelled Y, and two arrows to cells labelled XX and XY."
+   "art": "One egg cell labelled X in the middle, with two sperm cells approaching, one labelled X and one labelled Y, and two arrows to cells labelled XX and XY.",
+   "tier": "rec"
   },
   {
    "concept": "Puberty: the body gets ready, years before the person is ready",
@@ -257,7 +265,8 @@
     "A boy's voice may crack for some months. His voice box is growing, and the cords in it are getting longer."
    ],
    "perspectives": [],
-   "art": "A circle divided into 28 small days like a clock, with five days shaded red, the next days showing a lining growing thicker, and one day in the middle marked with a small egg cell."
+   "art": "A circle divided into 28 small days like a clock, with five days shaded red, the next days showing a lining growing thicker, and one day in the middle marked with a small egg cell.",
+   "tier": "opt"
   },
   {
    "concept": "When doctors help: IVF, and the people who were not believed",
@@ -270,7 +279,8 @@
     "Sometimes another woman carries the baby in her womb for the parents. She is called a surrogate."
    ],
    "perspectives": [],
-   "art": "A small round glass dish under a microscope, with an inset circle showing an embryo of four cells."
+   "art": "A small round glass dish under a microscope, with an inset circle showing an embryo of four cells.",
+   "tier": "opt"
   },
   {
    "concept": "Families of many kinds",
@@ -283,7 +293,8 @@
     "In a herd of elephants in Nagarhole, a calf is guarded and guided by several females, not only the mother."
    ],
    "perspectives": [],
-   "art": "Six small households drawn in a row of windows in one apartment block: a single mother and child, two fathers and a baby, grandparents with two children, a large joint family, a couple with an adopted child, and a mother, father and twins."
+   "art": "Six small households drawn in a row of windows in one apartment block: a single mother and child, two fathers and a baby, grandparents with two children, a large joint family, a couple with an adopted child, and a mother, father and twins.",
+   "tier": "opt"
   },
   {
    "concept": "Life is handed on: every cell comes from a living cell",
@@ -296,7 +307,8 @@
     "A bacterium has no parents in our sense. One cell divides into two, and both are the old cell continuing."
    ],
    "perspectives": [],
-   "art": "A long line of women standing one behind another, fading into the distance, with a thin gold thread running from each to the next and ending in a child at the front."
+   "art": "A long line of women standing one behind another, fading into the distance, with a thin gold thread running from each to the next and ending in a child at the front.",
+   "tier": "opt"
   }
  ],
  "agreed": [

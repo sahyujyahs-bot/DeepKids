@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "That scientific ideas are open to change by evidence is agreed by scientists and philosophers alike. How the change happens is disputed, and comes in a later card.",
    "art": "Three portraits in a row, each holding a lamp that lights part of a dark room and leaves another part in shadow.",
-   "context": "This card sets the question for the whole lesson: what makes a scientific idea change?"
+   "context": "This card sets the question for the whole lesson: what makes a scientific idea change?",
+   "tier": "req"
   },
   {
    "concept": "Aristotle's ideas about motion lasted about 1,800 years because they fitted everyday life",
@@ -56,7 +57,8 @@
     }
    ],
    "art": "A bullock cart standing still with the bullock resting, and beside it an arrow in flight with a faint streak behind showing motion carried along.",
-   "context": "This card gives the old idea of motion at its strongest, and the early thinkers in Alexandria and India who doubted it."
+   "context": "This card gives the old idea of motion at its strongest, and the early thinkers in Alexandria and India who doubted it.",
+   "tier": "req"
   },
   {
    "concept": "Galileo changed the question from 'why does it fall?' to 'how much, in how long?'",
@@ -70,7 +72,8 @@
    "perspectives": [],
    "one_view": "What Galileo measured and published is well recorded. Historians differ only about some details of how he kept time.",
    "art": "A long sloping board with a groove and a ball, marks along the board at distances 1, 4 and 9, and a jar dripping water into a cup on a balance.",
-   "context": "This card shows the first way an idea changes: someone stops debating and starts measuring."
+   "context": "This card shows the first way an idea changes: someone stops debating and starts measuring.",
+   "tier": "req"
   },
   {
    "concept": "An argument made inside the head can overturn an idea: the two tied stones",
@@ -84,7 +87,8 @@
    "perspectives": [],
    "one_view": "The argument of the tied stones is in Galileo's own books and is accepted as sound reasoning.",
    "art": "Three falling shapes side by side: a large stone, a small stone, and the two tied together with a question mark between two arrows of different lengths.",
-   "context": "This card shows the second way an idea changes: careful reasoning finds that it contradicts itself."
+   "context": "This card shows the second way an idea changes: careful reasoning finds that it contradicts itself.",
+   "tier": "opt"
   },
   {
    "concept": "A new instrument can find something that no argument predicted: the yellow line seen from Guntur",
@@ -98,7 +102,8 @@
    "perspectives": [],
    "one_view": "The observations of 1868 and the finding of 1895 are recorded facts.",
    "art": "A dark eclipsed Sun over palm trees, a brass spectroscope on a tripod, and a strip of colours with one bright yellow line marked.",
-   "context": "This card shows the third way an idea changes: a new tool reveals what nobody expected, here from Indian soil."
+   "context": "This card shows the third way an idea changes: a new tool reveals what nobody expected, here from Indian soil.",
+   "tier": "req"
   },
   {
    "concept": "Newton joined the sky and the ground with one law, and argued about the credit",
@@ -120,7 +125,8 @@
     }
    ],
    "art": "An apple falling from a branch and the Moon curving round the Earth, joined by the same dotted arrow pointing to the Earth's centre.",
-   "context": "This card shows the fourth way an idea changes: two things once explained separately are joined under one law."
+   "context": "This card shows the fourth way an idea changes: two things once explained separately are joined under one law.",
+   "tier": "req"
   },
   {
    "concept": "Newton said how gravity acts and refused to say what gravity is",
@@ -142,7 +148,8 @@
     }
    ],
    "art": "The Sun and the Earth far apart with a dotted arrow between them broken by a large question mark.",
-   "context": "This card shows that even the most successful idea can leave its deepest question open, and that its author knew it."
+   "context": "This card shows that even the most successful idea can leave its deepest question open, and that its author knew it.",
+   "tier": "opt"
   },
   {
    "concept": "Two centuries of success made Newton's law feel finished",
@@ -156,7 +163,8 @@
    "perspectives": [],
    "one_view": "These predictions and their outcomes are recorded history.",
    "art": "A comet over the roofs of old Paris, and in a window three people at a table covered with sheets of sums, one of them a woman.",
-   "context": "This card shows how a long run of successes can make an idea seem beyond question."
+   "context": "This card shows how a long run of successes can make an idea seem beyond question.",
+   "tier": "opt"
   },
   {
    "concept": "One small mismatch can matter more than a thousand fits: Mercury's 43 arcseconds",
@@ -170,7 +178,8 @@
    "perspectives": [],
    "one_view": "The size of the mismatch and the attempts to explain it are recorded facts. Which response was wise could only be known afterwards.",
    "art": "An oval orbit drawn several times, each turned a little from the last like petals of a flower, with the Sun at the centre and a tiny angle marked '43'.",
-   "context": "This card shows the fifth way an idea changes: a small number that will not fit, and the choices it forces."
+   "context": "This card shows the fifth way an idea changes: a small number that will not fit, and the choices it forces.",
+   "tier": "req"
   },
   {
    "concept": "Einstein explained Mercury by changing what gravity is, and he did not do it alone",
@@ -192,7 +201,8 @@
     }
    ],
    "art": "A stretched sheet with a heavy ball making a dip in the middle, and a small ball rolling round the dip in an oval that slowly turns.",
-   "context": "This card shows the sixth way an idea changes: the old picture is replaced by a new one that explains the stubborn mismatch."
+   "context": "This card shows the sixth way an idea changes: the old picture is replaced by a new one that explains the stubborn mismatch.",
+   "tier": "rec"
   },
   {
    "concept": "The eclipse test of 1919 was messier than the story, and later tests settled it",
@@ -206,7 +216,8 @@
    "perspectives": [],
    "one_view": "The numbers of 1919 are published. Whether the team judged its photographs fairly is discussed in the section on challenging views.",
    "art": "A black Sun with a glowing ring, a few stars near it with small arrows showing their positions shifted outward, and a wooden telescope under a cloudy sky.",
-   "context": "This card shows that a famous deciding test can be uncertain at first, and is trusted only when repeated."
+   "context": "This card shows that a famous deciding test can be uncertain at first, and is trusted only when repeated.",
+   "tier": "rec"
   },
   {
    "concept": "Newton's law was not thrown away: it lives on inside Einstein's theory",
@@ -228,7 +239,8 @@
     }
    ],
    "art": "A large circle labelled with a bent grid, and inside it a smaller circle labelled with an apple, with a rocket and a satellite sitting near the edge of the small circle.",
-   "context": "This card asks what happens to an old idea after a new one wins, and gives two views."
+   "context": "This card asks what happens to an old idea after a new one wins, and gives two views.",
+   "tier": "opt"
   },
   {
    "concept": "How do ideas change? Thinkers give at least four different answers",
@@ -258,7 +270,8 @@
     }
    ],
    "art": "Four small scenes: an idea knocked over by one arrow, a crowded room suddenly rearranged, an old chair being left empty, and two people in debate with one repeating the other's words.",
-   "context": "This card gives four rival accounts of how science changes, including one from India."
+   "context": "This card gives four rival accounts of how science changes, including one from India.",
+   "tier": "opt"
   },
   {
    "concept": "Einstein was wrong too, and his wrong side of an argument still did useful work",
@@ -272,7 +285,8 @@
    "perspectives": [],
    "one_view": "These episodes are documented in Einstein's own papers and letters.",
    "art": "Einstein at a blackboard crossing out one symbol in an equation, with a window behind him showing galaxies drifting apart.",
-   "context": "This card shows that the scientist who overturned Newton was himself corrected, and that honest objections help even when they fail."
+   "context": "This card shows that the scientist who overturned Newton was himself corrected, and that honest objections help even when they fail.",
+   "tier": "opt"
   },
   {
    "concept": "A letter from Dhaka: an idea must also find someone willing to listen",
@@ -286,7 +300,8 @@
    "perspectives": [],
    "one_view": "Bose's letter and Einstein's response are preserved and well documented.",
    "art": "An envelope with old stamps travelling along a dotted line on a map from Dhaka to Berlin, and a desk at the far end with an open letter.",
-   "context": "This card shows that a good idea also needs a route and a listener, with an Indian example."
+   "context": "This card shows that a good idea also needs a route and a listener, with an Indian example.",
+   "tier": "rec"
   },
   {
    "concept": "Whose names are kept? Students, assistants and women were often left off",
@@ -308,7 +323,8 @@
     }
    ],
    "art": "A laboratory bench of the 1920s with a flask of liquid and a beam of light, two men bending over it, and a doorway where a young woman stands holding a letter.",
-   "context": "This card looks at who is remembered for a discovery, with Indian examples and several views."
+   "context": "This card looks at who is remembered for a discovery, with Indian examples and several views.",
+   "tier": "opt"
   },
   {
    "concept": "Today's stubborn mismatches: nobody knows yet which will turn out like Neptune and which like Mercury",
@@ -330,7 +346,8 @@
     }
    ],
    "art": "A spiral galaxy with its outer stars marked by fast arrows and a faint question-marked halo around it, and beside it two rulers giving two slightly different readings.",
-   "context": "This card shows that science today has unexplained mismatches of its own, and that their outcome is unknown."
+   "context": "This card shows that science today has unexplained mismatches of its own, and that their outcome is unknown.",
+   "tier": "opt"
   },
   {
    "concept": "What stays the same while the ideas change",
@@ -344,7 +361,8 @@
    "perspectives": [],
    "one_view": "These working habits are shared across the sciences. Whether there will ever be a final theory is taken up in the roots section and the open questions.",
    "art": "An open notebook passed from an old hand to a young hand, with pages showing a ramp, an orbit and a bent grid.",
-   "context": "This card gathers the working habits that lasted through every change of idea in the lesson."
+   "context": "This card gathers the working habits that lasted through every change of idea in the lesson.",
+   "tier": "opt"
   }
  ],
  "agreed": [

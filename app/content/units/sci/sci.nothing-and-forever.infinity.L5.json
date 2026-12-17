@@ -158,7 +158,8 @@
    "perspectives": [],
    "one_view": "This is the standard meaning of finite and infinite in maths. The Class 3 lesson on infinity reaches it by counting.",
    "art": "A sack of rice with one last grain held between finger and thumb, beside a row of numbers running off the edge of the page with an arrow.",
-   "context": "This card fixes the two words the whole lesson uses: finite and infinite."
+   "context": "This card fixes the two words the whole lesson uses: finite and infinite.",
+   "tier": "req"
   },
   {
    "concept": "Infinity is not a number sitting at the far end of the number line",
@@ -173,7 +174,8 @@
    "perspectives": [],
    "one_view": "Mathematicians agree on this. They do give names to the sizes of endless sets, as later cards show, and those sizes are not counting numbers either.",
    "art": "A number line with an arrowhead at its right end, and a sideways 8 floating beside it, crossed out as a point on the line.",
-   "context": "This card removes the commonest mistake about infinity before the lesson builds on the word."
+   "context": "This card removes the commonest mistake about infinity before the lesson builds on the word.",
+   "tier": "req"
   },
   {
    "concept": "Pairing compares two groups without counting either one",
@@ -188,7 +190,8 @@
    "perspectives": [],
    "one_view": "Since the work of Georg Cantor in the 1870s, mathematicians everywhere have used pairing as the meaning of 'the same size'.",
    "art": "A hand standing cups on saucers, with a short line joining each pair and one saucer left bare at the end.",
-   "context": "This card gives the one tool that every later card uses."
+   "context": "This card gives the one tool that every later card uses.",
+   "tier": "req"
   },
   {
    "concept": "The lodge with no last room: a full lodge takes one more guest",
@@ -203,7 +206,8 @@
    "one_view": "Nobody disputes what happens in the story. People do differ on whether anything endless could exist outside thought, and the last card gives their views.",
    "art": "A tall lodge with numbered doors, an arrow from each door to the next door on the right, and door 1 standing open for a traveller with a bag.",
    "context": "This card tells Hilbert's story, which shows in one picture how an endless set differs from a large one.",
-   "definition": "Hilbert's hotel is a thought experiment: an imagined lodge with one room for every counting number. It shows how a set with no last member behaves."
+   "definition": "Hilbert's hotel is a thought experiment: an imagined lodge with one room for every counting number. It shows how a set with no last member behaves.",
+   "tier": "req"
   },
   {
    "concept": "A bus with endlessly many passengers also fits in",
@@ -218,7 +222,8 @@
    "one_view": "This is the second part of Hilbert's 1924 story, and it follows from the rules of arithmetic alone.",
    "art": "The same lodge with long curved arrows from door 1 to 2, 2 to 4, 3 to 6, and every odd door standing open, with a queue from a bus walking towards them.",
    "context": "This card takes the lodge one step further, and prepares the surprising result about even numbers.",
-   "definition": "An endless set of rooms can take in an endless set of new guests. Each old guest moves to the room with double the number."
+   "definition": "An endless set of rooms can take in an endless set of new guests. Each old guest moves to the room with double the number.",
+   "tier": "opt"
   },
   {
    "concept": "There are exactly as many even numbers as counting numbers",
@@ -241,7 +246,8 @@
     }
    ],
    "art": "Two rows of numbers, 1 2 3 4 5 above and 2 4 6 8 10 below, each joined to its partner by a straight line, both rows running off the page.",
-   "context": "This card states the first surprising result and shows that it comes from pairing alone."
+   "context": "This card states the first surprising result and shows that it comes from pairing alone.",
+   "tier": "req"
   },
   {
    "concept": "An endless set can be paired with a part of itself, and a finite set never can",
@@ -264,7 +270,8 @@
     }
    ],
    "art": "A balance: on one pan a row of beads that runs off the page, on the other the same row with one extra bead, the balance level.",
-   "context": "This card names what the lodge and the even numbers have in common: a whole matched with its own part."
+   "context": "This card names what the lodge and the even numbers have in common: a whole matched with its own part.",
+   "tier": "rec"
   },
   {
    "concept": "Every fraction gets a place in one queue",
@@ -279,7 +286,8 @@
    "perspectives": [],
    "one_view": "Cantor showed this in the 1870s, and the argument is taught unchanged today. Here 'fractions' means the positive ones. The same walk can take in the negative ones too.",
    "art": "A grid of fractions with a snaking arrow that passes through every square along the slanting lines.",
-   "context": "This card shows that even a very crowded endless set can be the same size as the counting numbers. You walk this path in Zig-Zag Every Fraction."
+   "context": "This card shows that even a very crowded endless set can be the same size as the counting numbers. You walk this path in Zig-Zag Every Fraction.",
+   "tier": "req"
   },
   {
    "concept": "Endless decimals: can they all be put in one list?",
@@ -294,7 +302,8 @@
    "perspectives": [],
    "one_view": "What decimals are is agreed. The answer to the question is the diagonal trick on the next card.",
    "art": "A ruler from 0 to 1 with three points marked and each point's endless decimal written beside it, the digits trailing off in dots.",
-   "context": "This card sets up the question that the diagonal trick answers, and explains the numbers the trick works on."
+   "context": "This card sets up the question that the diagonal trick answers, and explains the numbers the trick works on.",
+   "tier": "opt"
   },
   {
    "concept": "The diagonal trick builds a decimal that any list has missed",
@@ -317,7 +326,8 @@
     }
    ],
    "art": "A list of eight decimals with the diagonal digits circled, an arrow from each circle to a changed digit below, and the new number written at the bottom.",
-   "context": "This card gives the central proof of the lesson: some infinities are bigger than others."
+   "context": "This card gives the central proof of the lesson: some infinities are bigger than others.",
+   "tier": "req"
   },
   {
    "concept": "There is no biggest infinity",
@@ -332,7 +342,8 @@
    "perspectives": [],
    "one_view": "This result is called Cantor's theorem and is proved in every university course on sets. What such towers of infinities mean is a matter of views, given in the last card.",
    "art": "Three fruits on the left, their eight selections drawn as small plates on the right, and a staircase behind them rising out of the picture, each step labelled 'bigger'.",
-   "context": "This card answers 'how many sizes of infinity are there?' with a proof that the sizes never end."
+   "context": "This card answers 'how many sizes of infinity are there?' with a proof that the sizes never end.",
+   "tier": "rec"
   },
   {
    "concept": "Jaina scholars in ancient India sorted kinds of the endless",
@@ -355,7 +366,8 @@
     }
    ],
    "art": "Five small drawings in a row: a ray, a line with two arrowheads, a sheet with arrows outward, a cube with arrows on all sides, and a circle of days.",
-   "context": "This card credits the first known sorting of the endless, and says exactly how it differs from Cantor's."
+   "context": "This card credits the first known sorting of the endless, and says exactly how it differs from Cantor's.",
+   "tier": "opt"
   },
   {
    "concept": "A guess about the gap between two infinities that the rules of maths cannot settle",
@@ -381,7 +393,8 @@
     }
    ],
    "art": "Two shelves at different heights, the lower labelled 'counting numbers' and the upper 'decimals', with an empty gap between them and a question mark in the gap.",
-   "context": "This card shows a question that stays open for a proved reason: the rules themselves cannot reach it."
+   "context": "This card shows a question that stays open for a proved reason: the rules themselves cannot reach it.",
+   "tier": "opt"
   },
   {
    "concept": "Endlessly many pieces can add up to a finite total",
@@ -404,7 +417,8 @@
     }
    ],
    "art": "A paper strip cut into a half, a quarter, an eighth and smaller pieces, laid end to end under an uncut strip of the same length.",
-   "context": "This card separates two ideas that are easy to mix up: an endless set, and an endless sum with a finite answer."
+   "context": "This card separates two ideas that are easy to mix up: an endless set, and an endless sum with a finite answer.",
+   "tier": "rec"
   },
   {
    "concept": "Dividing by zero: Indian mathematicians asked first, and maths now leaves it undefined",
@@ -431,7 +445,8 @@
     }
    ],
    "art": "Three plates: six laddus shared by two children, six laddus cut into tiny pieces shared out as tenths, and six laddus with no children at all and a question mark.",
-   "context": "This card explains where an answer of 'infinity' comes from in a sum, and credits the Indian mathematicians who opened the question."
+   "context": "This card explains where an answer of 'infinity' comes from in a sum, and credits the Indian mathematicians who opened the question.",
+   "tier": "opt"
   },
   {
    "concept": "In physics, an answer of infinity has meant that a theory is incomplete",
@@ -446,7 +461,8 @@
    "one_view": "This history is well recorded, and physicists agree on its lesson. Whether every infinity in physics will be removed in the same way is an open question.",
    "art": "A graph whose curve shoots straight up off the top of the page, labelled 'old theory', and a second curve that rises and falls gently, labelled 'measured'.",
    "context": "This card shows how physicists read an infinite answer, with one case that has been resolved. The next card gives one that has not.",
-   "definition": "Sometimes a theory gives an infinite answer for something that can be measured. Physicists then take the theory to be incomplete at that point."
+   "definition": "Sometimes a theory gives an infinite answer for something that can be measured. Physicists then take the theory to be incomplete at that point.",
+   "tier": "opt"
   },
   {
    "concept": "A singularity is where our best theory of gravity stops giving answers",
@@ -473,7 +489,8 @@
     }
    ],
    "art": "A funnel-shaped surface narrowing to a point, the point covered by a torn-paper edge labelled 'theory stops here', with a glowing ring above the funnel's mouth.",
-   "context": "This card covers singularities: places where an infinite answer marks the edge of what present physics can say."
+   "context": "This card covers singularities: places where an infinite answer marks the edge of what present physics can say.",
+   "tier": "opt"
   },
   {
    "concept": "Is the universe itself endless? Nobody can yet tell",
@@ -499,7 +516,8 @@
     }
    ],
    "art": "A circle of sky labelled 'the part we can see', drawn inside a much larger sheet whose edges are not shown.",
-   "context": "This card asks whether anything physical is infinite, and reports honestly that the question is open."
+   "context": "This card asks whether anything physical is infinite, and reports honestly that the question is open.",
+   "tier": "opt"
   },
   {
    "concept": "Is infinity real, or an idea we think with? Many views",
@@ -533,7 +551,8 @@
     }
    ],
    "art": "Five paths leading away from the door of the lodge, each with a small signpost: 'always one more', 'finished sets', 'only what you can build', 'the whole', 'set the question aside'.",
-   "context": "This card gathers the views on what infinity is. Maths uses the endless without settling whether it exists outside thought."
+   "context": "This card gathers the views on what infinity is. Maths uses the endless without settling whether it exists outside thought.",
+   "tier": "opt"
   }
  ],
  "agreed": [

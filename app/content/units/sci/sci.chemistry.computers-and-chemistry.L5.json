@@ -43,7 +43,8 @@
     }
    ],
    "art": "A chemist's bench split in two: on the left two flasks being poured together, on the right a page of sums with a small molecule drawing at the bottom.",
-   "context": "This card asks if the results of chemistry can be worked out by calculation, and what Paul Dirac said about it in 1929."
+   "context": "This card asks if the results of chemistry can be worked out by calculation, and what Paul Dirac said about it in 1929.",
+   "tier": "req"
   },
   {
    "concept": "A molecule as a list of numbers",
@@ -58,7 +59,8 @@
    "perspectives": [],
    "one_view": "How molecules are stored in computers is a matter of agreed practice. What the model leaves out is taken up card by card below.",
    "art": "A water molecule drawn as three balls, with a dotted line from each ball to a row of three numbers in a small table.",
-   "context": "This card explains how a molecule is turned into numbers, and that the numbers are a model."
+   "context": "This card explains how a molecule is turned into numbers, and that the numbers are a model.",
+   "tier": "req"
   },
   {
    "concept": "Balls and springs, tiny steps",
@@ -73,7 +75,8 @@
    "perspectives": [],
    "one_view": "The method and Rahman's part in founding it are well recorded. Science has no final answer to what matter is. This method needs only to know how atoms push and pull.",
    "art": "A box of small balls joined in pairs by springs, with a short arrow on each ball showing the direction of its next small move.",
-   "context": "This card describes molecular dynamics and the work of Aneesur Rahman, who was born in Hyderabad."
+   "context": "This card describes molecular dynamics and the work of Aneesur Rahman, who was born in Hyderabad.",
+   "tier": "req"
   },
   {
    "concept": "Why simulation is slow",
@@ -88,7 +91,8 @@
    "perspectives": [],
    "one_view": "The size of the time step follows from how fast bonds vibrate, which is measured. Nobody disputes why these simulations are slow.",
    "art": "A long strip of film with millions of nearly identical frames of a wiggling chain, and a clock at the end that has moved by only a hair's width.",
-   "context": "This card explains why simulating a molecule needs so many steps that even fast computers cover only an instant."
+   "context": "This card explains why simulating a molecule needs so many steps that even fast computers cover only an instant.",
+   "tier": "req"
   },
   {
    "concept": "Electrons and quantum sums",
@@ -111,7 +115,8 @@
     }
    ],
    "art": "Two bars side by side, the second twice as wide, and above them two towers of blocks: the first one block high, the second eight blocks high.",
-   "context": "This card explains why calculations that include electrons become so costly as molecules grow."
+   "context": "This card explains why calculations that include electrons become so costly as molecules grow.",
+   "tier": "req"
   },
   {
    "concept": "Ramachandran's map of allowed twists",
@@ -126,7 +131,8 @@
    "perspectives": [],
    "one_view": "The chart follows from the measured sizes of atoms, and measured proteins confirm it.",
    "art": "A square chart with two axes marked as twist angles, mostly blank, with three shaded islands, and a short piece of protein chain twisting beside it.",
-   "context": "This card tells how a team in Madras calculated which shapes a protein chain can take, before the shapes were measured."
+   "context": "This card tells how a team in Madras calculated which shapes a protein chain can take, before the shapes were measured.",
+   "tier": "rec"
   },
   {
    "concept": "The protein folding problem",
@@ -141,7 +147,8 @@
    "perspectives": [],
    "one_view": "The problem and the contest are matters of record. Whether the problem is now solved is debated, in a card below.",
    "art": "A straight string of coloured beads on the left, an arrow, and the same string folded into a compact knot-like shape on the right, with a sealed envelope marked 'answer' between them.",
-   "context": "This card states the protein folding problem and describes the blind contest set up to test predictions."
+   "context": "This card states the protein folding problem and describes the blind contest set up to test predictions.",
+   "tier": "req"
   },
   {
    "concept": "Players beat the programs",
@@ -156,7 +163,8 @@
    "perspectives": [],
    "one_view": "The Foldit results were published and checked by experiment.",
    "art": "A computer screen showing a twisted ribbon with a hand cursor pulling one loop, and a score counter rising in the corner.",
-   "context": "This card tells how players of a computer game solved a protein shape that had defeated scientists."
+   "context": "This card tells how players of a computer game solved a protein shape that had defeated scientists.",
+   "tier": "opt"
   },
   {
    "concept": "AlphaFold and who to thank",
@@ -183,7 +191,8 @@
     }
    ],
    "art": "A large pyramid of small blocks, each block a tiny protein shape with a person beside it, and at the top a single glowing computer.",
-   "context": "This card explains how AlphaFold learned to predict protein shapes and gives three views on who deserves the credit."
+   "context": "This card explains how AlphaFold learned to predict protein shapes and gives three views on who deserves the credit.",
+   "tier": "req"
   },
   {
    "concept": "What AlphaFold cannot do",
@@ -210,7 +219,8 @@
     }
    ],
    "art": "A protein ribbon drawn half in firm dark lines and half in faint dotted lines, with a question mark over the dotted half.",
-   "context": "This card lists what AlphaFold cannot do and gives three views on whether the folding problem is solved."
+   "context": "This card lists what AlphaFold cannot do and gives three views on whether the folding problem is solved.",
+   "tier": "opt"
   },
   {
    "concept": "What a learning program is",
@@ -237,7 +247,8 @@
     }
    ],
    "art": "A funnel into which thousands of small labelled cards are poured, with a single answer card coming out of the bottom and a person holding it up to check against a flask.",
-   "context": "This card says what a learning program does in chemistry and what remains unknown about such programs."
+   "context": "This card says what a learning program does in chemistry and what remains unknown about such programs.",
+   "tier": "opt"
   },
   {
    "concept": "Medicines designed by computer",
@@ -260,7 +271,8 @@
     }
    ],
    "art": "A long road with many small molecule shapes entering at one end, most dropping out at gates along the way, and one reaching a medicine strip at the far end.",
-   "context": "This card looks honestly at what computers have and have not yet done for the finding of new medicines."
+   "context": "This card looks honestly at what computers have and have not yet done for the finding of new medicines.",
+   "tier": "rec"
   },
   {
    "concept": "Designing materials",
@@ -283,7 +295,8 @@
     }
    ],
    "art": "A huge wall of small crystal drawings stretching into the distance, with a single chemist at a bench in front holding up one real crystal to the light.",
-   "context": "This card tells the story of a much-reported claim about new materials and of the chemists who tested it."
+   "context": "This card tells the story of a much-reported claim about new materials and of the chemists who tested it.",
+   "tier": "opt"
   },
   {
    "concept": "Directed evolution",
@@ -306,7 +319,8 @@
     }
    ],
    "art": "A circle of four steps with arrows: one enzyme shape, many slightly different copies, a test with one copy glowing brightest, and that winner going round again.",
-   "context": "This card describes directed evolution, a way of improving proteins by testing many versions and keeping the best."
+   "context": "This card describes directed evolution, a way of improving proteins by testing many versions and keeping the best.",
+   "tier": "rec"
   },
   {
    "concept": "The computer is made by chemistry",
@@ -321,7 +335,8 @@
    "perspectives": [],
    "one_view": "How chips and batteries are made is settled industrial chemistry. Who bears the costs of making them is taken up in the card on e-waste and in the big questions.",
    "art": "A phone drawn open in layers, with thin lines from its parts to small pictures of sand, a copper wire, a gold speck and a lump of ore.",
-   "context": "This card shows that the computer used for chemistry is itself a product of chemistry and mining."
+   "context": "This card shows that the computer used for chemistry is itself a product of chemistry and mining.",
+   "tier": "opt"
   },
   {
    "concept": "Quantum computers and their materials",
@@ -344,7 +359,8 @@
     }
    ],
    "art": "A tall gold-coloured frame of plates and thin tubes hanging in a cylinder, with a tiny chip at the very bottom and a thermometer reading close to zero.",
-   "context": "This card describes the materials used to build quantum computers and gives two views on what they will do for chemistry."
+   "context": "This card describes the materials used to build quantum computers and gives two views on what they will do for chemistry.",
+   "tier": "opt"
   },
   {
    "concept": "Molecules that copy themselves",
@@ -367,7 +383,8 @@
     }
    ],
    "art": "A short strand of six lettered blocks with two half-strands lining up beside it, then two full strands separating.",
-   "context": "This card describes molecules made by chemists that copy themselves, and asks where chemistry ends and living begins."
+   "context": "This card describes molecules made by chemists that copy themselves, and asks where chemistry ends and living begins.",
+   "tier": "opt"
   },
   {
    "concept": "Computing and storing with molecules",
@@ -390,7 +407,8 @@
     }
    ],
    "art": "A test tube holding many short coloured strands joining end to end, and beside it a simple map of seven dots joined by arrows.",
-   "context": "This card describes how DNA has been used to compute and to store information, and how far that is from daily use."
+   "context": "This card describes how DNA has been used to compute and to store information, and how far that is from daily use.",
+   "tier": "opt"
   },
   {
    "concept": "E-waste and the people who recover it",
@@ -417,7 +435,8 @@
     }
    ],
    "art": "A worker in gloves and a mask sorting circuit boards into labelled crates at a clean bench, with a poster on the wall showing a battery inside a red crossed circle.",
-   "context": "This card follows a device's atoms after it is thrown away, describes India's recycling workers, and gives the safety rules."
+   "context": "This card follows a device's atoms after it is thrown away, describes India's recycling workers, and gives the safety rules.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -144,7 +144,8 @@
     "In Gorongosa in Mozambique, ivory hunters killed elephants with tusks during a war from 1977 to 1992. Before the war about 2 in 10 females had no tusks. Among females born after it, about 3 in 10 had none."
    ],
    "perspectives": [],
-   "art": "Four small panels in a row: beetles of different shades, a beetle with her young of the same shade, a bird eating some beetles, and a later group that is mostly one shade."
+   "art": "Four small panels in a row: beetles of different shades, a beetle with her young of the same shade, a bird eating some beetles, and a later group that is mostly one shade.",
+   "tier": "req"
   },
   {
    "concept": "Adaptations: features that fit a place",
@@ -158,7 +159,8 @@
     "Behaviour: bar-headed geese migrate over the Himalaya to spend the winter in India. The Indian gerbil of the Thar stays in a cool burrow by day and feeds at night."
    ],
    "perspectives": [],
-   "art": "Three panels: a cactus and a camel in a desert, a lotus and a duck on a pond, and a deodar and a snow leopard on a snowy slope."
+   "art": "Three panels: a cactus and a camel in a desert, a lotus and a duck on a pond, and a deodar and a snow leopard on a snowy slope.",
+   "tier": "req"
   },
   {
    "concept": "Predators and prey change each other",
@@ -172,7 +174,8 @@
     "In 1862 Henry Walter Bates described harmless butterflies in the Amazon that look like bad-tasting ones. In India, many female common mormon butterflies look like the bad-tasting common rose."
    ],
    "perspectives": [],
-   "art": "A tiger half hidden in tall dry grass, and a herd of chital with one deer looking straight at the tiger, tail raised."
+   "art": "A tiger half hidden in tall dry grass, and a herd of chital with one deer looking straight at the tiger, tail raised.",
+   "tier": "rec"
   },
   {
    "concept": "Where new variations come from: mutation",
@@ -185,7 +188,8 @@
     "Most mutations are never noticed. You carry dozens that do nothing you can see."
    ],
    "perspectives": [],
-   "art": "A strip of DNA letters being copied, with one changed letter circled, and three arrows to the words 'no effect', 'harm' and 'help', the first arrow thickest."
+   "art": "A strip of DNA letters being copied, with one changed letter circled, and three arrows to the words 'no effect', 'harm' and 'help', the first arrow thickest.",
+   "tier": "req"
   },
   {
    "concept": "How one species becomes two",
@@ -199,7 +203,8 @@
     "On Daphne Major, a male finch from another island arrived in 1981. Within a few generations, his descendants were breeding only with each other."
    ],
    "perspectives": [],
-   "art": "A map of the southern Western Ghats with two green hill ranges and a pale low gap between them, and a small bird drawn on each side with a different belly colour."
+   "art": "A map of the southern Western Ghats with two green hill ranges and a pale low gap between them, and a small bird drawn on each side with a different belly colour.",
+   "tier": "rec"
   },
   {
    "concept": "What is a species?",
@@ -225,7 +230,8 @@
      "explanation": "Nobody can test whether two fossil animals could breed. They must use the shape of bones and shells, and accept that the line between species is partly our choice."
     }
    ],
-   "art": "A horse, a donkey and a mule in a row, with a question mark over a pair of small green birds singing on two different branches."
+   "art": "A horse, a donkey and a mule in a row, with a question mark over a pair of small green birds singing on two different branches.",
+   "tier": "opt"
   },
   {
    "concept": "Cooperation in evolution: Lynn Margulis and the cell inside a cell",
@@ -240,7 +246,8 @@
     "Each kind of fig tree has their own kind of tiny fig wasp. The wasp carries the fig's pollen, and the fig feeds the wasp's young."
    ],
    "perspectives": [],
-   "art": "A large rounded cell holding a small bean-shaped bacterium wrapped in two thin skins, and an arrow from an oxygen bubble into the small partner."
+   "art": "A large rounded cell holding a small bean-shaped bacterium wrapped in two thin skins, and an arrow from an oxygen bubble into the small partner.",
+   "tier": "opt"
   },
   {
    "concept": "Do living beings help steer their own evolution?",
@@ -266,7 +273,8 @@
      "explanation": "Living beings make part of their own environment and pass that changed environment to their young. So young inherit two things, their genes and a changed place, and both shape evolution."
     }
    ],
-   "art": "A beaver's dam holding back a pond, with a young beaver swimming, and an earthworm pulling a leaf into soil in a corner panel."
+   "art": "A beaver's dam holding back a pond, with a young beaver swimming, and an earthworm pulling a leaf into soil in a corner panel.",
+   "tier": "opt"
   },
   {
    "concept": "'Fittest' does not mean strongest, and evolution has no top",
@@ -280,7 +288,8 @@
     "Bacteria have lived on Earth for more than 3.5 billion years. They live in more places than any animal."
    ],
    "perspectives": [],
-   "art": "A crossed-out ladder with a human at the top, and beside it a wide branching bush with a bacterium, a moss, a crow, a fish and a human each at the tip of a branch."
+   "art": "A crossed-out ladder with a human at the top, and beside it a wide branching bush with a bacterium, a moss, a crow, a fish and a human each at the tip of a branch.",
+   "tier": "opt"
   }
  ],
  "agreed": [

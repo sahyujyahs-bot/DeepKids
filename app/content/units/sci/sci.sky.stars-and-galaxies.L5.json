@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "This is the agreed meaning of the word star. The gas in a star is so hot that scientists give it its own name, plasma.",
    "art": "A terrace at night with a child looking up, and beside it the Sun drawn as a huge glowing ball with a tiny Earth for scale.",
-   "context": "This card says what a star is and how it differs from a planet, before anything else is built on it."
+   "context": "This card says what a star is and how it differs from a planet, before anything else is built on it.",
+   "tier": "req"
   },
   {
    "concept": "Distances in the sky are counted by how long light takes to cross them",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "A light-year is a measured length, so there is one honest view of the measure itself. How far away a particular star is can be less certain.",
    "art": "A ladder of rungs: the Moon at 1.3 light-seconds, the Sun at 8 light-minutes, Neptune at 4 light-hours, Proxima Centauri at 4.24 light-years, the Milky Way at 100,000 and Andromeda at 2.5 million.",
-   "context": "This card gives the ruler used in every other card: how long light takes to cross a distance."
+   "context": "This card gives the ruler used in every other card: how long light takes to cross a distance.",
+   "tier": "req"
   },
   {
    "concept": "The nearest star is more than 4 light-years away, so its light is more than 4 years old",
@@ -65,7 +67,8 @@
    "perspectives": [],
    "one_view": "These distances are measured, and the speed of light is known very exactly. There is no serious other view.",
    "art": "A long dotted line from the Sun to a small red star marked 4.24 light-years, with a tiny spacecraft near the Sun and the label 75,000 years.",
-   "context": "This card shows how far apart stars are, and why starlight always shows the past."
+   "context": "This card shows how far apart stars are, and why starlight always shows the past.",
+   "tier": "opt"
   },
   {
    "concept": "Stars differ in mass, and most stars are small, dim and red",
@@ -80,7 +83,8 @@
    "perspectives": [],
    "one_view": "Star counts near the Sun agree on this. Counting the dimmest stars far away is hard, so the exact share of red dwarfs is uncertain.",
    "art": "A crowd of many small red dots, a few yellow dots and one large blue dot, with the yellow dot labelled the Sun.",
-   "context": "This card introduces mass, the one number that later decides a star's whole story."
+   "context": "This card introduces mass, the one number that later decides a star's whole story.",
+   "tier": "req"
   },
   {
    "concept": "A few stars are giants, tens to more than a thousand times as wide as the Sun",
@@ -103,7 +107,8 @@
     }
    ],
    "art": "A row of stars drawn to scale from a tiny red dwarf, to the Sun, to Sirius, to the huge red Betelgeuse, with a small orbit of Mars drawn inside the giant.",
-   "context": "This card shows the rare, huge stars, so that the sorting in the next cards has both ends."
+   "context": "This card shows the rare, huge stars, so that the sorting in the next cards has both ends.",
+   "tier": "opt"
   },
   {
    "concept": "A star's colour tells how hot its surface is",
@@ -118,7 +123,8 @@
    "perspectives": [],
    "one_view": "The link between colour and temperature is tested in laboratories on the Earth and holds for every glowing hot thing.",
    "art": "An iron rod glowing dull red, then orange, then yellow-white, above three stars coloured red, yellow and blue-white with their temperatures.",
-   "context": "This card gives the first of the two measurements used to sort stars: colour, which means temperature."
+   "context": "This card gives the first of the two measurements used to sort stars: colour, which means temperature.",
+   "tier": "req"
   },
   {
    "concept": "How bright a star looks depends on its distance, so astronomers work out its true brightness",
@@ -133,7 +139,8 @@
    "perspectives": [],
    "one_view": "The method is plain geometry and is agreed. For very far stars the jump is too small to measure well, and distances there are less sure.",
    "art": "A near scooter headlamp and a far lighthouse seen by one child, with the near lamp drawn brighter, and below it a near star and a far star.",
-   "context": "This card gives the second measurement used to sort stars: the light a star really gives out."
+   "context": "This card gives the second measurement used to sort stars: the light a star really gives out.",
+   "tier": "opt"
   },
   {
    "concept": "Plot stars by colour and true brightness, and they fall into three groups",
@@ -157,7 +164,8 @@
     }
    ],
    "art": "A graph with hot blue at the left and cool red at the right, bright at the top and dim at the bottom, showing a diagonal band of dots, a clump at the top right and a few dots at the bottom left.",
-   "context": "This card shows what happens when real stars are plotted by colour against true brightness. You do this in the Star Lineup."
+   "context": "This card shows what happens when real stars are plotted by colour against true brightness. You do this in the Star Lineup.",
+   "tier": "req"
   },
   {
    "concept": "A star shines because hydrogen joins into helium deep inside it",
@@ -180,7 +188,8 @@
     }
    ],
    "art": "A cut-away star with a bright core, and a close-up of four small balls joining into one bigger ball with rays of light coming out.",
-   "context": "This card explains the fuel of a star, which every later card about a star's life depends on."
+   "context": "This card explains the fuel of a star, which every later card about a star's life depends on.",
+   "tier": "req"
   },
   {
    "concept": "A heavier star uses its fuel much faster, so it shines brighter and lasts a shorter time",
@@ -195,7 +204,8 @@
    "perspectives": [],
    "one_view": "These sums are rough rules from models checked against clusters and pairs of stars. The exact numbers change with the star's mass. That heavier stars last a shorter time is not in doubt.",
    "art": "Three bars of different lengths marked red dwarf, the Sun and a blue giant, with the blue giant's bar shortest and the red dwarf's longest.",
-   "context": "This card gives the rule that turns the graph of stars into a story: mass decides brightness and lifetime."
+   "context": "This card gives the rule that turns the graph of stars into a story: mass decides brightness and lifetime.",
+   "tier": "req"
   },
   {
    "concept": "A cluster of stars that formed together shows that the graph is a life story",
@@ -210,7 +220,8 @@
    "perspectives": [],
    "one_view": "The argument has passed every test so far. Ages from clusters also agree with ages from other methods, such as the cooling of white dwarfs. The exact age of the oldest clusters is still argued over.",
    "art": "Two band-shaped graphs side by side: a young cluster with the band reaching the top, and an old cluster with the band stopping halfway, with a marked turn-off point.",
-   "context": "This card gives the test that proves the sorted picture of stars shows stages, not kinds."
+   "context": "This card gives the test that proves the sorted picture of stars shows stages, not kinds.",
+   "tier": "rec"
   },
   {
    "concept": "A star forms when a clump of gas is squeezed until fusion starts",
@@ -225,7 +236,8 @@
    "perspectives": [],
    "one_view": "The main steps are agreed and have been photographed at every stage in different clouds. What first makes a clump begin to shrink is still studied.",
    "art": "Four panels: a cloud, a clump, a glowing protostar with a disc, and a steady star, with the temperature at the core marked at each step.",
-   "context": "This card shows the first stage of a star's story: from a cold cloud to the start of fusion."
+   "context": "This card shows the first stage of a star's story: from a cold cloud to the start of fusion.",
+   "tier": "req"
   },
   {
    "concept": "Some clumps are too light to become stars, and they are called brown dwarfs",
@@ -247,7 +259,8 @@
     }
    ],
    "art": "A row of three balls: Jupiter, a dull red-brown ball a little larger, and a small red star, with their masses marked underneath.",
-   "context": "This card shows the lower limit of what a star is, and that the line between planet and star is partly our choice."
+   "context": "This card shows the lower limit of what a star is, and that the line between planet and star is partly our choice.",
+   "tier": "opt"
   },
   {
    "concept": "Most stars form in groups, and the Sun very likely did too",
@@ -269,7 +282,8 @@
     }
    ],
    "art": "A glowing cloud with a dozen young stars inside it, and a later picture of the same stars drifting apart.",
-   "context": "This card shows that stars start in groups, and why the stars that formed with the Sun are now lost in the crowd."
+   "context": "This card shows that stars start in groups, and why the stars that formed with the Sun are now lost in the crowd.",
+   "tier": "opt"
   },
   {
    "concept": "For most of its years a star stays steady, and the Sun is about halfway through",
@@ -284,7 +298,8 @@
    "perspectives": [],
    "one_view": "These timings come from computer models of the Sun. The models are checked against many other stars and against the age of the oldest rocks in the solar system. The details shift a little with each new study.",
    "art": "A timeline of the Sun from birth to a red giant, with a pointer at the middle marked now.",
-   "context": "This card explains the long steady stage of a star, and puts the Sun in the middle of it."
+   "context": "This card explains the long steady stage of a star, and puts the Sun in the middle of it.",
+   "tier": "opt"
   },
   {
    "concept": "A star like the Sun ends quietly: a red giant, a glowing shell, then a white dwarf",
@@ -307,7 +322,8 @@
     }
    ],
    "art": "Three pictures in order: a small yellow star, a huge red giant with the orbits of Mercury and Venus inside it, and a glowing ring shell with a tiny white dot in the centre.",
-   "context": "This card follows a star of the Sun's mass from the end of its steady stage to its quiet last stage."
+   "context": "This card follows a star of the Sun's mass from the end of its steady stage to its quiet last stage.",
+   "tier": "req"
   },
   {
    "concept": "A star more than about eight times the Sun's mass ends in an explosion called a supernova",
@@ -322,7 +338,8 @@
    "perspectives": [],
    "one_view": "The steps are agreed, from models checked against hundreds of supernovae seen in other galaxies. Exactly how the falling core turns into an outward blast is still being worked out.",
    "art": "A star drawn as an onion with layers labelled hydrogen, helium, carbon, oxygen, silicon and an iron core, and a second picture of a bright explosion.",
-   "context": "This card follows a heavy star to its end, and shows where atoms as heavy as iron are built."
+   "context": "This card follows a heavy star to its end, and shows where atoms as heavy as iron are built.",
+   "tier": "req"
   },
   {
    "concept": "The core left by a supernova becomes a neutron star or a black hole",
@@ -337,7 +354,8 @@
    "perspectives": [],
    "one_view": "Neutron stars and black holes of this kind have been measured in several ways. What matter is like deep inside a neutron star is not yet known.",
    "art": "A city map with a neutron star drawn as a tiny ball the width of the city, with two beams of light sweeping out like a lighthouse.",
-   "context": "This card shows what remains at the centre after a heavy star explodes."
+   "context": "This card shows what remains at the centre after a heavy star explodes.",
+   "tier": "opt"
   },
   {
    "concept": "A spinning neutron star can blink like a lighthouse, and Jocelyn Bell found the first one",
@@ -360,7 +378,8 @@
     }
    ],
    "art": "A small ball with two narrow beams sweeping round like a lighthouse, and a strip of chart paper with evenly spaced little bumps.",
-   "context": "This card shows how neutron stars were actually found, and who found them."
+   "context": "This card shows how neutron stars were actually found, and who found them.",
+   "tier": "rec"
   },
   {
    "concept": "People wrote down exploding stars for a thousand years before anyone knew what they were",
@@ -391,7 +410,8 @@
     }
    ],
    "art": "A Chinese scroll with a bright star marked in Taurus, and beside it a modern photograph of the Crab Nebula with the same position marked.",
-   "context": "This card shows that careful old records from many countries are still used as evidence today."
+   "context": "This card shows that careful old records from many countries are still used as evidence today.",
+   "tier": "opt"
   },
   {
    "concept": "Stars make the heavier atoms and return them to the clouds, where new stars form",
@@ -414,7 +434,8 @@
     }
    ],
    "art": "A circle with four steps: a gas cloud, a star shining, an explosion or shed shell, and a new cloud with a new star and planets forming.",
-   "context": "This card closes the loop: the end of one star supplies the material for the next."
+   "context": "This card closes the loop: the end of one star supplies the material for the next.",
+   "tier": "rec"
   },
   {
    "concept": "Where gold comes from is still argued, and crashing neutron stars are one answer",
@@ -440,7 +461,8 @@
     }
    ],
    "art": "Two neutron stars spiralling together, a burst of light and a scatter of golden dots, beside a gold bangle.",
-   "context": "This card shows an open question in the story of atoms, and how one measured event changed the argument."
+   "context": "This card shows an open question in the story of atoms, and how one measured event changed the argument.",
+   "tier": "opt"
   },
   {
    "concept": "The Milky Way is a flat disc of stars, and the Sun is about halfway out from its centre",
@@ -455,7 +477,8 @@
    "perspectives": [],
    "one_view": "The shape is agreed. The number of stars is uncertain by a factor of about four. Dim red dwarfs and the far side of the galaxy are hard to count.",
    "art": "A face-on picture of a spiral galaxy with a bar and the Sun marked about halfway out, and a side view like a thin plate with a bulge.",
-   "context": "This card gives the shape, size and numbers of our galaxy, and the Sun's place in it."
+   "context": "This card gives the shape, size and numbers of our galaxy, and the Sun's place in it.",
+   "tier": "opt"
   },
   {
    "concept": "We see the Milky Way as a band because we look at the disc from inside",
@@ -478,7 +501,8 @@
     }
    ],
    "art": "A person standing inside a flat disc of dots, with a band of dense dots in the direction along the disc and few dots in the direction up.",
-   "context": "This card explains why a flat disc of stars looks like a stripe across the sky."
+   "context": "This card explains why a flat disc of stars looks like a stripe across the sky.",
+   "tier": "opt"
   },
   {
    "concept": "Astronomers mapped the Milky Way from inside, and dust hid its true shape for many years",
@@ -505,7 +529,8 @@
     }
    ],
    "art": "A hand-drawn sketch of Herschel's flat shape with the Sun in the middle, beside a modern map with the Sun about halfway out from a central bar.",
-   "context": "This card shows how a map of something we sit inside was drawn, and how the early maps went wrong."
+   "context": "This card shows how a map of something we sit inside was drawn, and how the early maps went wrong.",
+   "tier": "opt"
   },
   {
    "concept": "A spiral arm is like a traffic jam that stars pass through, and how arms last is still argued",
@@ -532,7 +557,8 @@
     }
    ],
    "art": "A pinwheel galaxy with a road drawn along an arm and little cars entering and leaving a jam in the arm.",
-   "context": "This card shows that the pattern of an arm can stay while the stars in it keep changing."
+   "context": "This card shows that the pattern of an arm can stay while the stars in it keep changing.",
+   "tier": "opt"
   },
   {
    "concept": "Galaxies collide and merge, yet their stars almost never hit one another",
@@ -555,7 +581,8 @@
     }
    ],
    "art": "Two spiral galaxies passing through each other with a few stars marked, and one star shown as a marble in a huge empty hall.",
-   "context": "This card shows how galaxies grow, and why a galaxy is mostly empty space."
+   "context": "This card shows how galaxies grow, and why a galaxy is mostly empty space.",
+   "tier": "opt"
   }
  ],
  "agreed": [

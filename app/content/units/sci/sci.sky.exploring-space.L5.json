@@ -43,7 +43,8 @@
     }
    ],
    "art": "The Earth with the Moon and the space station on their orbits, the Earth on an orbit round the Sun, and the Sun on a wider orbit round the Milky Way.",
-   "context": "This card gives the meaning of satellite, natural and artificial, on which the whole lesson rests."
+   "context": "This card gives the meaning of satellite, natural and artificial, on which the whole lesson rests.",
+   "tier": "req"
   },
   {
    "concept": "A satellite stays up because it moves sideways so fast that it keeps missing the ground",
@@ -58,7 +59,8 @@
    "perspectives": [],
    "one_view": "This has been tested by every satellite ever launched. What gravity finally is, science cannot yet say. Newton gave the rule for how it acts. Einstein described it as a bending of space and time.",
    "art": "A round Earth with a mountain on top and four paths of a thrown ball: three landing farther and farther away, and the fourth going all the way round.",
-   "context": "This card explains what an orbit really is, before any card uses orbits."
+   "context": "This card explains what an orbit really is, before any card uses orbits.",
+   "tier": "req"
   },
   {
    "concept": "Astronauts float because they are falling together with their spacecraft, and gravity is still there",
@@ -73,7 +75,8 @@
    "perspectives": [],
    "one_view": "That gravity acts in orbit is measured and agreed. The words 'zero gravity' are common in speech, and scientists prefer 'free fall'.",
    "art": "A space station curving round the Earth with an astronaut floating inside, and beside it a child at the top of a swing's arc.",
-   "context": "This card corrects the common idea that there is no gravity in orbit."
+   "context": "This card corrects the common idea that there is no gravity in orbit.",
+   "tier": "req"
   },
   {
    "concept": "The Moon is the Earth's natural satellite, and mirrors left on it let us measure its distance to a few millimetres",
@@ -88,7 +91,8 @@
    "perspectives": [],
    "one_view": "The distance and the drift are measured by laser to a few millimetres. How the Moon came to be there is a different question, and astronomers are still working on it.",
    "art": "A laser beam from a telescope to a small mirror on the Moon, with the return path marked, and a pair of balls circling a point inside the larger one.",
-   "context": "This card describes our own natural satellite and shows how a distance in space is measured."
+   "context": "This card describes our own natural satellite and shows how a distance in space is measured.",
+   "tier": "req"
   },
   {
    "concept": "Moons are worlds of their own, and a planet's pull can heat a moon from inside",
@@ -103,7 +107,8 @@
    "perspectives": [],
    "one_view": "That tides heat these moons is well supported by measurements. Whether the oceans under their ice could hold living beings is an open question.",
    "art": "Jupiter with the moon Io close beside it, a plume rising from Io's edge, and arrows showing Jupiter's pull stretching Io.",
-   "context": "This card shows that moons can be active worlds, and introduces the pull that heats them."
+   "context": "This card shows that moons can be active worlds, and introduces the pull that heats them.",
+   "tier": "opt"
   },
   {
    "concept": "A moon lets us weigh its planet: the faster the moon goes round, the heavier the planet",
@@ -118,7 +123,8 @@
    "perspectives": [],
    "one_view": "Newton's law gives the same mass from every moon of a planet, and passing spacecraft confirm it. That agreement is why the method is trusted.",
    "art": "A planet with a moon on a circular orbit and a labelled distance and lap time, and a second planet with a faster moon, drawn heavier.",
-   "context": "This card shows the first way of learning about a place nobody can visit: watch what goes round it."
+   "context": "This card shows the first way of learning about a place nobody can visit: watch what goes round it.",
+   "tier": "opt"
   },
   {
    "concept": "The first artificial satellites: from a beeping ball in 1957 to India's Aryabhata in 1975",
@@ -133,7 +139,8 @@
    "perspectives": [],
    "one_view": "Dates and names here are recorded history, so there is one honest view. What each satellite found, and what it cost, is told in the cards that follow.",
    "art": "A round Sputnik with four antennas, the faceted Aryabhata with solar cells, and a rocket on a pad at Sriharikota.",
-   "context": "This card tells how people began to add satellites of their own, and how India joined in."
+   "context": "This card tells how people began to add satellites of their own, and how India joined in.",
+   "tier": "rec"
   },
   {
    "concept": "The higher a satellite flies, the slower it moves and the longer each lap takes",
@@ -148,7 +155,8 @@
    "perspectives": [],
    "one_view": "Orbit heights and laps follow from Newton's law and are measured. Which height is best for a job is an engineering choice.",
    "art": "A ladder of orbit rings round the Earth labelled low, polar, navigation and high, each with its lap time.",
-   "context": "This card gives the rule that links a satellite's height to its speed and its lap, which the next cards use."
+   "context": "This card gives the rule that links a satellite's height to its speed and its lap, which the next cards use.",
+   "tier": "req"
   },
   {
    "concept": "A satellite that passes over the poles sees the whole Earth, strip by strip",
@@ -163,7 +171,8 @@
    "perspectives": [],
    "one_view": "The geometry is agreed and is used every day.",
    "art": "The Earth turning, with a satellite's orbit passing over both poles and the strips of ground it has covered shown as shaded bands.",
-   "context": "This card explains how a low satellite can still cover the whole Earth."
+   "context": "This card explains how a low satellite can still cover the whole Earth.",
+   "tier": "opt"
   },
   {
    "concept": "A satellite on the high ring keeps pace with the turning Earth, so it stays over one place",
@@ -178,7 +187,8 @@
    "perspectives": [],
    "one_view": "The ring and its numbers follow from Newton's law, so the facts are agreed. How to share the limited places on it is decided by countries, as the card on new satellites says.",
    "art": "A satellite high above the equator joined by a dotted line to a rooftop dish, with the Earth turning below it.",
-   "context": "This card explains the special height at which a satellite seems to stand still, and what that is used for."
+   "context": "This card explains the special height at which a satellite seems to stand still, and what that is used for.",
+   "tier": "req"
   },
   {
    "concept": "Weather satellites see a cyclone days before it reaches land",
@@ -201,7 +211,8 @@
     }
    ],
    "art": "A spiral of cloud over the Bay of Bengal seen from a satellite, and a fishing boat on the shore with long waves coming in.",
-   "context": "This card shows the first of three ways satellites help people in India: warnings of storms."
+   "context": "This card shows the first of three ways satellites help people in India: warnings of storms.",
+   "tier": "req"
   },
   {
    "concept": "A phone finds its position by timing radio signals from satellites",
@@ -216,7 +227,8 @@
    "perspectives": [],
    "one_view": "How navigation satellites work is settled engineering. Which system to depend on is a choice for countries, and many phones use more than one.",
    "art": "Three satellites with circles drawn round each, meeting at a phone on a map, and a clock face on each satellite.",
-   "context": "This card shows the second way satellites help: finding position."
+   "context": "This card shows the second way satellites help: finding position.",
+   "tier": "req"
   },
   {
    "concept": "Clocks on navigation satellites tick at a slightly different rate, as Einstein predicted",
@@ -230,7 +242,8 @@
    "perspectives": [],
    "one_view": "The size of the effect is measured daily and matches the theory closely. What time itself is, science cannot yet say. Clocks measure it, and physicists still argue about whether time is a basic part of the world.",
    "art": "Two clocks, one on the ground and one on a satellite, with the satellite clock's hand very slightly ahead, and a phone below showing a map pin.",
-   "context": "This card shows that an idea about space and time is at work inside an everyday tool."
+   "context": "This card shows that an idea about space and time is at work inside an everyday tool.",
+   "tier": "opt"
   },
   {
    "concept": "Two satellites chasing each other weighed the water under north India",
@@ -246,7 +259,8 @@
    "perspectives": [],
    "one_view": "Satellite results and well records agree on the direction, falling water under north-west India. How large the fall is differs a little between studies.",
    "art": "Two satellites in a line above a map of north-west India, with a heavy patch below that tugs the first one ahead.",
-   "context": "This card shows the third way satellites help: measuring something hidden under the ground, over a whole region."
+   "context": "This card shows the third way satellites help: measuring something hidden under the ground, over a whole region.",
+   "tier": "rec"
   },
   {
    "concept": "Radar sees through cloud and darkness, on the Earth, on Venus and on Titan",
@@ -262,7 +276,8 @@
    "perspectives": [],
    "one_view": "Radar mapping is a measured technique used on the Earth and other worlds. What a particular radar picture means is checked against other clues, as the last card in this lesson says.",
    "art": "A satellite sending radio waves down through clouds to a field and receiving echoes, and the same on a hazy world with lakes.",
-   "context": "This card shows how radio echoes map ground that is hidden from cameras, on the Earth and on other worlds."
+   "context": "This card shows how radio echoes map ground that is hidden from cameras, on the Earth and on other worlds.",
+   "tier": "opt"
   },
   {
    "concept": "Light spread into its colours tells what a far place is made of",
@@ -285,7 +300,8 @@
     }
    ],
    "art": "Sunlight striking the Moon's surface and bouncing up to an orbiting spacecraft, where a small prism spreads it into a band of colours with one dark gap labelled water.",
-   "context": "This card shows how light alone can reveal what a place is made of."
+   "context": "This card shows how light alone can reveal what a place is made of.",
+   "tier": "opt"
   },
   {
    "concept": "Telescopes are put in orbit because the air blocks much of the light from space",
@@ -300,7 +316,8 @@
    "perspectives": [],
    "one_view": "Which kinds of light the air blocks is measured and agreed. How much to spend on telescopes in space and how much on the ground is argued over in every country.",
    "art": "A telescope on the ground under wavy air with a blurred star, and a telescope in orbit above the air with a sharp star, with arrows marked ultraviolet and X-rays stopping at the top of the air.",
-   "context": "This card explains why some satellites are telescopes, and what they can catch that the ground cannot."
+   "context": "This card explains why some satellites are telescopes, and what they can catch that the ground cannot.",
+   "tier": "opt"
   },
   {
    "concept": "Thousands of new satellites carry the internet to far places, and raise the question of who the sky belongs to",
@@ -327,7 +344,8 @@
     }
    ],
    "art": "A night sky with a row of small dots crossing a long photograph as straight streaks, beside a village school with a dish on its roof.",
-   "context": "This card presents a present-day argument about satellites, with the case on each side."
+   "context": "This card presents a present-day argument about satellites, with the case on each side.",
+   "tier": "opt"
   },
   {
    "concept": "There are four ways to visit another world: fly past, orbit, land, and bring a piece back",
@@ -351,7 +369,8 @@
     }
    ],
    "art": "Four panels of one planet: a spacecraft flying past, circling, standing on the surface and carrying a small box of rock home.",
-   "context": "This card sets out the kinds of space mission, so that later cards can say what each one found."
+   "context": "This card sets out the kinds of space mission, so that later cards can say what each one found.",
+   "tier": "rec"
   },
   {
    "concept": "Waves from earthquakes show what is inside the Earth",
@@ -374,7 +393,8 @@
     }
    ],
    "art": "A cut-away Earth with a quake on one side, wave paths bending through the layers, a shadow zone on the far side and a solid ball at the centre.",
-   "context": "This card shows how the nearest place nobody can visit, the inside of the Earth, was explored."
+   "context": "This card shows how the nearest place nobody can visit, the inside of the Earth, was explored.",
+   "tier": "opt"
   },
   {
    "concept": "The same listening works on the Moon and on Mars",
@@ -388,7 +408,8 @@
    "perspectives": [],
    "one_view": "The recordings are public and have been studied by many teams. The size of the cores of the Moon and Mars is known less exactly than the Earth's, because each had only a few instruments.",
    "art": "A cut-away of the Earth with wave paths bending through the layers, and a second picture of Mars with a lander on top.",
-   "context": "This card carries the method of listening from the Earth to other worlds."
+   "context": "This card carries the method of listening from the Earth to other worlds.",
+   "tier": "opt"
   },
   {
    "concept": "Pieces of the Moon and Mars fall to the Earth as meteorites",
@@ -411,7 +432,8 @@
     }
    ],
    "art": "A crash on Mars sending rocks upward, a rock falling on a field in Bihar and a shiny cut piece in a laboratory.",
-   "context": "This card shows that samples of other worlds sometimes arrive by themselves."
+   "context": "This card shows that samples of other worlds sometimes arrive by themselves.",
+   "tier": "opt"
   },
   {
    "concept": "A spacecraft talks to the Earth by radio, and huge dishes catch its faint signal",
@@ -426,7 +448,8 @@
    "perspectives": [],
    "one_view": "How the dishes and the error-checking codes work is settled engineering.",
    "art": "A large dish on a hill, a thin line to a tiny spacecraft, and a far smaller dish with a fridge-light bulb marked 23 watts.",
-   "context": "This card explains how news from a far spacecraft gets home."
+   "context": "This card explains how news from a far spacecraft gets home.",
+   "tier": "req"
   },
   {
    "concept": "Far from the Sun, sunlight is too weak for solar panels, so spacecraft carry another source of power",
@@ -449,7 +472,8 @@
     }
    ],
    "art": "A spacecraft with a long arm holding a canister, and a graph showing sunlight getting weaker with distance from the Sun.",
-   "context": "This card explains how spacecraft are powered where sunlight is weak, and the argument about it."
+   "context": "This card explains how spacecraft are powered where sunlight is weak, and the argument about it.",
+   "tier": "opt"
   },
   {
    "concept": "Machines are practised on the Earth first, and India's test Moon was made from Tamil Nadu rock",
@@ -464,7 +488,8 @@
    "perspectives": [],
    "one_view": "Testing on the Earth is standard practice, so there is one honest view. It can never match every condition, which is why landers still sometimes fail.",
    "art": "A pit with craters and grey soil in a hot field, and a small rover testing a slope while engineers watch.",
-   "context": "This card shows how engineers prepare for a place they cannot visit beforehand."
+   "context": "This card shows how engineers prepare for a place they cannot visit beforehand.",
+   "tier": "opt"
   },
   {
    "concept": "Should people go, or robots? Space scientists disagree",
@@ -491,7 +516,8 @@
     }
    ],
    "art": "A split picture: an astronaut bending to pick up a rock on one side, and a rover with a camera mast and a long dotted radio line to the Earth on the other.",
-   "context": "This card presents an open argument about how space should be explored."
+   "context": "This card presents an open argument about how space should be explored.",
+   "tier": "opt"
   },
   {
    "concept": "No single message tells everything, so scientists join different messages and look hard at any mismatch",
@@ -514,7 +540,8 @@
     }
    ],
    "art": "Three arrows from a sealed jar, one labelled sound, one weight and one roll, joining at a single guess drawn above, with a question mark.",
-   "context": "This card draws the lesson together: a far place is known by joining partial messages that agree."
+   "context": "This card draws the lesson together: a far place is known by joining partial messages that agree.",
+   "tier": "opt"
   }
  ],
  "agreed": [

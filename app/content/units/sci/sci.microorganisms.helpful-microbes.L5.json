@@ -161,7 +161,8 @@
     "Sweet palm sap, called neera, starts to ferment within a few hours in warm air. Wild yeasts eat the sugar. Kamala Sohonie, the first Indian woman to earn a PhD in science, studied neera as a food."
    ],
    "perspectives": [],
-   "art": "A bowl of dal drawn three times, at lunch, at night and the next morning, with a few dots, then many dots, then froth."
+   "art": "A bowl of dal drawn three times, at lunch, at night and the next morning, with a few dots, then many dots, then froth.",
+   "tier": "req"
   },
   {
    "concept": "What spoiling microbes need",
@@ -174,7 +175,8 @@
     "Milk in the fridge keeps for days. The same milk on a summer counter can spoil within a day."
    ],
    "perspectives": [],
-   "art": "Five small pictures in a row labelled food, free water, warmth, time and not too sour, with a sixth labelled air beside a patch of mould."
+   "art": "Five small pictures in a row labelled food, free water, warmth, time and not too sour, with a sixth labelled air beside a patch of mould.",
+   "tier": "req"
   },
   {
    "concept": "Free water: why honey is too dry for microbes",
@@ -187,7 +189,8 @@
     "Honey mixed with water can ferment, because yeasts now have free water. People have made a drink from honey and water this way for thousands of years."
    ],
    "perspectives": [],
-   "art": "A scale from 0 to 1 drawn like a ruler, with dry biscuit, honey, jam, bread and water placed along it, and marks where moulds and bacteria stop."
+   "art": "A scale from 0 to 1 drawn like a ruler, with dry biscuit, honey, jam, bread and water placed along it, and marks where moulds and bacteria stop.",
+   "tier": "req"
   },
   {
    "concept": "Drying: taking the water away",
@@ -201,7 +204,8 @@
     "Milk powder, instant coffee and the food astronauts carry are dried in factories."
    ],
    "perspectives": [],
-   "art": "A terrace in bright sun with rows of white vadam on a cloth, a string of dried brinjal slices and a rack of drying fish."
+   "art": "A terrace in bright sun with rows of white vadam on a cloth, a string of dried brinjal slices and a rack of drying fish.",
+   "tier": "req"
   },
   {
    "concept": "Salt and sugar: the amount matters",
@@ -214,7 +218,8 @@
     "Lemon pickle in salt needs about one part salt to five or six parts lemon by weight."
    ],
    "perspectives": [],
-   "art": "Five glasses in a row with more and more salt marked on their labels, the first two cloudy and frothy and the last two clear."
+   "art": "Five glasses in a row with more and more salt marked on their labels, the first two cloudy and frothy and the last two clear.",
+   "tier": "req"
   },
   {
    "concept": "Sourness and fermentation: helpful microbes guard the food",
@@ -227,7 +232,8 @@
     "Vinegar onions and kasundi, the mustard sauce of Bengal, are kept by their sourness."
    ],
    "perspectives": [],
-   "art": "A bowl of curd zoomed in to show many curd bacteria filling the space, with a few other microbes outside unable to enter."
+   "art": "A bowl of curd zoomed in to show many curd bacteria filling the space, with a few other microbes outside unable to enter.",
+   "tier": "req"
   },
   {
    "concept": "Cold, heat and sealing",
@@ -242,7 +248,8 @@
     "Farmers in Uttar Pradesh and West Bengal keep their potatoes in big cold stores after the harvest, so families can buy them all through the year."
    ],
    "perspectives": [],
-   "art": "A thermometer drawn tall, marked at minus 18, 4, 30, 72 and 121 degrees, with small pictures of a freezer, a fridge, a kitchen counter, a milk pipe and a tin."
+   "art": "A thermometer drawn tall, marked at minus 18, 4, 30, 72 and 121 degrees, with small pictures of a freezer, a fridge, a kitchen counter, a milk pipe and a tin.",
+   "tier": "opt"
   },
   {
    "concept": "Hurdles: several small barriers together",
@@ -255,7 +262,8 @@
     "Smoked meat and fish in Nagaland hang above the kitchen fire. They are dried by the heat, and the smoke leaves substances that slow microbes."
    ],
    "perspectives": [],
-   "art": "A jar of mango pickle with four arrows pointing to it, labelled salt, sour mango, mustard and chilli, and oil on top."
+   "art": "A jar of mango pickle with four arrows pointing to it, labelled salt, sour mango, mustard and chilli, and oil on top.",
+   "tier": "rec"
   },
   {
    "concept": "Spoiled, fermented, or only changed?",
@@ -268,7 +276,8 @@
     "At the market, fresh fish has clear eyes and a firm body, and fresh leaves are crisp and not slimy."
    ],
    "perspectives": [],
-   "art": "Three plates labelled spoiled, fermented and only changed, holding mouldy bread, a bowl of risen batter and a brown cut apple."
+   "art": "Three plates labelled spoiled, fermented and only changed, holding mouldy bread, a bowl of risen batter and a brown cut apple.",
+   "tier": "opt"
   },
   {
    "concept": "Food that looks fine can still be unsafe",
@@ -281,7 +290,8 @@
     "Unsafe food makes about 600 million people ill every year, by the World Health Organization's count."
    ],
    "perspectives": [],
-   "art": "A plate of rice that looks perfectly fresh, with a magnifying circle showing many bacteria that the eye is unable to see."
+   "art": "A plate of rice that looks perfectly fresh, with a magnifying circle showing many bacteria that the eye is unable to see.",
+   "tier": "opt"
   },
   {
    "concept": "Helpful microbes in your gut",
@@ -295,7 +305,8 @@
     "A bowl of moong sprouts, grown in a damp cloth on the kitchen shelf, counts as one more kind of plant in the week."
    ],
    "perspectives": [],
-   "art": "An outline of a child with the large intestine shown, many colours of bacteria drawn inside, and small arrows from bits of vegetable to the bacteria and from the bacteria to the gut wall."
+   "art": "An outline of a child with the large intestine shown, many colours of bacteria drawn inside, and small arrows from bits of vegetable to the bacteria and from the bacteria to the gut wall.",
+   "tier": "rec"
   },
   {
    "concept": "Do fermented foods and probiotics change your gut microbes?",
@@ -320,7 +331,8 @@
      "explanation": "Fermented foods are good foods, and eating them is sensible. But most studies are small and short. No one should expect curd or a probiotic drink to cure an illness. A healthy child does not need costly capsules."
     }
    ],
-   "art": "A bowl of curd and a small bottle of probiotic drink on a table, with a question mark drawn over an outline of a belly."
+   "art": "A bowl of curd and a small bottle of probiotic drink on a table, with a question mark drawn over an outline of a belly.",
+   "tier": "opt"
   },
   {
    "concept": "Preserving food across India",
@@ -334,7 +346,8 @@
     "East and Northeast: badi in Odisha, kasundi in West Bengal, gundruk in Sikkim, fermented bamboo shoot in Manipur, smoked meat in Nagaland."
    ],
    "perspectives": [],
-   "art": "A simple outline map of India with small pictures placed on it: a pickle jar in Andhra Pradesh, drying fish in Kerala, a string of dried vegetables in Kashmir and a smoking rack in Nagaland."
+   "art": "A simple outline map of India with small pictures placed on it: a pickle jar in Andhra Pradesh, drying fish in Kerala, a string of dried vegetables in Kashmir and a smoking rack in Nagaland.",
+   "tier": "rec"
   },
   {
    "concept": "The same rules keep a mummy, a mammoth and an astronaut's dinner",
@@ -347,7 +360,8 @@
     "Space food is dried, or heated and sealed."
    ],
    "perspectives": [],
-   "art": "Three panels: an Egyptian jar of honey, a mammoth tusk sticking out of frozen ground, and an astronaut holding a sealed food pouch."
+   "art": "Three panels: an Egyptian jar of honey, a mammoth tusk sticking out of frozen ground, and an astronaut holding a sealed food pouch.",
+   "tier": "opt"
   }
  ],
  "agreed": [

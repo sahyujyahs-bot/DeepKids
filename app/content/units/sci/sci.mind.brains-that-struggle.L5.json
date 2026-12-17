@@ -46,7 +46,8 @@
     }
    ],
    "art": "A side view of a head with the brain drawn as one organ among others: heart, lungs and stomach, all in the same plain style.",
-   "context": "This card says the plain starting point: the brain is an organ, and its troubles are troubles of the body."
+   "context": "This card says the plain starting point: the brain is an organ, and its troubles are troubles of the body.",
+   "tier": "req"
   },
   {
    "concept": "Three kinds of struggle: cells that wear away, moods that get stuck, and brains built differently from the start",
@@ -67,7 +68,8 @@
     }
    ],
    "art": "Three loose overlapping circles labelled 'cells wearing away', 'mood or fear stuck' and 'built differently', with a small figure standing where two circles overlap.",
-   "context": "This card gives a rough map of the lesson, and says honestly that the map was drawn by people."
+   "context": "This card gives a rough map of the lesson, and says honestly that the map was drawn by people.",
+   "tier": "req"
   },
   {
    "concept": "Dementia is forgetting that goes far beyond ordinary ageing",
@@ -82,7 +84,8 @@
    "perspectives": [],
    "one_view": "The meaning of the word dementia and the rough counts are agreed. The debates are about causes, and they come in the next cards.",
    "art": "Two small scenes side by side: an old man hunting for his spectacles, and an old man holding spectacles and looking at them without knowing what they are.",
-   "context": "This card separates everyday forgetting from the group of illnesses called dementia."
+   "context": "This card separates everyday forgetting from the group of illnesses called dementia.",
+   "tier": "req"
   },
   {
    "concept": "In Alzheimer's disease, the part that stores new happenings is damaged first",
@@ -97,7 +100,8 @@
    "perspectives": [],
    "one_view": "What is seen in the brain, and the usual order of losses, are well described. Why it happens is argued over, and that is the next card.",
    "art": "A brain cut-away with the small curved hippocampus coloured, and a magnified circle showing clumps between neurons and twisted threads inside one neuron.",
-   "context": "This card says where Alzheimer's disease begins in the brain, which explains why new memories go first."
+   "context": "This card says where Alzheimer's disease begins in the brain, which explains why new memories go first.",
+   "tier": "req"
   },
   {
    "concept": "What causes Alzheimer's disease? The amyloid idea and its rivals",
@@ -122,7 +126,8 @@
     }
    ],
    "art": "Three arrows, labelled 'amyloid', 'tau' and 'defence cells and blood flow', all pointing at one fading neuron, with a question mark over each arrow.",
-   "context": "This card shows a live scientific argument: the main idea about Alzheimer's disease is partly right and clearly not the whole story."
+   "context": "This card shows a live scientific argument: the main idea about Alzheimer's disease is partly right and clearly not the whole story.",
+   "tier": "rec"
   },
   {
    "concept": "A brain loses cells for years before any trouble shows, because many routes do the same job",
@@ -145,7 +150,8 @@
     }
    ],
    "art": "A grid of dots and lines with several lines rubbed out and a wiggly arrow still finding its way across from left to right.",
-   "context": "This card explains the long hidden start of a brain illness, and it is the idea the main investigation tests on paper."
+   "context": "This card explains the long hidden start of a brain illness, and it is the idea the main investigation tests on paper.",
+   "tier": "opt"
   },
   {
    "concept": "Parkinson's disease: movement slows, stiffens and shakes when dopamine runs short",
@@ -160,7 +166,8 @@
    "perspectives": [],
    "one_view": "The loss of dopamine-making neurons is measured and agreed. Where the illness begins is debated, and a later card gives that debate.",
    "art": "A cut-away brain with a small dark patch marked deep inside, and beside it two lines of handwriting, the second much smaller than the first.",
-   "context": "This card describes the shaking illness and names the chemical that runs short."
+   "context": "This card describes the shaking illness and names the chemical that runs short.",
+   "tier": "req"
   },
   {
    "concept": "How dopamine was found to be needed: a neglected chemical, revived rabbits and a bean from India",
@@ -175,7 +182,8 @@
    "perspectives": [],
    "one_view": "The dates and findings are on record. The only argument is over who deserves the credit, and the card names all of them.",
    "art": "A timeline with four stops: velvet bean seeds in 1937, a test tube in 1957, a rabbit hopping in 1957, and a microscope in 1960.",
-   "context": "This card tells how the evidence for dopamine was gathered, and who is usually forgotten."
+   "context": "This card tells how the evidence for dopamine was gathered, and who is usually forgotten.",
+   "tier": "rec"
   },
   {
    "concept": "Does Parkinson's disease begin in the brain at all? A nurse's nose and the gut idea",
@@ -196,7 +204,8 @@
     }
    ],
    "art": "A woman holding a folded T-shirt near her face in a laboratory, with a dotted line on a body outline running from the gut up to the brain.",
-   "context": "This card shows how one careful observer opened a new line of research, and why scientists are unsure where the illness starts."
+   "context": "This card shows how one careful observer opened a new line of research, and why scientists are unsure where the illness starts.",
+   "tier": "opt"
   },
   {
    "concept": "Engineers help too: a pacemaker for the brain, and tools that steady a hand",
@@ -211,7 +220,8 @@
    "perspectives": [],
    "one_view": "That these tools help many people is measured. Why deep brain stimulation works is not yet known, and the card says so.",
    "art": "A person eating with a thick-handled spoon, and beside them an outline showing a thin wire from the brain to a small box under the collarbone.",
-   "context": "This card shows that helping a struggling brain is also a job for engineers and for families."
+   "context": "This card shows that helping a struggling brain is also a job for engineers and for families.",
+   "tier": "opt"
   },
   {
    "concept": "Sadness and depression are different things",
@@ -226,7 +236,8 @@
    "perspectives": [],
    "one_view": "Doctors around the world use nearly the same description of depression. What causes it is debated, and that is the next card.",
    "art": "Two calendars: one with a single grey day among bright ones, and one with a whole month of grey days.",
-   "context": "This card separates a healthy feeling from an illness that shares its name in everyday speech."
+   "context": "This card separates a healthy feeling from an illness that shares its name in everyday speech.",
+   "tier": "req"
   },
   {
    "concept": "What causes depression? 'A chemical runs low' is too simple",
@@ -251,7 +262,8 @@
     }
    ],
    "art": "A balance scale with one pan holding a small bottle labelled 'serotonin?' and the other holding many small weights labelled 'loss', 'loneliness', 'genes', 'sleep', 'inflammation'.",
-   "context": "This card corrects a popular simple story about depression and gives the rival explanations."
+   "context": "This card corrects a popular simple story about depression and gives the rival explanations.",
+   "tier": "opt"
   },
   {
    "concept": "Talking with a trained listener helps, and the listener need not be a doctor",
@@ -266,7 +278,8 @@
    "perspectives": [],
    "one_view": "These were fair trials with comparison groups, and they have been repeated in several countries.",
    "art": "A grandmother and a younger woman talking on a wooden bench under a tree outside a small clinic.",
-   "context": "This card gives evidence, much of it from India, that trained neighbours can treat depression."
+   "context": "This card gives evidence, much of it from India, that trained neighbours can treat depression.",
+   "tier": "rec"
   },
   {
    "concept": "Anxiety: a useful alarm that rings too often",
@@ -289,7 +302,8 @@
     }
    ],
    "art": "A smoke alarm on a ceiling ringing above a piece of burnt toast, with a child's outline beside it showing a fast heartbeat.",
-   "context": "This card explains anxiety as a safety system set too sensitive."
+   "context": "This card explains anxiety as a safety system set too sensitive.",
+   "tier": "req"
   },
   {
    "concept": "Dyslexia: a brain that finds it hard to tie letters to sounds",
@@ -312,7 +326,8 @@
     }
    ],
    "art": "A child speaking with lively gestures on one side and frowning at a page of jumbled symbols on the other, with the same bright idea drawn above both.",
-   "context": "This card begins the third group: brains built differently from the start."
+   "context": "This card begins the third group: brains built differently from the start.",
+   "tier": "req"
   },
   {
    "concept": "ADHD: attention that is hard to steer, and a label that depends partly on the classroom",
@@ -337,7 +352,8 @@
     }
    ],
    "art": "A row of children at desks with birthday months above their heads, the youngest at one end wriggling on the chair.",
-   "context": "This card describes ADHD and shows, with evidence, that a diagnosis depends on the setting as well as the child."
+   "context": "This card describes ADHD and shows, with evidence, that a diagnosis depends on the setting as well as the child.",
+   "tier": "opt"
   },
   {
    "concept": "Autism: a different way of sensing, focusing and meeting other people",
@@ -352,7 +368,8 @@
    "perspectives": [],
    "one_view": "The description of autism is widely shared. How to think about it, as a disorder or as a difference, is debated, and two later cards give that debate.",
    "art": "A wide band of colour with many different small figures along it: one covering their ears, one lining up toy trains, one typing on a tablet, one spinning.",
-   "context": "This card describes autism and restores the credit of the woman who first described it."
+   "context": "This card describes autism and restores the credit of the woman who first described it.",
+   "tier": "opt"
   },
   {
    "concept": "Misunderstanding runs both ways: the double empathy problem",
@@ -373,7 +390,8 @@
     }
    ],
    "art": "Three chains of people whispering a message: one chain all in blue, one all in orange, each ending with a clear picture, and a mixed chain ending with a smudged picture.",
-   "context": "This card gives an experiment that changed how many scientists think about autism and understanding."
+   "context": "This card gives an experiment that changed how many scientists think about autism and understanding.",
+   "tier": "rec"
   },
   {
    "concept": "Two ways to see a different brain: the medical view and the neurodiversity view",
@@ -398,7 +416,8 @@
     }
    ],
    "art": "A forest with many kinds of trees on one side and a tidy plantation of one kind on the other, with a child walking between them.",
-   "context": "This card sets out the main debate of the lesson at full strength on both sides."
+   "context": "This card sets out the main debate of the lesson at full strength on both sides.",
+   "tier": "opt"
   },
   {
    "concept": "Where does a difference end and an illness begin? There is no final answer",
@@ -419,7 +438,8 @@
     }
    ],
    "art": "A long ruler with a sliding marker labelled 'illness begins here?' and several hands from different countries pushing the marker to different places.",
-   "context": "This card admits that the line between difference and illness is drawn by people, and shows it being drawn in different places."
+   "context": "This card admits that the line between difference and illness is drawn by people, and shows it being drawn in different places.",
+   "tier": "opt"
   },
   {
    "concept": "Other animals' brains struggle too",
@@ -442,7 +462,8 @@
     }
    ],
    "art": "An old dog with a grey muzzle standing at the wrong side of a door, with a family member kneeling beside them.",
-   "context": "This card widens the lesson beyond people, because brains of many kinds share these troubles."
+   "context": "This card widens the lesson beyond people, because brains of many kinds share these troubles.",
+   "tier": "opt"
   },
   {
    "concept": "Shame is a second burden, and asking for help is brave",
@@ -457,7 +478,8 @@
    "perspectives": [],
    "one_view": "Studies in many countries agree that stigma delays help. No fair-minded source defends it.",
    "art": "Two children on a step, one with a hand on the other's shoulder, and a grown-up in the doorway turning towards them to listen.",
-   "context": "This card says what any person can do, and whom a child should tell."
+   "context": "This card says what any person can do, and whom a child should tell.",
+   "tier": "opt"
   }
  ],
  "agreed": [

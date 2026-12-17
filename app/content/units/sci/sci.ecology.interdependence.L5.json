@@ -126,7 +126,8 @@
     "One gains and the other is not affected: a cattle egret eats the insects that a grazing buffalo stirs up from the grass."
    ],
    "perspectives": [],
-   "art": "A table with four rows, each showing two beings with a plus, minus or zero beside each: bee and flower, two crowded seedlings, mosquito and arm, egret and buffalo."
+   "art": "A table with four rows, each showing two beings with a plus, minus or zero beside each: bee and flower, two crowded seedlings, mosquito and arm, egret and buffalo.",
+   "tier": "req"
   },
   {
    "concept": "Competition is strongest between those who are most alike",
@@ -140,7 +141,8 @@
     "A bulbul and a sunbird can feed in the same tree, because one eats fruit and the other drinks nectar."
    ],
    "perspectives": [],
-   "art": "Two test tubes: in the first, two kinds of slipper-shaped one-celled animals with one kind fading away, in the second, two kinds living together because one feeds at the top and one at the bottom."
+   "art": "Two test tubes: in the first, two kinds of slipper-shaped one-celled animals with one kind fading away, in the second, two kinds living together because one feeds at the top and one at the bottom.",
+   "tier": "req"
   },
   {
    "concept": "How a seedling knows they have neighbours",
@@ -162,7 +164,8 @@
      "explanation": "They point out that the plant takes in information, weighs it against other signals such as dryness, and then grows one way or another. They call that a decision."
     }
    ],
-   "art": "A side view of crowded seedlings with red light arrows being soaked up by the upper leaves and far-red arrows passing down to a small seedling underneath, whose stem is stretching."
+   "art": "A side view of crowded seedlings with red light arrows being soaked up by the upper leaves and far-red arrows passing down to a small seedling underneath, whose stem is stretching.",
+   "tier": "opt"
   },
   {
    "concept": "A partnership is a trade",
@@ -176,7 +179,8 @@
     "A tree called Humboldtia brunonis in the Western Ghats gives ants hollow stems to live in and nectar to drink. Renee Borges and her team at the Indian Institute of Science found that one kind of ant drives leaf-eaters off the tree."
    ],
    "perspectives": [],
-   "art": "A weighing balance with a drop of nectar on one pan and a pollen grain with tiny wings on the other, a flower beside one pan and a bee beside the other."
+   "art": "A weighing balance with a drop of nectar on one pan and a pollen grain with tiny wings on the other, a flower beside one pan and a bee beside the other.",
+   "tier": "req"
   },
   {
    "concept": "Bees and flowers: payment, advertising and cheating",
@@ -190,7 +194,8 @@
     "About 3 in 4 of the world's main food crops give more fruit or seed when animals pollinate them."
    ],
    "perspectives": [],
-   "art": "A cut-away tube-shaped flower with a bee crawling in past the pollen to reach nectar at the bottom, and a carpenter bee outside biting a hole near the base."
+   "art": "A cut-away tube-shaped flower with a bee crawling in past the pollen to reach nectar at the bottom, and a carpenter bee outside biting a hole near the base.",
+   "tier": "rec"
   },
   {
    "concept": "Fungi and roots: the trade under the ground",
@@ -204,7 +209,8 @@
     "An orchid seed is as fine as dust and carries almost no food. The seed can grow only after a fungus begins to feed them."
    ],
    "perspectives": [],
-   "art": "A cut-away of soil showing a root with a zone of used-up soil around it, and fine fungal threads reaching from inside the root out through the zone into fresh soil, with arrows marked sugar going out and phosphate coming in."
+   "art": "A cut-away of soil showing a root with a zone of used-up soil around it, and fine fungal threads reaching from inside the root out through the zone into fresh soil, with arrows marked sugar going out and phosphate coming in.",
+   "tier": "req"
   },
   {
    "concept": "Lichens: two beings in one body",
@@ -218,7 +224,8 @@
     "In 2005, two kinds of lichen were carried outside a spacecraft for about 15 days. Back on Earth, most of their cells were alive."
    ],
    "perspectives": [],
-   "art": "A cross-section of a leafy lichen in four labelled layers: upper skin of packed threads, green layer of round algal cells wrapped in threads, loose threads with air spaces, lower skin with gripping threads on bark."
+   "art": "A cross-section of a leafy lichen in four labelled layers: upper skin of packed threads, green layer of round algal cells wrapped in threads, loose threads with air spaces, lower skin with gripping threads on bark.",
+   "tier": "rec"
   },
   {
    "concept": "Is the alga in a lichen a partner or a captive?",
@@ -244,7 +251,8 @@
      "explanation": "A lichen may hold several kinds of fungi, algae and bacteria. They see a lichen as a small community, with gains and losses that change with the weather."
     }
    ],
-   "art": "A round green algal cell wrapped in fungal threads, with two thought bubbles above it, one showing a safe house and one showing a cage."
+   "art": "A round green algal cell wrapped in fungal threads, with two thought bubbles above it, one showing a safe house and one showing a cage.",
+   "tier": "opt"
   },
   {
    "concept": "Same two beings, different result",
@@ -257,7 +265,8 @@
     "A bee who usually pollinates a flower properly may rob the same kind of flower when a hole is already there."
    ],
    "perspectives": [],
-   "art": "A long line with the word mutualism at the left end and parasitism at the right, and a plant-with-fungus marker sliding along it as a bag of fertiliser is poured on the soil."
+   "art": "A long line with the word mutualism at the left end and parasitism at the right, and a plant-with-fungus marker sliding along it as a bag of fertiliser is poured on the soil.",
+   "tier": "opt"
   },
   {
    "concept": "From meeting to merging: how close can partners become?",
@@ -271,7 +280,8 @@
     "One cell: the mitochondria inside every cell of your body."
    ],
    "perspectives": [],
-   "art": "Four steps drawn like a ladder: a bee touching a flower, a root wrapped in fungal threads, a lichen, and a cell with small bean-shaped mitochondria inside."
+   "art": "Four steps drawn like a ladder: a bee touching a flower, a root wrapped in fungal threads, a lichen, and a cell with small bean-shaped mitochondria inside.",
+   "tier": "opt"
   },
   {
    "concept": "Do trees share food through fungi?",
@@ -297,7 +307,8 @@
      "explanation": "They ask why a fungus would carry food from one tree to another for nothing. The fungus may simply be moving food to where the fungus themself needs it."
     }
    ],
-   "art": "Two trees of different kinds, a big one in sunlight and a small one in shade, with fungal threads joining their roots underground and a question mark on the arrow between them."
+   "art": "Two trees of different kinds, a big one in sunlight and a small one in shade, with fungal threads joining their roots underground and a question mark on the arrow between them.",
+   "tier": "opt"
   },
   {
    "concept": "Partnerships made the land green",
@@ -310,7 +321,8 @@
     "Coconut palms growing in poor, sandy soil have root fungi that help them find scarce minerals."
    ],
    "perspectives": [],
-   "art": "A bare grey rock in four stages from left to right: bare, with lichen crusts, with moss and a little soil, with small plants growing."
+   "art": "A bare grey rock in four stages from left to right: bare, with lichen crusts, with moss and a little soil, with small plants growing.",
+   "tier": "opt"
   }
  ],
  "agreed": [

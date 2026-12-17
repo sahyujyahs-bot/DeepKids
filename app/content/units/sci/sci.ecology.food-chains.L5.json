@@ -149,7 +149,8 @@
     "A real web is far bigger. Scientists who mapped one small pond in England found nearly 200 links among 25 kinds of animal."
    ],
    "perspectives": [],
-   "art": "On the left a straight chain of five beings with four arrows. On the right the same five beings with extra beings and many crossing arrows."
+   "art": "On the left a straight chain of five beings with four arrows. On the right the same five beings with extra beings and many crossing arrows.",
+   "tier": "req"
   },
   {
    "concept": "Five ways to get food",
@@ -163,7 +164,8 @@
     "Decomposers include the mould on old bread, mushrooms, and soil bacteria too small to see."
    ],
    "perspectives": [],
-   "art": "Five panels: a buffalo grazing, a frog with a fly, a crow with fruit and a beetle, a vulture at a carcass, and mushrooms on a dead log."
+   "art": "Five panels: a buffalo grazing, a frog with a fly, a crow with fruit and a beetle, a vulture at a carcass, and mushrooms on a dead log.",
+   "tier": "req"
   },
   {
    "concept": "When a link is lost, the change travels both ways",
@@ -176,7 +178,8 @@
     "Insect poison sprayed on paddy also kills spiders. In many Asian countries, plant-sucking insects called brown planthoppers then multiplied, because their hunters were gone."
    ],
    "perspectives": [],
-   "art": "A small field web of paddy, rat, grasshopper, frog, rat snake and owl. The snake is crossed out, with up arrows beside rat and frog and a down arrow beside grasshopper."
+   "art": "A small field web of paddy, rat, grasshopper, frog, rat snake and owl. The snake is crossed out, with up arrows beside rat and frog and a down arrow beside grasshopper.",
+   "tier": "req"
   },
   {
    "concept": "Trophic cascades and keystone species",
@@ -189,7 +192,8 @@
     "A fig tree in fruit in a dry month feeds barbets, mynas, hornbills, langurs and bats."
    ],
    "perspectives": [],
-   "art": "Two sea-floor scenes: one with a sea otter eating an urchin above thick kelp and fish, the other with no otter, bare rock and hundreds of urchins."
+   "art": "Two sea-floor scenes: one with a sea otter eating an urchin above thick kelp and fish, the other with no otter, bare rock and hundreds of urchins.",
+   "tier": "req"
   },
   {
    "concept": "Specialists and generalists: why a wide web loses fewer",
@@ -202,7 +206,8 @@
     "The giant panda eats almost only bamboo. When bamboo flowers and dies over a whole hillside, pandas there have gone hungry."
    ],
    "perspectives": [],
-   "art": "Two paper food webs side by side with the same ten beings: one with few arrows and many beings crossed out, one with many arrows and few crossed out."
+   "art": "Two paper food webs side by side with the same ten beings: one with few arrows and many beings crossed out, one with many arrows and few crossed out.",
+   "tier": "opt"
   },
   {
    "concept": "Natural balance: births and deaths that match",
@@ -215,7 +220,8 @@
     "Numbers in nature are never perfectly still. They rise and fall within a range."
    ],
    "perspectives": [],
-   "art": "A clear plastic bottle under a thin stream from a tap, with one jet of water leaving a hole near the base and a pencil mark at the steady water level."
+   "art": "A clear plastic bottle under a thin stream from a tap, with one jet of water leaving a hole near the base and a pencil mark at the steady water level.",
+   "tier": "rec"
   },
   {
    "concept": "Why prey animals have many young",
@@ -228,7 +234,8 @@
     "In Two Out of Thousands, you coloured 2 squares for the frogs who live, out of 4,000 eggs."
    ],
    "perspectives": [],
-   "art": "A bullfrog beside a huge cloud of eggs in pond water, and a tigress walking with two cubs."
+   "art": "A bullfrog beside a huge cloud of eggs in pond water, and a tigress walking with two cubs.",
+   "tier": "opt"
   },
   {
    "concept": "Booms and crashes: eaters follow their food late",
@@ -241,7 +248,8 @@
     "Charles Elton and Mary Nicholson described the ten-year lynx cycle from the fur records in 1942."
    ],
    "perspectives": [],
-   "art": "A graph with two wavy lines, the hare line peaking first and the lynx line peaking just after, with a small hare and lynx drawn beside them."
+   "art": "A graph with two wavy lines, the hare line peaking first and the lynx line peaking just after, with a small hare and lynx drawn beside them.",
+   "tier": "opt"
   },
   {
    "concept": "New arrivals: when a link is added",
@@ -254,7 +262,8 @@
     "The Nile perch, a large hunting fish, was put into Lake Victoria in Africa in the 1950s. About 200 kinds of small fish found nowhere else then died out."
    ],
    "perspectives": [],
-   "art": "A lake covered edge to edge with green water hyacinth and purple flowers, with a fishing boat stuck among the plants."
+   "art": "A lake covered edge to edge with green water hyacinth and purple flowers, with a fishing boat stuck among the plants.",
+   "tier": "opt"
   },
   {
    "concept": "People in the web: hunting, cutting forests and protecting",
@@ -267,7 +276,8 @@
     "India banned the cattle medicine diclofenac in 2006, because it was killing the vultures who ate dead cattle."
    ],
    "perspectives": [],
-   "art": "A T-shaped wooden perch standing in a paddy field at dusk with a barn owl sitting on it, and a forest hill behind."
+   "art": "A T-shaped wooden perch standing in a paddy field at dusk with a barn owl sitting on it, and a forest hill behind.",
+   "tier": "rec"
   },
   {
    "concept": "Does a web with more links stay steadier?",
@@ -292,7 +302,8 @@
      "explanation": "Real webs are not joined at random. Most of their links are weak, because most eaters take only a little of each food. Many weak links damp down the swings, and webs with more links lose fewer beings to hunger."
     }
    ],
-   "art": "Three scientists' notebooks open side by side: one with a drawing of a rich forest, one full of equations, one with a food web drawn with thick and thin arrows."
+   "art": "Three scientists' notebooks open side by side: one with a drawing of a rich forest, one full of equations, one with a food web drawn with thick and thin arrows.",
+   "tier": "opt"
   },
   {
    "concept": "Why does the bamboo wait 48 years?",
@@ -304,7 +315,8 @@
     "After the Mizoram bamboo fruited from 2006 to 2008, young bamboo came up thickly across the hills."
    ],
    "perspectives": [],
-   "art": "A hillside of tall bamboo covered in hanging green pear-shaped fruits, with a few rats on the ground among fallen fruit."
+   "art": "A hillside of tall bamboo covered in hanging green pear-shaped fruits, with a few rats on the ground among fallen fruit.",
+   "tier": "opt"
   }
  ],
  "agreed": [

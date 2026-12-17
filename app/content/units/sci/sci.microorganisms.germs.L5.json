@@ -173,7 +173,8 @@
     "A broken arm and a snake bite are injuries. They are neither kind of disease."
    ],
    "perspectives": [],
-   "art": "A page divided in two, with germs drawn at the top of the left half and a body outline at the top of the right half, and disease names listed under each."
+   "art": "A page divided in two, with germs drawn at the top of the left half and a body outline at the top of the right half, and disease names listed under each.",
+   "tier": "req"
   },
   {
    "concept": "Infectious does not always mean catching from a person",
@@ -186,7 +187,8 @@
     "A dog bite must be washed with soap and running water for 15 minutes. The person must see a doctor for the rabies vaccine the same day."
    ],
    "perspectives": [],
-   "art": "A child sitting on the bed of a parent who has malaria, both under a mosquito net, with a mosquito outside the net."
+   "art": "A child sitting on the bed of a parent who has malaria, both under a mosquito net, with a mosquito outside the net.",
+   "tier": "opt"
   },
   {
    "concept": "Plants and animals fall ill too",
@@ -199,7 +201,8 @@
     "A rabies vaccine for a street dog, which also protects the people she might bite."
    ],
    "art": "A chilli plant with curled yellow leaves on one side, and a vet giving a calf a vaccine on the other.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "The five roads germs travel",
@@ -214,7 +217,8 @@
     "Blood and body fluids: HIV infection, hepatitis B."
    ],
    "perspectives": [],
-   "art": "Five small panels labelled air, water and food, insects, touch and blood, each with a simple picture: a cough, a glass of water, a mosquito, two hands and a syringe."
+   "art": "Five small panels labelled air, water and food, insects, touch and blood, each with a simple picture: a cough, a glass of water, a mosquito, two hands and a syringe.",
+   "tier": "req"
   },
   {
    "concept": "Symptoms: what an illness shows, and what causes them",
@@ -227,7 +231,8 @@
     "Diabetes: great thirst, much urine, tiredness and wounds that heal slowly."
    ],
    "perspectives": [],
-   "art": "A body outline with labels at the forehead (fever), nose (runny nose), chest (cough), belly (loose motions) and skin (rash)."
+   "art": "A body outline with labels at the forehead (fever), nose (runny nose), chest (cough), belly (loose motions) and skin (rash).",
+   "tier": "opt"
   },
   {
    "concept": "Diseases of dirty water and food",
@@ -240,7 +245,8 @@
     "Hepatitis A: fever, no wish to eat, dark urine and yellow eyes."
    ],
    "perspectives": [],
-   "art": "A hand pump beside an open drain, a fly on uncovered food and a child washing hands with soap, joined by arrows that are crossed out at the soap."
+   "art": "A hand pump beside an open drain, a fly on uncovered food and a child washing hands with soap, joined by arrows that are crossed out at the soap.",
+   "tier": "req"
   },
   {
    "concept": "Diseases carried by mosquitoes",
@@ -253,7 +259,8 @@
     "Filariasis: no early symptoms, then swelling of a leg after years."
    ],
    "perspectives": [],
-   "art": "A flowerpot saucer of clear water with small wriggling larvae in it, and a striped-legged mosquito resting on the rim."
+   "art": "A flowerpot saucer of clear water with small wriggling larvae in it, and a striped-legged mosquito resting on the rim.",
+   "tier": "req"
   },
   {
    "concept": "Diseases that travel through the air",
@@ -266,7 +273,8 @@
     "Pneumonia: fast, hard breathing with fever."
    ],
    "perspectives": [],
-   "art": "A crowded closed room with a haze drawn in the air, beside the same room with two windows open and the haze thinning."
+   "art": "A crowded closed room with a haze drawn in the air, beside the same room with two windows open and the haze thinning.",
+   "tier": "req"
   },
   {
    "concept": "Caring for a cough or a cold",
@@ -279,7 +287,8 @@
     "A grandfather who sneezes into his elbow, not his hand."
    ],
    "art": "A child in bed with a warm drink and a cloth over the mouth, and a calendar behind with two weeks crossed off.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "HIV: how it spreads, and how it does not",
@@ -292,7 +301,8 @@
     "A mosquito does not pass HIV on. The virus does not live or multiply inside mosquitoes."
    ],
    "perspectives": [],
-   "art": "Children playing a clapping game in a schoolyard and sharing a tiffin, with small green ticks beside each scene."
+   "art": "Children playing a clapping game in a schoolyard and sharing a tiffin, with small green ticks beside each scene.",
+   "tier": "rec"
   },
   {
    "concept": "Non-infectious diseases and their causes",
@@ -306,7 +316,8 @@
     "Allergy and surroundings: asthma, hay fever, fluorosis."
    ],
    "perspectives": [],
-   "art": "Five small panels labelled deficiency, inherited, long-term, allergy and surroundings, showing a pale child, a family tree, a heart, an inhaler and a village well."
+   "art": "Five small panels labelled deficiency, inherited, long-term, allergy and surroundings, showing a pale child, a family tree, a heart, an inhaler and a village well.",
+   "tier": "opt"
   },
   {
    "concept": "Heart attack and stroke: a blocked artery",
@@ -319,7 +330,8 @@
     "High blood pressure has no symptoms for years, so grown-ups need to have it measured."
    ],
    "perspectives": [],
-   "art": "A heart with its own small arteries drawn on the surface, one of them blocked by a dark clot, and the muscle beyond the block shaded grey."
+   "art": "A heart with its own small arteries drawn on the surface, one of them blocked by a dark clot, and the muscle beyond the block shaded grey.",
+   "tier": "opt"
   },
   {
    "concept": "Diabetes: sugar that stays in the blood",
@@ -332,7 +344,8 @@
     "A finger-prick blood test shows the sugar level in a few seconds."
    ],
    "perspectives": [],
-   "art": "A girl of about ten calmly giving herself an insulin injection in the upper arm before a meal, with her school bag beside her."
+   "art": "A girl of about ten calmly giving herself an insulin injection in the upper arm before a meal, with her school bag beside her.",
+   "tier": "rec"
   },
   {
    "concept": "Cancer: cells that do not stop dividing",
@@ -345,7 +358,8 @@
     "Some people get cancer with no known risk factor. Nobody is to blame for it."
    ],
    "perspectives": [],
-   "art": "A row of even cells with one cell dividing again and again into a crowded clump, and a cigarette and a gutka packet crossed out beside it."
+   "art": "A row of even cells with one cell dividing again and again into a crowded clump, and a cigarette and a gutka packet crossed out beside it.",
+   "tier": "opt"
   },
   {
    "concept": "Risk: what raises the chance, and what it cannot tell",
@@ -358,7 +372,8 @@
     "In the Risk Dice Test, about half the people in the tobacco group stay well."
    ],
    "perspectives": [],
-   "art": "Two crowds of small figures, one labelled tobacco and one labelled no tobacco, with many more red figures in the first crowd but some in both."
+   "art": "Two crowds of small figures, one labelled tobacco and one labelled no tobacco, with many more red figures in the first crowd but some in both.",
+   "tier": "opt"
   },
   {
    "concept": "How people find out what kind of disease it is",
@@ -371,7 +386,8 @@
     "Nurses who cared for pellagra patients never got pellagra. That was a clue that pellagra is not infectious."
    ],
    "perspectives": [],
-   "art": "Two town maps side by side, one with red dots spreading out from one house in rings and one with red dots gathered around a well."
+   "art": "Two town maps side by side, one with red dots spreading out from one house in rings and one with red dots gathered around a well.",
+   "tier": "rec"
   },
   {
    "concept": "Prevention: block the road, or lower the risk",
@@ -384,7 +400,8 @@
     "A person with a cough who wears a mask protects everyone in the room."
    ],
    "perspectives": [],
-   "art": "Six shields in a row, each with a picture: soap, a pot of boiling water, a mosquito net, an open window, a vaccine vial and a pair of running shoes."
+   "art": "Six shields in a row, each with a picture: soap, a pot of boiling water, a mosquito net, an open window, a vaccine vial and a pair of running shoes.",
+   "tier": "req"
   },
   {
    "concept": "Washing hands: when and how",
@@ -397,7 +414,8 @@
     "A song such as Twinkle, Twinkle, sung twice, takes about 20 seconds."
    ],
    "art": "A pair of hands with soap foam, with arrows to the thumbs, the backs, between the fingers and under the nails.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Clean habits at home",
@@ -410,7 +428,8 @@
     "A grandmother's cough covered with the end of her dupatta, followed by washing her hands."
    ],
    "art": "A bathroom shelf with a bar of soap, a toothbrush, a nail clipper and a separate towel for each person.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Where the two kinds of disease meet",
@@ -423,7 +442,8 @@
     "Good food is part of the treatment of TB."
    ],
    "perspectives": [],
-   "art": "Two overlapping circles labelled infectious and non-infectious, with a stomach, a liver and a red blood cell drawn in the overlap."
+   "art": "Two overlapping circles labelled infectious and non-infectious, with a stomach, a liver and a red blood cell drawn in the overlap.",
+   "tier": "opt"
   },
   {
    "concept": "Is it possible to be too clean?",
@@ -448,7 +468,8 @@
      "explanation": "They say that allergy has several causes together, such as dirty air, changed food and genes. They warn that the phrase 'too clean' misleads people. Nobody should give up soap, clean water or vaccines because of it."
     }
    ],
-   "art": "A child playing in garden soil beside a cow shed, and another child indoors with an inhaler, with a question mark between them."
+   "art": "A child playing in garden soil beside a cow shed, and another child indoors with an inhaler, with a question mark between them.",
+   "tier": "opt"
   }
  ],
  "agreed": [

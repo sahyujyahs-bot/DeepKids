@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "The clay tablets, carved stones and manuscripts exist and are dated. Historians agree that the three inventions look independent.",
    "art": "Three panels: a clay tablet with two slanted wedges, a carved shell sign, and a palm leaf with a dot between two digits.",
-   "context": "This card shows that the placeholder was a common answer to a common problem, before turning to what India added."
+   "context": "This card shows that the placeholder was a common answer to a common problem, before turning to what India added.",
+   "tier": "req"
   },
   {
    "concept": "In India, zero became a number that you could calculate with",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "The texts and their dates are well established. An earlier lesson gives Brahmagupta's rules in full.",
    "art": "A palm-leaf page with the sum '5 minus 5 = 0' in old numerals, and a scribe's hand holding a stylus.",
-   "context": "This card marks the step from a mark for a gap to a number with rules, and gives the earliest dated Indian evidence, from the South."
+   "context": "This card marks the step from a mark for a gap to a number with rules, and gives the earliest dated Indian evidence, from the South.",
+   "tier": "req"
   },
   {
    "concept": "The oldest written zeros with a sure date are on stone",
@@ -72,7 +74,8 @@
     }
    ],
    "art": "A close view of a carved stone with the numeral 270 picked out, the zero a small neat circle.",
-   "context": "This card explains why historians trust dated stones more than copied books, and gives the two best-dated zeros."
+   "context": "This card explains why historians trust dated stones more than copied books, and gives the two best-dated zeros.",
+   "tier": "req"
   },
   {
    "concept": "The Bakhshali manuscript: one birch-bark book, three different ages",
@@ -93,7 +96,8 @@
     }
    ],
    "art": "Three torn leaves of birch bark side by side, each with a small tag showing a different span of years, and a line of dots visible in the writing.",
-   "context": "This card shows how a laboratory date and a reading of the text can disagree, and why the argument is not yet settled."
+   "context": "This card shows how a laboratory date and a reading of the text can disagree, and why the argument is not yet settled.",
+   "tier": "rec"
   },
   {
    "concept": "Where did the idea of zero come from? Four guesses",
@@ -118,7 +122,8 @@
     }
    ],
    "art": "A crossroads with four signposts: a counting board, a seated philosopher, a Greek star table and a set of counting rods.",
-   "context": "This card admits that the origin of zero is unknown and lays out the rival guesses."
+   "context": "This card admits that the origin of zero is unknown and lays out the rival guesses.",
+   "tier": "opt"
   },
   {
    "concept": "A number divided by zero: three Indian answers, and today's",
@@ -141,7 +146,8 @@
     }
    ],
    "art": "A division sum '12 ÷ 0 = ?' on a slate, with three old scholars offering three different answers and a girl writing 'no number fits'.",
-   "context": "This card treats the old Indian answers with respect and shows exactly why the modern answer differs."
+   "context": "This card treats the old Indian answers with respect and shows exactly why the modern answer differs.",
+   "tier": "rec"
   },
   {
    "concept": "Zero is a full member of the numbers, with some habits of its own",
@@ -164,7 +170,8 @@
     }
    ],
    "art": "A number line from minus 3 to 3 with the even numbers ringed, and zero ringed among them.",
-   "context": "This card settles some common doubts about zero and shows one place where the choice is only a matter of agreement."
+   "context": "This card settles some common doubts about zero and shows one place where the choice is only a matter of agreement.",
+   "tier": "req"
   },
   {
    "concept": "A counted zero is exact, and a measured zero means 'less than this instrument can show'",
@@ -179,7 +186,8 @@
    "perspectives": [],
    "one_view": "Every measuring laboratory in the world works this way, and reports its detection limits.",
    "art": "Three scales in a row, coarse to fine, each holding the same grain of rice: the first reads 0, the second 0.0, and the third shows a small number.",
-   "context": "This card separates the two kinds of zero that the lesson is about, and it is the idea the main investigation tests."
+   "context": "This card separates the two kinds of zero that the lesson is about, and it is the idea the main investigation tests.",
+   "tier": "rec"
   },
   {
    "concept": "Can a place be empty? An argument as old as philosophy",
@@ -204,7 +212,8 @@
     }
    ],
    "art": "Two Greek thinkers arguing over a jar, an Indian teacher pointing at the sky, and a Buddhist monk holding an empty bowl.",
-   "context": "This card gives the old positions on emptiness, which the experiments in the next cards put to the test."
+   "context": "This card gives the old positions on emptiness, which the experiments in the next cards put to the test.",
+   "tier": "req"
   },
   {
    "concept": "People learned to make a nearly empty space, and no pump has ever made a fully empty one",
@@ -219,7 +228,8 @@
    "perspectives": [],
    "one_view": "The counts of molecules are measured with gauges, and laboratories around the world agree on them.",
    "art": "A cube the size of a sugar cube shown three times: packed with dots for air, with a sprinkle of dots for a laboratory vacuum, and with one dot for deep space.",
-   "context": "This card shows how far emptying has gone, with numbers, and why it stops short of zero."
+   "context": "This card shows how far emptying has gone, with numbers, and why it stops short of zero.",
+   "tier": "req"
   },
   {
    "concept": "Even the emptiest place in the universe is crowded with light",
@@ -234,7 +244,8 @@
    "perspectives": [],
    "one_view": "The background light has been mapped by several satellites, and the counts follow from its measured temperature.",
    "art": "A dark field of space with one lonely atom in a large box and hundreds of tiny wavy arrows of light crossing the same box.",
-   "context": "This card looks for emptiness in the best place nature offers, and finds it full of light."
+   "context": "This card looks for emptiness in the best place nature offers, and finds it full of light.",
+   "tier": "opt"
   },
   {
    "concept": "Absolute zero is the bottom of temperature, and it can be approached and never reached",
@@ -249,7 +260,8 @@
    "perspectives": [],
    "one_view": "The value of absolute zero and the rule that it cannot be reached are part of the tested laws of heat.",
    "art": "A thermometer running far below the ice mark down to a floor line labelled minus 273.15, with a small arrow stopping just above the floor.",
-   "context": "This card separates a zero that people chose from a zero that nature sets, and shows that the natural one is out of reach."
+   "context": "This card separates a zero that people chose from a zero that nature sets, and shows that the natural one is out of reach.",
+   "tier": "req"
   },
   {
    "concept": "Even at absolute zero, motion does not stop",
@@ -264,7 +276,8 @@
    "perspectives": [],
    "one_view": "Zero-point motion is measured in atoms, molecules and liquid helium, and no working theory does without it.",
    "art": "A row of atoms as small balls at the bottom of shallow bowls, each drawn slightly blurred to show a leftover jiggle.",
-   "context": "This card shows that nature's lowest state is not a state of rest, which prepares for the vacuum."
+   "context": "This card shows that nature's lowest state is not a state of rest, which prepares for the vacuum.",
+   "tier": "opt"
   },
   {
    "concept": "Take out every atom and every ray of light, and fields are still there",
@@ -287,7 +300,8 @@
     }
    ],
    "art": "A dark sealed box with faint criss-crossing wavy sheets inside it, perfectly flat except for one tiny ripple.",
-   "context": "This card answers the question 'what is left when everything is removed?' with the modern idea of fields."
+   "context": "This card answers the question 'what is left when everything is removed?' with the modern idea of fields.",
+   "tier": "opt"
   },
   {
    "concept": "The quantum vacuum is the quietest state a space can be in, and it is not perfectly quiet",
@@ -309,7 +323,8 @@
     }
    ],
    "art": "A flat sheet labelled 'field at rest' drawn with a very fine fuzzy shimmer all over it and no waves.",
-   "context": "This card says in simple words what physicists mean by the vacuum, and corrects a popular cartoon."
+   "context": "This card says in simple words what physicists mean by the vacuum, and corrects a popular cartoon.",
+   "tier": "opt"
   },
   {
    "concept": "The Casimir effect: two metal plates in a vacuum are pushed together",
@@ -330,7 +345,8 @@
     }
    ],
    "art": "Two small flat plates facing each other with many tiny waves pressing on their outer sides and only a few between them.",
-   "context": "This card gives the most famous experiment about the vacuum and the honest dispute over what it proves."
+   "context": "This card gives the most famous experiment about the vacuum and the honest dispute over what it proves.",
+   "tier": "opt"
   },
   {
    "concept": "The vacuum's jitter now limits the world's most delicate instruments",
@@ -345,7 +361,8 @@
    "perspectives": [],
    "one_view": "The detections, the noise limits and the gain from squeezed light are published by the teams that run the instruments.",
    "art": "A long L-shaped building seen from above with laser beams in both arms, and a magnified mirror hanging from fine fibres.",
-   "context": "This card shows the vacuum mattering in engineering: it sets a floor under the finest measurement people can make."
+   "context": "This card shows the vacuum mattering in engineering: it sets a floor under the finest measurement people can make.",
+   "tier": "opt"
   },
   {
    "concept": "The energy of empty space: the largest mismatch in physics",
@@ -366,7 +383,8 @@
     }
    ],
    "art": "A balance with a tiny weight labelled 'measured' in one pan and a mountain labelled 'calculated' breaking the other pan.",
-   "context": "This card shows that the simplest question about the vacuum, how much energy it has, is badly unanswered."
+   "context": "This card shows that the simplest question about the vacuum, how much energy it has, is badly unanswered.",
+   "tier": "opt"
   },
   {
    "concept": "Is the quantum vacuum 'nothing'? A quarrel between a physicist and a philosopher",
@@ -387,7 +405,8 @@
     }
    ],
    "art": "Two people on either side of an empty glass box, one pointing at it and saying nothing is there, the other holding up a list titled 'fields, laws, space'.",
-   "context": "This card shows that the word 'nothing' means different things to different experts, and that the difference matters."
+   "context": "This card shows that the word 'nothing' means different things to different experts, and that the difference matters.",
+   "tier": "opt"
   },
   {
    "concept": "Why is there something and not nothing? The question behind the question",
@@ -412,7 +431,8 @@
     }
    ],
    "art": "A child looking up at a night sky, with a small blank square cut out of the sky like a missing tile.",
-   "context": "This card ends the ladder with the oldest form of the lesson's question and three kinds of answer."
+   "context": "This card ends the ladder with the oldest form of the lesson's question and three kinds of answer.",
+   "tier": "opt"
   }
  ],
  "agreed": [
