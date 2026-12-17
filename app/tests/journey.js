@@ -82,6 +82,14 @@ const JOURNEY = {
         { k: "balance" },
         { k: "joint", label: "Elbow" },
         { k: "pacer", inn: [2, 8, 4], out: [2, 10, 6] },
+        { k: "bits", n: 4 },
+        { k: "tree", branch: 2 },
+        { k: "grow", what: "Folds", factor: 2, step: "folds", unit: "layers" },
+        { k: "shadow", tall: 10, screen: 50 },
+        { k: "lens", f: 5 },
+        { k: "robot", size: 5, goal: [2, 0], walls: [[1, 1]] },
+        { k: "hanoi", n: 3 },
+        { k: "scoop", share: 0.3 },
         {
           k: "triangle",
           sides: [
@@ -194,7 +202,7 @@ const JOURNEY = {
   await shot("1-home");
   await p.click('[data-act="jnygo"][data-s="one"]');
   await p.waitForTimeout(300);
-  check("session draws all block types", (await p.$$eval(".jnyb", (L) => L.length)) === 23);
+  check("session draws all block types", (await p.$$eval(".jnyb", (L) => L.length)) === 31);
   check("the moving drawing has a motion", (await p.$$("animateMotion")).length >= 2);
   check(
     "every slider picture is painted",
@@ -223,6 +231,26 @@ const JOURNEY = {
     await p.$$eval(".mosim[data-p]:not(.mototss)", (L) =>
       L.every((e) => e.querySelector("svg").children.length && e.querySelector(".mosay").textContent.length > 8),
     ),
+  );
+  await p.click('.mobtn [data-act="mogo"][data-do="t3"]');
+  check(
+    "a lamp switched on adds to the number",
+    /1 = 1/.test(await p.$eval('.mobtn[data-p*="bits"] .mosay', (e) => e.textContent)),
+  );
+  await p.click('.mobtn[data-p*="hanoi"] [data-do="next"]');
+  check(
+    "the hanoi stack moves one disc",
+    /move 1/.test(await p.$eval('.mobtn[data-p*="hanoi"] .mosay', (e) => e.textContent)),
+  );
+  await p.click('.mobtn[data-p*="robot"] [data-do="right"]');
+  check(
+    "the robot takes a step",
+    /→ \(1 moves\)/.test(await p.$eval('.mobtn[data-p*="robot"] .mosay', (e) => e.textContent)),
+  );
+  await p.click('.mobtn[data-p*="scoop"] [data-do="s20"]');
+  check(
+    "a scoop is taken",
+    /Last scoop of 20/.test(await p.$eval('.mobtn[data-p*="scoop"] .mosay', (e) => e.textContent)),
   );
   await p.click('[data-act="motoss"][data-n="100"]');
   check("a hundred tosses are counted", /100 tosses/.test(await p.$eval(".mototss .mosay", (e) => e.textContent)));
