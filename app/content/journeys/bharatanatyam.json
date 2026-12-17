@@ -186,112 +186,16 @@
     {
      "type": "play",
      "pic": {
-      "k": "anim",
-      "w": 120,
-      "h": 80,
-      "items": [
-       [
-        "thin",
-        "M32 40a28 28 0 1 0 56 0a28 28 0 1 0 -56 0Z"
-       ],
-       [
-        "dark",
-        "M56.5 12.0a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0Z"
-       ],
-       [
-        "paper",
-        "M76.3 20.2a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0Z"
-       ],
-       [
-        "paper",
-        "M84.5 40.0a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0Z"
-       ],
-       [
-        "paper",
-        "M76.3 59.8a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0Z"
-       ],
-       [
-        "dark",
-        "M56.5 68.0a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0Z"
-       ],
-       [
-        "paper",
-        "M36.7 59.8a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0Z"
-       ],
-       [
-        "dark",
-        "M28.5 40.0a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0Z"
-       ],
-       [
-        "paper",
-        "M36.7 20.2a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0Z"
-       ],
-       [
-        "red",
-        "M57.8 12a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
-       ]
+      "k": "wheel",
+      "a": [
+       4,
+       12,
+       8
       ],
-      "text": [
-       [
-        60.0,
-        5.5,
-        "1"
-       ],
-       [
-        86.2,
-        16.0,
-        "2"
-       ],
-       [
-        97.0,
-        41.5,
-        "3"
-       ],
-       [
-        86.2,
-        67.0,
-        "4"
-       ],
-       [
-        60.0,
-        77.5,
-        "5"
-       ],
-       [
-        33.8,
-        67.0,
-        "6"
-       ],
-       [
-        23.0,
-        41.5,
-        "7"
-       ],
-       [
-        33.8,
-        16.0,
-        "8"
-       ]
-      ],
-      "moves": [
-       {
-        "item": 9,
-        "path": "M60 12A28 28 0 1 1 59.9 12",
-        "dur": 8,
-        "loop": true
-       }
-      ],
-      "pulses": [
-       {
-        "item": 1,
-        "dur": 8
-       }
-      ],
-      "caption": "Eight beats set round a circle like the hours on a clock. A red dot goes round, one beat each second. The dark dots, beats 1, 5 and 7, are the claps. After beat 8 the dot is back at beat 1."
+      "beat": 1
      },
-     "do": "Watch the red dot go round. Keep the tala with your hand so that your clap lands exactly when the dot touches a dark dot. Then look away for one whole round and look back: are you still together?",
-     "see": "A tala is a circle, not a line. It has no last beat that ends things: beat 8 leads straight back to beat 1. Beat 1 has its own name, samam, the place where everyone meets.",
-     "wish": "A tala wheel: eight beats round a circle with a dot going round at a speed the child sets. A small hand in the middle shows the action for each beat (clap, little finger, ring finger, middle finger, clap, turn, clap, turn) and a soft click sounds on each beat, louder on beat 1."
+     "do": "Watch the hand go round the wheel. Keep the tala with your own hand so that your clap lands as the hand passes the big dot, beat 1. Then look away for one whole round and look back: are you still together?",
+     "see": "A tala is a circle, not a line. It has no last beat that ends things: beat 8 leads straight back to beat 1. Beat 1 has its own name, samam, the place where everyone meets."
     },
     {
      "type": "know",
