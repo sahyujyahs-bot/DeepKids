@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "This card only says what the word identify means in science, and scientists use the word in this one way.",
    "art": "A parakeet on a window grille, and beside the bird an open notebook page with a drawing and the words 'rose-ringed parakeet'.",
-   "context": "This card says what identifying is, and how it differs from sorting things into groups."
+   "context": "This card says what identifying is, and how it differs from sorting things into groups.",
+   "tier": "req"
   },
   {
    "concept": "A branching key is a chain of yes-or-no questions, and each answer chooses a branch",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "This card describes how the tool is built, and there is no second view about its shape.",
    "art": "A small upside-down tree drawn on paper: one question at the top, two questions below, and four seeds at the four branch ends.",
-   "context": "This card shows what a branching key looks like, using four kitchen seeds."
+   "context": "This card shows what a branching key looks like, using four kitchen seeds.",
+   "tier": "req"
   },
   {
    "concept": "A good key question gets the same answer from any two people",
@@ -73,7 +75,8 @@
     }
    ],
    "art": "Two children holding the same green moong seed, one saying 'small' and one saying 'not small', and below them both nodding as they hold the seed next to a peppercorn.",
-   "context": "This card explains why some questions send two people down different branches, and how to write questions that do not."
+   "context": "This card explains why some questions send two people down different branches, and how to write questions that do not.",
+   "tier": "req"
   },
   {
    "concept": "Each yes-or-no answer cuts the possibilities in half, so few questions can separate many things",
@@ -88,7 +91,8 @@
    "perspectives": [],
    "one_view": "This is counting, and the doubling can be checked by anyone with a pencil.",
    "art": "A branching diagram that doubles at each level, with the numbers 2, 4, 8 and 16 written beside the rows.",
-   "context": "This card gives the numbers behind a key: how doubling lets a few questions separate a huge number of things."
+   "context": "This card gives the numbers behind a key: how doubling lets a few questions separate a huge number of things.",
+   "tier": "req"
   },
   {
    "concept": "A key that splits each group near the middle is shorter than a key that picks off one thing per question",
@@ -102,7 +106,8 @@
    "perspectives": [],
    "one_view": "The two shapes can be drawn and counted, so there is one view of which is shorter.",
    "art": "Two keys for eight seeds side by side: one wide and three rows deep, one a long staircase seven steps deep.",
-   "context": "This card compares a balanced key with a one-at-a-time key, and says when each is useful."
+   "context": "This card compares a balanced key with a one-at-a-time key, and says when each is useful.",
+   "tier": "rec"
   },
   {
    "concept": "One wrong answer early in a key leads to a wrong name, so every result needs a check",
@@ -116,7 +121,8 @@
    "perspectives": [],
    "one_view": "This follows from the branching shape of a key, and key users agree about it.",
    "art": "A branching key with a red path going down the wrong side at the first question, and a dotted arrow going back up to try the other side.",
-   "context": "This card shows how a single wrong answer spoils a key's result, and the two habits that catch the mistake."
+   "context": "This card shows how a single wrong answer spoils a key's result, and the two habits that catch the mistake.",
+   "tier": "req"
   },
   {
    "concept": "A key works only for the group it was built for",
@@ -131,7 +137,8 @@
    "perspectives": [],
    "one_view": "A key holds only the names its maker put in, so there is one view about this limit.",
    "art": "A branching key ending in eight named bowls, with a peanut wrongly placed in the bowl labelled 'chana'.",
-   "context": "This card explains why a key gives a wrong name to anything outside the group it was made for."
+   "context": "This card explains why a key gives a wrong name to anything outside the group it was made for.",
+   "tier": "req"
   },
   {
    "concept": "Living beings change with age, sex and season, so a key must say whom it describes",
@@ -146,7 +153,8 @@
    "perspectives": [],
    "one_view": "That living beings change through their lives is plainly observed, and key writers agree on what it means for keys.",
    "art": "A male and a female koel on one branch, and below them a caterpillar and a butterfly joined by an arrow.",
-   "context": "This card shows why features that change with age, sex or season can mislead a key."
+   "context": "This card shows why features that change with age, sex or season can mislead a key.",
+   "tier": "opt"
   },
   {
    "concept": "A key finds a name. It does not show who is related to whom",
@@ -168,7 +176,8 @@
     }
    ],
    "art": "On the left a key that splits seeds by colour, on the right a family tree in which moong and urad sit on neighbouring twigs.",
-   "context": "This card separates two things that look alike on paper: a key for finding names and a family tree of relatives."
+   "context": "This card separates two things that look alike on paper: a key for finding names and a family tree of relatives.",
+   "tier": "req"
   },
   {
    "concept": "The biggest groups of life are called kingdoms, and a key to all life starts there",
@@ -191,7 +200,8 @@
     }
    ],
    "art": "Four panels: a neem tree, a kingfisher, a mushroom on a log and a circle showing rod-shaped bacteria under a microscope.",
-   "context": "This card introduces the kingdoms, the largest groups of life, as the first branches of a key to everything alive."
+   "context": "This card introduces the kingdoms, the largest groups of life, as the first branches of a key to everything alive.",
+   "tier": "opt"
   },
   {
    "concept": "A key ends at a name, and a two-part scientific name is the same in every language",
@@ -214,7 +224,8 @@
     }
    ],
    "art": "A mango tree with name tags hanging from the branches in Tamil, Kannada, Hindi and English, and one larger tag reading 'Mangifera indica'.",
-   "context": "This card explains why keys end in two-part scientific names, and what local names hold that scientific names do not."
+   "context": "This card explains why keys end in two-part scientific names, and what local names hold that scientific names do not.",
+   "tier": "rec"
   },
   {
    "concept": "The Tolkappiyam sorted living beings by asking how many senses each one has",
@@ -236,7 +247,8 @@
     }
    ],
    "art": "A ladder of six steps drawn in the style of a palm-leaf page, with grass, a snail, an ant, a bee, a bird and a person on the steps, and a question mark beside the ladder.",
-   "context": "This card shows an old Tamil way of grouping living beings by yes-or-no steps, and how today's evidence questions it."
+   "context": "This card shows an old Tamil way of grouping living beings by yes-or-no steps, and how today's evidence questions it.",
+   "tier": "opt"
   },
   {
    "concept": "Healers of Malabar could identify hundreds of plants, and their knowledge fills the Hortus Malabaricus",
@@ -258,7 +270,8 @@
     }
    ],
    "art": "A Malabar physician holding up a plant and speaking, while a clerk writes and an artist draws the plant at a table under a tiled roof.",
-   "context": "This card credits the Kerala healers whose skill at identifying plants became one of the great plant books."
+   "context": "This card credits the Kerala healers whose skill at identifying plants became one of the great plant books.",
+   "tier": "rec"
   },
   {
    "concept": "People with long practice identify at a glance, without stepping through questions",
@@ -280,7 +293,8 @@
     }
    ],
    "art": "A market seller holding three bunches of greens, and a thought bubble showing the three names appearing at once.",
-   "context": "This card compares identifying by long practice with identifying by a key, and what each is good for."
+   "context": "This card compares identifying by long practice with identifying by a key, and what each is good for.",
+   "tier": "opt"
   },
   {
    "concept": "A multi-access key lets you start with any feature, and a photo app compares pictures",
@@ -303,7 +317,8 @@
     }
    ],
    "art": "A phone pointed at a leaf with three suggested names on the screen, beside a paper key with one question circled and a question mark.",
-   "context": "This card describes keys with no fixed order and apps that compare pictures, and what they cannot tell you."
+   "context": "This card describes keys with no fixed order and apps that compare pictures, and what they cannot tell you.",
+   "tier": "opt"
   },
   {
    "concept": "A DNA barcode identifies a living being from a short stretch of their DNA",
@@ -326,7 +341,8 @@
     }
    ],
    "art": "A feather beside a strip of coloured bars, with an arrow from the strip to a shelf of similar strips, one of which matches.",
-   "context": "This card explains identifying by DNA, which works even on a feather or a caterpillar, and where this method falls short."
+   "context": "This card explains identifying by DNA, which works even on a feather or a caterpillar, and where this method falls short.",
+   "tier": "opt"
   },
   {
    "concept": "Bacteria are identified by what they do in yes-or-no tests",
@@ -340,7 +356,8 @@
    "perspectives": [],
    "one_view": "The tests and their use are standard laboratory practice, and there is no second view about how they work as a key.",
    "art": "Two microscope views side by side, one of purple rods and one of pink rods, under a yes-or-no question box.",
-   "context": "This card shows that a key can use tests of what a being does, which is how hospital laboratories name bacteria."
+   "context": "This card shows that a key can use tests of what a being does, which is how hospital laboratories name bacteria.",
+   "tier": "opt"
   },
   {
    "concept": "Doctors, mechanics and computers also use branching keys",
@@ -354,7 +371,8 @@
    "perspectives": [],
    "one_view": "That these tools share the branching shape is plain to see, so one view is enough here.",
    "art": "Three small branching charts in a row labelled 'nurse', 'phone repair' and 'computer', each ending in action boxes.",
-   "context": "This card shows where the branching shape of a key is used in medicine, repair and computing."
+   "context": "This card shows where the branching shape of a key is used in medicine, repair and computing.",
+   "tier": "opt"
   },
   {
    "concept": "Every key ends at a species, but scientists do not agree on what a species is",
@@ -381,7 +399,8 @@
     }
    ],
    "art": "A long row of giraffes whose coat patterns change slowly from left to right, with two people arguing over where to draw dividing lines.",
-   "context": "This card says honestly that the word species, where every key ends, has no single agreed meaning."
+   "context": "This card says honestly that the word species, where every key ends, has no single agreed meaning.",
+   "tier": "opt"
   },
   {
    "concept": "Does knowing the name mean knowing the being?",
@@ -407,7 +426,8 @@
     }
    ],
    "art": "A child with a notebook watching a crow on a wall, the page showing no name at all, only small sketches of what the crow is doing.",
-   "context": "This card asks what a name gives us and what it leaves out, and leaves the question open."
+   "context": "This card asks what a name gives us and what it leaves out, and leaves the question open.",
+   "tier": "opt"
   }
  ],
  "agreed": [

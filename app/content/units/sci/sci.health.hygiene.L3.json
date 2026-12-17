@@ -168,7 +168,8 @@
    ],
    "perspectives": [],
    "art": "A chain of pictures joined by arrows: a dirty ball, a hand, a vada, a mouth, with a big soap bar breaking the chain between hand and vada.",
-   "context": "This card explains the main idea of the unit: a germ needs a ride from one person to the next, and we can stop the ride."
+   "context": "This card explains the main idea of the unit: a germ needs a ride from one person to the next, and we can stop the ride.",
+   "tier": "req"
   },
   {
    "concept": "Why water alone is not enough",
@@ -181,7 +182,8 @@
    ],
    "perspectives": [],
    "art": "A close-up of skin with a thin shiny oil layer, germs stuck in it, and water drops rolling over the top without picking them up.",
-   "context": "Have you noticed an oily plate stays greasy under plain water? This card explains why water alone cannot clean off oily dirt and germs."
+   "context": "Have you noticed an oily plate stays greasy under plain water? This card explains why water alone cannot clean off oily dirt and germs.",
+   "tier": "req"
   },
   {
    "concept": "How soap works, down to the molecules",
@@ -194,7 +196,8 @@
    ],
    "perspectives": [],
    "art": "A four-step zoom: soapy hands; a blob of oil on skin; soap molecules pushing their tails into it; a finished ball of soap molecules floating away in the rinse water with the oil and a germ inside.",
-   "context": "This card explains how a bar of soap really cleans your hands. It looks at soap molecules, which are too small for any microscope to show."
+   "context": "This card explains how a bar of soap really cleans your hands. It looks at soap molecules, which are too small for any microscope to show.",
+   "tier": "req"
   },
   {
    "concept": "Why soap breaks some viruses but not your hands",
@@ -207,7 +210,8 @@
    ],
    "perspectives": [],
    "art": "Side by side: a soap bubble's film, a cell membrane and a virus coat, each drawn as rows of tadpole molecules, heads out and tails in.",
-   "context": "Soap does more than lift germs off. This card explains how it breaks some viruses, and why it does not harm your hands."
+   "context": "Soap does more than lift germs off. This card explains how it breaks some viruses, and why it does not harm your hands.",
+   "tier": "opt"
   },
   {
    "concept": "What a wash does to the microbes on your skin",
@@ -220,7 +224,8 @@
    ],
    "perspectives": [],
    "art": "A zoomed-in patch of skin: resident microbes settled in the folds, and visitor microbes on the oily surface being lifted off in soap bubbles and carried towards a drain.",
-   "context": "This card follows the microbes on your hands during a wash: which ones leave, which ones stay, and where they go."
+   "context": "This card follows the microbes on your hands during a wash: which ones leave, which ones stay, and where they go.",
+   "tier": "rec"
   },
   {
    "concept": "When and how to wash your hands",
@@ -233,7 +238,8 @@
    ],
    "perspectives": [],
    "art": "Six small pictures of hands in order: palms rubbing, backs, between fingers, thumbs, fingertips on palm, wrists, with a little clock showing 20 seconds.",
-   "context": "This card gives the steps for washing hands well, and the moments when washing matters most."
+   "context": "This card gives the steps for washing hands well, and the moments when washing matters most.",
+   "tier": "req"
   },
   {
    "concept": "How clean is too clean?",
@@ -258,7 +264,8 @@
     }
    ],
    "art": "A child happily digging in a garden with muddy hands, then washing them with soap before eating an idli, with a question mark between the two pictures.",
-   "context": "This card is about a real argument among scientists: can a home be too clean?"
+   "context": "This card is about a real argument among scientists: can a home be too clean?",
+   "tier": "opt"
   },
   {
    "concept": "Caring for the outside of your body",
@@ -271,7 +278,8 @@
    ],
    "perspectives": [],
    "art": "A friendly outline of a child with small labels and pictures: a toothbrush at the mouth, short clean nails, a comb in the hair, chappals on the feet, a hanky near the nose.",
-   "context": "This card goes round the outside of the body, one part at a time, with a plain way to care for each."
+   "context": "This card goes round the outside of the body, one part at a time, with a plain way to care for each.",
+   "tier": "opt"
   },
   {
    "concept": "Clean surroundings keep a whole street healthy",
@@ -284,7 +292,8 @@
    ],
    "perspectives": [],
    "art": "A cheerful Indian lane: a covered water tank, a flowerpot tray tipped out, a covered drain, a woman health worker talking to a family at their door.",
-   "context": "This card goes beyond one person's hands. It shows how a clean street, clean water and toilets keep everyone healthy."
+   "context": "This card goes beyond one person's hands. It shows how a clean street, clean water and toilets keep everyone healthy.",
+   "tier": "opt"
   },
   {
    "concept": "Keeping home, school and street clean: do's and don'ts",
@@ -299,7 +308,8 @@
    ],
    "perspectives": [],
    "art": "A child with a small broom sweeping a doorway, a dustbin with a lid, a wet-waste bin and a dry-waste bin side by side, and a class of children taking the pledge with raised hands.",
-   "context": "This card shows small jobs that keep home, school and street clean. It also tells about the Swachh Bharat Mission."
+   "context": "This card shows small jobs that keep home, school and street clean. It also tells about the Swachh Bharat Mission.",
+   "tier": "opt"
   },
   {
    "concept": "Semmelweis, the midwives and the washing basin",
@@ -351,7 +361,8 @@
      "art": "The same doctor washing his hands in a basin of chlorine water by the ward door.",
      "caption": "From May 1847: everyone washed in chlorine water first."
     }
-   ]
+   ],
+   "tier": "rec"
   },
   {
    "concept": "How we found out about germs",
@@ -365,7 +376,8 @@
    ],
    "perspectives": [],
    "art": "A timeline along a washing line, with pegged pictures: a tiny lens, a hand-washing basin, a water pump with its handle removed, a swan-necked glass flask and a microscope.",
-   "context": "We now know germs cause many illnesses. This card tells how people found out, step by step, over about 350 years."
+   "context": "We now know germs cause many illnesses. This card tells how people found out, step by step, over about 350 years.",
+   "tier": "opt"
   },
   {
    "concept": "Plant soaps and old cleaners",
@@ -378,7 +390,8 @@
    ],
    "perspectives": [],
    "art": "A soapnut tree heavy with round fruits, and below them a bowl of reetha foam beside a modern bar of soap.",
-   "context": "Long before soap bars, people cleaned with plants. This card explains why plants like reetha can clean."
+   "context": "Long before soap bars, people cleaned with plants. This card explains why plants like reetha can clean.",
+   "tier": "opt"
   }
  ],
  "agreed": [

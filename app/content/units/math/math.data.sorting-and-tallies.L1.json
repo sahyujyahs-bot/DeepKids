@@ -151,7 +151,8 @@
      }
     ],
     "title": "The opening puzzle, sorted by shape"
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Count each group: most and fewest",
@@ -191,7 +192,8 @@
       "n": 5
      }
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "One heap can be sorted in many ways",
@@ -241,7 +243,8 @@
      }
     ],
     "title": "The same shapes, sorted by colour"
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Sorting does not change how many there are in all",
@@ -274,7 +277,8 @@
     ],
     "answer": "15",
     "title": "Three groups, one heap"
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "One mark for each thing",
@@ -323,7 +327,8 @@
       "4"
      ]
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "When a thing is hard to place",
@@ -373,7 +378,8 @@
      }
     ],
     "title": "A yellow one turns up. The rule needs a new group."
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Ants sort too",
@@ -414,7 +420,8 @@
      }
     ],
     "title": "How the ants lay out their young (the numbers are only an example)"
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Sorting helps us understand the world",
@@ -468,7 +475,8 @@
      }
     ],
     "title": "Stars sorted by their light (a simple picture, not real numbers)"
-   }
+   },
+   "tier": "rec"
   }
  ],
  "agreed": [

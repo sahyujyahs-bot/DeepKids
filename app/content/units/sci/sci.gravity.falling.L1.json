@@ -52,7 +52,8 @@
    ],
    "perspectives": [],
    "context": "This card is about the Let-Go Test, where you let go of ten things, one at a time.",
-   "art": "A row of things falling side by side: a spoon, a lemon, a bottle cap, grains of rice and a feather, with the feather a little higher than the rest."
+   "art": "A row of things falling side by side: a spoon, a lemon, a bottle cap, grains of rice and a feather, with the feather a little higher than the rest.",
+   "tier": "req"
   },
   {
    "concept": "A thing stays up only while something holds it",
@@ -66,7 +67,8 @@
    ],
    "perspectives": [],
    "context": "This card is about Take Away the Holder, where a tumbler sat on a book until the book was pulled away.",
-   "art": "A grown-up's hands sliding a book sideways from under a steel tumbler, and the tumbler starting to fall towards a cushion."
+   "art": "A grown-up's hands sliding a book sideways from under a steel tumbler, and the tumbler starting to fall towards a cushion.",
+   "tier": "req"
   },
   {
    "concept": "Things fall straight down",
@@ -80,7 +82,8 @@
    ],
    "perspectives": [],
    "context": "This card is about Right on the Dot, where you dropped a lemon onto a dot on a newspaper.",
-   "art": "A lemon falling in a straight line from a child's fingers onto a big chalk dot on a sheet of newspaper."
+   "art": "A lemon falling in a straight line from a child's fingers onto a big chalk dot on a sheet of newspaper.",
+   "tier": "opt"
   },
   {
    "concept": "Some things fall slowly, but they still fall",
@@ -94,7 +97,8 @@
    ],
    "perspectives": [],
    "context": "This card is about the slow fallers in the Let-Go Test: the feather, the cotton and the balloon.",
-   "art": "A feather and a blown-up balloon drifting slowly down beside a steel spoon that has already landed on a plate."
+   "art": "A feather and a blown-up balloon drifting slowly down beside a steel spoon that has already landed on a plate.",
+   "tier": "rec"
   },
   {
    "concept": "What is gravity, really?",
@@ -116,7 +120,8 @@
     }
    ],
    "context": "This card is about a question scientists are still working on: what gravity really is.",
-   "art": "The Earth with a spoon falling towards it, and a bedsheet behind with a heavy ball making a dip in the middle."
+   "art": "The Earth with a spoon falling towards it, and a bedsheet behind with a heavy ball making a dip in the middle.",
+   "tier": "opt"
   }
  ],
  "agreed": [

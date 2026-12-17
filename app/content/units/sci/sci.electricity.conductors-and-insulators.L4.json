@@ -134,7 +134,8 @@
      "explanation": "He also made two boxes, but different ones. Things that pulled dust when rubbed, such as amber and glass, he called electrics. Metals did not, so people thought metals had no electricity in them. Today we know metals are full of free charge."
     }
    ],
-   "art": "A long horizontal scale drawn like a ruler. At the far left a silver ring and a copper wire, then a steel spoon, a pencil, a cup of sea water, a cup of tap water, a wet stick, a fingertip, a dry stick, and at the far right a rubber glove and a glass marble."
+   "art": "A long horizontal scale drawn like a ruler. At the far left a silver ring and a copper wire, then a steel spoon, a pencil, a cup of sea water, a cup of tap water, a wet stick, a fingertip, a dry stick, and at the far right a rubber glove and a glass marble.",
+   "tier": "req"
   },
   {
    "concept": "Why metals conduct: electrons that belong to the whole piece",
@@ -157,7 +158,8 @@
      "explanation": "Electrons are not tiny balls. They behave as waves spread through the whole crystal, and only some energies are allowed, in bands. A metal has a band that is partly full, so its electrons can move. An insulator has full bands and a wide gap. This picture also explains semiconductors, which the gas picture cannot."
     }
    ],
-   "art": "Two zoom-in circles. In the first, labelled copper, rows of atoms with loose dots drifting between them. In the second, labelled plastic, atoms joined in chains with every dot held between two atoms."
+   "art": "Two zoom-in circles. In the first, labelled copper, rows of atoms with loose dots drifting between them. In the second, labelled plastic, atoms joined in chains with every dot held between two atoms.",
+   "tier": "req"
   },
   {
    "concept": "Does water conduct? The ions do the carrying",
@@ -184,7 +186,8 @@
      "explanation": "Sea water is a conductor that carries news. Adrianus Kalmijn showed in 1971 that sharks find a hidden flatfish by the tiny electric signals her body sends through the water. For a shark, conducting water is a sense to hunt with."
     }
    ],
-   "art": "Three cups in a row with two wires in each. In the first, labelled pure water, only water molecules. In the second, labelled sugar water, whole sugar molecules with no charge marks. In the third, labelled salt water, plus and minus balls drifting to opposite wires, and a glowing LED above it."
+   "art": "Three cups in a row with two wires in each. In the first, labelled pure water, only water molecules. In the second, labelled sugar water, whole sugar molecules with no charge marks. In the third, labelled salt water, plus and minus balls drifting to opposite wires, and a glowing LED above it.",
+   "tier": "req"
   },
   {
    "concept": "Your body conducts: why 230 volts and wet hands do not mix",
@@ -199,7 +202,8 @@
    ],
    "perspectives": [],
    "one_view": "Doctors and safety engineers have measured this many times, and all agree that a mains current through the chest can kill, so there is no honest second view to give a child here.",
-   "art": "A child's outline with the inside tinted blue to show salty water, a thin dry layer of skin drawn as a dotted line, and a small 1.5 V cell on one side and a 230 V socket with a red cross on the other."
+   "art": "A child's outline with the inside tinted blue to show salty water, a thin dry layer of skin drawn as a dotted line, and a small 1.5 V cell on one side and a 230 V socket with a red cross on the other.",
+   "tier": "rec"
   },
   {
    "concept": "Conductors and insulators working as a team in every appliance",
@@ -214,7 +218,8 @@
    ],
    "perspectives": [],
    "one_view": "This is how appliances are built, and anyone can check it by looking at a plug or opening a torch, so there is only the one honest account.",
-   "art": "A cut-away drawing of a three-pin plug and cord: brass pins, three copper wires in red, black and green coats, and the plastic body around them, with conductors tinted warm orange and insulators tinted cool blue."
+   "art": "A cut-away drawing of a three-pin plug and cord: brass pins, three copper wires in red, black and green coats, and the plastic body around them, with conductors tinted warm orange and insulators tinted cool blue.",
+   "tier": "rec"
   },
   {
    "concept": "In between, and both: graphite, semiconductors and insulators that give way",
@@ -237,7 +242,8 @@
      "explanation": "Conducting is not a fixed label on a material. It is how the material answers a question we put to it, and the answer changes with the push, the heat, the light, the wetness and the purity. One sheet of graphite, called graphene, is among the best conductors known. A stack of such sheets pressed with clay is a pencil lead."
     }
    ],
-   "art": "Four small scenes in a row: a lightning bolt through air, a glass rod glowing red-hot between two wires with a lit bulb, a wet tree in rain, and a solar panel in sunlight, each with a small label saying what changed."
+   "art": "Four small scenes in a row: a lightning bolt through air, a glass rod glowing red-hot between two wires with a lit bulb, a wet tree in rain, and a solar panel in sunlight, each with a small label saying what changed.",
+   "tier": "opt"
   },
   {
    "concept": "Superconductors: when resistance drops to nothing",
@@ -264,7 +270,8 @@
      "explanation": "The pairs in the ceramics are glued by waves of magnetism that pass between the electrons. This is not the same as Anderson's idea, and experiments have not yet settled between them."
     }
    ],
-   "art": "A graph drawn by hand: resistance on the side, coldness along the bottom, and a line that slopes gently down and then falls straight to zero, with a small floating magnet drawn at the zero end."
+   "art": "A graph drawn by hand: resistance on the side, coldness along the bottom, and a line that slopes gently down and then falls straight to zero, with a small floating magnet drawn at the zero end.",
+   "tier": "opt"
   },
   {
    "concept": "Living conductors: nerves, electric senses and signalling plants",
@@ -291,7 +298,8 @@
      "explanation": "All cells, not only nerves, talk to each other with patterns of voltage. In his laboratory, changing these patterns made flatworms grow a head at each end. He argues that bodies use electricity to remember and decide what shape to be."
     }
    ],
-   "art": "A nerve fibre drawn like a wire with fatty beads of insulation along it, next to a real wire with a plastic coat, and below them a touch-me-not with folded leaves and a small wavy signal line running down the stalk."
+   "art": "A nerve fibre drawn like a wire with fatty beads of insulation along it, next to a real wire with a plastic coat, and below them a touch-me-not with folded leaves and a small wavy signal line running down the stalk.",
+   "tier": "opt"
   }
  ],
  "agreed": [

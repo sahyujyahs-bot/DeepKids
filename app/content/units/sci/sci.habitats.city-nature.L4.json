@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "This card only describes what a city is and how recent it is, which is not in dispute.",
    "art": "Two views of one piece of land, side by side: scrub with a pond and palms, and the same land as streets, flats and a lit shop.",
-   "context": "This card sets out what kind of habitat a city is, and which conditions people have changed there."
+   "context": "This card sets out what kind of habitat a city is, and which conditions people have changed there.",
+   "tier": "req"
   },
   {
    "concept": "Tar, concrete and brick store the Sun's heat, so a city is hotter than the land around it",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "The extra heat of cities has been measured in hundreds of cities, and its main causes are agreed.",
    "art": "A side view of land from village to city centre to village, with a curved line of temperature above that rises over the city like a hill.",
-   "context": "This card explains why a city holds more heat than the land around it, and what that means for those who live there."
+   "context": "This card explains why a city holds more heat than the land around it, and what that means for those who live there.",
+   "tier": "req"
   },
   {
    "concept": "Paved ground cannot soak up rain, so the water runs off at once",
@@ -63,7 +65,8 @@
    "perspectives": [],
    "one_view": "That sealed ground sheds water and open soil absorbs it is measured and agreed.",
    "art": "Two tilted plates side by side, one bare with water rushing into a full bowl, one covered by a towel with a few drips into a nearly empty bowl.",
-   "context": "This card explains the first result of the Paved Ground Test: sealed ground sends rain away as run-off."
+   "context": "This card explains the first result of the Paved Ground Test: sealed ground sends rain away as run-off.",
+   "tier": "req"
   },
   {
    "concept": "Water runs to low ground, so the place of a lake or a patch of soil matters as much as its size",
@@ -77,7 +80,8 @@
    "perspectives": [],
    "one_view": "Water flowing downhill to low ground is plain physics, and hydrologists agree on what follows from it.",
    "art": "A tilted plate drawn twice, with a towel strip at the top in one and at the bottom in the other, and arrows showing far more water reaching the lower strip.",
-   "context": "This card explains the second result of the Paved Ground Test: a patch of soil helps most where the water gathers."
+   "context": "This card explains the second result of the Paved Ground Test: a patch of soil helps most where the water gathers.",
+   "tier": "opt"
   },
   {
    "concept": "The city night is lit, and many living beings set their lives by darkness",
@@ -92,7 +96,8 @@
    "perspectives": [],
    "one_view": "The effects of night lighting on insects, birds and turtles are well recorded. How much it harms whole populations is still being measured.",
    "art": "A wall lamp at night with moths circling in the light and two geckos waiting on the wall beside the lamp.",
-   "context": "This card adds light at night to the list of conditions a city changes, with a lamp and geckos you can watch yourself."
+   "context": "This card adds light at night to the list of conditions a city changes, with a lamp and geckos you can watch yourself.",
+   "tier": "opt"
   },
   {
    "concept": "Cities gather food into a few places, which suits living beings who eat many kinds of food",
@@ -106,7 +111,8 @@
    "perspectives": [],
    "one_view": "That generalists do better than specialists in cities is a consistent finding of urban ecology.",
    "art": "A market street at dawn with a crow at a bin, a kite overhead, a dog by a fish stall and a rat at a drain.",
-   "context": "This card explains why animals who eat many foods do well in cities, and introduces the words generalist and specialist."
+   "context": "This card explains why animals who eat many foods do well in cities, and introduces the words generalist and specialist.",
+   "tier": "opt"
   },
   {
    "concept": "Living beings meet a city in three ways: some avoid, some adapt and some thrive",
@@ -121,7 +127,8 @@
    "perspectives": [],
    "one_view": "Blair's three groups are a widely used summary. Ecologists agree the borders between the groups are loose.",
    "art": "A strip of land from forest to suburb to city centre, with three bars above showing where avoiders, adapters and exploiters are most numerous.",
-   "context": "This card sorts city wildlife into three groups by how they respond to building."
+   "context": "This card sorts city wildlife into three groups by how they respond to building.",
+   "tier": "req"
   },
   {
    "concept": "Some animals learn new skills in cities, and others learn by watching them",
@@ -143,7 +150,8 @@
     }
    ],
    "art": "A crow on a signal post dropping a walnut on to a road, and another crow on the kerb watching.",
-   "context": "This card shows city animals learning new ways to find food, and how such habits spread."
+   "context": "This card shows city animals learning new ways to find food, and how such habits spread.",
+   "tier": "opt"
   },
   {
    "concept": "Over many generations, cities change bodies too",
@@ -165,7 +173,8 @@
     }
    ],
    "art": "A sooty tree trunk with a dark moth nearly hidden and a pale moth standing out, beside a clean pale trunk with the reverse.",
-   "context": "This card shows that city conditions change inherited features over generations, and how scientists check that."
+   "context": "This card shows that city conditions change inherited features over generations, and how scientists check that.",
+   "tier": "opt"
   },
   {
    "concept": "Leopards live in and around Mumbai, mostly unseen",
@@ -191,7 +200,8 @@
     }
    ],
    "art": "A night scene at the edge of a housing colony with a leopard walking along a wall, a dog asleep by a bin and lit windows above.",
-   "context": "This card describes large predators sharing a city with people, and the different views of those who live beside them."
+   "context": "This card describes large predators sharing a city with people, and the different views of those who live beside them.",
+   "tier": "rec"
   },
   {
    "concept": "Are house sparrows vanishing from Indian cities, and why?",
@@ -213,7 +223,8 @@
     }
    ],
    "art": "An old tiled house with sparrows nesting in gaps under the roof, beside a smooth glass-and-concrete block with none.",
-   "context": "This card looks at the evidence on a popular belief about sparrows, and what scientists do and do not know."
+   "context": "This card looks at the evidence on a popular belief about sparrows, and what scientists do and do not know.",
+   "tier": "rec"
   },
   {
    "concept": "A cattle medicine nearly wiped out India's vultures, and the loss changed its cities",
@@ -228,7 +239,8 @@
    "perspectives": [],
    "one_view": "The cause of the vulture collapse was tested and confirmed, and is accepted by scientists and by the government.",
    "art": "A group of vultures at the edge of a town in a faded old-photograph style, beside the same spot today with only dogs.",
-   "context": "This card tells how a medicine used on cattle removed a city's cleaners, and what followed."
+   "context": "This card tells how a medicine used on cattle removed a city's cleaners, and what followed.",
+   "tier": "rec"
   },
   {
    "concept": "Feeding pigeons and street dogs: kindness, harm, or both?",
@@ -254,7 +266,8 @@
     }
    ],
    "art": "A city square with a person scattering grain to a large flock of pigeons, a doctor's signboard nearby and a child watching from a balcony.",
-   "context": "This card lays out a real disagreement in Indian cities about feeding animals, with the strongest case for each side."
+   "context": "This card lays out a real disagreement in Indian cities about feeding animals, with the strongest case for each side.",
+   "tier": "opt"
   },
   {
    "concept": "Indian towns were built around tanks, groves and trees",
@@ -276,7 +289,8 @@
     }
    ],
    "art": "An old town map in ink showing a chain of three tanks joined by channels, with a temple, a grove and streets between them.",
-   "context": "This card shows that Indian towns were once planned around water and trees, and why that changed."
+   "context": "This card shows that Indian towns were once planned around water and trees, and why that changed.",
+   "tier": "opt"
   },
   {
    "concept": "Trees cool a city by shade and by releasing water into the air",
@@ -290,7 +304,8 @@
    "perspectives": [],
    "one_view": "The cooling effect of shade and transpiration is measured and agreed.",
    "art": "A street half in tree shade and half in sun, with a thermometer on the road in each half and wavy vapour lines rising from the leaves.",
-   "context": "This card explains the two ways a tree cools the air and ground, as an answer to city heat."
+   "context": "This card explains the two ways a tree cools the air and ground, as an answer to city heat.",
+   "tier": "req"
   },
   {
    "concept": "A sponge city lets rain soak in where it falls and gives water room on low ground",
@@ -312,7 +327,8 @@
     }
    ],
    "art": "A street cross-section showing gapped paving, a planted dip at the roadside taking in water, and a pipe from a roof into a recharge pit.",
-   "context": "This card turns the Paved Ground Test into design: ways for a town to soak up its own rain."
+   "context": "This card turns the Paved Ground Test into design: ways for a town to soak up its own rain.",
+   "tier": "req"
   },
   {
    "concept": "In the East Kolkata Wetlands, sunlight, algae and fish clean a city's waste water",
@@ -326,7 +342,8 @@
    "perspectives": [],
    "one_view": "How the ponds clean water is understood and measured. The argument is over land, since builders want the wetlands and the fishers and the city need them.",
    "art": "A wide view of shallow ponds with fishers hauling a net, a canal bringing dark water in on one side and clearer water leaving on the other, and the city skyline behind.",
-   "context": "This card gives a working Indian example of a city and a wetland cleaning water and growing food together."
+   "context": "This card gives a working Indian example of a city and a wetland cleaning water and growing food together.",
+   "tier": "req"
   },
   {
    "concept": "Which trees, and how: native kinds, introduced kinds and mini-forests",
@@ -352,7 +369,8 @@
     }
    ],
    "art": "A street with a gulmohar in red flower on one side and a fruiting fig crowded with birds on the other, and a small fenced dense plot of saplings behind.",
-   "context": "This card gives the arguments about which trees a city should plant and how."
+   "context": "This card gives the arguments about which trees a city should plant and how.",
+   "tier": "opt"
   },
   {
    "concept": "Greener design also means safe passage, some darkness and some untidy corners",
@@ -366,7 +384,8 @@
    "perspectives": [],
    "one_view": "Each of these measures has been tested where it was installed. They are less well known than tree planting, not more disputed.",
    "art": "A rope bridge between two trees over a hill road with a macaque crossing, a shaded street lamp pointing down, and a leafy unswept park corner with a butterfly.",
-   "context": "This card adds three less obvious parts of a greener town: ways to cross, darker nights and wild corners."
+   "context": "This card adds three less obvious parts of a greener town: ways to cross, darker nights and wild corners.",
+   "tier": "opt"
   },
   {
    "concept": "Ordinary people, including children, do much of the counting that shows who lives in a city",
@@ -380,7 +399,8 @@
    "perspectives": [],
    "one_view": "That shared counting gives usable data when the method is fixed is accepted. Scientists check and correct for uneven effort.",
    "art": "A child at a window with a notebook marked with tally lines, and a tree outside with a tag tied to the trunk.",
-   "context": "This card explains how knowledge about city nature is gathered, and that children take part."
+   "context": "This card explains how knowledge about city nature is gathered, and that children take part.",
+   "tier": "opt"
   },
   {
    "concept": "Is a city part of nature?",
@@ -406,7 +426,8 @@
     }
    ],
    "art": "A termite mound, a coral reef and a city skyline drawn in a row at the same size, with a question mark above them.",
-   "context": "This card asks if the line between city and nature is real, and gives three ways of answering."
+   "context": "This card asks if the line between city and nature is real, and gives three ways of answering.",
+   "tier": "opt"
   }
  ],
  "agreed": [

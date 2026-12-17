@@ -83,7 +83,8 @@
     "You do all seven every day, except having young, which comes later."
    ],
    "perspectives": [],
-   "art": "A goat and a neem tree side by side, with seven small icons beside each one."
+   "art": "A goat and a neem tree side by side, with seven small icons beside each one.",
+   "tier": "req"
   },
   {
    "concept": "Plants are alive, even though they seem still",
@@ -97,7 +98,8 @@
     "The thin tendril of a karela vine touches a string and curls tightly round it."
    ],
    "perspectives": [],
-   "art": "A karela vine on a balcony grill, with a thin green tendril coiled round a string."
+   "art": "A karela vine on a balcony grill, with a thin green tendril coiled round a string.",
+   "tier": "req"
   },
   {
    "concept": "Tricky cases: one sign is not enough",
@@ -111,7 +113,8 @@
     "A spoon of curd looks like food, but is full of tiny living beings."
    ],
    "perspectives": [],
-   "art": "A table with tricky things in a row: a toy car, a cloud drawn on card, a phone, a dry moong seed, a potato with shoots and a bowl of curd."
+   "art": "A table with tricky things in a row: a toy car, a cloud drawn on card, a phone, a dry moong seed, a potato with shoots and a bowl of curd.",
+   "tier": "rec"
   },
   {
    "concept": "Tiny living beings in curd",
@@ -125,7 +128,8 @@
     "Idli batter rises overnight because of tiny living beings too."
    ],
    "perspectives": [],
-   "art": "A katori of curd with a small circle zooming in to show tiny bacteria."
+   "art": "A katori of curd with a small circle zooming in to show tiny bacteria.",
+   "tier": "opt"
   },
   {
    "concept": "Do plants make choices?",
@@ -147,7 +151,8 @@
      "explanation": "They say feeling needs a brain, which plants do not have, so their actions are automatic, like a door that opens when you step near it."
     }
    ],
-   "art": "A shoebox cut open to show a pale potato shoot winding round two card walls towards a hole of light."
+   "art": "A shoebox cut open to show a pale potato shoot winding round two card walls towards a hole of light.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -107,7 +107,8 @@
    ],
    "perspectives": [],
    "art": "Four small blobs racing down a tilted steel tray: water already at the bottom, oil near the bottom, shampoo halfway, honey just leaving the start line.",
-   "context": "This card says what viscosity means. It is the word scientists use for how thick or runny a liquid is."
+   "context": "This card says what viscosity means. It is the word scientists use for how thick or runny a liquid is.",
+   "tier": "req"
   },
   {
    "concept": "Why honey is thick and water is runny",
@@ -121,7 +122,8 @@
    ],
    "perspectives": [],
    "art": "Two magnified circles. Left: small water particles sliding past each other freely. Right: honey, with big sugar particles held close to water particles, moving slowly.",
-   "context": "This card explains what makes one liquid thick and another runny, at the level of tiny particles."
+   "context": "This card explains what makes one liquid thick and another runny, at the level of tiny particles.",
+   "tier": "req"
   },
   {
    "concept": "Warming makes liquids runnier",
@@ -135,7 +137,8 @@
    ],
    "perspectives": [],
    "art": "Two spoons of honey on a tilted plate: one beside a bowl of warm water, running fast in a long streak, and one at room warmth, a short slow blob.",
-   "context": "This card explains why the same liquid flows faster when it is warm. The syrup race tests this with honey."
+   "context": "This card explains why the same liquid flows faster when it is warm. The syrup race tests this with honey.",
+   "tier": "req"
   },
   {
    "concept": "Liquids that change when you stir or shake them",
@@ -149,7 +152,8 @@
    ],
    "perspectives": [],
    "art": "A hand tapping the side of an upside-down ketchup bottle, with a sudden blob of ketchup falling onto a plate of vadas.",
-   "context": "This card is about liquids whose thickness changes when you stir or shake them, like ketchup and curd."
+   "context": "This card is about liquids whose thickness changes when you stir or shake them, like ketchup and curd.",
+   "tier": "rec"
   },
   {
    "concept": "The slowest liquids: pitch and ice",
@@ -163,7 +167,8 @@
    ],
    "perspectives": [],
    "art": "A glass funnel full of black pitch under a glass dome, one fat black drop hanging below it, and a calendar on the wall with many years crossed out.",
-   "context": "This card is about materials that look solid but flow, very slowly. It tells about pitch and glaciers."
+   "context": "This card is about materials that look solid but flow, very slowly. It tells about pitch and glaciers.",
+   "tier": "opt"
   },
   {
    "concept": "Surface tension: the skin on water",
@@ -177,7 +182,8 @@
    ],
    "perspectives": [],
    "art": "A side view of water in a glass with a magnified circle at the top: surface particles pulled down and sideways by their neighbours, forming a skin.",
-   "context": "This card explains surface tension, the pull at the top of water that makes it act like a skin."
+   "context": "This card explains surface tension, the pull at the top of water that makes it act like a skin.",
+   "tier": "req"
   },
   {
    "concept": "Water striders: insects who live on the water's skin",
@@ -191,7 +197,8 @@
    ],
    "perspectives": [],
    "art": "A water strider skating towards an ant struggling on a pond, with rings of ripples spreading out from the ant and reaching the strider's legs.",
-   "context": "This card is about water striders. It says what problem they solve by living on water, and how their legs help."
+   "context": "This card is about water striders. It says what problem they solve by living on water, and how their legs help.",
+   "tier": "rec"
   },
   {
    "concept": "How a water strider rows",
@@ -204,7 +211,8 @@
    ],
    "perspectives": [],
    "art": "Top view of a water strider sweeping their middle legs back, with small curled swirls drawn in the water behind each leg and an arrow showing the strider moving forward.",
-   "context": "This card explains how a water strider moves across water, and how scientists found out."
+   "context": "This card explains how a water strider moves across water, and how scientists found out.",
+   "tier": "opt"
   },
   {
    "concept": "Other lives that use the water's skin",
@@ -218,7 +226,8 @@
    ],
    "perspectives": [],
    "art": "Under-water view of mosquito larvae hanging upside down from the surface, their breathing tubes poking through it, in a clay pot of water.",
-   "context": "This card is about other small animals that live on or under the water's skin, like mosquito larvae."
+   "context": "This card is about other small animals that live on or under the water's skin, like mosquito larvae.",
+   "tier": "opt"
   },
   {
    "concept": "Is glass a very slow liquid?",
@@ -240,7 +249,8 @@
     }
    ],
    "art": "Two magnified circles side by side: neat rows of particles labelled crystal, and a jumble of particles labelled glass.",
-   "context": "This card is about a real argument among scientists: is glass a solid, or a very slow liquid?"
+   "context": "This card is about a real argument among scientists: is glass a solid, or a very slow liquid?",
+   "tier": "opt"
   }
  ],
  "agreed": [

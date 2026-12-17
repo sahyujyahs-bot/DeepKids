@@ -156,7 +156,8 @@
     "A tea trader sorts leaf pieces into grades by size, and the lines between grades are chosen by the trade."
    ],
    "art": "A ladder of ten foods with two pencil lines drawn at different heights, each line making a different pair of groups.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Moving the cut-off: who moves and who never does",
@@ -169,7 +170,8 @@
     "Five voters may put a rubber eraser in the soft group or the hard group, but all five put a steel katori in the hard group."
    ],
    "art": "A ladder of ten foods with a shaded band in the middle labelled foods that change group, and the foods at the two ends labelled never change.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Two numbers make a map",
@@ -182,7 +184,8 @@
     "A map of stars places each star by colour across and brightness up."
    ],
    "art": "A map with mass in grams along the bottom and heap height in millimetres up the side, with ten food dots labelled with their names.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Clumps and gaps: groups that show themselves",
@@ -195,7 +198,8 @@
     "Poha, light and flaky, may sit alone as an outlier."
    ],
    "art": "A map of ten food dots with three rings drawn around three clumps and one dot outside the rings marked alone.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Do the groups exist before we look for them?",
@@ -217,7 +221,8 @@
      "who": "Scientists who think most groups are made by us",
      "explanation": "Most groups depend on the numbers we pick and the lines we draw. A different question gives different groups. Nature has patterns, but the boxes are ours."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "The star map: Hertzsprung, Russell and the families of stars",
@@ -230,7 +235,8 @@
     "Sirius B is a white dwarf, hot and faint."
    ],
    "art": "A star map with colour across and brightness up, showing a diagonal band of dots, a clump of giants above it and a single white dwarf below it.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "The map of materials: families that appear by themselves",
@@ -243,7 +249,8 @@
     "Carbon-fibre materials sit in a place that is light and very stiff, where few older materials did."
    ],
    "art": "A materials chart with four clumps labelled metals, woods and foams, plastics and rubbers, and glass and ceramics, and an empty corner marked wanted.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Counting mistakes: two ways a sorter can be wrong",
@@ -256,7 +263,8 @@
     "A smoke alarm that rings for toast is a false alarm. One that stays silent in a fire has missed the fire."
    ],
    "art": "Two bowls: one for toor dal with a chana dal piece in it labelled wrongly let through, and a mixed heap with a toor dal piece in it labelled wrongly kept back.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The trade-off: no cut-off removes both mistakes",
@@ -269,7 +277,8 @@
     "A rice mill uses one machine for size, one for weight and one with a camera for colour."
    ],
    "art": "A seesaw labelled wrongly kept back on one end and wrongly let through on the other, with a hand moving a cut-off marker underneath.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Fast and careful: how sorters check their work",
@@ -282,7 +291,8 @@
     "A doctor may use a quick test first, and a slower, more exact test if the first one says maybe."
    ],
    "art": "A rice mill with three stages in a row: a rough sieve, a stone remover and a camera sorter, with rice getting cleaner at each stage.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Levels: lumping and splitting",
@@ -295,7 +305,8 @@
     "Plastic, then the plastic called PET, is a finer level than just plastic."
    ],
    "art": "A tree diagram of a spice shelf with spices at the top, then seeds powders and leaves, and then four jars of seeds below.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Sorting plastics: the number in the triangle",
@@ -308,7 +319,8 @@
     "A box marked 7 may hold many different kinds of plastic."
    ],
    "art": "The bottoms of four plastic things in a row, each with the triangle of arrows and a number, 1, 2, 5 and 7.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Sorting by computers: clumps in many numbers",
@@ -321,7 +333,8 @@
     "A sorter that works for most people can still make many more mistakes for some people."
    ],
    "art": "A computer screen showing a cloud of coloured dots in three clumps, with two clumps overlapping and one standing apart.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   }
  ],
  "agreed": [

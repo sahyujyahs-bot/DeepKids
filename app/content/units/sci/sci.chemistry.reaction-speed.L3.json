@@ -96,7 +96,8 @@
    ],
    "perspectives": [],
    "art": "Two panels: an ice cube melting into water, labelled 'same substance', and a dosa browning on a tava, labelled 'new substances'.",
-   "context": "This card is about what a chemical reaction is, so you can spot one."
+   "context": "This card is about what a chemical reaction is, so you can spot one.",
+   "tier": "req"
   },
   {
    "concept": "Fast and slow reactions",
@@ -110,7 +111,8 @@
    ],
    "perspectives": [],
    "art": "A long ribbon from left to right with pictures on it: a cracker, a sparkler, a dosa, a banana, a rusty gate and a green statue, with labels from 'a second' to 'years'.",
-   "context": "This card is about how reactions can take a second or many years."
+   "context": "This card is about how reactions can take a second or many years.",
+   "tier": "req"
   },
   {
    "concept": "Heat and small pieces",
@@ -124,7 +126,8 @@
    ],
    "perspectives": [],
    "art": "A zoomed-in picture of particles in a cold cup moving slowly with few bumps, and particles in a warm cup moving fast with many bumps marked by little stars.",
-   "context": "This card explains why warmth and small pieces make reactions faster."
+   "context": "This card explains why warmth and small pieces make reactions faster.",
+   "tier": "rec"
   },
   {
    "concept": "What a catalyst does",
@@ -138,7 +141,8 @@
    ],
    "perspectives": [],
    "art": "A cartoon of a catalase shape like a cupped hand holding a small peroxide particle, then the particle breaking in two, then the hand empty and ready again.",
-   "context": "This card explains what raw potato does to hydrogen peroxide in the Potato and the Peroxide test."
+   "context": "This card explains what raw potato does to hydrogen peroxide in the Potato and the Peroxide test.",
+   "tier": "rec"
   },
   {
    "concept": "Enzymes",
@@ -152,7 +156,8 @@
    ],
    "perspectives": [],
    "art": "A plant cell, a yeast cell and a human blood cell side by side, each with a little catalase shape inside breaking a peroxide particle.",
-   "context": "This card is about the catalysts that living beings make, and why they need them."
+   "context": "This card is about the catalysts that living beings make, and why they need them.",
+   "tier": "opt"
   },
   {
    "concept": "Catalysts made of RNA?",
@@ -174,7 +179,8 @@
     }
    ],
    "art": "A long wiggly RNA strand folded into a shape, holding two small pieces and joining them, in a dark early-Earth sea.",
-   "context": "This card is about an open question: what the first catalysts of life were."
+   "context": "This card is about an open question: what the first catalysts of life were.",
+   "tier": "opt"
   }
  ],
  "agreed": [

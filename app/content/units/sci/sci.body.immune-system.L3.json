@@ -162,7 +162,8 @@
    ],
    "perspectives": [],
    "art": "A fort with three rings: an outer wall labelled skin and tears, inner guards labelled white blood cells, and a library at the centre labelled memory.",
-   "context": "This card explains the main idea of the whole unit: what the immune system is."
+   "context": "This card explains the main idea of the whole unit: what the immune system is.",
+   "tier": "req"
   },
   {
    "concept": "Skin: the outer wall",
@@ -176,7 +177,8 @@
    ],
    "perspectives": [],
    "art": "A side view of skin like stacked roof tiles, with the top tiles flaking off and carrying germs away, and new tiles forming below.",
-   "context": "This card explains how your skin keeps germs out. It is the body's first wall."
+   "context": "This card explains how your skin keeps germs out. It is the body's first wall.",
+   "tier": "req"
   },
   {
    "concept": "Wet walls: tears, mucus, spit and stomach acid",
@@ -190,7 +192,8 @@
    ],
    "perspectives": [],
    "art": "A face with three labels: tears washing the eye, a sticky nose with tiny hairs, and spit in the mouth, with an arrow down to a bubbling stomach.",
-   "context": "This card explains the wet walls at your eyes, nose and mouth, which trap and kill germs."
+   "context": "This card explains the wet walls at your eyes, nose and mouth, which trap and kill germs.",
+   "tier": "opt"
   },
   {
    "concept": "White blood cells: the defenders inside",
@@ -204,7 +207,8 @@
    ],
    "perspectives": [],
    "art": "A blood vessel drawn like a road, with red cells like discs and one round white cell squeezing out through a gap in the wall towards a germ.",
-   "context": "This card explains white blood cells: the tiny cells in your blood that hunt and eat germs."
+   "context": "This card explains white blood cells: the tiny cells in your blood that hunt and eat germs.",
+   "tier": "req"
   },
   {
    "concept": "Red, warm, swollen and sore: inflammation",
@@ -218,7 +222,8 @@
    ],
    "perspectives": [],
    "art": "Four little pictures of a finger with a splinter: red, warm (wavy lines), swollen, and a small 'ouch' face.",
-   "context": "This card explains why a cut goes red, warm and puffy. It is a sign that your body is fighting there."
+   "context": "This card explains why a cut goes red, warm and puffy. It is a sign that your body is fighting there.",
+   "tier": "req"
   },
   {
    "concept": "Fever: the body turns up the heat",
@@ -232,7 +237,8 @@
    ],
    "perspectives": [],
    "art": "A brain with a dial like an iron's heat knob, turned from 37 to 38.5 degrees, and a shivering child pulling up a blanket.",
-   "context": "This card explains what a fever is and why it happens."
+   "context": "This card explains what a fever is and why it happens.",
+   "tier": "req"
   },
   {
    "concept": "When a fever needs a doctor",
@@ -246,7 +252,8 @@
    ],
    "perspectives": [],
    "art": "A simple card a parent could stick on the fridge: a thermometer, a water glass and a bed on one side, and a doctor's bag with the warning signs on the other.",
-   "context": "This card is for the family. It says what to do when someone has a fever, and when to call a doctor."
+   "context": "This card is for the family. It says what to do when someone has a fever, and when to call a doctor.",
+   "tier": "opt"
   },
   {
    "concept": "Should we bring a fever down?",
@@ -271,7 +278,8 @@
     }
    ],
    "art": "Two scales: on one side a child sleeping comfortably, on the other side a thermometer and germs, with a question mark between.",
-   "context": "This card is about a question doctors and scientists have argued over: is it good or bad to bring a fever down?"
+   "context": "This card is about a question doctors and scientists have argued over: is it good or bad to bring a fever down?",
+   "tier": "opt"
   },
   {
    "concept": "How does the body tell 'me' from 'not me'?",
@@ -297,7 +305,8 @@
     }
    ],
    "art": "A white blood cell at a crossroads: one road leads to the body's own cells with a green tick, another to a germ with a red cross, and a third to a bowl of rice with a question mark.",
-   "context": "This card is about a big question: how the immune system knows what belongs to you and what does not."
+   "context": "This card is about a big question: how the immune system knows what belongs to you and what does not.",
+   "tier": "rec"
   },
   {
    "concept": "Friendly microbes are part of the defence",
@@ -311,7 +320,8 @@
    ],
    "perspectives": [],
    "art": "A skin surface drawn like a crowded market of friendly microbes, with one germ looking for space and finding none.",
-   "context": "This card explains that friendly microbes on and in your body help keep germs away."
+   "context": "This card explains that friendly microbes on and in your body help keep germs away.",
+   "tier": "rec"
   },
   {
    "concept": "All living things defend themselves",
@@ -325,7 +335,8 @@
    ],
    "perspectives": [],
    "art": "A row: a leaf closing its tiny pores, a tree trunk with sticky gum, a single bacterium cutting a virus, and a lizard basking on a warm rock.",
-   "context": "This card shows that plants, insects, lizards and even bacteria defend themselves against germs, each in their own way."
+   "context": "This card shows that plants, insects, lizards and even bacteria defend themselves against germs, each in their own way.",
+   "tier": "opt"
   },
   {
    "concept": "Down to the molecules: shapes that fit",
@@ -338,7 +349,8 @@
    ],
    "perspectives": [],
    "art": "A big zoom: a white blood cell's surface with tiny lock shapes, and a germ's surface with matching key shapes clicking into one.",
-   "context": "This card zooms all the way in, to the tiny shapes that let white blood cells recognise germs."
+   "context": "This card zooms all the way in, to the tiny shapes that let white blood cells recognise germs.",
+   "tier": "opt"
   },
   {
    "concept": "Sleep, food, play and the immune system",
@@ -352,7 +364,8 @@
    ],
    "perspectives": [],
    "art": "A day in four small pictures: a child sleeping, eating a thali with many colours, running outside, and washing hands with soap.",
-   "context": "This card is about everyday habits that help the immune system do its job."
+   "context": "This card is about everyday habits that help the immune system do its job.",
+   "tier": "opt"
   },
   {
    "concept": "What nobody knows yet",
@@ -364,7 +377,8 @@
    ],
    "perspectives": [],
    "art": "A scientist at a microscope surrounded by floating question marks shaped like cells.",
-   "context": "This card lists some big questions about the immune system that scientists have not yet answered."
+   "context": "This card lists some big questions about the immune system that scientists have not yet answered.",
+   "tier": "opt"
   }
  ],
  "agreed": [

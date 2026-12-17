@@ -43,7 +43,8 @@
     }
    ],
    "art": "A plant in the centre with small arrows pointing in from icons all round: a sun, a moon, a downward arrow, a hand, wind lines, a water drop, a caterpillar.",
-   "context": "This card says what sensing and responding mean, and lists what plants are known to sense."
+   "context": "This card says what sensing and responding mean, and lists what plants are known to sense.",
+   "tier": "req"
   },
   {
    "concept": "Two ways to respond: by growing, and by quick movement",
@@ -58,7 +59,8 @@
    "perspectives": [],
    "one_view": "These two kinds of response are defined by how they are made, by growth or by water moving, and botanists agree on the difference.",
    "art": "Left: a seedling bending slowly with a clock showing hours. Right: a touch-me-not leaf folding with a clock showing one second.",
-   "context": "This card sorts plant responses into slow ones made by growing and quick ones made by moving water."
+   "context": "This card sorts plant responses into slow ones made by growing and quick ones made by moving water.",
+   "tier": "req"
   },
   {
    "concept": "The tip senses the light, and a part lower down does the bending",
@@ -72,7 +74,8 @@
    "perspectives": [],
    "one_view": "The experiment has been repeated in schools and laboratories for more than a century with the same result in grass seedlings. In other plants the sensing is spread further down the stem.",
    "art": "Four grass seedlings beside a lamp: one bare and bending, one with a dark cap on the tip and straight, one with a clear cap and bending, one with a dark collar round the base and bending.",
-   "context": "This card tells of the experiment that showed sensing and bending happen in different parts of a shoot."
+   "context": "This card tells of the experiment that showed sensing and bending happen in different parts of a shoot.",
+   "tier": "req"
   },
   {
    "concept": "Auxin: the messenger that makes the shady side grow faster",
@@ -94,7 +97,8 @@
     }
    ],
    "art": "A seedling shown in close-up, lit from the right, with many small dots (auxin) gathered on the left side and the cells there drawn longer.",
-   "context": "This card names the messenger that carries the tip's news of light down the shoot."
+   "context": "This card names the messenger that carries the tip's news of light down the shoot.",
+   "tier": "req"
   },
   {
    "concept": "Plants bend to blue light, and they have about a dozen kinds of light sensor",
@@ -108,7 +112,8 @@
    "perspectives": [],
    "one_view": "The sensors have been found, named and their genes read. The count of 'about a dozen' is for one well-studied plant.",
    "art": "A seedling between two lamps, a blue one on the left and a red one on the right, bending clearly towards the blue.",
-   "context": "This card shows that a plant senses different colours of light with different sensors, each for a different job."
+   "context": "This card shows that a plant senses different colours of light with different sensors, each for a different job.",
+   "tier": "rec"
   },
   {
    "concept": "A plant can tell that neighbours are near, before they cast any shade",
@@ -122,7 +127,8 @@
    "perspectives": [],
    "one_view": "The experiment and the sensor are well established. How to describe it, as foresight or as a built-in rule, belongs to the wider debate in the first card.",
    "art": "Two seedlings in full sun, one alone and short, the other beside a taller green plant and stretching upward, with wavy arrows of deep red light bouncing from the neighbour's leaf.",
-   "context": "This card shows how a plant uses the colour of light to sense other plants nearby."
+   "context": "This card shows how a plant uses the colour of light to sense other plants nearby.",
+   "tier": "rec"
   },
   {
    "concept": "Plants measure the length of the night",
@@ -137,7 +143,8 @@
    "perspectives": [],
    "one_view": "Night-length measuring has been shown in hundreds of species, and the signal protein has been identified.",
    "art": "A chrysanthemum plant beside a clock and a moon, with an arrow travelling from a leaf up to a bud at the tip.",
-   "context": "This card explains how a plant senses the season from the length of the night."
+   "context": "This card explains how a plant senses the season from the length of the night.",
+   "tier": "opt"
   },
   {
    "concept": "Plants keep time with a clock inside them",
@@ -152,7 +159,8 @@
    "perspectives": [],
    "one_view": "The inner clock is found in plants, animals, fungi and some bacteria, and its genes are known.",
    "art": "A touch-me-not inside a dark cupboard with the door ajar, leaves open, and a small clock on the shelf showing morning.",
-   "context": "This card shows that a plant's daily movements are run by a clock inside the plant."
+   "context": "This card shows that a plant's daily movements are run by a clock inside the plant.",
+   "tier": "opt"
   },
   {
    "concept": "Roots grow down and shoots grow up, even on a spinning wheel",
@@ -166,7 +174,8 @@
    "perspectives": [],
    "one_view": "Knight's result has been repeated many times and no other explanation fits it.",
    "art": "A water wheel with sprouting beans fixed round the rim, every root pointing outward and every shoot pointing in to the hub.",
-   "context": "This card shows that plants sense gravity, and how that was first proved."
+   "context": "This card shows that plants sense gravity, and how that was first proved.",
+   "tier": "req"
   },
   {
    "concept": "Tiny grains of starch fall inside root cells and mark which way is down",
@@ -188,7 +197,8 @@
     }
    ],
    "art": "A root tip magnified to show cells, each with a cluster of dark grains resting on the cell's lower side. A second, tilted root shows the grains resettled.",
-   "context": "This card explains how a root cell senses the direction of gravity."
+   "context": "This card explains how a root cell senses the direction of gravity.",
+   "tier": "req"
   },
   {
    "concept": "A root tip senses water, hard objects, salt and other roots",
@@ -210,7 +220,8 @@
     }
    ],
    "art": "A root growing down, bending sideways round a stone, then curving towards a patch of darker, wet soil.",
-   "context": "This card shows that roots sense several things besides gravity and balance them."
+   "context": "This card shows that roots sense several things besides gravity and balance them.",
+   "tier": "opt"
   },
   {
    "concept": "How a touch-me-not folds: water leaves a joint, and an electric signal spreads",
@@ -224,7 +235,8 @@
    "perspectives": [],
    "one_view": "The steps have been measured with fine electrodes and are agreed. Why the plant folds, and what the plant experiences, are separate questions.",
    "art": "A touch-me-not leaf with a magnified circle on the joint at its base, showing plump cells on top and shrunken cells below, and drops of water moving out.",
-   "context": "This card explains the mechanism of the touch-me-not's quick folding."
+   "context": "This card explains the mechanism of the touch-me-not's quick folding.",
+   "tier": "req"
   },
   {
    "concept": "A Venus flytrap counts touches",
@@ -246,7 +258,8 @@
     }
    ],
    "art": "An open Venus flytrap with a fly stepping on the hairs, and above it the numbers 1 and 2 with a small lightning mark at each.",
-   "context": "This card shows a plant that responds only to the second touch, and the electric pulse behind it."
+   "context": "This card shows a plant that responds only to the second touch, and the electric pulse behind it.",
+   "tier": "rec"
   },
   {
    "concept": "A tendril feels a stick and coils round it",
@@ -260,7 +273,8 @@
    "perspectives": [],
    "one_view": "Tendril coiling is easy to see and has been measured for 150 years. How a tendril tells a rub from a raindrop is only partly understood, and is in the open questions.",
    "art": "A bitter gourd vine with one tendril reaching in a circle, one just touching a stick, and one wound tightly with a spring-shaped coil behind it.",
-   "context": "This card shows a slow response to touch that lets climbing plants hold on."
+   "context": "This card shows a slow response to touch that lets climbing plants hold on.",
+   "tier": "opt"
   },
   {
    "concept": "When a leaf is bitten, a wave of signal crosses the whole plant",
@@ -274,7 +288,8 @@
    "perspectives": [],
    "one_view": "The films and measurements are published and have been repeated. What the plant experiences during the wave is a separate question, taken up in a later card.",
    "art": "A small rosette plant in the dark with a caterpillar on one leaf, and a glowing green wave spreading from the bite along the veins into the other leaves.",
-   "context": "This card shows how a plant senses damage and warns their own other leaves."
+   "context": "This card shows how a plant senses damage and warns their own other leaves.",
+   "tier": "opt"
   },
   {
    "concept": "Jagadish Chandra Bose asked whether plants respond as animals do",
@@ -288,7 +303,8 @@
    "perspectives": [],
    "one_view": "These are facts of his life from records of the time. Where an account is reported and not certain, the card says so.",
    "art": "A man in a laboratory in early 1900s Kolkata, beside a table of brass instruments and a potted touch-me-not, with a craftsman filing a small part at a bench.",
-   "context": "This card introduces J. C. Bose and the question that led him to build instruments for plants."
+   "context": "This card introduces J. C. Bose and the question that led him to build instruments for plants.",
+   "tier": "rec"
   },
   {
    "concept": "The crescograph made a plant's growth visible within seconds",
@@ -303,7 +319,8 @@
    "perspectives": [],
    "one_view": "The instrument survives at the Bose Institute in Kolkata and its working is not in dispute.",
    "art": "A plant with a thread from the shoot tip to a system of two fine levers, the second lever's point marking a dotted rising line on a dark glass plate.",
-   "context": "This card explains what the crescograph did and why it mattered."
+   "context": "This card explains what the crescograph did and why it mattered.",
+   "tier": "opt"
   },
   {
    "concept": "The resonant recorder timed a touch-me-not's response to a hundredth of a second",
@@ -317,7 +334,8 @@
    "perspectives": [],
    "one_view": "How the recorder works and what it measured are documented in his books of 1913 and later. What the measurements mean is argued in the next card.",
    "art": "A touch-me-not leaf linked by a thread to a vibrating wire pointer that taps a row of dots on to a sliding dark glass plate.",
-   "context": "This card explains how Bose recorded quick plant movements without disturbing them."
+   "context": "This card explains how Bose recorded quick plant movements without disturbing them.",
+   "tier": "opt"
   },
   {
    "concept": "Was Bose right? What held up, what did not, and what is still argued",
@@ -344,7 +362,8 @@
     }
    ],
    "art": "A lecture hall in 1901 with a man demonstrating an instrument attached to a plant, some listeners leaning in and others with arms folded.",
-   "context": "This card weighs how Bose's claims were received and how they look today."
+   "context": "This card weighs how Bose's claims were received and how they look today.",
+   "tier": "opt"
   },
   {
    "concept": "Do plants have something like nerves?",
@@ -370,7 +389,8 @@
     }
    ],
    "art": "Side by side, an outline of a person with nerves drawn in yellow and an outline of a plant with the sugar tubes drawn in yellow, with a small pulse mark travelling along each.",
-   "context": "This card gives the argument about whether a plant's signalling should be compared to a nervous system."
+   "context": "This card gives the argument about whether a plant's signalling should be compared to a nervous system.",
+   "tier": "opt"
   },
   {
    "concept": "Plants respond to some sounds, and make sounds too",
@@ -392,7 +412,8 @@
     }
    ],
    "art": "A drooping tomato plant in a box with a small microphone beside it, and short sharp sound marks coming from the stem.",
-   "context": "This card reports new and unsettled findings about plants and sound."
+   "context": "This card reports new and unsettled findings about plants and sound.",
+   "tier": "opt"
   },
   {
    "concept": "People use what plants sense: in farms, in space and in robots",
@@ -406,7 +427,8 @@
    "perspectives": [],
    "one_view": "These uses exist and work. The arguments about weedkillers are about safety and are not about how plants sense.",
    "art": "Three small scenes: a hand dipping a stem cutting into powder, lettuce under red and blue lamps inside a spacecraft, and a robot root tip bending round a stone in soil.",
-   "context": "This card shows how knowledge of plant senses is put to use."
+   "context": "This card shows how knowledge of plant senses is put to use.",
+   "tier": "opt"
   }
  ],
  "agreed": [

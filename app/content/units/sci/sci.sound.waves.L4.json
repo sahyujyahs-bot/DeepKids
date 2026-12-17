@@ -144,7 +144,8 @@
     "The mains electricity in an Indian home swings back and forth 50 times each second, a frequency of 50 hertz."
    ],
    "perspectives": [],
-   "art": "Three rows of tick marks: a slow row for a clock, a medium row for a heart, and a very fast row for a hummingbird, each with a hertz label."
+   "art": "Three rows of tick marks: a slow row for a clock, a medium row for a heart, and a very fast row for a hummingbird, each with a hertz label.",
+   "tier": "req"
   },
   {
    "concept": "Period: the time for one swing",
@@ -158,7 +159,8 @@
     "A sea wave that arrives every 8 seconds has a period of 8 seconds, so less than one wave arrives each second."
    ],
    "perspectives": [],
-   "art": "A pendulum with a stopwatch showing 2 seconds beside a ruler of one-second slots with only half a swing in the slot."
+   "art": "A pendulum with a stopwatch showing 2 seconds beside a ruler of one-second slots with only half a swing in the slot.",
+   "tier": "req"
   },
   {
    "concept": "What sets the beat of a pendulum",
@@ -172,7 +174,8 @@
     "A child on a swing takes the same time for each swing whether her friend pushes gently or hard, as long as the ropes stay the same length."
    ],
    "perspectives": [],
-   "art": "A long pendulum with a slow beat label and a short pendulum with a fast beat label, plus a heavy washer and a light paper clip on equal threads swinging together."
+   "art": "A long pendulum with a slow beat label and a short pendulum with a fast beat label, plus a heavy washer and a light paper clip on equal threads swinging together.",
+   "tier": "opt"
   },
   {
    "concept": "The source sets how often, and the material sets how fast",
@@ -186,7 +189,8 @@
     "A Mexican wave in a crowd moves at the speed of the people in it, however fast the first person stands up."
    ],
    "perspectives": [],
-   "art": "A hand at the left end of a tray making two crests every second, with an arrow marked speed set by the water along the tray."
+   "art": "A hand at the left end of a tray making two crests every second, with an arrow marked speed set by the water along the tray.",
+   "tier": "req"
   },
   {
    "concept": "Wavelength comes from speed and frequency",
@@ -200,7 +204,8 @@
     "Ripples that travel 30 centimetres each second and are made 3 times each second are 10 centimetres apart."
    ],
    "perspectives": [],
-   "art": "Three rows of ripple crests drawn at 1, 2 and 4 taps per second with the gaps labelled 30, 15 and 7.5 centimetres."
+   "art": "Three rows of ripple crests drawn at 1, 2 and 4 taps per second with the gaps labelled 30, 15 and 7.5 centimetres.",
+   "tier": "req"
   },
   {
    "concept": "Amplitude, energy and why ripples fade",
@@ -214,7 +219,8 @@
     "A loud sound has a bigger amplitude than a soft sound of the same pitch."
    ],
    "perspectives": [],
-   "art": "A ring of ripples from a marble with the near ring tall and the far ring low, and arrows showing the energy spreading over a wider circle."
+   "art": "A ring of ripples from a marble with the near ring tall and the far ring low, and arrows showing the energy spreading over a wider circle.",
+   "tier": "rec"
   },
   {
    "concept": "Push waves and shake waves",
@@ -228,7 +234,8 @@
     "An earthquake sends P waves, which push, and S waves, which shake. Only the P waves go through the liquid outer core."
    ],
    "perspectives": [],
-   "art": "A spring toy drawn twice: once with a squeeze running along it, once with a sideways bump, with arrows for the way the wave goes and the way the coils move."
+   "art": "A spring toy drawn twice: once with a squeeze running along it, once with a sideways bump, with arrows for the way the wave goes and the way the coils move.",
+   "tier": "opt"
   },
   {
    "concept": "Light and radio are waves too, and wavelength decides the kind",
@@ -242,7 +249,8 @@
     "An FM radio station at 100 megahertz sends waves about 3 metres long."
    ],
    "perspectives": [],
-   "art": "A long number line of wavelengths from radio towers on the left, through a Wi-Fi box and a rainbow, to a tiny wave on the right, with labels from metres to nanometres."
+   "art": "A long number line of wavelengths from radio towers on the left, through a Wi-Fi box and a rainbow, to a tiny wave on the right, with labels from metres to nanometres.",
+   "tier": "rec"
   },
   {
    "concept": "Ripples in space itself: gravitational waves",
@@ -256,7 +264,8 @@
     "Played through a speaker, a gravitational wave signal sounds like a short chirp."
    ],
    "perspectives": [],
-   "art": "Two black holes spiralling together with rings spreading out in a grid of space, and a pair of long tunnels labelled detector at the edge of the picture."
+   "art": "Two black holes spiralling together with rings spreading out in a grid of space, and a pair of long tunnels labelled detector at the edge of the picture.",
+   "tier": "opt"
   },
   {
    "concept": "A steady beat from the sky: pulsars",
@@ -270,7 +279,8 @@
     "Some pulsars keep time so well that astronomers use them as clocks in space."
    ],
    "perspectives": [],
-   "art": "A pulsar star with two beams sweeping through space and a graph of regular pulses beneath it."
+   "art": "A pulsar star with two beams sweeping through space and a graph of regular pulses beneath it.",
+   "tier": "opt"
   },
   {
    "concept": "Living beings and their beats",
@@ -284,7 +294,8 @@
     "A cricket chirps faster on a warm evening and slower on a cool one."
    ],
    "perspectives": [],
-   "art": "A bee, a mosquito, a cricket and an elephant, each with a small wave line and a number of beats each second."
+   "art": "A bee, a mosquito, a cricket and an elephant, each with a small wave line and a number of beats each second.",
+   "tier": "opt"
   },
   {
    "concept": "Is the beat in the thing, or in the counting?",
@@ -305,7 +316,8 @@
      "explanation": "Numbers like frequency are tools for predicting what we will see. They are useful, but we should not say nature itself holds them."
     }
    ],
-   "art": "A pendulum with a number 2 floating over it, and two children, one pointing at the pendulum and one pointing at the clock."
+   "art": "A pendulum with a number 2 floating over it, and two children, one pointing at the pendulum and one pointing at the clock.",
+   "tier": "opt"
   }
  ],
  "agreed": [

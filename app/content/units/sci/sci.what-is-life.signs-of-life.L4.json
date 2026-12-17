@@ -137,7 +137,8 @@
     "NASA's definition is another working definition, written for the search for life on other worlds."
    ],
    "art": "A notebook page with a rule written at the top, a hard case drawn beside it, and an arrow showing the rule being rewritten.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Why one sign of life is never enough: fire",
@@ -150,7 +151,8 @@
     "A flame can light a second wick, but the second flame is only the same burning in a new place. No instructions are passed on."
    ],
    "art": "A candle flame with arrows for wax gas and air going in, and heat, light and smoke going out.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Crystals grow by adding more of the same. Living things grow by turning other things into themselves",
@@ -163,7 +165,8 @@
     "You turn rice, dal and curd into muscle, blood and bone."
    ],
    "art": "A salt crystal getting bigger by adding tiny cubes on the outside, beside a bean sprout with arrows showing water, air and sugar turning into root and leaf.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Staying different: a living body works to stay unlike its surroundings",
@@ -176,7 +179,8 @@
     "A dead leaf, a dead insect and a cold cup of tea all end up at room temperature."
    ],
    "art": "Two lines on a graph: a warm cup of water falling to room temperature, and a child's body temperature staying level.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The skin of a cell: why heat makes a living beetroot bleed",
@@ -189,7 +193,8 @@
     "Each bacterium in curd has a skin around her that keeps her chemicals inside."
    ],
    "art": "Two beetroot cells drawn side by side. The left one has a whole skin and red dots inside. The right one has a torn skin and red dots leaking out.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Living things that fail the tests: mules, worker bees and dry seeds",
@@ -202,7 +207,8 @@
     "A dormant seed does not move or eat, and yet sprouts when water arrives."
    ],
    "art": "A mule pulling a cart, a worker bee on a flower and a dry seed, each with a small egg symbol crossed out or sleeping.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Seeds and animals that wait: how long can life pause?",
@@ -215,7 +221,8 @@
     "Seed banks keep seeds dry and cold for many years."
    ],
    "art": "A date palm seed in a museum drawer, a seedling in a pot, and a calendar page showing 2,000 years between them.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Scientists' working definitions of life",
@@ -240,7 +247,8 @@
      "who": "Carol Cleland, an American philosopher of science",
      "explanation": "It is too early to write a definition. People used 'water' for thousands of years before anyone knew it was H2O. We will define life well only after we find a theory of life, perhaps by finding a second kind of life that did not start on Earth."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "Viruses: alive, not alive, or something in between?",
@@ -265,7 +273,8 @@
      "who": "Scientists who say 'alive' is the wrong question",
      "explanation": "Life is not a switch with two settings. A virus shows some of the traits of life and not others, and it is more useful to say which ones."
     }
-   ]
+   ],
+   "tier": "rec"
   },
   {
    "concept": "Could life be made of other things, and could we make it?",
@@ -277,7 +286,8 @@
     "A space probe has to decide which tests to use before it lands."
    ],
    "art": "A lab flask with a tiny cell inside it, and beside it a computer grid with a glider pattern moving across.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Why the line is hard to draw",
@@ -298,7 +308,8 @@
      "who": "Many biologists",
      "explanation": "There is a real line. A thing is alive if it is made of cells, or of something like cells, and its kind evolves by Darwin's rules. The edge cases are rare and can be handled one by one."
     }
-   ]
+   ],
+   "tier": "opt"
   }
  ],
  "agreed": [

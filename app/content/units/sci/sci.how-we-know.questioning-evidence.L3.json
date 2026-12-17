@@ -90,7 +90,8 @@
    ],
    "perspectives": [],
    "art": "A speech bubble saying 'Our flat has 7 windows', and a girl walking from window to window with a tally on paper.",
-   "context": "This card says what a claim is and what evidence is."
+   "context": "This card says what a claim is and what evidence is.",
+   "tier": "req"
   },
   {
    "concept": "Being sure is not the same as being right",
@@ -104,7 +105,8 @@
    ],
    "perspectives": [],
    "art": "A boy drawing a clock from memory with numbers in the wrong places, beside the real clock on the wall.",
-   "context": "In the Sure or Right? test, you asked your family about things at home and then checked their answers. This card explains what the test showed: feeling sure does not make an answer right."
+   "context": "In the Sure or Right? test, you asked your family about things at home and then checked their answers. This card explains what the test showed: feeling sure does not make an answer right.",
+   "tier": "opt"
   },
   {
    "concept": "Says who? Where a claim comes from",
@@ -118,7 +120,8 @@
    ],
    "perspectives": [],
    "art": "A chain of people passing a message from phone to phone, with the words in the speech bubbles changing along the way.",
-   "context": "This card is about the first of the three questions: says who?"
+   "context": "This card is about the first of the three questions: says who?",
+   "tier": "req"
   },
   {
    "concept": "How do they know? Checked, or only sounds true",
@@ -137,7 +140,8 @@
     }
    ],
    "art": "Two boxes side by side: one labelled 'Checked' with a magnifying glass and a ruler, one labelled 'Only sounds true' with a cloud of speech bubbles.",
-   "context": "This card is about the second question: how do they know?"
+   "context": "This card is about the second question: how do they know?",
+   "tier": "req"
   },
   {
    "concept": "Who is missing? Evidence that leaves things out",
@@ -151,7 +155,8 @@
    ],
    "perspectives": [],
    "art": "A crash-test dummy the size of a man sitting in a car seat, with a smaller dummy waiting outside the car.",
-   "context": "This card is about the third question: who is missing?"
+   "context": "This card is about the third question: who is missing?",
+   "tier": "rec"
   },
   {
    "concept": "Why we remember the hits and forget the misses",
@@ -165,7 +170,8 @@
    ],
    "perspectives": [],
    "art": "A tally chart on a fridge door with two rows, 'Crow cawed, guest came' and 'Crow cawed, no guest', the second row much longer.",
-   "context": "This card explains why some sayings feel true even when they are not."
+   "context": "This card explains why some sayings feel true even when they are not.",
+   "tier": "opt"
   },
   {
    "concept": "What makes a claim scientific?",
@@ -190,7 +196,8 @@
     }
    ],
    "art": "Three people at a table arguing politely over a notebook with a tally chart in it.",
-   "context": "This card is about a question thinkers still argue over: what makes something science?"
+   "context": "This card is about a question thinkers still argue over: what makes something science?",
+   "tier": "rec"
   },
   {
    "concept": "We cannot check everything ourselves",
@@ -202,7 +209,8 @@
    ],
    "perspectives": [],
    "art": "A girl reading a railway timetable at a station in Chennai while a train pulls in on time.",
-   "context": "This card says why asking 'says who?' does not mean trusting nobody."
+   "context": "This card says why asking 'says who?' does not mean trusting nobody.",
+   "tier": "opt"
   }
  ],
  "agreed": [

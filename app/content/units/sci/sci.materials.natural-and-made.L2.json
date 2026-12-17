@@ -101,7 +101,8 @@
     "Clay, sand, stone and salt come from the ground."
    ],
    "perspectives": [],
-   "art": "Three groups: a tree and a cotton plant, a sheep and a silkworm cocoon, and a heap of clay and sand."
+   "art": "Three groups: a tree and a cotton plant, a sheep and a silkworm cocoon, and a heap of clay and sand.",
+   "tier": "req"
   },
   {
    "concept": "Made materials",
@@ -116,7 +117,8 @@
     "Clay becomes brick when it is baked."
    ],
    "perspectives": [],
-   "art": "Four arrows: sand to a bottle, a tree to a notebook, an oil drop to a bucket, a lump of clay to a brick."
+   "art": "Four arrows: sand to a bottle, a tree to a notebook, an oil drop to a bucket, a lump of clay to a brick.",
+   "tier": "req"
   },
   {
    "concept": "How glass is made from sand",
@@ -130,7 +132,8 @@
     "Crushed glass looks white, like sugar, because it has many edges again."
    ],
    "perspectives": [],
-   "art": "Three pictures: a heap of sand, a glowing orange blob of melted glass on a rod, and a clear glass bottle."
+   "art": "Three pictures: a heap of sand, a glowing orange blob of melted glass on a rod, and a clear glass bottle.",
+   "tier": "rec"
   },
   {
    "concept": "How paper is made from plants",
@@ -144,7 +147,8 @@
     "Old paper can be mashed in water and made into new paper."
    ],
    "perspectives": [],
-   "art": "A tree trunk, then a tub of soft grey pulp, then a sheet of wet pulp on a screen, then a stack of paper."
+   "art": "A tree trunk, then a tub of soft grey pulp, then a sheet of wet pulp on a screen, then a stack of paper.",
+   "tier": "rec"
   },
   {
    "concept": "How plastic is made from oil",
@@ -158,7 +162,8 @@
     "In a soil cup test, a plastic bag usually looks the same after two weeks."
    ],
    "perspectives": [],
-   "art": "A drop of black oil deep under the ground, then a factory, then a plastic bucket and a bottle."
+   "art": "A drop of black oil deep under the ground, then a factory, then a plastic bucket and a bottle.",
+   "tier": "opt"
   },
   {
    "concept": "Where is the line between natural and made?",
@@ -188,7 +193,8 @@
      "explanation": "The question that matters most is whether the material can break down and go back into the soil. Banana leaves can. Most plastic cannot, for a very long time."
     }
    ],
-   "art": "A cotton shirt, a paper wasp nest and a bird's nest, with a question mark over each."
+   "art": "A cotton shirt, a paper wasp nest and a bird's nest, with a question mark over each.",
+   "tier": "opt"
   }
  ],
  "agreed": [

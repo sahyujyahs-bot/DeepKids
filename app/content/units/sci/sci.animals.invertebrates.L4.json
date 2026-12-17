@@ -109,7 +109,8 @@
     "The smell of a cooking tadka reaches the next room quickly only because moving air carries it. In still air it would take far longer."
    ],
    "art": "A row of coloured dots that start on the left and spread to the right, with a small distance marked 1 and a double distance marked 4.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Bigger bodies have less outside for the inside they hold",
@@ -123,7 +124,8 @@
     "A baby elephant and a mouse breathe the same air, but only the elephant needs big lungs folded into her chest."
    ],
    "art": "A 1 centimetre cube and a 2 centimetre cube side by side, with the number of outside faces and the amount of inside written on each.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Skin breathing: thin, wet and everywhere",
@@ -137,7 +139,8 @@
     "A jellyfish is almost all water, with only thin layers of living cells, so oxygen reaches every cell."
    ],
    "art": "A cross-section of an earthworm's skin with a wet film on top, oxygen dots drifting in, and a small blood vessel just below.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Gills: moving water over a feathery surface",
@@ -151,7 +154,8 @@
     "A young dragonfly in a pond has gills inside her tail end and squirts water in and out."
    ],
    "art": "A mud crab with the side of her shell lifted, showing feathery gills, with arrows for water flowing in at her legs and out near her mouth.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Air tubes: the insect's way of reaching every cell",
@@ -165,7 +169,8 @@
     "A diving beetle carries a bubble of air under her wing covers, and her air tubes open into it."
    ],
    "art": "An ant cut open to show white tubes branching from small side holes to the head, legs and tummy.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Book lungs and lung sacs",
@@ -179,7 +184,8 @@
     "A coconut crab breathes air, though her cousins in the sea breathe water."
    ],
    "art": "A spider's belly cut open to show two stacks of thin plates like pages of a book.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Open blood and closed blood",
@@ -193,7 +199,8 @@
     "An earthworm's red blood stays inside tubes all the way round."
    ],
    "art": "Two diagrams side by side: red liquid running in closed loops in an earthworm, and pale liquid soaking round the organs of a grasshopper.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Why there are no giant insects today",
@@ -219,7 +226,8 @@
      "who": "The body idea",
      "explanation": "Insects must shed their hard outer skin to grow. A very big insect would be very heavy while soft and weak. Tubes, weight and moulting may all limit size together."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "Why earthworms come up when it rains",
@@ -245,7 +253,8 @@
      "who": "The drum idea",
      "explanation": "The patter of rain may feel like a mole digging, and moles eat worms. Some worms are known to leave the soil when it shakes, so rain may feel like danger."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "Where the oxygen comes from, and where it goes",
@@ -259,7 +268,8 @@
     "The oxygen in a village pond in the morning was made by pond plants and algae the day before."
    ],
    "art": "A green plant in sunlight on the left, a crab under water on the right, and blue dots drifting from the plant to the crab.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   }
  ],
  "agreed": [

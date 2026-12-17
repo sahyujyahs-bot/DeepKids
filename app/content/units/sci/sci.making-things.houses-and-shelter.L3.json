@@ -132,7 +132,8 @@
    ],
    "perspectives": [],
    "art": "A baya weaver nest hanging from a thin branch over a pond, with a long entrance tube at the bottom.",
-   "context": "This card says what a shelter is for, and shows that birds and ants build shelters too."
+   "context": "This card says what a shelter is for, and shows that birds and ants build shelters too.",
+   "tier": "req"
   },
   {
    "concept": "Why a triangle keeps its shape",
@@ -146,7 +147,8 @@
    ],
    "perspectives": [],
    "art": "Three card frames side by side: a square leaning into a diamond, a square with one diagonal strip staying square, and a triangle staying the same.",
-   "context": "This card explains what you saw in the Push Test: why the square leaned and the triangle did not."
+   "context": "This card explains what you saw in the Push Test: why the square leaned and the triangle did not.",
+   "tier": "req"
   },
   {
    "concept": "Houses are built from what is near",
@@ -163,7 +165,8 @@
    ],
    "perspectives": [],
    "art": "A map of India with five small houses drawn on it: Kerala, Assam, Ladakh, the Nilgiris and Kutch.",
-   "context": "This card is about why homes in different parts of India look so different."
+   "context": "This card is about why homes in different parts of India look so different.",
+   "tier": "opt"
   },
   {
    "concept": "Roofs and rain",
@@ -177,7 +180,8 @@
    ],
    "perspectives": [],
    "art": "A side view of roof tiles overlapping, upper over lower, with blue arrows of rain running from tile to tile and off the edge.",
-   "context": "This card explains what the Rain on the Roof test and the tile test show: why roofs slope, and which way tiles must overlap."
+   "context": "This card explains what the Rain on the Roof test and the tile test show: why roofs slope, and which way tiles must overlap.",
+   "tier": "opt"
   },
   {
    "concept": "Wind and earthquakes push sideways",
@@ -191,7 +195,8 @@
    ],
    "perspectives": [],
    "art": "A small model house on a tray being shaken, with sideways arrows, and a diagonal brace inside its walls.",
-   "context": "This card explains why sideways pushes from wind and earthquakes are the hardest for a house."
+   "context": "This card explains why sideways pushes from wind and earthquakes are the hardest for a house.",
+   "tier": "rec"
   },
   {
    "concept": "New designs: less material, more comfort",
@@ -219,7 +224,8 @@
     }
    ],
    "art": "A brick wall with a pattern of gaps letting sunlight and breeze through into a cool room.",
-   "context": "This card is about new designs for homes, and a real argument about which materials are best."
+   "context": "This card is about new designs for homes, and a real argument about which materials are best.",
+   "tier": "opt"
   },
   {
    "concept": "Safety rules when building and at home",
@@ -233,7 +239,8 @@
    ],
    "perspectives": [],
    "art": "A woman builder on a site wearing a yellow helmet, strong boots and a bright orange jacket, carrying bricks.",
-   "context": "This card lists the main safety rules for building, and why each one matters."
+   "context": "This card lists the main safety rules for building, and why each one matters.",
+   "tier": "opt"
   }
  ],
  "agreed": [

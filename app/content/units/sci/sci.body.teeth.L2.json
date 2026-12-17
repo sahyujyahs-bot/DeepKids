@@ -138,7 +138,8 @@
     "Wisdom teeth are the last molars. They may come in at about 17 to 25 years old, or never."
    ],
    "perspectives": [],
-   "art": "A row of four mouths: a baby with no teeth, a child of 3 with 20 small teeth, a child of 7 with a gap and a big new tooth, and a grown-up with 32 teeth."
+   "art": "A row of four mouths: a baby with no teeth, a child of 3 with 20 small teeth, a child of 7 with a gap and a big new tooth, and a grown-up with 32 teeth.",
+   "tier": "req"
   },
   {
    "concept": "How a milk tooth falls out",
@@ -151,7 +152,8 @@
     "Sometimes the adult tooth comes up behind the milk tooth instead of under it. Then a child has two rows for a while, and a dentist may help the milk tooth come out."
    ],
    "perspectives": [],
-   "art": "A drawing of a jaw cut open from the side: a small milk tooth on top with a short, worn-away root, and a big adult tooth growing just under it."
+   "art": "A drawing of a jaw cut open from the side: a small milk tooth on top with a short, worn-away root, and a big adult tooth growing just under it.",
+   "tier": "req"
   },
   {
    "concept": "Four kinds of teeth, four jobs",
@@ -165,7 +167,8 @@
     "When you grind roasted chana, you use your molars. A grown-up uses premolars too."
    ],
    "perspectives": [],
-   "art": "A big friendly drawing of a mouth with the incisors blue, canines yellow, premolars orange and molars green, and a small arrow showing food moving from front to back."
+   "art": "A big friendly drawing of a mouth with the incisors blue, canines yellow, premolars orange and molars green, and a small arrow showing food moving from front to back.",
+   "tier": "req"
   },
   {
    "concept": "Inside a tooth",
@@ -178,7 +181,8 @@
     "A chipped front tooth stays chipped, because enamel does not grow back."
    ],
    "perspectives": [],
-   "art": "A large tooth cut in half from top to bottom, showing white enamel, yellow dentine, pink pulp and two roots inside the jaw bone under the gum."
+   "art": "A large tooth cut in half from top to bottom, showing white enamel, yellow dentine, pink pulp and two roots inside the jaw bone under the gum.",
+   "tier": "rec"
   },
   {
    "concept": "What wears teeth away: acid",
@@ -192,7 +196,8 @@
     "Nobody leaves a tooth in vinegar for a whole day. But think about sipping something sour every hour. Each sip puts acid on your teeth again. Each time, the acid can wear away a tiny bit."
    ],
    "perspectives": [],
-   "art": "A zoom picture: a piece of eggshell in vinegar with bubbles rising, beside a tooth with a thin worn patch on its enamel."
+   "art": "A zoom picture: a piece of eggshell in vinegar with bubbles rising, beside a tooth with a thin worn patch on its enamel.",
+   "tier": "rec"
   },
   {
    "concept": "Where acid in the mouth comes from",
@@ -214,7 +219,8 @@
      "explanation": "Bacteria do sense the world. They detect sugar and other chemicals, signal to each other, and change what they do together when there are many of them."
     }
    ],
-   "art": "A tooth with a thin layer of plaque, and a zoom circle showing tiny bacteria gathered round grains of sugar, with small acid drops around them."
+   "art": "A tooth with a thin layer of plaque, and a zoom circle showing tiny bacteria gathered round grains of sugar, with small acid drops around them.",
+   "tier": "opt"
   },
   {
    "concept": "How teeth are looked after",
@@ -229,7 +235,8 @@
     "A dentist checks teeth and can fill a small cavity before it grows."
    ],
    "perspectives": [],
-   "art": "Three small helpers drawn as pictures: a drop of saliva, a pea-sized blob of toothpaste on a soft brush, and a glass of water, all around a happy tooth."
+   "art": "Three small helpers drawn as pictures: a drop of saliva, a pea-sized blob of toothpaste on a soft brush, and a glass of water, all around a happy tooth.",
+   "tier": "opt"
   },
   {
    "concept": "Too much fluoride",
@@ -242,7 +249,8 @@
     "Some villages with high-fluoride water now get treated water from pipes."
    ],
    "perspectives": [],
-   "art": "Two smiles side by side: one with plain white teeth, and one with small brown spots on the front teeth, with a borewell pump in the background."
+   "art": "Two smiles side by side: one with plain white teeth, and one with small brown spots on the front teeth, with a borewell pump in the background.",
+   "tier": "opt"
   },
   {
    "concept": "Why humans get only two sets",
@@ -264,7 +272,8 @@
      "explanation": "They point out that the jaw seems to keep some of the signals for making new teeth. They are testing whether those signals can be switched on again."
     }
    ],
-   "art": "A shark with rows of teeth, a crocodile, an elephant showing a big flat molar, and a child with a gap-toothed smile, all side by side."
+   "art": "A shark with rows of teeth, a crocodile, an elephant showing a big flat molar, and a child with a gap-toothed smile, all side by side.",
+   "tier": "opt"
   }
  ],
  "agreed": [

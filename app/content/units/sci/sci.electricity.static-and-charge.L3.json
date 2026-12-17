@@ -133,7 +133,8 @@
    ],
    "perspectives": [],
    "art": "A balloon with a zoomed-in circle showing atoms, each with a plus centre and minus electrons, and a label 'plus and minus in balance'.",
-   "context": "This card is about the charge hidden inside everything, and why most things show no sign of it."
+   "context": "This card is about the charge hidden inside everything, and why most things show no sign of it.",
+   "tier": "req"
   },
   {
    "concept": "Rubbing moves electrons",
@@ -147,7 +148,8 @@
    ],
    "perspectives": [],
    "art": "A balloon being rubbed on hair, with a zoomed-in circle showing tiny minus dots moving from a hair onto the balloon's surface.",
-   "context": "What actually happens when you rub a balloon on your hair? This card explains."
+   "context": "What actually happens when you rub a balloon on your hair? This card explains.",
+   "tier": "req"
   },
   {
    "concept": "Opposite charges attract, the same charges repel",
@@ -161,7 +163,8 @@
    ],
    "perspectives": [],
    "art": "A child's hair standing up towards a balloon, with plus signs on the hairs, minus signs on the balloon, and small arrows between the hairs pointing apart.",
-   "context": "Why does hair rise to a balloon, and why do the hairs spread apart? This card explains the rule for charges."
+   "context": "Why does hair rise to a balloon, and why do the hairs spread apart? This card explains the rule for charges.",
+   "tier": "req"
   },
   {
    "concept": "Why a charged balloon attracts things with no charge",
@@ -175,7 +178,8 @@
    ],
    "perspectives": [],
    "art": "A paper bit under a balloon, with plus signs crowded on the top of the paper nearest the balloon, minus signs on its bottom, and an arrow pointing up.",
-   "context": "A paper bit has no charge, but it still jumps to a rubbed balloon. This card explains why."
+   "context": "A paper bit has no charge, but it still jumps to a rubbed balloon. This card explains why.",
+   "tier": "req"
   },
   {
    "concept": "Why static fails on a damp day",
@@ -189,7 +193,8 @@
    ],
    "perspectives": [],
    "art": "Two balloons side by side: one on a dry day with many paper bits clinging, one on a rainy day with water drops on the window and no paper bits.",
-   "context": "Why do balloon tricks work some days and not others? This card explains what water in the air does to static charge."
+   "context": "Why do balloon tricks work some days and not others? This card explains what water in the air does to static charge.",
+   "tier": "opt"
   },
   {
    "concept": "Sparks and static shocks",
@@ -203,7 +208,8 @@
    ],
    "perspectives": [],
    "art": "A dark room with a child pulling a sweater over their head, and tiny blue sparks along the sweater.",
-   "context": "Where do the crackles and tiny sparks of static come from? This card explains."
+   "context": "Where do the crackles and tiny sparks of static come from? This card explains.",
+   "tier": "rec"
   },
   {
    "concept": "How a storm cloud gets its charge",
@@ -226,7 +232,8 @@
     }
    ],
    "art": "A tall storm cloud cut open, with small ice crystals marked plus rising to the top and bigger hail bits marked minus near the bottom, and a lightning bolt below.",
-   "context": "How does a cloud, made of water and ice, get enough charge to make lightning? This card explains, and says what is still being studied."
+   "context": "How does a cloud, made of water and ice, get enough charge to make lightning? This card explains, and says what is still being studied.",
+   "tier": "opt"
   },
   {
    "concept": "Lightning and thunder",
@@ -240,7 +247,8 @@
    ],
    "perspectives": [],
    "art": "A lightning bolt from a cloud to a hilltop, with a zoomed-in circle showing glowing hot air spreading outwards.",
-   "context": "What is the flash, and what is the bang? This card explains lightning and thunder."
+   "context": "What is the flash, and what is the bang? This card explains lightning and thunder.",
+   "tier": "rec"
   },
   {
    "concept": "Staying safe from lightning",
@@ -254,7 +262,8 @@
    ],
    "perspectives": [],
    "art": "A family hurrying in from a terrace as a storm cloud gathers, and a red cross over a person standing under a lone tree in a field.",
-   "context": "This card gives the rules for staying safe in a thunderstorm, and the reason for each one."
+   "context": "This card gives the rules for staying safe in a thunderstorm, and the reason for each one.",
+   "tier": "opt"
   },
   {
    "concept": "Electric fields and living things",
@@ -268,7 +277,8 @@
    ],
    "perspectives": [],
    "art": "A fuzzy bumblebee hovering by a flower, with faint lines around the flower and tiny pollen grains jumping up to the bee's hairs.",
-   "context": "Static charge is not only in balloons and clouds. This card is about animals who use electric fields to find food and to travel."
+   "context": "Static charge is not only in balloons and clouds. This card is about animals who use electric fields to find food and to travel.",
+   "tier": "opt"
   }
  ],
  "agreed": [

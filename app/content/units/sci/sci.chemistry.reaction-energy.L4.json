@@ -42,7 +42,8 @@
     }
    ],
    "art": "One hand touching a steel tumbler and the other a folded towel, with a thermometer beside each reading the same number.",
-   "context": "This card separates what skin feels from what a thermometer measures, which matters for every test in this lesson."
+   "context": "This card separates what skin feels from what a thermometer measures, which matters for every test in this lesson.",
+   "tier": "req"
   },
   {
    "concept": "What temperature measures",
@@ -56,7 +57,8 @@
    "perspectives": [],
    "one_view": "That temperature measures the motion of particles was established in the 1800s and has been confirmed in many ways since.",
    "art": "Two tumblers seen close up, one hot with fast-moving dots and long motion lines and one cold with slow dots, each with a drop of ink spreading by a different amount.",
-   "context": "This card says what temperature measures underneath: how fast the tiny particles of a thing are moving."
+   "context": "This card says what temperature measures underneath: how fast the tiny particles of a thing are moving.",
+   "tier": "req"
   },
   {
    "concept": "Heat moves from hot to cool",
@@ -78,7 +80,8 @@
     }
    ],
    "art": "A hot spoon in cool water, with small arrows of energy going from the spoon into the water, and a second picture where both are the same colour and the arrows have stopped.",
-   "context": "This card says what heat is and which way it moves: from hotter to cooler, and never the other way without help."
+   "context": "This card says what heat is and which way it moves: from hotter to cooler, and never the other way without help.",
+   "tier": "req"
   },
   {
    "concept": "Heat is not temperature",
@@ -92,7 +95,8 @@
    "perspectives": [],
    "one_view": "Joseph Black in Scotland first separated the two ideas clearly in the 1760s, and every measurement since has kept them separate.",
    "art": "A small cup marked 70 degrees and a large bucket marked 40 degrees on a pair of scales labelled 'heat energy', with the bucket's side far lower.",
-   "context": "This card separates heat from temperature, so that 'how hot' and 'how much heat' are never mixed up later."
+   "context": "This card separates heat from temperature, so that 'how hot' and 'how much heat' are never mixed up later.",
+   "tier": "req"
   },
   {
    "concept": "Heat from chemical reactions",
@@ -106,7 +110,8 @@
    "perspectives": [],
    "one_view": "That reactions give out or take in measurable heat has been found in every reaction tested since the 1780s.",
    "art": "Two tumblers with arrows: one with red arrows of heat pointing outwards labelled 'exothermic', one with red arrows pointing inwards labelled 'endothermic'.",
-   "context": "This card says what a chemical reaction is and gives the two words for reactions that give out heat and reactions that take heat in."
+   "context": "This card says what a chemical reaction is and gives the two words for reactions that give out heat and reactions that take heat in.",
+   "tier": "req"
   },
   {
    "concept": "Rusting gives out heat, too slowly to feel",
@@ -120,7 +125,8 @@
    "perspectives": [],
    "one_view": "The heat given out by rusting has been measured many times and is agreed.",
    "art": "An old iron gate with brown rusty patches, and a zoomed-in circle showing iron particles joining with oxygen particles while a tiny wavy arrow of heat leaves.",
-   "context": "This card shows that rusting is an exothermic reaction whose heat goes unnoticed because it comes out over years."
+   "context": "This card shows that rusting is an exothermic reaction whose heat goes unnoticed because it comes out over years.",
+   "tier": "req"
   },
   {
    "concept": "A hand-warmer is rusting made fast",
@@ -134,7 +140,8 @@
    "perspectives": [],
    "one_view": "What a hand-warmer contains and how it heats is printed on the packets and agreed by chemists.",
    "art": "A hand-warmer pouch cut open to show black powder, with labels for iron powder, salt, water, charcoal and vermiculite, and the torn plastic wrapper beside it.",
-   "context": "This card opens a hand-warmer and shows that it heats by rusting iron powder quickly."
+   "context": "This card opens a hand-warmer and shows that it heats by rusting iron powder quickly.",
+   "tier": "req"
   },
   {
    "concept": "Controlling the speed of the heat",
@@ -148,7 +155,8 @@
    "perspectives": [],
    "one_view": "Control of a reaction by limiting the supply of one substance is ordinary engineering and is agreed.",
    "art": "A greatly enlarged view of the pouch cloth with a few tiny holes, oxygen particles queuing outside and passing through one at a time to reach the iron powder.",
-   "context": "This card explains how the pouch's cloth controls the rusting, so the heat is steady and safe and does not come out all at once."
+   "context": "This card explains how the pouch's cloth controls the rusting, so the heat is steady and safe and does not come out all at once.",
+   "tier": "opt"
   },
   {
    "concept": "Where the heat was stored",
@@ -162,7 +170,8 @@
    "perspectives": [],
    "one_view": "That energy is conserved, and that a reaction releases a stored difference, has held in every measurement since the 1840s.",
    "art": "A bar chart with a tall bar labelled 'iron and oxygen apart', a shorter bar labelled 'rust', and the gap between them drawn as a wavy red arrow labelled 'heat out'.",
-   "context": "This card answers where a hand-warmer's heat was before it was opened: stored as chemical energy in iron and oxygen kept apart."
+   "context": "This card answers where a hand-warmer's heat was before it was opened: stored as chemical energy in iron and oxygen kept apart.",
+   "tier": "rec"
   },
   {
    "concept": "How an instant ice pack works",
@@ -176,7 +185,8 @@
    "perspectives": [],
    "one_view": "What an instant ice pack contains and that the dissolving takes in heat is measured and agreed.",
    "art": "An instant ice pack cut open to show white grains around a small inner bag of water, and a second picture of a fist squeezing the pack with the inner bag bursting.",
-   "context": "This card opens an instant ice pack and shows that it cools by dissolving grains in water."
+   "context": "This card opens an instant ice pack and shows that it cools by dissolving grains in water.",
+   "tier": "rec"
   },
   {
    "concept": "Why dissolving takes heat",
@@ -190,7 +200,8 @@
    "perspectives": [],
    "one_view": "The accounting of energy in dissolving is measured and agreed. The next card gives the one point that chemists do argue about.",
    "art": "A zoomed-in grain shown as a neat block of particles, with fast water particles striking it, single particles breaking away, and the water particles leaving more slowly.",
-   "context": "This card explains where the heat goes in an ice pack: into separating the particles of the grains, which slows the water particles down."
+   "context": "This card explains where the heat goes in an ice pack: into separating the particles of the grains, which slows the water particles down.",
+   "tier": "rec"
   },
   {
    "concept": "Is dissolving a reaction?",
@@ -212,7 +223,8 @@
     }
    ],
    "art": "A line with 'physical change' at one end and 'chemical change' at the other, with melting ice near one end, rusting iron near the other and a tumbler of dissolving salt placed in the middle.",
-   "context": "This card admits that an ice pack works by dissolving, and gives both sides on whether dissolving should be called a chemical reaction."
+   "context": "This card admits that an ice pack works by dissolving, and gives both sides on whether dissolving should be called a chemical reaction.",
+   "tier": "opt"
   },
   {
    "concept": "Kitchen powders in water",
@@ -226,7 +238,8 @@
    "perspectives": [],
    "one_view": "The heating and cooling of water by dissolving these powders is measured in school laboratories and agreed.",
    "art": "Five steel tumblers in a row labelled plain water, washing powder, baking soda, glucose powder and salt, with a small red up-arrow or blue down-arrow above each and a hand touching two tumblers to compare.",
-   "context": "This card connects the shop pouches to the kitchen: common powders heat or cool water when they are stirred in."
+   "context": "This card connects the shop pouches to the kitchen: common powders heat or cool water when they are stirred in.",
+   "tier": "opt"
   },
   {
    "concept": "Amount of powder and water",
@@ -240,7 +253,8 @@
    "perspectives": [],
    "one_view": "That heat scales with amount is measured and agreed.",
    "art": "Three tumblers: two spoons of powder in a little water marked 'minus 4', four spoons in the same water marked 'minus 8', and two spoons in twice the water marked 'minus 2'.",
-   "context": "This card gives the rule of amounts: twice the powder moves twice the heat, and twice the water halves the change in temperature."
+   "context": "This card gives the rule of amounts: twice the powder moves twice the heat, and twice the water halves the change in temperature.",
+   "tier": "opt"
   },
   {
    "concept": "Counting heat: calories and joules",
@@ -254,7 +268,8 @@
    "perspectives": [],
    "one_view": "The units and the method of measuring heat are agreed standards.",
    "art": "A cut-away steel vessel with a small dish of food inside, sitting in a jacket of water with a thermometer in the water, beside a biscuit packet showing its energy label.",
-   "context": "This card shows how the heat of a reaction is measured with water and a thermometer, and links it to the energy printed on food packets."
+   "context": "This card shows how the heat of a reaction is measured with water and a thermometer, and links it to the energy printed on food packets.",
+   "tier": "opt"
   },
   {
    "concept": "Freezing gives heat, melting takes it",
@@ -268,7 +283,8 @@
    "perspectives": [],
    "one_view": "The heat given out on freezing and taken in on melting has been measured since Joseph Black's work in the 1760s.",
    "art": "A clear pouch with a metal disc, half liquid and half white crystals spreading from the disc, beside a pot of kulfi moulds packed in ice with salt being sprinkled on.",
-   "context": "This card shows that a change between solid and liquid also gives or takes heat, in a reusable hand-warmer and in salted ice."
+   "context": "This card shows that a change between solid and liquid also gives or takes heat, in a reusable hand-warmer and in salted ice.",
+   "tier": "rec"
   },
   {
    "concept": "Energy as light or electricity",
@@ -282,7 +298,8 @@
    "perspectives": [],
    "one_view": "That reactions can release energy as light or electricity is measured and used in every glow stick and battery.",
    "art": "Three objects in a row with arrows of different kinds leaving them: a hand-warmer with wavy heat arrows, a glow stick with straight light rays and a torch cell with a wire and a small lit bulb.",
-   "context": "This card widens the idea: the stored energy of a reaction can leave as light or electricity as well as heat."
+   "context": "This card widens the idea: the stored energy of a reaction can leave as light or electricity as well as heat.",
+   "tier": "opt"
   },
   {
    "concept": "Microbes make heat",
@@ -296,7 +313,8 @@
    "perspectives": [],
    "one_view": "Self-heating of compost and the mound-nesting of megapodes are observed and measured.",
    "art": "A cut-away mound of sand and leaves with eggs buried in the middle, a megapode standing beside it, and a thermometer in the mound reading higher than one in the air.",
-   "context": "This card shows heat-giving reactions inside living beings: microbes in a compost heap, and the mound of a megapode."
+   "context": "This card shows heat-giving reactions inside living beings: microbes in a compost heap, and the mound of a megapode.",
+   "tier": "opt"
   },
   {
    "concept": "Heat that must be carried away",
@@ -310,7 +328,8 @@
    "perspectives": [],
    "one_view": "The trapping of reaction heat in large masses is measured and is standard engineering knowledge.",
    "art": "A cut-away concrete dam under construction with cooling pipes running through it and a lorry tipping crushed ice into a concrete mixer.",
-   "context": "This card shows the other side of heat-giving reactions: in large amounts the heat can do harm, and engineers plan how to remove it."
+   "context": "This card shows the other side of heat-giving reactions: in large amounts the heat can do harm, and engineers plan how to remove it.",
+   "tier": "opt"
   },
   {
    "concept": "Does a cold pack help healing?",
@@ -332,7 +351,8 @@
     }
    ],
    "art": "A child sitting on a bench with one ankle raised on a bag, an instant ice pack wrapped in a cloth resting on the ankle, and two doctors drawn in the background with different thought bubbles.",
-   "context": "This card takes the ice pack to its main use, first aid, and gives both sides of a live debate among doctors about icing injuries."
+   "context": "This card takes the ice pack to its main use, first aid, and gives both sides of a live debate among doctors about icing injuries.",
+   "tier": "opt"
   }
  ],
  "agreed": [

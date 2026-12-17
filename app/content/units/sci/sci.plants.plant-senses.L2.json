@@ -89,7 +89,8 @@
     "Young sunflower plants turn to face the Sun as it crosses the sky."
    ],
    "perspectives": [],
-   "art": "A moong shoot drawn large, lit from the left. The shady right side of the stem is drawn a little longer, so the shoot curves to the left."
+   "art": "A moong shoot drawn large, lit from the left. The shady right side of the stem is drawn a little longer, so the shoot curves to the left.",
+   "tier": "req"
   },
   {
    "concept": "Roots grow down, and shoots grow up",
@@ -103,7 +104,8 @@
     "A potted plant knocked onto their side slowly turns the shoot tips upwards again."
    ],
    "perspectives": [],
-   "art": "A root tip drawn as a row of cells, with tiny grains resting at the bottom of each cell, and an arrow pointing down."
+   "art": "A root tip drawn as a row of cells, with tiny grains resting at the bottom of each cell, and an arrow pointing down.",
+   "tier": "req"
   },
   {
    "concept": "How a touch-me-not folds their leaves",
@@ -117,7 +119,8 @@
     "After dark, the leaves are folded even when nobody has touched them."
    ],
    "perspectives": [],
-   "art": "Two drawings side by side of a leaflet base: firm and full of water with the leaflet open, then soft on one side with the leaflet folded."
+   "art": "Two drawings side by side of a leaflet base: firm and full of water with the leaflet open, then soft on one side with the leaflet folded.",
+   "tier": "rec"
   },
   {
    "concept": "Why does a touch-me-not fold?",
@@ -139,7 +142,8 @@
      "explanation": "Folding also protects the leaves from damage by heavy rain, strong wind or cold nights."
     }
    ],
-   "art": "A goat sniffing at a touch-me-not whose leaves have just folded, showing the small prickles on the stem."
+   "art": "A goat sniffing at a touch-me-not whose leaves have just folded, showing the small prickles on the stem.",
+   "tier": "opt"
   },
   {
    "concept": "Do plants feel and remember?",
@@ -161,7 +165,8 @@
      "explanation": "Plants sense and respond, but this happens automatically, by chemicals and water moving. They do not use the words 'feel' or 'remember' for plants."
     }
    ],
-   "art": "A touch-me-not plant in a pot beside a small notebook drawing of a wavy line, the electrical signal J.C. Bose recorded."
+   "art": "A touch-me-not plant in a pot beside a small notebook drawing of a wavy line, the electrical signal J.C. Bose recorded.",
+   "tier": "opt"
   }
  ],
  "agreed": [

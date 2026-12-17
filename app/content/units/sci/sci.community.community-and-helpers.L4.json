@@ -43,7 +43,8 @@
     }
    ],
    "art": "A lane with homes, a tea shop, a neem tree, a street dog and crows, and people of different ages passing buckets of water along a line.",
-   "context": "This card says what a community is and shows that the word can be drawn narrowly or widely."
+   "context": "This card says what a community is and shows that the word can be drawn narrowly or widely.",
+   "tier": "req"
   },
   {
    "concept": "Interdependence: one plate of idli needs the work of hundreds of people",
@@ -58,7 +59,8 @@
    "perspectives": [],
    "one_view": "That everyday goods need the work of very many people can be checked by tracing any object back, and nobody disputes it.",
    "art": "Two idlis on a steel plate at the centre of a web, with small pictures of a paddy field, salt pans, a mill, a lorry, a gas cylinder and a kitchen joined by lines.",
-   "context": "This card puts a number on interdependence by tracing one plate of food back to the people behind it."
+   "context": "This card puts a number on interdependence by tracing one plate of food back to the people behind it.",
+   "tier": "req"
   },
   {
    "concept": "Dividing the work lets each person become good at one job, and makes everyone need the others",
@@ -81,7 +83,8 @@
     }
    ],
    "art": "On the left one tired person trying to farm, weave and build at once. On the right several people each doing one of the jobs and passing their goods to each other.",
-   "context": "This card explains why people specialise, and gives a view that sees a cost in it."
+   "context": "This card explains why people specialise, and gives a view that sees a cost in it.",
+   "tier": "req"
   },
   {
    "concept": "Other animals live in communities and divide work as well",
@@ -104,7 +107,8 @@
     }
    ],
    "art": "Three small scenes: bees doing different jobs in a hive, an old female elephant leading a herd, and two bats hanging close together in a roost.",
-   "context": "This card shows that community and shared work are found among many animals, with two views on why."
+   "context": "This card shows that community and shared work are found among many animals, with two views on why.",
+   "tier": "opt"
   },
   {
    "concept": "Neighbours can rely on memory, but strangers need records, rules and institutions",
@@ -119,7 +123,8 @@
    "perspectives": [],
    "one_view": "This is a description of how small and large groups differ, and historians and social scientists broadly agree on it. The exact number of people one person can know is disputed, as the last example says.",
    "art": "On the left a small circle of villagers who all have lines joining each to each. On the right a big city crowd joined through a few buildings: a school, a bank, an office.",
-   "context": "This card is the bridge from neighbours helping each other to the inventions that let strangers cooperate."
+   "context": "This card is the bridge from neighbours helping each other to the inventions that let strangers cooperate.",
+   "tier": "opt"
   },
   {
    "concept": "An institution is a lasting arrangement that keeps serving the community when the people in it change",
@@ -135,7 +140,8 @@
    "perspectives": [],
    "one_view": "What an institution is, and which ones serve Indian neighbourhoods, is a matter of record.",
    "art": "A street map of a neighbourhood with small labelled buildings: school, health centre, anganwadi, post office, ration shop, police station, fire station, library, bank.",
-   "context": "This card says what a community institution is and names the ones a child can find nearby."
+   "context": "This card says what a community institution is and names the ones a child can find nearby.",
+   "tier": "req"
   },
   {
    "concept": "The community decides and pays for its institutions through local government and taxes",
@@ -150,7 +156,8 @@
    "perspectives": [],
    "one_view": "How local government and taxes work in India is set out in law. The 73rd and 74th Amendments to the Constitution took effect in 1993.",
    "art": "A village meeting under a tree with a woman panchayat president standing and speaking, and villagers of all ages seated and raising hands.",
-   "context": "This card explains who runs and who pays for the institutions of a community."
+   "context": "This card explains who runs and who pays for the institutions of a community.",
+   "tier": "req"
   },
   {
    "concept": "Much of the work that keeps a community healthy is hard, poorly paid and little noticed",
@@ -165,7 +172,8 @@
    "perspectives": [],
    "one_view": "These are recorded facts about who does this work and how the law treats it. That every worker deserves safety, fair pay and respect is the position of India's Constitution.",
    "art": "A woman health worker with a bag visiting a home at one side, and at the other a sanitation worker in full safety gear operating a sewer-cleaning machine from the road.",
-   "context": "This card names people who serve the community and are often overlooked, and says plainly how unfairly some have been treated."
+   "context": "This card names people who serve the community and are often overlooked, and says plainly how unfairly some have been treated.",
+   "tier": "opt"
   },
   {
    "concept": "Barter is swapping goods directly, and it has two problems",
@@ -180,7 +188,8 @@
    "perspectives": [],
    "one_view": "The two problems of barter follow from what barter is, and you can check them in a swapping game. Whether whole communities ever lived by barter is a different question, taken up two cards on.",
    "art": "A weaver holding a towel, a potter holding a pot and a fisher holding a fish standing in a triangle, each looking at a different person's goods.",
-   "context": "This card says what barter is and shows the two problems that make it slow."
+   "context": "This card says what barter is and shows the two problems that make it slow.",
+   "tier": "req"
   },
   {
    "concept": "Money is anything that everyone in a community agrees to accept, and it does three jobs",
@@ -195,7 +204,8 @@
    "perspectives": [],
    "one_view": "These three jobs are the standard description of what money does, and economists of every school accept it.",
    "art": "Three small panels: a coin passing between hands, a row of goods with price tags in rupees, and a clay money pot with a calendar beside it.",
-   "context": "This card says what money is and names the three jobs it does."
+   "context": "This card says what money is and names the three jobs it does.",
+   "tier": "req"
   },
   {
    "concept": "Did money replace barter? School books say yes, and many historians doubt it",
@@ -222,7 +232,8 @@
     }
    ],
    "art": "On the left two people swapping a pot for a fish. On the right a hand pressing marks into a clay tablet beside baskets of barley. A question mark between them.",
-   "context": "This card gives the school-book story of where money came from and the evidence that makes many scholars doubt it."
+   "context": "This card gives the school-book story of where money came from and the evidence that makes many scholars doubt it.",
+   "tier": "opt"
   },
   {
    "concept": "Many things have served as money: shells, stamped silver, giant stones and paper",
@@ -238,7 +249,8 @@
    "perspectives": [],
    "one_view": "These uses are recorded by historians and archaeologists. Exact dates for the earliest coins are approximate.",
    "art": "A row of four kinds of money: a heap of cowrie shells, a small silver coin with punched marks, a huge stone disc with a hole and a person standing beside it, and an old paper note.",
-   "context": "This card shows how different money has looked in different places, and what stays the same."
+   "context": "This card shows how different money has looked in different places, and what stays the same.",
+   "tier": "opt"
   },
   {
    "concept": "A note has value because people trust it, and the Reserve Bank of India stands behind it",
@@ -258,7 +270,8 @@
    ],
    "art": "A close-up of a hundred rupee note with arrows pointing to the promise line, the Governor's signature, the language panel and the security thread.",
    "context": "This card explains what gives a note its value, and who guards that value in India.",
-   "one_view": "That a note works because people trust it is agreed by economists and by the Reserve Bank. Only the details of what keeps that trust strong are still studied."
+   "one_view": "That a note works because people trust it is agreed by economists and by the Reserve Bank. Only the details of what keeps that trust strong are still studied.",
+   "tier": "rec"
   },
   {
    "concept": "A bank keeps money safe",
@@ -273,7 +286,8 @@
    "perspectives": [],
    "one_view": "How banks hold deposits and how deposits are insured is set by Indian law and the Reserve Bank's rules.",
    "art": "A family at a bank counter handing over cash, and a passbook open to show lines of dates and amounts.",
-   "context": "This card explains the first job of a bank: keeping a family's money safe and recorded."
+   "context": "This card explains the first job of a bank: keeping a family's money safe and recorded.",
+   "tier": "req"
   },
   {
    "concept": "A bank helps a family save, and lends the saved money to others",
@@ -296,7 +310,8 @@
     }
    ],
    "art": "A circle of arrows: a child's savings going into a bank, the bank lending to a woman opening a tailoring shop, and money with a little extra flowing back.",
-   "context": "This card explains how a bank makes savings grow and where the saved money goes."
+   "context": "This card explains how a bank makes savings grow and where the saved money goes.",
+   "tier": "rec"
   },
   {
    "concept": "Communities also save and lend together: self-help groups, cooperative banks and post office savings",
@@ -311,7 +326,8 @@
    "perspectives": [],
    "one_view": "These groups and banks are recorded, working institutions. How much small loans lift families out of poverty is still studied, with mixed findings.",
    "art": "A circle of women seated on a veranda with a notebook and a small cash box, one of them writing the week's savings in the book.",
-   "context": "This card shows that communities, led by women, have built their own institutions for saving and lending."
+   "context": "This card shows that communities, led by women, have built their own institutions for saving and lending.",
+   "tier": "opt"
   },
   {
    "concept": "An ATM is a machine that gives cash from your bank account at any hour",
@@ -327,7 +343,8 @@
    "perspectives": [],
    "one_view": "How an ATM works is a matter of engineering and bank rules.",
    "art": "A person at an ATM shielding the keypad with one hand, with a dotted line from the machine to a bank building where a screen shows an account balance going down.",
-   "context": "This card explains what an ATM is and what happens inside the bank when it gives out cash."
+   "context": "This card explains what an ATM is and what happens inside the bank when it gives out cash.",
+   "tier": "rec"
   },
   {
    "concept": "A phone payment tells two banks to change their records, and in India most go through UPI",
@@ -343,7 +360,8 @@
    "perspectives": [],
    "one_view": "How UPI works is published by the National Payments Corporation of India and the Reserve Bank. Its limits and charges are changed from time to time, so the present rules should be checked with a bank.",
    "art": "A customer scanning a QR code on a flower seller's basket with a phone, and above them two bank buildings with an arrow marked 50 rupees going from one to the other.",
-   "context": "This card explains what really happens when someone pays by phone in India."
+   "context": "This card explains what really happens when someone pays by phone in India.",
+   "tier": "rec"
   },
   {
    "concept": "Most money today is numbers in bank records, not notes and coins",
@@ -358,7 +376,8 @@
    "perspectives": [],
    "one_view": "That most money is held as bank records is shown in the figures every central bank publishes.",
    "art": "A giant stone disc of Yap on the left with islanders pointing at it, and on the right a bank's computer screen with rows of names and numbers, joined by an equals sign with a question mark.",
-   "context": "This card shows that money is mostly a shared record, and links it to the stone money met earlier."
+   "context": "This card shows that money is mostly a shared record, and links it to the stone money met earlier.",
+   "tier": "opt"
   },
   {
    "concept": "Staying safe: a PIN is never shared, and you never need a PIN to receive money",
@@ -373,7 +392,8 @@
    "perspectives": [],
    "one_view": "These rules come from the Reserve Bank of India's public guidance and from the police, and they agree.",
    "art": "A child and a grown-up looking at a phone showing a message that says 'Share your OTP to win', with a large cross over it, and the numbers 112 and 1930 on a card beside them.",
-   "context": "This card gives the rules for keeping money safe at ATMs and on phones, and the numbers to call."
+   "context": "This card gives the rules for keeping money safe at ATMs and on phones, and the numbers to call.",
+   "tier": "opt"
   },
   {
    "concept": "Not everyone can use ATMs and phone payments, so people disagree about giving up cash",
@@ -396,7 +416,8 @@
     }
    ],
    "art": "A market stall with both a QR code and a cash tin, with a young customer paying by phone and an elderly customer paying with notes.",
-   "context": "This card presents a real disagreement about cash and digital money, and who is affected."
+   "context": "This card presents a real disagreement about cash and digital money, and who is affected.",
+   "tier": "opt"
   },
   {
    "concept": "Money counts only what is paid for, and much of what holds a community together is unpaid",
@@ -419,7 +440,8 @@
     }
    ],
    "art": "A balance scale with coins on one pan and, on the other, small drawings of a person cooking, a person caring for an elder, a neighbour holding a baby and a tree.",
-   "context": "This card asks what money leaves out, and gives two views among economists."
+   "context": "This card asks what money leaves out, and gives two views among economists.",
+   "tier": "opt"
   }
  ],
  "agreed": [

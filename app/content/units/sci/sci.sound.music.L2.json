@@ -96,7 +96,8 @@
     "Your voice comes from two small folds inside your throat, and they vibrate. Put your fingers on your throat and hum to feel them."
    ],
    "perspectives": [],
-   "art": "Three small pictures: a blurry rubber band, a box side bulging in and out, and wavy lines of air inside a bottle."
+   "art": "Three small pictures: a blurry rubber band, a box side bulging in and out, and wavy lines of air inside a bottle.",
+   "tier": "req"
   },
   {
    "concept": "High and low sounds",
@@ -110,7 +111,8 @@
     "A small bell in a temple rings high. The big temple bell rings low."
    ],
    "perspectives": [],
-   "art": "A pitch ladder: a mouse and a whistle at the top, a person talking in the middle, a cow and thunder at the bottom."
+   "art": "A pitch ladder: a mouse and a whistle at the top, a person talking in the middle, a cow and thunder at the bottom.",
+   "tier": "req"
   },
   {
    "concept": "Why a big box sounds lower",
@@ -124,7 +126,8 @@
     "In a set of steel bowls, the biggest bowl rings lowest and the smallest rings highest."
    ],
    "perspectives": [],
-   "art": "A big carton with a wide side bending slowly in and out, next to a small box with a short side bending quickly."
+   "art": "A big carton with a wide side bending slowly in and out, next to a small box with a short side bending quickly.",
+   "tier": "req"
   },
   {
    "concept": "Low is not the same as loud",
@@ -138,7 +141,8 @@
     "A cat purring is soft and low."
    ],
    "perspectives": [],
-   "art": "Two pictures of the same big carton: one with a gentle finger tap and small slow lines, one with a hard slap and big slow lines."
+   "art": "Two pictures of the same big carton: one with a gentle finger tap and small slow lines, one with a hard slap and big slow lines.",
+   "tier": "opt"
   },
   {
    "concept": "How a bottle hoots",
@@ -152,7 +156,8 @@
     "A bamboo flute works the same way: the air inside the tube vibrates."
    ],
    "perspectives": [],
-   "art": "Three bottles: empty, a quarter full and half full of water, with wavy lines of air above the water getting shorter."
+   "art": "Three bottles: empty, a quarter full and half full of water, with wavy lines of air above the water getting shorter.",
+   "tier": "opt"
   },
   {
    "concept": "Beat and rhythm",
@@ -166,7 +171,8 @@
     "In a song, the words make rhythms over the beat."
    ],
    "perspectives": [],
-   "art": "A row of evenly spaced dots for the beat, and above it a pattern of claps, some close together and some with gaps."
+   "art": "A row of evenly spaced dots for the beat, and above it a pattern of claps, some close together and some with gaps.",
+   "tier": "rec"
   },
   {
    "concept": "Tempo: how fast the beat goes",
@@ -180,7 +186,8 @@
     "Rowers in a Kerala snake boat race pull their oars in time with the boat song."
    ],
    "perspectives": [],
-   "art": "A grandmother rocking a baby to a slow beat, next to a group of children dancing to a fast one."
+   "art": "A grandmother rocking a baby to a slow beat, next to a group of children dancing to a fast one.",
+   "tier": "opt"
   },
   {
    "concept": "Tala: counting beats in a cycle",
@@ -194,7 +201,8 @@
     "'Ta ka di mi' fits four syllables into four beats. 'Ta ki ta' makes a group of three."
    ],
    "perspectives": [],
-   "art": "A hand drawn eight times in a circle: clap, little finger, ring finger, middle finger, clap, wave, clap, wave, with the numbers 1 to 8."
+   "art": "A hand drawn eight times in a circle: clap, little finger, ring finger, middle finger, clap, wave, clap, wave, with the numbers 1 to 8.",
+   "tier": "rec"
   },
   {
    "concept": "Do other animals feel a beat?",
@@ -220,7 +228,8 @@
      "explanation": "They point out that a learned trick is not the same as enjoying music. Whether animals feel music the way we do is still an open question."
     }
    ],
-   "art": "A white cockatoo with a yellow crest bobbing his head on a perch beside a speaker, and a sea lion bobbing her head by a pool."
+   "art": "A white cockatoo with a yellow crest bobbing his head on a perch beside a speaker, and a sea lion bobbing her head by a pool.",
+   "tier": "opt"
   }
  ],
  "agreed": [

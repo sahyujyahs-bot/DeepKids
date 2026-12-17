@@ -144,7 +144,8 @@
    ],
    "perspectives": [],
    "art": "A torch beam going down through air, bending at the water's surface in a glass tank, and carrying on straight in a new direction.",
-   "context": "This card explains the main idea of the whole unit: what refraction, the bending of light, is."
+   "context": "This card explains the main idea of the whole unit: what refraction, the bending of light, is.",
+   "tier": "req"
   },
   {
    "concept": "Why a pencil in water looks broken",
@@ -158,7 +159,8 @@
    ],
    "perspectives": [],
    "art": "A pencil in a glass, with a dotted line showing where the eye thinks the bottom is, and a solid bent line showing the real path of the light.",
-   "context": "This card explains the broken-pencil trick, where a straight pencil in a glass of water looks snapped at the water line."
+   "context": "This card explains the broken-pencil trick, where a straight pencil in a glass of water looks snapped at the water line.",
+   "tier": "req"
   },
   {
    "concept": "Water looks shallower than it is",
@@ -172,7 +174,8 @@
    ],
    "perspectives": [],
    "art": "A child on the edge of a temple tank seeing the bottom step higher than it really is, with a dotted line showing where it seems to be.",
-   "context": "This card explains why water looks less deep than it really is, and why that matters for staying safe near ponds and pools."
+   "context": "This card explains why water looks less deep than it really is, and why that matters for staying safe near ponds and pools.",
+   "tier": "req"
   },
   {
    "concept": "Why light bends: it slows down",
@@ -186,7 +189,8 @@
    ],
    "perspectives": [],
    "art": "A line of children holding hands, marching at a slant from shiny tiles onto a soft mattress, with the line swinging round.",
-   "context": "This card explains the reason light bends at the edge of water or glass: it slows down there."
+   "context": "This card explains the reason light bends at the edge of water or glass: it slows down there.",
+   "tier": "req"
   },
   {
    "concept": "How a magnifying glass makes things look big",
@@ -200,7 +204,8 @@
    ],
    "perspectives": [],
    "art": "Side view: an ant, a bulging lens and an eye, with light lines from the ant bending in the lens, and a faint, much bigger ant drawn where the eye thinks the light came from.",
-   "context": "This card explains how a magnifying glass, a hand lens, makes small things look big by bending light."
+   "context": "This card explains how a magnifying glass, a hand lens, makes small things look big by bending light.",
+   "tier": "req"
   },
   {
    "concept": "A lens can throw a picture onto a wall",
@@ -214,7 +219,8 @@
    ],
    "perspectives": [],
    "art": "A magnifying glass held up, throwing a tiny upside-down image of a window with a tree onto a sheet of white paper.",
-   "context": "This card explains how a magnifying glass can make a picture of a window on a sheet of paper, the way a camera does."
+   "context": "This card explains how a magnifying glass can make a picture of a window on a sheet of paper, the way a camera does.",
+   "tier": "rec"
   },
   {
    "concept": "Water drops, marbles and bottles are lenses too",
@@ -228,7 +234,8 @@
    ],
    "perspectives": [],
    "art": "Close-up of round dew drops on a green leaf, with the leaf's veins looking bigger inside each drop.",
-   "context": "This card explains that water drops, marbles and round bottles of water bend light and magnify, like a magnifying glass."
+   "context": "This card explains that water drops, marbles and round bottles of water bend light and magnify, like a magnifying glass.",
+   "tier": "opt"
   },
   {
    "concept": "Inside the glass: light and electrons",
@@ -242,7 +249,8 @@
    ],
    "perspectives": [],
    "art": "A zoom-in circle on a glass block, showing a wavy light ripple passing among dots for atoms, each with a tiny jiggling electron sending out small ripples.",
-   "context": "This card looks at the atoms inside glass and water, to explain why light slows down there."
+   "context": "This card looks at the atoms inside glass and water, to explain why light slows down there.",
+   "tier": "opt"
   },
   {
    "concept": "The sky bends sunlight: seeing the Sun after it has set",
@@ -256,7 +264,8 @@
    ],
    "perspectives": [],
    "art": "The Earth's curve with a layer of air, a real Sun just below the horizon, and a bent light line making it appear just above, to a child on a beach.",
-   "context": "This card is about a huge example of refraction: the air around the Earth bending sunlight, so we see the Sun after it has set."
+   "context": "This card is about a huge example of refraction: the air around the Earth bending sunlight, so we see the Sun after it has set.",
+   "tier": "rec"
   },
   {
    "concept": "Gravity bends light too: lenses in space",
@@ -270,7 +279,8 @@
    ],
    "perspectives": [],
    "art": "A cluster of glowing yellow galaxies with thin blue arcs of a far galaxy curving around it like a broken ring.",
-   "context": "This card goes out into space: gravity from huge clusters of galaxies bends light, like a giant lens."
+   "context": "This card goes out into space: gravity from huge clusters of galaxies bends light, like a giant lens.",
+   "tier": "opt"
   },
   {
    "concept": "Living lenses: eyes, fish and archerfish",
@@ -284,7 +294,8 @@
    ],
    "perspectives": [],
    "art": "An archerfish under the water's surface spitting a thin jet at a beetle on a mangrove leaf, with a dotted line showing where the beetle looks to be.",
-   "context": "This card is about lenses in living things, and how animals that hunt across water deal with the bend."
+   "context": "This card is about lenses in living things, and how animals that hunt across water deal with the bend.",
+   "tier": "rec"
   },
   {
    "concept": "Who first found the rule of bending?",
@@ -314,7 +325,8 @@
     }
    ],
    "art": "Four small portraits in a row, with a pencil-in-water drawing in the middle: an old Greek scholar, a scholar in Baghdad with a lens drawing, a scholar in Cairo, and a Dutchman with a measuring tool.",
-   "context": "This card is about the history of the rule that says how much light bends, and the argument about who found it first."
+   "context": "This card is about the history of the rule that says how much light bends, and the argument about who found it first.",
+   "tier": "opt"
   },
   {
    "concept": "Does light push water forwards or backwards?",
@@ -340,7 +352,8 @@
     }
    ],
    "art": "A beam of light entering a tank of water, with a question mark over two arrows on the water's surface, one pointing in and one pointing out.",
-   "context": "This card is about a real puzzle inside refraction that scientists argued about for a hundred years."
+   "context": "This card is about a real puzzle inside refraction that scientists argued about for a hundred years.",
+   "tier": "opt"
   },
   {
    "concept": "Bending light the wrong way, and invisibility cloaks",
@@ -353,7 +366,8 @@
    ],
    "perspectives": [],
    "art": "Light lines flowing smoothly around a small cylinder, like water flowing around a rock in a stream.",
-   "context": "This card is about new research: scientists are building new materials that bend light in strange ways, maybe even to hide things."
+   "context": "This card is about new research: scientists are building new materials that bend light in strange ways, maybe even to hide things.",
+   "tier": "opt"
   }
  ],
  "agreed": [

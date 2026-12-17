@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "This is the agreed meaning of the word in electrical work everywhere. The different ways of thinking about switches come in later cards.",
    "art": "One loop drawn twice: a cell, a bulb and a paper-clip switch, first with the clip touching the pin and the bulb lit, then with the clip lifted and the bulb dark.",
-   "context": "This card says what a switch is and what 'open' and 'closed' mean, which every later card uses."
+   "context": "This card says what a switch is and what 'open' and 'closed' mean, which every later card uses.",
+   "tier": "req"
   },
   {
    "concept": "A gap of air stops the current, because a cell's push is far too small to cross it",
@@ -57,7 +58,8 @@
     }
    ],
    "art": "A much enlarged gap between two metal contacts with air particles in it, a small cell on one side marked 1.5 volts, and a sign over the gap saying 'needs about 3,000 volts for 1 millimetre'.",
-   "context": "This card explains why a very small air gap is enough to turn a torch off."
+   "context": "This card explains why a very small air gap is enough to turn a torch off.",
+   "tier": "req"
   },
   {
    "concept": "Every hand-worked switch has three parts: two contacts, a mover, and an insulator to hold",
@@ -72,7 +74,8 @@
    "perspectives": [],
    "one_view": "This is a description of how the object is built, and anyone can check it by looking inside an old torch.",
    "art": "A card switch seen from above with labels: pin 1 (contact), pin 2 (contact), paper clip (mover), card (insulator), and a wire trapped under each pin.",
-   "context": "This card shows how to make a switch at home and names the three parts every switch needs."
+   "context": "This card shows how to make a switch at home and names the three parts every switch needs.",
+   "tier": "req"
   },
   {
    "concept": "A switch is only as good as its touch: loose or dirty contacts make flicker and heat",
@@ -88,7 +91,8 @@
    "perspectives": [],
    "one_view": "Contact resistance is measured with instruments and agreed. There is no competing account of why a loose contact flickers.",
    "art": "A zoom-in on two contacts meeting: rough surfaces touching at three small points, with current lines squeezing through those points.",
-   "context": "This card explains why a home-made switch flickers and what makes a switch reliable."
+   "context": "This card explains why a home-made switch flickers and what makes a switch reliable.",
+   "tier": "opt"
   },
   {
    "concept": "A switch can be closed by a finger, a tilt, a magnet, floating water, heat or light",
@@ -112,7 +116,8 @@
     }
    ],
    "art": "Four small switch drawings in a row: a ball in a tube rolling onto two pins, a float lifting a lever in a tank, a reed switch with a magnet beside it, and a bent metal strip in an iron.",
-   "context": "This card shows that the mover of a switch can be worked by many things besides a finger."
+   "context": "This card shows that the mover of a switch can be worked by many things besides a finger.",
+   "tier": "rec"
   },
   {
    "concept": "A switch can rest open or rest closed, and pressing does the opposite",
@@ -128,7 +133,8 @@
    "perspectives": [],
    "one_view": "These are two ways of building the same object, and both are in every electrician's catalogue.",
    "art": "Two push buttons in cut-away: one with a spring holding the contacts apart, one with a spring holding them together, each with an arrow showing what a press does.",
-   "context": "This card explains why a fridge light comes on when you stop pressing its switch."
+   "context": "This card explains why a fridge light comes on when you stop pressing its switch.",
+   "tier": "req"
   },
   {
    "concept": "Two switches in a row need both closed, and two side by side need only one",
@@ -144,7 +150,8 @@
    "perspectives": [],
    "one_view": "Both rules can be checked on the table in a minute, and they always come out the same.",
    "art": "Two circuits: one with two paper-clip switches in a line marked 'both', and one with two switches on separate branches marked 'either'.",
-   "context": "This card gives the two simple ways to join two switches, which the staircase problem in the next card needs."
+   "context": "This card gives the two simple ways to join two switches, which the staircase problem in the next card needs.",
+   "tier": "req"
   },
   {
    "concept": "The staircase puzzle: neither a row nor side by side lets you switch on downstairs and off upstairs",
@@ -159,7 +166,8 @@
    "perspectives": [],
    "one_view": "This is a puzzle with a known answer. The card sets it out so that the child can try it before the next card solves it.",
    "art": "A staircase drawn twice, once with row wiring and once with side-by-side wiring, each with a small figure at the top looking at a light that will not do what she wants.",
-   "context": "This card sets the problem that the two-way switch solves, and shows why the simple joinings fail."
+   "context": "This card sets the problem that the two-way switch solves, and shows why the simple joinings fail.",
+   "tier": "opt"
   },
   {
    "concept": "A two-way switch never opens: it chooses one of two paths",
@@ -174,7 +182,8 @@
    "perspectives": [],
    "one_view": "This is how staircase lights are wired, and the model on card shows the same thing.",
    "art": "Two card switches facing each other, each with a paper clip that can swing to pin A or pin B, two foil strips joining A to A and B to B, and a cell and bulb completing the loop.",
-   "context": "This card shows the switch that solves the staircase puzzle and how to build a pair."
+   "context": "This card shows the switch that solves the staircase puzzle and how to build a pair.",
+   "tier": "req"
   },
   {
    "concept": "With a two-way pair, 'up' sometimes means on and sometimes means off",
@@ -197,7 +206,8 @@
     }
    ],
    "art": "A table of four small pictures of the two-way pair, each showing the two clip positions and a lit or dark bulb, with the matching pairs circled.",
-   "context": "This card works through the four cases of the two-way pair and shows that one switch's position has no fixed meaning."
+   "context": "This card works through the four cases of the two-way pair and shows that one switch's position has no fixed meaning.",
+   "tier": "opt"
   },
   {
    "concept": "Switch rules are the rules of logic: 'and', 'or' and 'not'",
@@ -224,7 +234,8 @@
     }
    ],
    "art": "Three small circuits labelled 'and', 'or' and 'not', each beside a short everyday sentence that uses the same word.",
-   "context": "This card links the rules of joined switches to the rules of logic that computers use."
+   "context": "This card links the rules of joined switches to the rules of logic that computers use.",
+   "tier": "rec"
   },
   {
    "concept": "A relay is a switch worked by electricity instead of a finger",
@@ -240,7 +251,8 @@
    "perspectives": [],
    "one_view": "How a relay works is agreed and can be seen by opening an old one. Who first built one is told differently in different countries, and is left out here.",
    "art": "A cut-away relay: a coil round an iron core on the left, a hinged iron strip above it, and two contacts on the right in a separate circuit with a large lamp.",
-   "context": "This card shows how one circuit can work a switch in another, which is the step from hand switches to machines that calculate."
+   "context": "This card shows how one circuit can work a switch in another, which is the step from hand switches to machines that calculate.",
+   "tier": "opt"
   },
   {
    "concept": "A transistor is a switch with no moving parts, and a phone holds billions of them",
@@ -267,7 +279,8 @@
     }
    ],
    "art": "A hand pressing a paper-clip switch on the left, a relay in the middle and a tiny transistor on the right, with an arrow showing each one doing the same job, and a chip below marked 'many billions'.",
-   "context": "This card introduces the transistor as a switch with no moving parts and says how many a phone holds."
+   "context": "This card introduces the transistor as a switch with no moving parts and says how many a phone holds.",
+   "tier": "rec"
   },
   {
    "concept": "Two states are enough to write any number, word or picture",
@@ -294,7 +307,8 @@
     }
    ],
    "art": "Three paper-clip switches in a row shown in all eight patterns, with the numbers 0 to 7 written beside them.",
-   "context": "This card explains why rows of two-state switches can hold numbers, words and pictures."
+   "context": "This card explains why rows of two-state switches can hold numbers, words and pictures.",
+   "tier": "opt"
   },
   {
    "concept": "A switch does not close once: its contacts bounce for a few thousandths of a second",
@@ -317,7 +331,8 @@
     }
    ],
    "art": "A graph line that jumps up and down several times in a short stretch before staying up, with a ruler below marked in thousandths of a second.",
-   "context": "This card looks closely at the moment a switch closes and finds several bounces where we expected one event."
+   "context": "This card looks closely at the moment a switch closes and finds several bounces where we expected one event.",
+   "tier": "opt"
   },
   {
    "concept": "A light can be dimmed using only on and off, by switching very fast",
@@ -332,7 +347,8 @@
    "perspectives": [],
    "one_view": "Fast switching is measured with instruments and can be seen with a waving hand. A few lamps dim in other ways, which is why the hand test does not work on every lamp.",
    "art": "Two rows of square pulses, one with wide 'on' blocks under a bright lamp and one with narrow 'on' blocks under a dim lamp.",
-   "context": "This card shows how a two-state switch can still give half brightness."
+   "context": "This card shows how a two-state switch can still give half brightness.",
+   "tier": "opt"
   },
   {
    "concept": "Living cells have gates that open and close, and nerve signals run on them",
@@ -359,7 +375,8 @@
     }
    ],
    "art": "A zoom-in on a cell membrane with two channel proteins, one closed and one open with small charged particles streaming through, and a touch-me-not leaf folding beside it.",
-   "context": "This card shows that living cells have used open-and-closed gates for far longer than people have built switches."
+   "context": "This card shows that living cells have used open-and-closed gates for far longer than people have built switches.",
+   "tier": "opt"
   },
   {
    "concept": "Genes are switched on and off, which is how one set of instructions makes many kinds of cell",
@@ -386,7 +403,8 @@
     }
    ],
    "art": "A skin cell and a nerve cell side by side, each with the same strip of DNA inside, with different stretches of the strip lit up in each.",
-   "context": "This card shows a second kind of switch in living things, the turning on and off of genes."
+   "context": "This card shows a second kind of switch in living things, the turning on and off of genes.",
+   "tier": "opt"
   },
   {
    "concept": "Is the world built from on-and-off at the bottom? Nobody knows",
@@ -412,7 +430,8 @@
     }
    ],
    "art": "A line of things from large to small, a wall switch, a relay, a chip, a cell channel and a question mark, each with a tiny 'on, off' label, and the question mark left blank.",
-   "context": "This card asks whether two-state switching is a deep fact about nature. Or is it a tool that people and cells use? It says plainly that this is not known."
+   "context": "This card asks whether two-state switching is a deep fact about nature. Or is it a tool that people and cells use? It says plainly that this is not known.",
+   "tier": "opt"
   }
  ],
  "agreed": [

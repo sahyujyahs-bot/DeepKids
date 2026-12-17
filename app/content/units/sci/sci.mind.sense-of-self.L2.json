@@ -77,7 +77,8 @@
     "Most children know themselves in a mirror by about 2 years old."
    ],
    "perspectives": [],
-   "art": "A girl with her eyes shut, touching her nose, with a small mirror on the table beside her."
+   "art": "A girl with her eyes shut, touching her nose, with a small mirror on the table beside her.",
+   "tier": "req"
   },
   {
    "concept": "Why you can't tickle yourself",
@@ -91,7 +92,8 @@
     "Touches that are always there fade too. You do not notice your clothes on your skin until you think about them."
    ],
    "perspectives": [],
-   "art": "A simple drawing: a child's brain with an arrow to the hand, and a dotted arrow 'copy' that meets the arrow coming back from the foot."
+   "art": "A simple drawing: a child's brain with an arrow to the hand, and a dotted arrow 'copy' that meets the arrow coming back from the foot.",
+   "tier": "req"
   },
   {
    "concept": "Why your voice sounds strange on a recording",
@@ -105,7 +107,8 @@
     "Hum with your ears blocked by your fingers, and the hum gets louder inside your head."
    ],
    "perspectives": [],
-   "art": "A girl talking, with wavy lines going out through the air to her mother's ear, and other wavy lines going through her own head to her ear."
+   "art": "A girl talking, with wavy lines going out through the air to her mother's ear, and other wavy lines going through her own head to her ear.",
+   "tier": "rec"
   },
   {
    "concept": "Your likes and feelings are yours, and they change",
@@ -128,7 +131,8 @@
      "explanation": "Even the likes we are born with change a lot with what our family eats and does, so most likes are learnt."
     }
    ],
-   "art": "Two drawings side by side: a toddler pushing away a plate of green beans, and the same girl at 7 eating them happily."
+   "art": "Two drawings side by side: a toddler pushing away a plate of green beans, and the same girl at 7 eating them happily.",
+   "tier": "opt"
   },
   {
    "concept": "Other beings know their own from another's",
@@ -151,7 +155,8 @@
      "explanation": "These are chemical and nerve responses. A sense of self, they say, means knowing 'this is me', and that needs a brain."
     }
    ],
-   "art": "A flower with pollen grains, a green cricket singing on a leaf, and a newborn baby turning to a finger on their cheek."
+   "art": "A flower with pollen grains, a green cricket singing on a leaf, and a newborn baby turning to a finger on their cheek.",
+   "tier": "opt"
   }
  ],
  "agreed": [

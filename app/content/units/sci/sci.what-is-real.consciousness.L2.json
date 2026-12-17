@@ -89,7 +89,8 @@
     "You are aware of a thought, such as 'I want to play'."
    ],
    "perspectives": [],
-   "art": "A girl sitting on a floor mat, with small pictures around her of the things she is aware of: a book, her toes, a sound from the window and a thought bubble with a ball."
+   "art": "A girl sitting on a floor mat, with small pictures around her of the things she is aware of: a book, her toes, a sound from the window and a thought bubble with a ball.",
+   "tier": "req"
   },
   {
    "concept": "Attention picks what you notice",
@@ -103,7 +104,8 @@
     "When you look for a red pencil, red things seem to jump out at you."
    ],
    "perspectives": [],
-   "art": "Two pictures side by side: a girl sorting beans with only one sound mark reaching her, and the same girl sitting still with eyes shut and many sound marks around her."
+   "art": "Two pictures side by side: a girl sorting beans with only one sound mark reaching her, and the same girl sitting still with eyes shut and many sound marks around her.",
+   "tier": "req"
   },
   {
    "concept": "Getting used to steady sounds",
@@ -117,7 +119,8 @@
     "You notice the fridge only when its hum stops."
    ],
    "perspectives": [],
-   "art": "A flat in a power cut, with a fan slowing down and a girl looking up in surprise at the sudden quiet."
+   "art": "A flat in a power cut, with a fan slowing down and a girl looking up in surprise at the sudden quiet.",
+   "tier": "opt"
   },
   {
    "concept": "What it is like to be you",
@@ -131,7 +134,8 @@
     "A cold floor may feel nice to you and too cold to an older person."
    ],
    "perspectives": [],
-   "art": "Three family members each tasting lemon juice from a steel spoon, each with a different face and a different number of fingers held up."
+   "art": "Three family members each tasting lemon juice from a steel spoon, each with a different face and a different number of fingers held up.",
+   "tier": "rec"
   },
   {
    "concept": "Awake, dreaming and deep sleep",
@@ -145,7 +149,8 @@
     "Deep sleep: the night passes, and in the morning it feels as if no time went by."
    ],
    "perspectives": [],
-   "art": "Three panels: a child awake brushing their teeth, the same child asleep with a dream cloud, and the same child in deep sleep under a dark blue sky with no cloud."
+   "art": "Three panels: a child awake brushing their teeth, the same child asleep with a dream cloud, and the same child in deep sleep under a dark blue sky with no cloud.",
+   "tier": "opt"
   },
   {
    "concept": "Who else is aware?",
@@ -175,7 +180,8 @@
      "explanation": "In 1970 Gallup put a coloured mark on chimpanzees' faces while they were asleep under anaesthetic, and when they woke and looked in a mirror they touched the mark on their own faces. This 'mirror test' became a way to ask whether an animal knows herself. In 2019 Kohda's team reported that small cleaner fish with a mark on their throat tried to scrape it off after seeing themselves in a mirror. Gallup and others doubted the fish result, and whether the test really measures knowing yourself is still argued."
     }
    ],
-   "art": "A kitchen floor with an ant near a crumb, a crow on the window ledge, a tulsi plant leaning to the light and a child watching them all."
+   "art": "A kitchen floor with an ant near a crumb, a crow on the window ledge, a tulsi plant leaning to the light and a child watching them all.",
+   "tier": "opt"
   }
  ],
  "agreed": [

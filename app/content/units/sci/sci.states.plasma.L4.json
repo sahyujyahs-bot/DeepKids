@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "That heating changes solids into liquids and liquids into gases is measured and agreed. The other lessons on solids, liquids and gases cover those changes fully.",
    "art": "Three jars showing particles locked in rows, particles sliding in a heap, and particles flying apart, with a fourth jar holding only a question mark.",
-   "context": "This card recalls that each change of state comes from added energy, and asks what lies beyond gas."
+   "context": "This card recalls that each change of state comes from added energy, and asks what lies beyond gas.",
+   "tier": "req"
   },
   {
    "concept": "Inside an atom: a nucleus with positive charge and electrons with negative charge",
@@ -56,7 +57,8 @@
     }
    ],
    "art": "A simple drawing of an atom with a small centre marked plus and a few small dots marked minus around it, with a note that the drawing is not to scale.",
-   "context": "This card looks inside the atom and introduces the nucleus, the electron and the two kinds of electric charge."
+   "context": "This card looks inside the atom and introduces the nucleus, the electron and the two kinds of electric charge.",
+   "tier": "req"
   },
   {
    "concept": "An atom can lose an electron, and there are two ways to make that happen",
@@ -70,7 +72,8 @@
    "perspectives": [],
    "one_view": "How much energy it takes to remove an electron has been measured for every element. There is one accepted account of it.",
    "art": "Two panels: fast atoms colliding and an electron flying off, labelled 'by heat'; and an electron pushed along by an arrow, striking an atom and freeing a second electron, labelled 'by electricity'.",
-   "context": "This card explains ions and free electrons and gives the two ways, heat and electricity, to ionise a gas."
+   "context": "This card explains ions and free electrons and gives the two ways, heat and electricity, to ionise a gas.",
+   "tier": "req"
   },
   {
    "concept": "Plasma is a gas in which many atoms have been split into ions and free electrons",
@@ -84,7 +87,8 @@
    "perspectives": [],
    "one_view": "Physicists agree on what plasma is. Whether it deserves to be counted as a separate state in the same way as solid, liquid and gas is discussed in a later card.",
    "art": "A jar of gas drawn as whole atoms, and beside it the same jar with atoms split into plus-marked ions and minus-marked electrons, glowing faintly.",
-   "context": "This card defines plasma and tells who first described and named it."
+   "context": "This card defines plasma and tells who first described and named it.",
+   "tier": "req"
   },
   {
    "concept": "Loose charges give plasma three powers that a gas does not have",
@@ -98,7 +102,8 @@
    "perspectives": [],
    "one_view": "These three behaviours are measured in every plasma laboratory and follow from the known laws of electricity and magnetism.",
    "art": "Three small panels: a current arrow passing through a glowing gas, charged dots spiralling along a curved magnetic field line, and a glowing tube.",
-   "context": "This card gives the three behaviours that set plasma apart from an ordinary gas."
+   "context": "This card gives the three behaviours that set plasma apart from an ordinary gas.",
+   "tier": "req"
   },
   {
    "concept": "Why plasma glows, and why each gas glows in its own colours",
@@ -113,7 +118,8 @@
    "perspectives": [],
    "one_view": "Gustav Kirchhoff and Robert Bunsen showed in about 1860 CE that each element gives its own set of colours. It has been confirmed for every element since.",
    "art": "Two strips side by side: a smooth rainbow labelled 'hot solid' and a dark strip with a few separate bright lines labelled 'glowing gas', with a small CD catching light from a tube.",
-   "context": "This card explains the glow of a plasma and shows that the colours identify the element, which is what the CD test looks for."
+   "context": "This card explains the glow of a plasma and shows that the colours identify the element, which is what the CD test looks for.",
+   "tier": "req"
   },
   {
    "concept": "Lightning is air turned to plasma by a giant electric push",
@@ -136,7 +142,8 @@
     }
    ],
    "art": "A storm cloud with plus and minus marks, a jagged white channel to the ground with a zoom showing split atoms, and a family walking into a building.",
-   "context": "This card explains lightning as a path of plasma and gives the safety rules for a thunderstorm."
+   "context": "This card explains lightning as a path of plasma and gives the safety rules for a thunderstorm.",
+   "tier": "rec"
   },
   {
    "concept": "A plasma does not have to be hot to touch: the tube light",
@@ -151,7 +158,8 @@
    "perspectives": [],
    "one_view": "The temperatures of the electrons and of the gas inside such lamps have both been measured, and they differ greatly. This is standard lamp physics.",
    "art": "A cut-away tube light with small fast electrons streaking along, large slow atoms drifting, a white coating on the glass, and a hand resting safely on the tube's surface.",
-   "context": "This card corrects the idea that plasma is always extremely hot, using the tube light as the example."
+   "context": "This card corrects the idea that plasma is always extremely hot, using the tube light as the example.",
+   "tier": "opt"
   },
   {
    "concept": "Is a flame a plasma? Scientists do not all give the same answer",
@@ -173,7 +181,8 @@
     }
    ],
    "art": "A candle flame between two metal plates marked plus and minus, the flame leaning towards one plate, with a tiny count of ions shown among many neutral atoms.",
-   "context": "This card shows that the edge between gas and plasma is not sharp, using a flame as the case scientists describe in different ways."
+   "context": "This card shows that the edge between gas and plasma is not sharp, using a flame as the case scientists describe in different ways.",
+   "tier": "opt"
   },
   {
    "concept": "The Sun is a ball of plasma",
@@ -196,7 +205,8 @@
     }
    ],
    "art": "A cut-away of the Sun showing a bright core labelled 15 million degrees, a surface labelled 5,500 degrees with dark sunspots, and looping arches at the edge.",
-   "context": "This card moves from plasmas on Earth to the Sun, and explains fusion and sunspots in one line each."
+   "context": "This card moves from plasmas on Earth to the Sun, and explains fusion and sunspots in one line each.",
+   "tier": "req"
   },
   {
    "concept": "Reading a star by its light: Meghnad Saha and Cecilia Payne",
@@ -218,7 +228,8 @@
     }
    ],
    "art": "A strip of starlight spread into colours with dark and bright lines, a young man at a desk in Calcutta writing an equation, and a young woman at Harvard holding a glass photographic plate.",
-   "context": "This card tells how the light of a plasma let two young scientists work out what stars are made of."
+   "context": "This card tells how the light of a plasma let two young scientists work out what stars are made of.",
+   "tier": "rec"
   },
   {
    "concept": "The Sun's outer plasma is far hotter than its surface, and nobody is sure why",
@@ -239,7 +250,8 @@
     }
    ],
    "art": "The eclipsed Sun as a black disc with a pale streaming crown, a thermometer at the surface reading 5,500 and one in the crown reading over 1,000,000, and a small spacecraft watching.",
-   "context": "This card presents an unsolved puzzle about the Sun's plasma and the two main ideas scientists are testing."
+   "context": "This card presents an unsolved puzzle about the Sun's plasma and the two main ideas scientists are testing.",
+   "tier": "opt"
   },
   {
    "concept": "The Sun's plasma blows past the Earth, and our planet's magnetism turns most of it aside",
@@ -262,7 +274,8 @@
     }
    ],
    "art": "The Sun at left sending a stream of dots towards the Earth, curved magnetic field lines turning the stream aside, and glowing green rings over the two poles.",
-   "context": "This card follows the Sun's plasma to the Earth and explains the aurora and the shielding effect of the Earth's magnetic field."
+   "context": "This card follows the Sun's plasma to the Earth and explains the aurora and the shielding effect of the Earth's magnetic field.",
+   "tier": "opt"
   },
   {
    "concept": "There is a layer of plasma above our heads all the time: the ionosphere",
@@ -277,7 +290,8 @@
    "perspectives": [],
    "one_view": "The ionosphere is measured every day by radio, rockets and satellites. How it changes during solar storms is still an active area of study.",
    "art": "A curved slice of the Earth with a glowing thin layer high above, a radio wave bouncing from a tower up to the layer and down to a distant village, and a small rocket rising from a palm-lined coast.",
-   "context": "This card shows that a plasma layer surrounds the Earth and explains its use for radio and why India's first rocket site was chosen."
+   "context": "This card shows that a plasma layer surrounds the Earth and explains its use for radio and why India's first rocket site was chosen.",
+   "tier": "rec"
   },
   {
    "concept": "Most of the matter we can see in the universe is plasma",
@@ -296,7 +310,8 @@
    ],
    "art": "A night sky full of stars and a glowing nebula above a small blue Earth, with a label pointing to the sky saying 'plasma' and a label pointing to Earth saying 'solid, liquid, gas'.",
    "context": "This card adds up the plasmas met so far and finds that plasma is the common state of visible matter.",
-   "one_view": "That stars and the thin gas between them are plasma has been measured with light and radio. What is open is how much of all matter is plasma, because nobody knows what dark matter is."
+   "one_view": "That stars and the thin gas between them are plasma has been measured with light and radio. What is open is how much of all matter is plasma, because nobody knows what dark matter is.",
+   "tier": "opt"
   },
   {
    "concept": "The whole universe was once plasma, and hotter still, even the nucleus comes apart",
@@ -310,7 +325,8 @@
    "perspectives": [],
    "one_view": "The hot early universe is supported by several separate lines of measurement and is accepted by nearly all cosmologists. What came before the hot stage is not known.",
    "art": "A ladder of five rungs from bottom to top: molecule, atoms, ions and electrons, protons and neutrons, quarks, with a thermometer rising beside it.",
-   "context": "This card follows the heating beyond ordinary plasma and connects it to the early history of the universe."
+   "context": "This card follows the heating beyond ordinary plasma and connects it to the early history of the universe.",
+   "tier": "opt"
   },
   {
    "concept": "Is plasma really a fourth state, and are there only four?",
@@ -336,7 +352,8 @@
     }
    ],
    "art": "A row of boxes labelled solid, liquid, gas, plasma, followed by smaller boxes labelled liquid crystal, glass, condensate and a box with three dots drawn as an open door.",
-   "context": "This card questions the count of four and shows that the edge of plasma, and the number of states, depend on how we draw lines."
+   "context": "This card questions the count of four and shows that the edge of plasma, and the number of states, depend on how we draw lines.",
+   "tier": "opt"
   },
   {
    "concept": "Holding a plasma with magnets, to make the Sun's energy on Earth",
@@ -350,7 +367,8 @@
    "perspectives": [],
    "one_view": "That magnets can hold a plasma and that fusion happens inside it are both demonstrated. Whether this will become a practical source of electricity is debated, and that debate is given under the challenging views.",
    "art": "A cut-away ring-shaped chamber with a glowing pink loop of plasma floating in the middle, wrapped by coils, with a small human figure for scale.",
-   "context": "This card shows how the magnetic steering of plasma is used in the attempt to build fusion power."
+   "context": "This card shows how the magnetic steering of plasma is used in the attempt to build fusion power.",
+   "tier": "opt"
   },
   {
    "concept": "Plasma at work: cutting steel, making computer chips and pushing spacecraft",
@@ -365,7 +383,8 @@
    "perspectives": [],
    "one_view": "These are working technologies. The choices between them and their rivals are matters of cost and engineering.",
    "art": "Four small scenes: a welder in a dark mask with a bright arc, a plasma jet cutting a steel plate, a chip under a glowing chamber, and a satellite with a pale blue exhaust.",
-   "context": "This card lists the main uses of plasma in workshops, factories, hospitals and space."
+   "context": "This card lists the main uses of plasma in workshops, factories, hospitals and space.",
+   "tier": "opt"
   }
  ],
  "agreed": [

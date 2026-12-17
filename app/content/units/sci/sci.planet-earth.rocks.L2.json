@@ -101,7 +101,8 @@
    ],
    "perspectives": [],
    "context": "This card is about what a rock is, and the tiny grains that most rocks are made of.",
-   "art": "A grey rock with a magnifying glass over one part, showing many small coloured grains packed together inside the circle."
+   "art": "A grey rock with a magnifying glass over one part, showing many small coloured grains packed together inside the circle.",
+   "tier": "req"
   },
   {
    "concept": "Hard rocks and soft rocks",
@@ -116,7 +117,8 @@
    ],
    "perspectives": [],
    "context": "This card is about how we tell a hard rock from a soft one, by scratching.",
-   "art": "Three small pictures in a row: a fingernail scratching chalk, a coin scratching marble, and a key sliding over a pebble with no scratch."
+   "art": "Three small pictures in a row: a fingernail scratching chalk, a coin scratching marble, and a key sliding over a pebble with no scratch.",
+   "tier": "req"
   },
   {
    "concept": "Why we use each rock for its job",
@@ -133,7 +135,8 @@
    ],
    "perspectives": [],
    "context": "This card is about why people pick a different rock for each job.",
-   "art": "A grid of six small pictures: granite temple steps, a marble floor, a chalk stick on a board, a slate roof, a red laterite wall, and a lump of coal glowing in a fire."
+   "art": "A grid of six small pictures: granite temple steps, a marble floor, a chalk stick on a board, a slate roof, a red laterite wall, and a lump of coal glowing in a fire.",
+   "tier": "opt"
   },
   {
    "concept": "How a sharp rock becomes a round pebble, and then sand",
@@ -147,7 +150,8 @@
    ],
    "perspectives": [],
    "context": "This card is about how a sharp rock turns into a pebble, and a pebble into sand.",
-   "art": "Four pictures in a line along a river: a sharp rock breaking off a mountain, a rough stone in a stream, a smooth pebble lower down, and sand at the sea."
+   "art": "Four pictures in a line along a river: a sharp rock breaking off a mountain, a rough stone in a stream, a smooth pebble lower down, and sand at the sea.",
+   "tier": "rec"
   },
   {
    "concept": "Digging rock and sand out of the land",
@@ -175,7 +179,8 @@
     }
    ],
    "context": "This card is about what happens to hills and rivers when people dig rock and sand out of them, and why people disagree.",
-   "art": "Two pictures side by side: a green hill with trees and birds, and the same place as a stepped grey quarry pit with a truck."
+   "art": "Two pictures side by side: a green hill with trees and birds, and the same place as a stepped grey quarry pit with a truck.",
+   "tier": "opt"
   }
  ],
  "agreed": [

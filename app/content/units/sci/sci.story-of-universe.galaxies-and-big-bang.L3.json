@@ -113,7 +113,8 @@
    ],
    "perspectives": [],
    "art": "Our Milky Way drawn as a spiral, with a tiny dot labelled 'the Sun', and other galaxies far away around it.",
-   "context": "This card explains what a galaxy is."
+   "context": "This card explains what a galaxy is.",
+   "tier": "req"
   },
   {
    "concept": "Galaxies come in different shapes",
@@ -127,7 +128,8 @@
    ],
    "perspectives": [],
    "art": "Four galaxy shapes side by side, labelled: spiral, barred spiral, elliptical and irregular.",
-   "context": "This card explains the shapes of galaxies."
+   "context": "This card explains the shapes of galaxies.",
+   "tier": "req"
   },
   {
    "concept": "Why spiral galaxies have arms",
@@ -153,7 +155,8 @@
     }
    ],
    "art": "A spiral galaxy with cars drawn along one arm, bunched up like a traffic jam, and stars moving in and out of it.",
-   "context": "This card is about a question astronomers still argue about."
+   "context": "This card is about a question astronomers still argue about.",
+   "tier": "opt"
   },
   {
    "concept": "The universe is expanding",
@@ -167,7 +170,8 @@
    ],
    "perspectives": [],
    "art": "The same group of galaxies drawn twice, the second time with every gap bigger, and arrows from one galaxy to all the others.",
-   "context": "This card explains what the Bindi Balloon experiment showed about the universe."
+   "context": "This card explains what the Bindi Balloon experiment showed about the universe.",
+   "tier": "req"
   },
   {
    "concept": "The Big Bang: the universe had a beginning",
@@ -180,7 +184,8 @@
    ],
    "perspectives": [],
    "art": "A long strip from left to right: a white-hot glow, then a dark sky with the first small galaxies, then big spiral galaxies, then our Sun and Earth.",
-   "context": "This card explains what the Big Bang was, and how we know."
+   "context": "This card explains what the Big Bang was, and how we know.",
+   "tier": "rec"
   },
   {
    "concept": "Looking far is looking back in time",
@@ -193,7 +198,8 @@
    ],
    "perspectives": [],
    "art": "A child looking through a telescope at a galaxy, with a long dotted line of light from the galaxy to the child, and a calendar at the galaxy's end showing a date millions of years ago.",
-   "context": "This card explains why far light is old light."
+   "context": "This card explains why far light is old light.",
+   "tier": "rec"
   },
   {
    "concept": "How astronomers measure how far a galaxy is",
@@ -206,7 +212,8 @@
    ],
    "perspectives": [],
    "art": "The same lamp drawn near a child and far down a long road, looking bright and then dim.",
-   "context": "This card explains how we know how far away galaxies are."
+   "context": "This card explains how we know how far away galaxies are.",
+   "tier": "opt"
   },
   {
    "concept": "What came before the Big Bang?",
@@ -219,7 +226,8 @@
    ],
    "perspectives": [],
    "art": "A timeline of the universe that fades into a question mark at its left end.",
-   "context": "This card is about a question nobody can answer yet."
+   "context": "This card is about a question nobody can answer yet.",
+   "tier": "opt"
   }
  ],
  "agreed": [

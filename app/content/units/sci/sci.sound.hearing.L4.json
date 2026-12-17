@@ -144,7 +144,8 @@
     "With one ear blocked, you tend to point towards the open ear, because the sound seems louder there."
    ],
    "perspectives": [],
-   "art": "A head seen from above, a clap on the right, a short wave line to the right ear and a longer wave line to the left ear with the head shadow shown."
+   "art": "A head seen from above, a clap on the right, a short wave line to the right ear and a longer wave line to the left ear with the head shadow shown.",
+   "tier": "req"
   },
   {
    "concept": "The ear flap, head turns and the front-back puzzle",
@@ -158,7 +159,8 @@
     "A barn owl has one ear opening higher than the other, so she can tell up from down."
    ],
    "perspectives": [],
-   "art": "A head seen from above turning left with a source in front moving to the right ear and a source behind moving to the left ear."
+   "art": "A head seen from above turning left with a source in front moving to the right ear and a source behind moving to the left ear.",
+   "tier": "opt"
   },
   {
    "concept": "The decibel scale",
@@ -172,7 +174,8 @@
     "Sounds above 120 decibels can hurt at once, because they are far above the loudest comfortable level."
    ],
    "perspectives": [],
-   "art": "A tall ladder of sounds from leaves at the bottom to a firecracker at the top, with decibel numbers and arrows showing ten times steps."
+   "art": "A tall ladder of sounds from leaves at the bottom to a firecracker at the top, with decibel numbers and arrows showing ten times steps.",
+   "tier": "req"
   },
   {
    "concept": "How long is a sound safe?",
@@ -186,7 +189,8 @@
     "Each extra 3 decibels halves the safe time, so 97 decibels gives half the time of 94."
    ],
    "perspectives": [],
-   "art": "A table of decibel levels with a shrinking clock beside each, 8 hours at 85, 4 hours at 88, 2 hours at 91 and 15 minutes at 100."
+   "art": "A table of decibel levels with a shrinking clock beside each, 8 hours at 85, 4 hours at 88, 2 hours at 91 and 15 minutes at 100.",
+   "tier": "req"
   },
   {
    "concept": "Why a sound gets fainter as you move away",
@@ -200,7 +204,8 @@
     "A whisper that is clear at 1 metre can be lost at 5 metres, because it has spread out and is smaller than the noise of the room."
    ],
    "perspectives": [],
-   "art": "A speaker at the left with four rings spreading out, the rings drawn fainter as they get bigger, with the numbers 60, 54, 48 and 42 beside them."
+   "art": "A speaker at the left with four rings spreading out, the rings drawn fainter as they get bigger, with the numbers 60, 54, 48 and 42 beside them.",
+   "tier": "opt"
   },
   {
    "concept": "Masking: why noise hides a voice",
@@ -214,7 +219,8 @@
     "In a crowded hall you can follow one friend's voice by listening only to it."
    ],
    "perspectives": [],
-   "art": "A basilar membrane strip with a large bump from a tap noise and a small whisper bump hidden inside it."
+   "art": "A basilar membrane strip with a large bump from a tap noise and a small whisper bump hidden inside it.",
+   "tier": "opt"
   },
   {
    "concept": "The cochlea sorts high and low pitches along its length",
@@ -228,7 +234,8 @@
     "A sound with many pitches, like a voice, makes many places on the membrane move at once."
    ],
    "perspectives": [],
-   "art": "An unrolled cochlea strip, narrow and stiff at one end and wide and soft at the other, with a high-pitch wave peaking near the narrow end and a low-pitch wave peaking near the wide end."
+   "art": "An unrolled cochlea strip, narrow and stiff at one end and wide and soft at the other, with a high-pitch wave peaking near the narrow end and a low-pitch wave peaking near the wide end.",
+   "tier": "req"
   },
   {
    "concept": "Why the middle ear is needed: air to water",
@@ -242,7 +249,8 @@
     "The stirrup, a bone about 3 millimetres long, is the smallest bone in the body."
    ],
    "perspectives": [],
-   "art": "A cutaway of the ear with a wide eardrum, three small bones and a small window, and an arrow showing a strong push into the fluid."
+   "art": "A cutaway of the ear with a wide eardrum, three small bones and a small window, and an arrow showing a strong push into the fluid.",
+   "tier": "req"
   },
   {
    "concept": "The ear makes sound too",
@@ -256,7 +264,8 @@
     "A damaged cochlea gives no emission, and so the test shows a problem."
    ],
    "perspectives": [],
-   "art": "A baby with a tiny earpiece in one ear connected to a screen showing a small wave line."
+   "art": "A baby with a tiny earpiece in one ear connected to a screen showing a small wave line.",
+   "tier": "rec"
   },
   {
    "concept": "When hearing is lost, and what can help",
@@ -270,7 +279,8 @@
     "A blocked ear from a cold can be treated, and hearing returns."
    ],
    "perspectives": [],
-   "art": "Three small pictures: an ear with wax blocking it, a hearing aid behind an ear, and a cochlear implant with its coil in a cochlea."
+   "art": "Three small pictures: an ear with wax blocking it, a hearing aid behind an ear, and a cochlear implant with its coil in a cochlea.",
+   "tier": "rec"
   },
   {
    "concept": "Living without hearing: sign language and feeling music",
@@ -284,7 +294,8 @@
     "To talk with a person who hears less, face them and cut down the background noise."
    ],
    "perspectives": [],
-   "art": "A percussionist playing a drum barefoot on a stage with wavy lines rising from the floor to her feet and hands."
+   "art": "A percussionist playing a drum barefoot on a stage with wavy lines rising from the floor to her feet and hands.",
+   "tier": "opt"
   },
   {
    "concept": "Ears in unusual places",
@@ -298,7 +309,8 @@
     "A moth hears a hunting bat's call and dives to escape."
    ],
    "perspectives": [],
-   "art": "A cricket with ears on her front legs, a grasshopper with an ear on her side, a mosquito with feathery antennae and an owl with ears at different heights, each with an arrow to the ear."
+   "art": "A cricket with ears on her front legs, a grasshopper with an ear on her side, a mosquito with feathery antennae and an owl with ears at different heights, each with an arrow to the ear.",
+   "tier": "opt"
   },
   {
    "concept": "The ear also senses balance",
@@ -312,7 +324,8 @@
     "Tiny stones on hair cells tell you which way is down, even in the dark."
    ],
    "perspectives": [],
-   "art": "An inner ear with three loops at right angles and two small patches with tiny stones, with arrows for head turns."
+   "art": "An inner ear with three loops at right angles and two small patches with tiny stones, with arrows for head turns.",
+   "tier": "opt"
   },
   {
    "concept": "What is tinnitus, and where does it come from?",
@@ -333,7 +346,8 @@
      "explanation": "The ringing is made in the brain. When the ear sends less signal, the brain turns up its own volume, and then it hears its own noise."
     }
    ],
-   "art": "A person lying in a quiet room with ringing lines near her head and a brain drawn above with a small dial."
+   "art": "A person lying in a quiet room with ringing lines near her head and a brain drawn above with a small dial.",
+   "tier": "opt"
   },
   {
    "concept": "Is a sound in the air, or in the ear?",
@@ -354,7 +368,8 @@
      "explanation": "A sound is what a listener hears. A wave has only energy and a number of squeezes each second. Loudness, pitch and place are made by the ear and brain."
     }
    ],
-   "art": "A drum in an empty forest with a wave in the air, and a girl with a hand to her ear listening to a wave arriving."
+   "art": "A drum in an empty forest with a wave in the air, and a girl with a hand to her ear listening to a wave arriving.",
+   "tier": "opt"
   }
  ],
  "agreed": [

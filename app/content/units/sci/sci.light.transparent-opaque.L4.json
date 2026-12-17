@@ -145,7 +145,8 @@
    ],
    "perspectives": [],
    "art": "A circle of 100 small light dots falling on a window: 90 going through, 8 bouncing back and 2 shown fading inside the glass.",
-   "context": "This card explains the four things that can happen to light when it meets any material, and how we use them to describe transparent, translucent and opaque things."
+   "context": "This card explains the four things that can happen to light when it meets any material, and how we use them to describe transparent, translucent and opaque things.",
+   "tier": "req"
   },
   {
    "concept": "Each layer takes the same share: fading in steps",
@@ -159,7 +160,8 @@
    ],
    "perspectives": [],
    "art": "A row of four identical sunglass lenses with a bar chart above showing the light left after each one: a half, a quarter, an eighth and a sixteenth.",
-   "context": "This card explains why light fades in steps as it goes through more layers, and how to work out how much is left."
+   "context": "This card explains why light fades in steps as it goes through more layers, and how to work out how much is left.",
+   "tier": "req"
   },
   {
    "concept": "How we see a clear thing at all: the edges",
@@ -173,7 +175,8 @@
    ],
    "perspectives": [],
    "art": "Three jars side by side containing the same clear marble: in air it is bright and sharp, in water a little fainter, and in honey only a faint ring remains.",
-   "context": "This card explains how we see clear things, and why a clear thing seems to vanish when it is put in a liquid that bends light by the same amount."
+   "context": "This card explains how we see clear things, and why a clear thing seems to vanish when it is put in a liquid that bends light by the same amount.",
+   "tier": "req"
   },
   {
    "concept": "Why a heap of clear crystals looks white",
@@ -187,7 +190,8 @@
    ],
    "perspectives": [],
    "art": "A lump of clear rock sugar candy next to a heap of white sugar powder, with a zigzag ray of light bouncing through the grains and coming out of the heap in many directions.",
-   "context": "This card explains why clear sugar, salt, snow and ice turn white when they are broken into small pieces, and why oil makes them see-through again."
+   "context": "This card explains why clear sugar, salt, snow and ice turn white when they are broken into small pieces, and why oil makes them see-through again.",
+   "tier": "req"
   },
   {
    "concept": "Why glass is clear and a ruby is red: electrons and energy",
@@ -201,7 +205,8 @@
    ],
    "perspectives": [],
    "art": "A zoom into glass with an atom, an electron on a low step, and arrows for red, blue and ultraviolet light, where only the long ultraviolet arrow is tall enough to lift the electron up.",
-   "context": "This card goes down to the atoms to explain why glass lets visible light through, and why a trace of another material can colour a clear crystal."
+   "context": "This card goes down to the atoms to explain why glass lets visible light through, and why a trace of another material can colour a clear crystal.",
+   "tier": "rec"
   },
   {
    "concept": "Two see-through filters can make darkness: polarised light",
@@ -215,7 +220,8 @@
    ],
    "perspectives": [],
    "art": "A skipping rope with up-and-down waves passing through a fence of upright bars, and sideways waves stopped by the same fence, beside two crossed polarising sunglass lenses showing darkness where they overlap.",
-   "context": "This card explains how two filters that are each see-through can block all light when they are put together the right way."
+   "context": "This card explains how two filters that are each see-through can block all light when they are put together the right way.",
+   "tier": "rec"
   },
   {
    "concept": "Polarised light all around us: glare, screens and animals that use it",
@@ -229,7 +235,8 @@
    ],
    "perspectives": [],
    "art": "A dung beetle rolling a ball of dung at night, with a faint pattern of polarised light across the Moonlit sky above and a straight path behind.",
-   "context": "This card is about polarised light in everyday life and in nature, including the animals that see what we cannot."
+   "context": "This card is about polarised light in everyday life and in nature, including the animals that see what we cannot.",
+   "tier": "opt"
   },
   {
    "concept": "Opaque to light, but see-through to other waves: X-rays, radio and neutrinos",
@@ -243,7 +250,8 @@
    ],
    "perspectives": [],
    "art": "A hand shown three ways: in sunlight as an opaque shadow, in X-rays as a ghostly image of bones, and with a stream of tiny neutrino dots passing right through the whole hand and the floor.",
-   "context": "This card explains that opaque only means opaque to one kind of wave, and gives examples of waves that go through things that stop light."
+   "context": "This card explains that opaque only means opaque to one kind of wave, and gives examples of waves that go through things that stop light.",
+   "tier": "opt"
   },
   {
    "concept": "Glass that changes: darkening spectacles, switching windows and see-through wood",
@@ -257,7 +265,8 @@
    ],
    "perspectives": [],
    "art": "Three panels: spectacles that are clear indoors and dark outdoors, a frosted office window turning clear when a switch is flicked, and a thin slice of pale wood glowing as light passes through it.",
-   "context": "This card is about materials that can switch between clear and dark, or clear and frosted, and about wood that scientists made see-through."
+   "context": "This card is about materials that can switch between clear and dark, or clear and frosted, and about wood that scientists made see-through.",
+   "tier": "opt"
   },
   {
    "concept": "The sea soaks up light one colour at a time",
@@ -271,7 +280,8 @@
    ],
    "perspectives": [],
    "art": "A cross-section of the sea from the surface to deep water with the colour of the light changing from white to blue to black, and small red and clear animals at different depths.",
-   "context": "This card explains why the sea gets bluer and then darker with depth, and why many sea animals are clear or red."
+   "context": "This card explains why the sea gets bluer and then darker with depth, and why many sea animals are clear or red.",
+   "tier": "opt"
   },
   {
    "concept": "How a see-through animal still gets seen",
@@ -285,7 +295,8 @@
    ],
    "perspectives": [],
    "art": "A tiny nearly clear fish in a pond with two dark dots for eyes, a thin silvery line along the back, and a faint, flicking shadow on the sand below her.",
-   "context": "This card is about animals that are almost see-through, and why they are still not completely invisible."
+   "context": "This card is about animals that are almost see-through, and why they are still not completely invisible.",
+   "tier": "opt"
   },
   {
    "concept": "Where was glass first made?",
@@ -311,7 +322,8 @@
     }
    ],
    "art": "Three small scenes in a row: sailors resting pots on blocks on a beach, a workshop in Egypt with a glass vessel being shaped, and a bead-maker at Arikamedu with a bowl of glass beads.",
-   "context": "This card is about the argument over who first made glass, a clear material, and where."
+   "context": "This card is about the argument over who first made glass, a clear material, and where.",
+   "tier": "opt"
   }
  ],
  "agreed": [

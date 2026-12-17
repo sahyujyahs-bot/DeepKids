@@ -148,7 +148,8 @@
     "A crescent Moon is mostly terminator, with the Sun low over most of the lit part."
    ],
    "art": "A Moon with a curved terminator line, a mountain near it throwing a long shadow, and a small Sun sketched low over the horizon.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Long shadows show shape: why half Moons show mountains and full Moons hide them",
@@ -160,7 +161,8 @@
     "A photographer takes pictures of rock carvings in the early morning or evening, when shadows pick out the carving."
    ],
    "art": "Two Moons side by side. On the left a full Moon looks flat and bright, and on the right a half Moon shows craters with black shadows along its edge.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "What the Moon's face is made of: highlands, seas and craters",
@@ -172,7 +174,8 @@
     "Some craters have bright streaks, called rays, spreading out from them. They are splashes of fresh, bright rock from a young crater."
    ],
    "art": "A close-up of the Moon with highlands crowded with craters, a dark flat plain, and a crater cut open to show its rim, floor and central peak.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The Moon's age and the 29 and a half day month",
@@ -184,7 +187,8 @@
     "Hindu festival dates are set by the tithi, which tracks the Moon's age."
    ],
    "art": "A calendar strip showing the days 0 to 29 with a Moon shape under each of the key days, and the words new, first quarter, full and last quarter.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "When does each phase rise and set? A rule you can use",
@@ -196,7 +200,8 @@
     "A 22-day-old half Moon rises at about midnight and is in the sky in the morning."
    ],
    "art": "A clock face with a Sun and a Moon, and a row of Moon shapes showing that each rises about 50 minutes later than the one before.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The Moon's day: two weeks of sunlight and two weeks of night",
@@ -208,7 +213,8 @@
     "A place near the Moon's pole has the Sun low in the sky all day, with long shadows, so some crater floors there never see the Sun."
    ],
    "art": "A lander on grey ground at dawn with long shadows, and a second panel of the same ground at lunar noon with short shadows.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "The same Moon looks different from different places",
@@ -220,7 +226,8 @@
     "A photograph of the half Moon taken in South Africa looks upside down compared with one taken in India."
    ],
    "art": "A thin crescent Moon like a boat in an orange sky over a coconut palm beach, and a leaning crescent over a snowy northern field.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "How big is the Moon and how far away? A bindi will tell you",
@@ -232,7 +239,8 @@
     "The Moon's width is about a quarter of the Earth's."
    ],
    "art": "A child with a bindi on a window glass, with a line of sight to a small Moon above the rooftops and a tape measure showing 77 centimetres.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Tides: the Moon pulls on the oceans",
@@ -244,7 +252,8 @@
     "A tide table in a newspaper or on a phone gives the times for your port."
    ],
    "art": "The Earth with two blue bulges, a Moon at one side, and arrows showing the Earth turning under the bulges.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Spring tides and neap tides follow the phases",
@@ -256,7 +265,8 @@
     "A tidal bore, a wave that rushes up a river as the tide comes in, is strongest at spring tides."
    ],
    "art": "Three small diagrams of the Sun, Earth and Moon: in line at new Moon, at right angles at half Moon, in line again at full Moon, with a tide pole beside each.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "We see more than half of the Moon: libration",
@@ -268,7 +278,8 @@
     "The rocking is slow and small, a few degrees, but it is real and we can see it in photographs taken on different nights."
    ],
    "art": "Five pictures of the Moon, each tilted slightly differently, showing different craters at the edge.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "The Moon is dark but looks bright",
@@ -280,7 +291,8 @@
     "A candle looks pale in daylight and bright in the dark, for the same reason."
    ],
    "art": "A grey disc of Moon dust beside a white paper in daylight, and the same Moon bright in a black sky.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Is there water on the Moon?",
@@ -300,7 +312,8 @@
      "who": "A thin layer of water on dust",
      "explanation": "The solar wind is a stream of tiny particles from the Sun. It may make a very thin layer of water molecules on the dust in sunlit places. The amount is tiny, only traces, and it may come and go with the lunar day."
     }
-   ]
+   ],
+   "tier": "opt"
   }
  ],
  "agreed": [

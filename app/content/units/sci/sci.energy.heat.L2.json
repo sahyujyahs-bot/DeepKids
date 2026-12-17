@@ -83,7 +83,8 @@
     "A tumbler of fridge water feels cold."
    ],
    "perspectives": [],
-   "art": "A row of five things from cold to hot: an ice cube, a matka tumbler, a hand, a cup of tea, a dosa tawa with a little smoke."
+   "art": "A row of five things from cold to hot: an ice cube, a matka tumbler, a hand, a cup of tea, a dosa tawa with a little smoke.",
+   "tier": "req"
   },
   {
    "concept": "Things that make warmth",
@@ -96,7 +97,8 @@
     "Your two palms, after you rub them fast."
    ],
    "perspectives": [],
-   "art": "Five small pictures in a ring: the Sun, a diya flame, an iron box, two rubbing hands and a sleeping dog."
+   "art": "Five small pictures in a ring: the Sun, a diya flame, an iron box, two rubbing hands and a sleeping dog.",
+   "tier": "req"
   },
   {
    "concept": "A sweater keeps warmth in, but makes none",
@@ -109,7 +111,8 @@
     "An ice lolly wrapped in newspaper melts more slowly on the way home."
    ],
    "perspectives": [],
-   "art": "Two katoris side by side: the bare one with clear runny oil, the wrapped one opened to show white hard oil inside a folded sweater."
+   "art": "Two katoris side by side: the bare one with clear runny oil, the wrapped one opened to show white hard oil inside a folded sweater.",
+   "tier": "rec"
   },
   {
    "concept": "Your body makes its own warmth",
@@ -122,7 +125,8 @@
     "Puppies sleep in a heap and keep each other warm."
    ],
    "perspectives": [],
-   "art": "A girl eating a plate of idli and sambar, with soft warm light glowing from inside her body."
+   "art": "A girl eating a plate of idli and sambar, with soft warm light glowing from inside her body.",
+   "tier": "opt"
   },
   {
    "concept": "Hot things cool down, and cold things warm up",
@@ -135,7 +139,8 @@
     "An ice cube on a plate melts into a puddle of water."
    ],
    "perspectives": [],
-   "art": "A hot dosa with fading steam on one side and a frosty steel tumbler with drops of water on the other, both on the same table."
+   "art": "A hot dosa with fading steam on one side and a frosty steel tumbler with drops of water on the other, both on the same table.",
+   "tier": "rec"
   },
   {
    "concept": "Who decides when to shiver?",
@@ -156,7 +161,8 @@
      "explanation": "Shivering is a reflex. Nerves send signals to a part of the brain, and that part switches on shivering, like a switch on a heater. These scientists say no one part of the body is deciding."
     }
    ],
-   "art": "A child's arm with goosebumps, and a crow on a ledge with fluffed-up feathers, on a misty morning."
+   "art": "A child's arm with goosebumps, and a crow on a ledge with fluffed-up feathers, on a misty morning.",
+   "tier": "opt"
   },
   {
    "concept": "Cooling down",
@@ -169,7 +175,8 @@
     "A buffalo lying in a pond to cool off."
    ],
    "perspectives": [],
-   "art": "A buffalo lying in a muddy pond with only their head and back showing, and a dog panting in the shade of a tree."
+   "art": "A buffalo lying in a muddy pond with only their head and back showing, and a dog panting in the shade of a tree.",
+   "tier": "opt"
   }
  ],
  "agreed": [

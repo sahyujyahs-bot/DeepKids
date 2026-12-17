@@ -132,7 +132,8 @@
    ],
    "perspectives": [],
    "art": "Two people at separate tables, each holding a foil lens over a newspaper photo, looking at the same page of steps.",
-   "context": "This card explains why a discovery is only finished when others can repeat it."
+   "context": "This card explains why a discovery is only finished when others can repeat it.",
+   "tier": "req"
   },
   {
    "concept": "A method: steps that a stranger can follow",
@@ -146,7 +147,8 @@
    ],
    "perspectives": [],
    "art": "A notebook page with numbered steps, one circled in red as unclear, and a second child reading it with a puzzled face.",
-   "context": "This card explains what makes the steps of a test clear enough to repeat."
+   "context": "This card explains what makes the steps of a test clear enough to repeat.",
+   "tier": "req"
   },
   {
    "concept": "How a drop of water becomes a lens",
@@ -160,7 +162,8 @@
    ],
    "perspectives": [],
    "art": "A cross-section of a round water drop in a foil hole, with lines of light bending as they enter and spread out towards an eye.",
-   "context": "This card explains why a drop of water can magnify, and why a smaller drop magnifies more."
+   "context": "This card explains why a drop of water can magnify, and why a smaller drop magnifies more.",
+   "tier": "req"
   },
   {
    "concept": "Tools open new worlds",
@@ -174,7 +177,8 @@
    ],
    "perspectives": [],
    "art": "A microscope, a telescope and a thermometer in a row, each with a small picture above it of what it shows.",
-   "context": "This card explains how new tools make new discoveries possible."
+   "context": "This card explains how new tools make new discoveries possible.",
+   "tier": "opt"
   },
   {
    "concept": "Why scientists doubted Leeuwenhoek, and why doubt is part of the work",
@@ -188,7 +192,8 @@
    ],
    "perspectives": [],
    "art": "Men in a London room gathered around a table, one holding a letter and another looking through a brass microscope.",
-   "context": "This card explains why the Royal Society doubted Leeuwenhoek and how doubt led to checking."
+   "context": "This card explains why the Royal Society doubted Leeuwenhoek and how doubt led to checking.",
+   "tier": "req"
   },
   {
    "concept": "An old idea that was wrong: life from rotting meat",
@@ -202,7 +207,8 @@
    ],
    "perspectives": [],
    "art": "Three jars of meat: an open one with flies, a sealed one with none, and a cloth-covered one with flies on the cloth.",
-   "context": "This card explains how Redi tested the old idea that flies come from rotting meat."
+   "context": "This card explains how Redi tested the old idea that flies come from rotting meat.",
+   "tier": "rec"
   },
   {
    "concept": "Why good ideas are sometimes rejected: drifting continents",
@@ -216,7 +222,8 @@
    ],
    "perspectives": [],
    "art": "Today's map of the world with arrows showing the continents once joined into one landmass, with India next to Antarctica and Africa.",
-   "context": "This card explains why Wegener's idea of drifting continents was rejected for decades, and what changed."
+   "context": "This card explains why Wegener's idea of drifting continents was rejected for decades, and what changed.",
+   "tier": "opt"
   },
   {
    "concept": "The woman who mapped the sea floor: Marie Tharp",
@@ -230,7 +237,8 @@
    ],
    "perspectives": [],
    "art": "A woman at a drawing board in a laboratory, drawing the profile of an ocean ridge from long strips of depth numbers.",
-   "context": "This card tells how Marie Tharp saw a pattern in the sea floor and what happened when she shared it."
+   "context": "This card tells how Marie Tharp saw a pattern in the sea floor and what happened when she shared it.",
+   "tier": "rec"
   },
   {
    "concept": "Why wrong ideas are kept",
@@ -243,7 +251,8 @@
    ],
    "perspectives": [],
    "art": "A crowd all nodding at a speaker on a platform, while a small girl at the back holds up a hand with a question.",
-   "context": "This card gives some reasons why wrong ideas stay for a long time, and says honestly that thinkers still discuss them."
+   "context": "This card gives some reasons why wrong ideas stay for a long time, and says honestly that thinkers still discuss them.",
+   "tier": "opt"
   },
   {
    "concept": "The hands behind discoveries",
@@ -257,7 +266,8 @@
    ],
    "perspectives": [],
    "art": "A woman in a long dress painting a caterpillar on a leaf at a table in the 1600s, with jars of caterpillars behind her.",
-   "context": "This card names some people whose careful work stands behind big discoveries."
+   "context": "This card names some people whose careful work stands behind big discoveries.",
+   "tier": "opt"
   },
   {
    "concept": "Some skills cannot be fully written down",
@@ -270,7 +280,8 @@
    ],
    "perspectives": [],
    "art": "An old woman guiding a child's hands as they knead dough together on a steel plate.",
-   "context": "This card says that written steps help a great deal, but some skills pass best from person to person."
+   "context": "This card says that written steps help a great deal, but some skills pass best from person to person.",
+   "tier": "opt"
   },
   {
    "concept": "Lone geniuses, or times that were ready?",
@@ -295,7 +306,8 @@
     }
    ],
    "art": "Two scientists at desks in different countries, both writing the same idea in their notebooks, with a clock on the wall between them.",
-   "context": "This card is about a question people still argue over: do discoveries come from rare geniuses, or do they come when the time is ready for them?"
+   "context": "This card is about a question people still argue over: do discoveries come from rare geniuses, or do they come when the time is ready for them?",
+   "tier": "opt"
   }
  ],
  "agreed": [

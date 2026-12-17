@@ -144,7 +144,8 @@
     "Water, copper, gold, wood and your hand are diamagnetic, and are pushed away a tiny bit."
    ],
    "perspectives": [],
-   "art": "Three columns labelled strong pull, very weak pull and very weak push, with an iron nail, an aluminium block and a drop of water below them."
+   "art": "Three columns labelled strong pull, very weak pull and very weak push, with an iron nail, an aluminium block and a drop of water below them.",
+   "tier": "req"
   },
   {
    "concept": "A still magnet ignores aluminium. A moving magnet does not.",
@@ -157,7 +158,8 @@
     "A magnet pulled quickly across an aluminium plate feels a drag."
    ],
    "perspectives": [],
-   "art": "A magnet moving past an aluminium can on a table with a small arrow showing the can following."
+   "art": "A magnet moving past an aluminium can on a table with a small arrow showing the can following.",
+   "tier": "req"
   },
   {
    "concept": "Eddy currents: swirls of electricity in metal",
@@ -170,7 +172,8 @@
     "A bicycle dynamo lights a lamp because a moving magnet makes electricity in a coil."
    ],
    "perspectives": [],
-   "art": "A flat metal plate with a magnet moving above it and curved arrows swirling inside the plate."
+   "art": "A flat metal plate with a magnet moving above it and curved arrows swirling inside the plate.",
+   "tier": "req"
   },
   {
    "concept": "The swirls push back: why the can follows",
@@ -183,7 +186,8 @@
     "A magnet falls slowly in a thick copper pipe, because the pipe pushes up on it."
    ],
    "perspectives": [],
-   "art": "A magnet falling through a copper pipe with swirl arrows in the pipe and an upward arrow on the magnet."
+   "art": "A magnet falling through a copper pipe with swirl arrows in the pipe and an upward arrow on the magnet.",
+   "tier": "req"
   },
   {
    "concept": "Why good conductors show it most",
@@ -196,7 +200,8 @@
     "A copper pipe slows a falling magnet more than a stainless steel pipe does."
    ],
    "perspectives": [],
-   "art": "Two metal plates, one solid with big swirls and one with slits and tiny swirls."
+   "art": "Two metal plates, one solid with big swirls and one with slits and tiny swirls.",
+   "tier": "opt"
   },
   {
    "concept": "How a recycling centre sorts metal",
@@ -209,7 +214,8 @@
     "A waste picker taps a vessel and listens to the ring to tell brass from steel."
    ],
    "perspectives": [],
-   "art": "A conveyor belt with a big magnet above lifting steel cans, and a spinning drum at the end throwing aluminium cans into a separate bin."
+   "art": "A conveyor belt with a big magnet above lifting steel cans, and a spinning drum at the end throwing aluminium cans into a separate bin.",
+   "tier": "rec"
   },
   {
    "concept": "Why an induction stove needs a magnetic pan",
@@ -222,7 +228,8 @@
     "Cast iron and many stainless steel pans work well on induction."
    ],
    "perspectives": [],
-   "art": "A glass induction cooker top with a coil drawn under it, a steel pan above and curved field lines passing into the pan."
+   "art": "A glass induction cooker top with a coil drawn under it, a steel pan above and curved field lines passing into the pan.",
+   "tier": "opt"
   },
   {
    "concept": "Same steel, different answers: bending can change magnetism",
@@ -235,7 +242,8 @@
     "A pan sold for induction cooking is made so that a magnet sticks firmly to its base."
    ],
    "perspectives": [],
-   "art": "A steel tumbler with small dots at the rim and base showing where a magnet sticks, and none on the smooth wall."
+   "art": "A steel tumbler with small dots at the rim and base showing where a magnet sticks, and none on the smooth wall.",
+   "tier": "opt"
   },
   {
    "concept": "Metal detectors find metal that is not magnetic",
@@ -248,7 +256,8 @@
     "A magnet alone cannot find a coin made of copper."
    ],
    "perspectives": [],
-   "art": "A hand holding a metal detector over a coin buried in sand, with field lines and swirl arrows in the coin."
+   "art": "A hand holding a metal detector over a coin buried in sand, with field lines and swirl arrows in the coin.",
+   "tier": "opt"
   },
   {
    "concept": "What the magnet sees in rust",
@@ -261,7 +270,8 @@
     "Black magnetite sand sticks strongly to a magnet."
    ],
    "perspectives": [],
-   "art": "A rusty nail with a cut-away showing a grey iron core under brown flaky rust."
+   "art": "A rusty nail with a cut-away showing a grey iron core under brown flaky rust.",
+   "tier": "rec"
   },
   {
    "concept": "Magnets on Mars: iron in red dust",
@@ -274,7 +284,8 @@
     "Red brick is red because of iron in the clay."
    ],
    "perspectives": [],
-   "art": "A rover on a red plain with a small magnet on its arm covered with dark dust."
+   "art": "A rover on a red plain with a small magnet on its arm covered with dark dust.",
+   "tier": "opt"
   },
   {
    "concept": "Is 'magnetic' something a material has, or something we find by testing?",
@@ -300,7 +311,8 @@
      "explanation": "He said that a road is made by walking on it, and things are so because we call them so. Labels are made by people. They are useful, but they are not the whole of the thing."
     }
    ],
-   "art": "An aluminium can answering a still magnet with a blank bubble and a moving magnet with a rolling arrow."
+   "art": "An aluminium can answering a still magnet with a blank bubble and a moving magnet with a rolling arrow.",
+   "tier": "opt"
   }
  ],
  "agreed": [

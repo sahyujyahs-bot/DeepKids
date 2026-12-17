@@ -150,7 +150,8 @@
     "A goldsmith's tiny balance weighs gold the same way, by comparing it with small standard weights."
    ],
    "art": "A two-pan balance on Earth and on the Moon, level in both pictures, with arrows showing the pull on each pan.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "A spring scale measures a pull, so the place matters",
@@ -163,7 +164,8 @@
     "A forcemeter in a school laboratory is a spring scale marked in newtons."
    ],
    "art": "A mango on a spring scale on Earth showing 3 newtons and on the Moon showing 0.5 newtons.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Hooke's law: the stretch grows evenly with the pull",
@@ -176,7 +178,8 @@
     "A weighing scale in a vegetable shop has evenly spaced marks, because its spring follows Hooke's law."
    ],
    "art": "A graph with stretch along the bottom and load up the side, showing a straight line for a spring and a bent line for a rubber band.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "How strongly a world pulls: newtons for each kilogram",
@@ -189,7 +192,8 @@
     "At the surface of the Sun, a bag of 1 kilogram would weigh about 274 newtons, which is what a 28-kilogram bag weighs on Earth."
    ],
    "art": "A table of six worlds with their pull in newtons for each kilogram, and a small bag shown on each.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Weight equals mass times the pull of the world",
@@ -202,7 +206,8 @@
     "A 1-kilogram bag on Jupiter would feel like a bag of about 2.5 kilograms on Earth."
    ],
    "art": "Three children of the same size, labelled Earth, Moon and Mars, each with a different weight in newtons and the same mass of 30 kilograms.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The centre of gravity: one point for all the weight",
@@ -215,7 +220,8 @@
     "A high jumper who arches their back can pass over the bar while their centre of gravity passes under it."
    ],
    "art": "A cardboard ring, a crescent and a blob, each hanging from a pin, with plumb lines crossing at a dot, and the dot for the ring in the middle of the hole.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Steady or toppling: low, wide and over the feet",
@@ -228,7 +234,8 @@
     "A cricket bat stood on one end falls over easily, but a bat lying flat cannot fall at all."
    ],
    "art": "A bus tilted on a bend with a plumb line from its centre of gravity falling outside the wheels, and a low wide bucket tilted but safe.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Heavy things are hard to start and hard to stop",
@@ -241,7 +248,8 @@
     "An astronaut in orbit still needs a hard push to move a heavy crate, even though it weighs nothing."
    ],
    "art": "An empty handcart and a loaded handcart, with the same-sized arrow for a push and a short and a long arrow for the speed gained.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Mass is not lost: dissolving, melting, fizzing",
@@ -254,7 +262,8 @@
     "Rust makes an iron nail heavier, because the iron joins with oxygen from the air."
    ],
    "art": "A sealed bottle on a scale before and after fizzing, with the same number, and an open cup on a scale where the number drops.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Where does a tree's mass come from?",
@@ -267,7 +276,8 @@
     "The carbon in a chapati was carbon dioxide in the air once, taken in by a wheat plant."
    ],
    "art": "A willow tree in a pot with arrows of air and water going in and a small arrow of soil going in, and a balance showing the soil nearly unchanged.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Weighing the Earth, and looking inside it",
@@ -280,7 +290,8 @@
     "Earthquake waves bend and speed up in the core, which is how Inge Lehmann found the solid inner core."
    ],
    "art": "A cut-away of the Earth showing rock on the outside and a large iron core in the middle, and a torsion balance with two lead balls in the corner of the picture.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "How scales and the kilogram work today",
@@ -293,7 +304,8 @@
     "A litre of water has a mass of about 1 kilogram. The kilogram was first meant to match a litre of water."
    ],
    "art": "A bathroom scale cut open to show a metal bar with a small grid of wire on it, and a cylinder in a glass bell jar beside it.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Big G: the number scientists cannot agree on",
@@ -315,7 +327,8 @@
      "who": "A few physicists",
      "explanation": "The differences may be real, and be a clue to something new about gravity. Nobody has shown this, and most scientists think it is unlikely."
     }
-   ]
+   ],
+   "tier": "opt"
   }
  ],
  "agreed": [

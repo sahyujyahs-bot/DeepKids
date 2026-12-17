@@ -107,7 +107,8 @@
    ],
    "art": "A chick, a fish, a bee and a baby, each beside a small group and a large group, with an arrow towards the larger one.",
    "perspectives": [],
-   "definition": "Number sense is a quick feeling for how many things there are, or which group has more, without counting and without number words."
+   "definition": "Number sense is a quick feeling for how many things there are, or which group has more, without counting and without number words.",
+   "tier": "req"
   },
   {
    "concept": "Subitising: small numbers at a glance",
@@ -120,7 +121,8 @@
    ],
    "art": "A die with six dots in two rows, a ring drawn around each row of three.",
    "perspectives": [],
-   "definition": "Subitising means knowing a small number of things at one glance without counting. People can usually do it for about one to four things."
+   "definition": "Subitising means knowing a small number of things at one glance without counting. People can usually do it for about one to four things.",
+   "tier": "req"
   },
   {
    "concept": "The ratio effect: why 8 and 9 are hard to tell apart",
@@ -133,7 +135,8 @@
    ],
    "art": "Two pairs of dot cards, one pair of 4 and 8 labelled easy, one pair of 8 and 9 labelled hard.",
    "perspectives": [],
-   "definition": "The ratio effect means that two groups are easier to tell apart when one is many times bigger, and harder when they are close. It depends on the ratio, not on the difference."
+   "definition": "The ratio effect means that two groups are easier to tell apart when one is many times bigger, and harder when they are close. It depends on the ratio, not on the difference.",
+   "tier": "req"
   },
   {
    "concept": "Counting is more than a number sense",
@@ -146,7 +149,8 @@
    ],
    "art": "A grey parrot looking at a tray of four keys, with a woman writing in a notebook beside him.",
    "perspectives": [],
-   "definition": "Counting means giving one number to each thing, in a fixed order, and knowing the last number tells how many. Number sense does not need any of these steps."
+   "definition": "Counting means giving one number to each thing, in a fixed order, and knowing the last number tells how many. Number sense does not need any of these steps.",
+   "tier": "req"
   },
   {
    "concept": "Bees and numbers: landmarks, none and adding",
@@ -167,7 +171,8 @@
      "who": "Cautious scientists, following Lloyd Morgan's rule",
      "explanation": "Some of the bee results could be explained by a simpler habit, such as 'pick the card that looks emptier'. They ask for more tests that remove every simple trick before calling it adding."
     }
-   ]
+   ],
+   "tier": "rec"
   },
   {
    "concept": "Desert ants count their steps",
@@ -180,7 +185,8 @@
    ],
    "art": "A desert ant on thin stilts walking past a small nest hole in the sand, with a second ant on short stumps stopping before the nest hole.",
    "perspectives": [],
-   "definition": "A desert ant keeps track of how far she has walked from her nest by keeping count of her steps. It works like a pedometer, a step counter, in her nervous system."
+   "definition": "A desert ant keeps track of how far she has walked from her nest by keeping count of her steps. It works like a pedometer, a step counter, in her nervous system.",
+   "tier": "rec"
   },
   {
    "concept": "Waiting for more: self-control in people and other animals",
@@ -193,7 +199,8 @@
    ],
    "art": "A cuttlefish at the front of a tank with a plain piece of prawn in front and a shrimp behind a clear gate, and a timer drawn above.",
    "perspectives": [],
-   "definition": "Self-control, also called delay of gratification, is turning down a small reward now to get a bigger one later."
+   "definition": "Self-control, also called delay of gratification, is turning down a small reward now to get a bigger one later.",
+   "tier": "opt"
   },
   {
    "concept": "Do animals plan for tomorrow?",
@@ -214,7 +221,8 @@
      "who": "Thomas Suddendorf and Michael Corballis",
      "explanation": "Picturing a distant future is a special human ability. Birds may be following learned rules or inborn habits. To say that birds plan, we would need results that no simple rule can explain."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "Small brains, big numbers",
@@ -235,7 +243,8 @@
      "who": "Cautious scientists",
      "explanation": "A model that works is not proof that a real bee does the same. Real brains have many more parts that could be involved."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "Number words are a tool people added",
@@ -256,7 +265,8 @@
      "who": "Some other researchers",
      "explanation": "Other things also matter, such as practice, schooling and memory. These researchers say number words are one part of a bigger story."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "Too much or too little: reading animal minds fairly",
@@ -269,7 +279,8 @@
    ],
    "art": "A scientist with a clipboard behind a one-way screen while a crow chooses between two cups, and a second scientist unaware of which cup holds the food.",
    "perspectives": [],
-   "definition": "Reading an animal's mind fairly means asking two questions: have I given the animal thoughts the evidence does not show, and have I denied thoughts the evidence does show?"
+   "definition": "Reading an animal's mind fairly means asking two questions: have I given the animal thoughts the evidence does not show, and have I denied thoughts the evidence does show?",
+   "tier": "opt"
   }
  ],
  "agreed": [

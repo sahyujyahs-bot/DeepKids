@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "This is the plain meaning of the term, used by fire services and ambulance services everywhere.",
    "art": "Four panels: a ringing fire alarm with people walking to stairs, an ambulance with cars pulling aside, a train horn at a closed crossing gate, and a siren tower on a coast with people walking to a shelter.",
-   "context": "This card says what a warning sound is and names the common ones, which the next three cards explain."
+   "context": "This card says what a warning sound is and names the common ones, which the next three cards explain.",
+   "tier": "req"
   },
   {
    "concept": "Sound is used for warnings because it reaches people who are not looking",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "These are agreed properties of sound and of human ears. How to warn people who do not hear comes two cards on.",
    "art": "A top view of a street corner with an ambulance hidden behind a building, sound waves bending round the corner to a child, and a dotted straight line of sight blocked by the wall.",
-   "context": "This card explains why sound, and not light alone, is used to warn of danger."
+   "context": "This card explains why sound, and not light alone, is used to warn of danger.",
+   "tier": "rec"
   },
   {
    "concept": "A warning sound saves lives because it arrives long before the danger and buys time",
@@ -65,7 +67,8 @@
    "perspectives": [],
    "one_view": "The speeds are measured, and the sum is simple. Fire and ambulance services plan around it.",
    "art": "A road with an ambulance 500 metres from a row of cars, a fast arrow labelled 'sound: 1.5 seconds' and a slow arrow labelled 'ambulance: 30 seconds'.",
-   "context": "This card gives the reason warning sounds save lives, with numbers: the sound outruns the danger."
+   "context": "This card gives the reason warning sounds save lives, with numbers: the sound outruns the danger.",
+   "tier": "opt"
   },
   {
    "concept": "A good warning sound is loud, keeps changing, and is backed by lights and shaking for people who do not hear",
@@ -93,7 +96,8 @@
     }
    ],
    "art": "A siren shown three ways: a wavy line rising and falling for the sound, a flashing light, and a small pad under a pillow with shake lines.",
-   "context": "This card says what makes a warning sound work, defines pitch and frequency, and shows how warnings reach people who do not hear."
+   "context": "This card says what makes a warning sound work, defines pitch and frequency, and shows how warnings reach people who do not hear.",
+   "tier": "opt"
   },
   {
    "concept": "Many animals besides people give warning calls, and other kinds of animal listen in",
@@ -116,7 +120,8 @@
     }
    ],
    "art": "A forest scene with a langur barking from a high branch, chital deer below with heads raised, and a leopard half hidden in grass.",
-   "context": "This card shows that warning sounds are far older than sirens and are shared across many kinds of animal."
+   "context": "This card shows that warning sounds are far older than sirens and are shared across many kinds of animal.",
+   "tier": "opt"
   },
   {
    "concept": "A siren also tells you if it is coming or going: its note is higher on the way in and lower on the way out",
@@ -131,7 +136,8 @@
    "perspectives": [],
    "one_view": "This is an observation anyone can make at a roadside. The explanation follows in the next cards.",
    "art": "A child at a roadside with an ambulance drawn three times, approaching, beside and leaving, with a music-note symbol above each that sits high, slides, and sits low.",
-   "context": "This card states what is heard when a siren passes, which the following cards explain."
+   "context": "This card states what is heard when a siren passes, which the following cards explain.",
+   "tier": "req"
   },
   {
    "concept": "Once a sound wave leaves the siren, it travels at the air's speed, however fast the siren is moving",
@@ -146,7 +152,8 @@
    "perspectives": [],
    "one_view": "The speed of sound has been measured from moving and still sources many times, with the same result.",
    "art": "Two sirens, one on a parked van and one on a speeding van, each sending out a ring, with a ruler showing both rings have spread the same distance after one second.",
-   "context": "This card gives the key fact the explanation needs: the source's speed is not added to the sound's speed."
+   "context": "This card gives the key fact the explanation needs: the source's speed is not added to the sound's speed.",
+   "tier": "req"
   },
   {
    "concept": "A moving siren crowds its waves together in front and spreads them out behind",
@@ -161,7 +168,8 @@
    "perspectives": [],
    "one_view": "The explanation has been tested with sound, water waves, radio and light, and the measured changes match the sums.",
    "art": "An ambulance seen from above with circles of sound round it, each circle centred on where the ambulance was when it made that wave, so the circles crowd at the front and spread at the back.",
-   "context": "This card explains the Doppler effect: why motion changes the number of waves that reach a listener each second."
+   "context": "This card explains the Doppler effect: why motion changes the number of waves that reach a listener each second.",
+   "tier": "req"
   },
   {
    "concept": "The siren itself never changes: the driver hears one steady pattern, and the fall happens only for those it passes",
@@ -184,7 +192,8 @@
     }
    ],
    "art": "An ambulance with three listeners, the driver inside, a person ahead and a person behind, each with a small pitch graph: level for the driver, level and high for the one ahead, level and low for the one behind.",
-   "context": "This card shows that the driver, the person ahead and the person behind hear one siren in three ways. It also corrects the belief that the pitch climbs during the approach."
+   "context": "This card shows that the driver, the person ahead and the person behind hear one siren in three ways. It also corrects the belief that the pitch climbs during the approach.",
+   "tier": "req"
   },
   {
    "concept": "The same thing happens if the siren stands still and you move",
@@ -199,7 +208,8 @@
    "perspectives": [],
    "one_view": "Both cases have been measured. For everyday speeds, far below the speed of sound, the two give very nearly the same change.",
    "art": "A train passing a level-crossing bell, with evenly spaced rings round the bell and a passenger's ear meeting the rings quickly on the way in and slowly on the way out.",
-   "context": "This card shows the effect depends on the motion between source and listener, whichever of them moves."
+   "context": "This card shows the effect depends on the motion between source and listener, whichever of them moves.",
+   "tier": "opt"
   },
   {
    "concept": "The faster the motion, the bigger the change, so the change can be used to measure speed",
@@ -214,7 +224,8 @@
    "perspectives": [],
    "one_view": "The rule comes from the same reasoning as the last three cards and matches measurements.",
    "art": "Three vehicles, a cycle, an ambulance and a train, each with a bar showing the size of the fall in pitch, the bars growing with speed.",
-   "context": "This card gives the size of the Doppler change and shows that it measures speed."
+   "context": "This card gives the size of the Doppler change and shows that it measures speed.",
+   "tier": "rec"
   },
   {
    "concept": "Some bats read the Doppler change in their own echoes to find a fluttering insect",
@@ -236,7 +247,8 @@
     }
    ],
    "art": "A horseshoe bat in flight sending a steady wave towards a moth among leaves, with the echo from the leaves drawn as a flat line and the echo from the moth's wings as a rippling line.",
-   "context": "This card shows an animal using the Doppler effect, in the echoes of their own calls."
+   "context": "This card shows an animal using the Doppler effect, in the echoes of their own calls.",
+   "tier": "opt"
   },
   {
    "concept": "Bouncing radio waves off moving things measures their speed: speed guns and cyclone radar",
@@ -251,7 +263,8 @@
    "perspectives": [],
    "one_view": "Doppler radar is everyday engineering, and its readings are checked against other ways of measuring speed.",
    "art": "A weather radar dome sending waves into a spiral cyclone, with returning waves coloured to show winds blowing towards and away from the radar.",
-   "context": "This card shows the Doppler effect used with radio waves to measure the speed of cars, cricket balls and storm winds."
+   "context": "This card shows the Doppler effect used with radio waves to measure the speed of cars, cricket balls and storm winds.",
+   "tier": "opt"
   },
   {
    "concept": "Doctors use the Doppler change in echoes to hear blood moving and a baby's heart before birth",
@@ -265,7 +278,8 @@
    "perspectives": [],
    "one_view": "Doppler ultrasound is a standard medical tool, and its measurements have been checked against direct ones.",
    "art": "A probe on an arm sending waves into a blood vessel, with small arrows on the blood cells and returning waves drawn closer together from cells moving towards the probe.",
-   "context": "This card shows the Doppler effect used in medicine to measure moving blood."
+   "context": "This card shows the Doppler effect used in medicine to measure moving blood.",
+   "tier": "rec"
   },
   {
    "concept": "Light from stars and galaxies shows the same change, and that is how we learned the universe is expanding",
@@ -287,7 +301,8 @@
     }
    ],
    "art": "A band of rainbow colours with dark lines, shown three times: for a still star, for a star moving away with the lines moved towards red, and for one approaching with the lines moved towards blue.",
-   "context": "This card extends the Doppler effect to light and tells what it revealed about the galaxies."
+   "context": "This card extends the Doppler effect to light and tells what it revealed about the galaxies.",
+   "tier": "opt"
   },
   {
    "concept": "If a thing moves as fast as its own sound, the waves in front pile into one wall, and there is no warning",
@@ -310,7 +325,8 @@
     }
    ],
    "art": "Three aircraft seen from the side: one slower than sound with circles spreading ahead, one at the speed of sound with circles piled into a wall at its nose, and one faster with circles trailing behind in a V.",
-   "context": "This card follows the crowding of waves to its limit and shows why a supersonic object gives no warning."
+   "context": "This card follows the crowding of waves to its limit and shows why a supersonic object gives no warning.",
+   "tier": "req"
   },
   {
    "concept": "A sonic boom is a cone dragged behind the aircraft, heard once by each person it sweeps over",
@@ -325,7 +341,8 @@
    "perspectives": [],
    "one_view": "The cone has been photographed and its sweep across the ground mapped with microphones.",
    "art": "A supersonic aircraft high above a row of houses with a cone trailing behind it, the edge of the cone touching the ground at one house marked 'boom now', and houses ahead marked 'not yet'.",
-   "context": "This card explains what a sonic boom is and corrects the idea that it happens only once."
+   "context": "This card explains what a sonic boom is and corrects the idea that it happens only once.",
+   "tier": "opt"
   },
   {
    "concept": "Can supersonic flight be made quiet enough to allow over land? Engineers and communities disagree",
@@ -351,7 +368,8 @@
     }
    ],
    "art": "A long needle-nosed aircraft high over a landscape with a town, a field with cattle and a lake with birds, and a soft dotted cone reaching the ground with a question mark.",
-   "context": "This card gives the sides in a live debate about bringing supersonic flight back over land."
+   "context": "This card gives the sides in a live debate about bringing supersonic flight back over land.",
+   "tier": "opt"
   }
  ],
  "agreed": [

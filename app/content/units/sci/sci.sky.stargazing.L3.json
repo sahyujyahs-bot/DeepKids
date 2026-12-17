@@ -77,7 +77,8 @@
    ],
    "perspectives": [],
    "art": "Seven stars seen from Earth as a ladle, and the same stars drawn from the side at their real distances, two far behind the other five.",
-   "context": "This card explains the main idea of the unit: why a constellation has its shape only from where we stand."
+   "context": "This card explains the main idea of the unit: why a constellation has its shape only from where we stand.",
+   "tier": "req"
   },
   {
    "concept": "Nakshatras: the Moon's 27 stations",
@@ -91,7 +92,8 @@
    ],
    "perspectives": [],
    "art": "A circle of 27 small star groups round the sky, with the Moon drawn in one of them and arrows showing it moving to the next each night.",
-   "context": "This card explains the nakshatras, the Indian way of tracking the Moon among the stars."
+   "context": "This card explains the nakshatras, the Indian way of tracking the Moon among the stars.",
+   "tier": "req"
   },
   {
    "concept": "The 'fixed stars' are moving",
@@ -104,7 +106,8 @@
    ],
    "perspectives": [],
    "art": "The Saptarishi drawn three times: 50,000 years ago, today, and 50,000 years from now, with the two end stars drifting away from the other five.",
-   "context": "This card explains why the patterns in the sky do not last for ever."
+   "context": "This card explains why the patterns in the sky do not last for ever.",
+   "tier": "rec"
   },
   {
    "concept": "Seeing stars from a city",
@@ -117,7 +120,8 @@
    ],
    "perspectives": [],
    "art": "A child on a balcony with a phone torch covered in red cellophane, the city glowing orange below and a few bright stars above.",
-   "context": "This card explains how to see as many stars as you can, even from a city flat."
+   "context": "This card explains how to see as many stars as you can, even from a city flat.",
+   "tier": "opt"
   },
   {
    "concept": "Why do so many cultures see seven sisters in Krittika?",
@@ -138,7 +142,8 @@
     }
    ],
    "art": "The small group of Krittika stars with six bright and one faint, surrounded by small drawings of six mothers with a baby, seven sisters, and a Maori new-year scene.",
-   "context": "This card is about a real puzzle: why do people far apart tell similar stories about the same few stars?"
+   "context": "This card is about a real puzzle: why do people far apart tell similar stories about the same few stars?",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -112,7 +112,8 @@
     "The oxygen you breathe is two oxygen atoms bonded together: O + O → O2. They stay paired as they float in the air."
    ],
    "perspectives": [],
-   "art": "Two atoms close together, each with a plus sign in the centre, and a pair of small dots between them, with arrows from both centres to the dots."
+   "art": "Two atoms close together, each with a plus sign in the centre, and a pair of small dots between them, with arrows from both centres to the dots.",
+   "tier": "req"
   },
   {
    "concept": "Molecules: atoms in a group",
@@ -126,7 +127,8 @@
     "Table sugar is written C12H22O11. One sugar molecule has 45 atoms: 12 carbon, 22 hydrogen and 11 oxygen."
    ],
    "perspectives": [],
-   "art": "Three molecule models in a row: a water molecule, a carbon dioxide molecule in a straight line, and a big sugar molecule with many balls."
+   "art": "Three molecule models in a row: a water molecule, a carbon dioxide molecule in a straight line, and a big sugar molecule with many balls.",
+   "tier": "req"
   },
   {
    "concept": "Bonds are like hands",
@@ -140,7 +142,8 @@
     "Most of the air is nitrogen gas, N2. Two nitrogen atoms hold each other with all three of their hands."
    ],
    "perspectives": [],
-   "art": "Four balls with sticks for hands: white hydrogen with 1, red oxygen with 2, blue nitrogen with 3, black carbon with 4."
+   "art": "Four balls with sticks for hands: white hydrogen with 1, red oxygen with 2, blue nitrogen with 3, black carbon with 4.",
+   "tier": "req"
   },
   {
    "concept": "Inside and between molecules",
@@ -153,7 +156,8 @@
     "Sugar dissolving in water: the sugar molecules move apart among the water molecules, but each sugar molecule stays whole. C12H22O11 (solid) → C12H22O11 (dissolved) shows that nothing new is made."
    ],
    "perspectives": [],
-   "art": "Three boxes: ice with molecules packed in a pattern, water with them close but jumbled, steam with them far apart. Each molecule is a red ball with two white balls."
+   "art": "Three boxes: ice with molecules packed in a pattern, water with them close but jumbled, steam with them far apart. Each molecule is a red ball with two white balls.",
+   "tier": "opt"
   },
   {
    "concept": "Breaking and making bonds",
@@ -167,7 +171,8 @@
     "A dosa turns golden brown on the tava, as molecules in the batter break and join in new ways."
    ],
    "perspectives": [],
-   "art": "A pan with a golden dosa, a rusty balcony grill and a blue gas flame, each with a small circle showing atoms joined in new pairs."
+   "art": "A pan with a golden dosa, a rusty balcony grill and a blue gas flame, each with a small circle showing atoms joined in new pairs.",
+   "tier": "rec"
   },
   {
    "concept": "Pencil lead and diamond",
@@ -180,7 +185,8 @@
     "Diamond-tipped tools cut glass and stone, because no natural material is harder."
    ],
    "perspectives": [],
-   "art": "Left: a diamond with a zoomed view of a 3D frame of carbon atoms. Right: a pencil with a zoomed view of flat sheets stacked like pages."
+   "art": "Left: a diamond with a zoomed view of a 3D frame of carbon atoms. Right: a pencil with a zoomed view of flat sheets stacked like pages.",
+   "tier": "opt"
   },
   {
    "concept": "Water that carries electricity",
@@ -193,7 +199,8 @@
     "Pure water, and sugar water, make very few bubbles with a 9-volt battery."
    ],
    "perspectives": [],
-   "art": "Two glasses: one with plus and minus dots drifting towards two pencils and many bubbles, one with plain sugar molecules and almost no bubbles."
+   "art": "Two glasses: one with plus and minus dots drifting towards two pencils and many bubbles, one with plain sugar molecules and almost no bubbles.",
+   "tier": "opt"
   },
   {
    "concept": "Is a bond real?",
@@ -214,7 +221,8 @@
      "explanation": "Only atoms and electrons are real. A bond is a useful way of describing where the electrons gather. It is not a separate thing."
     }
    ],
-   "art": "A fuzzy grey picture of a molecule with five rings in a row, next to a drawing of the same molecule with neat stick bonds."
+   "art": "A fuzzy grey picture of a molecule with five rings in a row, next to a drawing of the same molecule with neat stick bonds.",
+   "tier": "opt"
   }
  ],
  "agreed": [

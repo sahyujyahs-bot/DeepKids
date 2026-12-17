@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "That air is a material with weight has been measured many times since the 1600s, and no scientist disputes it today.",
    "art": "A child waving a steel tray through a room drawn full of tiny dots, with the dots bunched up in front of the tray.",
-   "context": "This card shows that air is a real material with weight, which is why moving through air takes a push."
+   "context": "This card shows that air is a real material with weight, which is why moving through air takes a push.",
+   "tier": "req"
   },
   {
    "concept": "Air resistance is the push of air against a moving thing",
@@ -57,7 +58,8 @@
     }
    ],
    "art": "A cricket ball flying to the right with a long arrow showing its motion and a shorter arrow labelled 'air resistance' pointing to the left.",
-   "context": "This card names the push of air on a moving thing and shows that it always points against the motion."
+   "context": "This card names the push of air on a moving thing and shows that it always points against the motion.",
+   "tier": "req"
   },
   {
    "concept": "A bigger area facing the air meets more air resistance",
@@ -72,7 +74,8 @@
    "perspectives": [],
    "one_view": "This is a measured result that anyone can repeat with two sheets of paper, and scientists agree on it.",
    "art": "Two identical sheets of paper falling side by side, one flat with many small upward arrows under it and one crumpled with only a few.",
-   "context": "This card gives the first thing that changes air resistance: the area that faces the air."
+   "context": "This card gives the first thing that changes air resistance: the area that faces the air.",
+   "tier": "req"
   },
   {
    "concept": "Going faster makes air resistance grow very quickly",
@@ -95,7 +98,8 @@
     }
    ],
    "art": "Three drawings of the same cyclist at 10, 20 and 40 kilometres per hour, with the air resistance arrow 1, 4 and 16 units long.",
-   "context": "This card gives the second thing that changes air resistance: speed, and how fast the resistance grows with it."
+   "context": "This card gives the second thing that changes air resistance: speed, and how fast the resistance grows with it.",
+   "tier": "req"
   },
   {
    "concept": "A parachute uses a big area to make a fall slow",
@@ -118,7 +122,8 @@
     }
    ],
    "art": "A skydiver shown twice: spread out with a small upward arrow at 200 kilometres per hour, and under an open parachute at 20 kilometres per hour, with a milkweed seed drifting beside.",
-   "context": "This card uses area and speed together to explain how a parachute, and a seed with a tuft, falls slowly."
+   "context": "This card uses area and speed together to explain how a parachute, and a seed with a tuft, falls slowly.",
+   "tier": "rec"
   },
   {
    "concept": "A streamlined shape lets the air slide round and close up behind",
@@ -141,7 +146,8 @@
     }
    ],
    "art": "Three shapes of the same width in a stream of air lines: a flat board with big whirls behind, a ball with smaller whirls, and a teardrop with smooth lines that join behind.",
-   "context": "This card gives the third thing that changes air resistance: shape, and what 'streamlined' means."
+   "context": "This card gives the third thing that changes air resistance: shape, and what 'streamlined' means.",
+   "tier": "rec"
   },
   {
    "concept": "Water resistance works the same way and is far stronger",
@@ -156,7 +162,8 @@
    "perspectives": [],
    "one_view": "The densities of air and water are measured values, and the way water resists motion is agreed among scientists.",
    "art": "A child walking in waist-deep water with small arrows of water resistance on the legs, beside a litre bottle of air marked 1.2 grams and a litre bottle of water marked 1,000 grams.",
-   "context": "This card carries the three rules from air into water and shows why water pushes back so much harder."
+   "context": "This card carries the three rules from air into water and shows why water pushes back so much harder.",
+   "tier": "req"
   },
   {
    "concept": "Bodies and boats that move fast through water have streamlined shapes",
@@ -179,7 +186,8 @@
     }
    ],
    "art": "A mackerel, a dolphin and a penguin drawn one above another at the same length to show the same outline, with a long, narrow Kerala snake boat seen from above beside them.",
-   "context": "This card shows streamlining in living swimmers and in boats, and one argument scientists had about dolphins."
+   "context": "This card shows streamlining in living swimmers and in boats, and one argument scientists had about dolphins.",
+   "tier": "opt"
   },
   {
    "concept": "Water pushes up on everything in it, and this push is called upthrust",
@@ -194,7 +202,8 @@
    "perspectives": [],
    "one_view": "Upthrust can be measured directly with a spring or a rubber band, and scientists agree that it acts on every thing in a liquid or gas.",
    "art": "A sand-filled bottle hanging from a long, stretched rubber band in air, and the same bottle in a bucket of water on a shorter band, with an upward arrow labelled 'upthrust'.",
-   "context": "This card turns from the push against motion to the second push: the upward push of water on everything in it."
+   "context": "This card turns from the push against motion to the second push: the upward push of water on everything in it.",
+   "tier": "req"
   },
   {
    "concept": "Water pushes up because it presses harder the deeper you go",
@@ -209,7 +218,8 @@
    "perspectives": [],
    "one_view": "That water presses harder with depth is measured every day by divers and dam engineers, and it fully explains upthrust.",
    "art": "A block under water with short arrows pressing down on its top, long arrows pressing up on its bottom and equal arrows on both sides, beside a bottle with three jets where the lowest reaches farthest.",
-   "context": "This card explains where upthrust comes from: deeper water presses harder."
+   "context": "This card explains where upthrust comes from: deeper water presses harder.",
+   "tier": "opt"
   },
   {
    "concept": "The upthrust is as big as the weight of the water pushed aside",
@@ -232,7 +242,8 @@
     }
    ],
    "art": "A closed one-litre bottle held under water in a bucket, with one litre of water shown lifted aside in a dotted outline and an upward arrow marked '10 newtons'.",
-   "context": "This card gives the size of upthrust: the weight of the water that the thing pushes aside."
+   "context": "This card gives the size of upthrust: the weight of the water that the thing pushes aside.",
+   "tier": "req"
   },
   {
    "concept": "A thing floats when it can displace water as heavy as itself",
@@ -255,7 +266,8 @@
     }
    ],
    "art": "A wooden block floating half under water with equal up and down arrows, and a stone on the bottom with a long down arrow and a shorter up arrow.",
-   "context": "This card compares upthrust with weight to explain which things float and which sink."
+   "context": "This card compares upthrust with weight to explain which things float and which sink.",
+   "tier": "rec"
   },
   {
    "concept": "Shape lets a steel ship float, because the ship is steel and air together",
@@ -270,7 +282,8 @@
    "perspectives": [],
    "one_view": "Ship designers everywhere use Archimedes' principle for this, and no other explanation is in use.",
    "art": "A foil ball sunk at the bottom of a bucket and the same foil as a boat floating low, beside a cut-through ship showing a thin steel shell around a large air space.",
-   "context": "This card answers the foil puzzle from the start: the same material sinks as a ball and floats as a boat."
+   "context": "This card answers the foil puzzle from the start: the same material sinks as a ball and floats as a boat.",
+   "tier": "rec"
   },
   {
    "concept": "A denser liquid pushes up harder, so things float higher in salty water",
@@ -285,7 +298,8 @@
    "perspectives": [],
    "one_view": "The densities of fresh and salt water are measured values, and the effect follows directly from Archimedes' principle.",
    "art": "Two tumblers side by side: a grape resting on the bottom in plain water, and a grape floating in water with a pile of salt beside it.",
-   "context": "This card shows that the liquid matters too: a denser liquid gives more upthrust."
+   "context": "This card shows that the liquid matters too: a denser liquid gives more upthrust.",
+   "tier": "opt"
   },
   {
    "concept": "Air pushes up too, so we live at the bottom of an ocean of air",
@@ -300,7 +314,8 @@
    "perspectives": [],
    "one_view": "Upthrust in air is measured and is used every day to fly balloons, and scientists agree on it.",
    "art": "A child standing on a floor with a very small upward arrow marked '35 grams of air', beside a large hot-air balloon with a long upward arrow.",
-   "context": "This card carries upthrust from water into air, and gives the size of the air's push on a child."
+   "context": "This card carries upthrust from water into air, and gives the size of the air's push on a child.",
+   "tier": "opt"
   },
   {
    "concept": "Living beings in water adjust their own upthrust and weight",
@@ -323,7 +338,8 @@
     }
    ],
    "art": "A cut-through fish showing a swim bladder, a shark showing a large liver, a lotus stalk showing air channels, and a small submarine with water tanks.",
-   "context": "This card shows how fish, sharks, birds, plants and submarines set their own floating and sinking."
+   "context": "This card shows how fish, sharks, birds, plants and submarines set their own floating and sinking.",
+   "tier": "opt"
   },
   {
    "concept": "Engineers choose how much resistance and how much upthrust they want",
@@ -338,7 +354,8 @@
    "perspectives": [],
    "one_view": "This card describes design choices, which depend on the job, and there is no scientific dispute about the forces involved.",
    "art": "A narrow racing boat, a wide barge and a round coracle on one stretch of water, each with a short label: fast, carries much, turns easily.",
-   "context": "This card shows how people use the two pushes on purpose, and that every design gives something up."
+   "context": "This card shows how people use the two pushes on purpose, and that every design gives something up.",
+   "tier": "opt"
   },
   {
    "concept": "Nobody can yet fully predict the whirls in flowing air and water",
@@ -361,7 +378,8 @@
     }
    ],
    "art": "A stick of incense with smoke that rises in a straight line and then breaks into curls, with a question mark beside the curls.",
-   "context": "This card says where the science runs out: the whirling flow behind moving things is not fully understood."
+   "context": "This card says where the science runs out: the whirling flow behind moving things is not fully understood.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -144,7 +144,8 @@
    ],
    "perspectives": [],
    "art": "A chain of mothers and babies going back: a girl, her mother, a grandmother, then a monkey-like ancestor, then a fish, then a single round cell at the end.",
-   "context": "This card says why the first life is a puzzle."
+   "context": "This card says why the first life is a puzzle.",
+   "tier": "req"
   },
   {
    "concept": "The young Earth",
@@ -157,7 +158,8 @@
    ],
    "perspectives": [],
    "art": "A young Earth seen from space: dark seas, smoking volcanoes on small islands, and a big Moon close in the sky.",
-   "context": "This card is about what the Earth was like before there was any life."
+   "context": "This card is about what the Earth was like before there was any life.",
+   "tier": "req"
   },
   {
    "concept": "The oldest life we know: stromatolites",
@@ -170,7 +172,8 @@
    ],
    "perspectives": [],
    "art": "A row of living stromatolite domes, like grey cushions, sticking out of clear shallow water at Shark Bay, with a cut-open one beside it showing its layers.",
-   "context": "This card is about the oldest life we have found signs of, and how they left those signs."
+   "context": "This card is about the oldest life we have found signs of, and how they left those signs.",
+   "tier": "req"
   },
   {
    "concept": "How the first oxygen rusted the sea",
@@ -183,7 +186,8 @@
    ],
    "perspectives": [],
    "art": "A cut piece of rock with red and grey stripes, and above it a sea where green microbes give out bubbles that turn the water rusty.",
-   "context": "This card explains what the first oxygen did, and what the nail test tells us about it."
+   "context": "This card explains what the first oxygen did, and what the nail test tells us about it.",
+   "tier": "opt"
   },
   {
    "concept": "The building blocks of life can form without life",
@@ -196,7 +200,8 @@
    ],
    "perspectives": [],
    "art": "A glass flask of brownish water with two metal points making a spark, and the words 'amino acids' written beside it.",
-   "context": "This card is about the experiments that showed life's chemicals can be made without life."
+   "context": "This card is about the experiments that showed life's chemicals can be made without life.",
+   "tier": "rec"
   },
   {
    "concept": "RNA: a chain of four letters",
@@ -209,7 +214,8 @@
    ],
    "perspectives": [],
    "art": "Two strips of paper side by side, one with A U G C and the other with U A C G, with lines joining the pairs.",
-   "context": "This card is about what RNA is and how its letters pair up to make copies."
+   "context": "This card is about what RNA is and how its letters pair up to make copies.",
+   "tier": "req"
   },
   {
    "concept": "RNA that does jobs",
@@ -222,7 +228,8 @@
    ],
    "perspectives": [],
    "art": "A ribosome drawn as two lumpy halves, with an RNA strand threading through and a chain of beads coming out of the top.",
-   "context": "This card is about RNA that does jobs, which is a big clue in the RNA idea."
+   "context": "This card is about RNA that does jobs, which is a big clue in the RNA idea.",
+   "tier": "opt"
   },
   {
    "concept": "The RNA idea",
@@ -244,7 +251,8 @@
     }
    ],
    "art": "A chicken and an egg with a question mark between them, and next to them a strand of RNA holding both a message scroll and a tiny tool.",
-   "context": "RNA is a chain of four kinds of letters that can carry instructions, like DNA. Some RNA can also do jobs, like proteins. The RNA idea says the first life was RNA that could help copy itself. This card asks whether that is right. It is still being tested."
+   "context": "RNA is a chain of four kinds of letters that can carry instructions, like DNA. Some RNA can also do jobs, like proteins. The RNA idea says the first life was RNA that could help copy itself. This card asks whether that is right. It is still being tested.",
+   "tier": "opt"
   },
   {
    "concept": "Cell skins that form by themselves",
@@ -257,7 +265,8 @@
    ],
    "perspectives": [],
    "art": "Tiny round bubbles in water, each with a skin of little pins lined up with their heads out, and one bubble holding a short RNA strand.",
-   "context": "This card is about how the first cells might have got their skins."
+   "context": "This card is about how the first cells might have got their skins.",
+   "tier": "opt"
   },
   {
    "concept": "Copying with small mistakes makes new kinds",
@@ -270,7 +279,8 @@
    ],
    "perspectives": [],
    "art": "A row of RNA strands, each copied from the one before, with one letter changing colour along the way.",
-   "context": "This card is about how copying with small mistakes can make new kinds of life."
+   "context": "This card is about how copying with small mistakes can make new kinds of life.",
+   "tier": "rec"
   },
   {
    "concept": "Where did life begin?",
@@ -297,7 +307,8 @@
     }
    ],
    "art": "Three pictures side by side: a smoking chimney on a dark sea floor, a steaming pool on a volcanic island, and a meteorite falling through the sky.",
-   "context": "This card gives the main ideas about where life began. Scientists still argue about them."
+   "context": "This card gives the main ideas about where life began. Scientists still argue about them.",
+   "tier": "opt"
   },
   {
    "concept": "All life shares one family",
@@ -310,7 +321,8 @@
    ],
    "perspectives": [],
    "art": "A huge family tree with bacteria, mushrooms, plants, birds, fish and people on the branches, all growing from one small trunk with a round cell at the root.",
-   "context": "This card is about why scientists say all life is one family."
+   "context": "This card is about why scientists say all life is one family.",
+   "tier": "opt"
   }
  ],
  "agreed": [

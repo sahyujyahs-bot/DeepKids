@@ -182,7 +182,8 @@
    ],
    "perspectives": [],
    "art": "Three simple steps drawn as a comic strip: a bell ringing, an ear catching the sound, and a spark travelling up a nerve to the brain.",
-   "context": "This card explains the main idea of the whole unit: what a sense is, and the three steps every sense follows."
+   "context": "This card explains the main idea of the whole unit: what a sense is, and the three steps every sense follows.",
+   "tier": "req"
   },
   {
    "concept": "Many more than five senses",
@@ -195,7 +196,8 @@
    ],
    "art": "An outline of a child's body with small glowing sensors in the inner ear, the muscles of an arm, a tooth, the skin, the stomach, the bladder and the brain, each with a tiny label icon.",
    "context": "People often say we have five senses. This card shows the many other senses your body has, and how you can feel some of them at home.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Every sense speaks the same language: electric signals",
@@ -208,7 +210,8 @@
    ],
    "perspectives": [],
    "art": "Five different things, a light ray, a sound wave, a smell cloud, a sugar crystal and a pressing finger, each entering a sense organ and all coming out the other side as identical little sparks on their way to the brain.",
-   "context": "Your senses detect very different things: light, sound, smells. This card explains the surprise that they all send the brain the same kind of message."
+   "context": "Your senses detect very different things: light, sound, smells. This card explains the surprise that they all send the brain the same kind of message.",
+   "tier": "req"
   },
   {
    "concept": "How hearing works",
@@ -221,7 +224,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away ear in five labelled steps: ear flap, ear canal, eardrum, three tiny bones, and the snail-shaped cochlea with a close-up of bending hair cells.",
-   "context": "How does the sound of a temple bell get from the bell into your brain? This card follows it all the way, step by step."
+   "context": "How does the sound of a temple bell get from the bell into your brain? This card follows it all the way, step by step.",
+   "tier": "req"
   },
   {
    "concept": "Two ears find where a sound comes from",
@@ -234,7 +238,8 @@
    ],
    "perspectives": [],
    "art": "A top view of a child's head with a ringing phone on the left, and two sound paths: a short one to the left ear and a longer one curving round the head to the right ear.",
-   "context": "With your eyes shut, you can still point to a sound. This card explains how your two ears work it out together."
+   "context": "With your eyes shut, you can still point to a sound. This card explains how your two ears work it out together.",
+   "tier": "rec"
   },
   {
    "concept": "Hair cells that never grow back",
@@ -247,7 +252,8 @@
    ],
    "perspectives": [],
    "art": "Two rows of hair cells: a healthy row standing up like grass, and a damaged row bent and broken after a loud bang.",
-   "context": "Your hearing depends on tiny hair cells deep in your ear. This card explains why they need looking after."
+   "context": "Your hearing depends on tiny hair cells deep in your ear. This card explains why they need looking after.",
+   "tier": "opt"
   },
   {
    "concept": "How touch works",
@@ -260,7 +266,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away of skin showing different little receptor shapes at different depths, each with a tiny icon: a feather, a pressing thumb, a buzzing phone and a bending finger.",
-   "context": "Touch feels like one sense. This card shows that your skin really holds several kinds of receptor, each detecting something different."
+   "context": "Touch feels like one sense. This card shows that your skin really holds several kinds of receptor, each detecting something different.",
+   "tier": "req"
   },
   {
    "concept": "Chilli is not a taste",
@@ -273,7 +280,8 @@
    ],
    "perspectives": [],
    "art": "A green chilli and a mint leaf side by side. Below them is a nerve ending with a little gate, opened by a chilli key and glowing red, and another gate opened by a mint key glowing blue.",
-   "context": "Is chilli a taste? This card explains why scientists say no, and what chilli really does to your mouth."
+   "context": "Is chilli a taste? This card explains why scientists say no, and what chilli really does to your mouth.",
+   "tier": "opt"
   },
   {
    "concept": "How taste works",
@@ -286,7 +294,8 @@
    ],
    "perspectives": [],
    "art": "A tongue with tiny bumps, a zoom into one bump showing a taste bud like a flower bud, and five small key-shaped molecules for the five tastes.",
-   "context": "How does your tongue know that gur is sweet and karela is bitter? This card zooms in to the taste buds to find out."
+   "context": "How does your tongue know that gur is sweet and karela is bitter? This card zooms in to the taste buds to find out.",
+   "tier": "req"
   },
   {
    "concept": "The tongue map that was never true",
@@ -299,7 +308,8 @@
    ],
    "perspectives": [],
    "art": "An old textbook page with a tongue split into coloured zones, crossed out, next to a tongue sprinkled all over with tiny taste buds of every colour.",
-   "context": "Many grown-ups learned a tongue map at school. This card explains how a wrong map got into books, and how it was found out."
+   "context": "Many grown-ups learned a tongue map at school. This card explains how a wrong map got into books, and how it was found out.",
+   "tier": "opt"
   },
   {
    "concept": "How umami was found",
@@ -312,7 +322,8 @@
    ],
    "art": "A Japanese chemist in about 1908 at a table with a bowl of seaweed broth and a dish of white crystals, and a modern tongue with five kinds of taste receptor beside it.",
    "context": "Umami is the newest of the five basic tastes. This card tells how a chemist in Japan found it, and why other scientists took nearly 100 years to agree.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Is there a sixth taste?",
@@ -337,7 +348,8 @@
     }
    ],
    "art": "Six small bowls in a row: gur, lemon, salt, a green chilli, karela and a raw banana, with a question mark over a seventh empty bowl holding ghee.",
-   "context": "We say there are five basic tastes. This card asks whether there might be more, and shows how different people count them."
+   "context": "We say there are five basic tastes. This card asks whether there might be more, and shows how different people count them.",
+   "tier": "opt"
   },
   {
    "concept": "How smell works",
@@ -350,7 +362,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away of a nose with smell molecules drifting up to a small patch high inside, and a zoom showing receptor cells catching different molecules, like hands catching different coloured balls.",
-   "context": "How does the smell of a laddoo get from the box into your head? This card follows it up your nose to your brain."
+   "context": "How does the smell of a laddoo get from the box into your head? This card follows it up your nose to your brain.",
+   "tier": "req"
   },
   {
    "concept": "Flavour is mostly smell",
@@ -363,7 +376,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away head showing a child chewing, with smell molecules rising from the back of the mouth up into the nose, and an arrow showing them joining the tongue's signals in the brain.",
-   "context": "In the Hold Your Nose test, you pinch your nose and taste a spoon of sugar with a spice mixed in. This card explains why the spice disappears."
+   "context": "In the Hold Your Nose test, you pinch your nose and taste a spoon of sugar with a spice mixed in. This card explains why the spice disappears.",
+   "tier": "rec"
   },
   {
    "concept": "How good is the human nose?",
@@ -392,7 +406,8 @@
     }
    ],
    "art": "A dog and a child side by side sniffing a trail across grass, with a question mark between them.",
-   "context": "Is the human nose weak? This card shows how scientists are arguing about it, and what one rainforest people can do."
+   "context": "Is the human nose weak? This card shows how scientists are arguing about it, and what one rainforest people can do.",
+   "tier": "opt"
   },
   {
    "concept": "How seeing works, in one card",
@@ -405,7 +420,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away eye with light coming in, the upside-down picture on the retina, and a zoom showing rods and three colours of cone, one with a molecule straightening as a speck of light hits it.",
-   "context": "Seeing is one of the best-known senses. This card explains in one go how light becomes a signal, so it can be compared with the other senses."
+   "context": "Seeing is one of the best-known senses. This card explains in one go how light becomes a signal, so it can be compared with the other senses.",
+   "tier": "req"
   },
   {
    "concept": "The senses work together",
@@ -418,7 +434,8 @@
    ],
    "perspectives": [],
    "art": "A child eating crunchy chips while wearing headphones, with sound waves, a crunch, a taste and a smell all flowing into one bright thought bubble.",
-   "context": "Each sense seems to work on its own. This card shows how the brain mixes them, and how one sense can change what another seems to tell you."
+   "context": "Each sense seems to work on its own. This card shows how the brain mixes them, and how one sense can change what another seems to tell you.",
+   "tier": "opt"
   },
   {
    "concept": "When one sense is missing, the brain finds another way",
@@ -431,7 +448,8 @@
    ],
    "perspectives": [],
    "art": "A girl reading a Braille book with her fingertips, and beside her a young man clicking his tongue with gentle curved echo lines bouncing back from a wall.",
-   "context": "What happens when someone cannot see or hear? This card shows how brains find new ways to sense the world."
+   "context": "What happens when someone cannot see or hear? This card shows how brains find new ways to sense the world.",
+   "tier": "rec"
   },
   {
    "concept": "Every animal lives in their own sense-world",
@@ -444,7 +462,8 @@
    ],
    "perspectives": [],
    "art": "One garden drawn as four sense-worlds: a bee seeing ultraviolet stripes on flowers, a bat hearing echoes, a snake seeing a glowing warm mouse, and a fly tasting a mango with their feet.",
-   "context": "Humans sense only part of the world. This card shows what some other animals sense that we cannot."
+   "context": "Humans sense only part of the world. This card shows what some other animals sense that we cannot.",
+   "tier": "opt"
   },
   {
    "concept": "People's senses really differ",
@@ -457,7 +476,8 @@
    ],
    "perspectives": [],
    "art": "Two children tasting from the same bowl of green chutney, one smiling and one pulling a face, with different thought bubbles above them.",
-   "context": "Does everyone taste and see the same thing? This card shows that people's senses really differ, and that this is normal."
+   "context": "Does everyone taste and see the same thing? This card shows that people's senses really differ, and that this is normal.",
+   "tier": "opt"
   },
   {
    "concept": "How do signals become experience?",
@@ -486,7 +506,8 @@
     }
    ],
    "art": "A ripe mango, then a line of sparks going into a brain, then a big glowing question mark where the colour yellow and the sweet smell should appear.",
-   "context": "This lesson followed each sense down to electric signals. This card asks the question nobody can answer yet: how signals become the taste of a mango."
+   "context": "This lesson followed each sense down to electric signals. This card asks the question nobody can answer yet: how signals become the taste of a mango.",
+   "tier": "opt"
   }
  ],
  "agreed": [

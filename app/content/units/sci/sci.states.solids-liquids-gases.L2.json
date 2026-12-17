@@ -98,7 +98,8 @@
      "explanation": "Some solids flow very slowly. The ice of a glacier creeps downhill, and pitch drips in an old experiment, a drop about once a decade. Window glass does not flow noticeably, which is a common mistake."
     }
    ],
-   "art": "One steel spoon shown three times: in a tumbler, in a bowl and on a plate, the same shape each time."
+   "art": "One steel spoon shown three times: in a tumbler, in a bowl and on a plate, the same shape each time.",
+   "tier": "req"
   },
   {
    "concept": "Liquids flow and take the shape of their container",
@@ -122,7 +123,8 @@
      "explanation": "Find in-between things. Honey, ketchup and a mix of cornflour and water flow in odd ways. The cornflour mix is hard when hit and runny when poured slowly."
     }
    ],
-   "art": "The same water in a tall thin bottle, a wide bowl and a tumbler, with arrows showing it poured back to the same line."
+   "art": "The same water in a tall thin bottle, a wide bowl and a tumbler, with arrows showing it poured back to the same line.",
+   "tier": "req"
   },
   {
    "concept": "Gases spread out to fill every corner",
@@ -145,7 +147,8 @@
      "explanation": "Know that Earth's gravity holds air near the ground. The air gets thinner as you climb, and climbers carry oxygen on Everest because the gas does not fill space evenly."
     }
    ],
-   "art": "Three polythene bags side by side: one with a stone lying at the bottom, one with water at the bottom, and one puffed full of air."
+   "art": "Three polythene bags side by side: one with a stone lying at the bottom, one with water at the bottom, and one puffed full of air.",
+   "tier": "opt"
   },
   {
    "concept": "We use solids, liquids and gases every day",
@@ -160,7 +163,8 @@
     "A steel plate holds rice because it keeps its shape. A tap sends water along a pipe because water flows."
    ],
    "perspectives": [],
-   "art": "A thali on a kitchen floor with roti and rice, a katori of dal, a tumbler of water, and a child blowing up a balloon beside a cycle with a round tyre."
+   "art": "A thali on a kitchen floor with roti and rice, a katori of dal, a tumbler of water, and a child blowing up a balloon beside a cycle with a round tyre.",
+   "tier": "opt"
   },
   {
    "concept": "Ice, water and steam are the same water",
@@ -183,7 +187,8 @@
      "explanation": "Show that ice, water and steam are all the same molecule, H2O, in three arrangements. They also add other states, such as plasma, the glowing gas of the Sun and of lightning."
     }
    ],
-   "art": "A circle of three pictures with arrows: an ice cube melting into water, water boiling into steam, and steam cooling into drops on a steel lid."
+   "art": "A circle of three pictures with arrows: an ice cube melting into water, water boiling into steam, and steam cooling into drops on a steel lid.",
+   "tier": "opt"
   },
   {
    "concept": "Why are they so different? Tiny particles",
@@ -206,7 +211,8 @@
      "explanation": "Taught that earth atoms make solids, water atoms make liquids, and so on. Modern science keeps the idea of atoms, and says the difference comes from how tightly the same particles hold each other."
     }
    ],
-   "art": "Three boxes: dots packed in neat rows for a solid, dots close but jumbled for a liquid, and dots far apart with motion lines for a gas."
+   "art": "Three boxes: dots packed in neat rows for a solid, dots close but jumbled for a liquid, and dots far apart with motion lines for a gas.",
+   "tier": "rec"
   }
  ],
  "agreed": [

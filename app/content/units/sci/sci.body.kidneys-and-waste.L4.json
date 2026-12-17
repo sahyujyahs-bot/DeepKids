@@ -121,7 +121,8 @@
     "Colour wastes: made when old red blood cells are broken down."
    ],
    "perspectives": [],
-   "art": "A large cell with sugar and oxygen going in, and carbon dioxide, water and a small dot labelled ammonia coming out."
+   "art": "A large cell with sugar and oxygen going in, and carbon dioxide, water and a small dot labelled ammonia coming out.",
+   "tier": "req"
   },
   {
    "concept": "There are three main ways out",
@@ -135,7 +136,8 @@
     "Liver: makes urea, and sends colour wastes out through the gut."
    ],
    "perspectives": [],
-   "art": "A child's body outline with the lungs, the two kidneys and the skin highlighted, and an arrow leaving from each."
+   "art": "A child's body outline with the lungs, the two kidneys and the skin highlighted, and an arrow leaving from each.",
+   "tier": "opt"
   },
   {
    "concept": "Where your kidneys are, and how blood reaches them",
@@ -148,7 +150,8 @@
     "Your lowest ribs cover the top part of each kidney and help to protect it."
    ],
    "perspectives": [],
-   "art": "A child seen from behind with hands on her waist and thumbs on her back, and the two kidneys drawn under the thumbs."
+   "art": "A child seen from behind with hands on her waist and thumbs on her back, and the two kidneys drawn under the thumbs.",
+   "tier": "req"
   },
   {
    "concept": "Step one: the kidney filters the blood by size",
@@ -161,7 +164,8 @@
     "A tea strainer works the same way. It holds back leaves and lets the dissolved tea through."
    ],
    "perspectives": [],
-   "art": "A ball of thin looped blood vessels inside a cup, with tiny dots passing through the walls into the cup and large red discs staying inside the vessels."
+   "art": "A ball of thin looped blood vessels inside a cup, with tiny dots passing through the walls into the cup and large red discs staying inside the vessels.",
+   "tier": "req"
   },
   {
    "concept": "Step two: the kidney takes back what the body needs",
@@ -175,7 +179,8 @@
     "Of 180 litres filtered in a day, an adult passes only about 1 and a half litres as urine."
    ],
    "perspectives": [],
-   "art": "A long winding tube with a net of blood vessels around it, and arrows carrying small dots from the tube back into the vessels."
+   "art": "A long winding tube with a net of blood vessels around it, and arrows carrying small dots from the tube back into the vessels.",
+   "tier": "req"
   },
   {
    "concept": "Urine: what is in it, and where it goes",
@@ -188,7 +193,8 @@
     "Pink urine after beetroot: in some people, the beetroot's colour passes through the kidneys."
    ],
    "perspectives": [],
-   "art": "A side view of the two kidneys, two ureters and the bladder, with small yellow drops moving down the ureters."
+   "art": "A side view of the two kidneys, two ureters and the bladder, with small yellow drops moving down the ureters.",
+   "tier": "rec"
   },
   {
    "concept": "The kidneys change their work from hour to hour",
@@ -201,7 +207,8 @@
     "At night: the kidneys make less urine than by day."
    ],
    "perspectives": [],
-   "art": "Two tumblers side by side, one nearly full of pale liquid and one with a little dark yellow liquid, each under a small drawing of the same child: one drinking, one playing in the sun."
+   "art": "Two tumblers side by side, one nearly full of pale liquid and one with a little dark yellow liquid, each under a small drawing of the same child: one drinking, one playing in the sun.",
+   "tier": "opt"
   },
   {
    "concept": "The lungs remove carbon dioxide, and other things too",
@@ -214,7 +221,8 @@
     "Garlic breath: a smell that comes from the blood, by way of the lungs."
    ],
    "perspectives": [],
-   "art": "A close view of a tiny air bag in a lung with a blood vessel around it, and small dots labelled CO2 crossing from the blood into the air."
+   "art": "A close view of a tiny air bag in a lung with a blood vessel around it, and small dots labelled CO2 crossing from the blood into the air.",
+   "tier": "opt"
   },
   {
    "concept": "Sweat cools you, and carries a little waste",
@@ -227,7 +235,8 @@
     "People who sweat often in hot places make less salty sweat, because their ducts take back more salt."
    ],
    "perspectives": [],
-   "art": "A cut through skin with a coiled sweat gland, a duct with arrows taking salt back, and drops on the surface turning into wavy lines of vapour."
+   "art": "A cut through skin with a coiled sweat gland, a duct with arrows taking salt back, and drops on the surface turning into wavy lines of vapour.",
+   "tier": "opt"
   },
   {
    "concept": "When kidneys stop working: dialysis and transplants",
@@ -240,7 +249,8 @@
     "Some people are born with one kidney and never notice."
    ],
    "perspectives": [],
-   "art": "A simple drawing of blood flowing through a thin tube lying in a tub of water, with small dots passing out through the tube's wall and large red discs staying inside."
+   "art": "A simple drawing of blood flowing through a thin tube lying in a tub of water, with small dots passing out through the tube's wall and large red discs staying inside.",
+   "tier": "rec"
   },
   {
    "concept": "Why do we have two kidneys when one is enough?",
@@ -261,7 +271,8 @@
      "explanation": "A spare kidney helps an animal survive an injury, an illness or old age. Over a long life, each kidney slowly loses nephrons. On this idea, the second kidney is a reserve."
     }
    ],
-   "art": "Two kidneys side by side, one drawn in full colour and one as a faint outline with a question mark."
+   "art": "Two kidneys side by side, one drawn in full colour and one as a faint outline with a question mark.",
+   "tier": "opt"
   }
  ],
  "agreed": [

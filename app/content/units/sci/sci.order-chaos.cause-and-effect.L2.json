@@ -72,7 +72,8 @@
     "Rain makes puddles on the road."
    ],
    "perspectives": [],
-   "art": "A fan turning and a curtain blowing beside it, with an arrow from the fan to the curtain."
+   "art": "A fan turning and a curtain blowing beside it, with an arrow from the fan to the curtain.",
+   "tier": "req"
   },
   {
    "concept": "A chain of causes: why the last domino falls",
@@ -87,7 +88,8 @@
     "A message passed from person to person in a game"
    ],
    "perspectives": [],
-   "art": "A line of dominoes with the first half fallen, then a wide gap, then the second half still standing."
+   "art": "A line of dominoes with the first half fallen, then a wide gap, then the second half still standing.",
+   "tier": "req"
   },
   {
    "concept": "Some effects come much later",
@@ -102,7 +104,8 @@
     "Brushing your teeth every day keeps them healthy for years."
    ],
    "perspectives": [],
-   "art": "Two bowls of chana side by side: small, hard, dry chana labelled 'night' and big, swollen chana in water labelled 'morning'."
+   "art": "Two bowls of chana side by side: small, hard, dry chana labelled 'night' and big, swollen chana in water labelled 'morning'.",
+   "tier": "rec"
   },
   {
    "concept": "Something that comes first is not always the cause",
@@ -116,7 +119,8 @@
     "You put on your school shoes and then the van comes, but your shoes do not bring the van."
    ],
    "perspectives": [],
-   "art": "A rooster crowing on a wall as the Sun rises behind the buildings. A second small picture shows the same sunrise with the rooster asleep."
+   "art": "A rooster crowing on a wall as the Sun rises behind the buildings. A second small picture shows the same sunrise with the rooster asleep.",
+   "tier": "opt"
   },
   {
    "concept": "Does everything have a cause?",
@@ -141,7 +145,8 @@
      "explanation": "Nothing happens without causes, and every happening depends on many causes together, not on one."
     }
    ],
-   "art": "On one side, a domino being pushed. On the other, a tiny glowing dot with a question mark beside it."
+   "art": "On one side, a domino being pushed. On the other, a tiny glowing dot with a question mark beside it.",
+   "tier": "opt"
   }
  ],
  "agreed": [

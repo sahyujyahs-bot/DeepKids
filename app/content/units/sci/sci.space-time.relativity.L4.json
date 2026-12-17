@@ -33,7 +33,8 @@
    "perspectives": [],
    "one_view": "Both rules have passed every test for more than a century. What they lead to is where the surprises and the arguments lie, and the later cards give those.",
    "art": "A child dropping a coin in a smooth-running train, the coin falling straight down, and outside the window a lamp whose beam is labelled with the same speed for two watchers.",
-   "context": "This card gives the two starting rules from which all of relativity follows."
+   "context": "This card gives the two starting rules from which all of relativity follows.",
+   "tier": "req"
   },
   {
    "concept": "From the two rules it follows that a moving clock ticks more slowly, and here is by how much",
@@ -47,7 +48,8 @@
    "perspectives": [],
    "one_view": "These amounts have been confirmed with particles, aeroplanes and satellites, and no measurement disagrees.",
    "art": "Three identical clocks flying past at different speeds, each with a ticking rate shown as a bar: 8 out of 10, 6 out of 10 and 1 out of 10.",
-   "context": "This card gives the size of the slowing of a moving clock at several speeds, ready for the twin journey."
+   "context": "This card gives the size of the slowing of a moving clock at several speeds, ready for the twin journey.",
+   "tier": "req"
   },
   {
    "concept": "The twin journey, with numbers",
@@ -61,7 +63,8 @@
    "perspectives": [],
    "one_view": "The result follows from the measured slowing of moving clocks, and round-trip tests with real clocks agree with it.",
    "art": "Two children at a launch pad, then two panels ten years later: one twin grown ten years older at home, the other stepping from a ship six years older.",
-   "context": "This card works through the famous twin journey with one set of numbers."
+   "context": "This card works through the famous twin journey with one set of numbers.",
+   "tier": "req"
   },
   {
    "concept": "Why the twin journey is called a paradox",
@@ -75,7 +78,8 @@
    "perspectives": [],
    "one_view": "That the puzzle arises from the first rule of relativity is agreed. The next cards give its solution and the different ways of explaining it.",
    "art": "Two speech bubbles facing each other, one from a rocket and one from the Earth, each saying 'You moved, so your clock ran slow.'",
-   "context": "This card states exactly what the puzzle is, before solving it."
+   "context": "This card states exactly what the puzzle is, before solving it.",
+   "tier": "req"
   },
   {
    "concept": "The answer: the twins did not do the same thing, and counting flashes shows it",
@@ -89,7 +93,8 @@
    "perspectives": [],
    "one_view": "This counting is ordinary bookkeeping with the measured rules of light and motion, and both twins agree on the totals.",
    "art": "A chart with time going up the page: a straight upright line for the home twin and a bent line out and back for the traveller, with yearly light flashes drawn as slanted lines between them.",
-   "context": "This card solves the twin puzzle by showing that only one twin turned round, and checks the ages by counting yearly flashes."
+   "context": "This card solves the twin puzzle by showing that only one twin turned round, and checks the ages by counting yearly flashes.",
+   "tier": "req"
   },
   {
    "concept": "What really makes the traveller younger? Three ways of saying it",
@@ -115,7 +120,8 @@
     }
    ],
    "art": "Two routes between the same two dots on a chart of space against time, one straight and one bent, each with a clock showing a different total.",
-   "context": "This card gives the main ways physicists explain the twins' different ages, and the open question beneath them."
+   "context": "This card gives the main ways physicists explain the twins' different ages, and the open question beneath them.",
+   "tier": "req"
   },
   {
    "concept": "Speed alone does it: particles whirled in a ring at CERN",
@@ -129,7 +135,8 @@
    "perspectives": [],
    "one_view": "This is a direct measurement, repeated since with greater accuracy.",
    "art": "A ring-shaped machine seen from above with tiny particles circling inside it, and two small clocks: a still one showing a short life and a circling one showing a life 29 times as long.",
-   "context": "This card reports the experiment showing that speed, and not the force of turning, sets how slowly a moving clock ticks."
+   "context": "This card reports the experiment showing that speed, and not the force of turning, sets how slowly a moving clock ticks.",
+   "tier": "req"
   },
   {
    "concept": "Real space travellers have come home a little younger",
@@ -143,7 +150,8 @@
    "perspectives": [],
    "one_view": "These amounts are calculated from the station's measured speed and height using effects confirmed by clocks. The differences are too small to see in a body.",
    "art": "The space station above the Earth, with an astronaut at a window and a wristwatch drawn large, its second hand a hair behind an identical watch on the ground.",
-   "context": "This card gives real cases of the twin effect among astronauts, with the true, tiny sizes."
+   "context": "This card gives real cases of the twin effect among astronauts, with the true, tiny sizes.",
+   "tier": "rec"
   },
   {
    "concept": "Height matters too: a clock higher up ticks faster",
@@ -157,7 +165,8 @@
    "perspectives": [],
    "one_view": "The effect of height on clocks has been measured many times, over heights from a millimetre to thousands of kilometres.",
    "art": "A tall tower with one clock at its foot and one at its top, the top clock's hand drawn a tiny step ahead.",
-   "context": "This card adds the second cause of clock differences, height in gravity, which is needed to understand satellite clocks."
+   "context": "This card adds the second cause of clock differences, height in gravity, which is needed to understand satellite clocks.",
+   "tier": "opt"
   },
   {
    "concept": "How a phone finds its place: it turns times into distances",
@@ -171,7 +180,8 @@
    "perspectives": [],
    "one_view": "This is how the system is built, and it is documented by the engineers who run it.",
    "art": "Four satellites above a curved Earth, each with a clock face, and dotted lines of different lengths running down to one phone.",
-   "context": "This card explains how satellite navigation turns signal travel times into a position."
+   "context": "This card explains how satellite navigation turns signal travel times into a position.",
+   "tier": "rec"
   },
   {
    "concept": "Navigation satellite clocks run fast by 38 millionths of a second a day, and relativity predicts exactly that",
@@ -185,7 +195,8 @@
    "perspectives": [],
    "one_view": "The numbers are measured on working satellites every day and match Einstein's predictions.",
    "art": "A satellite with two arrows on its clock, a small one marked 'speed: 7 slow' and a larger one marked 'height: 45 fast', and a sum showing 38.",
-   "context": "This card gives the two relativity effects on navigation satellite clocks and how engineers correct for them."
+   "context": "This card gives the two relativity effects on navigation satellite clocks and how engineers correct for them.",
+   "tier": "rec"
   },
   {
    "concept": "In 1977 engineers tested relativity in orbit before trusting it",
@@ -199,7 +210,8 @@
    "perspectives": [],
    "one_view": "The test and its result were recorded by the engineers who ran it and later described by the physicist Neil Ashby.",
    "art": "A 1970s control room with a large switch labelled 'relativity correction: off / on', a satellite on a screen, and a woman at a desk with printouts of the Earth's lumpy shape.",
-   "context": "This card tells how the relativity correction was checked in orbit, and credits Gladys West."
+   "context": "This card tells how the relativity correction was checked in orbit, and credits Gladys West.",
+   "tier": "opt"
   },
   {
    "concept": "NavIC: India's own navigation satellites, and why their clocks are their heart",
@@ -213,7 +225,8 @@
    "perspectives": [],
    "one_view": "These are facts published by the Indian Space Research Organisation.",
    "art": "A map of India and the seas around it under a ring of satellites, with a fishing boat holding a small receiver.",
-   "context": "This card describes India's navigation satellites and shows why a working clock is the part that matters most."
+   "context": "This card describes India's navigation satellites and shows why a working clock is the part that matters most.",
+   "tier": "opt"
   },
   {
    "concept": "Relativity is inside ordinary things: the colour of gold",
@@ -227,7 +240,8 @@
    "perspectives": [],
    "one_view": "Calculations with and without relativity have been compared with measurements, and only the ones with relativity match.",
    "art": "A gold bangle and a silver anklet side by side, with a zoom into a gold atom showing an inner electron racing round the centre.",
-   "context": "This card shows relativity at work in something found in many homes."
+   "context": "This card shows relativity at work in something found in many homes.",
+   "tier": "opt"
   },
   {
    "concept": "Travel to the future is real, and the cost in energy is enormous",
@@ -241,7 +255,8 @@
    "perspectives": [],
    "one_view": "That fast travel carries clocks into the future is measured. The energy needed follows from the same tested physics.",
    "art": "A small spacecraft beside a huge stack of energy blocks labelled 'one-tenth of a year of the world's energy', with a one-way arrow marked 'future'.",
-   "context": "This card says plainly that travel to the future is real, and gives the size of the practical barrier."
+   "context": "This card says plainly that travel to the future is real, and gives the size of the practical barrier.",
+   "tier": "rec"
   },
   {
    "concept": "Travel to the past runs into trouble with cause and effect",
@@ -263,7 +278,8 @@
     }
    ],
    "art": "A looping arrow that leaves a clock, curls back and points at its own starting point, with a small key lying at the join.",
-   "context": "This card explains why travel to the past raises problems that travel to the future does not."
+   "context": "This card explains why travel to the past raises problems that travel to the future does not.",
+   "tier": "opt"
   },
   {
    "concept": "Three proposed ways out of the paradoxes, and no agreement",
@@ -289,7 +305,8 @@
     }
    ],
    "art": "Three small panels: a billiard ball nudging its earlier self, a path splitting into two branches, and a doorway marked 'past' with a barrier across it.",
-   "context": "This card sets out the three main scientific proposals for what would happen to cause and effect if travel to the past were possible."
+   "context": "This card sets out the three main scientific proposals for what would happen to cause and effect if travel to the past were possible.",
+   "tier": "opt"
   },
   {
    "concept": "Einstein's own equations have solutions with loops in time",
@@ -311,7 +328,8 @@
     }
    ],
    "art": "A universe drawn as a slowly turning disc, with a traveller's path spiralling outward and curving back to meet its own start.",
-   "context": "This card tells how Gödel found that Einstein's equations, by themselves, allow paths into the past."
+   "context": "This card tells how Gödel found that Einstein's equations, by themselves, allow paths into the past.",
+   "tier": "opt"
   },
   {
    "concept": "Wormholes: a shortcut through space that the equations allow and nobody has seen",
@@ -333,7 +351,8 @@
     }
    ],
    "art": "A sheet of space folded over, with a short tunnel joining two far-apart points, and a long dotted line showing the ordinary route round the fold.",
-   "context": "This card says what a wormhole is, what it would require, and that it remains an idea on paper."
+   "context": "This card says what a wormhole is, what it would require, and that it remains an idea on paper.",
+   "tier": "opt"
   },
   {
    "concept": "A wormhole plus the twin effect would make a time machine, on paper",
@@ -355,7 +374,8 @@
     }
    ],
    "art": "Two tunnel mouths, one beside a house with a clock reading noon, one returning on a spacecraft with a clock reading ten o'clock, joined by a short tunnel.",
-   "context": "This card shows how the twin effect and a wormhole together would give a path into the past, and why that is still speculation."
+   "context": "This card shows how the twin effect and a wormhole together would give a path into the past, and why that is still speculation.",
+   "tier": "opt"
   },
   {
    "concept": "Where relativity stops, and what nobody yet knows about time, space and gravity",
@@ -377,7 +397,8 @@
     }
    ],
    "art": "A chalkboard with an equation trailing off into a smudge at one point, and a question mark over the smudge, in a small Kolkata classroom.",
-   "context": "This card credits Raychaudhuri, shows that relativity predicts its own limit, and says plainly what science cannot yet define."
+   "context": "This card credits Raychaudhuri, shows that relativity predicts its own limit, and says plainly what science cannot yet define.",
+   "tier": "opt"
   }
  ],
  "agreed": [

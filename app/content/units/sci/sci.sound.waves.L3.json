@@ -132,7 +132,8 @@
     "In a Mexican wave, the wave runs round the stadium, but every person stays in their seat."
    ],
    "perspectives": [],
-   "art": "A row of water drops drawn as small circles across a bucket, each with a tiny up-and-down arrow, and one big arrow above them all pointing across the bucket labelled 'energy'."
+   "art": "A row of water drops drawn as small circles across a bucket, each with a tiny up-and-down arrow, and one big arrow above them all pointing across the bucket labelled 'energy'.",
+   "tier": "req"
   },
   {
    "concept": "The water moves in small circles",
@@ -146,7 +147,8 @@
     "The puffed rice in your bucket bobs and creeps only a little."
    ],
    "perspectives": [],
-   "art": "A side view of a water wave with a floating grain shown at four moments, going round a small circle: up, forward, down, back."
+   "art": "A side view of a water wave with a floating grain shown at four moments, going round a small circle: up, forward, down, back.",
+   "tier": "req"
   },
   {
    "concept": "Waves need something to travel through",
@@ -160,7 +162,8 @@
     "Sunlight reaches us across empty space."
    ],
    "perspectives": [],
-   "art": "A strip of five small pictures: ripples in water, a bump on a rope, a squeeze on a spring toy, a Mexican wave, and the Sun's light crossing black space to the Earth."
+   "art": "A strip of five small pictures: ripples in water, a bump on a rope, a squeeze on a spring toy, a Mexican wave, and the Sun's light crossing black space to the Earth.",
+   "tier": "req"
   },
   {
    "concept": "The medium sets a wave's speed",
@@ -174,7 +177,8 @@
     "A Mexican wave in a big stadium travels about 20 seats each second. Its speed is set by how quickly people react."
    ],
    "perspectives": [],
-   "art": "Two trays side by side, one with shallow water and a short arrow, one with deeper water and a long arrow, both with the same hand and the same dosa turner at one end."
+   "art": "Two trays side by side, one with shallow water and a short arrow, one with deeper water and a long arrow, both with the same hand and the same dosa turner at one end.",
+   "tier": "req"
   },
   {
    "concept": "Why a tsunami grows tall near the shore",
@@ -188,7 +192,8 @@
     "Before a tsunami arrives, the sea sometimes pulls far back from the beach. That is a sign to run to high ground at once."
    ],
    "perspectives": [],
-   "art": "A side view of the sea from deep ocean to beach: on the left, a long low wave with a fast arrow, on the right, the same wave slowed down and much taller near a beach with palm trees."
+   "art": "A side view of the sea from deep ocean to beach: on the left, a long low wave with a fast arrow, on the right, the same wave slowed down and much taller near a beach with palm trees.",
+   "tier": "opt"
   },
   {
    "concept": "The parts of a wave",
@@ -202,7 +207,8 @@
     "When you shake a rope faster, the crests come closer together, so the wavelength is shorter."
    ],
    "perspectives": [],
-   "art": "A large labelled wave: crest at the top, trough at the bottom, a double arrow from crest to crest labelled wavelength, and an arrow from the flat line to the crest labelled height."
+   "art": "A large labelled wave: crest at the top, trough at the bottom, a double arrow from crest to crest labelled wavelength, and an arrow from the flat line to the crest labelled height.",
+   "tier": "rec"
   },
   {
    "concept": "Waves bounce back and pass through each other",
@@ -216,7 +222,8 @@
     "Ripples from two raindrops cross each other in a puddle and keep going."
    ],
    "perspectives": [],
-   "art": "Two rings of ripples from two raindrops overlapping on a puddle, and a dupatta with a pulse going out on top and coming back underneath."
+   "art": "Two rings of ripples from two raindrops overlapping on a puddle, and a dupatta with a pulse going out on top and coming back underneath.",
+   "tier": "rec"
   },
   {
    "concept": "Earthquake waves let us see inside the Earth",
@@ -230,7 +237,8 @@
     "Inge Lehmann used earthquake waves to find the solid inner core in 1936."
    ],
    "perspectives": [],
-   "art": "A cut-open Earth showing crust, mantle, a liquid outer core in orange and a solid inner core in yellow, with curved wave paths bending as they pass through."
+   "art": "A cut-open Earth showing crust, mantle, a liquid outer core in orange and a solid inner core in yellow, with curved wave paths bending as they pass through.",
+   "tier": "opt"
   },
   {
    "concept": "Living beings who use waves to find food and stay safe",
@@ -244,7 +252,8 @@
     "Elephants may feel low rumbles from other elephants through their feet. Scientists are still studying this."
    ],
    "perspectives": [],
-   "art": "A spider in the middle of an orb web with one leg on a thread, and wavy lines running along the thread from a fly caught near the edge."
+   "art": "A spider in the middle of an orb web with one leg on a thread, and wavy lines running along the thread from a fly caught near the edge.",
+   "tier": "opt"
   },
   {
    "concept": "Is a wave a thing?",
@@ -265,7 +274,8 @@
      "explanation": "A wave is a pattern in the water, like a word is a pattern in ink. Only the water is really there. 'Wave' is a useful name for what the water is doing."
     }
    ],
-   "art": "A wave on the sea with two children on the beach, one pointing at the wave, the other pointing at the water."
+   "art": "A wave on the sea with two children on the beach, one pointing at the wave, the other pointing at the water.",
+   "tier": "opt"
   }
  ],
  "agreed": [

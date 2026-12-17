@@ -150,7 +150,8 @@
    ],
    "perspectives": [],
    "art": "Seven picture-icons around a smiling child: a plate, a puff of breath, a growing sprout, running feet, an ear, a falling drop and a hen with a chick.",
-   "context": "This card explains the main idea of the whole unit: the seven signs that tell us something is alive."
+   "context": "This card explains the main idea of the whole unit: the seven signs that tell us something is alive.",
+   "tier": "req"
   },
   {
    "concept": "Nutrition: every living thing needs food",
@@ -164,7 +165,8 @@
    ],
    "perspectives": [],
    "art": "An arrow chain: the Sun shining on a leaf, the leaf eaten by a goat, a mushroom feeding on a fallen log nearby.",
-   "context": "This card is about nutrition, the first sign of life: how living things get their food."
+   "context": "This card is about nutrition, the first sign of life: how living things get their food.",
+   "tier": "req"
   },
   {
    "concept": "Respiration is not just breathing",
@@ -178,7 +180,8 @@
    ],
    "perspectives": [],
    "art": "A child breathing in, with a zoomed-in circle inside the arm showing food and oxygen meeting and giving off a little glow of energy.",
-   "context": "This card explains respiration, one of the seven signs of life. It is a word many people mix up with breathing."
+   "context": "This card explains respiration, one of the seven signs of life. It is a word many people mix up with breathing.",
+   "tier": "req"
   },
   {
    "concept": "Growth: getting bigger from the inside",
@@ -192,7 +195,8 @@
    ],
    "perspectives": [],
    "art": "Split picture: on one side a seedling growing taller with arrows coming from inside the stem. On the other side, a cloud getting bigger with arrows coming in from outside.",
-   "context": "This card is about growth, one of the seven signs of life, and why a growing cloud is different from a growing child."
+   "context": "This card is about growth, one of the seven signs of life, and why a growing cloud is different from a growing child.",
+   "tier": "req"
   },
   {
    "concept": "Movement: plants move too",
@@ -206,7 +210,8 @@
    ],
    "perspectives": [],
    "art": "A touch-me-not plant with half their leaves folded where a finger touched, and a young sunflower plant bending towards the Sun.",
-   "context": "This card is about movement, one of the seven signs of life, and the surprising ways plants move."
+   "context": "This card is about movement, one of the seven signs of life, and the surprising ways plants move.",
+   "tier": "opt"
   },
   {
    "concept": "Sensing: noticing and responding",
@@ -220,7 +225,8 @@
    ],
    "perspectives": [],
    "art": "A child ducking a ball, a bean plant curling round a stick, and a Venus flytrap with an ant on the trigger hairs.",
-   "context": "This card is about sensing, one of the seven signs of life. It shows that plants and tiny living things sense the world too."
+   "context": "This card is about sensing, one of the seven signs of life. It shows that plants and tiny living things sense the world too.",
+   "tier": "req"
   },
   {
    "concept": "Excretion: getting rid of waste",
@@ -234,7 +240,8 @@
    ],
    "perspectives": [],
    "art": "A child breathing out, a leaf giving off tiny bubbles of gas, and a car's exhaust puffing smoke, with a question mark over the car.",
-   "context": "This card is about excretion, one of the seven signs of life: how living things get rid of the waste they make."
+   "context": "This card is about excretion, one of the seven signs of life: how living things get rid of the waste they make.",
+   "tier": "opt"
   },
   {
    "concept": "Reproduction: making more of the same kind",
@@ -248,7 +255,8 @@
    ],
    "perspectives": [],
    "art": "An aak pod bursting with fluffy seeds, a hen with a chick, and a money plant cutting growing roots in a glass bottle.",
-   "context": "This card is about reproduction, one of the seven signs of life: how living things make young ones like themselves."
+   "context": "This card is about reproduction, one of the seven signs of life: how living things make young ones like themselves.",
+   "tier": "opt"
   },
   {
    "concept": "One sign is not enough: the seed, the cloud and the car",
@@ -262,7 +270,8 @@
    ],
    "perspectives": [],
    "art": "A big table drawn on paper with three columns headed by pictures of a seed, a cloud and a car, and seven rows of ticks and crosses.",
-   "context": "This card explains why we test all seven signs of life, not just one, using a seed, a cloud and a car."
+   "context": "This card explains why we test all seven signs of life, not just one, using a seed, a cloud and a car.",
+   "tier": "rec"
   },
   {
    "concept": "Why living things must keep eating: energy and order",
@@ -276,7 +285,8 @@
    ],
    "perspectives": [],
    "art": "A chain from the Sun to a leaf to a goat to a child, with small wavy warmth lines rising from the goat and the child.",
-   "context": "This card goes deeper. It explains why every living thing has to keep taking in food and energy to stay alive."
+   "context": "This card goes deeper. It explains why every living thing has to keep taking in food and energy to stay alive.",
+   "tier": "rec"
   },
   {
    "concept": "Living, once alive and never alive: one world",
@@ -290,7 +300,8 @@
    ],
    "perspectives": [],
    "art": "Three boxes labelled with pictures: a living ant, a once-alive wooden chair and a never-alive steel spoon, with dotted arrows showing atoms moving between them.",
-   "context": "This card is about sorting things into living, once alive and never alive, and how they are all linked."
+   "context": "This card is about sorting things into living, once alive and never alive, and how they are all linked.",
+   "tier": "opt"
   },
   {
    "concept": "Is the line between alive and not alive sharp?",
@@ -324,7 +335,8 @@
     }
    ],
    "art": "A long road that fades gently from a grey stone at one end to a green sprouting seed at the other, with a question mark in the misty middle.",
-   "context": "Scientists agree on the seven signs of life. This card is about a harder question: is there a sharp line between alive and not alive?"
+   "context": "Scientists agree on the seven signs of life. This card is about a harder question: is there a sharp line between alive and not alive?",
+   "tier": "opt"
   },
   {
    "concept": "How did life begin?",
@@ -350,7 +362,8 @@
     }
    ],
    "art": "A young Earth: a steaming pond under a lightning-filled sky on one side, and a deep-sea hot spring puffing black smoke on the other.",
-   "context": "This card is about one of the biggest unanswered questions in science: how the first living thing came from non-living things."
+   "context": "This card is about one of the biggest unanswered questions in science: how the first living thing came from non-living things.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -49,7 +49,8 @@
     }
    ],
    "art": "Five small pictures in a row: people walking towards one place, an elder telling a story, a shared plate, a drum, and two hands passing a covered bowl.",
-   "context": "This card says what a festival is. Every later card looks at one part of it."
+   "context": "This card says what a festival is. Every later card looks at one part of it.",
+   "tier": "req"
   },
   {
    "concept": "A festival comes back, most of them once every year",
@@ -65,7 +66,8 @@
    "perspectives": [],
    "one_view": "That festivals return on days fixed by a calendar is a plain record. How the Sun and the Moon set these days is a question for older children.",
    "art": "A ring of twelve month-boxes with small festival pictures placed around the year, and a Moon that slides a little earlier on each of three rings.",
-   "context": "This card shows that a festival returns each year, and that a calendar tells people when."
+   "context": "This card shows that a festival returns each year, and that a calendar tells people when.",
+   "tier": "req"
   },
   {
    "concept": "Many festivals mark a season, most often a harvest",
@@ -90,7 +92,8 @@
     }
    ],
    "art": "A map of India with one small picture in each region for mid-January: a boiling pot, a kite, a bonfire seen from far away and a rice cake.",
-   "context": "This card explains why many festivals fall at harvest time, and why one time of year has many names."
+   "context": "This card explains why many festivals fall at harvest time, and why one time of year has many names.",
+   "tier": "req"
   },
   {
    "concept": "Some festivals remember a person, an event or a teaching",
@@ -120,7 +123,8 @@
     }
    ],
    "art": "A tree with four big branches, each holding a small picture: a full Moon, a star, a crescent Moon and a flag.",
-   "context": "This card shows the second reason for festivals: so that a people remembers."
+   "context": "This card shows the second reason for festivals: so that a people remembers.",
+   "tier": "req"
   },
   {
    "concept": "Many festivals fill the dark with lights",
@@ -146,7 +150,8 @@
     }
    ],
    "art": "One small lamp in the centre with straight rays going out all round, and six faces in a circle, each with a ray reaching the eyes.",
-   "context": "This card looks at the first thing many festivals share, which is light."
+   "context": "This card looks at the first thing many festivals share, which is light.",
+   "tier": "req"
   },
   {
    "concept": "Many festivals put colours and patterns on floors, walls and people",
@@ -171,7 +176,8 @@
     }
    ],
    "art": "A doorway seen from above with a white kolam of loops round dots, and a line of ants carrying white grains away from one corner.",
-   "context": "This card looks at the second thing many festivals share, which is colour and pattern."
+   "context": "This card looks at the second thing many festivals share, which is colour and pattern.",
+   "tier": "rec"
   },
   {
    "concept": "Each festival has foods of its own, often made from what the season gives",
@@ -197,7 +203,8 @@
     }
    ],
    "art": "A banana leaf with small heaps of many dishes, and beside it a pot of rice boiling over its rim, with a grown-up's hands holding the ladle.",
-   "context": "This card looks at the third thing many festivals share, which is special food eaten together."
+   "context": "This card looks at the third thing many festivals share, which is special food eaten together.",
+   "tier": "rec"
   },
   {
    "concept": "Festival music reaches every ear nearby, and people move in time with it",
@@ -215,7 +222,8 @@
    "perspectives": [],
    "one_view": "How a drum makes sound and how sound spreads is measured and agreed. What moving in time does to people is still being studied, and that comes in the card on why people have festivals.",
    "art": "A drummer with a dhak, curved lines of sound spreading out, and a ring of people of different ages clapping at the same moment.",
-   "context": "This card looks at the fourth thing many festivals share, which is music and moving together."
+   "context": "This card looks at the fourth thing many festivals share, which is music and moving together.",
+   "tier": "opt"
   },
   {
    "concept": "At a festival, people give",
@@ -241,7 +249,8 @@
     }
    ],
    "art": "Long rows of people of all ages sitting on the floor of a large hall while women and men walk between the rows serving from steel buckets.",
-   "context": "This card looks at the fifth thing many festivals share, which is giving."
+   "context": "This card looks at the fifth thing many festivals share, which is giving.",
+   "tier": "rec"
   },
   {
    "concept": "Some shared things get smaller for each person, and some do not",
@@ -265,7 +274,8 @@
     }
    ],
    "art": "Two rows. Top: one bowl of 16 puffed rice pieces becoming four bowls of 4. Bottom: one torch with one bright sheet becoming one torch with four equally bright sheets.",
-   "context": "This card gives the main finding of the lesson: sharing divides food, and does not divide light, sound or a pattern."
+   "context": "This card gives the main finding of the lesson: sharing divides food, and does not divide light, sound or a pattern.",
+   "tier": "opt"
   },
   {
    "concept": "Why do people everywhere have festivals? There are several ideas, and no final answer",
@@ -295,7 +305,8 @@
     }
    ],
    "art": "A globe with small groups of people dancing in rings on every continent, and a large question mark drawn in chalk beside it.",
-   "context": "This card asks why people have festivals at all, and gives four ideas that are still open."
+   "context": "This card asks why people have festivals at all, and gives four ideas that are still open.",
+   "tier": "opt"
   },
   {
    "concept": "Caring for everyone at a festival: safe lights, and quiet for those who need it",
@@ -320,7 +331,8 @@
     }
    ],
    "art": "A child holding a torch a few steps back from a row of lamps that a grown-up is lighting, with a dog lying under a bed in a quiet room beside a closed window.",
-   "context": "This card shows how to make a festival safe and kind for every person and every other animal nearby."
+   "context": "This card shows how to make a festival safe and kind for every person and every other animal nearby.",
+   "tier": "opt"
   },
   {
    "concept": "Caring for the place: a festival ends when the place is clean again",
@@ -336,7 +348,8 @@
    "perspectives": [],
    "one_view": "That leaves and flowers rot and that common plastics do not is seen and measured wherever waste is studied. What each festival should change is argued in the section on views scientists and courts have tested.",
    "art": "Two bins after a feast: one holds banana leaves and flowers with tiny threads of fungus beginning to grow on them, the other holds plastic plates that look just as they did.",
-   "context": "This card shows how to care for the ground, water and soil after a festival."
+   "context": "This card shows how to care for the ground, water and soil after a festival.",
+   "tier": "opt"
   },
   {
    "concept": "No festival is better than another, and you cannot tell by looking which ones a family takes part in",
@@ -360,7 +373,8 @@
     }
    ],
    "art": "A staircase of a block of flats with five different doors, each with a different decoration, and one plain door with none, all drawn the same size.",
-   "context": "This card says that festivals cannot be ranked, and that we ask people what they keep and never guess."
+   "context": "This card says that festivals cannot be ranked, and that we ask people what they keep and never guess.",
+   "tier": "opt"
   }
  ],
  "agreed": [

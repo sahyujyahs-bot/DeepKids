@@ -120,7 +120,8 @@
    ],
    "perspectives": [],
    "art": "A bulb sending rays out to a book, a cup and a mirror, with each one bouncing some rays back.",
-   "context": "This card explains the main idea of the whole unit: what reflection is."
+   "context": "This card explains the main idea of the whole unit: what reflection is.",
+   "tier": "req"
   },
   {
    "concept": "Light leaves a mirror at the same angle it arrives",
@@ -134,7 +135,8 @@
    ],
    "perspectives": [],
    "art": "A torch beam hitting a mirror and bouncing off like a V, with two equal angles marked by curved arcs.",
-   "context": "This card explains the rule for how light reflects off a mirror. You test it in the Catch the Beam experiment."
+   "context": "This card explains the rule for how light reflects off a mirror. You test it in the Catch the Beam experiment.",
+   "tier": "req"
   },
   {
    "concept": "Why a mirror shows an image and a wall does not",
@@ -148,7 +150,8 @@
    ],
    "perspectives": [],
    "art": "Two zoomed-in surfaces side by side: a flat mirror with rays bouncing back in neat parallel lines, and bumpy paper with rays scattering every way.",
-   "context": "This card explains why a mirror shows an image of you, but a white wall does not, even though both reflect light."
+   "context": "This card explains why a mirror shows an image of you, but a white wall does not, even though both reflect light.",
+   "tier": "req"
   },
   {
    "concept": "Where the mirror image seems to be",
@@ -162,7 +165,8 @@
    ],
    "perspectives": [],
    "art": "A child one step in front of a mirror, and a dotted mirror-child one step behind the glass, with footprints marking equal distances.",
-   "context": "This card explains where the image in a mirror seems to be, and why it is not really there."
+   "context": "This card explains where the image in a mirror seems to be, and why it is not really there.",
+   "tier": "req"
   },
   {
    "concept": "Does a mirror swap left and right?",
@@ -188,7 +192,8 @@
     }
    ],
    "art": "A child raising one hand at a mirror, with arrows showing the hand and its image on the same side, and a nose-to-back arrow showing what is flipped.",
-   "context": "This card is about a famous puzzle: does a mirror really swap left and right? There are different explanations."
+   "context": "This card is about a famous puzzle: does a mirror really swap left and right? There are different explanations.",
+   "tier": "req"
   },
   {
    "concept": "Mirror writing",
@@ -202,7 +207,8 @@
    ],
    "perspectives": [],
    "art": "A page of mirror writing next to a hand mirror, with the words reading correctly in the mirror.",
-   "context": "This card explains mirror writing: writing done backwards so it reads properly in a mirror."
+   "context": "This card explains mirror writing: writing done backwards so it reads properly in a mirror.",
+   "tier": "rec"
   },
   {
    "concept": "What mirrors are made of",
@@ -216,7 +222,8 @@
    ],
    "perspectives": [],
    "art": "A row of mirrors through time: a pond, an obsidian disc, a bronze hand mirror, an Aranmula kannadi and a modern glass mirror.",
-   "context": "This card explains what mirrors are made of, from ponds long ago to the glass mirror in your bathroom."
+   "context": "This card explains what mirrors are made of, from ponds long ago to the glass mirror in your bathroom.",
+   "tier": "opt"
   },
   {
    "concept": "Deep down: electrons send the light back",
@@ -230,7 +237,8 @@
    ],
    "perspectives": [],
    "art": "A huge zoom into a mirror's silver layer: wobbly light arriving, tiny electrons jiggling, and new wobbly light leaving.",
-   "context": "This card zooms right in to the atoms in a mirror, to see what reflection really is."
+   "context": "This card zooms right in to the atoms in a mirror, to see what reflection really is.",
+   "tier": "opt"
   },
   {
    "concept": "Two mirrors make many images",
@@ -244,7 +252,8 @@
    ],
    "perspectives": [],
    "art": "A toy elephant between two mirrors joined at a right angle, with three images of the elephant, so four elephants stand in a ring.",
-   "context": "This card explains why two mirrors make many images of one thing."
+   "context": "This card explains why two mirrors make many images of one thing.",
+   "tier": "rec"
   },
   {
    "concept": "Mirrors in living things",
@@ -258,7 +267,8 @@
    ],
    "perspectives": [],
    "art": "A cat's eyes glowing in torchlight beside a scallop with a row of tiny blue eyes along the edge of the shell.",
-   "context": "This card is about animals that carry real mirrors in their bodies. These animals do not make light. They reflect it."
+   "context": "This card is about animals that carry real mirrors in their bodies. These animals do not make light. They reflect it.",
+   "tier": "opt"
   },
   {
    "concept": "Do animals know their own reflection?",
@@ -284,7 +294,8 @@
     }
    ],
    "art": "A chimpanzee touching a coloured dot on the chimpanzee's own forehead while looking in a mirror.",
-   "context": "This card is about the mirror test, which asks whether an animal knows the face in the mirror is their own. Scientists disagree about what it shows."
+   "context": "This card is about the mirror test, which asks whether an animal knows the face in the mirror is their own. Scientists disagree about what it shows.",
+   "tier": "opt"
   },
   {
    "concept": "Is nature the same in a mirror?",
@@ -297,7 +308,8 @@
    ],
    "perspectives": [],
    "art": "A left glove and a right glove facing each other across a mirror, with two tiny ball-and-stick molecules doing the same.",
-   "context": "This card goes beyond mirrors, to a big open question: would the world work just the same if it were flipped like a mirror?"
+   "context": "This card goes beyond mirrors, to a big open question: would the world work just the same if it were flipped like a mirror?",
+   "tier": "opt"
   },
   {
    "concept": "Mirrors that look at the sky",
@@ -311,7 +323,8 @@
    ],
    "perspectives": [],
    "art": "The gold honeycomb mirror of the James Webb Space Telescope floating in space with a starry background.",
-   "context": "This card follows mirrors out to space: how giant mirrors help us see faraway stars."
+   "context": "This card follows mirrors out to space: how giant mirrors help us see faraway stars.",
+   "tier": "opt"
   }
  ],
  "agreed": [

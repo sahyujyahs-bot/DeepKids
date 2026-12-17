@@ -42,7 +42,8 @@
     }
    ],
    "art": "A zoom from a white cloud into a circle full of tiny round drops, with a ruler showing 50 drops across one millimetre.",
-   "context": "This card says what a cloud is made of, so that every later card can build on it."
+   "context": "This card says what a cloud is made of, so that every later card can build on it.",
+   "tier": "req"
   },
   {
    "concept": "Air always holds some water vapour, and hot air can hold more than cold air",
@@ -65,7 +66,8 @@
     }
    ],
    "art": "Two equal boxes of air, one marked 30 degrees with six teaspoons of water drawn inside as dots, one marked 10 degrees with two teaspoons.",
-   "context": "This card gives the rule behind every cloud: cool the air enough, and its hidden water comes out as drops."
+   "context": "This card gives the rule behind every cloud: cool the air enough, and its hidden water comes out as drops.",
+   "tier": "req"
   },
   {
    "concept": "Air cools as it rises, because it spreads out",
@@ -80,7 +82,8 @@
    "one_view": "That rising air expands and cools is measured every day by weather balloons, and scientists do not disagree about it.",
    "art": "A parcel of air drawn as a small circle near the ground and a larger, bluer circle one kilometre up, with '30 degrees' and '20 degrees' beside them.",
    "context": "This card explains the cooling that makes clouds: air cools as it rises, even with nothing cold nearby.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "A cloud begins at the height where rising air cools to its dew point",
@@ -95,7 +98,8 @@
    "one_view": "The rule comes straight from the measured cooling of rising air. It is rough, because the dew point also falls a little as air rises, and scientists agree on that correction.",
    "art": "A row of flat-bottomed clouds over a town, with a dotted level line under them marked 'dew point reached here' and arrows of rising air below.",
    "context": "This card joins rising and cooling, and explains the flat bottom that many clouds have.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Air is lifted in three main ways: by hot ground, by hills, and by other air",
@@ -111,7 +115,8 @@
    "one_view": "These three ways of lifting air are seen and measured by weather services everywhere, and they are not in dispute.",
    "art": "Three small panels: a bubble of air rising from a hot town, wind climbing a green hill with cloud on top, and one stream of air sliding up over another.",
    "context": "This card names the three things that push air upward, because without rising air there is no cloud.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "A cloud drop needs a tiny seed to form on",
@@ -134,7 +139,8 @@
     }
    ],
    "art": "A zoom into one cloud drop with a dark speck of sea salt at its centre, beside smaller pictures of sea spray, dust and smoke rising.",
-   "context": "This card adds the third thing a cloud needs, after water vapour and cooling: a speck for each drop to start on."
+   "context": "This card adds the third thing a cloud needs, after water vapour and cooling: a speck for each drop to start on.",
+   "tier": "req"
   },
   {
    "concept": "A cloud is heavy, and it stays up because its drops fall very slowly",
@@ -149,7 +155,8 @@
    "one_view": "The size and fall speed of cloud drops are measured from aircraft, and scientists agree on why clouds stay up.",
    "art": "A cloud with small arrows showing drops drifting down slowly and larger arrows of air rising, and a balance with the cloud on one side and a hundred small elephants on the other.",
    "context": "This card answers the puzzle of a heavy cloud that does not fall, using the size of the drops.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "A cloud keeps its place while the water in it keeps changing",
@@ -164,7 +171,8 @@
    "one_view": "Films of clouds played fast show the forming and drying plainly, and scientists do not dispute it. Where to draw a cloud's edge is a choice people make for each use.",
    "art": "A cloud on a hilltop with wind arrows passing through it, new drops marked on the windward side and fading wisps on the far side.",
    "context": "This card shows that a cloud is made new all the time, which matters for what a cloud is.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Clouds are named by shape: cumulus is a heap, stratus is a layer, cirrus is a wisp",
@@ -187,7 +195,8 @@
     }
    ],
    "art": "Three sky panels side by side: a puffy heap labelled cumulus, a flat grey sheet labelled stratus, and thin high strands labelled cirrus.",
-   "context": "This card gives the three shape names that all other cloud names are built from."
+   "context": "This card gives the three shape names that all other cloud names are built from.",
+   "tier": "opt"
   },
   {
    "concept": "Clouds are also named by height: low, middle and high, in ten main kinds",
@@ -211,7 +220,8 @@
     }
    ],
    "art": "A tall sky chart with three bands marked low, middle and high, the ten cloud kinds drawn at their heights, and one tall cumulonimbus crossing all three.",
-   "context": "This card adds height to shape, which gives the full names used in weather reports."
+   "context": "This card adds height to shape, which gives the full names used in weather reports.",
+   "tier": "opt"
   },
   {
    "concept": "Two kinds of cloud bring most rain: nimbostratus and cumulonimbus",
@@ -231,7 +241,8 @@
    ],
    "art": "A wide dark flat cloud with even rain beside a towering cloud with a flat spread top, lightning and a short heavy shower, with a height scale in kilometres.",
    "context": "This card picks out the two rain clouds from the ten kinds and says what kind of rain each one brings.",
-   "one_view": "Radar and satellites measure these two rain clouds every day, and scientists do not dispute how they differ. The view named here is a credit to a researcher, not a rival idea."
+   "one_view": "Radar and satellites measure these two rain clouds every day, and scientists do not dispute how they differ. The view named here is a credit to a researcher, not a rival idea.",
+   "tier": "rec"
   },
   {
    "concept": "In clouds above zero degrees, rain starts when larger drops sweep up smaller ones",
@@ -246,7 +257,8 @@
    "one_view": "Drops joining by collision has been filmed in laboratories and measured in clouds. What scientists still argue about is how the first large drops appear so quickly, and that is given under open questions.",
    "art": "One larger drop falling through many small cloud drops and growing, with three raindrop shapes below: a small ball, a bun shape, and a crossed-out teardrop.",
    "context": "This card gives the first way rain starts, and corrects the common picture of a tear-shaped drop.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "In cold clouds, rain starts as ice",
@@ -269,7 +281,8 @@
     }
    ],
    "art": "A tall cloud cut open: ice crystals growing among shrinking drops near the top, snowflakes falling through a dotted zero-degree line, and raindrops below it.",
-   "context": "This card gives the second way rain starts, and shows that rain can begin as snow even in hot places."
+   "context": "This card gives the second way rain starts, and shows that rain can begin as snow even in hot places.",
+   "tier": "rec"
   },
   {
    "concept": "Clouds look white, grey or orange because of what their drops do to sunlight",
@@ -284,7 +297,8 @@
    "one_view": "The way drops scatter light has been measured and worked out in full, and scientists agree on it.",
    "art": "A side view of a thick cloud with sunlight arrows bouncing off the bright top and only a few thin arrows reaching the dark base.",
    "context": "This card explains cloud colours, and why a dark base is a sign of a deep cloud.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Fog and mist are clouds that touch the ground",
@@ -299,7 +313,8 @@
    "one_view": "Fog is measured and forecast daily for trains and aeroplanes, and how it forms is agreed.",
    "art": "A hill forest in fog with drops falling from leaves onto wet soil, and beside it a fog net on a dry hillside with water running into a pot.",
    "context": "This card brings the cloud down to the ground, where a child can walk into one.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Can people make a cloud rain? Cloud seeding",
@@ -325,7 +340,8 @@
     }
    ],
    "art": "A small aeroplane with flares flying under a cloud, and beside it two rain gauges marked 'seeded' and 'not seeded' with a question mark between them.",
-   "context": "This card shows an engineering use of the seed idea, and why cloud seeding is so hard to prove."
+   "context": "This card shows an engineering use of the seed idea, and why cloud seeding is so hard to prove.",
+   "tier": "opt"
   },
   {
    "concept": "Clouds both cool and heat the Earth, and which effect will grow is not settled",
@@ -347,7 +363,8 @@
     }
    ],
    "art": "A split picture: by day a low thick cloud bouncing sun arrows upward, and by night a high thin cloud turning heat arrows from the ground back down.",
-   "context": "This card shows that clouds matter to the whole Earth's heat, and marks where scientists disagree."
+   "context": "This card shows that clouds matter to the whole Earth's heat, and marks where scientists disagree.",
+   "tier": "opt"
   },
   {
    "concept": "People have long read clouds as signs of rain, and only some of the signs have been tested",
@@ -370,7 +387,8 @@
     }
    ],
    "art": "A palm-leaf page with a drawn cloud beside a modern cloud chart, and a Moon with a ring round it between them.",
-   "context": "This card gives the old Indian science of reading clouds, and says which parts have been checked."
+   "context": "This card gives the old Indian science of reading clouds, and says which parts have been checked.",
+   "tier": "opt"
   },
   {
    "concept": "Other planets have clouds that are not made of water",
@@ -384,7 +402,8 @@
    "one_view": "Spacecraft have measured what these clouds are made of, and scientists agree on the main findings given here.",
    "art": "Four small planets in a row, each with its cloud labelled: Venus acid, Mars ice, Jupiter ammonia, Titan methane rain.",
    "context": "This card tests the idea of a cloud by taking it away from water and away from Earth.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   }
  ],
  "agreed": [

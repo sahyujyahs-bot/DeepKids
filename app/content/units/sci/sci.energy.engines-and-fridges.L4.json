@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "The one-way flow of heat is among the most tested facts in science. Why it runs only one way is a deeper question that comes in the last card.",
    "art": "A hillside stream turning a small water wheel as it runs down, and beside it a hot block and a cold block joined by a band of heat with a small wheel turning in the band.",
-   "context": "This card recalls that heat flows only from hot to cold, and sets up the two machines as a wheel in that flow and a pump against it."
+   "context": "This card recalls that heat flows only from hot to cold, and sets up the two machines as a wheel in that flow and a pump against it.",
+   "tier": "req"
   },
   {
    "concept": "A heated gas pushes on whatever holds it in",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "The link between a gas's temperature and its pressure has been measured since the 1700s and is explained by the motion of particles. There is one accepted account.",
    "art": "A cut-away pressure cooker with fast-moving dots of steam striking the lid and lifting the small weight on top, with a puff of steam escaping.",
-   "context": "This card explains why a hot gas pushes, using the weight on a pressure cooker as heat lifting something."
+   "context": "This card explains why a hot gas pushes, using the weight on a pressure cooker as heat lifting something.",
+   "tier": "req"
   },
   {
    "concept": "An engine is a machine that turns heat into movement again and again",
@@ -63,7 +65,8 @@
    "perspectives": [],
    "one_view": "What counts as a heat engine is a matter of definition that engineers agree on. The history of who built what is well recorded from 1712 onward.",
    "art": "A simple cylinder with a piston shown in four small pictures going round in a circle: heat in, piston pushed out, cooled, piston back, with a curved arrow joining them.",
-   "context": "This card defines a heat engine and the idea of a cycle, with Newcomen's engine of 1712 as the first working example."
+   "context": "This card defines a heat engine and the idea of a cycle, with Newcomen's engine of 1712 as the first working example.",
+   "tier": "req"
   },
   {
    "concept": "The steam engine: the fire is outside, and steam does the pushing",
@@ -89,7 +92,8 @@
     }
    ],
    "art": "A side view of a steam locomotive on a hill railway, with a cut-away showing the firebox, the boiler full of water and steam, and a piston joined to the wheels.",
-   "context": "This card explains the steam engine, Watt's improvement, and what steam power meant to different people in India."
+   "context": "This card explains the steam engine, Watt's improvement, and what steam power meant to different people in India.",
+   "tier": "req"
   },
   {
    "concept": "The petrol engine burns its fuel inside the cylinder, in four strokes",
@@ -104,7 +108,8 @@
    "perspectives": [],
    "one_view": "How a four-stroke engine works is plain engineering and is not disputed.",
    "art": "Four pictures of one cylinder in a row, labelled take in, squeeze, push and clear out, with the piston's position and a spark shown in the third.",
-   "context": "This card explains the engine found in most scooters and cars: fuel burned inside the cylinder in a cycle of four strokes."
+   "context": "This card explains the engine found in most scooters and cars: fuel burned inside the cylinder in a cycle of four strokes.",
+   "tier": "req"
   },
   {
    "concept": "Squeezing a gas heats it, and that is how a diesel engine lights its fuel",
@@ -119,7 +124,8 @@
    "perspectives": [],
    "one_view": "The heating of a squeezed gas is measured and fully explained by the motion of its particles. Rudolf Diesel built his engine in Germany in the 1890s. Whether a fire piston shown in a lecture helped give him the idea is told in some histories and is hard to confirm.",
    "art": "A cycle pump with its lower end glowing faintly and a hand feeling it, beside a cut-away diesel cylinder with air squeezed small at the top and a spray of fuel catching light.",
-   "context": "This card adds the fact that squeezing heats a gas and expanding cools it, which explains the diesel engine and prepares for the fridge."
+   "context": "This card adds the fact that squeezing heats a gas and expanding cools it, which explains the diesel engine and prepares for the fridge.",
+   "tier": "opt"
   },
   {
    "concept": "No engine can turn all of its heat into movement: every engine has to throw some heat away",
@@ -134,7 +140,8 @@
    "perspectives": [],
    "one_view": "That every heat engine must pass heat on to a cooler place is one form of the second law of thermodynamics, tested for two centuries. No exception has been found.",
    "art": "A block diagram of an engine between a red hot block and a blue cool block: a wide arrow of heat comes in, a thinner arrow goes out sideways labelled 'movement', and the rest flows on to the cool block.",
-   "context": "This card states that an engine must give some of its heat to a cooler place, and gives the measured shares for real engines."
+   "context": "This card states that an engine must give some of its heat to a cooler place, and gives the measured shares for real engines.",
+   "tier": "req"
   },
   {
    "concept": "The bigger the gap between hot and cold, the more of the heat an engine can use: Carnot's limit",
@@ -157,7 +164,8 @@
     }
    ],
    "art": "A thermometer scale starting at the coldest possible point, with a mark at 300 steps for the cold side and 600 steps for the hot side, and a bar split in half labelled 'at most this much to movement'.",
-   "context": "This card gives Carnot's rule for the largest share of heat any engine can use, with a worked example."
+   "context": "This card gives Carnot's rule for the largest share of heat any engine can use, with a worked example.",
+   "tier": "rec"
   },
   {
    "concept": "Engines without pistons: turbines, jets and rockets",
@@ -172,7 +180,8 @@
    "perspectives": [],
    "one_view": "These machines follow the same laws as piston engines. Their efficiencies are measured and are bounded by Carnot's limit.",
    "art": "Three machines in a row with their hot gas shown as arrows: a turbine wheel spun by a jet of steam, a jet engine with gas leaving the back, and a rocket rising over a coastline.",
-   "context": "This card extends the idea of a heat engine to turbines, jets and rockets, with the Mysore rockets as an early Indian example."
+   "context": "This card extends the idea of a heat engine to turbines, jets and rockets, with the Mysore rockets as an early Indian example.",
+   "tier": "opt"
   },
   {
    "concept": "The sea breeze, the monsoon and the cyclone are heat engines that nobody built",
@@ -194,7 +203,8 @@
     }
    ],
    "art": "A cross-section of a coast at noon with hot land, cooler sea, air rising over the land and a loop of arrows making a sea breeze, and a small inset of a cyclone with hot sea below and cold cloud top above.",
-   "context": "This card shows that winds and storms are natural heat engines, running between a hot surface and a cold sky."
+   "context": "This card shows that winds and storms are natural heat engines, running between a hot surface and a cold sky.",
+   "tier": "opt"
   },
   {
    "concept": "Your muscles are not heat engines",
@@ -216,7 +226,8 @@
     }
    ],
    "art": "A cyclist with a bar beside her split into about one quarter 'movement' and three quarters 'heat', and a zoom into a muscle fibre showing rows of tiny heads pulling on a thread.",
-   "context": "This card uses Carnot's rule to show that living muscle does not work as a heat engine."
+   "context": "This card uses Carnot's rule to show that living muscle does not work as a heat engine.",
+   "tier": "opt"
   },
   {
    "concept": "Run the cycle backwards: movement can carry heat from a cold place to a hotter one",
@@ -231,7 +242,8 @@
    "perspectives": [],
    "one_view": "The heating of stretched rubber and its cooling on release are measured effects with an agreed explanation, based on the long chain molecules of rubber.",
    "art": "Three pictures of a rubber band and a lip: stretched and marked 'hotter', held stretched with heat lines drifting off into the air, and relaxed and marked 'colder' with a small arrow of heat entering from the lip.",
-   "context": "This card introduces the heat pump by running an engine's cycle backwards, using the rubber band test."
+   "context": "This card introduces the heat pump by running an engine's cycle backwards, using the rubber band test.",
+   "tier": "rec"
   },
   {
    "concept": "A fridge does not make cold: it carries heat out of the box and into the kitchen",
@@ -246,7 +258,8 @@
    "perspectives": [],
    "one_view": "That a fridge moves heat and does not create cold follows from the conservation of energy and is measured in every test of a fridge.",
    "art": "A fridge with its door closed, drawn as a box with small arrows of heat leaving the food inside, passing through a pipe and coming out as wavy lines from the back into the kitchen.",
-   "context": "This card says what a fridge really does: it carries heat from the inside of the box to the room."
+   "context": "This card says what a fridge really does: it carries heat from the inside of the box to the room.",
+   "tier": "req"
   },
   {
    "concept": "How a fridge carries heat: a liquid that boils inside the box and is squeezed outside it",
@@ -261,7 +274,8 @@
    "perspectives": [],
    "one_view": "This loop, called the vapour-compression cycle, is standard engineering and is used in nearly every home fridge and air conditioner.",
    "art": "A loop of pipe with four labelled stations: a cold coil inside the fridge where liquid turns to vapour, a compressor, a hot coil at the back where vapour turns to liquid, and a narrow tube, with arrows showing heat entering inside and leaving outside.",
-   "context": "This card explains the four parts of a fridge's loop, using evaporation and the heating of a squeezed gas."
+   "context": "This card explains the four parts of a fridge's loop, using evaporation and the heating of a squeezed gas.",
+   "tier": "req"
   },
   {
    "concept": "An open fridge cannot cool a kitchen, and an air conditioner must heat the street",
@@ -284,7 +298,8 @@
     }
    ],
    "art": "A kitchen with an open fridge and a thermometer rising, and beside it a building wall with an indoor unit blowing cool air into a room and an outdoor unit blowing hot air over a pavement stall.",
-   "context": "This card tests the idea of a heat pump on two cases: an open fridge door, and an air conditioner's effect on the street."
+   "context": "This card tests the idea of a heat pump on two cases: an open fridge door, and an air conditioner's effect on the street.",
+   "tier": "opt"
   },
   {
    "concept": "A fridge moves about three units of heat for each unit of electricity it takes",
@@ -299,7 +314,8 @@
    "perspectives": [],
    "one_view": "These numbers are measured for every model sold and are the basis of the star labels on appliances. They follow from Carnot's rule run in reverse.",
    "art": "A fridge drawn as a pump on a staircase: one small arrow of electricity goes in, three arrows of heat are lifted from the lower step, and four arrows come out on the upper step.",
-   "context": "This card gives the surprising number for a heat pump: about three units of heat moved for one unit of electricity."
+   "context": "This card gives the surprising number for a heat pump: about three units of heat moved for one unit of electricity.",
+   "tier": "opt"
   },
   {
    "concept": "Cooling without a machine: the clay pot, ice made at night, and ice brought by ship",
@@ -322,7 +338,8 @@
     }
    ],
    "art": "Three scenes: a clay matka on a stand with drops beading on its outside, rows of shallow clay pans on straw under a starry sky with workers lifting thin ice at dawn, and a round white building on a beach road.",
-   "context": "This card shows three ways people cooled things before fridges, and what clay-pot cooling can and cannot do."
+   "context": "This card shows three ways people cooled things before fridges, and what clay-pot cooling can and cannot do.",
+   "tier": "rec"
   },
   {
    "concept": "The gas inside fridges damaged the ozone layer, and the world agreed to change it",
@@ -337,7 +354,8 @@
    "perspectives": [],
    "one_view": "The chemistry of CFCs and ozone was disputed by industry in the 1970s and early 1980s and is now accepted by all scientists. Molina and Rowland shared a Nobel Prize for it in 1995.",
    "art": "The Earth seen from above the South Pole with a thin pale patch in a blue shield layer, an old fridge on a scrap heap with a wisp rising from it, and a table of delegates signing a paper.",
-   "context": "This card tells how the gas chosen for fridges thinned the ozone layer, who found out, and what was done."
+   "context": "This card tells how the gas chosen for fridges thinned the ozone layer, who found out, and what was done.",
+   "tier": "rec"
   },
   {
    "concept": "An electric motor is not a heat engine, but its electricity often comes from one",
@@ -359,7 +377,8 @@
     }
    ],
    "art": "An electric scooter plugged into a wall socket, with a dotted line running from the socket back along pylons to a coal power station with cooling towers.",
-   "context": "This card compares the electric motor with the heat engine and gives two views on how clean electric vehicles are in India today."
+   "context": "This card compares the electric motor with the heat engine and gives two views on how clean electric vehicles are in India today.",
+   "tier": "opt"
   },
   {
    "concept": "Why does heat flow only one way? The best answer is about chances, and part of it is still open",
@@ -385,7 +404,8 @@
     }
    ],
    "art": "Two boxes of gas joined by a small trapdoor, with a tiny figure at the door holding a notebook that is filling with marks, and fast and slow dots on either side.",
-   "context": "This card asks why heat flows only one way, tells the story of Maxwell's demon, and says which part is still unanswered."
+   "context": "This card asks why heat flows only one way, tells the story of Maxwell's demon, and says which part is still unanswered.",
+   "tier": "opt"
   }
  ],
  "agreed": [

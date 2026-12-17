@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "This card only says what the word means. Every view about where experience comes from is given in later cards.",
    "art": "A bowl of water with a thermometer in it showing a number, and beside it a hand in the same water with a thought-bubble holding a wavy patch of colour and no number.",
-   "context": "This card says what 'experience' means, so that the rest of the lesson can ask about it."
+   "context": "This card says what 'experience' means, so that the rest of the lesson can ask about it.",
+   "tier": "req"
   },
   {
    "concept": "Science has no final definition of consciousness",
@@ -60,7 +61,8 @@
     }
    ],
    "art": "One large word, 'conscious', with three arrows leading to three small pictures: a sleeping person being woken, a child noticing a sound, and a blank glowing space with a question mark.",
-   "context": "This card admits that the main word of the lesson has no agreed meaning, and says which meaning the lesson uses."
+   "context": "This card admits that the main word of the lesson has no agreed meaning, and says which meaning the lesson uses.",
+   "tier": "req"
   },
   {
    "concept": "Your senses report changes and comparisons, so a feeling is never a plain copy of the thing felt",
@@ -75,7 +77,8 @@
    "perspectives": [],
    "one_view": "Adaptation is measured in sense organs and nerves and is not disputed. What it means for knowing other people's experience is taken up next.",
    "art": "Three bowls in a row labelled cold, plain and hot, with arrows showing each hand moving to the middle bowl, and over the middle bowl two speech bubbles: 'hot!' and 'cold!'.",
-   "context": "This card explains the result of the lesson's main test, and what it shows about how feelings are made."
+   "context": "This card explains the result of the lesson's main test, and what it shows about how feelings are made.",
+   "tier": "req"
   },
   {
    "concept": "Is my red the same as your red? Nobody can check directly",
@@ -102,7 +105,8 @@
     }
    ],
    "art": "Two children looking at the same hibiscus, each with a thought-bubble: one bubble red and one bubble green, and both children saying the word 'red'.",
-   "context": "This card puts the board question, can we ever know what another feels, in its sharpest form."
+   "context": "This card puts the board question, can we ever know what another feels, in its sharpest form.",
+   "tier": "req"
   },
   {
    "concept": "How do we know that anyone else has experiences at all? The problem of other minds",
@@ -128,7 +132,8 @@
     }
    ],
    "art": "A child looking at a friend who is holding their cheek in pain, with a dotted arrow from the child's own remembered toothache to a question mark over the friend's head.",
-   "context": "This card goes one step deeper than colour: how we know that others feel anything."
+   "context": "This card goes one step deeper than colour: how we know that others feel anything.",
+   "tier": "req"
   },
   {
    "concept": "We share experiences with words, numbers and faces, and getting it wrong has hurt people",
@@ -143,7 +148,8 @@
    "perspectives": [],
    "one_view": "That self-report is our main window on another's experience, and that newborns respond to pain, are both accepted in medicine today.",
    "art": "A row of six simple faces from a wide smile to tears, numbered 0 to 10 in twos, with a child's finger pointing at one, and beside it a tiny baby in a hospital cot.",
-   "context": "This card shows the practical ways we share experience, and what happened when a wrong belief about another's feeling went unchecked."
+   "context": "This card shows the practical ways we share experience, and what happened when a wrong belief about another's feeling went unchecked.",
+   "tier": "opt"
   },
   {
    "concept": "Brain scans can find signs of awareness in people who cannot move or speak",
@@ -157,7 +163,8 @@
    "perspectives": [],
    "one_view": "These findings have been repeated by several teams and are accepted. They show awareness through a kind of report and do not solve the question of what awareness is.",
    "art": "A person lying still inside a ring-shaped scanner, and on a screen two brain outlines with different patches lit, labelled 'imagine tennis' and 'imagine walking through your house'.",
-   "context": "This card shows how far instruments can now reach in answering whether another person is aware."
+   "context": "This card shows how far instruments can now reach in answering whether another person is aware.",
+   "tier": "opt"
   },
   {
    "concept": "Other animals: strong evidence of feeling in many, and an honest limit on what evidence can show",
@@ -185,7 +192,8 @@
     }
    ],
    "art": "A bumblebee pushing a small wooden ball, an elephant facing a large mirror with a white mark above her eye, and a dog sniffing a post, each with a small question mark and a small tick beside them.",
-   "context": "This card gives real evidence about other animals' feelings and says exactly how far that evidence goes."
+   "context": "This card gives real evidence about other animals' feelings and says exactly how far that evidence goes.",
+   "tier": "rec"
   },
   {
    "concept": "Plants and single cells sense and respond. Whether they have experience is not known",
@@ -212,7 +220,8 @@
     }
    ],
    "art": "A touch-me-not plant with half the leaves folded, thin lines showing a signal travelling along the stem, and beside it an old brass instrument with a smoked-glass plate.",
-   "context": "This card says what is known about sensing in plants and microbes, and keeps the open question open."
+   "context": "This card says what is known about sensing in plants and microbes, and keeps the open question open.",
+   "tier": "opt"
   },
   {
    "concept": "The hard problem: why is there any experience at all?",
@@ -238,7 +247,8 @@
     }
    ],
    "art": "A cut-away head shown as a busy mill of wheels and belts with a small visitor walking through it, looking around, and a thought-bubble with a hibiscus above the whole head.",
-   "context": "This card states the deepest question about experience, with three honest attitudes to it."
+   "context": "This card states the deepest question about experience, with three honest attitudes to it.",
+   "tier": "req"
   },
   {
    "concept": "One family of answers: experience is what brains do",
@@ -268,7 +278,8 @@
     }
    ],
    "art": "A brain drawn as a dark theatre with many workers in the wings and one lit spot on the stage, with lines running from the spot to all parts of the theatre.",
-   "context": "This card gives the view held by most brain scientists, in its strongest forms, with the main objection."
+   "context": "This card gives the view held by most brain scientists, in its strongest forms, with the main objection.",
+   "tier": "req"
   },
   {
    "concept": "Theories of consciousness are now tested against each other, and no theory has won",
@@ -294,7 +305,8 @@
     }
    ],
    "art": "Two teams at opposite sides of a table, each holding a sealed envelope marked 'our predictions', and a scoreboard above with ticks and crosses in both columns.",
-   "context": "This card shows how the scientific argument about consciousness stands today."
+   "context": "This card shows how the scientific argument about consciousness stands today.",
+   "tier": "opt"
   },
   {
    "concept": "A second answer: experience, in some simple form, is in everything",
@@ -316,7 +328,8 @@
     }
    ],
    "art": "A ladder of pictures from a single atom to a cell to a brain, each with a glow that is very faint at the atom and bright at the brain, and a question mark between each step.",
-   "context": "This card gives panpsychism's exact claim, its best argument and its biggest difficulty."
+   "context": "This card gives panpsychism's exact claim, its best argument and its biggest difficulty.",
+   "tier": "req"
   },
   {
    "concept": "India's schools of thought argued about consciousness for more than two thousand years and did not agree",
@@ -350,7 +363,8 @@
     }
    ],
    "art": "Five lamps in a row, each drawn differently: one lamp lighting a whole room, one lamp beside a dancer, a line of small flames each lighting the next, a lamp held by a seated figure, and a lamp shown as oil and wick with the flame labelled 'from these'.",
-   "context": "This card sets out the main Indian positions on consciousness, each with its exact claim."
+   "context": "This card sets out the main Indian positions on consciousness, each with its exact claim.",
+   "tier": "rec"
   },
   {
    "concept": "The ship of Theseus: if every plank is replaced, is it the same ship?",
@@ -377,7 +391,8 @@
     }
    ],
    "art": "A wooden ship in a harbour with one new pale plank being fitted, a pile of old dark planks on the dock, and in the background a second ship being built from the old planks.",
-   "context": "This card tells the puzzle named in the board point and gives the three main answers."
+   "context": "This card tells the puzzle named in the board point and gives the three main answers.",
+   "tier": "rec"
   },
   {
    "concept": "Your body is such a ship: most of you has been replaced, and some of you has not",
@@ -392,7 +407,8 @@
    "perspectives": [],
    "one_view": "The turnover of cells is measured and agreed, though the exact figures are estimates. What it means for 'being the same person' is argued in the next cards.",
    "art": "An outline of a child's body with coloured tags: gut lining 'a few days', skin 'about a month', red blood cells 'about four months', brain cortex nerve cells 'as old as you'.",
-   "context": "This card turns the ship puzzle into a fact about the child's own body."
+   "context": "This card turns the ship puzzle into a fact about the child's own body.",
+   "tier": "opt"
   },
   {
    "concept": "Nagasena's chariot: is 'you' a name for parts working together?",
@@ -418,7 +434,8 @@
     }
    ],
    "art": "An old Indian war chariot drawn apart into pole, axle, two wheels and frame laid on the ground, with a monk and a king standing beside the pieces.",
-   "context": "This card gives the Indian form of the identity puzzle and the strongest reply to it."
+   "context": "This card gives the Indian form of the identity puzzle and the strongest reply to it.",
+   "tier": "opt"
   },
   {
    "concept": "What makes you the same person as the child you were at four? Memory, body, or nothing fixed",
@@ -448,7 +465,8 @@
     }
    ],
    "art": "A child holding a photograph of the same child at age four, with a dotted line joining the two heads and three small labels on the line: 'memory?', 'body?', 'neither?'.",
-   "context": "This card gives the main answers to the board question, what makes you you, with a real argument against the best-known one."
+   "context": "This card gives the main answers to the board question, what makes you you, with a real argument against the best-known one.",
+   "tier": "rec"
   },
   {
    "concept": "You are also a community: more than half the cells in your body are not human",
@@ -463,7 +481,8 @@
    "perspectives": [],
    "one_view": "The counts are estimates that scientists broadly accept, and the origin of mitochondria is established. Whether this changes what 'I' means is a question for the child.",
    "art": "An outline of a child filled with two kinds of dots in roughly equal numbers, large orange ones labelled 'human cells' and many small blue ones labelled 'bacteria', with one cell drawn large to show bean-shaped mitochondria inside.",
-   "context": "This card adds a biological fact to the question 'what makes you you': the self is many beings living together."
+   "context": "This card adds a biological fact to the question 'what makes you you': the self is many beings living together.",
+   "tier": "opt"
   },
   {
    "concept": "One head, one experiencer? What split-brain patients showed, and the doubts about it",
@@ -485,7 +504,8 @@
     }
    ],
    "art": "A top view of a brain with its two halves slightly apart, a picture of a key shown on the left side of a screen, a left hand picking up a key from a tray, and a speech bubble saying 'I saw nothing'.",
-   "context": "This card tests the assumption that each person has exactly one stream of experience."
+   "context": "This card tests the assumption that each person has exactly one stream of experience.",
+   "tier": "opt"
   },
   {
    "concept": "Could a machine have experience?",
@@ -511,7 +531,8 @@
     }
    ],
    "art": "A closed room with a slot in the door, a slip of paper with Chinese characters going in and another coming out, and inside a man at a desk turning the pages of an enormous book with a puzzled face.",
-   "context": "This card applies the lesson's questions to machines, a question the child will meet for the rest of their life."
+   "context": "This card applies the lesson's questions to machines, a question the child will meet for the rest of their life.",
+   "tier": "opt"
   }
  ],
  "agreed": [

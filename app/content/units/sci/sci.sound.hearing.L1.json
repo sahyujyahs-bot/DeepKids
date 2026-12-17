@@ -59,7 +59,8 @@
    ],
    "perspectives": [],
    "context": "This card shows the parts of your ear and what each part does.",
-   "art": "A friendly drawing of a child's head from the side, with labels on the ear flap and the ear hole, and a round zoom picture showing the tunnel and the eardrum at its end."
+   "art": "A friendly drawing of a child's head from the side, with labels on the ear flap and the ear hole, and a round zoom picture showing the tunnel and the eardrum at its end.",
+   "tier": "req"
   },
   {
    "concept": "Sounds get softer as they travel further",
@@ -73,7 +74,8 @@
    ],
    "perspectives": [],
    "context": "This card says why far sounds are soft.",
-   "art": "A woman walking down a street with a basket of jasmine on her head, calling out, and curved lines around her that are big and bold near a child at the gate and small and faint at the far end of the street."
+   "art": "A woman walking down a street with a basket of jasmine on her head, calling out, and curved lines around her that are big and bold near a child at the gate and small and faint at the far end of the street.",
+   "tier": "req"
   },
   {
    "concept": "How you tell if a sound is near or far",
@@ -87,7 +89,8 @@
    ],
    "perspectives": [],
    "context": "This card explains what you found in the Near or Far test, where you guessed with your eyes shut.",
-   "art": "A girl with covered eyes on a chair, with two small pictures: a grown-up close behind her making a tiny tink on a tumbler, and a grown-up far away by the door making a big ting."
+   "art": "A girl with covered eyes on a chair, with two small pictures: a grown-up close behind her making a tiny tink on a tumbler, and a grown-up far away by the door making a big ting.",
+   "tier": "rec"
   },
   {
    "concept": "Every animal hears in their own way",
@@ -109,7 +112,8 @@
     }
    ],
    "context": "This card is about how other living beings hear. Scientists still argue about whether plants hear.",
-   "art": "Four small scenes: an elephant with ears spread wide, a cricket with a tiny ear circle on her front leg, a green frog with a round eardrum behind the eye, and a yellow evening primrose flower with a bee buzzing near."
+   "art": "Four small scenes: an elephant with ears spread wide, a cricket with a tiny ear circle on her front leg, a green frog with a round eardrum behind the eye, and a yellow evening primrose flower with a bee buzzing near.",
+   "tier": "opt"
   }
  ],
  "agreed": [

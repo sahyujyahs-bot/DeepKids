@@ -192,7 +192,8 @@
    ],
    "perspectives": [],
    "art": "Three panels: a clip jumping up to a magnet, a plastic comb unmoved, a fridge magnet holding a drawing on a steel door.",
-   "context": "This card explains the main word of the unit, magnetic: what it means, and what it does not mean."
+   "context": "This card explains the main word of the unit, magnetic: what it means, and what it does not mean.",
+   "tier": "req"
   },
   {
    "concept": "Which materials a magnet attracts",
@@ -206,7 +207,8 @@
    ],
    "perspectives": [],
    "art": "Two shelves labelled with a tick and a cross: nails, pins and clips on the tick shelf, and wood, plastic, glass and cloth on the cross shelf.",
-   "context": "After testing many things, what is the pattern? This card gives the answer, which you can check yourself in the Great Magnet Test."
+   "context": "After testing many things, what is the pattern? This card gives the answer, which you can check yourself in the Great Magnet Test.",
+   "tier": "req"
   },
   {
    "concept": "Not every metal is magnetic",
@@ -220,7 +222,8 @@
    ],
    "perspectives": [],
    "art": "A row of shiny metal things, a foil ball, a copper water pot, a brass diya, a gold ring, each with a small cross, and a nail with a tick.",
-   "context": "Does a magnet attract all metals? This card gives the surprising answer, and shows that shine does not make a thing magnetic."
+   "context": "Does a magnet attract all metals? This card gives the surprising answer, and shows that shine does not make a thing magnetic.",
+   "tier": "req"
   },
   {
    "concept": "Steel is a mixture, so one steel can differ from another",
@@ -234,7 +237,8 @@
    ],
    "perspectives": [],
    "art": "Two steel bowls with a magnet: one holds the magnet firmly, the other lets it slide off. A magnified circle shows the iron atoms packed in two different patterns.",
-   "context": "Why do two steel things behave differently? This card explains the spoon and the tumbler from the start of the unit."
+   "context": "Why do two steel things behave differently? This card explains the spoon and the tumbler from the start of the unit.",
+   "tier": "rec"
   },
   {
    "concept": "Mixing metals can make a material magnetic, or stop it being magnetic",
@@ -248,7 +252,8 @@
    ],
    "perspectives": [],
    "art": "A mixing pot with three grey metals going in, the finished bar attracting a pin, and a question mark above the pot.",
-   "context": "This card shows how mixing metals can give surprises, and why scientists test a new mixture instead of guessing."
+   "context": "This card shows how mixing metals can give surprises, and why scientists test a new mixture instead of guessing.",
+   "tier": "opt"
   },
   {
    "concept": "Tiny magnets inside: why iron is magnetic",
@@ -262,7 +267,8 @@
    ],
    "perspectives": [],
    "art": "A zoom in four steps: a nail, a patch of metal, domains as coloured patches with arrows, and then the arrows turning to line up when a magnet comes near.",
-   "context": "Why only iron, nickel and cobalt? This card zooms into the atoms to find the answer."
+   "context": "Why only iron, nickel and cobalt? This card zooms into the atoms to find the answer.",
+   "tier": "req"
   },
   {
    "concept": "Why do iron's tiny magnets line up?",
@@ -287,7 +293,8 @@
     }
    ],
    "art": "Two pictures of a metal: on the left, atoms in a grid, each with a tiny arrow pointing the same way as its neighbours. On the right, electrons moving freely through the grid, most of their arrows pointing one way.",
-   "context": "Scientists agree on which metals are magnetic. This card asks why iron's tiny magnets line up, which scientists explain in more than one way."
+   "context": "Scientists agree on which metals are magnetic. This card asks why iron's tiny magnets line up, which scientists explain in more than one way.",
+   "tier": "opt"
   },
   {
    "concept": "Every material responds to a magnet, a little",
@@ -301,7 +308,8 @@
    ],
    "perspectives": [],
    "art": "A small green frog floating in mid-air inside a tall cylinder magnet, looking very relaxed.",
-   "context": "Is a non-magnetic thing really untouched by a magnet? This card shows that even a frog responds to a strong enough magnet."
+   "context": "Is a non-magnetic thing really untouched by a magnet? This card shows that even a frog responds to a strong enough magnet.",
+   "tier": "req"
   },
   {
    "concept": "Heat can stop a material being magnetic",
@@ -315,7 +323,8 @@
    ],
    "perspectives": [],
    "art": "Three panels: a cold nail stuck to a magnet, a red-hot nail falling away from it, and the cooled nail stuck to it again.",
-   "context": "Can a magnetic material stop being magnetic? This card explains what heat does."
+   "context": "Can a magnetic material stop being magnetic? This card explains what heat does.",
+   "tier": "req"
   },
   {
    "concept": "Magnets without metal: lodestone and ferrite",
@@ -329,7 +338,8 @@
    ],
    "perspectives": [],
    "art": "A dark lodestone rock, a ceramic loudspeaker magnet and a bendy fridge magnet sheet in a row, each with a pin stuck to it.",
-   "context": "Are all magnetic materials metals? This card shows some that are not."
+   "context": "Are all magnetic materials metals? This card shows some that are not.",
+   "tier": "rec"
   },
   {
    "concept": "How did lodestones become magnets?",
@@ -350,7 +360,8 @@
     }
    ],
    "art": "A lightning bolt hitting a dark rock on a hillside, and afterwards iron pins stuck to the rock.",
-   "context": "The first magnets people found were rocks. This card asks how a rock ever became a magnet."
+   "context": "The first magnets people found were rocks. This card asks how a rock ever became a magnet.",
+   "tier": "opt"
   },
   {
    "concept": "A magnet's force acts through things, and weakens with distance",
@@ -364,7 +375,8 @@
    ],
    "perspectives": [],
    "art": "A magnet beneath a table moving a paper clip on top, next to a glass of water with a clip moving up the inside, following a magnet outside.",
-   "context": "Can anything block a magnet? This card explains the results of the Through the Paper experiment."
+   "context": "Can anything block a magnet? This card explains the results of the Through the Paper experiment.",
+   "tier": "opt"
   },
   {
    "concept": "The centre of the Earth is mostly iron",
@@ -378,7 +390,8 @@
    ],
    "perspectives": [],
    "art": "A cut-open Earth showing a solid inner ball, a swirling liquid outer layer, the rocky mantle and the crust, with faint curved lines leaving the Earth.",
-   "context": "Why does a compass work? This card links the iron in your almirah to the iron at the centre of the Earth."
+   "context": "Why does a compass work? This card links the iron in your almirah to the iron at the centre of the Earth.",
+   "tier": "rec"
   },
   {
    "concept": "Iron comes from stars",
@@ -391,7 +404,8 @@
    ],
    "perspectives": [],
    "art": "A bright star exploding with iron-coloured sparks flying outward, one spark landing on a young planet and another in a child's hand as a nail.",
-   "context": "Where did iron come from? This card follows the nail in your hand back to a star."
+   "context": "Where did iron come from? This card follows the nail in your hand back to a star.",
+   "tier": "opt"
   },
   {
    "concept": "Living magnets: bacteria, and a debate about birds",
@@ -416,7 +430,8 @@
     }
    ],
    "art": "A string of tiny dark crystals inside a bacterium, lined up with arrows, and a small migrating bird above a landscape with faint curved field lines.",
-   "context": "Do any living things use magnetic materials? This card shows two real stories, one settled and one still argued about."
+   "context": "Do any living things use magnetic materials? This card shows two real stories, one settled and one still argued about.",
+   "tier": "opt"
   },
   {
    "concept": "Super-strong magnets and why they are dangerous",
@@ -429,7 +444,8 @@
    ],
    "perspectives": [],
    "art": "A tiny silver disc magnet lifting a heavy steel spanner, with a big red cross next to a child's mouth.",
-   "context": "Are some magnets much stronger than a fridge magnet? This card is about the strongest ones, and a safety rule."
+   "context": "Are some magnets much stronger than a fridge magnet? This card is about the strongest ones, and a safety rule.",
+   "tier": "opt"
   }
  ],
  "agreed": [

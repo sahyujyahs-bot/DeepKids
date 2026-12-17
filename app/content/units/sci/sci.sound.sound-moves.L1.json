@@ -67,7 +67,8 @@
      "explanation": "Sound is a wave of squashing and stretching that moves through air, water or solids, and cannot move through empty space."
     }
    ],
-   "art": "A steel tumbler being tapped on one side of a room, a row of little arrows through the air, and a girl's ear on the other side."
+   "art": "A steel tumbler being tapped on one side of a room, a row of little arrows through the air, and a girl's ear on the other side.",
+   "tier": "req"
   },
   {
    "concept": "A sound spreads out, so it gets softer as it travels",
@@ -90,7 +91,8 @@
      "explanation": "Found that in deep ocean there is a layer where sound is trapped and can travel thousands of kilometres. A whale's call can be heard across an ocean."
     }
    ],
-   "art": "A girl in the middle of a room tapping a tumbler, with rings of sound lines spreading out that grow fainter, and three children at different distances: the nearest smiling, the furthest cupping a hand."
+   "art": "A girl in the middle of a room tapping a tumbler, with rings of sound lines spreading out that grow fainter, and three children at different distances: the nearest smiling, the furthest cupping a hand.",
+   "tier": "req"
   },
   {
    "concept": "A cone sends more of a sound one way",
@@ -112,7 +114,8 @@
      "explanation": "Have cone-shaped ears that gather sound from one direction, and can turn them. The animals use the same shape to listen."
     }
    ],
-   "art": "Two pictures: a boy calling with no cone and sound lines going everywhere, and the same boy calling through a paper cone with most sound lines going forward to a friend."
+   "art": "Two pictures: a boy calling with no cone and sound lines going everywhere, and the same boy calling through a paper cone with most sound lines going forward to a friend.",
+   "tier": "rec"
   },
   {
    "concept": "Sound takes a little time to travel",
@@ -134,7 +137,8 @@
      "explanation": "In 1826 on Lake Geneva they rang a bell under water and found sound travels about four times faster in water than in air. The speed depends on what the sound goes through."
     }
    ],
-   "art": "A night sky with a lightning flash over the sea, a family at a window counting on their fingers, and a rumble of thunder still on its way."
+   "art": "A night sky with a lightning flash over the sea, a family at a window counting on their fingers, and a rumble of thunder still on its way.",
+   "tier": "opt"
   }
  ],
  "agreed": [

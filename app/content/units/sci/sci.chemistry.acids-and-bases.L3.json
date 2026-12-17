@@ -100,7 +100,8 @@
      "explanation": "Gave three growing meanings of acid: gives hydrogen ions in water; gives a hydrogen ion to something; takes a pair of electrons. Chemists use whichever fits the job."
     }
    ],
-   "art": "A banana leaf with rasam, a slice of lemon, a piece of raw mango and a small bowl of curd, each with a small label saying which acid it has."
+   "art": "A banana leaf with rasam, a slice of lemon, a piece of raw mango and a small bowl of curd, each with a small label saying which acid it has.",
+   "tier": "req"
   },
   {
    "concept": "What a base is",
@@ -124,7 +125,8 @@
      "explanation": "A base takes a hydrogen ion from an acid, which is why the two cancel each other."
     }
    ],
-   "art": "A bar of soap, a bowl of detergent water with foam, a small box of cooking soda, and a small tin of white chuna with a red 'grown-ups only' tag."
+   "art": "A bar of soap, a bowl of detergent water with foam, a small box of cooking soda, and a small tin of white chuna with a red 'grown-ups only' tag.",
+   "tier": "req"
   },
   {
    "concept": "Red cabbage water as an indicator",
@@ -147,7 +149,8 @@
      "explanation": "Have long used turmeric, which turns red with soap or lime. The kumkum used in worship is made from turmeric and slaked lime, a chemical test used as a tradition."
     }
    ],
-   "art": "Seven small glasses of cabbage water in a row: red, pink, purple, blue, blue-green, green and yellow."
+   "art": "Seven small glasses of cabbage water in a row: red, pink, purple, blue, blue-green, green and yellow.",
+   "tier": "opt"
   },
   {
    "concept": "The pH scale",
@@ -170,7 +173,8 @@
      "explanation": "Found that the scale has limits and other ways to say acid. Some definitions, like those of Arrhenius, Bronsted and Lowry, and Lewis, cover different cases."
     }
    ],
-   "art": "A long coloured strip from red at 0 to purple at 7 to yellow at 14, with a lemon at 2, a cup of buttermilk at 4, a glass of water at 7, a box of cooking soda at 8 and a bar of soap at 10."
+   "art": "A long coloured strip from red at 0 to purple at 7 to yellow at 14, with a lemon at 2, a cup of buttermilk at 4, a glass of water at 7, a box of cooking soda at 8 and a bar of soap at 10.",
+   "tier": "rec"
   },
   {
    "concept": "When an acid meets a base",
@@ -192,7 +196,8 @@
      "explanation": "In 1923 each independently said an acid hands a hydrogen ion to a base. This also works in liquids that are not water."
     }
    ],
-   "art": "Two glasses side by side: in the first, pink cabbage water with lemon, and in the second, the same water after soda water is added, purple with tiny bubbles."
+   "art": "Two glasses side by side: in the first, pink cabbage water with lemon, and in the second, the same water after soda water is added, purple with tiny bubbles.",
+   "tier": "rec"
   },
   {
    "concept": "Living beings that make acids",
@@ -215,7 +220,8 @@
      "explanation": "Bacteria that turn milk to curd make lactic acid. The sour acid keeps harmful microbes out, so the curd keeps."
     }
    ],
-   "art": "Three panels: a bowl of curd with tiny rod-shaped bacteria drawn large beside the bowl, a weaver ant on a mango leaf nest, and a simple outline of a child with the stomach shaded."
+   "art": "Three panels: a bowl of curd with tiny rod-shaped bacteria drawn large beside the bowl, a weaver ant on a mango leaf nest, and a simple outline of a child with the stomach shaded.",
+   "tier": "opt"
   },
   {
    "concept": "Why red cabbage is purple",
@@ -237,7 +243,8 @@
      "explanation": "The colour may warn off insects, attract helpers, or act as an antioxidant. Scientists have not settled which job matters most."
     }
    ],
-   "art": "A red cabbage plant in a field in bright winter sun, with a zoomed-in circle showing a purple layer at the top of a leaf."
+   "art": "A red cabbage plant in a field in bright winter sun, with a zoomed-in circle showing a purple layer at the top of a leaf.",
+   "tier": "opt"
   }
  ],
  "agreed": [

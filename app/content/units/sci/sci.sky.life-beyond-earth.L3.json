@@ -126,7 +126,8 @@
    ],
    "perspectives": [],
    "art": "Three circles joined like a Venn diagram: a water drop, a Sun with a small rock beside it for energy, and a bundle of building blocks, with a small living cell in the middle.",
-   "context": "This card is about the three things every living thing needs, and why liquid water comes first."
+   "context": "This card is about the three things every living thing needs, and why liquid water comes first.",
+   "tier": "req"
   },
   {
    "concept": "Salt keeps water liquid in deep cold",
@@ -140,7 +141,8 @@
    ],
    "perspectives": [],
    "art": "Two zoom circles: on the left, water particles locked in a neat pattern as ice; on the right, water particles with salt particles scattered among them, still moving freely.",
-   "context": "Remember the freezer test, where plain water froze and very salty water did not? This card explains why."
+   "context": "Remember the freezer test, where plain water froze and very salty water did not? This card explains why.",
+   "tier": "rec"
   },
   {
    "concept": "Life in water close to boiling",
@@ -154,7 +156,8 @@
    ],
    "perspectives": [],
    "art": "A steaming hot spring seen from above, with a deep blue centre and rings of yellow, orange and brown at the edges, and a zoom bubble of rod-shaped bacteria.",
-   "context": "This card is about microbes who live in water almost hot enough to boil, and how their bodies deal with the heat."
+   "context": "This card is about microbes who live in water almost hot enough to boil, and how their bodies deal with the heat.",
+   "tier": "req"
   },
   {
    "concept": "Life in ice",
@@ -168,7 +171,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away of Lake Vida: a thick white ice lid, dark salty water beneath, and a scientist in a red coat drilling through the top.",
-   "context": "This card is about microbes who live inside ice and under ice, well below the freezing point of plain water."
+   "context": "This card is about microbes who live inside ice and under ice, well below the freezing point of plain water.",
+   "tier": "opt"
   },
   {
    "concept": "Life in salt and in dry places",
@@ -182,7 +186,8 @@
    ],
    "perspectives": [],
    "art": "A round crater lake with pink water and a green rim of trees, and beside it a tardigrade curled into a dry ball on a dry moss leaf.",
-   "context": "This card is about life in very salty water, and a tiny animal who survives drying out."
+   "context": "This card is about life in very salty water, and a tiny animal who survives drying out.",
+   "tier": "opt"
   },
   {
    "concept": "Where in our solar system scientists look for life",
@@ -196,7 +201,8 @@
    ],
    "perspectives": [],
    "art": "Three worlds side by side: rusty red Mars with a dry river valley, white cracked Europa with a cut-away ocean, and small Enceladus spraying jets.",
-   "context": "This card is about the three places in our solar system that scientists think are the best bets for life, and why."
+   "context": "This card is about the three places in our solar system that scientists think are the best bets for life, and why.",
+   "tier": "req"
   },
   {
    "concept": "Could aliens exist?",
@@ -223,7 +229,8 @@
     }
    ],
    "art": "A child on a flat's balcony at night looking up at a sky full of stars, with tiny planets drawn round a few of them.",
-   "context": "This card is about the big question of whether aliens exist, and why scientists disagree about it."
+   "context": "This card is about the big question of whether aliens exist, and why scientists disagree about it.",
+   "tier": "opt"
   },
   {
    "concept": "How scientists search for life",
@@ -237,7 +244,8 @@
    ],
    "perspectives": [],
    "art": "A rover drilling into red rock, a spacecraft flying through jets from an icy moon, and a big radio dish pointing at the stars.",
-   "context": "This card is about how scientists actually look for life on other worlds."
+   "context": "This card is about how scientists actually look for life on other worlds.",
+   "tier": "rec"
   }
  ],
  "agreed": [

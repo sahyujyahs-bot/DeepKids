@@ -169,7 +169,8 @@
    ],
    "perspectives": [],
    "art": "A crow shown at three times on a clock face: calling at dawn, panting in the noon shade, flying to a big tree at sunset.",
-   "context": "This card explains the first big idea of this lesson: animals have habits, things they do again and again."
+   "context": "This card explains the first big idea of this lesson: animals have habits, things they do again and again.",
+   "tier": "req"
   },
   {
    "concept": "Day animals, night animals and dawn-and-dusk animals",
@@ -183,7 +184,8 @@
    ],
    "perspectives": [],
    "art": "A circle split into day and night: a squirrel and a crow on the day side, a gecko and a bat on the night side, mosquitoes at the dusk line.",
-   "context": "This card is about when animals are busy. Some animals work in the day, some at night and some at dawn and dusk."
+   "context": "This card is about when animals are busy. Some animals work in the day, some at night and some at dawn and dusk.",
+   "tier": "req"
   },
   {
    "concept": "Body clocks",
@@ -197,7 +199,8 @@
    ],
    "perspectives": [],
    "art": "A zoom-in from a sleeping fruit fly into one of their cells, where a tiny clock face is drawn inside.",
-   "context": "This card goes deeper. It explains how an animal keeps track of the time of day, even without a watch."
+   "context": "This card goes deeper. It explains how an animal keeps track of the time of day, even without a watch.",
+   "tier": "rec"
   },
   {
    "concept": "Keeping clean is a habit too",
@@ -211,7 +214,8 @@
    ],
    "perspectives": [],
    "art": "Two monkeys on a wall, one picking through the other's fur, and a crow on a branch running a feather through her beak.",
-   "context": "This card shows how monkeys and birds keep clean, and compares it with our own habits."
+   "context": "This card shows how monkeys and birds keep clean, and compares it with our own habits.",
+   "tier": "opt"
   },
   {
    "concept": "What animal homes are for",
@@ -225,7 +229,8 @@
    ],
    "perspectives": [],
    "art": "Three panels: a crow nest with chicks, the same nest empty with a crow sleeping on a nearby branch, a tiger lying in tall grass.",
-   "context": "This card explains why animals have homes, and corrects a common mistake about birds and their nests."
+   "context": "This card explains why animals have homes, and corrects a common mistake about birds and their nests.",
+   "tier": "req"
   },
   {
    "concept": "Kinds of animal homes",
@@ -239,7 +244,8 @@
    ],
    "perspectives": [],
    "art": "A grid of six homes: a weaver nest, a tailorbird's stitched leaves, a honeycomb, a termite mound, a spider web and an owl in a tree hollow.",
-   "context": "This card shows the many ways animals make homes, from weaving and stitching to digging and spinning."
+   "context": "This card shows the many ways animals make homes, from weaving and stitching to digging and spinning.",
+   "tier": "req"
   },
   {
    "concept": "Homes that control heat: the termite mound",
@@ -252,7 +258,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away termite mound with red arrows of air going up the thin outer walls in the sun, and blue arrows going the other way under a night sky.",
-   "context": "This card looks closely at one animal home. It shows how the change from hot day to cool night moves fresh air through a termite mound in India."
+   "context": "This card looks closely at one animal home. It shows how the change from hot day to cool night moves fresh air through a termite mound in India.",
+   "tier": "rec"
   },
   {
    "concept": "Animals on, around and under plants",
@@ -266,7 +273,8 @@
    ],
    "perspectives": [],
    "art": "A tulsi plant in a pot with a caterpillar on a leaf, a bee at the flower, and an earthworm and ants in the soil below.",
-   "context": "This card shows that animals live on, around and under plants, including in the soil."
+   "context": "This card shows that animals live on, around and under plants, including in the soil.",
+   "tier": "req"
   },
   {
    "concept": "How animals use a tree",
@@ -280,7 +288,8 @@
    ],
    "perspectives": [],
    "art": "A big tree with a bird eating fruit, a nest in the fork, a squirrel hiding among the leaves and a caterpillar on a leaf.",
-   "context": "This card shows four ways that animals use a tree: food, nests, hiding and rest."
+   "context": "This card shows four ways that animals use a tree: food, nests, hiding and rest.",
+   "tier": "opt"
   },
   {
    "concept": "Why so many animals live near people",
@@ -295,7 +304,8 @@
    ],
    "perspectives": [],
    "art": "A busy Indian market street from above: kites in the sky, a cow at a vegetable stall, crows on the wires and a rat by a drain.",
-   "context": "This card explains why towns and villages are full of animals, not just forests."
+   "context": "This card explains why towns and villages are full of animals, not just forests.",
+   "tier": "opt"
   },
   {
    "concept": "Animals and plants that come into our homes",
@@ -308,7 +318,8 @@
    ],
    "perspectives": [],
    "art": "A child carrying a spider out of the house under a cup, with a card slid underneath.",
-   "context": "This card says what to do when animals and plants come into our homes without being asked: answer with care."
+   "context": "This card says what to do when animals and plants come into our homes without being asked: answer with care.",
+   "tier": "opt"
   },
   {
    "concept": "Animals of towns, villages and forests in India",
@@ -324,7 +335,8 @@
    ],
    "perspectives": [],
    "art": "A wide map-like picture of India in three bands: a town with crows and dogs, a village with egrets and cows, a forest with a tiger and hornbills, and a leopard walking between them.",
-   "context": "This card is a tour of the animals you can meet in Indian towns, villages and forests."
+   "context": "This card is a tour of the animals you can meet in Indian towns, villages and forests.",
+   "tier": "opt"
   },
   {
    "concept": "Watching an animal like a scientist",
@@ -340,7 +352,8 @@
    ],
    "perspectives": [],
    "art": "A child's notebook open on a windowsill, with a table of times and little drawings of a pigeon, and the real pigeon outside.",
-   "context": "This card explains how to watch an animal for a week, the way real scientists do."
+   "context": "This card explains how to watch an animal for a week, the way real scientists do.",
+   "tier": "rec"
   },
   {
    "concept": "Why some animals travel far: migration",
@@ -362,7 +375,8 @@
     }
    ],
    "art": "A line of geese flying over the Himalayas at night, with faint magnetic field lines and stars drawn in the sky.",
-   "context": "This card is about animals that travel far every year, and the open question of how they find their way."
+   "context": "This card is about animals that travel far every year, and the open question of how they find their way.",
+   "tier": "opt"
   },
   {
    "concept": "Watching kindly",
@@ -377,7 +391,8 @@
    ],
    "perspectives": [],
    "art": "A child watching a nest through binoculars from far away, with a dotted line showing the safe distance.",
-   "context": "This card explains how to watch animals without harming them or their homes."
+   "context": "This card explains how to watch animals without harming them or their homes.",
+   "tier": "opt"
   },
   {
    "concept": "Can city life change animals?",
@@ -389,7 +404,8 @@
    ],
    "perspectives": [],
    "art": "A small bird singing on a streetlight above busy traffic, with musical notes drawn higher than the honking horn lines.",
-   "context": "This card asks a new science question: are cities changing the habits of the animals that live in them?"
+   "context": "This card asks a new science question: are cities changing the habits of the animals that live in them?",
+   "tier": "opt"
   }
  ],
  "agreed": [

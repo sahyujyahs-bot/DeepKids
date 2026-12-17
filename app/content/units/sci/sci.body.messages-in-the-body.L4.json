@@ -121,7 +121,8 @@
     "Hormone: after a meal, sugar moves out of your blood and into your muscles."
    ],
    "perspectives": [],
-   "art": "A child's body outline drawn twice: one with thin yellow lines branching from the backbone, the other with red blood vessels and small coloured dots flowing through them."
+   "art": "A child's body outline drawn twice: one with thin yellow lines branching from the backbone, the other with red blood vessels and small coloured dots flowing through them.",
+   "tier": "req"
   },
   {
    "concept": "A nerve signal is a wave of electrical change moving along a fibre",
@@ -134,7 +135,8 @@
     "Slow fibres carry a dull ache, which is why an ache arrives after the first sharp pain."
    ],
    "perspectives": [],
-   "art": "A long nerve fibre in close-up with small gates along its skin, tiny dots rushing in through the open gates at one spot, and an arrow showing the change moving along."
+   "art": "A long nerve fibre in close-up with small gates along its skin, tiny dots rushing in through the open gates at one spot, and an arrow showing the change moving along.",
+   "tier": "req"
   },
   {
    "concept": "At a synapse, a chemical carries the message across a gap",
@@ -147,7 +149,8 @@
     "Learning a skill changes how strongly some synapses pass messages on."
    ],
    "perspectives": [],
-   "art": "A close-up of the end of one nerve fibre and the surface of the next cell, with small dots crossing the narrow gap and fitting into cup-shaped receptors."
+   "art": "A close-up of the end of one nerve fibre and the surface of the next cell, with small dots crossing the narrow gap and fitting into cup-shaped receptors.",
+   "tier": "req"
   },
   {
    "concept": "A reflex takes the short path",
@@ -161,7 +164,8 @@
     "A doctor taps below your kneecap and your leg kicks."
    ],
    "perspectives": [],
-   "art": "A child's arm and backbone drawn in outline, with one arrow from the fingertip to the spinal cord, a second arrow back to the upper arm muscle, and a dotted arrow going up to the brain."
+   "art": "A child's arm and backbone drawn in outline, with one arrow from the fingertip to the spinal cord, a second arrow back to the upper arm muscle, and a dotted arrow going up to the brain.",
+   "tier": "rec"
   },
   {
    "concept": "A hormone is a chemical message in the blood",
@@ -175,7 +179,8 @@
     "Thyroid hormone from a gland in the neck sets how fast cells use energy."
    ],
    "perspectives": [],
-   "art": "A small gland with blood vessels running through it, tiny dots leaving the gland into the blood, and the same dots shown far away near a kidney."
+   "art": "A small gland with blood vessels running through it, tiny dots leaving the gland into the blood, and the same dots shown far away near a kidney.",
+   "tier": "req"
   },
   {
    "concept": "Only cells with the right receptor answer a hormone",
@@ -188,7 +193,8 @@
     "A person whose cells lack a working receptor does not respond to that hormone, however much is in the blood."
    ],
    "perspectives": [],
-   "art": "Three different cells labelled heart, liver and airway, each with the same small key-shaped dot fitting a lock on its surface, and a small picture of what each cell then does."
+   "art": "Three different cells labelled heart, liver and airway, each with the same small key-shaped dot fitting a lock on its surface, and a small picture of what each cell then does.",
+   "tier": "opt"
   },
   {
    "concept": "Fast and brief, or slow and lasting",
@@ -202,7 +208,8 @@
     "Writing your name: nerves."
    ],
    "perspectives": [],
-   "art": "A two-column chart with a running postal worker carrying one letter to one door on the left, and a slow river carrying many small boats past many doors on the right."
+   "art": "A two-column chart with a running postal worker carrying one letter to one door on the left, and a slow river carrying many small boats past many doors on the right.",
+   "tier": "opt"
   },
   {
    "concept": "Nerves and hormones work together",
@@ -215,7 +222,8 @@
     "A drink of water: sensors in the brain notice the change in the blood. The pituitary gland then releases less ADH."
    ],
    "perspectives": [],
-   "art": "A child jumping as a dog barks behind her, with a yellow line from ear to brain to legs marked 'first', and red dots spreading from glands above the kidneys marked 'second'."
+   "art": "A child jumping as a dog barks behind her, with a yellow line from ear to brain to legs marked 'first', and red dots spreading from glands above the kidneys marked 'second'.",
+   "tier": "rec"
   },
   {
    "concept": "Plants send messages in their own way",
@@ -237,7 +245,8 @@
      "explanation": "Plants have no neurons and no synapses, so the word 'neurobiology' misleads. On this view the signals are real, but they are automatic responses. They are better described in the plant's own terms."
     }
    ],
-   "art": "A touch-me-not plant with one leaf half folded, a finger just lifted away, and small arrows showing the folding moving along the leaf."
+   "art": "A touch-me-not plant with one leaf half folded, a finger just lifted away, and small arrows showing the folding moving along the leaf.",
+   "tier": "opt"
   },
   {
    "concept": "Where the message systems came from",
@@ -250,7 +259,8 @@
     "An octopus has about two thirds of their neurons in their arms."
    ],
    "perspectives": [],
-   "art": "Four small pictures in a row: a cluster of bacteria with dots between them, a sponge, a jellyfish with a net of lines inside the bell, and a fish with a brain and a cord."
+   "art": "Four small pictures in a row: a cluster of bacteria with dots between them, a sponge, a jellyfish with a net of lines inside the bell, and a fish with a brain and a cord.",
+   "tier": "opt"
   }
  ],
  "agreed": [

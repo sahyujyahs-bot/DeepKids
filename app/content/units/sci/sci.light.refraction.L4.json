@@ -157,7 +157,8 @@
    ],
    "perspectives": [],
    "art": "A water surface with a dotted normal line, a ray coming in from the upper left at 60 degrees and bending to 41 degrees below the surface, with both angles marked.",
-   "context": "This card explains the main rule of this lesson: which way light bends when it crosses from one material into another, and by how much."
+   "context": "This card explains the main rule of this lesson: which way light bends when it crosses from one material into another, and by how much.",
+   "tier": "req"
   },
   {
    "concept": "How much slower: the refractive index",
@@ -171,7 +172,8 @@
    ],
    "perspectives": [],
    "art": "A bar chart with bars for air 1, water 1.33, oil 1.47, glass 1.5 and diamond 2.4, with a speed arrow getting shorter beside each bar.",
-   "context": "This card explains the number that tells how strongly a material bends light, and why it is not the same as how heavy the material is."
+   "context": "This card explains the number that tells how strongly a material bends light, and why it is not the same as how heavy the material is.",
+   "tier": "req"
   },
   {
    "concept": "A glass block shifts a beam, and a prism turns it",
@@ -185,7 +187,8 @@
    ],
    "perspectives": [],
    "art": "A ray going through a rectangular glass block and coming out parallel to the first ray but shifted sideways, next to a triangular prism turning a ray toward its base.",
-   "context": "This card explains what happens to light that goes in one side of a block of glass and out of the other, and how a prism is different."
+   "context": "This card explains what happens to light that goes in one side of a block of glass and out of the other, and how a prism is different.",
+   "tier": "req"
   },
   {
    "concept": "The fish's round window and the silver ceiling: total internal reflection",
@@ -199,7 +202,8 @@
    ],
    "perspectives": [],
    "art": "A fish under water with a cone of light from the whole sky narrowing to her eye, and a silver ring around the round window showing the pebbles below.",
-   "context": "This card explains what happens when light inside water meets the surface at a very shallow angle, and why the surface becomes a mirror."
+   "context": "This card explains what happens when light inside water meets the surface at a very shallow angle, and why the surface becomes a mirror.",
+   "tier": "rec"
   },
   {
    "concept": "Light trapped on purpose: water jets, diamonds and optical fibres",
@@ -213,7 +217,8 @@
    ],
    "perspectives": [],
    "art": "A jet of water curving down from a bottle in a dark room, glowing along its whole length, next to a cut-open optical fibre with a ray zigzagging inside.",
-   "context": "This card is about using trapped light: guiding it round bends in water and glass, and making diamonds sparkle."
+   "context": "This card is about using trapped light: guiding it round bends in water and glass, and making diamonds sparkle.",
+   "tier": "opt"
   },
   {
    "concept": "Mirages and shimmering roads: bending a little at a time",
@@ -227,7 +232,8 @@
    ],
    "perspectives": [],
    "art": "A hot road at noon with a curved ray from the sky bending up to a child's eye and a shiny patch on the road where the child seems to see water.",
-   "context": "This card explains the mirage, the shiny patch on a hot road, as an example of light bending a little at a time through layers of air."
+   "context": "This card explains the mirage, the shiny patch on a hot road, as an example of light bending a little at a time through layers of air.",
+   "tier": "rec"
   },
   {
    "concept": "Lenses in detail: bulging lenses, hollow lenses and the focus",
@@ -241,7 +247,8 @@
    ],
    "perspectives": [],
    "art": "Two side views: a bulging lens bringing parallel rays to a focus point with the focal length marked, and a hollow lens spreading parallel rays apart with dotted lines tracing back to a point.",
-   "context": "This card explains the two kinds of lens, what the focus point is, and how lens strength is measured."
+   "context": "This card explains the two kinds of lens, what the focus point is, and how lens strength is measured.",
+   "tier": "req"
   },
   {
    "concept": "The eye is a lens: short sight, long sight and spectacles",
@@ -255,7 +262,8 @@
    ],
    "perspectives": [],
    "art": "Two side views of an eye with rays from a faraway tree: one with the focus in front of the retina and a hollow lens in front, and one with a bulging lens fixing a focus behind the retina.",
-   "context": "This card explains how the eye makes a sharp picture, and how spectacles fix short sight and long sight."
+   "context": "This card explains how the eye makes a sharp picture, and how spectacles fix short sight and long sight.",
+   "tier": "rec"
   },
   {
    "concept": "Two lenses make a telescope or a microscope",
@@ -269,7 +277,8 @@
    ],
    "perspectives": [],
    "art": "A long tube with a large lens at the front and a small lens at the eye end, with rays from a far tree meeting inside the tube to make a small upside-down picture.",
-   "context": "This card explains how using two lenses together magnifies far more than one lens can, in telescopes and microscopes."
+   "context": "This card explains how using two lenses together magnifies far more than one lens can, in telescopes and microscopes.",
+   "tier": "opt"
   },
   {
    "concept": "Rainbows: every raindrop is a tiny lens and mirror",
@@ -283,7 +292,8 @@
    ],
    "perspectives": [],
    "art": "A single raindrop with a sunbeam entering at the left, bending, bouncing off the back and leaving at the left again with red and violet fanning out, and a child with the Sun behind them.",
-   "context": "This card explains how bending and bouncing light together make a rainbow."
+   "context": "This card explains how bending and bouncing light together make a rainbow.",
+   "tier": "opt"
   },
   {
    "concept": "Who invented the telescope?",
@@ -313,7 +323,8 @@
     }
    ],
    "art": "Four small portraits in a row, a Dutch spectacle maker with a short tube, a second Dutchman with papers, a third at a workbench with lenses, and an Italian scholar looking at the Moon through a long tube.",
-   "context": "This card is about the argument over who made the first telescope, which historians have not settled."
+   "context": "This card is about the argument over who made the first telescope, which historians have not settled.",
+   "tier": "opt"
   },
   {
    "concept": "Slowing light to a walking pace",
@@ -327,7 +338,8 @@
    ],
    "perspectives": [],
    "art": "A glowing cloud of cold atoms in a glass cell, a pulse of light entering from the left as a long stretched ribbon and getting squashed and slow inside, with a cyclist drawn beside it for comparison.",
-   "context": "This card is about experiments in which light was slowed to the speed of a bicycle."
+   "context": "This card is about experiments in which light was slowed to the speed of a bicycle.",
+   "tier": "opt"
   }
  ],
  "agreed": [

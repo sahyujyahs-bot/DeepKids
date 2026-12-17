@@ -47,7 +47,8 @@
     }
    ],
    "art": "A parked cycle, a still boat and a bus, each with a faded outline of a hand, a gust of wind and a fuel pump approaching.",
-   "context": "This card sets up the question for the whole lesson: where does each vehicle's push come from?"
+   "context": "This card sets up the question for the whole lesson: where does each vehicle's push come from?",
+   "tier": "req"
   },
   {
    "concept": "Muscle power: legs and animals have moved people for most of history",
@@ -62,7 +63,8 @@
    "perspectives": [],
    "one_view": "That muscles move bodies using energy from food is measured in every study of exercise. How we should treat the animals who do this work has its own card.",
    "art": "A village road with a girl on a cycle, a woman pushing a handcart of bananas and two bullocks pulling a cart, a small plate of food drawn above each.",
-   "context": "This card names the oldest source of push, which the board calls muscle power, and says its fuel is food."
+   "context": "This card names the oldest source of push, which the board calls muscle power, and says its fuel is food.",
+   "tier": "opt"
   },
   {
    "concept": "A cycle carries you farther on a plate of food than any other way of travelling",
@@ -77,7 +79,8 @@
    "perspectives": [],
    "one_view": "The energy used in walking and cycling has been measured many times, and the result is not in dispute.",
    "art": "Two paths of the same length side by side: on one a child walking with five small idlis above, on the other a child cycling with one idli above.",
-   "context": "This card gives a surprising number about the cycle and prepares for the question of saving fuel."
+   "context": "This card gives a surprising number about the cycle and prepares for the question of saving fuel.",
+   "tier": "opt"
   },
   {
    "concept": "Wind and flowing water carried boats for thousands of years before engines",
@@ -100,7 +103,8 @@
     }
    ],
    "art": "A wooden uru with a full sail crossing a blue sea, with curved arrows for the south-west and north-east monsoon winds.",
-   "context": "This card shows two sources of push that need no fuel, and credits the sailors who mastered the monsoon."
+   "context": "This card shows two sources of push that need no fuel, and credits the sailors who mastered the monsoon.",
+   "tier": "opt"
   },
   {
    "concept": "A fuel is something that gives out heat when it burns",
@@ -115,7 +119,8 @@
    "perspectives": [],
    "one_view": "What counts as a fuel and what burning needs are agreed chemistry.",
    "art": "Three containers in a row: a clear bottle of pale petrol, a bottle of yellowish diesel and a green CNG cylinder, with a small flame above each.",
-   "context": "This card says what a fuel is and names the three road fuels the board lists."
+   "context": "This card says what a fuel is and names the three road fuels the board lists.",
+   "tier": "req"
   },
   {
    "concept": "An engine burns fuel in a closed space, and the hot gas pushes the wheels round",
@@ -130,7 +135,8 @@
    "perspectives": [],
    "one_view": "How an engine works, and how much of the fuel's energy it wastes as heat, are measured by engineers and not disputed.",
    "art": "A cut-away of one engine cylinder in two steps: fuel and air with a spark, and then a burst of hot gas pushing the piston down, joined by a rod to a turning wheel.",
-   "context": "This card explains how burning becomes movement, and shows that an engine wastes most of its fuel as heat."
+   "context": "This card explains how burning becomes movement, and shows that an engine wastes most of its fuel as heat.",
+   "tier": "req"
   },
   {
    "concept": "Petrol and diesel come from oil under the ground, made from tiny sea beings of long ago",
@@ -146,7 +152,8 @@
    "perspectives": [],
    "one_view": "Almost all scientists who study rocks agree on this origin. A small group has argued otherwise, and their case is given under the views that challenge.",
    "art": "A slice through the Earth in three panels: tiny beings floating in an ancient sea, layers of mud pressing down, and an oil well today reaching a dark pool.",
-   "context": "This card follows petrol and diesel back to their source and corrects the common belief that oil is made from dinosaurs."
+   "context": "This card follows petrol and diesel back to their source and corrects the common belief that oil is made from dinosaurs.",
+   "tier": "req"
   },
   {
    "concept": "Fossil fuel is very old sunlight, and we burn it far faster than it was made",
@@ -169,7 +176,8 @@
     }
    ],
    "art": "A long sunbeam drawn as a ribbon that passes through an ancient sea, down into dark rock, up an oil well, into a petrol pump and out of a scooter as a small glow.",
-   "context": "This card explains why fossil fuels are limited, which is the first reason for saving them."
+   "context": "This card explains why fossil fuels are limited, which is the first reason for saving them.",
+   "tier": "req"
   },
   {
    "concept": "Burning one litre of petrol puts more than two kilograms of an unseen gas into the air",
@@ -192,7 +200,8 @@
     }
    ],
    "art": "A balance scale with a one-litre bottle of petrol on one side and, on the other, a much heavier grey cloud marked '2.3 kg', with small arrows of oxygen flowing into the cloud.",
-   "context": "This card says what comes out of an exhaust pipe and why it matters, with a number that surprises most adults."
+   "context": "This card says what comes out of an exhaust pipe and why it matters, with a number that surprises most adults.",
+   "tier": "req"
   },
   {
    "concept": "CNG is a cleaner-burning gas, and Delhi's buses and autos switched to it by 2002",
@@ -215,7 +224,8 @@
     }
    ],
    "art": "A Delhi street with a green CNG bus and a green-and-yellow auto, clear air behind them, and a faded picture of an old bus trailing black smoke.",
-   "context": "This card explains the third road fuel and tells how citizens, scientists and a court changed a city's fuel."
+   "context": "This card explains the third road fuel and tells how citizens, scientists and a court changed a city's fuel.",
+   "tier": "req"
   },
   {
    "concept": "An electric vehicle has a battery and a motor in place of a fuel tank and an engine",
@@ -231,7 +241,8 @@
    "perspectives": [],
    "one_view": "How a battery and a motor work is agreed engineering. How clean an electric vehicle is, taken as a whole, is argued over, and the card after next takes it up.",
    "art": "A see-through electric scooter showing a flat battery under the footboard, a wire, and a round motor in the back wheel, with a plug and cable beside it.",
-   "context": "This card explains how electricity moves a vehicle and how that differs from burning fuel."
+   "context": "This card explains how electricity moves a vehicle and how that differs from burning fuel.",
+   "tier": "req"
   },
   {
    "concept": "Electric cars are older than petrol cars, and they lost the first race",
@@ -246,7 +257,8 @@
    "perspectives": [],
    "one_view": "The production figures for 1900 and the dates of early electric vehicles are on record. This card is here to show that which machine wins depends on prices and discoveries as well as on which is better.",
    "art": "A street scene of about 1900 with a tall, boxy electric taxi beside a horse carriage, and a modern electric car drawn faintly in the same pose.",
-   "context": "This card pushes against the idea that electric vehicles are new, and shows that history could have gone another way."
+   "context": "This card pushes against the idea that electric vehicles are new, and shows that history could have gone another way.",
+   "tier": "opt"
   },
   {
    "concept": "Is an electric vehicle clean? It depends on where the electricity comes from and how the battery is made",
@@ -272,7 +284,8 @@
     }
    ],
    "art": "An electric scooter plugged into a wall, with the wire continuing as a long dotted line to a coal power station with a smoking chimney on one side and a field of solar panels on the other.",
-   "context": "This card gives the honest debate about electric vehicles, so the child does not take 'electric' to mean 'harmless'."
+   "context": "This card gives the honest debate about electric vehicles, so the child does not take 'electric' to mean 'harmless'.",
+   "tier": "rec"
   },
   {
    "concept": "Fuel from plants: ethanol in petrol, and the argument over food or fuel",
@@ -299,7 +312,8 @@
     }
    ],
    "art": "A field of sugarcane with a path splitting in two, one branch leading to a plate of food and a block of jaggery, the other to a petrol pump marked E20.",
-   "context": "This card shows a fuel that can be grown again, and a real disagreement about using it."
+   "context": "This card shows a fuel that can be grown again, and a real disagreement about using it.",
+   "tier": "opt"
   },
   {
    "concept": "A full bus uses far less fuel for each person than a car or scooter",
@@ -314,7 +328,8 @@
    "perspectives": [],
    "one_view": "This is arithmetic on measured fuel figures. The figures change with the vehicle and the traffic, and the comparison holds across the usual range.",
    "art": "A bar chart drawn as roads of different lengths: a short road for a car with one person (15), a longer road for a car with four (60), a longer one for a scooter with two (90), and the longest for a bus with fifty (200).",
-   "context": "This card does the sum that shows why sharing rides saves fuel, which the board asks children to suggest."
+   "context": "This card does the sum that shows why sharing rides saves fuel, which the board asks children to suggest.",
+   "tier": "rec"
   },
   {
    "concept": "Ways to save petrol and diesel: fewer trips, shared trips and gentle driving",
@@ -330,7 +345,8 @@
    "perspectives": [],
    "one_view": "Each of these has been measured by engineers and is agreed. Whether saving by each driver adds up to saving by the whole country is a harder question, and the next card asks it.",
    "art": "Three panels: a family walking to a nearby shop with a cloth bag, children boarding a school bus, and a scooter at a railway gate with its engine off and a tyre being pumped.",
-   "context": "This card delivers the board point of suggesting ways to save petrol and diesel, grouped so that they are easy to remember."
+   "context": "This card delivers the board point of suggesting ways to save petrol and diesel, grouped so that they are easy to remember.",
+   "tier": "opt"
   },
   {
    "concept": "When engines waste less fuel, people often travel more: the saving that gets eaten",
@@ -356,7 +372,8 @@
     }
    ],
    "art": "A small old car with a thick fuel pipe driving a short road, and beside it a big new car with a thin fuel pipe driving a road three times as long, the two fuel cans at the end the same size.",
-   "context": "This card questions the easy idea that better machines save fuel, with a debate that began in 1865."
+   "context": "This card questions the easy idea that better machines save fuel, with a debate that began in 1865.",
+   "tier": "rec"
   },
   {
    "concept": "City traffic and village traffic are different in number, kind, speed and noise",
@@ -380,7 +397,8 @@
     }
    ],
    "art": "A picture split down the middle: on one side a crowded city crossing with signals, a flyover and a metro, on the other a village road with a tractor, a bullock cart, cyclists and a goat crossing.",
-   "context": "This card delivers the board point of comparing traffic in cities and villages, without treating either as the better place."
+   "context": "This card delivers the board point of comparing traffic in cities and villages, without treating either as the better place.",
+   "tier": "opt"
   },
   {
    "concept": "Why jams happen, and why building wider roads often brings them back",
@@ -407,7 +425,8 @@
     }
    ],
    "art": "A circular track seen from above with 22 small cars, most evenly spaced and a tight clump of five on one side with a backward arrow, and beside it a twig bridge with ants crossing in tidy lanes.",
-   "context": "This card explains a city jam with a real experiment, and compares it with how ants manage a crowded path."
+   "context": "This card explains a city jam with a real experiment, and compares it with how ants manage a crowded path.",
+   "tier": "rec"
   },
   {
    "concept": "Bullocks, horses and camels who pull carts are workers who tire, feel heat and need rest",
@@ -434,7 +453,8 @@
     }
    ],
    "art": "Two bullocks resting in the shade of a neem tree at noon, yoke lifted off, drinking from a trough while the cart stands beside them.",
-   "context": "This card treats working animals as beings with needs, and gives the law that protects them."
+   "context": "This card treats working animals as beings with needs, and gives the law that protects them.",
+   "tier": "opt"
   },
   {
    "concept": "Living travellers carry their own fuel: a small bird can fly for eleven days without landing",
@@ -449,7 +469,8 @@
    "perspectives": [],
    "one_view": "These journeys were recorded by satellite trackers. They are here so that human vehicles are seen beside the other great travellers of the Earth.",
    "art": "A map of the Pacific Ocean with a dotted line from Alaska to Tasmania and a small long-billed bird flying along the line, and an inset of falcons filling the sky over a lake in Nagaland.",
-   "context": "This card shows that other animals also solve the problem of fuel for travel, with their own bodies."
+   "context": "This card shows that other animals also solve the problem of fuel for travel, with their own bodies.",
+   "tier": "opt"
   },
   {
    "concept": "Wheels and carts are about 5,500 years old, and Harappan children played with toy carts",
@@ -475,7 +496,8 @@
     }
    ],
    "art": "A small terracotta toy cart with two solid wheels and a pair of clay bullocks, on a brick floor, with a child's hand reaching for it.",
-   "context": "This card gives the long history of the wheel in India and elsewhere, and how old texts used the chariot as an idea."
+   "context": "This card gives the long history of the wheel in India and elsewhere, and how old texts used the chariot as an idea.",
+   "tier": "opt"
   },
   {
    "concept": "Who is a road for? Most Indians walk, cycle or take the bus, and most road space goes to cars",
@@ -502,7 +524,8 @@
     }
    ],
    "art": "A street seen from above divided into coloured strips for walkers, cyclists, a bus lane and cars, with small figures showing how many people each strip carries.",
-   "context": "This card turns the fuel question into a question about fairness on the road."
+   "context": "This card turns the fuel question into a question about fairness on the road.",
+   "tier": "opt"
   }
  ],
  "agreed": [

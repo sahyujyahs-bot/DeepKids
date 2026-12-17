@@ -150,7 +150,8 @@
     "An idli twice as wide as another, and the same shape, takes 8 times as much batter."
    ],
    "perspectives": [],
-   "art": "A line, a square and a cube each drawn twice, small and double size, with 2, 4 and 8 written beside them."
+   "art": "A line, a square and a cube each drawn twice, small and double size, with 2, 4 and 8 written beside them.",
+   "tier": "req"
   },
   {
    "concept": "Giving a rough edge a number: box counting",
@@ -164,7 +165,8 @@
     "The west coast of Britain: a roughness number of about 1.25."
    ],
    "perspectives": [],
-   "art": "Three grids with a straight line, a coast and a filled square, and the count of shaded boxes growing as the boxes shrink."
+   "art": "Three grids with a straight line, a coast and a filled square, and the count of shaded boxes growing as the boxes shrink.",
+   "tier": "req"
   },
   {
    "concept": "A line that gets longer for ever in a small space: the Koch curve",
@@ -177,7 +179,8 @@
     "A coast: it has the same kind of bends inside bends, but they stop at some small size."
    ],
    "perspectives": [],
-   "art": "A Koch curve in three rounds, with the lengths 27, 36 and 48 written under each."
+   "art": "A Koch curve in three rounds, with the lengths 27, 36 and 48 written under each.",
+   "tier": "req"
   },
   {
    "concept": "One rule repeated: how a few instructions make a fern",
@@ -190,7 +193,8 @@
     "Folding a paper strip again and again: the dragon curve."
    ],
    "perspectives": [],
-   "art": "A triangle with dots placed by dice, with holes appearing in the middle, next to a computer-drawn fern."
+   "art": "A triangle with dots placed by dice, with holes appearing in the middle, next to a computer-drawn fern.",
+   "tier": "req"
   },
   {
    "concept": "Why branches get thinner by a rule",
@@ -211,7 +215,8 @@
      "explanation": "In 2011 the scientist Christophe Eloy showed that Leonardo's rule fits a tree whose branches, big and small, are about equally likely to snap in the wind. So a tree built this way is equally safe against wind at every size. Both explanations may be partly right."
     }
    ],
-   "art": "A tree split into branches with their widths marked, next to a blood vessel splitting into two thinner vessels."
+   "art": "A tree split into branches with their widths marked, next to a blood vessel splitting into two thinner vessels.",
+   "tier": "opt"
   },
   {
    "concept": "Real fractals are rough copies, over a limited range of sizes",
@@ -224,7 +229,8 @@
     "A drawn coast: three levels of detail, so a rough number."
    ],
    "perspectives": [],
-   "art": "A mountain ridge drawn at three zoom levels, with the same roughness at each."
+   "art": "A mountain ridge drawn at three zoom levels, with the same roughness at each.",
+   "tier": "opt"
   },
   {
    "concept": "Spirals that keep their shape: shells",
@@ -238,7 +244,8 @@
     "The nautilus: a chambered shell whose spiral is close to logarithmic."
    ],
    "perspectives": [],
-   "art": "A coiled rope with equal gaps beside a snail shell cut in half with gaps growing outward."
+   "art": "A coiled rope with equal gaps beside a snail shell cut in half with gaps growing outward.",
+   "tier": "rec"
   },
   {
    "concept": "How plants turn their leaves: fractions and the golden angle",
@@ -252,7 +259,8 @@
     "Three eighths, 135 degrees: eight rows."
    ],
    "perspectives": [],
-   "art": "A plant stem seen from above, with leaf 0 to leaf 8 numbered along a spiral, and a circle marked with turns of 144 and 135 degrees."
+   "art": "A plant stem seen from above, with leaf 0 to leaf 8 numbered along a spiral, and a circle marked with turns of 144 and 135 degrees.",
+   "tier": "rec"
   },
   {
    "concept": "Spirals in storms and galaxies",
@@ -264,7 +272,8 @@
     "A galaxy: probably waves of squeezing in the stars and gas."
    ],
    "perspectives": [],
-   "art": "A shell, a satellite picture of a cyclone and a galaxy, side by side, each with a one-line cause beneath."
+   "art": "A shell, a satellite picture of a cyclone and a galaxy, side by side, each with a one-line cause beneath.",
+   "tier": "opt"
   },
   {
    "concept": "Spots and stripes from chemicals that spread",
@@ -285,7 +294,8 @@
      "explanation": "A model that makes the right picture is not proof that the animal uses the same process. Many animal patterns may come from other mixes of signals, and the chemicals have only been found in a few cases."
     }
    ],
-   "art": "A fish with stripes beside two small maps showing one chemical spreading slowly and another spreading fast."
+   "art": "A fish with stripes beside two small maps showing one chemical spreading slowly and another spreading fast.",
+   "tier": "opt"
   },
   {
    "concept": "Branching clusters from random walkers",
@@ -298,7 +308,8 @@
     "The branches of lightning."
    ],
    "perspectives": [],
-   "art": "A grid with a seed in the middle and walkers drawn as dotted paths, with a branched cluster in the centre."
+   "art": "A grid with a seed in the middle and walkers drawn as dotted paths, with a branched cluster in the centre.",
+   "tier": "opt"
   },
   {
    "concept": "Fractals made by people: antennas, art and villages",
@@ -311,7 +322,8 @@
     "Village layouts with rings of houses of different sizes."
    ],
    "perspectives": [],
-   "art": "A small square antenna with a long folded wire in a repeating pattern, a kolam with loops inside loops and a ring-shaped village from above."
+   "art": "A small square antenna with a long folded wire in a repeating pattern, a kolam with loops inside loops and a ring-shaped village from above.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -134,7 +134,8 @@
      "who": "Henry Eyring",
      "explanation": "In 1935 he added that particles in a bump form a brief, unstable joined state before turning into the new substances. This transition-state theory explains details that simple collisions cannot."
     }
-   ]
+   ],
+   "tier": "req"
   },
   {
    "concept": "Reaction rate",
@@ -148,7 +149,8 @@
    ],
    "art": "A long line from 'a cracker bang' on the left to 'diamond becoming graphite' on the right, with a kitchen fizz and a rusting gate placed along it.",
    "perspectives": [],
-   "one_view": "I asked about scale, scientists, traditions, other beings and history and found no second view. Rate is a measuring rule, an amount of change divided by time, and every chemist uses it in exactly the same way."
+   "one_view": "I asked about scale, scientists, traditions, other beings and history and found no second view. Rate is a measuring rule, an amount of change divided by time, and every chemist uses it in exactly the same way.",
+   "tier": "req"
   },
   {
    "concept": "Fast at first, then slower",
@@ -170,7 +172,8 @@
      "who": "Boris Belousov",
      "explanation": "In the 1950s this Soviet chemist found a mixture whose colour kept swinging between yellow and clear, so its rate rose and fell. His work was doubted for years. Not every reaction just slows down."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "Warmth speeds things up",
@@ -193,7 +196,8 @@
      "who": "Biologists",
      "explanation": "Note that this fails for living things when heat goes too far. An enzyme, the helper protein in a cell, loses its shape in high heat and stops working. Past a point warmth slows a living reaction."
     }
-   ]
+   ],
+   "tier": "req"
   },
   {
    "concept": "Stirring brings fresh particles",
@@ -215,7 +219,8 @@
      "who": "Chemical engineers",
      "explanation": "Find that in big factory tanks, how fast things mix is often the limit, more than the chemistry. They design the stirring and pumps as carefully as the recipe."
     }
-   ]
+   ],
+   "tier": "req"
   },
   {
    "concept": "Smaller pieces, more surface",
@@ -237,7 +242,8 @@
      "who": "Flour millers and miners",
      "explanation": "Know that fine dust, such as flour or coal dust, can catch fire and explode, because every tiny grain burns at once. Many accidents have taught this."
     }
-   ]
+   ],
+   "tier": "rec"
   },
   {
    "concept": "Crowding: more particles per space",
@@ -259,7 +265,8 @@
      "who": "Cell biologists",
      "explanation": "Point out that the inside of a cell is very crowded with proteins. This crowding changes how fast reactions inside cells go, and so a test tube is a poor copy of a cell."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "A catalyst speeds up and is not used up",
@@ -281,7 +288,8 @@
      "who": "Wilhelm Ostwald",
      "explanation": "Defined a catalyst in 1894 as something that speeds a reaction without being used up, and received the Nobel Prize in 1909. Today we say it gives the reaction an easier path."
     }
-   ]
+   ],
+   "tier": "rec"
   },
   {
    "concept": "Enzymes: living catalysts",
@@ -303,7 +311,8 @@
      "who": "Eduard Buchner (1897)",
      "explanation": "Showed that juice pressed from dead yeast still ferments. Enzymes are chemicals, and cells make them."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "Slowing a change on purpose",
@@ -325,7 +334,8 @@
      "who": "Chemists and food scientists",
      "explanation": "Add substances called inhibitors, such as antioxidants, that block the particles that cause spoiling. It is the same goal reached with different tools."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "Changes too slow to see",
@@ -347,7 +357,8 @@
      "who": "Geologists",
      "explanation": "Find that rocks are slowly changing all the time, as rain and air dissolve and rust them over thousands of years. Slow is not the same as still."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "Not every bump reacts",
@@ -369,7 +380,8 @@
      "who": "Transition-state theory",
      "explanation": "Looks at the short-lived half-formed shape that particles pass through. Chemists use both views."
     }
-   ]
+   ],
+   "tier": "opt"
   }
  ],
  "agreed": [

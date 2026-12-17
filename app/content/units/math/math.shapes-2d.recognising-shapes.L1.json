@@ -128,7 +128,8 @@
      ]
     ],
     "title": "Count them"
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "A triangle has 3 straight sides and 3 corners",
@@ -150,7 +151,8 @@
     ],
     "answer": "4 triangles",
     "title": "All of these pass the test"
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Square or rectangle? Check the sides",
@@ -182,7 +184,8 @@
      }
     ],
     "title": "Two rectangles: 4 sides and 4 corners each"
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "What is round? A circle is the same all the way round",
@@ -208,7 +211,8 @@
      }
     ],
     "title": "One curved edge"
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "The look can fool you: turning does not change a shape",
@@ -230,7 +234,8 @@
     ],
     "answer": "2 rectangles",
     "title": "Lying down and standing up"
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Who chose the names?",
@@ -275,7 +280,8 @@
      ]
     ],
     "title": "One shape, four words"
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Is there a perfect circle anywhere?",
@@ -308,7 +314,8 @@
       "round": true
      }
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Other living beings make shapes too",
@@ -335,7 +342,8 @@
       "n": 0
      }
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Shapes in the sky, on the road and at home",
@@ -374,7 +382,8 @@
       "does not bend"
      ]
     ]
-   }
+   },
+   "tier": "opt"
   }
  ],
  "agreed": [

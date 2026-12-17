@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "That a marble settles in a bowl and runs off a dome is plain mechanics that anyone can repeat.",
    "art": "Side by side: a bowl with several dotted paths all ending at the bottom, and a dome with dotted paths from the top spreading outwards.",
-   "context": "This card separates two ideas that people often treat as one: obeying a rule, and being predictable."
+   "context": "This card separates two ideas that people often treat as one: obeying a rule, and being predictable.",
+   "tier": "req"
   },
   {
    "concept": "On the dome, a difference too small to see decides the result",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "Sensitivity to the start can be measured directly by releasing objects from nearly the same place and recording where they go.",
    "art": "A close-up of the top of a dome with two marbles a hair apart, and their two paths bending away from each other down opposite sides.",
-   "context": "This card names what makes the dome unpredictable: tiny differences at the start that grow."
+   "context": "This card names what makes the dome unpredictable: tiny differences at the start that grow.",
+   "tier": "req"
   },
   {
    "concept": "When a difference keeps doubling, prediction runs out fast",
@@ -65,7 +67,8 @@
    "perspectives": [],
    "one_view": "The arithmetic of doubling is not in dispute. How fast the gap doubles differs from system to system and has to be measured.",
    "art": "A row of bars doubling in height from left to right, the first too small to see and the tenth running off the top of the page.",
-   "context": "This card uses doubling to show why being more careful helps only a little with a sensitive system."
+   "context": "This card uses doubling to show why being more careful helps only a little with a sensitive system.",
+   "tier": "req"
   },
   {
    "concept": "What scientists mean by chaos: a rule with no chance in it, and no way to predict far ahead",
@@ -88,7 +91,8 @@
     }
    ],
    "art": "A double pendulum drawn twice in faint and dark lines, with the two looping paths of the lower tip starting together and then separating.",
-   "context": "This card gives the science meaning of chaos and keeps it apart from chance and from the everyday word."
+   "context": "This card gives the science meaning of chaos and keeps it apart from chance and from the everyday word.",
+   "tier": "req"
   },
   {
    "concept": "Edward Lorenz found chaos in a computer's weather when he left off three decimal places",
@@ -103,7 +107,8 @@
    "perspectives": [],
    "one_view": "The event is recorded in Lorenz's own account and papers, and anyone can repeat his sums on a modern computer.",
    "art": "Two wavy lines on old computer printout paper that run together on the left and then split wide apart on the right, with '0.506' and '0.506127' written at the start.",
-   "context": "This card tells how sensitivity to the start was found in a weather model, and names the programmers."
+   "context": "This card tells how sensitivity to the start was found in a weather model, and names the programmers.",
+   "tier": "req"
   },
   {
    "concept": "The butterfly effect says small things cannot be left out, and does not say a butterfly makes a storm",
@@ -129,7 +134,8 @@
     }
    ],
    "art": "Two globes side by side, the same except for one small butterfly on the first, and two different swirls of cloud over the same sea.",
-   "context": "This card says what the famous butterfly effect means, clears up a common misreading, and gives the views on it."
+   "context": "This card says what the famous butterfly effect means, clears up a common misreading, and gives the views on it.",
+   "tier": "req"
   },
   {
    "concept": "Weather can be forecast for days, and not for months, because of chaos",
@@ -144,7 +150,8 @@
    "perspectives": [],
    "one_view": "The growth of forecast error is measured every day by comparing forecasts with what happened, and all weather offices find the same pattern.",
    "art": "A map of the Bay of Bengal with a cyclone symbol and a forecast cone widening towards the coast of Odisha and Andhra Pradesh.",
-   "context": "This card applies sensitivity to the start to the weather forecast a family sees on a phone."
+   "context": "This card applies sensitivity to the start to the weather forecast a family sees on a phone.",
+   "tier": "req"
   },
   {
    "concept": "The single day is unpredictable, and the average of many days is not",
@@ -159,7 +166,8 @@
    "perspectives": [],
    "one_view": "The difference between weather and climate is a matter of definition and long records, on which scientists agree.",
    "art": "A calendar page with scattered rain and sun symbols in no pattern, above a smooth bar chart of monthly rainfall for Kochi with a tall bar in June.",
-   "context": "This card answers a fair objection: how climate can be described when weather cannot be forecast far."
+   "context": "This card answers a fair objection: how climate can be described when weather cannot be forecast far.",
+   "tier": "opt"
   },
   {
    "concept": "Chaos has a shape: the path never repeats and never leaves a certain region",
@@ -174,7 +182,8 @@
    "perspectives": [],
    "one_view": "The shape is produced by Lorenz's equations and can be drawn by any computer.",
    "art": "The Lorenz attractor drawn as a single unbroken line looping into two wing shapes, with a dot marking the moving point.",
-   "context": "This card shows that chaotic behaviour stays within a definite shape, which is the first sign of order inside chaos."
+   "context": "This card shows that chaotic behaviour stays within a definite shape, which is the first sign of order inside chaos.",
+   "tier": "rec"
   },
   {
    "concept": "Chaos was hiding in the planets and in radio sets before Lorenz",
@@ -189,7 +198,8 @@
    "perspectives": [],
    "one_view": "These are published results in mathematics and astronomy that have been checked many times.",
    "art": "Three stars pulling on each other with a tangled looping path between them, and beside it a woman at a desk with an old radio valve and pages of equations.",
-   "context": "This card shows that chaos is in old, exact sciences such as astronomy, and credits those who found it early."
+   "context": "This card shows that chaos is in old, exact sciences such as astronomy, and credits those who found it early.",
+   "tier": "opt"
   },
   {
    "concept": "A very simple rule about living populations can give steady numbers, swings or chaos",
@@ -204,7 +214,8 @@
    "perspectives": [],
    "one_view": "The behaviour of the rule is mathematics that anyone can check. How often wild populations behave this way is still studied.",
    "art": "A branching diagram that starts as one line, splits into two, then four, then dissolves into a cloud of dots, with a dial underneath being turned up.",
-   "context": "This card shows that chaos does not need many parts: one short rule is enough."
+   "context": "This card shows that chaos does not need many parts: one short rule is enough.",
+   "tier": "rec"
   },
   {
    "concept": "Order can build up by itself when many parts follow simple rules",
@@ -219,7 +230,8 @@
    "perspectives": [],
    "one_view": "The sorting of shaken grains can be repeated in any kitchen and has been filmed and measured in laboratories.",
    "art": "Two jars: before shaking, groundnuts at the bottom under rice, and after shaking, groundnuts sitting on top.",
-   "context": "This card begins the second half of the lesson: how order arises from jumbled motion without anyone arranging it."
+   "context": "This card begins the second half of the lesson: how order arises from jumbled motion without anyone arranging it.",
+   "tier": "rec"
   },
   {
    "concept": "A flock, a shoal and an ant trail have no leader, and each member follows the ones nearby",
@@ -242,7 +254,8 @@
     }
    ],
    "art": "A flock of small birds forming a swirling cloud at dusk, with one bird enlarged and thin lines joining that bird to seven neighbours.",
-   "context": "This card shows self-organisation among living beings, where each follows near neighbours and no one leads."
+   "context": "This card shows self-organisation among living beings, where each follows near neighbours and no one leads.",
+   "tier": "opt"
   },
   {
    "concept": "A whole can do what none of its parts does, and thinkers disagree about what that means",
@@ -269,7 +282,8 @@
     }
    ],
    "art": "A termite mound cut open to show its air passages, with one tiny termite carrying a grain of soil at the bottom.",
-   "context": "This card names emergence and gives the disagreement about whether wholes hold anything new."
+   "context": "This card names emergence and gives the disagreement about whether wholes hold anything new.",
+   "tier": "opt"
   },
   {
    "concept": "Spots and stripes may grow from two chemicals that spread at different speeds",
@@ -292,7 +306,8 @@
     }
    ],
    "art": "Three panels of a patch of skin: plain, then faint blotches, then clear evenly spaced spots, with small arrows showing one chemical spreading faster than the other.",
-   "context": "This card gives a worked idea for how a pattern can grow from plainness, and how far it has been confirmed."
+   "context": "This card gives a worked idea for how a pattern can grow from plainness, and how far it has been confirmed.",
+   "tier": "opt"
   },
   {
    "concept": "Order grows in one place only while energy flows through and spreads out elsewhere",
@@ -307,7 +322,8 @@
    "perspectives": [],
    "one_view": "That local order is paid for by a flow of energy, with total disorder still rising, is settled physics.",
    "art": "A spiral cyclone over a warm sea with arrows of heat rising into it from the water and spreading out at the top.",
-   "context": "This card removes an apparent clash with the law that disorder grows, by showing that every self-made pattern is fed by a flow of energy."
+   "context": "This card removes an apparent clash with the law that disorder grows, by showing that every self-made pattern is fed by a flow of energy.",
+   "tier": "opt"
   },
   {
    "concept": "Life may do best between too much order and too much chaos",
@@ -329,7 +345,8 @@
     }
    ],
    "art": "A strip in three parts: a rigid grid of salt cubes, a churning pot of bubbles, and between them a branching living tree.",
-   "context": "This card offers an untested but well-known idea about where living things sit between order and chaos."
+   "context": "This card offers an untested but well-known idea about where living things sit between order and chaos.",
+   "tier": "opt"
   },
   {
    "concept": "Old traditions asked where order comes from, and gave different answers",
@@ -356,7 +373,8 @@
     }
    ],
    "art": "A kolam of loops around a grid of dots drawn in rice flour on a doorstep, half finished, with the dots still visible.",
-   "context": "This card brings in how Indian, Chinese and Greek traditions thought about the origin of order."
+   "context": "This card brings in how Indian, Chinese and Greek traditions thought about the origin of order.",
+   "tier": "opt"
   },
   {
    "concept": "Engineers use chaos: tiny nudges steer spacecraft, and good mixing needs it",
@@ -372,7 +390,8 @@
    "perspectives": [],
    "one_view": "These are working uses whose results have been measured.",
    "art": "A small spacecraft on a long looping path between the Earth and the Moon, with one tiny puff from its engine at the point where the loops cross.",
-   "context": "This card shows how sensitivity to the start is put to use in spaceflight, mixing and forecasting."
+   "context": "This card shows how sensitivity to the start is put to use in spaceflight, mixing and forecasting.",
+   "tier": "opt"
   }
  ],
  "agreed": [

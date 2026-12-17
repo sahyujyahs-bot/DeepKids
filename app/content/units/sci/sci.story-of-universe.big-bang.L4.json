@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "This card only states the theory. The evidence, the rivals and the doubts each have their own cards.",
    "art": "A long strip, read left to right: a bright smooth glow, then a dark gap, then the first small galaxies, then spiral galaxies, then a tiny blue Earth at the far right, with '13.8 billion years' written under the strip.",
-   "context": "This card says plainly what the Big Bang theory claims, before any of the evidence."
+   "context": "This card says plainly what the Big Bang theory claims, before any of the evidence.",
+   "tier": "req"
   },
   {
    "concept": "It was not an explosion in space, and 'tiny' means the part we can see",
@@ -48,7 +49,8 @@
    "perspectives": [],
    "one_view": "Cosmologists agree that the theory describes expansion everywhere with no centre. The firecracker picture is a common mistake and not a rival view.",
    "art": "On the left a firecracker bursting in a dark room, crossed out. On the right a sheet covered edge to edge with dots, and the same sheet larger with the dots farther apart and no dot at the centre marked special.",
-   "context": "This card removes the most common wrong picture of the Big Bang before going further."
+   "context": "This card removes the most common wrong picture of the Big Bang before going further.",
+   "tier": "req"
   },
   {
    "concept": "Counting backwards: distance divided by speed gives the same time for every galaxy",
@@ -63,7 +65,8 @@
    "perspectives": [],
    "one_view": "The age has now been measured in several independent ways that agree to within about one part in a hundred. The remaining disagreement about the expansion rate has its own card.",
    "art": "A bus on a road with '60 kilometres' and '30 kilometres per hour' and '2 hours ago', above two galaxies at different distances with arrows of different lengths and the same label '14 billion years ago'.",
-   "context": "This card shows the sum behind the age of the universe, and how a wrong answer exposed a mistake."
+   "context": "This card shows the sum behind the age of the universe, and how a wrong answer exposed a mistake.",
+   "tier": "req"
   },
   {
    "concept": "A universe packed more closely must have been hotter",
@@ -79,7 +82,8 @@
    "perspectives": [],
    "one_view": "Heating by squeezing is ordinary physics, tested in laboratories. Applying it to the universe gave predictions that were then checked, as the next cards show.",
    "art": "A cycle pump with a hot red base beside a row of four thermometers labelled one second, three minutes, 3,80,000 years and today, falling from enormously hot to almost absolute zero.",
-   "context": "This card explains the word 'hot' in 'hot Big Bang' with a cycle pump."
+   "context": "This card explains the word 'hot' in 'hot Big Bang' with a cycle pump.",
+   "tier": "req"
   },
   {
    "concept": "The first three minutes made hydrogen and helium, in a ratio that can be predicted",
@@ -93,7 +97,8 @@
    "perspectives": [],
    "one_view": "The amounts of hydrogen, helium and deuterium match the prediction well. One light element, lithium, does not match, and that puzzle is on a later card.",
    "art": "Single small balls (protons and neutrons) flying in a hot orange glow, some joined in clumps of four labelled 'helium', and a pie chart: three-quarters hydrogen, one-quarter helium.",
-   "context": "This card gives the second kind of evidence: the theory predicts what the universe should be made of."
+   "context": "This card gives the second kind of evidence: the theory predicts what the universe should be made of.",
+   "tier": "req"
   },
   {
    "concept": "Cecilia Payne found what the stars are made of, using Meghnad Saha's equation",
@@ -108,7 +113,8 @@
    "perspectives": [],
    "one_view": "That stars and gas clouds are mostly hydrogen and helium has been measured for a century and is agreed. The card is about who found it.",
    "art": "A young woman at a desk in the 1920s studying glass plates of star spectra with dark lines, with a page beside her headed with an equation and the name 'Saha'.",
-   "context": "This card tells how we learned what the universe is made of, and credits two people who were overlooked."
+   "context": "This card tells how we learned what the universe is made of, and credits two people who were overlooked.",
+   "tier": "opt"
   },
   {
    "concept": "For 3,80,000 years the universe was a glowing fog, and then it cleared",
@@ -122,7 +128,8 @@
    "perspectives": [],
    "one_view": "The physics of hot gas and light is tested in laboratories, and the prediction it led to was confirmed, as the next card tells.",
    "art": "Left half: an orange fog full of loose dots with light rays zigzagging. Right half: the dots paired into small atoms and the light rays running straight.",
-   "context": "This card explains where the oldest light in the universe comes from."
+   "context": "This card explains where the oldest light in the universe comes from.",
+   "tier": "req"
   },
   {
    "concept": "That first light is still arriving: predicted in 1948, ignored, and found by accident in 1964",
@@ -137,7 +144,8 @@
    "perspectives": [],
    "one_view": "The glow has been mapped by balloons, ground telescopes and three satellites. Its existence and temperature are not in doubt.",
    "art": "A large horn-shaped antenna on a low hill with two men beside it and two pigeons on its rim, under a sky drawn with faint ripples coming in from every direction.",
-   "context": "This card gives the third kind of evidence, and the story of a prediction that was forgotten."
+   "context": "This card gives the third kind of evidence, and the story of a prediction that was forgotten.",
+   "tier": "req"
   },
   {
    "concept": "The old light has exactly the glow of a hot body, with ripples of one part in a lakh",
@@ -152,7 +160,8 @@
    "perspectives": [],
    "one_view": "The shape of the glow is one of the most exact measurements in all of science, and no other explanation has matched it as well. A rival explanation is given in the card on the Steady State idea.",
    "art": "A smooth hill-shaped curve with small dots lying exactly on it, and beside it an oval map of the whole sky mottled in two shades.",
-   "context": "This card shows how exactly the oldest light matches the prediction, and where galaxies came from."
+   "context": "This card shows how exactly the oldest light matches the prediction, and where galaxies came from.",
+   "tier": "rec"
   },
   {
    "concept": "The early universe rang with sound, and the pattern of that sound is printed on the sky",
@@ -167,7 +176,8 @@
    "perspectives": [],
    "one_view": "The sound pattern was predicted in 1970 by Jim Peebles and Jer Yu, and separately by Rashid Sunyaev and Yakov Zeldovich, and was found decades later. It is agreed.",
    "art": "A pond with ring ripples from several dropped stones, fading into a star field in which faint rings of galaxies of the same size can be picked out.",
-   "context": "This card adds a surprising fact: the early universe had sound, and it left a ruler we still use."
+   "context": "This card adds a surprising fact: the early universe had sound, and it left a ruler we still use.",
+   "tier": "opt"
   },
   {
    "concept": "From the first atoms to the Earth: what happened in the 1,380 crore years",
@@ -182,7 +192,8 @@
    "perspectives": [],
    "one_view": "The order of these events is agreed. The exact date of the first stars is still being measured, and some early galaxies are a puzzle, as a later card explains.",
    "art": "A time strip with five pictures: thin dark gas, a first bright star, a small ragged galaxy, a spiral galaxy, and the Sun with a small Earth, with times in crore years under each.",
-   "context": "This card fills in the long stretch between the first atoms and us."
+   "context": "This card fills in the long stretch between the first atoms and us.",
+   "tier": "opt"
   },
   {
    "concept": "Most of the atoms in your body are hydrogen from the first minutes of the universe",
@@ -196,7 +207,8 @@
    "perspectives": [],
    "one_view": "The age of hydrogen follows directly from the measured history of the universe, and the make-up of the human body is measured. There is no rival account.",
    "art": "A child drinking water from a steel tumbler, with a few of the water's atoms drawn large and a dotted line from one hydrogen atom back across the page to an orange glow.",
-   "context": "This card brings the Big Bang into the child's own body."
+   "context": "This card brings the Big Bang into the child's own body.",
+   "tier": "rec"
   },
   {
    "concept": "Looking far is looking back, and the far universe looks younger: the observation that tested the rival theory",
@@ -211,7 +223,8 @@
    "perspectives": [],
    "one_view": "That the distant universe differs from the nearby one is now seen in many kinds of observation and is agreed. What it meant for the rival theory is the subject of the next card.",
    "art": "A long curved metal trough of a telescope lying on a green Nilgiri hillside, with the Moon above and a faint radio source about to be covered by the Moon's edge.",
-   "context": "This card gives a fourth kind of evidence and shows the part an Indian telescope played."
+   "context": "This card gives a fourth kind of evidence and shows the part an Indian telescope played.",
+   "tier": "opt"
   },
   {
    "concept": "The rival: a Steady State universe with no beginning",
@@ -237,7 +250,8 @@
     }
    ],
    "art": "Two strips one above the other. Top: galaxies spreading apart with small new galaxies appearing in the gaps, the strip looking the same at both ends. Bottom: a strip that starts as a glow and ends in galaxies.",
-   "context": "This card gives the strongest rival to the Big Bang theory fairly, and says why most scientists moved away from it."
+   "context": "This card gives the strongest rival to the Big Bang theory fairly, and says why most scientists moved away from it.",
+   "tier": "rec"
   },
   {
    "concept": "What the theory does not say: the very first moment is beyond its reach",
@@ -259,7 +273,8 @@
     }
    ],
    "art": "A road running back towards a bright horizon, with firm paving for most of its length, then loose gravel, then a signboard that reads 'our equations stop here' before the horizon.",
-   "context": "This card marks the exact place where the Big Bang theory stops, so that 'the beginning' is not claimed as known."
+   "context": "This card marks the exact place where the Big Bang theory stops, so that 'the beginning' is not claimed as known.",
+   "tier": "rec"
   },
   {
    "concept": "Inflation: a proposed burst of very fast growth, and why some of its founders now doubt it",
@@ -285,7 +300,8 @@
     }
    ],
    "art": "A tiny dot on the left blown up by a wide cone into a large smooth sheet with faint ripples, with a stopwatch showing a time far smaller than a second.",
-   "context": "This card presents the leading idea about the earliest time, with its successes, a claim that failed, and its critics."
+   "context": "This card presents the leading idea about the earliest time, with its successes, a claim that failed, and its critics.",
+   "tier": "opt"
   },
   {
    "concept": "Was there a 'before'? Four rival pictures, none tested",
@@ -315,7 +331,8 @@
     }
    ],
    "art": "Four small diagrams side by side: a V shape meeting another V at a rounded bottom (a bounce), a chain of several such shapes (cycles), a bowl with a smooth rounded base (no first moment), and a cluster of bubbles (many universes).",
-   "context": "This card sets out the real rival ideas about what came first, and says that none is confirmed."
+   "context": "This card sets out the real rival ideas about what came first, and says that none is confirmed.",
+   "tier": "opt"
   },
   {
    "concept": "Why is there any matter at all? The missing antimatter",
@@ -337,7 +354,8 @@
     }
    ],
    "art": "A balance with a huge heap of grey balls on one pan and a huge heap of white balls on the other, level except for one extra grey ball, and an arrow from that one ball to a galaxy.",
-   "context": "This card gives a puzzle the Big Bang theory raises and cannot answer."
+   "context": "This card gives a puzzle the Big Bang theory raises and cannot answer.",
+   "tier": "opt"
   },
   {
    "concept": "Measurements that do not fit yet",
@@ -363,7 +381,8 @@
     }
    ],
    "art": "A workbench with a large half-finished jigsaw of the night sky, and four pieces lying beside it that do not quite fit their gaps.",
-   "context": "This card shows the live disagreements, so that the theory is not presented as finished."
+   "context": "This card shows the live disagreements, so that the theory is not presented as finished.",
+   "tier": "opt"
   },
   {
    "concept": "People asked about the origin of the world long before telescopes, and gave very different answers",
@@ -390,7 +409,8 @@
     }
    ],
    "art": "A night scene with a poet under a tree looking up, and in the sky above, in faint outline, a wheel of cycles, an egg, and a question mark.",
-   "context": "This card sets old accounts of origins beside the modern theory, and is careful about what the likenesses mean."
+   "context": "This card sets old accounts of origins beside the modern theory, and is careful about what the likenesses mean.",
+   "tier": "opt"
   }
  ],
  "agreed": [

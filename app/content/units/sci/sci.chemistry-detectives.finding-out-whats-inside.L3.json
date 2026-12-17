@@ -128,7 +128,8 @@
     }
    ],
    "art": "Three ways to separate a mixture side by side: a sieve over a bowl, a magnet over a plate of iron filings and sand, and a paper strip in a tumbler with colour bands.",
-   "context": "This card explains what a mixture is, and why a mixture can be separated again."
+   "context": "This card explains what a mixture is, and why a mixture can be separated again.",
+   "tier": "req"
   },
   {
    "concept": "Why black ink splits into colours",
@@ -151,7 +152,8 @@
     }
    ],
    "art": "A black dot on a wet strip with arrows showing blue, purple and yellow dyes moving up the paper at different speeds.",
-   "context": "This card explains why a black dot turns into other colours on wet paper."
+   "context": "This card explains why a black dot turns into other colours on wet paper.",
+   "tier": "req"
   },
   {
    "concept": "Why some dyes travel further",
@@ -173,7 +175,8 @@
     }
    ],
    "art": "A tall strip with the water line at the top and two bands, one high and one low, with a ruler beside it.",
-   "context": "This card explains why each dye stops at its own height on the strip."
+   "context": "This card explains why each dye stops at its own height on the strip.",
+   "tier": "req"
   },
   {
    "concept": "Some inks do not move in water",
@@ -195,7 +198,8 @@
     }
    ],
    "art": "Two strips side by side: a sketch pen dot spread into colour bands, and a ballpoint dot still a small dark dot.",
-   "context": "This card explains why some pens give no colour bands at all."
+   "context": "This card explains why some pens give no colour bands at all.",
+   "tier": "opt"
   },
   {
    "concept": "Chromatography in labs today",
@@ -217,7 +221,8 @@
     }
    ],
    "art": "A modern lab with a long thin coiled tube in a machine and a screen showing a line with peaks, next to a child's paper strip.",
-   "context": "This card shows how the paper strip idea is used in real labs."
+   "context": "This card shows how the paper strip idea is used in real labs.",
+   "tier": "opt"
   },
   {
    "concept": "Every element has its own flame colour",
@@ -240,7 +245,8 @@
     }
    ],
    "art": "A row of five flames: blue gas flame, yellow-orange with sodium, green with copper, red with strontium and pale lilac with potassium.",
-   "context": "This card explains why salt changes the colour of a flame, and what other colours elements make."
+   "context": "This card explains why salt changes the colour of a flame, and what other colours elements make.",
+   "tier": "rec"
   },
   {
    "concept": "Why heat makes coloured light",
@@ -262,7 +268,8 @@
     }
    ],
    "art": "A sodium atom drawn as a small centre with electrons around it, giving out a yellow-orange ray of light.",
-   "context": "This card looks inside the atom, to see where a flame's colour comes from."
+   "context": "This card looks inside the atom, to see where a flame's colour comes from.",
+   "tier": "rec"
   },
   {
    "concept": "Reading what the Sun is made of",
@@ -284,7 +291,8 @@
     }
    ],
    "art": "A band of rainbow colours with thin dark lines in it, and a matching set of bright yellow lines from a salt flame below.",
-   "context": "This card shows how flame colours let scientists find out what the Sun is made of."
+   "context": "This card shows how flame colours let scientists find out what the Sun is made of.",
+   "tier": "opt"
   },
   {
    "concept": "Is anything perfectly pure?",
@@ -306,7 +314,8 @@
     }
    ],
    "art": "A glass of tap water with a magnifier showing a few tiny dots of other substances among the water.",
-   "context": "This card asks whether anything is ever made of only one substance."
+   "context": "This card asks whether anything is ever made of only one substance.",
+   "tier": "opt"
   }
  ],
  "agreed": [

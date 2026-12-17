@@ -163,7 +163,8 @@
    ],
    "perspectives": [],
    "art": "A girl standing upright with three labelled lines from her eyes, her inner ears and her feet joining at her brain, and a fourth line going down to her leg muscles.",
-   "context": "This card explains why balance is not one sense in one place, but three sources of information that the brain mixes."
+   "context": "This card explains why balance is not one sense in one place, but three sources of information that the brain mixes.",
+   "tier": "req"
   },
   {
    "concept": "What happens when one member of the team is taken away",
@@ -177,7 +178,8 @@
    ],
    "perspectives": [],
    "art": "Four small pictures of a child standing: eyes open on floor, eyes shut on floor, eyes open on blanket, eyes shut on blanket, with the wobble drawn as a bigger and bigger shake.",
-   "context": "This card explains the result of the Balance Team test, where you take one sense away at a time."
+   "context": "This card explains the result of the Balance Team test, where you take one sense away at a time.",
+   "tier": "req"
   },
   {
    "concept": "The head-turn reflex: how your eyes stay on target",
@@ -191,7 +193,8 @@
    ],
    "perspectives": [],
    "art": "A head turning to the left with the eyes turning to the right and a dotted line showing the eyes staying locked on a distant lamp.",
-   "context": "This card explains the result of the Shake the Head or Shake the Page test."
+   "context": "This card explains the result of the Shake the Head or Shake the Page test.",
+   "tier": "req"
   },
   {
    "concept": "Moving rooms and moving trains: when the senses disagree",
@@ -205,7 +208,8 @@
    ],
    "perspectives": [],
    "art": "A toddler standing in a room whose walls are drawn sliding forward, with the toddler leaning backwards and the floor drawn firm and still.",
-   "context": "This card explains the train illusion, and how disagreement between senses can make you feel moved or sick."
+   "context": "This card explains the train illusion, and how disagreement between senses can make you feel moved or sick.",
+   "tier": "opt"
   },
   {
    "concept": "A fingertip that steadies a whole body",
@@ -219,7 +223,8 @@
    ],
    "perspectives": [],
    "art": "A girl on tiptoe in a dark room with one fingertip on a wall, a tiny arrow for the touch and a thick arrow for her weight, labelled much smaller.",
-   "context": "This card explains the Fingertip test and why light touch steadies you."
+   "context": "This card explains the Fingertip test and why light touch steadies you.",
+   "tier": "opt"
   },
   {
    "concept": "Ear crystals that wander",
@@ -233,7 +238,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away of a canal with a few white crystals rolling along it, and a doctor's hands gently tilting a patient's head.",
-   "context": "This card is about what goes wrong when ear crystals leave their pouch."
+   "context": "This card is about what goes wrong when ear crystals leave their pouch.",
+   "tier": "opt"
   },
   {
    "concept": "Warm and cold gates in the skin",
@@ -247,7 +253,8 @@
    ],
    "perspectives": [],
    "art": "Three nerve endings with gates drawn as small doors: one opening for a hot cup and a chilli, one for an ice cube and a mint leaf, one for a mustard seed.",
-   "context": "This card explains how mint and chilli fool the skin, and where warm and cold are sensed."
+   "context": "This card explains how mint and chilli fool the skin, and where warm and cold are sensed.",
+   "tier": "req"
   },
   {
    "concept": "More skin, more warmth",
@@ -261,7 +268,8 @@
    ],
    "perspectives": [],
    "art": "A fingertip and a whole hand dipped in two bowls of the same warm water, with a thermometer showing the same reading and a bigger red bar beside the whole hand.",
-   "context": "This card explains the Warm Hand test, where the same water feels different on a finger and on a whole hand."
+   "context": "This card explains the Warm Hand test, where the same water feels different on a finger and on a whole hand.",
+   "tier": "opt"
   },
   {
    "concept": "Keeping warm and cool: sensing is half of a loop",
@@ -275,7 +283,8 @@
    ],
    "perspectives": [],
    "art": "A circle of four boxes joined by arrows: skin sensors, brain thermostat, sweating or shivering, body temperature, with a child fanning herself in the middle.",
-   "context": "This card explains how the body uses its sense of temperature to keep itself near 37 degrees."
+   "context": "This card explains how the body uses its sense of temperature to keep itself near 37 degrees.",
+   "tier": "req"
   },
   {
    "concept": "Two kinds of pain, and why rubbing helps",
@@ -289,7 +298,8 @@
    ],
    "perspectives": [],
    "art": "A leg with a stubbed toe and two arrows going up it, a fast sharp one arriving at the brain first and a slow thick one arriving later.",
-   "context": "This card explains why a hurt has a sharp part and a throbbing part, and why rubbing helps."
+   "context": "This card explains why a hurt has a sharp part and a throbbing part, and why rubbing helps.",
+   "tier": "rec"
   },
   {
    "concept": "Pain changes with attention and with the situation",
@@ -303,7 +313,8 @@
    ],
    "perspectives": [],
    "art": "A child running in a game with a scraped knee she has not noticed, and a second picture of the same child crying when she looks at the scrape.",
-   "context": "This card explains why the Ice in the Palm test can give different answers when you think about different things."
+   "context": "This card explains why the Ice in the Palm test can give different answers when you think about different things.",
+   "tier": "opt"
   },
   {
    "concept": "Is pain a sense, or something the brain makes?",
@@ -325,7 +336,8 @@
     }
    ],
    "art": "Two pictures side by side: a nerve ending sending a signal up a nerve to a brain, and the same brain with thought bubbles of fear, memory and attention feeding into the pain.",
-   "context": "This card is about a question scientists still argue about: whether pain is a sense like sight, or something the brain builds."
+   "context": "This card is about a question scientists still argue about: whether pain is a sense like sight, or something the brain builds.",
+   "tier": "opt"
   },
   {
    "concept": "Senses that look inward: your own heartbeat",
@@ -339,7 +351,8 @@
    ],
    "perspectives": [],
    "art": "A child sitting quietly with her eyes closed and a hand on her knee, and a glowing heart in her chest with a few small beats drawn around it.",
-   "context": "This card explains the Count Your Own Heartbeat activity and the senses that look inward."
+   "context": "This card explains the Count Your Own Heartbeat activity and the senses that look inward.",
+   "tier": "opt"
   },
   {
    "concept": "Flies steer with tiny clubs",
@@ -353,7 +366,8 @@
    ],
    "perspectives": [],
    "art": "A large crane fly from the side with a circle around one tiny club, and an enlarged picture of the club swinging up and down with a small sideways arrow when the body turns.",
-   "context": "This card is about a balance sense in flies that works like the canals in your ear."
+   "context": "This card is about a balance sense in flies that works like the canals in your ear.",
+   "tier": "rec"
   },
   {
    "concept": "Heat pits, and the same gate tuned differently",
@@ -367,7 +381,8 @@
    ],
    "perspectives": [],
    "art": "A pit viper's head with a small pit between her eye and her nostril, a warm mouse glowing red in front of her, and a dotted cone showing the field of the pit.",
-   "context": "This card is about snakes and bats that sense heat, and how their gates relate to the ones in your own skin."
+   "context": "This card is about snakes and bats that sense heat, and how their gates relate to the ones in your own skin.",
+   "tier": "opt"
   },
   {
    "concept": "Ear stones that keep a diary",
@@ -381,7 +396,8 @@
    ],
    "perspectives": [],
    "art": "A fish drawn with a magnified circle at the back of her head showing an ear stone with growth rings like a cut tree, and a scientist's hand holding a microscope slide.",
-   "context": "This card is about how fish use the same balance idea as you, and how their ear stones record their lives."
+   "context": "This card is about how fish use the same balance idea as you, and how their ear stones record their lives.",
+   "tier": "rec"
   }
  ],
  "agreed": [

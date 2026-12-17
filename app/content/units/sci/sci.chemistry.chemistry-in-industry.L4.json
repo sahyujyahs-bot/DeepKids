@@ -132,7 +132,8 @@
     "LPG is separated from crude oil and natural gas."
    ],
    "perspectives": [],
-   "art": "A chart with five raw materials on the left, a factory in the middle, and a fertiliser sack, a tablet strip, a gas cylinder and a paint tin on the right."
+   "art": "A chart with five raw materials on the left, a factory in the middle, and a fertiliser sack, a tablet strip, a gas cylinder and a paint tin on the right.",
+   "tier": "req"
   },
   {
    "concept": "Fertilisers put nutrients back",
@@ -145,7 +146,8 @@
     "Since 2015, urea sold to farmers in India is coated with neem oil. The coating slows the release of nitrogen in the soil."
    ],
    "perspectives": [],
-   "art": "A paddy field with a cart carrying sacks of harvested grain away, and a farmer adding white grains back to the soil."
+   "art": "A paddy field with a cart carrying sacks of harvested grain away, and a farmer adding white grains back to the soil.",
+   "tier": "req"
   },
   {
    "concept": "Nitrogen from the air to the field",
@@ -158,7 +160,8 @@
     "A flash of lightning joins a little nitrogen with oxygen, and rain carries it to the soil."
    ],
    "perspectives": [],
-   "art": "An arrow path from a blue sky, through a factory with a tall steel vessel, to a sack of white grains, to a field of wheat."
+   "art": "An arrow path from a blue sky, through a factory with a tall steel vessel, to a sack of white grains, to a field of wheat.",
+   "tier": "opt"
   },
   {
    "concept": "Fuels from crude oil",
@@ -171,7 +174,8 @@
     "Petroleum jelly and candle wax are both made from crude oil."
    ],
    "perspectives": [],
-   "art": "A tall refinery tower cut open, with pipes at five heights labelled from top to bottom: LPG, petrol, diesel, wax and bitumen."
+   "art": "A tall refinery tower cut open, with pipes at five heights labelled from top to bottom: LPG, petrol, diesel, wax and bitumen.",
+   "tier": "req"
   },
   {
    "concept": "What burning a fuel makes",
@@ -184,7 +188,8 @@
     "A full home cylinder holds 14.2 kilograms of LPG. Burning all of it makes about 43 kilograms of carbon dioxide."
    ],
    "perspectives": [],
-   "art": "A gas flame with a chain of carbon and hydrogen balls entering from below, oxygen pairs entering from the sides, and carbon dioxide and water molecules leaving at the top."
+   "art": "A gas flame with a chain of carbon and hydrogen balls entering from below, oxygen pairs entering from the sides, and carbon dioxide and water molecules leaving at the top.",
+   "tier": "opt"
   },
   {
    "concept": "Medicines and where they come from",
@@ -197,7 +202,8 @@
     "Chalky antacid tablets are made from limestone, a rock. In the stomach: CaCO3 + 2 HCl → CaCl2 + H2O + CO2. The tablet uses up stomach acid."
    ],
    "perspectives": [],
-   "art": "A piece of tree bark, a dish of blue-green mould and a leafy wormwood plant on the left, with arrows to a strip of tablets on the right."
+   "art": "A piece of tree bark, a dish of blue-green mould and a leafy wormwood plant on the left, with arrows to a strip of tablets on the right.",
+   "tier": "opt"
   },
   {
    "concept": "The dose: why the amount decides",
@@ -210,7 +216,8 @@
     "A little carbon dioxide in the air keeps the Earth warm enough to live on. More makes the Earth too warm."
    ],
    "perspectives": [],
-   "art": "Three glasses of water in a row with one drop, three drops and many drops of colour, labelled too little, right and too much."
+   "art": "Three glasses of water in a row with one drop, three drops and many drops of colour, labelled too little, right and too much.",
+   "tier": "rec"
   },
   {
    "concept": "Paint: pigment, binder, solvent",
@@ -223,7 +230,8 @@
     "The red on a Channapatna toy does not come off on your hands, because lac holds it."
    ],
    "perspectives": [],
-   "art": "A magnified slice of wet paint on a wall, showing coloured grains, a clear sticky binder around them and wavy lines of solvent."
+   "art": "A magnified slice of wet paint on a wall, showing coloured grains, a clear sticky binder around them and wavy lines of solvent.",
+   "tier": "req"
   },
   {
    "concept": "How a paint hardens",
@@ -236,7 +244,8 @@
     "A lime-washed wall often leaves white powder on a sleeve, because lime wash holds its pigment only weakly."
    ],
    "perspectives": [],
-   "art": "Three small panels: water rising as vapour from a painted wall, oxygen pairs arriving at a layer of oil paint, and a melted red stick cooling on a wooden toy."
+   "art": "Three small panels: water rising as vapour from a painted wall, oxygen pairs arriving at a layer of oil paint, and a melted red stick cooling on a wooden toy.",
+   "tier": "opt"
   },
   {
    "concept": "By-products, waste and pollution",
@@ -249,7 +258,8 @@
     "Old paint that is flaking off a wall may hold lead, so it should not be scraped by children."
    ],
    "perspectives": [],
-   "art": "A factory with three outlets drawn in different colours: a truck of sacks, a pipe of by-product going back into the factory, and a chimney with a filter on it."
+   "art": "A factory with three outlets drawn in different colours: a truck of sacks, a pipe of by-product going back into the factory, and a chimney with a filter on it.",
+   "tier": "rec"
   },
   {
    "concept": "Feeding the world without factory fertiliser",
@@ -270,7 +280,8 @@
      "explanation": "Much factory nitrogen is wasted, because crops often take up less than half of what is spread. Bean crops, compost and careful use can replace a large part of it. Wasting less food would lower the need further."
     }
    ],
-   "art": "A balance with a sack of fertiliser on one pan and a heap of compost and a bean plant on the other, with a crowd of people behind."
+   "art": "A balance with a sack of fertiliser on one pan and a heap of compost and a bean plant on the other, with a crowd of people behind.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -89,7 +89,8 @@
    ],
    "perspectives": [],
    "art": "A moong seedling, a methi seedling and a mustard seedling side by side on cotton, each with a tiny scroll of instructions drawn inside their seed.",
-   "context": "This card says where a living thing's shape comes from. It is the idea behind the Three Seeds, One Cotton experiment."
+   "context": "This card says where a living thing's shape comes from. It is the idea behind the Three Seeds, One Cotton experiment.",
+   "tier": "req"
   },
   {
    "concept": "Four letters, in a very long line",
@@ -102,7 +103,8 @@
    ],
    "perspectives": [],
    "art": "A twisted ladder in which each rung is two coloured blocks, labelled A with T and C with G.",
-   "context": "This card says what DNA is made of, and why only four letters are enough."
+   "context": "This card says what DNA is made of, and why only four letters are enough.",
+   "tier": "req"
   },
   {
    "concept": "Genes and proteins",
@@ -116,7 +118,8 @@
    ],
    "perspectives": [],
    "art": "A strip of DNA letters with an arrow to a chain of beads folding into a knot, and that knot holding a red blood cell's oxygen.",
-   "context": "This card says what the instructions in DNA are for: building proteins, the parts that do a body's work."
+   "context": "This card says what the instructions in DNA are for: building proteins, the parts that do a body's work.",
+   "tier": "req"
   },
   {
    "concept": "RNA: the working copy",
@@ -130,7 +133,8 @@
    ],
    "perspectives": [],
    "art": "A cell: in the nucleus, a long DNA ladder with one short stretch being copied onto a single strand of RNA, which then travels out to a small round ribosome that is joining beads into a chain.",
-   "context": "This card explains what RNA does: it carries a copy of one gene from the DNA to where proteins are built."
+   "context": "This card explains what RNA does: it carries a copy of one gene from the DNA to where proteins are built.",
+   "tier": "rec"
   },
   {
    "concept": "Same book, different pages",
@@ -144,7 +148,8 @@
    ],
    "perspectives": [],
    "art": "One open book with the same pages, and three readers: a leaf cell reading the green page, a root cell reading the water page and a flower cell reading the yellow page.",
-   "context": "This card explains how cells with the same DNA can become different parts of one body."
+   "context": "This card explains how cells with the same DNA can become different parts of one body.",
+   "tier": "rec"
   },
   {
    "concept": "Half from each parent",
@@ -158,7 +163,8 @@
    ],
    "perspectives": [],
    "art": "A family tree of three generations, with coloured threads from each grandparent running down and mixing in the child at the bottom.",
-   "context": "This card explains why you look a little like each of your parents."
+   "context": "This card explains why you look a little like each of your parents.",
+   "tier": "opt"
   },
   {
    "concept": "Instructions or surroundings: which shapes a living thing more?",
@@ -180,7 +186,8 @@
     }
    ],
    "art": "A scale balance with a DNA ladder on one side and a sun, a water drop and a bowl of food on the other.",
-   "context": "This card is about a real argument: how much of a living thing comes from their DNA, and how much from where they grow."
+   "context": "This card is about a real argument: how much of a living thing comes from their DNA, and how much from where they grow.",
+   "tier": "opt"
   },
   {
    "concept": "How a cell decides which genes to use",
@@ -203,7 +210,8 @@
     }
    ],
    "art": "A cell with small sensors on their skin catching sunlight, with a switch inside the nucleus turning on a short stretch of DNA.",
-   "context": "This card is about what is still being found out: how a cell chooses which of their genes to use."
+   "context": "This card is about what is still being found out: how a cell chooses which of their genes to use.",
+   "tier": "opt"
   }
  ],
  "agreed": [

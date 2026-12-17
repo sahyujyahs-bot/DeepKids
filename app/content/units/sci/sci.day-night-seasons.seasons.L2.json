@@ -89,7 +89,8 @@
     "Days of the week come in a cycle, and so do the seasons."
    ],
    "perspectives": [],
-   "art": "A circle of three pictures joined by arrows: a hot sun, a raincloud and a foggy morning, going round and round."
+   "art": "A circle of three pictures joined by arrows: a hot sun, a raincloud and a foggy morning, going round and round.",
+   "tier": "req"
   },
   {
    "concept": "India's three big seasons",
@@ -103,7 +104,8 @@
     "Winter: cool mornings, sweaters and blankets, oranges and groundnut chikki."
    ],
    "perspectives": [],
-   "art": "Three panels of the same balcony: bright sun and a dry potted plant, heavy rain and an umbrella, and a misty morning with a shawl on the chair."
+   "art": "Three panels of the same balcony: bright sun and a dry potted plant, heavy rain and an umbrella, and a misty morning with a shawl on the chair.",
+   "tier": "req"
   },
   {
    "concept": "Why summer is the hottest season",
@@ -117,7 +119,8 @@
     "In December, the midday Sun is lower, and your noon shadow is longer."
    ],
    "perspectives": [],
-   "art": "Two pictures of a girl on a terrace at noon: in May with the Sun high above and a tiny shadow, in December with the Sun lower and a longer shadow."
+   "art": "Two pictures of a girl on a terrace at noon: in May with the Sun high above and a tiny shadow, in December with the Sun lower and a longer shadow.",
+   "tier": "req"
   },
   {
    "concept": "The seasons come at different times across India",
@@ -131,7 +134,8 @@
     "In January, Leh in Ladakh can be far below freezing, while Thiruvananthapuram is warm."
    ],
    "perspectives": [],
-   "art": "A map of India with a blue arrow of monsoon clouds starting at Kerala and moving north, a small sun over Delhi, snow over Ladakh and heavy rain over Meghalaya."
+   "art": "A map of India with a blue arrow of monsoon clouds starting at Kerala and moving north, a small sun over Delhi, snow over Ladakh and heavy rain over Meghalaya.",
+   "tier": "rec"
   },
   {
    "concept": "Why a black cloth gets hotter in the sun",
@@ -145,7 +149,8 @@
     "Many people in Kerala wear a white or cream mundu or saree on hot days."
    ],
    "perspectives": [],
-   "art": "Sun rays falling on a black cloth and a white cloth side by side. The rays go into the black cloth, and bounce off the white cloth."
+   "art": "Sun rays falling on a black cloth and a white cloth side by side. The rays go into the black cloth, and bounce off the white cloth.",
+   "tier": "opt"
   },
   {
    "concept": "What changes for people in each season",
@@ -159,7 +164,8 @@
     "In January, the sky over Ahmedabad fills with kites for Uttarayan."
    ],
    "perspectives": [],
-   "art": "Three small scenes: a neer mor stall in summer, a corn seller with a coal fire under an umbrella in the rain, and kites over rooftops in Ahmedabad in January."
+   "art": "Three small scenes: a neer mor stall in summer, a corn seller with a coal fire under an umbrella in the rain, and kites over rooftops in Ahmedabad in January.",
+   "tier": "opt"
   },
   {
    "concept": "What changes for other animals and plants",
@@ -173,7 +179,8 @@
     "Mango trees flower in winter and spring, and the fruit is ready in summer."
    ],
    "perspectives": [],
-   "art": "A male koel, glossy black with red eyes, calling from a branch, a frog croaking with a puffed throat by a puddle, and a peacock dancing in the rain."
+   "art": "A male koel, glossy black with red eyes, calling from a branch, a frog croaking with a puffed throat by a puddle, and a peacock dancing in the rain.",
+   "tier": "opt"
   },
   {
    "concept": "How many seasons does India have?",
@@ -199,7 +206,8 @@
      "explanation": "There are six, about two months each. Spring, summer, the rains, early autumn, the dewy season and the cold season each have their own name."
     }
    ],
-   "art": "Three circles side by side, cut into three, four and six slices, each slice with a tiny picture of its weather."
+   "art": "Three circles side by side, cut into three, four and six slices, each slice with a tiny picture of its weather.",
+   "tier": "opt"
   }
  ],
  "agreed": [

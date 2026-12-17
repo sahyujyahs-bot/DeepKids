@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "How a second is defined is an agreement between countries, written down and used by every laboratory. What the clocks are measuring is a harder question, and it has its own card.",
    "art": "A pendulum clock, a spinning Earth and a small glowing atom side by side, each with a counter under it.",
-   "context": "This card says what a clock is and how exactly a second is counted, before the lesson asks if all clocks agree."
+   "context": "This card says what a clock is and how exactly a second is counted, before the lesson asks if all clocks agree.",
+   "tier": "req"
   },
   {
    "concept": "Felt time stretches and shrinks, and living bodies keep clocks of their own",
@@ -58,7 +59,8 @@
     }
    ],
    "art": "A touch-me-not plant in a dark cupboard with leaves open beside a small sun symbol and leaves folded beside a moon symbol.",
-   "context": "This card separates the time we feel from the time clocks count, and shows that living beings keep clocks inside them."
+   "context": "This card separates the time we feel from the time clocks count, and shows that living beings keep clocks inside them.",
+   "tier": "req"
   },
   {
    "concept": "The time on India's clocks is an agreement, and people argue about it",
@@ -81,7 +83,8 @@
     }
    ],
    "art": "A map of India with a rising Sun at the eastern tip and a dark sky at the western tip, and one clock face over the whole map.",
-   "context": "This card shows that the time on the clock is partly an agreement between people, before the lesson asks if nature has one time for everyone."
+   "context": "This card shows that the time on the clock is partly an agreement between people, before the lesson asks if nature has one time for everyone.",
+   "tier": "opt"
   },
   {
    "concept": "What is time? Science uses the word every day and has no final definition of it",
@@ -116,7 +119,8 @@
     }
    ],
    "art": "A river labelled 'Newton', a row of beads on a string labelled 'Leibniz', and separate sparks labelled 'moments', each with a small clock beside it.",
-   "context": "This card says plainly that nobody has a final definition of time, and gives the main views from India and elsewhere."
+   "context": "This card says plainly that nobody has a final definition of time, and gives the main views from India and elsewhere.",
+   "tier": "opt"
   },
   {
    "concept": "Light travels at the same speed for every watcher, and this one fact tests Newton's idea of time",
@@ -130,7 +134,8 @@
    "perspectives": [],
    "one_view": "That light's speed is the same for every watcher has been measured again and again for more than a century. Why nature is built this way is not known.",
    "art": "A train with a torch on the front, and two people, one on the train and one on the platform, each holding a card showing the same number for the light's speed.",
-   "context": "This card gives the one measured fact about light from which the slowing of clocks follows."
+   "context": "This card gives the one measured fact about light from which the slowing of clocks follows.",
+   "tier": "req"
   },
   {
    "concept": "A clock made of light shows why a moving clock ticks more slowly",
@@ -153,7 +158,8 @@
     }
    ],
    "art": "Squared paper with two light clocks: a still one with a straight path of 4 squares, and a moving one with a slanted path of 5 squares across a sideways shift of 3.",
-   "context": "This card uses a drawing with real measurements to show where the slowing of a moving clock comes from."
+   "context": "This card uses a drawing with real measurements to show where the slowing of a moving clock comes from.",
+   "tier": "req"
   },
   {
    "concept": "At everyday speeds the slowing is far too small to notice, and near light's speed it is huge",
@@ -168,7 +174,8 @@
    "perspectives": [],
    "one_view": "These numbers come from one formula that has matched every measurement. The astronaut figures are worked out from it and are given as 'about'.",
    "art": "A ladder of speeds from a walker to a rocket near the speed of light, with a pair of clocks beside each step showing a growing gap.",
-   "context": "This card gives the size of the effect, from a plane to a spacecraft near light's speed, so the reader sees why it went unnoticed."
+   "context": "This card gives the size of the effect, from a plane to a spacecraft near light's speed, so the reader sees why it went unnoticed.",
+   "tier": "req"
   },
   {
    "concept": "Tiny particles from the sky show that moving clocks really run slow",
@@ -191,7 +198,8 @@
     }
    ],
    "art": "A shower of particles starting high above a mountain, with a few reaching the ground, and a small clock on one particle ticking slowly.",
-   "context": "This card gives the first strong evidence that a moving clock runs slow, using particles that fall on us all the time."
+   "context": "This card gives the first strong evidence that a moving clock runs slow, using particles that fall on us all the time.",
+   "tier": "rec"
   },
   {
    "concept": "The best clocks now show the slowing at the speed of a bicycle",
@@ -206,7 +214,8 @@
    "perspectives": [],
    "one_view": "These measurements have been repeated by separate teams and agree with the formula.",
    "art": "Two identical clock boxes on a laboratory table, one with its atom shown rocking to and fro, and a cyclist passing the window.",
-   "context": "This card shows that moving clocks run slow at everyday speeds too, once clocks are good enough to measure it."
+   "context": "This card shows that moving clocks run slow at everyday speeds too, once clocks are good enough to measure it.",
+   "tier": "rec"
   },
   {
    "concept": "Each watcher finds the other's clock slow, and the twin puzzle shows how that can be",
@@ -228,7 +237,8 @@
     }
    ],
    "art": "Two paths drawn between the same two meeting points: a straight vertical one for the twin at home with ten clock marks, and a bent one out to a star and back with eight clock marks.",
-   "context": "This card deals with the natural objection 'but who is really moving?' and shows how the twin puzzle is resolved."
+   "context": "This card deals with the natural objection 'but who is really moving?' and shows how the twin puzzle is resolved.",
+   "tier": "opt"
   },
   {
    "concept": "Two things that happen 'at the same moment' for you may not for someone moving past",
@@ -242,7 +252,8 @@
    "perspectives": [],
    "one_view": "This follows directly from the measured fact that light's speed is the same for every watcher. It is built into the working of every particle laboratory.",
    "art": "A train carriage with a lamp in the middle and light reaching both doors together, and below it the same carriage seen from the platform with the light reaching the back door first.",
-   "context": "This card shows that 'at the same time' depends on who is measuring, which is harder to accept than slow clocks."
+   "context": "This card shows that 'at the same time' depends on who is measuring, which is harder to accept than slow clocks.",
+   "tier": "opt"
   },
   {
    "concept": "A clock nearer a big mass ticks more slowly than a clock higher up",
@@ -265,7 +276,8 @@
     }
    ],
    "art": "A tall building beside a mountain, with a clock at the bottom and a clock at the top of each, and the top clocks a hair ahead.",
-   "context": "This card gives the second way a clock can be slowed: by sitting closer to a big mass such as the Earth."
+   "context": "This card gives the second way a clock can be slowed: by sitting closer to a big mass such as the Earth.",
+   "tier": "req"
   },
   {
    "concept": "How we know: clocks one millimetre apart in height have been caught disagreeing",
@@ -279,7 +291,8 @@
    "perspectives": [],
    "one_view": "Separate teams, with different kinds of clock, over more than sixty years, have found the same result.",
    "art": "A tower with a beam going up it, a rocket above the Earth, and a tiny cloud of atoms one millimetre tall, each with a pair of clocks.",
-   "context": "This card gives the evidence that height changes the rate of a clock, from a tower in 1959 to a millimetre in 2022."
+   "context": "This card gives the evidence that height changes the rate of a clock, from a tower in 1959 to a millimetre in 2022.",
+   "tier": "rec"
   },
   {
    "concept": "Satellite navigation would fail within a day without both corrections",
@@ -294,7 +307,8 @@
    "perspectives": [],
    "one_view": "The corrections are written into the published design of each navigation system, and the systems work.",
    "art": "A phone on the ground receiving signals from four satellites, with a small label on each satellite clock: minus 7 for speed, plus 45 for height.",
-   "context": "This card shows an everyday use: maps on phones work only because engineers allow for both kinds of clock slowing."
+   "context": "This card shows an everyday use: maps on phones work only because engineers allow for both kinds of clock slowing.",
+   "tier": "req"
   },
   {
    "concept": "Near a black hole, time slows enormously",
@@ -317,7 +331,8 @@
     }
    ],
    "art": "A dark disc with a glowing ring, a small figure hovering near the edge sending evenly spaced flashes, and the flashes arriving far away spread wide apart.",
-   "context": "This card takes the slowing of clocks by mass to its extreme, and gives the evidence from the centre of our galaxy."
+   "context": "This card takes the slowing of clocks by mass to its extreme, and gives the evidence from the centre of our galaxy.",
+   "tier": "opt"
   },
   {
    "concept": "Space and time are joined, and what they are made of is not known",
@@ -347,7 +362,8 @@
     }
    ],
    "art": "A stretched sheet marked with a grid, a heavy ball making a dip in it, and small clocks on the sheet with those in the dip running behind.",
-   "context": "This card joins space and time into one picture, and says honestly that nobody knows what either is made of."
+   "context": "This card joins space and time into one picture, and says honestly that nobody knows what either is made of.",
+   "tier": "opt"
   },
   {
    "concept": "Why does time run only one way? The best answer so far leaves a deeper puzzle",
@@ -374,7 +390,8 @@
     }
    ],
    "art": "A tumbler of steaming rasam cooling in three steps, and beside it a film strip of two bouncing atoms with arrows pointing both ways.",
-   "context": "This card asks why time has a direction, gives the leading explanation, and shows the question it leaves open."
+   "context": "This card asks why time has a direction, gives the leading explanation, and shows the question it leaves open.",
+   "tier": "rec"
   },
   {
    "concept": "Did time have a beginning? Scientists and old traditions give different answers",
@@ -404,7 +421,8 @@
     }
    ],
    "art": "A line of time ending at a bright point on the left with a question mark before it, and below it a wheel with rising and falling halves.",
-   "context": "This card sets out what is and is not known about a beginning of time, with scientific ideas and old Indian views kept apart."
+   "context": "This card sets out what is and is not known about a beginning of time, with scientific ideas and old Indian views kept apart.",
+   "tier": "opt"
   },
   {
    "concept": "Does time really flow, or do past, present and future all exist together?",
@@ -434,7 +452,8 @@
     }
    ],
    "art": "A thick book with every page visible at once, a finger resting on one page, and a small figure inside the book walking from page to page.",
-   "context": "This card presents the debate over whether the passing of time is a feature of the world or of our experience."
+   "context": "This card presents the debate over whether the passing of time is a feature of the world or of our experience.",
+   "tier": "opt"
   },
   {
    "concept": "Travel to the future is real but tiny, and travel to the past is argued over",
@@ -460,7 +479,8 @@
     }
    ],
    "art": "A rocket making a loop and returning to a calendar many years on, and beside it a tunnel joining two points on a bent sheet with a question mark over it.",
-   "context": "This card separates the kind of time travel that is measured fact from the kind that is still only argued about."
+   "context": "This card separates the kind of time travel that is measured fact from the kind that is still only argued about.",
+   "tier": "opt"
   }
  ],
  "agreed": [

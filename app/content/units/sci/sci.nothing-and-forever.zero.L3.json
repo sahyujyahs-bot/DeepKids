@@ -114,7 +114,8 @@
    ],
    "perspectives": [],
    "art": "A farmer in Assam reading an empty rain gauge in a dry field, a speech bubble with 0 mm.",
-   "context": "This card says what zero means as a number. It is the answer to 'how many?' when there are none."
+   "context": "This card says what zero means as a number. It is the answer to 'how many?' when there are none.",
+   "tier": "req"
   },
   {
    "concept": "Zero holds an empty place",
@@ -128,7 +129,8 @@
    ],
    "perspectives": [],
    "art": "Three katoris labelled hundreds, tens and ones, holding 2 beans, no beans and 5 beans, with 205 written below.",
-   "context": "This card explains the second job of zero: holding an empty place in a number like 205."
+   "context": "This card explains the second job of zero: holding an empty place in a number like 205.",
+   "tier": "req"
   },
   {
    "concept": "Why a gap is not enough",
@@ -141,7 +143,8 @@
    ],
    "perspectives": [],
    "art": "A clay tablet with wedge-shaped marks and two small slanted marks in a gap between them.",
-   "context": "People wrote numbers with gaps before zero. This card explains why gaps did not work well."
+   "context": "People wrote numbers with gaps before zero. This card explains why gaps did not work well.",
+   "tier": "opt"
   },
   {
    "concept": "India's gift: zero as a number",
@@ -154,7 +157,8 @@
    ],
    "perspectives": [],
    "art": "A carved stone in a small temple on Gwalior Fort, with the number 270 picked out in gold.",
-   "context": "This card tells where our zero came from, and what India gave the world."
+   "context": "This card tells where our zero came from, and what India gave the world.",
+   "tier": "req"
   },
   {
    "concept": "Brahmagupta's rules for zero",
@@ -169,7 +173,8 @@
    ],
    "perspectives": [],
    "art": "Four steel plates, each empty, with 4 × 0 = 0 written underneath in chalk.",
-   "context": "This card gives the rules Brahmagupta wrote for doing sums with zero, more than 1,300 years ago."
+   "context": "This card gives the rules Brahmagupta wrote for doing sums with zero, more than 1,300 years ago.",
+   "tier": "req"
   },
   {
    "concept": "Why nobody can divide by zero",
@@ -182,7 +187,8 @@
    ],
    "perspectives": [],
    "art": "A heap of 12 rajma beans beside a long row of empty katoris, with the heap not getting smaller.",
-   "context": "Can you share things into groups of zero? This card explains why dividing by zero has no answer."
+   "context": "Can you share things into groups of zero? This card explains why dividing by zero has no answer.",
+   "tier": "rec"
   },
   {
    "concept": "Zero as a starting point",
@@ -195,7 +201,8 @@
    ],
    "perspectives": [],
    "art": "The end of a school ruler next to a pencil, a kitchen scale showing 0 with an empty bowl, and a thermometer in a glass of ice water at 0 °C.",
-   "context": "Zero is also where measuring starts. This card is about the zero mark on rulers, scales and thermometers."
+   "context": "Zero is also where measuring starts. This card is about the zero mark on rulers, scales and thermometers.",
+   "tier": "opt"
   },
   {
    "concept": "Numbers below zero",
@@ -208,7 +215,8 @@
    ],
    "perspectives": [],
    "art": "A tall thermometer reading below zero, beside a snowy mountain village in Ladakh.",
-   "context": "Is zero the smallest number? This card looks at numbers below zero."
+   "context": "Is zero the smallest number? This card looks at numbers below zero.",
+   "tier": "rec"
   },
   {
    "concept": "Is anywhere truly empty?",
@@ -221,7 +229,8 @@
    ],
    "perspectives": [],
    "art": "The black space between two galaxies, with a few tiny dots of atoms drawn in one small cube of it.",
-   "context": "Zero is easy to write. But is any place really empty? This card is about what scientists have found."
+   "context": "Zero is easy to write. But is any place really empty? This card is about what scientists have found.",
+   "tier": "opt"
   },
   {
    "concept": "Do animals understand zero?",
@@ -242,7 +251,8 @@
     }
    ],
    "art": "A honeybee landing on a blank white card next to a card with one black dot.",
-   "context": "People wrote zero only about 1,500 years ago. This card asks whether bees and crows understand 'none' too."
+   "context": "People wrote zero only about 1,500 years ago. This card asks whether bees and crows understand 'none' too.",
+   "tier": "opt"
   },
   {
    "concept": "How zero travelled the world",
@@ -255,7 +265,8 @@
    ],
    "perspectives": [],
    "art": "A map with a dotted line from Bhinmal in India to Baghdad, then across North Africa to Pisa in Italy, with a small 0 travelling along it.",
-   "context": "This card follows zero, and its name, from India across the world."
+   "context": "This card follows zero, and its name, from India across the world.",
+   "tier": "opt"
   }
  ],
  "agreed": [

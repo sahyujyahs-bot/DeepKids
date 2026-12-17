@@ -101,7 +101,8 @@
     "The space between the Earth and the Moon"
    ],
    "perspectives": [],
-   "art": "A room seen from above, with bed, cupboard and mat, and the empty floor between them shaded lightly and labelled 'space'."
+   "art": "A room seen from above, with bed, cupboard and mat, and the empty floor between them shaded lightly and labelled 'space'.",
+   "tier": "req"
   },
   {
    "concept": "Near and far: distance",
@@ -115,7 +116,8 @@
     "The very long way to the Moon"
    ],
    "perspectives": [],
-   "art": "A line from a child's toes to a door, a road to a shop, and a dotted path up to the Moon, each longer than the last."
+   "art": "A line from a child's toes to a door, a road to a shop, and a dotted path up to the Moon, each longer than the last.",
+   "tier": "req"
   },
   {
    "concept": "Where is it? Words for place and direction",
@@ -129,7 +131,8 @@
     "Turn left at the gate, then walk straight to the tulsi plant"
    ],
    "perspectives": [],
-   "art": "A child's room: a tumbler on a shelf, clothes in a cupboard, a fan above the bed and a mat on the floor, each with a small label; arrows for up, down, left and right."
+   "art": "A child's room: a tumbler on a shelf, clothes in a cupboard, a fan above the bed and a mat on the floor, each with a small label; arrows for up, down, left and right.",
+   "tier": "opt"
   },
   {
    "concept": "Why far things look smaller",
@@ -143,7 +146,8 @@
     "The Sun and the Moon looking the same size"
    ],
    "perspectives": [],
-   "art": "Three identical bottles in a row going away from a child's eye, with the paper strips beside them getting shorter."
+   "art": "Three identical bottles in a row going away from a child's eye, with the paper strips beside them getting shorter.",
+   "tier": "rec"
   },
   {
    "concept": "Is space empty?",
@@ -157,7 +161,8 @@
     "Almost empty space between the stars"
    ],
    "perspectives": [],
-   "art": "A sugar cube shape drawn twice: one crowded with dots labelled 'air in your room', one with a single dot labelled 'space between the stars'."
+   "art": "A sugar cube shape drawn twice: one crowded with dots labelled 'air in your room', one with a single dot labelled 'space between the stars'.",
+   "tier": "opt"
   },
   {
    "concept": "Does space go on for ever?",
@@ -184,7 +189,8 @@
      "explanation": "If space had an edge, you could stand there and push a stick out. Either the stick goes on, so there is more space, or something stops it, so there is something beyond. So space has no edge."
     }
    ],
-   "art": "A child standing at a pretend wall at the edge of the stars, pushing a stick through it, with a question mark beyond."
+   "art": "A child standing at a pretend wall at the edge of the stars, pushing a stick through it, with a question mark beyond.",
+   "tier": "opt"
   }
  ],
  "agreed": [

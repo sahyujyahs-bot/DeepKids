@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "This card only says what the words mean. The different views about how and where to harvest come in later cards.",
    "art": "Four small scenes in a row: a bucket under a roof corner, a village pond with sloping land around it, a gravel pit under a roof pipe, and a leafy field in the rain.",
-   "context": "This card says what rainwater harvesting is and names its two forms: storing and sinking."
+   "context": "This card says what rainwater harvesting is and names its two forms: storing and sinking.",
+   "tier": "req"
   },
   {
    "concept": "One millimetre of rain on one square metre is one litre",
@@ -51,7 +52,8 @@
    "perspectives": [],
    "one_view": "This is a measurement and a multiplication, and there is one answer.",
    "art": "A flat square one metre wide with a thin layer of water one millimetre deep pouring into a one-litre bottle, and beside it a roof marked 100 square metres with '1,400 mm' of rain above and '1,40,000 litres' below.",
-   "context": "This card gives the sum for how much rain falls on a roof, with real numbers from three Indian places."
+   "context": "This card gives the sum for how much rain falls on a roof, with real numbers from three Indian places.",
+   "tier": "req"
   },
   {
    "concept": "Most of India's rain falls in a few months, so it must be kept for the rest",
@@ -79,7 +81,8 @@
     }
    ],
    "art": "A calendar strip of twelve months with tall blue rain bars over June to September for most of India, and a second strip for Tamil Nadu with tall bars over October to December.",
-   "context": "This card explains why India needs to store rain: nearly all of it comes in a short season."
+   "context": "This card explains why India needs to store rain: nearly all of it comes in a short season.",
+   "tier": "req"
   },
   {
    "concept": "The same city can flood and run dry, because hard ground makes rain run fast",
@@ -95,7 +98,8 @@
    "perspectives": [],
    "one_view": "Run-off and infiltration are measured on every kind of surface, and scientists agree on them.",
    "art": "The same street in two panels: knee-deep in brown flood water with rain falling, and dry and cracked with people queuing at a water tanker, with the same buildings in both.",
-   "context": "This card explains how one city can have a flood and a water shortage, by showing what hard ground does to rain."
+   "context": "This card explains how one city can have a flood and a water shortage, by showing what hard ground does to rain.",
+   "tier": "rec"
   },
   {
    "concept": "A rooftop system has five parts: roof, gutter, first-flush, filter and tank",
@@ -111,7 +115,8 @@
    "perspectives": [],
    "one_view": "These are the standard parts of a rooftop system, described the same way by engineers everywhere.",
    "art": "A side view of a house with numbered parts: 1 the roof, 2 the gutter, 3 the down-pipe with a side branch marked first-flush, 4 a filter drum with gravel and sand layers, 5 a covered tank with a tap.",
-   "context": "This card names each part of a rooftop rain-catching system and what it does."
+   "context": "This card names each part of a rooftop rain-catching system and what it does.",
+   "tier": "req"
   },
   {
    "concept": "Is rainwater safe to drink? It depends, and scientists disagree on how careful to be",
@@ -143,7 +148,8 @@
     }
    ],
    "art": "A raindrop's journey in three steps: forming clean in a cloud, falling through a smoky city sky, and running over a roof past a pigeon, then into a pot on a stove.",
-   "context": "This card asks if rainwater can be drunk, and gives what is agreed and what is still argued."
+   "context": "This card asks if rainwater can be drunk, and gives what is agreed and what is still argued.",
+   "tier": "opt"
   },
   {
    "concept": "Two choices for caught rain: store it in a tank, or sink it into the ground",
@@ -167,7 +173,8 @@
     }
    ],
    "art": "A house with one pipe splitting two ways: left into a covered tank with a tap and a bucket, right into a gravel-filled pit with arrows spreading down and sideways under the neighbour's house too.",
-   "context": "This card compares the two things that can be done with caught rain, and says where each suits."
+   "context": "This card compares the two things that can be done with caught rain, and says where each suits.",
+   "tier": "req"
   },
   {
    "concept": "Why sinking rain refills wells: the water table rises",
@@ -191,7 +198,8 @@
     }
    ],
    "art": "A cut-away of ground under three houses with a wavy blue line for the water table, a well reaching below it, a recharge pit under one roof with arrows going down, and a dotted higher blue line showing the level after the rains.",
-   "context": "This card explains what the water table is and why rain led into the ground brings water back to wells."
+   "context": "This card explains what the water table is and why rain led into the ground brings water back to wells.",
+   "tier": "req"
   },
   {
    "concept": "Some ground drinks rain quickly and some hardly at all: sand, clay and hard rock",
@@ -207,7 +215,8 @@
    "perspectives": [],
    "one_view": "How fast water passes through sand, clay and rock is measured in laboratories and in the field, and scientists agree on it.",
    "art": "Three magnified circles: round sand grains with wide blue paths between them, flat clay flakes packed tight with almost no blue, and grey rock with one thin blue crack.",
-   "context": "This card explains why rain sinks fast in some places and not in others, which decides where recharge will work."
+   "context": "This card explains why rain sinks fast in some places and not in others, which decides where recharge will work.",
+   "tier": "req"
   },
   {
    "concept": "India pumps more groundwater than any other country, faster than rain puts it back",
@@ -231,7 +240,8 @@
     }
    ],
    "art": "A cut-away showing an old open well gone dry, a deeper borewell beside it reaching a lower blue line, and a still deeper one being drilled, with a small satellite overhead.",
-   "context": "This card gives the size of India's groundwater pumping and why harvesting alone is not enough."
+   "context": "This card gives the size of India's groundwater pumping and why harvesting alone is not enough.",
+   "tier": "req"
   },
   {
    "concept": "Stepwells: stairs that go down to meet the water",
@@ -255,7 +265,8 @@
     }
    ],
    "art": "A cut-away side view of a stepwell with seven levels of pillared halls and a long stairway going down, the water covering the bottom two levels, and a dotted line showing the higher monsoon level.",
-   "context": "This card explains how a stepwell works and credits the queens who built two of the greatest."
+   "context": "This card explains how a stepwell works and credits the queens who built two of the greatest.",
+   "tier": "rec"
   },
   {
    "concept": "Johads: earth walls that brought a river back",
@@ -279,7 +290,8 @@
     }
    ],
    "art": "A crescent-shaped earth wall holding a monsoon pond on a dry hillside, women carrying baskets of earth along its top, and a well in the village below with water near its rim.",
-   "context": "This card tells how villages in Alwar revived johads and a river, and who the knowledge came from."
+   "context": "This card tells how villages in Alwar revived johads and a river, and who the knowledge came from.",
+   "tier": "opt"
   },
   {
    "concept": "Eris and keres: chains of tanks across South India",
@@ -303,7 +315,8 @@
     }
    ],
    "art": "A gentle slope seen from above with three lakes one below another, each held by a curved earth wall, channels joining them, and green paddy fields below each wall.",
-   "context": "This card explains the tank chains of South India, and gives two views on how fairly they were run."
+   "context": "This card explains the tank chains of South India, and gives two views on how fairly they were run.",
+   "tier": "rec"
   },
   {
    "concept": "Desert ways: the kund that catches a storm and the kuin that gathers hidden damp",
@@ -327,7 +340,8 @@
     }
    ],
    "art": "A cut-away of a saucer-shaped plastered ground sloping to a domed, covered underground tank, and beside it a very narrow well going down through sand to a white gypsum layer with drops beading on the well's sides.",
-   "context": "This card explains two desert methods, one for rain and one for hidden moisture, and credits the people who recorded them."
+   "context": "This card explains two desert methods, one for rain and one for hidden moisture, and credits the people who recorded them.",
+   "tier": "opt"
   },
   {
    "concept": "Hill and mountain ways: bamboo pipes, the zabo, and towers of ice",
@@ -351,7 +365,8 @@
     }
    ],
    "art": "Three scenes: split-bamboo channels branching along a slope with drops falling at the roots of vines, a hillside with forest, ponds, a cattle yard and rice terraces in order from top to bottom, and a tall ice cone in a brown mountain valley.",
-   "context": "This card shows how hill and mountain peoples of India catch and slow water, each in a way that fits their land."
+   "context": "This card shows how hill and mountain peoples of India catch and slow water, each in a way that fits their land.",
+   "tier": "opt"
   },
   {
    "concept": "The oldest records: Dholavira's reservoirs, a lake repaired for 800 years, and a rain gauge",
@@ -375,7 +390,8 @@
     }
    ],
    "art": "A plan of a walled Harappan city with a row of large rectangular rock-cut reservoirs along its edge, two small streams with dams leading into them, and a stone bowl rain gauge in the corner.",
-   "context": "This card gives the oldest evidence of rainwater harvesting in India, with the texts and inscriptions that record it."
+   "context": "This card gives the oldest evidence of rainwater harvesting in India, with the texts and inscriptions that record it.",
+   "tier": "opt"
   },
   {
    "concept": "Why were old systems abandoned, and who was kept away from them?",
@@ -403,7 +419,8 @@
     }
    ],
    "art": "A silted, rubbish-strewn old stepwell on the left, and on the right the same stepwell cleaned with people of all kinds sitting on its steps beside clear water.",
-   "context": "This card asks why India's old water systems fell out of use, and tells the truth about who was shut out of them."
+   "context": "This card asks why India's old water systems fell out of use, and tells the truth about who was shut out of them.",
+   "tier": "opt"
   },
   {
    "concept": "Does catching rain upstream take water from people downstream? Small works and big dams",
@@ -435,7 +452,8 @@
     }
    ],
    "art": "A river seen from above flowing from hills to a town, with many small ponds on the upstream streams and one large dam near the town, and question marks on the stretch of river between them.",
-   "context": "This card sets out two real arguments: whether harvesting upstream harms those downstream, and whether small works or big dams serve better."
+   "context": "This card sets out two real arguments: whether harvesting upstream harms those downstream, and whether small works or big dams serve better.",
+   "tier": "opt"
   },
   {
    "concept": "Other living beings harvest rain too: beetles, lizards, elephants, beavers and forests",
@@ -459,7 +477,8 @@
     }
    ],
    "art": "A beetle standing head-down on a dune crest with drops rolling down the back, an elephant digging in a sandy river bed with a small pool forming, and a misty hilltop forest with a stream running out of it.",
-   "context": "This card shows that many other beings catch and store rain, and gives one caution about trees and water."
+   "context": "This card shows that many other beings catch and store rain, and gives one caution about trees and water.",
+   "tier": "opt"
   },
   {
    "concept": "Harvesting today: laws, recharge wells and 'sponge cities'",
@@ -483,7 +502,8 @@
     }
    ],
    "art": "A city street with a rooftop garden, paving blocks with grass in the gaps, a sunken park holding a shallow pool of rainwater, and a ring-lined recharge well beside a building's down-pipe.",
-   "context": "This card shows how rainwater harvesting is being built into modern cities, and where its limits have been found."
+   "context": "This card shows how rainwater harvesting is being built into modern cities, and where its limits have been found.",
+   "tier": "rec"
   }
  ],
  "agreed": [

@@ -131,7 +131,8 @@
     "The sugar in your blood, which stays near one level while meals come and go."
    ],
    "art": "A bottle with a trickle entering at the top and a jet leaving a hole near the bottom, with arrows of equal length for 'in' and 'out' and a dotted level line.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Negative feedback: the bigger the change, the bigger the push back",
@@ -144,7 +145,8 @@
     "A pressure cooker lifts its whistle higher when the steam pushes harder, and lets out more steam."
    ],
    "art": "Two bottles side by side: a low level with a thin leak, and a high level with a strong jet, with a bar showing 'bigger change, bigger push back'.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Why the body uses opposing pairs",
@@ -157,7 +159,8 @@
     "The biceps bends your elbow and the triceps straightens it."
    ],
    "art": "A see-saw with a body outline in the middle, insulin pushing down on one side and glucagon pushing up on the other, and a small ball (the sugar level) resting near the middle.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Blood sugar: who puts it in, who takes it out",
@@ -170,7 +173,8 @@
     "During a long walk, muscles use up glucose and the liver keeps topping it up."
    ],
    "art": "A cutaway body: food entering the gut, glucose in the blood as tiny cubes, the pancreas sending a down-arrow (insulin) and an up-arrow (glucagon) to the liver and cells.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "When the loop breaks: diabetes",
@@ -183,7 +187,8 @@
     "A glucose meter or a sensor measures the sugar, and the person then takes insulin. Together they make the loop."
    ],
    "art": "A girl wearing a small round sensor on her upper arm, checking a phone with a gentle line graph, with a pen of insulin on the table beside a plate of idli.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "What makes you want to breathe",
@@ -196,7 +201,8 @@
     "While you sleep, your brainstem keeps your breathing going without your attention."
    ],
    "art": "A cell sending grey carbon dioxide molecules into a blood vessel, a small sensor in the brainstem, and a nose breathing out the extra carbon dioxide.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Pulse and breathing: speeding up and slowing back down",
@@ -209,7 +215,8 @@
     "A fitter person's pulse comes back to rest sooner."
    ],
    "art": "A line graph of pulse against time: low at rest, a sharp rise during exercise, a steep fall in the first minute and a slow fall back to rest.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Pupils: a fast loop the brain runs without you",
@@ -222,7 +229,8 @@
     "Your pupils widen when you see something that interests you."
    ],
    "art": "Two close-up eyes: a bright-light eye with a tiny pupil, ring muscles drawn around it, and a dark eye with a wide pupil and spoke-like muscles drawn outward.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Delay and overshoot: why corrections swing",
@@ -235,7 +243,8 @@
     "A cyclist who swerves left and right when learning to steer."
    ],
    "art": "A graph of temperature against time, wobbling above and below a target line and slowly settling, beside a hand on a shower tap.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Set points can move: fever, sleep and the clock",
@@ -257,7 +266,8 @@
      "who": "Allostasis (Peter Sterling and Joseph Eyer, 1988)",
      "explanation": "The body changes its set points to match what is coming, such as the day, a meal, a run or an illness. Steady means steady enough for what is needed."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "When a loop pushes the same way: positive feedback",
@@ -270,7 +280,8 @@
     "A nerve cell firing a signal."
    ],
    "art": "A cut on a finger with tiny platelets snowballing into a plug, and a circle of arrows labelled 'more, more, more' ending at a small 'stop' sign.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "The same two pushes outside the body",
@@ -283,7 +294,8 @@
     "Deer and tigers keeping each other's numbers in range, with swings."
    ],
    "art": "Three small panels: a leaf pore with two guard cells, a glowing star with arrows pulling in and pushing out, and a forest with deer and a tiger and a looping arrow between them.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   }
  ],
  "agreed": [

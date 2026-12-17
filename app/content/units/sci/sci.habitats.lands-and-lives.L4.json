@@ -37,7 +37,8 @@
    "perspectives": [],
    "one_view": "Geographers agree on what these landforms are and where they lie in India. Where exactly one ends and the next begins has its own card.",
    "art": "A simple outline map of India with the Himalaya, the northern plains, the Thar Desert, the Deccan plateau and the two coasts shaded in different colours.",
-   "context": "This card names the four kinds of land in the lesson and says honestly that India has more than four."
+   "context": "This card names the four kinds of land in the lesson and says honestly that India has more than four.",
+   "tier": "req"
   },
   {
    "concept": "Three things about a land shape daily life most: its height, its water, and its heat and cold",
@@ -52,7 +53,8 @@
    "perspectives": [],
    "one_view": "Height, rain and temperature are measured every day by weather stations, so there is one honest view of these numbers.",
    "art": "Four tall measuring jars side by side labelled Kochi, Amritsar, Jaisalmer and Leh, filled with water to show each place's yearly rain.",
-   "context": "This card gives the three measurements that explain most of what follows in the lesson."
+   "context": "This card gives the three measurements that explain most of what follows in the lesson.",
+   "tier": "req"
   },
   {
    "concept": "The plains: flat land built by rivers, where the soil is deep",
@@ -68,7 +70,8 @@
    "perspectives": [],
    "one_view": "How rivers build plains can be watched after every flood and measured by drilling into the silt.",
    "art": "A wide river winding across flat green fields, with a cut-away view of the ground showing deep layers of fine brown silt.",
-   "context": "This card says what a plain is and why so many people live and farm on one."
+   "context": "This card says what a plain is and why so many people live and farm on one.",
+   "tier": "req"
   },
   {
    "concept": "Life on the Amritsar plains: wheat, maize, mustard and milk",
@@ -85,7 +88,8 @@
    "perspectives": [],
    "one_view": "What is grown and eaten around Amritsar can be seen in any season. How Punjab's farming changed after the 1960s is argued about, and both sides are given under the challenging ideas.",
    "art": "A winter plate with a yellow maize roti, green mustard saag and a tall steel glass of lassi, with a mustard field in flower and a wheat field behind.",
-   "context": "This card shows one plain closely, so that the link from soil to plate can be followed step by step."
+   "context": "This card shows one plain closely, so that the link from soil to plate can be followed step by step.",
+   "tier": "req"
   },
   {
    "concept": "The desert: land with very little rain, hot or cold",
@@ -101,7 +105,8 @@
    "perspectives": [],
    "one_view": "Rainfall is measured, and geographers agree that both the Thar and Ladakh are deserts by that measure.",
    "art": "A split picture: on the left a hot sand dune with a camel and a khejri tree, on the right a cold bare valley with a yak and snow peaks behind.",
-   "context": "This card says what a desert is and corrects the common idea that a desert must be hot."
+   "context": "This card says what a desert is and corrects the common idea that a desert must be hot.",
+   "tier": "req"
   },
   {
    "concept": "Life in the Thar: every drop of water and every tree is counted",
@@ -117,7 +122,8 @@
    "perspectives": [],
    "one_view": "These ways of living can be seen in Thar villages today, and those who study water credit them as careful engineering.",
    "art": "A Thar courtyard with a round covered kund and its sloping apron, a thick-walled mud house with a small window, and a khejri tree giving shade.",
-   "context": "This card shows how people who live with very little rain have made that land a home."
+   "context": "This card shows how people who live with very little rain have made that land a home.",
+   "tier": "req"
   },
   {
    "concept": "The coast: where the land meets the sea",
@@ -133,7 +139,8 @@
    "perspectives": [],
    "one_view": "The steadier temperatures of the coast, the sea winds and the length of the coast are all measured.",
    "art": "A coast seen from above with a beach, coconut palms, a river mouth lined with mangroves, salt pans and fishing boats on the water.",
-   "context": "This card says what the sea does to the land beside it, both as a help and as a danger."
+   "context": "This card says what the sea does to the land beside it, both as a help and as a danger.",
+   "tier": "req"
   },
   {
    "concept": "Life on the coast: knowing the sea",
@@ -150,7 +157,8 @@
    "perspectives": [],
    "one_view": "These ways of living can be seen along the coast today, and scientists who study the sea often work with fishers because of what fishers know.",
    "art": "A fishing family pulling a log boat up a beach at dawn, with a steep tiled house under coconut palms behind them and fish drying on a rack.",
-   "context": "This card shows how people who live beside the sea have made that land a home."
+   "context": "This card shows how people who live beside the sea have made that land a home.",
+   "tier": "req"
   },
   {
    "concept": "Mountains: the air gets colder as you climb, and the ground is steep",
@@ -166,7 +174,8 @@
    "perspectives": [],
    "one_view": "The fall in temperature with height is measured by every weather balloon and every climber's thermometer.",
    "art": "A mountainside in bands from bottom to top: broad-leaved forest, pine forest, stepped fields with a village, grass, bare rock and snow.",
-   "context": "This card gives the two facts about mountains that shape life there: cold that grows with height, and steep ground."
+   "context": "This card gives the two facts about mountains that shape life there: cold that grows with height, and steep ground.",
+   "tier": "rec"
   },
   {
    "concept": "Life in the mountains: the Himalaya, the Nilgiris and the Khasi hills",
@@ -182,7 +191,8 @@
    "perspectives": [],
    "one_view": "These ways of building and living can be seen today. Engineers who study earthquakes have studied the kath-kuni wall in laboratories and in villages, and many think it stands up well to shaking.",
    "art": "Three small scenes: a wood-and-stone kath-kuni house with a slate roof, a barrel-shaped Toda house with a tiny door, and a bridge of living tree roots over a stream.",
-   "context": "This card shows how people in three different mountain regions have made steep, cold land a home."
+   "context": "This card shows how people in three different mountain regions have made steep, cold land a home.",
+   "tier": "opt"
   },
   {
    "concept": "A roof follows the rain and the snow",
@@ -198,7 +208,8 @@
    "perspectives": [],
    "one_view": "How fast water leaves a slope can be measured at home, and builders in every land work from it.",
    "art": "Three houses side by side under their own weather: a steep tiled roof in heavy rain, a steep slate roof with snow sliding off, and a flat mud roof under a clear sky with firewood stacked on it.",
-   "context": "This card explains the puzzle the lesson opened with, and links it to the roof test you do at home."
+   "context": "This card explains the puzzle the lesson opened with, and links it to the roof test you do at home.",
+   "tier": "opt"
   },
   {
    "concept": "Food follows what grows, and what grows follows soil, water, heat and cold",
@@ -214,7 +225,8 @@
    "perspectives": [],
    "one_view": "What each crop needs is tested on farms and in agricultural colleges, so there is one honest view of this chain.",
    "art": "Four arrows in a row: a cloud and a thermometer, then a growing plant, then a sack of grain, then a cooked dish on a plate.",
-   "context": "This card gives the chain that links any land to the food on its plates."
+   "context": "This card gives the chain that links any land to the food on its plates.",
+   "tier": "rec"
   },
   {
    "concept": "Clothes cover the skin from the Sun, hold body heat in the cold, or let sweat dry",
@@ -230,7 +242,8 @@
    "perspectives": [],
    "one_view": "How cloth holds heat or lets it pass can be measured, and the clothing of each land fits those measurements.",
    "art": "Three people side by side: one in long loose white cotton and a turban under a hot Sun, one in a thick woollen robe in snow, one in a thin cotton wrap on a humid beach.",
-   "context": "This card explains clothes in each land by what a body needs there."
+   "context": "This card explains clothes in each land by what a body needs there.",
+   "tier": "opt"
   },
   {
    "concept": "Festivals follow the land's calendar, and art uses the land's materials",
@@ -246,7 +259,8 @@
    "perspectives": [],
    "one_view": "The dates of these festivals and the seasons they mark are known to the people who keep them. Festivals also carry meanings from history and faith that the land does not explain, and no card here claims otherwise.",
    "art": "A circle showing the months of the year, with small pictures placed on it: a pot boiling over for Pongal in January, wheat for Baisakhi in April, rain for Teej, snake boats for Onam.",
-   "context": "This card shows how a land's seasons and materials appear in its festivals and art."
+   "context": "This card shows how a land's seasons and materials appear in its festivals and art.",
+   "tier": "opt"
   },
   {
    "concept": "The four lands side by side",
@@ -262,7 +276,8 @@
    "perspectives": [],
    "one_view": "The table gathers facts already given, and its purpose is to compare them, so there is no second view to add.",
    "art": "A table with four rows labelled plains, deserts, coasts and mountains and seven columns with small picture headings for trees, animals, houses, clothes, food, festivals and art.",
-   "context": "This card puts the four lands in one table so that the pattern across them can be seen."
+   "context": "This card puts the four lands in one table so that the pattern across them can be seen.",
+   "tier": "rec"
   },
   {
    "concept": "One land holds many ways of living",
@@ -277,7 +292,8 @@
    "perspectives": [],
    "one_view": "That many kinds of work and knowledge exist in each land is plain to anyone who visits, so there is one honest view here.",
    "art": "A desert scene with four small groups: a farmer beside a khejri tree, a herder with camels, two musicians with instruments, and a technician beside rows of solar panels.",
-   "context": "This card guards against a mistake: thinking that everyone in one land is the same."
+   "context": "This card guards against a mistake: thinking that everyone in one land is the same.",
+   "tier": "opt"
   },
   {
    "concept": "Does the land decide how people live?",
@@ -307,7 +323,8 @@
     }
    ],
    "art": "A balance scale with a mountain, a river and a cloud on one pan and a group of people holding tools, seeds and plans on the other.",
-   "context": "This card gives a real debate among geographers, and says which part of the old view has been rejected and why."
+   "context": "This card gives a real debate among geographers, and says which part of the old view has been rejected and why.",
+   "tier": "rec"
   },
   {
    "concept": "'Traditional' food keeps changing: maize, chilli and potato came across the sea",
@@ -322,7 +339,8 @@
    "perspectives": [],
    "one_view": "Where each crop was first grown is known from old plant remains and from written records, so there is one honest view here.",
    "art": "A sailing ship unloading baskets of maize cobs, chillies, potatoes and tomatoes on an Indian shore, with a cook in the foreground holding a maize roti.",
-   "context": "This card pushes against the idea that a land's food has always been the same."
+   "context": "This card pushes against the idea that a land's food has always been the same.",
+   "tier": "opt"
   },
   {
    "concept": "Lands shape each other, people shape lands, and every feature brings a benefit and a difficulty",
@@ -339,7 +357,8 @@
    "perspectives": [],
    "one_view": "How mountains change rainfall is measured by rain gauges on both sides of the hills. Whether a change such as a canal is good is a matter of many views, and the examples give both.",
    "art": "A made-up land seen from above with a mountain range, a river running down to a plain and out to a coast, and a dry patch behind the mountains, with arrows showing rain clouds stopping at the mountains.",
-   "context": "This card prepares you to design a land of your own and to explain what is good and what is hard about each feature."
+   "context": "This card prepares you to design a land of your own and to explain what is good and what is hard about each feature.",
+   "tier": "opt"
   },
   {
    "concept": "Where does a hill become a mountain? The four names are lines that people draw",
@@ -361,7 +380,8 @@
     }
    ],
    "art": "A long side view of land rising smoothly from a flat plain through low hills to a high peak, with three different dotted lines where three different people have written 'mountains start here'.",
-   "context": "This card says honestly that the four kinds of land are useful boxes with no sharp edges."
+   "context": "This card says honestly that the four kinds of land are useful boxes with no sharp edges.",
+   "tier": "opt"
   },
   {
    "concept": "The five landscapes of old Tamil poetry: each land with its own life and its own feeling",
@@ -388,7 +408,8 @@
     }
    ],
    "art": "Five small panels in a row showing a blue-flowered mountain slope, a forest pasture with cattle, a river beside paddy fields, a seashore with a boat, and a dry cracked plain.",
-   "context": "This card gives a view of lands and lives from South India that is many centuries old."
+   "context": "This card gives a view of lands and lives from South India that is many centuries old.",
+   "tier": "opt"
   },
   {
    "concept": "When the land changes, lives change: shrinking ice and a rising sea",
@@ -411,7 +432,8 @@
     }
    ],
    "art": "A Ladakh village in spring with a tall cone of ice beside green barley shoots, and bare brown mountains with a small glacier far above.",
-   "context": "This card shows that lands are changing in our own time, and how people are answering."
+   "context": "This card shows that lands are changing in our own time, and how people are answering.",
+   "tier": "opt"
   }
  ],
  "agreed": [

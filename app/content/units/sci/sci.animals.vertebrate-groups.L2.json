@@ -109,7 +109,8 @@
     "A giraffe and you both have 7 bones in the neck. The giraffe's neck bones are just much longer."
    ],
    "perspectives": [],
-   "art": "A side view of a person's backbone, a curving chain of small bones from the skull to the hips, with soft pads between them."
+   "art": "A side view of a person's backbone, a curving chain of small bones from the skull to the hips, with soft pads between them.",
+   "tier": "req"
   },
   {
    "concept": "Vertebrates and invertebrates",
@@ -122,7 +123,8 @@
     "Invertebrates: an ant, a prawn, a crab, a snail, an earthworm, a butterfly."
    ],
    "perspectives": [],
-   "art": "A crow and a cat on one side with their backbones drawn as dotted lines, and an ant and a prawn on the other side with no backbone."
+   "art": "A crow and a cat on one side with their backbones drawn as dotted lines, and an ant and a prawn on the other side with no backbone.",
+   "tier": "req"
   },
   {
    "concept": "Fish",
@@ -137,7 +139,8 @@
     "A shark, who is a fish too."
    ],
    "perspectives": [],
-   "art": "A silver sardine with labels pointing to the gill flap, the fins, the scales and the tail."
+   "art": "A silver sardine with labels pointing to the gill flap, the fins, the scales and the tail.",
+   "tier": "rec"
   },
   {
    "concept": "Amphibians",
@@ -152,7 +155,8 @@
     "A caecilian, who looks like a big earthworm but has a backbone."
    ],
    "perspectives": [],
-   "art": "A row: frog eggs in jelly, a tadpole, a tadpole with back legs, a young frog with a short tail, and a grown frog."
+   "art": "A row: frog eggs in jelly, a tadpole, a tadpole with back legs, a young frog with a short tail, and a grown frog.",
+   "tier": "opt"
   },
   {
    "concept": "Reptiles",
@@ -167,7 +171,8 @@
     "The mugger crocodile in rivers and lakes."
    ],
    "perspectives": [],
-   "art": "A mother olive ridley turtle digging a nest in the sand of a beach at night."
+   "art": "A mother olive ridley turtle digging a nest in the sand of a beach at night.",
+   "tier": "opt"
   },
   {
    "concept": "Birds",
@@ -182,7 +187,8 @@
     "A peacock, India's national bird."
    ],
    "perspectives": [],
-   "art": "A crow on a window ledge with labels on the feathers, beak, wing and two legs."
+   "art": "A crow on a window ledge with labels on the feathers, beak, wing and two legs.",
+   "tier": "opt"
   },
   {
    "concept": "Mammals",
@@ -197,7 +203,8 @@
     "You."
    ],
    "perspectives": [],
-   "art": "A mother goat feeding her kid, next to a mother holding her baby."
+   "art": "A mother goat feeding her kid, next to a mother holding her baby.",
+   "tier": "rec"
   },
   {
    "concept": "Tricky animals: check more than one clue",
@@ -213,7 +220,8 @@
     "Flying lizard of the Western Ghats: glides on skin flaps, but a reptile."
    ],
    "perspectives": [],
-   "art": "An Indian pangolin walking, with big brown scales, and a baby pangolin riding on her tail."
+   "art": "An Indian pangolin walking, with big brown scales, and a baby pangolin riding on her tail.",
+   "tier": "req"
   },
   {
    "concept": "Are there really five groups?",
@@ -234,7 +242,8 @@
      "explanation": "A group should hold animals who are related to each other. Birds and crocodiles came from the same ancestors, so birds belong inside the reptile family. In the same way, the word 'fish' covers several different families, so it does not name one true group."
     }
    ],
-   "art": "A simple family tree with branches ending in a shark, a sardine, a frog, a lizard, a crocodile, a bird and a cow."
+   "art": "A simple family tree with branches ending in a shark, a sardine, a frog, a lizard, a crocodile, a bird and a cow.",
+   "tier": "opt"
   }
  ],
  "agreed": [

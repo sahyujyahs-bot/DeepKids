@@ -86,7 +86,8 @@
      "explanation": "The Indian scholar of the 500s CE wrote in his Brihat Samhita about cloud kinds and signs of coming rain, from long watching of the sky. He studied the clouds to predict the monsoon."
     }
    ],
-   "art": "A girl walking on a misty hill road in Munnar, with tiny shining drops on her hair and a tea garden fading into the cloud behind her."
+   "art": "A girl walking on a misty hill road in Munnar, with tiny shining drops on her hair and a tea garden fading into the cloud behind her.",
+   "tier": "req"
   },
   {
    "concept": "Tiny drops float, big drops fall",
@@ -109,7 +110,8 @@
      "explanation": "Say that rising air in a cloud carries the drops up and keeps them aloft. They grow till they are too heavy for the updraft and then fall as rain."
     }
    ],
-   "art": "Two drops side by side: a big drop with a long arrow pointing down, and a tiny drop with a very short arrow and a curly arrow of rising air lifting it."
+   "art": "Two drops side by side: a big drop with a long arrow pointing down, and a tiny drop with a very short arrow and a curly arrow of rising air lifting it.",
+   "tier": "req"
   },
   {
    "concept": "Rain falls when tiny drops join",
@@ -132,7 +134,8 @@
      "explanation": "In cold clouds, ice crystals grow at the cost of water drops until they fall and melt as rain. Both ways happen, in different clouds."
     }
    ],
-   "art": "Inside a cloud: tiny drops bumping and joining into bigger and bigger drops, and the biggest one falling out of the bottom of the cloud as rain."
+   "art": "Inside a cloud: tiny drops bumping and joining into bigger and bigger drops, and the biggest one falling out of the bottom of the cloud as rain.",
+   "tier": "rec"
   },
   {
    "concept": "Where a cloud's water comes from",
@@ -155,7 +158,8 @@
      "explanation": "Says the Sun's heat lifts water from seas, rivers and plants into the air, and clouds make it fall again as rain."
     }
    ],
-   "art": "A simple loop: the sun warming the sea, wavy invisible lines rising, a cloud forming high up over hills, and rain falling into a river that flows back to the sea."
+   "art": "A simple loop: the sun warming the sea, wavy invisible lines rising, a cloud forming high up over hills, and rain falling into a river that flows back to the sea.",
+   "tier": "opt"
   },
   {
    "concept": "Why rain clouds look grey",
@@ -178,7 +182,8 @@
      "explanation": "See the same rain cloud from above and it is brilliant white, as the top is lit by the Sun. Grey is how a cloud looks from underneath."
     }
    ],
-   "art": "Two clouds: a thin white one with lots of sunlight passing through, and a tall thick one with a bright white top and a dark grey bottom, raining."
+   "art": "Two clouds: a thin white one with lots of sunlight passing through, and a tall thick one with a bright white top and a dark grey bottom, raining.",
+   "tier": "opt"
   }
  ],
  "agreed": [

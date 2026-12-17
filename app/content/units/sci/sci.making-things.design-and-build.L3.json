@@ -132,7 +132,8 @@
    ],
    "perspectives": [],
    "art": "A steel tumbler with an arrow pointing to its rolled rim, and a pressure cooker with an arrow to its plastic handle.",
-   "context": "This card explains the first step of any design: knowing what the thing is for and what limits it has."
+   "context": "This card explains the first step of any design: knowing what the thing is for and what limits it has.",
+   "tier": "req"
   },
   {
    "concept": "The design cycle: plan, build, test, improve",
@@ -146,7 +147,8 @@
    ],
    "perspectives": [],
    "art": "A circle of four arrows with small pictures: a pencil drawing, hands folding foil, a boat in a bucket, and a pencil changing the drawing.",
-   "context": "This card explains the loop that engineers follow. You follow the same loop in the foil boat test."
+   "context": "This card explains the loop that engineers follow. You follow the same loop in the foil boat test.",
+   "tier": "req"
   },
   {
    "concept": "Why a boat floats",
@@ -160,7 +162,8 @@
    ],
    "perspectives": [],
    "art": "A foil boat in water with a blue arrow pushing up from below and a grey arrow for the weight of the coins pushing down.",
-   "context": "This card explains why the foil boat floats, and why it sinks when water comes over the side. Try the foil boat test first."
+   "context": "This card explains why the foil boat floats, and why it sinks when water comes over the side. Try the foil boat test first.",
+   "tier": "rec"
   },
   {
    "concept": "Change one thing at a time",
@@ -174,7 +177,8 @@
    ],
    "perspectives": [],
    "art": "Two foil boats side by side that look the same except for the height of their walls, with a big '1 change' label between them.",
-   "context": "This card explains why we change only one thing between tests. It is how you know what really helped."
+   "context": "This card explains why we change only one thing between tests. It is how you know what really helped.",
+   "tier": "req"
   },
   {
    "concept": "Choosing materials",
@@ -188,7 +192,8 @@
    ],
    "perspectives": [],
    "art": "A Kerala houseboat on a backwater, with a close-up circle showing planks stitched together with coir rope.",
-   "context": "This card explains how a material is chosen to suit the job, and why the joints matter too."
+   "context": "This card explains how a material is chosen to suit the job, and why the joints matter too.",
+   "tier": "opt"
   },
   {
    "concept": "A failed test is useful",
@@ -202,7 +207,8 @@
    ],
    "perspectives": [],
    "art": "Three sinking foil boats, each with a different label: 'low corner', 'tipped over', 'leaky fold', and arrows to a fix for each.",
-   "context": "This card explains how a failed test helps you improve your design."
+   "context": "This card explains how a failed test helps you improve your design.",
+   "tier": "rec"
   },
   {
    "concept": "Do inventions come from one clever idea or from many tries?",
@@ -229,7 +235,8 @@
     }
    ],
    "art": "A thought bubble with a light bulb on one side, and a stack of crumpled foil boats on the other.",
-   "context": "This card is about a real disagreement: how much an invention comes from a clever idea, and how much from testing."
+   "context": "This card is about a real disagreement: how much an invention comes from a clever idea, and how much from testing.",
+   "tier": "opt"
   }
  ],
  "agreed": [

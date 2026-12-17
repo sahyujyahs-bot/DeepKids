@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "Everyone who uses probability shares this meaning. What a probability really describes is argued over, and that argument has its own card later.",
    "art": "A number line from 0 to 1 with 'never' at 0, 'every time' at 1 and a coin at one half.",
-   "context": "This card says what a probability is, before we find out how to get one."
+   "context": "This card says what a probability is, before we find out how to get one.",
+   "tier": "req"
   },
   {
    "concept": "The first way to get a probability: count outcomes that are equally likely",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "Counting equal outcomes is arithmetic that all mathematicians agree on. The open part is how we know the outcomes are equally likely, which the next card takes up.",
    "art": "A die with its six faces unfolded in a row, the face with 4 dots circled, and '1 out of 6' written under it.",
-   "context": "This card shows how to work out a chance by counting, and what that counting takes for granted."
+   "context": "This card shows how to work out a chance by counting, and what that counting takes for granted.",
+   "tier": "req"
   },
   {
    "concept": "The second way: when you cannot count, toss many times and divide",
@@ -64,7 +66,8 @@
    "perspectives": [],
    "one_view": "Dividing the count by the number of tries is how every laboratory, survey and weather office measures a chance.",
    "art": "A tally sheet with two columns, 'open side up' and 'closed side up', filled in blocks of ten, and the sum 62 ÷ 100 = 0.62.",
-   "context": "This card gives the way to find a chance when the outcomes are not equal: do the experiment and count."
+   "context": "This card gives the way to find a chance when the outcomes are not equal: do the experiment and count.",
+   "tier": "req"
   },
   {
    "concept": "A few tries give a number that jumps about, and many tries give a number that settles",
@@ -79,7 +82,8 @@
    "perspectives": [],
    "one_view": "Jacob Bernoulli proved in a book printed in 1713 that the fraction settles as tries grow. Every long record of tosses since has agreed with him.",
    "art": "A line graph that zigzags widely on the left and flattens near the 0.5 line on the right, with the points 10, 100, 1,000 and 10,000 marked.",
-   "context": "This card shows why one short experiment is not enough, using a real record of 10,000 coin tosses."
+   "context": "This card shows why one short experiment is not enough, using a real record of 10,000 coin tosses.",
+   "tier": "req"
   },
   {
    "concept": "A probability lets you predict a range, and then you check the prediction",
@@ -94,7 +98,8 @@
    "perspectives": [],
    "one_view": "Predicting a range and checking it is the shared practice of everyone who works with chance.",
    "art": "A child's notebook page: 'I predict 24 to 38', then a tally of 50 tosses, then 'I got 33' with a tick.",
-   "context": "This card turns a measured chance into a prediction and shows how to test it."
+   "context": "This card turns a measured chance into a prediction and shows how to test it.",
+   "tier": "rec"
   },
   {
    "concept": "With two dice the sums are not equally likely, so you must count the right things",
@@ -109,7 +114,8 @@
    "perspectives": [],
    "one_view": "The count of 36 ways is arithmetic, and rolling dice many times agrees with it.",
    "art": "A 6 by 6 grid of two-dice results, with the six squares that add up to 7 shaded along a diagonal.",
-   "context": "This card shows that the counting way goes wrong if you count things that are not equally likely."
+   "context": "This card shows that the counting way goes wrong if you count things that are not equally likely.",
+   "tier": "req"
   },
   {
    "concept": "A coin has no memory, so a run of heads does not make tails 'due'",
@@ -124,7 +130,8 @@
    "perspectives": [],
    "one_view": "That separate tosses do not affect each other has been checked in very long records of tosses and wheel spins.",
    "art": "Five coins in a row all showing heads, and a sixth coin in the air with '1 out of 2' beside it.",
-   "context": "This card deals with the feeling that chance must 'even out' soon, and shows why the feeling misleads."
+   "context": "This card deals with the feeling that chance must 'even out' soon, and shows why the feeling misleads.",
+   "tier": "req"
   },
   {
    "concept": "Streaks and clumps are what real chance looks like",
@@ -139,7 +146,8 @@
    "perspectives": [],
    "one_view": "Counting the runs in real and made-up sequences gives the same result every time it is tried.",
    "art": "Two strips of H and T letters, one with long runs labelled 'real tosses' and one switching neatly labelled 'made up'.",
-   "context": "This card shows that streaks are a normal part of chance, and that people are poor at imitating it."
+   "context": "This card shows that streaks are a normal part of chance, and that people are poor at imitating it.",
+   "tier": "rec"
   },
   {
    "concept": "A rare thing becomes likely when there are very many chances for it to happen",
@@ -154,7 +162,8 @@
    "perspectives": [],
    "one_view": "The birthday sum is arithmetic and has been checked against real class lists many times.",
    "art": "A classroom of 23 children with thin lines joining every pair, and two children holding the same birthday date.",
-   "context": "This card explains why coincidences and rare events happen more often than they feel they should."
+   "context": "This card explains why coincidences and rare events happen more often than they feel they should.",
+   "tier": "opt"
   },
   {
    "concept": "Living beings use chance: a bacterium finds food by tumbling at random",
@@ -177,7 +186,8 @@
     }
    ],
    "art": "A zigzag path of a rod-shaped bacterium made of straight runs and sharp turns, drifting towards a cloud of food on the right.",
-   "context": "This card shows chance as a tool that living beings use, with a bacterium as the example."
+   "context": "This card shows chance as a tool that living beings use, with a bacterium as the example.",
+   "tier": "opt"
   },
   {
    "concept": "A tossed coin follows the laws of motion, so its chance comes from what we cannot measure",
@@ -192,7 +202,8 @@
    "perspectives": [],
    "one_view": "That a coin's flight follows the laws of motion, and that a machine can make the result repeat, has been shown by experiment.",
    "art": "A coin-flicking machine with a spring arm, and five coins on the table below all showing heads.",
-   "context": "This card finds the source of a coin's chance: not in the coin, but in what the tosser cannot control or know."
+   "context": "This card finds the source of a coin's chance: not in the coin, but in what the tosser cannot control or know.",
+   "tier": "opt"
   },
   {
    "concept": "If we knew everything, would chance disappear? Thinkers have answered yes and no",
@@ -222,7 +233,8 @@
     }
    ],
    "art": "A huge figure made of stars looking down at a universe drawn as a clockwork of tiny balls, each with an arrow.",
-   "context": "This card asks if chance is only a lack of knowledge, and gives old answers from India, Greece and France."
+   "context": "This card asks if chance is only a lack of knowledge, and gives old answers from India, Greece and France.",
+   "tier": "opt"
   },
   {
    "concept": "Nobody can say when one radioactive atom will break up, though a crowd of them keeps exact time",
@@ -237,7 +249,8 @@
    "perspectives": [],
    "one_view": "That no measurement predicts the moment a single atom breaks up, and that large numbers follow a steady half-life, is agreed. What it means is debated, and the next card gives the views.",
    "art": "A banana with a magnified circle showing many dots, a few of them flashing, and a detector beside it with uneven clicks drawn as ticks on a line.",
-   "context": "This card gives a kind of chance that, so far, nobody has traced to anything hidden."
+   "context": "This card gives a kind of chance that, so far, nobody has traced to anything hidden.",
+   "tier": "opt"
   },
   {
    "concept": "Is the atom's chance real chance? Physicists have argued about this since the 1920s",
@@ -267,7 +280,8 @@
     }
    ],
    "art": "Two scientists facing each other across a table with a single die between them, one pointing at the die and one pointing at a closed box behind it.",
-   "context": "This card gives the main views on quantum chance, which is the best candidate for true randomness."
+   "context": "This card gives the main views on quantum chance, which is the best candidate for true randomness.",
+   "tier": "opt"
   },
   {
    "concept": "Science has no final definition of 'random'",
@@ -290,7 +304,8 @@
     }
    ],
    "art": "A long ribbon of digits of pi curling off a page, with a child holding a magnifying glass over it and finding no pattern.",
-   "context": "This card says plainly that 'random' is a working word without a final definition, and invites the child to question it."
+   "context": "This card says plainly that 'random' is a working word without a final definition, and invites the child to question it.",
+   "tier": "opt"
   },
   {
    "concept": "A probability can mean 'how often' or 'how sure', and statisticians still disagree",
@@ -317,7 +332,8 @@
     }
    ],
    "art": "A hand covering a bottle cap on a table, with a thought bubble over a child showing '0.62?' and a small label on the hand saying 'already landed'.",
-   "context": "This card uses a covered cap to show the two meanings of probability and the debate between them."
+   "context": "This card uses a covered cap to show the two meanings of probability and the debate between them.",
+   "tier": "opt"
   },
   {
    "concept": "India's old texts linked dice, counting and 'in some way it is so'",
@@ -339,7 +355,8 @@
     }
    ],
    "art": "A chariot stopped beside a large tree at night, one figure counting leaves on a branch by moonlight while another waits in the chariot.",
-   "context": "This card brings in how old Indian texts treated dice, estimating and uncertain statements."
+   "context": "This card brings in how old Indian texts treated dice, estimating and uncertain statements.",
+   "tier": "opt"
   },
   {
    "concept": "People use chance on purpose: surveys, fair tests of medicines and sums done with random numbers",
@@ -355,7 +372,8 @@
    "perspectives": [],
    "one_view": "Mathematics proves that random samples and random draws give fair estimates, and people use them daily. Some people cannot be sampled fairly, such as those who will not answer. That is a practical limit, not a different view.",
    "art": "A large crowd drawn as tiny dots, with a scattering of dots coloured in at random and an arrow to a small bar chart.",
-   "context": "This card shows where chance is put to work: in surveys, in medicine and in engineering sums."
+   "context": "This card shows where chance is put to work: in surveys, in medicine and in engineering sums.",
+   "tier": "rec"
   }
  ],
  "agreed": [

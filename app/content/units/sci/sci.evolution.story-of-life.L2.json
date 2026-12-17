@@ -89,7 +89,8 @@
     "Sea water made the powders fizz just like tap water, because the sea is water too."
    ],
    "perspectives": [],
-   "art": "Two pictures side by side: dry grains of two powders sitting apart, and the same powders in water with their tiny pieces spread out and bubbles rising."
+   "art": "Two pictures side by side: dry grains of two powders sitting apart, and the same powders in water with their tiny pieces spread out and bubbles rising.",
+   "tier": "req"
   },
   {
    "concept": "Life began in water",
@@ -103,7 +104,8 @@
     "When people look for life on Mars, they look first for signs of water."
    ],
    "perspectives": [],
-   "art": "A shallow sea long ago, with low dome-shaped mats of tiny cells on the sea floor and a red rocky shore with nothing growing on it."
+   "art": "A shallow sea long ago, with low dome-shaped mats of tiny cells on the sea floor and a red rocky shore with nothing growing on it.",
+   "tier": "req"
   },
   {
    "concept": "Where in the water did life begin?",
@@ -129,7 +131,8 @@
      "explanation": "Life began in lakes inside craters made by rocks from space. The rocks brought chemicals, and the crater floors had hot springs."
     }
    ],
-   "art": "Three small pictures: a dark deep sea floor with a smoking hot spring, a steaming pool on bare land, and a round crater lake."
+   "art": "Three small pictures: a dark deep sea floor with a smoking hot spring, a steaming pool on bare land, and a round crater lake.",
+   "tier": "opt"
   },
   {
    "concept": "The first living beings were tiny cells",
@@ -143,7 +146,8 @@
     "Your body is made of cells too, a huge number of them, each one mostly water."
    ],
    "perspectives": [],
-   "art": "A single hair drawn huge across the page, with a row of about 50 tiny round cells lying along its width."
+   "art": "A single hair drawn huge across the page, with a row of about 50 tiny round cells lying along its width.",
+   "tier": "rec"
   },
   {
    "concept": "The RNA idea: how the first cell may have started",
@@ -165,7 +169,8 @@
      "explanation": "Cycles of chemical reactions came first, using energy from hot springs. Chains like RNA came later, once those reactions were running."
     }
    ],
-   "art": "A soft round bubble of fat in water, with a few wavy chains of coloured beads floating inside."
+   "art": "A soft round bubble of fat in water, with a few wavy chains of coloured beads floating inside.",
+   "tier": "opt"
   },
   {
    "concept": "One became many, very slowly",
@@ -184,7 +189,8 @@
      "explanation": "Hutton, a farmer and doctor, watched soil wash away and rocks slowly form. In 1788 at Siccar Point he showed his friends upright rock layers with flat layers on top, and explained that this needed unimaginable time, with layers laid down, tilted, worn away and covered by new ones. Many people then believed the Earth was only a few thousand years old, and his ideas were attacked until his friend John Playfair explained them in clearer words. Hutton was wrong that there was no beginning, because in 1956 Clair Patterson measured the Earth's age at about 4.5 billion years using meteorites."
     }
    ],
-   "art": "A branching tree drawn from one small dot at the bottom, its branches ending in a fish, a coconut tree, a crow, an ant and a child."
+   "art": "A branching tree drawn from one small dot at the bottom, its branches ending in a fish, a coconut tree, a crow, an ant and a child.",
+   "tier": "opt"
   }
  ],
  "agreed": [

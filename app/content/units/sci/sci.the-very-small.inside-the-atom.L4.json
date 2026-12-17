@@ -46,7 +46,8 @@
     }
    ],
    "art": "Three small pictures: an Indian sage holding a pinch of dust, a Greek thinker pointing at a cut apple, and Dalton's wooden balls on a table.",
-   "context": "This card gives the starting picture, the atom with no parts, which the rest of the lesson takes apart."
+   "context": "This card gives the starting picture, the atom with no parts, which the rest of the lesson takes apart.",
+   "tier": "req"
   },
   {
    "concept": "A rubbed comb picks up paper, which shows that matter holds electric charge",
@@ -60,7 +61,8 @@
    "perspectives": [],
    "one_view": "The two kinds of charge and how they act on each other are measured facts. The open part, what charge is, is said in the card.",
    "art": "A comb held above scraps of paper that are jumping up to it, with small plus and minus signs on comb and paper.",
-   "context": "This card gives the everyday clue that atoms are not plain balls: there is electric charge inside matter."
+   "context": "This card gives the everyday clue that atoms are not plain balls: there is electric charge inside matter.",
+   "tier": "rec"
   },
   {
    "concept": "J. J. Thomson found the electron, a piece far lighter than any atom",
@@ -75,7 +77,8 @@
    "perspectives": [],
    "one_view": "The electron's charge and mass have been measured many times in many ways, so one view is given.",
    "art": "A glass tube with a thin glowing beam curving downward between two plates, and a zoom circle showing tiny dots labelled 'electrons'.",
-   "context": "This card tells how the first part of the atom was found."
+   "context": "This card tells how the first part of the atom was found.",
+   "tier": "req"
   },
   {
    "concept": "Thomson's guess: the electrons sit in a soft ball of positive charge",
@@ -97,7 +100,8 @@
     }
    ],
    "art": "Two drawings side by side: a bun with raisins labelled 'Thomson', and a ball with a ring round it labelled 'Nagaoka'.",
-   "context": "This card gives the first two pictures of the inside of an atom, and shows that a model is a guess to be tested."
+   "context": "This card gives the first two pictures of the inside of an atom, and shows that a model is a guess to be tested.",
+   "tier": "opt"
   },
   {
    "concept": "The test: fire tiny fast particles at a very thin sheet of gold",
@@ -112,7 +116,8 @@
    "perspectives": [],
    "one_view": "This card describes how a test was done, which is a matter of record.",
    "art": "A small box sending a thin stream of dots at a sheet of gold foil, with a curved screen round it and two people watching in a dark room.",
-   "context": "This card explains the gold foil test before giving its result."
+   "context": "This card explains the gold foil test before giving its result.",
+   "tier": "req"
   },
   {
    "concept": "A few particles bounced straight back, so the atom has a tiny, heavy centre",
@@ -126,7 +131,8 @@
    "perspectives": [],
    "one_view": "The result has been repeated with many metals and is the base of all later work on the atom.",
    "art": "Many straight arrows passing through a row of atoms, with one arrow turning sharply back from a small dot at the centre of one atom.",
-   "context": "This card gives the surprise result of the gold foil test and what it showed."
+   "context": "This card gives the surprise result of the gold foil test and what it showed.",
+   "tier": "req"
   },
   {
    "concept": "How small the nucleus is, and how heavy",
@@ -140,7 +146,8 @@
    "perspectives": [],
    "one_view": "The sizes come from many scattering tests since 1911 and are agreed. What the space outside the nucleus is like is the next card's question.",
    "art": "A cricket ground seen from above with one mustard seed on the pitch, labelled 'nucleus', and the whole ground lightly shaded and labelled 'where the electron is'.",
-   "context": "This card gives a scale a child can picture for the size and weight of the nucleus."
+   "context": "This card gives a scale a child can picture for the size and weight of the nucleus.",
+   "tier": "opt"
   },
   {
    "concept": "Is an atom 'mostly empty space'? It depends what you mean by empty",
@@ -162,7 +169,8 @@
     }
    ],
    "art": "A hand resting on a table with a zoom circle showing two fuzzy clouds, one from the hand and one from the table, pressing against each other without mixing.",
-   "context": "This card looks honestly at the common saying that atoms are mostly empty space."
+   "context": "This card looks honestly at the common saying that atoms are mostly empty space.",
+   "tier": "opt"
   },
   {
    "concept": "The nucleus holds protons, and the number of protons names the element",
@@ -176,7 +184,8 @@
    "perspectives": [],
    "one_view": "That the proton number fixes the element is measured for all 118 known elements.",
    "art": "Four nuclei in a row with 1, 6, 8 and 79 red balls, labelled hydrogen, carbon, oxygen and gold.",
-   "context": "This card says what is in the nucleus and why it decides what kind of atom it is."
+   "context": "This card says what is in the nucleus and why it decides what kind of atom it is.",
+   "tier": "req"
   },
   {
    "concept": "Neutrons: the particles with no charge that were missing from the count",
@@ -191,7 +200,8 @@
    "perspectives": [],
    "one_view": "The neutron has been measured directly since 1932 and is used every day in science and industry.",
    "art": "Three carbon nuclei with 6 red balls each and 6, 7 and 8 grey balls, labelled as three isotopes of carbon.",
-   "context": "This card completes the list of the three parts of an atom and explains isotopes."
+   "context": "This card completes the list of the three parts of an atom and explains isotopes.",
+   "tier": "rec"
   },
   {
    "concept": "Protons repel each other, so something stronger must hold the nucleus together",
@@ -205,7 +215,8 @@
    "perspectives": [],
    "one_view": "The strong force is measured in many experiments. Why nature has just these forces is an open question, raised later.",
    "art": "A nucleus with small outward arrows between red protons, and thicker inward arrows binding all the balls together.",
-   "context": "This card answers why a nucleus full of positive charges does not fly apart."
+   "context": "This card answers why a nucleus full of positive charges does not fly apart.",
+   "tier": "opt"
   },
   {
    "concept": "The planet picture had a flaw, and Niels Bohr mended it with fixed energy levels",
@@ -227,7 +238,8 @@
     }
    ],
    "art": "A ladder beside a nucleus with an electron dropping from the third rung to the second and a wavy yellow arrow of light coming out.",
-   "context": "This card explains why the planet drawing could not be right as it stood, and what Bohr changed."
+   "context": "This card explains why the planet drawing could not be right as it stood, and what Bohr changed.",
+   "tier": "opt"
   },
   {
    "concept": "An electron in an atom is better pictured as a cloud than as a ball on a track",
@@ -253,7 +265,8 @@
     }
    ],
    "art": "Two drawings: on the left a nucleus with balls on neat rings, crossed lightly and labelled 'simple model', and on the right a fuzzy shaded cloud round a dot, labelled 'cloud model'.",
-   "context": "This card replaces the planet picture with the cloud picture, and shows that scientists still argue about what the cloud means."
+   "context": "This card replaces the planet picture with the cloud picture, and shows that scientists still argue about what the cloud means.",
+   "tier": "req"
   },
   {
    "concept": "Why atoms take up room: no two electrons in an atom can be in the same state",
@@ -267,7 +280,8 @@
    "perspectives": [],
    "one_view": "The exclusion rule is confirmed by the whole of chemistry and by direct tests. Why nature has this rule is a deeper question that physics describes but does not fully explain.",
    "art": "An atom drawn as a small hall with rows of seats round a stage, the front rows full of electrons and new electrons taking seats farther back.",
-   "context": "This card explains why electrons stack in levels, which is why atoms have size."
+   "context": "This card explains why electrons stack in levels, which is why atoms have size.",
+   "tier": "opt"
   },
   {
    "concept": "The outermost electrons are the part of an atom that meets the world",
@@ -281,7 +295,8 @@
    "perspectives": [],
    "one_view": "That the outer electrons decide how atoms behave with each other is the measured base of chemistry.",
    "art": "Two atoms drawn as clouds just touching at their edges, with their small nuclei far apart in the middles.",
-   "context": "This card shows which part of the atom does the everyday work."
+   "context": "This card shows which part of the atom does the everyday work.",
+   "tier": "req"
   },
   {
    "concept": "Some nuclei are unstable and change on their own: radioactivity",
@@ -296,7 +311,8 @@
    "perspectives": [],
    "one_view": "Radioactivity is measured and well understood in how it behaves. The one open point, why a given nucleus changes at one moment and not another, is raised in the open questions.",
    "art": "A large nucleus throwing out a small cluster of two red and two grey balls, with the nucleus labelled before and after with different names.",
-   "context": "This card says what radioactivity is and who found it, as safe general knowledge."
+   "context": "This card says what radioactivity is and who found it, as safe general knowledge.",
+   "tier": "rec"
   },
   {
    "concept": "Radioactive atoms are used as clocks, medicines and a source of heat, always with care",
@@ -319,7 +335,8 @@
     }
    ],
    "art": "Three small pictures: an old pot with a clock face above it, a hospital scanner, and the yellow-and-black radiation warning sign.",
-   "context": "This card gives the main uses of radioactivity and the one safety rule a child needs."
+   "context": "This card gives the main uses of radioactivity and the one safety rule a child needs.",
+   "tier": "rec"
   },
   {
    "concept": "Protons and neutrons have parts too, called quarks",
@@ -333,7 +350,8 @@
    "perspectives": [],
    "one_view": "Quarks inside protons and neutrons are confirmed by many experiments since 1968. Whether quarks have parts is an open question, given in a later card.",
    "art": "A proton drawn as a soft ball with three small dots inside, two labelled 'up' and one labelled 'down', joined by springy lines.",
-   "context": "This card goes one level deeper than the three parts of the atom."
+   "context": "This card goes one level deeper than the three parts of the atom.",
+   "tier": "opt"
   },
   {
    "concept": "Where an atom's mass comes from, and why nobody can yet say what matter finally is",
@@ -359,7 +377,8 @@
     }
    ],
    "art": "A balance with three tiny quark dots on one pan and a much heavier proton on the other, and a label on the gap: 'the rest is energy'.",
-   "context": "This card shows where the science of matter runs out, and invites the child to wonder what matter is."
+   "context": "This card shows where the science of matter runs out, and invites the child to wonder what matter is.",
+   "tier": "opt"
   },
   {
    "concept": "Every particle has an opposite twin, called antimatter",
@@ -373,7 +392,8 @@
    "perspectives": [],
    "one_view": "Positrons are made and used every day in hospitals and laboratories. Nobody knows why the universe holds so much matter and so little antimatter. It is listed with the open questions.",
    "art": "An electron and a positron drawn as a blue dot and a red dot meeting, with two wavy arrows of light flying off in opposite directions.",
-   "context": "This card adds a strange but well-tested fact about the particles in atoms."
+   "context": "This card adds a strange but well-tested fact about the particles in atoms.",
+   "tier": "opt"
   },
   {
    "concept": "Is there a smallest part? Nobody knows if electrons and quarks are made of anything",
@@ -399,7 +419,8 @@
     }
    ],
    "art": "A set of nested boxes labelled atom, nucleus, proton, quark, with the last box closed and a question mark on its lid.",
-   "context": "This card ends the ladder with the question the whole story raises: does the cutting ever stop?"
+   "context": "This card ends the ladder with the question the whole story raises: does the cutting ever stop?",
+   "tier": "opt"
   }
  ],
  "agreed": [

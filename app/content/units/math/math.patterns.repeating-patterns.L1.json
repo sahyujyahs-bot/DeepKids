@@ -124,7 +124,8 @@
       "🔵"
      ]
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "The part that repeats",
@@ -160,7 +161,8 @@
       "🔵"
      ]
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "How to work out what comes next",
@@ -182,7 +184,8 @@
      "🍃🍃🌼🍃🍃🌼🍃"
     ],
     "answer": "?"
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "The same pattern in different things",
@@ -237,7 +240,8 @@
       "B"
      ]
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "A part can have the same thing twice",
@@ -289,7 +293,8 @@
       "🔵"
      ]
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Finding a wrong piece or a missing piece",
@@ -325,7 +330,8 @@
       "🔵"
      ]
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Patterns in time: day and night, the week, the year",
@@ -351,7 +357,8 @@
       "round": true
      }
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Other living beings make patterns too",
@@ -396,7 +403,8 @@
       "tuk"
      ]
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Can you ever be sure what comes next?",
@@ -426,7 +434,8 @@
      "🔴🔵🔴🔵"
     ],
     "answer": "?"
-   }
+   },
+   "tier": "opt"
   }
  ],
  "agreed": [

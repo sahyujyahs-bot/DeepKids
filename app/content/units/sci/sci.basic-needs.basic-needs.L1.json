@@ -74,7 +74,8 @@
      "explanation": "'Roti, kapda aur makaan': food, clothing, shelter. Many families add health and school to this list."
     }
    ],
-   "art": "A child's open hand with one need drawn on each finger: air, water, food, clothes and a home."
+   "art": "A child's open hand with one need drawn on each finger: air, water, food, clothes and a home.",
+   "tier": "req"
   },
   {
    "concept": "We need air, water and food again and again",
@@ -97,7 +98,8 @@
      "explanation": "Tardigrades, tiny animals, can dry out and live for years with almost no water, until rain comes. So the need for water can be paused, though not forever."
     }
    ],
-   "art": "Three clocks side by side: a breath every few seconds, a tumbler of water a few times a day, a plate of food at breakfast, lunch and dinner."
+   "art": "Three clocks side by side: a breath every few seconds, a tumbler of water a few times a day, a plate of food at breakfast, lunch and dinner.",
+   "tier": "req"
   },
   {
    "concept": "Clothes and a home keep us safe",
@@ -120,7 +122,8 @@
      "explanation": "Birds weave nests, hermit crabs borrow shells, and bees build wax homes. Many animals make or find shelter."
     }
    ],
-   "art": "A house cut open like a doll's house, with arrows showing rain sliding off the roof, wind stopped by a wall, and fresh air coming in at a window."
+   "art": "A house cut open like a doll's house, with arrows showing rain sliding off the roof, wind stopped by a wall, and fresh air coming in at a window.",
+   "tier": "rec"
   },
   {
    "concept": "The rooms of a home and their work",
@@ -138,7 +141,8 @@
      "explanation": "Many families live in a single room. They cook in one corner, sleep on mats in another and wash outside. The work is the same, and the corner does the job of the room."
     }
    ],
-   "art": "A house cut open like a doll's house with four rooms: a kitchen with a pot on the stove, a bedroom with a bed, a bathroom with a bucket and mug, and a living room with a sofa."
+   "art": "A house cut open like a doll's house with four rooms: a kitchen with a pot on the stove, a bedroom with a bed, a bathroom with a bucket and mug, and a living room with a sofa.",
+   "tier": "opt"
   },
   {
    "concept": "Staying safe at home and outside",
@@ -156,7 +160,8 @@
      "explanation": "If anything or anyone makes you feel scared or unsafe, you may say no and tell a grown-up you trust. Being safe is your right, and a good grown-up will listen."
     }
    ],
-   "art": "Two pictures: a kitchen with a child standing back while a grown-up lifts a hot pot, and a child holding a grown-up's hand at a road crossing."
+   "art": "Two pictures: a kitchen with a child standing back while a grown-up lifts a hot pot, and a child holding a grown-up's hand at a road crossing.",
+   "tier": "opt"
   },
   {
    "concept": "A wall makes calm air behind it",
@@ -179,7 +184,8 @@
      "explanation": "Wind tunnel tests show that air swirls into eddies behind a building. Some spots are calm and others have gusts. A windbreak made of trees works better than a solid wall because it slows the air without making swirls."
     }
    ],
-   "art": "A box seen from above, with arrows of wind from a fan curving around both sides of the box, and a still tissue flag inside the open side away from the fan."
+   "art": "A box seen from above, with arrows of wind from a fan curving around both sides of the box, and a still tissue flag inside the open side away from the fan.",
+   "tier": "opt"
   },
   {
    "concept": "Other living beings have needs too",
@@ -202,7 +208,8 @@
      "explanation": "Find that all life needs energy, water and a way to take in materials. Some microbes near deep-sea vents need no sunlight and no oxygen. So needs are shared, yet differ in detail."
     }
    ],
-   "art": "A balcony with a crow drinking from a steel bowl, a line of ants carrying crumbs, a pigeon on a ledge and a tulsi plant in a pot."
+   "art": "A balcony with a crow drinking from a steel bowl, a line of ants carrying crumbs, a pigeon on a ledge and a tulsi plant in a pot.",
+   "tier": "opt"
   }
  ],
  "agreed": [

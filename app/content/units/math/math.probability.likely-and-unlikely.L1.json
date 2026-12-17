@@ -168,7 +168,8 @@
      }
     ],
     "title": "Will I pick red?"
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Look at everything that can come out",
@@ -212,7 +213,8 @@
       "n": 6
      }
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Might means nobody can tell this time",
@@ -247,7 +249,8 @@
      }
     ],
     "title": "One child's ten picks from the mixed cup"
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "One chit can change the answer",
@@ -290,7 +293,8 @@
      }
     ],
     "title": "Add one red chit"
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Might for you, sure for someone else",
@@ -330,7 +334,8 @@
       ]
      }
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Will, might and won't in the sky",
@@ -364,7 +369,8 @@
       "The Moon falls down"
      ]
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Other living beings weigh chances too",
@@ -414,7 +420,8 @@
      }
     ],
     "title": "Dark tokens get a treat. Which jar would you choose?"
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Stretch: likely and unlikely",
@@ -455,7 +462,8 @@
       ]
      }
     ]
-   }
+   },
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -162,7 +162,8 @@
    ],
    "perspectives": [],
    "art": "The round Earth with children standing all round it, in India, Brazil and Antarctica, each with an arrow pointing to the Earth's centre.",
-   "context": "This card explains the main idea of the whole unit: what weight is."
+   "context": "This card explains the main idea of the whole unit: what weight is.",
+   "tier": "req"
   },
   {
    "concept": "Weighing with a forcemeter",
@@ -209,7 +210,8 @@
       "value": 10
      }
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Mass and weight are not the same",
@@ -223,7 +225,8 @@
    ],
    "perspectives": [],
    "art": "Two scale pans balancing: a huge fluffy pile of cotton on one side and a small iron block on the other, both labelled 1 kilogram.",
-   "context": "People often say 'weight' when they mean 'mass'. This card explains the difference."
+   "context": "People often say 'weight' when they mean 'mass'. This card explains the difference.",
+   "tier": "req"
   },
   {
    "concept": "The ground pushes back",
@@ -237,7 +240,8 @@
    ],
    "perspectives": [],
    "art": "Three panels: a hand pressed flat on a wall, a hand sinking into a cushion, a hand going into a bucket of water, with push-back arrows big, medium and small.",
-   "context": "Gravity pulls you down all day. This card explains why you don't sink into the floor."
+   "context": "Gravity pulls you down all day. This card explains why you don't sink into the floor.",
+   "tier": "req"
   },
   {
    "concept": "Three meanings of weight",
@@ -251,7 +255,8 @@
    ],
    "perspectives": [],
    "art": "A child shown three times: on a scale on the floor (pull arrow and push arrow equal), floating in a pool (pull arrow, water push arrow), falling off a diving board (only the pull arrow).",
-   "context": "Your weight can seem to change, even when gravity stays the same. This card explains three meanings of the word weight."
+   "context": "Your weight can seem to change, even when gravity stays the same. This card explains three meanings of the word weight.",
+   "tier": "opt"
   },
   {
    "concept": "Lighter in water",
@@ -294,7 +299,8 @@
       "emoji": "🪣"
      }
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Heavier and lighter in a lift",
@@ -353,7 +359,8 @@
       "value": 10
      }
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Falling makes you weightless",
@@ -367,7 +374,8 @@
    ],
    "perspectives": [],
    "art": "A leaky bottle held still with three jets of water squirting out, and the same bottle falling with no water coming out.",
-   "context": "What happens to weight when you fall? This card explains why falling things feel weightless."
+   "context": "What happens to weight when you fall? This card explains why falling things feel weightless.",
+   "tier": "req"
   },
   {
    "concept": "Astronauts float, but gravity is still there",
@@ -380,7 +388,8 @@
    ],
    "perspectives": [],
    "art": "Inside the space station, an astronaut running on a treadmill held down by stretchy cords on her shoulders, a window showing the Earth below.",
-   "context": "Many people think there is no gravity in space. This card explains why astronauts really float."
+   "context": "Many people think there is no gravity in space. This card explains why astronauts really float.",
+   "tier": "req"
   },
   {
    "concept": "Your weight on other worlds",
@@ -428,7 +437,8 @@
       "emoji": "☀️"
      }
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Gravity is a tiny bit different all over the Earth",
@@ -442,7 +452,8 @@
    ],
    "perspectives": [],
    "art": "A slightly squashed Earth, bulging at the equator, with a child weighing a little less at the equator and a little more at the pole.",
-   "context": "Is your weight the same in every place on Earth? This card is about the tiny differences, and the scientists who measure them."
+   "context": "Is your weight the same in every place on Earth? This card is about the tiny differences, and the scientists who measure them.",
+   "tier": "opt"
   },
   {
    "concept": "Mass is a form of energy",
@@ -456,7 +467,8 @@
    ],
    "perspectives": [],
    "art": "A zoom into a child's hand: skin, an atom, its centre, and three glowing quarks zooming inside, labelled 'most of your mass is this energy'.",
-   "context": "This card goes deep, to what mass really is. It explains Einstein's famous discovery that mass is a kind of energy."
+   "context": "This card goes deep, to what mass really is. It explains Einstein's famous discovery that mass is a kind of energy.",
+   "tier": "opt"
   },
   {
    "concept": "Why gravity pulls a heavy thing harder",
@@ -477,7 +489,8 @@
     }
    ],
    "art": "A child pushing a full trolley, and the same trolley hanging from a giant forcemeter, with a question mark joining them.",
-   "context": "This card is about a deep puzzle. Mass makes things heavy, and mass makes things hard to push. Why are these always exactly the same?"
+   "context": "This card is about a deep puzzle. Mass makes things heavy, and mass makes things hard to push. Why are these always exactly the same?",
+   "tier": "opt"
   },
   {
    "concept": "What is gravity, really?",
@@ -502,7 +515,8 @@
     }
    ],
    "art": "A stretched bedsheet held by four children, a heavy ball making a deep dip, marbles curving towards it.",
-   "context": "Weight is the pull of gravity. This card asks a harder question: what is gravity itself? Scientists still argue about it."
+   "context": "Weight is the pull of gravity. This card asks a harder question: what is gravity itself? Scientists still argue about it.",
+   "tier": "opt"
   },
   {
    "concept": "What gives things mass?",
@@ -527,7 +541,8 @@
     }
    ],
    "art": "A crowded room where one person glides through easily and another is slowed by everyone gathering round them, labelled 'the Higgs field idea'.",
-   "context": "Weight comes from mass. This card asks where mass itself comes from, which scientists have only partly worked out."
+   "context": "Weight comes from mass. This card asks where mass itself comes from, which scientists have only partly worked out.",
+   "tier": "opt"
   },
   {
    "concept": "Living things are built for weight",
@@ -548,7 +563,8 @@
     }
    ],
    "art": "A sideways seedling whose root has bent to grow down, and a zoom into a root-tip cell with tiny grains settled at the bottom.",
-   "context": "Living things grew up with gravity. This card looks at how bones and plants use weight, and what scientists still do not know."
+   "context": "Living things grew up with gravity. This card looks at how bones and plants use weight, and what scientists still do not know.",
+   "tier": "opt"
   },
   {
    "concept": "Old ideas about heaviness",
@@ -581,7 +597,8 @@
     }
    ],
    "art": "A row of thinkers from different times and places, Kanada, Aristotle, Brahmagupta, al-Khazini and Newton, each holding a falling stone.",
-   "context": "This card is about the long history of ideas about heaviness, in India, Greece, Persia and England."
+   "context": "This card is about the long history of ideas about heaviness, in India, Greece, Persia and England.",
+   "tier": "opt"
   }
  ],
  "agreed": [

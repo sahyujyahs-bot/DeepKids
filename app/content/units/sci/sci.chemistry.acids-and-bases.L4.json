@@ -126,7 +126,8 @@
     "Soapy water has a pH of about 9 or 10. It holds very few hydrogen ions and many hydroxide ions."
    ],
    "perspectives": [],
-   "art": "Three zoomed-in glasses: lemon juice with many red dots, water with a few red dots and a few blue dots in equal numbers, and soapy water with mostly blue dots."
+   "art": "Three zoomed-in glasses: lemon juice with many red dots, water with a few red dots and a few blue dots in equal numbers, and soapy water with mostly blue dots.",
+   "tier": "req"
   },
   {
    "concept": "Each pH step is ten times",
@@ -140,7 +141,8 @@
     "pH 4 holds 1,000 times as many hydrogen ions as pH 7, because it is three steps lower."
    ],
    "perspectives": [],
-   "art": "A ladder with rungs numbered 2 to 7 and a pile of dots beside each rung, each pile ten times bigger than the one above it."
+   "art": "A ladder with rungs numbered 2 to 7 and a pile of dots beside each rung, each pile ten times bigger than the one above it.",
+   "tier": "req"
   },
   {
    "concept": "Indicators: dyes that show hydrogen ions",
@@ -154,7 +156,8 @@
     "Butterfly pea flower tea is blue, turns purple in lemon juice and turns green in soapy water."
    ],
    "perspectives": [],
-   "art": "A dye particle drawn in two shapes with a hydrogen ion attached to one, and two glasses beside them in different colours."
+   "art": "A dye particle drawn in two shapes with a hydrogen ion attached to one, and two glasses beside them in different colours.",
+   "tier": "req"
   },
   {
    "concept": "pH paper and pH meters",
@@ -168,7 +171,8 @@
     "Cabbage water can tell pink from purple from green, but it cannot tell pH 4 from pH 5."
    ],
    "perspectives": [],
-   "art": "A pH strip dipped in a glass beside its colour chart, and a pH meter with a thin glass probe in a second glass."
+   "art": "A pH strip dipped in a glass beside its colour chart, and a pH meter with a thin glass probe in a second glass.",
+   "tier": "opt"
   },
   {
    "concept": "Stomach acid: an acid made on purpose",
@@ -182,7 +186,8 @@
     "The sight and smell of food can start the stomach making acid, a few minutes before the first bite."
    ],
    "perspectives": [],
-   "art": "A cut-open stomach with a plate of dal and rice approaching, pump cells in the wall pushing hydrogen ions in, and pepsin scissors cutting a protein chain."
+   "art": "A cut-open stomach with a plate of dal and rice approaching, pump cells in the wall pushing hydrogen ions in, and pepsin scissors cutting a protein chain.",
+   "tier": "req"
   },
   {
    "concept": "Why the stomach does not burn itself",
@@ -196,7 +201,8 @@
     "The mucus coat is a thin gel layer, less than a millimetre thick."
    ],
    "perspectives": [],
-   "art": "A slice of stomach wall: acid at the top at pH 2, a mucus layer with bubbles of bicarbonate in the middle, and the wall at the bottom at pH 7."
+   "art": "A slice of stomach wall: acid at the top at pH 2, a mucus layer with bubbles of bicarbonate in the middle, and the wall at the bottom at pH 7.",
+   "tier": "rec"
   },
   {
    "concept": "Heartburn and antacids",
@@ -210,7 +216,8 @@
     "Lying down straight after a big meal makes it easier for acid to splash up."
    ],
    "perspectives": [],
-   "art": "A stomach with its top door slightly open and a few drops of acid rising into the food pipe, and a white tablet dissolving in the acid below."
+   "art": "A stomach with its top door slightly open and a few drops of acid rising into the food pipe, and a white tablet dissolving in the acid below.",
+   "tier": "opt"
   },
   {
    "concept": "Different places, different pH",
@@ -224,7 +231,8 @@
     "The pancreas releases bicarbonate into the first part of the small intestine. It is the body's own antacid."
    ],
    "perspectives": [],
-   "art": "A body outline with labelled rooms: mouth near 7, stomach near 2, small intestine near 7 to 8, blood 7.4 and skin near 5, each with a colour."
+   "art": "A body outline with labelled rooms: mouth near 7, stomach near 2, small intestine near 7 to 8, blood 7.4 and skin near 5, each with a colour.",
+   "tier": "opt"
   },
   {
    "concept": "A bacterium with an antacid of her own",
@@ -238,7 +246,8 @@
     "Picrophilus, a microbe from hot volcanic soil in Japan, grows best at a pH of about 0.7."
    ],
    "perspectives": [],
-   "art": "A spiral-shaped bacterium inside a layer of mucus with a small bubble of ammonia around her and the acid kept outside."
+   "art": "A spiral-shaped bacterium inside a layer of mucus with a small bubble of ammonia around her and the acid kept outside.",
+   "tier": "opt"
   },
   {
    "concept": "Why is human stomach acid so strong?",
@@ -261,7 +270,8 @@
      "explanation": "The acid may be more about digesting protein and protecting against the many microbes on all food, and not about eating old meat."
     }
    ],
-   "art": "A vulture beside a human at a table, each with a drawing of a very acidic stomach, and a question mark between them."
+   "art": "A vulture beside a human at a table, each with a drawing of a very acidic stomach, and a question mark between them.",
+   "tier": "opt"
   },
   {
    "concept": "Hydrogen ions power every living cell",
@@ -275,7 +285,8 @@
     "Plants use a hydrogen ion difference in their leaves to turn sunlight into stored energy."
    ],
    "perspectives": [],
-   "art": "A tiny cell with a mitochondrion, a wall with many red dots on one side, and a small water wheel turning as dots pour through it."
+   "art": "A tiny cell with a mitochondrion, a wall with many red dots on one side, and a small water wheel turning as dots pour through it.",
+   "tier": "rec"
   },
   {
    "concept": "Soil and dye vats",
@@ -289,7 +300,8 @@
     "A dyer adds lime to an indigo vat when its pH has fallen."
    ],
    "perspectives": [],
-   "art": "A tea garden on a hill with a pH ruler stuck into the soil, a blue hydrangea beside a pink one, and an indigo vat with a lime bag next to it."
+   "art": "A tea garden on a hill with a pH ruler stuck into the soil, a blue hydrangea beside a pink one, and an indigo vat with a lime bag next to it.",
+   "tier": "opt"
   }
  ],
  "agreed": [

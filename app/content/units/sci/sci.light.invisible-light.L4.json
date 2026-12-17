@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "That light has a wavelength, and what the wavelengths of the colours are, has been measured since Thomas Young's experiments in the early 1800s. What light finally is has more than one view, given in a later card.",
    "art": "A wavy line with two crests marked and an arrow between them labelled 'wavelength', and below it a short tight violet wave beside a longer red wave.",
-   "context": "This card explains wavelength, the one measure that tells all the kinds of light apart."
+   "context": "This card explains wavelength, the one measure that tells all the kinds of light apart.",
+   "tier": "req"
   },
   {
    "concept": "The electromagnetic spectrum is one thing, cut into parts by us",
@@ -58,7 +59,8 @@
     }
    ],
    "art": "A long horizontal strip with waves that start long and loose on the left and become short and tight on the right, with seven labels and a thin rainbow sliver in the middle.",
-   "context": "This card lays out the whole spectrum in order and shows that its seven names are labels on one continuous thing."
+   "context": "This card lays out the whole spectrum in order and shows that its seven names are labels on one continuous thing.",
+   "tier": "req"
   },
   {
    "concept": "The shorter the wavelength, the more energy each packet of light carries",
@@ -80,7 +82,8 @@
     }
    ],
    "art": "Three rows of small parcels arriving at a wall: large loose waves carrying tiny parcels (radio), medium waves carrying medium parcels (visible), tight waves carrying large parcels (X-ray).",
-   "context": "This card gives the rule that decides which kinds of light can harm living cells: shorter waves carry more energy in each packet."
+   "context": "This card gives the rule that decides which kinds of light can harm living cells: shorter waves carry more energy in each packet.",
+   "tier": "req"
   },
   {
    "concept": "Infrared is light just longer than red, and it carries heat to your skin",
@@ -103,7 +106,8 @@
     }
    ],
    "art": "A prism spreading sunlight into a rainbow on a table, with a row of thermometers in the colours and one more just beyond the red end showing the highest reading.",
-   "context": "This card tells how infrared was found beyond the red end of the rainbow, and what it does."
+   "context": "This card tells how infrared was found beyond the red end of the rainbow, and what it does.",
+   "tier": "req"
   },
   {
    "concept": "Every thing glows, and the temperature decides the wavelength",
@@ -126,7 +130,8 @@
     }
    ],
    "art": "A child, a cat and a hot cup of tea shown as a thermal camera would show them, in bright yellow and orange against a cool blue room.",
-   "context": "This card shows that all things give off light, mostly infrared, and that hotter things glow at shorter wavelengths."
+   "context": "This card shows that all things give off light, mostly infrared, and that hotter things glow at shorter wavelengths.",
+   "tier": "rec"
   },
   {
    "concept": "Ultraviolet is light just shorter than violet, and it can change molecules",
@@ -141,7 +146,8 @@
    "perspectives": [],
    "one_view": "The discovery of ultraviolet and its effects on skin are well measured and agreed. How to stay safe is in the next card.",
    "art": "A prism's rainbow on a table with a strip of light-sensitive paper along it, darkest in the unlit space just past the violet end.",
-   "context": "This card tells how ultraviolet was found beyond the violet end of the rainbow, and why it both helps and harms skin."
+   "context": "This card tells how ultraviolet was found beyond the violet end of the rainbow, and why it both helps and harms skin.",
+   "tier": "req"
   },
   {
    "concept": "Staying safe from ultraviolet: shade, cloth, a hat, sunscreen, and never looking at the Sun",
@@ -156,7 +162,8 @@
    "perspectives": [],
    "one_view": "Doctors and the World Health Organization agree on these safety steps. How much sun is best for making vitamin D varies with skin, place and season, and doctors advise on it person by person.",
    "art": "A child in a full-sleeved cotton shirt and wide hat under a neem tree at midday, with a bottle of sunscreen and sunglasses beside them, and a crossed-out picture of an eye looking at the Sun.",
-   "context": "This card gives the plain safety rules for ultraviolet light and for the Sun."
+   "context": "This card gives the plain safety rules for ultraviolet light and for the Sun.",
+   "tier": "opt"
   },
   {
    "concept": "The ozone layer high in the air stops most of the Sun's harmful ultraviolet",
@@ -170,7 +177,8 @@
    "perspectives": [],
    "one_view": "The damage to the ozone layer, its cause and its slow recovery have been measured from the ground and from satellites, and scientists agree on them.",
    "art": "The Earth's edge seen from the side with a thin blue-tinted layer high above the clouds, strong violet arrows from the Sun stopping in the layer and a few thin arrows reaching the ground.",
-   "context": "This card explains what shields living things from most ultraviolet, and tells how people nearly damaged that shield and then acted."
+   "context": "This card explains what shields living things from most ultraviolet, and tells how people nearly damaged that shield and then acted.",
+   "tier": "rec"
   },
   {
    "concept": "Many other beings see ultraviolet, so a flower looks different to a bee",
@@ -193,7 +201,8 @@
     }
    ],
    "art": "The same yellow flower drawn twice side by side: plain yellow as a child sees it, and with a bold dark centre and guide lines as a bee's ultraviolet-seeing eye would find the flower.",
-   "context": "This card shows that the edge of 'visible' is different for different animals, and asks whose view of a flower is the true one."
+   "context": "This card shows that the edge of 'visible' is different for different animals, and asks whose view of a flower is the true one.",
+   "tier": "opt"
   },
   {
    "concept": "X-rays pass through skin and muscle and are stopped by bone",
@@ -216,7 +225,8 @@
     }
    ],
    "art": "An X-ray shadow picture of a hand with pale finger bones and a dark ring on one finger, beside a diagram of rays passing through skin and being stopped by bone.",
-   "context": "This card tells how X-rays were found and why they make a shadow picture of bones."
+   "context": "This card tells how X-rays were found and why they make a shadow picture of bones.",
+   "tier": "req"
   },
   {
    "concept": "X-ray safety: a small dose, only when needed, and never at home",
@@ -231,7 +241,8 @@
    "perspectives": [],
    "one_view": "Doctors and radiation safety bodies agree that medical X-rays are low in risk and should be used only when they help. They still study the effects of very low doses.",
    "art": "A hospital X-ray room with a child standing at the machine wearing a heavy apron, and the radiographer behind a protective screen with a window.",
-   "context": "This card says plainly why X-rays can harm cells and how hospitals keep people safe."
+   "context": "This card says plainly why X-rays can harm cells and how hospitals keep people safe.",
+   "tier": "rec"
   },
   {
    "concept": "X-rays show the shapes of molecules and the hottest places in space",
@@ -246,7 +257,8 @@
    "perspectives": [],
    "one_view": "These methods and results are well tested and are used in thousands of laboratories.",
    "art": "A beam passing through a small crystal and making a pattern of spots on a screen, beside a satellite above the Earth looking at a glowing cloud of hot gas.",
-   "context": "This card gives two uses of X-rays beyond medicine: finding the shapes of molecules and studying space, both with Indian work in them."
+   "context": "This card gives two uses of X-rays beyond medicine: finding the shapes of molecules and studying space, both with Indian work in them.",
+   "tier": "opt"
   },
   {
    "concept": "Gamma rays have the shortest wavelengths and come from the nucleus of the atom",
@@ -260,7 +272,8 @@
    "perspectives": [],
    "one_view": "The nature and uses of gamma rays are measured and agreed. The border between a hard X-ray and a gamma ray is set by where the ray comes from, which is a human choice of label.",
    "art": "An atom's nucleus giving off a very tight wavy ray, and beside it a hospital machine sending narrow beams from several angles to meet at one small point.",
-   "context": "This card completes the short end of the spectrum with gamma rays and their use in hospitals."
+   "context": "This card completes the short end of the spectrum with gamma rays and their use in hospitals.",
+   "tier": "opt"
   },
   {
    "concept": "Microwaves are waves from a millimetre to about a foot long, used for cooking and for phones",
@@ -275,7 +288,8 @@
    "perspectives": [],
    "one_view": "How microwaves heat food and why the door mesh contains them are understood and agreed. Whether weak microwaves from phones affect health is a separate question, given in a later card.",
    "art": "A microwave oven seen from the front with long wavy lines bouncing inside, short light rays passing out through the door's dotted mesh, and the long waves stopped by it.",
-   "context": "This card explains microwaves, including why you can see into a microwave oven but the waves cannot get out."
+   "context": "This card explains microwaves, including why you can see into a microwave oven but the waves cannot get out.",
+   "tier": "opt"
   },
   {
    "concept": "Radio waves are the longest light, and Jagadish Chandra Bose was among the first to master them",
@@ -298,7 +312,8 @@
     }
    ],
    "art": "A man in 1890s Kolkata beside a small spark apparatus on a table, wavy lines passing through a brick wall to ring a bell in the next room.",
-   "context": "This card describes radio waves and gives a careful account of who first made and used them, including J. C. Bose."
+   "context": "This card describes radio waves and gives a careful account of who first made and used them, including J. C. Bose.",
+   "tier": "req"
   },
   {
    "concept": "Radio telescopes hear the sky, and India has one of the largest",
@@ -312,7 +327,8 @@
    "perspectives": [],
    "one_view": "These discoveries and instruments are matters of record. Many scientists, and Jocelyn Bell Burnell's own colleagues, have said she should have shared the prize.",
    "art": "A row of very large wire-mesh dishes on a plain near low hills, all tilted towards the same patch of sky at dusk.",
-   "context": "This card shows how radio waves from space are collected, with India's own great radio telescopes."
+   "context": "This card shows how radio waves from space are collected, with India's own great radio telescopes.",
+   "tier": "opt"
   },
   {
    "concept": "The air lets some light through and stops the rest, and eyes fit the light that gets through",
@@ -334,7 +350,8 @@
     }
    ],
    "art": "A cross-section of the atmosphere with seven kinds of rays arriving from space: the visible and radio rays reaching the ground, the others stopping at different heights.",
-   "context": "This card explains why telescopes for invisible light go to space, and why eyes detect the range that they do."
+   "context": "This card explains why telescopes for invisible light go to space, and why eyes detect the range that they do.",
+   "tier": "opt"
   },
   {
    "concept": "Some things take in one wavelength and give out another: fluorescence and the Raman effect",
@@ -349,7 +366,8 @@
    "perspectives": [],
    "one_view": "Both effects are measured and used every day in laboratories and industry.",
    "art": "A bank note under a violet lamp with a glowing thread and number, beside a clear liquid in a glass cell with one strong beam going in and a faint beam of a slightly different colour coming out sideways.",
-   "context": "This card shows two ways light changes wavelength, one that lights our rooms and one found in India that identifies molecules."
+   "context": "This card shows two ways light changes wavelength, one that lights our rooms and one found in India that identifies molecules.",
+   "tier": "opt"
   },
   {
    "concept": "Pictures made with invisible light are translations into colours we can see",
@@ -371,7 +389,8 @@
     }
    ],
    "art": "A plain grey grid of numbers on the left turning into a vivid coloured picture of a nebula on the right, with a colour key between them.",
-   "context": "This card explains how we can have pictures made from light that no eye can see, and how far to trust their colours."
+   "context": "This card explains how we can have pictures made from light that no eye can see, and how far to trust their colours.",
+   "tier": "opt"
   },
   {
    "concept": "The oldest light in the universe has been stretched into microwaves",
@@ -385,7 +404,8 @@
    "perspectives": [],
    "one_view": "The microwave background has been mapped in fine detail by several satellites, and its origin in the early universe is accepted by nearly all astronomers.",
    "art": "A short tight wave of yellow light on a small grid, and the same wave drawn long and loose on the same grid stretched wide, with a horn-shaped antenna below.",
-   "context": "This card shows that one kind of light can become another simply by being stretched, using the oldest light there is."
+   "context": "This card shows that one kind of light can become another simply by being stretched, using the oldest light there is.",
+   "tier": "opt"
   },
   {
    "concept": "What is light? A wave and a packet, and nobody has a single picture",
@@ -415,7 +435,8 @@
     }
    ],
    "art": "A wall with two narrow slits, a screen behind it showing single dots building up into bands of many dots and few dots.",
-   "context": "This card says where science runs out: light can be calculated exactly, but nobody has one agreed picture of what it is."
+   "context": "This card says where science runs out: light can be calculated exactly, but nobody has one agreed picture of what it is.",
+   "tier": "opt"
   }
  ],
  "agreed": [

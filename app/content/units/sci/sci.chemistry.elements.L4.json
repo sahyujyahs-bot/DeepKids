@@ -120,7 +120,8 @@
     "Salt is a compound of two elements: 2 Na + Cl2 → 2 NaCl. Sodium, a soft metal, joins chlorine, a poisonous gas, and makes the white salt you eat."
    ],
    "perspectives": [],
-   "art": "A sugar crystal with a zoom circle showing black, white and red balls joined in a group."
+   "art": "A sugar crystal with a zoom circle showing black, white and red balls joined in a group.",
+   "tier": "req"
   },
   {
    "concept": "118 elements, numbered",
@@ -133,7 +134,8 @@
     "Oganesson is number 118. Its atoms last about a thousandth of a second."
    ],
    "perspectives": [],
-   "art": "A long strip of 118 small numbered squares, with square 1, square 6, square 8, square 79 and square 118 picked out in colour."
+   "art": "A long strip of 118 small numbered squares, with square 1, square 6, square 8, square 79 and square 118 picked out in colour.",
+   "tier": "req"
   },
   {
    "concept": "Every element has a symbol",
@@ -146,7 +148,8 @@
     "Hg is mercury, from a Latin name that means liquid silver."
    ],
    "perspectives": [],
-   "art": "Six cards in two rows, showing H, C, O above and Na, K, Fe below."
+   "art": "Six cards in two rows, showing H, C, O above and Na, K, Fe below.",
+   "tier": "req"
   },
   {
    "concept": "What most metals share",
@@ -160,7 +163,8 @@
     "Sodium reacts fiercely with water: 2 Na + 2 H2O → 2 NaOH + H2. The metal and water make sodium hydroxide and hydrogen gas. Never try this at home."
    ],
    "perspectives": [],
-   "art": "A copper wire, a sheet of foil, a temple bell and a shining steel plate, each with a one-word label: wire, sheet, ring, shine."
+   "art": "A copper wire, a sheet of foil, a temple bell and a shining steel plate, each with a one-word label: wire, sheet, ring, shine.",
+   "tier": "rec"
   },
   {
    "concept": "Non-metals",
@@ -173,7 +177,8 @@
     "The gas inside many light bulbs and tube lights is argon."
    ],
    "perspectives": [],
-   "art": "A row of four things: a balloon, a lump of charcoal, a yellow lump of sulfur and a matchbox with its striking strip marked."
+   "art": "A row of four things: a balloon, a lump of charcoal, a yellow lump of sulfur and a matchbox with its striking strip marked.",
+   "tier": "opt"
   },
   {
    "concept": "Between metal and non-metal",
@@ -195,7 +200,8 @@
      "explanation": "A substance is a metal whenever some of its electrons are free to move. That depends on how the atoms are arranged and how hard they are squeezed. So 'metal' describes a state that an element is in."
     }
    ],
-   "art": "A pencil lead and a diamond side by side, each with a zoom circle: flat sheets of balls for the pencil lead and a tight three-way frame of balls for the diamond."
+   "art": "A pencil lead and a diamond side by side, each with a zoom circle: flat sheets of balls for the pencil lead and a tight three-way frame of balls for the diamond.",
+   "tier": "opt"
   },
   {
    "concept": "Elements in your body by weight",
@@ -208,7 +214,8 @@
     "A grown-up holds only 3 to 4 grams of iron, about the weight of a small nail."
    ],
    "perspectives": [],
-   "art": "An outline of a child filled with a hundred small squares in bands of colour, the largest band labelled oxygen."
+   "art": "An outline of a child filled with a hundred small squares in bands of colour, the largest band labelled oxygen.",
+   "tier": "opt"
   },
   {
    "concept": "Weighing atoms or counting atoms",
@@ -221,7 +228,8 @@
     "Think of a lorry and three cycles on a road. There are more cycles than lorries, so the cycles win if you count. The lorry weighs far more than the three cycles together, so the lorry wins if you weigh."
    ],
    "perspectives": [],
-   "art": "A balance with one large ball marked O on one pan and sixteen small balls marked H on the other pan, level."
+   "art": "A balance with one large ball marked O on one pan and sixteen small balls marked H on the other pan, level.",
+   "tier": "opt"
   },
   {
    "concept": "Carbon, the element of life",
@@ -234,7 +242,8 @@
     "Salt and a steel pin on the same hot tawa do not turn black."
    ],
    "perspectives": [],
-   "art": "Six small heaps on foil, five of them black and one white, with labels sugar, rice, bread, cotton, paper and salt."
+   "art": "Six small heaps on foil, five of them black and one white, with labels sugar, rice, bread, cotton, paper and salt.",
+   "tier": "rec"
   },
   {
    "concept": "Where the elements were made",
@@ -247,7 +256,8 @@
     "In 2017 astronomers watched two dead stars collide and saw the light of freshly made heavy elements."
    ],
    "perspectives": [],
-   "art": "A star throwing out a cloud of glowing gas, with an arrow from the cloud to a small Earth and a child standing on it."
+   "art": "A star throwing out a cloud of glowing gas, with an arrow from the cloud to a small Earth and a child standing on it.",
+   "tier": "opt"
   }
  ],
  "agreed": [

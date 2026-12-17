@@ -48,7 +48,8 @@
     }
    ],
    "art": "One street scene with coloured outlines round a home's kitchen window (one family) and round the street, tree, puddle and sky (everyone), with people, a dog and a crow inside the second outline.",
-   "context": "This card says what a shared place is, so that the rest of the lesson can ask how such places are kept well."
+   "context": "This card says what a shared place is, so that the rest of the lesson can ask how such places are kept well.",
+   "tier": "req"
   },
   {
    "concept": "Shared places are easily spoiled, because the gain goes to one and the loss is spread over all",
@@ -71,7 +72,8 @@
     }
    ],
    "art": "A water tank with 100 small houses round it, one house carrying away an extra pot with a big plus sign, and a tiny minus sign over each of the 100 houses.",
-   "context": "This card explains with one sum why nobody plans to spoil a shared place and yet it still gets spoiled."
+   "context": "This card explains with one sum why nobody plans to spoil a shared place and yet it still gets spoiled.",
+   "tier": "req"
   },
   {
    "concept": "A shared place lasts when its users make the rules together and keep watch together",
@@ -94,7 +96,8 @@
     }
    ],
    "art": "A village tank with people of different ages lifting silt in baskets, a board with a hand-written roster, and Elinor Ostrom's five points drawn as five small signs along the bund.",
-   "context": "This card gives the five things that long-lasting shared places have, found by Elinor Ostrom and practised in India's village tanks."
+   "context": "This card gives the five things that long-lasting shared places have, found by Elinor Ostrom and practised in India's village tanks.",
+   "tier": "req"
   },
   {
    "concept": "Sacred groves: patches of forest that communities have left uncut for generations",
@@ -121,7 +124,8 @@
     }
    ],
    "art": "A small dense patch of tall old trees with a stone lamp at its edge, standing in the middle of open fields, with a spring flowing out from under the trees.",
-   "context": "This card shows one of the oldest ways India has cared for shared forest: by leaving a patch alone, by custom."
+   "context": "This card shows one of the oldest ways India has cared for shared forest: by leaving a patch alone, by custom.",
+   "tier": "rec"
   },
   {
    "concept": "People who stood between the trees and the axes: Khejarli in 1730 and Chipko in 1973",
@@ -149,7 +153,8 @@
     }
    ],
    "art": "Women in hill dress standing with their arms round tree trunks on a steep slope, with men holding axes standing back, and snow peaks behind.",
-   "context": "This card tells how ordinary villagers, many of them women, protected shared forests with nothing but their presence."
+   "context": "This card tells how ordinary villagers, many of them women, protected shared forests with nothing but their presence.",
+   "tier": "req"
   },
   {
    "concept": "Van Mahotsav: India's tree-planting festival, held in the rainy season, about 1 to 7 July",
@@ -164,7 +169,8 @@
    "perspectives": [],
    "one_view": "The festival, its meaning and its time of year are plain facts. The arguments about whether planting drives work come in later cards.",
    "art": "Children in a school yard in light rain, one pressing soil round a sapling and one holding an umbrella over a notebook, with a calendar page showing 1 to 7 July.",
-   "context": "This card says what Van Mahotsav is and when it is held, before the lesson asks why that time was chosen."
+   "context": "This card says what Van Mahotsav is and when it is held, before the lesson asks why that time was chosen.",
+   "tier": "req"
   },
   {
    "concept": "Why the rainy season: a newly planted sapling loses water faster than their torn roots can take it in",
@@ -188,7 +194,8 @@
     }
    ],
    "art": "A cut-away sapling in a pit: blue arrows of water leaving the leaves, a few short torn roots taking in thin blue arrows, and rain falling on the soil around.",
-   "context": "This card explains the science behind the festival's date: a moved sapling needs steady water until new roots grow."
+   "context": "This card explains the science behind the festival's date: a moved sapling needs steady water until new roots grow.",
+   "tier": "opt"
   },
   {
    "concept": "Planting is day one: a tree is counted when they are still alive after about three years",
@@ -211,7 +218,8 @@
     }
    ],
    "art": "Two rows of ten saplings each: the top row labelled 'July' all green, the bottom row labelled 'three years later' with four small trees and six dry sticks.",
-   "context": "This card separates planting a tree from growing a tree. If a school plants 100 saplings and 20 live, its banner says 100, but the survival rate is 20 out of 100."
+   "context": "This card separates planting a tree from growing a tree. If a school plants 100 saplings and 20 live, its banner says 100, but the survival rate is 20 out of 100.",
+   "tier": "req"
   },
   {
    "concept": "One carer, many years: Saalumarada Thimmakka and Jadav Payeng",
@@ -234,7 +242,8 @@
     }
    ],
    "art": "A long road shaded by huge banyan trees with hanging roots, and at one side an old woman in a sari carrying a clay pot of water towards a small fenced sapling.",
-   "context": "This card shows what years of care look like, through two real people who are often left out of science books."
+   "context": "This card shows what years of care look like, through two real people who are often left out of science books.",
+   "tier": "rec"
   },
   {
    "concept": "A tree's body is built mostly from air and water",
@@ -249,7 +258,8 @@
    "perspectives": [],
    "one_view": "That plants build their bodies from carbon dioxide and water has been measured many times and is agreed. What the word 'energy' finally means is a different matter: physicists can calculate energy, and they have no final statement of what it is.",
    "art": "A tree drawn with grey arrows of carbon dioxide entering the leaves, blue arrows of water rising from the roots, sunlight on the leaves, and the trunk labelled 'made mostly from air and water'.",
-   "context": "This card answers what a tree is made of, which explains why growing trees matters for the air."
+   "context": "This card answers what a tree is made of, which explains why growing trees matters for the air.",
+   "tier": "rec"
   },
   {
    "concept": "The right tree in the right place: a local tree feeds and shelters more neighbours",
@@ -276,7 +286,8 @@
     }
    ],
    "art": "Two trees side by side: a fruiting banyan crowded with birds, bats, squirrels and insects, and a tall eucalyptus with only one or two visitors.",
-   "context": "This card asks which tree to plant, and shows that a tree is judged by how many neighbours they support."
+   "context": "This card asks which tree to plant, and shows that a tree is judged by how many neighbours they support.",
+   "tier": "rec"
   },
   {
    "concept": "A forest is many kinds of beings living together, and a plantation is one kind in rows",
@@ -299,7 +310,8 @@
     }
    ],
    "art": "A split picture: on the left a layered natural forest with trees of many shapes, a fallen log with mushrooms and a hornbill at a tree hole, and on the right straight rows of identical thin trees on bare ground.",
-   "context": "This card shows why 'green cover' on a map can hide two very different places."
+   "context": "This card shows why 'green cover' on a map can hide two very different places.",
+   "tier": "opt"
   },
   {
    "concept": "Do trees share food through threads of fungus under the soil?",
@@ -321,7 +333,8 @@
     }
    ],
    "art": "A cut-away of forest soil with a large old tree and a small seedling, their roots joined by a web of fine white threads, and a question mark on a dotted arrow running along the threads.",
-   "context": "This card gives a live argument among forest scientists about what happens under the soil where trees grow together."
+   "context": "This card gives a live argument among forest scientists about what happens under the soil where trees grow together.",
+   "tier": "opt"
   },
   {
    "concept": "Not every open land needs trees: grasslands, deserts and wetlands are complete homes",
@@ -348,7 +361,8 @@
     }
    ],
    "art": "A wide open grassland at dawn with a great Indian bustard walking, a lark's nest on the ground, blackbuck in the distance, and a signboard on one side that says 'wasteland' with a question mark over it.",
-   "context": "This card pushes against the idea that more trees is always better, by showing places that are whole without them."
+   "context": "This card pushes against the idea that more trees is always better, by showing places that are whole without them.",
+   "tier": "opt"
   },
   {
    "concept": "What trees do on a city street: shade, cooler air, slower rain and homes",
@@ -363,7 +377,8 @@
    "perspectives": [],
    "one_view": "Shade and the cooling from water leaving leaves are measured and agreed. How many degrees a street cools depends on the tree, the season and the place, so no single number is given here.",
    "art": "A hot bare street beside a tree-shaded street, with a tea seller, an auto driver and a dog under the tree, rain dripping slowly from leaves into open soil, and heat lines rising from the bare road.",
-   "context": "This card lists what one street tree gives to everyone nearby, with the cause of each."
+   "context": "This card lists what one street tree gives to everyone nearby, with the cause of each.",
+   "tier": "opt"
   },
   {
    "concept": "A clean-up removes what is there today, and the litter returns unless its source changes",
@@ -390,7 +405,8 @@
     }
    ],
    "art": "A beach with volunteers and a waste picker filling sacks side by side, baby turtles heading for the water, and a wave bringing in a few new plastic packets.",
-   "context": "This card says honestly what a clean-up achieves and where its limit lies."
+   "context": "This card says honestly what a clean-up achieves and where its limit lies.",
+   "tier": "req"
   },
   {
    "concept": "The people who clean shared places every day, and why littering is not a fault of poor families",
@@ -413,7 +429,8 @@
     }
    ],
    "art": "An early-morning street with a woman in a work coat sweeping, a waste picker sorting bottles into a sack, and a child at a gate handing over two sorted bags and greeting them.",
-   "context": "This card credits the workers who care for shared places daily, and removes blame from families who have no service."
+   "context": "This card credits the workers who care for shared places daily, and removes blame from families who have no service.",
+   "tier": "opt"
   },
   {
    "concept": "People copy what they see: a clean place tends to stay clean",
@@ -436,7 +453,8 @@
     }
    ],
    "art": "Two views of the same lane: one with clean painted walls and one flyer on the ground, the other with scribbled walls and many flyers on the ground, with the same cyclists in both.",
-   "context": "This card gives the evidence that how a place looks changes how the next visitor treats the place."
+   "context": "This card gives the evidence that how a place looks changes how the next visitor treats the place.",
+   "tier": "opt"
   },
   {
    "concept": "Does one family's care count, or must the rules and the makers change?",
@@ -463,7 +481,8 @@
     }
    ],
    "art": "Three rings one inside another, labelled household, neighbourhood and country, with a child holding a sapling in the centre and arrows running both inward and outward between the rings.",
-   "context": "This card lays out a real disagreement about where caring should start, and gives the strongest form of each side."
+   "context": "This card lays out a real disagreement about where caring should start, and gives the strongest form of each side.",
+   "tier": "opt"
   },
   {
    "concept": "Is a planted forest 'natural'? The words 'nature' and 'natural' have no sharp edge",
@@ -490,7 +509,8 @@
     }
    ],
    "art": "A row of four shelters drawn with equal care: a termite mound, a weaver bird's nest, a tiled house and a planted forest with an elephant, under the heading 'Which of these is natural?'",
-   "context": "This card says plainly that science has no fixed test for 'natural', and invites the child to question the word."
+   "context": "This card says plainly that science has no fixed test for 'natural', and invites the child to question the word.",
+   "tier": "opt"
   }
  ],
  "agreed": [

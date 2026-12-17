@@ -131,7 +131,8 @@
       "value": 40
      }
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Terminal speed: the air pushes back harder the faster you fall",
@@ -145,7 +146,8 @@
    ],
    "perspectives": [],
    "art": "A skydiver lying flat with a long arrow down for her weight, an equal arrow up for the push of the air, and the words steady speed beside her.",
-   "context": "Why does a raindrop not hit like a bullet? This card explains how the air sets a top speed for anything that falls."
+   "context": "Why does a raindrop not hit like a bullet? This card explains how the air sets a top speed for anything that falls.",
+   "tier": "req"
   },
   {
    "concept": "A heavier thing of the same shape has a higher top speed",
@@ -159,7 +161,8 @@
    ],
    "perspectives": [],
    "art": "One paper cup and a stack of four paper cups falling side by side, with the stack ahead of the single cup.",
-   "context": "In a vacuum, heavy and light things fall together. This card explains when the air changes that answer."
+   "context": "In a vacuum, heavy and light things fall together. This card explains when the air changes that answer.",
+   "tier": "rec"
   },
   {
    "concept": "Sideways speed and falling are separate",
@@ -173,7 +176,8 @@
    ],
    "perspectives": [],
    "art": "A girl walking along a line of tape and letting go of a ball, with dots showing the ball landing ahead of the spot below her hand.",
-   "context": "Where does a ball land when you let go of it while walking? This card explains why it lands ahead of your hand."
+   "context": "Where does a ball land when you let go of it while walking? This card explains why it lands ahead of your hand.",
+   "tier": "req"
   },
   {
    "concept": "Why a ball tossed up in a moving train comes back to your hand",
@@ -187,7 +191,8 @@
    ],
    "perspectives": [],
    "art": "A girl on a train seat tossing a lime straight up, with a dotted line showing the lime moving forward with the train and landing in her hand.",
-   "context": "A ball tossed up in a moving train comes back to your hand. This card explains why, and what it tells us about the Earth."
+   "context": "A ball tossed up in a moving train comes back to your hand. This card explains why, and what it tells us about the Earth.",
+   "tier": "opt"
   },
   {
    "concept": "The old argument about a turning Earth",
@@ -209,7 +214,8 @@
     }
    ],
    "art": "Two astronomers on a stone terrace arguing, one pointing at a boat moving across a river and the other pointing at a bird leaving a nest.",
-   "context": "Long before trains, Indian astronomers argued about whether the Earth turns. This card explains the argument and what was missing from it."
+   "context": "Long before trains, Indian astronomers argued about whether the Earth turns. This card explains the argument and what was missing from it.",
+   "tier": "opt"
   },
   {
    "concept": "Movement energy: twice the speed, four times the dent",
@@ -223,7 +229,8 @@
    ],
    "perspectives": [],
    "art": "A marble above a slab of soft dough at three heights, with a small, a medium and a deep dent beneath, and the speeds 1, 1.4 and 2 beside them.",
-   "context": "Why does a fall from higher up hurt so much more? This card explains how speed and the strength of a hit are linked."
+   "context": "Why does a fall from higher up hurt so much more? This card explains how speed and the strength of a hit are linked.",
+   "tier": "rec"
   },
   {
    "concept": "Why a mouse can fall and a horse cannot",
@@ -237,7 +244,8 @@
    ],
    "perspectives": [],
    "art": "A mouse, a cat and a horse falling beside a tall wall, with a tiny puff at the mouse's landing and a large crash at the horse's landing.",
-   "context": "Small animals survive falls that would break big ones. This card explains why, using weight and the push of the air."
+   "context": "Small animals survive falls that would break big ones. This card explains why, using weight and the push of the air.",
+   "tier": "opt"
   },
   {
    "concept": "Falling stars: a fall from space",
@@ -250,7 +258,8 @@
    ],
    "perspectives": [],
    "art": "A night sky over a Chennai rooftop with a bright shooting star streak and a faint glowing trail of squeezed hot air behind it.",
-   "context": "A shooting star is a fall from space. This card explains why it glows, using the push of the air."
+   "context": "A shooting star is a fall from space. This card explains why it glows, using the push of the air.",
+   "tier": "opt"
   },
   {
    "concept": "Falling on other worlds",
@@ -292,7 +301,8 @@
       "emoji": "🪐"
      }
     ]
-   }
+   },
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -109,7 +109,8 @@
    "perspectives": [],
    "art": "Three small pictures in a row: a coin dropping into a tumbler, socks landing past a plate, and passengers leaning forward in a braking auto.",
    "context": "This card explains the main idea of the unit, inertia. It is Isaac Newton's first law of motion.",
-   "how": "e1"
+   "how": "e1",
+   "tier": "req"
   },
   {
    "concept": "A still thing stays still",
@@ -124,7 +125,8 @@
    "perspectives": [],
    "art": "A tower of carrom coins on a carrom board. A striker has just knocked out the bottom coin, which is sliding away, while the rest of the tower drops straight down.",
    "context": "This card is about still things, such as the coin in the card trick. It says why they stay still.",
-   "how": "a1"
+   "how": "a1",
+   "tier": "req"
   },
   {
    "concept": "A moving thing keeps moving",
@@ -139,7 +141,8 @@
    "perspectives": [],
    "art": "The Voyager spacecraft, with its big white dish, moving through dark space far from a tiny Sun, with a long dotted line behind it.",
    "context": "This card is about moving things. It says what keeps them moving.",
-   "how": "e2"
+   "how": "e2",
+   "tier": "req"
   },
   {
    "concept": "Why things on Earth stop: friction and air resistance",
@@ -154,7 +157,8 @@
    "perspectives": [],
    "art": "Three strips side by side: a towel, a doormat and shiny floor tiles, each with a marble and a line showing how far it rolled. The line on the tiles is longest. Beside them, a strip of ice with an even longer line.",
    "context": "This card answers a puzzle: if moving things keep moving, why does a rolling ball always stop?",
-   "how": "e3"
+   "how": "e3",
+   "tier": "req"
   },
   {
    "concept": "Turning needs a force too",
@@ -168,7 +172,8 @@
    ],
    "perspectives": [],
    "art": "A view from above of a girl swinging a sock on a string in a circle. A dotted straight line shows where the sock flies when she lets go, along the edge of the circle.",
-   "context": "This card is about changing direction. It says why a thing swung in a circle flies off straight when you let go."
+   "context": "This card is about changing direction. It says why a thing swung in a circle flies off straight when you let go.",
+   "tier": "opt"
   },
   {
    "concept": "More mass, more inertia",
@@ -182,7 +187,8 @@
    ],
    "perspectives": [],
    "art": "A cycle and a loaded lorry braking on the same road, the lorry with a much longer brake mark behind it.",
-   "context": "This card is about heavy things and light things. It says why heavy things are harder to start and stop."
+   "context": "This card is about heavy things and light things. It says why heavy things are harder to start and stop.",
+   "tier": "rec"
   },
   {
    "concept": "A smoothly moving room feels still",
@@ -196,7 +202,8 @@
    ],
    "perspectives": [],
    "art": "A girl sitting in a train compartment tossing a small ball straight up and catching it, while fields and palm trees blur past the window.",
-   "context": "This card explains why you feel nothing in a smooth train, and why you cannot feel the Earth moving."
+   "context": "This card explains why you feel nothing in a smooth train, and why you cannot feel the Earth moving.",
+   "tier": "opt"
   },
   {
    "concept": "Why passengers need seatbelts",
@@ -211,7 +218,8 @@
    "perspectives": [],
    "art": "A toy car stopped against a book, with an atta-dough person flying forward off it. Next to it, the same car with the dough person held on by a rubber band.",
    "context": "This card uses inertia to explain why everyone in a car should wear a seatbelt.",
-   "how": "a6"
+   "how": "a6",
+   "tier": "rec"
   },
   {
    "concept": "Newton's three laws of motion",
@@ -225,7 +233,8 @@
    ],
    "perspectives": [],
    "art": "Three small panels: a coin above a tumbler, a child pushing a trolley, and a balloon rocket on a string.",
-   "context": "This card names all three of Newton's laws of motion, so you know where inertia fits."
+   "context": "This card names all three of Newton's laws of motion, so you know where inertia fits.",
+   "tier": "opt"
   },
   {
    "concept": "Why do things have inertia at all?",
@@ -250,7 +259,8 @@
     }
    ],
    "art": "A child looking up at a night sky full of stars and galaxies, holding a ball in one hand, with a question mark drawn faintly between the ball and the stars.",
-   "context": "This card is about a question scientists still argue about: why things have inertia at all."
+   "context": "This card is about a question scientists still argue about: why things have inertia at all.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -43,7 +43,8 @@
     }
    ],
    "art": "A row of four things labelled with the same age: the Sun, the Earth, the Moon and a dark meteorite stone.",
-   "context": "This card says what the lesson is about: very different sky bodies that turn out to be the same age."
+   "context": "This card says what the lesson is about: very different sky bodies that turn out to be the same age.",
+   "tier": "req"
   },
   {
    "concept": "How long 4.6 billion years is",
@@ -65,7 +66,8 @@
     }
    ],
    "art": "A calendar of one year with the Sun forming on 1 January and a tiny human figure at the last half hour of 31 December.",
-   "context": "This card helps a child feel the size of the number 4.6 billion before the story starts."
+   "context": "This card helps a child feel the size of the number 4.6 billion before the story starts.",
+   "tier": "opt"
   },
   {
    "concept": "It began as a cold cloud of gas and dust, called a nebula",
@@ -79,7 +81,8 @@
    "perspectives": [],
    "one_view": "That stars form in clouds of gas and dust is seen directly with telescopes today, so there is one view here.",
    "art": "A dark, ragged cloud among stars, with a zoom circle showing hydrogen and helium atoms and a few specks of dust.",
-   "context": "This card describes the starting material: a cloud of gas with a little dust from older stars."
+   "context": "This card describes the starting material: a cloud of gas with a little dust from older stars.",
+   "tier": "req"
   },
   {
    "concept": "Gravity made the cloud fall in on itself",
@@ -101,7 +104,8 @@
     }
    ],
    "art": "A round cloud with small arrows all pointing to its middle, and a faint exploding star far off to one side with a question mark.",
-   "context": "This card explains what made the cloud start to shrink, and what may have set it off."
+   "context": "This card explains what made the cloud start to shrink, and what may have set it off.",
+   "tier": "req"
   },
   {
    "concept": "As the cloud shrank, it spun faster and went flat",
@@ -116,7 +120,8 @@
    "perspectives": [],
    "one_view": "The speeding up of a shrinking, spinning thing is a measured law of motion, and the flat layout of the planets fits it. No rival explanation of the flatness is held today.",
    "art": "Three drawings in a row: a big slow ball of cloud, a smaller faster one, and a flat fast disc with a bulge in the middle.",
-   "context": "This card explains why the solar system is flat and why everything in it goes round the same way."
+   "context": "This card explains why the solar system is flat and why everything in it goes round the same way.",
+   "tier": "req"
   },
   {
    "concept": "The middle of the disc became the Sun",
@@ -131,7 +136,8 @@
    "perspectives": [],
    "one_view": "How a star lights up has been worked out from the Sun's light and tested against thousands of other stars, so one view is given.",
    "art": "A cutaway of the young Sun with gas falling in from a disc, and an arrow showing the hot squeezed centre.",
-   "context": "This card tells how the centre of the disc heated up and became a star."
+   "context": "This card tells how the centre of the disc heated up and became a star.",
+   "tier": "req"
   },
   {
    "concept": "In the disc, dust stuck to dust and grew into small worlds",
@@ -153,7 +159,8 @@
     }
    ],
    "art": "A ladder of sizes from a dust grain, to fluff, to a pebble, to a lumpy rock a few kilometres wide, with a gap marked 'how?' between pebble and rock.",
-   "context": "This card explains the first steps of building planets, and the step nobody has fully worked out."
+   "context": "This card explains the first steps of building planets, and the step nobody has fully worked out.",
+   "tier": "req"
   },
   {
    "concept": "Bigger clumps grow faster, so a few winners became planets",
@@ -168,7 +175,8 @@
    "perspectives": [],
    "one_view": "That gravity grows with mass is measured, and computer models of the disc agree that a few large bodies come to rule each zone.",
    "art": "A ring of the disc with many small lumps and one large lump drawing curved paths of pebbles towards itself.",
-   "context": "This card explains why the disc ended with a few large planets and not millions of small rocks."
+   "context": "This card explains why the disc ended with a few large planets and not millions of small rocks.",
+   "tier": "opt"
   },
   {
    "concept": "Where a planet formed decided what it was made of",
@@ -182,7 +190,8 @@
    "perspectives": [],
    "one_view": "The link between distance, heat and what can freeze is ordinary measured physics. What is argued about is whether the planets stayed where they formed, which a later card covers.",
    "art": "The disc seen from above with a dotted circle marked 'frost line', small rocky planets inside it and big planets outside it.",
-   "context": "This card explains in a few lines why small rocky planets are near the Sun and giants are far out."
+   "context": "This card explains in a few lines why small rocky planets are near the Sun and giants are far out.",
+   "tier": "req"
   },
   {
    "concept": "The gas blew away, and planet-making ended",
@@ -196,7 +205,8 @@
    "perspectives": [],
    "one_view": "The short life of gas discs is counted from many young stars. One view is given, though the exact times for our own Sun are not known.",
    "art": "A young Sun with arrows pushing thin gas outward past finished planets and scattered small lumps.",
-   "context": "This card explains why the planets stopped growing."
+   "context": "This card explains why the planets stopped growing.",
+   "tier": "opt"
   },
   {
    "concept": "Asteroids are leftover building blocks that never became a planet",
@@ -210,7 +220,8 @@
    "perspectives": [],
    "one_view": "Asteroids have been visited and sampled. That they are leftovers is agreed, so one view is given.",
    "art": "The asteroid belt as a wide sprinkled ring between Mars and Jupiter, with Jupiter drawn large and an arrow showing its pull.",
-   "context": "This card says what asteroids are in the story of the birth: pieces that were never used."
+   "context": "This card says what asteroids are in the story of the birth: pieces that were never used.",
+   "tier": "opt"
   },
   {
    "concept": "Comets are icy leftovers kept in the far cold",
@@ -232,7 +243,8 @@
     }
    ],
    "art": "The planets as a small flat disc, a ring beyond Neptune labelled Kuiper belt, and a huge faint ball of dots around everything labelled 'Oort cloud (not yet seen)'.",
-   "context": "This card says where the icy leftovers went, and which part of the picture is worked out without being seen."
+   "context": "This card says where the icy leftovers went, and which part of the picture is worked out without being seen.",
+   "tier": "opt"
   },
   {
    "concept": "How did the Earth get its Moon? The leading idea is a giant crash",
@@ -262,7 +274,8 @@
     }
    ],
    "art": "A Mars-sized body striking the young glowing Earth at a slant, with a ring of bright debris and a small Moon gathering in it.",
-   "context": "This card gives the main idea of how the Moon was made, the evidence, and the other ideas."
+   "context": "This card gives the main idea of how the Moon was made, the evidence, and the other ideas.",
+   "tier": "rec"
   },
   {
    "concept": "Meteorites are time capsules from the birth of the solar system",
@@ -277,7 +290,8 @@
    "perspectives": [],
    "one_view": "Meteorites have been studied in many laboratories around the world, and their origin in asteroids is agreed.",
    "art": "A cut and polished meteorite slice showing small round grains and pale lumps, with a label pointing to a pale lump: 'among the first solids'.",
-   "context": "This card explains where the evidence for the whole story comes from: old rocks that fell from the sky."
+   "context": "This card explains where the evidence for the whole story comes from: old rocks that fell from the sky.",
+   "tier": "opt"
   },
   {
    "concept": "A rock's age is read from atoms that change at a steady rate",
@@ -300,7 +314,8 @@
     }
    ],
    "art": "A sand timer with 'uranium' in the top and 'lead' in the bottom, half run through, labelled '4.5 billion years for half'.",
-   "context": "This card explains how anyone can know the age of a rock, which is the question a child will ask first."
+   "context": "This card explains how anyone can know the age of a rock, which is the question a child will ask first.",
+   "tier": "rec"
   },
   {
    "concept": "The Earth has wiped away its own baby pictures",
@@ -314,7 +329,8 @@
    "perspectives": [],
    "one_view": "That the Earth recycles its crust is measured in many ways, and explains why its oldest rocks are younger than meteorites.",
    "art": "A cutaway of the Earth's outer shell with arrows showing rock sinking, melting and rising, and a tiny zircon crystal under a magnifying glass.",
-   "context": "This card answers why the age comes from meteorites and not from rocks of the Earth."
+   "context": "This card answers why the age comes from meteorites and not from rocks of the Earth.",
+   "tier": "opt"
   },
   {
    "concept": "We can watch other solar systems being born",
@@ -336,7 +352,8 @@
     }
    ],
    "art": "A glowing orange disc seen nearly face-on with several dark rings, labelled 'a young star about 450 light years away'.",
-   "context": "This card shows that the story of the cloud and the disc is now seen happening round other stars."
+   "context": "This card shows that the story of the cloud and the disc is now seen happening round other stars.",
+   "tier": "rec"
   },
   {
    "concept": "Other planet families look different from ours, so did our planets move?",
@@ -358,7 +375,8 @@
     }
    ],
    "art": "Two planet families side by side: ours with giants far out, and another with a giant planet hugging its star, with a curved arrow showing it moving inward.",
-   "context": "This card shows how finding planets round other stars shook the simple story and opened a debate."
+   "context": "This card shows how finding planets round other stars shook the simple story and opened a debate.",
+   "tier": "opt"
   },
   {
    "concept": "Where did the Earth's water come from?",
@@ -384,7 +402,8 @@
     }
    ],
    "art": "The young Earth with three arrows arriving: one from an asteroid, one from a comet and one rising from inside the Earth, each with a question mark.",
-   "context": "This card shows an open debate about something as ordinary as the water in a tumbler."
+   "context": "This card shows an open debate about something as ordinary as the water in a tumbler.",
+   "tier": "opt"
   },
   {
    "concept": "What this science answers, and what origin stories answer",
@@ -414,7 +433,8 @@
     }
    ],
    "art": "A circle of people from different lands under one night sky, each telling a story, and beside them a table with a meteorite and a magnifying glass.",
-   "context": "This card keeps two kinds of question apart, so that a child knows which one this lesson answers."
+   "context": "This card keeps two kinds of question apart, so that a child knows which one this lesson answers.",
+   "tier": "opt"
   },
   {
    "concept": "The making has not completely stopped",
@@ -428,7 +448,8 @@
    "perspectives": [],
    "one_view": "These slow changes are measured directly, so one view is given.",
    "art": "The Earth and Moon with a small arrow showing the Moon moving outward '3.8 cm a year', and a streak of a shooting star in the air.",
-   "context": "This card shows that the birth of the solar system shades into the present day."
+   "context": "This card shows that the birth of the solar system shades into the present day.",
+   "tier": "opt"
   }
  ],
  "agreed": [

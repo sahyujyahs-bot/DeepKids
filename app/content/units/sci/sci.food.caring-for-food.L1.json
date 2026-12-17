@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "This card only says what the words 'wasted food' mean in this lesson. A later card asks if the word 'waste' always fits.",
    "art": "A plate with three spoons of rice beside a big pot filled by ninety spoons, with an arrow from one to the other.",
-   "context": "This card says what wasted food is, and shows how small leftovers add up."
+   "context": "This card says what wasted food is, and shows how small leftovers add up.",
+   "tier": "req"
   },
   {
    "concept": "Many people worked to bring one plate of food to you",
@@ -51,7 +52,8 @@
    "perspectives": [],
    "one_view": "This is a plain account of the work behind a meal. People may count the helpers in different ways, but nobody doubts the work was done.",
    "art": "A row of six small pictures joined by arrows: a woman planting paddy, workers cutting it, a mill, a lorry, a shop and a cooking pot.",
-   "context": "This card follows one spoon of rice back to the people who grew, carried, sold and cooked it."
+   "context": "This card follows one spoon of rice back to the people who grew, carried, sold and cooked it.",
+   "tier": "req"
   },
   {
    "concept": "The Sun, the rain, the soil and many small living beings worked too",
@@ -78,7 +80,8 @@
     }
    ],
    "art": "A rice plant in a flooded field with the Sun above, rain falling, an earthworm in the mud and a bee near a pumpkin flower at the field's edge.",
-   "context": "This card shows that food needs helpers who are not people: the Sun, water, soil and other living beings."
+   "context": "This card shows that food needs helpers who are not people: the Sun, water, soil and other living beings.",
+   "tier": "req"
   },
   {
    "concept": "Take a little first, because your tummy answers more slowly than your eyes",
@@ -101,7 +104,8 @@
     }
    ],
    "art": "A child with a thought bubble from the eyes showing a big heap, and a slower thought bubble from the tummy showing a small heap and a clock.",
-   "context": "This card explains why taking a small helping first leaves less food on the plate."
+   "context": "This card explains why taking a small helping first leaves less food on the plate.",
+   "tier": "req"
   },
   {
    "concept": "People show respect for food in many ways",
@@ -132,7 +136,8 @@
     }
    ],
    "art": "Four small scenes: a child washing hands, people seated in rows at a langar, neighbours sharing plates at dusk, and a child saying thank you to a cook.",
-   "context": "This card shows what respect for food looks like, and how people in different places show it."
+   "context": "This card shows what respect for food looks like, and how people in different places show it.",
+   "tier": "opt"
   },
   {
    "concept": "Every home eats in its own way, and no way is better than another",
@@ -147,7 +152,8 @@
    "perspectives": [],
    "one_view": "This card describes how families really live. Every way of eating that keeps people fed and well deserves the same respect, so there is no second side to give.",
    "art": "A round table seen from above with many different plates: a banana leaf meal, a ragi ball, roti and dal, fish and rice, momos and a shop-bought packet meal.",
-   "context": "This card says that homes differ in food, customs and how much they cook, and that none of them is to be looked down on."
+   "context": "This card says that homes differ in food, customs and how much they cook, and that none of them is to be looked down on.",
+   "tier": "opt"
   },
   {
    "concept": "Clean leftover food can be eaten later, if a grown-up keeps it safely",
@@ -171,7 +177,8 @@
     }
    ],
    "art": "A covered steel dabba on a shelf beside a clay pot of rice soaking in water, and a pan with steam rising from it.",
-   "context": "This card says how leftover cooked food is kept safe, and shows new dishes that people make from it."
+   "context": "This card says how leftover cooked food is kept safe, and shows new dishes that people make from it.",
+   "tier": "req"
   },
   {
    "concept": "Extra food can be shared with people, with care and with respect",
@@ -186,7 +193,8 @@
    "perspectives": [],
    "one_view": "People everywhere share food. The only rules here are about safety and respect, and food-safety workers and communities agree on them.",
    "art": "A grown-up and a child at a neighbour's door holding a covered bowl, and the neighbour smiling and holding out another bowl in return.",
-   "context": "This card says how extra food can go to other people safely, without making anyone feel small."
+   "context": "This card says how extra food can go to other people safely, without making anyone feel small.",
+   "tier": "rec"
   },
   {
    "concept": "Some leftovers are safe for other animals, and some make them ill",
@@ -213,7 +221,8 @@
     }
    ],
    "art": "A sparrow and a crow at a small bowl of rice and a bowl of water on a ledge, and beside it a crossed-out plastic bag with food inside.",
-   "context": "This card says which leftovers can go to other animals, and why people disagree about feeding them."
+   "context": "This card says which leftovers can go to other animals, and why people disagree about feeding them.",
+   "tier": "opt"
   },
   {
    "concept": "Food in the bin goes to a dump, where it rots and makes a gas that heats the air",
@@ -227,7 +236,8 @@
    "perspectives": [],
    "one_view": "Scientists have measured methane rising from rubbish dumps many times, and they agree that methane traps heat. What is not settled is the amount of food wasted, which the next card takes up.",
    "art": "A rubbish lorry tipping bags onto a tall heap, with wavy lines of gas rising from the heap toward the Sun.",
-   "context": "This card follows wasted food from the bin to the dump, and says what happens to it there."
+   "context": "This card follows wasted food from the bin to the dump, and says what happens to it there.",
+   "tier": "rec"
   },
   {
    "concept": "Nobody knows exactly how much food is wasted, but every count says it is a great deal",
@@ -249,7 +259,8 @@
     }
    ],
    "art": "Three spoons of rice with one crossed out, beside five spoons with one crossed out, and a question mark between them.",
-   "context": "This card shows that the amount of wasted food is an estimate, and that different teams get different numbers."
+   "context": "This card shows that the amount of wasted food is an estimate, and that different teams get different numbers.",
+   "tier": "opt"
   },
   {
    "concept": "Food is also lost before it reaches any plate, and people long ago found ways to save it",
@@ -265,7 +276,8 @@
    "perspectives": [],
    "one_view": "That drying and salting keep food is tested and agreed. Card after card of kitchen knowledge and food science say the same thing.",
    "art": "A terrace with a white cloth covered in drying vadam and mango slices under the Sun, and jars of pickle on a shelf.",
-   "context": "This card shows that food is lost on the way to the plate too, and how drying and pickling save it."
+   "context": "This card shows that food is lost on the way to the plate too, and how drying and pickling save it.",
+   "tier": "opt"
   },
   {
    "concept": "Riddles, rhymes and songs are another way people care for food",
@@ -281,7 +293,8 @@
    "perspectives": [],
    "one_view": "This card teaches how to make a riddle and a rhyme. There is no debate here, only many songs.",
    "art": "A child holding up an idli behind their back while another child guesses, with music notes around a boiling Pongal pot.",
-   "context": "This card shows how to make a riddle or a rhyme about a food, and why people sing about food."
+   "context": "This card shows how to make a riddle or a rhyme about a food, and why people sing about food.",
+   "tier": "opt"
   },
   {
    "concept": "Is food that nobody ate always 'waste'? It depends on who is looking",
@@ -308,7 +321,8 @@
     }
    ],
    "art": "A banana peel shown three ways: in a compost pot with earthworms, under a tree with ants, and sealed in a plastic bag on a dump.",
-   "context": "This card asks if leftover food is always waste, and shows how peels and scraps go back to the soil."
+   "context": "This card asks if leftover food is always waste, and shows how peels and scraps go back to the soil.",
+   "tier": "opt"
   }
  ],
  "agreed": [

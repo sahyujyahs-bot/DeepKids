@@ -42,7 +42,8 @@
     }
    ],
    "art": "A child tasting lemon, with the outside drawn in clear lines (tongue, nerve, brain, face) and a soft glow inside the head labelled with a question mark.",
-   "context": "This card says what 'inner experience' means and admits that science has only a working use of the word."
+   "context": "This card says what 'inner experience' means and admits that science has only a working use of the word.",
+   "tier": "req"
   },
   {
    "concept": "You can observe only one inner experience directly, and it is your own",
@@ -64,7 +65,8 @@
     }
    ],
    "art": "Two figures on a bridge looking down at fish in a stream, each with a closed thought bubble that the other cannot see into.",
-   "context": "This card states the problem of other minds and shows it was asked in ancient China and India."
+   "context": "This card states the problem of other minds and shows it was asked in ancient China and India.",
+   "tier": "req"
   },
   {
    "concept": "We judge other minds by three kinds of clue: what they do, how they are built and what they tell us",
@@ -79,7 +81,8 @@
    "perspectives": [],
    "one_view": "These three clues are simply a description of the evidence that researchers and everyone else use. How much weight each deserves is argued over, and the following cards show where.",
    "art": "Three labelled lenses over a child holding a hurt finger: one on her wince, one on a nerve running up her arm, one on her speech bubble.",
-   "context": "This card sorts the evidence for another mind into three kinds, so each can be examined."
+   "context": "This card sorts the evidence for another mind into three kinds, so each can be examined.",
+   "tier": "req"
   },
   {
    "concept": "Even in people, doing and experiencing can come apart",
@@ -93,7 +96,8 @@
    "perspectives": [],
    "one_view": "Blindsight and hidden awareness in unresponsive patients are recorded medical findings. What they tell us about other beings is a matter of interpretation taken up in later cards.",
    "art": "A man pointing accurately at a small light in the part of his view that is drawn as blank grey, and beside him a brain scan with one area lit.",
-   "context": "This card shows that behaviour and inner experience can separate even in people, which is why behaviour alone cannot settle the question."
+   "context": "This card shows that behaviour and inner experience can separate even in people, which is why behaviour alone cannot settle the question.",
+   "tier": "req"
   },
   {
    "concept": "People are animals, so likeness with other animals runs deep",
@@ -119,7 +123,8 @@
     }
    ],
    "art": "A family tree with a child, a chimpanzee, a dog, a crow and a fish on the branches, all joined to one trunk.",
-   "context": "This card gives the main reason scientists expect experience in other animals: people are animals, and share ancestry and body workings with the rest."
+   "context": "This card gives the main reason scientists expect experience in other animals: people are animals, and share ancestry and body workings with the rest.",
+   "tier": "opt"
   },
   {
    "concept": "Scientists have stated publicly that many other animals probably have experiences",
@@ -142,7 +147,8 @@
     }
    ],
    "art": "A crow holding a hooked twig in her beak over a hole in a log, with a grub visible inside.",
-   "context": "This card reports what groups of scientists have declared about other animals, and how carefully they worded it."
+   "context": "This card reports what groups of scientists have declared about other animals, and how carefully they worded it.",
+   "tier": "rec"
   },
   {
    "concept": "Pain is the test case: fish and crabs do more than flinch",
@@ -164,7 +170,8 @@
     }
    ],
    "art": "A rainbow trout rubbing the side of her mouth on gravel at the bottom of a tank, and a hermit crab half out of a shell.",
-   "context": "This card shows how scientists look for pain in animals who cannot tell us, and why they still disagree."
+   "context": "This card shows how scientists look for pain in animals who cannot tell us, and why they still disagree.",
+   "tier": "req"
   },
   {
    "concept": "Insects were long thought of as tiny robots, and bees have upset that picture",
@@ -186,7 +193,8 @@
     }
    ],
    "art": "A bumblebee on her hind legs rolling a small coloured wooden ball, with other bees feeding at a dish behind her.",
-   "context": "This card takes the question to insects, where likeness to us is weak and behaviour is the main clue."
+   "context": "This card takes the question to insects, where likeness to us is weak and behaviour is the main clue.",
+   "tier": "rec"
   },
   {
    "concept": "A test built around human senses mostly measures how human a being is",
@@ -209,7 +217,8 @@
     }
    ],
    "art": "An elephant in front of a large mirror touching a white mark on her forehead with her trunk, and a dog sniffing a row of small jars.",
-   "context": "This card looks at a famous test for self-knowledge and shows the bias that a single test can carry."
+   "context": "This card looks at a famous test for self-knowledge and shows the bias that a single test can carry.",
+   "tier": "opt"
   },
   {
    "concept": "The octopus: a clever being whose body is as unlike ours as an animal's can be",
@@ -232,7 +241,8 @@
     }
    ],
    "art": "An octopus under the sea carrying two coconut shell halves beneath her body, with nerve cords drawn faintly along each arm.",
-   "context": "This card uses the octopus to ask whether a being built very differently from us can have experience."
+   "context": "This card uses the octopus to ask whether a being built very differently from us can have experience.",
+   "tier": "opt"
   },
   {
    "concept": "Plants sense, signal, remember and respond, and scientists disagree about what that amounts to",
@@ -255,7 +265,8 @@
     }
    ],
    "art": "A touch-me-not plant with half the leaves folded, a thin electrical trace drawn on paper beside the stem, and a small portrait of J. C. Bose with an instrument.",
-   "context": "This card gives the evidence about plants and the open disagreement among scientists over what it means."
+   "context": "This card gives the evidence about plants and the open disagreement among scientists over what it means.",
+   "tier": "opt"
   },
   {
    "concept": "Single cells sense, compare and choose, using chemistry and not nerves",
@@ -278,7 +289,8 @@
     }
    ],
    "art": "A yellow slime mould stretched as a single thick line along the shortest route through a maze, joining two oat flakes.",
-   "context": "This card shows that the basic work of a mind is done by single cells, and gives the views on whether experience goes that far down."
+   "context": "This card shows that the basic work of a mind is done by single cells, and gives the views on whether experience goes that far down.",
+   "tier": "opt"
   },
   {
    "concept": "A computer can talk about feelings, which makes report the weakest clue of all",
@@ -301,7 +313,8 @@
     }
    ],
    "art": "A judge at a desk reading two slips of typed paper pushed under two closed doors, one door hiding a person and the other a computer.",
-   "context": "This card brings in computers, where fluent report exists and the other two clues are weak."
+   "context": "This card brings in computers, where fluent report exists and the other two clues are weak.",
+   "tier": "req"
   },
   {
    "concept": "Does the right program make a mind, or does it matter what the mind is made of?",
@@ -327,7 +340,8 @@
     }
    ],
    "art": "A person in a closed room with a thick rule book, passing a card of Chinese characters out through a slot to a smiling reader outside.",
-   "context": "This card gives the main argument over whether a machine could have experiences, and says plainly that nobody knows."
+   "context": "This card gives the main argument over whether a machine could have experiences, and says plainly that nobody knows.",
+   "tier": "opt"
   },
   {
    "concept": "Why it is so hard: nothing we can measure from outside is the experience",
@@ -349,7 +363,8 @@
     }
    ],
    "art": "A scientist holding a meter with a blank dial up to a glowing brain, a crow, a plant and a laptop in turn.",
-   "context": "This card explains what makes the problem of other minds different from ordinary scientific problems."
+   "context": "This card explains what makes the problem of other minds different from ordinary scientific problems.",
+   "tier": "req"
   },
   {
    "concept": "Science cannot yet say who has inner experience, and the leading views draw the line in very different places",
@@ -383,7 +398,8 @@
     }
    ],
    "art": "A row of beings and things from a quartz crystal, a bacterium, a plant, a bee, an octopus, a crow and a child to a laptop, with five differently placed brackets above showing where each view draws the line.",
-   "context": "This card states plainly that the question is open and sets the main scientific views side by side."
+   "context": "This card states plainly that the question is open and sets the main scientific views side by side.",
+   "tier": "rec"
   },
   {
    "concept": "Old traditions in India and elsewhere answered the question long ago, and not all alike",
@@ -410,7 +426,8 @@
     }
    ],
    "art": "Five circles in a row holding a tree, a snail, an ant, a bee and a parrot, numbered one to five by the senses each is said to have.",
-   "context": "This card gives what Jain, Tamil, Upanishadic, Buddhist and Greek traditions held about which beings are aware."
+   "context": "This card gives what Jain, Tamil, Upanishadic, Buddhist and Greek traditions held about which beings are aware.",
+   "tier": "opt"
   },
   {
    "concept": "There are two opposite mistakes: reading in too much, and denying too much",
@@ -433,7 +450,8 @@
     }
    ],
    "art": "A horse tapping a hoof before a blackboard while a man in the crowd tilts his head slightly, and beside it a newborn baby in a hospital cot with a doctor reading a chart.",
-   "context": "This card names the two errors that anyone studying other minds must steer between."
+   "context": "This card names the two errors that anyone studying other minds must steer between.",
+   "tier": "rec"
   },
   {
    "concept": "People must act before the question is answered, and laws and designs have begun to change",
@@ -456,7 +474,8 @@
     }
    ],
    "art": "A green bridge covered in trees crossing over a highway, with a deer and a tiger's pawprints on the bridge and cars passing below.",
-   "context": "This card shows how people act while the question is still open, in law, engineering and medicine."
+   "context": "This card shows how people act while the question is still open, in law, engineering and medicine.",
+   "tier": "opt"
   }
  ],
  "agreed": [

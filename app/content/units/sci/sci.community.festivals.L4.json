@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "That these festivals fall at these points of the sky and season is a matter of record. What the festivals mean to each community is for that community to say.",
    "art": "A ring showing the year with small pictures around it: a pot of rice, a full moon, a thin crescent, a sheaf of grain, a flowering tree.",
-   "context": "This card shows that many festivals follow the sky and the seasons, which raises the question of how the dates are fixed."
+   "context": "This card shows that many festivals follow the sky and the seasons, which raises the question of how the dates are fixed.",
+   "tier": "req"
   },
   {
    "concept": "The sky gives three rhythms: the day, the Moon's month and the Sun's year",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "These lengths are measured to a fraction of a second and are agreed.",
    "art": "Three clocks drawn as circles: a small one showing the Earth turning, a middle one showing eight shapes of the Moon, a large one showing the Earth going round the Sun.",
-   "context": "This card names the three rhythms and gives their lengths, which the next card compares."
+   "context": "This card names the three rhythms and gives their lengths, which the next card compares.",
+   "tier": "req"
   },
   {
    "concept": "The rhythms do not fit: twelve Moon-months fall about 11 days short of a year",
@@ -65,7 +67,8 @@
    "perspectives": [],
    "one_view": "This is arithmetic on measured lengths. The choices people made in answer to it differ, and the next cards give them.",
    "art": "A long bar marked 365 with twelve short bars laid along it, ending before the long bar does, and the leftover part shaded and labelled '11 days'.",
-   "context": "This card states the mismatch that every calendar has to solve."
+   "context": "This card states the mismatch that every calendar has to solve.",
+   "tier": "req"
   },
   {
    "concept": "A Sun calendar keeps a festival in its season: Pongal, Vishu and the April new years",
@@ -79,7 +82,8 @@
    "perspectives": [],
    "one_view": "How these calendars work is agreed. Which stars or seasons a Sun calendar should follow is argued in a later card.",
    "art": "A wall calendar showing January with the 14th circled and a pot of rice boiling over beside it, and April with the 14th circled and a tray of yellow flowers.",
-   "context": "This card gives the first solution to the mismatch, following the Sun, with festivals from many parts of India."
+   "context": "This card gives the first solution to the mismatch, following the Sun, with festivals from many parts of India.",
+   "tier": "req"
   },
   {
    "concept": "A Moon calendar lets a festival travel through every season: Ramzan and Eid",
@@ -94,7 +98,8 @@
    "perspectives": [],
    "one_view": "The working of the lunar calendar is agreed. How the first crescent should be confirmed is argued in a later card.",
    "art": "A ring of the year with twelve small crescent moons placed around it, each a little earlier than the last, and an arrow going backwards round the ring.",
-   "context": "This card gives the second solution, following the Moon, and shows why Eid moves through the seasons."
+   "context": "This card gives the second solution, following the Moon, and shows why Eid moves through the seasons.",
+   "tier": "req"
   },
   {
    "concept": "A calendar can follow both Moon and Sun by adding an extra month every few years",
@@ -109,7 +114,8 @@
    "perspectives": [],
    "one_view": "The arithmetic of the extra month is agreed. Different lunisolar calendars place the extra month by slightly different rules.",
    "art": "A row of nineteen year-boxes with seven of them shaded and labelled '13 months', and a full moon drawn in the middle of each month.",
-   "context": "This card gives the third solution, used by most Hindu, Buddhist, Jain, Chinese and Jewish festival calendars."
+   "context": "This card gives the third solution, used by most Hindu, Buddhist, Jain, Chinese and Jewish festival calendars.",
+   "tier": "req"
   },
   {
    "concept": "The Moon's shape picks the day: festivals of the full moon and of the new moon",
@@ -124,7 +130,8 @@
    "perspectives": [],
    "one_view": "Why the Moon shows these shapes is settled astronomy.",
    "art": "The Earth in the middle with the Sun far to the left, the Moon drawn to the right and labelled 'full: up all night', and again to the left and labelled 'new: dark night'.",
-   "context": "This card connects the Moon's shape to the days chosen for many festivals."
+   "context": "This card connects the Moon's shape to the days chosen for many festivals.",
+   "tier": "req"
   },
   {
    "concept": "The tilted Earth gives a longest day, a shortest day and two days of equal light, and festivals gather at all four",
@@ -147,7 +154,8 @@
     }
    ],
    "art": "The tilted Earth at four places round the Sun, labelled June, September, December and March, with India marked and the lit half shown each time.",
-   "context": "This card gives the Sun's four turning points in the year and the festivals found near them."
+   "context": "This card gives the Sun's four turning points in the year and the festivals found near them.",
+   "tier": "rec"
   },
   {
    "concept": "Makar Sankranti has slid away from the shortest day, and scientists argued about fixing it",
@@ -170,7 +178,8 @@
     }
    ],
    "art": "A spinning top leaning and tracing a slow circle with its upper tip, beside the Earth doing the same, and a calendar with 22 December and 14 January both circled.",
-   "context": "This card explains a 24-day gap in a well-known festival and a real disagreement about what a calendar should follow."
+   "context": "This card explains a 24-day gap in a well-known festival and a real disagreement about what a calendar should follow.",
+   "tier": "opt"
   },
   {
    "concept": "Who fixes the date: eyes on the sky, or a calculation?",
@@ -192,7 +201,8 @@
     }
    ],
    "art": "A family on a terrace after sunset pointing at a thin crescent low over rooftops, and beside them an astronomer's chart with the same crescent and a date.",
-   "context": "This card shows that fixing a date is partly a human decision, with two honest ways of making it."
+   "context": "This card shows that fixing a date is partly a human decision, with two honest ways of making it.",
+   "tier": "opt"
   },
   {
    "concept": "Trees, corals and birds keep the same calendars, without any almanac",
@@ -214,7 +224,8 @@
     }
    ],
    "art": "A konna tree hanging with yellow flower chains, a sal branch in flower, a coral releasing tiny round eggs under a full moon, and a line of small falcons on a wire.",
-   "context": "This card shows that other living beings follow the same sky rhythms that festivals follow."
+   "context": "This card shows that other living beings follow the same sky rhythms that festivals follow.",
+   "tier": "opt"
   },
   {
    "concept": "Old festival diaries are among the longest climate records on Earth",
@@ -228,7 +239,8 @@
    "perspectives": [],
    "one_view": "The Kyoto record and its reading are published and widely accepted. The konna reports are newer and less complete.",
    "art": "A scroll with a row of cherry-blossom dates, a graph line that stays level for centuries and bends downward at the right end, and a blossoming branch.",
-   "context": "This card shows how festival records have become evidence about climate."
+   "context": "This card shows how festival records have become evidence about climate.",
+   "tier": "opt"
   },
   {
    "concept": "Harvest festivals follow the crop, so the same thanks comes in different months across India",
@@ -242,7 +254,8 @@
    "perspectives": [],
    "one_view": "The link between each festival and its crop season is plain from farm calendars.",
    "art": "A map of India with small pictures placed on it: a rice pot at Tamil Nadu marked January, a flower carpet at Kerala marked August, wheat at Punjab marked April, drums at Meghalaya marked November.",
-   "context": "This card ties harvest festivals to rain and crops, with examples from across India."
+   "context": "This card ties harvest festivals to rain and crops, with examples from across India.",
+   "tier": "rec"
   },
   {
    "concept": "Why harvest and sharing go together: food given away is food stored in your neighbours",
@@ -264,7 +277,8 @@
     }
    ],
    "art": "A full grain bin with a rat nearby, and beside it the same grain in pots being carried to three neighbouring houses, with thin lines joining all the houses.",
-   "context": "This card explains from the science of storing food and sharing risk why harvest festivals are festivals of giving."
+   "context": "This card explains from the science of storing food and sharing risk why harvest festivals are festivals of giving.",
+   "tier": "opt"
   },
   {
    "concept": "Sharing is built into the festivals of many communities",
@@ -279,7 +293,8 @@
    "perspectives": [],
    "one_view": "These are descriptions of what the communities do. They are listed in no order of importance.",
    "art": "Long rows of people of all ages seated on the floor eating from plates, with volunteers walking between the rows serving from buckets.",
-   "context": "This card gives real examples of sharing from the festivals of several communities."
+   "context": "This card gives real examples of sharing from the festivals of several communities.",
+   "tier": "opt"
   },
   {
    "concept": "Singing, moving and eating together in time makes people feel closer, and scientists have measured it",
@@ -301,7 +316,8 @@
     }
    ],
    "art": "A ring of dancers stepping on the same foot with arms raised together, and a small inset of four people walking exactly in step.",
-   "context": "This card gives the measured effect of doing things together in time, which festivals are full of."
+   "context": "This card gives the measured effect of doing things together in time, which festivals are full of.",
+   "tier": "opt"
   },
   {
    "concept": "A festival is shared with everyone it touches, including birds, rivers and the air",
@@ -323,7 +339,8 @@
     }
    ],
    "art": "A night sky with a flock of birds lifting off from trees, a kite with a plain cotton string, and a clay idol dissolving in a bucket with a seedling beside it.",
-   "context": "This card widens 'sharing' to the other beings and places a festival affects, with solutions already in use."
+   "context": "This card widens 'sharing' to the other beings and places a festival affects, with solutions already in use.",
+   "tier": "opt"
   },
   {
    "concept": "A mela is a great gathering at a set time, and some are timed by the planet Jupiter",
@@ -337,7 +354,8 @@
    "perspectives": [],
    "one_view": "The dates and the link to Jupiter's twelve-year round are matters of record. The meaning of the gathering belongs to those who attend.",
    "art": "The Sun in the middle with the Earth's small orbit and Jupiter's wide orbit divided into twelve parts, and a river bank crowded with tents below.",
-   "context": "This card introduces the mela and shows that some of the largest are timed by a planet."
+   "context": "This card introduces the mela and shows that some of the largest are timed by a planet.",
+   "tier": "rec"
   },
   {
    "concept": "A mela is also a market, a meeting place and a stage",
@@ -351,7 +369,8 @@
    "perspectives": [],
    "one_view": "What happens at these fairs is plain to any visitor. The reason for the full-moon timing is a reasonable guess and is marked as one.",
    "art": "A fairground under a full moon with stalls of pots and cloth, a puppet show, a row of camels, and families walking between them.",
-   "context": "This card shows what a mela does for the people who come, and why its timing after harvest makes sense."
+   "context": "This card shows what a mela does for the people who come, and why its timing after harvest makes sense.",
+   "tier": "opt"
   },
   {
    "concept": "The science of crowds: when people are packed too tightly, the crowd flows like a liquid",
@@ -366,7 +385,8 @@
    "perspectives": [],
    "one_view": "The density limits come from measurements of many real crowds and are used by planners worldwide.",
    "art": "Three squares of ground seen from above with two, four and six people standing in each, coloured green, yellow and red.",
-   "context": "This card gives the measurement that keeps a mela safe, and what a child should do in a crowd."
+   "context": "This card gives the measurement that keeps a mela safe, and what a child should do in a crowd.",
+   "tier": "opt"
   },
   {
    "concept": "A city built for a few weeks, and the people who find the lost",
@@ -380,7 +400,8 @@
    "perspectives": [],
    "one_view": "The building of the mela city is documented by the planners and by outside studies.",
    "art": "A sandy river bank with rows of tents, a floating bridge on tanks, a loudspeaker tower, and a volunteer holding a child's hand beside a sign reading 'lost and found'.",
-   "context": "This card shows the engineering and the volunteer work behind a great mela."
+   "context": "This card shows the engineering and the volunteer work behind a great mela.",
+   "tier": "opt"
   }
  ],
  "agreed": [

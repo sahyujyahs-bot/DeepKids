@@ -114,7 +114,8 @@
     "A lit torch cell turns its chemical energy into light."
    ],
    "perspectives": [],
-   "art": "Three objects in a row, a ball held high, a bent bow and a banana, each with a small label saying what kind of store it is."
+   "art": "Three objects in a row, a ball held high, a bent bow and a banana, each with a small label saying what kind of store it is.",
+   "tier": "req"
   },
   {
    "concept": "Energy stored in height: twice as high, or twice as heavy, stores twice as much",
@@ -127,7 +128,8 @@
     "A coconut falls from the top of a tall palm with more energy than from a low one."
    ],
    "perspectives": [],
-   "art": "Two apples lifted to one metre and two metres on a measuring stick, with a label of one joule and two joules."
+   "art": "Two apples lifted to one metre and two metres on a measuring stick, with a label of one joule and two joules.",
+   "tier": "req"
   },
   {
    "concept": "Energy stored in a stretch or a squash: it grows faster than the stretch",
@@ -140,7 +142,8 @@
     "A bicycle pump gets harder to push as the air inside is squeezed."
    ],
    "perspectives": [],
-   "art": "A rubber band stretched three steps against a ruler, with arrows getting longer to show the pull back growing stronger."
+   "art": "A rubber band stretched three steps against a ruler, with arrows getting longer to show the pull back growing stronger.",
+   "tier": "opt"
   },
   {
    "concept": "A store waits only while something holds it back, and the trigger lets it go",
@@ -153,7 +156,8 @@
     "Pressing a switch closes a circuit and lets out the energy of a cell."
    ],
    "perspectives": [],
-   "art": "A hand holding a pulled-back catapult beside a closed tap on a tank and a match beside a pile of sticks, each labelled with what holds it."
+   "art": "A hand holding a pulled-back catapult beside a closed tap on a tank and a match beside a pile of sticks, each labelled with what holds it.",
+   "tier": "req"
   },
   {
    "concept": "Chemical energy: energy stored in how atoms are joined",
@@ -166,7 +170,8 @@
     "A torch cell is a small chemical store."
    ],
    "perspectives": [],
-   "art": "A banana on one side of a scale and a tiny apple hanging very high above Earth on the other, with a label saying the same energy."
+   "art": "A banana on one side of a scale and a tiny apple hanging very high above Earth on the other, with a label saying the same energy.",
+   "tier": "rec"
   },
   {
    "concept": "Refilling a store: charging, eating and pumping",
@@ -179,7 +184,8 @@
     "The Kadamparai dam in Tamil Nadu pumps water uphill when power is cheap."
    ],
    "perspectives": [],
-   "art": "A phone charging beside a plant in sunlight and a lake with a pump pushing water uphill, all with arrows pointing into a store."
+   "art": "A phone charging beside a plant in sunlight and a lake with a pump pushing water uphill, all with arrows pointing into a store.",
+   "tier": "opt"
   },
   {
    "concept": "Where every store comes from: nearly all of it traces back to the Sun",
@@ -192,7 +198,8 @@
     "A nuclear power station uses uranium made in dead stars."
    ],
    "perspectives": [],
-   "art": "The Sun at the top with arrows going down to a rice plant, a rain cloud over a dam and a wind turbine, and a separate arrow to uranium from an exploding star."
+   "art": "The Sun at the top with arrows going down to a rice plant, a rain cloud over a dam and a wind turbine, and a separate arrow to uranium from an exploding star.",
+   "tier": "rec"
   },
   {
    "concept": "Stores turn into movement and back, but a little always spreads out as heat",
@@ -205,7 +212,8 @@
     "A speeding auto needs a much longer stop than a slow one."
    ],
    "perspectives": [],
-   "art": "A ball bouncing three times, each bounce lower than the last, with wavy lines of heat and sound near the floor."
+   "art": "A ball bouncing three times, each bounce lower than the last, with wavy lines of heat and sound near the floor.",
+   "tier": "opt"
   },
   {
    "concept": "Where is the energy of a lifted ball?",
@@ -231,7 +239,8 @@
      "explanation": "The energy is in the field of gravity between them. In Einstein's theory, nobody has found a way to say exactly where gravity's energy sits, and this is still discussed."
     }
    ],
-   "art": "A ball held above a table and the same ball held in the same place above a floor, with dotted lines showing the two different falls."
+   "art": "A ball held above a table and the same ball held in the same place above a floor, with dotted lines showing the two different falls.",
+   "tier": "opt"
   },
   {
    "concept": "The deepest store: the energy in matter itself",
@@ -244,7 +253,8 @@
     "If all the mass of a paper clip could become energy, it would give as much energy as about 21 000 tonnes of explosive."
    ],
    "perspectives": [],
-   "art": "A small paper clip beside a huge glowing Sun, joined by a line labelled the same kind of store."
+   "art": "A small paper clip beside a huge glowing Sun, joined by a line labelled the same kind of store.",
+   "tier": "opt"
   }
  ],
  "agreed": [

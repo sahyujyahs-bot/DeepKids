@@ -156,7 +156,8 @@
     "The liver fluke needs a snail, then grass or a water plant, then a cow or buffalo, so she has three homes."
    ],
    "perspectives": [],
-   "art": "Three journeys drawn as arrows: one circle for a louse, a line between a copepod and a person for the Guinea worm, and a line through a snail, a plant and a cow for the liver fluke."
+   "art": "Three journeys drawn as arrows: one circle for a louse, a line between a copepod and a person for the Guinea worm, and a line through a snail, a plant and a cow for the liver fluke.",
+   "tier": "req"
   },
   {
    "concept": "The Guinea worm: a journey through a person and a water animal",
@@ -170,7 +171,8 @@
     "A cloth over the pot holds the copepods back, which breaks the journey at the second link."
    ],
    "perspectives": [],
-   "art": "A circle of five pictures with arrows: a person drinking from a step well, a larva leaving the gut, a long worm under the skin of a foot, a blister touching water, and a copepod swallowing larvae."
+   "art": "A circle of five pictures with arrows: a person drinking from a step well, a larva leaving the gut, a long worm under the skin of a foot, a blister touching water, and a copepod swallowing larvae.",
+   "tier": "req"
   },
   {
    "concept": "Filters: what gets through depends on size, and a finer filter is slower",
@@ -184,7 +186,8 @@
     "A ceramic candle filter has gaps small enough to hold back many bacteria, so it takes much longer to drip."
    ],
    "perspectives": [],
-   "art": "Three squares of mesh, magnified: wide gaps with a large speck passing, medium gaps with the speck caught, and tiny gaps with a speck caught and a water drop passing slowly."
+   "art": "Three squares of mesh, magnified: wide gaps with a large speck passing, medium gaps with the speck caught, and tiny gaps with a speck caught and a water drop passing slowly.",
+   "tier": "opt"
   },
   {
    "concept": "Why a parasite lays so many eggs: the odds multiply",
@@ -198,7 +201,8 @@
     "A louse lives her whole life on one head, so her eggs face few risks, and she lays only a few eggs a day."
    ],
    "perspectives": [],
-   "art": "A funnel with ten thousand dots at the wide top, one hundred in the middle after two gates, and a single dot at the narrow bottom after four gates."
+   "art": "A funnel with ten thousand dots at the wide top, one hundred in the middle after two gates, and a single dot at the narrow bottom after four gates.",
+   "tier": "req"
   },
   {
    "concept": "Filaria: a worm carried by a mosquito that bites at night",
@@ -212,7 +216,8 @@
     "A yearly tablet for everyone stops the mosquitoes picking up baby worms, so the cycle cannot go on."
    ],
    "perspectives": [],
-   "art": "A cycle drawn as a loop: an adult worm in a lymph vessel, baby worms in blood at night, a mosquito biting, larvae growing in the mosquito, and larvae slipping into a new person's skin."
+   "art": "A cycle drawn as a loop: an adult worm in a lymph vessel, baby worms in blood at night, a mosquito biting, larvae growing in the mosquito, and larvae slipping into a new person's skin.",
+   "tier": "rec"
   },
   {
    "concept": "Malaria in more depth: waves of fever, and a sleeping stage",
@@ -226,7 +231,8 @@
     "A blood test can find out which kind of malaria parasite a person has, and the doctor chooses the medicine for that kind."
    ],
    "perspectives": [],
-   "art": "A fever line that rises every second day like waves, with small pictures of red blood cells bursting under each peak."
+   "art": "A fever line that rises every second day like waves, with small pictures of red blood cells bursting under each peak.",
+   "tier": "rec"
   },
   {
    "concept": "The liver fluke: three homes and a snail that makes copies",
@@ -240,7 +246,8 @@
     "Cooking water plants kills the cysts, so raw water plants are the risk, and cooked ones are not."
    ],
    "perspectives": [],
-   "art": "A line of four pictures: a cow's dung falling by a pond, a snail with tiny swimmers coming out, a blade of grass with a tough cyst, and a cow eating the grass."
+   "art": "A line of four pictures: a cow's dung falling by a pond, a snail with tiny swimmers coming out, a blade of grass with a tough cyst, and a cow eating the grass.",
+   "tier": "opt"
   },
   {
    "concept": "Tapeworms: eggs can also pass on hands and food",
@@ -254,7 +261,8 @@
     "A toilet that keeps stool away from pigs and from water breaks the journey at the first link."
    ],
    "perspectives": [],
-   "art": "A loop: a person, stool on the ground, a pig, undercooked pork, and a person again, with a second dotted arrow from the stool to a plate of salad and to a hand."
+   "art": "A loop: a person, stool on the ground, a pig, undercooked pork, and a person again, with a second dotted arrow from the stool to a plate of salad and to a hand.",
+   "tier": "opt"
   },
   {
    "concept": "Mites and scabies: a short life cycle under the skin",
@@ -268,7 +276,8 @@
     "A child with scabies has done nothing wrong. Anyone can catch it from close contact."
    ],
    "perspectives": [],
-   "art": "A magnified drawing of a tunnel in the skin with a mite at one end and a trail of tiny eggs behind her."
+   "art": "A magnified drawing of a tunnel in the skin with a mite at one end and a trail of tiny eggs behind her.",
+   "tier": "opt"
   },
   {
    "concept": "Resting stages: a cyst can wait in water",
@@ -282,7 +291,8 @@
     "A ceramic candle filter holds back cysts, because they are bigger than its tiny gaps."
    ],
    "perspectives": [],
-   "art": "Two drawings: a soft active amoeba in a gut, and a hard-coated cyst floating in a glass of water."
+   "art": "Two drawings: a soft active amoeba in a gut, and a hard-coated cyst floating in a glass of water.",
+   "tier": "opt"
   },
   {
    "concept": "How a parasite finds a host: breath, warmth and smell",
@@ -296,7 +306,8 @@
     "A tick waits for hours on a blade of grass, ready to grip an animal when she senses the animal's breath."
    ],
    "perspectives": [],
-   "art": "A mosquito flying towards a sleeping person with three dotted lines for breath, warmth and smell."
+   "art": "A mosquito flying towards a sleeping person with three dotted lines for breath, warmth and smell.",
+   "tier": "opt"
   },
   {
    "concept": "Breaking a life cycle: find the weakest link",
@@ -310,7 +321,8 @@
     "Cooking water plants breaks the liver fluke's journey, while treating the herd breaks it at a second place."
    ],
    "perspectives": [],
-   "art": "A table of five journeys with a cut mark on the weakest link in each."
+   "art": "A table of five journeys with a cut mark on the weakest link in each.",
+   "tier": "req"
   },
   {
    "concept": "Living as a parasite began many separate times",
@@ -324,7 +336,8 @@
     "A louse has lost her wings, because she does not need them on a head."
    ],
    "perspectives": [],
-   "art": "A family tree of free-living animals with several different branches turning into parasites, each branch marked with a small louse, tick, tapeworm or mosquito."
+   "art": "A family tree of free-living animals with several different branches turning into parasites, each branch marked with a small louse, tick, tapeworm or mosquito.",
+   "tier": "opt"
   },
   {
    "concept": "Should we try to wipe out a whole species of mosquito or parasite?",
@@ -349,7 +362,8 @@
      "explanation": "The people who live where the mosquitoes are should decide, and they should be told the risks. A change that could spread across borders should not be made by one country or one company."
     }
    ],
-   "art": "A mosquito in the centre of a food web, with arrows to fish, a bat and a dragonfly, and a question mark above her."
+   "art": "A mosquito in the centre of a food web, with arrows to fish, a bat and a dragonfly, and a question mark above her.",
+   "tier": "opt"
   }
  ],
  "agreed": [

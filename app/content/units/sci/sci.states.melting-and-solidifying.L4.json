@@ -146,7 +146,8 @@
      "explanation": "They listed ghee, lac and beeswax, and then tin, lead, iron, silver and gold, as solids that become fluid when they meet fire. They said the flowing of water is its own nature, but the flowing of ghee or gold is caused by fire. Today we would say water is only a liquid because the Earth is warm enough."
     }
    ],
-   "art": "A long temperature line from minus 39 to 1,538 degrees with small pictures above it: a silver drop of mercury, an ice cube, a coconut, a pat of butter, a candle and a red-hot iron rod."
+   "art": "A long temperature line from minus 39 to 1,538 degrees with small pictures above it: a silver drop of mercury, an ice cube, a coconut, a pat of butter, a candle and a red-hot iron rod.",
+   "tier": "req"
   },
   {
    "concept": "Solidifying, and the freezing point",
@@ -169,7 +170,8 @@
      "explanation": "Ice always melts at 0 degrees, but water does not always freeze at 0. Clean, still water can be cooled several degrees below 0 and stay liquid. Freezing has to get started, and melting does not. So the melting point is the dependable number."
     }
    ],
-   "art": "A steel jar of ghee cut open to show hard white ghee along the walls and clear liquid ghee still in the middle."
+   "art": "A steel jar of ghee cut open to show hard white ghee along the walls and clear liquid ghee still in the middle.",
+   "tier": "req"
   },
   {
    "concept": "What the particles do when a solid melts",
@@ -196,7 +198,8 @@
      "explanation": "Drawings show particles as little balls. Real particles have no sharp edge, and they never stop moving, even in the coldest solid. The picture is useful and a little wrong."
     }
    ],
-   "art": "Three zoomed-in circles in a row: particles in neat rows shaking a little, the same rows shaking hard with the outer particles breaking away, and loose particles sliding past each other."
+   "art": "Three zoomed-in circles in a row: particles in neat rows shaking a little, the same rows shaking hard with the outer particles breaking away, and loose particles sliding past each other.",
+   "tier": "req"
   },
   {
    "concept": "A melting solid takes in heat but does not get warmer",
@@ -219,7 +222,8 @@
      "explanation": "Heat is not a fluid. It is energy moving from a warmer thing to a cooler one. While ice melts, the energy goes into pulling the particles apart from their places against the pulls between them. It is stored in how the particles are arranged, and it comes back out on freezing."
     }
    ],
-   "art": "A graph drawn on notebook paper: temperature rises, then runs flat at 0 degrees while a small picture shows ice and water together, then rises again once only water is left."
+   "art": "A graph drawn on notebook paper: temperature rises, then runs flat at 0 degrees while a small picture shows ice and water together, then rises again once only water is left.",
+   "tier": "req"
   },
   {
    "concept": "Why ghee and coconut oil are solid on cool mornings",
@@ -246,7 +250,8 @@
      "explanation": "A coconut palm lives where it is warm, and makes a fat that is solid at 24 degrees. Mustard and flax grow through cold winters, and make oils that stay liquid near 0. Researchers have found this pattern in many seed oils, and think this helps seeds to use their stored oil in the weather they sprout in."
     }
    ],
-   "art": "Two pictures of the same kitchen shelf: at 7 in the morning with a thermometer showing 19 degrees and white set coconut oil, and at 2 in the afternoon showing 30 degrees and clear oil."
+   "art": "Two pictures of the same kitchen shelf: at 7 in the morning with a thermometer showing 19 degrees and white set coconut oil, and at 2 in the afternoon showing 30 degrees and clear oil.",
+   "tier": "opt"
   },
   {
    "concept": "Why salt melts ice, and makes it colder",
@@ -273,7 +278,8 @@
      "explanation": "People froze sweet milk with ice and salt long before anyone drew a particle. In a home with no freezer, this is still the way to make kulfi. The practice came first and the explanation came centuries later."
     }
    ],
-   "art": "A zoomed-in view of the wet surface of an ice cube: water particles leaving the neat rows of ice, a few returning, and larger salt particles in the liquid getting in the way of the returning ones."
+   "art": "A zoomed-in view of the wet surface of an ice cube: water particles leaving the neat rows of ice, a few returning, and larger salt particles in the liquid getting in the way of the returning ones.",
+   "tier": "rec"
   },
   {
    "concept": "Supercooling: liquid water below zero",
@@ -300,7 +306,8 @@
      "explanation": "The fish make proteins that cling to tiny ice seeds and stop them from growing, as Arthur DeVries found in the 1960s. Wood frogs do the opposite. They let ice form between their cells in winter and thaw alive in spring, as Janet Storey and Kenneth Storey have studied for many years."
     }
    ],
-   "art": "A clear plastic bottle of water held at an angle, the top third white with needle-like ice spreading downwards into clear water."
+   "art": "A clear plastic bottle of water held at an angle, the top third white with needle-like ice spreading downwards into clear water.",
+   "tier": "opt"
   },
   {
    "concept": "Glass: a solid with no melting point",
@@ -327,7 +334,8 @@
      "explanation": "The honest answer depends on how long you watch. Over a day, pitch is a solid. Over ten years, it is a liquid. Nobody has yet shown whether glass is a true state of matter of its own, or a liquid that has simply become too slow to move."
     }
    ],
-   "art": "A woman bangle maker holding a glowing soft glass rod over a small furnace and winding it around an iron rod, with finished bangles beside her."
+   "art": "A woman bangle maker holding a glowing soft glass rod over a small furnace and winding it around an iron rod, with finished bangles beside her.",
+   "tier": "opt"
   },
   {
    "concept": "Melting and solidifying are reversible changes",
@@ -350,7 +358,8 @@
      "explanation": "The substance comes back but the form does not. How a liquid is cooled decides the grain, the shine and the strength of the solid. Fast-cooled and slow-cooled steel are the same substance and behave very differently."
     }
    ],
-   "art": "A loop of four pictures: a gold bangle, a small pot of glowing liquid gold, a mould being filled, and a pair of gold earrings."
+   "art": "A loop of four pictures: a gold bangle, a small pot of glowing liquid gold, a mould being filled, and a pair of gold earrings.",
+   "tier": "rec"
   },
   {
    "concept": "Melting is not the same as dissolving",
@@ -365,7 +374,8 @@
    ],
    "perspectives": [],
    "one_view": "This is a definition that scientists agreed on so that the two words always mean two different things, and no one disputes it. The one tricky case, salt on ice, has its own card.",
-   "art": "Two tumblers side by side: an ice cube shrinking in plain water labelled melting, and a spoon of sugar vanishing into water labelled dissolving."
+   "art": "Two tumblers side by side: an ice cube shrinking in plain water labelled melting, and a spoon of sugar vanishing into water labelled dissolving.",
+   "tier": "opt"
   },
   {
    "concept": "Shrink or grow: what happens to the size",
@@ -380,7 +390,8 @@
    ],
    "perspectives": [],
    "one_view": "Anyone can measure this with a marked tumbler and get the same result, and no group of scientists reads it differently. The reason, the open ring pattern of ice, is seen directly with X-rays.",
-   "art": "Two plastic tumblers with a marker line on each: one with ice bulging above the line, one with set coconut oil dipping below the line."
+   "art": "Two plastic tumblers with a marker line on each: one with ice bulging above the line, one with set coconut oil dipping below the line.",
+   "tier": "opt"
   },
   {
    "concept": "Some solids skip the liquid",
@@ -403,7 +414,8 @@
      "explanation": "Every one of these substances has a liquid form. We do not see it, because the air on Earth does not press hard enough. Deep inside the Earth the pressure is so great that the iron core is solid, though it is about as hot as the surface of the Sun. Inge Lehmann found this solid inner core in 1936 from earthquake waves."
     }
    ],
-   "art": "A tin of white camphor tablets with one tablet much smaller than the rest, and faint dotted lines rising from it into the air."
+   "art": "A tin of white camphor tablets with one tablet much smaller than the rest, and faint dotted lines rising from it into the air.",
+   "tier": "opt"
   }
  ],
  "agreed": [

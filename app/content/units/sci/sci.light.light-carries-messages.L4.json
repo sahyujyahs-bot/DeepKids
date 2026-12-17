@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "What a signal is, and how fast light carries one, are agreed and measured. Whether every signal is a 'message' is argued, and that argument has its own card further on.",
    "art": "A lighthouse beam sweeping over a dark sea with a small boat turning away from rocks.",
-   "context": "This card says what a signal is, using a lighthouse, before the lesson asks how a signal gets a meaning."
+   "context": "This card says what a signal is, using a lighthouse, before the lesson asks how a signal gets a meaning.",
+   "tier": "req"
   },
   {
    "concept": "Light travels in straight lines, so the sender and the receiver must be able to see each other",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "That light in air travels in straight lines is measured and agreed. How it can be made to follow a bent path inside glass comes in a later card.",
    "art": "A row of hill-top towers, each with a small fire, and a dotted straight line joining each fire to the next over the valleys.",
-   "context": "This card shows the first limit of light messages through air: a hill, fog or the Earth's curve can block them."
+   "context": "This card shows the first limit of light messages through air: a hill, fog or the Earth's curve can block them.",
+   "tier": "req"
   },
   {
    "concept": "A code is an agreement about what each pattern means",
@@ -73,7 +75,8 @@
     }
    ],
    "art": "Two code sheets side by side with the same three flash patterns but different meanings written beside them.",
-   "context": "This card explains what a code is and shows that the same flashes can mean different things under different codes."
+   "context": "This card explains what a code is and shows that the same flashes can mean different things under different codes.",
+   "tier": "req"
   },
   {
    "concept": "On and off are enough: every letter can be written with just two signs",
@@ -100,7 +103,8 @@
     }
    ],
    "art": "A doubling tree: one lamp gives 2 patterns, two lamps 4, three lamps 8, drawn as rows of lit and dark circles.",
-   "context": "This card shows by counting why two signs are enough to write anything, and names the bit."
+   "context": "This card shows by counting why two signs are enough to write anything, and names the bit.",
+   "tier": "req"
   },
   {
    "concept": "Morse code gives the commonest letters the shortest patterns",
@@ -123,7 +127,8 @@
     }
    ],
    "art": "A strip showing E as one dot, T as one dash and Q as dash dash dot dash, with a bar chart of how often each letter is used.",
-   "context": "This card shows how a well-made code saves time, and tells the dispute over who made Morse code."
+   "context": "This card shows how a well-made code saves time, and tells the dispute over who made Morse code.",
+   "tier": "rec"
   },
   {
    "concept": "Signal lamps and sun mirrors sent Morse across seas and deserts",
@@ -138,7 +143,8 @@
    "perspectives": [],
    "one_view": "These tools and their ranges are recorded history. The record distance comes from one army report, so it is given as reported.",
    "art": "A sailor working the shutter handle of a round signal lamp on a ship's deck, and beside it a small mirror on a tripod on a desert hill.",
-   "context": "This card describes the two best-known tools that sent Morse code by light through open air."
+   "context": "This card describes the two best-known tools that sent Morse code by light through open air.",
+   "tier": "rec"
   },
   {
    "concept": "How fast a message goes depends on how many signals fit into each second",
@@ -153,7 +159,8 @@
    "perspectives": [],
    "one_view": "The rate of a signal is a count of bits per second, and there is one honest way to count it.",
    "art": "Two rows of light pulses along a time line of one second: a top row with 5 wide pulses and a bottom row packed with pulses too thin to count.",
-   "context": "This card separates the speed of light from the rate of a message, which is what limits a hand lamp."
+   "context": "This card separates the speed of light from the rate of a message, which is what limits a hand lamp.",
+   "tier": "opt"
   },
   {
    "concept": "Light can be trapped inside water or glass and made to follow a bend",
@@ -168,7 +175,8 @@
    "perspectives": [],
    "one_view": "Total internal reflection is measured and agreed. Only the credit for first showing a 'light pipe' is told differently in different books, and the dates above settle the order.",
    "art": "A side view of a tank with a curved jet of water pouring from a hole, and a zigzag ray of light bouncing along inside the jet.",
-   "context": "This card shows how light can be kept inside a bending path, which is the idea every optical fibre uses."
+   "context": "This card shows how light can be kept inside a bending path, which is the idea every optical fibre uses.",
+   "tier": "req"
   },
   {
    "concept": "An optical fibre is a glass thread with a core and a cladding",
@@ -191,7 +199,8 @@
     }
    ],
    "art": "A cut-away of one fibre showing a thin bright core, a wider cladding and a coloured plastic coat, with a human hair drawn beside it for size.",
-   "context": "This card describes the two glass layers of an optical fibre and tells who first built fibres, including the dispute over credit."
+   "context": "This card describes the two glass layers of an optical fibre and tells who first built fibres, including the dispute over credit.",
+   "tier": "req"
   },
   {
    "concept": "The glass had to become so clear that light could cross kilometres of it",
@@ -206,7 +215,8 @@
    "perspectives": [],
    "one_view": "The loss of light in glass is measured in every factory, and the history of how it was reduced is well recorded.",
    "art": "Three glass blocks of growing length with a torch at one end of each: 20 metres of old glass ending dim, 1 kilometre of 1970 glass ending dim, and 15 kilometres of modern fibre ending half bright.",
-   "context": "This card explains why ordinary glass could not carry light far, and how purer glass changed that."
+   "context": "This card explains why ordinary glass could not carry light far, and how purer glass changed that.",
+   "tier": "opt"
   },
   {
    "concept": "The light in a fibre is infrared from a laser, which our eyes cannot see",
@@ -229,7 +239,8 @@
     }
    ],
    "art": "A tiny laser chip on a fingertip sending an invisible beam, drawn as a dotted line, into the end of a fibre, beside a strip of colours with the infrared part marked beyond red.",
-   "context": "This card says what kind of light a fibre carries and why, and tells the dispute over who invented the laser."
+   "context": "This card says what kind of light a fibre carries and why, and tells the dispute over who invented the laser.",
+   "tier": "opt"
   },
   {
    "concept": "A message becomes numbers, the numbers become bits, and the bits become flashes",
@@ -244,7 +255,8 @@
    "perspectives": [],
    "one_view": "How phones turn words, sound and pictures into bits is set by published engineering rules that all makers follow.",
    "art": "A chain of five boxes: the word 'vanakkam', a row of numbers, a row of 1s and 0s, a wavy radio signal, and a row of light pulses in a fibre.",
-   "context": "This card follows one word from a phone to a fibre, showing each change of form on the way."
+   "context": "This card follows one word from a phone to a fibre, showing each change of form on the way.",
+   "tier": "req"
   },
   {
    "concept": "One fibre carries many messages at once, each on its own shade of infrared",
@@ -259,7 +271,8 @@
    "perspectives": [],
    "one_view": "That lights of different wavelengths pass through one another in glass, and can be sorted again, is measured and used every day.",
    "art": "Several lasers drawn in different colours feeding one fibre through a funnel, and a prism at the far end fanning the colours out to separate sensors.",
-   "context": "This card explains how one glass thread carries many separate streams of data at the same time."
+   "context": "This card explains how one glass thread carries many separate streams of data at the same time.",
+   "tier": "opt"
   },
   {
    "concept": "Light fades on a long trip, so the cable boosts it every 50 to 100 kilometres",
@@ -274,7 +287,8 @@
    "perspectives": [],
    "one_view": "How these amplifiers work is agreed. Both teams are credited, and each published in about the same year.",
    "art": "A long fibre with a light pulse shrinking along it, passing through a small glowing coil and coming out tall again.",
-   "context": "This card explains how a light signal survives a journey of thousands of kilometres."
+   "context": "This card explains how a light signal survives a journey of thousands of kilometres.",
+   "tier": "rec"
   },
   {
    "concept": "Most of the internet between countries travels through cables on the sea floor",
@@ -297,7 +311,8 @@
     }
    ],
    "art": "A map of the Indian Ocean with thin lines running from Mumbai, Kochi, Chennai and Thoothukudi to other coasts, and a cut-away of one cable showing its layers.",
-   "context": "This card shows where the internet's light actually travels between countries, and where it lands in India."
+   "context": "This card shows where the internet's light actually travels between countries, and where it lands in India.",
+   "tier": "rec"
   },
   {
    "concept": "Cables break, and ships mend them",
@@ -312,7 +327,8 @@
    "perspectives": [],
    "one_view": "The causes of cable faults are counted by the companies that repair them. The shares are estimates and are given as 'about'.",
    "art": "A cable ship on the surface with a hooked line reaching to a broken cable on the sea floor, and a small inset of two fibre ends being joined under a microscope.",
-   "context": "This card shows that the internet rests on real things that break, and tells how a break is found and mended."
+   "context": "This card shows that the internet rests on real things that break, and tells how a break is found and mended.",
+   "tier": "opt"
   },
   {
    "concept": "The last stretch to your hand is radio waves, and light in glass is slower than light in air",
@@ -327,7 +343,8 @@
    "perspectives": [],
    "one_view": "The speed of light in glass and the delays that follow are measured and agreed.",
    "art": "A phone sending wavy radio lines to a home box, a fibre running from the box under a drawn sea to another country, and a small clock showing 0.05 seconds.",
-   "context": "This card joins the pieces: radio for the last stretch, glass for the long road, and the small delay the glass adds."
+   "context": "This card joins the pieces: radio for the last stretch, glass for the long road, and the small delay the glass adds.",
+   "tier": "opt"
   },
   {
    "concept": "Is there a limit to how much one fibre can carry? Engineers disagree about how close we are",
@@ -354,7 +371,8 @@
     }
    ],
    "art": "A single fibre core drawn as a narrow road crowded with light pulses, beside a fibre with seven cores and a hollow fibre with an empty centre.",
-   "context": "This card tells an engineering debate that is open now: how much more one fibre can carry, and what comes next."
+   "context": "This card tells an engineering debate that is open now: how much more one fibre can carry, and what comes next.",
+   "tier": "opt"
   },
   {
    "concept": "Light can also carry voices and data through open air, without any glass",
@@ -369,7 +387,8 @@
    "perspectives": [],
    "one_view": "These inventions and their limits are recorded. Whether laser satellites will ever carry more than cables is argued, and that argument sits with the challenging ideas.",
    "art": "Bell's photophone as a mirror reflecting sunlight to a distant dish, and above it two satellites joined by a thin laser line.",
-   "context": "This card shows that light messages through open air did not end with signal lamps, and tells the story of the photophone."
+   "context": "This card shows that light messages through open air did not end with signal lamps, and tells the story of the photophone.",
+   "tier": "opt"
   },
   {
    "concept": "Other living beings signal with light too, and they can read, answer and even cheat",
@@ -396,7 +415,8 @@
     }
    ],
    "art": "A cuttlefish with stripes rippling along their body, a firefly flashing in the grass, and a seedling leaning away from the shade of a bigger plant.",
-   "context": "This card looks at light messages among other living beings and tells why biologists argue over what counts as a message."
+   "context": "This card looks at light messages among other living beings and tells why biologists argue over what counts as a message.",
+   "tier": "opt"
   },
   {
    "concept": "What is information? Science can count it but has not agreed what it is",
@@ -427,7 +447,8 @@
     }
    ],
    "art": "Two identical rows of light pulses, one labelled as a poem and one as a jumble, with the same bit count under each and a question mark between them.",
-   "context": "This card says honestly where the science of messages runs out: we can count information, and we cannot yet say what it is."
+   "context": "This card says honestly where the science of messages runs out: we can count information, and we cannot yet say what it is.",
+   "tier": "opt"
   }
  ],
  "agreed": [

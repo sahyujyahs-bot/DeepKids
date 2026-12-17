@@ -163,7 +163,8 @@
     "A glow-in-the-dark star fades slowly over many minutes, so it is stored light."
    ],
    "art": "Four small panels: a candle flame, a firefly, a highlighter under a purple torch and a glow-in-the-dark star, each labelled with how it shines.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "A firefly's flash needs four ingredients",
@@ -177,7 +178,8 @@
     "The more ATP there is, the brighter a mixture of firefly luciferin and luciferase glows."
    ],
    "art": "A lantern drawn as a small room: ATP coins, luciferin, luciferase and oxygen all going in, and a flash of light coming out.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Enzymes: helpers that speed up one job and are not used up",
@@ -191,7 +193,8 @@
     "Boiling milk stops many of its enzymes, because heat bends them out of shape."
    ],
    "art": "A large enzyme with a groove, a molecule fitting in, two pieces leaving, and then a boiled enzyme with a bent groove that nothing fits into.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Cold light: how much of the energy comes out as light",
@@ -205,7 +208,8 @@
     "A glow stick's light does not need a battery, but the glow ends when the chemicals run out."
    ],
    "art": "Two bars side by side: an old bulb with a tall heat part and a tiny light part, and a firefly with a bigger light part and a smaller heat part.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Why most deep-sea light is blue",
@@ -219,7 +223,8 @@
     "A firefly on land makes yellow-green light. Night air does not take in colours the way sea water does, so the light does not have to be blue."
    ],
    "art": "A cross-section of the sea, with coloured light fading from red at the top to deep blue at the bottom and a blue-glowing fish at the bottom.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "How your eyes see in dim light",
@@ -233,7 +238,8 @@
     "Faint stars seem to disappear when you look straight at them, because the middle of your retina has few rod cells."
    ],
    "art": "A cross-section of a retina with tall rod cells and short cone cells, and a ray of light reaching a rod.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Seeing is chemistry too: a firefly's glow in reverse",
@@ -247,7 +253,8 @@
     "Plants also catch light with chemistry, using chlorophyll, and turn it into food."
    ],
    "art": "A firefly on the left, a flash of light across the middle, and an eye on the right, with chemistry labelled at both ends.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Bacteria that count: how quorum sensing works",
@@ -261,7 +268,8 @@
     "Some bacteria that cause disease also wait for a crowd before they attack, which is why scientists study how to block the signal."
    ],
    "art": "On the left, a few bacteria with a thin cloud of signal dots drifting away in the sea. On the right, a crowd with a thick cloud and all glowing.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Two beings, one lamp: the squid and the bacteria",
@@ -275,7 +283,8 @@
     "Your own gut is full of bacteria that live with you, and help you digest food."
    ],
    "art": "A small squid seen from below, with a glowing patch on the underside, and an enlarged picture of the light organ with a lens and a shutter.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Fireflies that flash together, with no leader",
@@ -289,7 +298,8 @@
     "The pacemaker cells of your heart keep time together with no boss cell, as these fireflies do with no leader."
    ],
    "art": "A line of mangrove trees at night with every tree flashing at the same moment, and a small inner timer drawn inside one firefly.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Where does the luciferin come from?",
@@ -315,7 +325,8 @@
      "who": "Scientists today",
      "explanation": "Nobody has the complete map yet. Each new glowing animal tested may give a different answer."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "Light that follows a clock",
@@ -329,7 +340,8 @@
     "You feel sleepy at night even in a room with no windows, because of a clock in your body."
    ],
    "art": "A graph of glow brightness rising and falling over three days in a dark box, with sun and moon icons that are crossed out.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Sea sparkle, plankton blooms and the Indian seas",
@@ -355,7 +367,8 @@
      "who": "Scientists today",
      "explanation": "Everyone agrees the blooms are worth watching. What causes them and what they do to fish is still being studied."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "Living light as a tool: lamps for the invisible",
@@ -369,7 +382,8 @@
     "A water sample is tested with glowing bacteria. If the glow gets dim, something in the water is poisoning them."
    ],
    "art": "A microscope picture with one green glowing branched cell, and next to it a swab touching a counter and a small glowing tube.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Bright nights: light pollution beyond fireflies",
@@ -383,7 +397,8 @@
     "In a big city you can see only a few stars, but in a village far from lights you can see hundreds."
    ],
    "art": "A beach at night with baby turtles crawling towards the sea under a dim sky, and one lost turtle crawling towards a bright street lamp.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   }
  ],
  "agreed": [

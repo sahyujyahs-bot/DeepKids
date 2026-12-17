@@ -42,7 +42,8 @@
     }
    ],
    "art": "A circle drawn round a home, with a shop, a school, a park, neighbours at their doors, a tree full of crows and a street dog all inside the circle.",
-   "context": "This card says what a neighbourhood is, before we visit its places one by one."
+   "context": "This card says what a neighbourhood is, before we visit its places one by one.",
+   "tier": "req"
   },
   {
    "concept": "To say where a place is, you must name other places",
@@ -65,7 +66,8 @@
     }
    ],
    "art": "A simple map seen from above with a home marked by a star, and arrows from the star to a neem tree, a ration shop and a school.",
-   "context": "This card explains the Find-the-Spoon Test: a good direction always names something else nearby."
+   "context": "This card explains the Find-the-Spoon Test: a good direction always names something else nearby.",
+   "tier": "req"
   },
   {
    "concept": "Places for daily needs: shops, the market and the ration shop",
@@ -80,7 +82,8 @@
    "perspectives": [],
    "one_view": "What these places do is plain to see in any neighbourhood, and no second view is needed.",
    "art": "A small grocery shop with sacks of rice and jars on the counter, a shopkeeper weighing dal, and a vegetable cart outside.",
-   "context": "This card looks at the places where a neighbourhood gets its food and daily goods."
+   "context": "This card looks at the places where a neighbourhood gets its food and daily goods.",
+   "tier": "req"
   },
   {
    "concept": "Places to learn and to play: school, anganwadi, library and park",
@@ -102,7 +105,8 @@
     }
    ],
    "art": "A school gate with children going in, an anganwadi with small children sitting in a circle, a library shelf, and a park with a swing and a tree.",
-   "context": "This card looks at the places for learning and play, and the people who work in them."
+   "context": "This card looks at the places for learning and play, and the people who work in them.",
+   "tier": "opt"
   },
   {
    "concept": "Places for health: the clinic, the health centre and the medical shop",
@@ -116,7 +120,8 @@
    "perspectives": [],
    "one_view": "Who works in these places and what they do is described as it is. No second view is needed.",
    "art": "A small clinic with a doctor listening to a child's chest, a nurse preparing a bandage, and a health worker in a sari walking to a house with a bag.",
-   "context": "This card looks at where to go when someone is ill or hurt, and who helps there."
+   "context": "This card looks at where to go when someone is ill or hurt, and who helps there.",
+   "tier": "req"
   },
   {
    "concept": "The post office carries letters and parcels, and the PIN code tells it where",
@@ -130,7 +135,8 @@
    "perspectives": [],
    "one_view": "How the post and the PIN code work is a system set by rules, and is agreed.",
    "art": "A red post box, a postal worker on a bicycle with a bag of letters, and an envelope with a six-digit PIN code circled.",
-   "context": "This card shows how a letter finds one home among crores, using a number."
+   "context": "This card shows how a letter finds one home among crores, using a number.",
+   "tier": "opt"
   },
   {
    "concept": "The police station: people whose work is to keep others safe",
@@ -152,7 +158,8 @@
     }
    ],
    "art": "A police officer bending down to listen to a small child at the gate of a police station, with a second officer on the phone inside.",
-   "context": "This card looks at the police, how they help, and why trust between people and police matters."
+   "context": "This card looks at the police, how they help, and why trust between people and police matters.",
+   "tier": "opt"
   },
   {
    "concept": "The fire station: people who put out fires and rescue the trapped",
@@ -166,7 +173,8 @@
    "perspectives": [],
    "one_view": "What firefighters do, and what a fire needs, is known and agreed.",
    "art": "A red fire engine leaving a fire station with firefighters in helmets, one of them a woman holding a hose.",
-   "context": "This card looks at the fire station and the science of how a fire is put out."
+   "context": "This card looks at the fire station and the science of how a fire is put out.",
+   "tier": "opt"
   },
   {
    "concept": "The bus stop and the station join one neighbourhood to the next",
@@ -180,7 +188,8 @@
    "perspectives": [],
    "one_view": "This card describes transport places as they are. Other lessons look at transport more fully.",
    "art": "A bus stop shelter with people waiting, a bus arriving with its route number showing, and a conductor at the door.",
-   "context": "This card shows how a neighbourhood connects to the rest of the town."
+   "context": "This card shows how a neighbourhood connects to the rest of the town.",
+   "tier": "opt"
   },
   {
    "concept": "The numbers to call for help, and what to say",
@@ -194,7 +203,8 @@
    "perspectives": [],
    "one_view": "These numbers are fixed by the government, and the advice on what to say is the same from every emergency service.",
    "art": "A phone screen showing 112, with four small pictures round it: a police cap, a fire engine, an ambulance and a child.",
-   "context": "This card gives the numbers to remember and the three things to say when you call."
+   "context": "This card gives the numbers to remember and the three things to say when you call.",
+   "tier": "req"
   },
   {
    "concept": "If you are lost: stop, stay, choose a helper, tell",
@@ -213,7 +223,8 @@
    ],
    "art": "A child standing still beside a shop counter in a crowded market, speaking to the shopkeeper, with four small numbered pictures: a stop hand, feet planted, a helper, a speech bubble.",
    "context": "This card gives the four steps to follow if you are lost, and the reason for each.",
-   "one_view": "Child-safety workers agree on these four steps, because each one keeps the child where a searching grown-up can find her."
+   "one_view": "Child-safety workers agree on these four steps, because each one keeps the child where a searching grown-up can find her.",
+   "tier": "rec"
   },
   {
    "concept": "Strangers: most will help you, so how do you choose?",
@@ -236,7 +247,8 @@
     }
    ],
    "art": "A child in a crowd walking towards a woman at a shop counter, while behind the child a man holding out a sweet is left ignored.",
-   "context": "This card gives the old rule about strangers, the newer rule, and the reasons people give for each."
+   "context": "This card gives the old rule about strangers, the newer rule, and the reasons people give for each.",
+   "tier": "opt"
   },
   {
    "concept": "What fear does in your body, and how slow breathing calms it",
@@ -258,7 +270,8 @@
     }
    ],
    "art": "An outline of a child's body with a fast-beating heart, quick breath lines and strong legs marked, and beside it the same child breathing slowly with a calm heart.",
-   "context": "This card explains the feeling of fear as something your body does to protect you, and gives a way to calm it."
+   "context": "This card explains the feeling of fear as something your body does to protect you, and gives a way to calm it.",
+   "tier": "opt"
   },
   {
    "concept": "Neighbours help one another, and that help holds a neighbourhood together",
@@ -281,7 +294,8 @@
     }
    ],
    "art": "A flooded street with a fishing boat full of rescued people, and a neighbour on a doorstep handing a steel tiffin box to another.",
-   "context": "This card looks at the help that comes from neighbours, and asks why people help at all."
+   "context": "This card looks at the help that comes from neighbours, and asks why people help at all.",
+   "tier": "rec"
   }
  ],
  "agreed": [

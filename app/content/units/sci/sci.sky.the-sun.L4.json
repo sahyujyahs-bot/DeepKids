@@ -154,7 +154,8 @@
     "The chromosphere and corona are easy to see only in a total solar eclipse, when the Moon blocks the bright photosphere."
    ],
    "art": "A cut-open Sun showing six layers in colours from a bright core to a faint outer corona, each labelled.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The Sun has no solid surface: its edge is where light can escape",
@@ -166,7 +167,8 @@
     "From far away, a cloud on a hill looks like a solid shape, but if you walk into it you find only thin mist."
    ],
    "art": "A glass of milky water lit from below, with a black-and-white card lowered into it and fading from sight at one depth.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The Sun boils: granules and giant loops of gas",
@@ -178,7 +180,8 @@
     "In a cup of hot tea, steam rises from the top, and the cooler tea at the edge sinks."
    ],
    "art": "A close-up of the Sun's surface like boiling dal, with bright grains and thin dark lanes, beside a pot of dal on a stove.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Sunspots are cooler patches held by magnetic fields",
@@ -190,7 +193,8 @@
     "Never look at the Sun to find sunspots."
    ],
    "art": "A close-up of the Sun with a dark centre of a sunspot, a lighter ring round it, and a small Earth drawn beside it for size.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The Sun spins, and its middle turns faster than its poles",
@@ -202,7 +206,8 @@
     "From Earth, the Sun seems to take about 27 days to turn, a little longer than 25, because the Earth is moving round the Sun as well."
    ],
    "art": "A ball of the Sun with three spots at different positions on different days and arrows showing movement, faster near the equator.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "The sunspot cycle: busy years and quiet years",
@@ -214,7 +219,8 @@
     "More flares and eruptions mean more chance of space weather around the solar maximum."
    ],
    "art": "A wavy graph of sunspot numbers over 60 years with three high peaks and three low valleys, and small pictures of busy and quiet Suns.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Flares and giant eruptions",
@@ -226,7 +232,8 @@
     "Flares can switch off radio signals on the sunlit side of the Earth for a short time."
    ],
    "art": "A bright loop of gas rising above a sunspot group, with a flash of white light and a cloud heading away from the Sun.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "The solar wind: the Earth is inside the Sun's atmosphere",
@@ -238,7 +245,8 @@
     "A comet's tail points away from the Sun even when the comet is moving away from it, because the wind pushes the tail."
    ],
    "art": "The Sun in the middle with arrows of wind streaming outwards past all the planets, and a huge faint bubble drawn round the whole solar system.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Aurora: the Earth's magnetic field guides the wind to the poles",
@@ -250,7 +258,8 @@
     "A compass needle can wobble during a strong space storm."
    ],
    "art": "Green and red curtains of light over snowy mountains, and a side view of the Earth with its magnetic field bending the wind round it.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Space weather, and how India's Aditya-L1 watches the Sun",
@@ -262,7 +271,8 @@
     "Pigeons and some other animals use the Earth's magnetic field to find their way, and scientists are studying whether storms confuse them."
    ],
    "art": "A small satellite near a small Earth, a spacecraft nearer to the Sun, and arrows of a cloud coming from the Sun.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Reading sunlight: the Sun's barcode of dark lines",
@@ -274,7 +284,8 @@
     "The lines also showed helium in the Sun in 1868, before anyone had found helium on Earth."
    ],
    "art": "A rainbow band of colours crossed by many thin dark lines, with labels pointing to sodium, hydrogen and calcium lines.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "The colour of a star tells its temperature",
@@ -286,7 +297,8 @@
     "A blacksmith judges the heat of iron by its colour, from dull red to bright orange to near white."
    ],
    "art": "Three stars side by side, red, yellow-white and blue-white, with a thermometer showing the temperature of each.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Why is the corona so much hotter than the surface?",
@@ -306,7 +318,8 @@
      "who": "Nanoflare heating",
      "explanation": "The magnetic field lines are tangled and snapped all the time by the churning surface. Each snap is a tiny flare. Billions of them add up to heat the corona."
     }
-   ]
+   ],
+   "tier": "opt"
   }
  ],
  "agreed": [

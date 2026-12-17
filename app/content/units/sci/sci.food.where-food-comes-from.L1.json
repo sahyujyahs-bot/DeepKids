@@ -64,7 +64,8 @@
    ],
    "perspectives": [],
    "context": "This card is about how plants get their food.",
-   "art": "A green leaf in sunlight, with a blue arrow of water coming up from the roots and a small arrow of air going into the leaf."
+   "art": "A green leaf in sunlight, with a blue arrow of water coming up from the roots and a small arrow of air going into the leaf.",
+   "tier": "req"
   },
   {
    "concept": "Animals, including us, must eat",
@@ -78,7 +79,8 @@
    ],
    "perspectives": [],
    "context": "This card is about why animals, including people, must eat.",
-   "art": "A cow eating grass, a hen pecking grain, a crow with a seed, and a child eating rice, all in one row."
+   "art": "A cow eating grass, a hen pecking grain, a crow with a seed, and a child eating rice, all in one row.",
+   "tier": "req"
   },
   {
    "concept": "Food from plants",
@@ -94,7 +96,8 @@
    ],
    "perspectives": [],
    "context": "This card is about the parts of plants that we eat.",
-   "art": "A banana leaf thali with rice, sambar, a banana, palak and a coconut chutney, each with a small leaf mark."
+   "art": "A banana leaf thali with rice, sambar, a banana, palak and a coconut chutney, each with a small leaf mark.",
+   "tier": "rec"
   },
   {
    "concept": "Food from animals",
@@ -108,7 +111,8 @@
    ],
    "perspectives": [],
    "context": "This card is about food that comes from animals.",
-   "art": "A buffalo with her calf, a hen sitting near an egg, and a honeycomb dripping honey."
+   "art": "A buffalo with her calf, a hen sitting near an egg, and a honeycomb dripping honey.",
+   "tier": "opt"
   },
   {
    "concept": "How bees make honey",
@@ -122,7 +126,8 @@
    ],
    "perspectives": [],
    "context": "This card is about how bees make honey from flower nectar.",
-   "art": "Bees on a honeycomb fanning their wings over open cells of honey, with soft wavy lines of moving air."
+   "art": "Bees on a honeycomb fanning their wings over open cells of honey, with soft wavy lines of moving air.",
+   "tier": "opt"
   },
   {
    "concept": "Do bees and flowers choose?",
@@ -144,7 +149,8 @@
     }
    ],
    "context": "This card is about whether bees and flowers make choices.",
-   "art": "A honey bee dancing in a figure of eight on a honeycomb, with other bees gathered round her."
+   "art": "A honey bee dancing in a figure of eight on a honeycomb, with other bees gathered round her.",
+   "tier": "opt"
   }
  ],
  "agreed": [

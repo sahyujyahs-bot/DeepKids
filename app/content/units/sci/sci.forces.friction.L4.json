@@ -121,7 +121,8 @@
    ],
    "perspectives": [],
    "art": "A box on a floor with three loads stacked in turn and three arrows of growing length for the pull needed.",
-   "context": "This card explains the first big result of the Press Harder test: how the pull changes when the load changes."
+   "context": "This card explains the first big result of the Press Harder test: how the pull changes when the load changes.",
+   "tier": "req"
   },
   {
    "concept": "Why a wide face and a narrow face grip about the same",
@@ -135,7 +136,8 @@
    ],
    "perspectives": [],
    "art": "A box lying flat and a box standing on its end, each with the same pull arrow, and a note that says the same weight.",
-   "context": "This card explains the second result of the Press Harder test: why turning the box onto its side changes little."
+   "context": "This card explains the second result of the Press Harder test: why turning the box onto its side changes little.",
+   "tier": "req"
   },
   {
    "concept": "Why surfaces touch only at tiny spots",
@@ -149,7 +151,8 @@
    ],
    "perspectives": [],
    "art": "Two magnified rough surfaces touching at a few peaks, and a second picture where they are pressed harder and more peaks touch.",
-   "context": "This card explains why the rules in the Press Harder test come out the way they do."
+   "context": "This card explains why the rules in the Press Harder test come out the way they do.",
+   "tier": "req"
   },
   {
    "concept": "Where does the grip really come from?",
@@ -179,7 +182,8 @@
     }
    ],
    "art": "Three small drawings of two surfaces: bumps catching on bumps, atoms of two surfaces holding on to each other, and a thin layer of molecules between them.",
-   "context": "This card is about the question that remains after the Press Harder test: what happens at the touching spots? Scientists still discuss it."
+   "context": "This card is about the question that remains after the Press Harder test: what happens at the touching spots? Scientists still discuss it.",
+   "tier": "opt"
   },
   {
    "concept": "Starting friction, sliding friction and stick-slip",
@@ -193,7 +197,8 @@
    ],
    "perspectives": [],
    "art": "A graph drawn as saw teeth, with a box and a spring beside it, showing the force going up and dropping again and again.",
-   "context": "This card explains the jerks that you see when you do the Walking Ruler activity."
+   "context": "This card explains the jerks that you see when you do the Walking Ruler activity.",
+   "tier": "req"
   },
   {
    "concept": "Rolling and ball bearings",
@@ -207,7 +212,8 @@
    ],
    "perspectives": [],
    "art": "A heavy book on three pencils with a small arrow, next to the same book dragged with a long arrow.",
-   "context": "This card explains the Rollers and Marbles activity."
+   "context": "This card explains the Rollers and Marbles activity.",
+   "tier": "rec"
   },
   {
    "concept": "Friction inside liquids",
@@ -221,7 +227,8 @@
    ],
    "perspectives": [],
    "art": "A marble falling in a tall glass of water and in a tall glass of honey, with arrows of different length for the speed.",
-   "context": "This card explains the Slow Drop activity."
+   "context": "This card explains the Slow Drop activity.",
+   "tier": "opt"
   },
   {
    "concept": "The rope rule: why turns multiply the grip",
@@ -235,7 +242,8 @@
    ],
    "perspectives": [],
    "art": "A rope wound once, twice and three times round a post with a smaller and smaller hand on the end.",
-   "context": "This card explains the Wrap the Thread test and the story The Fourth Turn."
+   "context": "This card explains the Wrap the Thread test and the story The Fourth Turn.",
+   "tier": "opt"
   },
   {
    "concept": "Grip in living bodies",
@@ -261,7 +269,8 @@
     }
    ],
    "art": "A gecko's foot with a zoomed picture of the hairs on a toe, and beside it a fingertip with ridges.",
-   "context": "This card is about how animals, including us, grip. Scientists do not agree about everything here."
+   "context": "This card is about how animals, including us, grip. Scientists do not agree about everything here.",
+   "tier": "opt"
   },
   {
    "concept": "Friction costs energy",
@@ -275,7 +284,8 @@
    ],
    "perspectives": [],
    "art": "A box being dragged 10 metres, with a number 5 on the pull arrow, a number 10 on the distance and a red heat glow at the bottom of the box.",
-   "context": "This card links friction to energy, which is the idea behind the question: where does the movement go?"
+   "context": "This card links friction to energy, which is the idea behind the question: where does the movement go?",
+   "tier": "rec"
   }
  ],
  "agreed": [

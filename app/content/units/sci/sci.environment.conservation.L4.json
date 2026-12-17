@@ -173,7 +173,8 @@
     "A borewell in a dry district may pump water that fell as rain a thousand years ago, so for us that water is almost non-renewable."
    ],
    "art": "A timeline with a coconut palm at one year, a teak tree at forty years, and a lump of coal at millions of years.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Stocks and flows: a pond as a bath with a tap and a drain",
@@ -186,7 +187,8 @@
     "A bank account has money coming in and going out. The balance is the stock."
    ],
    "art": "A bathtub with a running tap labelled births and a drain labelled catch, drawn next to a pond with fish swimming.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Parents matter: why a group that gets too small may not recover",
@@ -199,7 +201,8 @@
     "Vultures lay only one egg a year, so when most of them died, their numbers could not bounce back quickly."
    ],
    "art": "Two ponds side by side: one with many fish and eggs, one with just two small fish far apart and no eggs.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The sweet spot: the most we can take every year for ever",
@@ -212,7 +215,8 @@
     "Grass is cut or grazed more often in wet years than in dry years, because the sweet spot is higher when there is more rain."
    ],
    "art": "A hill-shaped graph where the horizontal line is the number of fish left in the pond and the vertical line is the number of new fish born, peaking in the middle.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Counting what you cannot see: samples, marking and camera traps",
@@ -225,7 +229,8 @@
     "The Asian Waterbird Census asks volunteers to count birds at wetlands every January, and the counts from many years are compared."
    ],
    "art": "A lake with fish, some with red tags, and a net holding eight tagged and thirty-two untagged fish, with a calculation written beside it.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "The shifting baseline: when every generation thinks their nature is normal",
@@ -238,7 +243,8 @@
     "Old photographs of a lake or a beach, taken from the same place over the years, can show changes that people forgot."
    ],
    "art": "Three generations standing by the same lake, with big fish in the first picture, small fish in the second, and almost none in the third.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Places kept for nature: parks, reserves, sacred groves and village rules",
@@ -251,7 +257,8 @@
     "A fishing village on the east coast may agree not to fish near a beach where olive ridley turtles nest in winter."
    ],
    "art": "A map of south India with small green marks for tiger reserves, sacred groves and a turtle nesting beach.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Room to move: why a cut-up forest holds fewer kinds of life",
@@ -264,7 +271,8 @@
     "A garden with a hedge and a few trees can be a small corridor for butterflies and birds across a city."
    ],
    "art": "A forest cut by a road, with a green tunnel under the road and an elephant walking through it.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Saving seeds: why many varieties matter",
@@ -277,7 +285,8 @@
     "A seed library lets neighbours borrow seed, grow it, and return some seed from the harvest."
    ],
    "art": "Five small baskets of rice of different colours, with a blight cloud over one basket.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Groundwater is a bank account",
@@ -290,7 +299,8 @@
     "A pit of stones and sand under a downpipe sends rain from a terrace down to the aquifer."
    ],
    "art": "A cut-away of the ground with an aquifer, a rain arrow going in, a borewell pumping out, and a measuring stick showing the water table falling.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Do shared things always get used up? The tragedy of the commons",
@@ -316,7 +326,8 @@
      "who": "Many fisheries scientists today",
      "explanation": "Both can be true. Small groups who know each other manage well. Large open seas, with many boats from many places and no shared rules, are the hardest to protect, and they need agreements between countries."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "Should we bring back animals that have disappeared? The cheetah in India",
@@ -342,7 +353,8 @@
      "who": "Scientists who want to wait and see",
      "explanation": "Reintroduction sometimes works and sometimes fails. The honest answer is to keep careful records for many years, and to share what is learned, before saying whether it was worth it."
     }
-   ]
+   ],
+   "tier": "opt"
   }
  ],
  "agreed": [

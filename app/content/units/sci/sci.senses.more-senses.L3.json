@@ -120,7 +120,8 @@
    ],
    "perspectives": [],
    "art": "A child going down a dark staircase holding the rail, with small labels: balance, body position, touch.",
-   "context": "This card is about the senses that are not on the list of five, and where their receptors are."
+   "context": "This card is about the senses that are not on the list of five, and where their receptors are.",
+   "tier": "req"
   },
   {
    "concept": "How your balance sense feels turning",
@@ -134,7 +135,8 @@
    ],
    "perspectives": [],
    "art": "Three linked loops of an inner ear beside a bowl of water still swirling after the bowl has stopped, with arrows on both.",
-   "context": "This card explains why you feel dizzy after spinning, using the loops of liquid inside your ear."
+   "context": "This card explains why you feel dizzy after spinning, using the loops of liquid inside your ear.",
+   "tier": "req"
   },
   {
    "concept": "Ear crystals: which way is down",
@@ -148,7 +150,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away of a small pouch in the inner ear with crystals on a jelly layer, tilting to one side as a child tilts her head.",
-   "context": "This card is about the tiny crystals in your ears that sense tilting, gravity and lifts."
+   "context": "This card is about the tiny crystals in your ears that sense tilting, gravity and lifts.",
+   "tier": "rec"
   },
   {
    "concept": "Knowing where your hands are",
@@ -162,7 +165,8 @@
    ],
    "perspectives": [],
    "art": "A child eating a dosa while looking up at a ceiling fan, with faint lines in the arm muscles leading to the brain.",
-   "context": "This card explains the sense that tells you where your hands and feet are, without looking."
+   "context": "This card explains the sense that tells you where your hands and feet are, without looking.",
+   "tier": "req"
   },
   {
    "concept": "Why steel feels colder than wood",
@@ -176,7 +180,8 @@
    ],
    "perspectives": [],
    "art": "Two hands, one on a steel plate with arrows of heat rushing out of the palm, one on a wooden board with only a few slow arrows.",
-   "context": "This card explains the Ice Race result: why steel feels colder, though ice melts faster on it."
+   "context": "This card explains the Ice Race result: why steel feels colder, though ice melts faster on it.",
+   "tier": "opt"
   },
   {
    "concept": "Warm spots and cold spots",
@@ -190,7 +195,8 @@
    ],
    "perspectives": [],
    "art": "The back of a hand with a small grid drawn on it, some squares marked with blue dots for cold and a few with red dots for warm.",
-   "context": "This card is about the separate cold and warm receptors in your skin, and how mint and chilli fool them."
+   "context": "This card is about the separate cold and warm receptors in your skin, and how mint and chilli fool them.",
+   "tier": "opt"
   },
   {
    "concept": "Pain is a guard",
@@ -204,7 +210,8 @@
    ],
    "perspectives": [],
    "art": "A hand jerking back from a hot tawa, with a short arrow from the fingertip to the spine and straight back to the arm.",
-   "context": "This card is about why we feel pain and how it protects us."
+   "context": "This card is about why we feel pain and how it protects us.",
+   "tier": "opt"
   },
   {
    "concept": "Animals with senses people lack",
@@ -218,7 +225,8 @@
    ],
    "perspectives": [],
    "art": "Four small panels: a sardine with a dotted lateral line, a prawn with sand grains at the base of the feelers, a mosquito following a cloud of breath, a spider on a shaking web.",
-   "context": "This card is about senses other animals have that people do not, and what each one is for."
+   "context": "This card is about senses other animals have that people do not, and what each one is for.",
+   "tier": "opt"
   },
   {
    "concept": "Why some people feel sick in a car or a boat",
@@ -240,7 +248,8 @@
     }
    ],
    "art": "A child in the back seat of a car on a winding ghat road, looking pale over a book, while a grown-up points at the hills outside.",
-   "context": "This card is about car sickness and sea sickness, which scientists still argue about."
+   "context": "This card is about car sickness and sea sickness, which scientists still argue about.",
+   "tier": "opt"
   },
   {
    "concept": "How many senses are there?",
@@ -261,7 +270,8 @@
     }
    ],
    "art": "A child counting on her fingers in front of a chart with many small pictures: an ear, an eye, an ice cube, a flame, a stretched arm, a full glass of water.",
-   "context": "This card is about a question with no single answer: how many senses we have."
+   "context": "This card is about a question with no single answer: how many senses we have.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -121,7 +121,8 @@
    "perspectives": [],
    "art": "A ball shown in three pictures: falling, squashed flat on a floor, and round again, rising.",
    "context": "This card is about bouncing. It says what happens in the moment a ball hits the floor.",
-   "how": "e1"
+   "how": "e1",
+   "tier": "req"
   },
   {
    "concept": "Why the surface matters",
@@ -136,7 +137,8 @@
    "perspectives": [],
    "art": "Two side views: a ball squashed flat on a hard floor, and a ball sitting in a deep dent in a soft pillow.",
    "context": "This card explains the result of the Bounce Test. It says why a soft surface gives a low bounce.",
-   "how": "e1"
+   "how": "e1",
+   "tier": "req"
   },
   {
    "concept": "Why a ball never bounces back all the way",
@@ -150,7 +152,8 @@
    ],
    "perspectives": [],
    "art": "A ball bouncing five times, each bounce lower, with small sound marks at each landing.",
-   "context": "This card is about energy. It says why a ball never bounces back as high as it fell from."
+   "context": "This card is about energy. It says why a ball never bounces back as high as it fell from.",
+   "tier": "req"
   },
   {
    "concept": "Running and the ground",
@@ -165,7 +168,8 @@
    "perspectives": [],
    "art": "A girl running from a hard road onto soft sand, with deep footprints in the sand and shallow ones on the road.",
    "context": "This card is about running. It says what your legs and the ground do with every step.",
-   "how": "a1"
+   "how": "a1",
+   "tier": "opt"
   },
   {
    "concept": "Why a thrown ball flies in a curve",
@@ -180,7 +184,8 @@
    "perspectives": [],
    "art": "A dotted curve from a girl's hand, with small arrows along it: one pointing forward and one pointing down at each point.",
    "context": "This card is about throwing. It explains the curved path of a ball through the air.",
-   "how": "e2"
+   "how": "e2",
+   "tier": "rec"
   },
   {
    "concept": "Kicking: where you hit the ball",
@@ -195,7 +200,8 @@
    "perspectives": [],
    "art": "Three footballs seen from above, each with a foot touching it in a different place: the middle, the side and underneath, with arrows showing where each goes.",
    "context": "This card is about kicking. It says why the place where you kick a ball changes how it moves.",
-   "how": "a3"
+   "how": "a3",
+   "tier": "opt"
   },
   {
    "concept": "Why a spinning ball curves in the air",
@@ -218,7 +224,8 @@
     }
    ],
    "art": "A football seen from above, spinning, with streams of air bending round it and the ball's path curving to one side.",
-   "context": "This card is about why a spinning ball bends in the air. Scientists agree that it does, and explain it in two ways."
+   "context": "This card is about why a spinning ball bends in the air. Scientists agree that it does, and explain it in two ways.",
+   "tier": "rec"
   },
   {
    "concept": "Jumping and catching",
@@ -233,7 +240,8 @@
    "perspectives": [],
    "art": "Two pictures: a child mid-jump with arms swung forward, and a child catching a ball with hands moving back towards their chest.",
    "context": "This card is about jumping and catching. It says how arms help a jump, and why soft hands make a gentle catch.",
-   "how": "e3"
+   "how": "e3",
+   "tier": "opt"
   }
  ],
  "agreed": [

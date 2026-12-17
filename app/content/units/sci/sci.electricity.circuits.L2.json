@@ -85,7 +85,8 @@
      "explanation": "The moving charges in a wire are electrons, and they flow the other way, from minus to plus."
     }
    ],
-   "art": "A circuit drawn from above, with a finger tracing arrows from the cell, through the bulb and back."
+   "art": "A circuit drawn from above, with a finger tracing arrows from the cell, through the bulb and back.",
+   "tier": "req"
   },
   {
    "concept": "Both ends of the cell must be joined",
@@ -107,7 +108,8 @@
      "explanation": "Found in 1897 that what moves in a wire is the electron, which has negative charge, so it goes the other way. Both ways of drawing the flow work for circuits."
     }
    ],
-   "art": "A cell with one wire going from the + end and one from the − end, both to a bulb, beside a second cell with both wires on its flat end and a dark bulb."
+   "art": "A cell with one wire going from the + end and one from the − end, both to a bulb, beside a second cell with both wires on its flat end and a dark bulb.",
+   "tier": "req"
   },
   {
    "concept": "The shape of the wires does not matter",
@@ -129,7 +131,8 @@
      "explanation": "Showed in the 1830s that a coil of wire carrying current behaves differently from a straight one. It makes a magnet. For fast changing current, shape matters a great deal."
     }
    ],
-   "art": "Four small circuits side by side, each with a glowing bulb: straight wires, a coiled wire, crossed wires and a knotted wire."
+   "art": "Four small circuits side by side, each with a glowing bulb: straight wires, a coiled wire, crossed wires and a knotted wire.",
+   "tier": "opt"
   },
   {
    "concept": "Why the bulb glows",
@@ -151,7 +154,8 @@
      "explanation": "Say an LED makes light in another way: electrons drop to a lower energy level inside a crystal and give out light, with little heat. It is also an example of a switch from hot light to cool light."
     }
    ],
-   "art": "A torch bulb drawn large, with the electricity flowing up one thick wire, through the glowing coiled filament and down the other thick wire."
+   "art": "A torch bulb drawn large, with the electricity flowing up one thick wire, through the glowing coiled filament and down the other thick wire.",
+   "tier": "rec"
   },
   {
    "concept": "What moves in the wire",
@@ -173,7 +177,8 @@
      "explanation": "Electrons drift only slowly, as fast as a snail. The push travels through the wire almost at once, like water already in a pipe. Some physicists say the energy travels in the space around the wire."
     }
    ],
-   "art": "A zoom into a wire, showing tiny dots moving along together inside the copper."
+   "art": "A zoom into a wire, showing tiny dots moving along together inside the copper.",
+   "tier": "opt"
   }
  ],
  "agreed": [

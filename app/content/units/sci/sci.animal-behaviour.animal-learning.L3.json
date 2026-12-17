@@ -95,7 +95,8 @@
    ],
    "perspectives": [],
    "art": "Two pictures side by side: a baby turtle crawling down a moonlit beach to the sea, and a street dog running to a gate as a milk van arrives.",
-   "context": "This card is about the difference between what an animal is born able to do and what they learn."
+   "context": "This card is about the difference between what an animal is born able to do and what they learn.",
+   "tier": "req"
   },
   {
    "concept": "Learning from what happened before",
@@ -109,7 +110,8 @@
    ],
    "perspectives": [],
    "art": "A woman touching a small box with her hand while her dog watches, then the dog touching the same box with her nose.",
-   "context": "This card is about learning from what happened before, the way most dogs learn tricks."
+   "context": "This card is about learning from what happened before, the way most dogs learn tricks.",
+   "tier": "req"
   },
   {
    "concept": "Learning by working it out",
@@ -123,7 +125,8 @@
    ],
    "perspectives": [],
    "art": "A black-and-white border collie with a pile of soft toys, one toy picked up in her mouth.",
-   "context": "This card is about animals solving new problems by working them out."
+   "context": "This card is about animals solving new problems by working them out.",
+   "tier": "opt"
   },
   {
    "concept": "Learning by watching others",
@@ -137,7 +140,8 @@
    ],
    "perspectives": [],
    "art": "A young chimpanzee sitting close to her mother at a termite mound, watching her pull out a grass stem.",
-   "context": "This card is about learning by watching, the way young chimpanzees learn to use tools."
+   "context": "This card is about learning by watching, the way young chimpanzees learn to use tools.",
+   "tier": "rec"
   },
   {
    "concept": "Copying every step, or copying what works?",
@@ -163,7 +167,8 @@
     }
    ],
    "art": "A clear puzzle box with a hole on top and a door at the front. On one side a chimpanzee opens the door directly. On the other side a child pokes a stick into the top hole first.",
-   "context": "This card is about the difference between how chimpanzees and people copy. Scientists agree on what happens and still argue about why."
+   "context": "This card is about the difference between how chimpanzees and people copy. Scientists agree on what happens and still argue about why.",
+   "tier": "opt"
   },
   {
    "concept": "Do animals have traditions?",
@@ -185,7 +190,8 @@
     }
    ],
    "art": "A young macaque in shallow sea water washing a sweet potato, other macaques watching from the sand.",
-   "context": "This card is about habits that spread through a group of animals and last."
+   "context": "This card is about habits that spread through a group of animals and last.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -134,7 +134,8 @@
      }
     ],
     "title": "From one end to the other end"
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Longer, shorter, the same length",
@@ -177,7 +178,8 @@
       "width": 60
      }
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "The start-line rule",
@@ -216,7 +218,8 @@
      }
     ],
     "title": "Both start at the same line"
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Moving a thing does not change its length",
@@ -254,7 +257,8 @@
      }
     ],
     "title": "The two straws, lined up again"
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "A bend hides length",
@@ -293,7 +297,8 @@
      }
     ],
     "title": "After the string is pulled straight"
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Tall, long and high",
@@ -332,7 +337,8 @@
      }
     ],
     "title": "One pencil, standing up and lying down"
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Shortest to longest: putting things in order",
@@ -386,7 +392,8 @@
      }
     ],
     "title": "A staircase, shortest to longest"
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Long compared with what?",
@@ -429,7 +436,8 @@
       "width": 68
      }
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "A string can carry a length",
@@ -473,7 +481,8 @@
      }
     ],
     "title": "The string matches the table"
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Your eyes can be fooled",
@@ -512,7 +521,8 @@
      }
     ],
     "title": "The two lines, laid side by side"
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Other animals keep track of length too",
@@ -551,7 +561,8 @@
      }
     ],
     "title": "How far the ants walked before stopping"
-   }
+   },
+   "tier": "opt"
   }
  ],
  "agreed": [

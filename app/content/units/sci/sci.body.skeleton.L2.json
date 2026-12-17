@@ -116,7 +116,8 @@
      "explanation": "Note that many animals have no inside bones. An insect wears its skeleton outside, as an exoskeleton, and a jellyfish has none at all, only water pressure."
     }
    ],
-   "art": "A child's outline with the main bones drawn faintly inside: skull, ribs, backbone, arm bones and leg bones."
+   "art": "A child's outline with the main bones drawn faintly inside: skull, ribs, backbone, arm bones and leg bones.",
+   "tier": "req"
   },
   {
    "concept": "What bones do for us",
@@ -140,7 +141,8 @@
      "explanation": "Bone is also a factory and a store. Its soft middle, the marrow, makes blood cells, and it stores calcium that the rest of the body draws on."
     }
    ],
-   "art": "Three small pictures side by side: a skull round a brain, ribs round a heart and lungs, and leg bones holding up a standing child."
+   "art": "Three small pictures side by side: a skull round a brain, ribs round a heart and lungs, and leg bones holding up a standing child.",
+   "tier": "req"
   },
   {
    "concept": "Joints are where bones meet",
@@ -163,7 +165,8 @@
      "explanation": "Group joints by how they move, and also by what holds them: ligaments, cartilage and fluid. A joint is a whole working part, not only the place where two bones meet."
     }
    ],
-   "art": "A close-up drawing of one finger with its three bones shown inside, and small circles at the three joints."
+   "art": "A close-up drawing of one finger with its three bones shown inside, and small circles at the three joints.",
+   "tier": "req"
   },
   {
    "concept": "Hinge joints and ball and socket joints",
@@ -186,7 +189,8 @@
      "explanation": "Point out that an octopus arm has no bones and no joints, and still it can bend anywhere along its length. Joints are one solution, not the only one."
     }
    ],
-   "art": "Two drawings side by side: an elbow with an arrow going up and down in a line, and a shoulder with an arrow going round in a circle."
+   "art": "Two drawings side by side: an elbow with an arrow going up and down in a line, and a shoulder with an arrow going round in a circle.",
+   "tier": "opt"
   },
   {
    "concept": "Muscles pull bones",
@@ -209,7 +213,8 @@
      "explanation": "In 1954 two scientists, unrelated, showed that muscle works by thin threads of protein sliding past one another, which makes the muscle shorter. This is called the sliding filament theory."
     }
    ],
-   "art": "An arm bending at the elbow, with the upper arm muscle drawn short and fat, and a tendon joining the muscle to the forearm bone."
+   "art": "An arm bending at the elbow, with the upper arm muscle drawn short and fat, and a tendon joining the muscle to the forearm bone.",
+   "tier": "rec"
   },
   {
    "concept": "Bones are alive",
@@ -232,7 +237,8 @@
      "explanation": "A living bone is full of blood and busy cells. Some cells build bone and others take it apart. The whole skeleton is slowly replaced, which is how a broken bone mends."
     }
    ],
-   "art": "Two X-ray pictures of the same arm bone: one with a dark crack across it, and one some weeks later with a slightly thicker white patch where the crack has joined."
+   "art": "Two X-ray pictures of the same arm bone: one with a dark crack across it, and one some weeks later with a slightly thicker white patch where the crack has joined.",
+   "tier": "rec"
   },
   {
    "concept": "Children have more bones than grown-ups",
@@ -255,7 +261,8 @@
      "explanation": "The count depends on the rule. Sushruta's 300 included cartilages and teeth. Some people have an extra rib or tiny extra bones, so 206 is a usual number, not a law."
     }
    ],
-   "art": "A baby lying on a mat with a grown-up's hand gently resting on the top of the baby's head."
+   "art": "A baby lying on a mat with a grown-up's hand gently resting on the top of the baby's head.",
+   "tier": "opt"
   },
   {
    "concept": "Skeletons in other animals",
@@ -282,7 +289,8 @@
      "explanation": "Have no bones at all. Water inside their bodies holds them up and gives their muscles something to push on."
     }
    ],
-   "art": "A row of skeletons drawn side by side: a human child, a cat, a crow and a fish, with the backbone of each one coloured the same."
+   "art": "A row of skeletons drawn side by side: a human child, a cat, a crow and a fish, with the backbone of each one coloured the same.",
+   "tier": "opt"
   }
  ],
  "agreed": [

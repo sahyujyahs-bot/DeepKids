@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "This card only names the two parts of a tool, so there is one plain view. The different views come in the cards after it.",
    "art": "A knife, scissors, a grater and a stove, each with the working part coloured red and the holding part coloured green.",
-   "context": "This card says what a tool is and shows the two parts every tool has, so you know where a hand belongs."
+   "context": "This card says what a tool is and shows the two parts every tool has, so you know where a hand belongs.",
+   "tier": "req"
   },
   {
    "concept": "A thin edge cuts because the whole push lands on a tiny place",
@@ -51,7 +52,8 @@
    "perspectives": [],
    "one_view": "Pressure is measured and agreed. You can check it yourself with dough and a ruler.",
    "art": "Two pictures of the same hand pushing down on dough: one with a flat palm making a shallow dent, one with a ruler edge slicing through, with the same size arrow above each.",
-   "context": "This card explains why sharp things cut: the same push on a smaller place presses harder."
+   "context": "This card explains why sharp things cut: the same push on a smaller place presses harder.",
+   "tier": "req"
   },
   {
    "concept": "People have made sharp edges for more than a million years",
@@ -79,7 +81,8 @@
     }
    ],
    "art": "A hand holding a tear-drop shaped stone hand-axe beside a modern kitchen knife, with a small map of India marking a spot near Chennai.",
-   "context": "This card shows how old sharp tools are, and that people in India were making them about 15 lakh years ago."
+   "context": "This card shows how old sharp tools are, and that people in India were making them about 15 lakh years ago.",
+   "tier": "opt"
   },
   {
    "concept": "Which is safer, a sharp knife or a blunt knife? People disagree",
@@ -106,7 +109,8 @@
     }
    ],
    "art": "Two tomatoes on a board: a blunt knife squashing one and sliding sideways, a sharp knife cutting cleanly into the other.",
-   "context": "This card gives the two sides of a real argument about knives, and what both sides agree on."
+   "context": "This card gives the two sides of a real argument about knives, and what both sides agree on.",
+   "tier": "opt"
   },
   {
    "concept": "Using a knife or scissors: where the edge points, where your fingers are, and where your eyes are",
@@ -130,7 +134,8 @@
     }
    ],
    "art": "A child's hand in a curled claw grip holding half a cucumber flat on a board, a small knife cutting down, and a grown-up's hands close by.",
-   "context": "This card gives the safe way to cut with a knife and scissors, with the reason for each part."
+   "context": "This card gives the safe way to cut with a knife and scissors, with the reason for each part.",
+   "tier": "req"
   },
   {
    "concept": "The aruvamanai: a tool where the blade stays still and the food moves",
@@ -153,7 +158,8 @@
     }
    ],
    "art": "A woman sitting on the floor with one foot on the wooden board of an aruvamanai, pushing a brinjal against the upright curved blade with both hands.",
-   "context": "This card shows an Indian cutting tool that solves the safety problem in a different way from a knife."
+   "context": "This card shows an Indian cutting tool that solves the safety problem in a different way from a knife.",
+   "tier": "opt"
   },
   {
    "concept": "Skin is your body's cover, and a cut is an opening in it",
@@ -168,7 +174,8 @@
    "perspectives": [],
    "one_view": "The layers of skin can be seen under a microscope, and scientists agree on them.",
    "art": "A zoomed-in side view of skin with a thin top layer, a thicker layer with red blood tubes and yellow nerve endings, and a small cut reaching the second layer.",
-   "context": "This card says what skin does and what a cut is, so the next cards on mending make sense."
+   "context": "This card says what skin does and what a cut is, so the next cards on mending make sense.",
+   "tier": "req"
   },
   {
    "concept": "Your blood closes a cut by itself, using platelets",
@@ -191,7 +198,8 @@
     }
    ],
    "art": "Four small pictures in a row: a fresh cut with red blood, round platelets piling into a plug, a net of threads over the plug, and a brown scab with new pink skin under it.",
-   "context": "This card explains how the body stops bleeding and grows new skin without being told."
+   "context": "This card explains how the body stops bleeding and grows new skin without being told.",
+   "tier": "req"
   },
   {
    "concept": "After a small cut: press, wash, cover",
@@ -218,7 +226,8 @@
     }
    ],
    "art": "Three step pictures: a clean cloth pressed on a finger, the finger under a running tap, and a plaster going on.",
-   "context": "This card gives the three first-aid steps for a small cut, when to see a doctor, and what people disagree about."
+   "context": "This card gives the three first-aid steps for a small cut, when to see a doctor, and what people disagree about.",
+   "tier": "req"
   },
   {
    "concept": "Why a dirty cut needs a doctor: tetanus bacteria live in soil, not in rust",
@@ -238,7 +247,8 @@
    ],
    "art": "A muddy nail lying in garden soil with a magnifying circle showing tiny rod-shaped bacteria in the soil, and next to the nail a rusty spoon in a dry drawer with no bacteria.",
    "context": "This card corrects a common belief about rust, and explains why a deep or dirty cut needs a doctor.",
-   "one_view": "Scientists agree on where tetanus bacteria live and how a tetanus injection protects, so only one honest view exists. The old saying about rust is the common mix-up, and the card says why it is wrong."
+   "one_view": "Scientists agree on where tetanus bacteria live and how a tetanus injection protects, so only one honest view exists. The old saying about rust is the common mix-up, and the card says why it is wrong.",
+   "tier": "rec"
   },
   {
    "concept": "Heat moves from a hot thing into a cooler thing, fast through metal and slowly through wood",
@@ -262,7 +272,8 @@
     }
    ],
    "art": "A pot of hot sambar with a steel spoon and a wooden ladle standing in it, the steel handle glowing red at the top and the wooden handle staying brown.",
-   "context": "This card explains what 'hot' is and why some handles burn your hand while others do not."
+   "context": "This card explains what 'hot' is and why some handles burn your hand while others do not.",
+   "tier": "opt"
   },
   {
    "concept": "Hot water and steam burn skin, even with no flame",
@@ -279,7 +290,8 @@
    "perspectives": [],
    "one_view": "The times and temperatures were measured, and doctors agree on them.",
    "art": "A steaming cup of tea near the edge of a table with a small hand reaching up, and a pot lid being lifted with the steam rising away from a face.",
-   "context": "This card shows that hot liquids and steam burn as badly as fire, with real numbers."
+   "context": "This card shows that hot liquids and steam burn as badly as fire, with real numbers.",
+   "tier": "opt"
   },
   {
    "concept": "Your skin has heat sensors, and your hand pulls back before you think",
@@ -306,7 +318,8 @@
     }
    ],
    "art": "A child's finger touching a hot pan, with a dotted line running up the arm to the backbone and back to the arm muscle, and a second slower dotted line going on up to the brain.",
-   "context": "This card explains how skin senses heat, why your hand jumps back by itself, and what pain is for."
+   "context": "This card explains how skin senses heat, why your hand jumps back by itself, and what pain is for.",
+   "tier": "rec"
   },
   {
    "concept": "After a burn: cool it under running water for about 20 minutes",
@@ -337,7 +350,8 @@
     }
    ],
    "art": "A child's forearm held under a gently running tap with a clock showing 20 minutes, and beside it a crossed-out tube of toothpaste, an ice cube and a pat of butter.",
-   "context": "This card gives the first aid for a burn, the reason for each step, and what old and new sources say."
+   "context": "This card gives the first aid for a burn, the reason for each step, and what old and new sources say.",
+   "tier": "req"
   },
   {
    "concept": "A fire needs fuel, air and heat, and it stops when one is taken away",
@@ -365,7 +379,8 @@
     }
    ],
    "art": "A triangle with a gas cylinder, a cloud marked 'air' and a spark at its three corners and a flame in the middle, and beside it a lid sliding over a burning pan.",
-   "context": "This card explains what a fire needs, how each safety step removes one of those things, and how people have thought about fire."
+   "context": "This card explains what a fire needs, how each safety step removes one of those things, and how people have thought about fire.",
+   "tier": "req"
   },
   {
    "concept": "Tools with a plug: electricity can pass through water and through you",
@@ -381,7 +396,8 @@
    "perspectives": [],
    "one_view": "How electricity passes through water and bodies is measured and agreed.",
    "art": "A mixer with its plug pulled out of the socket and lying on the counter, a dry hand beside it, and a wet hand with a red cross near the socket.",
-   "context": "This card covers the household tools that use electricity, and why water and plugs are kept apart."
+   "context": "This card covers the household tools that use electricity, and why water and plugs are kept apart.",
+   "tier": "rec"
   },
   {
    "concept": "A heavy thing is pulled hard by the Earth, so a dropped one hits hard",
@@ -408,7 +424,8 @@
     }
    ],
    "art": "A shelf unit with a heavy rice tin and a glass jar on the lowest shelf and light packets on the top shelf, with a downward arrow beside a falling coconut drawn bigger near the ground.",
-   "context": "This card says what makes a thing heavy, why a falling heavy thing hurts, and what science still does not know about gravity."
+   "context": "This card says what makes a thing heavy, why a falling heavy thing hurts, and what science still does not know about gravity.",
+   "tier": "opt"
   },
   {
    "concept": "Lifting: keep the load close, and use your legs. Scientists still test what is best",
@@ -436,7 +453,8 @@
     }
    ],
    "art": "A child squatting close to a small box with knees bent and back straight, hugging the box, and beside it a woman walking upright with a brass water pot balanced on her head.",
-   "context": "This card gives the usual advice for lifting, the reason behind it, and what researchers have found and still disagree on."
+   "context": "This card gives the usual advice for lifting, the reason behind it, and what researchers have found and still disagree on.",
+   "tier": "opt"
   },
   {
    "concept": "A thing that is heavy at the top tips over easily",
@@ -452,7 +470,8 @@
    "perspectives": [],
    "one_view": "Balance and tipping are measured and agreed. You can test them with a pencil and a doll.",
    "art": "A tall cupboard with its bottom drawers pulled out and tipping forward, beside a round-bottomed Thanjavur doll rocking back upright with a dot marking its low balance point.",
-   "context": "This card explains why tall or top-heavy things fall on people, and how a famous Indian toy shows the same idea."
+   "context": "This card explains why tall or top-heavy things fall on people, and how a famous Indian toy shows the same idea.",
+   "tier": "opt"
   },
   {
    "concept": "Other animals use sharp tools too, and their young take years to learn",
@@ -476,7 +495,8 @@
     }
    ],
    "art": "A mother chimpanzee cracking a nut with a stone while a young chimpanzee watches closely, and in the corner a cat's paw shown twice: claws drawn in, claws out.",
-   "context": "This card shows that tools and sharp parts are shared by many animals, and that young ones everywhere learn them slowly."
+   "context": "This card shows that tools and sharp parts are shared by many animals, and that young ones everywhere learn them slowly.",
+   "tier": "opt"
   },
   {
    "concept": "Can a home be made completely safe, and should it be? People disagree",
@@ -503,7 +523,8 @@
     }
    ],
    "art": "A balance scale with a small plaster on one side and a large pot of boiling water on the other, and a child and a grown-up looking at it together.",
-   "context": "This card asks how safe is safe enough, and gives the views of researchers and families who answer differently."
+   "context": "This card asks how safe is safe enough, and gives the views of researchers and families who answer differently.",
+   "tier": "opt"
   },
   {
    "concept": "Engineers make tools safer by designing the danger out",
@@ -527,7 +548,8 @@
     }
    ],
    "art": "Round-tipped school scissors, a peeler with its blade in a slot, a pressure cooker with its safety valve marked, and a three-pin plug with the long pin marked.",
-   "context": "This card shows how tools are designed so that a mistake does not become an injury."
+   "context": "This card shows how tools are designed so that a mistake does not become an injury.",
+   "tier": "rec"
   }
  ],
  "agreed": [

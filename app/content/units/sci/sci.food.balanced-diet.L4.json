@@ -114,7 +114,8 @@
     "A pregnant woman needs more iron than other adults, so her plate holds more greens, pulses and iron-rich foods."
    ],
    "art": "A week calendar with seven plates, each different, and a ring drawn round all seven to show that the whole week is the plate.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Traditional meals are balanced in their own way",
@@ -127,7 +128,8 @@
     "A Hyderabadi biryani with raita joins rice, meat or vegetables, and curd."
    ],
    "art": "Four plates side by side, a Tamil, a Gujarati, a Bengali and a Naga meal, each with the three food jobs marked by small coloured dots.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Six tastes or five: two ways of sorting what the tongue tells us",
@@ -149,7 +151,8 @@
      "who": "Taste scientists",
      "explanation": "Taste is the work of five kinds of sensor on the taste cells. Chilli heat and the dry feel of tea come from nerves of touch and pain. The six rasas are a useful cook's list, but they are not a map of the tongue's sensors."
     }
-   ]
+   ],
+   "tier": "req"
   },
   {
    "concept": "The tongue map is wrong: every taste is sensed everywhere",
@@ -162,7 +165,8 @@
     "When you burn your tongue on hot tea, the taste buds are damaged, and new ones grow back within about two weeks."
    ],
    "art": "A tongue seen from above with five coloured dots on every zone, and a crossed-out old map beside it.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Taste is a signal about what is in the food",
@@ -175,7 +179,8 @@
     "A rotten idli batter tastes sharply sour, which is why we do not eat it."
    ],
    "art": "A tongue in the centre with five arrows pointing to icons: a sugar cube, a salt crystal, a lemon, a bitter gourd with a warning sign, and a bowl of dal.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "A taste can be copied without the goodness",
@@ -188,7 +193,8 @@
     "A guava gives sweetness together with fibre and a lot of vitamin C."
    ],
    "art": "Two glasses side by side, a mango lassi with a mango beside it and a fizzy drink with a pile of sugar cubes, both with a big sweet arrow.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Festival foods: made from the season, rich in energy, made to share",
@@ -201,7 +207,8 @@
     "Diwali murukku and laddu, which keep for weeks because they have little water."
    ],
    "art": "A wheel of the year with five festival foods placed on it: Pongal, til-gul, Ugadi pachadi, Onam sadya and Diwali sweets.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Millets: very old grains with new attention",
@@ -214,7 +221,8 @@
     "Samai, thinai and varagu in Tamil Nadu are the names for little millet, foxtail millet and kodo millet."
    ],
    "art": "A dry field with three millet plants, ragi, jowar and bajra, each with their ear of grain, and a cloud of rain far off.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Old ways of preparing food: soaking, sprouting, fermenting and a squeeze of lemon",
@@ -227,7 +235,8 @@
     "A squeeze of lemon on palak or on sprouts."
    ],
    "art": "Four small scenes in a row: moong seeds soaking in a bowl, sprouts in a damp cloth, risen idli batter, and a lemon being squeezed over palak.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Food is not shared equally: too little and too much",
@@ -240,7 +249,8 @@
     "A child in a city who eats packets and fizzy drinks every day can be overweight and short of iron at the same time."
    ],
    "art": "Two children side by side: one eating a midday meal of rice, dal and vegetables on a steel plate, and one holding a packet of chips and a fizzy drink.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "People taste the same food differently",
@@ -253,7 +263,8 @@
     "Two cousins eat the same pachadi, and one calls the neem too bitter while the other asks for more."
    ],
    "art": "Two children tasting the same piece of karela, one wincing and one smiling, with a small DNA strand drawn above each head.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   }
  ],
  "agreed": [

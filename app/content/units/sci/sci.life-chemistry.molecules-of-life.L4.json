@@ -43,7 +43,8 @@
     }
    ],
    "art": "A sugar crystal with a series of zoom circles, each smaller, ending in one molecule drawn as a ring of balls.",
-   "context": "This card says what a molecule is, because every later card is about molecules in food."
+   "context": "This card says what a molecule is, because every later card is about molecules in food.",
+   "tier": "req"
   },
   {
    "concept": "Apart from water, food is mostly three families of molecules, in different shares",
@@ -58,7 +59,8 @@
    "one_view": "These shares are measured in food laboratories, and the figures for Indian foods are published by the National Institute of Nutrition in Hyderabad. The exact numbers vary a little with the variety and the season.",
    "art": "Four bars of equal length for rice, groundnut, milk and an egg, each divided into coloured parts for water, starch and sugars, fat, and protein.",
    "context": "This card names the three families and shows with numbers that foods differ in how much of each they hold.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Sugars are small, sweet molecules, and glucose is the one that almost all life uses",
@@ -73,7 +75,8 @@
    "one_view": "The make-up of these sugars was worked out by chemists in the 1800s, chiefly Emil Fischer in Germany, and is agreed.",
    "art": "One glucose molecule drawn as a six-sided ring, then two rings joined and labelled sucrose, beside a stick of sugarcane and a block of jaggery.",
    "context": "This card introduces sugars as the small units that the next cards build into larger molecules.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Starch is hundreds or thousands of glucose units joined in a chain, and a plant makes it as a store",
@@ -88,7 +91,8 @@
    "one_view": "That starch is a chain of glucose units is shown by breaking it down and finding only glucose, and chemists agree on it.",
    "art": "A row of six-sided glucose rings joined into a chain that winds into a coil, and a second chain that branches like a tree, both inside a rice grain.",
    "context": "This card explains what starch is and why a chain of sugar units is not sweet.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Iodine turns blue-black on starch, because iodine slips inside the starch coil",
@@ -103,7 +107,8 @@
    "one_view": "The colour change has been checked countless times and is agreed. Scientists refined the picture of iodine inside the coil during the 1900s, and some details of why the colour is so dark are still studied.",
    "art": "A spring-shaped starch coil with a row of dark iodine beads lined up inside it, and beside it a slice of potato with one blue-black spot.",
    "context": "This card explains how the iodine test works and what it can and cannot tell you.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "The test finds starch where a plant has stored food for their young: seeds, tubers and unripe fruit",
@@ -118,7 +123,8 @@
    "one_view": "Where plants store starch has been mapped by testing and by microscopes, and botanists agree on it.",
    "art": "A sprouting rice grain cut open to show the tiny shoot beside a large white store, with an arrow of glucose units flowing from the store to the shoot.",
    "context": "This card makes sense of the Starch Hunt results: starch is a plant's saved food for a new plant.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Join the same glucose units a different way and you get cellulose, which we cannot digest",
@@ -133,7 +139,8 @@
    "one_view": "The two ways of joining glucose are known from chemistry and X-ray studies, and scientists agree on them.",
    "art": "Two chains of the same rings: one winding into a coil labelled starch with a rice grain, one lying straight in a bundle labelled cellulose with a cotton boll.",
    "context": "This card shows that the way units are joined matters as much as what the units are.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Fats and oils do not mix with water, and they store about twice as much energy as starch",
@@ -148,7 +155,8 @@
    "one_view": "The make-up of fats was worked out by the French chemist Michel Eugène Chevreul between about 1811 and 1823, and the energy figures are measured. What energy is, underneath the measurements, is an open question.",
    "art": "A fat molecule drawn as a small head with three long zig-zag tails, beside a bowl of rasam with round oil drops floating on top.",
    "context": "This card introduces the second family, fats, and explains why oil is a compact store.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Fats are also builders: the skin of every living cell is made of fatty molecules",
@@ -163,7 +171,8 @@
    "one_view": "The double layer has since been seen with electron microscopes, and scientists agree on it.",
    "art": "A cut-away of a cell's edge showing two rows of fatty molecules, heads outward and tails touching in the middle, with water on both sides.",
    "context": "This card shows that fat is a building material of every cell, and not only a store.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Proteins are chains of twenty kinds of units, folded into shapes that do life's work",
@@ -178,7 +187,8 @@
    "one_view": "The chain-and-fold picture of proteins is confirmed by X-ray studies of thousands of proteins. How a chain finds the right fold so quickly was a famous puzzle for fifty years, and computers have only recently learnt to predict it.",
    "art": "A string of beads in many colours folding up into a knobbly ball, with small pictures of hair, a red blood cell and a muscle beside it.",
    "context": "This card introduces the third family, proteins, and the idea that a protein's shape is what lets them work.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Heat or acid unfolds a protein, and that is why an egg sets and milk curdles",
@@ -193,7 +203,8 @@
    "one_view": "Denaturing is measured in laboratories and seen in every kitchen, and scientists agree on it.",
    "art": "Neatly folded protein balls floating apart in a raw egg, then loose tangled chains stuck together in a fried egg.",
    "context": "This card uses cooking to show that a protein's shape can be lost, and with it the protein's work.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Your body cannot make nine of the amino acids, and rice with dal supplies all of them",
@@ -216,7 +227,8 @@
     }
    ],
    "art": "A plate of idli and sambar with two jigsaw pieces above it, one labelled 'rice: low in lysine' and one labelled 'dal: low in methionine', fitting together.",
-   "context": "This card explains with amino acids why a grain eaten with a pulse is an old and sound habit."
+   "context": "This card explains with amino acids why a grain eaten with a pulse is an old and sound habit.",
+   "tier": "rec"
   },
   {
    "concept": "The nitrogen in every protein was first caught from the air by bacteria",
@@ -231,7 +243,8 @@
    "one_view": "The partnership was shown in the 1880s by Hermann Hellriegel and Hermann Wilfarth in Germany, and the bacteria were first grown by Martinus Beijerinck in 1888. Scientists agree on it.",
    "art": "A toor dal plant with roots in a cut-away of soil, small round lumps on the roots, and arrows of nitrogen from the air going down into the lumps.",
    "context": "This card follows the protein in dal back to the air and to bacteria on the plant's roots.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Your body takes food molecules apart and builds its own, and keeps rebuilding all your life",
@@ -254,7 +267,8 @@
     }
    ],
    "art": "A dal protein chain being cut into loose coloured beads in the gut, the beads travelling in blood, and the same beads strung in a new order as a strand of hair.",
-   "context": "This card connects food to the body: you are built from the pieces of what you eat, and rebuilt every day."
+   "context": "This card connects food to the body: you are built from the pieces of what you eat, and rebuilt every day.",
+   "tier": "req"
   },
   {
    "concept": "Different living beings can cut different molecules, and many grown people cannot cut milk sugar",
@@ -277,7 +291,8 @@
     }
    ],
    "art": "A glass of milk and a bowl of curd side by side, with paired sugar units in the milk and many of the pairs already cut in the curd.",
-   "context": "This card shows that the same food molecule is food for one body and not for another."
+   "context": "This card shows that the same food molecule is food for one body and not for another.",
+   "tier": "opt"
   },
   {
    "concept": "Is fat or sugar the bigger danger in modern food? Scientists have argued for seventy years",
@@ -304,7 +319,8 @@
     }
    ],
    "art": "A balance with a block of butter on one pan and a pile of sugar cubes on the other, and three scientists pointing at different pans.",
-   "context": "This card gives a long and unfinished argument among scientists about fats and sugar, and how money affected it."
+   "context": "This card gives a long and unfinished argument among scientists about fats and sugar, and how money affected it.",
+   "tier": "opt"
   },
   {
    "concept": "No single molecule in food is alive, yet a cell made of them is, and science cannot say exactly where life starts",
@@ -331,7 +347,8 @@
     }
    ],
    "art": "A table with labelled jars of sugars, fats, proteins, DNA and water, and beside them a single living cell, with a question mark on the arrow between.",
-   "context": "This card says plainly that science has no final definition of life, and asks where life comes from if no molecule has it."
+   "context": "This card says plainly that science has no final definition of life, and asks where life comes from if no molecule has it.",
+   "tier": "opt"
   },
   {
    "concept": "The molecules of life also form without life: in a flask of gases and in rocks from space",
@@ -346,7 +363,8 @@
    "one_view": "These findings have been repeated by many laboratories and are agreed. How such units first joined into working chains and cells is not known.",
    "art": "A glass flask with sparks inside and brown water below, beside a dark meteorite cut open, both with small amino acid shapes drawn above them.",
    "context": "This card shows that the building units of life are made by ordinary chemistry, on Earth and beyond it.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "An Upanishad sorted food into three parts and tested what food does to the mind",
@@ -368,7 +386,8 @@
     }
    ],
    "art": "A teacher and a student sitting under a tree with a bowl of food between them, and three arrows from the bowl labelled 'waste', 'flesh' and 'mind'.",
-   "context": "This card gives an old Indian account of what food becomes, with its exact source and an honest comparison with chemistry."
+   "context": "This card gives an old Indian account of what food becomes, with its exact source and an honest comparison with chemistry.",
+   "tier": "opt"
   },
   {
    "concept": "People put these molecules to work: starch for glue and cloth, fats for soap, proteins for thread",
@@ -383,7 +402,8 @@
    "one_view": "These uses are everyday crafts and industries, and the chemistry behind them is agreed.",
    "art": "Three small scenes: a starched cotton sari on a line, a bar of soap with a zoom showing molecules round a grease drop, and a silkworm cocoon beside a silk border.",
    "context": "This card shows uses of the three families outside the kitchen, chosen from Indian crafts and industry.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   }
  ],
  "agreed": [

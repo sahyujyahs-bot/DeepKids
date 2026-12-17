@@ -133,7 +133,8 @@
     "Baking soda splits only when heat is put in."
    ],
    "perspectives": [],
-   "art": "A row of balls joined in pairs on the left, loose balls in the middle, and the same balls joined in new pairs on the right."
+   "art": "A row of balls joined in pairs on the left, loose balls in the middle, and the same balls joined in new pairs on the right.",
+   "tier": "req"
   },
   {
    "concept": "Joining reactions",
@@ -146,7 +147,8 @@
     "Quicklime + water → slaked lime, which is the chuna used in whitewash, written CaO + H2O → Ca(OH)2."
    ],
    "perspectives": [],
-   "art": "A paper cup of white paste with wavy lines of warmth rising from it, and a child's hand touching the outside of the cup."
+   "art": "A paper cup of white paste with wavy lines of warmth rising from it, and a child's hand touching the outside of the cup.",
+   "tier": "req"
   },
   {
    "concept": "Splitting reactions",
@@ -159,7 +161,8 @@
     "Limestone, heated strongly → quicklime + carbon dioxide: CaCO3 → CaO + CO2."
    ],
    "perspectives": [],
-   "art": "A small steel pan of white powder on a low flame, with a steel lid held above it and drops of water on the underside of the lid."
+   "art": "A small steel pan of white powder on a low flame, with a steel lid held above it and drops of water on the underside of the lid.",
+   "tier": "req"
   },
   {
    "concept": "Swapping reactions",
@@ -172,7 +175,8 @@
     "Iron + copper sulphate → copper + iron sulphate: Fe + CuSO4 → Cu + FeSO4."
    ],
    "perspectives": [],
-   "art": "Two pairs of joined shapes, a circle with a square and a triangle with a star, and after an arrow the circle with the star and the triangle with the square."
+   "art": "Two pairs of joined shapes, a circle with a square and a triangle with a star, and after an arrow the circle with the star and the triangle with the square.",
+   "tier": "req"
   },
   {
    "concept": "Precipitation and curds",
@@ -185,7 +189,8 @@
     "Dripping water in a cave leaves solid limestone behind, which grows into a stalactite: Ca2+ + 2 HCO3− → CaCO3 + CO2 + H2O."
    ],
    "perspectives": [],
-   "art": "Two zoomed-in circles: in the first, tiny round clusters float apart in milk, and in the second, the clusters have clumped into one large lump with clear liquid around it."
+   "art": "Two zoomed-in circles: in the first, tiny round clusters float apart in milk, and in the second, the clusters have clumped into one large lump with clear liquid around it.",
+   "tier": "opt"
   },
   {
    "concept": "Burning",
@@ -198,7 +203,8 @@
     "Hydrogen + oxygen → water: 2 H2 + O2 → 2 H2O. Some rocket engines burn hydrogen."
    ],
    "perspectives": [],
-   "art": "A candle flame with a label 'fuel' at the wax, 'oxygen' at arrows of air, and 'carbon dioxide and water' at arrows rising above the flame."
+   "art": "A candle flame with a label 'fuel' at the wax, 'oxygen' at arrows of air, and 'carbon dioxide and water' at arrows rising above the flame.",
+   "tier": "rec"
   },
   {
    "concept": "A reaction stops when one reactant is used up",
@@ -211,7 +217,8 @@
     "Baking soda that has been fully heated gives no more water when it is heated again."
    ],
    "perspectives": [],
-   "art": "Two tumblers of pale whey side by side, one with lemon juice being added and staying clear, the other with milk being added and forming white flecks."
+   "art": "Two tumblers of pale whey side by side, one with lemon juice being added and staying clear, the other with milk being added and forming white flecks.",
+   "tier": "rec"
   },
   {
    "concept": "One reaction can fit two kinds",
@@ -237,7 +244,8 @@
      "explanation": "They say every reaction is a chain of small steps. In each step a bond breaks or a bond forms. For them, the kinds are names for common chains of steps."
     }
    ],
-   "art": "A sorting tray with four sections labelled joining, splitting, swapping and burning, and one card lying across the line between two sections."
+   "art": "A sorting tray with four sections labelled joining, splitting, swapping and burning, and one card lying across the line between two sections.",
+   "tier": "opt"
   },
   {
    "concept": "Reactions inside living bodies",
@@ -250,7 +258,8 @@
     "A hen builds the shell of each egg from calcium dissolved in her blood."
    ],
    "perspectives": [],
-   "art": "A child eating a banana beside a potted plant in sunlight, with arrows showing oxygen going from the plant to the child and carbon dioxide going back."
+   "art": "A child eating a banana beside a potted plant in sunlight, with arrows showing oxygen going from the plant to the child and carbon dioxide going back.",
+   "tier": "opt"
   },
   {
    "concept": "Reactions on Earth and in space",
@@ -263,7 +272,8 @@
     "Water and other molecules form on dust grains in clouds between the stars."
    ],
    "perspectives": [],
-   "art": "A cave with pointed stalactites hanging from the roof and a drop of water falling from the tip of one."
+   "art": "A cave with pointed stalactites hanging from the roof and a drop of water falling from the tip of one.",
+   "tier": "opt"
   }
  ],
  "agreed": [
