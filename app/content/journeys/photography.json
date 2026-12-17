@@ -1,0 +1,3111 @@
+{
+ "id": "photography",
+ "name": "Photography",
+ "for": [
+  "Photography"
+ ],
+ "match": [
+  "photo",
+  "photograph",
+  "photography",
+  "camera",
+  "pictures",
+  "picture",
+  "lens",
+  "pinhole",
+  "selfie"
+ ],
+ "about": "Twelve sittings for a child who loves taking pictures, with any phone or camera, or none at all. They cover how light travels, how a tiny hole or a lens makes a picture, how the eye and a phone sensor catch light, why the sky is blue and sunsets are red, the maths of frames, pixels and shutter times, the history and the people of photography in India and the world, and how to ask before taking someone's picture. Every sitting has something to try with things from an ordinary home, and the last one ends with a real pinhole camera or a photo story.",
+ "sessions": [
+  {
+   "id": "frame",
+   "n": 1,
+   "title": "What a picture leaves out",
+   "question": "When I take a picture, what am I choosing, and what am I throwing away?",
+   "minutes": 25,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Make a rectangle with your fingers, like a window, and hold it up in front of one eye. Look at the room through it. Now move it to the left. The room is still all there, but the picture inside your rectangle changed. A photograph is a piece of the world with edges. Everything outside the edges is left out, and someone chose where the edges go.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M2 2H118V78H2Z"
+       ],
+       [
+        "soft",
+        "M2 58Q30 40 60 54T118 50V78H2Z"
+       ],
+       [
+        "paper",
+        "M66 40H88V56H66Z"
+       ],
+       [
+        "fill",
+        "M64 40L77 30L90 40Z"
+       ],
+       [
+        "dark",
+        "M74 47H80V56H74Z"
+       ],
+       [
+        "dark",
+        "M24 44H27V58H24Z"
+       ],
+       [
+        "fill",
+        "M16.5 38A9 9 0 1 0 34.5 38A9 9 0 1 0 16.5 38Z"
+       ],
+       [
+        "fill",
+        "M95 14A5 5 0 1 0 105 14A5 5 0 1 0 95 14Z"
+       ],
+       [
+        "fold",
+        "M10 24H42V62H10Z"
+       ],
+       [
+        "red",
+        "M58 24H98V60H58Z"
+       ]
+      ],
+      "text": [
+       [
+        26,
+        20,
+        "frame A"
+       ],
+       [
+        78,
+        20,
+        "frame B"
+       ]
+      ],
+      "caption": "A drawing of a tree, a house and a sun. Two frames are drawn on it. Frame A holds only the tree. Frame B holds only the house."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Three frames of one view",
+     "need": "A sheet of paper, a pencil, and any room or doorway with a view. No camera needed.",
+     "steps": [
+      {
+       "t": "Fold the paper in half and in half again. A grown-up cuts or tears a window out of the middle, about the size of your palm. You now have a frame."
+      },
+      {
+       "t": "Stand at a door, a window or in the middle of a room. Hold the frame at arm's length and look through it with one eye. Count how many different things you can see inside it."
+      },
+      {
+       "t": "Now bring the frame close to your eye and count again. You are looking at the same room from the same spot."
+      },
+      {
+       "t": "Pick one thing, perhaps a cup, a plant, a sleeping cat or a neighbour's washing line. Find three frames of it: one where it fills the picture, one where it is small and surrounded by other things, and one where it sits near the edge and something else is the star."
+      },
+      {
+       "t": "For each frame, write one word for how the picture feels, such as calm, crowded, lonely or funny."
+      }
+     ],
+     "record": [
+      {
+       "k": "framesFar",
+       "label": "Things you could count with the frame at arm's length",
+       "unit": ""
+      },
+      {
+       "k": "framesNear",
+       "label": "Things you could count with the frame close to your eye",
+       "unit": ""
+      },
+      {
+       "k": "feel",
+       "label": "One word for how your 'small and surrounded' frame felt",
+       "unit": ""
+      }
+     ],
+     "safety": "If you cut paper, a grown-up does the cutting. Do not walk while looking through the frame."
+    },
+    {
+     "type": "predict",
+     "q": "You bring the paper frame closer to your eye. How much of the room can you see through it?",
+     "options": [
+      "Less of the room",
+      "More of the room",
+      "The same amount"
+     ],
+     "answer": 1,
+     "why": "More. When the frame is far away, only a narrow slice of the room fits through it. When it is close, the same hole lets you see a wide slice, like standing close to a window instead of far from it. If you guessed less, many people do: the frame looks bigger when close, so it feels as if it shows less. It shows more."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How far the frame is from your eye",
+      "min": 5,
+      "max": 60,
+      "start": 30,
+      "unit": "cm",
+      "show": [
+       {
+        "at": [
+         5,
+         14
+        ],
+        "say": "Very close: a wide view. You see a lot of the room, and every object looks small inside it."
+       },
+       {
+        "at": [
+         15,
+         34
+        ],
+        "say": "Medium: a middle view. A few objects fill the frame."
+       },
+       {
+        "at": [
+         35,
+         60
+        ],
+        "say": "Far: a narrow view. You see only a small piece of the room, and each object looks big."
+       }
+      ]
+     },
+     "do": "Slide the frame closer and farther, and say what you would lose or gain at each place.",
+     "see": "A wide view fits more in but makes each thing small. A narrow view shows less but each thing looks bigger. A camera's wide and zoomed lenses do exactly this."
+    },
+    {
+     "type": "know",
+     "title": "A photograph is a choice",
+     "text": "Light bounces off everything around you in every direction. A camera does not capture 'the whole scene'. It catches only the light that falls inside its frame, and the person holding it chooses the frame. Where they stand, which way they point and how wide they look all decide what the picture says.\n\nA wide view and a narrow view are different pictures. Zooming in with a phone is like using a smaller frame: you throw away the edges and keep the middle. Stepping closer is different. When you walk nearer, things that were behind each other start to line up in a new way, so the picture changes more than the size. Try both with your paper frame.\n\nThere is also a second choice: when. A photograph catches one moment, a thousandth of a second or a few seconds. What happened just before, and just after, is also left out.\n\nThat is why two people can photograph the same street and tell two stories. Neither is lying, but each is showing only what fits in the frame.",
+     "unit": "sci.senses.perception"
+    },
+    {
+     "type": "math",
+     "title": "How much of the view is in the frame?",
+     "text": "A frame that is half as wide and half as tall does not show half of the view. It shows less. To find what fraction of the picture a frame keeps, multiply the fractions for the width and the height.",
+     "worked": [
+      {
+       "t": "A view is 12 cm wide and 8 cm tall on a sheet. Its area is",
+       "eq": "12 × 8 = 96 square cm"
+      },
+      {
+       "t": "A frame cut from it is 6 cm wide and 4 cm tall. Its area is",
+       "eq": "6 × 4 = 24 square cm"
+      },
+      {
+       "t": "What fraction of the view does it keep?",
+       "eq": "24 ÷ 96 = 1/4"
+      },
+      {
+       "t": "Half the width and half the height gives",
+       "eq": "1/2 × 1/2 = 1/4"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A frame is one third as wide and one third as tall as the view. What fraction of the view does it keep?",
+       "a": "1/3 × 1/3 = 1/9.",
+       "hint": "Multiply the two fractions."
+      },
+      {
+       "q": "You see {framesFar} things at arm's length and {framesNear} things when the frame is close. How many times as many things fit in the close view? (A rough answer is fine.)",
+       "a": "Divide the bigger count by the smaller. If it does not divide exactly, say 'about 2 times' or 'a bit more than 3 times'.",
+       "hint": "Bigger number divided by smaller number."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Homai Vyarawalla",
+     "when": "1913 to 2012",
+     "where": "Navsari in Gujarat, then Bombay and Delhi",
+     "text": "Homai Vyarawalla is remembered as India's first woman press photographer. She worked in Delhi through the 1940s, 50s and 60s, when almost every press photographer was a man, and she carried a heavy camera through crowds. She photographed Jawaharlal Nehru and the days around Independence in 1947, deciding in each moment what to put inside her frame: the leaders, but also the crowds, the flags and the ordinary people watching. She gave up photography around 1970, and in 2011 she was honoured with the Padma Vibhushan.",
+     "credit": "Early on, many of her pictures were printed under her husband's name or under the pen name 'Dalda 13', because a woman's name on press pictures was not welcome. For years the credit did not go to her."
+    },
+    {
+     "type": "open",
+     "q": "Does a photograph tell the truth, if the photographer chose the frame?",
+     "views": [
+      {
+       "who": "Many press photographers and news editors",
+       "view": "A picture should show what was really there, and should not be staged or changed. The frame is a choice, but an honest one."
+      },
+      {
+       "who": "The writer Susan Sontag (1933 to 2004)",
+       "view": "She argued in her book On Photography that a photograph is never a plain copy of the world. It always carries the choices, and the feelings, of the person who took it."
+      },
+      {
+       "who": "Many teachers of photography",
+       "view": "Some say the honest thing is to look at many pictures of the same event by different people. No single frame can hold it all."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw three boxes. In each, draw the same object as it looked in each of your three frames. Under each box write the word you chose for how the picture feels.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "straight",
+   "n": 2,
+   "title": "Light goes straight, and shadows prove it",
+   "question": "How can I be sure that light travels in straight lines, and what can I do with that?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Stand a pencil in front of a torch or a phone torch, with a wall behind it. The pencil throws a shadow with a sharp edge. If light could curve round corners like water flowing round a stone, the shadow would blur away. Sunbeams coming through a window, lit up by dust, also look like straight sticks. Today you test whether that is really true.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M2 58H118"
+       ],
+       [
+        "paper",
+        "M105 8H110V58H105Z"
+       ],
+       [
+        "dark",
+        "M105 32.7H110V58H105Z"
+       ],
+       [
+        "fill",
+        "M11 56A3 3 0 1 0 17 56A3 3 0 1 0 11 56Z"
+       ],
+       [
+        "fill",
+        "M48.5 48H51.5V58H48.5Z"
+       ],
+       [
+        "cut",
+        "M18 55L104 32.7"
+       ],
+       [
+        "cut",
+        "M18 56.5L104 56.5"
+       ]
+      ],
+      "text": [
+       [
+        14,
+        68,
+        "torch"
+       ],
+       [
+        50,
+        68,
+        "pencil"
+       ],
+       [
+        107,
+        68,
+        "wall"
+       ],
+       [
+        94,
+        28,
+        "shadow"
+       ]
+      ],
+      "caption": "A torch on the left, a short pencil in the middle and a wall on the right. Two straight lines of light pass the top and the bottom of the pencil. The wall behind the pencil has a dark shadow, taller than the pencil."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Three cards, three holes, and a torch",
+     "need": "Three stiff cards the same size (old greeting cards or folded cereal-box card), a pin or pencil point, three lumps of clay or three books to stand them up, a torch or a phone torch, a pencil, a ruler, and a plain wall.",
+     "steps": [
+      {
+       "t": "Stack the three cards and ask a grown-up to poke one hole through all three at once, at the same height, near the middle. A hole made through the stack lines up in every card."
+      },
+      {
+       "t": "Stand the cards upright in a row on the floor, about 20 cm apart, with the holes in a line. Put the torch behind the last card, switched on, shining through. Look through the first hole from behind the first card. You should see the light."
+      },
+      {
+       "t": "Slide the middle card sideways by a thumb's width, without touching the others. Look again. What happened to the light?"
+      },
+      {
+       "t": "Now the shadow test. Mark a spot on the floor 60 cm from a wall and put the torch there, shining at the wall. Stand the pencil upright halfway between the torch and the wall, so 30 cm from the torch. Measure the height of the pencil, and the height of the shadow on the wall."
+      },
+      {
+       "t": "Move the pencil to 20 cm from the torch. Measure the shadow again."
+      }
+     ],
+     "record": [
+      {
+       "k": "pencilH",
+       "label": "Height of your pencil",
+       "unit": "cm"
+      },
+      {
+       "k": "shadow30",
+       "label": "Height of the shadow with the pencil 30 cm from the torch",
+       "unit": "cm"
+      },
+      {
+       "k": "shadow20",
+       "label": "Height of the shadow with the pencil 20 cm from the torch",
+       "unit": "cm"
+      }
+     ],
+     "safety": "Never shine a torch into anyone's eyes. A grown-up pokes the holes. Do not look at the Sun, ever, and do not use the Sun for this test."
+    },
+    {
+     "type": "predict",
+     "q": "You move the pencil closer to the torch. What happens to the shadow on the wall?",
+     "options": [
+      "It gets smaller",
+      "It gets bigger",
+      "It stays the same"
+     ],
+     "answer": 1,
+     "why": "It gets bigger. Light leaves the torch going outwards in straight lines. A pencil close to the torch blocks lines that are still close together, and those lines spread far apart by the time they reach the wall. So the shadow is spread wide. If you guessed 'smaller', that fits a picture of the shadow squeezing up as the pencil nears the light, but straight lines spreading from a point say the opposite."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Distance of the pencil from the torch (the wall is 60 cm away; the pencil is 5 cm tall)",
+      "min": 10,
+      "max": 55,
+      "start": 30,
+      "unit": "cm",
+      "show": [
+       {
+        "at": [
+         10,
+         14
+        ],
+        "say": "Very close to the torch: the shadow is about 30 cm tall, six times the pencil."
+       },
+       {
+        "at": [
+         15,
+         24
+        ],
+        "say": "About 20 cm from the torch: the shadow is about 15 cm tall, three times the pencil."
+       },
+       {
+        "at": [
+         25,
+         34
+        ],
+        "say": "About 30 cm, halfway: the shadow is 10 cm tall, twice the pencil."
+       },
+       {
+        "at": [
+         35,
+         55
+        ],
+        "say": "Close to the wall: the shadow is between 5.5 and 8.5 cm, only a little taller than the pencil."
+       }
+      ]
+     },
+     "do": "Slide the pencil from the torch to the wall and watch the shadow's height. Compare with the numbers you measured.",
+     "see": "The shadow shrinks as the pencil moves away from the torch, and it is exactly twice the pencil's height when the pencil is halfway. Straight lines from a small light make that happen. Curved paths would not give such neat numbers."
+    },
+    {
+     "type": "know",
+     "title": "Rays, and why we trust them",
+     "text": "Light travels in straight lines in air. We draw each line as a ray. You have three signs that this is true: a card hole only lets light through when the holes line up, a pencil makes a sharp shadow with an edge, and the shadow's size follows neat numbers.\n\nThis is also why we cannot see round corners. Light from a friend behind a wall travels in a straight line and stops at the wall. Sound can bend round a corner more easily, which is why you can hear someone you cannot see.\n\nHere is what we know so far: light goes straight through one clear material such as air. At the surface between two materials, for example air and water, it changes direction. We call that bending refraction, and it will matter when we get to lenses. Light is also bent very slightly by strong gravity, which astronomers have measured near the Sun.\n\nA large light, such as a window, makes a shadow with a soft edge. Each point of the window sends rays, so each point makes a slightly different shadow, and they overlap into a blur.",
+     "unit": "sci.light.shadows"
+    },
+    {
+     "type": "math",
+     "title": "Same shape, bigger or smaller",
+     "text": "Your pencil and its shadow have the same shape, but a different size. Two shapes like this are called similar. The rule is simple: the ratio, bigger divided by smaller, is the same all along.",
+     "worked": [
+      {
+       "t": "The wall is 60 cm from the torch. The pencil is 30 cm from the torch. How many times as far is the wall?",
+       "eq": "60 ÷ 30 = 2"
+      },
+      {
+       "t": "So the shadow is 2 times the pencil's height. For a 5 cm pencil:",
+       "eq": "5 × 2 = 10 cm"
+      },
+      {
+       "t": "The pencil at 20 cm from the torch. The wall is 3 times as far.",
+       "eq": "60 ÷ 20 = 3"
+      },
+      {
+       "t": "So the shadow is 5 × 3 =",
+       "eq": "15 cm"
+      },
+      {
+       "t": "In words: shadow height = pencil height × (distance to wall ÷ distance to the pencil), when the distances are measured from the torch."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your pencil is {pencilH} cm tall. Use the rule to say how tall the shadow should be at 30 cm. Then compare with your measured {shadow30} cm.",
+       "a": "Multiply your pencil height by 2. Real measurements are a little off, because the torch is not a point and a tape measure cannot be perfect. If you are within a centimetre or two, the rule works.",
+       "hint": "Wall distance ÷ pencil distance is 60 ÷ 30."
+      },
+      {
+       "q": "A 1 metre stick stands in the sunshine and has a shadow 80 cm long. At the same moment a coconut tree has a shadow 12 metres long. How tall is the tree?",
+       "a": "The tree is 12 ÷ 0.8 = 15 metres tall.",
+       "hint": "Sunshine from far away makes the stick and the tree follow the same ratio. How many times as long is the tree's shadow?"
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Mozi and his followers (the Mohists), and Ibn al-Haytham",
+     "when": "Mozi lived about 470 to 391 BCE; Ibn al-Haytham about 965 to 1040",
+     "where": "China; Basra and Cairo",
+     "text": "Mozi's school in China wrote down careful notes about shadows and about the picture made when light passes through a small hole. They said the picture is upside down because light travels in straight lines and crosses at the hole. About fourteen hundred years later, Ibn al-Haytham, who lived in Basra and then Cairo, wrote his Book of Optics. He tested ideas with experiments instead of just arguing. He used a darkened room with a small hole and several lamps, and showed that each lamp's light goes straight from the lamp, through the hole, to the wall. He also argued that we see because light enters our eyes, not because something goes out of them, which was a common idea before him.",
+     "credit": "Ibn al-Haytham is often called the father of modern optics, but he built on earlier thinkers such as Euclid and Ptolemy in Greece, and on translators and scholars in Baghdad. The Mohist notes are older than the better-known Greek ones, and are not widely taught."
+    },
+    {
+     "type": "open",
+     "q": "What is light made of?",
+     "views": [
+      {
+       "who": "Isaac Newton (1642 to 1727)",
+       "view": "Light is a stream of tiny particles. That fitted straight lines and sharp shadows."
+      },
+      {
+       "who": "Christiaan Huygens (1629 to 1695) and Thomas Young (1773 to 1829)",
+       "view": "Light is a wave. Young's experiments in 1801, where light made stripes of bright and dark, were hard to explain with particles."
+      },
+      {
+       "who": "Physicists since Albert Einstein's 1905 paper",
+       "view": "Light comes in small packets called photons, yet it also acts like a wave. Both pictures are used together, and physicists still argue about the best way to say what that really means."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your torch, your pencil and your wall. Draw two straight rays from the torch past the top and the bottom of the pencil. Write your measured numbers next to the drawing. Is the shadow twice as tall at the halfway spot?",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "pinhole",
+   "n": 3,
+   "title": "A tiny hole that makes a picture",
+   "question": "How can a tiny hole in a wall paint the world on the other side, upside down?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "In a dim room with a small gap in the curtains, people have often found a faint picture of the street on the opposite wall, upside down and moving. Under a leafy tree on a sunny day, the spots of light on the ground are round, each a little picture of the Sun made by a gap between leaves. No lens is needed. Today you find out why.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M40 20H96V60H40Z"
+       ],
+       [
+        "paper",
+        "M39 38H42V42H39Z"
+       ],
+       [
+        "dark",
+        "M7 38H9V50H7Z"
+       ],
+       [
+        "fill",
+        "M3 33A5 5 0 1 0 13 33A5 5 0 1 0 3 33Z"
+       ],
+       [
+        "red",
+        "M8 30L96 57.5"
+       ],
+       [
+        "red",
+        "M8 50L96 22.5"
+       ],
+       [
+        "dark",
+        "M95 22H97V58H95Z"
+       ],
+       [
+        "fill",
+        "M90 57A4 4 0 1 0 98 57A4 4 0 1 0 90 57Z"
+       ]
+      ],
+      "text": [
+       [
+        8,
+        64,
+        "tree"
+       ],
+       [
+        68,
+        14,
+        "dark box"
+       ],
+       [
+        40,
+        16,
+        "pinhole"
+       ],
+       [
+        68,
+        70,
+        "upside-down tree"
+       ]
+      ],
+      "caption": "A tree on the left, a dark box in the middle with a tiny hole in its left wall. Two red lines run from the top and the bottom of the tree through the hole and cross there. On the right wall of the box the tree appears upside down."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Turn a room into a camera",
+     "need": "A room with a window that is NOT facing the Sun and has something bright to see outside: a tree, a building or the sky. Black paper, thick cloth or a big cardboard sheet, tape, kitchen foil, a pin, a pencil, and a sheet of white paper or a white cloth. A grown-up helps with the hole.",
+     "steps": [
+      {
+       "t": "Choose a room with a window that does not face the Sun at this time of day. A grown-up covers the whole window with dark paper, cloth or cardboard, taping all the edges so no light leaks in. Shut the door and curtains so the room is as dark as you can make it."
+      },
+      {
+       "t": "A grown-up cuts a hole about 2 cm across in the middle of the cover and tapes a square of kitchen foil over it. With a pin, they poke one small hole in the foil."
+      },
+      {
+       "t": "Wait three minutes for your eyes to get used to the dark. Then hold the white paper in the dim room, facing the pinhole, about 30 cm away. Move it slowly nearer and farther until a picture appears. What do you see? Is it the right way up?",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M10 12H16V68H10Z"
+         ],
+         [
+          "paper",
+          "M9 38H17V42H9Z"
+         ],
+         [
+          "fill",
+          "M80 24H83V56H80Z"
+         ],
+         [
+          "cut",
+          "M2 40L9 40"
+         ],
+         [
+          "cut",
+          "M9 40L80 40"
+         ]
+        ],
+        "text": [
+         [
+          13,
+          8,
+          "window cover"
+         ],
+         [
+          80,
+          64,
+          "white paper"
+         ],
+         [
+          48,
+          34,
+          "30 cm"
+         ]
+        ],
+        "caption": "A window cover with a pinhole on the left, and a sheet of white paper held up 30 cm to the right of it."
+       }
+      },
+      {
+       "t": "Measure the distance from the hole to the paper where the picture looks sharpest."
+      },
+      {
+       "t": "Next, a grown-up opens the pinhole wider with a pencil point (about 5 mm) and you look again. Which picture is sharper? Which is brighter?"
+      }
+     ],
+     "record": [
+      {
+       "k": "upright",
+       "label": "Was the picture upside down? (yes or no)",
+       "unit": ""
+      },
+      {
+       "k": "sharpDist",
+       "label": "Distance from the hole to the paper where the picture was sharpest",
+       "unit": "cm"
+      },
+      {
+       "k": "brighter",
+       "label": "Which was brighter, the pin hole or the pencil hole?",
+       "unit": ""
+      }
+     ],
+     "safety": "Never look at the Sun through the hole, or through any lens or glass, and never point the hole at the Sun. Choose a window that does not face it. A grown-up uses the pin and the scissors."
+    },
+    {
+     "type": "predict",
+     "q": "You make the hole smaller (a pin prick instead of a pencil hole). The picture on the paper will be…",
+     "options": [
+      "Sharper but dimmer",
+      "Brighter and sharper",
+      "The same sharpness but bigger"
+     ],
+     "answer": 0,
+     "why": "Sharper but dimmer. Every point of the outside world sends light through the hole and makes a small spot on the paper. A small hole makes a small spot, so the picture is sharp. But a small hole lets less light through, so it is dim. A big hole is bright, but each spot is big and they smear together. If you thought brighter and sharper, many people do: it would be nice, but a pinhole can only trade one for the other."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Width of the hole",
+      "min": 1,
+      "max": 10,
+      "start": 5,
+      "unit": "mm",
+      "show": [
+       {
+        "at": [
+         1,
+         2
+        ],
+        "say": "A very small hole: a sharp picture, but very dim. You need a very dark room and patient eyes."
+       },
+       {
+        "at": [
+         3,
+         5
+        ],
+        "say": "A middle hole: a picture you can see, a little soft."
+       },
+       {
+        "at": [
+         6,
+         10
+        ],
+        "say": "A wide hole: bright but very blurry. Each point of the scene becomes a blob the size of the hole, and the blobs overlap."
+       }
+      ]
+     },
+     "do": "Slide the hole from small to wide and watch the words. Notice that you gain brightness but lose sharpness.",
+     "see": "Light through a hole follows its area, so a hole twice as wide lets in four times as much light. That is why the picture gets bright quickly, while the blur grows too.",
+     "wish": "A dark room with a bright window scene and a hole whose size the child changes with a slider. The upside-down picture on the back wall gets brighter and blurrier as the hole widens, and rays can be shown crossing at the hole."
+    },
+    {
+     "type": "know",
+     "title": "Why the picture is upside down, and why it is sharp",
+     "text": "Each point of a tree sends light out in all directions. A small hole lets through only a thin pencil of that light from each point. A ray from the top of the tree goes down through the hole, and lands low on the paper. A ray from the bottom goes up through the hole, and lands high. So the picture is flipped, and left and right are swapped too.\n\nIf the hole is large, many rays from one point land on different places and smear into a blob. If the hole is small, they land almost on one spot. That is why smaller means sharper.\n\nThere is a limit. If the hole is extremely small, light spreads out a little as it passes through such a small gap, and the picture gets blurry again. For a box about 15 centimetres deep, a hole around half a millimetre across gives about the best picture.\n\nThe round spots under trees are pinhole pictures of the Sun. During a partial eclipse, those spots turn into crescents, because the pictures copy the shape of the Sun. Look at them on the ground, with your back to the Sun, and never look up at the Sun itself.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M50 5L50 75"
+       ],
+       [
+        "dark",
+        "M27 10H29V39H27Z"
+       ],
+       [
+        "dark",
+        "M27 41H29V70H27Z"
+       ],
+       [
+        "fill",
+        "M3 40A2 2 0 1 0 7 40A2 2 0 1 0 3 40Z"
+       ],
+       [
+        "cut",
+        "M5 40L50 38"
+       ],
+       [
+        "cut",
+        "M5 40L50 42"
+       ],
+       [
+        "red",
+        "M50 38L50 42"
+       ],
+       [
+        "thin",
+        "M115 5L115 75"
+       ],
+       [
+        "dark",
+        "M92 10H94V35H92Z"
+       ],
+       [
+        "dark",
+        "M92 45H94V70H92Z"
+       ],
+       [
+        "fill",
+        "M68 40A2 2 0 1 0 72 40A2 2 0 1 0 68 40Z"
+       ],
+       [
+        "cut",
+        "M70 40L115 18.3"
+       ],
+       [
+        "cut",
+        "M70 40L115 61.7"
+       ],
+       [
+        "red",
+        "M115 18.3L115 61.7"
+       ]
+      ],
+      "text": [
+       [
+        27,
+        6,
+        "small hole"
+       ],
+       [
+        93,
+        6,
+        "big hole"
+       ],
+       [
+        50,
+        77,
+        "small spot"
+       ],
+       [
+        105,
+        77,
+        "big blur"
+       ]
+      ],
+      "caption": "Two pinhole drawings side by side. On the left, a point of light shines through a small hole and makes a small spot on the screen. On the right, the same point shines through a big hole and makes a long blur."
+     },
+     "unit": "sci.light.light-tricks"
+    },
+    {
+     "type": "math",
+     "title": "How big will the picture be?",
+     "text": "The picture is a smaller copy of the scene. The ratio of the picture's size to the real size equals the ratio of two distances: the hole to the paper, and the hole to the object.",
+     "worked": [
+      {
+       "t": "A tree is 6 m tall and 30 m from the hole. The paper is 30 cm behind the hole. First put everything in centimetres. The tree is 600 cm and the distance is 3000 cm."
+      },
+      {
+       "t": "The ratio of distances:",
+       "eq": "30 ÷ 3000 = 1/100"
+      },
+      {
+       "t": "So the picture is 1/100 of the tree:",
+       "eq": "600 × 1/100 = 6 cm"
+      },
+      {
+       "t": "Doubling the distance from the hole to the paper doubles the picture:",
+       "eq": "60 ÷ 3000 = 1/50, so 12 cm"
+      },
+      {
+       "t": "The Moon is about 3,474 km wide and about 384,000 km away. With the paper 1 m behind the hole:",
+       "eq": "3,474 × (1 ÷ 384,000) ≈ 0.009 m = 9 mm"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A friend 1.5 m tall stands 5 m from the hole. The paper is 25 cm behind it. How tall is her picture?",
+       "a": "1.5 m is 150 cm. 5 m is 500 cm. 25 ÷ 500 = 1/20. 150 ÷ 20 = 7.5 cm.",
+       "hint": "Same units first: centimetres for everything."
+      },
+      {
+       "q": "Your paper was sharpest at {sharpDist} cm from the hole. A door 200 cm tall is 400 cm away. How tall is the door's picture?",
+       "a": "Multiply 200 by your distance and divide by 400. For 30 cm, that is 15 cm.",
+       "hint": "Picture = real height × (paper distance ÷ object distance)."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Shen Kuo, Ibn al-Haytham, and Aristotle",
+     "when": "Aristotle 384 to 322 BCE; Ibn al-Haytham about 965 to 1040; Shen Kuo 1031 to 1095",
+     "where": "Greece; Cairo; China",
+     "text": "Aristotle noticed that the sunlight under a leafy tree makes round spots, even though the gaps between the leaves have every shape, and wondered why. In the eleventh century Shen Kuo, a Chinese scholar and official, wrote about the upside-down picture made by a small hole and explained it with crossing lines of light. Ibn al-Haytham in Cairo made the dark room a proper tool, and gave a clear account of why a smaller hole makes a sharper picture. Each of these thinkers worked from watching, then asked why.",
+     "credit": "The Mohists of China described the upside-down picture before any of them, and Ibn al-Haytham's detailed experiments are sometimes passed over in books that jump straight to European names from centuries later."
+    },
+    {
+     "type": "open",
+     "q": "Did the great painters secretly use lenses and dark rooms to draw?",
+     "views": [
+      {
+       "who": "The painter David Hockney and the physicist Charles Falco (2001)",
+       "view": "They argued that painters from the early fifteenth century on, including Vermeer, used mirrors and lenses to help them paint such lifelike scenes."
+      },
+      {
+       "who": "Many art historians",
+       "view": "They answer that there is no written record of it for most painters, and that skilled eyes and hands can do this work without any devices. The question is still debated."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw the room camera: the covered window, the tiny hole, the paper, and two rays crossing at the hole. Write what you saw on the paper and the numbers you recorded.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "lens",
+   "n": 4,
+   "title": "Glass that bends light into a picture",
+   "question": "How does a curved piece of glass catch lots of light and still make a sharp picture?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A drop of water on a page turns small writing into big writing. A pair of reading glasses can make the window appear on the wall behind it. Curved glass or water does something to light that flat glass does not. In your pinhole room you saw that a tiny hole gives a dim picture. A lens is the way to make a bright one that is also sharp.",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M50 16Q61 40 50 64Q39 40 50 16Z"
+       ],
+       [
+        "cut",
+        "M5 28L50 28L95 40"
+       ],
+       [
+        "cut",
+        "M5 40L95 40"
+       ],
+       [
+        "cut",
+        "M5 52L50 52L95 40"
+       ],
+       [
+        "fill",
+        "M3.2 28A1.8 1.8 0 1 0 6.8 28A1.8 1.8 0 1 0 3.2 28Z"
+       ],
+       [
+        "fill",
+        "M3.2 40A1.8 1.8 0 1 0 6.8 40A1.8 1.8 0 1 0 3.2 40Z"
+       ],
+       [
+        "fill",
+        "M3.2 52A1.8 1.8 0 1 0 6.8 52A1.8 1.8 0 1 0 3.2 52Z"
+       ],
+       [
+        "red",
+        "M95 34L95 46"
+       ]
+      ],
+      "moves": [
+       {
+        "item": 4,
+        "path": "M5 28L50 28L95 40",
+        "dur": 3,
+        "loop": true
+       },
+       {
+        "item": 5,
+        "path": "M5 40L95 40",
+        "dur": 3,
+        "loop": true
+       },
+       {
+        "item": 6,
+        "path": "M5 52L50 52L95 40",
+        "dur": 3,
+        "loop": true
+       }
+      ],
+      "caption": "Three beams of light come from the left, bend at a curved lens in the middle, and meet at one spot on the right. The three little dots show them moving."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The water-drop lens, the flipping arrow and the window picture",
+     "need": "A clear plastic lid or clear bag, a few drops of water, a page with small writing, a clear drinking glass, a sheet of paper and pen, and (if there is one) a magnifying glass or a pair of reading glasses from a grown-up.",
+     "steps": [
+      {
+       "t": "Put a drop of water on a clear plastic lid, bag or sheet. Hold it just above some small printed writing. Look through the drop. What happens to the letters? Make the drop rounder or flatter by tilting the sheet. What changes?"
+      },
+      {
+       "t": "Draw a thick arrow on paper. Fill the glass with water and stand it on the table. Hold the paper right behind the glass, so you can see the arrow through it, and look. Now move the paper slowly back, away from the glass, and watch the arrow through the water. What happens to the arrow's direction?",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M46 20H66V64H46Z"
+         ],
+         [
+          "paper",
+          "M10 28H26V34H10Z"
+         ],
+         [
+          "fill",
+          "M10 34L18 28L26 34Z"
+         ],
+         [
+          "cut",
+          "M30 31L42 31M39.7 32.1L42 31L39.7 29.9"
+         ]
+        ],
+        "text": [
+         [
+          56,
+          16,
+          "glass of water"
+         ],
+         [
+          18,
+          40,
+          "arrow"
+         ],
+         [
+          96,
+          31,
+          "look from here"
+         ]
+        ],
+        "caption": "A glass of water in the middle, an arrow on a sheet of paper on the left, and your eye on the right looking through the glass at the arrow."
+       }
+      },
+      {
+       "t": "If you have a magnifying glass or reading glasses, stand with your back to a window that has a view of a tree, a building or the sky. Hold the glass in front of a sheet of paper held up in the shade, and move it nearer and farther until a tiny picture of the window scene appears on the paper. Measure the distance from the glass to the paper when the picture is sharpest."
+      },
+      {
+       "t": "Is the picture on the paper the right way up?"
+      }
+     ],
+     "record": [
+      {
+       "k": "arrowFlip",
+       "label": "Did the arrow flip when the paper went farther from the glass? (yes or no)",
+       "unit": ""
+      },
+      {
+       "k": "focalDist",
+       "label": "Distance from the glass to the paper when the window picture was sharpest",
+       "unit": "cm"
+      }
+     ],
+     "safety": "Never point a magnifying glass, a lens or a glass of water at the Sun: it can burn skin, paper and eyes. Use only a window scene. Never look at the Sun through any lens."
+    },
+    {
+     "type": "predict",
+     "q": "You hold a magnifying glass between a faraway window and a sheet of paper, and slide the paper nearer and farther. Where does a sharp picture of the window appear?",
+     "options": [
+      "At one particular distance",
+      "At any distance",
+      "At no distance, only a blur"
+     ],
+     "answer": 0,
+     "why": "At one particular distance. The glass bends all the light from one point of the window to meet again at a single spot. That meeting happens at one distance behind the glass. Nearer or farther, the beams are either still coming together or have crossed and spread out, so the picture goes blurry. Finding that one distance is called focusing."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How far the object is from a lens whose focus is at 20 cm",
+      "min": 10,
+      "max": 100,
+      "start": 50,
+      "unit": "cm",
+      "show": [
+       {
+        "at": [
+         10,
+         19
+        ],
+        "say": "Closer than 20 cm: no picture lands on paper. Through the lens you see a bigger, upright view. That is how a magnifier works."
+       },
+       {
+        "at": [
+         20,
+         29
+        ],
+        "say": "Between 20 and 30 cm: the picture lands far behind the lens, 60 cm or more, and it is much bigger than the object, and upside down."
+       },
+       {
+        "at": [
+         30,
+         39
+        ],
+        "say": "Between 30 and 40 cm: the picture lands 40 to 60 cm behind and is still bigger than the object."
+       },
+       {
+        "at": [
+         40,
+         59
+        ],
+        "say": "Between 40 and 60 cm: the picture lands 30 to 40 cm behind. At 40 cm it is exactly the same size as the object."
+       },
+       {
+        "at": [
+         60,
+         100
+        ],
+        "say": "Far away: the picture is small and lands 25 to 30 cm behind the lens, and creeps towards 20 cm the farther the object is. This is the case for faraway things such as your window scene."
+       }
+      ]
+     },
+     "do": "Slide the object from near the lens to far from it and read where the sharp picture would appear and how big it is.",
+     "see": "For one lens, every distance of the object has its own spot where the picture is sharp. Far objects focus near the lens's focus, here 20 cm. A camera focuses by moving the lens, or the sensor, a tiny bit to hit that spot.",
+     "wish": "A lens with a draggable candle on the left and a screen on the right. Rays are redrawn as the candle moves, and the screen's picture turns sharp only at the right place, with the picture's size and direction shown."
+    },
+    {
+     "type": "know",
+     "title": "Bending light to a point",
+     "text": "When light goes from air into glass or water, it slows down and changes direction. We call this bending refraction. A lens is glass shaped so that the bending happens in a helpful way. A lens that is thicker in the middle than at the edges bends rays towards each other, so they meet at a point. That point is the focus, and the distance from the lens to it is the focal length.\n\nA pinhole picks one thin ray from each point of the scene. A lens uses a whole wide beam from each point, and brings all of it to one spot, so the picture is sharp and also bright. A lens 10 times wider across than a pinhole lets in about 100 times as much light.\n\nA phone camera holds several tiny lenses stacked one behind another. One lens alone bends different colours by slightly different amounts, which smears the edges. The set of lenses works together to cancel that. In many phones a tiny motor moves a lens a fraction of a millimetre to focus.\n\nYour own eye does the same job with a lens, which you will meet in a few days.",
+     "unit": "sci.light.refraction"
+    },
+    {
+     "type": "math",
+     "title": "Fractions find the focus",
+     "text": "Opticians use a short rule for a thin lens: one over the focal length equals one over the object distance plus one over the picture distance. It is a sum of fractions. If you can add fractions, you can find where the picture will form.",
+     "worked": [
+      {
+       "t": "A lens has a focal length of 20 cm. An object is 30 cm away. Write the rule:",
+       "eq": "1/20 = 1/30 + 1/v"
+      },
+      {
+       "t": "Move the 1/30 across, so that you subtract it:",
+       "eq": "1/v = 1/20 − 1/30"
+      },
+      {
+       "t": "Use 60 as the common bottom number:",
+       "eq": "3/60 − 2/60 = 1/60"
+      },
+      {
+       "t": "So the picture is 60 cm behind the lens. It is twice as far as the object, so the picture is twice as big:",
+       "eq": "60 ÷ 30 = 2"
+      },
+      {
+       "t": "Now an object 60 cm away:",
+       "eq": "1/v = 1/20 − 1/60 = 3/60 − 1/60 = 2/60 = 1/30, so v = 30 cm"
+      }
+     ],
+     "ask": [
+      {
+       "q": "The same lens, an object 40 cm away. Where does the picture form, and is it bigger or smaller than the object?",
+       "a": "1/v = 1/20 − 1/40 = 2/40 − 1/40 = 1/40. So v = 40 cm, and the picture is the same size as the object.",
+       "hint": "Use 40 as the common bottom number."
+      },
+      {
+       "q": "Your lens made the sharpest window picture at {focalDist} cm. A window scene is very far away, so that distance is close to the lens's focal length. If the lens were twice as long in focal length, where would the picture form?",
+       "a": "Twice as far, at about double your number.",
+       "hint": "For far things, picture distance and focal length are nearly the same."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Ibn Sahl, and the makers of the first spectacles",
+     "when": "Ibn Sahl about 940 to 1000; spectacles about 1286",
+     "where": "Baghdad; northern Italy",
+     "text": "Around 984, Ibn Sahl, a mathematician in Baghdad, wrote a book about burning mirrors and lenses. In it he worked out the rule for how much light bends when it passes between air and glass. He used it to design lens shapes. That rule is usually taught with the name of Willebrord Snell, a Dutch scientist who found it again in 1621. About three hundred years after Ibn Sahl, in about 1286, the first eyeglasses appeared in northern Italy, to help older people read. We do not know the name of the person who made them.",
+     "credit": "Ibn Sahl's work was forgotten in most of the world until the historian Roshdi Rashed found it in manuscripts in 1990, which is why the rule carries other names. The spectacle makers who gave people clear sight for reading were craftspeople, and nobody wrote their names."
+    },
+    {
+     "type": "open",
+     "q": "How did eyes with lenses begin?",
+     "views": [
+      {
+       "who": "Evolutionary biologists, in general",
+       "view": "Eyes that make pictures appeared many times in different animal groups. Scallops, box jellyfish, octopuses, spiders and humans each have eyes built in their own way. Scientists still discuss exactly how many separate times it happened."
+      },
+      {
+       "who": "Dan-Eric Nilsson and Susanne Pelger, in 1994",
+       "view": "They made a computer model, starting from a flat patch of light-sensitive cells, and found that small steady changes could build a lens eye in a surprisingly short time, a few hundred thousand generations. It is a model, not a record of what happened."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw a lens with three beams from a far object meeting at the focus. Label the focal length with your own measurement. Write one sentence saying how a lens and a pinhole are alike, and one sentence saying how they differ.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "eye",
+   "n": 5,
+   "title": "Your eye is a camera that grows",
+   "question": "How does my own eye make a picture, and why does it change size when the light changes?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look into a mirror, close to your own eye. The black circle in the middle is a hole, the pupil. It lets light in, just like the pinhole in your room. The coloured ring around it is the iris, and it is a ring of muscle. Look away at a bright window and back: watch what the pupil does. Your eye has the same parts as the camera you have been studying: a hole, a lens and a screen at the back.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M30 40A30 22 0 0 1 90 40A30 22 0 0 1 30 40Z"
+       ],
+       [
+        "dark",
+        "M36 26H39V36H36Z"
+       ],
+       [
+        "dark",
+        "M36 44H39V54H36Z"
+       ],
+       [
+        "fill",
+        "M44 24Q54 40 44 56Q38 40 44 24Z"
+       ],
+       [
+        "thin",
+        "M40 40L88 40"
+       ],
+       [
+        "cut",
+        "M2 34L36 34"
+       ],
+       [
+        "cut",
+        "M2 46L36 46"
+       ],
+       [
+        "red",
+        "M88 22L94 40L88 58"
+       ],
+       [
+        "thin",
+        "M94 40L114 52"
+       ]
+      ],
+      "text": [
+       [
+        40,
+        16,
+        "pupil"
+       ],
+       [
+        44,
+        68,
+        "lens"
+       ],
+       [
+        88,
+        16,
+        "retina"
+       ],
+       [
+        110,
+        64,
+        "nerve to brain"
+       ]
+      ],
+      "caption": "A side view of an eye. Two beams of light come in from the left, pass through the opening called the pupil and the lens, and land on the back of the eye, the retina. A nerve leaves the back and goes to the brain."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Your pupil and your blind spot",
+     "need": "A mirror, a room with curtains, a sheet of paper, a pen, a ruler, and a helper.",
+     "steps": [
+      {
+       "t": "Go to a mirror in a room with the curtains drawn, so it is dim. Wait one minute with your eyes open. Look at your pupil in the mirror and decide: is it big, middle or small compared with the coloured iris?"
+      },
+      {
+       "t": "Now open the curtains or go to a bright window and look into the mirror again. Is the pupil bigger or smaller? Do not look at the Sun, and do not shine a torch into your eyes."
+      },
+      {
+       "t": "Ask a helper to watch your eye. Cover one eye with your hand for 20 seconds. Take the hand away and ask your helper to say what the pupil does in the first second."
+      },
+      {
+       "t": "Blind spot test. On a sheet of paper, draw a small cross on the left and a black dot about 8 cm to the right of it.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 40,
+        "items": [
+         [
+          "dark",
+          "M91.8 20A3.2 3.2 0 1 0 98.2 20A3.2 3.2 0 1 0 91.8 20Z"
+         ],
+         [
+          "thin",
+          "M22 20L32 20"
+         ],
+         [
+          "thin",
+          "M27 15L27 25"
+         ]
+        ],
+        "text": [
+         [
+          27,
+          36,
+          "cross"
+         ],
+         [
+          95,
+          36,
+          "dot"
+         ]
+        ],
+        "caption": "A small cross on the left and a black dot on the right of a sheet, about 8 cm apart."
+       }
+      },
+      {
+       "t": "Close your left eye. Hold the paper at arm's length and look at the cross with your right eye. Without moving your eye, slowly bring the paper closer. At some distance, the dot will disappear. Measure the distance from your eye to the paper at that moment."
+      }
+     ],
+     "record": [
+      {
+       "k": "pupilDim",
+       "label": "Pupil in the dim room: big, middle or small",
+       "unit": ""
+      },
+      {
+       "k": "pupilBright",
+       "label": "Pupil in the bright place: big, middle or small",
+       "unit": ""
+      },
+      {
+       "k": "blindDist",
+       "label": "Distance from your eye to the paper when the dot vanished",
+       "unit": "cm"
+      }
+     ],
+     "safety": "Never shine a torch or look at the Sun to test your pupil. Keep your eyes comfortable and stop if you feel strain."
+    },
+    {
+     "type": "predict",
+     "q": "You walk into a dark cinema. In the dark, your pupils become…",
+     "options": [
+      "Smaller, to protect the eye",
+      "Bigger, to let in more light",
+      "The same size"
+     ],
+     "answer": 1,
+     "why": "Bigger. In the dark there is little light, so the iris opens the pupil wide to catch as much as possible. In bright light, the iris squeezes the pupil small. It takes a few minutes in a very dark place for your eyes to fully get used to it. If you guessed smaller, that is the bright-light answer."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How bright it is, from 0 (dark room) to 100 (bright sunny day)",
+      "min": 0,
+      "max": 100,
+      "start": 50,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         0,
+         25
+        ],
+        "say": "Dark: the pupil is wide open, roughly 7 or 8 mm across in many adults. Light is easy to miss, so every bit is let in."
+       },
+       {
+        "at": [
+         26,
+         70
+        ],
+        "say": "Indoors in daylight: the pupil is about 4 to 5 mm."
+       },
+       {
+        "at": [
+         71,
+         100
+        ],
+        "say": "Bright: the pupil is squeezed to about 2 or 3 mm. Less light gets in, so the retina is not overwhelmed."
+       }
+      ]
+     },
+     "do": "Slide the brightness from dark to bright and read how big the pupil gets.",
+     "see": "The pupil works like a camera's opening: wider in the dark, narrower in the light. You do not decide this. Your body does it for you in about a second."
+    },
+    {
+     "type": "know",
+     "title": "The eye as a camera that grows",
+     "text": "Light comes in through the clear front of your eye, the cornea, which does most of the bending. The lens behind the pupil changes shape to fine-tune the focus: it gets rounder to look at near things and flatter for far things. The picture falls on the retina at the back, upside down, just like the pinhole picture.\n\nThe retina is a thin sheet of light-catching cells. Some cells, called rods, work in dim light and see no colour. Others, called cones, need more light and give us colour. Many people have three kinds of cones. Some people have two, or a different mix, and see some colours differently. That is another way of seeing, not a fault.\n\nSignals travel along the optic nerve to the brain. Where the nerve leaves the eye, there are no light-catching cells. That is your blind spot. You do not notice it, because your brain fills in the gap from what is around it. Octopuses have eyes with a lens too, but their nerve fibres run behind the retina, so they have no blind spot.\n\nOther animals see differently. Bees can see ultraviolet light, which we cannot. Most dogs have two kinds of cones, so their colours differ from ours. Cats' eyes shine in torchlight because a mirror-like layer at the back sends light through the retina a second time.",
+     "unit": "sci.light.how-we-see"
+    },
+    {
+     "type": "math",
+     "title": "Opening and counting",
+     "text": "Two numbers help here: the size of the pupil, and the number of light-catching cells. The opening is a circle, and the area of a circle depends on its width multiplied by itself.",
+     "worked": [
+      {
+       "t": "A pupil 2 mm wide and a pupil 8 mm wide. How many times wider?",
+       "eq": "8 ÷ 2 = 4"
+      },
+      {
+       "t": "The area, and so the light let in, grows as width times width:",
+       "eq": "4 × 4 = 16"
+      },
+      {
+       "t": "So the open pupil lets in about 16 times as much light as the small one. The pupil alone does not make you see 16 times better. It is only part of how you cope with the change."
+      },
+      {
+       "t": "A human retina is often said to hold roughly 120 million rods and 6 million cones. A phone sensor might have 12 million pixels. Compare, roughly:",
+       "eq": "126,000,000 ÷ 12,000,000 = 10.5, so about 10 times"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your pupil goes from 3 mm to 6 mm wide. How many times as much light can come in?",
+       "a": "6 ÷ 3 = 2 times wider, and 2 × 2 = 4 times as much light.",
+       "hint": "Width times width."
+      },
+      {
+       "q": "The dot vanished at {blindDist} cm. Your blind spot is a small patch of your view. Say what this shows about the part of the picture the brain makes up.",
+       "a": "The brain invents what should be there, from the surroundings. The gap does not feel like a hole. There is no single right answer. A good one says the brain fills in the gap.",
+       "hint": "What did you see where the dot was?"
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Dr Govindappa Venkataswamy, and the eye-care teams he trained",
+     "when": "1918 to 2006; Aravind Eye Hospital began in 1976",
+     "where": "Madurai, Tamil Nadu",
+     "text": "Dr Venkataswamy, called Dr V, was an eye surgeon in Madurai. He retired from a government job in 1976 and started a small eye hospital with a few beds. His hands had been hurt by arthritis, and yet he taught others and helped many people, including many poor people, see again after cataract surgery (a cataract is a clouding of the lens). Paying patients help pay for free surgery for those who cannot pay. Many young women from nearby villages were trained as eye-care helpers and nurses, and their careful work made it possible to see thousands of patients. Aravind has grown into one of the largest eye-care systems in the world.",
+     "credit": "Hospitals like this depend on nurses, assistants and surgeons whose names rarely appear in the stories told about them."
+    },
+    {
+     "type": "open",
+     "q": "Do animals see the world the way we do, and do we all see 'red' the same way?",
+     "views": [
+      {
+       "who": "Karl von Frisch (1886 to 1982)",
+       "view": "He trained honeybees to come to colours and showed that bees tell colours apart. Their eyes work differently from ours."
+      },
+      {
+       "who": "Philosophers since John Locke (1632 to 1704)",
+       "view": "Locke wondered if two people might see different colours and call them by the same names. We can test what people say they see, but we cannot get inside another person's experience."
+      },
+      {
+       "who": "Vision scientists studying 'the dress' (2015)",
+       "view": "A famous photo of a dress looked blue and black to some people and white and gold to others. Researchers think brains guess differently about the light in the picture."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw the side view of an eye, with the pupil, lens and retina. Write the distance at which your blind spot made the dot vanish, and whether your pupil changed. Add one question you would like to ask a bee.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "sky",
+   "n": 6,
+   "title": "Why the sky is blue and the sunset is red",
+   "question": "Why is the daytime sky blue, and why does the evening sky turn orange and red?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at the sky away from the Sun. It is blue. Look at the evening sky near where the Sun is going down: it can be orange and red. Look at a cloud: it is white. The same Sun lights all of these, and yet the colours are very different. The Sun's light looks white or yellowish. So something is changing it on its way to your eyes. Never look straight at the Sun, even at sunset.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M2 2H118V78H2Z"
+       ],
+       [
+        "soft",
+        "M2 78Q60 58 118 78Z"
+       ],
+       [
+        "fill",
+        "M56 12A4 4 0 1 0 64 12A4 4 0 1 0 56 12Z"
+       ],
+       [
+        "cut",
+        "M60 17L60 62M58.9 59.7L60 62L61.1 59.7"
+       ],
+       [
+        "thin",
+        "M2 66Q60 46 118 66"
+       ],
+       [
+        "fill",
+        "M96 14A4 4 0 1 0 104 14A4 4 0 1 0 96 14Z"
+       ],
+       [
+        "cut",
+        "M96 17L64 63M64.4 60.4L64 63L66.3 61.7"
+       ]
+      ],
+      "text": [
+       [
+        76,
+        12,
+        "Sun at noon"
+       ],
+       [
+        60,
+        76,
+        "you"
+       ],
+       [
+        84,
+        40,
+        "noon: short path"
+       ],
+       [
+        102,
+        26,
+        "Sun at sunset"
+       ]
+      ],
+      "caption": "Sunlight reaching a viewer on Earth. At noon the light goes straight down through the thin layer of air. At sunset the light comes in at a slant, so it goes through much more air before it reaches the viewer."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A sky in a glass",
+     "need": "A clear glass, water, milk, a teaspoon, a torch or a phone torch, a dark room.",
+     "steps": [
+      {
+       "t": "Fill the glass three-quarters with water. Put it on a table in a dim room."
+      },
+      {
+       "t": "Shine the torch through the glass from one side, so the beam passes through the water. Look at the beam from the side, then look at where the beam comes out. At first the water is clear and you see little."
+      },
+      {
+       "t": "Add just a few drops of milk. Stir. Add more drops a few at a time until the beam is easy to see, but the water is only a little cloudy."
+      },
+      {
+       "t": "Look at the beam from the side. What colour does the milky water look?"
+      },
+      {
+       "t": "Now look at the torch itself through the glass, from the other side. What colour is the light that has gone all the way through the water?"
+      }
+     ],
+     "record": [
+      {
+       "k": "sideColour",
+       "label": "Colour of the beam seen from the side",
+       "unit": ""
+      },
+      {
+       "k": "endColour",
+       "label": "Colour of the torch seen through the whole glass",
+       "unit": ""
+      }
+     ],
+     "safety": "Do not shine the torch into anyone's eyes. Use only a few drops of milk, and do not drink the water. Watch the real sunset with your back to the Sun or by looking at the clouds, never at the Sun."
+    },
+    {
+     "type": "predict",
+     "q": "At sunset the Sun's light travels through much more air than at noon. By the time it reaches you it looks…",
+     "options": [
+      "Bluer",
+      "Redder",
+      "The same colour"
+     ],
+     "answer": 1,
+     "why": "Redder. On the way, the air scatters blue light away to the sides, and the longer the path, the more blue is lost. What is left is yellow, orange and red. In your glass you saw the same: milk scatters blue to the side, and the light that comes all the way through looks yellow or orange."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How high the Sun is above the horizon",
+      "min": 0,
+      "max": 90,
+      "start": 60,
+      "unit": "degrees",
+      "show": [
+       {
+        "at": [
+         0,
+         4
+        ],
+        "say": "Sun on the horizon. The light crosses a great thickness of air. Most blue and green is scattered away; the Sun and the clouds near it look deep orange or red."
+       },
+       {
+        "at": [
+         5,
+         14
+        ],
+        "say": "Very low: the light goes through several times more air than at noon. It looks orange or golden."
+       },
+       {
+        "at": [
+         15,
+         39
+        ],
+        "say": "Low: warm yellow light. This is the golden hour, loved by photographers."
+       },
+       {
+        "at": [
+         40,
+         90
+        ],
+        "say": "High in the sky: light takes a short path. The Sun looks white or pale yellow, and the sky around it is blue."
+       }
+      ]
+     },
+     "do": "Slide the Sun from overhead down to the horizon and read the colours.",
+     "see": "The Sun does not change colour. The path through the air changes, and the air takes out more and more blue as the path gets longer."
+    },
+    {
+     "type": "know",
+     "title": "Why air scatters blue most",
+     "text": "Sunlight is a mixture of all the colours of a rainbow. When it meets the molecules of air, which are far smaller than the waves of light, a little of every colour bounces off in all directions. This is called scattering. Blue and violet light is scattered much more strongly than red.\n\nSo the blue light from the Sun is bounced all over the sky, and wherever you look, some of that blue reaches your eyes. That is the blue of the daytime sky. The scattered violet is also there, but the Sun gives less violet, our eyes catch it less well, and some of it is lost high in the air. Blue is what we see.\n\nAt sunset the light has to cross a long slice of air. Most of the blue has been scattered out of the beam before it gets to you. What is left is red and orange. Smoke, dust and haze can make an evening even redder. Clouds are white because water droplets are much bigger than air molecules and scatter all colours alike.\n\nHere is what we know so far: this explains the sky very well, and the same idea explains why the Moon turns red during a lunar eclipse. In pictures taken by robot rovers on Mars, the sky near the setting Sun looks bluish, because Mars's dust scatters light differently from Earth's air.",
+     "unit": "sci.light.colour"
+    },
+    {
+     "type": "people",
+     "who": "Anna Mani, C. V. Raman and K. S. Krishnan",
+     "when": "Raman 1888 to 1970; Krishnan 1898 to 1961; Anna Mani 1918 to 2001",
+     "where": "Tiruchirappalli, Tamil Nadu; Kerala; Madras and Bangalore",
+     "text": "In 1921, on a ship home from England, C. V. Raman looked at the deep blue of the Mediterranean sea. The great physicist Lord Rayleigh had said the sea is blue because it mirrors the sky. He began to test that, and found that the water itself scatters blue light. His work with his student and colleague K. S. Krishnan in Calcutta then led, in 1928, to the Raman effect, a new way that light changes colour when it scatters from molecules, which won Raman the Nobel Prize in Physics in 1930. Anna Mani, a girl from Peermade in Kerala who loved reading, joined his lab in Bangalore and studied the light from diamonds and rubies. Later she became a leader in measuring weather, sunshine and wind across India, and built the instruments to do it.",
+     "credit": "K. S. Krishnan worked with Raman on the discovery and was not named in the Nobel Prize. Anna Mani did the research for a doctorate but was not given the degree, because she did not have a master's degree, and she is far less known than she should be."
+    },
+    {
+     "type": "history",
+     "title": "White light is a mix",
+     "text": "For a long time people thought a glass prism added colours to white light. In 1666 Isaac Newton in England used two prisms in a darkened room, with a small hole in the shutter. He showed that a prism spreads white light into a rainbow of colours, and a second prism turns them back into white. The colours were already in the light. Newton's tool was the same dark room and small hole you used for your pinhole camera.",
+     "when": "1666 to 1672"
+    },
+    {
+     "type": "open",
+     "q": "Do you and I see the same blue?",
+     "views": [
+      {
+       "who": "Vision scientists",
+       "view": "Measurements show that people with common colour vision match colours in similar ways, but the brain adds its own guess about the light. The 2015 photo of 'the dress' showed that clearly."
+      },
+      {
+       "who": "Philosophers",
+       "view": "Nobody has found a way to prove whether the inner feeling of blue is the same for two people, or for a person and a bee."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "At noon and at sunset, look away from the Sun and draw or paint the colours of the sky. Write what the colours were, and a sentence on why they differ.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "pixels",
+   "n": 7,
+   "title": "How a phone counts light",
+   "question": "What is a pixel, and how can a flat chip turn light into a picture made of numbers?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Hold a magnifying glass over a newspaper picture, or zoom in on a photo on a phone as far as it will go. The smooth picture breaks into tiny dots or squares, each one a single colour. Your eye blends them into a picture. A digital camera does the same: it cuts the picture into a grid of tiny squares and measures how much light fell on each one.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 90,
+      "items": [
+       [
+        "dark",
+        "M40 0H50V10H40ZM50 0H60V10H50ZM60 0H70V10H60ZM70 0H80V10H70ZM30 10H40V20H30ZM80 10H90V20H80ZM20 20H30V30H20ZM40 20H50V30H40ZM70 20H80V30H70ZM90 20H100V30H90ZM20 30H30V40H20ZM90 30H100V40H90ZM20 40H30V50H20ZM40 40H50V50H40ZM70 40H80V50H70ZM90 40H100V50H90ZM20 50H30V60H20ZM50 50H60V60H50ZM60 50H70V60H60ZM90 50H100V60H90ZM30 60H40V70H30ZM80 60H90V70H80ZM40 70H50V80H40ZM50 70H60V80H50ZM60 70H70V80H60ZM70 70H80V80H70Z"
+       ],
+       [
+        "thin",
+        "M20 0L20 80M30 0L30 80M40 0L40 80M50 0L50 80M60 0L60 80M70 0L70 80M80 0L80 80M90 0L90 80M100 0L100 80M20 0L100 0M20 10L100 10M20 20L100 20M20 30L100 30M20 40L100 40M20 50L100 50M20 60L100 60M20 70L100 70M20 80L100 80"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        88,
+        "8 across, 8 down: 64 squares"
+       ]
+      ],
+      "caption": "An eight by eight grid of squares, some filled in dark so that together they make a smiling face."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Draw a picture from squares",
+     "need": "Squared or graph paper (or a ruler to make your own grid), a pencil, two colours if you have them.",
+     "steps": [
+      {
+       "t": "Draw a grid of 8 squares across and 8 down. Count the squares: how many are there in all?"
+      },
+      {
+       "t": "Colour in squares to make a simple picture: a smile, a letter, a leaf or a house. Each square must be one colour only."
+      },
+      {
+       "t": "Draw a new grid with twice as many squares across and twice as many down, so 16 by 16. Draw the same picture again, using smaller squares."
+      },
+      {
+       "t": "Hold both pictures at arm's length. Which looks smoother? Which shows more detail? Count the squares in the second grid."
+      },
+      {
+       "t": "If you have a phone, take a photo of something and zoom into one small piece until you can see the squares."
+      }
+     ],
+     "record": [
+      {
+       "k": "smallSq",
+       "label": "Squares in your small grid",
+       "unit": ""
+      },
+      {
+       "k": "bigSq",
+       "label": "Squares in your big grid",
+       "unit": ""
+      },
+      {
+       "k": "smoother",
+       "label": "Which picture looked smoother: small or big?",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "You make the grid twice as many squares across and twice as many down. How many times as many squares do you have?",
+     "options": [
+      "2 times",
+      "4 times",
+      "8 times"
+     ],
+     "answer": 1,
+     "why": "4 times. Twice as many in each row, and twice as many rows, so 2 × 2 = 4. If you guessed 2, that is the very common first guess: it forgets that the rows also double. This is why a camera with 'twice the pixels across' has four times the pixels in all."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "🟦",
+      "total": 30,
+      "pick": "Count the squares in this small picture. It has 5 rows of 6. Tap each one as you count, one row at a time, then check with 5 × 6."
+     },
+     "do": "Tap each square, row by row, counting aloud. Then say what number you reach.",
+     "see": "Counting row by row, 6 and 6 and 6 and 6 and 6, is multiplying: 5 × 6 = 30. A camera's sensor has so many squares that it can only be counted by multiplying the number across by the number down."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Squares across a square picture",
+      "min": 4,
+      "max": 400,
+      "start": 32,
+      "unit": "squares",
+      "show": [
+       {
+        "at": [
+         4,
+         15
+        ],
+        "say": "Under 16 across: a coarse mosaic. You can count each square."
+       },
+       {
+        "at": [
+         16,
+         63
+        ],
+        "say": "16 to 63 across: a face or a letter is clear, but the edges are rough. At 32 across there are 1,024 squares."
+       },
+       {
+        "at": [
+         64,
+         255
+        ],
+        "say": "64 to 255 across: smoother. 100 across (10,000 squares) is about the size of the first camera made by Steven Sasson in 1975. 176 across is the first scanned picture of 1957."
+       },
+       {
+        "at": [
+         256,
+         400
+        ],
+        "say": "256 and more: a screen shows this as a smooth picture. A phone photo has thousands across, so the squares are far too small to see."
+       }
+      ]
+     },
+     "do": "Slide from a few squares to many squares and watch what the picture can show.",
+     "see": "More squares means more detail, but there is a limit to what your eye can tell apart. Past that limit, extra squares make the file bigger without changing how it looks to you.",
+     "wish": "A sensor close-up. The child taps one square of a coloured grid, and sees its number of counted light particles, then watches the photograph made from all the numbers. The grid shows the red, green and blue filters laid over the squares."
+    },
+    {
+     "type": "know",
+     "title": "A grid that counts light",
+     "text": "A camera sensor is a flat chip covered with millions of tiny light-catchers. Each one is a pixel. When you take a photo, each pixel collects light for a very short time, the way a small cup collects rain. The light arrives as tiny packets called photons. The pixel changes each photon into a tiny bit of electric charge, and the camera counts the charge to get one number for that pixel. A bright place gives a big number, a dark place gives a small one.\n\nA pixel on its own only counts light. It cannot tell colour. To get colour, a tiny red, green or blue filter covers each pixel. In a common pattern, designed by Bryce Bayer at Kodak in the 1970s, half the pixels have green filters and a quarter each have red and blue. The camera then works out the two missing colours at each spot from its neighbours.\n\nIn very dim light, each pixel catches only a few photons, and photons arrive in a random way, like rain in a few cups: some get a little more, some a little less. That uneven counting shows up as grain, or noise, in a dark photo. Many phones take several quick pictures and combine them, so the random parts average out.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M34 6H54V22H34ZM74 6H94V22H74ZM14 22H34V38H14ZM54 22H74V38H54ZM34 38H54V54H34ZM74 38H94V54H74ZM14 54H34V70H14ZM54 54H74V70H54Z"
+       ],
+       [
+        "dark",
+        "M14 6H34V22H14ZM54 6H74V22H54ZM14 38H34V54H14ZM54 38H74V54H54Z"
+       ],
+       [
+        "paper",
+        "M34 22H54V38H34ZM74 22H94V38H74ZM34 54H54V70H34ZM74 54H94V70H74Z"
+       ],
+       [
+        "thin",
+        "M14 6L14 70M34 6L34 70M54 6L54 70M74 6L74 70M94 6L94 70M14 6L94 6M14 22L94 22M14 38L94 38M14 54L94 54M14 70L94 70"
+       ]
+      ],
+      "text": [
+       [
+        54,
+        76,
+        "green, red, blue filters"
+       ],
+       [
+        106,
+        14,
+        "teal = green"
+       ],
+       [
+        106,
+        26,
+        "dark = red"
+       ],
+       [
+        106,
+        38,
+        "white = blue"
+       ]
+      ],
+      "caption": "A sensor close-up: a four by four grid of squares. Half the squares are filled to show green, a quarter are dark to show red, and a quarter are white to show blue."
+     },
+     "unit": "sci.light.what-is-light"
+    },
+    {
+     "type": "math",
+     "title": "Counting squares by multiplying",
+     "text": "A picture 4000 squares across and 3000 down holds 4000 × 3000 squares. Multiplying big numbers is the same idea as counting rows.",
+     "worked": [
+      {
+       "t": "A phone photo is 4000 pixels across and 3000 down.",
+       "eq": "4000 × 3000 = 12,000,000"
+      },
+      {
+       "t": "That is 12 million pixels, called 12 megapixels (mega means million)."
+      },
+      {
+       "t": "A screen is 1920 pixels across and 1080 down.",
+       "eq": "1920 × 1080 = 2,073,600"
+      },
+      {
+       "t": "About how many such screens' worth of pixels in a 12 megapixel photo?",
+       "eq": "12,000,000 ÷ 2,073,600 ≈ 5.8, so about 6"
+      },
+      {
+       "t": "The first scanned picture, in 1957, was 176 squares across and 176 down.",
+       "eq": "176 × 176 = 30,976, about 31,000"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your small grid had {smallSq} squares and your big grid {bigSq}. How many times as many is that?",
+       "a": "Divide big by small. For 64 and 256, the answer is 4.",
+       "hint": "Bigger number divided by smaller number."
+      },
+      {
+       "q": "A sensor is 2000 pixels across and 1500 down. How many pixels in all, in millions?",
+       "a": "2000 × 1500 = 3,000,000, which is 3 million, or 3 megapixels.",
+       "hint": "Do 2 × 15 first, then add the zeros."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Russell Kirsch and his team, Steven Sasson, and Willard Boyle and George Smith",
+     "when": "1957, 1969 and 1975",
+     "where": "Washington in the United States; New Jersey; Rochester",
+     "text": "In 1957 at the US National Bureau of Standards, Russell Kirsch and colleagues built a way to scan a photograph into numbers a computer could keep. The first picture they scanned was of Kirsch's infant son, and it was just 176 pixels across and 176 down. In 1969 Willard Boyle and George Smith at Bell Labs invented a chip that could store light as charge in a grid of tiny cells, which won them a share of the 2009 Nobel Prize in Physics. In 1975 Steven Sasson, an engineer at Kodak, put one of those chips in a hand-built camera. It recorded a 100 by 100 picture on a cassette tape, and took about 23 seconds to do so.",
+     "credit": "The people who built the first scanners, wrote the code and made the chips in factories are mostly not named in the stories of these inventions. Many technicians and programmers, a large share of them women in the early days of computing, worked on machines like these, and few of their names were written down."
+    },
+    {
+     "type": "open",
+     "q": "Do more pixels always make a better photograph?",
+     "views": [
+      {
+       "who": "Camera makers",
+       "view": "A bigger pixel count is easy to put on a box and easy to compare. It shows detail, and lets you crop."
+      },
+      {
+       "who": "Many photographers and camera reviewers",
+       "view": "The size of the pixels matters just as much. A bigger light-catcher counts more photons and gives less noise. The lens, the light, and what the photographer sees also matter."
+      },
+      {
+       "who": "Family albums everywhere",
+       "view": "A tiny, blurry picture of a grandmother can mean far more to a family than a sharp picture of nothing."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Stick or draw your 8 by 8 picture and your 16 by 16 picture side by side. Write how many squares each has and how you found the number.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "exposure",
+   "n": 8,
+   "title": "How much light, for how long",
+   "question": "How does a camera decide how much light to let in, and how long is a hundredth of a second?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A photo can be too dark, because the sensor did not catch enough light, or too bright and washed out, because it caught too much. Think of a cup in the rain. A short shower fills it a little. A long one fills it more. A wide bowl fills faster than a narrow glass. A camera also has an opening, and a time, and the picture is 'just right' when the cup is neither empty nor overflowing.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M2 70H118"
+       ],
+       [
+        "paper",
+        "M10 30L10 70L34 70L34 30"
+       ],
+       [
+        "fill",
+        "M10.5 62H33.5V69.5H10.5Z"
+       ],
+       [
+        "paper",
+        "M48 30L48 70L72 70L72 30"
+       ],
+       [
+        "fill",
+        "M48.5 44H71.5V69.5H48.5Z"
+       ],
+       [
+        "paper",
+        "M86 30L86 70L110 70L110 30"
+       ],
+       [
+        "fill",
+        "M86.5 30.5H109.5V69.5H86.5Z"
+       ],
+       [
+        "fill",
+        "M110 30L113 24L113 34Z"
+       ]
+      ],
+      "text": [
+       [
+        22,
+        26,
+        "too dark"
+       ],
+       [
+        60,
+        26,
+        "just right"
+       ],
+       [
+        98,
+        20,
+        "too bright"
+       ]
+      ],
+      "caption": "Three cups in a row, filled with different amounts. The left cup is nearly empty, the middle cup is half full, and the right cup is full to the brim and overflowing."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Catch a falling ruler, and feel a fraction of a second",
+     "need": "A 30 cm ruler, a helper, a clock or watch with a second hand (or a phone clock), and a pencil.",
+     "steps": [
+      {
+       "t": "Watch a clock for 10 seconds. Clap once for each second so you feel how long one second is. Then clap twice a second for 10 seconds. Each clap now marks half a second."
+      },
+      {
+       "t": "Ask your helper to hold the ruler by the top, with the zero end down, while you hold your open thumb and finger at the bottom, ready to pinch, about at the zero mark."
+      },
+      {
+       "t": "Without warning, your helper lets go. Pinch the ruler as fast as you can. Read the number where your fingers caught it. This is how far the ruler fell before you reacted."
+      },
+      {
+       "t": "Do it five times and write all five. Then swap and let your helper try."
+      },
+      {
+       "t": "Use the table in the next part to find out how long that fall took: that is your reaction time."
+      }
+     ],
+     "record": [
+      {
+       "k": "catch1",
+       "label": "Where you caught the ruler, first try",
+       "unit": "cm"
+      },
+      {
+       "k": "catch2",
+       "label": "Second try",
+       "unit": "cm"
+      },
+      {
+       "k": "catch3",
+       "label": "Third try",
+       "unit": "cm"
+      }
+     ],
+     "safety": "Keep the ruler away from faces. No camera is needed for this one."
+    },
+    {
+     "type": "predict",
+     "q": "Your phone changes from 1/60 of a second to 1/30 of a second for a dim room, with nothing else changed. How much light does the sensor collect?",
+     "options": [
+      "The same",
+      "Twice as much",
+      "Half as much"
+     ],
+     "answer": 1,
+     "why": "Twice as much. 1/30 of a second is twice as long as 1/60, so the sensor collects light for twice as long, like a cup left in the rain for twice the time. The price is that anything that moves in that time, even your own shaking hand, smears into a streak."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Shutter time: one divided by this number, in seconds",
+      "min": 15,
+      "max": 2000,
+      "start": 60,
+      "unit": "(so 60 means 1/60 s)",
+      "show": [
+       {
+        "at": [
+         15,
+         45
+        ],
+        "say": "A long time, 1/15 to 1/45 of a second: a lot of light, but a hand-held photo shakes, and a walking person blurs. A fast cricket ball moves more than a metre in 1/30 of a second."
+       },
+       {
+        "at": [
+         46,
+         130
+        ],
+        "say": "About 1/60 to 1/125: good for still scenes and slow movement. A running child still blurs a little."
+       },
+       {
+        "at": [
+         131,
+         600
+        ],
+        "say": "1/250 to 1/500: fast. Running children and kites look sharp. A fast ball moves about 8 cm during 1/500 of a second."
+       },
+       {
+        "at": [
+         601,
+         2000
+        ],
+        "say": "1/1000 and faster: the ball moves only about 2 to 4 cm. Wings and splashes look frozen. But little light gets in, so you need bright sunshine or a flash."
+       }
+      ]
+     },
+     "do": "Slide from a long time to a very short time. Read what freezes and what blurs, and notice what you pay for with each.",
+     "see": "A short time freezes motion but catches less light. A long time catches more light but blurs anything that moves, and anything the camera does."
+    },
+    {
+     "type": "know",
+     "title": "Opening, time and sensitivity",
+     "text": "Three things decide how bright a picture is. The first is the opening in the lens that lets light in, called the aperture. A bigger opening lets in more light. The second is the time, called the shutter time: it is how long the sensor collects light. The third is how much the camera boosts the counts afterwards, called ISO. Boosting counts also boosts the grain, so it is the last choice.\n\nThe opening is described by an f-number. A smaller f-number means a bigger opening. Each step in the usual list, 2, 2.8, 4, 5.6, 8, halves the light, because each step multiplies the width by about 1.4, and the area changes by 1.4 × 1.4, which is about 2.\n\nMost phones have a fixed opening and cannot change it. They change the time, and the boost, and often combine several photos. Big cameras can also use the opening to blur a background: a big opening makes only a thin slice of the scene sharp.\n\nYour reaction time, about a fifth of a second, is a very long time compared with a shutter that opens for a thousandth of a second. A camera sees things that you cannot catch.",
+     "unit": "sci.light.light-sources"
+    },
+    {
+     "type": "math",
+     "title": "Fractions of a second, and how far things move",
+     "text": "A shutter time like 1/250 is a fraction: one part out of 250. A bigger number underneath means a shorter time. How far something moves is its speed multiplied by the time.",
+     "worked": [
+      {
+       "t": "Each step in the common list, 1/30, 1/60, 1/125, 1/250, 1/500, about halves the time, and so about halves the light."
+      },
+      {
+       "t": "From 1/60 to 1/500 is about three steps of halving, so the light drops to about:",
+       "eq": "1/2 × 1/2 × 1/2 = 1/8"
+      },
+      {
+       "t": "A fast bowler's ball goes about 140 km/h, which is about 39 metres in one second. In 1/500 of a second it moves:",
+       "eq": "39 ÷ 500 ≈ 0.08 m = 8 cm"
+      },
+      {
+       "t": "In 1/2000 of a second:",
+       "eq": "39 ÷ 2000 ≈ 0.02 m = 2 cm"
+      },
+      {
+       "t": "A ruler that falls a distance d (in metres) takes about √(2 × d ÷ 10) seconds. A table you can use: a fall of 10 cm takes about 0.14 s; 15 cm about 0.17 s; 20 cm about 0.2 s; 25 cm about 0.23 s; 30 cm about 0.25 s."
+      }
+     ],
+     "ask": [
+      {
+       "q": "You caught the ruler at {catch1} cm. Use the table. Roughly how long was your reaction time? How many times longer is that than 1/250 of a second?",
+       "a": "Read your time from the table. For 20 cm, about 0.2 s. Then 0.2 ÷ (1/250) = 0.2 × 250 = 50 times longer.",
+       "hint": "Dividing by a fraction is the same as multiplying by the number underneath."
+      },
+      {
+       "q": "A child runs at 4 metres per second. How far does she move in 1/60 of a second, and how far in 1/500?",
+       "a": "In 1/60: 4 ÷ 60 ≈ 0.07 m, about 7 cm. In 1/500: 4 ÷ 500 = 0.008 m, less than 1 cm.",
+       "hint": "Distance = speed × time, and times a fraction means divided by the number underneath."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Eadweard Muybridge, John D. Isaacs, and Harold Edgerton",
+     "when": "Muybridge 1830 to 1904, his famous horse work 1878; Edgerton 1903 to 1990",
+     "where": "California; Massachusetts",
+     "text": "In the 1870s, people argued over whether a galloping horse ever has all four feet off the ground. Eadweard Muybridge set up a row of cameras along a track in California in 1878, each set off when the horse's own running broke threads stretched across the track. John D. Isaacs, an engineer, built the quick electric shutters that made the pictures sharp. The pictures showed that all four feet do leave the ground, but when the legs are tucked under the body, not stretched out as painters had shown. Decades later, the engineer Harold Edgerton at MIT used very short flashes of light, shorter than any shutter, to freeze things like a bullet and a drop of milk.",
+     "credit": "The shutter that made the horse pictures possible came from John D. Isaacs, whose name is much less known than Muybridge's. Many assistants who worked in darkrooms and with horses in the early days of photography went unnamed."
+    },
+    {
+     "type": "open",
+     "q": "Is a picture still a photograph if a computer made or changed it?",
+     "views": [
+      {
+       "who": "News organisations and press photography contests",
+       "view": "A news photograph must show what really happened. Cropping and brightness changes may be allowed, but adding or removing things is not."
+      },
+      {
+       "who": "The photographer Boris Eldagsen, 2023",
+       "view": "He entered an image made by an AI program in a world photography contest, was named a winner, and then declined the prize, to start a debate about where the line is."
+      },
+      {
+       "who": "Many artists",
+       "view": "A picture can be art whether it comes from light on a sensor, a pencil or a computer, as long as we are honest about how it was made."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make a table with your ruler catches, the time for each one from the table, and your best and worst. Write how many times longer your reaction time is than 1/250 of a second.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "thirds",
+   "n": 9,
+   "title": "Frames, ratios and the rule of thirds",
+   "question": "Why do photos come in certain shapes, and is there a right place to put things in a picture?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at a photo on a phone, on a postcard, on a television and in a newspaper. They are different shapes. Some are almost square. Some are long and low. Every shape is a ratio: the width compared with the height. And lots of photographers and teachers talk about a 'rule of thirds', as if there was a right place for things in a frame. Today you check how true that is.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M4 6H34V26H4Z"
+       ],
+       [
+        "paper",
+        "M42 6H70V27H42Z"
+       ],
+       [
+        "paper",
+        "M78 6H114V26H78Z"
+       ],
+       [
+        "paper",
+        "M20 36H44V60H20Z"
+       ]
+      ],
+      "text": [
+       [
+        19,
+        32,
+        "3 : 2"
+       ],
+       [
+        56,
+        33,
+        "4 : 3"
+       ],
+       [
+        96,
+        32,
+        "16 : 9"
+       ],
+       [
+        32,
+        68,
+        "1 : 1"
+       ]
+      ],
+      "caption": "Four rectangles of different shapes: a 3 to 2 shape, a 4 to 3 shape, a long 16 to 9 shape, and a square."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Frames and grids",
+     "need": "Paper, a pencil, a ruler, some clear plastic (a clear file cover or sheet) and a marker, and three or four photographs: from a magazine, from an old print, or on a phone.",
+     "steps": [
+      {
+       "t": "Draw four rectangles, each 12 cm wide. Make the heights 12 cm (square, 1:1), 9 cm (4:3), 8 cm (3:2) and 6.75 cm (16:9)."
+      },
+      {
+       "t": "Look at your photos. Which shape is each one closest to? Hold your four rectangles over them to see."
+      },
+      {
+       "t": "On the clear plastic, draw a frame the size of one of your photos and divide it into 9 equal boxes with two lines across and two lines down. These are the 'thirds' lines."
+      },
+      {
+       "t": "Lay the plastic over each photo. Where does the main thing sit: on or near a third line, in the exact centre, or somewhere else? Make a tally mark for each."
+      },
+      {
+       "t": "Find a photo where the main thing is right in the middle and a photo where it is not. Which do you like more? Why?"
+      }
+     ],
+     "record": [
+      {
+       "k": "h169",
+       "label": "Height of your 16:9 rectangle, when it is 12 cm wide",
+       "unit": "cm"
+      },
+      {
+       "k": "nearThird",
+       "label": "How many of your photos have the main thing near a third line",
+       "unit": ""
+      },
+      {
+       "k": "centred",
+       "label": "How many have the main thing in the middle",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "A frame is 12 cm wide and its shape is 4:3. How tall is it?",
+     "options": [
+      "8 cm",
+      "9 cm",
+      "16 cm"
+     ],
+     "answer": 1,
+     "why": "9 cm. The shape 4:3 means that for every 4 parts across there are 3 parts up. Here, 12 cm is 3 parts of 4 cm each, so the height is 3 parts of 3 cm each, which is 9 cm. If you chose 8, that is the answer for 3:2."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Width of a frame that is 9 cm tall",
+      "min": 9,
+      "max": 16,
+      "start": 12,
+      "unit": "cm",
+      "show": [
+       {
+        "at": [
+         9,
+         10
+        ],
+        "say": "About 9 cm wide: a square, 1:1. Used in many early cameras and in some social apps."
+       },
+       {
+        "at": [
+         11,
+         12
+        ],
+        "say": "12 cm wide: 4:3. This is the shape of many phone photos."
+       },
+       {
+        "at": [
+         13,
+         14
+        ],
+        "say": "13.5 cm wide is 3:2: the shape of 35 mm film and many big cameras. 14 cm is close to it."
+       },
+       {
+        "at": [
+         15,
+         16
+        ],
+        "say": "16 cm wide is nearly 16:9, the long low shape of televisions and phone video."
+       }
+      ]
+     },
+     "do": "Slide the width and watch which common shape you pass through.",
+     "see": "Each ratio is just one number divided by another: 4 divided by 3, 3 divided by 2, 16 divided by 9. A bigger result means a longer, lower shape."
+    },
+    {
+     "type": "know",
+     "title": "Ratios, thirds and honest advice",
+     "text": "A ratio is a way of comparing two sizes. 3:2 means that for every 3 parts of width there are 2 parts of height. The shapes of our photos came from the cameras and the film they used. 35 mm film, made for cinema, gave 3:2. Many phone cameras and old televisions are 4:3. Today's screens are mostly 16:9.\n\nThe rule of thirds says to imagine two lines across and two lines down, which cut the frame into 9 boxes, and to put the important thing near one of the lines or where two meet. An English artist, John Thomas Smith, wrote about a similar idea in 1797. It is useful advice: it stops you putting everything dead in the middle.\n\nBut it is not a law of nature. Many wonderful photographs and paintings ignore it. You may also hear that great pictures are built on the 'golden ratio', about 1.6. The claims that the golden ratio is hidden in every famous picture are often exaggerated. The ratios 3:2 (1.5) and 16:9 (about 1.78) are not the golden ratio at all.\n\nHere is what we know so far: people often like pictures with some balance and some surprise, but what looks right depends on the person, the place and the story.",
+     "unit": "math.fractions.halves-and-quarters"
+    },
+    {
+     "type": "math",
+     "title": "Ratios, crops and third lines",
+     "text": "To keep the shape of a picture while changing the size, multiply both sides by the same number. To find a third line, divide the width or the height by 3.",
+     "worked": [
+      {
+       "t": "A 3:2 photo that is 12 cm wide. Each part of the width is 12 ÷ 3 = 4 cm. The height is 2 parts:",
+       "eq": "2 × 4 = 8 cm"
+      },
+      {
+       "t": "Third lines in the 12 cm width are at one third and two thirds:",
+       "eq": "12 ÷ 3 = 4 cm and 8 cm"
+      },
+      {
+       "t": "A phone photo is 4000 × 3000 pixels (4:3). Crop it to 16:9, keeping the whole width. The height becomes 4000 × 9 ÷ 16 =",
+       "eq": "2250 pixels"
+      },
+      {
+       "t": "What fraction of the original rows did you keep?",
+       "eq": "2250 ÷ 3000 = 3/4"
+      },
+      {
+       "t": "So you kept 3/4 of the pixels, 4000 × 2250 = 9,000,000, 9 megapixels out of 12."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your 16:9 rectangle measured {h169} cm tall when 12 cm wide. Check it: 12 × 9 ÷ 16 is what?",
+       "a": "12 × 9 = 108, and 108 ÷ 16 = 6.75 cm.",
+       "hint": "Width times 9, then divide by 16."
+      },
+      {
+       "q": "A 18 cm by 12 cm frame. Where are the third lines going across and where going up?",
+       "a": "Across: 18 ÷ 3 = 6 cm and 12 cm from the left. Up: 12 ÷ 3 = 4 cm and 8 cm from the bottom.",
+       "hint": "Divide each side by 3, and then take 1 third and 2 thirds."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Dayanita Singh, and Henri Cartier-Bresson",
+     "when": "Dayanita Singh was born in 1961; Cartier-Bresson 1908 to 2004",
+     "where": "New Delhi; France",
+     "text": "Dayanita Singh, born in New Delhi in 1961, is one of India's best-known photographers. She does not think of a photograph as a single picture on a wall. Her book File Room shows the paper-filled record rooms of Indian offices, and she has made 'photo-museums' where she arranges many small pictures and moves them around, like words in a sentence, so that the story changes with the order. Henri Cartier-Bresson in France spoke of 'the decisive moment', the instant when everything in the frame comes together. He wrote that taking a photograph means recognising, in a fraction of a second, both what is happening and the shapes in the frame that give it its form.",
+     "credit": "Singh's ideas about arranging pictures like a book changed how many photographers think about showing their work. Photographers in India who worked before her, in newspapers and studios, built the world of images she works in and are seldom named."
+    },
+    {
+     "type": "history",
+     "title": "A rule that came from painting",
+     "text": "The idea of splitting a picture into thirds is older than photography. In 1797 the English artist John Thomas Smith wrote about it in a book on drawing country scenes. It is also used in design and in painting. Photographers borrowed it from painters, who had used shapes and balance for centuries before the camera arrived. Many cultures had their own ways to arrange a picture: Indian miniature paintings, Chinese scrolls and Japanese prints each have their own habits of balance.",
+     "when": "1797 onward"
+    },
+    {
+     "type": "open",
+     "q": "Is there a best way to arrange a picture?",
+     "views": [
+      {
+       "who": "Photography teachers who teach the rule of thirds",
+       "view": "A simple rule helps beginners avoid dull pictures. You can break it once you know why you are breaking it."
+      },
+      {
+       "who": "Henri Cartier-Bresson",
+       "view": "He wrote about recognising, in a fraction of a second, an event and the shapes that give it form. For him the moment and the shapes arrive together."
+      },
+      {
+       "who": "Many other photographers and painters",
+       "view": "No rule is needed. If a picture works, it works, and the same picture can be right for one viewer and wrong for another."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Take or draw three pictures of the same thing: one with it in the centre, one with it on a third line, and one with it close to the edge. Write which one you like best, and how the three feel different.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "early",
+   "n": 10,
+   "title": "Catching light on paper, from 1826 to India's first studios",
+   "question": "How did people first make a picture that stays, and who made them in India?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A curtain by a sunny window fades, but the fold at the back stays dark. A sticker left on a car or a bicycle for a year leaves a bright shape when you peel it off. Sunlight changes some things slowly. For centuries, people made pictures with a pinhole or lens and had to trace them by hand. Then someone asked: could the picture fix itself?",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M6 8H56V70H6Z"
+       ],
+       [
+        "thin",
+        "M31 8L31 70"
+       ],
+       [
+        "thin",
+        "M6 39L56 39"
+       ],
+       [
+        "fill",
+        "M41 18A5 5 0 1 0 51 18A5 5 0 1 0 41 18Z"
+       ],
+       [
+        "cut",
+        "M40 22L24 38M24.9 35.5L24 38L26.5 37.1"
+       ],
+       [
+        "cut",
+        "M46 25L42 52M41.2 49.5L42 52L43.5 49.8"
+       ],
+       [
+        "fill",
+        "M70 22H110V56H70Z"
+       ],
+       [
+        "paper",
+        "M82 34L90 28L98 34L90 48Z"
+       ]
+      ],
+      "text": [
+       [
+        31,
+        76,
+        "sunny window"
+       ],
+       [
+        90,
+        64,
+        "faded paper with a dark shape"
+       ]
+      ],
+      "caption": "A window with sunlight coming in, and next to it a sheet of paper that has faded in the Sun except for a dark diamond shape where something blocked the light."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Make a sun picture",
+     "need": "A sheet of dark coloured paper (deep red, blue or black construction paper fades best), a few leaves, flat shapes cut from card, transparent tape, and a sunny window with direct sunshine.",
+     "steps": [
+      {
+       "t": "Choose a window where the Sun shines in for several hours a day. Tape the dark paper to the inside of the glass, on the side facing you, so the Sun shines through the glass onto the paper."
+      },
+      {
+       "t": "Lay leaves and card shapes flat on the paper and tape them down with small pieces of tape at the edges. The flatter the shape lies, the sharper its edge will be."
+      },
+      {
+       "t": "Leave it there for 3 to 7 days. Write the date. Look every day, but do not move the shapes."
+      },
+      {
+       "t": "When the open paper has clearly faded, take the shapes off. What do you see where the leaf was?"
+      },
+      {
+       "t": "Is the edge sharp or soft? What does that tell you about the light?"
+      }
+     ],
+     "record": [
+      {
+       "k": "daysSun",
+       "label": "Days the paper was in the window",
+       "unit": "days"
+      },
+      {
+       "k": "underLeaf",
+       "label": "What the paper under the leaf looks like compared with the rest",
+       "unit": ""
+      }
+     ],
+     "safety": "Never look at the Sun to check. If you have sun-printing paper, follow the instructions and wash your hands afterwards. Do not use chemicals alone."
+    },
+    {
+     "type": "predict",
+     "q": "After some days, what colour is the paper that was covered by a leaf?",
+     "options": [
+      "Darker than the rest",
+      "The original deep colour, not faded",
+      "Exactly the same as the rest"
+     ],
+     "answer": 1,
+     "why": "It keeps the original deep colour. The leaf kept the sunlight off, so nothing happened there. The open paper was hit by light and faded. The picture you see is a record of where the light reached and where it did not. That is the very idea behind all photography: light changes something, and the places that light did not reach are different."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How many days the paper has been in the sunny window",
+      "min": 0,
+      "max": 7,
+      "start": 0,
+      "unit": "days",
+      "show": [
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "Day 0: the paper is one deep colour all over."
+       },
+       {
+        "at": [
+         1,
+         2
+        ],
+        "say": "Days 1 and 2: the open paper begins to pale. The covered part is still the original colour. It may be hard to see yet."
+       },
+       {
+        "at": [
+         3,
+         5
+        ],
+        "say": "Days 3 to 5: the open paper is clearly paler. The shape of the leaf stands out in the original colour."
+       },
+       {
+        "at": [
+         6,
+         7
+        ],
+        "say": "Days 6 and 7: the contrast is strong. How fast it happens depends on the paper, on how much sunshine you get, and on the season."
+       }
+      ]
+     },
+     "do": "Slide through the days and say what you expect to see.",
+     "see": "Light slowly changes the colour of the paper. The early photographers needed chemicals that change much faster, but the idea is the same: light writes, and shadows leave blank places."
+    },
+    {
+     "type": "know",
+     "title": "Light that writes",
+     "text": "The word photography comes from Greek words meaning light writing. Some chemicals change when light falls on them. Silver compounds go dark, and some iron compounds turn blue. A photographer makes a picture by letting light fall on such a chemical in the shape of the scene, and then washing away the chemical that was not changed, so the picture stops changing. That last step is called fixing.\n\nAround 1826 or 1827 the Frenchman Nicéphore Niépce made the oldest picture we still have that was taken with a camera, a view from the window of his house. It took many hours of light. In 1839 Louis Daguerre showed a faster way, the daguerreotype, a silver-coated metal plate, in Paris. In England William Henry Fox Talbot made pictures on paper with a negative from which many copies could be printed, a method that became the way of most photography for 150 years. In 1842 Sir John Herschel found the process that gives blue prints, called cyanotype.\n\nPictures became easier with time. In 1888 George Eastman's company, Kodak, sold a camera loaded with film for the user to send back for developing. In 1900 the Box Brownie, a very cheap camera, was sold, and children were among the people it was made for.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 60,
+      "items": [
+       [
+        "thin",
+        "M4 30L116 30"
+       ],
+       [
+        "fill",
+        "M11.5 30A2.5 2.5 0 1 0 16.5 30A2.5 2.5 0 1 0 11.5 30Z"
+       ],
+       [
+        "fill",
+        "M37.5 30A2.5 2.5 0 1 0 42.5 30A2.5 2.5 0 1 0 37.5 30Z"
+       ],
+       [
+        "fill",
+        "M63.5 30A2.5 2.5 0 1 0 68.5 30A2.5 2.5 0 1 0 63.5 30Z"
+       ],
+       [
+        "fill",
+        "M87.5 30A2.5 2.5 0 1 0 92.5 30A2.5 2.5 0 1 0 87.5 30Z"
+       ],
+       [
+        "fill",
+        "M109.5 30A2.5 2.5 0 1 0 114.5 30A2.5 2.5 0 1 0 109.5 30Z"
+       ]
+      ],
+      "text": [
+       [
+        14,
+        20,
+        "1826"
+       ],
+       [
+        40,
+        20,
+        "1839"
+       ],
+       [
+        66,
+        20,
+        "1843"
+       ],
+       [
+        90,
+        20,
+        "1888"
+       ],
+       [
+        110,
+        20,
+        "1900"
+       ],
+       [
+        14,
+        44,
+        "Niépce"
+       ],
+       [
+        40,
+        44,
+        "Daguerre"
+       ],
+       [
+        66,
+        44,
+        "Atkins"
+       ],
+       [
+        90,
+        44,
+        "Eastman"
+       ],
+       [
+        110,
+        44,
+        "Brownie"
+       ]
+      ],
+      "caption": "A line of dates. 1826 or 1827 Niépce, 1839 Daguerre, 1843 Anna Atkins, 1888 Kodak, and 1900 the Box Brownie."
+     }
+    },
+    {
+     "type": "people",
+     "who": "Anna Atkins and Julia Margaret Cameron",
+     "when": "Atkins 1799 to 1871; Cameron 1815 to 1879",
+     "where": "England; Cameron was born in Calcutta",
+     "text": "Anna Atkins, an English botanist, was a friend of Herschel and learned his blue-print process. In 1843 she began to make a book of seaweeds, using the Sun to print the shapes of real algae onto blue paper, and each one is a shadow of a real living being. It is often called the first book illustrated with photographs. Julia Margaret Cameron was born in Calcutta in 1815. She was given her first camera at 48 and soon made close, glowing portraits, often with a soft focus and a long exposure, so that her sitters had to stay still for several minutes. Critics at the time laughed at the blur. Today they treat her pictures as great works of art.",
+     "credit": "Atkins is far less known than Talbot or Daguerre, though her book came very early. The seaweeds themselves, living beings that were gathered from shores, are the real subjects of the pictures."
+    },
+    {
+     "type": "history",
+     "title": "Photography comes to India",
+     "text": "News of the daguerreotype reached India within a few years of 1839, and by the 1850s photographic societies had formed in Calcutta, Bombay and Madras. The British government in Madras hired Linnaeus Tripe in the 1850s to photograph temples and monuments in places such as Madurai, Srirangam and Thanjavur. His large prints of those great temples are admired today, but the local people who carried his equipment, built his darkroom tents and knew the places are almost never named.\n\nRaja Deen Dayal, born in 1844 in Sardhana in Uttar Pradesh, learned photography in Indore and then worked in Hyderabad, where he became a photographer to the Nizam, Mahbub Ali Khan. In the 1880s he was also named photographer to the Viceroy. He photographed palaces, temples, soldiers, rulers and ordinary families all over India, and ran a large studio with many helpers. He died in 1905.",
+     "when": "1839 to 1905"
+    },
+    {
+     "type": "open",
+     "q": "Who invented photography?",
+     "views": [
+      {
+       "who": "Nicéphore Niépce and Louis Daguerre, in France",
+       "view": "Niépce made the first surviving camera picture, and Daguerre made the first method known to the public in 1839."
+      },
+      {
+       "who": "William Henry Fox Talbot, in England",
+       "view": "He gave photography the negative and the many copies. Most photography for a century and a half used his idea."
+      },
+      {
+       "who": "Hippolyte Bayard in France, and Hercules Florence in Brazil",
+       "view": "Both were working on their own methods around the same time. Many historians think that Florence made pictures with sunlight as early as 1833 and used the word photographie, but their work was hardly known."
+      },
+      {
+       "who": "Anna Atkins",
+       "view": "Her cyanotype book was made in the early 1840s. She shows that women were using the new method at the very start."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Stick your sun picture into the book. Write how many days it took. Draw a line of years from 1826 to today and mark four of the people you met in this session.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "asking",
+   "n": 11,
+   "title": "Who is in the picture, and did they say yes?",
+   "question": "What should I do before I take someone's picture, and what happens to it afterwards?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Every photograph of a person has two people in it: the one who is seen, and the one who took it. The one who takes it decides the frame, the moment and where the picture goes later. The one who is seen has a face, a name, a family and feelings. So far in this journey you have decided about light, lenses and frames. Today is about the other person.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M18 22A6 6 0 1 0 30 22A6 6 0 1 0 18 22Z"
+       ],
+       [
+        "fill",
+        "M14 62L14 40L34 40L34 62Z"
+       ],
+       [
+        "dark",
+        "M32 28H46V38H32Z"
+       ],
+       [
+        "paper",
+        "M36 33A3 3 0 1 0 42 33A3 3 0 1 0 36 33Z"
+       ],
+       [
+        "cut",
+        "M50 33L76 33M73.7 34.1L76 33L73.7 31.9"
+       ],
+       [
+        "fill",
+        "M88 22A6 6 0 1 0 100 22A6 6 0 1 0 88 22Z"
+       ],
+       [
+        "fill",
+        "M84 62L84 40L104 40L104 62Z"
+       ],
+       [
+        "fold",
+        "M78 12H110V64H78Z"
+       ]
+      ],
+      "text": [
+       [
+        24,
+        72,
+        "photographer"
+       ],
+       [
+        94,
+        72,
+        "the person"
+       ],
+       [
+        64,
+        28,
+        "light"
+       ]
+      ],
+      "caption": "A photographer with a camera on the left. A line of light goes to a person on the right, who stands inside a dashed frame."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The asking practice",
+     "need": "A willing family member or friend, paper and a pencil. A phone is not needed. You can draw a portrait instead.",
+     "steps": [
+      {
+       "t": "Choose someone you know and ask them with your words: 'May I take a picture, or draw one, of you? It is for my photography book.' If they say no, say thank you and choose someone else. A no is a good answer."
+      },
+      {
+       "t": "If they say yes, ask three more things: 'Where would you like to be in the picture? Is there anything you would rather I did not show? Can I show it to others, and who?'"
+      },
+      {
+       "t": "Take the picture, or draw it. Then show it to them before you do anything else. Ask: 'Do you like it? Would you change anything?'"
+      },
+      {
+       "t": "If they would change something, change it, or take another one. Their face is theirs."
+      },
+      {
+       "t": "Write down the answers you got."
+      }
+     ],
+     "record": [
+      {
+       "k": "allowed",
+       "label": "What the person said yes to",
+       "unit": ""
+      },
+      {
+       "k": "notShow",
+       "label": "What the person asked you not to show",
+       "unit": ""
+      }
+     ],
+     "safety": "Ask a grown-up before photographing anyone you do not know, and never photograph someone in a private place. Whatever is shared online, a grown-up decides, and never share where someone lives or studies."
+    },
+    {
+     "type": "predict",
+     "q": "A photo taken with a phone's location switched on is sent to a stranger as the original file. What can it tell the stranger?",
+     "options": [
+      "Nothing at all",
+      "The time and place it was taken, in some cases",
+      "Only which phone was used"
+     ],
+     "answer": 1,
+     "why": "The time and place, in some cases. A photo file can carry extra notes, including the date, the time and, if location is on, where the phone was. Many websites remove those notes when you post, but not all do, and a message sent directly may keep them. This is a good reason to ask a grown-up before sharing a picture of a home, a school or a child."
+    },
+    {
+     "type": "know",
+     "title": "Pictures can help and can hurt",
+     "text": "A photograph can honour a person and keep a memory. It can also be shared without their knowledge, shown in a way they would not have chosen, or used to make fun of them. Once a picture is shared, you cannot get it back.\n\nThese are good questions to ask before you take a picture: Who is in it? Would they say yes if I asked? Who will see it? Does it show them as a whole person, or only as a sad or funny example? Would I be happy if somebody took such a picture of me or my grandmother and shared it?\n\nSome places and moments ask for extra care. Many temples, mosques, gurudwaras, churches and homes have their own rules about pictures, and signs or a priest or elder will tell you. Many people feel strongly about being photographed while praying, grieving or hurt. A picture of a child needs the permission of a parent or carer.\n\nThe same care applies to animals. Wild animals are someone too. Keep a distance, do not chase or startle them, never use a flash close to a nest or at night, and never move a bird or an insect to make a picture better.\n\nSome people say being photographed takes something from them. Others are glad. You will not know unless you ask.",
+     "unit": "sci.senses.perception"
+    },
+    {
+     "type": "people",
+     "who": "Dorothea Lange, Florence Owens Thompson, and Raghu Rai",
+     "when": "Lange 1895 to 1965, her picture in 1936; Thompson 1903 to 1983; Rai born in 1942",
+     "where": "California; Bhopal in Madhya Pradesh",
+     "text": "In 1936 the photographer Dorothea Lange made a picture of a mother with her children at a camp of farm workers in California, in the years of the Great Depression. The picture, called Migrant Mother, became known all over the world and was said to help bring food to the camp. The woman was Florence Owens Thompson. Her name was not known to the public for more than 40 years. When she was named in the 1970s, she said the picture had brought her no help of her own. The accounts of what was said on the day differ. In India, Raghu Rai photographed the aftermath of the Bhopal gas leak in December 1984. His pictures made the world look at the families who suffered, and photographers and viewers still ask how to look at pain with respect.",
+     "credit": "For a long time the woman in the picture was an unnamed symbol, and Dorothea Lange's name was known and hers was not. Her story and her words came much later."
+    },
+    {
+     "type": "history",
+     "title": "Pictures that changed laws",
+     "text": "Lewis Hine, an American teacher turned photographer, photographed children working in mills, mines and factories from about 1908. He wrote down their names, ages and what they did, because he wanted people to see them as children, not as numbers. His pictures were used to argue for laws against child labour. Photographs can be used to protect people, but only when someone takes care over whose story is told and how. Hine's best work shows the children looking back, as people.",
+     "when": "about 1908 to 1918"
+    },
+    {
+     "type": "open",
+     "q": "When someone is in trouble, should a photographer take the picture or help first?",
+     "views": [
+      {
+       "who": "Many press photographers",
+       "view": "Showing the world what happened can bring help to many more people than one photographer could help, and so the picture is the job."
+      },
+      {
+       "who": "Other photographers and many viewers",
+       "view": "A person's need comes before a picture, and the person should be asked, or helped, before anything is shared."
+      },
+      {
+       "who": "Researchers who developed 'photovoice' in the 1990s, Caroline Wang and Mary Ann Burris",
+       "view": "People should take the pictures of their own lives and speak about them. They gave cameras to women in villages in China, and the pictures were used to start conversations with those who make decisions."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write your own Photographer's Promises, five short sentences that begin with 'I will'. Include one about asking, one about showing the person the picture, one about animals and one about what you will not share.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "story",
+   "n": 12,
+   "title": "Your own pinhole camera, or your own photo story",
+   "question": "What can I make now with everything I have learned about light, frames, numbers and people?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "You began with a frame made of paper and fingers. Since then you have seen that light goes straight, that a tiny hole can paint the world upside down, that a lens makes a picture sharp, that an eye is a camera that grows, that sky and sunset colours come from air, that a phone counts light in squares, that time and opening decide the brightness, that shape and balance are choices, and that a picture belongs partly to the person in it. Today you choose one of two things to make: a pinhole camera, or a photo story.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 70,
+      "items": [
+       [
+        "paper",
+        "M4 4H38V32H4Z"
+       ],
+       [
+        "paper",
+        "M42 4H76V32H42Z"
+       ],
+       [
+        "paper",
+        "M80 4H114V32H80Z"
+       ],
+       [
+        "paper",
+        "M4 38H38V66H4Z"
+       ],
+       [
+        "paper",
+        "M42 38H76V66H42Z"
+       ],
+       [
+        "paper",
+        "M80 38H114V66H80Z"
+       ]
+      ],
+      "text": [
+       [
+        21,
+        22,
+        "1"
+       ],
+       [
+        59,
+        22,
+        "2"
+       ],
+       [
+        97,
+        22,
+        "3"
+       ],
+       [
+        21,
+        56,
+        "4"
+       ],
+       [
+        59,
+        56,
+        "5"
+       ],
+       [
+        97,
+        56,
+        "6"
+       ]
+      ],
+      "caption": "Six frames in two rows, numbered one to six: a photo story laid out like a comic."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Path A: a pinhole camera box",
+     "need": "A shoebox or a biscuit tin with a lid, black paper or black paint or marker, kitchen foil, tape, tracing paper or baking paper, a pin, and a grown-up with scissors. A dark cloth or jacket is useful.",
+     "steps": [
+      {
+       "t": "Colour the inside of the box black, or line it with black paper, so light does not bounce around inside."
+      },
+      {
+       "t": "A grown-up cuts a hole about 2 cm across in the middle of one short end. They tape a square of kitchen foil over it. Then they make one small hole in the foil with a pin. This is your pinhole."
+      },
+      {
+       "t": "At the opposite short end, the grown-up cuts a window about 6 cm across and tapes tracing paper over it. This is your screen."
+      },
+      {
+       "t": "Put the lid on. In a bright place, point the pinhole at something bright and not the Sun, like a tree or a building across the street. Stand with your back to a window or wrap the dark cloth over your head and the screen end of the box. Look at the screen. You should see a small, dim, upside-down picture.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M30 18H94V62H30Z"
+         ],
+         [
+          "dark",
+          "M31 19H93V61H31Z"
+         ],
+         [
+          "paper",
+          "M29 38H31V42H29Z"
+         ],
+         [
+          "fill",
+          "M93 28H96V52H93Z"
+         ],
+         [
+          "cut",
+          "M4 40L28 40M25.7 41.1L28 40L25.7 38.9"
+         ],
+         [
+          "fold",
+          "M24 10H100V70H24Z"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          7,
+          "black box"
+         ],
+         [
+          14,
+          34,
+          "light in"
+         ],
+         [
+          96,
+          64,
+          "screen"
+         ],
+         [
+          34,
+          66,
+          "pinhole"
+         ]
+        ],
+        "caption": "A black box with a pinhole at the left end and a paper screen at the right. Light from the scene enters at the pinhole and makes a picture on the screen."
+       }
+      },
+      {
+       "t": "Draw what you see by tracing it on the paper, or take a photo of the screen with a phone if you have one."
+      },
+      {
+       "t": "Measure the length of your box from the pinhole to the screen. Measure the height of a picture you can see, such as a door, and its real height."
+      }
+     ],
+     "record": [
+      {
+       "k": "boxLen",
+       "label": "Length of your box, hole to screen",
+       "unit": "cm"
+      },
+      {
+       "k": "picHeight",
+       "label": "Height of the picture of something on your screen",
+       "unit": "cm"
+      }
+     ],
+     "safety": "A grown-up does the cutting and the pin. Never point the box at the Sun and never look at the Sun through it."
+    },
+    {
+     "type": "try",
+     "title": "Path B: a photo story in six pictures",
+     "need": "Paper and a pencil, or a phone or other camera. A person who says yes.",
+     "steps": [
+      {
+       "t": "Choose a story you can tell in six pictures. It can be about someone who says yes, about a place, about an animal in the garden, or about a thing that changes over a day. Some ideas: a meal being cooked from start to finish, a street from dawn to dusk, a plant growing, a grandparent's hands at work."
+      },
+      {
+       "t": "Plan it first on paper: draw six boxes in a row and sketch each picture in rough lines."
+      },
+      {
+       "t": "Plan a mix: one wide picture that shows the place, some middle pictures that show what is happening, and a close one on a detail, such as hands or eyes. Do not take six pictures from the same distance."
+      },
+      {
+       "t": "Use what you learned: choose your frame, think about the light, and check with the person. Take or draw the six pictures."
+      },
+      {
+       "t": "Show them to the people in them, and change what they ask. Write one short sentence under each picture, and a title for the whole story."
+      }
+     ],
+     "record": [
+      {
+       "k": "storyTitle",
+       "label": "The title of your story",
+       "unit": ""
+      },
+      {
+       "k": "yesCount",
+       "label": "How many people said yes to being in your story",
+       "unit": ""
+      }
+     ],
+     "safety": "Take pictures only in places you are allowed to be, with permission, and show your story only as far as the people in it and a grown-up agree."
+    },
+    {
+     "type": "predict",
+     "q": "You make your pinhole box twice as long, with the same pinhole. The picture on the screen becomes…",
+     "options": [
+      "Twice as big, and dimmer",
+      "The same size",
+      "Half as big"
+     ],
+     "answer": 0,
+     "why": "Twice as big, and dimmer. The picture is made by rays that cross at the hole. The farther the screen is from the hole, the more the rays spread, so the picture grows in step with the length. The same light is spread over four times the area, so it gets dimmer. If you picked 'the same size', try it and see."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Length of your box, hole to screen (for a tree 6 m tall and 30 m away)",
+      "min": 10,
+      "max": 60,
+      "start": 25,
+      "unit": "cm",
+      "show": [
+       {
+        "at": [
+         10,
+         19
+        ],
+        "say": "A short box: the tree's picture is 2 to 4 cm tall, small but bright."
+       },
+       {
+        "at": [
+         20,
+         34
+        ],
+        "say": "A middle box: the picture is 4 to 7 cm tall."
+       },
+       {
+        "at": [
+         35,
+         49
+        ],
+        "say": "A long box: the picture is 7 to 10 cm tall, and dimmer."
+       },
+       {
+        "at": [
+         50,
+         60
+        ],
+        "say": "A very long box: the picture is 10 to 12 cm tall, and quite dim. You will need a good dark cloth."
+       }
+      ]
+     },
+     "do": "Slide the length and read how tall the tree's picture becomes.",
+     "see": "The picture grows in a straight line with the length of the box. The tree is 600 cm tall and 3000 cm away, so the picture is one fifth of the box's length."
+    },
+    {
+     "type": "know",
+     "title": "Telling a story with pictures",
+     "text": "A story in pictures needs a beginning, a middle and an end, and also a reason for the viewer to care. Photographers often mix a wide picture that shows the setting, a middle one that shows what is going on, and a close one that shows a detail that carries the feeling.\n\nThe order matters. The same six pictures in a different order tell a different story, as Dayanita Singh knows when she rearranges hers. Words help: a short title and a line under each picture tell the viewer what to look for, but they should not say what the picture already shows.\n\nPinhole photography has not died. People all over the world still make pinhole cameras from tins and boxes, and pinhole photographs on special paper that is sensitive to light. Every year on the last Sunday of April, people take part in World Pinhole Photography Day. With a darkroom, a pinhole box can make a real photograph on paper, and you can ask a local photography club or school if they can help with that."
+    },
+    {
+     "type": "math",
+     "title": "Your own numbers",
+     "text": "Whichever path you chose, you can check your work with a ratio. For the pinhole box, the picture's size is the object's size multiplied by the box length, divided by the distance to the object.",
+     "worked": [
+      {
+       "t": "A tree is 600 cm tall and 3000 cm away. The box is 25 cm long.",
+       "eq": "600 × 25 ÷ 3000 = 5 cm"
+      },
+      {
+       "t": "A door is 200 cm tall and 400 cm away. The box is 25 cm long.",
+       "eq": "200 × 25 ÷ 400 = 12.5 cm"
+      },
+      {
+       "t": "For the story: a 6-frame story on a sheet that is 30 cm wide and 20 cm tall. Each frame is 10 cm wide. How many frames fit across?",
+       "eq": "30 ÷ 10 = 3 across, 2 rows, 3 × 2 = 6 frames"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your box was {boxLen} cm long and the picture of your object was {picHeight} cm tall. The object was 200 cm tall. How far away was it?",
+       "a": "Distance = object height × box length ÷ picture height. For 25 cm and 12.5 cm: 200 × 25 ÷ 12.5 = 400 cm. Real boxes are rough, so be happy with a close answer.",
+       "hint": "Turn the rule round: the distance is 200 times the box length divided by the picture height."
+      },
+      {
+       "q": "How many pictures of 10 cm by 7.5 cm fit on a page 30 cm by 15 cm?",
+       "a": "3 across (30 ÷ 10) and 2 down (15 ÷ 7.5), so 6 pictures.",
+       "hint": "Divide each side of the page by the picture's side."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "The studio photographers of small towns across India",
+     "when": "from the 1850s to today",
+     "where": "Towns and cities everywhere, in every state",
+     "text": "Long before phones, a family that wanted a picture went to a studio. The studio photographer arranged people in front of a painted backdrop, a pillar or a vase of flowers, in their best clothes, and took one careful picture. Studios made pictures for weddings, passports, school certificates and identity cards. Behind most of the old photographs in an Indian family album, there is a studio photographer in a town or city such as Madurai, Kumbakonam, Kozhikode or Guntur, or in hundreds of other places, who made the family's own history.",
+     "credit": "Almost none of these photographers are named in books, though their pictures are in millions of albums and are some of the best records of ordinary lives we have. If you know one, find out their name and write it in your book."
+    },
+    {
+     "type": "open",
+     "q": "Does taking a photo help you remember an event, or does it get in the way?",
+     "views": [
+      {
+       "who": "The psychologist Linda Henkel and her study in 2014",
+       "view": "People who photographed objects in a museum remembered fewer details of them than people who only looked. Later studies found mixed results, and some found that photos help memory."
+      },
+      {
+       "who": "Many families",
+       "view": "A photograph gives you something to look at years later, and it brings back a feeling and a story that would otherwise fade."
+      },
+      {
+       "who": "Photographers",
+       "view": "Some say you should look first and take the picture second, and that you will see more when you look for a good frame."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Put your finished work into your book: the pinhole drawing or photograph with its numbers, or your six-picture story with its title and sentences. Then write a last page called 'Three things that surprised me about light and pictures'.",
+     "kind": "write"
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Photography Book",
+  "closing": "By the end your child has a book of about twenty-five pages in their own hand: three paper-frame views of one thing, a shadow drawing with measured numbers, a pinhole room drawing, a lens with a measured focus, a labelled eye and a blind-spot distance, three skies painted at noon and sunset, a pixel picture counted square by square, a table of reaction times, a page on frames and thirds, a sun-printed picture with a timeline of photography from 1826, their own Photographer's Promises, and one real thing they made at the end: a working pinhole camera box or a six-picture photo story with captions. They also have a list of questions that nobody has fully answered yet."
+ }
+}

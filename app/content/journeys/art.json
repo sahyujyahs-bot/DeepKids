@@ -1,0 +1,3365 @@
+{
+ "id": "art",
+ "name": "Art and drawing",
+ "for": [
+  "Art",
+  "Craft"
+ ],
+ "match": [
+  "art",
+  "drawing",
+  "painting",
+  "sketch",
+  "colour",
+  "color",
+  "paint"
+ ],
+ "about": "Twelve sittings that take a child who loves to draw and paint through everything inside a picture: how the eye sees colour, why paint and light mix by opposite rules, shadow, where colours come from and why they fade, the maths of grids, proportion, symmetry and perspective, and the painters of India and the world from the first cave walls to today. Each sitting has something real to try with paper, pencils and kitchen colours, adds pages to a book the child keeps, and the last one ends with a finished piece and its story.",
+ "sessions": [
+  {
+   "id": "see",
+   "n": 1,
+   "title": "How your eyes see colour",
+   "question": "How do my eyes tell red from green, and why does colour disappear in the dark?",
+   "minutes": 25,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Find something bright red in the room. Look at it by the window, where the light is strong. Now think of the same thing late in the evening with the lights off: you can still see its shape, but the red has gone grey. The thing did not change. Something in your eyes did. Today you find out what, and you need almost nothing but your own two eyes.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M46 40A26 26 0 1 0 98 40A26 26 0 1 0 46 40Z"
+       ],
+       [
+        "dark",
+        "M48 31Q55 40 48 49Q42 40 48 31Z"
+       ],
+       [
+        "red",
+        "M93 26Q101 40 93 54"
+       ],
+       [
+        "cut",
+        "M6 40L40 40M37.4 41.4L40 40L37.4 38.6"
+       ],
+       [
+        "thin",
+        "M50 40L96 40"
+       ]
+      ],
+      "text": [
+       [
+        22,
+        34,
+        "light"
+       ],
+       [
+        47,
+        22,
+        "lens"
+       ],
+       [
+        100,
+        18,
+        "retina"
+       ],
+       [
+        72,
+        76,
+        "an eye, cut through"
+       ]
+      ],
+      "caption": "An eye cut through from the side. Light comes in from the left, passes through the lens, and lands on the retina, a thin layer at the back of the eye."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The ghost colour",
+     "need": "A sheet of white paper, a red sketch pen or crayon (or a red bottle cap), and other colours if you have them. A room you can make dim.",
+     "steps": [
+      {
+       "t": "Colour a solid red patch about the size of a coin in the middle of the white paper, or lay a red bottle cap there. Put a small dot in its centre.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M20 8H100V72H20Z"
+         ],
+         [
+          "red",
+          "M48 40A12 12 0 1 0 72 40A12 12 0 1 0 48 40Z"
+         ],
+         [
+          "dark",
+          "M58.8 40A1.2 1.2 0 1 0 61.2 40A1.2 1.2 0 1 0 58.8 40Z"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          66,
+          "stare at the dot"
+         ]
+        ],
+        "caption": "A white sheet with a red patch in the middle and a small dot at its centre."
+       }
+      },
+      {
+       "t": "Stare at the dot while you count slowly to 30. Keep your eyes as still as you can. Do not look away."
+      },
+      {
+       "t": "Now look at a blank part of the white paper and blink once or twice. A pale ghost patch appears. What colour is the ghost?"
+      },
+      {
+       "t": "Do it again with a green patch, and then a blue one. Write down the ghost colour each time."
+      },
+      {
+       "t": "Last, go to the dimmest room in the house with three or four coloured things. Wait ten minutes for your eyes to settle. Which colours can you still name, and which have turned grey?"
+      }
+     ],
+     "record": [
+      {
+       "k": "ghostRed",
+       "label": "Ghost colour after red",
+       "unit": ""
+      },
+      {
+       "k": "ghostGreen",
+       "label": "Ghost colour after green",
+       "unit": ""
+      },
+      {
+       "k": "ghostBlue",
+       "label": "Ghost colour after blue",
+       "unit": ""
+      },
+      {
+       "k": "dimLast",
+       "label": "Colour you could still name in the dim room",
+       "unit": ""
+      }
+     ],
+     "safety": "Never stare at the Sun, a torch or any bright lamp. This works with paper only."
+    },
+    {
+     "type": "predict",
+     "q": "You stared at red, and then saw a pale blue-green ghost on plain white paper. Where did the ghost come from?",
+     "options": [
+      "The red ink leaked across the paper",
+      "The cells in your eye that answer most to red light grew tired, so for a while the others answered more strongly",
+      "Your eye sends out blue-green light"
+     ],
+     "answer": 1,
+     "why": "The paper is still white. The ghost is made inside you. The cells that answer most strongly to red light had been working for 30 counts and answered more weakly for a while. White light then looked like 'white with the red taken out', which is blue-green. If you chose the third answer, you are in good company: many scholars long ago thought eyes send out rays. Session 3 tells who showed that they do not."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "The wavelength of the light",
+      "min": 400,
+      "max": 700,
+      "start": 550,
+      "unit": "nanometres",
+      "show": [
+       {
+        "at": [
+         400,
+         449
+        ],
+        "say": "Violet. The waves are the shortest we can see. The short-wave cones answer most. Bees and many birds can see even shorter waves, called ultraviolet."
+       },
+       {
+        "at": [
+         450,
+         494
+        ],
+        "say": "Blue. The short-wave cones answer strongly, and the middle-wave cones are beginning to join in."
+       },
+       {
+        "at": [
+         495,
+         569
+        ],
+        "say": "Green. The middle-wave cones answer most, and the long-wave cones nearly as much. In daylight our eyes are most sensitive of all at about 555."
+       },
+       {
+        "at": [
+         570,
+         589
+        ],
+        "say": "Yellow. There is no yellow cone. The middle-wave and long-wave cones answer about equally, and your brain reads that pair of answers as yellow."
+       },
+       {
+        "at": [
+         590,
+         619
+        ],
+        "say": "Orange. The long-wave cones now answer more than the middle-wave cones."
+       },
+       {
+        "at": [
+         620,
+         700
+        ],
+        "say": "Red. Only the long-wave cones answer much, and near 700 even they answer weakly, so deep red looks dim."
+       }
+      ]
+     },
+     "do": "Slide slowly from 400 to 700. At each colour, say which cones are answering before you read the words.",
+     "see": "Light is a wave, and the length of the wave decides the colour we see. No cone answers to only one colour. Each kind answers to a wide stretch, and your brain works out the colour by comparing how strongly the three kinds answer."
+    },
+    {
+     "type": "know",
+     "title": "Three kinds of cones, and the rods",
+     "text": "The retina at the back of each eye is a layer of living cells. Millions of them are light-catching cells of two families: cones and rods.\n\nCones work in bright light. Most people have three kinds. One kind answers most to short waves of light, one to middle waves and one to long waves. People often call them blue, green and red cones, but that is a simplification: each kind answers to a wide range of colours, as the slider showed. They send their answers to other cells in the retina, and those cells and the brain compare the three answers. Every colour you have ever seen is a comparison of three signals.\n\nRods are far more numerous than cones and far more sensitive. They work in dim light, when cones do not get enough light to answer. But rods are all of one kind, so there is nothing to compare, and the world goes grey. That is why your red thing lost its red in the dim room.\n\nThe ghost colour happens because cones that have been answering for a long time answer less for a while. Here is what we know so far: tired cones are part of the reason, and the comparing cells further along, in the retina and the brain, also play a part. Scientists still study exactly how much each one adds.",
+     "unit": "sci.light.how-we-see"
+    },
+    {
+     "type": "know",
+     "title": "Not every eye sees the same colours",
+     "text": "Some people have only two kinds of working cones, or one kind that answers differently. They find some reds and greens hard to tell apart. This is often called colour blindness, though almost all of them see many colours. It is much more common in boys and men, because the instructions for two of the cone kinds sit on the X chromosome, and most boys have one X while most girls have two.\n\nA few women have four kinds of cones. In 2010 Gabriele Jordan and her team in England reported one woman who, in careful tests, could tell apart mixtures of light that look exactly the same to everyone else tested.\n\nOther animals see in their own ways. Dogs have two kinds of cones. Many birds have four, and they see ultraviolet light, which we cannot. Honeybees also see ultraviolet, and they do not see deep red. A mantis shrimp has twelve or more kinds of colour receptors. Yet when Hanne Thoen and her colleagues tested mantis shrimps in 2014, the shrimps were worse than humans at telling close colours apart. They seem to use their many receptors in a different way, and how is still being worked out.\n\nSo there is no single 'real' way the world looks. There is how it looks to you, to a bee, to a crow and to a painter with a different set of cones.",
+     "unit": "sci.light.colour"
+    },
+    {
+     "type": "people",
+     "who": "Christine Ladd-Franklin, with Thomas Young and Ewald Hering",
+     "when": "Ladd-Franklin 1847 to 1930; Young wrote in 1802; Hering in the 1870s",
+     "where": "Baltimore and New York in the USA; London; Prague and Leipzig",
+     "text": "In 1802 the English doctor Thomas Young suggested that the eye needs only three kinds of receptor to see every colour. Later the German scientist Ewald Hering pointed to something that idea did not explain: we can imagine a reddish blue, but never a reddish green or a bluish yellow, as if colours came in opposed pairs. The two ideas looked like enemies. Christine Ladd-Franklin, a mathematician who had turned to the study of vision, argued in 1892 that both were right at different stages, and that colour vision had grown in steps over a very long time: light and dark first, then yellow against blue, then red against green. Today's picture is close to that: three cones first, then cells that compare them in opposed pairs.",
+     "credit": "Christine Ladd-Franklin finished all the work for a doctorate at Johns Hopkins University in 1882. The university refused to give her the degree because she was a woman. It gave it to her in 1926, forty-four years late, when she was seventy-eight."
+    },
+    {
+     "type": "open",
+     "q": "Is my red the same as your red?",
+     "views": [
+      {
+       "who": "John Locke, philosopher, writing in 1690",
+       "view": "Two people might see colours swapped and never find out, because both learned to call the colour of blood 'red'. Nothing they say would give it away."
+      },
+      {
+       "who": "Scientists who study vision",
+       "view": "We can measure a great deal: which cones a person has, which colours they can tell apart, which colours they say are alike. People with the same cones agree closely in these tests. Whether the inner experience is the same is not something our instruments can yet measure."
+      },
+      {
+       "who": "Thomas Nagel, philosopher, in a 1974 essay on what it is like to be a bat",
+       "view": "Facts about a brain, however complete, may not tell us what an experience is like for the one having it. That goes for another person's red as much as for a bat's hearing."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Page 1 of your art book. Draw your three patches and, beside each one, the ghost colour you saw. Write which colour stayed longest in the dim room. Then finish this sentence in your own words: 'I see colour because…'",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "mix",
+   "n": 2,
+   "title": "Mixing light and mixing paint",
+   "question": "Why do all my paints mixed together make brown, when a screen mixes colours and gets white?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "In session 1 you found that every colour you see is three kinds of cones answering together. A phone or TV screen uses that fact. Ask a grown-up to open a plain white picture on a phone, and to touch one very small drop of water onto the glass with a fingertip. Look through the drop. The white is not white at all: it is tiny bars of red, green and blue.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "dark",
+        "M34 6H86V74H34Z"
+       ],
+       [
+        "red",
+        "M42 20H50V60H42Z"
+       ],
+       [
+        "fill",
+        "M56 20H64V60H56Z"
+       ],
+       [
+        "soft",
+        "M70 20H78V60H70Z"
+       ]
+      ],
+      "text": [
+       [
+        46,
+        16,
+        "red"
+       ],
+       [
+        60,
+        16,
+        "green"
+       ],
+       [
+        74,
+        16,
+        "blue"
+       ],
+       [
+        60,
+        70,
+        "one dot of a screen"
+       ]
+      ],
+      "caption": "One dot of a screen, very much enlarged. It is made of three small bars: one red, one green and one blue."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Paint mixes and screen dots",
+     "need": "Washable paints or sketch pens in red, yellow and blue (turmeric water and beetroot juice also work), white paper, a brush or cotton buds, a little water, and a phone with a grown-up to hold it.",
+     "steps": [
+      {
+       "t": "Paint a patch of yellow. While it is wet, stir a little blue into one end of it. What colour appears where they meet?"
+      },
+      {
+       "t": "Do the same with red and yellow, and then with red and blue. Write down each result."
+      },
+      {
+       "t": "Now mix all three together in one puddle. Write the colour you get."
+      },
+      {
+       "t": "With the grown-up, look at a white picture on the phone through the tiny drop of water. Which bars are lit? Wipe the drop off straight away with a soft dry cloth.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "dark",
+          "M20 14H100V66H20Z"
+         ],
+         [
+          "paper",
+          "M46 40A14 14 0 1 0 74 40A14 14 0 1 0 46 40Z"
+         ],
+         [
+          "red",
+          "M51 33H55V47H51Z"
+         ],
+         [
+          "fill",
+          "M58 33H62V47H58Z"
+         ],
+         [
+          "soft",
+          "M65 33H69V47H65Z"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          10,
+          "a drop of water on the screen"
+         ]
+        ],
+        "caption": "A dark phone screen with a round drop of water on it. Inside the drop, three small bars can be seen: red, green and blue."
+       }
+      },
+      {
+       "t": "Ask for a bright yellow picture, and look through a new drop. Which bars are lit now, and which one is dark?"
+      }
+     ],
+     "record": [
+      {
+       "k": "mixYB",
+       "label": "Yellow and blue paint made",
+       "unit": ""
+      },
+      {
+       "k": "mixAll",
+       "label": "All three paints together made",
+       "unit": ""
+      },
+      {
+       "k": "dotsWhite",
+       "label": "Bars lit on a white screen",
+       "unit": ""
+      },
+      {
+       "k": "dotsYellow",
+       "label": "Bars lit on a yellow screen",
+       "unit": ""
+      }
+     ],
+     "safety": "The grown-up handles the phone and the water. One tiny drop is enough, and it is wiped off at once. Never put water near the charging hole."
+    },
+    {
+     "type": "predict",
+     "q": "On the screen, which bars are lit to show yellow?",
+     "options": [
+      "A yellow bar",
+      "The red and the green bars together",
+      "The blue and the red bars together"
+     ],
+     "answer": 1,
+     "why": "There is no yellow bar on the screen. Red light and green light together make your middle-wave and long-wave cones answer about equally, and your brain reads that as yellow, just as the slider in session 1 showed. With paint, red and green make a dull brown. Light and paint follow opposite rules, and the next part explains why."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Spoons of blue paint in a mix of 10 spoons (the rest is yellow)",
+      "min": 0,
+      "max": 10,
+      "start": 0,
+      "unit": "spoons",
+      "show": [
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "All yellow. The paint sends back red and green light together, which you see as yellow, and soaks up most of the blue."
+       },
+       {
+        "at": [
+         1,
+         2
+        ],
+        "say": "A yellow-green, like a new mango leaf. Blue paint is usually strong, so even one spoon in ten shows clearly."
+       },
+       {
+        "at": [
+         3,
+         5
+        ],
+        "say": "A full green. The yellow paint soaks up blue light and the blue paint soaks up red and yellow light. Green is the part both of them send back."
+       },
+       {
+        "at": [
+         6,
+         8
+        ],
+        "say": "A blue-green, like deep sea water."
+       },
+       {
+        "at": [
+         9,
+         10
+        ],
+        "say": "Nearly all blue, and at 10 all blue. The green has gone because there is too little yellow paint left to soak up the blue light."
+       }
+      ]
+     },
+     "do": "Slide from 0 to 10 and try to match each stage with real paint on your paper. Count your brush-loads as spoons.",
+     "see": "A mix is a recipe. The same parts give the same colour every time, so if you write the recipe down you can make that green again next week.",
+     "wish": "A light mixer. Three round torch beams (red, green, blue) on a dark wall, each with its own brightness slider from 0 to 10, overlapping in the middle. The overlaps show yellow, cyan and magenta, and the centre shows white when all three are full. Beside it, the same three sliders worked for paints (cyan, magenta, yellow), where the centre goes to black."
+    },
+    {
+     "type": "know",
+     "title": "Paint takes light away. A screen adds light.",
+     "text": "White light, from the Sun or a tube light, is all the colours travelling together. Isaac Newton showed this in the 1660s by splitting sunlight with a glass prism and then joining the colours back into white.\n\nA paint does not make light. A paint soaks up some colours of the white light that falls on it and sends back the rest. Yellow paint soaks up blue light. Blue paint soaks up red and yellow light. Mix the two, and the only light both of them send back is green. Every paint you add takes away more light, so a mix of many paints heads towards dark brown or black. This is called subtractive mixing: subtracting means taking away.\n\nA screen makes its own light. It starts from black and adds. Red light plus green light gives yellow. Add blue as well and you get white. This is called additive mixing.\n\nThe screen needs only red, green and blue because your eyes have three kinds of cones. A screen made for honeybees would need different colours, with an ultraviolet one.\n\nPrinters use the paint rule with three inks chosen to match: cyan (a greenish blue) soaks up red light, magenta (a pinkish purple) soaks up green, and yellow soaks up blue. Look at the dots on a newspaper picture with a magnifying glass and you will find them, with black added for dark parts.",
+     "pic": {
+      "k": "draw",
+      "w": 128,
+      "h": 80,
+      "items": [
+       [
+        "red",
+        "M12 30A14 14 0 1 0 40 30A14 14 0 1 0 12 30Z"
+       ],
+       [
+        "fill",
+        "M28 30A14 14 0 1 0 56 30A14 14 0 1 0 28 30Z"
+       ],
+       [
+        "soft",
+        "M20 44A14 14 0 1 0 48 44A14 14 0 1 0 20 44Z"
+       ],
+       [
+        "thin",
+        "M72 30A14 14 0 1 0 100 30A14 14 0 1 0 72 30Z"
+       ],
+       [
+        "thin",
+        "M88 30A14 14 0 1 0 116 30A14 14 0 1 0 88 30Z"
+       ],
+       [
+        "thin",
+        "M80 44A14 14 0 1 0 108 44A14 14 0 1 0 80 44Z"
+       ],
+       [
+        "dark",
+        "M94 33Q98 36 94 40Q90 36 94 33Z"
+       ]
+      ],
+      "text": [
+       [
+        34,
+        8,
+        "lights add"
+       ],
+       [
+        34,
+        70,
+        "middle: white"
+       ],
+       [
+        94,
+        8,
+        "paints take away"
+       ],
+       [
+        94,
+        70,
+        "middle: black"
+       ]
+      ],
+      "caption": "Two sets of three overlapping circles. On the left, three coloured lights overlap and the middle is white. On the right, three paints overlap and the middle is black."
+     },
+     "unit": "sci.light.colour"
+    },
+    {
+     "type": "math",
+     "title": "A colour is a recipe of parts",
+     "text": "Painters write a mix as parts. The size of the part does not matter (a brush-load, a spoon, a bucket), as long as every part is the same size.",
+     "worked": [
+      {
+       "t": "Yazhini's leaf green is 2 parts yellow and 1 part blue. How many parts altogether?",
+       "eq": "2 + 1 = 3"
+      },
+      {
+       "t": "So blue is 1 of the 3 parts.",
+       "eq": "blue = 1/3 of the mix"
+      },
+      {
+       "t": "She needs 4 times as much for a big tree. Multiply every part by 4.",
+       "eq": "2 × 4 = 8 yellow, 1 × 4 = 4 blue"
+      },
+      {
+       "t": "Blue is still the same fraction, so the colour is the same.",
+       "eq": "4/12 = 1/3"
+      },
+      {
+       "t": "A screen sets each bar to one of 256 levels of brightness. Three bars give this many colours.",
+       "eq": "256 × 256 × 256 = 16,777,216"
+      }
+     ],
+     "ask": [
+      {
+       "q": "An orange is 3 parts yellow and 1 part red. What fraction of the mix is red?",
+       "a": "1/4. There are 3 + 1 = 4 parts, and 1 of them is red.",
+       "hint": "Add the parts first."
+      },
+      {
+       "q": "You want 12 spoons of that same orange. How many spoons of each?",
+       "a": "9 yellow and 3 red. Each part is 12 ÷ 4 = 3 spoons.",
+       "hint": "How big is one part if 4 parts make 12 spoons?"
+      },
+      {
+       "q": "Your friend Rahul adds 1 more spoon of red to his 4-spoon mix 'to make more'. Is it the same orange?",
+       "a": "No. It is now 3 yellow to 2 red, so red is 2/5 of the mix instead of 1/4. It will be redder. To make more of the same colour, every part must be multiplied by the same number.",
+       "hint": "Compare 1/4 with 2/5."
+      }
+     ],
+     "unit": "math.fractions.halves-and-quarters"
+    },
+    {
+     "type": "people",
+     "who": "Thomas Sutton and James Clerk Maxwell",
+     "when": "1861",
+     "where": "London",
+     "text": "The Scottish physicist James Clerk Maxwell wanted to prove Thomas Young's idea that three colours are enough for the eye. He asked the photographer Thomas Sutton to photograph a tartan ribbon three times: once through red glass, once through green and once through blue. Each photograph was only black and white. Then three lanterns shone the three pictures onto the same spot on a screen, each through its own colour of glass. The ribbon appeared in colour. It was the first colour photograph, and every screen today works on the same plan.",
+     "credit": "Thomas Sutton took the photographs and is seldom named. More than a hundred years earlier, in the early 1700s, the printer Jacob Christoph Le Blon was already printing full-colour pictures from three plates inked in red, yellow and blue."
+    },
+    {
+     "type": "open",
+     "q": "How many primary colours are there, and which are they?",
+     "views": [
+      {
+       "who": "Many painters and school books, since at least the 1700s",
+       "view": "Red, yellow and blue. Other colours are mixed from these three. It works well enough for most painting, though you cannot mix a bright pink-purple or a clear sea-blue from them."
+      },
+      {
+       "who": "Printers and ink makers",
+       "view": "Cyan, magenta and yellow. These three inks mix a wider range of bright colours than red, yellow and blue do, which is why printers use them."
+      },
+      {
+       "who": "Scientists who study vision",
+       "view": "No three real paints or lights can mix every colour a person can see. 'Primary' is a choice that suits a tool, not a fact about nature. For a human screen the best choice is a red, a green and a blue, because of our three cones."
+      },
+      {
+       "who": "Ewald Hering, in the 1870s, and many who followed",
+       "view": "Ask people which colours look pure, with no trace of another, and they pick four: red, green, yellow and blue. On that view there are four basic colours of seeing, in two opposed pairs."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Paint a mixing chart for your book: your three paints along the top and down the side, and in each box the mix of the two. Under your favourite mix, write its recipe in parts so that you can make it again.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "shadow",
+   "n": 3,
+   "title": "Light and shadow",
+   "question": "How do I make a flat circle on paper look like a round ball?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Put an egg, a lemon or a ball on a sheet of white paper near a window. Half close your eyes so the details blur. You will find one small very bright spot, a slow change from light to dark across the surface, a darkest band on the side away from the window, and then, at the very edge of the dark side, a slightly lighter rim. On the paper lies a shadow, sharp near the egg and soft further away. Those five things are what make a flat drawing look solid.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M6 64H114"
+       ],
+       [
+        "soft",
+        "M62 64Q88 58 108 64Q88 70 62 64Z"
+       ],
+       [
+        "paper",
+        "M28 42A22 22 0 1 0 72 42A22 22 0 1 0 28 42Z"
+       ],
+       [
+        "fill",
+        "M50 20A22 22 0 0 1 50 64A8 22 0 0 0 50 20Z"
+       ],
+       [
+        "dark",
+        "M50 20A22 22 0 0 1 50 64A16 22 0 0 0 50 20Z"
+       ],
+       [
+        "cut",
+        "M10 12L28 26M25 25.5L28 26L26.8 23.2"
+       ]
+      ],
+      "text": [
+       [
+        14,
+        8,
+        "light"
+       ],
+       [
+        40,
+        36,
+        "bright spot"
+       ],
+       [
+        94,
+        34,
+        "darkest band"
+       ],
+       [
+        92,
+        76,
+        "shadow on the paper"
+       ]
+      ],
+      "caption": "A ball lit from the upper left. There is a bright spot on the lit side, a dark band on the far side, and a shadow lying on the paper to the right."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Five greys and a moving shadow",
+     "need": "An egg, a lemon or a ball, white paper, a pencil, a ruler, a short pencil stub or a crayon that can stand upright (press it into a bit of dough), and a torch or a phone torch.",
+     "steps": [
+      {
+       "t": "First make a grey scale. Draw five boxes in a row. Leave the first white. Shade the last as dark as your pencil can go. Fill the three between so that each is one even step darker than the one before."
+      },
+      {
+       "t": "Draw the outline of your egg or ball. Find its brightest spot and leave it white. Find the darkest band and shade it like your box 5. Fill the rest with boxes 2, 3 and 4, wherever they match what you see."
+      },
+      {
+       "t": "Look for the lighter rim at the edge of the dark side. Lift a little pencil off there with a rubber. Add the shadow on the paper."
+      },
+      {
+       "t": "Now stand the pencil stub upright on the paper in a dim room. Hold the torch high above and a little to one side. Measure the shadow's length. Bring the torch down low, near the table, and measure again.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "thin",
+          "M6 66H114"
+         ],
+         [
+          "dark",
+          "M30 40H34V66H30Z"
+         ],
+         [
+          "soft",
+          "M34 66H92V63H34Z"
+         ],
+         [
+          "cut",
+          "M8 30L28 40M25 40.1L28 40L26.3 37.5"
+         ],
+         [
+          "red",
+          "M34 70H92"
+         ]
+        ],
+        "text": [
+         [
+          14,
+          24,
+          "low torch"
+         ],
+         [
+          63,
+          77,
+          "long shadow"
+         ]
+        ],
+        "caption": "A short pencil standing upright. A torch held low on the left throws a long shadow to the right."
+       }
+      }
+     ],
+     "record": [
+      {
+       "k": "shadowHigh",
+       "label": "Shadow length with the torch high",
+       "unit": "cm"
+      },
+      {
+       "k": "shadowLow",
+       "label": "Shadow length with the torch low",
+       "unit": "cm"
+      },
+      {
+       "k": "stub",
+       "label": "Height of the pencil stub",
+       "unit": "cm"
+      }
+     ],
+     "safety": "Never shine the torch into anyone's eyes."
+    },
+    {
+     "type": "predict",
+     "q": "You bring the torch lower and lower, towards the table top. What happens to the shadow of the pencil stub?",
+     "options": [
+      "It gets shorter",
+      "It stays the same",
+      "It gets longer and longer"
+     ],
+     "answer": 2,
+     "why": "Light travels in straight lines. A line from a low torch that just clears the top of the stub runs a long way before it reaches the table, so the shadow is long. That is why your shadow is tallest early in the morning and late in the evening, when the Sun is low. If you guessed shorter, check it with the torch: the result often surprises people."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How high the light is above the table, as an angle",
+      "min": 10,
+      "max": 90,
+      "start": 45,
+      "unit": "degrees",
+      "show": [
+       {
+        "at": [
+         10,
+         19
+        ],
+        "say": "A very low light, like the Sun just after it rises. A pencil stub 10 cm tall throws a shadow about 56.7 cm long at 10 degrees and 37.3 cm at 15."
+       },
+       {
+        "at": [
+         20,
+         34
+        ],
+        "say": "A low light. At 20 degrees the shadow is about 27.5 cm, and at 30 degrees about 17.3 cm."
+       },
+       {
+        "at": [
+         35,
+         44
+        ],
+        "say": "Getting higher. At 40 degrees the shadow is about 11.9 cm, a little longer than the stub."
+       },
+       {
+        "at": [
+         45,
+         45
+        ],
+        "say": "Exactly 45 degrees. The shadow is 10 cm: the same length as the stub is tall. This is the one angle where that happens."
+       },
+       {
+        "at": [
+         46,
+         69
+        ],
+        "say": "A high light. At 60 degrees the shadow is only about 5.8 cm."
+       },
+       {
+        "at": [
+         70,
+         89
+        ],
+        "say": "Nearly overhead. At 75 degrees the shadow is about 2.7 cm."
+       },
+       {
+        "at": [
+         90,
+         90
+        ],
+        "say": "Straight overhead. The shadow is hidden under the stub. In much of South India the Sun does this at noon on two days of each year."
+       }
+      ]
+     },
+     "do": "Slide the angle down from 90 to 10 and read the shadow's length at each stage. Then find the angle at which your own torch gave the shadow you measured.",
+     "see": "The shadow grows slowly at first and then very fast as the light gets low. Painters use this: long shadows tell the viewer it is early morning or evening, without a single word.",
+     "wish": "A ball on a table with a lamp the child can drag anywhere around and above it. The bright spot, the dark band, the lighter rim and the shadow on the table all move and change shape as the lamp moves. A second slider makes the lamp bigger, and the shadow's edge goes from sharp to soft."
+    },
+    {
+     "type": "know",
+     "title": "Why the dark side is not black, and why shadows have soft edges",
+     "text": "Light travels in straight lines. Where a thing blocks the light, a shadow falls behind it.\n\nA surface that faces the light squarely catches the most light. A surface that is turned away catches less, because the same beam is spread over more of it. A ball turns away smoothly, so the light fades smoothly across it. The bright spot is where the ball bounces the lamp or window straight to your eye, like a mirror.\n\nThe dark side is not black, because light also bounces off the table, the walls and the paper, and some of that bounced light reaches the ball from below and behind. That makes the lighter rim you rubbed out. Painters call it reflected light.\n\nA shadow's edge is sharp when the light comes from one small point, and soft when the light comes from something wide, such as a window or a cloudy sky. From the soft edge, a tiny creature would see part of the window but not all of it. Near the egg the edge is sharp. Further away it spreads.\n\nNow you know the five things by their painters' names: highlight, halftone, core shadow, reflected light and cast shadow.",
+     "unit": "sci.light.shadows"
+    },
+    {
+     "type": "math",
+     "title": "Measuring a tree with a shadow",
+     "text": "At the same moment, in the same sunlight, every upright thing has a shadow that is the same number of times its height. So a stick you can measure tells you about a tree you cannot.",
+     "worked": [
+      {
+       "t": "Kavya's stick is 1 metre tall. Its shadow is 2 metres long. The shadow is this many times the height:",
+       "eq": "2 ÷ 1 = 2"
+      },
+      {
+       "t": "At the same moment, the coconut palm's shadow is 24 metres long. The palm's shadow is also 2 times her height.",
+       "eq": "24 ÷ 2 = 12"
+      },
+      {
+       "t": "So the palm is about 12 metres tall, and nobody had to climb her."
+      },
+      {
+       "t": "When a shadow is exactly as long as the thing is tall, the Sun is 45 degrees above the ground.",
+       "eq": "shadow = height"
+      }
+     ],
+     "ask": [
+      {
+       "q": "With your torch held low, the shadow was {shadowLow} cm and the stub was {stub} cm. How many times the stub's height was the shadow?",
+       "a": "Divide the shadow's length by the stub's height. If the answer is more than 1, your torch was lower than 45 degrees.",
+       "hint": "Shadow ÷ height."
+      },
+      {
+       "q": "A 1 metre stick has a shadow half a metre long. A temple flagpole beside it has a shadow 7 metres long. How tall is the flagpole?",
+       "a": "14 metres. Each shadow is half the height, so the height is twice the shadow: 7 × 2 = 14.",
+       "hint": "Is the shadow longer or shorter than the stick?"
+      },
+      {
+       "q": "At what time of day would this method work worst, and why?",
+       "a": "Near noon, when shadows are very short. A small mistake in measuring a short shadow becomes a big mistake in the answer.",
+       "hint": "Think of the slider near 90 degrees."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Ibn al-Haytham (also written Alhazen)",
+     "when": "about 965 to about 1040",
+     "where": "Born in Basra, in today's Iraq; worked in Cairo, Egypt",
+     "text": "For more than a thousand years, many of the best-known scholars taught that we see because rays go out from the eye and touch things. Ibn al-Haytham did not accept this just because famous people had said it. He tested. He let light into a dark room through a small hole and watched what happened on the far wall. He showed that light travels in straight lines, and that we see because light comes from a lamp or the Sun, bounces off things and enters the eye. He wrote it up in a seven-part Book of Optics, and he insisted that a claim must be checked by experiment, even a claim made by a great name.",
+     "credit": "His book was translated into Latin about two hundred years later, and European writers on light and on drawing built on it for centuries. In many school books his name is missing from the story."
+    },
+    {
+     "type": "history",
+     "title": "Pictures made of shadow",
+     "text": "Long before cinema, people in South India were telling stories with shadows. In Andhra Pradesh the art is called Tholu Bommalata, in Karnataka Togalu Gombeyaata, and in Kerala Tholpavakoothu. The puppets are cut from leather that has been scraped thin enough for light to pass through, then coloured, and held between a row of oil lamps and a white cloth. The audience sits on the other side and sees coloured shadows. In Kerala the plays tell the Ramayana of the Tamil poet Kambar, and are performed at night at temples of the goddess Bhadrakali.\n\nShadow theatre is also old in Odisha, where it is called Ravanachhaya, and in Indonesia, China and Turkey. Nobody is sure where it began. The puppeteers learned by doing what you did today: move the puppet nearer the lamp and its shadow grows large and soft; press it against the cloth and the shadow is small and sharp.\n\nFor a long time only men of certain families performed Tholpavakoothu. In recent years women of those families have begun to perform and to lead troupes as well.",
+     "when": "Hundreds of years old; exact beginnings unknown"
+    },
+    {
+     "type": "notebook",
+     "prompt": "Stick your five-box grey scale and your shaded egg or ball into your book. Label the highlight, the core shadow, the reflected light and the cast shadow. Write your two shadow lengths, and one sentence on what changed them.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "pigment",
+   "n": 4,
+   "title": "Where colours come from",
+   "question": "What is paint made of, and where did painters get their colours before there were shops?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at a cloth that once had a turmeric stain and was scrubbed with soap. Many families know what happens: the yellow stain turns red when the soap touches it. Turmeric is a paint that has been sitting in the kitchen all along. So are beetroot, tea, and the red soil in a flowerpot. Today you make real paints from them, and you find out why one of them changes colour.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M14 40A16 16 0 1 0 46 40A16 16 0 1 0 14 40Z"
+       ],
+       [
+        "paper",
+        "M74 40A16 16 0 1 0 106 40A16 16 0 1 0 74 40Z"
+       ],
+       [
+        "fill",
+        "M23 36A3 3 0 1 0 29 36A3 3 0 1 0 23 36Z"
+       ],
+       [
+        "fill",
+        "M32 44A3 3 0 1 0 38 44A3 3 0 1 0 32 44Z"
+       ],
+       [
+        "fill",
+        "M25.5 47A2.5 2.5 0 1 0 30.5 47A2.5 2.5 0 1 0 25.5 47Z"
+       ],
+       [
+        "fill",
+        "M33.5 34A2.5 2.5 0 1 0 38.5 34A2.5 2.5 0 1 0 33.5 34Z"
+       ],
+       [
+        "soft",
+        "M77 40A13 13 0 1 0 103 40A13 13 0 1 0 77 40Z"
+       ],
+       [
+        "fill",
+        "M83 36A3 3 0 1 0 89 36A3 3 0 1 0 83 36Z"
+       ],
+       [
+        "fill",
+        "M92 44A3 3 0 1 0 98 44A3 3 0 1 0 92 44Z"
+       ],
+       [
+        "fill",
+        "M85.5 47A2.5 2.5 0 1 0 90.5 47A2.5 2.5 0 1 0 85.5 47Z"
+       ],
+       [
+        "fill",
+        "M93.5 34A2.5 2.5 0 1 0 98.5 34A2.5 2.5 0 1 0 93.5 34Z"
+       ],
+       [
+        "cut",
+        "M50 40L70 40M67.4 41.4L70 40L67.4 38.6"
+       ]
+      ],
+      "text": [
+       [
+        30,
+        14,
+        "colour grains"
+       ],
+       [
+        90,
+        14,
+        "grains in glue"
+       ],
+       [
+        60,
+        34,
+        "add glue"
+       ],
+       [
+        60,
+        72,
+        "colour + glue = paint"
+       ]
+      ],
+      "caption": "On the left, loose grains of colour. On the right, the same grains held in a drop of glue. Colour plus glue makes paint."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Kitchen paints, and the yellow that turns red",
+     "need": "Turmeric powder, a small piece of beetroot, a spoon of soil from a pot or garden (or a little brick dust), a spoon of wheat flour or rice flour, water, cooking soda (baking soda), half a lemon, white paper, cotton buds or an old brush, small bowls, old clothes.",
+     "steps": [
+      {
+       "t": "Make the glue first. Stir one spoon of flour into four spoons of water until smooth. A grown-up can warm it for a minute so it thickens, but cold paste also works."
+      },
+      {
+       "t": "Turmeric paint: mix half a teaspoon of turmeric with a teaspoon of water and a few drops of your glue. Paint three yellow patches and one long yellow strip on the paper."
+      },
+      {
+       "t": "Beetroot paint: ask a grown-up to grate a little beetroot. Squeeze the gratings through an old cloth to get the juice, add a few drops of glue, and paint a strip."
+      },
+      {
+       "t": "Earth paint: crush the soil to a fine powder with the back of a spoon and pick out any small animals, roots and stones (put the animals back outside). Mix the powder with water and glue, and paint a strip."
+      },
+      {
+       "t": "When the three yellow patches are dry, dab the first with lemon juice and the second with a little cooking soda stirred into water. Leave the third alone, to compare. Watch for one minute.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "fill",
+          "M14 26H38V50H14Z"
+         ],
+         [
+          "red",
+          "M48 26H72V50H48Z"
+         ],
+         [
+          "fill",
+          "M82 26H106V50H82Z"
+         ]
+        ],
+        "text": [
+         [
+          26,
+          20,
+          "lemon"
+         ],
+         [
+          60,
+          20,
+          "soda"
+         ],
+         [
+          94,
+          20,
+          "nothing"
+         ],
+         [
+          60,
+          62,
+          "one patch changes"
+         ]
+        ],
+        "caption": "Three square patches of turmeric paint. The first has lemon juice on it and stays yellow. The second has soda water on it and has turned red. The third has nothing on it and stays yellow."
+       }
+      },
+      {
+       "t": "Now dab lemon juice onto the patch that changed. What happens?"
+      },
+      {
+       "t": "Keep the paper with your three strips safe and out of the sun. You need it for session 5."
+      }
+     ],
+     "record": [
+      {
+       "k": "sodaColour",
+       "label": "Colour of turmeric with soda",
+       "unit": ""
+      },
+      {
+       "k": "lemonBack",
+       "label": "What lemon did to the changed patch",
+       "unit": ""
+      },
+      {
+       "k": "bestPaint",
+       "label": "The kitchen paint that covered best",
+       "unit": ""
+      }
+     ],
+     "safety": "Turmeric and beetroot stain cloth and tables: wear old clothes and cover the table with newspaper. A grown-up does the grating and any warming. Do not taste the soda mix. Wash your hands after handling soil."
+    },
+    {
+     "type": "predict",
+     "q": "Powdered colour mixed with plain water makes a poor paint. When it dries, the colour rubs off like dust. What is missing?",
+     "options": [
+      "More colour",
+      "Something sticky that holds the colour grains to the paper",
+      "Salt"
+     ],
+     "answer": 1,
+     "why": "Paint is two things: colour, and a glue to hold it on. Painters call the glue a binder. Your flour paste is a binder. Others are the gum of the babul tree, tamarind-seed paste, egg yolk, animal glue and oils that dry hard. More colour without a binder would still rub off."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How acid or alkaline the liquid is (the pH number)",
+      "min": 1,
+      "max": 14,
+      "start": 7,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         1,
+         3
+        ],
+        "say": "Strongly acid. Lemon juice is about 2. Turmeric stays yellow."
+       },
+       {
+        "at": [
+         4,
+         6
+        ],
+        "say": "Weakly acid, like curd, tea or tamarind water. Turmeric stays yellow."
+       },
+       {
+        "at": [
+         7,
+         7
+        ],
+        "say": "Neutral, like pure water. Turmeric is yellow."
+       },
+       {
+        "at": [
+         8,
+         9
+        ],
+        "say": "Weakly alkaline, like cooking soda in water or soapy water. Turmeric begins to turn orange and then red-brown."
+       },
+       {
+        "at": [
+         10,
+         14
+        ],
+        "say": "Strongly alkaline, like washing soda. Turmeric is deep red. These liquids hurt skin and eyes, so grown-ups handle them."
+       }
+      ]
+     },
+     "do": "Slide from 1 up to 14 and find the number where the colour starts to change. Then slide back down again.",
+     "see": "The change goes both ways. Add alkali and the yellow turns red; add acid and the red turns yellow again, which is what your lemon did. Nothing was lost: the colour molecule only changed its shape. These numbers are a guide, and the change happens over a small range near 8, not at one sharp point."
+    },
+    {
+     "type": "know",
+     "title": "Colour plus glue",
+     "text": "A pigment is a coloured powder: fine grains that do not dissolve in water. A dye is a colour that does dissolve and soaks into cloth or paper. Your earth paint is a pigment. Your beetroot juice is a dye.\n\nFor most of history, people had four places to get colour.\n\nFrom the earth: red, yellow and brown soils are coloured by iron joined with oxygen, the same stuff as rust. Painters call them ochres. The red laterite soil of Kerala and the Konkan coast, and the geru used on floors and walls across India, are earth colours.\n\nFrom rocks: some stones are ground to powder. Blue lapis lazuli and green malachite are two.\n\nFrom fire: soot from a lamp gives the deepest black. It is carbon. Kajal is lamp black too.\n\nFrom living beings: indigo, turmeric and madder root from plants; a deep red called lac from tiny lac insects, who live on the branches of trees such as kusum and palash and cover themselves in a red resin.\n\nA few colours are not pigment at all. The blue-green of a peacock's tail comes from the way very fine layers in his feathers bounce light. The only pigment in those feathers is dark brown.\n\nToday most colours are made in factories, from oil, coal tar and minerals. They are cheaper, and many last longer. Some old colours were also dangerous: several bright reds, yellows and whites of the past held mercury, arsenic or lead.",
+     "unit": "sci.materials.natural-and-made"
+    },
+    {
+     "type": "know",
+     "title": "Why turmeric turned red",
+     "text": "The yellow in turmeric is a substance called curcumin. A curcumin molecule soaks up blue and violet light and sends back the rest, which you see as yellow.\n\nLiquids such as lemon juice are acids. Liquids such as soda water and soapy water are the opposite of acids, and are called alkalis, or bases. An alkali pulls a tiny part off the curcumin molecule. The molecule that is left soaks up different light, and now sends back red.\n\nAn acid gives that tiny part back, and the yellow returns. A colour that tells you whether a liquid is acid or alkaline is called an indicator. Turmeric is one. Red cabbage water and hibiscus petals are others, and they change through several colours.",
+     "unit": "sci.chemistry.acids-and-bases"
+    },
+    {
+     "type": "people",
+     "who": "Trailokyanath Mukharji",
+     "when": "1847 to 1919; his report was written in 1883",
+     "where": "Calcutta (Kolkata), and Mirzapur village near Monghyr (Munger) in Bihar",
+     "text": "For several hundred years painters in India, and later in Europe, used a glowing yellow called Indian yellow, or piuri. It arrived in Europe as dirty yellow balls with a strong smell, and nobody there knew what it was. In 1883 the botanist Joseph Hooker, in England, asked for someone in India to find out. Trailokyanath Mukharji, who worked on India's crafts and trade for the government, went to Mirzapur and reported what he saw: a community of milk sellers fed their cows on mango leaves and water, collected the cows' bright yellow urine, heated it, strained it and pressed the yellow part into balls. He wrote that the cows were poorly fed and unwell. The paint stopped being sold in the early 1900s.",
+     "credit": "For a long time his report was doubted, partly because it stood alone. In 2002 the writer Victoria Finlay went to Mirzapur and found nobody who remembered the trade. But Mukharji had also sent samples to England. When scientists tested his own sample, in work published in 2018 and 2019, they found substances that are made in an animal's body and passed out in urine. His account fits the evidence."
+    },
+    {
+     "type": "history",
+     "title": "Indigo: the blue that is named after India",
+     "text": "The deep blue of jeans first came from a small bush with pink flowers, the indigo plant. Her leaves are green, and there is no blue to be seen in them. Dyers in India worked out, thousands of years ago, how to get it out: soak the leaves in water, then beat the liquid so that air mixes in. Blue specks form and sink to the bottom. Dried, they make cakes of indigo.\n\nIndigo will not dissolve in water, so dyers had to learn a second trick: a vat kept away from air, in which the blue turns into a yellow-green form that does dissolve. Cloth comes out of the vat yellow-green and turns blue in front of your eyes as the air reaches it.\n\nThe ancient Greeks bought this dye and called it indikon, 'the Indian thing'. That word became 'indigo'.\n\nThe blue has a painful history too. Under British rule, planters in Bengal and Bihar forced farmers to grow indigo instead of food, at prices the planters set. In 1859 and 1860 the farmers of Bengal refused, and Dinabandhu Mitra wrote the play Nil Darpan about what they had suffered. In 1917 a farmer named Raj Kumar Shukla persuaded Mohandas Gandhi to come to Champaran in Bihar, and the campaign there ended the forced growing.\n\nBy 1880 the German chemist Adolf von Baeyer had made indigo in a laboratory, and from 1897 factories sold it cheaply. Nearly all blue jeans are now dyed with factory indigo. A few dyers, among them families in Tamil Nadu and Andhra Pradesh, still grow and ferment the plant.",
+     "when": "Several thousand years ago to today"
+    },
+    {
+     "type": "history",
+     "title": "Lapis: the blue from one valley",
+     "text": "For thousands of years the best deep blue came from one place: the mines of Sar-e-Sang, high in the mountains of Badakhshan in Afghanistan. The stone is lapis lazuli. Beads of it have been found in the cities of the Indus civilisation, about 4,500 years old, and in the tombs of Egypt.\n\nGround to powder, lapis gives a blue paint. The painters of Ajanta, whom you meet in session 10, used it, and it is thought to be the one colour they had to bring from far away. In Europe the paint was called ultramarine, which means 'from beyond the sea', and at times it cost as much as gold. Painters saved it for the most important part of a picture.\n\nIn 1828 Jean-Baptiste Guimet in France and Christian Gmelin in Germany each found a way to make the same blue in a furnace from clay, soda and sulphur. After that, anyone could afford it. The blue in a child's paint box today is very often this factory-made ultramarine.",
+     "when": "About 4,500 years ago to 1828"
+    },
+    {
+     "type": "notebook",
+     "prompt": "Paint a colour map for your book with your own kitchen paints: a patch of each, with its name, where it came from (plant, earth, rock, fire or factory) and what you used as glue. Add your turmeric patches and write what the soda and the lemon did.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "fade",
+   "n": 5,
+   "title": "Why colours fade",
+   "question": "Why does a bright picture left in the sun go pale, and why have some paintings lasted for thousands of years?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look for an old poster, calendar or sign in a shop window, or a curtain that has hung in the sun for years. The reds and yellows have often gone, and what is left looks bluish and pale. Now look at the side of the curtain that faced the room, or the bit of poster that was under a strip of tape. That part is still bright. Light did this. Today you set a trap to catch light at work on your own kitchen paints from session 4.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M24 10H96V70H24Z"
+       ],
+       [
+        "fill",
+        "M24 10H60V70H24Z"
+       ],
+       [
+        "thin",
+        "M60 10V70"
+       ],
+       [
+        "red",
+        "M33 34A9 9 0 1 0 51 34A9 9 0 1 0 33 34Z"
+       ],
+       [
+        "soft",
+        "M69 34A9 9 0 1 0 87 34A9 9 0 1 0 69 34Z"
+       ]
+      ],
+      "text": [
+       [
+        42,
+        78,
+        "was covered"
+       ],
+       [
+        80,
+        78,
+        "was in the sun"
+       ]
+      ],
+      "caption": "A poster in two halves. The left half was covered and is still bright. The right half was in the sun and has gone pale."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The window test (set up today, read it over seven days)",
+     "need": "Your strips of turmeric, beetroot and earth paint from session 4, a sheet of paper, a pencil, a sketch pen, a crayon, a piece of thick card or a book cover, sticky tape, and a window that gets sun.",
+     "steps": [
+      {
+       "t": "On one sheet, paint or draw seven stripes from left to right, each as long as the page is wide: turmeric paint, beetroot paint, earth paint, a sketch pen, a crayon, a pencil, and any other colour you choose. Write the names down the side."
+      },
+      {
+       "t": "Tape the card over the left half of the sheet, so that half of every stripe is in the dark.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M20 8H100V72H20Z"
+         ],
+         [
+          "dark",
+          "M20 8H60V72H20Z"
+         ],
+         [
+          "fill",
+          "M60 16H96V21H60Z"
+         ],
+         [
+          "red",
+          "M60 26H96V31H60Z"
+         ],
+         [
+          "soft",
+          "M60 36H96V41H60Z"
+         ],
+         [
+          "thin",
+          "M60 48H96M60 58H96"
+         ]
+        ],
+        "text": [
+         [
+          40,
+          42,
+          "card"
+         ],
+         [
+          78,
+          78,
+          "left open to the sun"
+         ]
+        ],
+        "caption": "A sheet with stripes of colour running across it. A dark card covers the left half. The right half of every stripe is open to the light."
+       }
+      },
+      {
+       "t": "Tape the sheet inside a sunny window with the stripes facing the Sun."
+      },
+      {
+       "t": "Once a day for seven days, lift the card for a moment and compare the two halves of each stripe. Write the day on which you first see a difference."
+      },
+      {
+       "t": "On day seven, take the card off for good. Put the stripes in order, from the one that faded most to the one that did not change."
+      }
+     ],
+     "record": [
+      {
+       "k": "fadeFirst",
+       "label": "The stripe that faded first",
+       "unit": ""
+      },
+      {
+       "k": "fadeDay",
+       "label": "The day you first saw it",
+       "unit": "day"
+      },
+      {
+       "k": "fadeNever",
+       "label": "A stripe that did not change",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Which of these three stripes do you expect to fade first in the window?",
+     "options": [
+      "The earth paint",
+      "The pencil line",
+      "The turmeric paint"
+     ],
+     "answer": 2,
+     "why": "In most sunny windows turmeric goes first, sometimes within two or three days. Earth and pencil will probably look the same after seven days, and would after seven hundred years. Your window may give a different order, and if it does, your result is the real one: write it down as it happened."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M64 14H112V66H64Z"
+       ],
+       [
+        "fill",
+        "M74 40A6 6 0 1 0 86 40A6 6 0 1 0 74 40Z"
+       ],
+       [
+        "fill",
+        "M88 40A6 6 0 1 0 100 40A6 6 0 1 0 88 40Z"
+       ],
+       [
+        "thin",
+        "M86 40H88"
+       ],
+       [
+        "red",
+        "M7 40A3 3 0 1 0 13 40A3 3 0 1 0 7 40Z"
+       ]
+      ],
+      "moves": [
+       {
+        "item": 4,
+        "path": "M10 40L72 40",
+        "dur": 2,
+        "loop": true
+       }
+      ],
+      "pulses": [
+       {
+        "item": 1,
+        "dur": 2
+       },
+       {
+        "item": 2,
+        "dur": 2
+       }
+      ],
+      "caption": "A small packet of light flies in from the left and strikes a colour molecule inside a layer of paint. The molecule shakes each time it is struck."
+     },
+     "do": "Press play and count how many packets of light strike the molecule in ten seconds. In real sunlight, far more than you could ever count arrive every second.",
+     "see": "Most of the time the molecule soaks up the light, shakes, and passes the energy on as a tiny bit of warmth. That is ordinary colour. But once in a great many hits, a packet with enough energy breaks the molecule or changes it for good, and that molecule stops being coloured. Fading is those rare hits adding up, day after day."
+    },
+    {
+     "type": "know",
+     "title": "What light does to a colour",
+     "text": "Light carries energy. In session 2 you learned that a paint is coloured because it soaks up part of the light. Soaking up light means taking in its energy.\n\nUsually the molecule passes the energy on as warmth and is unharmed. But violet light, and the ultraviolet light just beyond it that we cannot see, carry the most energy in each packet. Now and then a packet breaks a colour molecule, often with the help of the oxygen in the air. The broken molecule no longer soaks up the same light. One molecule makes no difference you could see. After many days in the sun, most of them have been changed, and the stripe is pale.\n\nThe colours from plants, such as turmeric's curcumin and the red of beetroot, are large and delicate molecules. They break easily.\n\nEarth colours are different. Red and yellow earth are iron already joined with oxygen. There is nothing left for light and air to do to them. The carbon in pencil and soot is just as steady. That is why the oldest paintings on Earth, which you meet in session 10, are in red earth and black charcoal, and why they have lasted tens of thousands of years, helped by the darkness of the caves.",
+     "unit": "sci.light.invisible-light"
+    },
+    {
+     "type": "know",
+     "title": "How museums slow the fading down",
+     "text": "No museum can stop fading. It can only slow it. Rooms for the most delicate things (watercolours, old cloth, miniature paintings, manuscripts) are kept dim, the glass filters out ultraviolet light, and a delicate painting is shown for a few months and then rested in a dark drawer for years.\n\nSometimes the change is found too late. When Vincent van Gogh painted his bedroom in 1888, he wrote to his brother that the walls were violet. In the painting today they are blue. Scientists who studied the paint found that the red part of his violet mix had faded, leaving only the blue. Walter Russell and William de Wiveleslie Abney tested this kind of thing carefully in England in 1888, by leaving strips of paint in sunlight and comparing them with strips kept in the dark, much as you have done."
+    },
+    {
+     "type": "math",
+     "title": "Counting light",
+     "text": "Brightness is measured in lux. A dose of light is brightness multiplied by time, in lux-hours: a dim light for a long time can add up to the same dose as a bright light for a short time. A museum room for delicate paintings is kept at about 50 lux. A sunny windowsill can be 50,000 lux or more.",
+     "worked": [
+      {
+       "t": "A museum painting is lit at 50 lux for 8 hours a day.",
+       "eq": "50 × 8 = 400 lux-hours a day"
+      },
+      {
+       "t": "The museum is open 300 days a year.",
+       "eq": "400 × 300 = 120,000 lux-hours a year"
+      },
+      {
+       "t": "Your test sheet gets about 50,000 lux for 8 hours.",
+       "eq": "50,000 × 8 = 400,000 lux-hours in one day"
+      },
+      {
+       "t": "How many museum years is one day in your window?",
+       "eq": "400,000 ÷ 120,000 = a little over 3"
+      }
+     ],
+     "ask": [
+      {
+       "q": "How many lux-hours does your sheet get in seven sunny days?",
+       "a": "400,000 × 7 = 2,800,000 lux-hours.",
+       "hint": "Seven lots of one day."
+      },
+      {
+       "q": "About how many museum years is that?",
+       "a": "About 23 years. 2,800,000 ÷ 120,000 is a little over 23.",
+       "hint": "Divide by one museum year, 120,000."
+      },
+      {
+       "q": "Your first stripe faded on day {fadeDay}. About how many museum years was that?",
+       "a": "Multiply the number of days by 3 for a rough answer. Day 3 would be about 10 museum years.",
+       "hint": "One window day is a little over 3 museum years."
+      },
+      {
+       "q": "A museum halves the light to 25 lux. What happens to the yearly dose?",
+       "a": "It halves too: 60,000 lux-hours. Half the light for the same time is half the dose.",
+       "hint": "25 is half of 50."
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "title": "The colours that stayed: the cloth painters of the Coromandel coast",
+     "text": "Three hundred years ago the most wanted cloth in the world was painted and printed cotton from India's east coast, from the country around Machilipatnam down to the Tamil ports. Europeans called it chintz. Its reds, blues and blacks did not wash out, and they faded far more slowly than any dyed cloth made in Europe.\n\nThe secret was chemistry that the dyers had worked out over many generations, with no laboratories and no written formulas. They soaked the cloth in the juice of the myrobalan fruit and in buffalo milk. They painted on alum, a mineral salt, wherever they wanted red; in the dye bath the red of the chay or madder root gripped the cloth only where the alum was. They made black from iron left to sour in a sweet liquid. A substance like alum that locks a dye to cloth is called a mordant.\n\nEuropean cloth makers could not work it out. In 1742 a French priest living in Pondicherry, Gaston-Laurent Coeurdoux, watched the cloth painters at work, questioned them, and sent a long letter home describing every step, so that French factories could copy them. The names of the dyers he learned from were not written down.\n\nYou will meet this craft again in session 11. It is called Kalamkari.",
+     "when": "About 1600 to 1750"
+    },
+    {
+     "type": "open",
+     "q": "When an old painting has faded or flaked, should anyone repaint it?",
+     "views": [
+      {
+       "who": "Most museum conservators today, following ideas set out by Cesare Brandi in Italy in 1963",
+       "view": "Clean it, steady it, and stop there. Any new paint must be easy to tell from the old and easy to remove, because the old paint is the evidence and can never be made again."
+      },
+      {
+       "who": "Many temple and village communities in India",
+       "view": "A painting is alive only while it is being painted. In many places wall paintings are freshly made for each festival or wedding, or repainted when they wear out. Keeping the skill and the meaning alive matters more than keeping the old paint."
+      },
+      {
+       "who": "Scientists who rebuild lost colours on a computer",
+       "view": "Leave the painting alone, and show beside it a picture of how it probably looked when new. But 'probably' is a guess built on tests, and the guess may change."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "After seven days, cut your test sheet in two along the edge of the card and stick both halves in your book, side by side. Write the order of fading. Then write which of your paints you would use for a picture meant to last a hundred years, and why.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "grid",
+   "n": 6,
+   "title": "Bigger, but the same shape",
+   "question": "How do I copy a small picture onto a big sheet without it going wrong?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Find a small printed picture: the label on a matchbox, a stamp, a figure on a biscuit packet. Somewhere there may be the very same picture as tall as a house, on a hoarding or the side of a lorry. Every part has grown by the same amount, so the picture has kept its shape. If you have ever seen a film stretched to fill the wrong kind of screen, with every face too wide, you have seen what happens when the parts do not grow by the same amount. This session is mainly maths, and it is the maths behind every enlarged drawing.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M8 30H32V54H8Z"
+       ],
+       [
+        "thin",
+        "M16 30V54M24 30V54M8 38H32M8 46H32"
+       ],
+       [
+        "fill",
+        "M12 50Q14 34 28 34Q26 50 12 50Z"
+       ],
+       [
+        "paper",
+        "M48 8H112V72H48Z"
+       ],
+       [
+        "thin",
+        "M69.3 8V72M90.7 8V72M48 29.3H112M48 50.7H112"
+       ],
+       [
+        "fill",
+        "M58.7 61.3Q64 18.7 101.3 18.7Q96 61.3 58.7 61.3Z"
+       ],
+       [
+        "cut",
+        "M34 42L46 42M43.4 43.4L46 42L43.4 40.6"
+       ]
+      ],
+      "text": [
+       [
+        20,
+        24,
+        "small"
+       ],
+       [
+        80,
+        78,
+        "big: same shape"
+       ]
+      ],
+      "caption": "A small square with a leaf drawn in it and a grid of nine boxes over it. Beside it is a much bigger square with the same grid and the same leaf, enlarged."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Enlarge a picture square by square",
+     "need": "A small picture about 4 cm by 4 cm (cut from an old newspaper or packet by a grown-up, or your own small drawing), a ruler, a sharp pencil, a rubber, and a sheet of plain paper.",
+     "steps": [
+      {
+       "t": "On the small picture, rule lines 1 cm apart, down and across, so that it is covered by a grid of 16 squares. Write A, B, C, D along the top and 1, 2, 3, 4 down the side."
+      },
+      {
+       "t": "On the plain sheet, lightly rule a grid of 16 squares with lines 3 cm apart. Label it the same way."
+      },
+      {
+       "t": "Copy one square at a time. Look only at square A1. Where does each line enter the square, and where does it leave? Half-way along the top? A quarter of the way up the side? Draw just that in the big A1. Then go on to B1.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M10 20H40V50H10Z"
+         ],
+         [
+          "thin",
+          "M10 40Q24 22 40 34"
+         ],
+         [
+          "paper",
+          "M62 8H116V62H62Z"
+         ],
+         [
+          "thin",
+          "M62 44Q87.2 11.6 116 33.2"
+         ],
+         [
+          "red",
+          "M8.5 40A1.5 1.5 0 1 0 11.5 40A1.5 1.5 0 1 0 8.5 40Z"
+         ],
+         [
+          "red",
+          "M60.5 44A1.5 1.5 0 1 0 63.5 44A1.5 1.5 0 1 0 60.5 44Z"
+         ],
+         [
+          "red",
+          "M38.5 34A1.5 1.5 0 1 0 41.5 34A1.5 1.5 0 1 0 38.5 34Z"
+         ],
+         [
+          "red",
+          "M114.5 33.2A1.5 1.5 0 1 0 117.5 33.2A1.5 1.5 0 1 0 114.5 33.2Z"
+         ]
+        ],
+        "text": [
+         [
+          25,
+          58,
+          "small A1"
+         ],
+         [
+          88,
+          72,
+          "big A1"
+         ]
+        ],
+        "caption": "One small square with a curved line crossing it, and one big square with the same curve. Red dots mark where the line enters and leaves each square, at the same places along the edges."
+       }
+      },
+      {
+       "t": "When all 16 squares are done, rub out the grid lines gently."
+      },
+      {
+       "t": "Choose one part of the picture (the height of a figure, say). Measure it in the small picture and in your big one."
+      }
+     ],
+     "record": [
+      {
+       "k": "smallLen",
+       "label": "The length you chose, in the small picture",
+       "unit": "cm"
+      },
+      {
+       "k": "bigLen",
+       "label": "The same length in your big picture",
+       "unit": "cm"
+      }
+     ],
+     "safety": "A grown-up does any cutting out."
+    },
+    {
+     "type": "predict",
+     "q": "Every line in your big picture is 3 times as long as in the small one. How many of the small pictures would it take to cover the big one?",
+     "options": [
+      "3",
+      "6",
+      "9"
+     ],
+     "answer": 2,
+     "why": "Nine. The big picture is 3 times as wide and also 3 times as tall, so 3 rows of 3 small pictures fit on it. Many people say 3, and it is a very natural guess. Lay your small picture on the big one and count how many times it fits."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How many times as long every line becomes (the scale)",
+      "min": 1,
+      "max": 10,
+      "start": 3,
+      "unit": "times",
+      "show": [
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "A copy the same size. A 4 cm by 4 cm picture stays 4 cm by 4 cm and covers 16 square centimetres."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "Twice as long and twice as tall: 8 cm by 8 cm. It covers 64 square centimetres, which is 4 times as much paper."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "Your enlargement: 12 cm by 12 cm. It covers 144 square centimetres, 9 times as much paper, and needs about 9 times as much paint."
+       },
+       {
+        "at": [
+         4,
+         5
+        ],
+        "say": "At 4, the picture is 16 cm by 16 cm and covers 16 times the paper. At 5, it is 20 cm by 20 cm and covers 25 times the paper."
+       },
+       {
+        "at": [
+         6,
+         9
+        ],
+        "say": "Poster size. At 6 it covers 36 times the paper, at 8 it covers 64 times, and at 9 it covers 81 times."
+       },
+       {
+        "at": [
+         10,
+         10
+        ],
+        "say": "Ten times as long: 40 cm by 40 cm. It covers 100 times the paper. A wall painter who makes a sketch 10 times bigger needs 100 times the paint."
+       }
+      ]
+     },
+     "do": "Before you read the words at each number, work out the new size of a 4 cm by 4 cm picture, and how many times as much paper it covers.",
+     "see": "The lengths grow by the scale. The area grows by the scale multiplied by itself. This catches out grown-ups all the time: a pizza twice as wide is four times as much pizza."
+    },
+    {
+     "type": "know",
+     "title": "What 'the same shape' means",
+     "text": "Two pictures have the same shape when every length in one is the same number of times the matching length in the other. That number is called the scale. Angles do not change at all: a square corner stays a square corner.\n\nIf you stretch a picture more one way than the other, lengths across and lengths up-and-down grow by different numbers, and the shape is lost. A circle becomes an egg.\n\nThe grid is a way of cutting one hard job into many easy ones. Copying a whole face is hard. Copying one small curve that enters a square half-way along one edge and leaves a third of the way along another is easy.\n\nThe labels A1, B3 and so on are an address for every square. Maps use the same idea, and so do a chess board and the rows and columns of a spreadsheet. With two labels, one across and one down, you can name any place on a flat surface.",
+     "unit": "math.position.position-words"
+    },
+    {
+     "type": "math",
+     "title": "Scale, length and area",
+     "text": "To find the scale, divide a length in the big picture by the matching length in the small one. To enlarge, multiply every length by the scale. To shrink, divide.",
+     "worked": [
+      {
+       "t": "A figure is 2 cm tall in the small picture and 6 cm tall in the big one.",
+       "eq": "6 ÷ 2 = 3, so the scale is 3"
+      },
+      {
+       "t": "The small picture is 4 cm by 4 cm. Its area:",
+       "eq": "4 × 4 = 16 square cm"
+      },
+      {
+       "t": "The big picture is 12 cm by 12 cm. Its area:",
+       "eq": "12 × 12 = 144 square cm"
+      },
+      {
+       "t": "How many times the area?",
+       "eq": "144 ÷ 16 = 9, which is 3 × 3"
+      },
+      {
+       "t": "Meenakshi's sketch for a wall is 20 cm by 30 cm. The wall is 200 cm by 300 cm.",
+       "eq": "200 ÷ 20 = 10, and 300 ÷ 30 = 10. The scale is 10 both ways, so it fits."
+      },
+      {
+       "t": "Her sketch has 5 cm grid squares. On the wall each square must be:",
+       "eq": "5 × 10 = 50 cm"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You measured {smallLen} cm in the small picture and {bigLen} cm in the big one. What scale did you really draw at?",
+       "a": "Divide the big length by the small one. If you get close to 3, your grid did its work. A little over or under is normal for a hand drawing.",
+       "hint": "Big ÷ small."
+      },
+      {
+       "q": "A sketch is 10 cm by 15 cm. A wall is 100 cm by 200 cm. Will the sketch fill the wall exactly, with nothing stretched?",
+       "a": "No. Across, the scale is 10. Up and down it is 200 ÷ 15, a little over 13. The numbers differ, so either part of the wall stays empty or the picture is stretched.",
+       "hint": "Work out the scale each way and compare."
+      },
+      {
+       "q": "You shrink a 12 cm by 12 cm drawing to half the scale. What fraction of the paper does it now cover?",
+       "a": "A quarter. It is 6 cm by 6 cm, which is 36 square cm, and 36 is a quarter of 144.",
+       "hint": "Half as wide and half as tall."
+      }
+     ],
+     "unit": "math.length.comparing-length"
+    },
+    {
+     "type": "history",
+     "title": "Grids, tracings and the banner painters of Chennai",
+     "text": "Painters have used grids for a very long time. In ancient Egypt, some unfinished tomb walls still show the red grid lines that the painters snapped onto the plaster with a string dipped in red earth. For much of Egypt's history a standing figure was drawn 18 squares tall, from the soles of the feet to the hairline, so that every figure in the land had the same proportions.\n\nIn the painting workshops of India's courts (session 11), a good drawing was kept and reused. It was traced onto thin, see-through skin or paper, the lines were pricked with a pin, and black powder was dabbed through the holes onto a fresh sheet.\n\nAnd for most of the last century, the giant film banners of Chennai, Madurai, Hyderabad and Mumbai were painted by hand. The banner artists ruled a grid over a small photograph of a film star and a grid of large squares over a cloth many metres high, and painted square by square, working from ladders. A face might be taller than the painter. When printed plastic banners arrived around the year 2000, most of this work disappeared within a few years. Very few of those painters were ever named on their work. One who went on to other things was M. F. Husain, who painted film hoardings in Mumbai as a young man.",
+     "when": "About 4,000 years ago to about 2000"
+    },
+    {
+     "type": "open",
+     "q": "Is it cheating to use a grid, a tracing or a lens?",
+     "views": [
+      {
+       "who": "David Hockney, painter, with the physicist Charles Falco, in 2001",
+       "view": "Many of the most admired European painters from about 1430 onwards probably used mirrors and lenses to throw an image onto their canvas, and drew over it. It was a tool, like a brush, and the skill lay in what they did with it."
+      },
+      {
+       "who": "David Stork and other scientists who tested the idea",
+       "view": "The evidence for lenses in those early paintings is weak. The painters could have reached that accuracy by eye and by measuring, and there are few written records of such tools from that time."
+      },
+      {
+       "who": "Many art teachers",
+       "view": "A grid trains the eye to see where lines really go instead of where you assume they go. Use it to learn, then try the same drawing without it and see what your eye has kept."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Stick the small picture and your enlargement side by side in your book. Write the scale you drew at and how many times the area grew. Then write one place where your copy went wrong and which square it was in.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "proportion",
+   "n": 7,
+   "title": "Fractions in a face",
+   "question": "Where do the eyes really go on a face, and is there a magic number that makes things beautiful?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Draw a face quickly, from memory, before you read on. Now look at where you put the eyes. Most people, grown-ups included, put them high up, near the top of the head. Look in a mirror and check. Your eyes are about half-way between the very top of your head and the bottom of your chin. Your hair hides how much head there is above them. Drawing well is mostly measuring well, and today's session is maths again: fractions and comparisons, with your own body as the thing measured.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M40 10Q20 10 20 40Q20 72 40 74Q60 72 60 40Q60 10 40 10Z"
+       ],
+       [
+        "dark",
+        "M30 22A2 2 0 1 0 34 22A2 2 0 1 0 30 22Z"
+       ],
+       [
+        "dark",
+        "M46 22A2 2 0 1 0 50 22A2 2 0 1 0 46 22Z"
+       ],
+       [
+        "paper",
+        "M92 10Q72 10 72 40Q72 72 92 74Q112 72 112 40Q112 10 92 10Z"
+       ],
+       [
+        "dark",
+        "M82 42A2 2 0 1 0 86 42A2 2 0 1 0 82 42Z"
+       ],
+       [
+        "dark",
+        "M98 42A2 2 0 1 0 102 42A2 2 0 1 0 98 42Z"
+       ],
+       [
+        "red",
+        "M68 42H116"
+       ]
+      ],
+      "text": [
+       [
+        40,
+        6,
+        "from memory"
+       ],
+       [
+        92,
+        6,
+        "measured"
+       ],
+       [
+        94,
+        36,
+        "half-way"
+       ]
+      ],
+      "caption": "Two heads. On the first, drawn from memory, the eyes are near the top. On the second, a red line marks half-way down the head, and the eyes sit on that line."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Measure a face and a body",
+     "need": "A mirror, a long strip of paper (a strip torn from a newspaper will do), a pencil, a hard-backed book, a ruler or measuring tape, a ball of string or wool, and a helper.",
+     "steps": [
+      {
+       "t": "Stand with your back to a wall. Your helper rests the book flat on top of your head and marks the wall under it, then marks the level of your chin. The distance between the two marks is your head length. Cut or tear the paper strip to that length.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "thin",
+          "M100 6V76"
+         ],
+         [
+          "paper",
+          "M70 20Q56 20 56 40Q56 60 70 62Q84 60 84 40Q84 20 70 20Z"
+         ],
+         [
+          "dark",
+          "M52 16H100V19H52Z"
+         ],
+         [
+          "red",
+          "M96 19.5H104M96 62H104"
+         ]
+        ],
+        "text": [
+         [
+          62,
+          10,
+          "book"
+         ],
+         [
+          112,
+          42,
+          "head"
+         ],
+         [
+          100,
+          80,
+          "wall"
+         ]
+        ],
+        "caption": "A head seen from the side of a wall. A book lies flat on top of the head and touches the wall. Two red marks on the wall show the top of the head and the chin."
+       }
+      },
+      {
+       "t": "Fold the strip exactly in half. Hold it beside your face in the mirror, top at the top of your head. What is at the fold?"
+      },
+      {
+       "t": "Fold it in half again, into quarters. What sits near each fold?"
+      },
+      {
+       "t": "Now your whole body. Your helper measures your height against the wall. How many of your head strips fit into your height? Step the strip up the wall and count."
+      },
+      {
+       "t": "Stretch your arms out wide. Your helper measures from fingertip to fingertip with the string, then holds the string against your height. Which is longer?"
+      }
+     ],
+     "record": [
+      {
+       "k": "headLen",
+       "label": "Your head length",
+       "unit": "cm"
+      },
+      {
+       "k": "eyeDown",
+       "label": "From the top of your head down to your eyes",
+       "unit": "cm"
+      },
+      {
+       "k": "height",
+       "label": "Your height",
+       "unit": "cm"
+      },
+      {
+       "k": "span",
+       "label": "Your arm span",
+       "unit": "cm"
+      },
+      {
+       "k": "heads",
+       "label": "How many head lengths tall you are",
+       "unit": "heads"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "A newborn baby is about 4 head lengths long. A grown-up is about 7 to 7 and a half heads tall. So what happens as a person grows?",
+     "options": [
+      "The head shrinks",
+      "The head grows, but the body and legs grow much more",
+      "Everything grows by the same amount"
+     ],
+     "answer": 1,
+     "why": "Nothing shrinks. A head does grow, but a baby's head is already large, because the brain inside does much of its growing early. The legs do the most growing later. That is why you cannot draw a child by drawing a small grown-up: the proportions are different. Children between about six and ten are often around 6 heads tall. What did you get?"
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "The long side of a rectangle whose short side is 10 cm",
+      "min": 10,
+      "max": 20,
+      "start": 15,
+      "unit": "cm",
+      "show": [
+       {
+        "at": [
+         10,
+         10
+        ],
+        "say": "A square. Long side and short side are equal: 1 to 1."
+       },
+       {
+        "at": [
+         11,
+         13
+        ],
+        "say": "A little longer than a square. At about 13.3 cm it is the shape of an old television picture: 4 to 3."
+       },
+       {
+        "at": [
+         14,
+         14
+        ],
+        "say": "About 14.1 cm gives the shape of the paper in a printer. Cut this shape in half across the middle and each half is exactly the same shape again."
+       },
+       {
+        "at": [
+         15,
+         15
+        ],
+        "say": "3 to 2: the shape of many photographs and postcards."
+       },
+       {
+        "at": [
+         16,
+         16
+        ],
+        "say": "About 16.2 cm gives the 'golden rectangle'. Cut a square off one end and the piece left over is the same shape as the whole. Its long side is about 1.618 times its short side."
+       },
+       {
+        "at": [
+         17,
+         18
+        ],
+        "say": "About 17.8 cm gives 16 to 9: the shape of most phone, laptop and television screens today."
+       },
+       {
+        "at": [
+         19,
+         20
+        ],
+        "say": "Long and thin. At 20 cm it is two squares side by side: 2 to 1."
+       }
+      ]
+     },
+     "do": "Draw four or five of these rectangles on paper, each with a short side of 10 cm. Without saying which is which, ask everyone at home to point to the one they like best. Keep a tally.",
+     "see": "You have just repeated a famous experiment from 1876, described below. Did your family choose the golden rectangle? Whatever they chose is a real result. Count it honestly."
+    },
+    {
+     "type": "know",
+     "title": "Proportion: comparing one part with another",
+     "text": "A proportion is a comparison between two lengths. 'The eyes are half-way down the head' is a proportion. So is 'she is 6 heads tall'. It stays true whether you draw the person as big as a door or as small as a stamp, and that is why artists think in proportions and not in centimetres.\n\nSome rough guides for a face seen from the front: the eyes are about half-way down. The bottom of the nose is about half-way between the eyes and the chin. There is room for about one more eye between the two eyes. The tops of the ears are near the level of the eyebrows.\n\nThese are averages, and no real face is average. A portrait looks like one person and nobody else because of the small ways that person differs from the guide. So measure the person in front of you.\n\nIndian painters and sculptors had their own system, written down in old texts such as the Chitrasutra. The unit was the tala: the length of the face, which is also about the length of the open hand. A figure was planned as so many talas tall, and different kinds of figures were given different numbers. The Egyptian grid in session 6 did the same job with squares.",
+     "unit": "math.fractions.halves-and-quarters"
+    },
+    {
+     "type": "math",
+     "title": "Head fractions, and the number 1.618",
+     "text": "First your own numbers, then the number that people have called golden.",
+     "worked": [
+      {
+       "t": "Anjali's head is 20 cm long and her eyes are 10 cm down from the top.",
+       "eq": "10 ÷ 20 = 1/2"
+      },
+      {
+       "t": "She is 120 cm tall.",
+       "eq": "120 ÷ 20 = 6 heads"
+      },
+      {
+       "t": "She draws herself 18 cm tall. How long should the head be?",
+       "eq": "18 ÷ 6 = 3 cm"
+      },
+      {
+       "t": "And how far down the head should the eyes go?",
+       "eq": "half of 3 cm = 1.5 cm"
+      },
+      {
+       "t": "A golden rectangle is 16.18 cm by 10 cm. Cut off a 10 cm square. What is left?",
+       "eq": "16.18 − 10 = 6.18, so 10 cm by 6.18 cm"
+      },
+      {
+       "t": "Is the leftover piece the same shape as the whole?",
+       "eq": "16.18 ÷ 10 = 1.618, and 10 ÷ 6.18 = 1.618. Yes."
+      },
+      {
+       "t": "Now a list in which each number is the two before it added together: 1, 2, 3, 5, 8, 13, 21. Divide each by the one before.",
+       "eq": "8 ÷ 5 = 1.6, 13 ÷ 8 = 1.625, 21 ÷ 13 = 1.615…"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your head is {headLen} cm and your eyes are {eyeDown} cm down. Is that close to half?",
+       "a": "Double the eye distance. If the answer is within a centimetre or two of your head length, your eyes are about half-way.",
+       "hint": "Half of the head length should be close to the eye distance."
+      },
+      {
+       "q": "Your height is {height} cm and your arm span is {span} cm. What is the difference?",
+       "a": "Take the smaller from the larger. For many people the two are within a few centimetres, but not for everyone.",
+       "hint": "Subtract."
+      },
+      {
+       "q": "What are the next two numbers after 21 in the list 1, 2, 3, 5, 8, 13, 21?",
+       "a": "34 and 55. 13 + 21 = 34, and 21 + 34 = 55.",
+       "hint": "Add the last two."
+      },
+      {
+       "q": "Divide 55 by 34 on a calculator. What is it close to?",
+       "a": "About 1.618. The further along the list you go, the closer the answer gets to the golden number, without ever landing on it exactly.",
+       "hint": "Bigger ÷ smaller."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Virahanka, Gopala and Hemachandra",
+     "when": "Virahanka wrote about 700; Gopala about 1135; Hemachandra about 1150",
+     "where": "India; Hemachandra lived in Gujarat",
+     "text": "The list 1, 2, 3, 5, 8, 13 was found by people studying poetry. Indian verse is built from short syllables, which last one beat, and long syllables, which last two. Scholars asked: in how many ways can a line of a given number of beats be filled? A line of 1 beat can be filled in 1 way, 2 beats in 2 ways, 3 beats in 3 ways, 4 beats in 5 ways, 5 beats in 8 ways. Virahanka gave the rule: add the two answers before. Try it by clapping. For 4 beats, the five ways are short-short-short-short, long-short-short, short-long-short, short-short-long and long-long.",
+     "credit": "The list is known all over the world as the Fibonacci numbers, after Leonardo of Pisa, called Fibonacci, who wrote about it in 1202 in a puzzle about rabbits. Virahanka's rule is about five hundred years older. Some mathematicians now call them the Virahanka-Fibonacci numbers."
+    },
+    {
+     "type": "open",
+     "q": "Is the golden number the secret of beauty?",
+     "views": [
+      {
+       "who": "Adolf Zeising, a German writer, in 1854",
+       "view": "Yes. The golden proportion is a law that runs through the human body, plants, and all beautiful art and buildings."
+      },
+      {
+       "who": "Gustav Fechner, who tested it in 1876",
+       "view": "He showed people ten rectangles and asked which they liked best. The ones near the golden shape were chosen most often. Later researchers who repeated the test have had mixed results: some groups prefer other shapes, and the way the question is asked changes the answer."
+      },
+      {
+       "who": "George Markowsky, mathematician, in a 1992 paper",
+       "view": "Most of the famous claims fall apart when someone measures carefully. The Great Pyramid, the Parthenon in Athens, Leonardo's paintings and the human body do not match 1.618 any better than they match other nearby numbers. If you are allowed to choose where to measure from, you can find any number you like."
+      },
+      {
+       "who": "Le Corbusier, the architect who planned Chandigarh",
+       "view": "He chose to use it. In the 1940s he built a measuring system on the golden number and the height of a person, and used it in his buildings, including those at Chandigarh. So some things do have golden proportions, because an artist put them there on purpose."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw a self-portrait in your book using your own measurements: head first, then a faint line half-way down for the eyes. Beside it, write your numbers: head length, how many heads tall you are, and whether your arm span matches your height.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "symmetry",
+   "n": 8,
+   "title": "Folds, turns and tiles",
+   "question": "Why do some shapes cover a floor with no gaps, while others never can?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at the floor tiles in your home, the grille on a window, a kolam or rangoli at a doorway, the weave of a mat. All of them are one small shape or mark, repeated by a rule: flip it, turn it, or slide it along. You met matching sides in a face in session 7. Today's maths is about the rules of repeating, and about which shapes can cover a surface completely.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M10 10H70V70H10Z"
+       ],
+       [
+        "thin",
+        "M40 10V70M10 40H70M10 10L70 70M70 10L10 70"
+       ],
+       [
+        "dark",
+        "M23.5 25A1.5 1.5 0 1 0 26.5 25A1.5 1.5 0 1 0 23.5 25Z"
+       ],
+       [
+        "dark",
+        "M38.5 25A1.5 1.5 0 1 0 41.5 25A1.5 1.5 0 1 0 38.5 25Z"
+       ],
+       [
+        "dark",
+        "M53.5 25A1.5 1.5 0 1 0 56.5 25A1.5 1.5 0 1 0 53.5 25Z"
+       ],
+       [
+        "dark",
+        "M23.5 40A1.5 1.5 0 1 0 26.5 40A1.5 1.5 0 1 0 23.5 40Z"
+       ],
+       [
+        "dark",
+        "M38.5 40A1.5 1.5 0 1 0 41.5 40A1.5 1.5 0 1 0 38.5 40Z"
+       ],
+       [
+        "dark",
+        "M53.5 40A1.5 1.5 0 1 0 56.5 40A1.5 1.5 0 1 0 53.5 40Z"
+       ],
+       [
+        "dark",
+        "M23.5 55A1.5 1.5 0 1 0 26.5 55A1.5 1.5 0 1 0 23.5 55Z"
+       ],
+       [
+        "dark",
+        "M38.5 55A1.5 1.5 0 1 0 41.5 55A1.5 1.5 0 1 0 38.5 55Z"
+       ],
+       [
+        "dark",
+        "M53.5 55A1.5 1.5 0 1 0 56.5 55A1.5 1.5 0 1 0 53.5 55Z"
+       ],
+       [
+        "red",
+        "M40 17Q48 25 40 32.5Q32 25 40 17ZM40 47.5Q48 55 40 63Q32 55 40 47.5ZM17 40Q25 32 32.5 40Q25 48 17 40ZM47.5 40Q55 32 63 40Q55 48 47.5 40Z"
+       ]
+      ],
+      "text": [
+       [
+        94,
+        30,
+        "4 fold lines"
+       ],
+       [
+        94,
+        44,
+        "fits 4 times"
+       ],
+       [
+        94,
+        52,
+        "in one turn"
+       ]
+      ],
+      "caption": "A square kolam drawn around a grid of nine dots, with four loops. Four thin lines show where it could be folded so that the halves match. Turned a quarter of the way round, it looks the same."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A blot, a turn and a tile",
+     "need": "Paper, washable paint, a pencil, a square of thin card about 6 cm across (from an old cereal box), sticky tape, and round-tipped school scissors used with a grown-up.",
+     "steps": [
+      {
+       "t": "The blot. Fold a sheet of paper in half and open it. Dab wet paint on one side only, near the fold. Fold it shut, press, and open. The fold is a mirror line: every mark has a partner the same distance from the fold on the other side."
+      },
+      {
+       "t": "The fold test. Take a square of paper. In how many different ways can you fold it so that the two halves match exactly? Try a rectangle, and a leaf."
+      },
+      {
+       "t": "The turn test. Trace round your card square. Put a dot in one corner of the card. Turn the card slowly on top of the tracing. How many times does it fit the tracing before the dot comes back to where it began?"
+      },
+      {
+       "t": "The tile. With the grown-up, cut a wavy bite out of the left side of the card square, from top corner to bottom corner. Slide the piece straight across, without turning or flipping it, and tape it onto the right side.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M20 20H60V60H20Q30 50 20 40Q10 30 20 20Z"
+         ],
+         [
+          "fill",
+          "M60 20Q70 30 60 40Q50 50 60 60Z"
+         ],
+         [
+          "cut",
+          "M26 40L54 40M51.4 41.4L54 40L51.4 38.6"
+         ],
+         [
+          "paper",
+          "M84 20H110Q118 30 110 40Q102 50 110 60H84Q92 50 84 40Q76 30 84 20Z"
+         ]
+        ],
+        "text": [
+         [
+          40,
+          14,
+          "cut from the left"
+         ],
+         [
+          40,
+          70,
+          "tape on the right"
+         ],
+         [
+          98,
+          70,
+          "the tile"
+         ]
+        ],
+        "caption": "A square of card. A wavy piece is cut from its left side, slid straight across, and taped to its right side. The new shape is the tile."
+       }
+      },
+      {
+       "t": "Trace round your new tile. Slide it along until it locks into the tracing, and trace again. Keep going, in rows. Are there any gaps?"
+      }
+     ],
+     "record": [
+      {
+       "k": "foldsSquare",
+       "label": "Ways to fold a square so the halves match",
+       "unit": "ways"
+      },
+      {
+       "k": "turnsSquare",
+       "label": "Times the square fits its tracing in one full turn",
+       "unit": "times"
+      },
+      {
+       "k": "tileGaps",
+       "label": "Did your tile leave gaps? (yes or no)",
+       "unit": ""
+      }
+     ],
+     "safety": "The grown-up holds the card while it is cut. Round-tipped scissors only."
+    },
+    {
+     "type": "predict",
+     "q": "Each of these shapes has all sides equal and all corners equal. Which one can never cover a floor by itself without gaps?",
+     "options": [
+      "Triangles",
+      "Squares",
+      "Five-sided pentagons",
+      "Six-sided hexagons"
+     ],
+     "answer": 2,
+     "why": "Pentagons. Three of them round a point leave a thin gap, and four overlap. The slider shows the numbers. Triangles, squares and hexagons all work, and they are the only three regular shapes that do. Honeybees build with one of them."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Number of sides of a regular shape",
+      "min": 3,
+      "max": 8,
+      "start": 4,
+      "unit": "sides",
+      "show": [
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "Triangle. Each corner is 60 degrees. Six corners meet at a point: 6 × 60 = 360, a full turn. It covers the floor."
+       },
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "Square. Each corner is 90 degrees. Four meet at a point: 4 × 90 = 360. It covers the floor."
+       },
+       {
+        "at": [
+         5,
+         5
+        ],
+        "say": "Pentagon. Each corner is 108 degrees. Three make 324, which leaves a gap of 36 degrees. Four make 432, which is too much. It cannot cover the floor."
+       },
+       {
+        "at": [
+         6,
+         6
+        ],
+        "say": "Hexagon. Each corner is 120 degrees. Three meet at a point: 3 × 120 = 360. It covers the floor, and the bees' honeycomb is built this way."
+       },
+       {
+        "at": [
+         7,
+         7
+        ],
+        "say": "Seven sides. Each corner is about 128.6 degrees. Two leave a big gap, and three are too much. It cannot cover the floor."
+       },
+       {
+        "at": [
+         8,
+         8
+        ],
+        "say": "Octagon. Each corner is 135 degrees. Three are too much: 405. But two octagons and one square make 135 + 135 + 90 = 360, so octagons and squares together do cover a floor. Look for that pattern on real tiles."
+       }
+      ]
+     },
+     "do": "For each shape, work out how many corners would have to meet at one point to make exactly 360 degrees. Then read the words.",
+     "see": "Around any point on a flat floor there is one full turn, 360 degrees, to be filled, with nothing left over. Only corners that divide 360 exactly can do it. That one fact rules out every regular shape except three."
+    },
+    {
+     "type": "know",
+     "title": "Three ways to repeat, and exactly seventeen patterns",
+     "text": "A pattern has symmetry when you can move it in some way and it looks unchanged.\n\nFlip it across a line, as your blot did: mirror symmetry. A butterfly's wings and your face have roughly one mirror line. A square has four.\n\nTurn it about a point, as your card did: turn symmetry. A square fits itself 4 times in a full turn, a starfish about 5 times, a ceiling fan with three blades 3 times.\n\nSlide it along, as your tile did: slide symmetry. Footprints in wet sand slide and flip at once.\n\nHere is a fact that surprised the people who found it. If you make a pattern that repeats across a flat surface for ever, in two directions, there are exactly 17 different ways it can combine flips, turns and slides. No more. The Russian scientist Evgraf Fedorov proved it in 1891 while studying crystals. Weavers, tile makers and kolam artists in many lands had already used most or all of them, long before anyone counted.\n\nA kolam is made each morning from rice flour, on a grid of dots, in Tamil Nadu and across South India (it is called muggu in Telugu and rangoli in Kannada). Many kolams keep both mirror and turn symmetry. In one kind, a single line loops around every dot and returns to its start without being lifted.",
+     "unit": "sci.patterns-symmetry.symmetry-in-nature"
+    },
+    {
+     "type": "math",
+     "title": "The corner of a regular shape",
+     "text": "A full turn is 360 degrees. The corners of any triangle add up to 180 degrees. Any shape with straight sides can be cut into triangles from one corner, and that gives the size of its corners.",
+     "worked": [
+      {
+       "t": "A square can be cut into 2 triangles.",
+       "eq": "2 × 180 = 360 degrees for all four corners"
+      },
+      {
+       "t": "Its corners are all equal.",
+       "eq": "360 ÷ 4 = 90 degrees each"
+      },
+      {
+       "t": "A pentagon can be cut into 3 triangles.",
+       "eq": "3 × 180 = 540 degrees for all five corners"
+      },
+      {
+       "t": "Each corner:",
+       "eq": "540 ÷ 5 = 108 degrees"
+      },
+      {
+       "t": "Do pentagon corners fill a full turn?",
+       "eq": "360 ÷ 108 = 3 and a bit. No."
+      },
+      {
+       "t": "A hexagon can be cut into 4 triangles.",
+       "eq": "4 × 180 = 720, and 720 ÷ 6 = 120 degrees each"
+      },
+      {
+       "t": "Do hexagon corners fill a full turn?",
+       "eq": "360 ÷ 120 = 3 exactly. Yes."
+      }
+     ],
+     "ask": [
+      {
+       "q": "You found that a square fits its tracing {turnsSquare} times in one turn. How many degrees is each of those turns?",
+       "a": "90 degrees, if you counted 4. A full turn of 360 shared into 4 equal turns.",
+       "hint": "360 ÷ the number of times."
+      },
+      {
+       "q": "A 12-sided regular shape can be cut into 10 triangles. How big is each corner?",
+       "a": "150 degrees. 10 × 180 = 1,800, and 1,800 ÷ 12 = 150.",
+       "hint": "Triangles × 180, then share among the corners."
+      },
+      {
+       "q": "Could 12-sided shapes cover a floor by themselves?",
+       "a": "No. Two corners make 300, leaving a gap of 60, and three make 450. But the gap of 60 is exactly a triangle's corner, so 12-sided shapes and triangles can do it together.",
+       "hint": "How many 150s fit in 360?"
+      },
+      {
+       "q": "Your wavy tile was made from a square. Why does it still cover the paper with no gaps?",
+       "a": "Every bit you cut from one side was added to the opposite side, so each tile's bulge fills its neighbour's bite. The area is the same as the square's, and the squares already fitted.",
+       "hint": "What happened to the piece you cut off?"
+      }
+     ],
+     "unit": "math.shapes-2d.recognising-shapes"
+    },
+    {
+     "type": "people",
+     "who": "Marjorie Rice",
+     "when": "1923 to 2017; her discoveries were made from 1975 to 1977",
+     "where": "San Diego, USA",
+     "text": "Regular pentagons cannot cover a floor, but some lopsided pentagons can. By the late 1960s mathematicians knew eight kinds, and one of them announced that the list was complete. In 1975 Marjorie Rice, a mother who had studied no mathematics after school, read about the problem in a magazine column her son subscribed to. She began drawing pentagons on the kitchen counter, covering the papers when anyone came in. She invented her own way of writing down the angles. Over two years she found four kinds of pentagon tile that no mathematician had known. She sent them to the columnist, Martin Gardner, who passed them to the mathematician Doris Schattschneider. Schattschneider checked them, found them correct, and made sure Rice's name went with them.\n\nPeople outside universities keep doing this. In 2022 David Smith, a retired print worker in England who liked playing with shapes, found a 13-sided tile, soon nicknamed 'the hat', that covers a floor for ever but can never make a pattern that repeats. Mathematicians had searched for such a shape for decades.",
+     "credit": "Marjorie Rice had no training, no title and no one to tell her it could not be done. The list of pentagon tiles was finally shown to be complete, at fifteen kinds, in 2017. Four of the fifteen are hers."
+    },
+    {
+     "type": "people",
+     "who": "Rani Siromoney, Kamala Krithivasan and Gift Siromoney, and the women who draw kolam",
+     "when": "The early 1970s",
+     "where": "Madras Christian College, Tambaram, Chennai",
+     "text": "The computer scientist Rani Siromoney and her colleagues asked a new question about kolam: can the rules be written so exactly that a machine could follow them? They watched how the women who draw kolam build a large design from a few small moves, repeated. Then they wrote those moves as a kind of grammar, the way a language has rules for building sentences from words. Their 'kolam grammars' became part of the study of how computers can describe and draw pictures, and are still used and extended by researchers.",
+     "credit": "The patterns and the rules behind them were worked out over centuries by women drawing at their doorsteps before dawn, teaching daughters, granddaughters and neighbours. None of their names is attached to any design."
+    },
+    {
+     "type": "open",
+     "q": "Does any one building or tradition use all 17 patterns?",
+     "views": [
+      {
+       "who": "Edith Müller, in her 1944 study of the Alhambra palace in Spain",
+       "view": "She examined the palace's tiled walls and plaster and found many of the 17 kinds, but not all."
+      },
+      {
+       "who": "Rafael Pérez-Gómez and others, from 1987",
+       "view": "All 17 are there, if you look in every room and count carefully."
+      },
+      {
+       "who": "Branko Grünbaum, mathematician, in 2006",
+       "view": "It depends on how you count. If you ignore the colours and the over-and-under weaving of the bands, you get one answer; if you include them, another. He could be sure of 13."
+      },
+      {
+       "who": "People who study patterns across cultures, such as Dorothy Washburn and Donald Crowe",
+       "view": "The better question is which patterns a community prefers. Different peoples choose different symmetries, and keep to them for generations."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Cover a whole page of your book with your tile, traced again and again. Colour it so that no two tiles that touch along a side share a colour. How few colours can you manage with? Stick your blot on the facing page and mark its mirror line.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "perspective",
+   "n": 9,
+   "title": "Why far things look small",
+   "question": "Why does a road get narrower in the distance, when I know its sides never meet?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Stand at one end of a long corridor, a lane or a railway platform and look along it. The two edges of the floor seem to run towards each other. The far door looks no bigger than your thumbnail, though you know you could walk through it. Hold your thumb up at arm's length and you can hide a whole bus behind it. Your eyes are reporting correctly, and what they report follows an exact rule. Today you measure the rule.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M4 34H116"
+       ],
+       [
+        "paper",
+        "M20 78L60 34L100 78Z"
+       ],
+       [
+        "thin",
+        "M60 78L60 34"
+       ],
+       [
+        "dark",
+        "M28 70V44M36 61V41M43 54V39M48 48V37.5"
+       ],
+       [
+        "red",
+        "M58.2 34A1.8 1.8 0 1 0 61.8 34A1.8 1.8 0 1 0 58.2 34Z"
+       ]
+      ],
+      "text": [
+       [
+        104,
+        30,
+        "eye level"
+       ],
+       [
+        56,
+        24,
+        "meeting point"
+       ],
+       [
+        18,
+        40,
+        "poles"
+       ]
+      ],
+      "caption": "A straight road seen from standing on it. Its two edges run together and meet at a point on the eye-level line. A row of poles beside it gets shorter and closer together towards that point."
+     }
+    },
+    {
+     "type": "try",
+     "title": "How tall does she look?",
+     "need": "A ruler, a helper, a long clear space such as a corridor or a lane without traffic, and for the last step a window, a washable sketch pen and a damp cloth (ask first).",
+     "steps": [
+      {
+       "t": "Your helper stands 2 big steps away from you. Hold the ruler upright at the full stretch of your arm, close one eye, and measure how tall your helper looks, from feet to top of head, in centimetres on the ruler."
+      },
+      {
+       "t": "Your helper walks to 4 big steps away, and then 8. Measure each time, with your arm just as straight.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "thin",
+          "M6 70H114"
+         ],
+         [
+          "dark",
+          "M9 40A3 3 0 1 0 15 40A3 3 0 1 0 9 40Z"
+         ],
+         [
+          "red",
+          "M34 30V52"
+         ],
+         [
+          "paper",
+          "M96 22H104V70H96Z"
+         ],
+         [
+          "thin",
+          "M12 40L100 22M12 40L100 70"
+         ]
+        ],
+        "text": [
+         [
+          12,
+          32,
+          "eye"
+         ],
+         [
+          34,
+          24,
+          "ruler"
+         ],
+         [
+          100,
+          16,
+          "helper"
+         ]
+        ],
+        "caption": "An eye on the left, a ruler held upright a little way in front of it, and a helper standing far to the right. Two straight lines run from the eye to the helper's head and feet, and cross the ruler on the way."
+       }
+      },
+      {
+       "t": "Measure the length of your arm from your eye to the ruler. Your helper can do this with the string from session 7."
+      },
+      {
+       "t": "Last, the window. Stand close to a window with a view of buildings, a road or a wall. Close one eye and keep your head perfectly still. With the washable pen, trace on the glass the edges of what you see through it. Do not move your head until you finish. Then step back and look at what you drew."
+      },
+      {
+       "t": "Wipe the glass clean with the damp cloth."
+      }
+     ],
+     "record": [
+      {
+       "k": "h2",
+       "label": "How tall the helper looked at 2 steps",
+       "unit": "cm"
+      },
+      {
+       "k": "h4",
+       "label": "At 4 steps",
+       "unit": "cm"
+      },
+      {
+       "k": "h8",
+       "label": "At 8 steps",
+       "unit": "cm"
+      },
+      {
+       "k": "arm",
+       "label": "From your eye to the ruler",
+       "unit": "cm"
+      }
+     ],
+     "safety": "Choose a place with no traffic. Use only a washable pen on the glass, and only a window you can reach while standing on the floor."
+    },
+    {
+     "type": "predict",
+     "q": "Your helper walked from 4 steps away to 8 steps away: twice as far. How tall did she look on your ruler?",
+     "options": [
+      "The same",
+      "Half as tall",
+      "A quarter as tall"
+     ],
+     "answer": 1,
+     "why": "Half as tall. Twice as far, half the size. Three times as far, a third of the size. Check your own numbers: {h4} at 4 steps and {h8} at 8 steps. If they are not exactly double and half, that is your arm moving a little, which is normal."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How far away a girl 120 cm tall is standing",
+      "min": 1,
+      "max": 20,
+      "start": 4,
+      "unit": "metres",
+      "show": [
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "She fills your view. On a ruler held 60 cm from your eye she looks 72 cm tall, taller than the ruler."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "36 cm on the ruler."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "24 cm on the ruler."
+       },
+       {
+        "at": [
+         4,
+         5
+        ],
+        "say": "At 4 metres she looks 18 cm tall: half what she was at 2 metres. At 5 metres, 14.4 cm."
+       },
+       {
+        "at": [
+         6,
+         9
+        ],
+        "say": "At 6 metres, 12 cm. At 8 metres, 9 cm: half what she was at 4."
+       },
+       {
+        "at": [
+         10,
+         15
+        ],
+        "say": "At 10 metres, 7.2 cm. At 12 metres, 6 cm."
+       },
+       {
+        "at": [
+         16,
+         20
+        ],
+        "say": "At 16 metres, 4.5 cm. At 20 metres, 3.6 cm. She is getting smaller more and more slowly."
+       }
+      ]
+     },
+     "do": "Slide from 1 metre to 20. Each time you double the distance, check that the size on the ruler halves.",
+     "see": "Going from 1 metre to 2 makes a huge difference. Going from 19 to 20 makes almost none. That is why the poles along a road look far apart near you and crowded together in the distance, even though they are spaced evenly.",
+     "wish": "A straight road with a row of evenly spaced poles and a horizon line. The child drags the meeting point, and the horizon line with it, left, right, up and down, and drags a slider for how far apart the poles are. The road edges, the poles and their shrinking sizes all redraw to match, so the child sees the view from a low eye level (an ant's), a high one (a bird's) and from the side."
+    },
+    {
+     "type": "know",
+     "title": "A picture is a window",
+     "text": "You see a thing because light travels from it to your eye in straight lines, as Ibn al-Haytham showed (session 3). Light from your helper's head and light from her feet arrive at your eye from slightly different directions. The gap between those two directions is an angle, and that angle is how big she looks. When she walks away, the two lines close up like scissors. The angle shrinks, though she does not.\n\nNow imagine a sheet of glass between you and the world, like your window. Every line of light on its way to your eye passes through the glass at one spot. Mark all those spots and you have a picture. That is what you traced. A drawing made this way is called a perspective drawing.\n\nOn the glass, edges that are side by side in the world and run away from you, such as the two sides of a road, draw closer together, because the far end of the road is as small as the far end of everything else. They head for one point, level with your eye. Painters call it the vanishing point, and the level line through it the horizon or eye-level line. Sit down and the whole line moves down with you.\n\nThis kind of drawing is exact for one eye, kept still, in one place. You have two eyes, and they move all the time. Keep that in mind for the open question below.",
+     "unit": "sci.senses.perception"
+    },
+    {
+     "type": "math",
+     "title": "The rule of the ruler",
+     "text": "The small triangle from your eye to the ruler and the big triangle from your eye to your helper have the same shape (session 6). So the size on the ruler is to your arm's length as the real height is to the real distance.",
+     "worked": [
+      {
+       "t": "Size on the ruler = real height × arm length ÷ distance. A girl 120 cm tall, 4 metres (400 cm) away, ruler 60 cm from the eye:",
+       "eq": "120 × 60 ÷ 400 = 18 cm"
+      },
+      {
+       "t": "The same girl 8 metres away:",
+       "eq": "120 × 60 ÷ 800 = 9 cm"
+      },
+      {
+       "t": "Turn the rule round to find a distance. Distance = real height × arm length ÷ size on the ruler."
+      },
+      {
+       "t": "A man 180 cm tall looks 3 cm on a ruler 60 cm from the eye.",
+       "eq": "180 × 60 ÷ 3 = 3,600 cm = 36 metres away"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your helper looked {h2} cm at 2 steps and {h4} cm at 4 steps. Divide the first by the second. What do you get, and what should it be?",
+       "a": "It should be close to 2, because twice the distance gives half the size.",
+       "hint": "First ÷ second."
+      },
+      {
+       "q": "A coconut palm looks 6 cm tall on a ruler 60 cm from your eye. You pace out the distance: she is 150 metres away. How tall is she?",
+       "a": "15 metres. Height = size on ruler × distance ÷ arm length: 6 × 15,000 ÷ 60 = 1,500 cm.",
+       "hint": "Change 150 metres to centimetres first."
+      },
+      {
+       "q": "In a drawing, a person in front is 12 cm tall. A person of the same real height is standing three times as far away. How tall should you draw the second person?",
+       "a": "4 cm. Three times as far, a third of the size.",
+       "hint": "12 ÷ 3."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Filippo Brunelleschi and Leon Battista Alberti",
+     "when": "Brunelleschi's demonstration was about 1415 to 1420; Alberti's book 1435",
+     "where": "Florence, Italy",
+     "text": "Brunelleschi, a goldsmith and builder, painted a small picture of a church in Florence so exactly that people could compare it with the real building. He made a hole in the middle of the painting. The viewer looked through the hole from the back, at a mirror held in front, and saw the painted church in the mirror sitting exactly where the real one stood. The painting is lost, and we know of it from a life of Brunelleschi written many years later. In 1435 Alberti wrote the method down as steps that any painter could follow, and described a picture as a window. Within a lifetime, painters across Europe were using it.",
+     "credit": "The geometry they used rested on the study of light and sight by Ibn al-Haytham, whose book had been read in Latin for two hundred years by then. And painters in many places had long drawn far things smaller. What was new in Florence was an exact rule for how much smaller."
+    },
+    {
+     "type": "history",
+     "title": "Other ways to show space",
+     "text": "One-eye perspective is one way to put the world on a flat surface. It is not the only way, and painters who did not use it were not making mistakes.\n\nThe painters of Ajanta (session 10) often showed several moments of a story in one scene, and tilted floors and rooftops towards the viewer so that everything on them could be seen. In the court paintings of the Mughals, Rajasthan and the Deccan, a palace may be shown from above, the people inside from the side, and a carpet flat as if seen from the ceiling, all in one picture. Each thing is drawn from the side that shows it most clearly. The most important person is often drawn largest.\n\nChinese landscape painters made long scrolls to be unrolled a little at a time. The view shifts as you go, as if you were walking through the hills. In ancient Egypt a pond was drawn from above with the trees around it lying flat, pointing outwards.\n\nIndian court painters met the European method when Jesuit priests brought printed pictures to the emperor Akbar's court in 1580. They studied it, used it where it suited them, and left it where it did not.",
+     "when": "About 2,000 years ago to about 1600"
+    },
+    {
+     "type": "open",
+     "q": "Is one-eye perspective the true way to draw the world?",
+     "views": [
+      {
+       "who": "Erwin Panofsky, art historian, in 1927",
+       "view": "It is one culture's way of thinking about space, as much an invention as any other. It assumes a single still eye and a flat picture, and neither is how people actually see."
+      },
+      {
+       "who": "Maurice Pirenne, a scientist of vision, in 1970",
+       "view": "It is not only a habit. It follows from the fact that light travels in straight lines. From the right spot, a perspective picture sends the eye nearly the same pattern of light as the real scene would."
+      },
+      {
+       "who": "David Hockney, painter, from the 1980s",
+       "view": "A person looks with two moving eyes, over time. He made large pictures from dozens of photographs taken from slightly different places, joined together, to get closer to what looking feels like."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Before you wipe the window, copy your tracing into your book (or draw the corridor you measured in). Mark the eye-level line and the meeting point in red. Then write your three ruler measurements and what happened each time the distance doubled.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "walls",
+   "n": 10,
+   "title": "The oldest pictures",
+   "question": "Who made the first pictures, and how can anyone know how old they are?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Put your hand flat on a sheet of paper and trace round it. You have just made one of the oldest kinds of picture there is. On cave walls in Indonesia, Spain, France, Argentina, Australia and India there are outlines of hands, made by people who pressed a hand to the rock and coloured the stone around it. This is the first of two sessions on history and people. The earth colours from session 4 and the fading test from session 5 will both help you today.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "red",
+        "M18 2H102V72H18Z"
+       ],
+       [
+        "paper",
+        "M44 70V44L38 30Q36 25 40 25Q42 25 44 30L47 38V18Q47 14 50 14Q53 14 53 18V36L54 12Q54 8 57 8Q60 8 60 12L60 36L62 15Q62 11 65 11Q68 11 68 15L67 38L70 24Q71 20 74 21Q76 22 76 26L72 50V70Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        79,
+        "a hand, with colour all round it"
+       ]
+      ],
+      "caption": "The pale outline of an open hand on a wall. The rock all round the hand is covered in red earth colour, and the hand's shape is left bare."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A hand stencil, the safe way",
+     "need": "Your earth paint from session 4 (soil or brick dust, water and a little flour glue), a small piece of sponge or a wad of cloth, a brown paper bag opened flat or any paper, a ruler, and newspaper to cover the table.",
+     "steps": [
+      {
+       "t": "Lay one hand flat on the paper with the fingers spread. Decide which hand before you read on, and notice which one you chose."
+      },
+      {
+       "t": "With the other hand, dab earth paint all round the hand and between the fingers with the sponge. Dab straight down so the paint does not creep under."
+      },
+      {
+       "t": "Lift your hand straight up. Let the stencil dry."
+      },
+      {
+       "t": "The first makers probably sprayed the paint from the mouth or through a hollow bone or reed. Do not try that: paint does not belong in the mouth. Your sponge gives the same soft edge."
+      },
+      {
+       "t": "On your stencil, measure the length of the first finger (next to the thumb) and of the ring finger."
+      }
+     ],
+     "record": [
+      {
+       "k": "whichHand",
+       "label": "The hand you stencilled (left or right)",
+       "unit": ""
+      },
+      {
+       "k": "indexLen",
+       "label": "Length of the first finger",
+       "unit": "cm"
+      },
+      {
+       "k": "ringLen",
+       "label": "Length of the ring finger",
+       "unit": "cm"
+      }
+     ],
+     "safety": "Paint stays out of mouths. Wash your hands afterwards."
+    },
+    {
+     "type": "predict",
+     "q": "In many painted caves, most of the hand stencils are of left hands. What is the likeliest reason?",
+     "options": [
+      "Left hands were thought to be lucky",
+      "Most of the makers were right-handed, and held the paint with the hand they worked best with",
+      "Right hands do not leave a mark"
+     ],
+     "answer": 1,
+     "why": "If you are right-handed, you probably put your left hand on the paper and dabbed with your right. Most people do. So a wall of left hands suggests that most of the makers were right-handed, as most people are today. Nobody can ask the makers, so the lucky-hand idea cannot be ruled out, but the simple reason fits. Which hand did you stencil?"
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How long ago",
+      "min": 0,
+      "max": 75,
+      "start": 2,
+      "unit": "thousand years",
+      "show": [
+       {
+        "at": [
+         0,
+         1
+        ],
+        "say": "The last thousand years. Almost every painting you have ever seen was made in this sliver of time."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "About 2,200 years ago the first paintings were made at Ajanta in Maharashtra. The most famous ones there are about 1,500 years old."
+       },
+       {
+        "at": [
+         3,
+         9
+        ],
+        "say": "Farming villages and the first cities. The Indus cities are about 4,500 years old. Many of the paintings in the rock shelters of Bhimbetka in Madhya Pradesh come from these thousands of years."
+       },
+       {
+        "at": [
+         10,
+         29
+        ],
+        "say": "The oldest paintings at Bhimbetka are often put at about 10,000 years or more, though the dates are not firm. The bulls and horses of Lascaux in France are about 17,000 to 20,000 years old."
+       },
+       {
+        "at": [
+         30,
+         39
+        ],
+        "say": "The lions, rhinoceroses and horses of Chauvet Cave in France, about 36,000 years old, drawn in charcoal with shading."
+       },
+       {
+        "at": [
+         40,
+         50
+        ],
+        "say": "A life-size painting of a warty pig in the cave of Leang Tedongnge on the island of Sulawesi, Indonesia: at least 45,500 years old."
+       },
+       {
+        "at": [
+         51,
+         60
+        ],
+        "say": "In the cave of Leang Karampuang on Sulawesi, three human-like figures and a wild pig: at least 51,200 years old. It is the oldest known picture that seems to tell a story."
+       },
+       {
+        "at": [
+         61,
+         75
+        ],
+        "say": "A hand stencil on Muna Island, Indonesia, reported in 2026 to be at least 67,800 years old. And in Blombos Cave in South Africa, crossed lines drawn on a stone with a red earth crayon about 73,000 years ago."
+       }
+      ]
+     },
+     "do": "Start at 2 and slide slowly towards 75. At each stage, say how many times older it is than Ajanta's first paintings.",
+     "see": "Picture making is far older than writing, farming or cities. The oldest dates keep moving back as new caves are studied, and in the last few years the oldest known pictures have been found in Asia, not Europe. Each of these numbers is 'at least': the true age may be greater."
+    },
+    {
+     "type": "know",
+     "title": "How a painting on rock is dated",
+     "text": "A painting made with charcoal can be dated from the charcoal, because charcoal was once part of a living tree, and there is a clock in everything that was once alive. But red earth was never alive, so that method does not work for it.\n\nFor red paintings, scientists use what has grown on top. Water seeping through a limestone cave leaves a thin, hard crust of mineral on the walls, the way hard water leaves scale inside a kettle. Sometimes the crust grows right over a painting.\n\nThat crust holds a very small amount of the metal uranium. Uranium atoms change, one by one and at a steady known rate, into another metal, thorium. A fresh crust has uranium and almost no thorium. The older the crust, the more thorium it has. Measure the two and you have the age of the crust.\n\nThe painting lies under the crust, so it was there first. It must be at least as old as the crust, and could be much older. That is why every date on the slider said 'at least'.\n\nThe method has limits, and scientists argue about them. If water has washed some uranium out of a crust, the crust will seem older than it is. Careful teams test several layers of the same crust to check that the ages come out in the right order.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M10 44H110V70H10Z"
+       ],
+       [
+        "red",
+        "M30 38H90V44H30Z"
+       ],
+       [
+        "paper",
+        "M26 38Q60 26 94 38Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        60,
+        "rock wall"
+       ],
+       [
+        104,
+        40,
+        "paint"
+       ],
+       [
+        60,
+        24,
+        "mineral crust: grew later"
+       ]
+      ],
+      "caption": "A slice through a cave wall. At the bottom is the rock. On it is a layer of red paint. Over the paint is a crust of mineral that grew afterwards."
+     },
+     "unit": "sci.how-we-know.questioning-evidence"
+    },
+    {
+     "type": "people",
+     "who": "Adhi Agus Oktaviana, Basran Burhan, Maxime Aubert and their team",
+     "when": "Their main findings were published from 2014 to 2026",
+     "where": "Sulawesi and nearby islands, Indonesia",
+     "text": "For a hundred years the story of the first art was told as a European story, because the famous painted caves of France and Spain were found first. In 2014 a team of Indonesian and Australian scientists dated hand stencils and animal paintings in the limestone hills of Sulawesi and found them to be as old as anything in Europe. They kept looking. The warty pig of Leang Tedongnge was found in 2017 by the Indonesian archaeologist Basran Burhan. The scene at Leang Karampuang was dated by a team led by Adhi Agus Oktaviana, an Indonesian rock art specialist, and published in 2024. Many of the caves had been known to the people of the villages nearby for generations.",
+     "credit": "News reports often name only the foreign scientists. Much of the finding, recording and dating was done by Indonesian researchers and by local people who knew the caves."
+    },
+    {
+     "type": "history",
+     "title": "Bhimbetka and Edakkal",
+     "text": "In 1957 the archaeologist Vishnu Shridhar Wakankar was travelling by train through Madhya Pradesh when he noticed great rocks on a hillside that reminded him of painted shelters he had seen in Europe. He got down and climbed up. He had reached Bhimbetka: hundreds of rock shelters, many of them painted, over thousands of years, with deer, bison, tigers, dancers, hunters, riders and people gathering honey. Painters returned to the same walls again and again, and later pictures lie over earlier ones. The colours are mostly red and white: earth and lime, the long-lasting kind you tested in session 5. Bhimbetka was made a World Heritage Site in 2003. The Adivasi villages around it had always known the shelters, and some of their own wall painting resembles what is on the rocks.\n\nIn the south, on a hill in Wayanad in Kerala, are the Edakkal caves, where the pictures are cut into the rock instead of painted: human figures, animals and signs, thought to be several thousand years old. A police officer named Fred Fawcett wrote about them in the 1890s, though people living on the hill had long known the caves. There are rock pictures across Karnataka, Tamil Nadu, Andhra Pradesh and Telangana too, many still little studied.",
+     "when": "About 10,000 years ago, or more, to about 1,000 years ago"
+    },
+    {
+     "type": "history",
+     "title": "Ajanta: painting in a cliff",
+     "text": "Above a bend of the Waghora river in Maharashtra, about thirty halls and monasteries were cut by hand into a wall of dark rock, for Buddhist monks. The work was done in two periods: the first about 2,200 years ago, the second about 1,500 years ago. Inside, the walls and ceilings were painted with stories of the Buddha's lives, with kings and queens, traders, musicians, elephants, geese and flowers.\n\nThe painters first covered the rough rock with a plaster of mud mixed with rock grit, plant fibre and rice husk, and then a thin smooth coat of lime. They painted on it when it was dry, with colours bound in glue: red and yellow earth, lamp black, white from lime and clay, a green earth, and blue from lapis (session 4). The figures are shaded to look round, with highlights on noses and lips, as you did with your egg in session 3.\n\nNot one painter's name is known. After Buddhism faded in the region, the caves were visited less, though people nearby knew of them. In 1819 a British officer named John Smith was led there on a hunt, and the caves are often said to have been 'discovered' that year.\n\nFrom 1909 to 1911 the English painter Christiana Herringham led a team that copied the paintings by hand. Most of the copying was done by young Indian artists, among them Nandalal Bose, Asit Kumar Haldar, Samarendranath Gupta and K. Venkatappa of Mysore. What they saw at Ajanta changed the course of Indian painting in the years that followed.",
+     "when": "About 2,200 and about 1,500 years ago"
+    },
+    {
+     "type": "open",
+     "q": "Who made the cave pictures?",
+     "views": [
+      {
+       "who": "Dean Snow, archaeologist, in a 2013 study",
+       "view": "He measured the fingers of 32 hand stencils in caves in France and Spain and compared them with the hands of living people. By his method, 24 of the 32 were women's hands. The old picture of cave art as the work of men who hunted may be wrong."
+      },
+      {
+       "who": "Patrik Galeta and colleagues, who tested his method soon after",
+       "view": "Hands vary too much between peoples for finger lengths to tell us the sex of someone who lived 30,000 years ago. The method cannot be relied on."
+      },
+      {
+       "who": "R. Dale Guthrie, in a 2005 book",
+       "view": "Many of the hands are small. A large share of the stencils and drawings may have been made by children and teenagers."
+      },
+      {
+       "who": "Dirk Hoffmann and colleagues, in 2018",
+       "view": "Crusts over red marks in three Spanish caves are more than 64,000 years old, from a time when only Neanderthals lived in Europe. So Neanderthals painted. Other scientists have questioned those dates, and the matter is not settled."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Stick your hand stencil in your book. Under it write which hand it is, the two finger lengths, and the date you made it. Then write a short label for someone who finds it in a thousand years: what would you want them to know about who made it?",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "hands",
+   "n": 11,
+   "title": "Painters of walls, floors, cloth and paper",
+   "question": "Who are India's painters, and why do we know so few of their names?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look around your home for a picture or a pattern that belongs to a painting tradition: a bedsheet or kurta with printed flowers and vines, a calendar picture of a god, little white stick-figures dancing on a mug or a bag, a scroll on a wall. Each comes from a particular place and people, and each has rules as exact as the rules of perspective you learned in session 9. In the white stick-figures, for instance, every person is two triangles joined at the tips. This is the second session on history and people.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "red",
+        "M6 6H114V74H6Z"
+       ],
+       [
+        "paper",
+        "M30 30L42 30L36 40ZM36 40L30 50L42 50ZM33 25A3 3 0 1 0 39 25A3 3 0 1 0 33 25Z"
+       ],
+       [
+        "paper",
+        "M60 30L72 30L66 40ZM66 40L60 50L72 50ZM63 25A3 3 0 1 0 69 25A3 3 0 1 0 63 25Z"
+       ],
+       [
+        "paper",
+        "M90 30L102 30L96 40ZM96 40L90 50L102 50ZM93 25A3 3 0 1 0 99 25A3 3 0 1 0 93 25Z"
+       ],
+       [
+        "thin",
+        "M42 32L60 32M72 32L90 32M32 50L30 62M40 50L42 62M62 50L60 62M70 50L72 62M92 50L90 62M100 50L102 62"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        14,
+        "circle, triangle, line"
+       ]
+      ],
+      "caption": "Three white figures on a red-brown wall, holding hands. Each figure is a small circle for the head and two triangles joined at their tips for the body, with thin lines for arms and legs."
+     }
+    },
+    {
+     "type": "try",
+     "title": "One tree, three ways of painting",
+     "need": "Brown paper (a paper bag opened flat), white paper, a spoon of rice flour mixed with a little water, a thin stick or a cotton bud, a black sketch pen, and any colours you have.",
+     "steps": [
+      {
+       "t": "Choose one subject for all three: a tree with one bird sitting in the branches."
+      },
+      {
+       "t": "The Warli way (from the hills north of Mumbai). On brown paper, paint with the white rice paste and the stick. Use only circles, triangles and lines. Nothing is coloured in."
+      },
+      {
+       "t": "The Mithila way (from north Bihar). On white paper, draw every outline twice, as a double line, and fill the thin space between with tiny strokes. Then fill every shape with flat colour or pattern. Leave no empty space anywhere: put flowers, fish or leaves in the gaps."
+      },
+      {
+       "t": "The Gond way (from central India). Draw the outline, then fill each part with one small mark repeated many times: dots, dashes, little arcs or fish scales. Use a different mark for the trunk, the leaves and the bird.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M30 60Q24 34 44 24Q70 14 90 30Q100 44 90 60Z"
+         ],
+         [
+          "thin",
+          "M36 56Q38 50 36 44M42 56Q44 48 42 40M48 56Q50 46 48 36M54 56Q56 44 54 32M60 56Q62 44 60 28M66 56Q68 44 66 28M72 56Q74 44 72 28M78 56Q80 46 78 32M84 56Q86 48 84 38"
+         ],
+         [
+          "dark",
+          "M39 30A1 1 0 1 0 41 30A1 1 0 1 0 39 30ZM47 26A1 1 0 1 0 49 26A1 1 0 1 0 47 26ZM55 23A1 1 0 1 0 57 23A1 1 0 1 0 55 23ZM63 22A1 1 0 1 0 65 22A1 1 0 1 0 63 22ZM71 23A1 1 0 1 0 73 23A1 1 0 1 0 71 23ZM79 26A1 1 0 1 0 81 26A1 1 0 1 0 79 26ZM85 31A1 1 0 1 0 87 31A1 1 0 1 0 85 31Z"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          72,
+          "one mark, many times"
+         ]
+        ],
+        "caption": "A rounded shape filled with rows of small curved dashes, with a row of dots along its top edge. Every part of a Gond picture is filled with one small mark repeated."
+       }
+      },
+      {
+       "t": "Lay the three side by side. Count how many small marks you made inside a box 2 cm by 2 cm in your Gond picture."
+      }
+     ],
+     "record": [
+      {
+       "k": "marks",
+       "label": "Small marks in a 2 cm box of your Gond picture",
+       "unit": "marks"
+      },
+      {
+       "k": "liked",
+       "label": "The way you most enjoyed",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Warli paintings are white on a red-brown wall. What is the white made of?",
+     "options": [
+      "Chalk from a shop",
+      "Rice ground to a paste with water",
+      "Toothpaste"
+     ],
+     "answer": 1,
+     "why": "Rice paste, with a little gum to bind it, put on with a bamboo stick chewed at one end to make a brush. The wall is a plaster of mud and cow dung, washed over with red earth. Everything needed is in the village. If you said chalk, you were thinking along the right lines: white from the earth is used in many other traditions."
+    },
+    {
+     "type": "people",
+     "who": "The women painters of Mithila: Jagdamba Devi, Sita Devi, Ganga Devi, Mahasundari Devi, Dulari Devi and many more",
+     "when": "Wall painting for many centuries; on paper from the 1960s",
+     "where": "Madhubani district and the Mithila region of Bihar, and across the border in Nepal",
+     "text": "In Mithila, women painted the inside walls of their homes for weddings and festivals, with rice paste and colours from flowers, soot and earth. Mothers taught daughters. The paintings lasted until the next plastering. In 1934, after a great earthquake cracked the houses open, a British officer named William Archer saw the wall paintings and photographed them. In the 1960s, in years of drought and hunger, India's handicrafts board encouraged the women to paint on paper, so that the paintings could be sold and bring in money. Within a few years the art was known across the world. Jagdamba Devi received the Padma Shri in 1975, Sita Devi in 1981, Ganga Devi in 1984 and Mahasundari Devi in 2011. Dulari Devi, from a fishing community, began as a house-worker in the homes of painters, learned by watching and asking, and has since received the Padma Shri herself.",
+     "credit": "For all the centuries before paper, not one painter's name was recorded, because the work was done by women, at home, on walls that were washed over. The women of different castes also painted in different styles, and for a long time only some of those styles were bought and praised."
+    },
+    {
+     "type": "people",
+     "who": "The women of the Warli community, and Jivya Soma Mashe",
+     "when": "Jivya Soma Mashe lived from 1934 to 2018",
+     "where": "Dahanu and Talasari, in the Palghar district of Maharashtra",
+     "text": "Among the Warli, an Adivasi people, painting belonged to married women. Before a wedding they painted a sacred square on the wall of the house, with the goddess of growth at its centre, and the wedding could not go ahead without it. Jivya Soma Mashe lost his mother as a small boy and for some years did not speak; he drew in the dust to make himself understood. As a man he took up the women's ritual art and did something new with it: he painted every day, not only for weddings, and filled his pictures with the whole of Warli life, such as fishing, harvest, the circle dance, a train arriving. From the 1970s his work was shown in Mumbai and then abroad. He received the Padma Shri in 2011.",
+     "credit": "The art became famous through a man. The women who made it, and who taught him by painting where he could watch, are not named in any record."
+    },
+    {
+     "type": "people",
+     "who": "Jangarh Singh Shyam, Durga Bai Vyam and Bhajju Shyam",
+     "when": "Jangarh Singh Shyam 1962 to 2001; Bhajju Shyam born 1971",
+     "where": "Patangarh village in Madhya Pradesh, then Bhopal",
+     "text": "The Pardhan Gonds were the singers and storytellers of the Gond people. They decorated the walls and floors of their homes with patterns. In the early 1980s artists from Bharat Bhavan, a new arts centre in Bhopal led by the painter J. Swaminathan, travelled through the villages and met a young man, Jangarh Singh Shyam, whose wall paintings stopped them. He came to Bhopal and was the first to put the Gond gods, animals and trees onto paper and canvas, filled with dots and dashes. He brought relatives and neighbours from Patangarh to work beside him, and a whole school of painting grew. He died in 2001, far from home, while working in Japan.\n\nDurga Bai Vyam learned the floor patterns from her mother when she was six, and went on to paint the stories her grandmother had told her. She received the Padma Shri in 2022.\n\nBhajju Shyam left the village at sixteen to find work in Bhopal, and was a night watchman and an electrician before he joined Jangarh's workshop. In 2001 he was invited to London to paint the walls of a restaurant. He turned what he saw into a book, The London Jungle Book, published in 2004 by Tara Books in Chennai. In it the underground train is an earthworm, and the clock tower of Big Ben is joined to a rooster, because in his village it is the rooster who tells the time. He received the Padma Shri in 2018.",
+     "credit": "The Gond painters were long called 'folk' or 'tribal' artists and paid far less than city painters. J. Swaminathan argued that they were as much artists of the present day as anyone in a city gallery, and hung their work in the same building."
+    },
+    {
+     "type": "history",
+     "title": "Cloth, palm leaf, wood and gold",
+     "text": "Kalamkari, Andhra Pradesh. You met its chemistry in session 5. In Srikalahasti the pictures are drawn freehand with a kalam, a pointed bamboo stick with a wad of hair or cloth tied near the tip to hold the dye. In Machilipatnam the patterns are printed with carved wooden blocks. A single cloth goes through about twenty steps of soaking, drawing, dyeing, washing in the river and drying in the sun. The craft had almost died out when Kamaladevi Chattopadhyay, who led India's handicrafts board, helped set it going again in the 1950s.\n\nPattachitra, Odisha. In the village of Raghurajpur near Puri, nearly every family paints. The 'canvas' is old cotton cloth stiffened with tamarind-seed paste and chalk, and rubbed smooth with stones. The white is ground conch shell and the black is lamp soot. Women of the family traditionally prepared the cloth and the colours, and many now paint and sign their own work.\n\nCheriyal, Telangana: long painted scrolls that travelling storytellers unrolled, one scene at a time, as they sang.\n\nThanjavur, Tamil Nadu, and Mysore, Karnataka. These two court styles are cousins. Both build up parts of the picture, such as jewellery, crowns and pillars, with a paste so that they stand out from the surface, and cover those parts with real gold leaf. Thanjavur painters build the paste thick and bold on a wooden board and set in glass or stones. Mysore painters keep it thin and fine, with delicate lines.\n\nKerala: the walls of temples and palaces, such as the palace at Mattancherry in Kochi, are covered with murals in a few strong colours, mostly earth red, yellow, green, black and white.",
+     "when": "About 1500 to today, with much older roots"
+    },
+    {
+     "type": "history",
+     "title": "The court workshops: many hands on one page",
+     "text": "The small, jewel-like paintings made for India's courts are often called miniatures. A painting the size of this page could take months, and it was seldom the work of one person.\n\nThe emperor Akbar, who ruled from 1556 to 1605, set up a workshop of more than a hundred painters. It was led at first by two masters from Persia, Mir Sayyid Ali and Abd al-Samad, and most of the painters were Indian, many of them Hindus from Gujarat, Gwalior and Kashmir. One of the finest, Daswanth, was the son of a palanquin bearer; the story is that Akbar noticed him drawing on walls. Their first great task was the Hamzanama: about 1,400 large paintings on cloth, which took about fifteen years.\n\nThe work was divided. One master planned and drew the picture. Another filled in the colour. Sometimes a third, a specialist in faces, painted the portraits. Others made the paper, ground the colours, laid the gold and painted the borders. Clerks wrote the painters' names in small letters in the margin, and that is how we know them.\n\nAlmost all the names are men's. A very few women are known. Sahifa Banu painted at the court of Akbar's son Jahangir in the early 1600s; three or four pictures that carry her name survive, and nothing else is known of her life. Since men were not allowed into the women's quarters of a palace, portraits of royal women were very likely made by women painters whose names were never written down.\n\nIn the hills of Himachal Pradesh, painting was a family trade. The family of Pandit Seu of Guler, with his sons Manaku and Nainsukh, shaped the style of a whole region in the 1700s.",
+     "when": "About 1550 to 1800"
+    },
+    {
+     "type": "open",
+     "q": "Who may use a community's way of painting?",
+     "views": [
+      {
+       "who": "India's Geographical Indications registry",
+       "view": "Names such as Madhubani painting and Warli painting are registered to their home regions, so a factory elsewhere should not sell its goods under those names."
+      },
+      {
+       "who": "Many artists from these communities",
+       "view": "The law protects the name of a place, not a painter. Our designs are still copied onto mugs, saris and wallpaper by companies that pay us nothing and name nobody."
+      },
+      {
+       "who": "Designers and some historians",
+       "view": "Styles have always travelled and mixed. Mughal painters learned from Persia and Europe; Kalamkari was shaped by what buyers in Iran and Europe asked for. The line between learning from a style and taking it is hard to draw."
+      },
+      {
+       "who": "Many teachers",
+       "view": "Learn it, say where it comes from and who taught you, and do not sell a copy as the real thing."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Stick your three trees in your book, each with the name of the tradition and the place it comes from. Then choose one painter from today's session and write five lines about her or him, beginning: 'I want people to know the name…'",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "story",
+   "n": 12,
+   "title": "Your finished piece and its story",
+   "question": "What makes something art, and what do I want my own picture to say?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Lay your whole book open on the floor, page by page: the ghost colours, the mixing chart, the shaded egg, the kitchen paints, the faded strip, the enlarged picture, your measured face, your tile, the window tracing, the hand stencil, the three trees. Every one of them is a tool that you now own. Today you use whichever of them you need to make one finished piece of your own, and you write its story. There is no right subject. Three people below chose very different ones.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M8 10H38V32H8Z"
+       ],
+       [
+        "paper",
+        "M45 10H75V32H45Z"
+       ],
+       [
+        "paper",
+        "M82 10H112V32H82Z"
+       ],
+       [
+        "thin",
+        "M8 26H38M52 10V32M82 32L112 10"
+       ],
+       [
+        "fill",
+        "M19 20A5 5 0 1 0 29 20A5 5 0 1 0 19 20Z"
+       ],
+       [
+        "fill",
+        "M59 22A5 5 0 1 0 69 22A5 5 0 1 0 59 22Z"
+       ],
+       [
+        "fill",
+        "M95 24A5 5 0 1 0 105 24A5 5 0 1 0 95 24Z"
+       ],
+       [
+        "paper",
+        "M30 42H90V76H30Z"
+       ],
+       [
+        "thin",
+        "M30 64H90"
+       ],
+       [
+        "fill",
+        "M63 56A9 9 0 1 0 81 56A9 9 0 1 0 63 56Z"
+       ],
+       [
+        "cut",
+        "M60 33L60 41M58.6 38.4L60 41L61.4 38.4"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        6,
+        "three small plans"
+       ],
+       [
+        48,
+        54,
+        "the one"
+       ],
+       [
+        48,
+        61,
+        "you chose"
+       ]
+      ],
+      "caption": "Three small rough sketches of the same idea, each arranged differently. An arrow points from them to one larger picture: the plan that was chosen."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Plan it, make it, sign it",
+     "need": "Your art book, paper or card (or brown paper, or a piece of old cotton cloth), a pencil, a ruler, and your choice of washable paints, kitchen paints, sketch pens or crayons.",
+     "steps": [
+      {
+       "t": "Choose your subject: something you know well and care about. A person, a place, an animal you have watched, a story, a pattern, a feeling."
+      },
+      {
+       "t": "Draw three small plans, each about the size of a matchbox, with the big shapes arranged differently in each. Choose one."
+      },
+      {
+       "t": "Decide four things and write them in your book. Where does the light come from (session 3)? Which two or three main colours, and what will you mix from them (session 2)? Is there depth, and where is the eye level (session 9), or is it flat and patterned (sessions 8 and 11)? Which paints will last (session 5)?"
+      },
+      {
+       "t": "If your plan needs enlarging, rule a grid (session 6). Draw lightly."
+      },
+      {
+       "t": "Paint the large pale areas first and the small dark details last. Let each layer dry."
+      },
+      {
+       "t": "Every so often, prop the picture up and walk three big steps back. Half close your eyes. Fix what you see from there."
+      },
+      {
+       "t": "Stop when adding more would not make it better. On the back write your name, the date, the place, and what the picture is made with."
+      }
+     ],
+     "record": [
+      {
+       "k": "title",
+       "label": "The title of your piece",
+       "unit": ""
+      },
+      {
+       "k": "mins",
+       "label": "About how long it took",
+       "unit": "minutes"
+      },
+      {
+       "k": "colours",
+       "label": "How many paints you used before mixing",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "In Chandigarh a road inspector spent many years building something in a hidden patch of forest, at night and on his days off. He had no training and no permission. What did he make it from?",
+     "options": [
+      "Marble bought from a quarry",
+      "Broken bangles, cracked plates, old tiles and other things people had thrown away",
+      "Bronze"
+     ],
+     "answer": 1,
+     "why": "Rubbish. His name was Nek Chand, and you can read about him below. If you guessed marble or bronze, that is what most people expect great art to be made of. He showed that it does not have to be."
+    },
+    {
+     "type": "people",
+     "who": "Mangala Bayi Thampuratti and Raja Ravi Varma",
+     "when": "Mangala Bayi 1865 to 1954; Ravi Varma 1848 to 1906",
+     "where": "Kilimanoor, Kerala",
+     "text": "Raja Ravi Varma, of the Kilimanoor family in Kerala, largely taught himself to paint in oils, a European method, and used it to paint the gods, queens and heroines of India's own stories, wearing the clothes of his own time, with the light, shadow and depth you have studied. In 1894 he set up a colour printing press. Each picture was printed from several stones, one for each colour, laid one over another, the paint rule from session 2. For the first time a family with very little money could own a picture, and the faces he gave the gods are the faces on calendars today.\n\nHis sister Mangala Bayi was also a painter in oils, trained at home by the same family. She helped with her brothers' commissions; she once spent a year on fourteen pictures of Radha and Krishna for an order that her brother had received. She painted a portrait of Ravi Varma that hangs in the Sree Chitra Art Gallery in Thiruvananthapuram, and she went on painting into her eighties.",
+     "credit": "The customs of her time and family did not allow a woman to work as a professional painter, to travel for commissions or to sign and sell as her brothers did. She assisted on commissions that went out under her brothers' names, and her own share in them was not recorded."
+    },
+    {
+     "type": "people",
+     "who": "Amrita Sher-Gil",
+     "when": "1913 to 1941",
+     "where": "Born in Budapest, Hungary; worked in Shimla, in South India, in Uttar Pradesh and in Lahore",
+     "text": "Amrita Sher-Gil's mother, Marie Antoinette, was a Hungarian singer, and her father, Umrao Singh, was a Sikh scholar and photographer from Punjab. She trained as a painter in Paris and won a gold medal there for a picture she painted at nineteen. In 1934 she came home to India, saying that Europe belonged to other painters and India was hers. She did not want to paint India as pretty or as pitiful. She painted village women and men with stillness and weight: Three Girls, in 1935, shows three young women waiting, their faces serious, with no background to explain them. In 1936 and 1937 she travelled to Ajanta and through South India, and what she saw in the cave paintings and in Kerala's murals changed her colour and her drawing. She died in Lahore at twenty-eight. India has since declared her paintings national treasures."
+    },
+    {
+     "type": "people",
+     "who": "Nek Chand",
+     "when": "1924 to 2015",
+     "where": "Chandigarh",
+     "text": "Nek Chand came to India as a refugee at Partition and found work as a roads inspector in Chandigarh, a new city being built to an architect's exact plan (session 7). Many villages were pulled down to make room for it. From the late 1950s he collected what was left: broken bangles, cracked cups and plates, tiles, bottle tops, lumps of cinder, oddly shaped rocks from the river. In a gorge in the forest, on land where nothing was allowed to be built, he began to make people, dancers, monkeys, bears and birds out of cement covered with these pieces, hundreds and then thousands of them, standing in courtyards and beside waterfalls that he also built. He worked in secret for many years. When officials found the place in the mid-1970s, it was illegal and could have been bulldozed. People of the city spoke up for it. It was opened to the public in 1976 as the Rock Garden, he was given a salary and workers to carry on, and in 1984 he received the Padma Shri.",
+     "credit": "He had no art school, no patron and no permission. For years the art world had no word for what he did except 'outsider art'."
+    },
+    {
+     "type": "open",
+     "q": "What is art?",
+     "views": [
+      {
+       "who": "Bharata's Natyashastra, about two thousand years old, and Abhinavagupta of Kashmir, about a thousand years ago",
+       "view": "A work succeeds when it brings a rasa, a tasted feeling such as wonder, sorrow, courage or laughter, to life in the person watching. Art happens in the one who receives it."
+      },
+      {
+       "who": "Leo Tolstoy, in 1897",
+       "view": "Art is one person passing a feeling to another, so that the second person feels it too. Skill without that is not art."
+      },
+      {
+       "who": "Ananda Coomaraswamy, historian of Indian and Sri Lankan art, in the early 1900s",
+       "view": "In old India there was no wall between art and craft. Making a pot, a cloth or an image well was art. An artist is not a special kind of person; every person is an artist of some special kind."
+      },
+      {
+       "who": "Arthur Danto, philosopher, in 1964",
+       "view": "Nothing you can see in a thing makes it art. It is art when it has a place in the talk, history and ideas of the art world. This would explain why the Rock Garden was 'rubbish' one year and 'art' the next."
+      },
+      {
+       "who": "Scientists who study bowerbirds, such as John Endler and Richard Prum",
+       "view": "Male great bowerbirds build an avenue of sticks and lay out stones and bones in front of it, small ones near and large ones far, which changes how the scene looks to the female who comes to judge it. Prum argues that birds have a real sense of beauty of their own. Others say we cannot yet know what the birds experience. If he is right, humans are not the only animals who make art."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write the story of your piece, to keep beside it. What does it show? Why did you choose it? What was hardest? Which sessions did you use? What is it made of, and how long do you expect the colours to last? What would you do differently next time?",
+     "kind": "write"
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make a cover and a contents page for your art book. Then hold a small exhibition at home: hang or prop up your finished piece with a label giving its title, your name, the date and the materials. Ask each visitor what they see in it before you tell them its story.",
+     "kind": "draw"
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Art Book",
+  "closing": "By the end your child has a book of about twenty-five pages in their own hand: ghost colours, a mixing chart with recipes in parts, a grey scale and a shaded egg, a map of paints made in the kitchen, a strip of colours faded by a week of sun with the light dose worked out, a picture enlarged by grid with its scale, a self-portrait built on their own measurements, a page covered by a tile of their own design, a window tracing with its meeting point, a hand stencil in earth colour, one tree painted in three Indian traditions, and a page for a painter who is seldom named. They also have one finished piece, planned with all of this, signed and dated, with its story written beside it, and a list of questions that nobody has yet settled."
+ }
+}

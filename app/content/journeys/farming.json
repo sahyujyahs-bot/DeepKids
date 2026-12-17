@@ -1,0 +1,3535 @@
+{
+ "id": "farming",
+ "name": "Farming",
+ "for": [
+  "Farming"
+ ],
+ "match": [
+  "farm",
+  "farming",
+  "farmer",
+  "crops",
+  "agriculture",
+  "paddy",
+  "millets"
+ ],
+ "about": "Twelve sessions that follow food from a seed in the kitchen to a market stall: soil, rain and the monsoon, tanks, the bacteria that feed a field, how wild grasses became rice and ragi, millets, insects and their hunters, the bodies that do the work, the maths of fields and prices, and the history of farming in India and the world. Seeds need days to grow, so leave about a week between sessions; the child keeps one tray of soil going as a small field from session 2 to the end.",
+ "sessions": [
+  {
+   "id": "grain",
+   "n": 1,
+   "title": "What is a grain of rice, really?",
+   "question": "The rice on my plate came from a farm. What was each grain before it was food?",
+   "minutes": 25,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Put one grain of rice on your palm and look closely. This grain grew at the top of a grass plant, about as tall as your waist, standing in a wet field. Somebody sowed that plant, moved the seedling by hand, kept the water right and cut the harvest. Now open the kitchen shelf. Rice, wheat, ragi, dal, mustard, cumin: almost every jar holds seeds. Today you find out what a seed is.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M8 44A52 26 0 1 0 112 44A52 26 0 1 0 8 44Z"
+       ],
+       [
+        "soft",
+        "M19 42A11 6 0 1 0 41 42A11 6 0 1 0 19 42Z"
+       ],
+       [
+        "dark",
+        "M43 34A9 5 0 1 0 61 34A9 5 0 1 0 43 34Z"
+       ],
+       [
+        "fill",
+        "M64 38A10 6 0 1 0 84 38A10 6 0 1 0 64 38Z"
+       ],
+       [
+        "soft",
+        "M82 48A10 6 0 1 0 102 48A10 6 0 1 0 82 48Z"
+       ],
+       [
+        "dark",
+        "M49 56A9 5 0 1 0 67 56A9 5 0 1 0 49 56Z"
+       ]
+      ],
+      "text": [
+       [
+        30,
+        54,
+        "rice"
+       ],
+       [
+        52,
+        26,
+        "ragi"
+       ],
+       [
+        76,
+        29,
+        "moong"
+       ],
+       [
+        94,
+        60,
+        "wheat"
+       ],
+       [
+        58,
+        67,
+        "mustard"
+       ]
+      ],
+      "caption": "A plate with five small heaps of dry seeds from a kitchen: rice, ragi, moong, wheat and mustard."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The kitchen seed hunt and the waking test",
+     "need": "A plate, three small cups or bowls, water, a clean cloth, a spoonful of whole green moong (or any whole dal with the skin on, whole ragi, wheat grains or methi seeds), and a spoonful of white rice.",
+     "steps": [
+      {
+       "t": "Ask before you open the jars. Put one pinch from every jar of dry grain, dal and seed on the plate. Sort the pinches into groups in any way that makes sense to you: by colour, by size, by shape."
+      },
+      {
+       "t": "Look for three kinds. Whole seeds still wear a skin (green moong, ragi, rajma, mustard). Split seeds are halves with no skin (most dals). Polished seeds have had the outside rubbed off in a mill (white rice)."
+      },
+      {
+       "t": "Now the waking test. Count 20 whole moong into cup A and cover them with water. Count 20 whole moong into cup B and leave them dry. Count 20 grains of white rice into cup C and cover them with water.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M14 30H36V56H14Z"
+         ],
+         [
+          "paper",
+          "M49 30H71V56H49Z"
+         ],
+         [
+          "paper",
+          "M84 30H106V56H84Z"
+         ],
+         [
+          "soft",
+          "M15 38H35V55H15Z"
+         ],
+         [
+          "soft",
+          "M85 38H105V55H85Z"
+         ],
+         [
+          "fill",
+          "M18 52A2 2 0 1 0 22 52A2 2 0 1 0 18 52ZM24 51A2 2 0 1 0 28 51A2 2 0 1 0 24 51ZM29 52.5A2 2 0 1 0 33 52.5A2 2 0 1 0 29 52.5ZM53 53A2 2 0 1 0 57 53A2 2 0 1 0 53 53ZM59 52.5A2 2 0 1 0 63 52.5A2 2 0 1 0 59 52.5ZM64 53A2 2 0 1 0 68 53A2 2 0 1 0 64 53Z"
+         ],
+         [
+          "dark",
+          "M87.4 53A2.6 1.2 0 1 0 92.6 53A2.6 1.2 0 1 0 87.4 53ZM94.4 52.5A2.6 1.2 0 1 0 99.6 52.5A2.6 1.2 0 1 0 94.4 52.5ZM99.4 53.5A2.6 1.2 0 1 0 104.6 53.5A2.6 1.2 0 1 0 99.4 53.5Z"
+         ]
+        ],
+        "text": [
+         [
+          25,
+          24,
+          "A"
+         ],
+         [
+          60,
+          24,
+          "B"
+         ],
+         [
+          95,
+          24,
+          "C"
+         ],
+         [
+          25,
+          66,
+          "moong, wet"
+         ],
+         [
+          60,
+          66,
+          "moong, dry"
+         ],
+         [
+          95,
+          66,
+          "rice, wet"
+         ]
+        ],
+        "caption": "Three cups in a row. Cup A holds moong seeds under water. Cup B holds dry moong seeds. Cup C holds white rice under water."
+       }
+      },
+      {
+       "t": "Next morning, pour the water out of A and C. Rinse those seeds, drain them and cover each cup with a damp cloth. Rinse and drain once every day."
+      },
+      {
+       "t": "Look every day for three days and draw what you see. In cool weather, give them one day more. Keep all three cups: you need the sprouts in your next session."
+      }
+     ],
+     "record": [
+      {
+       "k": "kinds",
+       "label": "How many different kinds of seed you found in the kitchen",
+       "unit": "kinds"
+      }
+     ],
+     "safety": "These seeds are for watching and planting. Ask a grown-up before eating any sprout that has sat for days."
+    },
+    {
+     "type": "predict",
+     "q": "Three days from now, which cup will have little white roots?",
+     "options": [
+      "All three",
+      "Only cup A: whole moong with water",
+      "Cup A and cup C: everything that got water"
+     ],
+     "answer": 1,
+     "why": "Only cup A. The seeds in cup B are whole and well, but they are waiting for water. The rice in cup C got water, yet most white rice cannot sprout: the mill rubbed off the husk, the brown skin and the tiny baby plant at one end, and left only the food store. If you guessed C would sprout too, that was a fair guess. Rice with the husk still on, called paddy, sprouts very well. That is what farmers sow."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "🌾",
+      "total": 15,
+      "pick": "Tap one for each different plant whose seeds you found in your kitchen."
+     },
+     "do": "Go through your plate, kind by kind, and tap once for each. Rice and rice flour are the same plant, so they count once.",
+     "see": "Most homes reach ten or more. Every tap is a different plant family that a farmer somewhere knows how to grow. Your kitchen shelf is a small seed collection."
+    },
+    {
+     "type": "know",
+     "title": "A seed is a baby plant with a packed lunch",
+     "text": "Every whole seed has three parts. There is a coat on the outside. There is a baby plant, very small, with the start of a root and the start of a shoot. And there is a store of food to keep the baby plant going until the first leaves open and can make food from sunlight.\n\nWhen we eat a grain, we are eating that food store. In rice, the store is the white part. The paddy grain a farmer harvests has a hard yellow husk. Under the husk is a thin brown skin, the bran, and at one end sits the baby plant, called the germ. Brown rice has lost only the husk. White rice has lost the husk, the bran and the germ.\n\nRice, wheat, ragi, jowar, bajra and maize are all grasses. Their seeds are called cereal grains. Moong, toor, chana, rajma and groundnut belong to another family, the legumes, whose seeds grow in pods. Their dry seeds are called pulses. Split a soaked moong seed and you find two halves: those two halves are the food store.\n\nA dry seed is alive. They breathe so slowly that it is hard to measure, and they wait, sometimes for years, for water and warmth.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M20 40A40 20 0 1 0 100 40A40 20 0 1 0 20 40Z"
+       ],
+       [
+        "soft",
+        "M25 40A35 16 0 1 0 95 40A35 16 0 1 0 25 40Z"
+       ],
+       [
+        "paper",
+        "M32 40A30 12.5 0 1 0 92 40A30 12.5 0 1 0 32 40Z"
+       ],
+       [
+        "dark",
+        "M28 45A5 4 0 1 0 38 45A5 4 0 1 0 28 45Z"
+       ],
+       [
+        "thin",
+        "M33 45L22 66M60 20L60 10M84 27L98 16"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        43,
+        "food store"
+       ],
+       [
+        60,
+        7,
+        "husk"
+       ],
+       [
+        102,
+        13,
+        "bran"
+       ],
+       [
+        22,
+        72,
+        "baby plant"
+       ]
+      ],
+      "caption": "A grain of paddy cut through the middle. The outside layer is the husk. Under it is a thin layer of bran. Most of the inside is the white food store. At one end sits the small baby plant, called the germ."
+     },
+     "unit": "sci.seeds-and-life-cycles.seeds-and-germination"
+    },
+    {
+     "type": "math",
+     "title": "Counting what is too many to count",
+     "text": "Nobody counts every grain in a sack. Count a small, fair sample, then multiply. Farmers, millers and scientists all work this way.",
+     "worked": [
+      {
+       "t": "Kayalvizhi levelled one teaspoon of rice and counted the grains: 200."
+      },
+      {
+       "t": "Her tumbler held 40 level teaspoons of rice.",
+       "eq": "200 × 40 = 8,000 grains"
+      },
+      {
+       "t": "One ear of rice often carries between 100 and 200 grains. Take 160 as a middle guess.",
+       "eq": "8,000 ÷ 160 = 50 ears"
+      },
+      {
+       "t": "So one tumbler of rice is the whole harvest of about 50 ears. Her answer is an estimate: a second teaspoon might hold 190 or 215."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Count the grains in one level teaspoon of your rice. If a tumbler holds 40 teaspoons, about how many grains are in the tumbler?",
+       "a": "Your count × 40. For a count near 200 the answer is near 8,000.",
+       "hint": "Multiply by 4, then put a zero on the end."
+      },
+      {
+       "q": "Count a second teaspoon. Is the count the same? What does that tell you about your estimate?",
+       "a": "It will probably differ by a few grains. So the estimate is 'about', and taking the middle of two or three counts makes it better.",
+       "hint": "Add the two counts and halve the total."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Rahibai Soma Popere",
+     "when": "born 1964",
+     "where": "Kombhalne village, Ahmednagar district, Maharashtra",
+     "text": "Rahibai Popere is a farmer from the Mahadev Koli community who did not go to school. She noticed that the old local seeds her family had always grown were disappearing as shop-bought seed came in. She began to collect them from kitchens and fields, village by village: rice, beans, millets, vegetables. She grew them, kept the seed in clay pots, and taught other women to do the same, so that the collection lives in many houses and fields and not in one cupboard. People call her the Seed Mother. She received the Padma Shri in 2020.",
+     "credit": "Choosing, drying and storing next year's seed has been women's work in very many farming families across India, for as long as anyone remembers. That work is rarely written down and rarely named. Rahibai Popere is honoured today; most seed keepers before her were not."
+    },
+    {
+     "type": "open",
+     "q": "Is a dry seed, sitting in a jar for years, alive?",
+     "views": [
+      {
+       "who": "Scientists who run seed banks, such as India's National Gene Bank in New Delhi",
+       "view": "Yes. A dry seed is alive and resting. We keep seeds cold and dry so that they rest for decades, and every few years we wake a sample to check that they still can sprout."
+      },
+      {
+       "who": "Biologists who study beings that dry out and come back, such as tardigrades",
+       "view": "In a fully dried seed or tardigrade, the body's chemistry may slow until nothing can be measured. Life seems able to pause and start again. Whether 'alive' is the right word for the pause is still argued."
+      },
+      {
+       "who": "Astrobiologists using NASA's working definition of life (1994)",
+       "view": "The definition speaks of a system that keeps itself going and can evolve. A dry seed is not keeping much going at that moment, yet the seed belongs to a line of plants that clearly does. Single beings fit the definition awkwardly, and its authors know that."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Page 1 of your farming book. Draw your plate of kitchen seeds and name each kind. Then start a sprout diary: one small drawing of cups A, B and C each day for the next three days, with the date. Next session begins with what you found.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "soil",
+   "n": 2,
+   "title": "What is soil made of?",
+   "question": "A seed wakes up with only water. So what does soil do for a plant, and what is soil anyway?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at your three cups from last time. The wet moong in cup A have roots. The dry moong in cup B are still waiting, and the rice in cup C has only swelled. A sprout can live on the seed's packed lunch for about a week. After that the young plant needs a place to stand, to drink and to find minerals. That place is soil. Pick up a pinch of soil and rub it between your fingers. Is it gritty, floury or sticky?",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M6 40L114 40"
+       ],
+       [
+        "dark",
+        "M25 36A5 3.5 0 1 0 35 36A5 3.5 0 1 0 25 36Z"
+       ],
+       [
+        "thin",
+        "M30 39Q29 46 31 52"
+       ],
+       [
+        "dark",
+        "M55 30A5 3.5 0 1 0 65 30A5 3.5 0 1 0 55 30Z"
+       ],
+       [
+        "thin",
+        "M60 33Q58 46 61 60M60 46L55 50M60 52L65 56"
+       ],
+       [
+        "fill",
+        "M60 27Q58.3 21.9 53 21Q54.7 26.1 60 27ZM60 27Q65.3 26.1 67 21Q61.7 21.9 60 27Z"
+       ],
+       [
+        "thin",
+        "M92 40Q90 52 93 68M92 50L85 56M92 56L99 62M92 40V18"
+       ],
+       [
+        "fill",
+        "M92 18Q89 12.8 83 13Q86 18.2 92 18ZM92 18Q98 18.2 101 13Q95 12.8 92 18Z"
+       ]
+      ],
+      "text": [
+       [
+        30,
+        26,
+        "day 1"
+       ],
+       [
+        60,
+        14,
+        "day 3"
+       ],
+       [
+        92,
+        8,
+        "day 6"
+       ],
+       [
+        16,
+        48,
+        "soil"
+       ]
+      ],
+      "caption": "Three stages of a moong seed sprouting. On day 1 a short root comes out. By day 3 the root is longer and two small leaves begin. By day 6 the seedling stands with a long branching root below the soil line and two open leaves above."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Soil in a jar, and a home for your sprouts",
+     "need": "A clear jar or bottle with a lid, about a cup of soil (from a pot, a garden or under a roadside tree; ask first), water, a ruler, a spoon, your sprouts, and a tray, an old tub or a wide pot at least four fingers deep with a few holes in the bottom.",
+     "steps": [
+      {
+       "t": "Count how many of the 20 seeds in cup A sprouted, and how many in cup C. Write both numbers below."
+      },
+      {
+       "t": "Fill the jar one-third full of soil. Do not pick anything out. Fill it almost to the top with water, close the lid tightly and shake hard for one minute."
+      },
+      {
+       "t": "Stand the jar where nobody will bump it. Look after one minute, after ten minutes, after one hour and the next morning. Each time, draw the layers you can see.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M40 8H80V72H40Z"
+         ],
+         [
+          "soft",
+          "M41 12H79V42H41Z"
+         ],
+         [
+          "fill",
+          "M41 42H79V48H41Z"
+         ],
+         [
+          "soft",
+          "M41 48H79V57H41Z"
+         ],
+         [
+          "dark",
+          "M41 57H79V71H41Z"
+         ],
+         [
+          "dark",
+          "M48 11L54 10L53 13ZM64 10.5L70 12L65 13.5Z"
+         ]
+        ],
+        "text": [
+         [
+          98,
+          30,
+          "cloudy water"
+         ],
+         [
+          98,
+          47,
+          "clay"
+         ],
+         [
+          98,
+          55,
+          "silt"
+         ],
+         [
+          98,
+          66,
+          "sand"
+         ],
+         [
+          20,
+          12,
+          "floating bits"
+         ]
+        ],
+        "caption": "A jar of soil and water after settling. Sand lies at the bottom, a layer of silt above it, a thin layer of clay on top of that, cloudy water above, and bits of dead leaves and roots floating at the surface."
+       }
+      },
+      {
+       "t": "Next morning, hold the ruler against the jar. Measure the height of the bottom, gritty layer and the height of all the settled soil together."
+      },
+      {
+       "t": "Now fill the tray with soil, about four fingers deep. Make ten small holes one finger-joint deep and four fingers apart. Put one sprout in each hole, root down, and cover gently. Sprinkle water until the soil is damp, not flooded. Keep the tray by a bright window or on a balcony and keep the soil damp. This tray is your field for the rest of the journey."
+      }
+     ],
+     "record": [
+      {
+       "k": "sproutA",
+       "label": "Cup A: moong that sprouted, out of 20",
+       "unit": "seeds"
+      },
+      {
+       "k": "sproutC",
+       "label": "Cup C: rice that sprouted, out of 20",
+       "unit": "grains"
+      },
+      {
+       "k": "sandMm",
+       "label": "Height of the bottom gritty layer",
+       "unit": "mm"
+      },
+      {
+       "k": "allMm",
+       "label": "Height of all the settled soil",
+       "unit": "mm"
+      }
+     ],
+     "safety": "Wash your hands with soap after handling soil, and cover any cut on your hand first. Soil is full of life, and a few of those lives can make a cut sore."
+    },
+    {
+     "type": "predict",
+     "q": "You shake the jar and put it down. What reaches the bottom first?",
+     "options": [
+      "The finest, softest mud",
+      "The biggest, heaviest grains",
+      "Everything together, mixed"
+     ],
+     "answer": 1,
+     "why": "The biggest grains, the sand, drop within a minute. Finer grains, called silt, take minutes to hours. The very finest, clay, can hang in the water for a day or more, which is why the water stays cloudy. If you guessed 'everything together', watch the jar again: water pushes back harder on small things for their weight, so they sink slowly."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Minutes after you stop shaking",
+      "min": 0,
+      "max": 1440,
+      "start": 0,
+      "unit": "minutes",
+      "show": [
+       {
+        "at": [
+         0,
+         1
+        ],
+        "say": "Sand and small stones are already dropping. Run a finger down the outside of the jar: you can feel nothing, but you can see the gritty layer grow."
+       },
+       {
+        "at": [
+         2,
+         60
+        ],
+        "say": "Silt is settling on top of the sand: a smoother, paler layer. The water is still brown."
+       },
+       {
+        "at": [
+         61,
+         600
+        ],
+        "say": "The finest silt is down. What still hangs in the water is clay, in grains far too small to see one by one."
+       },
+       {
+        "at": [
+         601,
+         1440
+        ],
+        "say": "By next morning most clay has settled as a thin, smooth top layer. Bits of dead leaf and root still float. Those floating bits are on their way to becoming the dark, rich part of soil."
+       }
+      ]
+     },
+     "do": "Slide from zero to one day. Stop at 1 minute, 10 minutes, 60 minutes and 1,440 minutes and compare the words with your own jar.",
+     "see": "Soil is a mixture of grains of very different sizes, and water sorts them for you. The share of sand, silt and clay decides how soil behaves: how fast water runs through, how hard a root must push, how well the soil holds food for plants."
+    },
+    {
+     "type": "know",
+     "title": "Broken rock, old life and a living crowd",
+     "text": "Soil has four things in it. First, grains of broken rock. Sand grains are big enough to see and feel gritty. Clay grains are smaller than 0.002 millimetres: you would need 500 of them side by side to cross one millimetre. Silt is in between and feels like flour. Second, the dark remains of dead plants, animals and fungi, called humus. Third and fourth, the gaps between the grains hold air and water. Roots need both.\n\nSandy soil lets water run through quickly and dries fast. Clay soil holds water and plant food well, but can be sticky when wet and hard when dry. Most farmers like a mixture, called loam. India has many soils: the deep black clay soil of the Deccan that cracks in summer and holds water for cotton and jowar, the red soils of Tamil Nadu and Karnataka, the river-laid soils of the Kaveri delta and the Ganga plain, and the hard red laterite of Kerala and the Konkan coast.\n\nAnd soil is a crowd. Earthworms eat dead leaves and soil and leave rich castings. Ants and termites carry and dig. Threads of fungi, finer than hair, join root to root, bringing roots water and minerals and taking sugar in return. A single gram of rich soil can hold billions of bacteria. These beings turn dead leaves back into food that plants can take up. Without them a field is only wet dust.\n\nSoil is made slowly. Here is what we know so far: rock, rain, roots and soil life can take hundreds of years to make a layer one centimetre deep, and the time differs widely from place to place. One hard rainstorm on bare ground can wash that centimetre away.",
+     "unit": "sci.planet-earth.soil-and-crops"
+    },
+    {
+     "type": "math",
+     "title": "How many out of how many?",
+     "text": "Before sowing a whole field, many farmers wake a small sample of seed first, just as you did, and count. The count tells them how much seed to sow. The same 'part out of a whole' idea describes your soil layers.",
+     "worked": [
+      {
+       "t": "Sarojamma woke 20 ragi seeds on a wet cloth. 18 sprouted.",
+       "eq": "18 out of 20 = 18/20 = 9/10"
+      },
+      {
+       "t": "Out of every 100 seeds, that is 90. Farmers say '90 per cent'.",
+       "eq": "18 × 5 = 90 out of 100"
+      },
+      {
+       "t": "She wants 900 plants. With 9 in 10 waking, she must sow 1,000 seeds.",
+       "eq": "900 ÷ 9 × 10 = 1,000"
+      },
+      {
+       "t": "In her jar, the sand layer was 24 mm and all the soil together 40 mm.",
+       "eq": "24/40 = 6/10: a little more than half is sand"
+      }
+     ],
+     "ask": [
+      {
+       "q": "{sproutA} of your 20 moong sprouted. How many would that be out of 100?",
+       "a": "Multiply your number by 5. For example 17 out of 20 is 85 out of 100.",
+       "hint": "20 goes into 100 five times."
+      },
+      {
+       "q": "Your gritty layer was {sandMm} mm out of {allMm} mm of soil. Is your soil more than half sand, about half, or less than half?",
+       "a": "Halve the total height. If the sand layer is taller than that, more than half is sand: a sandy soil. If it is much shorter, the soil has more silt and clay.",
+       "hint": "Compare the sand height with half of the whole height."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Gabrielle Howard, Albert Howard and Yeshwant D. Wad",
+     "when": "Gabrielle Howard 1876 to 1930; the work at Indore ran from 1924 to 1931",
+     "where": "Pusa in Bihar, then Indore in Madhya Pradesh",
+     "text": "Gabrielle Howard was a plant scientist from England who worked in India for 25 years, mostly on wheat and on how roots live in soil. She and her husband Albert watched how Indian farmers kept their land fertile by returning dung, crop stalks and leaves to the ground. At Indore, with the chemist Yeshwant Wad, they tested and wrote down a careful way of layering plant waste and dung so that soil life turns the heap into dark compost. It became known as the Indore method and spread to many countries. Albert Howard later wrote that the farmers of India had been his teachers.",
+     "credit": "The books that made the method famous carry Albert Howard's name. Gabrielle Howard, who shared the research, died in 1930 before they were written and is seldom named. Yeshwant Wad is named on one book and then forgotten. The farmers whose practice the method was built on are not named at all."
+    },
+    {
+     "type": "open",
+     "q": "Should a farmer plough the soil?",
+     "views": [
+      {
+       "who": "Most farmers and farm scientists through history",
+       "view": "Yes. Ploughing loosens hard ground, buries the plants nobody sowed and makes a fine bed for small seeds. Farmers have ploughed for thousands of years."
+      },
+      {
+       "who": "Masanobu Fukuoka (1913 to 2008), a farmer in Japan, and Bhaskar Save (1922 to 2015), a farmer in Gujarat",
+       "view": "No. Ploughing tears up the fungi, worms and roots that build soil, and leaves the ground bare to sun and rain. Both grew good harvests for decades on land they did not plough, sowing into a cover of straw or living plants."
+      },
+      {
+       "who": "The Food and Agriculture Organization of the United Nations, which promotes 'conservation agriculture'",
+       "view": "Disturb the soil as little as you can, keep it covered and change crops from season to season. How well this works depends on the soil, the crop and the rain, and studies in different places have found different results."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your jar with every layer and write its height beside it. Rub a wet pinch of your soil between finger and thumb and write one word for the feel: gritty, floury or sticky. Draw your tray from above and mark where each of the ten sprouts went.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "rain",
+   "n": 3,
+   "title": "How much rain is a lot of rain?",
+   "question": "The news says '70 millimetres of rain fell'. How do you measure rain, and what does the number mean for a field?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Your tray needs watering by hand. A farmer's field is far too big for that. Most of India's fields drink what the sky sends, and the sky sends nearly all of it in a few months, the monsoon. So every farmer watches one number above all: how much rain, and when. Rain is measured as a depth, in millimetres: how deep the water would stand on flat ground if none of it ran away or soaked in.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M46 22H74V66H46Z"
+       ],
+       [
+        "soft",
+        "M47 50H73V65H47Z"
+       ],
+       [
+        "thin",
+        "M80 22L80 66M78 66L82 66M78 62L82 62M78 58L82 58M78 54L82 54M78 50L82 50M78 46L82 46M78 42L82 42M78 38L82 38M78 34L82 34M78 30L82 30M78 26L82 26M78 22L82 22"
+       ],
+       [
+        "cut",
+        "M20 8L17 16M34 6L31 14M56 4L53 12M70 6L67 14M92 6L89 14M104 10L101 18"
+       ],
+       [
+        "thin",
+        "M6 66L114 66"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        76,
+        "straight sides"
+       ],
+       [
+        98,
+        52,
+        "depth in mm"
+       ]
+      ],
+      "caption": "A rain gauge: a tumbler with straight sides standing in the open while rain falls. A ruler beside it measures how deep the collected water is, in millimetres."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Make a rain gauge and a rain shower",
+     "need": "A tumbler or jar with straight sides and a flat bottom, a ruler, a large tray or plate with a rim, a colander or sieve, a mug of water, and a measuring cup or a medicine cup marked in millilitres if you have one.",
+     "steps": [
+      {
+       "t": "A rain gauge is only a straight-sided container left in the open, away from walls and trees. If rain is likely this week, stand your tumbler outside on something flat and measure the depth of water each morning at the same time. Empty it after measuring."
+      },
+      {
+       "t": "No rain this week? Make some. Stand the tumbler in the middle of the tray. A helper holds the colander high above and slowly pours one mug of water through it, moving it around so the 'rain' falls evenly over the whole tray."
+      },
+      {
+       "t": "Measure the depth of water in the tumbler in millimetres. Then lift the tumbler out and measure the depth of water in the tray. Are the two depths close?"
+      },
+      {
+       "t": "Measure your tray: its length and width in centimetres. You will use these in the sums below."
+      }
+     ],
+     "record": [
+      {
+       "k": "depth",
+       "label": "Depth of water in the tumbler",
+       "unit": "mm"
+      },
+      {
+       "k": "trayL",
+       "label": "Length of your tray",
+       "unit": "cm"
+      },
+      {
+       "k": "trayW",
+       "label": "Width of your tray",
+       "unit": "cm"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "The same shower falls on a narrow tumbler and on a wide bucket standing side by side. Both have straight sides. Which ends up with deeper water?",
+     "options": [
+      "The wide bucket, because it catches more rain",
+      "The narrow tumbler, because the water has less room",
+      "Both the same depth"
+     ],
+     "answer": 2,
+     "why": "The same depth. The bucket's wide mouth catches more water, but that water has a wider floor to spread over, and the two things cancel exactly. That is why rain can be given as one depth for a whole town, and why any straight-sided tin makes an honest gauge. A container that is wider at the top than at the bottom would cheat, showing more than really fell."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Rain in one day",
+      "min": 0,
+      "max": 250,
+      "start": 10,
+      "unit": "mm",
+      "show": [
+       {
+        "at": [
+         0,
+         2
+        ],
+        "say": "Too little to count. The India Meteorological Department calls a day a 'rainy day' only from 2.5 mm."
+       },
+       {
+        "at": [
+         3,
+         15
+        ],
+        "say": "Light rain. At 10 mm, every square metre of ground receives 10 litres: one small bucket."
+       },
+       {
+        "at": [
+         16,
+         64
+        ],
+        "say": "Moderate rain. At 50 mm, every square metre receives 50 litres. A dry field drinks most of this."
+       },
+       {
+        "at": [
+         65,
+         115
+        ],
+        "say": "Heavy rain. At 100 mm, every square metre receives 100 litres. Water starts to run off slopes and carry soil with it."
+       },
+       {
+        "at": [
+         116,
+         204
+        ],
+        "say": "Very heavy rain. Low fields flood. Young seedlings can drown or wash out."
+       },
+       {
+        "at": [
+         205,
+         250
+        ],
+        "say": "Extremely heavy rain. More falls in this one day than some dry districts of Rajasthan receive in a whole year."
+       }
+      ]
+     },
+     "do": "Slide through the day's rain and read the name the weather office gives each amount. Find the amount you measured in your tumbler.",
+     "see": "One millimetre of rain on one square metre of ground is exactly one litre of water. So the number on the news is easy to turn into buckets, and the same number can be a blessing in one week of the season and a disaster in another."
+    },
+    {
+     "type": "know",
+     "title": "The monsoon: a wind that changes its mind twice a year",
+     "text": "In summer the land of India heats faster than the sea around it. From about June, moist winds blow in from the south-west, off the Arabian Sea and the Bay of Bengal, rise over the land and drop their water. This south-west monsoon brings about three-quarters of all the rain India receives in a year, between June and September. It reaches Kerala first, usually around the first of June, and takes about five weeks to cover the country.\n\nFrom October the winds turn around and blow from the north-east. Over most of India these are dry land winds. But on their way to Tamil Nadu they cross the Bay of Bengal and pick up water. So Tamil Nadu's coast is unusual: its big rains come from October to December, from the north-east monsoon, when most of the country is drying out.\n\nMountains matter too. The Western Ghats force the summer wind upward, so the Kerala and Karnataka coast is drenched while the land just east of the hills, in their 'rain shadow', stays dry. Mawsynram in Meghalaya receives more than 11,000 mm in an average year. Jaisalmer in Rajasthan receives less than 200 mm.\n\nA farmer cannot change any of this. She chooses a crop and a sowing date to fit the rain she expects, and hopes the monsoon keeps its usual time. That is why 'Will the rains be on time?' is the most important question in Indian farming.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M10 64.9H17V66H10ZM19 65.5H26V66.1H19ZM28 65.5H35V66.1H28ZM37 64.9H44V66H37ZM46 63.3H53V66H46ZM55 62.8H62V66H55ZM64 60.6H71V66H64ZM73 59H80V66H73ZM82 59H89V66H82ZM91 50.9H98V66H91ZM100 46H107V66H100ZM109 56.8H116V66H109Z"
+       ],
+       [
+        "thin",
+        "M8 66L118 66"
+       ]
+      ],
+      "text": [
+       [
+        13.5,
+        73,
+        "J"
+       ],
+       [
+        22.5,
+        73,
+        "F"
+       ],
+       [
+        31.5,
+        73,
+        "M"
+       ],
+       [
+        40.5,
+        73,
+        "A"
+       ],
+       [
+        49.5,
+        73,
+        "M"
+       ],
+       [
+        58.5,
+        73,
+        "J"
+       ],
+       [
+        67.5,
+        73,
+        "J"
+       ],
+       [
+        76.5,
+        73,
+        "A"
+       ],
+       [
+        85.5,
+        73,
+        "S"
+       ],
+       [
+        94.5,
+        73,
+        "O"
+       ],
+       [
+        103.5,
+        73,
+        "N"
+       ],
+       [
+        112.5,
+        73,
+        "D"
+       ],
+       [
+        38,
+        12,
+        "east coast town"
+       ],
+       [
+        38,
+        19,
+        "1,350 mm a year"
+       ],
+       [
+        103.5,
+        43,
+        "370"
+       ]
+      ],
+      "caption": "A bar chart of practice rainfall for a town on the Tamil Nadu coast, month by month. The bars are low from January to June, rise from July, and are tallest in October, November and December. November has 370 millimetres. The year's total is 1,350 millimetres. The chart is drawn to the same scale as the west coast chart in the next block."
+     },
+     "unit": "sci.weather.monsoon-and-oceans"
+    },
+    {
+     "type": "math",
+     "title": "Reading a year of rain",
+     "text": "Here are practice numbers for two towns, in millimetres for each month from January to December. They are rounded and made for practice, but they have the true shape of the rain on each coast. East coast town (shaped like Chennai): 20, 10, 10, 20, 50, 60, 100, 130, 130, 280, 370, 170. West coast town (shaped like Mangaluru): 0, 0, 10, 40, 160, 950, 1000, 600, 300, 190, 80, 20.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M10 66H17V66.6H10ZM19 66H26V66.6H19ZM28 65.5H35V66.1H28ZM37 63.8H44V66H37ZM46 57.4H53V66H46ZM55 14.7H62V66H55ZM64 12H71V66H64ZM73 33.6H80V66H73ZM82 49.8H89V66H82ZM91 55.7H98V66H91ZM100 61.7H107V66H100ZM109 64.9H116V66H109Z"
+       ],
+       [
+        "thin",
+        "M8 66L118 66"
+       ]
+      ],
+      "text": [
+       [
+        13.5,
+        73,
+        "J"
+       ],
+       [
+        22.5,
+        73,
+        "F"
+       ],
+       [
+        31.5,
+        73,
+        "M"
+       ],
+       [
+        40.5,
+        73,
+        "A"
+       ],
+       [
+        49.5,
+        73,
+        "M"
+       ],
+       [
+        58.5,
+        73,
+        "J"
+       ],
+       [
+        67.5,
+        73,
+        "J"
+       ],
+       [
+        76.5,
+        73,
+        "A"
+       ],
+       [
+        85.5,
+        73,
+        "S"
+       ],
+       [
+        94.5,
+        73,
+        "O"
+       ],
+       [
+        103.5,
+        73,
+        "N"
+       ],
+       [
+        112.5,
+        73,
+        "D"
+       ],
+       [
+        30,
+        12,
+        "west coast town"
+       ],
+       [
+        30,
+        19,
+        "3,350 mm a year"
+       ],
+       [
+        69,
+        8,
+        "1,000"
+       ]
+      ],
+      "caption": "A bar chart of practice rainfall for a town on the Karnataka coast, month by month. The bars are almost nothing from January to April, shoot up in June and July to about 1,000 millimetres, and fall away by November. The year's total is 3,350 millimetres."
+     },
+     "worked": [
+      {
+       "t": "East coast town, whole year: add the twelve months.",
+       "eq": "20 + 10 + 10 + 20 + 50 + 60 + 100 + 130 + 130 + 280 + 370 + 170 = 1,350 mm"
+      },
+      {
+       "t": "October, November and December together.",
+       "eq": "280 + 370 + 170 = 820 mm"
+      },
+      {
+       "t": "820 out of 1,350 is about 6 parts in every 10. More than half the year's rain falls in three months."
+      },
+      {
+       "t": "Rain into litres: 1 mm on 1 square metre is 1 litre. A field of 400 square metres in November.",
+       "eq": "370 × 400 = 148,000 litres"
+      }
+     ],
+     "ask": [
+      {
+       "q": "In the west coast town, how much rain falls in June, July and August together? Is that more or less than the east coast town gets in a whole year?",
+       "a": "950 + 1,000 + 600 = 2,550 mm. That is almost twice the east coast town's whole year (1,350 mm).",
+       "hint": "Add the three biggest numbers."
+      },
+      {
+       "q": "Your tray is {trayL} cm long and {trayW} cm wide, and your 'rain' was {depth} mm deep. How many millilitres fell on the tray?",
+       "a": "Length × width gives square centimetres. Each square centimetre with 1 mm of rain holds one-tenth of a millilitre. So multiply length × width × depth, then divide by 10. A tray 40 cm by 30 cm with 5 mm of rain: 40 × 30 × 5 ÷ 10 = 600 mL.",
+       "hint": "Check against the mug you poured: was it about that much?"
+      },
+      {
+       "q": "Draw the east coast town's twelve months as a bar chart in your book, 1 cm tall for every 50 mm. How tall is November's bar?",
+       "a": "370 ÷ 50 = 7.4 cm.",
+       "hint": "Divide the month's rain by 50."
+      }
+     ],
+     "unit": "math.data.sorting-and-tallies"
+    },
+    {
+     "type": "people",
+     "who": "Anna Mani",
+     "when": "1918 to 2001",
+     "where": "Born in Peermade, Kerala; worked in Bengaluru, Pune and Delhi",
+     "text": "Anna Mani was a physicist. She did years of research on the light given off by diamonds and rubies in C. V. Raman's laboratory in Bengaluru. In 1948 she joined the India Meteorological Department in Pune. At that time almost every weather instrument in India, down to simple rain gauges and thermometers, was bought from abroad. She led the workshop that designed, standardised and built about a hundred kinds of weather instrument in India, and rose to be the Department's Deputy Director General. Later she measured sunshine and wind across the country, work that India's solar and wind power planners still use.",
+     "credit": "Madras University did not give her a doctorate for her research on diamonds and rubies, on the ground that she did not hold a master's degree. Her finished thesis stayed in the institute's library. She went on to lead the country's weather instruments without the title she had earned."
+    },
+    {
+     "type": "history",
+     "title": "Rain has been measured in India for a very long time",
+     "when": "From about 2,000 years ago",
+     "text": "The Arthashastra, a book on running a kingdom linked with the name of Kautilya, says a bowl for measuring rain should stand in front of the storehouse, and lists how much rain is good for different regions and crops. Scholars differ on its date; most place its writing and rewriting between about 2,300 and 1,700 years ago. It is among the oldest written records of a rain gauge anywhere.\n\nFarmers had their own calendars long before weather offices. In Kerala the year is divided into njattuvela, periods of about two weeks named after the star the Sun stands near. Farmers plant pepper vines in the Thiruvathira njattuvela, in late June, when steady rain is expected. In Tamil Nadu the saying 'Aadi pattam thedi vithai' tells farmers to seek out the month of Aadi, from mid-July, to sow."
+    },
+    {
+     "type": "open",
+     "q": "Can anyone say in April how good the monsoon will be?",
+     "views": [
+      {
+       "who": "The India Meteorological Department",
+       "view": "We issue a forecast for the whole season in April and update it in late May or June, now by combining many computer models of sea and air. For India as a whole it is often useful. For one district in one fortnight, which is what a farmer needs, it is much less sure."
+      },
+      {
+       "who": "Sulochana Gadgil (born 1944), who studied the monsoon at the Indian Institute of Science, Bengaluru",
+       "view": "The monsoon's swings are tied to the oceans, and they are hard to predict. Working with farmers in dry parts of South India, she found that their long-used sowing practices fitted the local rain closely, and she argued that forecasts should be built around the decisions farmers must make."
+      },
+      {
+       "who": "Mathematicians following Edward Lorenz (1963)",
+       "view": "Air is a system in which tiny differences grow quickly. Day-by-day weather cannot be forecast more than about two weeks ahead, however good the computers. Season-long averages may be partly predictable, because the slow oceans push them."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your rain gauge. Write the depth you measured and how many litres that would be on one square metre. Then draw the bar chart of the east coast town's year. If real rain comes, keep a rain diary: date and millimetres, every morning for two weeks.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "tank",
+   "n": 4,
+   "title": "Where do you keep a monsoon?",
+   "question": "Most of the year's rain falls in a few weeks. How did farmers in South India keep it for the dry months?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Last session you saw that more than half of a Tamil Nadu town's rain can fall in three months. A rice crop needs water for four months or more, and people and cattle need water all year. The land here slopes gently, and rain that is not caught simply runs away to the sea, taking soil with it. Long ago, farmers across Tamil Nadu and Karnataka found an answer you can see from any train window: a long curved wall of earth across a slope, with water held behind it. In Tamil it is an eri, in Kannada a kere, in Telugu a cheruvu. The English word is tank.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M22 34Q60 18 98 34Q60 50 22 34Z"
+       ],
+       [
+        "dark",
+        "M20 35Q60 52 100 35L102 38Q60 58 18 38Z"
+       ],
+       [
+        "paper",
+        "M28 60H47V74H28ZM50.5 60H69.5V74H50.5ZM73 60H92V74H73Z"
+       ],
+       [
+        "thin",
+        "M60 54L60 60M37 60L83 60"
+       ],
+       [
+        "cut",
+        "M36 3L42 16M39.6 14.2L42 16L42.2 13M60 2L60 15M58.6 12.4L60 15L61.4 12.4M84 3L78 16M77.8 13L78 16L80.4 14.2"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        35,
+        "water"
+       ],
+       [
+        103,
+        50,
+        "bund"
+       ],
+       [
+        22,
+        22,
+        "rain runs"
+       ],
+       [
+        22,
+        28,
+        "down"
+       ],
+       [
+        60,
+        79,
+        "fields"
+       ],
+       [
+        72,
+        57,
+        "sluice"
+       ]
+      ],
+      "caption": "An eri seen from above. Rain water runs down a gentle slope and is held behind a long curved wall of earth, the bund. A sluice in the middle of the bund lets water out to the rice fields below."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Build a bund, then test a leaf blanket",
+     "need": "A large tray, thali or baking tin (not your seedling tray), three or four cups of soil or sand, a book to prop the tray, a cup, water, a spoon, a ruler, two small bowls and a handful of dry leaves or torn paper.",
+     "steps": [
+      {
+       "t": "Prop one end of the tray on the book. Pack damp soil into a smooth slope, thick at the high end, and leave the lowest four fingers of the tray bare to catch water."
+      },
+      {
+       "t": "Pour half a cup of water slowly along the top of the slope. Watch where it goes and what it carries. When it stops, spoon the water that reached the bare end back into the cup. Is it clear or muddy? Measure its depth in the cup."
+      },
+      {
+       "t": "Smooth the slope again. Now build two low walls of soil across it, each one finger high and curved like a smile seen from the top, with the ends pointing uphill. Press them firm.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M10 60L110 60L110 22Z"
+         ],
+         [
+          "dark",
+          "M44 60L50 39L54 60ZM78 60L84 26L88 60Z"
+         ],
+         [
+          "soft",
+          "M50 43L62 43L52 47ZM84 30L96 30L86 34Z"
+         ],
+         [
+          "cut",
+          "M108 12L100 22M100.5 19L100 22L102.8 20.8"
+         ]
+        ],
+        "text": [
+         [
+          52,
+          70,
+          "bund"
+         ],
+         [
+          86,
+          70,
+          "bund"
+         ],
+         [
+          22,
+          70,
+          "catch here"
+         ],
+         [
+          96,
+          8,
+          "pour here"
+         ]
+        ],
+        "caption": "A slope of soil in a tray seen from the side. Two small walls of soil, the bunds, stand across the slope. Water poured at the top collects behind each bund."
+       }
+      },
+      {
+       "t": "Pour the same half cup in the same way. Spoon up and measure what reaches the bare end this time."
+      },
+      {
+       "t": "The leaf blanket. Put the same amount of damp soil into two small bowls. Cover one with a thick layer of dry leaves or torn paper. Leave both in a sunny or breezy spot until tomorrow, then push a finger into each."
+      }
+     ],
+     "record": [
+      {
+       "k": "runBare",
+       "label": "Depth of water that ran off the bare slope",
+       "unit": "mm"
+      },
+      {
+       "k": "runBund",
+       "label": "Depth of water that ran off with two bunds",
+       "unit": "mm"
+      },
+      {
+       "k": "damp",
+       "label": "Which bowl was damper next day (covered or bare)",
+       "unit": ""
+      }
+     ],
+     "safety": "Do this outdoors or on newspaper. Tip the muddy water onto a plant, not into the sink."
+    },
+    {
+     "type": "predict",
+     "q": "With two bunds across the slope, the water that reaches the bottom will be…",
+     "options": [
+      "More, and muddier",
+      "The same amount, but clearer",
+      "Less, and clearer"
+     ],
+     "answer": 2,
+     "why": "Less and clearer. Each bund stops the water. Standing water drops its mud and has time to soak into the ground. Only what spills over or seeps under carries on. If a bund broke in your tray, you saw the other half of the lesson: a bund must be thick, firm and looked after every year, and it needs a safe place for extra water to spill, or one big storm takes it away."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M4 14L116 74"
+       ],
+       [
+        "soft",
+        "M14 20Q28 14 42 20Q28 26 14 20Z"
+       ],
+       [
+        "dark",
+        "M12 20Q28 27 44 20L46 23Q28 33 10 23Z"
+       ],
+       [
+        "soft",
+        "M48 40Q62 34 76 40Q62 46 48 40Z"
+       ],
+       [
+        "dark",
+        "M46 40Q62 47 78 40L80 43Q62 53 44 43Z"
+       ],
+       [
+        "soft",
+        "M82 58Q96 52 110 58Q96 64 82 58Z"
+       ],
+       [
+        "dark",
+        "M80 58Q96 65 112 58L114 61Q96 71 78 61Z"
+       ],
+       [
+        "fill",
+        "M25.5 20A2.5 2.5 0 1 0 30.5 20A2.5 2.5 0 1 0 25.5 20Z"
+       ]
+      ],
+      "moves": [
+       {
+        "item": 7,
+        "path": "M28 20L44 32L62 40L78 52L96 58L114 72",
+        "dur": 6,
+        "loop": true
+       }
+      ],
+      "pulses": [
+       {
+        "item": 1,
+        "dur": 3
+       }
+      ],
+      "text": [
+       [
+        28,
+        10,
+        "first tank"
+       ],
+       [
+        62,
+        30,
+        "second"
+       ],
+       [
+        96,
+        48,
+        "third"
+       ]
+      ],
+      "caption": "Three tanks one below another on a gentle slope. A drop of water leaves the first tank, flows down to the second, then to the third, and finally leaves at the bottom."
+     },
+     "do": "Press play and follow one drop of water from the top tank to the bottom.",
+     "see": "Tanks were built in chains. When the top tank is full, the extra spills through a stone weir into a channel that feeds the next tank down, and so on, sometimes through dozens of tanks. The same water is used again and again, and a flood is slowed at every step.",
+     "wish": "A slope seen from the side on which the child places one, two or three bunds by tapping, then presses 'rain'. Water runs down, fills each tank in turn and spills to the next; a counter shows how much water was caught, how much soaked in and how much ran off, and a bund placed with no spillway breaks in a big storm."
+    },
+    {
+     "type": "know",
+     "title": "How a tank works, and other ways to spend less water",
+     "text": "A tank is a simple machine made of earth. The bund is built along a line across the slope, so that it catches the water running off the land above. A stone gate through the bund, the sluice, lets water out to the fields a little at a time. A lowered stone lip at one end, the weir, lets a flood escape safely before it can break the bund.\n\nA tank does more than store. Water seeps down from it and refills the wells around. Fish and birds live there. In summer, when it dries, farmers dig out the fine silt from its bed and spread it on their fields, which feeds the soil and makes room for next year's water.\n\nFarmers also save water on the field. A blanket of straw or dry leaves, called mulch, shades the soil so less water is lost to the air: your two bowls showed this. Drip pipes give each plant a few drops at the root. An old way does the same with no pipe: an unglazed clay pot is buried to the neck beside the plants and filled, and water seeps slowly through its wall. A farming book from China about 2,000 years old describes it.\n\nRice is usually grown in standing water, yet rice does not need to stand in water all the time. The flood mainly keeps down other plants that would crowd the rice. In a method called SRI, worked out with farmers in Madagascar in the 1980s by Henri de Laulanié, very young seedlings are planted one by one, wide apart, in soil kept wet but not flooded. Many farmers in Tamil Nadu, Tripura and Andhra Pradesh use it. Reports of how much water and seed it saves differ from place to place.",
+     "unit": "sci.water.rainwater-harvesting"
+    },
+    {
+     "type": "math",
+     "title": "How much water is in a tank?",
+     "text": "Water in a tank is measured by its volume: the area of the water's surface times its average depth. One cubic metre is a box one metre long, wide and high. It holds 1,000 litres.",
+     "worked": [
+      {
+       "t": "A village tank's water is about 200 m long and 150 m wide.",
+       "eq": "200 × 150 = 30,000 square metres"
+      },
+      {
+       "t": "It is shallow at the edges and deep by the bund: 2 m on average.",
+       "eq": "30,000 × 2 = 60,000 cubic metres"
+      },
+      {
+       "t": "In litres.",
+       "eq": "60,000 × 1,000 = 60,000,000 litres (6 crore litres)"
+      },
+      {
+       "t": "A one-hectare rice field is 10,000 square metres. To cover it 5 cm (0.05 m) deep takes:",
+       "eq": "10,000 × 0.05 = 500 cubic metres"
+      },
+      {
+       "t": "So the full tank could give that field a 5 cm watering this many times, if nothing leaked or dried up:",
+       "eq": "60,000 ÷ 500 = 120 times"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Off your bare slope {runBare} mm of water ran away, and with bunds {runBund} mm. How much did the bunds keep back?",
+       "a": "Subtract the second number from the first. That water stayed behind the bunds or soaked into the soil.",
+       "hint": "Bigger number minus smaller number."
+      },
+      {
+       "q": "A small pond is 20 m long, 10 m wide and 1 m deep on average. How many litres does it hold?",
+       "a": "20 × 10 × 1 = 200 cubic metres = 200,000 litres (2 lakh litres).",
+       "hint": "Find cubic metres first, then multiply by 1,000."
+      },
+      {
+       "q": "In real life a tank never delivers all its water to the fields. Name two places the water goes instead.",
+       "a": "Into the air from the surface, and down into the ground (where it refills wells). Some also stays in the mud of the bed.",
+       "hint": "Think of your two bowls, and of what the tank does for wells."
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "title": "Two thousand years of tanks",
+     "when": "From about 2,000 years ago to today",
+     "text": "The Kallanai, or Grand Anicut, is a stone dam across the Kaveri near Tiruchirappalli. Tradition and most historians credit it to the Chola king Karikala, about 2,000 years ago. Repaired and added to many times, it still sends water to the fields of the Kaveri delta.\n\nUnder the Pallava and Chola kings, villages across Tamil Nadu built eris. Stone inscriptions at Uthiramerur, carved about 1,100 years ago, record how the village chose its committees by drawing lots, and one of those committees, the eri variyam, looked after the tank. By long custom called kudimaramathu, every family that used the water gave labour each year to mend the bund and clear the channels.\n\nKarnataka's kere were built in the same way, in chains down every valley. Bengaluru has no large river: the city grew around tanks built from the 1500s by Kempe Gowda's family and later rulers. Several have since been filled in. The city's main bus station stands on the bed of Dharmambudhi tank, and Kanteerava Stadium on Sampangi tank.\n\nTamil Nadu and Karnataka each still have tens of thousands of tanks. Many fell into neglect in the last two centuries. Historians give several reasons: under British rule, care of the tanks passed from villages to government departments, and from the 1960s electric pumps and borewells let each farmer draw water alone. Since the 1990s groups such as the DHAN Foundation in Madurai have worked with farmers' associations to repair tanks. Tamil Nadu began a government scheme named Kudimaramathu in 2017, and Telangana began Mission Kakatiya in 2015 to restore tens of thousands of its cheruvus."
+    },
+    {
+     "type": "people",
+     "who": "The neerkattis of Tamil Nadu and the neerugantis of Karnataka",
+     "when": "For many centuries, and in some villages today",
+     "where": "Tank-fed villages across South India",
+     "text": "Sharing water fairly is harder than storing it. In tank villages one person, the neerkatti ('the one who ties the water'), opened and closed the sluice, walked the channels day and night in the season, and saw that every field got its turn, the last field as well as the first. The neerkatti knew how many days of water were left in the tank by looking at marks on the sluice stones, and warned the village when to plant less. For this work the family was given a share of grain from every field at harvest.",
+     "credit": "Neerkattis were very often from Dalit families. Their skill kept whole villages fed, yet the post was treated as a low, inherited duty, paid in grain and seldom in respect, and their knowledge was almost never written down. Engineers and historians now study it."
+    },
+    {
+     "type": "open",
+     "q": "Should a country store its water in a few giant dams or in many small tanks?",
+     "views": [
+      {
+       "who": "Jawaharlal Nehru, who in 1954 called the great dams 'temples of modern India', and many irrigation engineers since",
+       "view": "Big dams store several years of water, make electricity and carry water to distant dry districts. India's food supply after the 1960s leaned heavily on dam and canal water."
+      },
+      {
+       "who": "Medha Patkar and the Narmada Bachao Andolan (from 1985)",
+       "view": "Large dams drown forests and villages. Lakhs of people, very many of them Adivasi, lost their land for dams, and many were never properly resettled. Those who pay the cost are rarely those who get the water."
+      },
+      {
+       "who": "Rajendra Singh and the villagers of Alwar in Rajasthan, who from 1985 rebuilt thousands of small earthen dams called johads",
+       "view": "Catch rain where it falls. Small works are built and owned by the people who use them, refill wells, and in Alwar brought dried-up streams back to flow. They cannot, however, move water across a state in a drought year."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your tray slope from the side with its two bunds, and write the two run-off depths. Tomorrow add the result of the leaf blanket. Then ask a grown-up: where does our home's water come from? A river, a tank, a borewell? Write the name of the place.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "legumes",
+   "n": 5,
+   "title": "Why do farmers grow dal after rice?",
+   "question": "A field that grows rice year after year gets tired. Why does growing a pulse in between help it?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "After the rice harvest in the Kaveri delta, many farmers scatter black gram into the damp stubble. In Karnataka's dry fields, rows of ragi are mixed with rows of field beans. All over the world, wherever there is a grain, a pulse is grown beside it or after it. Farmers have known for more than two thousand years that a pulse crop leaves the soil richer. The reason sits on the roots, in small round lumps.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M4 34L116 34"
+       ],
+       [
+        "thin",
+        "M60 34V12M60 34Q52 46 40 62M60 34Q60 50 62 68M60 34Q70 46 84 60M50 46L42 46M66 44L76 42"
+       ],
+       [
+        "fill",
+        "M60 22Q55.5 15.9 48 17Q52.5 23.1 60 22ZM60 22Q67.5 23.1 72 17Q64.5 15.9 60 22ZM60 12Q57.3 6.3 51 6Q53.7 11.7 60 12ZM60 12Q66.3 11.7 69 6Q62.7 6.3 60 12Z"
+       ],
+       [
+        "dark",
+        "M44.8 50A2.2 2.2 0 1 0 49.2 50A2.2 2.2 0 1 0 44.8 50ZM39.8 58A2.2 2.2 0 1 0 44.2 58A2.2 2.2 0 1 0 39.8 58ZM58.8 54A2.2 2.2 0 1 0 63.2 54A2.2 2.2 0 1 0 58.8 54ZM59.8 63A2.2 2.2 0 1 0 64.2 63A2.2 2.2 0 1 0 59.8 63ZM69.8 48A2.2 2.2 0 1 0 74.2 48A2.2 2.2 0 1 0 69.8 48ZM76.8 56A2.2 2.2 0 1 0 81.2 56A2.2 2.2 0 1 0 76.8 56Z"
+       ]
+      ],
+      "text": [
+       [
+        18,
+        28,
+        "soil"
+       ],
+       [
+        28,
+        56,
+        "root lumps"
+       ],
+       [
+        92,
+        70,
+        "bacteria live inside"
+       ]
+      ],
+      "caption": "A young bean plant drawn with the roots showing below the soil line. Small round lumps sit along the roots. Bacteria live inside these lumps."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Two halves or one, the root look, and the rot pots",
+     "need": "Soaked overnight: five seeds each of two pulses (rajma, chana, whole moong or raw groundnut) and of one or two grains (wheat, maize or ragi). A bowl of water, a spoon, your seedling tray, four ice cream sticks or twigs, and four small things to bury: a piece of banana peel, a dry leaf, a bit of paper and a bit of plastic wrapper.",
+     "steps": [
+      {
+       "t": "Slip the skin off a soaked rajma or chana seed and open the seed gently along the seam. You will find two halves and, tucked between them, the baby plant with a tiny root and folded leaves. Now try to open a soaked wheat or maize grain the same way."
+      },
+      {
+       "t": "Look at your moong seedlings. The two thick 'seed leaves' near the bottom of each stem are the two halves of the seed, carried up into the light. They shrink as the young plant uses up the food in them."
+      },
+      {
+       "t": "The root look. Choose one moong seedling. Slide a spoon deep under the roots, lift the seedling out with soil around the roots, and swish the roots gently in the bowl of water. Look for round lumps the size of a pinhead. Then replant and water the seedling.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M22 40L98 40L90 66L30 66Z"
+         ],
+         [
+          "soft",
+          "M25 46L95 46L90 65L30 65Z"
+         ],
+         [
+          "thin",
+          "M60 20V46M60 46Q54 52 48 58M60 46Q62 54 60 62M60 46Q68 52 74 56"
+         ],
+         [
+          "fill",
+          "M60 20Q57 14.8 51 15Q54 20.2 60 20ZM60 20Q66 20.2 69 15Q63 14.8 60 20Z"
+         ],
+         [
+          "dark",
+          "M51.2 53A1.8 1.8 0 1 0 54.8 53A1.8 1.8 0 1 0 51.2 53ZM59.2 57A1.8 1.8 0 1 0 62.8 57A1.8 1.8 0 1 0 59.2 57ZM67.2 52A1.8 1.8 0 1 0 70.8 52A1.8 1.8 0 1 0 67.2 52Z"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          74,
+          "swish gently"
+         ],
+         [
+          92,
+          34,
+          "bowl of water"
+         ]
+        ],
+        "caption": "A seedling held with the roots in a bowl of water. Three tiny round lumps can be seen on the washed roots."
+       }
+      },
+      {
+       "t": "You may find lumps or you may not. They form only if the right bacteria live in your soil, and usually not before the plant is two or three weeks old. If you find none, look again in two weeks, or ask a gardener to show you the roots of a bean, groundnut or touch-me-not plant."
+      },
+      {
+       "t": "The rot pots. Bury the peel, the leaf, the paper and the plastic in one corner of your tray, each two fingers deep, with a stick to mark each spot. Keep the soil damp. You will dig them up in session 8."
+      }
+     ],
+     "record": [
+      {
+       "k": "halves",
+       "label": "Halves in one pulse seed",
+       "unit": "halves"
+      },
+      {
+       "k": "lumps",
+       "label": "Root lumps you found (a number, or 'none yet')",
+       "unit": ""
+      }
+     ],
+     "safety": "Wash your hands after handling soil. Raw soaked rajma is not for eating."
+    },
+    {
+     "type": "predict",
+     "q": "Plants need nitrogen to build their bodies. Nearly four-fifths of the air is nitrogen. Can a rice plant take the nitrogen she needs straight from the air?",
+     "options": [
+      "Yes, through her leaves",
+      "No. The nitrogen in air is locked, and only certain bacteria, lightning or a factory can unlock it",
+      "Only at night"
+     ],
+     "answer": 1,
+     "why": "No. A rice plant is bathed in nitrogen and cannot use any of it. In air, nitrogen atoms go about in pairs, and the two atoms of a pair hold each other with one of the strongest grips in nature. A plant takes in nitrogen only after something has split the pair and joined the atoms to hydrogen or oxygen. If you guessed leaves, that was sensible: leaves do take another gas, carbon dioxide, straight from the air."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M4 44L116 44"
+       ],
+       [
+        "thin",
+        "M60 44V20M60 44Q54 54 46 64M60 44Q66 54 74 62"
+       ],
+       [
+        "fill",
+        "M60 30Q55.5 23.9 48 25Q52.5 31.1 60 30ZM60 30Q67.5 31.1 72 25Q64.5 23.9 60 30ZM60 20Q57.3 14.3 51 14Q53.7 19.7 60 20ZM60 20Q66.3 19.7 69 14Q62.7 14.3 60 20Z"
+       ],
+       [
+        "dark",
+        "M49.6 55A2.4 2.4 0 1 0 54.4 55A2.4 2.4 0 1 0 49.6 55ZM65.6 55A2.4 2.4 0 1 0 70.4 55A2.4 2.4 0 1 0 65.6 55Z"
+       ],
+       [
+        "soft",
+        "M90 47A8 2.5 0 1 0 106 47A8 2.5 0 1 0 90 47Z"
+       ],
+       [
+        "red",
+        "M15.4 14A2.6 2.6 0 1 0 20.6 14A2.6 2.6 0 1 0 15.4 14Z"
+       ]
+      ],
+      "moves": [
+       {
+        "item": 5,
+        "path": "M18 14Q20 50 52 55Q58 44 60 26Q84 20 98 46Q80 70 52 56Q14 60 18 14",
+        "dur": 8,
+        "loop": true
+       }
+      ],
+      "pulses": [
+       {
+        "item": 3,
+        "dur": 2
+       }
+      ],
+      "text": [
+       [
+        18,
+        6,
+        "air"
+       ],
+       [
+        36,
+        62,
+        "root lumps"
+       ],
+       [
+        82,
+        24,
+        "leaf"
+       ],
+       [
+        100,
+        56,
+        "fallen leaves"
+       ]
+      ],
+      "caption": "A red dot stands for nitrogen. The dot leaves the air, enters a lump on the root of a bean plant, travels up into a leaf, drops to the ground with a fallen leaf, sinks into the soil and is taken up by a root again. A little returns to the air."
+     },
+     "do": "Press play and follow the red dot of nitrogen all the way round. Say out loud where it is at each stop.",
+     "see": "Nitrogen travels in a circle: from air into bacteria, into the plant, into whoever eats the plant, back into the soil through fallen leaves, dung and dead bodies, and round again. A farmer who takes the whole harvest away to market breaks the circle. Something has to put the nitrogen back."
+    },
+    {
+     "type": "know",
+     "title": "A trade under the ground",
+     "text": "Every living body needs nitrogen. It is part of every protein and of DNA. Air is 78 parts nitrogen in every 100, but, as you saw, that nitrogen is locked.\n\nCertain soil bacteria, called rhizobia, hold the key. When a young legume root grows near them, root and bacteria exchange chemical signals. The root curls a root hair around the bacteria and lets them in, then builds a small round house for them: a nodule. Inside, the bacteria take nitrogen from the air in the soil and turn it into a form the plant can use. The plant pays them in sugar made in her leaves. Cut a working nodule open and the inside is pink, coloured by a protein very like the red of our own blood, which the plant makes to manage oxygen for her guests.\n\nWhen the legume's leaves fall and her roots die, that nitrogen stays in the field for the next crop. This is why farmers follow rice with black gram, and why Karnataka's old akkadi saalu system mixes rows of ragi with field beans, toor and other crops in one field. Farmers in Mexico and Central America grow maize, beans and squash together for the same reason. In flooded rice fields a tiny floating fern, Azolla, shelters nitrogen-catching bacteria inside her leaves, and farmers in Vietnam and China have grown Azolla with their rice for centuries.\n\nNitrogen also comes back through rot. Fungi, bacteria, worms and insects take dead leaves, dung and dead bodies apart, and the nitrogen in them returns to the soil. A compost heap is a place where people invite these beings to work. Your rot pots will show you which things they can take apart and which they cannot.",
+     "unit": "sci.ecology.cycles-and-decomposers"
+    },
+    {
+     "type": "math",
+     "title": "A pattern that turns: crop rotation",
+     "text": "Gowramma's field has four strips. In year 1 she grows ragi in strip 1, field beans in strip 2, groundnut in strip 3 and jowar in strip 4. Every year, each crop moves one strip to the right, and the crop in strip 4 comes round to strip 1. Field beans and groundnut are both legumes.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M10 10H110V34H10ZM10 44H110V68H10Z"
+       ],
+       [
+        "thin",
+        "M35 10L35 34M60 10L60 34M85 10L85 34M35 44L35 68M60 44L60 68M85 44L85 68"
+       ],
+       [
+        "cut",
+        "M60 35L60 43M58.6 40.4L60 43L61.4 40.4"
+       ]
+      ],
+      "text": [
+       [
+        22,
+        24,
+        "ragi"
+       ],
+       [
+        47,
+        24,
+        "beans"
+       ],
+       [
+        72,
+        24,
+        "g'nut"
+       ],
+       [
+        97,
+        24,
+        "jowar"
+       ],
+       [
+        22,
+        58,
+        "jowar"
+       ],
+       [
+        47,
+        58,
+        "ragi"
+       ],
+       [
+        72,
+        58,
+        "beans"
+       ],
+       [
+        97,
+        58,
+        "g'nut"
+       ],
+       [
+        22,
+        7,
+        "year 1"
+       ],
+       [
+        22,
+        76,
+        "year 2"
+       ]
+      ],
+      "caption": "A field of four strips shown in two years. In year 1 the strips hold ragi, field beans, groundnut and jowar. In year 2 every crop has moved one strip to the right: jowar, ragi, field beans, groundnut."
+     },
+     "worked": [
+      {
+       "t": "Strip 1 holds: year 1 ragi, year 2 jowar, year 3 groundnut, year 4 field beans, year 5 ragi again."
+      },
+      {
+       "t": "The pattern repeats every 4 years. To find any year, take away fours until 1, 2, 3 or 4 is left.",
+       "eq": "Year 10: 10 − 4 − 4 = 2"
+      },
+      {
+       "t": "Year 10 is like year 2. Strip 1 holds jowar."
+      },
+      {
+       "t": "In every strip, 2 years out of every 4 are legume years.",
+       "eq": "2/4 = 1/2"
+      }
+     ],
+     "ask": [
+      {
+       "q": "What grows in strip 1 in year 23?",
+       "a": "23 − 20 = 3 (five fours are 20). Year 23 is like year 3: groundnut.",
+       "hint": "Take away as many fours as you can."
+      },
+      {
+       "q": "What grows in strip 3 in year 2, and in year 6?",
+       "a": "Field beans, both times. Strip 3 holds groundnut in year 1 and gets strip 2's crop the next year. Year 6 is like year 2.",
+       "hint": "Look at the picture for year 2."
+      },
+      {
+       "q": "If Gowramma grew only ragi and jowar and no legumes, what would she have to bring in from outside?",
+       "a": "Nitrogen, in some form: dung, compost, or bought fertiliser.",
+       "hint": "Remember the circle in the moving picture."
+      }
+     ],
+     "unit": "math.patterns.repeating-patterns"
+    },
+    {
+     "type": "people",
+     "who": "Hermann Hellriegel and Hermann Wilfarth",
+     "when": "1886 to 1888",
+     "where": "Bernburg, Germany",
+     "text": "Hellriegel and Wilfarth grew peas and oats in pots of clean, heated sand with no nitrogen added. The oats starved. So did the peas, until the two men added a little water in which ordinary field soil had been stirred. Then the peas grew lumps on their roots and thrived. Something alive in the soil was feeding the peas with nitrogen from the air. In 1888 Martinus Beijerinck, in the Netherlands, grew the bacteria from the root lumps on their own.",
+     "credit": "The scientists found out who does the work and how. That pulses enrich a field was already old knowledge among farmers in India, China and around the Mediterranean; the Roman writer Varro set it down more than 2,000 years ago. The farmers who first noticed it are not recorded anywhere."
+    },
+    {
+     "type": "history",
+     "title": "Nitrogen from a factory",
+     "when": "1909 to today",
+     "text": "In 1909 the German chemist Fritz Haber found a way to do what the bacteria do, using great heat, great pressure and a metal surface to join nitrogen from air to hydrogen and make ammonia. The engineer Carl Bosch turned it into a factory, which opened at Oppau in 1913. Urea, the white fertiliser most used in India, is made from such ammonia.\n\nThe gains are very large. By several careful estimates, the food of nearly half the people alive today is grown with factory nitrogen.\n\nSo are the costs. Making it burns a great deal of natural gas. Much of what is spread on fields is never taken up by the crop. It washes into rivers and seas, where it feeds blooms of algae that use up the oxygen fish need, or it drifts off as a gas that warms the planet. And the same ammonia made explosives: Haber's process kept Germany's guns firing in the First World War, and Haber himself led the making of poison gas. One invention fed billions and armed armies."
+    },
+    {
+     "type": "open",
+     "q": "Can farms keep their soil rich without factory fertiliser?",
+     "views": [
+      {
+       "who": "Subhash Palekar (born 1949), farmer and teacher from Belora in Maharashtra, awarded the Padma Shri in 2016",
+       "view": "Yes. Buy nothing. Feed the life in the soil with a fermented mix of dung and urine from a local cow, jaggery, pulse flour and a handful of soil; keep the ground covered with mulch; grow many crops together. He says harvests hold up and the farmer escapes debt."
+      },
+      {
+       "who": "The National Academy of Agricultural Sciences, India (2019)",
+       "view": "The method is unproven. There were not enough careful field trials to show that it works across India's soils and crops, and the government should test it before promoting it widely."
+      },
+      {
+       "who": "Andhra Pradesh's natural farming programme, in which lakhs of farmers have taken part since 2016, many taught by other farmers and by women's self-help groups",
+       "view": "Farmers who have changed over report lower costs and soil that holds water better. Results differ from field to field, and the programme goes on measuring."
+      },
+      {
+       "who": "Jo Smith and colleagues, University of Aberdeen (2020)",
+       "view": "Their calculations suggest natural farming can improve poor soils and help farmers who use few inputs, but may not supply enough nitrogen to match the highest harvests of heavily fertilised fields."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw a pulse seed opened into two halves with the baby plant between them. Draw your seedling's roots, with lumps if you found any. Then draw the nitrogen circle from memory: air, root lumps, plant, fallen leaves, soil. Write where you buried your four rot-pot things.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "wild",
+   "n": 6,
+   "title": "How did wild grass become rice?",
+   "question": "Nobody invented rice or ragi. They were wild grasses once. How did they change, and who changed them?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Find a ripe grass seed-head by a road or in a park and tap it over your palm. The seeds fall off at a touch. For a wild grass that is good sense: the ripe seeds drop and sow themselves. A rice, wheat or ragi plant does something a wild grass almost never does. She holds on to every ripe grain and waits for a person to come and cut. That one change, holding on, is the oldest mark of a farmed plant.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M34 11L34 72M86 11L86 72M6 72L114 72"
+       ],
+       [
+        "fill",
+        "M28 14A2 1.3 0 1 0 32 14A2 1.3 0 1 0 28 14ZM36 19A2 1.3 0 1 0 40 19A2 1.3 0 1 0 36 19ZM28 24A2 1.3 0 1 0 32 24A2 1.3 0 1 0 28 24ZM36 29A2 1.3 0 1 0 40 29A2 1.3 0 1 0 36 29ZM28 34A2 1.3 0 1 0 32 34A2 1.3 0 1 0 28 34ZM78.4 14A3.6 2.1 0 1 0 85.6 14A3.6 2.1 0 1 0 78.4 14ZM86.4 19A3.6 2.1 0 1 0 93.6 19A3.6 2.1 0 1 0 86.4 19ZM78.4 24A3.6 2.1 0 1 0 85.6 24A3.6 2.1 0 1 0 78.4 24ZM86.4 29A3.6 2.1 0 1 0 93.6 29A3.6 2.1 0 1 0 86.4 29ZM78.4 34A3.6 2.1 0 1 0 85.6 34A3.6 2.1 0 1 0 78.4 34ZM86.4 39A3.6 2.1 0 1 0 93.6 39A3.6 2.1 0 1 0 86.4 39ZM78.4 44A3.6 2.1 0 1 0 85.6 44A3.6 2.1 0 1 0 78.4 44ZM86.4 49A3.6 2.1 0 1 0 93.6 49A3.6 2.1 0 1 0 86.4 49Z"
+       ],
+       [
+        "dark",
+        "M20 70A2 1.3 0 1 0 24 70A2 1.3 0 1 0 20 70ZM28 70.5A2 1.3 0 1 0 32 70.5A2 1.3 0 1 0 28 70.5ZM39 70A2 1.3 0 1 0 43 70A2 1.3 0 1 0 39 70ZM45 60A2 1.3 0 1 0 49 60A2 1.3 0 1 0 45 60ZM22 52A2 1.3 0 1 0 26 52A2 1.3 0 1 0 22 52Z"
+       ],
+       [
+        "cut",
+        "M44 44L46 56M44.1 53.6L46 56L47 53.2"
+       ]
+      ],
+      "text": [
+       [
+        34,
+        6,
+        "wild"
+       ],
+       [
+        86,
+        6,
+        "farmed"
+       ],
+       [
+        18,
+        44,
+        "seeds drop"
+       ],
+       [
+        104,
+        40,
+        "holds on"
+       ]
+      ],
+      "caption": "Two ears of grain. The wild ear on the left has small seeds, and several have already dropped to the ground. The farmed ear on the right has bigger grains, and all of them are still attached."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Be the selector",
+     "need": "Thirty seeds of one kind that vary in size: rajma, chana, raw groundnuts or broad beans. A ruler, a sheet of paper and a pencil.",
+     "steps": [
+      {
+       "t": "Lay the thirty seeds in one line on the paper, from the smallest at the left to the biggest at the right."
+      },
+      {
+       "t": "Measure the length of the smallest seed, the biggest seed and the seed in the middle of the line, in millimetres."
+      },
+      {
+       "t": "You are a farmer choosing seed for next year. Take the six biggest seeds and put them in a line of their own. Measure the middle one of these six (measure the third and fourth and take a length between them)."
+      },
+      {
+       "t": "Plant three of your biggest and three of your smallest seeds in the tray, with a stick to mark which is which. In two weeks, compare the seedlings."
+      },
+      {
+       "t": "If you found a wild grass seed-head, count how many seeds fall when you tap it once, and how many stay."
+      }
+     ],
+     "record": [
+      {
+       "k": "small",
+       "label": "Smallest seed",
+       "unit": "mm"
+      },
+      {
+       "k": "big",
+       "label": "Biggest seed",
+       "unit": "mm"
+      },
+      {
+       "k": "mid",
+       "label": "Middle seed of all thirty",
+       "unit": "mm"
+      },
+      {
+       "k": "midBest",
+       "label": "Middle of your six chosen seeds",
+       "unit": "mm"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Long ago, people cut wild rice with a blade and carried the stalks home. Seeds that had already dropped stayed behind in the mud. Next season they sowed some of what they had carried home. After hundreds of years of this, what happens to the rice?",
+     "options": [
+      "Nothing changes, because nobody was trying to change it",
+      "More and more plants hold on to their grain",
+      "The plants learn to drop their grain faster"
+     ],
+     "answer": 1,
+     "why": "More and more plants hold on. In any wild stand, a few plants are born with a small change that makes the grain stalk tougher. In the wild their seeds stay stuck and are less likely to grow. But a cutter's bundle carries home more grain from exactly those plants, so more of their seed gets sown, year after year. Nobody needed a plan. If you guessed 'nothing changes', many people did think plants stay the same unless someone designs a change; the dug-up grains tell another story."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "morph",
+      "w": 120,
+      "h": 80,
+      "label": "Harvests of cutting, carrying home and sowing again",
+      "min": 0,
+      "max": 2000,
+      "start": 0,
+      "unit": "harvests",
+      "items": [
+       [
+        "thin",
+        "M60 11L60 72",
+        "M60 11L60 72"
+       ],
+       [
+        "fill",
+        "M54.4 14A1.6 1.1 0 1 0 57.6 14A1.6 1.1 0 1 0 54.4 14ZM62.4 19A1.6 1.1 0 1 0 65.6 19A1.6 1.1 0 1 0 62.4 19ZM54.4 24A1.6 1.1 0 1 0 57.6 24A1.6 1.1 0 1 0 54.4 24ZM62.4 29A1.6 1.1 0 1 0 65.6 29A1.6 1.1 0 1 0 62.4 29ZM54.4 34A1.6 1.1 0 1 0 57.6 34A1.6 1.1 0 1 0 54.4 34ZM62.4 39A1.6 1.1 0 1 0 65.6 39A1.6 1.1 0 1 0 62.4 39ZM54.4 44A1.6 1.1 0 1 0 57.6 44A1.6 1.1 0 1 0 54.4 44ZM62.4 49A1.6 1.1 0 1 0 65.6 49A1.6 1.1 0 1 0 62.4 49Z",
+        "M51.8 14A4.2 2.4 0 1 0 60.2 14A4.2 2.4 0 1 0 51.8 14ZM59.8 19A4.2 2.4 0 1 0 68.2 19A4.2 2.4 0 1 0 59.8 19ZM51.8 24A4.2 2.4 0 1 0 60.2 24A4.2 2.4 0 1 0 51.8 24ZM59.8 29A4.2 2.4 0 1 0 68.2 29A4.2 2.4 0 1 0 59.8 29ZM51.8 34A4.2 2.4 0 1 0 60.2 34A4.2 2.4 0 1 0 51.8 34ZM59.8 39A4.2 2.4 0 1 0 68.2 39A4.2 2.4 0 1 0 59.8 39ZM51.8 44A4.2 2.4 0 1 0 60.2 44A4.2 2.4 0 1 0 51.8 44ZM59.8 49A4.2 2.4 0 1 0 68.2 49A4.2 2.4 0 1 0 59.8 49Z"
+       ],
+       [
+        "dark",
+        "M28.4 71A1.6 1.1 0 1 0 31.6 71A1.6 1.1 0 1 0 28.4 71ZM36.4 71A1.6 1.1 0 1 0 39.6 71A1.6 1.1 0 1 0 36.4 71ZM44.4 71A1.6 1.1 0 1 0 47.6 71A1.6 1.1 0 1 0 44.4 71ZM52.4 71A1.6 1.1 0 1 0 55.6 71A1.6 1.1 0 1 0 52.4 71ZM60.4 71A1.6 1.1 0 1 0 63.6 71A1.6 1.1 0 1 0 60.4 71ZM68.4 71A1.6 1.1 0 1 0 71.6 71A1.6 1.1 0 1 0 68.4 71ZM76.4 71A1.6 1.1 0 1 0 79.6 71A1.6 1.1 0 1 0 76.4 71ZM84.4 71A1.6 1.1 0 1 0 87.6 71A1.6 1.1 0 1 0 84.4 71Z",
+        "M63.9 16.5A0.1 0.1 0 1 0 64.1 16.5A0.1 0.1 0 1 0 63.9 16.5ZM55.9 21.5A0.1 0.1 0 1 0 56.1 21.5A0.1 0.1 0 1 0 55.9 21.5ZM63.9 26.5A0.1 0.1 0 1 0 64.1 26.5A0.1 0.1 0 1 0 63.9 26.5ZM55.9 31.5A0.1 0.1 0 1 0 56.1 31.5A0.1 0.1 0 1 0 55.9 31.5ZM63.9 36.5A0.1 0.1 0 1 0 64.1 36.5A0.1 0.1 0 1 0 63.9 36.5ZM55.9 41.5A0.1 0.1 0 1 0 56.1 41.5A0.1 0.1 0 1 0 55.9 41.5ZM63.9 46.5A0.1 0.1 0 1 0 64.1 46.5A0.1 0.1 0 1 0 63.9 46.5ZM55.9 51.5A0.1 0.1 0 1 0 56.1 51.5A0.1 0.1 0 1 0 55.9 51.5Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        6,
+        "one ear of grain"
+       ],
+       [
+        24,
+        62,
+        "dropped"
+       ]
+      ],
+      "caption": "One ear of grain that changes as the slider moves. At the start the grains on the ear are small and eight grains lie on the ground. At the end the grains on the ear are large and none lie on the ground.",
+      "show": [
+       {
+        "at": [
+         0,
+         300
+        ],
+        "say": "Mostly wild. The ear ripens a few grains at a time and drops them. The cutter gets only what happens to be ripe and still attached that day."
+       },
+       {
+        "at": [
+         301,
+         1200
+        ],
+        "say": "A mixture. In old village sites, archaeologists find wild-type and farmed-type grains together for a thousand years or more. The change was slow."
+       },
+       {
+        "at": [
+         1201,
+         2000
+        ],
+        "say": "Farmed. Nearly every grain stays on the ear until someone cuts it, and the grains are bigger. The plant now depends on people to sow her seed, and the people depend on the plant."
+       }
+      ]
+     },
+     "do": "Slide slowly from 0 to 2,000 harvests. Watch the grains on the ground and the grains on the ear.",
+     "see": "Fewer grains drop and the grains grow fatter. The numbers of harvests are rough: they stand for 'a very long time, far longer than one person's life'. No single farmer saw the change happen."
+    },
+    {
+     "type": "know",
+     "title": "Choosing seed changes a plant, and the plant changes the chooser",
+     "text": "Children are a little different from their parents and from each other. Some of those differences are passed on. When some kinds leave more children than others, the whole population shifts over many generations. This is how all living beings change over time. On a farm, the cutter's blade and the seed keeper's hand are part of what decides who leaves more children.\n\nHolding on to the grain came first. Other changes followed over centuries: bigger grains, plants that ripen all together, seeds that wake as soon as they are sown and do not wait a year, less bitterness. Your line of thirty seeds showed the raw material: no two were the same, and you could choose.\n\nThe change ran both ways. People who lived by grain stayed in one place to guard fields and stores. They built granaries, counted days to know when to sow, and changed in body too: studies of old skulls suggest that our jaws grew smaller over thousands of years as food grew softer. Some writers say that wheat and rice farmed us as much as we farmed them.\n\nHumans are not the only animals who farm. Leafcutter ants in the Americas carry cut leaves underground to feed a fungus they grow in gardens, clear away other moulds, and eat the fungus. A young queen carries a piece of the garden in her mouth to start a new nest. Studies of their DNA suggest ants have farmed for about 50 million years. The mound-building termites of India grow fungus gardens too.",
+     "unit": "sci.evolution.natural-selection"
+    },
+    {
+     "type": "math",
+     "title": "The middle of a bunch of numbers",
+     "text": "To describe many seeds with one number, use the middle. There are two kinds. The median is the one standing in the middle of the line. The mean is what each would be if the total were shared out equally.",
+     "worked": [
+      {
+       "t": "Arivu measured seven groundnut seeds, in mm: 9, 10, 11, 12, 12, 14, 16. The median is the fourth of the seven.",
+       "eq": "median = 12 mm"
+      },
+      {
+       "t": "The mean: add them all and divide by how many.",
+       "eq": "9 + 10 + 11 + 12 + 12 + 14 + 16 = 84;  84 ÷ 7 = 12 mm"
+      },
+      {
+       "t": "He keeps the three biggest for seed: 12, 14 and 16.",
+       "eq": "(12 + 14 + 16) ÷ 3 = 14 mm"
+      },
+      {
+       "t": "His chosen seeds have a mean 2 mm bigger than the whole lot. If size is partly passed on, next year's seeds will sit a little higher than this year's, though not by the full 2 mm."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your thirty seeds had a middle of {mid} mm. Your six chosen seeds had a middle of {midBest} mm. How much bigger is the chosen middle?",
+       "a": "Subtract the first from the second. That gap is how hard you 'pushed' the seeds towards bigness in one year.",
+       "hint": "Chosen middle minus the middle of all."
+      },
+      {
+       "q": "Five seeds measure 8, 9, 9, 10 and 14 mm. Find the median and the mean.",
+       "a": "Median 9 mm. Mean (8 + 9 + 9 + 10 + 14) ÷ 5 = 50 ÷ 5 = 10 mm. The one big seed pulls the mean up but not the median.",
+       "hint": "Median: the third in line. Mean: total ÷ 5."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "E. K. Janaki Ammal",
+     "when": "1897 to 1984",
+     "where": "Born in Thalassery, Kerala; worked in Coimbatore, in England and across India",
+     "text": "Janaki Ammal studied the chromosomes of plants: the threads inside every cell that carry what is passed from parent to child. In the 1930s, at the Sugarcane Breeding Institute in Coimbatore, she crossed sugarcane with wild canes and other grasses and worked out which crosses could succeed, helping India breed sweeter canes that suited its own soils. With C. D. Darlington in England she wrote the Chromosome Atlas of Cultivated Plants (1945), a reference used by plant breeders around the world. She returned to India in 1951 to reorganise the Botanical Survey of India, and late in life spoke up to protect the Silent Valley forest in Kerala. She received the Padma Shri in 1977.",
+     "credit": "At Coimbatore she was a single woman from a family that others counted as low caste, and she met hostility for both. The famous Coimbatore canes are remembered under the names of the institute's male heads. Her part was left out of most accounts until historians went back to the records."
+    },
+    {
+     "type": "history",
+     "title": "Farming began in many places",
+     "when": "From about 11,000 years ago",
+     "text": "Farming was not invented once. As the last ice age ended, people in at least half a dozen regions, who had no contact with each other, began to grow plants. In West Asia, from about 11,000 years ago: wheat, barley, lentils and chickpeas. In China: rice along the Yangtze river and millets along the Yellow river. In Mexico: maize, bred from a wild grass called teosinte, with beans and squash. In the highlands of New Guinea: taro and bananas. In Africa: sorghum (jowar), pearl millet (bajra) and finger millet (ragi). In the Andes: potatoes and quinoa.\n\nIn the north-west of the subcontinent, at Mehrgarh, now in Pakistan, people grew barley and wheat and kept humped cattle by about 9,000 years ago. In the Ganga plain, rice grains more than 8,000 years old have been found at Lahuradewa in Uttar Pradesh. Rakesh Tewari, who led that dig, reads them as early farming. Other researchers, such as Dorian Fuller, think people there gathered wild rice for a long time before truly farming. Most agree that today's rice carries a mixed ancestry from China and from South Asia.\n\nSouth India has its own beginning. By about 4,500 to 4,000 years ago, people in the dry plains of Karnataka and Andhra Pradesh herded cattle and grew plants native to the region: two small millets, horsegram and green gram. Their villages left behind great mounds of burnt cattle dung, the ashmounds, which still stand at places like Budihal and Kupgal. Ravi Korisettar, Dorian Fuller and their colleagues worked this out from charred seeds. Ragi, jowar and bajra arrived later, from Africa, between about 4,000 and 3,000 years ago, brought across by travellers nobody recorded.\n\nBy the time of the Tamil Sangam poems, about 2,000 years ago, poets divided the land into five kinds, each with its own food: millet and honey in the kurinji hills, pulses, varagu and cattle in the mullai woodlands, and paddy in the marutham river plains."
+    },
+    {
+     "type": "open",
+     "q": "Why did people start farming at all? The bones of many early farmers show they were shorter and sicker than the foragers before them.",
+     "views": [
+      {
+       "who": "Peter Richerson, Robert Boyd and Robert Bettinger (2001)",
+       "view": "Climate. In the ice age the weather swung too wildly from decade to decade for farming to work. Once the climate steadied, about 11,700 years ago, farming became possible, and groups that farmed grew in number and crowded out those that did not."
+      },
+      {
+       "who": "Patty Jo Watson and Mary Kennedy (1991)",
+       "view": "Ask who did it. In most foraging peoples known to us, women gather the plant food and know the plants best. It is most likely that women were the first to sow, tend and change them. Older accounts simply assumed the inventors were men, without evidence."
+      },
+      {
+       "who": "James C. Scott (2017)",
+       "view": "Many people did not choose it. Grain ripens all at once, can be counted, stored and taken away, so it suited rulers and tax collectors. Early states pushed people into grain farming and many slipped away when they could."
+      },
+      {
+       "who": "Yuval Noah Harari (2011)",
+       "view": "Look at it from the plant's side. Wheat went from a wild grass in one corner of West Asia to covering a vast share of Earth's fields, with humans working all day to serve it. Farming fed more people, but each person worked harder and ate worse."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your line of thirty seeds and circle the six you chose. Write your four measurements. Then draw a wild ear and a farmed ear side by side and write one sentence: 'The farmed plant holds on to her grain because…'",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "millet",
+   "n": 7,
+   "title": "Who grows when the rain fails?",
+   "question": "Rice needs a lot of water. What do farmers grow where the rain is little, or late, or cannot be trusted?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "The east coast town in session 3 had 1,350 mm of rain in a year. Large parts of inland Tamil Nadu, Karnataka, Telangana and Maharashtra receive half of that or less, and in some years the monsoon comes late or stops early. Rice cannot wait. But there is a group of grasses with small round grains who can: ragi, jowar, bajra and their smaller cousins. Together they are called millets. For thousands of years they were the daily food of most of South India. Look in your kitchen: is there ragi flour, or a packet of thinai or saamai?",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M34 72L34 42M86 72Q86 40 92 24M6 72L114 72"
+       ],
+       [
+        "fill",
+        "M34 42Q30 32.8 20 32Q24 41.2 34 42ZM34 42Q35.3 31.9 27 26Q25.7 36.1 34 42ZM34 42Q39.4 33 34 24Q28.6 33 34 42ZM34 42Q42.3 36.1 41 26Q32.7 31.9 34 42ZM34 42Q44 41.2 48 32Q38 32.8 34 42Z"
+       ],
+       [
+        "fill",
+        "M89 26A3 1.8 0 1 0 95 26A3 1.8 0 1 0 89 26ZM91.4 31.5A3 1.8 0 1 0 97.4 31.5A3 1.8 0 1 0 91.4 31.5ZM93.8 37A3 1.8 0 1 0 99.8 37A3 1.8 0 1 0 93.8 37ZM96.2 42.5A3 1.8 0 1 0 102.2 42.5A3 1.8 0 1 0 96.2 42.5ZM98.6 48A3 1.8 0 1 0 104.6 48A3 1.8 0 1 0 98.6 48ZM101 53.5A3 1.8 0 1 0 107 53.5A3 1.8 0 1 0 101 53.5Z"
+       ]
+      ],
+      "text": [
+       [
+        34,
+        14,
+        "ragi"
+       ],
+       [
+        34,
+        79,
+        "a hand of fingers"
+       ],
+       [
+        96,
+        14,
+        "rice"
+       ],
+       [
+        96,
+        79,
+        "a drooping ear"
+       ]
+      ],
+      "caption": "Two ears of grain. The ragi ear on the left has five curved spikes spread like the fingers of a hand, which is why ragi is called finger millet. The rice ear on the right droops to one side under the weight of the grains."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The drying race, and how small is a millet?",
+     "need": "Two pieces of the same cotton cloth of the same size (two handkerchiefs), water, a ruler, twenty grains of rice, and a pinch of whole ragi or any other whole millet if your kitchen has some.",
+     "steps": [
+      {
+       "t": "Wet both cloths and wring them out equally. Spread one flat. Roll the other into a tight tube. Lay them side by side in a breezy or sunny place.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "soft",
+          "M12 24H52V56H12Z"
+         ],
+         [
+          "soft",
+          "M80 40A6 16 0 1 0 92 40A6 16 0 1 0 80 40Z"
+         ],
+         [
+          "paper",
+          "M80 26A6 2.5 0 1 0 92 26A6 2.5 0 1 0 80 26Z"
+         ],
+         [
+          "cut",
+          "M22 20L22 8M23.4 10.6L22 8L20.6 10.6M32 20L32 8M33.4 10.6L32 8L30.6 10.6M42 20L42 8M43.4 10.6L42 8L40.6 10.6M98 40L108 36M106.1 38.3L108 36L105 35.6"
+         ]
+        ],
+        "text": [
+         [
+          32,
+          66,
+          "flat cloth"
+         ],
+         [
+          86,
+          66,
+          "rolled cloth"
+         ],
+         [
+          32,
+          5,
+          "water leaves fast"
+         ]
+        ],
+        "caption": "Two wet cloths. One is spread flat, and many arrows show water leaving its wide surface. The other is rolled into a tube, and only one small arrow leaves it."
+       }
+      },
+      {
+       "t": "Feel both every ten minutes. Write down how many minutes pass before the flat cloth feels dry. At that moment, unroll the tube and feel the inside."
+      },
+      {
+       "t": "While you wait: line up twenty grains of rice end to end, touching, and measure the line. Do the same with twenty grains of ragi or another millet."
+      },
+      {
+       "t": "Sow a pinch of whole ragi or millet in a row in your tray, one finger-joint deep, and mark the row. They are small seeds: cover them only lightly."
+      }
+     ],
+     "record": [
+      {
+       "k": "dryMin",
+       "label": "Minutes until the flat cloth felt dry",
+       "unit": "minutes"
+      },
+      {
+       "k": "tube",
+       "label": "Was the inside of the rolled cloth still wet? (yes or no)",
+       "unit": ""
+      },
+      {
+       "k": "riceLine",
+       "label": "Length of twenty rice grains in a line",
+       "unit": "mm"
+      },
+      {
+       "k": "milletLine",
+       "label": "Length of twenty millet grains in a line",
+       "unit": "mm"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "On a hot, dry afternoon the long leaves of a jowar plant roll up lengthwise into tubes. In the cool of the evening they open flat again. Why would a plant do that?",
+     "options": [
+      "The leaves are dying",
+      "A rolled leaf shows less of its surface to the dry air, so the plant loses less water",
+      "To hide from insects"
+     ],
+     "answer": 1,
+     "why": "A rolled leaf loses less water, exactly like your rolled cloth. Water escapes from a leaf through thousands of tiny pores, and rolling tucks most of them inside, out of the wind and sun. When the air cools, the leaf unrolls and gets back to work. If you thought the plant was dying, look again in the evening: she was waiting."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "toss",
+      "sides": [
+       "Good rain",
+       "Poor rain"
+      ],
+      "odds": [
+       3,
+       1
+      ],
+      "pick": "Devi's village is made up, for practice. Suppose the rain there is poor in about 1 year out of 4. Each toss is one year."
+     },
+     "do": "Toss once, eight times, for eight years. Write down how many good and how many poor years you got. Then press 'Toss 100' and look at the shares.",
+     "see": "In eight years you might get no poor year or four. Over a hundred years the share settles near 1 in 4. A farmer lives through the eight, not the hundred. She must plan for a run of bad luck, and the longest run in your hundred tosses shows how long such a run can be."
+    },
+    {
+     "type": "know",
+     "title": "Grains built for hard places",
+     "text": "The millets are many plants, with many names. Ragi (kezhvaragu in Tamil) is finger millet. Jowar (cholam, jola) is sorghum. Bajra (kambu, sajje) is pearl millet. The small millets include thinai (foxtail millet), saamai (little millet), varagu (kodo millet) and kuthiraivali (barnyard millet). Some are native to India and some came from Africa thousands of years ago, as you read last session.\n\nThey cope with little rain in several ways. Many of them ripen quickly, some in under three months, so a short rainy season is enough. Bajra and jowar send roots deep. Jowar can stop growing in a dry spell and start again when rain returns, and rolls her leaves as you saw. And their small, hard grains keep well: ragi can be stored for years.\n\nThey also have a different way of making food. Every green leaf must open its pores to let in carbon dioxide from the air, and water escapes through the same open pores. Millets, maize and sugarcane have an extra step that rice and wheat lack: they gather carbon dioxide and pack it tightly deep inside the leaf. With this pump they can keep their pores nearly closed in the heat and still make sugar, so they spend less water for each grain they fill. Scientists call it C4 photosynthesis.\n\nMillets feed people well. By India's food tables, ragi has around 350 milligrams of calcium in every 100 grams, many times more than rice, and bajra is rich in iron. They are not perfect for a farmer, though. They usually give less grain from the same land than well-watered rice. Birds love them. And the small millets have a tight husk that is hard work to remove.",
+     "unit": "sci.plants.photosynthesis"
+    },
+    {
+     "type": "math",
+     "title": "Most grain, or never hungry?",
+     "text": "Made-up numbers for Devi's field, to practise thinking about risk. If she sows rice: 20 bags in a good year, 2 bags in a poor year. If she sows ragi mixed with beans: 12 bags in a good year, 9 in a poor year. Her family needs 5 bags a year to eat.",
+     "worked": [
+      {
+       "t": "Eight years with 6 good and 2 poor. All rice:",
+       "eq": "6 × 20 + 2 × 2 = 124 bags"
+      },
+      {
+       "t": "All ragi and beans:",
+       "eq": "6 × 12 + 2 × 9 = 90 bags"
+      },
+      {
+       "t": "Rice gives more in total. But in each poor year rice gives 2 bags, and the family needs 5. They must borrow or go short."
+      },
+      {
+       "t": "Half the field in each: a good year gives 10 + 6, a poor year 1 + 4.5.",
+       "eq": "6 × 16 + 2 × 5.5 = 107 bags"
+      },
+      {
+       "t": "Half and half gives less than all rice, but never less than 5.5 bags. The family always eats."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Use the good and poor years from your own eight tosses. Work out the eight-year total for all rice, for all ragi and beans, and for half and half.",
+       "a": "Rice: good years × 20 + poor years × 2. Ragi and beans: good × 12 + poor × 9. Half and half: good × 16 + poor × 5.5.",
+       "hint": "Do the good years and the poor years separately, then add."
+      },
+      {
+       "q": "Which would you sow if you were Devi, and why? There is no single right answer.",
+       "a": "All rice gives the most grain in most runs of years, and is right for someone who has savings or a well. A mixed field gives less in total but protects a family with no savings from a hungry year. Most dryland farmers in India have chosen mixtures.",
+       "hint": "Think about what happens to her family in a poor year."
+      },
+      {
+       "q": "Your twenty rice grains made a line of {riceLine} mm and your twenty millet grains {milletLine} mm. About how long is one grain of each?",
+       "a": "Divide each line by 20. Rice grains are usually 5 to 7 mm long; ragi grains are between 1 and 2 mm.",
+       "hint": "Halve the number, then move the decimal point one place."
+      }
+     ],
+     "unit": "math.probability.likely-and-unlikely"
+    },
+    {
+     "type": "people",
+     "who": "Lahari Bai, Gawalin Bai and the women of the Silpidi seed bank",
+     "when": "Collecting since she was 18; the village seed committee was formed in 2018",
+     "where": "Silpidi village, Dindori district, Madhya Pradesh",
+     "text": "Lahari Bai is a farmer of the Baiga community. As a teenager she saw that the old millets her grandmother grew were disappearing from the hill fields. She began walking from village to village asking for a handful of each kind: kodo, kutki, sanwa, salhar and many more. She keeps them in clay pots in one of the two rooms of her family's mud house, sows them to keep them alive, and gives seed to farmers in the villages around, without charging. News reports differ on how many kinds she holds, from about 60 to more than 150. In 2023, the International Year of Millets, she was named an ambassador for millets and praised by the Prime Minister.",
+     "credit": "The Baiga have grown many millets and pulses mixed together on hill slopes for generations, and it is Baiga women who choose and keep the seed. The seed bank is run by a committee of fifteen village women, with Gawalin Bai as its president. The news stories mostly name Lahari Bai alone."
+    },
+    {
+     "type": "history",
+     "title": "How millets were pushed aside, and how they are returning",
+     "when": "1960s to today",
+     "text": "From the 1960s the government bought rice and wheat from farmers at a promised price and sold them cheaply in ration shops. Canals and pumps brought water to dry land. Rice and wheat became the food of cities and of respect. Millets were labelled 'coarse grains' and thought of as poor people's food. The land sown with millets in India shrank by more than half over the next fifty years.\n\nPeople who had never stopped growing them led the way back. From the 1980s, Dalit women farmers of the Deccan Development Society in Telangana, organised in village groups called sanghams, brought fallow land back under mixed millet fields and set up their own grain stores and seed banks. In Tamil Nadu the farmer-teacher G. Nammalvar (1938 to 2013) travelled the state teaching farming without chemicals, and 'Nel' Jayaraman (died 2018) gathered well over 150 old kinds of paddy and ran a yearly seed festival at Adirangam, where a farmer could take two kilograms of seed and return four after harvest.\n\nGovernments followed. Odisha began a Millets Mission in 2017. In 2018 India renamed millets 'nutri-cereals'. Karnataka supplies ragi and jowar through its ration shops. The United Nations, at India's proposal, made 2023 the International Year of Millets. In May 2023 Tamil Nadu began giving two kilograms of ragi in place of rice through ration shops in the Nilgiris and Dharmapuri districts as a trial; reports since then say the trial has struggled to buy enough ragi from farmers."
+    },
+    {
+     "type": "open",
+     "q": "Should India go back to eating and growing mostly millets?",
+     "views": [
+      {
+       "who": "The Indian Institute of Millets Research, Hyderabad",
+       "view": "Grow much more of them. Millets need less water, stand heat better and are more nourishing than polished rice. With better varieties and machines to hull them, they can be an everyday food again as the climate warms."
+      },
+      {
+       "who": "The M. S. Swaminathan Research Foundation, from its work with farmers in the Kolli Hills of Tamil Nadu",
+       "view": "Ask first who does the work. Families there had given up small millets partly because hulling them by hand took women hours of pounding. Millets came back only when small village mills took over that labour and there was a fair market for the grain."
+      },
+      {
+       "who": "The women of the Deccan Development Society",
+       "view": "Millets are not one crop but a whole way of farming: many kinds sown together, with your own seed, on land you control. If millets become just another single crop grown for companies, farmers will lose what made them worth keeping."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write your drying-race result and draw a flat leaf and a rolled leaf. Stick a few millet grains and a few rice grains on the page with tape and label them. Ask the oldest person you can: which grains did you eat as a child? Write down the names exactly as they say them.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "insects",
+   "n": 8,
+   "title": "Who else lives in the field?",
+   "question": "Insects eat a farmer's crop. Who eats those insects, and what happens when a farmer poisons them all?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A field is never only the crop. Look at your tray: by now something has probably nibbled a leaf, or an ant is walking the rim. On a real farm, thousands of beings share every plant. Some eat leaves or suck sap. Some hunt the eaters. Some visit flowers. Some clean up what dies. People often call the eaters 'pests'. That word tells you nothing about the animal. A caterpillar on a rice leaf is having her dinner. The farmer needs that same leaf, so there is a contest, and how the farmer handles it matters to everyone downstream.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M10 44Q40 10 104 30Q70 66 10 44Z"
+       ],
+       [
+        "thin",
+        "M10 44L104 30"
+       ],
+       [
+        "fill",
+        "M32.4 36A1.6 1.6 0 1 0 35.6 36A1.6 1.6 0 1 0 32.4 36ZM37.4 39A1.6 1.6 0 1 0 40.6 39A1.6 1.6 0 1 0 37.4 39ZM42.4 35A1.6 1.6 0 1 0 45.6 35A1.6 1.6 0 1 0 42.4 35ZM46.4 40A1.6 1.6 0 1 0 49.6 40A1.6 1.6 0 1 0 46.4 40ZM39.4 43A1.6 1.6 0 1 0 42.6 43A1.6 1.6 0 1 0 39.4 43ZM50.4 36A1.6 1.6 0 1 0 53.6 36A1.6 1.6 0 1 0 50.4 36Z"
+       ],
+       [
+        "dark",
+        "M72 34A6 4.5 0 1 0 84 34A6 4.5 0 1 0 72 34Z"
+       ],
+       [
+        "paper",
+        "M75 33A1 1 0 1 0 77 33A1 1 0 1 0 75 33ZM79 35.5A1 1 0 1 0 81 35.5A1 1 0 1 0 79 35.5Z"
+       ],
+       [
+        "cut",
+        "M70 35L58 37M60.4 35.1L58 37L60.8 38"
+       ]
+      ],
+      "text": [
+       [
+        40,
+        58,
+        "sap drinkers"
+       ],
+       [
+        84,
+        22,
+        "a hunter"
+       ]
+      ],
+      "caption": "A leaf with a cluster of six small sap-drinking insects on it. A ladybird beetle, a hunter, walks along the leaf towards them."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Ten quiet minutes at one plant",
+     "need": "Any outdoor plant you can sit beside and look under: a hibiscus, a curry leaf plant, a tomato, a hedge, a tree trunk. Your notebook, a pencil, a watch, a magnifying glass if you have one, your tray and a spoon.",
+     "steps": [
+      {
+       "t": "Draw four columns in your notebook: leaf and sap eaters, hunters, flower visitors, and soil and clean-up crew. Add a fifth: not sure yet."
+      },
+      {
+       "t": "Sit an arm's length from the plant and keep still for ten minutes. Make one tally mark for each animal you see. Caterpillars, grasshoppers and tiny soft insects clustered on a shoot are eaters. Spiders, ladybirds, dragonflies, wasps, lizards and birds picking at leaves are hunters. Bees, butterflies and flies on flowers are visitors. Ants, worms and millipedes on the ground are the crew."
+      },
+      {
+       "t": "Look under five leaves and along the youngest shoots. If you find a cluster of small soft insects with ants walking among them, watch closely: the ants are drinking the sweet drops those insects give off, and guarding them in return."
+      },
+      {
+       "t": "Do not touch or catch anyone. Hairy caterpillars and wasps can sting, and a spider you move may lose her web and her meal."
+      },
+      {
+       "t": "Back at your tray, dig up the four things you buried in session 5: the banana peel, the dry leaf, the paper and the plastic. What has happened to each? Look too at the seedlings from the big seeds and the small seeds you planted in session 6."
+      }
+     ],
+     "record": [
+      {
+       "k": "eaters",
+       "label": "Leaf and sap eaters you counted",
+       "unit": ""
+      },
+      {
+       "k": "hunters",
+       "label": "Hunters you counted",
+       "unit": ""
+      },
+      {
+       "k": "visitors",
+       "label": "Flower visitors you counted",
+       "unit": ""
+      },
+      {
+       "k": "rotted",
+       "label": "Which buried thing had rotted most",
+       "unit": ""
+      }
+     ],
+     "safety": "Watch with your eyes only. Wash your hands after digging in the tray."
+    },
+    {
+     "type": "predict",
+     "q": "A farmer sprays a poison that kills nearly every insect and spider in the field. A few weeks later, how many leaf-eaters are there?",
+     "options": [
+      "None. The problem is solved",
+      "About the same as before",
+      "Often more than before the spray"
+     ],
+     "answer": 2,
+     "why": "Often more. The few eaters who survive, or fly in from next door, find a field full of food and empty of hunters. Eaters breed fast, some of them a new generation every week or two. Spiders and other hunters breed slowly and return slowly. So the eaters boom. Scientists call it resurgence. If you guessed 'none', so did many farmers and officials at first. It took careful counting in real fields to show otherwise."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M8 60L112 30"
+       ],
+       [
+        "soft",
+        "M40 51Q42.4 40.2 34 33Q31.6 43.8 40 51ZM80 39Q77.6 49.8 86 57Q88.4 46.2 80 39Z"
+       ],
+       [
+        "fill",
+        "M86.4 34A1.6 1.6 0 1 0 89.6 34A1.6 1.6 0 1 0 86.4 34ZM90.4 33A1.6 1.6 0 1 0 93.6 33A1.6 1.6 0 1 0 90.4 33ZM94.4 31.5A1.6 1.6 0 1 0 97.6 31.5A1.6 1.6 0 1 0 94.4 31.5ZM98.4 30.5A1.6 1.6 0 1 0 101.6 30.5A1.6 1.6 0 1 0 98.4 30.5ZM92.4 36A1.6 1.6 0 1 0 95.6 36A1.6 1.6 0 1 0 92.4 36ZM97.4 34.5A1.6 1.6 0 1 0 100.6 34.5A1.6 1.6 0 1 0 97.4 34.5Z"
+       ],
+       [
+        "dark",
+        "M11 55A5 3.6 0 1 0 21 55A5 3.6 0 1 0 11 55Z"
+       ]
+      ],
+      "moves": [
+       {
+        "item": 3,
+        "path": "M16 55L86 35",
+        "dur": 7,
+        "loop": true
+       }
+      ],
+      "pulses": [
+       {
+        "item": 2,
+        "dur": 1.2
+       }
+      ],
+      "text": [
+       [
+        96,
+        22,
+        "sap drinkers"
+       ],
+       [
+        18,
+        68,
+        "ladybird"
+       ]
+      ],
+      "caption": "A ladybird beetle walks up a plant stem towards a cluster of small sap-drinking insects near the tip."
+     },
+     "do": "Press play. Count how many seconds the ladybird takes to reach the cluster.",
+     "see": "A hunter has to find her food on foot or on the wing, one plant at a time, while the eaters sit still and multiply. A field needs many hunters, already living there, before the eaters arrive. That is why hedges, flowering borders and unsprayed corners matter: they are where hunters live between meals.",
+     "wish": "Two sliders, 'planthoppers at the start' and 'spiders at the start', and a 'spray' button. A line graph draws both numbers through one rice season. Without spraying the two lines rise and fall together and stay low; after a spray both crash, then the planthopper line shoots far above where it began while the spider line recovers slowly."
+    },
+    {
+     "type": "know",
+     "title": "Eaters, hunters and the trouble with poison",
+     "text": "A rice field feeds many. Brown planthoppers, each smaller than a grain of rice, suck sap from the stems. The caterpillars of stem-borer moths tunnel inside the stalk. Rats and birds take grain.\n\nAnd many hunt them. Wolf spiders run over the water. Dragonflies and damselflies catch insects in the air. Ladybird beetles and their young eat soft sap-drinkers by the dozen. Frogs, lizards, drongos and owls take their share. Smallest of all are wasps the size of a full stop, who lay their eggs inside the eggs of moths; the young wasp eats the moth egg from within. Researchers who counted everyone in unsprayed rice fields in Asia found hundreds of kinds of insects and spiders, and most of them were not eating the rice.\n\nPoison sprays kill hunters and eaters alike, and you have seen why the eaters come back first. There is a second problem. In every spraying a few eaters happen to survive, because their bodies can break the poison down. Their children inherit this. After some years the poison no longer works: the same selection you learned about in session 6, working against the farmer. Poisons also harm the people who spray them, and the bees, fish, frogs and birds nearby.\n\nSo many farmers use other ways first. They walk the field every week and count eaters and hunters before deciding anything. They spray an extract of neem seed, which puts insects off feeding. They set up T-shaped perches for drongos, plant flowers on the bunds to feed the tiny wasps, and grow mixtures of crops so that no eater finds an endless feast. In parts of Kerala and Tamil Nadu, flocks of ducks are walked through paddy fields after harvest to eat snails and insects. And your rot pots show the clean-up crew at work: the peel is soft, dark and breaking up, and the plastic has not changed at all.",
+     "unit": "sci.ecology.food-chains"
+    },
+    {
+     "type": "math",
+     "title": "Doubling, and why hunters matter early",
+     "text": "Some sap-drinkers, such as aphids, are nearly all mothers. In warm weather a mother gives birth to live daughters without mating, and each daughter can do the same about a week later. Suppose, for practice, that their number doubles every week and nobody eats them.",
+     "worked": [
+      {
+       "t": "Start with 1. Double each week: 1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1,024.",
+       "eq": "after 10 weeks: 1,024"
+      },
+      {
+       "t": "Ten more doublings.",
+       "eq": "1,024 × 1,024 = 1,048,576: over ten lakh in 20 weeks"
+      },
+      {
+       "t": "Now suppose hunters eat half of them every week. Each week the number doubles, then halves.",
+       "eq": "1 → 2 → 1 → 2 → 1"
+      },
+      {
+       "t": "The number never grows. Real fields are messier, but the idea holds: steady hunting early keeps a small number small."
+      }
+     ],
+     "ask": [
+      {
+       "q": "You counted {eaters} eaters and {hunters} hunters. How many hunters is that for every 10 eaters?",
+       "a": "Divide hunters by eaters and multiply by 10. For example 4 hunters and 20 eaters is 2 hunters for every 10 eaters.",
+       "hint": "If the eaters are fewer than 10, just compare the two numbers."
+      },
+      {
+       "q": "Starting from 5 insects that double every week, how many are there after 4 weeks?",
+       "a": "5, 10, 20, 40, 80: there are 80.",
+       "hint": "Double four times."
+      },
+      {
+       "q": "In which week does a doubling population starting from 1 first pass 100?",
+       "a": "Week 7: 1, 2, 4, 8, 16, 32, 64, 128.",
+       "hint": "Keep doubling and count the steps."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Leelakumari Amma, with Dr Y. S. Mohana Kumar and the villagers of Kasaragod",
+     "when": "1998 to 2011",
+     "where": "Kasaragod district, Kerala",
+     "text": "For more than twenty years, helicopters sprayed an insect poison called endosulfan over the government's cashew plantations in the hills of Kasaragod. It drifted onto houses, wells and streams. A village doctor, Mohana Kumar, had noticed that unusual illnesses were common in the families living near the plantations, and wrote about it. Leelakumari Amma, an agriculture officer who had come to live there and saw her own family fall ill, went to the local court in 1998 and asked for the spraying to stop. The court ordered a halt within weeks. Other villagers, doctors and journalists joined the struggle. Kerala stopped the spraying, India's Supreme Court banned endosulfan across the country in 2011, and most of the world's governments agreed that same year to end its use.",
+     "credit": "By her own account, Leelakumari Amma was pressed and threatened to withdraw her case, and did not. Decades earlier, in 1962, the American biologist Rachel Carson had warned in her book Silent Spring that insect poisons travel far beyond the field. Chemical companies attacked her and called her hysterical. Later research confirmed her main warnings."
+    },
+    {
+     "type": "history",
+     "title": "The country that counted before it sprayed",
+     "when": "1986",
+     "text": "In the 1970s and 1980s Indonesia's rice fields were heavily sprayed, with poisons the government helped pay for. Yet brown planthoppers kept exploding and destroying harvests. Field scientists, among them Peter Kenmore, showed by counting that the sprays were the cause: they killed the spiders and other hunters, and the planthoppers boomed.\n\nIn 1986 Indonesia's president banned 57 insecticide products from rice fields and began to withdraw the payments. In their place came 'farmer field schools': about 25 farmers meet in a field every week for a whole season, count eaters and hunters on marked plants, draw what they find and decide together what to do. In the following years, by published accounts, pesticide use on rice fell by about half while the rice harvest kept growing. Field schools spread to India and dozens of other countries. In Indonesia itself, later reports say spraying crept up again in the 2000s and the planthoppers returned with it.\n\nIn India, the village of Punukula in Telangana gave up chemical pesticides around 2004, and women's self-help groups carried the same counting-and-neem methods to lakhs of farmers across Andhra Pradesh."
+    },
+    {
+     "type": "open",
+     "q": "Can a whole country farm with no factory-made pesticides or fertilisers?",
+     "views": [
+      {
+       "who": "The Government of Sikkim, which declared the state fully organic in 2016",
+       "view": "Yes. Sikkim phased out chemical inputs over more than a decade, trained its farmers, and won a United Nations-backed award for it in 2018. Others point out that Sikkim's hill farmers used few chemicals to begin with and that the state brings in much of its food."
+      },
+      {
+       "who": "Buddhi Marambe and other farm scientists in Sri Lanka",
+       "view": "Not overnight. In 2021 Sri Lanka banned imports of chemical fertilisers and pesticides almost without warning. Rice and tea harvests fell sharply, and the ban was withdrawn within months. A change this big needs years of preparation, compost and training."
+      },
+      {
+       "who": "The Food and Agriculture Organization of the United Nations, through its field-school programmes",
+       "view": "The useful question is not 'all or none'. Count first, keep the hunters alive, and use a poison only when counting shows there is no other way. Most farms can cut their spraying a great deal without losing harvest."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Copy your tally table into your book and draw the most interesting animal you saw, with what she was doing. Draw your four rot-pot things as they look now. Write one sentence: 'If I had a field, I would look after the hunters by…'",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "hands",
+   "n": 9,
+   "title": "What does farm work do to a body?",
+   "question": "Planting one rice field by hand means bending down thousands of times. Which parts of my body do that work, and whose bodies do it on real farms?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Picture a rice field at planting time. A line of people stand ankle-deep in mud, bent at the hips, a bundle of seedlings in one hand. Each pushes two or three seedlings into the mud, steps back, and repeats, all day. In most of India nearly everyone in that line is a woman. A field is made by bodies. Today you measure what one small part of that work does to yours.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M6 68L114 68"
+       ],
+       [
+        "dark",
+        "M77 34A5 5 0 1 0 87 34A5 5 0 1 0 77 34Z"
+       ],
+       [
+        "cut",
+        "M52 68L50 38M50 38L78 36M70 37L74 62"
+       ],
+       [
+        "fill",
+        "M47.5 38A2.5 2.5 0 1 0 52.5 38A2.5 2.5 0 1 0 47.5 38Z"
+       ],
+       [
+        "soft",
+        "M52 33Q64 29 76 32"
+       ],
+       [
+        "fill",
+        "M74 68Q74.6 63.6 71 61Q70.4 65.4 74 68ZM74 68Q77.6 65.4 77 61Q73.4 63.6 74 68ZM84 68Q84.6 63.6 81 61Q80.4 65.4 84 68ZM84 68Q87.6 65.4 87 61Q83.4 63.6 84 68ZM94 68Q94.6 63.6 91 61Q90.4 65.4 94 68ZM94 68Q97.6 65.4 97 61Q93.4 63.6 94 68ZM104 68Q104.6 63.6 101 61Q100.4 65.4 104 68ZM104 68Q107.6 65.4 107 61Q103.4 63.6 104 68Z"
+       ]
+      ],
+      "text": [
+       [
+        40,
+        34,
+        "hip"
+       ],
+       [
+        62,
+        24,
+        "back muscles pull"
+       ],
+       [
+        102,
+        46,
+        "weight hangs"
+       ],
+       [
+        102,
+        52,
+        "out in front"
+       ]
+      ],
+      "caption": "A person seen from the side, bent forward at the hips to plant a row of rice seedlings. The hip is the turning point. The back muscles along the spine pull to hold up the head and chest, which hang far forward."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Plant a field of forty",
+     "need": "Forty matchsticks, toothpicks, twigs or dry beans. Chalk or paper tape, a watch that shows seconds, a small towel and a thin paperback book.",
+     "steps": [
+      {
+       "t": "Sit quietly for two minutes. Find the beat at your wrist or at the side of your neck. Count the beats for 30 seconds and double the number. That is your resting pulse."
+      },
+      {
+       "t": "Mark forty dots on the floor in 8 rows of 5, each dot one hand-span from the next."
+      },
+      {
+       "t": "Stand at the first row with your feet apart and knees a little bent. Bend forward from the hips and put one stick on each dot, row by row, stepping backwards as rice planters do. Ask someone to time you."
+      },
+      {
+       "t": "The moment you finish, count your pulse for 30 seconds again and double it. Notice where your body feels the work."
+      },
+      {
+       "t": "Pick the forty sticks up again, this time squatting low with your back upright. Which way is kinder to your back? Which is harder on your legs?"
+      },
+      {
+       "t": "Fold the towel into a flat ring, put it on your head and balance the book on it. Walk ten slow steps and back with your hands by your sides. Feel what your neck and back do."
+      }
+     ],
+     "record": [
+      {
+       "k": "rest",
+       "label": "Resting pulse",
+       "unit": "beats a minute"
+      },
+      {
+       "k": "work",
+       "label": "Pulse just after planting",
+       "unit": "beats a minute"
+      },
+      {
+       "k": "secs",
+       "label": "Time to plant forty",
+       "unit": "seconds"
+      }
+     ],
+     "safety": "Stop if you feel dizzy or your back hurts. Only a light book on your head, never anything heavy. Drink water afterwards."
+    },
+    {
+     "type": "predict",
+     "q": "When you bend forward from the hips to plant, which muscles work hardest just to hold you there?",
+     "options": [
+      "The arm that places the stick",
+      "The muscles of the back and the backs of the thighs",
+      "The stomach muscles"
+     ],
+     "answer": 1,
+     "why": "The back and the backs of the thighs. Your arm only moves a matchstick. But your head, chest and arms together are more than half your weight, and when you bend they hang out in front of your hips with nothing under them. Muscles along your spine and behind your thighs have to pull the whole time to stop you folding. If you guessed the arm, that is the part you can see working. The hardest work is done by muscles you cannot see."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "lever",
+      "load": [
+       1,
+       10,
+       5
+      ],
+      "pivot": [
+       0.1,
+       0.9,
+       0.5
+      ]
+     },
+     "do": "Set the weight to 5 kg. Slide 'where it turns' to the middle and read the push. Then slide it to 0.9, close to the pushing end, and read the push again.",
+     "see": "With the turning point in the middle you push as hard as the weight. At 0.9 you must push nine times as hard. Your bent back is the second case. The weight of your head and chest hangs a long way in front of the hip, and the back muscles pull from only a few centimetres behind the spine. So they must pull with several times the weight they are holding."
+    },
+    {
+     "type": "know",
+     "title": "Levers, fuel and cooling",
+     "text": "Your bones are levers, your joints are turning points and your muscles are the pullers. A muscle can only pull, never push. Because most muscles are fixed close to the joint, they work at a disadvantage and must pull much harder than the load weighs. In return, a small tightening of the muscle swings the far end of the bone a long way, fast. Bodies are built for reach and speed, and pay for it in force.\n\nWorking muscles burn sugar and fat, and for that they need oxygen. Your heart beat faster after planting because it was carrying more oxygen to your back and legs. Holding one bent position is tiring in its own way: a muscle held tight squeezes the small blood vessels inside it, so less blood gets through just when more is needed. That is why planters straighten up and stretch every few minutes.\n\nWork makes heat, and the sun adds more. Your body cools by sweating: as sweat dries, it takes heat away from your skin, the same drying you timed with your wet cloth. The water and salt lost must be put back. Farm workers start at dawn and rest at midday for this reason. As summers grow hotter, the safe hours for outdoor work are getting shorter, and doctors who study farm and construction workers are worried about it.\n\nCarrying on the head changes the lever. A load on your head sits straight above your spine, so there is nothing to hold up at arm's length: the bones carry the weight and the muscles only balance it. That is how people carry water pots, seedling bundles, fodder and sheaves over long distances with both hands free. The neck bears the cost, and people who carry heavy head-loads for many years often report neck pain.",
+     "unit": "sci.body.heart-blood-breath"
+    },
+    {
+     "type": "math",
+     "title": "From forty sticks to a whole field",
+     "text": "Rice seedlings are often planted about 20 cm apart each way. That puts 5 in every metre of row and 5 rows in every metre: 25 in each square metre. A cent of land is about 40 square metres, and an acre is 100 cents.",
+     "worked": [
+      {
+       "t": "Seedling clumps in one cent.",
+       "eq": "25 × 40 = 1,000"
+      },
+      {
+       "t": "Thenmozhi planted her forty sticks in 60 seconds.",
+       "eq": "60 ÷ 40 = 1.5 seconds each"
+      },
+      {
+       "t": "At that speed, one cent takes:",
+       "eq": "1,000 × 1.5 = 1,500 seconds = 25 minutes"
+      },
+      {
+       "t": "One acre is 100 cents.",
+       "eq": "25 × 100 = 2,500 minutes: nearly 42 hours"
+      },
+      {
+       "t": "Ten people working together would each bend for more than four hours, with no rests. Real planting is slower: the mud grips your feet, and the seedlings must first be pulled from the nursery, bundled and carried."
+      }
+     ],
+     "ask": [
+      {
+       "q": "You planted forty in {secs} seconds. How many seconds for each stick? How long would 1,000 take you?",
+       "a": "Divide your seconds by 40 for one stick. For 1,000, multiply your seconds by 25. Divide by 60 to turn seconds into minutes.",
+       "hint": "1,000 is 25 lots of 40."
+      },
+      {
+       "q": "Your pulse went from {rest} to {work}. How many more beats a minute is that? In ten minutes of work, how many extra beats?",
+       "a": "Subtract the resting pulse from the working pulse, then multiply by 10.",
+       "hint": "Working pulse minus resting pulse."
+      },
+      {
+       "q": "If seedlings were planted 25 cm apart each way, how many would fit in one square metre?",
+       "a": "4 in each metre of row and 4 rows: 4 × 4 = 16. Wider spacing means fewer seedlings to plant, which is one reason some farmers like wide spacing.",
+       "hint": "How many 25s in 100?"
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Bina Agarwal, and the Mahila Kisan Adhikaar Manch (MAKAAM)",
+     "when": "Bina Agarwal born 1951, her book A Field of One's Own 1994; MAKAAM formed in 2014",
+     "where": "Across India",
+     "text": "In India's 2011 census, about two out of every three women who work said their work was farming. Women do most of the transplanting, weeding, harvesting, threshing and seed keeping. Yet in the government's farm count of 2015 to 2016, only about 14 in every 100 farm holdings were in a woman's name. A person with no land in her name is often not counted as a farmer at all: she finds it hard to get a crop loan, crop insurance or help after a flood. The economist Bina Agarwal showed, village by village, that owning land is the thing that most changes a rural woman's safety and her say in the family, and she led the campaign that changed the law in 2005 so that daughters inherit family farm land equally with sons. MAKAAM, an alliance of women farmers' groups from many states, presses for every woman who farms to be recognised as a farmer. India's National Policy for Farmers of 2007 agrees on paper: it says a farmer is anyone who lives by growing crops or raising animals, with or without land, and it names women, tenants and labourers.",
+     "credit": "For the same day's work in the fields, official wage records show women are usually paid less than men. And when planting or harvesting machines arrive, researchers have found that the paid work women did often disappears, while men are hired to run the machines."
+    },
+    {
+     "type": "history",
+     "title": "Tools made for someone else's body",
+     "when": "From 1996",
+     "text": "Most farm tools and machines were designed around the height, reach and grip of an average man. A tool that is too heavy or too long for its user wastes effort and injures. Since 1996 India has had a research institute for women in agriculture, at Bhubaneswar in Odisha, and engineers there and at the farm engineering institute in Bhopal measure women farmers' bodies and strength and redesign tools to fit: lighter sickles with saw teeth, weeders pushed while standing upright, hand-turned machines for shelling groundnuts while seated. The simplest idea in this work is one you tested today: change the tool so the worker does not have to bend."
+    },
+    {
+     "type": "open",
+     "q": "Do women who carry loads on their heads all their lives carry them 'for free'?",
+     "views": [
+      {
+       "who": "Geoffrey Maloiy, Norman Heglund and colleagues (1986), who measured Luo and Kikuyu women in Kenya",
+       "view": "Nearly. These women carried loads of up to about one-fifth of their body weight with no measurable rise in the energy they used. Later the team suggested how: their walk swings like a very good pendulum, passing energy from one step to the next."
+      },
+      {
+       "who": "Ray Lloyd and colleagues (2010), who measured Xhosa women in South Africa",
+       "view": "We did not find it. Women with years of head-carrying used no less energy than women with none, and energy use rose with the load. In related work many of the women reported neck pain. The earlier result may not hold for everyone: only a few women, in a few places, have ever been measured."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write your two pulses and your time for forty. Draw yourself bending to plant, and mark the turning point and the muscles that held you up. Ask a woman in your family or neighbourhood who has done farm work, or knows someone who has: what was the hardest part? Write her answer in her words.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "field",
+   "n": 10,
+   "title": "How much land feeds my family?",
+   "question": "My family eats rice every day. How big a field does it take to grow one year of it?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "From a hilltop or an aeroplane window, farmland looks like a quilt. Every patch is a field, and every line between patches is a bund: a low wall of earth that holds the water level, marks the edge and gives people a dry path to walk on. A farmer thinks in areas all the time. How much seed for this patch? How many days to plant it? How much grain will it give? Today you measure land the way farmers and surveyors do.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M10 10H110V70H10Z"
+       ],
+       [
+        "thin",
+        "M10 34L110 34M10 52L72 52M42 10L42 34M78 10L78 34M58 34L58 70M72 34L72 70"
+       ],
+       [
+        "soft",
+        "M11 11H41V33H11ZM73 35H109V69H73Z"
+       ],
+       [
+        "fill",
+        "M48 20Q48.5 16.9 46 15Q45.5 18.1 48 20ZM48 20Q50.5 18.1 50 15Q47.5 16.9 48 20ZM48 30Q48.5 26.9 46 25Q45.5 28.1 48 30ZM48 30Q50.5 28.1 50 25Q47.5 26.9 48 30ZM56 20Q56.5 16.9 54 15Q53.5 18.1 56 20ZM56 20Q58.5 18.1 58 15Q55.5 16.9 56 20ZM56 30Q56.5 26.9 54 25Q53.5 28.1 56 30ZM56 30Q58.5 28.1 58 25Q55.5 26.9 56 30ZM64 20Q64.5 16.9 62 15Q61.5 18.1 64 20ZM64 20Q66.5 18.1 66 15Q63.5 16.9 64 20ZM64 30Q64.5 26.9 62 25Q61.5 28.1 64 30ZM64 30Q66.5 28.1 66 25Q63.5 26.9 64 30ZM72 20Q72.5 16.9 70 15Q69.5 18.1 72 20ZM72 20Q74.5 18.1 74 15Q71.5 16.9 72 20ZM72 30Q72.5 26.9 70 25Q69.5 28.1 72 30ZM72 30Q74.5 28.1 74 25Q71.5 26.9 72 30Z"
+       ]
+      ],
+      "text": [
+       [
+        26,
+        24,
+        "water"
+       ],
+       [
+        91,
+        54,
+        "water"
+       ],
+       [
+        94,
+        24,
+        "fallow"
+       ],
+       [
+        34,
+        45,
+        "bund"
+       ],
+       [
+        60,
+        77,
+        "fields from above"
+       ]
+      ],
+      "caption": "Farmland seen from above: a rectangle divided by thin bunds into seven fields of different sizes. Two fields are flooded, one is planted with rows of seedlings, and the rest are bare."
+     }
+    },
+    {
+     "type": "try",
+     "title": "One square metre, and one year of rice",
+     "need": "A measuring tape, or a ruler and a long string. Chalk, paper tape or four sheets of newspaper. A tumbler, your family's rice (or the grain you eat most), and a kitchen scale if you have one.",
+     "steps": [
+      {
+       "t": "Mark a square on the floor, one metre along each side. Step inside. This is one square metre. See how many of your family can stand in it together."
+      },
+      {
+       "t": "Walk round the edge of the square, heel to toe, counting your footsteps. The distance round the edge is the perimeter: on a field, it is the length of the bund."
+      },
+      {
+       "t": "Measure the length and the width of one room, in metres, to the nearest half metre."
+      },
+      {
+       "t": "Ask the person who cooks: how many tumblers of raw rice does our family cook in one day? Weigh one level tumbler of rice. If you have no scale, take a 200 mL tumbler of raw rice as about 160 grams."
+      }
+     ],
+     "record": [
+      {
+       "k": "roomL",
+       "label": "Length of the room",
+       "unit": "m"
+      },
+      {
+       "k": "roomW",
+       "label": "Width of the room",
+       "unit": "m"
+      },
+      {
+       "k": "tumblers",
+       "label": "Tumblers of raw rice cooked in a day",
+       "unit": "tumblers"
+      },
+      {
+       "k": "grams",
+       "label": "Weight of one tumbler of rice",
+       "unit": "g"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "A square field with sides of 10 metres needs 40 metres of bund around it. A square field with sides of 20 metres has…",
+     "options": [
+      "Twice the area and twice the bund",
+      "Four times the area and twice the bund",
+      "Four times the area and four times the bund"
+     ],
+     "answer": 1,
+     "why": "Four times the area, with only twice the bund. The area is 20 × 20 = 400 square metres against 10 × 10 = 100. The bund is 4 × 20 = 80 metres against 40. If you guessed 'twice and twice', that is the natural guess, and it is why area surprises people: double both sides and four of the small squares fit inside the big one. Draw it and count."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "morph",
+      "w": 120,
+      "h": 80,
+      "label": "Side of a square field",
+      "min": 10,
+      "max": 100,
+      "start": 10,
+      "unit": "m",
+      "items": [
+       [
+        "soft",
+        "M56.5 36.5H63.5V43.5H56.5Z",
+        "M25 5H95V75H25Z"
+       ]
+      ],
+      "text": [],
+      "caption": "A square field seen from above that grows as the slider moves, from 10 metres along each side to 100 metres along each side.",
+      "show": [
+       {
+        "at": [
+         10,
+         19
+        ],
+        "say": "At 10 m the area is 100 square metres, about two and a half cents, and the bund round it is 40 m long."
+       },
+       {
+        "at": [
+         20,
+         39
+        ],
+        "say": "At 20 m the area is 400 square metres, about ten cents, and the bund is 80 m. The side has doubled; the area is four times as big."
+       },
+       {
+        "at": [
+         40,
+         69
+        ],
+        "say": "At 50 m the area is 2,500 square metres, a little over 60 cents, and the bund is 200 m."
+       },
+       {
+        "at": [
+         70,
+         100
+        ],
+        "say": "At 100 m the area is 10,000 square metres. That is one hectare, about two and a half acres. The bund is 400 m."
+       }
+      ]
+     },
+     "do": "Slide the side from 10 to 100 metres. Before you read the words at 20, 50 and 100, work out the area and the bund yourself.",
+     "see": "The side grew ten times. The bund grew ten times. The area grew a hundred times. Area runs ahead of length, always by the same rule: multiply the side by itself."
+    },
+    {
+     "type": "know",
+     "title": "Measuring land, and why rice fields are level",
+     "text": "Area is counted in squares. A square metre is the square you marked on the floor. A hectare is a square 100 metres on each side: 10,000 square metres. In South India farmers mostly speak of cents and acres: a cent is about 40 square metres, the floor of a large room, and 100 cents make an acre, about 4,047 square metres. A hectare is about two and a half acres.\n\nOther regions use other measures. In Karnataka, Maharashtra and Telangana land is counted in gunthas, 40 to an acre. Across North and East India people speak of the bigha, but a bigha in one state can be two or three times the size of a bigha in another. When two people talk about land, the first thing to settle is the measure.\n\nWhy are rice fields small and flat? Still water always lies level. If one corner of a field is a hand higher than the rest, that corner stands dry while the far side drowns. So each field is levelled by eye and by water, and closed in by a bund. On a slope, the only way to make level fields is to cut the hillside into steps, called terraces, each with its own bund.\n\nThe bund is not wasted land. Farmers grow toor, greens, grasses for cattle and sometimes coconut or other trees along it, and you learned in session 8 that hunters live there.",
+     "unit": "math.shapes-2d.recognising-shapes"
+    },
+    {
+     "type": "math",
+     "title": "From a square metre to a year of meals",
+     "text": "How much grain a field gives is called the yield. At the time of writing, a fair paddy harvest in India is very roughly 4 tonnes from a hectare. Many fields give less and well-watered fields give more. Use it as a round number for estimating.",
+     "worked": [
+      {
+       "t": "4 tonnes is 4,000 kg, from 10,000 square metres.",
+       "eq": "4,000 ÷ 10,000 = 0.4 kg of paddy from each square metre"
+      },
+      {
+       "t": "Milling removes the husk and bran. About 65 kg of rice comes from 100 kg of paddy.",
+       "eq": "0.4 × 0.65 = 0.26 kg of rice from each square metre"
+      },
+      {
+       "t": "Fathima's family cooks 4 tumblers a day, 160 g each.",
+       "eq": "4 × 160 = 640 g a day"
+      },
+      {
+       "t": "In a year.",
+       "eq": "640 × 365 = 233,600 g, about 234 kg"
+      },
+      {
+       "t": "Land needed, at one crop a year.",
+       "eq": "234 ÷ 0.26 = 900 square metres"
+      },
+      {
+       "t": "That is a square field 30 m on each side, about 22 cents, with 120 m of bund round it.",
+       "eq": "30 × 30 = 900;  4 × 30 = 120"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your family cooks {tumblers} tumblers a day at {grams} g each. How many kilograms of rice is that in a year?",
+       "a": "Tumblers × grams × 365, then divide by 1,000 to get kilograms.",
+       "hint": "Find one day in grams first."
+      },
+      {
+       "q": "Divide your year's kilograms by 0.26. How many square metres of paddy field feed your family rice for a year?",
+       "a": "For most families the answer lies between 500 and 1,500 square metres.",
+       "hint": "Dividing by 0.26 is close to multiplying by 4."
+      },
+      {
+       "q": "Your room is {roomL} m by {roomW} m. What is its area? How many rooms like it would make your family's rice field?",
+       "a": "Area = length × width. Then divide the field's square metres by the room's square metres.",
+       "hint": "A room 4 m by 3 m is 12 square metres."
+      }
+     ]
+    },
+    {
+     "type": "math",
+     "title": "Counting days on a farm calendar",
+     "text": "A farm's year is a calendar of sowing and harvest dates. Across most of India the main season is kharif, sown when the south-west monsoon arrives in June or July and harvested from September. The second is rabi, sown from October and harvested around March and April. Tamil Nadu's rice farmers name their own seasons: kuruvai (sown around June), samba (sown around August, the long main crop) and navarai (sown around December or January). Every seed packet and every farmer knows the number of days a crop takes.",
+     "worked": [
+      {
+       "t": "A samba rice takes 135 days from sowing to harvest. Kamala sows on 15 August. Count the days left in each month."
+      },
+      {
+       "t": "August has 31 days: 16 days are left after the 15th.",
+       "eq": "16"
+      },
+      {
+       "t": "Add September (30), October (31) and November (30).",
+       "eq": "16 + 30 + 31 + 30 = 107"
+      },
+      {
+       "t": "Days still needed, counted into December.",
+       "eq": "135 − 107 = 28: harvest on 28 December"
+      },
+      {
+       "t": "The grain is cut, dried and threshed in time for Pongal in the middle of January, the harvest festival where the first new rice is boiled over in thanks to the Sun, the cattle and the land."
+      }
+     ],
+     "ask": [
+      {
+       "q": "A ragi that takes 110 days is sown on 1 July. On what date is the crop ready?",
+       "a": "July has 30 days left after the 1st, August 31, September 30: that is 91. Then 110 − 91 = 19, so 19 October.",
+       "hint": "Count the days left in July first."
+      },
+      {
+       "q": "Harvest festivals mark the farm calendar all over India: Pongal and Magh Bihu in January, Baisakhi in April, Onam and Nuakhai around August and September, Wangala in the Garo Hills in November. Which harvest does your family celebrate, and in which month?",
+       "a": "Your own answer. Then ask which crop that festival's harvest was, where your family comes from.",
+       "hint": "Ask a grandparent."
+      }
+     ],
+     "unit": "math.time.daily-time"
+    },
+    {
+     "type": "people",
+     "who": "The Apatani farmers of the Ziro valley",
+     "when": "For many centuries, and today",
+     "where": "Lower Subansiri district, Arunachal Pradesh",
+     "text": "The Apatani people farm a high, flat valley in the eastern Himalaya. They have shaped its floor into hundreds of level rice fields, each closed in by a bund of earth held with bamboo and wood, and fed by a web of small channels that carry stream water from field to field and down the valley. They raise fish in the same water as the rice, and grow finger millet along the bunds. They use no plough and no cattle or machines in these fields: the work is done by hand, with hoes and spades. Scientists who have measured the valley's fields rank them among the most productive rice lands in the region for the energy put in.",
+     "credit": "Much of the daily work in the Apatani fields, from the nursery to the weeding and the harvest, is done by women working in shared labour groups. Visitors' accounts usually speak of 'the Apatani farmer' as if he were a man."
+    },
+    {
+     "type": "open",
+     "q": "Is a big farm better than a small one?",
+     "views": [
+      {
+       "who": "Amartya Sen (1962), reading India's farm surveys of the 1950s",
+       "view": "Small farms grew more from each acre than large ones. A family working its own small plot tends every corner of it. This pattern has since been found, and argued over, in many countries."
+      },
+      {
+       "who": "India's farm count of 2015 to 2016",
+       "view": "The facts on the ground: the average farm holding in India was a little over one hectare, more than eight in every ten holdings were smaller than two hectares, and holdings get smaller each time land is divided among children. A very small farm may grow a lot per acre and still not earn a living for a family."
+      },
+      {
+       "who": "Farmers who have joined together, such as the milk farmers of Anand in Gujarat, who formed the cooperative that became Amul in 1946",
+       "view": "Stay small on the land and be big in the market. Each family keeps its own animals or fields, and they buy, process and sell together, so that no single trader can set the price."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your one-metre square with the number of footsteps round it. Write your family's rice for a day and for a year, and the size of field it needs. Draw that field as a square and write the length of its sides. Then make a farm calendar: a strip of twelve boxes for the months, with sowing, harvest and your family's harvest festival marked.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "green",
+   "n": 11,
+   "title": "Did the Green Revolution work?",
+   "question": "Sixty years ago India could not grow enough grain to feed everyone. Then harvests leapt. What was gained, what was lost, and who decides?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Ask a grandparent what the ration shop was like when they were small. In the middle of the 1960s, India depended on shiploads of wheat from abroad. Ten years later it did not. The change is called the Green Revolution. It filled the country's grain stores. It also emptied wells, tired soils and pushed aside the millets and the thousands of old rices you met in sessions 6 and 7. People who lived through it still disagree about it. Today you weigh both sides yourself. It began with a simple problem: tall plants fall over.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M6 70L114 70M30 70Q30 40 52 26M86 70L86 44"
+       ],
+       [
+        "fill",
+        "M50.8 25A3.2 2 0 1 0 57.2 25A3.2 2 0 1 0 50.8 25ZM55.8 27.5A3.2 2 0 1 0 62.2 27.5A3.2 2 0 1 0 55.8 27.5ZM60.8 30A3.2 2 0 1 0 67.2 30A3.2 2 0 1 0 60.8 30ZM79.8 30A3.2 2 0 1 0 86.2 30A3.2 2 0 1 0 79.8 30ZM85.8 34.5A3.2 2 0 1 0 92.2 34.5A3.2 2 0 1 0 85.8 34.5ZM79.8 39A3.2 2 0 1 0 86.2 39A3.2 2 0 1 0 79.8 39ZM85.8 43.5A3.2 2 0 1 0 92.2 43.5A3.2 2 0 1 0 85.8 43.5Z"
+       ],
+       [
+        "cut",
+        "M40 20L52 14M50.3 16.5L52 14L49 13.9"
+       ]
+      ],
+      "text": [
+       [
+        36,
+        12,
+        "tall: falls over"
+       ],
+       [
+        90,
+        20,
+        "short: stands"
+       ],
+       [
+        60,
+        77,
+        "the same heavy ear"
+       ]
+      ],
+      "caption": "Two wheat plants carrying the same heavy ear of grain. The tall plant on the left has bent right over under the weight. The short plant on the right stands straight."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The falling-over test, and a talk with an elder",
+     "need": "Two thin straight sticks, such as broomstick bristles, dry grass stalks or uncooked noodles: one about 30 cm long and one about 10 cm. A little atta dough or clay. A spoonful of methi or mustard seeds. Someone aged sixty or more to talk to.",
+     "steps": [
+      {
+       "t": "Stand each stick upright in a lump of dough on the table. Press a pea-sized ball of dough onto the top of each. The ball is the ear of grain."
+      },
+      {
+       "t": "Blow gently on each, or tap the table. Which one sways more?"
+      },
+      {
+       "t": "Now make both balls twice as big: a plant given plenty of fertiliser fills a heavier ear. Blow or tap again, a little harder each time. Which one bends over or snaps first?",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "thin",
+          "M6 68L114 68M40 62L40 12M84 62L84 44"
+         ],
+         [
+          "soft",
+          "M31 64A9 4 0 1 0 49 64A9 4 0 1 0 31 64ZM75 64A9 4 0 1 0 93 64A9 4 0 1 0 75 64Z"
+         ],
+         [
+          "fill",
+          "M35 10A5 5 0 1 0 45 10A5 5 0 1 0 35 10ZM79 41A5 5 0 1 0 89 41A5 5 0 1 0 79 41Z"
+         ],
+         [
+          "cut",
+          "M8 14L26 14M23.4 15.4L26 14L23.4 12.6M54 44L70 44M67.4 45.4L70 44L67.4 42.6"
+         ]
+        ],
+        "text": [
+         [
+          40,
+          77,
+          "long stick"
+         ],
+         [
+          84,
+          77,
+          "short stick"
+         ],
+         [
+          14,
+          8,
+          "blow"
+         ]
+        ],
+        "caption": "Two sticks standing in lumps of dough, each with a ball of dough on top. One stick is long and one is short. Arrows show someone blowing on each."
+       }
+      },
+      {
+       "t": "Ask your elder four questions and write the answers. What grain did you mostly eat as a child? What did your parents or grandparents grow, or what grew around your village? Do you remember food being short? How deep was the well then, and how deep is it now?"
+      },
+      {
+       "t": "Get ready for your market day. Sow the methi or mustard seeds thickly in a clear corner of your tray or in a second pot, cover them thinly with soil and keep them damp. In about ten days you will have greens to sell in session 12."
+      }
+     ],
+     "record": [
+      {
+       "k": "fell",
+       "label": "Which stick bent or fell first (long or short)",
+       "unit": ""
+      },
+      {
+       "k": "elderGrain",
+       "label": "The grain your elder ate most as a child",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "In the 1950s farmers gave the old, tall kinds of wheat and rice more fertiliser to get more grain. What happened?",
+     "options": [
+      "The plants gave twice the grain",
+      "The plants grew taller and leafier, fell over, and much of the grain rotted on the ground",
+      "Nothing changed"
+     ],
+     "answer": 1,
+     "why": "They fell over. Farmers call it lodging. The old kinds had been chosen over centuries for poor soils, and for long straw to feed cattle and thatch roofs. Given rich feeding, they shot up, filled heavy ears and collapsed in the first wind. More fertiliser was useless until breeders had plants with short, stiff stems, like your short stick. If you guessed 'twice the grain', that is what everyone hoped."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Year",
+      "min": 1940,
+      "max": 2025,
+      "start": 1943,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         1940,
+         1949
+        ],
+        "say": "1943: famine in Bengal. Between two and three million people die. 1947: independence. Feeding the country is the new government's first worry."
+       },
+       {
+        "at": [
+         1950,
+         1964
+        ],
+        "say": "Harvests grow, but people grow in number too. India buys wheat abroad, much of it from the United States. In Mexico, the Philippines and India, breeders are at work on short, stiff wheat and rice."
+       },
+       {
+        "at": [
+         1965,
+         1967
+        ],
+        "say": "The monsoon fails two years running. India imports about ten million tonnes of grain in a single year and is said to live 'from ship to mouth'. In 1966, 18,000 tonnes of short-wheat seed arrive from Mexico, and the new rice IR8 arrives from the Philippines."
+       },
+       {
+        "at": [
+         1968,
+         1985
+        ],
+        "say": "Wheat harvests roughly double in about six years, first in Punjab, Haryana and western Uttar Pradesh. Rice follows in Punjab and in the deltas of Andhra Pradesh and Tamil Nadu. The grain ships stop."
+       },
+       {
+        "at": [
+         1986,
+         2005
+        ],
+        "say": "Harvests still rise, but more slowly, and each extra bag needs more fertiliser than before. In Punjab the water in the ground sinks lower every year. Many farmers are in debt."
+       },
+       {
+        "at": [
+         2006,
+         2025
+        ],
+        "say": "India is one of the world's largest exporters of rice. Punjab and Haryana pump out more groundwater than the rain puts back. Smoke from burning rice straw fills the northern sky each autumn. Millets are being brought back, and farmers protest over prices."
+       }
+      ]
+     },
+     "do": "Slide from 1940 to today, stopping in each stretch. Find the years your elder was a child.",
+     "see": "The same story has a rescue in the middle and a bill at the end. Which part people tell first usually depends on where they stood."
+    },
+    {
+     "type": "know",
+     "title": "What the Green Revolution was",
+     "text": "It was a package, and every part needed the others. New short kinds of wheat and rice that could take heavy feeding without falling over. Factory fertiliser to feed them. Water on time, from canals and pumped wells. Sprays against insects and fungi. And a promise: from the mid-1960s the government announced a minimum price before sowing and bought the grain for its ration shops.\n\nThe short plants came from a long chain of breeders. The dwarf wheats go back to a Japanese wheat called Norin 10, bred by Gonjiro Inazuka in 1935. Norman Borlaug in Mexico crossed its descendants with wheats that resist disease. The rice IR8, released in the Philippines in 1966, came from crossing a short rice from Taiwan with a tall one from Indonesia. Indian breeders then crossed these with local kinds to suit Indian soils and Indian tastes.\n\nThe gains were real. India's wheat harvest roughly doubled between the mid-1960s and the early 1970s. The country stopped depending on food ships, and it has not seen a famine on the scale of 1943 since.\n\nThe costs were real too. The package worked only where there was water, so it helped some regions and richer farmers first. Punjab, a dry state, began to grow rice, one of the thirstiest crops, with pumped groundwater, and the water level has been falling ever since. Soils given the same two crops and the same fertilisers year after year need more and more to give the same harvest. Thousands of old local rices and wheats were dropped for a handful of new ones. Pulses and millets lost their land. Sprays made farm workers ill. And the rice straw that nobody needs is burnt in the fields each autumn.",
+     "unit": "sci.how-we-know.questioning-evidence"
+    },
+    {
+     "type": "history",
+     "title": "Before: a famine that was not only about food",
+     "when": "1943 to 1966",
+     "text": "In 1943, under British rule and in the middle of the Second World War, between two and three million people died of hunger and disease in Bengal. The economist Amartya Sen, who saw the famine as a child of nine, studied the records decades later. He found that Bengal had not grown much less rice that year than in years with no famine. Wartime prices had shot up, grain was hoarded and moved for the war, and the government in London and Delhi failed to act. Labourers, fishers and artisans could no longer afford rice that was there.\n\nHis finding matters for everything in this session. Growing enough food and everyone getting enough food are two different things.\n\nAfter independence the fear of famine shaped every decision. In 1965 and 1966 the monsoon failed twice. India fed its cities with wheat shipped from the United States under an aid programme, and that country's president released the shipments month by month, which Indian leaders found humiliating. The decision to gamble on the new seeds was taken in those months."
+    },
+    {
+     "type": "people",
+     "who": "M. S. Swaminathan, Norman Borlaug, Dilbagh Singh Athwal, C. Subramaniam and the farmers who took the risk",
+     "when": "1963 to 1968",
+     "where": "Delhi, Ludhiana, Mexico, and the fields of Punjab, Haryana, western Uttar Pradesh and the Kaveri delta",
+     "text": "Norman Borlaug (1914 to 2009) spent twenty years in Mexico breeding short wheats. M. S. Swaminathan (1925 to 2023), born in Kumbakonam in Tamil Nadu, was a plant geneticist in Delhi. He saw what those wheats could do, brought Borlaug to India in 1963, and insisted that the new seed be tried on small farmers' own fields where neighbours could watch, not only on research stations. At the Punjab Agricultural University in Ludhiana, Dilbagh Singh Athwal and his team selected the kinds, such as Kalyan Sona, that suited Indian fields and made good chapatis. The minister C. Subramaniam took the decision to import 18,000 tonnes of seed in 1966, against much advice. And lakhs of farmers staked a season's income on an unknown seed. Borlaug received the Nobel Peace Prize in 1970.",
+     "credit": "Gonjiro Inazuka, whose Japanese wheat made the dwarf kinds possible, is almost unknown. So are the women who transplanted, weeded and threshed the bigger harvests, and the landless labourers whose wages rose much less than the landowners' incomes. Swaminathan himself is often remembered only as a champion of the new seeds; the next block shows that he was also among the first to warn about them."
+    },
+    {
+     "type": "history",
+     "title": "Farmers raise their voices",
+     "when": "1917 to 2021",
+     "text": "Farmers in India have a long record of organising. In Champaran, Bihar, British planters forced tenants to grow indigo on part of their land for almost nothing. A farmer, Rajkumar Shukla, kept after Gandhi until he came in 1917, and the system was ended.\n\nIn the Telangana of the 1940s, Chakali Ilamma, a woman of the washer community, refused to hand over her crop and her few acres to the local landlord. Her stand is remembered as a spark of the great Telangana farmers' uprising of 1946 to 1951. In Bengal in 1946 and 1947, sharecroppers who had to give half their harvest to the landowner demanded to keep two-thirds, in the Tebhaga movement; village women were at its front.\n\nIn the 1970s and 1980s, large farmers' unions grew in Karnataka, Maharashtra, Tamil Nadu, Punjab and Uttar Pradesh, asking above all for fair prices. And from November 2020, lakhs of farmers, many from Punjab and Haryana, camped on the roads into Delhi for about a year to oppose three new farm laws, which they feared would end assured prices. Women farmers were there in large numbers. In November 2021 the government withdrew the laws."
+    },
+    {
+     "type": "open",
+     "q": "Did the Green Revolution work?",
+     "views": [
+      {
+       "who": "M. S. Swaminathan",
+       "view": "It saved India from famine and from begging for grain. But as early as 1968 he warned that farming this hard without caring for soil and water would end in disaster, and he spent his later life asking for an 'evergreen revolution': more food with no harm to the land."
+      },
+      {
+       "who": "Vandana Shiva, in The Violence of the Green Revolution (1991)",
+       "view": "It replaced a farming of many crops and saved seed with single crops that need bought seed, bought chemicals and endless water. Punjab paid with its water, its soil and its farmers' debts. Hunger was a problem of sharing, and it was treated as a problem of growing."
+      },
+      {
+       "who": "Many of Punjab's farmers' unions",
+       "view": "We grow rice and wheat because they are the only crops someone is sure to buy at a known price. We know what it is doing to our water. Give us the same assurance for pulses, maize and millets and we will change."
+      },
+      {
+       "who": "Glenn Davis Stone, anthropologist (2019)",
+       "view": "The story has been oversold. India's food production was already growing before the new seeds, and some of the wheat's gain came from land and effort taken away from pulses and other crops. The famine that the seeds are said to have prevented was not certain to happen."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write your elder's four answers in their own words, with their name and the year they were born. Draw your two sticks. Then draw a pair of scales: on one side write three gains of the Green Revolution, on the other three costs. Under it write which way you think it tips, and one thing you would want to know before being sure.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "market",
+   "n": 12,
+   "title": "My farm and my market day",
+   "question": "If I had a small piece of land, what would I grow to feed a family, and how would I sell the extra at a fair price?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "You have woken seeds, sorted soil, measured rain, built bunds, met the bacteria in a root, chosen seed, timed a drying leaf, counted hunters, planted forty sticks, measured a field and weighed up sixty years of history. Today you put it all to work twice. First you plan a small farm on paper, using what each session taught. Then you hold a real market day at home and keep the accounts. Look at the plan in the picture and find the pond. Why is it in the lowest corner?",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M20 6H88V74H20Z"
+       ],
+       [
+        "soft",
+        "M21 7H55V37H21Z"
+       ],
+       [
+        "thin",
+        "M55 6L55 74M20 38L88 38M55 56L88 56"
+       ],
+       [
+        "soft",
+        "M69 65A8 6 0 1 0 85 65A8 6 0 1 0 69 65Z"
+       ],
+       [
+        "fill",
+        "M24.5 44A1.5 1.5 0 1 0 27.5 44A1.5 1.5 0 1 0 24.5 44ZM24.5 51A1.5 1.5 0 1 0 27.5 51A1.5 1.5 0 1 0 24.5 51ZM24.5 58A1.5 1.5 0 1 0 27.5 58A1.5 1.5 0 1 0 24.5 58ZM24.5 65A1.5 1.5 0 1 0 27.5 65A1.5 1.5 0 1 0 24.5 65ZM30.5 44A1.5 1.5 0 1 0 33.5 44A1.5 1.5 0 1 0 30.5 44ZM30.5 51A1.5 1.5 0 1 0 33.5 51A1.5 1.5 0 1 0 30.5 51ZM30.5 58A1.5 1.5 0 1 0 33.5 58A1.5 1.5 0 1 0 30.5 58ZM30.5 65A1.5 1.5 0 1 0 33.5 65A1.5 1.5 0 1 0 30.5 65ZM36.5 44A1.5 1.5 0 1 0 39.5 44A1.5 1.5 0 1 0 36.5 44ZM36.5 51A1.5 1.5 0 1 0 39.5 51A1.5 1.5 0 1 0 36.5 51ZM36.5 58A1.5 1.5 0 1 0 39.5 58A1.5 1.5 0 1 0 36.5 58ZM36.5 65A1.5 1.5 0 1 0 39.5 65A1.5 1.5 0 1 0 36.5 65ZM42.5 44A1.5 1.5 0 1 0 45.5 44A1.5 1.5 0 1 0 42.5 44ZM42.5 51A1.5 1.5 0 1 0 45.5 51A1.5 1.5 0 1 0 42.5 51ZM42.5 58A1.5 1.5 0 1 0 45.5 58A1.5 1.5 0 1 0 42.5 58ZM42.5 65A1.5 1.5 0 1 0 45.5 65A1.5 1.5 0 1 0 42.5 65ZM48.5 44A1.5 1.5 0 1 0 51.5 44A1.5 1.5 0 1 0 48.5 44ZM48.5 51A1.5 1.5 0 1 0 51.5 51A1.5 1.5 0 1 0 48.5 51ZM48.5 58A1.5 1.5 0 1 0 51.5 58A1.5 1.5 0 1 0 48.5 58ZM48.5 65A1.5 1.5 0 1 0 51.5 65A1.5 1.5 0 1 0 48.5 65ZM60 16Q60.2 13.4 58 12Q57.8 14.6 60 16ZM60 16Q62.2 14.6 62 12Q59.8 13.4 60 16ZM60 28Q60.2 25.4 58 24Q57.8 26.6 60 28ZM60 28Q62.2 26.6 62 24Q59.8 25.4 60 28ZM68 16Q68.2 13.4 66 12Q65.8 14.6 68 16ZM68 16Q70.2 14.6 70 12Q67.8 13.4 68 16ZM68 28Q68.2 25.4 66 24Q65.8 26.6 68 28ZM68 28Q70.2 26.6 70 24Q67.8 25.4 68 28ZM76 16Q76.2 13.4 74 12Q73.8 14.6 76 16ZM76 16Q78.2 14.6 78 12Q75.8 13.4 76 16ZM76 28Q76.2 25.4 74 24Q73.8 26.6 76 28ZM76 28Q78.2 26.6 78 24Q75.8 25.4 76 28ZM84 16Q84.2 13.4 82 12Q81.8 14.6 84 16ZM84 16Q86.2 14.6 86 12Q83.8 13.4 84 16ZM84 28Q84.2 25.4 82 24Q81.8 26.6 84 28ZM84 28Q86.2 26.6 86 24Q83.8 25.4 84 28Z"
+       ],
+       [
+        "dark",
+        "M21.5 10A2.5 2.5 0 1 0 26.5 10A2.5 2.5 0 1 0 21.5 10ZM83.5 10A2.5 2.5 0 1 0 88.5 10A2.5 2.5 0 1 0 83.5 10ZM57 59H65V65H57Z"
+       ],
+       [
+        "cut",
+        "M96 20L96 60M94.6 57.4L96 60L97.4 57.4"
+       ]
+      ],
+      "text": [
+       [
+        38,
+        24,
+        "grain"
+       ],
+       [
+        9,
+        56,
+        "pulses"
+       ],
+       [
+        72,
+        47,
+        "vegetables"
+       ],
+       [
+        72,
+        3,
+        "greens"
+       ],
+       [
+        104,
+        40,
+        "slope"
+       ],
+       [
+        104,
+        68,
+        "pond"
+       ],
+       [
+        8,
+        10,
+        "tree"
+       ]
+      ],
+      "caption": "A plan of a small square farm seen from above. One quarter is a grain field, one quarter pulses, and the rest is divided into greens and vegetables. A compost heap and a pond sit in the lowest corner, and trees stand at two corners. An arrow shows which way the land slopes, towards the pond."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Plan the farm, then open the stall",
+     "need": "Squared paper (or draw a grid of 20 squares by 20), colour pencils, a ruler. For the stall: the greens from your tray, or kitchen things a grown-up lends you (lemons, tomatoes, cups of dal), a kitchen scale or a tumbler for measuring, paper for price tags, and coins or home-made paper money.",
+     "steps": [
+      {
+       "t": "The farm. Your land is 20 m by 20 m, so each small square on the paper is one square metre. First decide where your farm is and how much rain it gets, and draw an arrow for the slope."
+      },
+      {
+       "t": "Draw in the things every session taught you. A main grain that suits your rain: rice if water is sure, ragi or another millet if not. Pulses on at least a quarter of the land, and a plan to move them round each year. A pond or pit at the lowest corner, and bunds. A compost corner. A strip of flowers and a hedge for the hunters. One row kept for seed. At least six different food plants, and a tree."
+      },
+      {
+       "t": "Count the squares you gave to grain and to pulses and write them below. Use the 0.26 kg of rice from each square metre from session 10 to work out how many kilograms your grain squares would give."
+      },
+      {
+       "t": "The market. Pick your greens with your fingers, or ask a grown-up to cut them, and wash them. Tie or pile them into equal bundles. Weigh a bundle or measure it in the tumbler so every customer gets the same."
+      },
+      {
+       "t": "Decide a price and write tags. Invite your family to shop. Write every sale on an account sheet: what, how many, how much money. At the end, count the money and check it against the sheet."
+      }
+     ],
+     "record": [
+      {
+       "k": "grainSq",
+       "label": "Squares of grain on your plan",
+       "unit": "square metres"
+      },
+      {
+       "k": "pulseSq",
+       "label": "Squares of pulses on your plan",
+       "unit": "square metres"
+      },
+      {
+       "k": "sold",
+       "label": "Bundles you sold",
+       "unit": "bundles"
+      },
+      {
+       "k": "money",
+       "label": "Money you took",
+       "unit": "rupees"
+      }
+     ],
+     "safety": "A grown-up does any cutting with scissors or a knife. Wash greens in clean water before anyone eats them, and sell only food a grown-up has checked."
+    },
+    {
+     "type": "predict",
+     "q": "A farmer sells her tomatoes to a trader for 10 rupees a kilogram. In a city shop the same tomatoes cost 40 rupees. Where did the other 30 rupees go?",
+     "options": [
+      "All of it is the trader's profit",
+      "It is shared among transport, sorting, tomatoes that spoil on the way, shop rent and the earnings of several traders",
+      "It is tax"
+     ],
+     "answer": 1,
+     "why": "It is shared among many hands and many losses. Tomatoes are loaded, carried by truck, sold at a wholesale market, sorted, carried again and sold at a shop, and a good share of them is squashed or rots on the way. Some of the 30 rupees is honest cost and some is profit, and how much is which differs from place to place. If you guessed that the trader keeps it all, many farmers feel that way too, and sometimes they are right: where there is only one buyer, that buyer sets the price."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "🥬",
+      "total": 20,
+      "pick": "Tap one for each bundle you sell on your market day."
+     },
+     "do": "Keep the phone or tablet beside your stall. Tap a bundle each time a customer buys one.",
+     "see": "The count on the screen should match your account sheet and the bundles left on the table. If the three agree, your accounts are right. Shopkeepers and farmers' markets check their day in exactly this way.",
+     "wish": "A farm planner: a grid of 20 by 20 squares with a slope arrow. The child drags crops (rice, ragi, pulses, vegetables, greens, fruit tree, flowers), a pond and a compost heap onto it. Running totals show the square metres of each, the kilograms of grain expected, whether at least a quarter is pulses, and a warning if the pond is placed uphill."
+    },
+    {
+     "type": "know",
+     "title": "What makes a price",
+     "text": "A price has a floor: the cost of growing. Seed, manure, water, hired workers, rent for land and the cart to market all cost money. So do the family's own days of work, though nobody hands over money for them. A price that covers only the bought things leaves the family working for nothing.\n\nAbove that floor the price moves with how much there is and how many want it. When every farmer's tomatoes ripen in the same week, the price can fall below the cost of picking them. Fresh food cannot wait for a better day. Grain can be stored, which is one reason grain farmers have a little more power than vegetable farmers.\n\nBetween the farmer and the eater stand agents, wholesalers, transporters and shopkeepers. Farmers have found ways to shorten that chain. In 1999 Tamil Nadu opened its first Uzhavar Sandhai, a farmers' market, in Madurai, and Andhra Pradesh opened its Rythu Bazaars the same year: farmers sell their own produce directly, at a price set each morning between the wholesale and the shop price. Others join into cooperatives and producer companies, or turn their crop into something that keeps and sells for more, as when groundnuts become oil.\n\nThe government announces a minimum support price for about two dozen crops before each season. In practice it buys mainly rice and wheat, and mainly in some states. For most crops and most farmers, the announced price is a number on paper and the market decides what they get.",
+     "unit": "math.money.money-in-life"
+    },
+    {
+     "type": "math",
+     "title": "The account book",
+     "text": "An account answers three questions. How much came in? How much went out? What is left for the work done?",
+     "worked": [
+      {
+       "t": "Gurpreet sold 12 bundles of greens at 10 rupees and 5 cups of sprouts at 15 rupees.",
+       "eq": "12 × 10 + 5 × 15 = 120 + 75 = 195 rupees"
+      },
+      {
+       "t": "She had spent 30 rupees on seed and 15 on paper bags.",
+       "eq": "195 − 45 = 150 rupees left"
+      },
+      {
+       "t": "Sowing, watering, picking and selling took her 3 hours in all.",
+       "eq": "150 ÷ 3 = 50 rupees for each hour"
+      },
+      {
+       "t": "Each bundle weighed 250 g. Four bundles make a kilogram.",
+       "eq": "10 × 4 = 40 rupees a kilogram"
+      },
+      {
+       "t": "The share: a farmer gets 10 rupees of the 40 a shopper pays.",
+       "eq": "10/40 = 1/4: one rupee in every four"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You sold {sold} bundles and took {money} rupees. What did your seeds and materials cost? What is left?",
+       "a": "Money taken minus costs. Count the seed even when the seed came from the kitchen: somebody paid.",
+       "hint": "Write the costs as a list and add them first."
+      },
+      {
+       "q": "About how many hours did you spend on your greens, from sowing to selling? How much did you earn for each hour?",
+       "a": "What is left ÷ hours. Compare it with what a grown-up you know earns in an hour. This is the sum every farmer does at the end of a season.",
+       "hint": "Ten minutes of watering a day for ten days is 100 minutes."
+      },
+      {
+       "q": "Your plan has {grainSq} square metres of grain. At 0.26 kg of rice from each square metre, how many kilograms is that? Is it enough for the 234 kg Fathima's family eats in a year?",
+       "a": "Squares × 0.26. A 400 square metre farm cannot give 234 kg of rice and everything else as well: a family would need more land, two crops a year, or to buy some grain with what the vegetables earn.",
+       "hint": "100 square metres give 26 kg."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "The women farmers of Kudumbashree",
+     "when": "Kudumbashree began in 1998; its farming groups grew from the 2000s",
+     "where": "Kerala",
+     "text": "Kudumbashree is a network of neighbourhood groups of women across Kerala, set up with the state government. Tens of thousands of its small groups, usually of four to ten women, take land on lease together, often land that was lying unused, and farm it: rice, bananas, tapioca, vegetables. They share the work, the cost and the income, and sell much of the harvest in their own weekly markets and to neighbours. Many of the members had worked for years as paid labourers in other people's fields. Now they decide what to sow, keep the accounts and take the profit.",
+     "credit": "Most of these women still do not own the land they farm. They hold it on short leases, often by word of mouth, which makes it hard to borrow from a bank or to plant anything, such as a tree, that takes years to pay back."
+    },
+    {
+     "type": "open",
+     "q": "What is a fair price for food?",
+     "views": [
+      {
+       "who": "The National Commission on Farmers, chaired by M. S. Swaminathan (2004 to 2006)",
+       "view": "A farmer should get at least the full cost of growing the crop, counting the family's own work and the land, and half as much again on top."
+      },
+      {
+       "who": "The Samyukta Kisan Morcha, the alliance of farmers' unions that led the 2020 to 2021 protest",
+       "view": "Make that minimum price a legal right for every crop, so that no trader or government agency may buy below it."
+      },
+      {
+       "who": "Ashok Gulati, agricultural economist",
+       "view": "A guaranteed price for every crop would cost the country too much and would lock farmers into whatever is guaranteed. Better to put money directly into small farmers' hands and to fix the markets, roads and storage so that they can sell well."
+      },
+      {
+       "who": "The Right to Food Campaign",
+       "view": "Remember who eats. A fair price to the farmer must not put food out of reach of the poor. That is why the ration shop, which by a 2013 law supplies cheap or free grain to about two in every three Indians, has to be part of any answer."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "The last pages of your farming book. Stick in your farm plan and your account sheet. Then write a letter that begins 'To the farmer who grew my rice'. Tell her or him three things you now know about the work, and ask one question you still have. If you know a farmer, or pass a farmers' market, deliver it.",
+     "kind": "write"
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Farming Book",
+  "closing": "Your book now holds a sprout diary, a jar of soil drawn layer by layer, a rain chart, a bund you built and tested, the roots of a bean, a line of seeds you selected, a tally of hunters and eaters, your own pulse after planting forty sticks, the size of the field that feeds your family, an elder's memories, a farm plan and the accounts of a real market day. You grew plants from kitchen seeds and sold what you grew. You know why a pulse follows a grain, why a rolled leaf saves water, why counting comes before spraying, and that the people who feed a country are very often women whose names nobody wrote down. Every plate of food from now on has a field, a season and a farmer behind it, and you can read all three."
+ }
+}
