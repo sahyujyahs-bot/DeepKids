@@ -300,7 +300,7 @@
    "one_view": "The Earth's recoil is too small to measure, but it follows from a law that has never failed, so there is one view to give.",
    "art": "A child in mid-jump with an upward arrow, and the Earth below with a downward arrow so small that a magnifying glass is drawn over it.",
    "context": "This card follows conservation of momentum to a surprising place: every jump and every step moves the Earth.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "When a rolling ball stops, its momentum has gone into the floor and the Earth",

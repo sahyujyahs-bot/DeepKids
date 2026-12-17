@@ -196,7 +196,7 @@
    "one_view": "The resistance of plastics and rubber is measured by their makers, and every cable carries a printed limit. The belief that rubber chappals make a person safe is weighed under the debated ideas of this lesson.",
    "art": "A cut cable end showing copper strands inside coloured plastic, beside a second cable with a crack near the plug and a tiny red warning mark at the bare copper.",
    "context": "This card shows how homes keep current away from bodies, and why a damaged wire is treated as a live one.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A short circuit is a path that skips the appliance, and it makes wires dangerously hot",
@@ -211,7 +211,7 @@
    "one_view": "The heating of a wire by a current was measured by James Joule in the 1840s and is used in every heater and iron. There is no second view.",
    "art": "Two drawings of the same lamp circuit: in the first the current goes round through the lamp, in the second two bare spots on the wires touch before the lamp and glow red.",
    "context": "This card moves from danger to a body to danger from fire, and sets up why fuses exist.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Too many appliances on one socket overheat the wire, even with no fault",

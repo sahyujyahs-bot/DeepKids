@@ -131,7 +131,7 @@
    ],
    "art": "A triangle of numbers drawn like a stepped mountain, with two small arrows showing 3 and 3 adding to the 6 below them.",
    "context": "This card gives the triangle that answers every 'choose some from many' question, and the dispute over its name.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Virahanka's count: rhythms measured in beats give 1, 2, 3, 5, 8, 13",
@@ -281,7 +281,7 @@
    "one_view": "The doubling limit is proved mathematics, and the count of 1,014 was checked by a computer program.",
    "art": "A row of ten numbered slips in the order 1, 6, 2, 7, 3, 8, 4, 9, 5, 10, with one coloured line threading through 1 to 5 and another through 6 to 10.",
    "context": "This card gives the idea behind the main investigation: a way to measure how mixed a packet really is.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "How many shuffles mix a pack? Seven, by one measure, and it depends on what 'mixed' means",

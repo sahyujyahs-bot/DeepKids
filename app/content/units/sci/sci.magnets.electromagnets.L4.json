@@ -229,7 +229,7 @@
    "one_view": "How the bell, the relay and the telegraph work is engineering fact and is agreed.",
    "art": "A cut-away electric bell showing the button, the cell, the coil on its iron core, the iron arm with a hammer, the spring and the gong, with small arrows showing the arm moving to and fro.",
    "context": "This card shows the first great use of the electromagnet: making something happen at a distance.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A motor spins because an electromagnet keeps swapping its poles",
@@ -245,7 +245,7 @@
    "one_view": "How a motor turns is engineering fact and is agreed.",
    "art": "Three stages of a simple motor: a coil between a north and a south pole swinging towards them, the moment the current reverses and the coil's poles swap, and the coil pushed onward, with a curved arrow showing continuous spin.",
    "context": "This card explains the motor as one use of the pole-swapping described earlier.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The other way round: a moving magnet makes an electric current",

@@ -422,7 +422,7 @@
    ],
    "art": "Five arrows labelled latitude, altitude, sea, winds and mountains all pointing at one small town, with a thermometer and a rain gauge beside the town.",
    "context": "This card joins the five factors and explains why one-cause rules keep failing.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Natural vegetation and crops follow the rain and the heat, so they ignore state borders",

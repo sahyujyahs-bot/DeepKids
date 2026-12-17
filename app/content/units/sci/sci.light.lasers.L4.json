@@ -213,7 +213,7 @@
    "one_view": "Measuring distance by timing light is a direct use of the measured speed of light and is agreed.",
    "art": "A laser on Earth sending a dotted flash to a small mirror panel on the Moon and the flash returning, with a stopwatch reading two and a half seconds.",
    "context": "This card shows how a laser's narrow beam measures distance, from a room to the Moon.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "In shops, a laser reads the bars of a barcode",
@@ -228,7 +228,7 @@
    "one_view": "How a barcode scanner works is an engineering design and is not in dispute.",
    "art": "A red line of laser light crossing the barcode on a biscuit packet, and below it a graph of high and low reflected light matching the white and black bars.",
    "context": "This card explains how the scanner at a shop counter uses a small, steady laser spot to read a barcode.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "In a music disc, a laser reads tiny pits by making its own waves cancel",

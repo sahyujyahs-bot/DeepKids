@@ -339,7 +339,7 @@
    "perspectives": [],
    "art": "A dark lodestone rock, a ceramic loudspeaker magnet and a bendy fridge magnet sheet in a row, each with a pin stuck to it.",
    "context": "Are all magnetic materials metals? This card shows some that are not.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "How did lodestones become magnets?",
@@ -391,7 +391,7 @@
    "perspectives": [],
    "art": "A cut-open Earth showing a solid inner ball, a swirling liquid outer layer, the rocky mantle and the crust, with faint curved lines leaving the Earth.",
    "context": "Why does a compass work? This card links the iron in your almirah to the iron at the centre of the Earth.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Iron comes from stars",

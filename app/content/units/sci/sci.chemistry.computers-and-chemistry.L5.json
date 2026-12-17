@@ -132,7 +132,7 @@
    "one_view": "The chart follows from the measured sizes of atoms, and measured proteins confirm it.",
    "art": "A square chart with two axes marked as twist angles, mostly blank, with three shaded islands, and a short piece of protein chain twisting beside it.",
    "context": "This card tells how a team in Madras calculated which shapes a protein chain can take, before the shapes were measured.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The protein folding problem",
@@ -320,7 +320,7 @@
    ],
    "art": "A circle of four steps with arrows: one enzyme shape, many slightly different copies, a test with one copy glowing brightest, and that winner going round again.",
    "context": "This card describes directed evolution, a way of improving proteins by testing many versions and keeping the best.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The computer is made by chemistry",

@@ -308,7 +308,7 @@
    "perspectives": [],
    "art": "A hand resting on a table, with a zoomed circle showing the electron clouds of the hand and table pressing on each other with a thin gap between them.",
    "context": "If atoms are almost all empty space, why can you lean on a wall? This card explains.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Electrons are found in clouds, not on tracks",
@@ -409,7 +409,7 @@
    "perspectives": [],
    "art": "A child breathing out, the breath curling up into the sky towards a faraway exploding star.",
    "context": "This card is about where the atoms in your body came from.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Particles from space pass through you",

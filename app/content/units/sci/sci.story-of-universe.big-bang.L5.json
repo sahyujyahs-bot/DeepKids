@@ -190,7 +190,7 @@
    ],
    "art": "Three long thin triangles ending on the same spot: one on a flat sheet, one on a ball where the spot looks wider, one on a saddle where it looks narrower.",
    "context": "This card shows how the pattern in the leftover glow is used to measure the shape of space.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A race in the first minutes: neutrons had to find partners before they fell apart",
@@ -350,7 +350,7 @@
    ],
    "art": "A small cone-shaped antenna on a square raft floating on a still lake ringed by forested hills, under a starry sky.",
    "context": "This card describes the dark time before the first stars, and how an Indian experiment checked a surprising claim about it.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "An older glow that nobody has caught: neutrinos from the first second",
@@ -365,7 +365,7 @@
    "one_view": "The prediction follows directly from tested physics and has indirect support. It is marked as an idea only because no one has detected these neutrinos directly.",
    "art": "A child's thumb held up with countless faint dotted lines passing straight through it, and a small label '340 in every cubic centimetre'.",
    "context": "This card describes a prediction of the Big Bang theory that has not yet been tested directly.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "What came before is unknown, and here is how people have tried to test it",
@@ -392,7 +392,7 @@
    ],
    "art": "A timeline running left from 'today' to a hazy wall marked 'one second', with four faint dotted paths continuing behind the wall, each ending in a question mark.",
    "context": "This card says plainly that nobody knows what preceded the Big Bang, and reports the tests tried so far.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Can the past be endless? Thinkers argued this by reason alone, long before any evidence",
@@ -423,7 +423,7 @@
    ],
    "art": "Four figures from different lands and centuries seated in a circle, each holding out a hand as if making a point, with a night sky above them.",
    "context": "This card shows that the argument over a beginning is far older than the evidence, and that reason alone left it open.",
-   "tier": "rec"
+   "tier": "opt"
   }
  ],
  "agreed": [

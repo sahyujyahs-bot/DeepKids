@@ -160,7 +160,7 @@
    "one_view": "The neutrino is well established. Its exact mass is still unknown and is listed with the open questions.",
    "art": "A neutron changing to a proton with an electron flying one way and a faint dotted particle flying the other, the dotted one passing straight through a drawing of the Earth.",
    "context": "This card shows a puzzle in the measurements leading to a new particle.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Radiation is all around us and inside us, and always has been",
@@ -271,7 +271,7 @@
    ],
    "art": "A balance with one large nucleus on the left pan and its two fragments on the right pan, the right pan slightly higher, and a small burst of light above.",
    "context": "This card answers the lesson's opening question about where the energy comes from, and marks energy as a word without a final definition.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Fission: a heavy nucleus can split in two, as Lise Meitner worked out",

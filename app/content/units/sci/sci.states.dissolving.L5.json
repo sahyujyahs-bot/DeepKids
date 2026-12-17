@@ -187,7 +187,7 @@
    ],
    "art": "A closed pot of salty water over heat with a tube leading down through a cooling jacket to a second pot collecting clear drops, with salt left in the first pot.",
    "context": "This card gives the method that recovers the solvent too, and its long history.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Chromatography: separating two dissolved things from each other",
@@ -249,7 +249,7 @@
    ],
    "art": "A cut-away tube with a thin membrane across it, a pump pushing salty water from one side, clear water coming out the other side, and a pipe carrying extra-salty water away.",
    "context": "This card shows a modern filter that can hold back dissolved salt, with its costs and a real disagreement.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Solutions are not only liquids: air and metal alloys are solutions too",
@@ -265,7 +265,7 @@
    "one_view": "That gases and solids can form solutions is standard chemistry and is agreed.",
    "art": "A Chola-style bronze figure with a zoomed-in circle showing two kinds of metal particles evenly mixed, beside a jar of air with a similar zoomed-in circle of mixed gas particles.",
    "context": "This card widens the idea of a solution beyond things dissolved in water.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Why water dissolves so many things: a molecule with two differently charged ends",

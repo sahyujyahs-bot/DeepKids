@@ -95,7 +95,7 @@
    ],
    "art": "The Earth, half lit, rising above a grey curved horizon of the Moon.",
    "context": "This card asks if the sight of the whole Earth changes people, and gives three views.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "One air: what goes up in one place comes down in another",
@@ -207,7 +207,7 @@
    ],
    "art": "A map of Antarctica with no borders, small flags of many countries at scattered research stations, and penguins on the ice edge.",
    "context": "This card describes places that countries have agreed to share, and asks if the sharing has been truly tested.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Chipko: one movement, two ways of telling it",
@@ -263,7 +263,7 @@
    ],
    "art": "A wide dam across a river, with green irrigated fields on one side of the picture and the roofs of a half-drowned village on the other.",
    "context": "This card tells the Narmada dam story from three sides, to show that sharing can mean real loss for some.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Sacred groves: forest kept by belief",
@@ -415,7 +415,7 @@
    ],
    "art": "A large banyan tree with people of many kinds, a crow, a squirrel, ants and a cow all resting in the shade of the tree.",
    "context": "This card gives two old Indian sayings about the world as one family, a warning from within the tradition, and an opposing view.",
-   "tier": "opt"
+   "tier": "rec"
   }
  ],
  "agreed": [

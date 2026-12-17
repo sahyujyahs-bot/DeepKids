@@ -124,7 +124,7 @@
    ],
    "art": "A row of five glowing things from left to right: a dark cold dust cloud, a person, a red-hot iron rod, the yellow Sun and a blue-white star, each with a wave underneath that gets shorter along the row.",
    "context": "This card explains why different objects in the sky send out different kinds of light.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The air lets visible light and most radio waves through, and stops most of the rest",
@@ -204,7 +204,7 @@
    ],
    "art": "A man in a back garden beside a nine-metre dish, a woman at a radio receiver with a chart of bursts from the Sun, and a telephone with jagged lines for a hiss.",
    "context": "This card tells how the radio sky was first noticed, and who is often left out of the story.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "A radio dish gathers faint waves and bounces them to an aerial, where they make a tiny electric current",
@@ -236,7 +236,7 @@
    "one_view": "The 21 centimetre signal is measured every day and is a standard tool of astronomy.",
    "art": "The Milky Way seen from above with spiral arms of hydrogen glowing in a radio colour, and a single hydrogen atom giving out a 21 centimetre wave.",
    "context": "This card gives the first example of something only a radio telescope can see.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "India built two of the world's great radio telescopes: a long trough on a hill at Ooty and thirty mesh dishes near Pune",
@@ -317,7 +317,7 @@
    "one_view": "How infrared telescopes work is agreed. What Webb's pictures of the earliest galaxies mean is still being studied.",
    "art": "A gold mirror of 18 hexagons behind a layered silver sunshield, and beside it a dust cloud shown black in visible light and full of glowing young stars in infrared.",
    "context": "This card shows what infrared reveals and why an infrared telescope must be cold.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Ultraviolet shows the hottest young stars, and India's AstroSat watches in ultraviolet, visible light and X-rays at the same moment",
@@ -333,7 +333,7 @@
    "one_view": "AstroSat's instruments and launch are a matter of public record. Each discovery is credited to the team that reports it.",
    "art": "A satellite with five instruments pointing at one galaxy, and next to it small pictures of the galaxy in visible, ultraviolet and X-ray colours.",
    "context": "This card covers ultraviolet astronomy and shows why watching in several kinds of light at once is useful.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "X-rays pass straight into an ordinary mirror, so an X-ray telescope lets them skim along polished tubes",

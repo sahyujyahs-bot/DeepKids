@@ -90,7 +90,7 @@
    "one_view": "That animals need both protection and room to move in their natural ways is agreed by vets and by people who study animals.",
    "art": "A hen taking a dust bath in loose soil with wings fluffed, and a dog running in an open yard with a shaded bed in the corner.",
    "context": "This card looks at the needs for shelter and space, and shows that one without the other is not enough.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Company: most pets need others around them",
@@ -152,7 +152,7 @@
    ],
    "art": "A street dog with a notched ear drinking from a bowl outside a gate, and a child watching from a few steps away without touching.",
    "context": "This card says how to be kind and safe with street animals, and what to do after a bite or scratch.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Hens and cows: pet, farm animal or worker is a line that people draw",
@@ -225,7 +225,7 @@
    ],
    "art": "A shallow clay dish with a flat stone and a sparrow standing on it, on a shaded wall, with a hibiscus plant beside it.",
    "context": "This card says how to help free birds, and gives both sides of the argument about feeding them.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "When an animal needs a vet",

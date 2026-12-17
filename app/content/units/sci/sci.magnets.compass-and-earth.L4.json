@@ -97,7 +97,7 @@
    ],
    "art": "A scholar's desk in old China with a needle hanging from a silk thread over a marked board, and a lodestone beside it.",
    "context": "This card tells who first made needle compasses and how we know.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The Earth's magnetism is very weak, about a hundred times weaker than a fridge magnet's",
@@ -270,7 +270,7 @@
    "art": "A side view of the Earth with field lines, and three small dip needles on the surface: level at the southern tip of India, slanting in northern India and pointing straight down near the Arctic.",
    "context": "This card adds the up-and-down direction of the field, which a flat compass hides.",
    "one_view": "Dip is measured by instruments at observatories, and the numbers are agreed. The line where dip is zero moves slowly as the field changes.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Rocks keep a record of the field from the day they cooled",

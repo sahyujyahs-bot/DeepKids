@@ -71,7 +71,7 @@
    ],
    "art": "A terrace with white vadam drying on a cloth, red chillies on a mat, clothes on a line, and a salt pan with white heaps in the distance.",
    "context": "This card shows that using the Sun is old and everyday, before we meet the machines made for it.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Sunlight turns into heat only where it is absorbed",
@@ -151,7 +151,7 @@
    ],
    "art": "Two identical hot boxes in sunlight with thermometers reading almost the same, one labelled 'glass lid' and one labelled 'rock salt lid'.",
    "context": "This card corrects a common textbook line about why a glass lid keeps a solar cooker hot.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A dish cooker uses a curved mirror to bring a wide area of sunlight to one spot",
@@ -235,7 +235,7 @@
    "one_view": "That warm water is lighter and rises is measured and agreed. The same movement happens in a pot of heating water, in the sea and in the air.",
    "art": "A loop of pipe with a tank at the top and slanted tubes below, red arrows of warm water going up into the tank and blue arrows of cold water coming down.",
    "context": "This card explains how water moves through a solar water heater when nothing is pumping it.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A solar cell turns light straight into electricity, with no heating and no moving part",
@@ -307,7 +307,7 @@
    "one_view": "These are facts about places and about daylight. Whether large solar parks are the right way to use sunlight is argued, and the card on costs gives that argument.",
    "art": "A map of India with three marked places, Bhadla, Kochi and Modhera, each with a small picture of solar panels, and a moon with a battery beside it.",
    "context": "This card shows where solar cells are used on a large scale in India and why the night is a problem.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Living beings used sunlight first: basking bodies, bowl-shaped flowers and leaves",

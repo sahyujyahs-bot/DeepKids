@@ -36,7 +36,7 @@
    "one_view": "The three states of water and the particle picture of each are measured and agreed. The lesson on solids, liquids and gases shows the evidence.",
    "art": "Three small boxes of dots: a neat grid labelled ice, a loose jumble labelled liquid water and a few far-apart flying dots labelled vapour, with a steamer whose white cloud is labelled tiny drops.",
    "context": "This card makes sure of the three states and of the word vapour, which every later card uses.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "The air pushes on everything, and it pushes less the higher you climb",
@@ -180,7 +180,7 @@
    ],
    "art": "The map with two arrows from one dot to the boiling line: one pointing right and labelled heat it, and one pointing down and labelled lower the pressure.",
    "context": "This card shows that heat is only one of two ways to boil water, which is why the map needs two directions.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Push harder on water and it stays liquid far above 100 degrees: the pressure cooker and the deep sea",
@@ -416,7 +416,7 @@
    "one_view": "The vapour pressure of water at 37 degrees is measured and agreed. The limit is named after Harry Armstrong, a doctor who studied the safety of pilots in the 1930s and 1940s.",
    "art": "The liquid part of the map shaded blue with a dot at 37 degrees and sea-level pressure labelled you, and an arrow going down from it to the boiling line labelled 19 kilometres up.",
    "context": "This card places the living body on the map, and gives the edge that a human body must not cross.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Some living beings live at the very edges of the liquid region: beside boiling-hot sea vents, under frozen lakes, even dried out completely",

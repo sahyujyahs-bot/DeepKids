@@ -228,7 +228,7 @@
    "one_view": "Drawing the forces on one body alone is the standard method in physics and engineering, and every student is taught it.",
    "art": "A bullock cart drawn twice: the cart alone with a forward arrow at the yoke and a small backward arrow at the axle, and the bullock alone with a forward arrow at the hooves and a backward arrow at the yoke.",
    "context": "This card turns the tug-of-war solution into a general method, using a puzzle from the Indian road.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Two kinds of equal and opposite pairs, and how to tell them apart",
@@ -244,7 +244,7 @@
    "one_view": "The difference between the two kinds of pair follows from Newton's laws and is not disputed.",
    "art": "Two panels of a coconut on a palm: in the first, both arrows are on the coconut, labelled 'balanced pair', and in the second, one arrow is on the coconut and one on a small Earth, labelled 'Newton's pair'.",
    "context": "This card separates two ideas that both sound like 'equal and opposite', which is the commonest confusion about forces.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Weighing is balancing: an unknown force is measured by a known one",
@@ -268,7 +268,7 @@
    ],
    "art": "A hand-held pan balance with brinjals in one pan and metal weights in the other, the beam level, and beside it a row of seven small stone cubes of doubling size.",
    "context": "This card shows the oldest practical use of balanced forces, with India's early standard weights.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Some balances restore themselves when nudged, and some fall apart",

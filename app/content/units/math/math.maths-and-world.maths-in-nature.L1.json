@@ -161,7 +161,7 @@
      }
     ]
    },
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Two matching halves",
@@ -357,7 +357,7 @@
     }
    ],
    "art": "A honeybee hovering in front of two cards, one with a matching-halves shape and one with a lopsided shape, and below, a small pufferfish above a round ridged pattern in the sand.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Stretch: more than one fold line",

@@ -323,7 +323,7 @@
    "one_view": "This is the agreed meaning of the term in engineering. The uncertainty lies in the records, which are often short.",
    "art": "A cloth bag with 99 white beads and 1 red bead beside a river map with a shaded band labelled '1 chance in a hundred each year'.",
    "context": "This card explains how the size of a rare flood is described on paper, and corrects a common mistake about it.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Should a river be walled in, or given room? Engineers disagree",
@@ -350,7 +350,7 @@
    ],
    "art": "Two cross-sections of a river: one squeezed between high walls with its bed raised above the fields, one with walls set far back and a wide green strip that is allowed to flood.",
    "context": "This card gives a real disagreement among engineers about how to live beside rivers.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Is a warmer world making these events stronger? Partly yes, and scientists are still measuring",

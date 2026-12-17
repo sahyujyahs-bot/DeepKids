@@ -81,7 +81,7 @@
    "one_view": "Electron diffraction is a standard laboratory method and is not disputed.",
    "art": "A beam of electrons striking rows of atoms in a crystal and leaving in a few strong directions, with a photographic plate beside it showing rings.",
    "context": "This card gives the first proof that electrons have a wave side.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "One electron at a time through two slits: each lands as a dot, and the dots build stripes",
@@ -119,7 +119,7 @@
    ],
    "art": "A staircase of objects by size: electron, neutron, atom, football molecule, 2,000-atom molecule, each with small stripes beneath, and beyond them a virus and a dust grain with question marks.",
    "context": "This card shows that matter waves are a general rule, and marks the edge of what has been tested.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Find out which slit, and the stripes vanish. No mind is needed for that",
@@ -215,7 +215,7 @@
    ],
    "art": "A two-slit wall with a faint wave passing through both slits and, on the screen, one single sharp dot, with a small label 'sum of two parts' over the wave.",
    "context": "This card replaces a loose popular saying with what is measured, and marks where agreement ends.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Heisenberg's uncertainty principle, 1927: position and motion cannot both be sharp",

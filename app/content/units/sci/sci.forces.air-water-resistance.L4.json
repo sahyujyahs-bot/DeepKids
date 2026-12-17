@@ -35,7 +35,7 @@
    "one_view": "That air is a material with weight has been measured many times since the 1600s, and no scientist disputes it today.",
    "art": "A child waving a steel tray through a room drawn full of tiny dots, with the dots bunched up in front of the tray.",
    "context": "This card shows that air is a real material with weight, which is why moving through air takes a push.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Air resistance is the push of air against a moving thing",
@@ -147,7 +147,7 @@
    ],
    "art": "Three shapes of the same width in a stream of air lines: a flat board with big whirls behind, a ball with smaller whirls, and a teardrop with smooth lines that join behind.",
    "context": "This card gives the third thing that changes air resistance: shape, and what 'streamlined' means.",
-   "tier": "rec"
+   "tier": "req"
   },
   {
    "concept": "Water resistance works the same way and is far stronger",
@@ -267,7 +267,7 @@
    ],
    "art": "A wooden block floating half under water with equal up and down arrows, and a stone on the bottom with a long down arrow and a shorter up arrow.",
    "context": "This card compares upthrust with weight to explain which things float and which sink.",
-   "tier": "rec"
+   "tier": "req"
   },
   {
    "concept": "Shape lets a steel ship float, because the ship is steel and air together",
@@ -283,7 +283,7 @@
    "one_view": "Ship designers everywhere use Archimedes' principle for this, and no other explanation is in use.",
    "art": "A foil ball sunk at the bottom of a bucket and the same foil as a boat floating low, beside a cut-through ship showing a thin steel shell around a large air space.",
    "context": "This card answers the foil puzzle from the start: the same material sinks as a ball and floats as a boat.",
-   "tier": "rec"
+   "tier": "req"
   },
   {
    "concept": "A denser liquid pushes up harder, so things float higher in salty water",

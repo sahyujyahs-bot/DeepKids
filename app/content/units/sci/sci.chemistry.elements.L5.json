@@ -101,7 +101,7 @@
    "one_view": "The trends are measured and agreed. The exact sizes depend on how the edge of an atom is defined, since an atom has no sharp edge.",
    "art": "A periodic table with arrows labelled smaller to the right and bigger downwards, and a few atoms drawn as circles of different sizes.",
    "context": "This card shows how much a place in the table tells: size, metal or non-metal, and how strongly an atom reacts.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "The alkali metals",
@@ -175,7 +175,7 @@
    "one_view": "That a column predicts formulas is measured over thousands of compounds. Exceptions are rare and are studied one by one.",
    "art": "Three lines of formulas, NaCl, KCl, LiCl, then MgCl2, CaCl2, then H2O and H2S, each with the matching columns of the table drawn above them.",
    "context": "This card uses the families to predict what compounds elements make.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Why rows have those lengths",

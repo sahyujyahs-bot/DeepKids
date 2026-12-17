@@ -123,7 +123,7 @@
    "one_view": "The discovery of argon is well recorded, and its share in air is measured.",
    "art": "Two glass globes on a balance, one marked 'nitrogen from air' sitting very slightly lower than one marked 'nitrogen from chemicals'.",
    "context": "This card tells how a tiny difference in a measurement uncovered a gas nobody had suspected.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Carbon dioxide is only 4 parts in 10,000 of air, and plants build their bodies from it",
@@ -208,7 +208,7 @@
    "one_view": "The size of sea-level air pressure is measured continuously around the world.",
    "art": "A fingernail-sized square on the back of a hand with a one-kilogram weight drawn on it, and a table top with two elephants standing on it drawn faintly.",
    "context": "This card puts numbers on air pressure, in numbers a child can picture.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "The air does not crush us, because the push is the same from every side and from inside",

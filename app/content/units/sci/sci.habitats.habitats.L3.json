@@ -283,7 +283,7 @@
      ]
     ]
    },
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Microhabitats: small worlds in small places",
@@ -373,7 +373,7 @@
    "perspectives": [],
    "art": "The Earth, Mars, the icy moon Enceladus with water jets spraying into space, and a far-off planet circling another star, each with a question mark.",
    "context": "We have looked at habitats on Earth. This card asks whether there are any habitats for life on other worlds, which nobody knows yet.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Where does a habitat end?",

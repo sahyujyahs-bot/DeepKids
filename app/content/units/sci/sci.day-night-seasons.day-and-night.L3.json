@@ -320,7 +320,7 @@
    "perspectives": [],
    "art": "The Earth shown twice on its curved path round the Sun, a little further along the second time, with a small extra turn arrow.",
    "context": "Is a day exactly one spin of the Earth? This card shows that there are two kinds of day, 4 minutes apart.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Why the Earth spins at all",
@@ -415,7 +415,7 @@
      }
     ]
    },
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Midnight Sun and long nights near the poles",
@@ -429,7 +429,7 @@
    "perspectives": [],
    "art": "A snowy Arctic landscape with a small research hut, and a dotted line showing the Sun circling low around the sky without ever touching the horizon.",
    "context": "Does every place on Earth get a day and a night every 24 hours? This card is about places where they do not.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Twilight, and the Sun you see after it has set",

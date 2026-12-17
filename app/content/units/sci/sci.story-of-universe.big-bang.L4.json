@@ -161,7 +161,7 @@
    "one_view": "The shape of the glow is one of the most exact measurements in all of science, and no other explanation has matched it as well. A rival explanation is given in the card on the Steady State idea.",
    "art": "A smooth hill-shaped curve with small dots lying exactly on it, and beside it an oval map of the whole sky mottled in two shades.",
    "context": "This card shows how exactly the oldest light matches the prediction, and where galaxies came from.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The early universe rang with sound, and the pattern of that sound is printed on the sky",
@@ -208,7 +208,7 @@
    "one_view": "The age of hydrogen follows directly from the measured history of the universe, and the make-up of the human body is measured. There is no rival account.",
    "art": "A child drinking water from a steel tumbler, with a few of the water's atoms drawn large and a dotted line from one hydrogen atom back across the page to an orange glow.",
    "context": "This card brings the Big Bang into the child's own body.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Looking far is looking back, and the far universe looks younger: the observation that tested the rival theory",
@@ -224,7 +224,7 @@
    "one_view": "That the distant universe differs from the nearby one is now seen in many kinds of observation and is agreed. What it meant for the rival theory is the subject of the next card.",
    "art": "A long curved metal trough of a telescope lying on a green Nilgiri hillside, with the Moon above and a faint radio source about to be covered by the Moon's edge.",
    "context": "This card gives a fourth kind of evidence and shows the part an Indian telescope played.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The rival: a Steady State universe with no beginning",
@@ -332,7 +332,7 @@
    ],
    "art": "Four small diagrams side by side: a V shape meeting another V at a rounded bottom (a bounce), a chain of several such shapes (cycles), a bowl with a smooth rounded base (no first moment), and a cluster of bubbles (many universes).",
    "context": "This card sets out the real rival ideas about what came first, and says that none is confirmed.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Why is there any matter at all? The missing antimatter",

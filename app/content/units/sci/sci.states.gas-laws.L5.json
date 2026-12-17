@@ -140,7 +140,7 @@
    "one_view": "Both the slow case and the fast case are measured and agreed. The card on sound tells how missing this difference once gave Isaac Newton a wrong answer.",
    "art": "Two syringes side by side: a slow push with small arrows of heat leaving through the walls, and a fast push with the heat shown as a red haze inside the gas.",
    "context": "This card says when Boyle's rule is exact and when it is not, so that the rule is used with care.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Gas sums need a temperature scale that starts at the coldest possible cold: the kelvin scale",
@@ -512,7 +512,7 @@
    ],
    "art": "A strip of five squares, from a single dot to a dense crowd, with a jumpy push-meter at the left end and a steady one at the right end.",
    "context": "This card leaves an open question about the words pressure and temperature: at what size of crowd do they start to mean something?",
-   "tier": "rec"
+   "tier": "opt"
   }
  ],
  "agreed": [

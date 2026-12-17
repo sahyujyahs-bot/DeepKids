@@ -72,7 +72,7 @@
    ],
    "art": "A phone in a child's hand, with curved wave lines going out through a window to a tall tower. A cable runs from the foot of the tower into the ground.",
    "context": "This card explains how a phone with no wire still sends a signal: with radio waves, which are light we cannot see.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "The internet is millions of computers joined together, and many of the cables lie under the sea",
@@ -111,7 +111,7 @@
    "one_view": "How packets work is a design that engineers chose and wrote down, so there is one account of it. Radia Perlman, an engineer, wrote a set of rules in 1985 that helps networks find a road with no loops, and it is still in use.",
    "art": "A photo of a mango cut into eight numbered squares. The squares fly along three different winding roads, and the whole mango photo is rebuilt on a second phone.",
    "context": "This card shows that a message is cut into pieces and rebuilt, which is why the internet keeps working when one road is blocked.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "A phone is made from sand, rock and metals taken out of the Earth",
@@ -175,7 +175,7 @@
    ],
    "art": "The word 'Okay.' in the middle, with three different faces around it: a smiling one, a sad one and a busy one.",
    "context": "This card explains why kind people still hurt each other by message: the reader cannot see the face or hear the voice.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Unkind messages hurt a real person, and doing it again and again is bullying",
@@ -215,7 +215,7 @@
    "one_view": "That names and pictures on a screen can be false is a plain fact about how accounts work. People disagree only about how to guard against it.",
    "art": "A friendly cartoon child's picture on a phone screen, and behind the phone a shadow of a much taller figure holding it.",
    "context": "This card teaches the most important fact for safety: a name on a screen proves nothing about who is typing.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Some facts about you are private, and passwords are never shared with friends",
@@ -338,7 +338,7 @@
    ],
    "art": "A child looking up from a tablet to a far-off coconut tree through a window, with a small clock showing 20 minutes.",
    "context": "This card says what long screen use does to the body, and gives one simple habit to rest the eyes.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Is screen time bad for children? Scientists disagree",
@@ -406,7 +406,7 @@
    "one_view": "These are agreed safety habits. The disagreements about how much freedom a child should have with devices are given in the card on screen time.",
    "art": "A phone, a tablet, a laptop, a television and a round speaker in a row, each with a small padlock and a small 'ask first' hand.",
    "context": "This card lists the habits that guard a device from misuse, and shows they apply to every device that joins the internet.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A phone used well saves lives and joins people, and not everyone has one",

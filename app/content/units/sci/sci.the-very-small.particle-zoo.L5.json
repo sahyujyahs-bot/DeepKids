@@ -129,7 +129,7 @@
    "one_view": "These catches are well documented, and the detections of neutrinos are agreed.",
    "art": "A deep mine shaft with a detector at the bottom, and one thin straight line coming down from the sky through the rock.",
    "context": "This card tells how the neutrino was guessed and caught, including India's early part.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Nature made two heavier copies of each matter particle, and nobody knows why",
@@ -373,7 +373,7 @@
    "one_view": "The discovery has been confirmed by both experiments many times over with far more data.",
    "art": "A large hall with a huge barrel-shaped detector several storeys tall and small human figures beside it, and a screen showing a graph with one small bump circled.",
    "context": "This card tells how the Higgs boson was found and names India's part.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "What the Standard Model leaves out: gravity, dark matter, neutrino masses and the missing antimatter",
@@ -396,7 +396,7 @@
    ],
    "art": "The grid of 17 tiles with four empty outlined tiles beside it labelled 'gravity?', 'dark matter?', 'neutrino mass?' and 'why these numbers?'.",
    "context": "This card says plainly what the table of particles cannot explain.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Is a quark the end of the road? Old and new answers to 'what is the smallest thing?'",

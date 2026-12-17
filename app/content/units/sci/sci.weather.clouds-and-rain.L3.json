@@ -84,7 +84,7 @@
    "art": "A globe showing India and the seas around it, with many arrows rising from the sea and a few from the land.",
    "context": "This card shows that the sea is the main source of the vapour that later falls as rain.",
    "perspectives": [],
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Plants lift water from the soil into the air",
@@ -265,7 +265,7 @@
    ],
    "art": "A tall cloud cut open: ice crystals and small drops at the top, growing crystals falling, and a melting line below which they become raindrops.",
    "context": "This card gives the second way rain begins, through ice, and shows how scientists corrected an idea that went too far.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A raindrop is shaped like a bun, and some rain dries up before it lands",
@@ -349,7 +349,7 @@
    "art": "A side view of the Western Ghats with wet wind rising from the Arabian Sea, heavy rain on the sea side, and a dry plateau behind.",
    "context": "This card shows how unevenly rain falls in India, and uses rising air to explain wet and dry sides of a mountain.",
    "perspectives": [],
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The monsoon is a yearly change of winds that brings most of India's rain in four months",
@@ -391,7 +391,7 @@
    ],
    "art": "Three small panels: land and sea with a breeze arrow, a globe with a rain band shifted north over India, and the Himalaya drawn as a wall between cold dry air and moist air.",
    "context": "This card gives the honest state of the science: the monsoon's rain is understood, and its cause is still argued over.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Farmers, families and other beings wait for the rain and read its signs",
@@ -419,7 +419,7 @@
    ],
    "art": "A farmer looking at a dark sky over a dry ploughed field, a pied cuckoo on a branch, and a purple frog coming out of wet soil.",
    "context": "This card shows why the monsoon matters so much to people and to other beings, and how its coming is read.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The monsoon differs from year to year, and it is changing",
@@ -442,7 +442,7 @@
    ],
    "art": "A see-saw with the Pacific Ocean on one end and the Indian Ocean on the other, and beside it a bar chart of uneven monsoon rain over many years.",
    "context": "This card explains why the monsoon cannot be forecast with certainty, and what is and is not known about how it is changing.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "People catch rain where it falls: tanks, stepwells and rooftops",

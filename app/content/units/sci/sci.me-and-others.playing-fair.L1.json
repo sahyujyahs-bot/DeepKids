@@ -68,7 +68,7 @@
    ],
    "art": "One heap of tamarind seeds in the middle, with three arrows leading to three small scenes: seeds in a pallanguzhi board, seeds hidden in a closed fist, and one seed in the air above a child's hand.",
    "context": "This card shows that rules, and not the playing pieces, make one game different from another.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Players make the rules, and players can change them if everyone agrees",
@@ -148,7 +148,7 @@
    ],
    "art": "A house cut open like a doll's house: inside, two children at a carrom board, and outside in the lane, four children playing seven stones with a small pile of flat stones and a ball.",
    "context": "This card sorts games into indoor and outdoor, and shows that the sorting depends on what you choose to look at.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "One game has many names across India",
@@ -173,7 +173,7 @@
    ],
    "art": "A simple map of India with six small pictures placed on it: hopscotch squares in the south, a pile of seven stones in the west, a crocodile tag game in the east, a coconut in the north-east, kabaddi players in the north and a goats-and-tigers board at the tip.",
    "context": "This card names games children play in different parts of India, and shows how one game travels under many names.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Some very old games from India are now played around the world",
@@ -281,7 +281,7 @@
    ],
    "art": "A child standing beside a swing, counting on her fingers while another child swings, with small numbers 18, 19, 20 floating above the swing.",
    "context": "This card looks at why waiting for a turn is hard, and what a real test found about making it easier.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "'Fair' has more than one meaning, and people do not agree on one",
@@ -389,7 +389,7 @@
    ],
    "art": "Two children with arms stretched up, tapping a red balloon between them, with the count '27' written in the air.",
    "context": "This card names the two kinds of game, competitive and cooperative, and shows that most games hold some of each.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Safety rules protect the players' bodies",
@@ -469,7 +469,7 @@
    ],
    "art": "A brown street dog in a play bow, front legs flat and tail high, facing a smaller puppy who is copying the bow.",
    "context": "This card shows that play with rules is found in dogs and rats, and is not only a human thing.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Do other animals feel 'that's not fair'? The tests are still argued over",
@@ -579,7 +579,7 @@
    ],
    "art": "A puppy tumbling head over heels on grass, with four thought-bubbles above showing a hunting dog, a dog slipping and recovering, two dogs greeting, and a smiling face.",
    "context": "This card gives the main ideas about why play exists, and says plainly that the question is not settled.",
-   "tier": "rec"
+   "tier": "opt"
   }
  ],
  "agreed": [

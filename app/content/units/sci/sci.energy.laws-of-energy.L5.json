@@ -184,7 +184,7 @@
    ],
    "art": "A bottle of shaken oil and water as a cloudy mix, then the same bottle with two clear layers, with a label 'looks tidier, total entropy is higher'.",
    "context": "This card says plainly where the pictures of 'disorder' and 'spreading out' are simplifications.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The second law is a law of chance: 'never' means 'so unlikely that you will not see it'",
@@ -349,7 +349,7 @@
    "one_view": "Satellites measure the sunlight arriving and the heat rays leaving, so there is one view to give.",
    "art": "The Earth with a few thick yellow arrows arriving from the Sun on one side and many thin red arrows leaving into dark space on the other.",
    "context": "This card follows the energy of sunlight in and out of the Earth and shows what the Earth actually uses.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Absolute zero is the coldest possible temperature: about minus 273 degrees Celsius",
@@ -435,7 +435,7 @@
    ],
    "art": "Two film strips: carrom coins colliding, looking the same forward and backward, and an egg breaking, with the backward strip crossed by a question mark.",
    "context": "This card connects the second law to the direction of time and says what is not known.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "What is energy, really? Science can count it but cannot say what it is",
@@ -462,7 +462,7 @@
    ],
    "art": "A child counting building blocks into a box, with the last few blocks drawn only as dotted outlines and a question mark where the blocks should be.",
    "context": "This card admits that energy, the main word of the lesson, has no final definition in science.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Will the whole universe run down? Scientists have a likely answer and real disagreements",

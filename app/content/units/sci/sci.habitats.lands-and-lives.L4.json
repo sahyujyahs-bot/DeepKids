@@ -123,7 +123,7 @@
    "one_view": "These ways of living can be seen in Thar villages today, and those who study water credit them as careful engineering.",
    "art": "A Thar courtyard with a round covered kund and its sloping apron, a thick-walled mud house with a small window, and a khejri tree giving shade.",
    "context": "This card shows how people who live with very little rain have made that land a home.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "The coast: where the land meets the sea",
@@ -158,7 +158,7 @@
    "one_view": "These ways of living can be seen along the coast today, and scientists who study the sea often work with fishers because of what fishers know.",
    "art": "A fishing family pulling a log boat up a beach at dawn, with a steep tiled house under coconut palms behind them and fish drying on a rack.",
    "context": "This card shows how people who live beside the sea have made that land a home.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Mountains: the air gets colder as you climb, and the ground is steep",
@@ -433,7 +433,7 @@
    ],
    "art": "A Ladakh village in spring with a tall cone of ice beside green barley shoots, and bare brown mountains with a small glacier far above.",
    "context": "This card shows that lands are changing in our own time, and how people are answering.",
-   "tier": "rec"
+   "tier": "opt"
   }
  ],
  "agreed": [

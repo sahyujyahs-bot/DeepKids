@@ -64,7 +64,7 @@
    "one_view": "That muscles move bodies using energy from food is measured in every study of exercise. How we should treat the animals who do this work has its own card.",
    "art": "A village road with a girl on a cycle, a woman pushing a handcart of bananas and two bullocks pulling a cart, a small plate of food drawn above each.",
    "context": "This card names the oldest source of push, which the board calls muscle power, and says its fuel is food.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A cycle carries you farther on a plate of food than any other way of travelling",
@@ -177,7 +177,7 @@
    ],
    "art": "A long sunbeam drawn as a ribbon that passes through an ancient sea, down into dark rock, up an oil well, into a petrol pump and out of a scooter as a small glow.",
    "context": "This card explains why fossil fuels are limited, which is the first reason for saving them.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Burning one litre of petrol puts more than two kilograms of an unseen gas into the air",
@@ -201,7 +201,7 @@
    ],
    "art": "A balance scale with a one-litre bottle of petrol on one side and, on the other, a much heavier grey cloud marked '2.3 kg', with small arrows of oxygen flowing into the cloud.",
    "context": "This card says what comes out of an exhaust pipe and why it matters, with a number that surprises most adults.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "CNG is a cleaner-burning gas, and Delhi's buses and autos switched to it by 2002",
@@ -225,7 +225,7 @@
    ],
    "art": "A Delhi street with a green CNG bus and a green-and-yellow auto, clear air behind them, and a faded picture of an old bus trailing black smoke.",
    "context": "This card explains the third road fuel and tells how citizens, scientists and a court changed a city's fuel.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "An electric vehicle has a battery and a motor in place of a fuel tank and an engine",
@@ -373,7 +373,7 @@
    ],
    "art": "A small old car with a thick fuel pipe driving a short road, and beside it a big new car with a thin fuel pipe driving a road three times as long, the two fuel cans at the end the same size.",
    "context": "This card questions the easy idea that better machines save fuel, with a debate that began in 1865.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "City traffic and village traffic are different in number, kind, speed and noise",
@@ -398,7 +398,7 @@
    ],
    "art": "A picture split down the middle: on one side a crowded city crossing with signals, a flyover and a metro, on the other a village road with a tractor, a bullock cart, cyclists and a goat crossing.",
    "context": "This card delivers the board point of comparing traffic in cities and villages, without treating either as the better place.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Why jams happen, and why building wider roads often brings them back",
@@ -426,7 +426,7 @@
    ],
    "art": "A circular track seen from above with 22 small cars, most evenly spaced and a tight clump of five on one side with a backward arrow, and beside it a twig bridge with ants crossing in tidy lanes.",
    "context": "This card explains a city jam with a real experiment, and compares it with how ants manage a crowded path.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Bullocks, horses and camels who pull carts are workers who tire, feel heat and need rest",

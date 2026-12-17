@@ -108,7 +108,7 @@
    ],
    "art": "A monarch butterfly with a small clock drawn on each antenna, the Sun above, and an arrow pointing south-west on a small map.",
    "context": "This card shows where one insect keeps the clock for a Sun compass, and notes how little is known about butterflies in India.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The blue sky holds a pattern of light that many insects and birds can read",
@@ -360,7 +360,7 @@
    "one_view": "The GPS tracks are clear and agreed. How a pigeon chooses and stores a route is still being studied.",
    "art": "A pigeon's track drawn on a map of fields and roads, following a main road and turning at a junction, with a straight dotted line marked 'shortest way'.",
    "context": "This card shows that a learned map of the land is one more way to find the way, and that it works only in known places.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "When two clues disagree, which does a bird trust? Scientists argue",

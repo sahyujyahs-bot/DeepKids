@@ -93,7 +93,7 @@
    ],
    "art": "A dotted box labelled 'system' around the fizzing liquid, with everything outside labelled 'surroundings', and equal arrows showing heat leaving a hand and entering the box.",
    "context": "This card shows that the heat of a reaction always comes from somewhere or goes somewhere, and introduces the words system and surroundings.",
-   "tier": "req"
+   "tier": "rec"
   },
   {
    "concept": "Hot and cold changes that are not reactions",
@@ -194,7 +194,7 @@
    ],
    "art": "A candle under an upturned steel tumbler, flame gone, most of the candle still standing, with a small label 'oxygen used up' inside the tumbler.",
    "context": "This card corrects the picture of fuel and food as tanks of energy, and gives oxygen its share of the credit.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The energy hill",
@@ -241,7 +241,7 @@
    "one_view": "This follows directly from the measured heat and the measured activation energy of burning reactions.",
    "art": "A row of dominoes on an energy hill, the first one tipped by a small spark and each falling domino giving a red heat arrow to the next.",
    "context": "This card answers why some reactions need only one push and then run alone.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Low humps and enzymes",
@@ -280,7 +280,7 @@
    ],
    "art": "On the left a lump of sugar falling down one tall cliff into a flame, on the right the same lump walking down a staircase of small steps inside a cell, with small ATP tokens collected on the way.",
    "context": "This card shows that body heat comes from an exothermic reaction, the same one as burning, run slowly by enzymes.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Photosynthesis",
@@ -311,7 +311,7 @@
    "one_view": "Thomsen and Berthelot's rule was tested and found to have many exceptions, and chemists gave it up. The next cards give what replaced it.",
    "art": "A ball rolling up a gentle slope by itself with a puzzled child watching, and a fizzing tumbler with frost on the outside in the corner.",
    "context": "This card sets out the puzzle that the fizzing tumbler raises: why would anything go uphill in energy with no help?",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Entropy: the spreading",

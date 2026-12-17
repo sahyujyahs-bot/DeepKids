@@ -118,7 +118,7 @@
    ],
    "art": "A short upright stick marked in 12 finger-widths with a shadow measured in the same marks, and a map of India showing three towns with their shadow lengths.",
    "context": "This card shows how one shadow, measured on the right day, tells a person how far north they are.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A long line of shadow measurements showed that an old rule about the Earth was wrong",
@@ -141,7 +141,7 @@
    ],
    "art": "A line of four shadow sticks on a curved ground, each with a different shadow, and a surveyor with a measuring rope between two of them.",
    "context": "This card shows how careful shadow measuring overturned a trusted rule and pointed to a curved Earth.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "An upright stick makes an uneven clock",
@@ -196,7 +196,7 @@
    "one_view": "The size and markings of the instrument can be measured today, and the reason bigger dials read finer is plain geometry.",
    "art": "The great triangular wall of the Samrat Yantra with its curved scales on both sides and a small figure reading the edge of the shadow.",
    "context": "This card shows how engineers in India made a shadow clock exact, and what stops it from being more exact.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A sundial runs up to about 16 minutes ahead of or behind a steady clock",

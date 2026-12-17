@@ -344,7 +344,7 @@
     }
    ],
    "art": "A page of a notebook with a list of organs, some ticked firmly and some marked with a question mark.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Other animals arrange the same jobs differently",
@@ -359,7 +359,7 @@
    ],
    "perspectives": [],
    "art": "Four small panels: a dolphin with an arrow to the blowhole, a fish with a one-loop blood path, a grasshopper with dots along the side, and an earthworm on damp soil.",
-   "tier": "rec"
+   "tier": "opt"
   }
  ],
  "agreed": [

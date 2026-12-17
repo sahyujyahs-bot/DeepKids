@@ -106,7 +106,7 @@
    "one_view": "The four kinds are all in use. Which kind works best differs from one disease to another and is found by trials.",
    "art": "Four small boxes: a drowsy-looking weakened virus, a crossed-out killed virus, a single spike protein, and a strand of RNA inside a bubble of fat.",
    "context": "This card lists the kinds of vaccine, ending with messenger RNA vaccines and the scientist who made them possible.",
-   "tier": "req"
+   "tier": "rec"
   },
   {
    "concept": "A vaccinated group shields the people in it who cannot be vaccinated",
@@ -122,7 +122,7 @@
    "one_view": "The arithmetic of community protection is well tested against real outbreaks.",
    "art": "A grid of people in which most are coloured blue for immune, with a red germ blocked at every turn and one small uncoloured baby safe in the middle.",
    "context": "This card shows that vaccination protects a community as well as each person.",
-   "tier": "req"
+   "tier": "rec"
   },
   {
    "concept": "New vaccines are arriving for diseases that had none, and India makes many of them",
@@ -179,7 +179,7 @@
    "one_view": "These are working devices used by lakhs of people. The credit for the Jaipur Foot is shared here between the craftsman and the surgeon, as most accounts now give it.",
    "art": "A rubber Jaipur Foot shown bending as a farmer squats in a paddy field, beside a small clear plastic lens held on a fingertip.",
    "context": "This card shows parts made by engineers and craftspeople, with Indian examples that put the user's way of life first.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A transplant moves a living organ from one person to another",
@@ -195,7 +195,7 @@
    "one_view": "Transplant surgery is established medicine. The questions it raises about fairness and about death come up in later cards.",
    "art": "Two hospital beds side by side with a pair of gloved hands carrying a kidney-shaped organ between them.",
    "context": "This card explains organ transplants: what is moved, who can give and how the practice began.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "The immune system attacks a new organ, and there are far fewer organs than people who need one",
@@ -211,7 +211,7 @@
    "one_view": "The cause of rejection is settled science. How to share scarce organs fairly is an ethical question that each country answers with its own rules.",
    "art": "A kidney with small flag-shaped markers of one colour on its surface, approached by immune cells carrying flags of a different colour.",
    "context": "This card explains rejection and the shortage of organs, the two limits on transplants.",
-   "tier": "rec"
+   "tier": "req"
   },
   {
    "concept": "Can a pig's organ work in a person? It has been tried, and the questions are large",
@@ -255,7 +255,7 @@
    "one_view": "Stem cells and Yamanaka's method are established and have been repeated in thousands of laboratories.",
    "art": "One round cell in the centre with arrows leading out to a red blood cell, a skin cell, a nerve cell and a muscle cell, and a curved arrow looping back to the same round cell.",
    "context": "This card defines stem cells and tells how ordinary cells can be turned back into them.",
-   "tier": "rec"
+   "tier": "req"
   },
   {
    "concept": "Skin and the surface of the eye can already be grown from a few of a person's own cells",
@@ -335,7 +335,7 @@
    ],
    "art": "A bacterium shaped like a rod with several phages, each like a tiny lunar lander with legs, standing on the bacterium's surface.",
    "context": "This card introduces phages, viruses who attack bacteria, and the argument over using them as medicine.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Machines can now be joined to nerves, to bring back some hearing and movement",

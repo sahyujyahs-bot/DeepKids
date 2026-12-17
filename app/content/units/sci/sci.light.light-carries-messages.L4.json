@@ -144,7 +144,7 @@
    "one_view": "These tools and their ranges are recorded history. The record distance comes from one army report, so it is given as reported.",
    "art": "A sailor working the shutter handle of a round signal lamp on a ship's deck, and beside it a small mirror on a tripod on a desert hill.",
    "context": "This card describes the two best-known tools that sent Morse code by light through open air.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "How fast a message goes depends on how many signals fit into each second",
@@ -312,7 +312,7 @@
    ],
    "art": "A map of the Indian Ocean with thin lines running from Mumbai, Kochi, Chennai and Thoothukudi to other coasts, and a cut-away of one cable showing its layers.",
    "context": "This card shows where the internet's light actually travels between countries, and where it lands in India.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Cables break, and ships mend them",

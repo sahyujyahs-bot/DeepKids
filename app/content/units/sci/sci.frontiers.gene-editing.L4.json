@@ -152,7 +152,7 @@
    ],
    "art": "A tall steel tank with bacteria drawn inside, each holding a tiny bottle, and a pipe leading to a row of insulin vials.",
    "context": "This card gives the most widely accepted use of gene changing, and asks why a cheap method does not always mean a cheap medicine.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "The green glow of a jellyfish became a lamp for seeing inside living cells",
@@ -366,7 +366,7 @@
    ],
    "art": "A hospital scene with a bag of cells going from a patient to a small laboratory bench and back again, and outside the window a distant forest village.",
    "context": "This card describes gene editing as a real medicine, and the gap between those it could help and those who can get it.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Changes that end with one body, and changes that are passed on: the 2018 case of edited babies",

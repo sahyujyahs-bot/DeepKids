@@ -176,7 +176,7 @@
    "one_view": "The blending of seen and heard speech has been repeated in many languages and laboratories. How strongly it happens differs from person to person.",
    "art": "A face with the mouth shaped for 'ga', a loudspeaker giving 'ba', and a listener's thought bubble holding 'da'.",
    "context": "This card shows that perception is one combined guess from several senses, not a separate report from each.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Even your sense of your own body is a prediction: the rubber hand and the mirror box",
@@ -192,7 +192,7 @@
    "one_view": "Both findings have been repeated many times. How well mirror therapy works for different people is still being measured.",
    "art": "A person at a table with their real hand hidden behind a screen, a rubber hand in front of them, and two brushes stroking both hands at once.",
    "context": "This card extends prediction from the outside world to the body: even 'my hand' is a guess the brain makes.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "One hypothesis: the brain also predicts the inside of your body, and feelings are part of that guess",
@@ -338,7 +338,7 @@
    "one_view": "That everyday perception is highly accurate for everyday tasks is measured and agreed. Whether it shows the world as it is in a deeper sense is taken up in a later card.",
    "art": "A child catching a ball cleanly on the left with many small ticks around, and one small illusion picture on the right with a single cross.",
    "context": "This card keeps illusions in proportion: the brain's guesses are right far more often than wrong.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Engineers build on the brain's guesses: screens, films, music files and painted crossings",

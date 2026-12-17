@@ -162,7 +162,7 @@
    "one_view": "The change of speed with temperature is measured and follows from the particle picture. Wind and dampness also change how far sound carries.",
    "art": "A lake at night with a boat on one side and a listener on the far shore, and curved sound lines that rise a little and bend back down to the listener.",
    "context": "This card shows that even one medium has more than one speed, and what that does to sound outdoors.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "A string telephone passes a voice through a chain of four mediums",
@@ -177,7 +177,7 @@
    "one_view": "The path of the vibration through a string telephone can be checked by touching each part lightly while someone speaks.",
    "art": "A string telephone drawn in one long strip with five numbered parts: mouth and air, cup bottom, string, second cup bottom, air and ear.",
    "context": "This card sets out how the string telephone works, so the next two cards can ask what it needs.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The string must be tight and free, because a slack string cannot hand a tug along",
@@ -246,7 +246,7 @@
    "one_view": "The turning of sound into heat is measured and follows from the conservation of energy. Why energy is conserved is a deeper question, raised in the lessons on energy.",
    "art": "A sound wave of neat bands entering a thick curtain and coming out much fainter, with the curtain's fibres drawn slightly jiggling.",
    "context": "This card answers where sound goes when it fades, which the knock on wood raised.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "At the border between two materials, most of a sound bounces back",
@@ -309,7 +309,7 @@
    "one_view": "The picture of the Earth's layers from earthquake waves has been confirmed by thousands of earthquakes recorded around the world.",
    "art": "A cut-away Earth with a solid inner core, a liquid outer core and a rocky mantle, with curved wave paths from an earthquake at the top, some stopped at the liquid layer and some bouncing off the inner core.",
    "context": "This card takes 'knock and listen' to the largest scale, and credits the woman who found the Earth's inner core.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The ocean has a layer that traps sound and carries it for thousands of kilometres",

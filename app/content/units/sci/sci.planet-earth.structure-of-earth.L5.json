@@ -108,7 +108,7 @@
    "one_view": "Plate speeds are measured directly by satellites, and are agreed.",
    "art": "A child's fingernail beside a ruler marked 5 cm, and a row of arrows showing the distance after 1,000, a million and 50 million years.",
    "context": "This card shows how a very slow movement adds up to a very large one.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Almost everything happens at the edges of plates, where they meet in three ways",
@@ -320,7 +320,7 @@
    "one_view": "That a moving plate leaves a trail over a hot source is agreed. What the source is, is argued, and has its own card.",
    "art": "A map of the Indian Ocean with a chain of dots from Réunion through Chagos, the Maldives and Lakshadweep to the Deccan lava, labelled with ages.",
    "context": "This card shows a trail that a moving plate leaves, and ties the Deccan to the Indian Ocean.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Do hotspots rise from near the core, or from just under the plate? Geologists disagree",
@@ -436,7 +436,7 @@
    ],
    "art": "A long timeline of the Earth's history with three arrows pointing to different starting points for plate motion.",
    "context": "This card gives a basic question about the Earth's history that is wide open.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Did India carry living beings across the ocean, as a ferry does?",

@@ -107,7 +107,7 @@
    "one_view": "Smouldering is well studied by fire scientists. It is a main cause of deaths in house fires, because the gas reaches sleeping people before any flame appears.",
    "art": "A glowing incense stick tip with a thin line of smoke, beside a cross-section of ground with a red glowing coal seam below cracked earth.",
    "context": "This card shows that a flame is only one form of burning, and that the flameless form is slower, cooler and often more dangerous.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Some fires start by themselves, with no spark",
@@ -179,7 +179,7 @@
    "one_view": "The weight gain is measured and agreed. How long a theory should be kept after such a fact turns up is a question historians still discuss.",
    "art": "A balance with a shiny lump of tin on one pan and a heavier-reading pile of grey powder on the other, with a puzzled chemist looking on.",
    "context": "This card gives the single measurement that phlogiston could not explain without strain.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Three people and one gas: who discovered oxygen?",
@@ -207,7 +207,7 @@
    ],
    "art": "Three portraits in a row, a pharmacist with a small flask, a minister with a large lens and a man with a precise balance, each looking at the same glass jar in the middle.",
    "context": "This card tells how oxygen was found and shows that 'who discovered it' can be a harder question than it sounds.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The people left out: Marie-Anne Paulze Lavoisier, Claudine Picardet and Elizabeth Fulhame",
@@ -323,7 +323,7 @@
    ],
    "art": "A flame, a whirlpool in a basin and a child, each with arrows flowing in and out, drawn in a row under the words 'the pattern stays, the stuff passes through'.",
    "context": "This card gives a way of seeing what fire and living bodies truly share, and where the likeness stops.",
-   "tier": "rec"
+   "tier": "req"
   },
   {
    "concept": "Fire in Indian thought and in other traditions: Agni, the five elements and the tended flame",
@@ -371,7 +371,7 @@
    ],
    "art": "A blackened patch of grassland with fresh green shoots rising from the bases of burnt tufts, a thick-barked pine with a scorched trunk and green crown, and a small beetle on a charred log.",
    "context": "This card shows fire as part of how some living communities work, and gives two views of India's grassy woodlands.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "People who manage land with fire: Aboriginal cultural burning, and the argument in India",
@@ -399,7 +399,7 @@
    ],
    "art": "A woman walking through open woodland trailing a low line of small flames through leaf litter, with tall unburnt trees above and a mosaic of burnt and unburnt patches behind.",
    "context": "This card gives the knowledge of peoples who manage land with fire, and the honest disagreement about using it in India today.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Putting out every fire can lead to worse fires",
@@ -439,7 +439,7 @@
    "one_view": "The three ways a wildfire spreads are measured and form the basis of fire fighting everywhere.",
    "art": "A hillside fire in cross-section with wavy lines of heat reaching ahead of the flames, flames leaning uphill, and small glowing embers arcing over a cleared strip to land far ahead.",
    "context": "This card explains why wildfires move in ways that surprise people, using what the lesson has said about heat and flow.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Engineering with fire: from the cooking fire to the rocket engine, the task is to control the mix",

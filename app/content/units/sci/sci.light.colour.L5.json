@@ -87,7 +87,7 @@
    ],
    "art": "Three cone shapes labelled long, middle and short feeding into two see-saws, one labelled red and green, the other blue and yellow.",
    "context": "This card tells how a long argument among scientists about colour ended with both sides being right.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Scattering: very small things send light off in all directions",
@@ -223,7 +223,7 @@
    ],
    "art": "A ship's deck with a figure looking at the sea through a small prism, and a cutaway of the water showing red arrows fading with depth and blue arrows turning back up.",
    "context": "This card tells how an Indian scientist questioned a famous answer by checking it at sea.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Some blues have no blue pigment in them at all",
@@ -322,7 +322,7 @@
    "one_view": "The training tests gave clear results, and the animals' eye structures explain them.",
    "art": "A hawkmoth hovering in front of a blue card and a yellow card under a starry sky, with the cards drawn in colour for the moth and in grey for a watching person.",
    "context": "This card shows that the grey night is a fact about our eyes, and that a moth or a gecko at the same hour has colour.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A few people may have four working kinds of cone",

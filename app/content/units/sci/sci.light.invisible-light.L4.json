@@ -178,7 +178,7 @@
    "one_view": "The damage to the ozone layer, its cause and its slow recovery have been measured from the ground and from satellites, and scientists agree on them.",
    "art": "The Earth's edge seen from the side with a thin blue-tinted layer high above the clouds, strong violet arrows from the Sun stopping in the layer and a few thin arrows reaching the ground.",
    "context": "This card explains what shields living things from most ultraviolet, and tells how people nearly damaged that shield and then acted.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Many other beings see ultraviolet, so a flower looks different to a bee",
@@ -242,7 +242,7 @@
    "one_view": "Doctors and radiation safety bodies agree that medical X-rays are low in risk and should be used only when they help. They still study the effects of very low doses.",
    "art": "A hospital X-ray room with a child standing at the machine wearing a heavy apron, and the radiographer behind a protective screen with a window.",
    "context": "This card says plainly why X-rays can harm cells and how hospitals keep people safe.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "X-rays show the shapes of molecules and the hottest places in space",

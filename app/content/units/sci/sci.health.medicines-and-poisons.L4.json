@@ -96,7 +96,7 @@
    "one_view": "The safe range of each medicine is found by testing and is printed for doctors. The idea itself is agreed.",
    "art": "A long horizontal bar coloured grey at the left ('does nothing'), green in the middle ('helps') and red at the right ('harms'), with one wide green band for one medicine and one narrow green band for another.",
    "context": "This card turns the dose idea into a picture of three zones, and explains why extra medicine is dangerous.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "The same dose acts differently in different bodies",
@@ -294,7 +294,7 @@
    ],
    "art": "A body's defender cell studying a small 'wanted' poster of a germ, with the real germ arriving later and being recognised at once.",
    "context": "This card explains what a vaccine does, gives its real risks honestly, and credits the older practice in India and elsewhere.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "India has several systems of medicine, and each must answer the same question: how do we know it works?",

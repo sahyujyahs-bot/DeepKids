@@ -215,7 +215,7 @@
    "one_view": "These measurements have been repeated by separate teams and agree with the formula.",
    "art": "Two identical clock boxes on a laboratory table, one with its atom shown rocking to and fro, and a cyclist passing the window.",
    "context": "This card shows that moving clocks run slow at everyday speeds too, once clocks are good enough to measure it.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Each watcher finds the other's clock slow, and the twin puzzle shows how that can be",
@@ -292,7 +292,7 @@
    "one_view": "Separate teams, with different kinds of clock, over more than sixty years, have found the same result.",
    "art": "A tower with a beam going up it, a rocket above the Earth, and a tiny cloud of atoms one millimetre tall, each with a pair of clocks.",
    "context": "This card gives the evidence that height changes the rate of a clock, from a tower in 1959 to a millimetre in 2022.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Satellite navigation would fail within a day without both corrections",
@@ -422,7 +422,7 @@
    ],
    "art": "A line of time ending at a bright point on the left with a question mark before it, and below it a wheel with rising and falling halves.",
    "context": "This card sets out what is and is not known about a beginning of time, with scientific ideas and old Indian views kept apart.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Does time really flow, or do past, present and future all exist together?",

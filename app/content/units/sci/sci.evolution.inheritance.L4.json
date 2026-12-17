@@ -323,7 +323,7 @@
    "one_view": "The link between one copy of this gene version and protection from malaria has been confirmed many times since 1954. There is one accepted account.",
    "art": "A map of India with central India and the Nilgiris shaded, a round red blood cell and a curved one beside it, and a small mosquito.",
    "context": "This card shows why no gene version can simply be called good or bad, using a real condition found in India.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Variation keeps a species safe, and a crop of look-alikes is in danger",
@@ -375,7 +375,7 @@
    ],
    "art": "A large egg cell dotted with small bean-shaped mitochondria and a tiny sperm cell touching it, with two equal coloured threads of DNA meeting in the middle.",
    "context": "This card says what each birth parent passes on and sets right an old picture that gave the mother a smaller part.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Genes also move sideways: bacteria share them, and viruses have left genes in us",

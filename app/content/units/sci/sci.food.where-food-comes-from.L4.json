@@ -67,7 +67,7 @@
    ],
    "art": "Two rice stalks side by side: a wild one with grains falling to the ground, and a farmed one holding a full heavy head of grain.",
    "context": "This card explains how the grasses we eat came to be farm crops, before we look at the work of growing them.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Step 1, sowing: paddy seeds start in a small nursery and are moved to the field by hand",
@@ -436,7 +436,7 @@
    ],
    "art": "Two fields side by side: one of tall mixed traditional plants of different colours, one of short even rows heavy with grain, a pump pouring water between them.",
    "context": "This card presents a real debate among scientists and farmers about how food should be grown.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Is a dry seed alive? Science has no final definition of life",

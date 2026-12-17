@@ -284,7 +284,7 @@
    ],
    "art": "A single real neuron with tree-like branches on the left, an equals sign with a question mark, and a stack of eight rows of small circles on the right.",
    "context": "This card explains why scientists say artificial networks are inspired by brains and are not copies of them.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Brains come in many designs: bee, crow and octopus",

@@ -291,7 +291,7 @@
    ],
    "art": "A riderless bicycle rolling along a path and leaning slightly left, with its front wheel turned left, and a small inset of an odd two-wheeled test frame with extra wheels spinning backwards.",
    "context": "This card shows an everyday machine whose balance scientists still do not fully explain.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Almost everything in space spins, because clouds that shrink spin faster, as the skater does",
@@ -372,7 +372,7 @@
    "art": "A globe with two cyclones, one above the Equator spiralling anticlockwise near India's east coast and one below it spiralling clockwise, with curved wind arrows.",
    "context": "This card explains the third effect of the Earth's spin: the curving of winds and the turning of cyclones.",
    "one_view": "That the Coriolis effect curves winds and sets the turn of cyclones is shown in weather records, and meteorologists agree on it.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The Earth's spin is slowing, and the Moon is carrying that spin away",
@@ -444,7 +444,7 @@
    ],
    "art": "A bucket of water hanging on a twisted rope and spinning, its water surface curved up at the sides, with a ring of faint stars drawn round the whole scene.",
    "context": "This card raises a deep unsettled question: what a spin is measured against.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Electrons and particles of light have a 'spin' that is not a little ball turning, and nobody can picture what it is",

@@ -92,7 +92,7 @@
    ],
    "art": "A tuning peg being turned with an arrow marked 'tighter: higher', and beside it a thick string and a thin string of the same length marked 'low' and 'high'.",
    "context": "This card completes the account of a string: length, tightness and weight together set the note.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "A ruler is different: halve its free length, and its frequency goes up four times",
@@ -280,7 +280,7 @@
    ],
    "art": "A tambura with two strings marked sa and pa and a smooth wave above, beside two side-by-side harmonium keys with a jagged, wobbling wave above.",
    "context": "This card turns from single notes to notes sounded together, and gives the long debate about smoothness.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Rhythm is a count of beats that goes round and round",
@@ -384,7 +384,7 @@
    "one_view": "That sounds differ in steadiness, roughness, sharpness and clearness can be measured. Which of them a person likes is taken up in the cards on roughness and on the listener.",
    "art": "A grid with four rows, each a pair of small wave pictures: steady and jagged, smooth and rough, soft-edged and piercing, clear and muddled.",
    "context": "This card begins the second half of the lesson by giving a way to describe any sound.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Rough, piercing sounds are hard to ignore, and alarms use that on purpose",

@@ -240,7 +240,7 @@
     }
    ],
    "art": "Two recipe cards side by side: one says copper plus nickel with a crossed-out magnet, the other says copper plus manganese plus aluminium with a magnet holding the metal.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Every iron atom is a tiny magnet",
@@ -394,7 +394,7 @@
     }
    ],
    "art": "A hospital scanner shaped like a large ring, with a small drawing beside it of a mended arm bone held by a metal plate.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The same carbon atoms give two answers to a magnet",

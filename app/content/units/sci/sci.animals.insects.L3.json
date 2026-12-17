@@ -172,7 +172,7 @@
    "one_view": "Spiracles and air tubes can be seen under a microscope, and scientists agree on how they work.",
    "art": "A cut-away side view of a caterpillar showing a row of dots along the body, each leading to a branching white tube that reaches the muscles.",
    "context": "This card explains how an insect gets air without lungs.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Why is no insect as big as a dog? Scientists give three answers",
@@ -363,7 +363,7 @@
    ],
    "art": "A honeycomb with a bee running a figure-of-eight, the straight middle part tilted to the left of straight up, and outside the hive the Sun with a flower field the same angle to its left.",
    "context": "This card explains the bee's dance and tells how scientists argued about it for forty years before it was settled.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Silk is a thread spun by a caterpillar, and making silk raises a hard question",
@@ -467,7 +467,7 @@
    ],
    "art": "A flowerpot tray, an old tyre and a coconut shell each holding a little water with small wrigglers in it, and a hand tipping the tray out.",
    "context": "This card explains how mosquitoes spread illness, credits the people behind the discovery, and gives protection that uses no poison.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "'Pest' describes what an insect is doing in one place, and the same insect may help elsewhere",
@@ -529,7 +529,7 @@
    ],
    "art": "A vegetable patch with marigolds between the rows, a net over seedlings, a yellow sticky card on a stick and a ladybird on a leaf, with bees on the flowers.",
    "context": "This card explains why sprays harm helpful insects too, lists bee-safe ways, and gives the argument over pesticides fairly.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Are insects disappearing? The counts disagree",
@@ -591,7 +591,7 @@
    ],
    "art": "A bumblebee with her front legs on a small coloured wooden ball, rolling it across a table, with other balls scattered behind.",
    "context": "This card sets out what experiments show about insect minds, and gives the views of scientists and traditions who read the evidence differently.",
-   "tier": "rec"
+   "tier": "opt"
   }
  ],
  "agreed": [

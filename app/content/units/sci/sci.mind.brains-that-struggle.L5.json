@@ -183,7 +183,7 @@
    "one_view": "The dates and findings are on record. The only argument is over who deserves the credit, and the card names all of them.",
    "art": "A timeline with four stops: velvet bean seeds in 1937, a test tube in 1957, a rabbit hopping in 1957, and a microscope in 1960.",
    "context": "This card tells how the evidence for dopamine was gathered, and who is usually forgotten.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Does Parkinson's disease begin in the brain at all? A nurse's nose and the gut idea",
@@ -221,7 +221,7 @@
    "one_view": "That these tools help many people is measured. Why deep brain stimulation works is not yet known, and the card says so.",
    "art": "A person eating with a thick-handled spoon, and beside them an outline showing a thin wire from the brain to a small box under the collarbone.",
    "context": "This card shows that helping a struggling brain is also a job for engineers and for families.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Sadness and depression are different things",
@@ -279,7 +279,7 @@
    "one_view": "These were fair trials with comparison groups, and they have been repeated in several countries.",
    "art": "A grandmother and a younger woman talking on a wooden bench under a tree outside a small clinic.",
    "context": "This card gives evidence, much of it from India, that trained neighbours can treat depression.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Anxiety: a useful alarm that rings too often",
@@ -327,7 +327,7 @@
    ],
    "art": "A child speaking with lively gestures on one side and frowning at a page of jumbled symbols on the other, with the same bright idea drawn above both.",
    "context": "This card begins the third group: brains built differently from the start.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "ADHD: attention that is hard to steer, and a label that depends partly on the classroom",
@@ -391,7 +391,7 @@
    ],
    "art": "Three chains of people whispering a message: one chain all in blue, one all in orange, each ending with a clear picture, and a mixed chain ending with a smudged picture.",
    "context": "This card gives an experiment that changed how many scientists think about autism and understanding.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Two ways to see a different brain: the medical view and the neurodiversity view",

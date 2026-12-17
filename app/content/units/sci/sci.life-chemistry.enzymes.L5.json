@@ -35,7 +35,7 @@
    "one_view": "That cells run thousands of reactions is measured and agreed. The different views come with the questions of how and why, in the cards that follow.",
    "art": "A round cell drawn like a busy kitchen map, with many small arrows turning one shape into another along several paths.",
    "context": "This card says what a chemical reaction is and shows how many of them one cell runs.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Left alone, most of these reactions would be far too slow for life",
@@ -50,7 +50,7 @@
    "one_view": "These speeds have been measured in laboratories. There is one honest view of the measurements.",
    "art": "A notebook on a shelf with cobwebs and a matchbox beside it, unlit, next to a clock face showing years.",
    "context": "This card shows that a change can be possible and still not happen, which is the problem every cell must solve.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Why so slow: molecules must first get over an energy hill",
@@ -270,7 +270,7 @@
    "one_view": "The chemistry of browning is agreed. What the browning does for the plant is still studied, and the defence idea is the leading one.",
    "art": "A zoom into an apple cell before and after cutting: enzyme and substrate in separate compartments, then mixed together with oxygen arriving.",
    "context": "This card explains the apple test: browning needs an enzyme, a substrate and oxygen together, and each can be held back.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "People used enzymes for thousands of years before anyone had a word for them",
@@ -308,7 +308,7 @@
    "one_view": "The steps of tea making and the enzymes involved are well studied. There is one honest account of them.",
    "art": "Two paths from one tea bush: one through rolling, browning and hot drying to dark tea, the other through steaming straight away to green tea.",
    "context": "This card shows people using heat on purpose, to let an enzyme work for a chosen time and then stop.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Cheese-making uses an enzyme who makes one exact cut in milk protein",
@@ -331,7 +331,7 @@
    ],
    "art": "A zoom into milk showing small protein balls with fuzzy coats, a scissor-like enzyme trimming a coat, and the balls clumping together.",
    "context": "This card explains how an enzyme sets milk into cheese, and how that differs from making paneer with acid.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Raw papaya and fresh pineapple hold enzymes who cut proteins, until cooking unfolds them",

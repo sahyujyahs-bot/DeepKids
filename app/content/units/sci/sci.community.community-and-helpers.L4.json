@@ -157,7 +157,7 @@
    "one_view": "How local government and taxes work in India is set out in law. The 73rd and 74th Amendments to the Constitution took effect in 1993.",
    "art": "A village meeting under a tree with a woman panchayat president standing and speaking, and villagers of all ages seated and raising hands.",
    "context": "This card explains who runs and who pays for the institutions of a community.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Much of the work that keeps a community healthy is hard, poorly paid and little noticed",
@@ -233,7 +233,7 @@
    ],
    "art": "On the left two people swapping a pot for a fish. On the right a hand pressing marks into a clay tablet beside baskets of barley. A question mark between them.",
    "context": "This card gives the school-book story of where money came from and the evidence that makes many scholars doubt it.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Many things have served as money: shells, stamped silver, giant stones and paper",
@@ -271,7 +271,7 @@
    "art": "A close-up of a hundred rupee note with arrows pointing to the promise line, the Governor's signature, the language panel and the security thread.",
    "context": "This card explains what gives a note its value, and who guards that value in India.",
    "one_view": "That a note works because people trust it is agreed by economists and by the Reserve Bank. Only the details of what keeps that trust strong are still studied.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A bank keeps money safe",

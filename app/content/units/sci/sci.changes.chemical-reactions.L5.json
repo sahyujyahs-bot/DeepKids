@@ -236,7 +236,7 @@
    ],
    "art": "A child, a mango tree and a crow, each with an arrow of sugar and oxygen going in and an arrow of carbon dioxide, water and heat going out, and a small flame doing the same beside them.",
    "context": "This card shows the reaction with oxygen that keeps every living cell going, and how it compares with a flame.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Catalysts and enzymes speed up a reaction and are not used up",
@@ -276,7 +276,7 @@
    "one_view": "The overall reaction of photosynthesis and its link with respiration have been measured in detail and are agreed.",
    "art": "A circle with a leaf on one side and a flame and a child on the other, arrows carrying oxygen and sugar one way and carbon dioxide and water back, and the Sun shining on the leaf.",
    "context": "This card shows where fuel and oxygen come from, and that burning and photosynthesis are opposite reactions.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Useful reactions: cooking, curd, cement and medicines",
@@ -340,7 +340,7 @@
    ],
    "art": "A low line of small flames under tall trees on one side and a wall of fire reaching the treetops on the other, with a question mark between them.",
    "context": "This card asks who decides if a reaction is useful or harmful, and gives a real disagreement about fire in forests.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "What is a flame? Hot reacting gas, glowing soot, and an argument about a fourth state of matter",
@@ -371,7 +371,7 @@
    ],
    "art": "A cut-away candle flame with the blue base labelled 'reacting gas', the yellow body labelled 'glowing soot', arrows of fuel and air flowing in and gases flowing out, and a round blue flame in a spacecraft window.",
    "context": "This card looks inside a flame and gives the open argument about what state of matter a flame is.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Why do substances react at all? Electrons, energy, and where the explanation stops",

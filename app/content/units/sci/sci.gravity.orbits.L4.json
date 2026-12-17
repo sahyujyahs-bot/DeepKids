@@ -34,7 +34,7 @@
    "one_view": "The direction of gravity is measured everywhere on Earth and is agreed. It differs very slightly from the exact centre because the Earth spins and is not evenly dense.",
    "art": "A round Earth with small people standing all the way round it, each with a dropped key and an arrow pointing to the centre.",
    "context": "This card fixes what 'falling' means before the lesson uses the word for the Moon.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "A thing thrown sideways falls just as fast as a thing dropped",
@@ -292,7 +292,7 @@
    "one_view": "The decay of low orbits is tracked daily by space agencies.",
    "art": "The space station on a slightly spiralling path that sinks, with a small cargo craft docked and firing to lift it.",
    "context": "This card answers why satellites do not need fuel to stay up, and why some come down anyway.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Where two pulls balance: Aditya-L1 and the Lagrange points",
@@ -307,7 +307,7 @@
    "one_view": "Lagrange points follow from Newton's rule and are used by many spacecraft.",
    "art": "The Sun, the Earth and a small spacecraft on the line between them, with the Moon's orbit drawn small around the Earth for scale.",
    "context": "This card shows an orbit that depends on two pulls at once, and an Indian mission that uses it.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Three bodies pulling on each other: a problem with no general formula",

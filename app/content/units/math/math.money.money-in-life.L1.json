@@ -238,7 +238,7 @@
      ]
     ]
    },
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Counting a heap of coins",
@@ -298,7 +298,7 @@
      }
     ]
    },
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Do I have enough?",

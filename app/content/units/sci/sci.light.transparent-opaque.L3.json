@@ -202,7 +202,7 @@
    "perspectives": [],
    "art": "Two zoomed-in panels: on the left, light arrows passing between the atoms of glass untouched; on the right, loose electrons in a metal catching light arrows and sending them back.",
    "context": "This card zooms in to the atoms, to explain why glass is see-through and metal is not.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "See-through depends on the kind of light",
@@ -262,7 +262,7 @@
    "perspectives": [],
    "art": "A glass frog asleep on a leaf, their body pale and see-through, with a small shiny liver visible inside.",
    "context": "This card is about animals that are almost see-through, and how it helps them.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Light that takes thousands of years to leave the Sun",

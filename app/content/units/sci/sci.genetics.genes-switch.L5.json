@@ -35,7 +35,7 @@
    "one_view": "That grown cells keep their full DNA has been shown in plants and animals many times. The exceptions are given in the next card.",
    "art": "A carrot with one tiny cell lifted out of the root, an arrow to a dish, and an arrow from the dish to a whole leafy carrot plant.",
    "context": "This card gives the proof that a cell doing one job still carries the instructions for every other job.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "'The same DNA in every cell' is nearly true, and the exceptions are worth knowing",
@@ -141,7 +141,7 @@
    "one_view": "The mouse result has been repeated. How much the same thing happens in people is less clear, and comes in a later card.",
    "art": "Two mouse families: one with a yellow, round pup, the other with a brown, slim pup, and a small label showing that both pups carry the same gene.",
    "context": "This card gives the clearest experiment showing that food can change which genes are marked shut.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Heat can work the switches: for many turtles the nest decides the sex",
@@ -216,7 +216,7 @@
    ],
    "art": "Two rat mothers with pups, an arrow showing two pups being swapped between the nests, and a small brain diagram with a gene marked open or shut.",
    "context": "This card gives a famous rat experiment on care and genes, and the reasons to be careful before applying it to people.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Food before birth leaves traces that can be read sixty years later",

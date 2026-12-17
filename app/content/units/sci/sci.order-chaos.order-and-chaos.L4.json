@@ -183,7 +183,7 @@
    "one_view": "The shape is produced by Lorenz's equations and can be drawn by any computer.",
    "art": "The Lorenz attractor drawn as a single unbroken line looping into two wing shapes, with a dot marking the moving point.",
    "context": "This card shows that chaotic behaviour stays within a definite shape, which is the first sign of order inside chaos.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Chaos was hiding in the planets and in radio sets before Lorenz",
@@ -215,7 +215,7 @@
    "one_view": "The behaviour of the rule is mathematics that anyone can check. How often wild populations behave this way is still studied.",
    "art": "A branching diagram that starts as one line, splits into two, then four, then dissolves into a cloud of dots, with a dial underneath being turned up.",
    "context": "This card shows that chaos does not need many parts: one short rule is enough.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Order can build up by itself when many parts follow simple rules",

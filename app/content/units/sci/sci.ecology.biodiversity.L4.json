@@ -97,7 +97,7 @@
    ],
    "art": "A tall rainforest tree with white sheets spread beneath it and a scientist sorting hundreds of small beetles into trays.",
    "context": "This card says honestly that the total number of species is unknown, and shows how one scientist tried to work it out.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "India is a megadiverse country",
@@ -237,7 +237,7 @@
    ],
    "art": "A field divided into strips of rice of different heights and colours, with flood water covering the short strips and the tall strip standing above it.",
    "context": "This card gives the second reason variety matters: variety within one crop protects against a bad year.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Does more variety always make a place steadier? Scientists have argued about this for sixty years",
@@ -281,7 +281,7 @@
    "one_view": "The steps and their rules are agreed and published. People do argue about single species, and about whether mammals and birds get too much of the attention.",
    "art": "A ladder-shaped scale of seven coloured steps from green 'least concern' to black 'extinct', with a crow, a rhinoceros, a tiger and a bustard placed on their steps.",
    "context": "This card explains the word endangered and the scale used all over the world to judge risk.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Endangered animals of India, and where each one lives",
@@ -413,7 +413,7 @@
    "one_view": "That these laws exist and what they say is a matter of record. Whether they are fair and whether they work is argued, and the next card gives the argument.",
    "art": "A signboard at a forest gate reading 'National Park', with a village, a tank and farms just outside the boundary, and elephants walking across the line.",
    "context": "This card lists the main laws and kinds of protected place in India, and notes that much wildlife lives outside them.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Fences or neighbours? The argument about people inside protected forests",

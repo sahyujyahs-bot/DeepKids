@@ -204,7 +204,7 @@
    ],
    "art": "A cut-away nose with one cell sending out small alarm arrows to its neighbours, mucus carrying virus dots outward, and a thermometer rising.",
    "context": "This card explains that fever, mucus and tiredness come mainly from the body's own defence.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Antibiotics do not work on viruses",
@@ -288,7 +288,7 @@
    "art": "A teaspoon of seawater with a magnified circle showing a few bacteria surrounded by many small virus particles.",
    "context": "This card corrects the idea that viruses are mainly about human illness.",
    "perspectives": [],
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Plants catch viruses too, and insects often carry them",
@@ -328,7 +328,7 @@
    ],
    "art": "A light microscope view of an amoeba with a few dark round dots inside, and an inset showing one dot as a many-sided shell covered in fine hairs.",
    "context": "This card shows an exception to the size rule, and how a method of sorting hid these viruses for years.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Old virus instructions are part of your own DNA",

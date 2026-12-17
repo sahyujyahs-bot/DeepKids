@@ -181,7 +181,7 @@
    ],
    "art": "A pond with tiny round green cells drawn large in a magnified circle, a test tube beside it holding three kinds of protein shapes, and a small wave line above the tube showing a 24-hour rise and fall.",
    "context": "This card shows how widespread inner clocks are, down to bacteria, and gives the reason they are so useful: getting ready early.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Your body is a different body at different hours: temperature, sleep signals and alertness rise and fall each day",
@@ -197,7 +197,7 @@
    "one_view": "These daily curves have been measured in thousands of people kept awake in steady dim light with small equal meals, and the shapes are agreed. People differ in the timing, which the next card takes up.",
    "art": "A 24-hour ring round a sleeping and then waking child, with a line for body temperature dipping before dawn and peaking in the evening, and a second line for melatonin rising after dark.",
    "context": "This card describes how the human body changes over 24 hours, which is what the child's own journal measures.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "People's clocks are set earlier or later, and crossing time zones or working at night puts the clock out of step",
@@ -318,7 +318,7 @@
    ],
    "art": "A hillside in the Western Ghats covered in blue kurinji flowers, with a small row of twelve boxes below it, eleven empty and the twelfth coloured blue.",
    "context": "This card presents rhythms many years long, from Munnar, Mizoram and Meghalaya, and says plainly that science cannot yet explain the counting.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A whole place has a rhythm, made by its water and by all the beings who come and go",
@@ -379,7 +379,7 @@
    "art": "A long scatter of dots across 1,200 years showing the date of cherry blossom in Kyoto, wobbling level for most of its length and sloping earlier at the far right, with a cherry branch in flower above it.",
    "context": "This card names the science of nature's timing, phenology, and shows what very long written records have revealed.",
    "one_view": "That timings in nature are shifting earlier is shown in many long records, and scientists agree on it. How much each being shifts differs.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A nature journal turns noticing into a record when it has the date, time, place and weather, with drawings, numbers and questions",

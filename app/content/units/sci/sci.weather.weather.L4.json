@@ -212,7 +212,7 @@
    "one_view": "Cooling by evaporation is measured and agreed. How much heat and humidity a body can bear is argued over, and has its own card next.",
    "art": "An arm with sweat drops: on the left, in dry air, arrows of vapour leaving and a 'cooler' label. On the right, in humid air, drops running down and no arrows.",
    "context": "This card connects humidity to how hot a day feels, through sweat.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "How much heat and humidity can a human body bear? Scientists disagree on the number",
@@ -239,7 +239,7 @@
    ],
    "art": "Two thermometers side by side, one with a wet cloth on its bulb, shown in dry air (readings far apart) and in humid air (readings close together).",
    "context": "This card takes sweat and humidity to their limit and shows a real disagreement among scientists.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Air has weight, and air pressure is the push of all the air above us",
@@ -279,7 +279,7 @@
    ],
    "art": "A notebook page with equal arrows pushing down from above and up from below, and beside it a tumbler with a straw showing the outside air pushing the drink up.",
    "context": "This card answers the question a sharp child asks next: if the air presses so hard, why do we not feel it?",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A barometer measures air pressure, and India makes its own",
@@ -352,7 +352,7 @@
    ],
    "art": "A weather map of India with an 'H' and an 'L', arrows curving from the high and spiralling anticlockwise into the low, and clouds over the low.",
    "context": "This card shows how pressure differences make wind and storms, and credits a self-taught scientist.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The three numbers work together: how rising air makes a cloud",

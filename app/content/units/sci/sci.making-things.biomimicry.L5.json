@@ -174,7 +174,7 @@
    ],
    "art": "A row of small wheeled robots stacking bricks into a staircase, with a termite carrying a mud pellet up a half-built pillar in one corner.",
    "context": "This card shows engineers copying how a group of insects works together, and what remains uncertain.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A fish moves forward by pushing water backward, and different fish do this with different parts of the body",
@@ -222,7 +222,7 @@
    "one_view": "The lateral line and the trout experiment are measured and published. How much wild fish save by riding swirls is still being studied.",
    "art": "A trout behind a post in a stream with swirls curling off left and right, the fish weaving between them, and a row of small dots along her side.",
    "context": "This card adds the fish's sense of the water, which a good robot swimmer would also need.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "An octopus arm has no bones and can bend at any point, and soft robot arms copy that",
@@ -386,7 +386,7 @@
    "one_view": "The brick-and-mortar structure of nacre has been photographed with powerful microscopes and is agreed. How many times tougher nacre is than plain chalk depends on the test, with reports from tens to about 3,000 times.",
    "art": "A cut-open shell enlarged to show flat chalk bricks in staggered layers with thin dark lines of protein between, and a crack stopped at a soft layer.",
    "context": "This card widens the lesson from silk to the general way living beings build strong materials from common ingredients.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "No one designed the spider's web: living designs come about through natural selection, over a great many generations",

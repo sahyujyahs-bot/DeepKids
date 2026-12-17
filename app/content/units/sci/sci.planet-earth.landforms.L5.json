@@ -84,7 +84,7 @@
    "one_view": "Latitude, longitude and area are measured and agreed. The numbers depend on how borders are drawn, as a later card says.",
    "art": "A globe turned to India, with the Equator, the Tropic of Cancer and the Greenwich line marked, and a box showing 8 to 37 north and 68 to 97 east.",
    "context": "This card places India on the world map using latitude and longitude.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "India has neighbours on land and across the sea, and maps disagree about a few lines",
@@ -136,7 +136,7 @@
    ],
    "art": "A map of India with two clocks, one in Arunachal Pradesh showing a dawn sky and one in Gujarat showing a night sky at the same moment.",
    "context": "This card shows how the width of the land reaches into daily life.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "India has 28 states and 8 Union Territories, and most states were drawn by language",
@@ -160,7 +160,7 @@
    ],
    "art": "A map of India coloured by state with the eight Union Territories marked by stars.",
    "context": "This card names the states and Union Territories and says how the lines were drawn.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The Himalaya rose where India pushed into Asia, and stands as three ranges side by side",
@@ -328,7 +328,7 @@
    ],
    "art": "A split picture: on one side a space rock striking the Earth, on the other side lava pouring out in India, with a dinosaur skeleton between.",
    "context": "This card shows that the lava plateau is part of a famous scientific argument.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The Western Ghats are the high edge of the plateau, and the Eastern Ghats are lower and broken",
@@ -400,7 +400,7 @@
    ],
    "art": "A khejri tree on a sandy plain with a woman in a bright dress hugging its trunk, and a chinkara gazelle nearby.",
    "context": "This card shows how living beings of the Thar, people among them, live with little water.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The Luni river sinks into the sand, and reaches the sea side only in a very wet year",
@@ -520,7 +520,7 @@
    ],
    "art": "A map of the Western Ghats with two outlines: a wide one for the first panel and a narrower one for the second, and small icons of a tree, a dam and a house.",
    "context": "This card ends the ladder with a real argument about how people should live on a landform.",
-   "tier": "rec"
+   "tier": "opt"
   }
  ],
  "agreed": [

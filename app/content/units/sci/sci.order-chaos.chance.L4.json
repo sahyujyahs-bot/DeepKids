@@ -147,7 +147,7 @@
    "one_view": "Counting the runs in real and made-up sequences gives the same result every time it is tried.",
    "art": "Two strips of H and T letters, one with long runs labelled 'real tosses' and one switching neatly labelled 'made up'.",
    "context": "This card shows that streaks are a normal part of chance, and that people are poor at imitating it.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A rare thing becomes likely when there are very many chances for it to happen",
@@ -373,7 +373,7 @@
    "one_view": "Mathematics proves that random samples and random draws give fair estimates, and people use them daily. Some people cannot be sampled fairly, such as those who will not answer. That is a practical limit, not a different view.",
    "art": "A large crowd drawn as tiny dots, with a scattering of dots coloured in at random and an arrow to a small bar chart.",
    "context": "This card shows where chance is put to work: in surveys, in medicine and in engineering sums.",
-   "tier": "rec"
+   "tier": "opt"
   }
  ],
  "agreed": [

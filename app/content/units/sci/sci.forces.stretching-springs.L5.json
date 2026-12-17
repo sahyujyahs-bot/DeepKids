@@ -107,7 +107,7 @@
    "one_view": "This is arithmetic on a measured rule, so there is one honest view of it.",
    "art": "A spring stretched 7 centimetres by an unknown bag, with a calculation beside it: 7 divided by 2 equals 3.5 newtons.",
    "context": "This card turns the rule round, which is what makes weighing with a spring possible.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A spring balance turns a pull you cannot see into a length you can read",
@@ -160,7 +160,7 @@
    "one_view": "Checking an instrument against a known amount is agreed practice in every laboratory and market.",
    "art": "A child at eye level with a rubber band scale, a pen mark on the pointer and a small table of three readings for the same load.",
    "context": "This card says how far to trust a scale you have made, and how to state its error honestly.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "A stretched spring pulls back, and the pointer rests where the two pulls are equal",
@@ -213,7 +213,7 @@
    "one_view": "Breaking strengths are measured by test, and tests in different laboratories agree closely.",
    "art": "A steel wire drawn three times under growing loads: straight, with a thin neck, and snapped at the neck.",
    "context": "This card finishes the account of a growing pull: return, stay stretched, break.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A rubber band does not obey Hooke's law, so a band scale has uneven marks",
@@ -372,7 +372,7 @@
    ],
    "art": "A graph of pull against stretch with the triangle under the line shaded, and a small and a large triangle side by side showing one and four times the area.",
    "context": "This card follows the pull into the spring: the work of stretching is stored, and it grows faster than the stretch.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Robert Hooke first printed his rule as a puzzle of scrambled letters",
@@ -388,7 +388,7 @@
    "one_view": "The dates and the letters are in Hooke's own printed books, so there is one honest account of them.",
    "art": "A card with the letters 'ceiiinosssttuv' written on it, and below it the same letters rearranged as 'ut tensio sic vis', beside a coiled spring with a weight.",
    "context": "This card tells where the rule's name comes from, and how scientists once guarded an idea.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Hooke and Huygens quarrelled over who first put a spring inside a watch",

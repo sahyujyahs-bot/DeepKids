@@ -408,7 +408,7 @@
    ],
    "art": "A row of plant parts, petal, tendril, spine and pitcher, each with a dotted line leading back to an ordinary leaf, and a question mark over a gourd tendril.",
    "context": "Plants have many strange parts: spines, tendrils, petals, pitchers. This card is about an old question. Are they all leaves in disguise?",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Inside a leaf: cells, chlorophyll and packets of light",
@@ -452,7 +452,7 @@
    ],
    "art": "A green leaf and an imaginary black leaf side by side under the Sun, with rainbow arrows bouncing off the green leaf.",
    "context": "Nearly every leaf in the world is green. This card is about a surprise: scientists are still not sure why.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Plant parts feed and house other living beings",

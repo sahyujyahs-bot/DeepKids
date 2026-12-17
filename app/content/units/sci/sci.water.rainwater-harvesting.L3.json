@@ -99,7 +99,7 @@
    "one_view": "Run-off and infiltration are measured on every kind of surface, and scientists agree on them.",
    "art": "The same street in two panels: knee-deep in brown flood water with rain falling, and dry and cracked with people queuing at a water tanker, with the same buildings in both.",
    "context": "This card explains how one city can have a flood and a water shortage, by showing what hard ground does to rain.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A rooftop system has five parts: roof, gutter, first-flush, filter and tank",
@@ -149,7 +149,7 @@
    ],
    "art": "A raindrop's journey in three steps: forming clean in a cloud, falling through a smoky city sky, and running over a roof past a pigeon, then into a pot on a stove.",
    "context": "This card asks if rainwater can be drunk, and gives what is agreed and what is still argued.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Two choices for caught rain: store it in a tank, or sink it into the ground",
@@ -316,7 +316,7 @@
    ],
    "art": "A gentle slope seen from above with three lakes one below another, each held by a curved earth wall, channels joining them, and green paddy fields below each wall.",
    "context": "This card explains the tank chains of South India, and gives two views on how fairly they were run.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Desert ways: the kund that catches a storm and the kuin that gathers hidden damp",
@@ -341,7 +341,7 @@
    ],
    "art": "A cut-away of a saucer-shaped plastered ground sloping to a domed, covered underground tank, and beside it a very narrow well going down through sand to a white gypsum layer with drops beading on the well's sides.",
    "context": "This card explains two desert methods, one for rain and one for hidden moisture, and credits the people who recorded them.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Hill and mountain ways: bamboo pipes, the zabo, and towers of ice",
@@ -503,7 +503,7 @@
    ],
    "art": "A city street with a rooftop garden, paving blocks with grass in the gaps, a sunken park holding a shallow pool of rainwater, and a ring-lined recharge well beside a building's down-pipe.",
    "context": "This card shows how rainwater harvesting is being built into modern cities, and where its limits have been found.",
-   "tier": "rec"
+   "tier": "opt"
   }
  ],
  "agreed": [

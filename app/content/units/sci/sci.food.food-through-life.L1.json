@@ -35,7 +35,7 @@
    "one_view": "That food changes with age is seen in every family and in many animals. The reasons, and the arguments about them, come in the cards that follow.",
    "art": "One long table with a baby, a child, a grown-up and an old person in a row, each with a different plate.",
    "context": "This card states the puzzle of the whole lesson: one family, many kinds of food.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "A new baby has no teeth and a stomach about the size of a marble",
@@ -94,7 +94,7 @@
    ],
    "art": "Two small steel cups side by side, one with a little thick yellow milk and one filled with thinner white milk, labelled day 1 and day 10.",
    "context": "This card shows that milk is not one fixed food, and tells of a custom that changed when people learned what the first milk holds.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Mother's milk carries protection, and food for friendly bacteria",
@@ -169,7 +169,7 @@
    ],
    "art": "A father feeding a baby from a small steel paladai cup, and beside them a row of labelled bottles in a hospital milk bank fridge.",
    "context": "This card shows that there is more than one honest way to feed a baby, and what each needs to be safe.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "At about six months a baby is ready for the first soft foods",
@@ -240,7 +240,7 @@
    ],
    "art": "Two high stools side by side: on one, a parent's hand offers a spoon of mash, and on the other a baby grips a stick of steamed carrot.",
    "context": "This card gives a present-day debate about how to give first foods, with what a careful trial found.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Doctors once said to keep peanuts away from babies, and then the advice turned round",
@@ -344,7 +344,7 @@
    ],
    "art": "A calf walking away from the mother cow towards grass, and beside them a steel tumbler of milk and a clay pot of curd.",
    "context": "This card shows that milk is a food for one stage of life, and that people differ in how long they can use it.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "In old age chewing, tasting and feeling thirsty all become weaker",
@@ -387,7 +387,7 @@
    ],
    "art": "Two bowls of kanji that look the same from above, with a side view showing one is plain rice water and the other has dal, greens and a spoon of curd.",
    "context": "This card pushes against the idea that old people need little, and shows where scientists disagree.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Why do human grandmothers live so long? One answer is: to feed grandchildren",
@@ -446,7 +446,7 @@
    ],
    "art": "A child in bed with a cloth on the forehead, and beside the bed a tray with a bowl of rasam rice, a banana and a glass of water.",
    "context": "This card names foods for the sick and shows that the reason a sick body refuses food is still argued over.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Water with a little sugar and salt saves the lives of people with bad loose motions",

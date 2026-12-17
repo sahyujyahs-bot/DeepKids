@@ -170,7 +170,7 @@
    ],
    "art": "Two cartoons side by side: a magnet being pushed into a coil by a hand with a push-back arrow, and a crossed-out picture of a magnet shooting into a coil by itself.",
    "context": "This card gives the reason behind Lenz's law, which the rest of the lesson uses again and again.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A toy motor turned by hand is a generator, and the push-back you feel is the electricity being paid for",
@@ -389,7 +389,7 @@
    ],
    "art": "A motor joined to a generator by a belt, with a lamp, and a graph of speed falling to zero with a small label 'heat lost on every turn'.",
    "context": "This card uses Lenz's law to test claims of free power.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Who found induction first? Michael Faraday published in 1831, and Joseph Henry had seen it as well",

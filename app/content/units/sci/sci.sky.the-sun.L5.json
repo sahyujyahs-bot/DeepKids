@@ -36,7 +36,7 @@
    "one_view": "Never looking at the Sun is a safety rule, so there is only one honest view.",
    "art": "A child in a room beside a window with a pencil casting a shadow on a page, and a spacecraft picture of the Sun pinned on the wall.",
    "context": "This card gives the one safety rule of the lesson, and names the safe ways of knowing that the other cards use.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "The Sun is a star: a ball of hot gas 109 Earths wide, and yet only a little denser than water",
@@ -76,7 +76,7 @@
    "one_view": "The numbers come from computer models of the Sun, matched to its size, its light and the clues in later cards. They are best estimates and agree within a small margin. What gravity finally is, nobody can yet say. Newton said how it acts. Einstein described it as the bending of space and time.",
    "art": "A cut-away Sun with the core marked in white at the centre and numbers for squeeze and heat, with a tube light glowing beside it.",
    "context": "This card explains why the centre of the Sun is so dense and so hot, which fusion will need.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "In that heat, atoms come apart into a glowing gas called plasma",
@@ -116,7 +116,7 @@
    ],
    "art": "A band of rainbow colours crossed by thin dark lines, with some lines labelled hydrogen, and a pie chart with a large slice for hydrogen, a smaller slice for helium and a thin sliver for everything else.",
    "context": "This card says what the Sun is made of and how anyone can know, before the card on fusion uses hydrogen as fuel.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The Sun has layers: a core that makes the energy, a zone that light crosses slowly, and a zone that boils",
@@ -188,7 +188,7 @@
    "one_view": "Tunnelling is tested every day in laboratories and in electronic parts. Why nature works by chance at that small size is still argued about by physicists.",
    "art": "Two protons pushing apart with arrows, then one slipping through a thin wall and joining the other, beside a crowd at a narrow gate.",
    "context": "This card explains how fusion can happen at all, and why it is slow.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "When hydrogen becomes helium, a little mass goes missing and comes out as energy",
@@ -236,7 +236,7 @@
    "one_view": "Neutrinos from the Sun have been counted by many detectors in several countries, and the counts agree.",
    "art": "The Sun with straight thin lines leaving its core in all directions, one of them passing through the whole Earth and through a small tank deep underground.",
    "context": "This card introduces neutrinos, the only messengers that come to us directly from the core.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "For thirty years, two thirds of the Sun's neutrinos seemed to be missing",
@@ -259,7 +259,7 @@
    ],
    "art": "The Sun with a few wavy lines going straight out of its core to a detector in a deep underground tank, and a crowd of light dots shown wandering inside.",
    "context": "This card tells how a wrong-looking count led to a discovery about neutrinos, and confirmed the model of the Sun's core.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Light needs about a lakh years to get out of the Sun, because its path keeps changing direction",
@@ -307,7 +307,7 @@
    "one_view": "That moving plasma carries magnetic field is measured in laboratories and in space. Hannes Alfvén of Sweden worked out the rule in 1942.",
    "art": "A ball with an elastic band running pole to pole, then wound several times round the middle, with arrows showing the middle turning faster than the poles.",
    "context": "This card gives the one rule behind sunspots, flares and the cycle: plasma and magnetic field move together.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "The Sun's middle belt turns faster than its poles, and this winds the field up",
@@ -442,7 +442,7 @@
    "one_view": "This is measured by several satellites that are checked against each other. There is no serious other view.",
    "art": "A graph of sunspot number and of total sunlight, rising together, beside a plain arrow for carbon dioxide rising far more.",
    "context": "This card shows a measured result that goes against the first guess: more spots, slightly more light.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The Sun's small changes cannot explain the warming of the Earth",
@@ -577,7 +577,7 @@
    "one_view": "The timetable is measured on many storms. How strong a storm will be at the Earth is still hard to forecast from what is seen at the Sun.",
    "art": "The Sun with three arrows to the Earth: a fast thin one marked 8 minutes, a dotted one marked hours, and a wide one marked 1 to 4 days.",
    "context": "This card explains what a solar storm is made of and why its parts arrive at different times.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The storm of 1859 shows what the Sun can do to a world full of wires",

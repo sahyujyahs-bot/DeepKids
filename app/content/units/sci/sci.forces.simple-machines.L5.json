@@ -100,7 +100,7 @@
    ],
    "art": "A two-pan balance beside a steelyard, with the steelyard's sliding weight and numbered arm clearly shown.",
    "context": "This card shows how the lever rule is used to weigh things, from Harappan cities to markets today.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "How many times a lever multiplies your force: the mechanical advantage",
@@ -222,7 +222,7 @@
    ],
    "art": "A spade drawn twice: once levering soil against the edge of a hole, and once lifting soil, with the fulcrum, effort and load marked in different places.",
    "context": "This card shows that a lever's class is about how the parts are arranged, not about which tool it is.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Your elbow is a third-class lever when the biceps bends it",

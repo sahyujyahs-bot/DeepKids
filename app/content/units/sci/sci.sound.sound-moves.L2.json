@@ -74,7 +74,7 @@
    "art": "A lightning flash far away, a child counting 'one, two, three' on her fingers, and the word 'thunder' arriving after.",
    "context": "This card gives the speed of sound in air and shows how to use it to judge how far away lightning is.",
    "perspectives": [],
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Sound travels through solid things, often better than through air",
@@ -219,7 +219,7 @@
    ],
    "art": "The same child singing in a tiled bathroom with many bouncing lines, and in an open field with lines fading away.",
    "context": "This card explains why one sound is heard differently in different places: the path changes it.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Different beings hear different parts of the same sound",

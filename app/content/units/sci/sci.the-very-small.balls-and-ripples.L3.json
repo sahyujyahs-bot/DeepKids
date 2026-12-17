@@ -210,7 +210,7 @@
    ],
    "art": "A beam of light passing through a card with two thin slits and landing on a wall as a row of bright and dark stripes.",
    "context": "This card puts light through the two-gap test and reports stripes, the mark of a ripple.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Yet light arrives in whole packets that can be counted, like balls",
@@ -226,7 +226,7 @@
    "one_view": "That light is always detected in whole packets has been tested since 1905 and is agreed. What a packet is before it lands is the open part, and it comes in the next cards.",
    "art": "A dark screen with scattered single white dots appearing one at a time, and a small counter beside it reading 1, 2, 3.",
    "context": "This card gives the other half of the puzzle: light lands in whole packets, the mark of a ball.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Electrons, which were thought to be tiny balls, also make stripes",
@@ -269,7 +269,7 @@
    ],
    "art": "A single small dot leaving a source, a wall with two gaps, a large question mark between the gaps, and a screen of striped dots beyond.",
    "context": "This card states the central puzzle of the very small and gives the main views about it, none of them proven.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Finding out which gap removes the stripes, and 'finding out' needs no mind",

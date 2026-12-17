@@ -51,7 +51,7 @@
    "one_view": "The four shapes and their jobs can be seen in any mouth. How teeth begin the breaking down of food is in the lessons on digestion.",
    "art": "A half-circle of upper teeth seen from below, coloured in four colours for incisors, canines, premolars and molars, with a knife, a fork and a grinding stone as small symbols.",
    "context": "This card names the four kinds of teeth, and points out the grooved molars where most cavities begin.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "You grow two sets of teeth: 20 milk teeth, then up to 32 adult teeth",
@@ -261,7 +261,7 @@
    "one_view": "The stages of decay are seen every day in dental clinics and on X-ray pictures, and dentists agree on them.",
    "art": "Four teeth in a row, cut in half: one with a white patch, one with a small hole in the enamel, one with a wide hole in the dentine, and one with the hole reaching a red, swollen pulp.",
    "context": "This card lays out the four stages of a cavity and explains why waiting for pain is waiting too long.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Fluoride makes enamel harder to dissolve, and too much of it marks growing teeth",

@@ -276,7 +276,7 @@
    ],
    "art": "A hydrogen atom drawn as a small red speck in the middle, a soft cloud around it, and faint wavy lines of field crossing the whole picture.",
    "context": "This card gives one measured clue about what the empty part of an atom holds, and the ways physicists read it.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Squeeze the empty room out of atoms and you get a white dwarf or a neutron star",
@@ -380,7 +380,7 @@
    ],
    "art": "A balance with four loose beads on one pan and the same four beads tied into a single small ball on the other pan, which is tipping slightly lighter.",
    "context": "This card shows how a sum of masses reveals the energy that holds a nucleus together.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A neutron by itself changes into a proton in about 15 minutes, though inside many nuclei it lasts and lasts",

@@ -59,7 +59,7 @@
    ],
    "art": "An old glass thermoscope: a round bulb at the top, a long thin tube dipping into a bowl of coloured water, with a few scratched marks on the tube.",
    "context": "This card shows the step before measurement: a device that shows change and cannot yet give a number.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Sealing a liquid in glass made a thermometer that ignores the weather, and then every maker had a different scale",

@@ -122,7 +122,7 @@
    "one_view": "That smoke, damp and breathed-out air build up in a closed room has been measured many times and is agreed.",
    "art": "A closed room with grey smoke, steam and a patch of mould on the wall, beside the same room with windows open and the air clear.",
    "context": "This card says what is in stale air and why a house must let it out.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Houses are built from what is near",
@@ -138,7 +138,7 @@
    "one_view": "That people built with nearby materials is plain from old houses in every region. The debate about which material is better comes in a later card.",
    "art": "Four small houses in a row, of bamboo, of stone, of mud with a thatch roof and of red laterite blocks, each with the material lying beside it.",
    "context": "This card explains why old houses in different parts of India are made of different things.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Houses are shaped for the weather of their place",
@@ -271,7 +271,7 @@
    ],
    "art": "A mud house and a cement house side by side at noon, with a thermometer in each and a child thinking between them.",
    "context": "This card gives both sides of a question that builders and families in India still argue about.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A house and a home are not the same thing",

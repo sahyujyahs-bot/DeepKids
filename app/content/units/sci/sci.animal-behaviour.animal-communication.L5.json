@@ -257,7 +257,7 @@
    "one_view": "Manser's measurements and playbacks have been repeated with meerkats and are agreed. Mixed messages of 'what' and 'how urgent' have since been found in other mammals and birds.",
    "art": "A meerkat standing guard on a mound while others dig, with a far eagle and a near eagle drawn above two different sound shapes.",
    "context": "This card shows that one call can carry both what a danger is and how urgent, the next step after a simple label.",
-   "tier": "req"
+   "tier": "rec"
   },
   {
    "concept": "Listening is learned: forest macaques know the alarm calls of their neighbours",
@@ -273,7 +273,7 @@
    "one_view": "The playback results are measured and agreed. They also show the difference between giving a call, which may be largely inborn, and understanding one, which is largely learned.",
    "art": "A bonnet macaque climbing a tree in a forest with a sambar deer calling in the background, beside a bonnet macaque on a city wall ignoring a speaker.",
    "context": "This card shows that understanding a call is learned, using a study done in South India.",
-   "tier": "req"
+   "tier": "rec"
   },
   {
    "concept": "Two calls joined: 'look out' and 'come here' together, and the order matters",
@@ -297,7 +297,7 @@
    ],
    "art": "Four small panels, each with a tit on a branch and a speaker below: one tit scanning, one flying in, one doing both, and one ignoring the sound.",
    "context": "This card shows two meaningful calls joined into a new message, and the first test of whether order matters.",
-   "tier": "rec"
+   "tier": "req"
   },
   {
    "concept": "A combination the birds had never heard before",
@@ -441,7 +441,7 @@
    ],
    "art": "A field seen from above with a hive, a radar dish, and two straight dotted flight lines: one reaching a feeder, and one starting from a shifted spot and ending beside the feeder.",
    "context": "This card shows how a doubt about the dance was tested and answered, and what the doubt taught.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Sperm whales build click patterns from a small set of parts",

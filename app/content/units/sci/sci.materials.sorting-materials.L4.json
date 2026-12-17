@@ -222,7 +222,7 @@
      "explanation": "Most groups depend on the numbers we pick and the lines we draw. A different question gives different groups. Nature has patterns, but the boxes are ours."
     }
    ],
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "The star map: Hertzsprung, Russell and the families of stars",
@@ -250,7 +250,7 @@
    ],
    "art": "A materials chart with four clumps labelled metals, woods and foams, plastics and rubbers, and glass and ceramics, and an empty corner marked wanted.",
    "perspectives": [],
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Counting mistakes: two ways a sorter can be wrong",

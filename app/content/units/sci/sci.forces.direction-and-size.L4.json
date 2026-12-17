@@ -267,7 +267,7 @@
    "one_view": "Splitting a force into components is the tip-to-tail rule used backwards, and it gives results that match measurement.",
    "art": "A child pulling a wheeled suitcase with one slanting arrow along the handle, and dotted arrows showing a forward part and an upward part that together reach the same tip.",
    "context": "This card runs the adding rule backwards, splitting one slanting force into two useful parts.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Builders and sailors aim forces as carefully as they size them",

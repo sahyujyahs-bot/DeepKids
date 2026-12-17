@@ -156,7 +156,7 @@
    "one_view": "The waves of the gut and their link to meals have been recorded with instruments, and doctors agree on them.",
    "art": "A length of gut drawn as a tube with a ring squeezing behind a soft lump and arrows showing the squeeze travelling along, and a small plate of idlis with an arrow to the large intestine.",
    "context": "This card explains how stool is moved, and why the urge often comes after a meal.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "The gut has its own network of nerve cells, and it reacts to worry",
@@ -247,7 +247,7 @@
    "one_view": "The size and working of the bladder are measured in clinics, and doctors agree on them.",
    "art": "Three bladders in a row: nearly empty and folded, half full with a small signal arrow to the brain, and full and round, with a ring of muscle at the outlet.",
    "context": "This card explains how the bladder stores urine and how it tells you it is filling.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Holding urine for long, and drinking too little, both give germs a chance",
@@ -319,7 +319,7 @@
    "one_view": "The way sugar and salt carry water across the gut wall is measured, and ORS has been tested in many countries, so doctors agree on it.",
    "art": "A gut wall with pairs of sugar and salt dots crossing into the blood and blue water drops following them, beside a jug, a teaspoon, a packet and a tumbler.",
    "context": "This card shows what happens when the gut loses its water balance, and credits the Indian doctors behind a simple cure.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Using the toilet well: go when the urge comes, sit or squat without hurry, and clean up",

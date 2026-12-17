@@ -221,7 +221,7 @@
    "one_view": "The argument has passed every test so far. Ages from clusters also agree with ages from other methods, such as the cooling of white dwarfs. The exact age of the oldest clusters is still argued over.",
    "art": "Two band-shaped graphs side by side: a young cluster with the band reaching the top, and an old cluster with the band stopping halfway, with a marked turn-off point.",
    "context": "This card gives the test that proves the sorted picture of stars shows stages, not kinds.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A star forms when a clump of gas is squeezed until fusion starts",
@@ -379,7 +379,7 @@
    ],
    "art": "A small ball with two narrow beams sweeping round like a lighthouse, and a strip of chart paper with evenly spaced little bumps.",
    "context": "This card shows how neutron stars were actually found, and who found them.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "People wrote down exploding stars for a thousand years before anyone knew what they were",

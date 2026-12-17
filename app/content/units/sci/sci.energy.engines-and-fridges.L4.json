@@ -93,7 +93,7 @@
    ],
    "art": "A side view of a steam locomotive on a hill railway, with a cut-away showing the firebox, the boiler full of water and steam, and a piston joined to the wheels.",
    "context": "This card explains the steam engine, Watt's improvement, and what steam power meant to different people in India.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "The petrol engine burns its fuel inside the cylinder, in four strokes",
@@ -243,7 +243,7 @@
    "one_view": "The heating of stretched rubber and its cooling on release are measured effects with an agreed explanation, based on the long chain molecules of rubber.",
    "art": "Three pictures of a rubber band and a lip: stretched and marked 'hotter', held stretched with heat lines drifting off into the air, and relaxed and marked 'colder' with a small arrow of heat entering from the lip.",
    "context": "This card introduces the heat pump by running an engine's cycle backwards, using the rubber band test.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A fridge does not make cold: it carries heat out of the box and into the kitchen",

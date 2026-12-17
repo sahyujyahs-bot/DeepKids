@@ -240,7 +240,7 @@
    ],
    "art": "A map of the southern continents fitted together like puzzle pieces, with a band of tongue-shaped leaves crossing from South America through Africa, India and Antarctica to Australia.",
    "context": "This card shows how fossils proved that continents move, with India at the centre of the evidence.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Feathers in stone: the fossils that joined birds to dinosaurs",
@@ -256,7 +256,7 @@
    "art": "A slab of pale stone holding a small skeleton with a long tail, clawed hands and clear feather prints fanned out from the arms and tail.",
    "context": "This card tells how fossil finds linked birds to dinosaurs, and who found them.",
    "perspectives": [],
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A bird is a living dinosaur",
@@ -308,7 +308,7 @@
    ],
    "art": "A magnified fossil feather showing tiny sausage-shaped and round packets, beside a small fuzzy dinosaur with a ringed reddish-brown and pale tail.",
    "context": "This card shows how much, and how little, fossils reveal about how dinosaurs looked and lived.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Extinction means every member of a kind has died",

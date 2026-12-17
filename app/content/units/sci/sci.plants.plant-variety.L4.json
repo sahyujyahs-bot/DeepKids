@@ -223,7 +223,7 @@
    "perspectives": [],
    "art": "A row of five things: a wooden door, a coil of brown coir rope, a cotton shirt, a jute sack and a rubber tyre, each with an arrow to the plant part it comes from.",
    "context": "Many things at home start as plant parts. This card shows how wood, coir, cotton, jute and rubber come from plants.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Medicines that came from Indian plants",
@@ -375,7 +375,7 @@
    ],
    "art": "A cut-away drawing of a pot showing soil grains with water and air between them, roots reaching into the gaps, and a drainage hole at the bottom.",
    "perspectives": [],
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A new plant from a node",

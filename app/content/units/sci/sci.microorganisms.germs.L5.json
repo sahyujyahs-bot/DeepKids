@@ -387,7 +387,7 @@
    ],
    "perspectives": [],
    "art": "Two town maps side by side, one with red dots spreading out from one house in rings and one with red dots gathered around a well.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Prevention: block the road, or lower the risk",
@@ -429,7 +429,7 @@
    ],
    "art": "A bathroom shelf with a bar of soap, a toothbrush, a nail clipper and a separate towel for each person.",
    "perspectives": [],
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Where the two kinds of disease meet",
@@ -469,7 +469,7 @@
     }
    ],
    "art": "A child playing in garden soil beside a cow shed, and another child indoors with an inhaler, with a question mark between them.",
-   "tier": "rec"
+   "tier": "opt"
   }
  ],
  "agreed": [

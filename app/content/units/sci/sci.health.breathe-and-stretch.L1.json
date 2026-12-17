@@ -51,7 +51,7 @@
    "one_view": "These are counts that anyone can repeat with a clock, so there is only one honest view of them.",
    "art": "A row of four beings, a mouse, a baby, a child and an elephant, each with a number of breaths per minute above the head.",
    "context": "This card puts a number on breathing, and shows that small bodies breathe faster than big ones.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Your body breathes by itself, and you can also breathe on purpose",
@@ -111,7 +111,7 @@
    "one_view": "What the nose does to air has been measured, and doctors agree on it.",
    "art": "A zoom-in on the inside of a nose with small hairs catching dust specks, and blue cold air turning orange as it passes.",
    "context": "This card says why slow breathing is usually done through the nose.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Your heart beats a little faster as you breathe in, and a little slower as you breathe out",
@@ -202,7 +202,7 @@
    ],
    "art": "A child with eyes closed touching the nose, with small glowing dots along the arm muscles and thin lines going up to the brain.",
    "context": "This card explains how you can feel a stretch, and adds body position to the senses a child already knows.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A good stretch feels like a gentle pull, and pain means stop",
@@ -333,7 +333,7 @@
    ],
    "art": "Four children in tree, cobra, cat and mountain poses, each beside a small drawing of the tree, cobra, cat and mountain.",
    "context": "This card introduces yoga, names four poses a child can try, and shows that historians debate how old the poses are.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Kabaddi is a game played on one breath, and India has many games that stretch and bend the body",
@@ -351,7 +351,7 @@
    "one_view": "These are games and practices as people play them today. Their rules differ from place to place, and that is variety, not disagreement about facts.",
    "art": "A sandy kabaddi ground with a raider mid-chant, a speech ribbon of 'kabaddi kabaddi kabaddi' trailing behind like a streamer.",
    "context": "This card shows breath and stretching inside the games children already play.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Your body needs both moving and resting, and rest is not the same as doing nothing",

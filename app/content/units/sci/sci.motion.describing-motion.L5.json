@@ -183,7 +183,7 @@
    "one_view": "The rule is derived from geometry and confirmed in every measurement of circular motion. There is one view.",
    "art": "A car on a curved road seen from above, with an arrow along the road for velocity and a second arrow from the car pointing to the centre of the curve.",
    "context": "This card gives the size of the acceleration in a turn and shows why speed matters so much on a bend.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "It takes one number to say where you are on a line, two on a surface and three in space, and a solid body needs six",

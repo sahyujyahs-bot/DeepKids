@@ -114,7 +114,7 @@
    ],
    "art": "An elephant, a person and a mouse drawn to scale, each with a small counter showing 'cells' and a question mark above the elephant.",
    "context": "This card gives an unsolved puzzle about cancer in large animals, and shows that other animals may hold answers.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Surgery, strong rays and chemotherapy are the older treatments, and they still save the most lives",
@@ -129,7 +129,7 @@
    "one_view": "How these three treatments act, and their side effects, are measured and agreed among doctors.",
    "art": "Three small panels: a surgeon's gloved hands, a ray machine aimed at one marked spot, and a drip bag with medicine spreading through a body outline.",
    "context": "This card describes the three older cancer treatments and explains why chemotherapy has side effects.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "A targeted medicine fits a protein that only the cancer cells make",
@@ -241,7 +241,7 @@
    "one_view": "The trial's results are reported facts about five people. What they mean for everyone with haemophilia is not yet known, and the trial's own doctors say so.",
    "art": "A hospital building on a hill with temple towers in the distance, and in front a table with five numbered folders and one small bag of cells.",
    "context": "This card gives an Indian gene therapy trial and shows honestly what a small trial can and cannot tell.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Gene editing changes the letters in place, and can now change a single letter",

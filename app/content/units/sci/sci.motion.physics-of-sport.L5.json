@@ -104,7 +104,7 @@
    "one_view": "That air resistance shortens throws and flattens the best angle is measured. How much depends on the ball, and each sport's ball is designed with this in mind.",
    "art": "A shuttlecock leaving a racket as a long streak that falls steeply, and a cricket ball's path shown beside it with a flatter fall.",
    "context": "This card adds air to the throw, and shows why light balls fly differently from heavy ones.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Every object has a balance point, and in flight that point follows the smooth curve of a thrown ball",
@@ -155,7 +155,7 @@
    "one_view": "The three bends are measured and named, and bowlers and scientists use the same three words.",
    "art": "A pitch from above with three paths from the bowler's end, one bending in the air from swing, one from drift and one changing direction at the bounce from turn.",
    "context": "This card sorts the bends of a cricket ball by their causes.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Swing: the seam makes the air cling longer to one side of the ball",
@@ -228,7 +228,7 @@
    "one_view": "That a spinning ball drifts, and that it grips and turns at the pitch, is measured. The size of the drift for a given spin is still studied with high-speed cameras.",
    "art": "A spinner's hand flicking a ball with a curved arrow for spin, a path that drifts and a bounce that turns the other way, with a carrom striker beside it.",
    "context": "This card explains drift and turn, the two bends that come from spin.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Friction is the grip between two surfaces, and a grip number says how strong it is",

@@ -50,7 +50,7 @@
    "one_view": "Jean Perrin first measured the number of molecules in a known amount of a substance in 1908. Several different methods have confirmed it since.",
    "art": "One steel tumbler of water in the foreground and a wide ocean behind it, with a 'greater than' sign pointing from the tumbler to the ocean.",
    "context": "This card gives a feel for the size and number of molecules before the lesson looks inside one.",
-   "tier": "req"
+   "tier": "rec"
   },
   {
    "concept": "Atoms join by sharing electrons, and each kind of atom makes a set number of joins",
@@ -125,7 +125,7 @@
    "one_view": "The structure of ordinary ice is known from X-ray studies and is agreed.",
    "art": "A six-sided ring of water molecules joined by dotted lines with an empty hollow in the middle, and beside it a snowflake with six arms.",
    "context": "This card shows the shape of one molecule deciding something as large as how a lake freezes.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Not everything is made of molecules: salt, metals, diamond and argon",
@@ -265,7 +265,7 @@
    "one_view": "The structures of these carbon compounds are established.",
    "art": "A row of clay models growing longer: one black ball with four white, then chains of two, three and four black balls, then a six-sided ring.",
    "context": "This card shows how one atom's bonding rule leads to the huge variety of substances around us.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The giant molecules of life: proteins and DNA",

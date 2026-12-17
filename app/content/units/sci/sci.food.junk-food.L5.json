@@ -116,7 +116,7 @@
    ],
    "art": "A tin of solid white fat beside a bottle of liquid oil with a factory arrow between them, and an elderly scientist holding a paper with a drawing of a blood vessel.",
    "context": "This card says that fat itself is needed, and tells how one man's long effort removed a harmful kind from our food.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "How packet food is made: foods are taken apart and built again",
@@ -148,7 +148,7 @@
    "one_view": "That these old methods preserve food and can improve it is well measured. The argument over modern factory foods comes in the next card.",
    "art": "A kitchen shelf with a vessel of risen idli batter, a pot of curd, a jar of lime pickle and a tray of vadam drying in the sun.",
    "context": "This card stops us from blaming processing itself, by showing the careful processing in every Indian kitchen.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "'Ultra-processed food': a useful group, or too wide a net? Scientists disagree",
@@ -228,7 +228,7 @@
    ],
    "art": "A child's hand reaching into a packet with a thought bubble showing 'one more', and two scientists on either side each holding up a different sign: 'addiction?' and 'habit?'.",
    "context": "This card asks whether the strong pull of junk food should be called addiction, and gives both sides.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "How junk food is sold: adverts, characters, heroes, shelves and five-rupee packs",
@@ -252,7 +252,7 @@
    ],
    "art": "A shop counter seen from a child's height: bright packets with cartoon faces hanging at eye level, a poster of a cricketer holding a drink, and a tray of small packs marked '₹5'.",
    "context": "This card lists the ways a packet is made to catch your eye and your pocket money, so that you can spot them.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Reading the front of a packet: what the claims leave out",
@@ -400,7 +400,7 @@
    ],
    "art": "Two scientists at opposite ends of a table, one holding a pat of butter and one a sugar cube, and behind them a hand passing an envelope to a third person writing a paper.",
    "context": "This card tells how scientists argued over fat and sugar, and how money bent the argument, so that you learn to ask who paid.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Traditional snacks and packet snacks: the same nutrients, a different place in life",

@@ -167,7 +167,7 @@
    "one_view": "These discoveries and names are a matter of published record.",
    "art": "A telescope dome on a rocky hilltop at Mount Abu at night, with a thin beam of starlight entering and a rainbow strip with dark lines beside it.",
    "context": "This card tells of the planet weighed from Mount Abu and the star named after Bibha Chowdhuri.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The first surprise: giant planets right beside their stars",
@@ -190,7 +190,7 @@
    ],
    "art": "Our solar system's layout on top, with small planets near and giants far, and below it a star with a giant planet hugging it closely.",
    "context": "This card tells how the first planets found overturned the expectation that every planet family looks like ours.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "The second surprise: the most common kind of planet is missing from our solar system",

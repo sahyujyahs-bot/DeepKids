@@ -43,7 +43,7 @@
    ],
    "art": "A child's knee with a small scab, and beside it a tree trunk with new bark curling over an old cut.",
    "context": "This card says what an injury is and shows that the body mends small ones, which is why safety habits aim to keep injuries small.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "A sharp edge cuts because it is very thin",
@@ -283,7 +283,7 @@
    ],
    "art": "A bus stop with people in a queue, a child putting a banana peel in a bin, and a street dog resting undisturbed nearby.",
    "context": "This card explains why kind behaviour in shared places is also a safety habit.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Everyone makes mistakes, so engineers build safety into things",
@@ -307,7 +307,7 @@
    ],
    "art": "A row of safety designs: round-tipped scissors, a press-and-turn cap, a stair railing, a pressure cooker valve and a speed breaker.",
    "context": "This card shows that safety is also built into things, and that after an accident we ask what to change and do not blame.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "How much risk should a child meet? People who study children disagree",

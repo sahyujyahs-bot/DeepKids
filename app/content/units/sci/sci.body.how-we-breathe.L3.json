@@ -102,7 +102,7 @@
    "one_view": "The shape and working of the windpipe can be seen directly in the body and on scans, and doctors agree about it.",
    "art": "A front view of a neck and chest with the ridged windpipe in front, the smooth food pipe behind, and a small flap folding over the windpipe.",
    "context": "This card follows air from the throat into the windpipe and explains why food does not go the same way.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Your voice is made from breath on its way out",
@@ -134,7 +134,7 @@
    "one_view": "The branching of the air tubes has been traced and counted in real lungs, so only one account exists.",
    "art": "Two lungs drawn see-through, with the windpipe as a trunk at the top and finer and finer branches filling each lung like an upside-down tree.",
    "context": "This card shows how one windpipe divides into millions of tiny tubes, so that air can reach every part of the lungs.",
-   "tier": "rec"
+   "tier": "req"
   },
   {
    "concept": "At the tip of every twig are tiny air sacs, where air meets blood",
@@ -302,7 +302,7 @@
    "one_view": "The cilia and the moving mucus can be watched under a microscope and timed, so there is one agreed account.",
    "art": "A zoom-in on the wall of an air tube: a row of cells with tiny hairs all bending the same way, carrying a sheet of mucus dotted with dust specks upward.",
    "context": "This card shows how the air path cleans itself, with mucus, tiny hairs, coughs and sneezes.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Smoke and very fine dust get past the guards and harm the air path",
@@ -335,7 +335,7 @@
    "one_view": "The thinning of air with height is measured with instruments, and its effect on breathing is agreed.",
    "art": "A tall column of air dots above a seashore child, closely packed, beside a short column above a child in Leh, loosely spread, with a goose flying over mountain peaks.",
    "context": "This card uses the push of the air again, to explain why breathing is harder in high mountains.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Other animals take in oxygen through gills, skin and air tubes, and all of them use a thin wet surface",
@@ -351,7 +351,7 @@
    "one_view": "These body parts can be seen and their working is measured. The lesson on lungs, gills and air tubes compares them in detail.",
    "art": "Four small panels: a fish with red gills, an earthworm with arrows through the skin, a cockroach with dots along the side and fine tubes inside, and a child's air sacs, each with a blue wet layer marked.",
    "context": "This card looks at how other animals take in oxygen, and finds the one thing all the ways share.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Plants take in and give out gases through tiny pores",
@@ -375,7 +375,7 @@
    ],
    "art": "The underside of a leaf under a lens showing many tiny bean-shaped pairs of guard cells, some open and some closed, with a mangrove root poking out of mud in the corner.",
    "context": "This card shows how plants exchange gases, and corrects a common half-truth about plants and oxygen.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Why do we yawn? Nobody is sure",

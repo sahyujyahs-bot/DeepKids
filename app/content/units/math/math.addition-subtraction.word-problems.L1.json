@@ -323,7 +323,7 @@
     ],
     "title": "Can 9 be left? Check."
    },
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A number the story does not need",
@@ -349,7 +349,7 @@
     ],
     "title": "The sum needs only the mangoes"
    },
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Story sums at home and in the sky",

@@ -173,7 +173,7 @@
    ],
    "art": "Three women of different times and places: a woman in a draped cloth, a woman with a head covering, a woman with her hair loose, each looking at a signpost that says 'You choose'.",
    "context": "This card asks who makes the rules about what women wear, and when a rule takes away a choice.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "In Afghanistan, in recent years, women have had to cover their faces in public, whatever the weather",
@@ -266,7 +266,7 @@
    ],
    "art": "A silkworm on a mulberry leaf, a white cocoon, and a single fine thread being unwound from the cocoon onto a reel.",
    "context": "This card follows silk cloth back to a caterpillar, and tells honestly what the silk costs the silkworm.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Wool comes from the coat of a sheep",
@@ -316,7 +316,7 @@
    ],
    "art": "A washing machine with tiny coloured threads flowing out of its pipe towards a river, and a cotton field with a water pump on the other side.",
    "context": "This card looks at factory-made cloth and at an open debate about which cloth harms the Earth least.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Different parts of India dress differently, for weather, material and custom",
@@ -356,7 +356,7 @@
    ],
    "art": "A washing line with a frock, shorts, a lungi, a nightie, a T-shirt, a pavadai and a kurta, and children of all kinds choosing from it.",
    "context": "This card names the clothes worn at home and asks who decided which clothes are for whom.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Caring for cotton clothes and silk clothes",
@@ -394,7 +394,7 @@
    ],
    "art": "A row of coverings: feathers on a parrot, fur on a bear, scales on a fish, a hermit crab in a shell and a child in a shirt.",
    "context": "This card looks at clothes as one more kind of animal covering, and at questions about our own bare skin that are still open.",
-   "tier": "req"
+   "tier": "opt"
   }
  ],
  "agreed": [

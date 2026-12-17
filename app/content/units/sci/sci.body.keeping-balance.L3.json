@@ -269,7 +269,7 @@
    ],
    "art": "A thermometer with a humidity drop beside it, and a worker resting in shade drinking water.",
    "context": "This card is about a question scientists are still working on: how much heat and humidity a human body can survive.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Why about 37 degrees?",
@@ -334,7 +334,7 @@
    "perspectives": [],
    "art": "A cooling tumbler of filter coffee with fading steam, beside a child glowing a steady warm orange from inside.",
    "context": "This card is about why keeping balance needs food and energy, and is not free.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Every living thing keeps balance",

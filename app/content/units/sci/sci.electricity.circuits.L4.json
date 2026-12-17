@@ -261,7 +261,7 @@
    "one_view": "Power in watts is defined by agreement and measured with meters. What energy finally is has no agreed answer, and that is an open question.",
    "art": "A 60 watt filament bulb and a 9 watt LED lamp giving equal light, each with a bar showing how much of its energy becomes light and how much becomes heat.",
    "context": "This card says what brightness really measures, and why two lamps of very different watts can be equally bright.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A brighter circuit runs its cells down sooner",

@@ -98,7 +98,7 @@
    "one_view": "Quorum sensing has been measured in many kinds of bacteria and is agreed. It is here as evidence that single cells also decide as a group.",
    "art": "On the left a few bacteria with thin wisps of signal and no glow, on the right a crowd in a squid's pouch with thick signal and every cell glowing.",
    "context": "This card moves from one cell choosing alone to many cells choosing together, which prepares the idea of a network.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "A single cell can try one answer, then a stronger one, then another: Stentor works through a ladder of responses",
@@ -242,7 +242,7 @@
    ],
    "art": "A plant with a caterpillar on one leaf and a bright glow spreading along the veins towards the other leaves, with a small label '1 millimetre each second'.",
    "context": "This card shows that a plant body carries news from one part to another, with Bose's early instruments and a modern glowing-signal test.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Do plants learn? The dropped touch-me-nots, and why scientists argue about them",

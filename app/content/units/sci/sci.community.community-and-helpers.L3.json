@@ -204,7 +204,7 @@
    "perspectives": [],
    "art": "A doctor with a thermometer, a farmer with soil in her hand, an engineer with a plan and a scientist with a flask.",
    "context": "This card names people who use science in their work.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Public services",
@@ -247,7 +247,7 @@
    "perspectives": [],
    "art": "A police officer helping a child, and a judge at a desk listening to two people.",
    "context": "This card explains what the police and the courts do for a community.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Who to call in an emergency",
@@ -276,7 +276,7 @@
    "perspectives": [],
    "art": "A mela with a Ferris wheel, an ambulance, a police jeep, a fire engine and a booth with a 'Lost and Found' board.",
    "context": "This card shows which services work at a crowd and in hard times.",
-   "tier": "rec"
+   "tier": "opt"
   },
   {
    "concept": "Shared resources",

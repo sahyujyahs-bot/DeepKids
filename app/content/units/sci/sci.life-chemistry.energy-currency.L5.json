@@ -153,7 +153,7 @@
    "one_view": "These amounts have been measured in muscle many times. They vary from person to person and are given as rough figures.",
    "art": "Three containers of rising size: a tiny coin purse marked ATP, a small tin marked phosphocreatine, and a large trunk marked glycogen and fat.",
    "context": "This card shows how small the ATP supply is, which is the reason ATP must be remade every moment.",
-   "tier": "opt"
+   "tier": "rec"
   },
   {
    "concept": "Breathing brings oxygen in, and cellular respiration is what cells do with it",
