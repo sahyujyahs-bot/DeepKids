@@ -70,6 +70,11 @@ All drawn by code in a viewbox, never uploaded images. Use these (the app is bei
 - `{ "k":"robot", "size":5, "goal":[4,4], "from":[0,0], "walls":[[1,1]] }`: a robot on a grid with arrow buttons; the route taken is written out.
 - `{ "k":"hanoi", "n":3 }`: three pegs and discs; buttons step through the shortest solution, add or remove discs, and the words give the least number of moves.
 - `{ "k":"scoop", "share":0.3, "sizes":[5,20,50] }`: a bowl of 100 dots with `share` coloured; scoops of different sizes land on a line beside the true share.
+- `{ "k":"float", "dens":[0.2,2,0.9], "salt":[0,250,0], "what":"How heavy it is for its size" }`: a block in a glass of water; floats or sinks by its heaviness for its size, with an optional salt slider that makes the water heavier.
+- `{ "k":"standing", "length":[20,100,50], "humps":[1,5,1], "v":340 }`: a standing wave on a string or in a tube (`v` is how fast the wave moves, m/s); the words give the note in Hz.
+- `{ "k":"beat", "bpm":[40,200,80], "lights":8 }`: lights that go on in turn at a tempo (`lights` 1 gives a single pulsing heart).
+- `{ "k":"curve", "speed":[10,40,25], "spin":[0,10,0] }`: a kicked or bowled ball seen from above; spin bends it, speed straightens it (a simple picture, say so).
+- `{ "k":"board" }`: a chess piece on an empty board; piece buttons and arrows; the dots are every square it could go to.
 - `{ "k":"count", "items":"🏸", "total":20, "pick":"the thing to count" }`: `total` small pictures the child taps to cross off as they count, with a running total.
 
 Write each picture's `aria` text in `caption`/`text`; it is read aloud to children who cannot see it.
