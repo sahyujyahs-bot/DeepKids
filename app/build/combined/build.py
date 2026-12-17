@@ -124,7 +124,14 @@ def unit_parts(u):
     # how much of a unit to do (the app shows it as Required, Recommended or Optional): Required is the way in, the core ideas,
     # the quiz, the first experiment and first activity, and any part a quiz question needs; Recommended is Roots, big
     # questions, flashcards and how we found out; everything else is Optional. A unit is done when both are done.
+    # A unit whose plan names `required` (and `recommended`) parts uses those lists instead: its guided activity carries the core ideas.
     need = {q['how'] for q in u.get('quiz', []) if q.get('how')}
+    pl = u['plan']
+    if 'required' in pl:
+        need |= set(pl['required'])
+        for p in out:
+            p.append('req' if p[0] in need else 'rec' if p[0] in pl.get('recommended', []) else 'opt')
+        return out
     for kind in ('experiments', 'activities'):
         first = next((p[0] for p in out if p[2] == kind), None)
         if first: need.add(first)
