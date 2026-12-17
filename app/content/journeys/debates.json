@@ -1,0 +1,2866 @@
+{
+ "id": "debates",
+ "name": "Debates and thinking together",
+ "for": [
+  "Debates"
+ ],
+ "match": [
+  "debate",
+  "debating",
+  "argue",
+  "arguing",
+  "argument",
+  "discuss",
+  "discussion",
+  "speech",
+  "public speaking",
+  "elocution"
+ ],
+ "about": "Twelve sittings for a child who loves to argue, that turn arguing into a craft: giving a claim with reasons and evidence, saying the other side back fairly, finding weak links without attacking the person, speaking so a room can hear, reading percents, graphs, samples and vote counts that mislead, changing one's mind well, and the long history of debate in India and the world. Every sitting has something to try with people and things at home, and the journey ends with a real family debate with fair rules and a judge.",
+ "sessions": [
+  {
+   "id": "claim",
+   "n": 1,
+   "title": "What makes an argument stand up?",
+   "question": "My sister and I both say we are right. How can anyone tell whose argument is stronger?",
+   "minutes": 25,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Listen to a quarrel. 'It is!' 'It is not!' 'It IS!' Each time the same words come back, only louder. Nothing new has been added, so nobody can tell who is right. Now listen for one small word: 'because'. The moment someone says 'because', the quarrel has turned into an argument, and an argument is something you can test. A good argument is built like a table. The top is the claim: what you say is true. The legs are your reasons. The floor the legs stand on is your evidence: how you know.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M25 20H95V29H25Z"
+       ],
+       [
+        "paper",
+        "M32 29H40V60H32Z"
+       ],
+       [
+        "paper",
+        "M56 29H64V60H56Z"
+       ],
+       [
+        "paper",
+        "M80 29H88V60H80Z"
+       ],
+       [
+        "dark",
+        "M15 60H105V65H15Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        15,
+        "claim"
+       ],
+       [
+        18,
+        46,
+        "reasons"
+       ],
+       [
+        60,
+        74,
+        "evidence: how you know"
+       ]
+      ],
+      "caption": "A table. The top is marked claim. Three legs are marked reasons. The floor under the legs is marked evidence: how you know."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The because game",
+     "need": "One other person, a sheet of paper and a pencil. Nothing else.",
+     "steps": [
+      {
+       "t": "Pick a small question that you both care about and that has no single right answer. For example: is idli or dosa the better breakfast? Is the monsoon the best season? Take different sides."
+      },
+      {
+       "t": "Each of you says your claim in one sentence. 'Dosa is the better breakfast.'"
+      },
+      {
+       "t": "Take turns. On each turn, give one new reason that begins with 'because'. The listener makes one tally mark for every new reason. Saying an old reason again, or saying it louder, earns no mark."
+      },
+      {
+       "t": "After each reason, the listener asks: 'How do you know?' The answer is your evidence: something you saw, counted or measured, or something told to you by someone who checked. If the reason has evidence, put a star on its tally mark."
+      },
+      {
+       "t": "Stop when both of you have run out of new reasons. Count the marks and the stars. Then swap sides and play once more. Arguing the side you do not hold is hard, and you will need it later in this journey."
+      }
+     ],
+     "record": [
+      {
+       "k": "reasons",
+       "label": "Reasons you gave",
+       "unit": ""
+      },
+      {
+       "k": "starred",
+       "label": "Reasons that had evidence",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Which of these gives the strongest support to the claim 'Our street is too noisy to sleep in'?",
+     "options": [
+      "Everybody knows it is noisy",
+      "I am older than you, so I know",
+      "I counted 14 horns between 9 and 10 at night, on three nights"
+     ],
+     "answer": 2,
+     "why": "The count is the strongest, because anyone can check it. They can sit at the same window with a pencil and count too. 'Everybody knows' and 'I am older' ask the listener to trust the speaker. That is not always wrong, but it gives the listener nothing to test. If you chose one of those, notice that they sound strong when spoken firmly. Sounding strong and being strong are different things."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Rung on the evidence ladder",
+      "min": 1,
+      "max": 5,
+      "start": 1,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "'Because I say so.' Nothing to check. The listener can only trust you or not."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "'Someone told me.' Better if that someone checked. Ask: how do they know?"
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "'I saw it happen once.' Real evidence, but one time may be luck or a mistake."
+       },
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "'I counted or measured it many times and wrote it down.' Now others can read your numbers."
+       },
+       {
+        "at": [
+         5,
+         5
+        ],
+        "say": "'Other people checked in the same way and found the same.' The strongest rung: the claim no longer rests on one person."
+       }
+      ],
+      "caption": "A slider with five steps, from 'because I say so' to 'other people checked and found the same'."
+     },
+     "do": "Slide up the ladder one rung at a time. For each rung, think of something you believe that stands on that rung.",
+     "see": "Most of what anyone believes stands on rungs 1 to 3, and that is normal. Nobody can check everything. A careful arguer knows which rung a reason stands on, and says so. Even rung 5 is not the end: new evidence can still arrive.",
+     "wish": "A table the child builds. The claim is the table top. The child drags reasons under it as legs and evidence blocks under each leg. With one leg the table wobbles, a leg with no evidence is drawn thin, and when a leg is taken away the top tilts."
+    },
+    {
+     "type": "know",
+     "title": "Claim, reason, evidence",
+     "text": "A claim is what you say is true or what you say should be done. 'Dosa is the better breakfast.' 'We should plant a tree here.'\n\nA reason is why you think so. 'Because it stays crisp.' A reason is the leg that holds the claim up. Two or three separate reasons hold a claim better than one, the way a table stands better on three legs.\n\nEvidence is how you know the reason is true. 'I left one idli and one dosa on a plate for ten minutes and looked.' Evidence is what someone else can go and check.\n\nThinkers in India wrote this pattern down long ago. The Nyaya school of philosophy taught a five-step argument. Its best-known example goes: there is fire on that hill (the claim), because there is smoke (the reason); wherever there is smoke there is fire, as in a kitchen (the example that everyone has seen); this hill has smoke; so this hill has fire.\n\nHere is what we know so far: evidence does not make a claim certain for ever. It makes a claim stronger or weaker. An honest arguer says 'the evidence so far points this way'.",
+     "unit": "sci.how-we-know.questioning-evidence"
+    },
+    {
+     "type": "math",
+     "title": "How much of your argument stood on evidence?",
+     "text": "A fraction can tell you how much of an argument is held up by evidence. Put the starred reasons on top and all the reasons below.",
+     "worked": [
+      {
+       "t": "Kavya gave 6 reasons. 4 of them had evidence.",
+       "eq": "4 out of 6 = 4/6"
+      },
+      {
+       "t": "Both numbers can be halved, so the fraction is the same as two out of three.",
+       "eq": "4/6 = 2/3"
+      },
+      {
+       "t": "Her brother Imran gave 9 reasons, and 3 had evidence.",
+       "eq": "3/9 = 1/3"
+      },
+      {
+       "t": "Imran gave more reasons. Kavya had more evidence, and a bigger share of her argument stood on it. Count legs, but check the floor."
+      }
+     ],
+     "ask": [
+      {
+       "q": "You gave {reasons} reasons and {starred} had evidence. What fraction of your reasons had evidence?",
+       "a": "Write your stars over your reasons. If both numbers can be divided by the same number, make the fraction smaller.",
+       "hint": "Stars on top, all reasons below."
+      },
+      {
+       "q": "Is an argument with 10 reasons always stronger than one with 2?",
+       "a": "No. Two reasons that others can check hold a claim better than ten that nobody can check. And if one of the ten is plainly false, listeners begin to doubt the other nine.",
+       "hint": "Think of legs with no floor under them."
+      }
+     ],
+     "unit": "math.data.sorting-and-tallies"
+    },
+    {
+     "type": "people",
+     "who": "Gargi Vachaknavi and Maitreyi",
+     "when": "Told in the Brihadaranyaka Upanishad, composed perhaps 2,600 or more years ago (scholars differ on the date)",
+     "where": "The court of King Janaka in Videha, in the north of today's Bihar and nearby Nepal",
+     "text": "The Brihadaranyaka Upanishad tells of a great debate at King Janaka's court. Scholar after scholar questions the sage Yajnavalkya. One of them is Gargi Vachaknavi. She asks what the world is woven on, and when she gets an answer she asks what that is woven on, and then again, layer under layer, until Yajnavalkya warns her not to ask too much. Later she stands up once more and says she has two questions, like two arrows. After he answers, she tells the whole assembly what she thinks of his answers. She is questioner and judge at once.\n\nIn the same book, Maitreyi is about to be given half of Yajnavalkya's wealth. She does not say thank you. She asks a question: 'If the whole earth full of wealth were mine, would it make me free of death?' He says no. Then what use is it to me, she asks, and she asks to be taught what he knows.\n\nBoth women do the same thing you did today. They do not accept 'because I say so'. They ask 'how do you know?' until the answer has something under it.",
+     "credit": "These dialogues are often told as stories about Yajnavalkya's wisdom. Read them again and notice who is driving the thinking: the women's questions. We have none of Gargi's or Maitreyi's own writings, only what the men who kept the text recorded of them."
+    },
+    {
+     "type": "open",
+     "q": "What is human reasoning for: finding the truth, or winning others over?",
+     "views": [
+      {
+       "who": "Many philosophers, from the Nyaya thinkers of India to René Descartes in France (1596 to 1650)",
+       "view": "Reasoning is a tool each person uses to find out what is true. Used carefully and alone, it leads to knowledge."
+      },
+      {
+       "who": "Hugo Mercier and Dan Sperber, who study thinking (their paper came out in 2011)",
+       "view": "Reasoning grew in our ancestors mainly for arguing with one another: to give reasons and to weigh the reasons of others. That would explain why people are sharper at finding holes in someone else's argument than in their own, and why groups that argue fairly often reason better than one person alone."
+      },
+      {
+       "who": "Scientists who study other animals, such as Josep Call, who has worked with great apes",
+       "view": "Other apes seem to work some things out by ruling out what cannot be, with no words and no debate. So reasoning may be older than arguing, and humans, who are animals too, may have put an old skill to a new use. The question is not settled."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Page 1 of your debate book. Write your best argument from today in three lines. Claim: … Because: … How I know: … Then write which rung of the evidence ladder your 'how I know' stands on.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "listen",
+   "n": 2,
+   "title": "Can I say your side as well as you can?",
+   "question": "How do I show someone that I really heard them, even when I disagree?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Remember the because game? While the other person was speaking, what were you doing? Most people are busy getting their own next sentence ready. That is why so many arguments go nowhere: two people speaking, nobody listening. The best debaters do something that looks backwards. Before they answer, they say the other person's argument back to them, and they say it so well that the other person nods. Today you learn to do that, and then to do something harder still.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M10 40A12 12 0 1 0 34 40A12 12 0 1 0 10 40Z"
+       ],
+       [
+        "paper",
+        "M86 40A12 12 0 1 0 110 40A12 12 0 1 0 86 40Z"
+       ],
+       [
+        "cut",
+        "M38 28L82 28M79.4 26.6L82 28L79.4 29.4"
+       ],
+       [
+        "cut",
+        "M82 54L38 54M40.6 55.4L38 54L40.6 52.6"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        22,
+        "I think… because…"
+       ],
+       [
+        60,
+        66,
+        "You are saying… right?"
+       ]
+      ],
+      "caption": "Two people facing each other. An arrow goes from the first to the second, marked 'I think, because'. An arrow comes back, marked 'You are saying… right?'"
+     }
+    },
+    {
+     "type": "try",
+     "title": "Say it back",
+     "need": "One other person, a clock or phone that shows seconds, paper and pencil.",
+     "steps": [
+      {
+       "t": "Your partner speaks for one full minute on a question such as: should children choose their own bedtime? You only listen. No notes, no interrupting, no shaking your head."
+      },
+      {
+       "t": "Now say it back. Begin with 'You are saying that…' and end with 'Did I get that right?' Do not add your own opinion yet."
+      },
+      {
+       "t": "Your partner answers 'Yes, exactly' or 'Not quite', and tells you what you missed or bent. Try again. Count how many tries it takes to reach 'Yes, exactly'."
+      },
+      {
+       "t": "Swap, so that your partner has to say your side back."
+      },
+      {
+       "t": "Second round, on a new question. This time, write down three or four key words while you listen. Count your tries again."
+      },
+      {
+       "t": "Last step, the hard one. Make your partner's argument better than they made it: add one good reason they did not think of. Then, only then, say where you disagree, starting with 'I see it differently, because…'"
+      }
+     ],
+     "record": [
+      {
+       "k": "triesPlain",
+       "label": "Tries to reach 'Yes, exactly' without notes",
+       "unit": "tries"
+      },
+      {
+       "k": "triesNotes",
+       "label": "Tries with key words written down",
+       "unit": "tries"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Someone speaks for a minute and makes many points. With no notes, about how many separate new things can most listeners hold in mind at one time?",
+     "options": [
+      "About 4",
+      "About 12",
+      "All of them, if they try hard"
+     ],
+     "answer": 0,
+     "why": "About four, by the best measurements so far, and fewer when you are also planning your reply. If you guessed more, you are in good company: in 1956 the psychologist George Miller put the number near seven, and in 2001 Nelson Cowan showed that when people cannot repeat things to themselves or bundle them into groups, it is closer to four. This is not a weakness in you. It is how human working memory is built. It is why debaters write key words down."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Things you are trying to hold in mind at once",
+      "min": 1,
+      "max": 12,
+      "start": 1,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         1,
+         4
+        ],
+        "say": "Most people can hold this many new, separate things for a few seconds without help."
+       },
+       {
+        "at": [
+         5,
+         7
+        ],
+        "say": "Now things begin to slip, unless you bundle them. 'Three reasons about sleep, two about fairness' is two bundles, not five things."
+       },
+       {
+        "at": [
+         8,
+         12
+        ],
+        "say": "Too many to hold loose. People who manage this have tied the things into groups or a story, or written key words down."
+       }
+      ],
+      "caption": "A slider from 1 to 12 things held in mind, with words saying what happens at each number."
+     },
+     "do": "Slide from 1 to 12. Find the number where your own memory started to drop things in the say-it-back game.",
+     "see": "Planning your answer takes up some of your four or so places. So while you plan, you hear less. That is why the rule 'listen first, answer second' is about how the brain works, as well as about being polite."
+    },
+    {
+     "type": "know",
+     "title": "Say it back, then make it stronger",
+     "text": "Hearing and listening are different. Hearing is your ears and brain turning sound into words. Listening is holding those words in working memory, a small workspace in the brain that keeps only a few things at a time, and building the speaker's meaning out of them.\n\nSaying it back does three jobs. It checks that you understood. It shows the other person that they were heard, and people who feel heard become ready to hear you. And it stops you from arguing against something nobody said.\n\nArguing against a weaker, sillier copy of someone's view is called attacking a straw person, because a figure made of straw is easy to knock over. The opposite has a newer nickname: steel-manning. You build the strongest form of the other side, stronger than they made it, and answer that. If your own view still stands, you have learned that it is solid. If it does not, you have learned something even more useful.\n\nKind disagreement has a plain shape. Speak about the idea, never about the person. 'I see it differently, because…' and never 'That is a silly thing to say'. You can think someone is wrong and still think they are clever and good. Usually both are true.",
+     "unit": "sci.mind.thinking-and-memory"
+    },
+    {
+     "type": "math",
+     "title": "What share did you catch?",
+     "text": "If you know how many points the speaker made, you can work out what share of them you caught.",
+     "worked": [
+      {
+       "t": "Yazhini's grandmother made 5 points. Yazhini said back 3 of them correctly.",
+       "eq": "3 out of 5 = 3/5"
+      },
+      {
+       "t": "With key words written down, she caught 5 out of 5.",
+       "eq": "5/5 = 1 whole"
+      },
+      {
+       "t": "She needed 4 tries without notes and 2 tries with notes. With notes, she needed half as many tries.",
+       "eq": "4 ÷ 2 = 2"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You needed {triesPlain} tries without notes and {triesNotes} with notes. How many fewer tries did notes save you?",
+       "a": "Take the smaller number from the bigger. If they are the same, notes did not help this time. Try a longer speech and see.",
+       "hint": "Subtract."
+      },
+      {
+       "q": "A speaker makes 8 points. You can hold about 4. What fraction do you hold without notes?",
+       "a": "4 out of 8, which is one half.",
+       "hint": "4/8. Halve both numbers until you cannot."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Anatol Rapoport",
+     "when": "1911 to 2007",
+     "where": "Born in Lozova in today's Ukraine; worked in the United States and Canada",
+     "text": "Rapoport was a mathematician who studied conflict: why people and countries fight, and how they can stop. He gave a rule for criticising someone fairly. The philosopher Daniel Dennett wrote it out in 2013 in four steps. First, say the other person's position so clearly and fairly that they say, 'Thank you, I wish I had put it that way.' Second, list the points you agree on. Third, say anything you have learned from them. Only after those three are you allowed to say one word of disagreement.\n\nTry it and you will find that step one is the hardest, and that after it the disagreement is smaller than you expected.",
+     "credit": "The four steps are usually called 'Rapoport's rules', but the neat list of four is Dennett's wording of Rapoport's idea."
+    },
+    {
+     "type": "history",
+     "title": "An old Indian habit: the other side goes first",
+     "text": "In many old Indian books of philosophy, a chapter does not begin with the author's own view. It begins with the purvapaksha, 'the earlier side': the opponent's view, set out in full, with its best reasons. Only then comes the author's answer. A writer who stated the opponent weakly was thought a poor scholar.\n\nJain thinkers went further. Their teaching of anekantavada, 'many-sidedness', says that a thing has many sides and each speaker usually holds one of them. The well-known story of people who cannot see, each touching a different part of an elephant and each sure they know the whole animal, is told in old Buddhist and Jain books to make this point. Notice that every one of them has real evidence. Each is right about a part.\n\nIn the Telugu, Kannada and Sanskrit art of avadhanam, a performer sits before eight questioners. One sets a verse to complete, another gives a puzzle, another's whole job is to interrupt with silly talk. The performer listens to all eight, holds everything in memory with no paper, and answers each in verse. It is still performed today, and it shows how far trained listening can go.",
+     "when": "From about 2,000 years ago to today"
+    },
+    {
+     "type": "open",
+     "q": "How much can a mind hold at once, and can training change that?",
+     "views": [
+      {
+       "who": "George Miller, psychologist, 1956",
+       "view": "About seven things, give or take two. He called it 'the magical number seven'."
+      },
+      {
+       "who": "Nelson Cowan, psychologist, 2001",
+       "view": "Nearer four, once you stop people from grouping things or repeating them silently. Seven was a measure of clever grouping, not of the workspace itself."
+      },
+      {
+       "who": "K. Anders Ericsson and William Chase, who trained a student for many months around 1980",
+       "view": "With practice the student went from about 7 digits to about 80, by tying digits into groups that meant something to him. The workspace may stay small while the bundles grow huge. Avadhanam performers are living evidence of the same thing."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write the say-it-back sentence that finally earned 'Yes, exactly'. Under it, write the one extra reason you added to make your partner's side stronger. Then finish this: 'I see it differently, because…'",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "weak",
+   "n": 3,
+   "title": "Why do some arguments fall down?",
+   "question": "Someone's argument sounds wrong, but I cannot say why. How do I find the weak spot?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "An argument is like a chain: each link holds the next. If one link is weak, the chain breaks there, however shiny the rest is. Today you learn six weak links that turn up every day, in adverts, in playgrounds and in grown-ups' talk. One rule before you start. You point at the weak link, never at the person. Everyone makes weak arguments, every day, including the cleverest people you know. Spotting one does not make the speaker foolish, and it does not make you the winner. It only shows where the argument needs mending.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M9 40A11 11 0 1 0 31 40A11 11 0 1 0 9 40Z"
+       ],
+       [
+        "paper",
+        "M29 40A11 11 0 1 0 51 40A11 11 0 1 0 29 40Z"
+       ],
+       [
+        "red",
+        "M49 40A11 11 0 1 0 71 40A11 11 0 1 0 49 40Z"
+       ],
+       [
+        "paper",
+        "M69 40A11 11 0 1 0 91 40A11 11 0 1 0 69 40Z"
+       ],
+       [
+        "paper",
+        "M89 40A11 11 0 1 0 111 40A11 11 0 1 0 89 40Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        14,
+        "an argument is a chain"
+       ],
+       [
+        60,
+        70,
+        "find the weak link"
+       ]
+      ],
+      "caption": "A chain of five rings. The middle ring is drawn in red: the weak link."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The weak-link hunt",
+     "need": "Six slips of paper, a pencil, and somewhere arguments happen: a newspaper, the adverts on television or radio, or your family at dinner.",
+     "steps": [
+      {
+       "t": "Make six cards. Write one name on each: 'About the person', 'Everybody does it', 'Only two choices', 'One time, so always', 'After, so because', 'Round in a circle'. Read what each one means in the box below called 'Six weak links'."
+      },
+      {
+       "t": "For fifteen minutes, listen or read. Each time you spot a weak link, make a tally mark on its card. Adverts are a rich hunting ground."
+      },
+      {
+       "t": "Now ask a grown-up to argue that the mango is the best fruit, and to slip in weak links on purpose. Hold up the right card each time. Say only 'I think that link is weak, because…', never 'You are wrong'."
+      },
+      {
+       "t": "Mend each one. For every weak link you caught, say what evidence would turn it into a strong link."
+      },
+      {
+       "t": "Swap. You argue that the jackfruit is the best fruit, and try to use no weak links at all. It is harder than it sounds."
+      }
+     ],
+     "record": [
+      {
+       "k": "linkMost",
+       "label": "The weak link you met most often",
+       "unit": ""
+      },
+      {
+       "k": "linkCount",
+       "label": "Weak links found altogether",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Nilofer says the school needs a longer lunch break. Karthik answers, 'You only say that because you eat slowly.' What is weak about Karthik's answer?",
+     "options": [
+      "Nothing. He has found the real reason",
+      "He has talked about Nilofer and said nothing about the lunch break",
+      "He should have spoken louder"
+     ],
+     "answer": 1,
+     "why": "Karthik may even be right that Nilofer eats slowly. It does not matter. The claim was about the lunch break, and he has given no reason for or against it. This is the 'about the person' link. A good reply to it is calm: 'That may be so. And what about the lunch break?' If you chose the first answer, notice how easily a reason about the speaker slides into the place of a reason about the claim. It fools grown-ups every day."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Kind of debate, as the Nyaya thinkers sorted them",
+      "min": 1,
+      "max": 3,
+      "start": 1,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "Vada: both sides want to find what is true. Each gives reasons and evidence, and either may change their mind. Nobody loses, because whoever was wrong now knows more."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "Jalpa: both sides want to win. Each defends its own claim by any trick that works, including weak links."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "Vitanda: one side only tears down the other and never offers a claim of its own that could be tested."
+       }
+      ],
+      "caption": "A slider with three steps for three kinds of debate: vada, jalpa and vitanda."
+     },
+     "do": "Slide through the three kinds. Think of one conversation you heard this week for each.",
+     "see": "The same two people can slip from vada into jalpa in one sentence, usually at the moment one of them feels they are losing. Being able to name which one you are in is the first step to getting back to vada."
+    },
+    {
+     "type": "know",
+     "title": "Six weak links",
+     "text": "About the person. The reply talks about the speaker, not the claim. 'You would say that, you are the youngest.' Mend it: go back to the claim.\n\nEverybody does it. 'All my friends have one, so it must be good.' Many people can be wrong together. Mend it: ask what the many people's reasons are.\n\nOnly two choices. 'Either we go to the beach or the holiday is ruined.' There are nearly always more than two. Mend it: look for the third and fourth choice.\n\nOne time, so always. 'A dog barked at me once, so dogs are unfriendly.' One case is evidence, but thin. Mend it: ask how many cases, and how they were chosen. You will do this properly in session 7.\n\nAfter, so because. 'I wore my green shirt and we won, so the shirt made us win.' One thing following another does not show that the first caused the second. Mend it: ask what else changed, and whether it happens every time.\n\nRound in a circle. 'This book is true because it says so in the book.' The reason is the claim again in different clothes. Mend it: ask for a reason from outside the circle.\n\nOne warning. Finding a weak link does not prove the claim false. The mango may really be the best fruit, even if the argument for it was poor. A weak argument only means: not shown yet.",
+     "unit": "sci.how-we-know.asking-questions"
+    },
+    {
+     "type": "math",
+     "title": "All, some and none",
+     "text": "Many weak links come from mixing up 'all' and 'some'. Circles help. Draw a big circle for fruits and a small circle inside it for mangoes.",
+     "worked": [
+      {
+       "t": "All mangoes are fruits: the mango circle sits wholly inside the fruit circle."
+      },
+      {
+       "t": "Is every fruit a mango? No. The fruit circle has plenty of room outside the mango circle, where bananas and guavas live."
+      },
+      {
+       "t": "Some fruits are sour. That tells you nothing about whether a mango is sour: the sour ones may all be outside the mango circle."
+      },
+      {
+       "t": "To show that 'all crows are black' is false, how many crows of another colour do you need?",
+       "eq": "Only 1"
+      },
+      {
+       "t": "To show it is true you would need to see every crow there is. That is why careful people say 'all the crows seen so far'."
+      }
+     ],
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M28 40A32 32 0 1 0 92 40A32 32 0 1 0 28 40Z"
+       ],
+       [
+        "soft",
+        "M36 46A14 14 0 1 0 64 46A14 14 0 1 0 36 46Z"
+       ]
+      ],
+      "text": [
+       [
+        66,
+        20,
+        "fruits"
+       ],
+       [
+        50,
+        47,
+        "mangoes"
+       ],
+       [
+        78,
+        52,
+        "guava"
+       ]
+      ],
+      "caption": "A big circle marked fruits with a small circle inside it marked mangoes. The word guava sits in the big circle but outside the small one."
+     },
+     "ask": [
+      {
+       "q": "All squares have four sides. This shape has four sides. Must it be a square?",
+       "a": "No. It could be a rectangle, a kite or any other four-sided shape. Squares sit inside the circle of four-sided shapes, not the other way round.",
+       "hint": "Draw the two circles. Which sits inside which?"
+      },
+      {
+       "q": "'No fish can live out of water. A mudskipper is a fish who spends hours out of water.' What has happened to the first sentence?",
+       "a": "One true case against it is enough: 'no fish' was too strong. 'Most fish' would have been safe.",
+       "hint": "How many cases does it take to break a 'none'?"
+      }
+     ],
+     "unit": "math.logic.puzzles"
+    },
+    {
+     "type": "people",
+     "who": "Elizabeth Loftus and John Palmer",
+     "when": "Their study was published in 1974; Loftus was born in 1944",
+     "where": "University of Washington, United States",
+     "text": "A weak link can hide inside a question. Loftus and Palmer showed people a film of two cars in a crash and then asked how fast the cars were going. Some people were asked how fast the cars were going when they 'hit' each other. Others were asked how fast they were going when they 'smashed into' each other. Everyone had seen the same film, but the people who heard 'smashed' gave higher speeds. One word in the question had changed what people said they remembered.\n\nSo a fair question is one that does not carry its answer inside it. 'What did you see?' is fair. 'You saw him take it, didn't you?' is loaded. In a debate, and whenever you ask a friend what happened, ask the kind of question that leaves every answer open.",
+     "credit": "Loftus went on to show, over many years, that memories can be changed by what people hear afterwards. Her findings were unwelcome to many at first, and they have since changed how careful police and courts in several countries are with witnesses."
+    },
+    {
+     "type": "history",
+     "title": "People who listed the weak links",
+     "text": "The Nyaya Sutra, a Sanskrit book that tradition says was composed by Akshapada Gautama, sets out how to debate. Scholars date it anywhere from about 2,500 to about 1,800 years ago. It names the three kinds of debate you met on the slider, lists kinds of reasons that only look like reasons, and lists tricks such as twisting the meaning of the other person's word. A debater caught in one of these could be judged to have lost that point.\n\nIn Greece, Aristotle (384 to 322 BCE) wrote a list of his own, of arguments that seem to prove something and do not. A generation before him, in Athens, Socrates (about 470 to 399 BCE) became known for arguing only by asking questions: what do you mean by that word? Is that always so? What follows from it? He wrote nothing. We know him through his students, mainly Plato. In Plato's books Socrates says that Diotima, a woman from Mantinea, taught him, and that Aspasia taught him the art of speaking. Historians are not sure whether Diotima was a real person; Aspasia certainly was.\n\nThe two lists, Indian and Greek, were made far apart, and many items on them match. People everywhere make the same mistakes, and people everywhere have noticed.",
+     "when": "About 2,500 to 1,800 years ago"
+    },
+    {
+     "type": "open",
+     "q": "Is it ever a good argument to say 'an expert told me'?",
+     "views": [
+      {
+       "who": "The Nyaya school",
+       "view": "Yes. The word of a trustworthy person, someone who knows the matter and has no reason to mislead you, is a real source of knowledge, alongside seeing for yourself and reasoning."
+      },
+      {
+       "who": "The Charvaka or Lokayata thinkers of ancient India, as their opponents reported them",
+       "view": "No. Only what you can see for yourself counts. Testimony, however respected the speaker, is not knowledge."
+      },
+      {
+       "who": "Douglas Walton, a Canadian philosopher of argument (1942 to 2020)",
+       "view": "It depends on the answers to some checking questions. Is this person an expert in this very subject? Do other experts agree? What is their evidence? If the answers are good, trusting the expert is reasonable, though never final."
+      },
+      {
+       "who": "The Royal Society, a club of scientists founded in London in 1660",
+       "view": "Its motto means 'take nobody's word for it'. Claims should be tested, whoever makes them. Yet no scientist can test everything, so even scientists trust one another's checked results."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your six cards with their tally marks. Circle the weak link you met most. Then write down one weak argument you caught yourself making this week, and mend it. Catching your own is the real skill.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "voice",
+   "n": 4,
+   "title": "How do I speak so the last row hears?",
+   "question": "My argument is good, but my voice goes small and my heart thumps. What is my body doing, and what can I do about it?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Put one hand flat on your belly and the other lightly on the front of your throat. Hum. The hand on your throat feels a buzz. Now breathe in slowly: the hand on your belly moves out. You have just found the two engines of a speech. The buzz is your voice box. The moving belly is a muscle under your lungs pushing air. In sessions 1 to 3 you built an argument worth hearing. Today is about the body that has to carry it across a room.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M40 12Q60 6 80 12L84 72H36Z"
+       ],
+       [
+        "soft",
+        "M48 22Q42 40 46 50L57 50L57 22Z"
+       ],
+       [
+        "soft",
+        "M72 22Q78 40 74 50L63 50L63 22Z"
+       ],
+       [
+        "thin",
+        "M60 2V22"
+       ],
+       [
+        "red",
+        "M57 6H63V11H57Z"
+       ],
+       [
+        "cut",
+        "M40 58Q60 46 80 58"
+       ],
+       [
+        "cut",
+        "M100 58L100 26M98.6 28.6L100 26L101.4 28.6"
+       ]
+      ],
+      "text": [
+       [
+        100,
+        10,
+        "voice box"
+       ],
+       [
+        18,
+        38,
+        "lungs"
+       ],
+       [
+        60,
+        67,
+        "diaphragm"
+       ],
+       [
+        100,
+        66,
+        "air goes up"
+       ]
+      ],
+      "caption": "A chest seen from the front. Two lungs sit above a curved muscle called the diaphragm. A windpipe runs up from the lungs to the voice box in the throat. An arrow shows air going up."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Pulse, breath and the far wall",
+     "need": "A clock or phone that shows seconds, a book, a long room or corridor, and one other person.",
+     "steps": [
+      {
+       "t": "Sit quietly for a minute. Find your pulse on your wrist or the side of your neck. Count the beats for 15 seconds and multiply by 4. That is your resting pulse."
+      },
+      {
+       "t": "Stand up in front of your family and tell them you are about to give a speech. Before you say anything else, count your pulse again for 15 seconds and multiply by 4."
+      },
+      {
+       "t": "Breathe in through your nose so that your belly hand moves out. On that one breath, count aloud in a steady voice: one, two, three… How far do you get before the air runs out?"
+      },
+      {
+       "t": "Use the breathing ring below for one minute: in for 4, out for 6. Then take your pulse a third time."
+      },
+      {
+       "t": "The far wall. Send your partner to the far end of the room or corridor. Say this sentence fast and with your mouth half closed: 'The monsoon is the best season, and I can give you three reasons.' Your partner counts the words they caught."
+      },
+      {
+       "t": "Say it again: slowly, mouth open wide, a small pause at the comma, every last letter sounded. Do not shout. Your partner counts again. The sentence has 13 words."
+      },
+      {
+       "t": "Read aloud from the book for exactly one minute at the slow, clear speed. Count the words you read."
+      }
+     ],
+     "record": [
+      {
+       "k": "pulseRest",
+       "label": "Resting pulse",
+       "unit": "beats a minute"
+      },
+      {
+       "k": "pulseSpeak",
+       "label": "Pulse just before speaking",
+       "unit": "beats a minute"
+      },
+      {
+       "k": "pulseCalm",
+       "label": "Pulse after slow breathing",
+       "unit": "beats a minute"
+      },
+      {
+       "k": "breathCount",
+       "label": "How far you counted on one breath",
+       "unit": ""
+      },
+      {
+       "k": "wordsMinute",
+       "label": "Words read clearly in one minute",
+       "unit": "words"
+      }
+     ],
+     "safety": "Breathe gently. If you feel dizzy at any point, stop and breathe as you usually do."
+    },
+    {
+     "type": "predict",
+     "q": "What helps a voice most to reach the back of a room?",
+     "options": [
+      "Shouting from the throat",
+      "Slower words, clear ends of words, and steady air pushed from low in the body",
+      "Speaking faster, so that it is over quickly"
+     ],
+     "answer": 1,
+     "why": "Shouting squeezes the throat, tires it in minutes and blurs the words. What listeners at the back lose first are the short sharp sounds at the ends of words: t, k, p, s. Slow down and finish every word, with a steady push of air from below, and the words arrive whole. If you chose 'faster', that is what nearly everyone's body wants to do when the heart is racing. Knowing that is half the cure."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "pacer",
+      "inn": [
+       2,
+       6,
+       4
+      ],
+      "out": [
+       3,
+       10,
+       6
+      ],
+      "caption": "A ring that grows while you breathe in and shrinks while you breathe out."
+     },
+     "do": "Set 'in' to 4 and 'out' to 6. Breathe with the ring for one minute. Never hold your breath. Then count your pulse.",
+     "see": "Your heart beats a little faster each time you breathe in and a little slower each time you breathe out. Make the out-breath longer than the in-breath and, for most people, the heart settles a little. Speakers, singers and actors all use this before they walk on."
+    },
+    {
+     "type": "know",
+     "title": "Your voice is breath, buzz and shape",
+     "text": "Breath. Under your lungs lies the diaphragm, a muscle shaped like a dome. When it pulls down, air flows into the lungs and your belly moves out. When you speak, muscles of the belly and ribs press the air back up in a slow, steady stream. That stream is the fuel of your voice.\n\nBuzz. In your throat is the voice box, or larynx. Across it lie two small folds. When you speak, air pushing between them makes them open and close some hundreds of times every second. That is the buzz you felt.\n\nShape. The buzz alone sounds like a hum. Your tongue, lips, teeth and the hollow spaces of your mouth and nose shape it into 'aa', 'ee', 'm', 't'. Sloppy shapes give blurred words, however loud the buzz.\n\nAnd the thumping heart? When you stand up to speak, your body reads the moment as important and releases adrenaline. Your heart speeds up, your breath gets quick and shallow, your mouth may go dry. It is the same preparation your body makes before a race. It is not a sign that you are bad at speaking. Nearly every speaker feels it, including famous ones.",
+     "unit": "sci.body.how-we-breathe"
+    },
+    {
+     "type": "know",
+     "title": "Loud and high are two different things",
+     "text": "A sound is a wave of squeezed and stretched air. Two things about the wave matter to a speaker. How tall the wave is decides how loud the sound is. How many waves arrive each second decides how high or low it sounds.\n\nMore air pressure from below makes taller waves: louder. Tighter voice folds make more waves each second: higher. A nervous speaker often tightens the throat, so the voice climbs higher and gets thinner without getting any louder. A long out-breath and a loose throat bring it back down.",
+     "pic": {
+      "k": "wave",
+      "freq": [
+       1,
+       10,
+       3
+      ],
+      "amp": [
+       1,
+       10,
+       5
+      ],
+      "caption": "A wave with two sliders: one for how many waves there are and one for how tall they are."
+     },
+     "unit": "sci.sound.volume-and-pitch"
+    },
+    {
+     "type": "math",
+     "title": "How long is a three-minute speech?",
+     "text": "If you know how many words you speak clearly in one minute, you can plan a speech to fit its time exactly.",
+     "worked": [
+      {
+       "t": "Devika read 110 words in one clear minute. Her speech may last 3 minutes.",
+       "eq": "110 × 3 = 330 words"
+      },
+      {
+       "t": "She has written 500 words. How long would that take?",
+       "eq": "500 ÷ 110 = about 4 and a half minutes"
+      },
+      {
+       "t": "So she must cut about a third of her speech, or the judge's bell will cut it for her. Cutting is better: she keeps her three strongest reasons."
+      },
+      {
+       "t": "Her pulse was 84 at rest and 112 before speaking.",
+       "eq": "112 − 84 = 28 more beats a minute"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You read {wordsMinute} words in a minute. How many words can you fit in a 2-minute speech?",
+       "a": "Double your number.",
+       "hint": "Words in one minute × 2."
+      },
+      {
+       "q": "Your pulse was {pulseRest} at rest and {pulseSpeak} before speaking. How many more beats each minute is that? And what was it after slow breathing: {pulseCalm}?",
+       "a": "Take the resting number from the speaking number. Then see whether the third number is nearer the first or the second.",
+       "hint": "Subtract the smaller from the bigger."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Sarojini Naidu",
+     "when": "1879 to 1949",
+     "where": "Born in Hyderabad; spoke all over India and abroad",
+     "text": "Sarojini Naidu was a poet before she was a public speaker, and she became known for speeches made without notes. Gandhi called her Bharat Kokila, the nightingale of India. In 1917 she led a group of women to the British minister Edwin Montagu to ask that Indian women be given the vote. In 1925 she became the first Indian woman to be president of the Indian National Congress. In 1930, after Gandhi was arrested during the salt satyagraha, she led the marchers at the Dharasana salt works. In 1947 she became the governor of the United Provinces, the first woman to govern a province of India.\n\nShe knew several languages, among them Urdu, Telugu, Bengali and English. A speaker's first job is to be understood by the people in front of her, and a speaker with more than one language has more than one way to reach them.",
+     "credit": "The first woman president of the Congress was Annie Besant, in 1917. Naidu was the first Indian woman to hold the post."
+    },
+    {
+     "type": "open",
+     "q": "Is the racing heart before a speech a problem to remove, or a help to use?",
+     "views": [
+      {
+       "who": "Teachers of pranayama, and many voice coaches",
+       "view": "Calm the body first. Slow breathing with a long out-breath settles the heart, and a settled body gives a steady voice."
+      },
+      {
+       "who": "Alison Wood Brooks, who studies behaviour at Harvard (her study came out in 2014)",
+       "view": "Do not try to calm down. People who told themselves 'I am excited' before singing or speaking in front of others did better than people who told themselves 'I am calm'. The body's readiness is the same for fear and for excitement, so use the name that helps."
+      },
+      {
+       "who": "Jeremy Jamieson and other psychologists who study stress",
+       "view": "Knowing what the thumping is for seems to matter. People who were taught that a fast heart is the body bringing extra fuel did better in tests than people who were not told. How large and how lasting the effect is, is still being measured."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write your three pulse numbers in a row and draw them as three bars. Write how far you counted on one breath and your words in a minute. Then finish: 'Before I speak, I will…'",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "percent",
+   "n": 5,
+   "title": "Percent of what?",
+   "question": "The packet says '50% more'. More than what? And why does a big percent sometimes mean hardly anything?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at a newspaper, a shop window or a packet in the kitchen and count the % signs. Percents are the favourite number of people who want to convince you, because a percent sounds exact and hides what it was worked out from. Percent means 'out of every hundred'. In the grid there are 100 boxes and 25 are coloured. That is 25 percent, written 25%. In session 1 you learned to ask 'how do you know?' Today you learn the question to ask every percent: 'percent of what?'",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M30 6H90V66H30Z"
+       ],
+       [
+        "fill",
+        "M30 6H60V36H30Z"
+       ],
+       [
+        "thin",
+        "M36 6V66M30 12H90M42 6V66M30 18H90M48 6V66M30 24H90M54 6V66M30 30H90M60 6V66M30 36H90M66 6V66M30 42H90M72 6V66M30 48H90M78 6V66M30 54H90M84 6V66M30 60H90"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        75,
+        "25 boxes out of 100 = 25%"
+       ]
+      ],
+      "caption": "A square grid of 100 small boxes, ten across and ten down. 25 boxes in one corner are coloured."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A hundred seeds",
+     "need": "100 small dry things you can count, such as rajma, chana or tamarind seeds, a plate, and paper and pencil.",
+     "steps": [
+      {
+       "t": "Count out exactly 100 seeds and lay them in 10 rows of 10. Push 25 to one side. You have moved 25 percent."
+      },
+      {
+       "t": "Same percent, different wholes. Make a pile of 20 seeds and take away 50 percent of it: half. Count what you took. Now make a pile of 4 and take away 50 percent. Count again. The percent was the same. The number of seeds was not."
+      },
+      {
+       "t": "Big percent, small change. Put 2 seeds on the plate. Make it '100 percent more' by adding as many again. You added only 2 seeds."
+      },
+      {
+       "t": "Small percent, big change. Put all 100 seeds on the plate and take away 10 percent. Count how many you moved. A 'small' 10 percent moved more seeds than the 'huge' 100 percent did."
+      },
+      {
+       "t": "The down-and-up trap. Start again with 100 seeds. Take away 50 percent. Now add 50 percent of what is on the plate. Before you count, guess: are you back to 100?"
+      }
+     ],
+     "record": [
+      {
+       "k": "half20",
+       "label": "50% of 20 seeds",
+       "unit": "seeds"
+      },
+      {
+       "k": "half4",
+       "label": "50% of 4 seeds",
+       "unit": "seeds"
+      },
+      {
+       "k": "trap",
+       "label": "Seeds on the plate after down 50%, then up 50%",
+       "unit": "seeds"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "A shop puts the price of a ₹100 toy up by 50%. The next week it announces '50% off!' What is the price now?",
+     "options": [
+      "₹100, back where it started",
+      "₹75",
+      "₹50"
+     ],
+     "answer": 1,
+     "why": "Up 50% of ₹100 is ₹50 more, so ₹150. Then 50% off means half of ₹150, which is ₹75 off, leaving ₹75. The two 50 percents were percents of different amounts, so they do not undo each other. If you said ₹100, that is what almost everyone says at first, and your seeds showed the same surprise. It is exactly why 'percent of what?' matters."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "The number you start from",
+      "min": 1,
+      "max": 100,
+      "start": 1,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         1,
+         4
+        ],
+        "say": "'Up 100%' from here means only 1 to 4 more. A headline could shout 'doubled!' about one extra child joining a club of one."
+       },
+       {
+        "at": [
+         5,
+         20
+        ],
+        "say": "'Up 100%' means 5 to 20 more. 'Up 10%' means at most 2 more. Still small numbers behind big words."
+       },
+       {
+        "at": [
+         21,
+         100
+        ],
+        "say": "Now a percent stands on something solid. 'Up 10%' from 100 is 10 more, and that would happen again if you counted again."
+       }
+      ],
+      "caption": "A slider for the starting number, from 1 to 100, with words saying what a percent rise means at each size."
+     },
+     "do": "Slide the starting number from 1 up to 100 and read what 'up 100%' and 'up 10%' mean in real things.",
+     "see": "A percent tells you the size of a change compared with where you started. It does not tell you where you started. A percent with no starting number is half a fact."
+    },
+    {
+     "type": "know",
+     "title": "Three questions for every percent",
+     "text": "Percent of what? '50% more' on a packet means more than something: last year's packet, or another brand's, or a smaller size that nobody buys. The words should say which.\n\nOut of how many? '80% of children loved it' could be 4 children out of 5, or 8,000 out of 10,000. The first could be the writer's own family. You will look hard at this in session 7.\n\nPercent, or percent points? Suppose 10% of a class walked to school last year and 20% walk this year. You can truthfully say 'walking went up by 10 points', because 20 take away 10 is 10. You can also truthfully say 'walking doubled' or 'went up 100%', because 20 is twice 10. Same facts, two very different-sounding sentences. A speaker chooses the one that suits their side. A good listener asks for both.\n\nThe same happens with risks. 'Twice as likely' sounds alarming. If the chance was 1 in 1,000 and is now 2 in 1,000, it has doubled, and it is still small.\n\nNone of this is lying with false numbers. Every number is true. The misleading is done by what is left out.",
+     "unit": "math.fractions.fractions-of-a-whole"
+    },
+    {
+     "type": "math",
+     "title": "Working with percents",
+     "text": "To find a percent of a number, think of the number as cut into 100 equal parts and take as many parts as the percent says. Some are quick: 50% is half, 25% is a quarter, 10% is a tenth.",
+     "worked": [
+      {
+       "t": "50% of 80",
+       "eq": "80 ÷ 2 = 40"
+      },
+      {
+       "t": "25% of 60",
+       "eq": "60 ÷ 4 = 15"
+      },
+      {
+       "t": "10% of 250",
+       "eq": "250 ÷ 10 = 25"
+      },
+      {
+       "t": "Down 50% from 100, then up 50%",
+       "eq": "100 → 50 → 50 + 25 = 75"
+      },
+      {
+       "t": "To get from 50 back to 100 you need to add 50, which is all of 50 again.",
+       "eq": "up 100%"
+      },
+      {
+       "t": "4 children out of 5 liked the new game.",
+       "eq": "4/5 = 80/100 = 80%"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your plate held {trap} seeds after down 50% and up 50%. What percent rise would have taken 50 seeds back to 100?",
+       "a": "100%. You have to add as many as are there.",
+       "hint": "How many must be added to 50 to make 100? What share of 50 is that?"
+      },
+      {
+       "q": "Last year 2 children in the colony kept a kitchen garden. This year 4 do. A notice says 'Kitchen gardens up 100%!' Is it true? Is it the whole story?",
+       "a": "It is true: 4 is double 2. It leaves out that the change is two children. A fairer notice gives both: 'from 2 to 4, double'.",
+       "hint": "True and complete are different things."
+      },
+      {
+       "q": "A T-shirt costs ₹200. It goes up 10% and then down 10%. What does it cost?",
+       "a": "Up 10% gives ₹220. Down 10% of ₹220 is ₹22 off, so ₹198. Not ₹200.",
+       "hint": "The second 10% is 10% of the new price."
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "title": "Counting by the hundred",
+     "text": "People have compared things 'by the hundred' for a very long time, because a hundred is easy to imagine and to divide. The Arthashastra, a Sanskrit book on running a kingdom, written roughly 2,000 years ago, sets out the interest on loans as so many panas, a coin, on every hundred panas each month. Indian mathematicians such as Aryabhata (born 476) and Brahmagupta (born 598) worked interest sums in the same way.\n\nThe word 'percent' comes from Latin per centum, 'by the hundred'. Merchants in Italy some six hundred years ago wrote it so often that they shortened it, and over time their shorthand for 'per cento' was squeezed and looped into the sign we write today: %.\n\nSo the percent began as a tool for traders, to make loans and prices easy to compare. Using it to persuade came later.",
+     "when": "About 2,000 years ago to the 1400s"
+    },
+    {
+     "type": "open",
+     "q": "Should news and health advice give percents, or plain counts of people?",
+     "views": [
+      {
+       "who": "Gerd Gigerenzer, a psychologist in Berlin who studies how people understand risk",
+       "view": "Plain counts. Say '2 people in every 1,000' and not '0.2%' or 'twice the risk'. In his studies, patients and even doctors made far fewer mistakes with plain counts."
+      },
+      {
+       "who": "David Spiegelhalter, a statistician at Cambridge",
+       "view": "Give both, side by side: how much the chance changed and what the chance was to begin with. Either one alone can mislead."
+      },
+      {
+       "who": "Many headline writers and advertisers",
+       "view": "A percent is short and lets you compare groups of different sizes. 'Up 100%' fits in a headline. Critics reply that being short is not the same as being clear."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Find one real percent today, on a packet, in a newspaper or in an advert. Copy it down. Under it write your three questions and whether the packet or paper answers them: Percent of what? Out of how many? Percent or points?",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "graphs",
+   "n": 6,
+   "title": "Can a true graph tell a lie?",
+   "question": "Two graphs show the very same numbers. Why does one make the difference look huge?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Both pictures show the same three numbers: 48, 50 and 53. Nothing in either graph is false. Yet on the left the three bars look nearly equal, and on the right the last bar towers over the first. Look at the bottom of each graph. The left one starts counting from 0. The right one starts from 45, so the bottom 45 of every bar has been cut away. In session 5 you asked every percent 'of what?' Today you learn what to ask every graph.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M8 70H54M8 70V8"
+       ],
+       [
+        "fill",
+        "M14 22H24V70H14Z"
+       ],
+       [
+        "fill",
+        "M27 20H37V70H27Z"
+       ],
+       [
+        "fill",
+        "M40 17H50V70H40Z"
+       ],
+       [
+        "thin",
+        "M66 70H112M66 70V8"
+       ],
+       [
+        "red",
+        "M62 64L70 61L62 58"
+       ],
+       [
+        "fill",
+        "M72 52H82V70H72Z"
+       ],
+       [
+        "fill",
+        "M85 40H95V70H85Z"
+       ],
+       [
+        "fill",
+        "M98 22H108V70H98Z"
+       ]
+      ],
+      "text": [
+       [
+        31,
+        78,
+        "axis from 0"
+       ],
+       [
+        89,
+        78,
+        "axis from 45"
+       ],
+       [
+        31,
+        5,
+        "48 50 53"
+       ],
+       [
+        89,
+        5,
+        "48 50 53"
+       ]
+      ],
+      "caption": "Two bar graphs of the numbers 48, 50 and 53. On the left the axis starts at 0 and the bars are nearly the same height. On the right the axis starts at 45 and the third bar looks almost three times as tall as the first."
+     }
+    },
+    {
+     "type": "try",
+     "title": "One set of numbers, two pictures",
+     "need": "Squared paper (or plain paper and a ruler), a pencil, a measuring tape, and three people or three things of nearly the same height.",
+     "steps": [
+      {
+       "t": "Measure the height of three people in your home in centimetres, or of three tumblers or three books if people are not about. Write the three numbers down."
+      },
+      {
+       "t": "Graph A. Draw an upright line and mark it from 0 at the bottom, with one square for every 10 centimetres. Draw one bar for each height."
+      },
+      {
+       "t": "Graph B. Draw a new upright line. This time start the marks just below your smallest number (if the shortest is 118, start at 110), with one square for every 2 centimetres. Draw the three bars again."
+      },
+      {
+       "t": "Hide the numbers. Show Graph A to someone for three seconds and ask: 'About how many times as tall is the tallest as the shortest?' Write their answer. Show Graph B to a different person for three seconds and ask the same."
+      },
+      {
+       "t": "Now work out the true answer: divide the tallest height by the shortest."
+      }
+     ],
+     "record": [
+      {
+       "k": "guessA",
+       "label": "The guess from Graph A (times as tall)",
+       "unit": "times"
+      },
+      {
+       "k": "guessB",
+       "label": "The guess from Graph B (times as tall)",
+       "unit": "times"
+      },
+      {
+       "k": "tallest",
+       "label": "Tallest height",
+       "unit": "cm"
+      },
+      {
+       "k": "shortest",
+       "label": "Shortest height",
+       "unit": "cm"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "A bar graph shows 48, 50 and 53, with the axis starting at 45. About how many times as tall as the first bar does the last bar look?",
+     "options": [
+      "Just a little taller",
+      "Nearly 3 times as tall",
+      "10 times as tall"
+     ],
+     "answer": 1,
+     "why": "With 45 cut from the bottom of each, the bars that are left are 3, 5 and 8 units tall. 8 is nearly 3 times 3. The real numbers, 53 and 48, differ by about a tenth. If you said 'just a little taller', you were reading the numbers, which is the right habit. Most people glancing at a graph read the heights, and that is what the maker of such a graph is counting on."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "morph",
+      "w": 120,
+      "h": 80,
+      "label": "Where the axis starts",
+      "min": 0,
+      "max": 45,
+      "start": 0,
+      "unit": "",
+      "items": [
+       [
+        "soft",
+        "M22 72L22 14.4L42 14.4L42 72Z",
+        "M22 72L22 14.4L42 14.4L42 72Z"
+       ],
+       [
+        "soft",
+        "M50 72L50 12L70 12L70 72Z",
+        "M50 72L50 12L70 12L70 72Z"
+       ],
+       [
+        "soft",
+        "M78 72L78 8.4L98 8.4L98 72Z",
+        "M78 72L78 8.4L98 8.4L98 72Z"
+       ],
+       [
+        "fill",
+        "M22 72L22 14.4L42 14.4L42 72Z",
+        "M22 18L22 14.4L42 14.4L42 18Z"
+       ],
+       [
+        "fill",
+        "M50 72L50 12L70 12L70 72Z",
+        "M50 18L50 12L70 12L70 18Z"
+       ],
+       [
+        "fill",
+        "M78 72L78 8.4L98 8.4L98 72Z",
+        "M78 18L78 8.4L98 8.4L98 18Z"
+       ],
+       [
+        "dark",
+        "M12 72L108 72L108 73L12 73Z",
+        "M12 18L108 18L108 19L12 19Z"
+       ]
+      ],
+      "text": [
+       [
+        32,
+        6,
+        "48"
+       ],
+       [
+        60,
+        6,
+        "50"
+       ],
+       [
+        88,
+        4,
+        "53"
+       ]
+      ],
+      "caption": "Three bars for 48, 50 and 53. As the slider moves, the bottom of the graph rises and cuts away the lower part of every bar, until only the tips are left.",
+      "show": [
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "The axis starts at 0. The bars are 48, 50 and 53 long: nearly equal, which is the truth."
+       },
+       {
+        "at": [
+         1,
+         29
+        ],
+        "say": "The same amount has been cut from the bottom of every bar. The numbers have not changed, but the short bar has lost a bigger share of itself than the tall one."
+       },
+       {
+        "at": [
+         30,
+         44
+        ],
+        "say": "Less than half of each bar is left. The gap between the bars is the same size as before, and now it is a large part of what you see."
+       },
+       {
+        "at": [
+         45,
+         45
+        ],
+        "say": "What is left is 3, 5 and 8. The last bar now looks nearly three times the first. A printed graph would stretch this thin strip to fill the page, and the cut part would never be seen."
+       }
+      ]
+     },
+     "do": "Slide the start of the axis up from 0 to 45 and watch the coloured part of each bar.",
+     "see": "Cutting the axis takes the same amount off every bar. Taking the same amount off a short thing and a tall thing changes how they compare. The gap of 5 between 48 and 53 was a tenth of the picture. At the end it is most of the picture."
+    },
+    {
+     "type": "know",
+     "title": "The axis is part of the message",
+     "text": "In a bar graph the length of a bar stands for a number. That only works if the bars start at zero. Cut the bottom off and the lengths no longer match the numbers, though every label is still true.\n\nLine graphs are different, and here careful people disagree. A fever chart that started at 0 degrees would squash a dangerous fever into a tiny wiggle, so nurses draw it from about 35 to 42. That is fair, because everyone reading it knows the scale and the small changes are what matter. A cut axis is fair when it is clearly marked and when the small changes really are the point.\n\nThere are other tricks to watch for. Stretching a graph tall and thin makes a slope look steep; squashing it wide and flat makes the same slope look gentle. A picture, say a money bag, drawn twice as tall is usually also twice as wide, so it covers four times the paper and looks like four times as much. Choosing where to start in time matters too: begin a graph of rainfall in a very wet year and every later year looks like a drought.\n\nSo ask every graph four things. Where does the axis start? How big is each step? What has been left off? Who made it, and what do they want me to think?",
+     "unit": "sci.how-we-know.models-and-diagrams"
+    },
+    {
+     "type": "math",
+     "title": "What the eye sees and what the numbers say",
+     "text": "You can work out exactly how much a cut axis stretches a difference. Compare the bars as the eye sees them, then compare the real numbers.",
+     "worked": [
+      {
+       "t": "Seen heights with the axis from 45: take 45 from each number.",
+       "eq": "48 − 45 = 3 and 53 − 45 = 8"
+      },
+      {
+       "t": "How many times as tall the last bar looks:",
+       "eq": "8 ÷ 3 = about 2.7 times"
+      },
+      {
+       "t": "How many times as big the number really is:",
+       "eq": "53 ÷ 48 = about 1.1 times"
+      },
+      {
+       "t": "A money bag drawn 2 times as tall and 2 times as wide covers:",
+       "eq": "2 × 2 = 4 times the paper"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your tallest was {tallest} cm and your shortest {shortest} cm. How many times as tall is the tallest, really? Which guess was nearer, {guessA} from Graph A or {guessB} from Graph B?",
+       "a": "Divide the tallest by the shortest. For people in one family the answer is usually between 1 and 2. Graph A's guess is nearly always nearer.",
+       "hint": "Tallest ÷ shortest."
+      },
+      {
+       "q": "Two shops sold 98 and 102 kites. A graph's axis starts at 96. How tall do the two bars look, and how many times as tall does the second look?",
+       "a": "They look 2 and 6 tall, so the second looks 3 times as tall. Really it sold 4 more kites out of about 100.",
+       "hint": "Take 96 from each."
+      },
+      {
+       "q": "A drawing of a coconut is made 3 times as tall and 3 times as wide to show 'three times the harvest'. How many times as much paper does it cover?",
+       "a": "3 × 3 = 9 times. It shows nine times, while claiming three.",
+       "hint": "Tall times wide."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Florence Nightingale",
+     "when": "1820 to 1910",
+     "where": "Britain; she nursed in the war hospitals at Scutari, in today's Istanbul, from 1854 to 1856",
+     "text": "Nightingale came back from the Crimean War with a claim that powerful people did not want to hear: most of the soldiers who died had not died of wounds. They had died of diseases that spread in filthy hospitals, and those deaths could have been prevented. She had the numbers. She also knew that ministers do not read tables of numbers.\n\nSo in 1858 she drew the numbers as a picture, with a wedge for each month, the wedges for disease far larger than the wedges for wounds. She printed it, sent it to people in government and kept arguing. Her campaign led to reforms in army hospitals and barracks. That same year she became the first woman elected to the Statistical Society in London. For decades afterwards, without ever travelling to India, she gathered reports from India and argued in print for clean water and drains there too.\n\nHer graph was made to persuade, just like the misleading ones. The difference is that it showed the true sizes.",
+     "credit": "The statistician William Farr worked through the army's numbers with her. The bar graph and the line graph themselves were invented earlier by William Playfair, a Scottish engineer, in a book of 1786; he added the pie chart in 1801 and was little thanked for any of it in his lifetime."
+    },
+    {
+     "type": "open",
+     "q": "Is it ever fair to start a graph's axis above zero?",
+     "views": [
+      {
+       "who": "Darrell Huff, in his 1954 book 'How to Lie with Statistics'",
+       "view": "Chopping the bottom off a graph turns a small change into a dramatic one. He called it the 'gee-whiz graph' and treated it as a trick."
+      },
+      {
+       "who": "Edward Tufte, who writes about drawing information well",
+       "view": "For bars, yes, start at zero. But for a line that follows something through time, he has written that the graph should show the data's own ups and downs, not a large empty space down to zero."
+      },
+      {
+       "who": "Researchers who test real readers, such as Brenda Yang and her colleagues in a study published in 2021",
+       "view": "People shown bar graphs with cut axes judged the differences to be bigger, and went on doing so even after the trick was explained to them. A warning helps a little. It does not cure the eye."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Paste in or copy your Graph A and Graph B side by side. Under each write what a person in a hurry would think. Then write a rule for yourself that begins: 'Before I believe a graph, I look at…'",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "sample",
+   "n": 7,
+   "title": "Do I have to ask everyone?",
+   "question": "I want to say 'most children here think…'. How many do I have to ask, and which ones?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Whoever cooks in your home tastes one spoonful of sambar or dal to know whether the whole pot needs salt. Nobody drinks the whole pot to find out. One spoon speaks for the pot, on one condition: the pot was stirred first. That spoonful is called a sample. Nearly every 'most people think' and every percent in the news comes from a sample. In session 5 you asked 'out of how many?' Today you find out why a small, fairly chosen sample can be trusted, and why a huge one chosen badly cannot.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M20 30H100Q96 72 60 72Q24 72 20 30Z"
+       ],
+       [
+        "dark",
+        "M32 40A3 3 0 1 0 38 40A3 3 0 1 0 32 40Z"
+       ],
+       [
+        "dark",
+        "M47 46A3 3 0 1 0 53 46A3 3 0 1 0 47 46Z"
+       ],
+       [
+        "dark",
+        "M63 38A3 3 0 1 0 69 38A3 3 0 1 0 63 38Z"
+       ],
+       [
+        "dark",
+        "M78 43A3 3 0 1 0 84 43A3 3 0 1 0 78 43Z"
+       ],
+       [
+        "dark",
+        "M42 57A3 3 0 1 0 48 57A3 3 0 1 0 42 57Z"
+       ],
+       [
+        "dark",
+        "M58 61A3 3 0 1 0 64 61A3 3 0 1 0 58 61Z"
+       ],
+       [
+        "dark",
+        "M73 55A3 3 0 1 0 79 55A3 3 0 1 0 73 55Z"
+       ],
+       [
+        "fill",
+        "M39 48A3 3 0 1 0 45 48A3 3 0 1 0 39 48Z"
+       ],
+       [
+        "fill",
+        "M55 51A3 3 0 1 0 61 51A3 3 0 1 0 55 51Z"
+       ],
+       [
+        "fill",
+        "M70 47A3 3 0 1 0 76 47A3 3 0 1 0 70 47Z"
+       ],
+       [
+        "fill",
+        "M53 40A3 3 0 1 0 59 40A3 3 0 1 0 53 40Z"
+       ],
+       [
+        "fill",
+        "M65 63A3 3 0 1 0 71 63A3 3 0 1 0 65 63Z"
+       ],
+       [
+        "paper",
+        "M92 14A10 10 0 1 0 112 14A10 10 0 1 0 92 14Z"
+       ],
+       [
+        "dark",
+        "M95 13A3 3 0 1 0 101 13A3 3 0 1 0 95 13Z"
+       ],
+       [
+        "dark",
+        "M102 17A3 3 0 1 0 108 17A3 3 0 1 0 102 17Z"
+       ],
+       [
+        "fill",
+        "M101 9A3 3 0 1 0 107 9A3 3 0 1 0 101 9Z"
+       ],
+       [
+        "cut",
+        "M86 30L95 22M92.1 22.7L95 22L94 24.8"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        79,
+        "the whole bowl"
+       ],
+       [
+        70,
+        10,
+        "a sample"
+       ]
+      ],
+      "caption": "A bowl holding seeds of two colours, mixed. An arrow goes from the bowl to a small ring holding three seeds: a sample."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The bowl count",
+     "need": "Two kinds of dry seed of about the same size and different colours, such as rajma and white chana, 100 altogether; a deep bowl; a spoon or small cup; a helper; paper and pencil.",
+     "steps": [
+      {
+       "t": "Hand this step to your helper and look away. Helper: count 60 dark seeds and 40 light seeds into the bowl and stir well. Do not tell the numbers."
+      },
+      {
+       "t": "With your eyes shut, take out 5 seeds. Count the dark ones and write the number. Put all 5 back and stir. Do this five times, so that you have five numbers."
+      },
+      {
+       "t": "Now take 20 seeds with your eyes shut. Count the dark ones, write the number, put them back and stir. Do this five times as well."
+      },
+      {
+       "t": "Look at your two rows of numbers. Turn each into 'dark out of every 100': for the 5-seed samples multiply by 20, for the 20-seed samples multiply by 5. Which row jumps about more?"
+      },
+      {
+       "t": "The unfair sample. Ask your helper to pour the seeds out, put all the dark ones in first and the light ones on top, and not to stir. Take 20 from the top. Count the dark ones."
+      },
+      {
+       "t": "Make your best guess: how many of the 100 seeds are dark? Then ask your helper for the true number."
+      }
+     ],
+     "record": [
+      {
+       "k": "low5",
+       "label": "Fewest dark in a 5-seed sample",
+       "unit": ""
+      },
+      {
+       "k": "high5",
+       "label": "Most dark in a 5-seed sample",
+       "unit": ""
+      },
+      {
+       "k": "low20",
+       "label": "Fewest dark in a 20-seed sample",
+       "unit": ""
+      },
+      {
+       "k": "high20",
+       "label": "Most dark in a 20-seed sample",
+       "unit": ""
+      },
+      {
+       "k": "guessDark",
+       "label": "Your guess: dark seeds in the whole 100",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Bhavana wants to know the favourite game of the 200 children in her colony. Which plan will tell her best?",
+     "options": [
+      "Ask her 10 closest friends",
+      "Ask 30 children whose names she pulls from a box holding all 200 names",
+      "Ask all 40 children who are on the cricket ground at five o'clock"
+     ],
+     "answer": 1,
+     "why": "The 30 names from the box. Every child had the same chance of being picked, so cricket lovers, chess lovers and children who stay indoors all have their fair share. The 40 on the cricket ground is a bigger sample and a worse one: it was taken from the top of an unstirred bowl. Her 10 friends probably like what she likes. If you chose 40 because it is the biggest number, that is a sensible first thought. Today's surprise is that how you choose matters more than how many."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "toss",
+      "sides": [
+       "Rajma",
+       "Chana"
+      ],
+      "odds": [
+       3,
+       2
+      ],
+      "pick": "A bowl with 60 rajma and 40 chana in every 100. Each toss takes one seed out with eyes shut, looks, and puts the seed back.",
+      "caption": "A chance machine that draws one seed at a time from a bowl that is 60 percent rajma and 40 percent chana, and counts the share of each."
+     },
+     "do": "Press 'Toss once' five times and read the share of rajma. Press 'Start again' and do five more. Do that a few times. Then press 'Toss 100' several times.",
+     "see": "With 5 seeds the share of rajma leaps about: 40%, 80%, even 100%. With 100 seeds it stays near 60% nearly every time, a few points above or below. With 400 it hardly moves. A bigger fair sample gives a steadier answer, and it never has to be anywhere near the whole bowl.",
+     "wish": "A bowl of 100 dots in two colours. The child picks a scoop size (5, 20 or 50). Each scoop lifts that many dots at random, shows its percent of dark dots, and drops a marker on a number line from 0 to 100, so that after many scoops the child sees small scoops scattered widely and large scoops piled close to the true share."
+    },
+    {
+     "type": "know",
+     "title": "A small part can speak for the whole, if it is chosen fairly",
+     "text": "The whole group you want to know about is called the population: all the seeds in the bowl, all the children in the colony. The part you look at is the sample.\n\nTwo things decide whether a sample can be trusted. The first is how it was chosen. If every member of the population had the same chance of being picked, the sample is called random, and it will usually look like a small copy of the whole. Stirring the bowl and shutting your eyes did that. Pulling names from a box does that. Asking whoever is nearby does not.\n\nThe second is size. A random sample of 5 can easily be far off, by luck. A random sample of 20 is steadier, and one of a few hundred is steadier still. There is a catch: to make the answer twice as steady you need about four times as many in the sample, so after a point more asking brings little gain.\n\nA sample that leans one way is called biased. Your unstirred bowl was biased. And here is the hard truth your seeds showed: a bigger biased sample is no better. Taking 50 from the top of the unstirred bowl would have been just as wrong as taking 20, and you would have felt more sure.\n\nSo when someone says 'most people think…', ask: how many were asked, and how were they chosen?",
+     "unit": "math.probability.likely-and-unlikely"
+    },
+    {
+     "type": "math",
+     "title": "From the sample to the whole",
+     "text": "A fair sample lets you estimate the whole. An estimate is a careful guess, and an honest one comes with a 'give or take'.",
+     "worked": [
+      {
+       "t": "Sharada took 20 seeds and 13 were dark. Out of 100 that would be:",
+       "eq": "13 × 5 = 65 dark, or 65%"
+      },
+      {
+       "t": "Her five samples of 20 gave between 10 and 14 dark.",
+       "eq": "10 × 5 = 50 and 14 × 5 = 70"
+      },
+      {
+       "t": "So her honest statement is: 'somewhere between 50 and 70 in every 100 are dark, most likely near 60'."
+      },
+      {
+       "t": "Of 30 children picked from the box, 12 chose kabaddi. For all 200 children that suggests:",
+       "eq": "12/30 = 4/10, and 4/10 of 200 = 80 children"
+      },
+      {
+       "t": "Her 5-seed samples gave between 1 and 5 dark.",
+       "eq": "1 × 20 = 20 and 5 × 20 = 100: anywhere from 20% to 100%"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your 20-seed samples ran from {low20} to {high20} dark. Multiply each by 5. Between which two percents does your estimate lie? Is the true 60 inside?",
+       "a": "Multiply both numbers by 5. For most people 60 falls inside the range. If it did not, that is chance, and it does happen now and then.",
+       "hint": "Each seed in a sample of 20 stands for 5 in a hundred."
+      },
+      {
+       "q": "Your 5-seed samples ran from {low5} to {high5}. Multiply each by 20. How wide is that range compared with the one from 20-seed samples?",
+       "a": "Much wider. Small samples jump about.",
+       "hint": "Each seed in a sample of 5 stands for 20 in a hundred."
+      },
+      {
+       "q": "You ask 10 children and 7 say yes. A friend says 'So 70% of all children say yes.' What two questions should you ask?",
+       "a": "How were the 10 chosen? And with only 10, how far off could the answer be by luck? One child changing their answer moves it by 10 points.",
+       "hint": "Think of the stirred bowl and the 5-seed samples."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Prasanta Chandra Mahalanobis",
+     "when": "1893 to 1972",
+     "where": "Kolkata",
+     "text": "In the 1930s the government of Bengal wanted to know how much jute was growing, and the only way anyone trusted was to send officials to every field. Mahalanobis, a physicist who had taught himself statistics, argued that a carefully chosen sample of small plots, picked by chance from maps, would give the answer faster, at a fraction of the cost, and more accurately, because fewer tired counters would make fewer mistakes. Many officials did not believe that looking at less could tell you more. The two methods were tried side by side, and the sample held up.\n\nHe founded the Indian Statistical Institute in Kolkata in 1931. In 1950 India began the National Sample Survey, in which trained workers visit households chosen by chance, village by village, to learn how people in a vast country live, earn and eat. Other countries came to learn the method.",
+     "credit": "The surveys rested on thousands of field workers who walked to distant villages and asked the questions, and whose names are almost never recorded. Before Mahalanobis, the Norwegian Anders Kiaer had argued in 1895 that a small 'representative' part of a nation could stand for the whole, and was told by the experts of his day that it could not."
+    },
+    {
+     "type": "history",
+     "title": "Two million answers, and wrong",
+     "text": "In 1936 an American magazine, the Literary Digest, set out to predict who would win the election for president. It posted about ten million question cards and got back more than two million. From that mountain of replies it announced that Alfred Landon would win easily.\n\nA young researcher, George Gallup, asked only some tens of thousands of people, chosen to match the country's mix of people. He said Franklin Roosevelt would win. Roosevelt won all but two of the 48 states.\n\nThe magazine had found its addresses in its own list of readers, in telephone books and in lists of car owners. In 1936, in the middle of hard times, people with telephones and cars were richer than most, and voted differently from most. And only those who felt like replying sent the card back. It was the largest unstirred bowl anyone had sampled.",
+     "when": "1936"
+    },
+    {
+     "type": "open",
+     "q": "Can a gigantic sample that was not chosen by chance beat a small one that was?",
+     "views": [
+      {
+       "who": "Viktor Mayer-Schönberger and Kenneth Cukier, in their 2013 book 'Big Data'",
+       "view": "When you can collect nearly everything, messy as it is, you no longer need small careful samples. The sheer amount makes up for the mess."
+      },
+      {
+       "who": "Xiao-Li Meng, a statistician at Harvard, in a paper of 2018",
+       "view": "No. He showed with mathematics that a huge sample with even a slight lean can be worth less than a random sample of a few hundred, while making people far more confident. He called it the big data paradox."
+      },
+      {
+       "who": "Polling companies that survey large panels of volunteers online",
+       "view": "Somewhere in between. They do not choose by chance, but they adjust the answers afterwards so that the mix of ages, places and so on matches the country. How well that repairs the lean is argued over after nearly every large poll."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write your two rows of sample numbers, your guess and the true number. Then plan a real survey for session 12: write one fair question (remember the loaded questions of session 3), how many people you will ask, and how you will choose them so that the bowl is stirred.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "votes",
+   "n": 8,
+   "title": "Same votes, three winners",
+   "question": "We voted, and I still think the result was unfair. Can the way you count change who wins?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Nine cousins are choosing the game for Sunday evening: kabaddi, lagori (seven stones) or pallanguzhi. Each writes a first, second and third choice. The picture shows only the first choices: kabaddi 4, lagori 3, pallanguzhi 2. Kabaddi wins. But look again. Kabaddi has 4 first choices out of 9. That means 5 cousins, more than half, wanted something else first. Is kabaddi really what this family wants? Today you count the very same nine ballots in three honest ways and watch the winner change.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M15 70H105"
+       ],
+       [
+        "fill",
+        "M25 22H43V70H25Z"
+       ],
+       [
+        "fill",
+        "M51 34H69V70H51Z"
+       ],
+       [
+        "fill",
+        "M77 46H95V70H77Z"
+       ]
+      ],
+      "text": [
+       [
+        34,
+        77,
+        "Kabaddi"
+       ],
+       [
+        60,
+        77,
+        "Lagori"
+       ],
+       [
+        88,
+        77,
+        "Pallanguzhi"
+       ],
+       [
+        34,
+        18,
+        "4"
+       ],
+       [
+        60,
+        30,
+        "3"
+       ],
+       [
+        86,
+        42,
+        "2"
+       ],
+       [
+        60,
+        7,
+        "first choices of 9 voters"
+       ]
+      ],
+      "caption": "A bar graph of first choices from nine voters: kabaddi 4, lagori 3, pallanguzhi 2."
+     }
+    },
+    {
+     "type": "try",
+     "title": "One family vote, counted three ways",
+     "need": "Slips of paper, pencils, a bowl, and at least five voters. Phone calls to cousins and grandparents count.",
+     "steps": [
+      {
+       "t": "Choose a real, small decision with three options: Sunday's game, the next family film, tomorrow's tiffin. Write the three options where everyone can see them."
+      },
+      {
+       "t": "Every voter writes all three in order on a slip: first choice, second, third. Fold the slips and drop them in the bowl. Nobody shows theirs."
+      },
+      {
+       "t": "Count 1, 'most first choices'. Sort the slips by first choice only. The biggest pile wins."
+      },
+      {
+       "t": "Count 2, 'knock-out'. Remove the option with the smallest pile of first choices. Move each of its slips to the pile of that voter's second choice. Now the bigger of the two piles wins."
+      },
+      {
+       "t": "Count 3, 'points'. On every slip, give 2 points to the first choice, 1 to the second and 0 to the third. Add up the points for each option."
+      },
+      {
+       "t": "Write the three winners. Then tell the family what you found, and ask them: which count feels fairest to you, and why?"
+      }
+     ],
+     "record": [
+      {
+       "k": "winFirst",
+       "label": "Winner by most first choices",
+       "unit": ""
+      },
+      {
+       "k": "winKnock",
+       "label": "Winner by knock-out",
+       "unit": ""
+      },
+      {
+       "k": "winPoints",
+       "label": "Winner by points",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "The nine cousins' full ballots: 4 say kabaddi, then pallanguzhi, then lagori. 3 say lagori, then pallanguzhi, then kabaddi. 2 say pallanguzhi, then lagori, then kabaddi. Which game wins?",
+     "options": [
+      "Kabaddi",
+      "Lagori",
+      "It depends on how you count"
+     ],
+     "answer": 2,
+     "why": "By most first choices, kabaddi wins with 4. By knock-out, pallanguzhi goes out first, its 2 slips move to lagori, and lagori beats kabaddi 5 to 4. By points, pallanguzhi wins with 11, because everyone who did not put it first put it second. Three fair-sounding counts, three winners, and nobody cheated. If you named one game, you were right under one of the rules. The work is in the maths box below."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "🗳️",
+      "total": 9,
+      "pick": "the nine ballots, as you sort them",
+      "caption": "Nine ballot papers to tap, one for each slip you sort."
+     },
+     "do": "Copy the nine ballots from the question above onto nine slips of paper. Sort them by first choice and tap a ballot here for each slip you place. Then sort them again for the knock-out, and again for points.",
+     "see": "You touch the same nine slips each time. The voters did not change their minds between counts. Only the rule for reading the slips changed, and with it the winner.",
+     "wish": "Nine ballot cards, each showing its three ranked choices. Three buttons: 'Most first choices', 'Knock-out' and 'Points'. Pressing one makes the cards slide into piles (or drop their points into three jars) step by step, and the winner lights up. Running all three in turn shows three different winners from the same nine cards."
+    },
+    {
+     "type": "know",
+     "title": "Three honest ways to count",
+     "text": "Most first choices. Each voter's top choice counts and nothing else. It is easy to understand and quick. India chooses the members of the Lok Sabha this way: in each seat, whoever gets the most votes wins, even with fewer than half. Its weakness is the one you saw: a winner whom most voters did not want.\n\nKnock-out. Voters rank the options. The weakest is removed and its votes pass to those voters' next choices, until one option has more than half. Ireland and Australia use counts of this kind, and so do India's elections for President, where members of parliament and the state assemblies rank the candidates. Its weakness: an option that nearly everyone finds acceptable can be knocked out early for having few first choices. That happened to pallanguzhi.\n\nPoints. Every place on the ballot earns points. Many sports awards are decided like this. It rewards the option most people can live with. Its weakness: voters can play tricks by putting a strong rival last when they do not really think it worst.\n\nThere is a fourth test. Compare the options two at a time. Pallanguzhi against kabaddi: 5 cousins prefer pallanguzhi, 4 prefer kabaddi. Pallanguzhi against lagori: 6 to 3. Pallanguzhi beats each of the others face to face, and still came last on first choices.\n\nHere is what we know so far: no way of counting is the one true way. Each keeps some promises of fairness and breaks others. That is a discovery of mathematics, and you will meet the person who proved it below.",
+     "unit": "sci.india.government-and-rights"
+    },
+    {
+     "type": "math",
+     "title": "Counting the nine ballots",
+     "text": "Write the ballots as three groups. K is kabaddi, L is lagori, P is pallanguzhi. 4 ballots say K, P, L. 3 ballots say L, P, K. 2 ballots say P, L, K.",
+     "worked": [
+      {
+       "t": "Most first choices:",
+       "eq": "K 4, L 3, P 2. Kabaddi wins"
+      },
+      {
+       "t": "Knock-out: P is smallest and goes out. Its 2 ballots have L as second choice.",
+       "eq": "L: 3 + 2 = 5, K: 4. Lagori wins"
+      },
+      {
+       "t": "Points for K: first on 4 ballots, last on 5.",
+       "eq": "4 × 2 + 5 × 0 = 8"
+      },
+      {
+       "t": "Points for L: first on 3, second on 2, last on 4.",
+       "eq": "3 × 2 + 2 × 1 + 4 × 0 = 8"
+      },
+      {
+       "t": "Points for P: first on 2, second on 7.",
+       "eq": "2 × 2 + 7 × 1 = 11. Pallanguzhi wins"
+      },
+      {
+       "t": "Check: each ballot gives out 2 + 1 + 0 = 3 points, and there are 9 ballots.",
+       "eq": "9 × 3 = 27 and 8 + 8 + 11 = 27"
+      }
+     ],
+     "ask": [
+      {
+       "q": "In your own vote the winners were {winFirst}, {winKnock} and {winPoints}. Were they the same? If they were, can you change just one or two slips so that they differ?",
+       "a": "With three options and a clear favourite, all three counts usually agree. They pull apart when first choices are split and one option is many people's second choice.",
+       "hint": "Look for the option that is hardly anyone's first choice and nearly everyone's second."
+      },
+      {
+       "q": "Among the nine cousins, how many would rather have lagori than kabaddi?",
+       "a": "5: the three who put lagori first and the two who put pallanguzhi first and lagori second. So lagori also beats kabaddi face to face.",
+       "hint": "Go through the three groups and ask which of the two games sits higher."
+      },
+      {
+       "q": "How many different ways can one voter order three games?",
+       "a": "6. Three choices for first place, then two for second, then one: 3 × 2 × 1 = 6.",
+       "hint": "Write them all out, starting with K first."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "A swarm of honeybees, with Martin Lindauer and Thomas Seeley who watched them",
+     "when": "Lindauer's studies were in the 1950s; Seeley's from the 1970s on",
+     "where": "Germany and the United States",
+     "text": "Humans are not the only animals who decide by something like a vote. When a honeybee colony grows too large, the old queen and thousands of workers fly out and hang in a cluster on a branch. They need a new home within days. A few hundred of the oldest workers, the scouts, fly off to look at hollows in trees. Every scout is female, as all worker bees are.\n\nA scout who finds a good hollow comes back and dances on the cluster. Her dance tells the others the direction and distance, and the better she judged the hollow, the more rounds she dances. Other scouts follow her directions, inspect the place themselves, and dance for the hollow only if they too find it good. Dances for poor sites fade out. No scout is told what to think, and the queen takes no part in choosing. When enough scouts have gathered at one hollow, they return and rouse the whole swarm, and everyone flies there together.\n\nEach scout checks the evidence for herself before she adds her voice. Seeley, who spent years watching swarms on an island with hardly any trees, so that he could offer the bees homes of his own making, found that they nearly always chose the best one on offer.",
+     "credit": "Karl von Frisch first worked out that the bees' dance gives direction and distance. His student Lindauer was the first to notice that the dancers on a swarm were arguing over home sites. The thousands of scouts whose dances the scientists counted are the ones who do the deciding."
+    },
+    {
+     "type": "history",
+     "title": "A pot, points and pairs",
+     "text": "On the stone walls of a temple at Uthiramerur, in Kanchipuram district of Tamil Nadu, inscriptions from around the year 920, in the time of the Chola king Parantaka I, set down how the village chose the members of its committees. The village was divided into thirty wards. For each ward, the names of those who were fit to serve were written on palm-leaf tickets and put into a pot, and one ticket was drawn out before the gathered assembly. The system is called kudavolai, 'pot and leaf'. A lottery cannot be won by the loudest or the richest. The inscription also lists who could not be chosen, including those who had held office and not shown their accounts. But the pot was not open to all: a person needed land, learning and an age between 35 and 70, and as far as the inscription shows, the names were men's. Most of the village, and every woman, was left out.\n\nIn Europe, Ramon Llull, a thinker from Majorca, described voting by comparing candidates in pairs in the late 1200s. His writings on it lay forgotten until they were found again in 2001. In France, Jean-Charles de Borda proposed the points count in the 1770s, and the Marquis de Condorcet answered in 1785 that the fair winner is the one who beats every other face to face. Condorcet also wrote, in 1790, that women should have the vote, which very few men in power then accepted.\n\nIn 1951 the American economist Kenneth Arrow proved something startling. Take a short list of rules that any fair ranked count ought to obey. With three or more options, no count can obey them all.",
+     "when": "About 920; the late 1200s; the 1770s to 1790; 1951"
+    },
+    {
+     "type": "open",
+     "q": "Which way of counting is fairest?",
+     "views": [
+      {
+       "who": "Kenneth Arrow (1921 to 2017)",
+       "view": "None can be perfect. Any way of turning ranked ballots into a result must give up at least one thing that seems plainly fair. So the real question is which flaw a group is most willing to live with."
+      },
+      {
+       "who": "People who favour 'most first choices'",
+       "view": "It is the simplest. Every voter understands how the count works, and the count is quick and hard to get wrong. A rule that everyone understands is itself a kind of fairness."
+      },
+      {
+       "who": "People who favour ranked counts, as used in Ireland and Australia",
+       "view": "Fewer votes are wasted, and a winner needs wide support, not just the biggest single group."
+      },
+      {
+       "who": "Steven Brams and Peter Fishburn, who proposed 'approval voting' in the 1970s",
+       "view": "Do not rank at all. Let each voter tick every option they find acceptable. The option with the most ticks wins. It escapes Arrow's proof, because it does not use rankings, and it has weaknesses of its own."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your family's slips sorted the three ways, with the three winners. Then write which count you would choose for your family from now on, with one reason, and one thing that count gets wrong.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "wrong",
+   "n": 9,
+   "title": "How to change your mind",
+   "question": "I said something, and now I think I was wrong. How do I say so without feeling small?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Here are three numbers that follow a secret rule: 2, 4, 6. In a moment you will try to discover the rule. Almost everyone who plays this game goes wrong in the same way, and the way they go wrong is today's whole lesson. So far you have learned to build an argument, hear the other side, find weak links and read numbers. One skill is left, and it is the one that people find hardest: noticing that you yourself were wrong, and saying so.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M22 25H42V55H22Z"
+       ],
+       [
+        "paper",
+        "M50 25H70V55H50Z"
+       ],
+       [
+        "paper",
+        "M78 25H98V55H78Z"
+       ]
+      ],
+      "text": [
+       [
+        32,
+        43,
+        "2"
+       ],
+       [
+        60,
+        43,
+        "4"
+       ],
+       [
+        88,
+        43,
+        "6"
+       ],
+       [
+        60,
+        14,
+        "What is the rule?"
+       ],
+       [
+        60,
+        70,
+        "try to prove yourself wrong"
+       ]
+      ],
+      "caption": "Three cards showing the numbers 2, 4 and 6, under the words 'What is the rule?'"
+     }
+    },
+    {
+     "type": "try",
+     "title": "The 2, 4, 6 game",
+     "need": "A helper, paper and pencil.",
+     "steps": [
+      {
+       "t": "Hand this step to your helper and look away. Helper: your secret rule is 'any three numbers that get bigger each time'. So 1, 2, 3 fits, and 5, 80, 1000 fits, and 6, 4, 2 does not. Tell the player only this: '2, 4, 6 follows my rule.'"
+      },
+      {
+       "t": "Player: find the rule. Offer any three numbers you like. Your helper answers only 'yes, that fits' or 'no, that does not fit'. Write down every set of three you try, and the answer."
+      },
+      {
+       "t": "Before each try, also write Y if you expect a yes and N if you expect a no."
+      },
+      {
+       "t": "When you feel sure, announce the rule. If you are wrong, your helper says only 'that is not my rule', and you carry on."
+      },
+      {
+       "t": "At the end, count how many of your tries you expected to get a yes, and how many you expected to get a no."
+      },
+      {
+       "t": "Swap. Invent a secret rule of your own for your helper to find."
+      }
+     ],
+     "record": [
+      {
+       "k": "yesTries",
+       "label": "Tries where you expected 'yes'",
+       "unit": ""
+      },
+      {
+       "k": "noTries",
+       "label": "Tries where you expected 'no'",
+       "unit": ""
+      },
+      {
+       "k": "firstRule",
+       "label": "The first rule you announced",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "You think the rule is 'numbers that go up by 2'. Which try would teach you the most?",
+     "options": [
+      "8, 10, 12",
+      "20, 22, 24",
+      "3, 7, 50"
+     ],
+     "answer": 2,
+     "why": "If your guess is right, 3, 7, 50 must get a 'no'. So this try can prove you wrong, and it does: the helper says yes. The other two tries fit your guess, get a yes, and leave you surer than before of a rule that is false. You could offer a hundred like them and learn nothing. The psychologist Peter Wason invented this game in 1960. Most of the people he tested offered only tries they expected to pass, and only about one in five named the right rule at their first announcement. If you did the same, you did what most human brains do."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Year",
+      "min": 1912,
+      "max": 1968,
+      "start": 1912,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         1912,
+         1929
+        ],
+        "say": "1912: Alfred Wegener, a German weather scientist, says the continents were once joined and have drifted apart. Coastlines fit, and the same fossils lie on both sides of the ocean. Most geologists say no: nobody can explain what could push a continent."
+       },
+       {
+        "at": [
+         1930,
+         1951
+        ],
+        "say": "Wegener dies on the Greenland ice in 1930, with his idea still rejected. In textbooks, the continents stay put."
+       },
+       {
+        "at": [
+         1952,
+         1956
+        ],
+        "say": "Marie Tharp, drawing maps of the Atlantic sea floor from ship soundings in New York, finds a deep valley running down the middle of the undersea mountain range: just what you would see if the floor were pulling apart. Her colleague Bruce Heezen dismisses it at first. Then a map of undersea earthquakes is laid over hers, and the earthquakes fall along her valley. Heezen changes his mind."
+       },
+       {
+        "at": [
+         1957,
+         1968
+        ],
+        "say": "More evidence arrives from the magnetism of sea-floor rocks. Through the 1960s nearly all geologists change their minds. By the late 1960s moving plates are the accepted picture of the Earth."
+       }
+      ],
+      "caption": "A slider through the years 1912 to 1968, telling how geologists changed their minds about drifting continents."
+     },
+     "do": "Slide through the years. Notice who was sure, what evidence they had, and what made them change.",
+     "see": "For about fifty years most experts were wrong, and the people who rejected the idea were not foolish: they had a real objection that nobody could answer yet. When new evidence answered it, they changed. A whole science saying 'we were wrong' is that science working well."
+    },
+    {
+     "type": "know",
+     "title": "Your brain likes to be right",
+     "text": "In the 2, 4, 6 game you probably tested your idea with tries that fitted it. Psychologists call this pull confirmation bias: we look for, notice and remember what agrees with what we already think. Every human brain does it, at every age. Knowing about it does not switch it off, but it lets you work against it.\n\nThree habits help. Look for the try that could say no. Ask yourself, 'What would I have to see to change my mind?' If the answer is 'nothing', you are no longer holding a view about evidence. And ask someone who disagrees with you to check your argument, because, as you saw in session 1, people are sharper at finding holes in other people's reasoning than in their own.\n\nBeing wrong well has a shape, just as arguing does. 'I thought… because… Now I think… because… Thank you for showing me.' Say what you believed, what changed it, and what you believe now. Nothing is lost. You hold one more true thing than you did a minute ago.\n\nOne caution. Changing your mind because of evidence is strength. Changing it because someone was louder, or older, or because everyone else did, is the 'everybody does it' weak link from session 3. If you have heard no new reason, you are allowed to say, kindly, 'I have listened, and I still see it differently.'",
+     "unit": "sci.mind.brain-habits"
+    },
+    {
+     "type": "math",
+     "title": "How did you test your idea?",
+     "text": "Count your tries. The share that you expected to pass shows how hard you were leaning towards proving yourself right.",
+     "worked": [
+      {
+       "t": "Ammu made 8 tries. She expected a 'yes' for 6 of them.",
+       "eq": "6 out of 8 = 6/8 = 3/4"
+      },
+      {
+       "t": "As a percent:",
+       "eq": "3/4 of 100 = 75%"
+      },
+      {
+       "t": "Only 2 of her 8 tries could have proved her wrong.",
+       "eq": "2/8 = 1/4 = 25%"
+      },
+      {
+       "t": "About one in five of Wason's players got the rule at first announcement. Out of 30 players that is about:",
+       "eq": "30 ÷ 5 = 6 players"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You expected 'yes' on {yesTries} tries and 'no' on {noTries}. What fraction of all your tries were ones that could have proved you wrong?",
+       "a": "Add the two numbers to get all your tries. Put the 'no' tries on top. Anything above a half is unusually good.",
+       "hint": "'No' tries over all tries."
+      },
+      {
+       "q": "The time from Wegener's idea in 1912 to its wide acceptance by about 1967 was how many years?",
+       "a": "1967 − 1912 = 55 years.",
+       "hint": "Subtract the years."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Marie Tharp",
+     "when": "1920 to 2006",
+     "where": "Lamont Geological Observatory, New York",
+     "text": "Tharp was a geologist at a time when women were not allowed on the research ships. The men went to sea and brought back long rolls of depth soundings; she stayed in the drawing office and turned the numbers into the first true maps of the ocean floor. When she showed the rift valley in the middle of the Atlantic to Bruce Heezen in 1952, he waved it away, and she later recalled that he called it 'girl talk', because a rift would mean the continents were drifting, and that idea was thought to be nonsense. She redrew the maps. The valley was still there. Later the earthquake map settled it, and Heezen became one of the idea's strongest defenders.\n\nTwo people did something hard in that office. She kept to her evidence when a senior colleague told her she was wrong. He, having been publicly sure, changed his mind and said so.",
+     "credit": "For years the sea-floor maps were talked of as Heezen's, and Tharp's name was left off several of the papers built on her drawings. Her part has been recognised widely only since the 1990s."
+    },
+    {
+     "type": "people",
+     "who": "Kamala Sohonie, and Subrahmanyan Chandrasekhar",
+     "when": "Sohonie 1911 to 1998; Chandrasekhar 1910 to 1995",
+     "where": "Bengaluru; Chennai and Cambridge",
+     "text": "In 1933 Kamala Sohonie, with a first-class degree in chemistry, applied to the Indian Institute of Science in Bengaluru. Its director, the Nobel prize winner C. V. Raman, turned her down because she was a woman. She did not accept a 'because I say so'. By her own later account she went to him, asked for his reasons, and refused to leave until she was heard. He admitted her on trial, with extra conditions that no man had to meet. After a year of her work he agreed that she was more than good enough, and from then on the institute admitted women. She went on to Cambridge and became the first Indian woman to earn a PhD in a science.\n\nChandrasekhar, who grew up in Chennai, worked out at the age of nineteen that a star above a certain weight cannot settle into a quiet end and must go on collapsing. In London in 1935 the most famous astronomer in Britain, Arthur Eddington, mocked the result before a hall of scientists. Eddington never changed his mind. The evidence went Chandrasekhar's way, the limit is named after him, and he was given the Nobel prize in 1983.\n\nOne famous scientist changed his mind when the evidence stood in front of him. Another never did. Being brilliant does not decide which kind you are.",
+     "credit": "Raman is rightly honoured for his physics. That he kept women out, and had to be argued out of it by a young woman, is told much less often."
+    },
+    {
+     "type": "open",
+     "q": "When people are shown facts that go against what they believe, do they change their minds?",
+     "views": [
+      {
+       "who": "Brendan Nyhan and Jason Reifler, in a study published in 2010",
+       "view": "Sometimes the opposite happens. Some people shown a correction ended up believing the mistaken claim more firmly. This became known as the backfire effect."
+      },
+      {
+       "who": "Thomas Wood and Ethan Porter, who tested many more people and published in 2019",
+       "view": "They looked for the backfire effect across dozens of claims and almost never found it. Most people moved towards the facts, at least a little."
+      },
+      {
+       "who": "Hugo Mercier, in his 2020 book 'Not Born Yesterday'",
+       "view": "People are not easily fooled and not hopelessly stubborn. They change their minds when good reasons come from someone they have cause to trust, and they are right to be slower with strangers. So trust and good reasons both matter."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write down the rule you first announced in the 2, 4, 6 game, and the real rule. Then think of one thing you used to believe and no longer do. Write it in the shape: 'I thought… because… Now I think… because…'",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "sabha",
+   "n": 10,
+   "title": "Who argued here before me?",
+   "question": "Did people long ago hold debates too? Who was allowed to speak, and what were the rules?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Nearly everything you have practised in this journey has an old name in an Indian language. The claim with its reason and example is from the Nyaya school. Setting out the other side first is the purvapaksha. Seeing many sides is the Jains' anekantavada. You met Gargi and Maitreyi in session 1. Today you follow the line through. The picture shows a few of the stops in order of time; the gaps between them are not to scale, and for several of them scholars argue about the dates by hundreds of years.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M8 40H112"
+       ],
+       [
+        "fill",
+        "M11 40A3 3 0 1 0 17 40A3 3 0 1 0 11 40Z"
+       ],
+       [
+        "fill",
+        "M33 40A3 3 0 1 0 39 40A3 3 0 1 0 33 40Z"
+       ],
+       [
+        "fill",
+        "M55 40A3 3 0 1 0 61 40A3 3 0 1 0 55 40Z"
+       ],
+       [
+        "fill",
+        "M77 40A3 3 0 1 0 83 40A3 3 0 1 0 77 40Z"
+       ],
+       [
+        "fill",
+        "M99 40A3 3 0 1 0 105 40A3 3 0 1 0 99 40Z"
+       ]
+      ],
+      "text": [
+       [
+        14,
+        30,
+        "Gargi"
+       ],
+       [
+        36,
+        54,
+        "Nyaya"
+       ],
+       [
+        58,
+        30,
+        "Kural"
+       ],
+       [
+        80,
+        54,
+        "Akka"
+       ],
+       [
+        100,
+        30,
+        "Navadvipa"
+       ]
+      ],
+      "caption": "A line of time with five dots, marked in order: Gargi, Nyaya, Kural, Akka Mahadevi, Navadvipa."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Seven-word wisdom",
+     "need": "Paper, a pencil, and an elder to ask, in person or by phone.",
+     "steps": [
+      {
+       "t": "Ask an elder for a short saying in your home language about speaking, listening or arguing. It may be a proverb, a kural, a line of Avvaiyar, a doha, a vachana, or something their own grandmother said. Write it down exactly and count its words."
+      },
+      {
+       "t": "Treat the saying as a claim. What does it say is true? Give one reason for it and one reason against it. A saying is not true just because it is old; that would be the 'everybody does it' weak link, stretched over centuries."
+      },
+      {
+       "t": "A kural has two lines: four words, then three. Write your own seven-word saying, in any language, about how to argue well. Four words on the first line, three on the second."
+      },
+      {
+       "t": "Read your saying to the family and ask someone to say it back in their own words, as in session 2. If they cannot, the saying is not clear yet. Mend it."
+      }
+     ],
+     "record": [
+      {
+       "k": "sayingWords",
+       "label": "Words in the elder's saying",
+       "unit": "words"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "In an old Buddhist book, the monk Nagasena agrees to debate with the powerful King Milinda on one condition. What is it?",
+     "options": [
+      "That the king pays him in gold",
+      "That the king argues as scholars do, and not as kings do",
+      "That nobody else is allowed to listen"
+     ],
+     "answer": 1,
+     "why": "Nagasena explains the difference. When scholars talk, one or the other is shown to be wrong, admits the mistake, and nobody gets angry. When a king talks and someone disagrees, the king orders that person punished. Milinda promises to argue as a scholar, and the long conversation begins. Milinda was Menander, a Greek-speaking king who ruled in the north-west of the Indian subcontinent a little over 2,100 years ago. The book is the Milinda Panha, 'Milinda's Questions'. The point is the one from session 3: a debate is only a debate when the more powerful person can lose it."
+    },
+    {
+     "type": "know",
+     "title": "A debate had rules, and names",
+     "text": "From the Upanishads onwards, Indian thinkers treated arguing as a craft with rules. The Nyaya school, as you saw, sorted debates into those held to find the truth, those held to win, and those held only to tear down, and it listed the weak links. Students were trained to state the purvapaksha, the other side, before their own.\n\nThe Buddha is remembered as telling the Kalama people not to accept a teaching only because it is handed down, or written in a book, or spoken by a teacher they respect, but to test it for themselves. Buddhist monks and nuns held formal debates, and books such as the Milinda Panha are written as questions and answers.\n\nJain thinkers added the habit of saying 'from one side': a statement may be true from one point of view and not from another, and an honest speaker says which point of view they mean.\n\nA public contest over the meaning of the old books was called a shastrartha. Two scholars met before a judge and an audience, each had to restate the other's argument before answering it, and the rules for when a speaker had lost a point were known beforehand.\n\nThese schools disagreed with one another deeply, and still agreed on how to disagree. That agreement about method is the thing to notice. This journey does not ask which of them was right.",
+     "unit": "sci.india.heritage"
+    },
+    {
+     "type": "math",
+     "title": "A book built on numbers",
+     "text": "The Tirukkural, the Tamil book of short sayings by Thiruvalluvar, is built to an exact plan. Every saying, called a kural, has seven word-units: four on the first line and three on the second. The kurals are gathered in chapters of ten.",
+     "worked": [
+      {
+       "t": "There are 133 chapters of 10 kurals each.",
+       "eq": "133 × 10 = 1,330 kurals"
+      },
+      {
+       "t": "Each kural has 7 word-units.",
+       "eq": "1,330 × 7 = 9,310 word-units in the whole book"
+      },
+      {
+       "t": "The book has three parts: on right living 38 chapters, on public life 70, on love 25.",
+       "eq": "38 + 70 + 25 = 133"
+      },
+      {
+       "t": "What fraction of a kural is on its first line?",
+       "eq": "4 out of 7 = 4/7"
+      }
+     ],
+     "ask": [
+      {
+       "q": "The chapters on listening, on power in speech, on knowing the assembly and on not fearing the assembly are four chapters. How many kurals is that?",
+       "a": "4 × 10 = 40 kurals about speaking and listening.",
+       "hint": "Each chapter has 10."
+      },
+      {
+       "q": "The elder's saying had {sayingWords} words. Is it longer or shorter than a kural's 7? What is the difference?",
+       "a": "Subtract the smaller number from the bigger. Most proverbs, in every language, turn out to be very short. Short things are easy to remember and repeat.",
+       "hint": "Compare with 7."
+      },
+      {
+       "q": "If you learned one kural every day, about how many years would the whole book take?",
+       "a": "1,330 ÷ 365 is a little over 3 and a half years.",
+       "hint": "How many days are in a year?"
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Avvaiyar and Thiruvalluvar",
+     "when": "Sangam-age Avvaiyar perhaps 2,000 years ago; a later Avvaiyar perhaps around the 1100s; Thiruvalluvar between about 2,300 and 1,500 years ago (scholars differ widely)",
+     "where": "The Tamil country",
+     "text": "Avvaiyar is the name of more than one Tamil woman poet. The earliest, in the Sangam age, was the friend and adviser of the chief Adhiyaman. One of her poems is read as a speech made when he sent her as his envoy to a rival king, Thondaiman, who proudly showed her his armoury. She praises his weapons: so bright, so freshly oiled, so neatly garlanded. Adhiyaman's, she says, are blunt and broken and lying at the smith's, because they have been used. In a few lines of praise she has told the rival that war with her chief would be unwise. It is an argument made entirely by letting the listener draw the conclusion.\n\nA later Avvaiyar wrote the Aathichoodi, one-line sayings arranged in the order of the Tamil alphabet, which many Tamil children still learn as their first lessons.\n\nOf Thiruvalluvar's life almost nothing is known for certain. His Tirukkural has chapters on kind speech, on learning by listening, on the power of speech, on knowing your audience and on not fearing the assembly. Among his advice: learn what the gathering already knows before you speak, and say nothing that another speaker's words can overturn.",
+     "credit": "The Sangam poems that survive include the work of about thirty women by many counts, among several hundred poets. The Avvaiyars are the best remembered; most of the others are known by a single poem."
+    },
+    {
+     "type": "history",
+     "title": "Halls where people argued, across India",
+     "text": "Tamil tradition tells of the Sangam, an assembly of poets at Madurai under the Pandya kings, where new poems were heard and judged. The story of three great Sangams lasting thousands of years comes from a later commentary, and historians treat much of it as legend, but the poems themselves are real and old. In the Tamil epic Manimekalai, by the poet Sattanar, the heroine, a young woman, goes to the teachers of many different schools of thought in turn, asks each to set out their view, and weighs them.\n\nIn the 1100s, in Kalyana in today's Karnataka, the Kannada poets called the sharanas are said to have met in the Anubhava Mantapa, the 'hall of experience', gathered around Basavanna. Tradition says that people of every caste and trade, women and men, spoke there as equals, and that the poet Akka Mahadevi was questioned closely by Allama Prabhu before the whole hall and answered him point for point. Some historians doubt that there was a formal hall. The conversations survive in the short poems called vachanas.\n\nIn Kozhikode in Kerala, the Zamorin rulers held the Revathi Pattathanam at the Tali temple, by most accounts from about the 1300s: seven days of contests between scholars, with a title and a purse for the winners. It is still held each year.\n\nIn Mithila, in the north of Bihar, the scholar Gangesha gave the Nyaya school a new and very exact form around the 1200s or 1300s, called Navya-Nyaya, the 'new Nyaya'. It flowered at Navadvipa in Bengal, and its sharp way of stating a claim was studied by scholars across India.\n\nOne much-loved story says that when the philosopher Shankara debated the scholar Mandana Mishra, the judge was Mandana's wife, Ubhaya Bharati, who was trusted by both sides to rule fairly even against her husband, and who then debated Shankara herself. The story comes from lives of Shankara written centuries after his time, and historians cannot confirm it. That people told it, and admired her in it, says something true about what they valued in a judge.",
+     "when": "About 2,000 years ago to the 1500s"
+    },
+    {
+     "type": "history",
+     "title": "And across the world",
+     "text": "In Athens, around 2,500 years ago, citizens gathered on a hill called the Pnyx to argue and vote on laws, and any citizen could speak. But 'citizen' meant a free man born of Athenian parents. Women, enslaved people and foreigners, together most of the city, had no voice there. It was an Athenian jury of about 500 that sentenced Socrates to death in 399 BCE. His habit of questioning everyone had made him many enemies.\n\nIn China, in the centuries before about 220 BCE, so many thinkers travelled and argued that the time is called the Hundred Schools. The followers of Mozi wrote careful studies of what makes an argument sound.\n\nThe Mishnah, a Jewish book of law put together about 1,800 years ago, records the opinions that lost each debate alongside those that won, so that later readers could weigh them again.\n\nIn the Islamic world scholars practised munazara, formal debate, and by the 1200s were writing handbooks of its good manners.\n\nAmong the Haudenosaunee, or Iroquois, nations of North America, decisions are talked through in council until all agree, and it is the clan mothers who choose the chiefs and can remove them. In Botswana the village meeting called the kgotla lets people speak in turn until the matter is talked out.\n\nNo one people invented fair argument. Nearly every people worked out some form of it, and nearly every one, at first, left some of its own members outside the hall.",
+     "when": "About 2,500 years ago to today"
+    },
+    {
+     "type": "open",
+     "q": "Were the old Indian debates really open to everyone, as the stories of Gargi and Maitreyi suggest?",
+     "views": [
+      {
+       "who": "A. S. Altekar, a historian writing in 1938",
+       "view": "In the earliest age women studied, debated and were honoured as scholars, and their standing fell only in later centuries. Gargi and Maitreyi show what was once normal."
+      },
+      {
+       "who": "Uma Chakravarti, a historian writing in the 1980s",
+       "view": "That picture is drawn from a handful of high-born women. It leaves out most women of the time, such as the serving women who appear in the same old books. Two famous names do not show what ordinary life was like."
+      },
+      {
+       "who": "Amartya Sen, in 'The Argumentative Indian' (2005)",
+       "view": "India has a long, real tradition of public argument, and it was not confined to men or to the highest-born. He also says plainly that the chance to take part was far from equal."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write the elder's saying and who gave it to you. Under it write your own seven-word saying, four words and then three. Then answer in a sentence or two: in the debates you read about today, who was left outside the hall?",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "change",
+   "n": 11,
+   "title": "Can an argument change an unfair rule?",
+   "question": "Some rules are just wrong. Has anyone ever argued so well that the rule was changed?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Some arguments are about breakfast. Others are about who may enter a school, who may draw water from the tank, who may walk on the road, who may vote. In the last session you saw that nearly every hall of debate kept some people outside. Today is about people who were kept outside and argued their way in, and about one famous disagreement between two people who both wanted an injustice ended and did not agree on how. Read it as a judge would: state each side fairly before you think about which you find stronger.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M35 15H85V70H35Z"
+       ],
+       [
+        "fill",
+        "M53 42H67V70H53Z"
+       ],
+       [
+        "dark",
+        "M30 15L60 2L90 15Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        30,
+        "school"
+       ],
+       [
+        60,
+        78,
+        "Who may come in?"
+       ]
+      ],
+      "caption": "A small school building with an open door, and under it the question: who may come in?"
+     }
+    },
+    {
+     "type": "try",
+     "title": "A rule that changed",
+     "need": "An elder to talk to, in person or by phone, paper and pencil.",
+     "steps": [
+      {
+       "t": "Ask an elder: 'When you were a child, what is one rule at home, in school or in your town or village that was different from today? Something that was not allowed then and is allowed now, or the other way round.'"
+      },
+      {
+       "t": "Ask: 'Who wanted it changed? What reasons did they give? Who wanted it kept, and what were their reasons?' Write both sides as claim and reason, as in session 1."
+      },
+      {
+       "t": "Ask: 'Did anyone you knew change their mind? What changed it?'"
+      },
+      {
+       "t": "Now say back the side you agree with less, as fairly as you can, until the elder says 'Yes, that is what they thought.' This is the purvapaksha. It is hardest when the matter is serious, and that is when it matters most."
+      },
+      {
+       "t": "Ask how many years ago the rule changed, and write it down."
+      }
+     ],
+     "record": [
+      {
+       "k": "ruleChanged",
+       "label": "The rule that changed, in a few words",
+       "unit": ""
+      },
+      {
+       "k": "yearsAgo",
+       "label": "About how many years ago",
+       "unit": "years"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "In 1848 in Pune, Savitribai Phule began walking each day to teach at a school for girls. It is told that people along the way threw mud and dung at her. What did she do?",
+     "options": [
+      "She stopped going",
+      "She carried a second sari, changed when she reached school, and went on teaching",
+      "She moved to another city"
+     ],
+     "answer": 1,
+     "why": "The account handed down is that she took a spare sari in her bag, changed out of the dirtied one at school, taught her classes, and changed back for the walk home. She did not answer mud with mud. Her argument was the school itself: girls learning to read, day after day, in plain view, until the claim that girls could not or should not learn had nothing left to stand on."
+    },
+    {
+     "type": "know",
+     "title": "An argument can be made by what you do",
+     "text": "A claim with reasons can be spoken, written or acted out. In 1893, in Travancore in today's Kerala, Dalit people were forbidden to use the public road. Ayyankali, a young man of the Pulaya community, bought a bullock cart, dressed well, and drove it down that road. He made no speech. The cart said: this road is public, and I am the public. Later he led farm workers in refusing to work the fields until their children were let into government schools.\n\nIn March 1927, at Mahad in Maharashtra, B. R. Ambedkar led a great crowd of people who were treated as 'untouchable' to a public water tank they were barred from, and they drank. The claim was the same shape: this water is public, and so are we.\n\nActs like these are arguments because they are open, they harm nobody, and they put the evidence where everyone can see it. They ask the other side one question: what is your reason?\n\nWhen India wrote the Constitution, the arguing was done in a hall. The Constituent Assembly debated for nearly three years. Of its roughly three hundred members, fifteen were women. Among them were Dakshayani Velayudhan from Kochi, the only Dalit woman there; Ammu Swaminathan and Annie Mascarene, also from Kerala; Durgabai Deshmukh from the Telugu country; Begum Aizaz Rasul; and Hansa Mehta. Every clause was argued over aloud and the speeches were written down, so you can still read who said what. Article 17 of the Constitution they made ends untouchability and forbids its practice.",
+     "unit": "sci.india.government-and-rights"
+    },
+    {
+     "type": "people",
+     "who": "Savitribai Phule, Fatima Sheikh and Mukta Salve",
+     "when": "Savitribai 1831 to 1897; the school opened in 1848; Mukta Salve's essay is from 1855",
+     "where": "Pune",
+     "text": "Savitribai Phule was taught to read by her husband, Jyotirao, and together they opened a school for girls in Pune in 1848, and soon others, including schools for children of the castes that were kept out of all schooling. She was among the first Indian women to work as a schoolteacher, and she wrote poems urging people to learn.\n\nFatima Sheikh is remembered as the teacher who worked beside her, in whose family's house the Phules are said to have lived when they were turned out of their own. Very little about her was written down. The firmest trace is a letter of Savitribai's from 1856, which mentions Fatima carrying the work of the school in her absence. Some writers have doubted the fuller story for lack of records; historians point to the letter.\n\nIn 1855 a pupil of the Phules' school, Mukta Salve, a girl of about fourteen from the Mang community, wrote an essay on the suffering of the Mang and Mahar people. It was printed in a Marathi journal. She asked her readers, in plain words, why her people were treated as they were. A schoolgirl's argument, written in the first years that girls like her were allowed into a classroom at all, is still printed and read today.",
+     "credit": "For a long time the schools were told of as Jyotirao Phule's alone. Savitribai's own work was brought forward mainly from the 1980s, and Fatima Sheikh's name later still. How much more there was to know about Fatima Sheikh, we may never learn, because nobody thought her worth recording at the time."
+    },
+    {
+     "type": "people",
+     "who": "Pandita Ramabai, and Tarabai Shinde",
+     "when": "Ramabai 1858 to 1922; Tarabai Shinde's book came out in 1882",
+     "where": "Ramabai was born in the Canara hills of today's Karnataka and worked in Pune and Kedgaon; Tarabai Shinde lived in Buldhana in Maharashtra",
+     "text": "Ramabai's father taught her mother Sanskrit, against the custom of the time, and her mother taught Ramabai. As a young woman she is said to have known thousands of verses by heart. In 1878 the scholars of Kolkata examined her and gave her the titles Pandita and Sarasvati. She then used that learning to argue, from the old texts themselves and from the lives she had seen, that girls must be educated and that child widows must be allowed to study and work. In 1882 she spoke before a government commission on education and asked for women teachers and women doctors. In 1887 she wrote a book in English setting out her evidence, and with the support it won her she opened a home and school for young widows in 1889.\n\nIn the same year, 1882, Tarabai Shinde published a short, fierce book in Marathi comparing how women and men were judged. Every fault that men charged women with, she argued with examples, men had in greater measure, and nobody blamed them. It is the say-it-back method turned into a weapon: she set each accusation out in full, then answered it.",
+     "credit": "Tarabai Shinde's book was attacked when it appeared and then forgotten for nearly a hundred years, until it was reprinted in 1975."
+    },
+    {
+     "type": "people",
+     "who": "Frederick Douglass and Malala Yousafzai",
+     "when": "Douglass about 1818 to 1895; Malala born 1997",
+     "where": "Maryland and New York, United States; the Swat valley, Pakistan",
+     "text": "Frederick Douglass was born enslaved in Maryland. It was against the custom and often the law to teach an enslaved child to read, and when his owner stopped his lessons, he went on learning in secret from other boys in the street. He escaped in 1838 and became one of the most powerful speakers of his century. On 5 July 1852, asked to speak about American independence day, he steel-manned his hosts: he praised the founders and their love of liberty at length, and then asked what that day could mean to people who were still enslaved. His listeners' own best beliefs became his evidence. In 1848 he was also among the few men who stood up at the first women's rights convention at Seneca Falls and argued that women must have the vote.\n\nMalala Yousafzai grew up in the Swat valley, where armed men had ordered girls' schools shut. From the age of eleven she wrote and spoke for girls' right to go to school. In October 2012 a gunman shot her on her school bus. She lived. On her sixteenth birthday she spoke at the United Nations, and said she wanted education for the sons and daughters of the very people who had attacked her. In 2014 she shared the Nobel Peace Prize with Kailash Satyarthi of India, who had spent decades freeing children from forced labour. She was seventeen.",
+     "credit": "Both were helped by people seldom named: the Baltimore boys who shared their reading with Douglass, and Malala's schoolmates Shazia Ramzan and Kainat Riaz, who were wounded on the same bus and also went back to school."
+    },
+    {
+     "type": "history",
+     "title": "Gandhi and Ambedkar: two views on ending caste",
+     "text": "In 1936 B. R. Ambedkar (1891 to 1956) wrote a speech called 'Annihilation of Caste' for a meeting in Lahore. The organisers read it beforehand, asked him to change it, and he refused, so the speech was never given. He printed it himself. M. K. Gandhi (1869 to 1948) answered it in his newspaper, and Ambedkar replied in the next edition. Both men wanted untouchability gone. They disagreed about what had to change.\n\nAmbedkar's case. Caste, he argued, is not simply people doing different kinds of work. It sorts the workers themselves, at birth, into ranks set one above another, and no effort or talent can move a person from the rank they were born in. It decides whom a person may eat with and marry and what work they may do, and for those placed at the bottom it has meant being shut out of schools, temples, roads and wells. Ambedkar was born into a community treated as untouchable; he had sat apart in his own classroom as a boy, and went on to earn doctorates in New York and London. He argued that this system is held up by two things: the rule against marrying outside one's caste, and the belief that old books of religious law command it. So, he said, being kinder within the system is not enough. Untouchability cannot be ended while the ladder of ranks stands. The ladder itself must go, people must be free to marry across it, the authority of the books that order it must be questioned, and those who have been held down need rights written into law and a real share of power, not a wait for the goodwill of those above them.\n\nGandhi's case. Gandhi agreed that untouchability was a great wrong, and had campaigned against it for years. But he drew a line between caste as it was practised, with its high and low, which he condemned, and an older idea he called varna, in which people follow the callings of their parents and all callings are equal in worth. That, he thought, could be kept. He argued that a faith should be judged by the best people it has produced and not by its worst practices, and that parts of old books that offend reason and conscience need not be accepted. He believed lasting change had to come from a change of heart in those doing the wrong, or it would not hold.\n\nAmbedkar's reply. A calling fixed by birth is unjust however equal one calls the callings, he answered, and Gandhi himself had not followed his own family's calling. The saints had not changed how ordinary people treated one another. And people who suffer daily cannot be asked to wait for hearts to change.\n\nEach of them moved over the years. Late in his life Gandhi spoke up for marriages across caste. Ambedkar went on to lead the committee that drafted the Constitution, in which untouchability is ended by law. People in India still read both men, still argue over this exchange, and many who honour one also honour the other. Try the test from session 2 on each: could you state his case so that he would say, 'Yes, exactly'?",
+     "when": "1936 and 1937"
+    },
+    {
+     "type": "open",
+     "q": "What changes an unfair rule more surely: changing people's hearts, or changing the law?",
+     "views": [
+      {
+       "who": "M. K. Gandhi",
+       "view": "Hearts first. A law that people do not believe in will be dodged. When those who do the wrong come to see it as wrong, the change lasts."
+      },
+      {
+       "who": "B. R. Ambedkar",
+       "view": "Rights and law first, and a share of power for those wronged. People who are suffering now should not have to wait on the conscience of others. He also warned that a law on paper is not enough unless people's habits change as well."
+      },
+      {
+       "who": "Martin Luther King Jr., in the United States in the 1960s",
+       "view": "Both, and in his view the law must not wait. A law cannot make one person love another, he said, but it can stop one person from harming another, and in time behaviour that the law requires can change what people feel."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make a page for one person from today who is new to you. Write their claim, one reason, and one piece of their evidence. Then write two or three sentences that state fairly the view of someone who disagreed with them, so well that the person would nod.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "debate",
+   "n": 12,
+   "title": "Our family debate",
+   "question": "Can I put everything together: build my case, hear the other side, speak clearly, and be fair even if I lose?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "This is the last session, and in it you make something real: a debate in your own home, with rules that you write, a judge, and a clock. It may take two days: one to prepare and one to hold the debate. You will need at least three people: two speakers and a judge. More people can form teams or be the audience. Before anyone argues about the topic, you will do what every fair assembly in this journey had to do first: agree on the rules while nobody yet knows whom they will favour.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M10 8H110V70H10Z"
+       ],
+       [
+        "dark",
+        "M54 20A6 6 0 1 0 66 20A6 6 0 1 0 54 20Z"
+       ],
+       [
+        "fill",
+        "M22 48A6 6 0 1 0 34 48A6 6 0 1 0 22 48Z"
+       ],
+       [
+        "fill",
+        "M86 48A6 6 0 1 0 98 48A6 6 0 1 0 86 48Z"
+       ],
+       [
+        "red",
+        "M56 48A4 4 0 1 0 64 48A4 4 0 1 0 56 48Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        34,
+        "judge"
+       ],
+       [
+        28,
+        62,
+        "for"
+       ],
+       [
+        92,
+        62,
+        "against"
+       ],
+       [
+        60,
+        60,
+        "timer"
+       ]
+      ],
+      "caption": "A room seen from above. The judge sits at the top. One speaker, marked 'for', is on the left and one, marked 'against', is on the right, with a timer between them."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Make the rules fair",
+     "need": "Paper and pencil, a coin, a clock or phone timer, a steel tumbler and spoon for a bell, and a snack that can be broken in two by hand, such as a banana, a chikki or a roti.",
+     "steps": [
+      {
+       "t": "Warm up with the snack. One of you breaks it into two parts. The other chooses first. The breaker will make the parts as equal as they can, because they know the other person chooses. This rule is called 'I cut, you choose'."
+      },
+      {
+       "t": "Use the same rule for the topic. The other speaker writes the motion: one sentence that can be argued both ways, such as 'Children should choose the family's Sunday meal', 'Everyone at home, grown-ups too, should put screens away after dinner' or 'The monsoon is the best season'. Because you will choose your side, they will write a motion that is fair to both sides. Then you choose: for or against."
+      },
+      {
+       "t": "Share the time equally. Each speaker gets a 2-minute opening, then 1 minute to ask the other side questions, then a 1-minute closing. The judge keeps the clock and taps the tumbler when time is up."
+      },
+      {
+       "t": "Toss the coin to decide who speaks first."
+      },
+      {
+       "t": "Write the judge's sheet together. Three questions, each scored 0 to 3 for each speaker: Did they give reasons with evidence? Did they say the other side's case fairly before answering it? Did they speak clearly and kindly, about ideas and never about the person?"
+      },
+      {
+       "t": "Add one house rule: if anyone points at the person and not the argument, the judge taps the tumbler twice and that speaker starts the sentence again."
+      }
+     ],
+     "record": [
+      {
+       "k": "motion",
+       "label": "The motion, in a few words",
+       "unit": ""
+      },
+      {
+       "k": "mySide",
+       "label": "The side you chose (for or against)",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "try",
+     "title": "Prepare, then hold the debate",
+     "need": "Your debate book, the rules you wrote, and your three or more people.",
+     "steps": [
+      {
+       "t": "Write your claim and your three strongest reasons. For each, write how you know. Get at least one piece of evidence you collected yourself: count something, measure something, or ask a fair sample of people a fair question, as you planned in session 7."
+      },
+      {
+       "t": "If you show a number, say what it is a percent of and out of how many. If you draw a graph, start the bars at zero."
+      },
+      {
+       "t": "Write the strongest case you can for the other side, stronger than you expect them to make it. Then write your answer to it."
+      },
+      {
+       "t": "Check your speech against your words-per-minute from session 4. Cut until it fits two minutes. Mark where you will pause."
+      },
+      {
+       "t": "Before the debate, write down where you stand on the motion from 0 (fully against) to 10 (fully for). Ask the judge and the other speaker to write theirs too, and to keep it hidden."
+      },
+      {
+       "t": "Just before you speak: three slow breaths, with the out-breath longer than the in-breath."
+      },
+      {
+       "t": "Hold the debate. Listen with a pencil in your hand. In your question time, ask fair questions, not loaded ones."
+      },
+      {
+       "t": "The judge adds up the sheet and gives the reasons for each score. Then each speaker tells the other one thing they said that was good or true. Last, everyone writes where they stand now, from 0 to 10."
+      }
+     ],
+     "record": [
+      {
+       "k": "myScore",
+       "label": "Your score from the judge, out of 9",
+       "unit": ""
+      },
+      {
+       "k": "otherScore",
+       "label": "The other speaker's score, out of 9",
+       "unit": ""
+      },
+      {
+       "k": "standBefore",
+       "label": "Where you stood before (0 to 10)",
+       "unit": ""
+      },
+      {
+       "k": "standAfter",
+       "label": "Where you stand now (0 to 10)",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "A fair judge is listening to a debate on a motion she already has an opinion about. Which speaker should she score higher?",
+     "options": [
+      "The one whose side she already agreed with",
+      "The one who spoke loudest and longest",
+      "The one who gave better reasons and evidence and answered the other side fairly, even if she still disagrees with their side"
+     ],
+     "answer": 2,
+     "why": "The judge's sheet asks how well each speaker argued, not which side is right. A judge can mark a speaker highest and still disagree with them. This is hard, because of the pull you met in session 9: arguments we already agree with sound stronger to us. A good judge knows about that pull and marks against it. If you picked the first answer, you were being honest about what most of us feel like doing."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Where you stand on the motion",
+      "min": 0,
+      "max": 10,
+      "start": 5,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         0,
+         2
+        ],
+        "say": "Firmly against. Can you still say the best reason for the motion?"
+       },
+       {
+        "at": [
+         3,
+         4
+        ],
+        "say": "Leaning against, with some doubt. Doubt is not weakness. It means you have heard something."
+       },
+       {
+        "at": [
+         5,
+         5
+        ],
+        "say": "Right in the middle. A good place to listen from, and a hard place to stay."
+       },
+       {
+        "at": [
+         6,
+         7
+        ],
+        "say": "Leaning for, with some doubt."
+       },
+       {
+        "at": [
+         8,
+         10
+        ],
+        "say": "Firmly for. Can you still say the best reason against the motion?"
+       }
+      ],
+      "caption": "A slider from 0, fully against the motion, to 10, fully for it."
+     },
+     "do": "Put the slider where you stood before the debate. Then move it to where you stand now.",
+     "see": "If your number moved at all, even by one step, the debate worked on you: you met a reason you had not weighed. If it did not move, ask yourself the session 9 question: what would have moved it? Winning the judge's sheet and moving your own number are two different results, and both are worth having."
+    },
+    {
+     "type": "know",
+     "title": "What makes a rule fair",
+     "text": "'I cut, you choose' holds a deep idea. The person who makes the rule does not know which side of it they will end up on, so they make it fair to both. The philosopher John Rawls, in a book of 1971, said that this is the test of any fair rule for a whole society: would you still choose this rule if you did not know who you were going to be, rich or poor, girl or boy, the one in the majority or the one outside it?\n\nThe rules of your debate passed that test. The motion was written by someone who did not know which side they would have to argue. The time was shared equally before anyone spoke. The coin, like the pot of palm leaves at Uthiramerur, cannot be pushed by the stronger person. The judge had no side, used questions agreed beforehand, and gave reasons.\n\nIndia's villages have such an assembly written into the Constitution. Since a change made in 1992 and in force from 1993, every village has a gram sabha, whose members are all the adults on its voters' list. It meets to question the elected panchayat about money spent and work done, and anyone may speak. At least one third of the seats in every panchayat must be held by women, and many states have raised that to one half. In Meghalaya, Khasi villages have long met in their own council, the dorbar shnong. How well these assemblies work differs greatly from place to place, and who gets heard in them is still argued over. The rule gives the right to speak. People still have to use it, and to listen.",
+     "unit": "sci.me-and-others.playing-fair"
+    },
+    {
+     "type": "math",
+     "title": "Sharing time, sharing a snack, adding the scores",
+     "text": "Fair rules run on small sums.",
+     "worked": [
+      {
+       "t": "Time for one speaker: opening, questions, closing.",
+       "eq": "2 + 1 + 1 = 4 minutes"
+      },
+      {
+       "t": "Two speakers, and 2 minutes for the judge.",
+       "eq": "4 + 4 + 2 = 10 minutes"
+      },
+      {
+       "t": "The judge's sheet: three questions, up to 3 marks each.",
+       "eq": "3 × 3 = 9 marks at most"
+      },
+      {
+       "t": "Meenakshi scored 2, 3 and 2. Her uncle scored 3, 1 and 2.",
+       "eq": "2 + 3 + 2 = 7 and 3 + 1 + 2 = 6"
+      },
+      {
+       "t": "Sharing among three people needs a new rule, worked out by the mathematicians Stefan Banach and Bronisław Knaster in Lwów (today Lviv, in Ukraine) in the 1940s and made known by Hugo Steinhaus. The first person marks off what they think is one third. Anyone who thinks that piece is too big may trim it smaller. The last person to trim takes the piece. The two who are left use 'I cut, you choose'. Each of the three ends up with a piece they themselves judged to be at least a fair third."
+      }
+     ],
+     "ask": [
+      {
+       "q": "The judge gave you {myScore} and the other speaker {otherScore}, each out of 9. What is the difference? On which of the three questions could you gain a mark next time?",
+       "a": "Subtract the smaller from the bigger. Then look at your three separate marks and find the lowest.",
+       "hint": "The total is three marks added."
+      },
+      {
+       "q": "You stood at {standBefore} before and {standAfter} after. How many steps did you move, and in which direction?",
+       "a": "Subtract. Moving towards the middle, or even across it, means the other side gave you a reason you had not weighed.",
+       "hint": "Bigger take away smaller."
+      },
+      {
+       "q": "Three teams must share 12 minutes of speaking equally. How long does each get? What if there are four teams?",
+       "a": "12 ÷ 3 = 4 minutes each. With four teams, 12 ÷ 4 = 3 minutes each.",
+       "hint": "Divide the time by the number of teams."
+      }
+     ],
+     "unit": "math.fractions.halves-and-quarters"
+    },
+    {
+     "type": "open",
+     "q": "Do other animals have a sense of what is fair?",
+     "views": [
+      {
+       "who": "Sarah Brosnan and Frans de Waal, in a study published in 2003",
+       "view": "Yes, something like it. A capuchin monkey who had been happily trading a pebble for a slice of cucumber saw her neighbour get a grape, which capuchins like much better, for the same trade. She then refused the cucumber, and sometimes threw it out of the cage. She seemed to mind unequal pay for equal work."
+      },
+      {
+       "who": "Juliane Bräuer, Josep Call and Michael Tomasello, who ran similar tests with great apes",
+       "view": "Not so fast. The apes they tested did not refuse. An animal who sees a grape and gets cucumber may simply be disappointed at missing the better food, whether or not a neighbour got it. That is not yet the same as judging a rule unfair."
+      },
+      {
+       "who": "Friederike Range and her colleagues in Vienna, in 2009",
+       "view": "Dogs who worked beside a partner stopped giving the paw sooner when the partner was rewarded and they were not. Animals who live by working together may all need some sense of a fair share. How like the human sense it is, nobody yet knows."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "The most important page of your book. Write what you learned from the side you did not choose: their strongest reason, said so fairly that they would say 'Yes, exactly'; one thing they said that you now think is true; and what, if anything, it changed in your own view.",
+     "kind": "write"
+    },
+    {
+     "type": "notebook",
+     "prompt": "The last page. Copy out your debate rules and the judge's sheet, so that your family can use them again. Write the motion, the two scores and your two numbers, before and after. Then write three questions about arguing, fairness or minds that you still cannot answer.",
+     "kind": "write"
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Debate Book",
+  "closing": "By the end your child has a book in their own hand: a first argument written as claim, reason and evidence; a say-it-back sentence that earned 'Yes, exactly'; six weak-link cards with tallies and one of their own weak arguments mended; pulse, breath and words-a-minute numbers; a real percent questioned; one set of numbers drawn as an honest graph and a misleading one; a bowl of seeds sampled and a survey planned; one family vote counted three ways; a belief they changed, written in full; a seven-word saying of their own beside an elder's; a page for a person who argued an unfair rule away, with the other side stated fairly; and the rules, judge's sheet and scores of a debate they held at home. The page that matters most is the one about what they learned from the side they did not choose."
+ }
+}
