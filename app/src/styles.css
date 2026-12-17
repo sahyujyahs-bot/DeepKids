@@ -2825,6 +2825,9 @@ dialog #voxbar {
   font: 600 var(--fs-2) var(--display);
   padding: 0 6px;
   white-space: nowrap;
+  min-width: 0; /* on a narrow screen the label gives way, never the buttons */
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 #voxbar button {
   width: 36px;
