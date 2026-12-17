@@ -62,6 +62,14 @@ All drawn by code in a viewbox, never uploaded images. Use these (the app is bei
 - `{ "k":"joint", "label":"Elbow", "deg":[0,180,90] }`: a joint opening and closing, the angle shown as a wedge and in degrees.
 - `{ "k":"pacer", "inn":[2,8,4], "out":[2,10,6] }`: a ring that grows while the child breathes in and shrinks while breathing out; never a hold.
 - `{ "k":"triangle", "sides":[[1,20,3],[1,20,4],[1,20,5]], "unit":"cm" }`: three side sliders; says if they make a square corner (3-4-5), or the biggest angle, or that they cannot meet.
+- `{ "k":"bits", "n":4 }`: lamps worth 8, 4, 2, 1 (as many as `n`) that the child switches on; the words give the sum and the ones and zeros.
+- `{ "k":"tree", "branch":2, "depth":[1,6,3], "what":"Choices in a row" }`: a tree of choices; the slider adds a choice and the words count the endings.
+- `{ "k":"grow", "what":"Folds", "steps":[0,20,0], "start":1, "factor":2, "step":"folds", "unit":"layers" }`: bars for doubling (`factor` 2), halving (0.5) or any repeat.
+- `{ "k":"shadow", "tall":10, "screen":50, "dist":[10,100,40] }`: a lamp, a puppet `tall` cm tall and a screen `screen` cm behind it; the slider moves the lamp and the shadow's height follows.
+- `{ "k":"lens", "f":5, "dist":[6,40,20] }`: a thin lens of focal length `f` cm; the slider moves the thing in front and the words say where its upside-down picture forms.
+- `{ "k":"robot", "size":5, "goal":[4,4], "from":[0,0], "walls":[[1,1]] }`: a robot on a grid with arrow buttons; the route taken is written out.
+- `{ "k":"hanoi", "n":3 }`: three pegs and discs; buttons step through the shortest solution, add or remove discs, and the words give the least number of moves.
+- `{ "k":"scoop", "share":0.3, "sizes":[5,20,50] }`: a bowl of 100 dots with `share` coloured; scoops of different sizes land on a line beside the true share.
 - `{ "k":"count", "items":"🏸", "total":20, "pick":"the thing to count" }`: `total` small pictures the child taps to cross off as they count, with a running total.
 
 Write each picture's `aria` text in `caption`/`text`; it is read aloud to children who cannot see it.

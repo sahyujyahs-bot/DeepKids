@@ -240,6 +240,87 @@ const MOSIM = {
       };
     },
   },
+  // a row of choices, each with a few ways to go: how many different endings there are
+  tree: {
+    sliders: (p) => [["depth", p.what || "Choices in a row", p.depth || [1, 6, 3], ""]],
+    draw(p, v) {
+      const b = p.branch || 2,
+        lines = [],
+        dots = [];
+      const walk = (x, y, w, d) => {
+        if (d === v.depth)
+          return dots.push(
+            `<circle class="cdgoal" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${Math.max(1, 3.2 - v.depth * 0.35).toFixed(1)}"/>`,
+          );
+        for (let i = 0; i < b; i++) {
+          const nx = x - w / 2 + (w / b) * (i + 0.5),
+            ny = y + 66 / v.depth;
+          lines.push(`M${x.toFixed(1)} ${y.toFixed(1)}L${nx.toFixed(1)} ${ny.toFixed(1)}`);
+          walk(nx, ny, w / b, d + 1);
+        }
+      };
+      walk(60, 6, 116, 0);
+      return {
+        svg: `<path class="cdthread" d="${lines.join("")}"/><circle class="cdf" cx="60" cy="6" r="3"/>${dots.join("")}`,
+        say: `${v.depth} choices in a row, ${b} ways each: ${(b ** v.depth).toLocaleString("en-IN")} different endings.`,
+      };
+    },
+  },
+  // the same step again and again: doubling (factor 2), halving (0.5), or any other factor
+  grow: {
+    sliders: (p) => [["n", p.what || "Steps", p.steps || [0, 20, 0], ""]],
+    draw(p, v) {
+      const f = p.factor || 2,
+        val = (i) => (p.start ?? 1) * f ** i,
+        top = Math.max(val(0), val(v.n)),
+        w = 110 / (v.n + 1);
+      return {
+        svg: Array.from({ length: v.n + 1 }, (_, i) => {
+          const h = Math.max(1, (val(i) / top) * 68);
+          return `<rect class="${i === v.n ? "cdgoal" : "cdf"}" x="${(5 + i * w).toFixed(1)}" y="${(74 - h).toFixed(1)}" width="${Math.max(1, w - 1).toFixed(1)}" height="${h.toFixed(1)}"/>`;
+        }).join(""),
+        say: `After ${v.n} ${p.step || "steps"}: ${(+val(v.n).toPrecision(6)).toLocaleString("en-IN")}${p.unit ? " " + p.unit : ""}.`,
+      };
+    },
+  },
+  // a lamp, a puppet and a screen: the nearer the lamp, the bigger the shadow
+  shadow: {
+    sliders: (p) => [["d", "Lamp to puppet", p.dist || [10, 100, 40], " cm"]],
+    draw(p, v) {
+      const h = p.tall || 10,
+        s = p.screen || 50,
+        big = (h * (v.d + s)) / v.d,
+        k = 50 / Math.max(big, h),
+        lx = 8,
+        px = 8 + (v.d / (v.d + s)) * 100,
+        top = 70 - h * k,
+        sTop = 70 - big * k;
+      return {
+        svg: `<path class="cdc cdoff" d="M108 70V4"/><path class="cdthread" d="M${lx} 67L108 ${sTop.toFixed(1)}"/><path class="cdc" d="M${px.toFixed(1)} 70V${top.toFixed(1)}"/><circle class="cdgoal" cx="${lx}" cy="67" r="3"/><path class="cdf" d="M108 70V${Math.max(sTop, 4).toFixed(1)}" style="stroke-width:3"/>`,
+        say: `The puppet is ${h} cm tall. Its shadow is ${big.toFixed(1)} cm tall, ${(big / h).toFixed(1)} times bigger.`,
+      };
+    },
+  },
+  // a lens: where the picture forms for each distance of the thing in front
+  lens: {
+    sliders: (p) => [["u", "Thing to lens", p.dist || [6, 40, 20], " cm"]],
+    draw(p, v) {
+      const f = p.f || 5,
+        u = v.u,
+        real = u > f,
+        d = real ? 1 / (1 / f - 1 / u) : 0,
+        k = 46 / Math.max(u, d, 1),
+        ox = 60 - u * k,
+        ix = 60 + d * k,
+        oh = 16;
+      return {
+        svg: `<path class="cdthread" d="M0 40H120"/><path class="cdc" d="M60 12V68"/><path class="cdpath" d="M${ox.toFixed(1)} 40V${40 - oh}"/>${real ? `<path class="cdgoal" d="M${ix.toFixed(1)} 40V${(40 + (d / u) * oh).toFixed(1)}" style="stroke-width:2"/><path class="cdthread" d="M${ox.toFixed(1)} ${40 - oh}L${ix.toFixed(1)} ${(40 + (d / u) * oh).toFixed(1)}"/>` : ""}`,
+        say: real
+          ? `The picture forms ${d.toFixed(1)} cm behind the lens, upside down, ${(d / u).toFixed(2)} times the size.`
+          : `Closer than ${f} cm there is no picture on a screen: the lens only makes things look bigger.`,
+      };
+    },
+  },
   slider: {
     sliders: (p) => [["x", p.label, [p.min, p.max, p.start], p.unit ? " " + p.unit : ""]],
     draw(p, v) {
@@ -260,6 +341,147 @@ function motionLerp(a, b, t) {
   let i = 0;
   return a.replace(MONUM, (x) => (+x + (+nb[i++] - +x) * t).toFixed(1));
 }
+// pictures with buttons: each keeps a small state (el.dataset.s) that a button changes (ACT.mogo) and paints again
+const bits = (st) => st.reduce((a, b) => a * 2 + b, 0);
+function hanoiMoves(n, a = 0, c = 2, b = 1) {
+  return n ? [...hanoiMoves(n - 1, a, b, c), [a, c], ...hanoiMoves(n - 1, b, c, a)] : [];
+}
+const MOBTN = {
+  // lamps that stand for 8, 4, 2, 1 ...: a number made by switching them on
+  bits: {
+    start: (p) => Array(p.n || 4).fill(0),
+    keys: (p) => [...Array(p.n || 4).keys()].map((i) => ["t" + i, String(2 ** ((p.n || 4) - 1 - i))]),
+    act: (p, st, d) => (d === "reset" ? st.map(() => 0) : st.map((x, i) => (d === "t" + i ? 1 - x : x))),
+    draw(p, st) {
+      const n = st.length,
+        w = 110 / n,
+        on = st.map((x, i) => (x ? 2 ** (n - 1 - i) : 0)).filter(Boolean);
+      return {
+        svg: st
+          .map(
+            (x, i) =>
+              `<circle class="${x ? "cdgoal" : "cdc cdoff"}" cx="${(5 + w * (i + 0.5)).toFixed(1)}" cy="34" r="${Math.min(12, w / 2 - 2).toFixed(1)}"/><text class="cdlab" style="font-size:${(13 / 2.4).toFixed(2)}px" x="${(5 + w * (i + 0.5)).toFixed(1)}" y="62" text-anchor="middle">${2 ** (n - 1 - i)}</text>`,
+          )
+          .join(""),
+        say: on.length
+          ? `${on.join(" + ")} = ${bits(st)}. In ones and zeros: ${st.join("")}.`
+          : "All the lamps are off: that is 0.",
+      };
+    },
+  },
+  // a little robot on a grid: tell it each step, and see the route you gave
+  robot: {
+    start: (p) => ({ x: (p.from || [0, 0])[0], y: (p.from || [0, 0])[1], way: "" }),
+    keys: () => [
+      ["up", "↑"],
+      ["left", "←"],
+      ["right", "→"],
+      ["down", "↓"],
+    ],
+    act(p, st, d) {
+      const n = p.size || 5,
+        dx = { left: -1, right: 1 }[d] || 0,
+        dy = { up: -1, down: 1 }[d] || 0,
+        x = st.x + dx,
+        y = st.y + dy;
+      if (d === "reset") return MOBTN.robot.start(p);
+      if (x < 0 || y < 0 || x >= n || y >= n || (p.walls || []).some((w) => w[0] === x && w[1] === y)) return st;
+      return { x, y, way: st.way + { left: "←", right: "→", up: "↑", down: "↓" }[d] };
+    },
+    draw(p, st) {
+      const n = p.size || 5,
+        c = Math.min(11, 68 / n),
+        at = (i) => (60 - (n * c) / 2 + (i + 0.5) * c).toFixed(1),
+        oy = (i) => (6 + (i + 0.5) * c).toFixed(1),
+        goal = p.goal || [n - 1, n - 1];
+      return {
+        svg:
+          Array.from({ length: n * n }, (_, i) => {
+            const x = i % n,
+              y = (i / n) | 0,
+              wall = (p.walls || []).some((w) => w[0] === x && w[1] === y);
+            return `<rect class="${wall ? "cdx" : "cdc cdoff"}" x="${(60 - (n * c) / 2 + x * c + 0.5).toFixed(1)}" y="${(6 + y * c + 0.5).toFixed(1)}" width="${(c - 1).toFixed(1)}" height="${(c - 1).toFixed(1)}"/>`;
+          }).join("") +
+          `<circle class="cdgoal" cx="${at(goal[0])}" cy="${oy(goal[1])}" r="${(c / 3).toFixed(1)}"/><circle class="cdf" cx="${at(st.x)}" cy="${oy(st.y)}" r="${(c / 2.6).toFixed(1)}"/>`,
+        say: `${st.way || "No moves yet."} ${st.way ? `(${[...st.way].length} moves)` : ""}${st.x === goal[0] && st.y === goal[1] ? " You reached the star!" : ""}`,
+      };
+    },
+  },
+  // discs on three pegs: the shortest way takes 2 to the power of the discs, less one
+  hanoi: {
+    start: (p) => ({ n: p.n || 3, k: 0 }),
+    keys: () => [
+      ["next", "Next move"],
+      ["back", "Back"],
+      ["more", "More discs"],
+      ["fewer", "Fewer discs"],
+    ],
+    act(p, st, d) {
+      const n = Math.max(1, Math.min(8, st.n + (d === "more") - (d === "fewer"))),
+        total = 2 ** n - 1;
+      return d === "more" || d === "fewer"
+        ? { n, k: 0 }
+        : { n: st.n, k: Math.max(0, Math.min(total, st.k + (d === "next") - (d === "back"))) };
+    },
+    draw(p, st) {
+      const pegs = [[...Array(st.n).keys()].map((i) => st.n - i), [], []];
+      hanoiMoves(st.n)
+        .slice(0, st.k)
+        .forEach(([a, c]) => pegs[c].push(pegs[a].pop()));
+      return {
+        svg: pegs
+          .map(
+            (P, i) =>
+              `<path class="cdc" d="M${20 + i * 40} 72V14"/>` +
+              P.map((dsc, j) => {
+                const w = 5 + dsc * (28 / st.n);
+                return `<rect class="cdf" x="${(20 + i * 40 - w / 2).toFixed(1)}" y="${(66 - j * (50 / st.n)).toFixed(1)}" width="${w.toFixed(1)}" height="${Math.min(6, 48 / st.n).toFixed(1)}" rx="1.5"/>`;
+              }).join(""),
+          )
+          .join(""),
+        say: `${st.n} discs need at least ${2 ** st.n - 1} moves. You are at move ${st.k}${st.k === 2 ** st.n - 1 ? ": the whole stack has moved." : "."}`,
+      };
+    },
+  },
+  // a bowl of dots with some coloured: a small scoop can miss the true share, a big one gets close
+  scoop: {
+    start: () => [],
+    keys: (p) => [...(p.sizes || [5, 20, 50]).map((n) => ["s" + n, "Scoop " + n]), ["reset", "Clear"]],
+    act(p, st, d) {
+      const share = Math.round((p.share ?? 0.3) * 100),
+        n = +d.slice(1),
+        pool = Array.from({ length: 100 }, (_, i) => i < share);
+      if (d === "reset") return [];
+      for (let i = 99; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [pool[i], pool[j]] = [pool[j], pool[i]];
+      }
+      return [...st, [n, Math.round((pool.slice(0, n).filter(Boolean).length / n) * 100)]].slice(-24);
+    },
+    draw(p, st) {
+      const share = Math.round((p.share ?? 0.3) * 100),
+        sizes = p.sizes || [5, 20, 50];
+      return {
+        svg:
+          Array.from(
+            { length: 100 },
+            (_, i) =>
+              `<circle class="${i < share ? "cdgoal" : "cdc cdoff"}" cx="${(36 + (i % 10) * 3.4).toFixed(1)}" cy="${(6 + ((i / 10) | 0) * 3.4).toFixed(1)}" r="1.3"/>`,
+          ).join("") +
+          `<path class="cdthread" d="M5 62H115"/><path class="cdc" d="M${5 + share * 1.1} 54V70"/>` +
+          st
+            .map(
+              ([n, pc], i) =>
+                `<circle class="cdf" cx="${(5 + pc * 1.1).toFixed(1)}" cy="${(n === sizes[0] ? 58 : n === sizes[1] ? 62 : 66) + (i % 2 ? 0.8 : -0.8)}" r="${(1.4 + n / 30).toFixed(1)}"/>`,
+            )
+            .join(""),
+        say: st.length
+          ? `Last scoop of ${st.at(-1)[0]}: ${st.at(-1)[1]}% coloured. The true share is ${share}% (the line). Small scoops scatter more.`
+          : `${share}% of the bowl is coloured, but you cannot see that yet. Take a scoop.`,
+      };
+    },
+  },
+};
 const MOKEPT = new WeakMap(),
   MOLAST = new WeakMap();
 const motionVals = (el) =>
@@ -271,10 +493,11 @@ function motionPaint(el) {
   el.querySelector("svg").innerHTML = d.svg;
   el.querySelector(".mosay").textContent = d.say;
 }
-const motionKind = (k) => MOSIM[k] || k === "count" || k === "toss";
+const motionKind = (k) => MOSIM[k] || MOBTN[k] || k === "count" || k === "toss";
 function motionSim(p, says) {
   if (p.k === "count") return motionCount(p);
   if (p.k === "toss") return motionToss(p);
+  if (MOBTN[p.k]) return motionButtons(p, says);
   const M = MOSIM[p.k],
     sl = M.sliders(p),
     rows = sl
@@ -284,6 +507,22 @@ function motionSim(p, says) {
       )
       .join("");
   return `<div class="mosim" data-p="${esc(JSON.stringify(p))}"><svg class="cdsvg" viewBox="-2 -2 ${(p.w || 120) + 4} ${(p.h || 80) + 4}" role="img" aria-label="${esc(says || "")}"></svg>${rows}<p class="mosay" aria-live="polite"></p>${M.keep ? `<button class="btn soft sm" data-act="mokeep">Keep this path to compare</button>` : ""}</div>`;
+}
+function motionButtons(p, says) {
+  const M = MOBTN[p.k];
+  return `<div class="mosim mobtn" data-p="${esc(JSON.stringify(p))}" data-s="${esc(JSON.stringify(M.start(p)))}"><svg class="cdsvg" viewBox="-2 -2 ${(p.w || 120) + 4} ${(p.h || 80) + 4}" role="img" aria-label="${esc(says || "")}"></svg><div class="row">${[
+    ...M.keys(p),
+    ["reset", "Start again"],
+  ]
+    .filter(([d], i, L) => L.findIndex((x) => x[0] === d) === i)
+    .map(([d, lab]) => `<button class="btn soft sm" data-act="mogo" data-do="${d}">${esc(lab)}</button>`)
+    .join("")}</div><p class="mosay" aria-live="polite"></p></div>`;
+}
+function motionButtonsPaint(el) {
+  const p = JSON.parse(el.dataset.p),
+    d = MOBTN[p.k].draw(p, JSON.parse(el.dataset.s));
+  el.querySelector("svg").innerHTML = d.svg;
+  el.querySelector(".mosay").textContent = d.say;
 }
 // a chance machine: toss once or many times and watch the share settle. p.sides names the two outcomes, p.odds is their weights
 function motionToss(p) {
@@ -314,7 +553,8 @@ function motionCount(p) {
 }
 // after a screen is drawn: paint every slider picture once
 function motionStart(root) {
-  root.querySelectorAll(".mosim[data-p]:not(.mototss)").forEach(motionPaint);
+  root.querySelectorAll(".mosim[data-p]:not(.mototss, .mobtn)").forEach(motionPaint);
+  root.querySelectorAll(".mobtn").forEach(motionButtonsPaint);
 }
 function motionInput(e) {
   const el = e.target.closest?.(".mosim[data-p]");
@@ -325,6 +565,18 @@ function motionInput(e) {
   motionPaint(el);
 }
 Object.assign(ACT, {
+  mogo(b) {
+    const el = b.closest(".mobtn"),
+      p = JSON.parse(el.dataset.p),
+      M = MOBTN[p.k];
+    el.dataset.s = JSON.stringify(
+      b.dataset.do === "reset" && !M.keys(p).some(([d]) => d === "reset")
+        ? M.start(p)
+        : M.act(p, JSON.parse(el.dataset.s), b.dataset.do),
+    );
+    sfx("tap");
+    motionButtonsPaint(el);
+  },
   motoss(b) {
     const el = b.closest(".mototss"),
       p = JSON.parse(el.dataset.p),
