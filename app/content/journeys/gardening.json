@@ -1,0 +1,3240 @@
+{
+ "id": "gardening",
+ "name": "Gardening",
+ "for": [
+  "Gardening"
+ ],
+ "match": [
+  "garden",
+  "gardening",
+  "plants",
+  "seeds",
+  "balcony",
+  "pots"
+ ],
+ "about": "Twelve sittings that take a child with a pot, a balcony or a patch of ground through everything inside a garden: what a seed is and what wakes her, roots and water, light, the living soil and compost, pollinators, how plants sense the world, the maths of growth, spacing and counting, the gardener's own body, and the history of the farmers, mostly women, who kept India's seeds. Every sitting has something real to grow, measure or make with pots, jars, kitchen scraps and seeds from the kitchen, and adds a page to a book the child keeps.",
+ "sessions": [
+  {
+   "id": "seed",
+   "n": 1,
+   "title": "Who is inside a seed?",
+   "question": "A seed looks like a tiny stone. Is anyone in there?",
+   "minutes": 25,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Open the kitchen shelf. Rice, whole moong, rajma, chana, mustard, peanuts: every one of these is a seed. A seed looks as still as a pebble, and a pebble will stay a pebble for ever. Put a seed in water and something very different happens. Today you open one and meet who is inside, and you start a test that the next session will read.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M21 42A39 24 0 1 0 99 42A39 24 0 1 0 21 42Z"
+       ],
+       [
+        "paper",
+        "M25 42A35 20 0 1 0 95 42A35 20 0 1 0 25 42Z"
+       ],
+       [
+        "fill",
+        "M27 42Q33 36 41 40Q45 42 41 44Q33 48 27 42Z"
+       ],
+       [
+        "thin",
+        "M34 47L34 64M96 26L102 18"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        9,
+        "half a peanut"
+       ],
+       [
+        34,
+        71,
+        "baby plant"
+       ],
+       [
+        72,
+        44,
+        "food store"
+       ],
+       [
+        104,
+        14,
+        "coat"
+       ]
+      ],
+      "caption": "One half of a peanut seen from the flat side. At the pointed end sits a tiny baby plant. The big half is a store of food. A thin coat goes round the outside."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Open a seed, then start the waking test",
+     "need": "A few peanuts (roasted ones work too), two spoons of whole green moong (whole chana or whole masoor will also do), a ruler, three small bowls or steel cups, water. Tomorrow: two clean pieces of old cotton cloth.",
+     "steps": [
+      {
+       "t": "Take one peanut. Rub off the thin red-brown skin. That skin is the seed's coat. Now press your thumbnails into the line that runs round the peanut and pull the two halves gently apart."
+      },
+      {
+       "t": "Look at the pointed end of each half. On one of them you will find a small bump, shaped a little like a tooth with a feathery tip. That is the baby plant. The pointed part is the first root. The feathery part is the first two leaves, already folded and waiting. A phone camera on zoom makes a good magnifying glass."
+      },
+      {
+       "t": "Lay 10 dry moong seeds in a row along the ruler, each one touching the next. Read how long the row is in millimetres (the smallest marks on the ruler). Write it down.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M12 46H108V58H12Z"
+         ],
+         [
+          "thin",
+          "M16 46L16 54M24 46L24 51M32 46L32 51M40 46L40 51M48 46L48 51M56 46L56 54M64 46L64 51M72 46L72 51M80 46L80 51M88 46L88 51M96 46L96 54M104 46L104 51"
+         ],
+         [
+          "fill",
+          "M19 40A3 2.4 0 1 0 25 40A3 2.4 0 1 0 19 40ZM25 40A3 2.4 0 1 0 31 40A3 2.4 0 1 0 25 40ZM31 40A3 2.4 0 1 0 37 40A3 2.4 0 1 0 31 40ZM37 40A3 2.4 0 1 0 43 40A3 2.4 0 1 0 37 40ZM43 40A3 2.4 0 1 0 49 40A3 2.4 0 1 0 43 40ZM49 40A3 2.4 0 1 0 55 40A3 2.4 0 1 0 49 40ZM55 40A3 2.4 0 1 0 61 40A3 2.4 0 1 0 55 40ZM61 40A3 2.4 0 1 0 67 40A3 2.4 0 1 0 61 40ZM67 40A3 2.4 0 1 0 73 40A3 2.4 0 1 0 67 40ZM73 40A3 2.4 0 1 0 79 40A3 2.4 0 1 0 73 40Z"
+         ]
+        ],
+        "text": [
+         [
+          49,
+          28,
+          "10 seeds, touching"
+         ],
+         [
+          60,
+          70,
+          "ruler"
+         ]
+        ],
+        "caption": "Ten small seeds in a row, touching each other, lying along the edge of a ruler."
+       }
+      },
+      {
+       "t": "Now the waking test. Count out three lots of 10 moong. Bowl A: the ten you measured, covered with water. Bowl B: ten left dry. Bowl C: ten covered with water, and this bowl goes in the fridge. Put a paper label on each."
+      },
+      {
+       "t": "Tomorrow morning (two minutes): line up the ten seeds from bowl A along the ruler again and measure the row. Then pour the water away from A and C. Wrap each lot in a piece of cloth that is wet but wrung out, and put them back: A somewhere warm and shady, C in the fridge. Leave B dry in the open bowl."
+      },
+      {
+       "t": "Sprinkle a little water on the two cloths every morning and evening so they stay damp. In two days you open them in the next session."
+      }
+     ],
+     "record": [
+      {
+       "k": "dryRow",
+       "label": "Row of 10 dry seeds",
+       "unit": "mm"
+      },
+      {
+       "k": "wetRow",
+       "label": "The same 10 after a night in water",
+       "unit": "mm"
+      }
+     ],
+     "safety": "If anyone at home is allergic to peanuts, use a chana or rajma soaked overnight and peel that instead. Never taste raw or soaked rajma: they must be boiled well before anyone eats them. Keep small seeds away from a baby's mouth, nose and ears."
+    },
+    {
+     "type": "predict",
+     "q": "A dry moong seed in bowl B sits there like a green stone. Is she alive?",
+     "options": [
+      "No. She comes alive only when water touches her",
+      "Yes. She is alive and waiting, breathing very, very slowly",
+      "No. A seed is only a shell, like an empty eggshell"
+     ],
+     "answer": 1,
+     "why": "A dry seed is alive. Her cells are nearly dried out, so almost nothing happens inside, but she is still taking in a tiny amount of air and using a tiny amount of her food. If you guessed that water brings her to life, you noticed something true: water is what lets her start growing. But a dead seed, one that has been boiled or kept too many years, will never sprout however much water she gets. Water wakes a seed. It cannot make one live."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "🌱",
+      "total": 20,
+      "pick": "Tap one sprout for every different kind of seed you can find in your kitchen."
+     },
+     "do": "Go on a seed hunt. Look in the dal tins, the spice box, the rice bin and the fruit bowl. Tap once for each kind.",
+     "see": "Most families pass ten without trying: rice, wheat (atta is ground-up wheat seeds), each dal, rajma, chana, mustard, methi, sesame, pepper, peanuts, the seeds inside cardamom, tomato and lemon. Jeera and whole coriander look like seeds, but each is a tiny dry fruit with the seed inside. Rice, wheat, maize and the millets are all seeds of grasses, and between them they give humans close to half of all the food energy we eat. A kitchen is mostly a seed store."
+    },
+    {
+     "type": "know",
+     "title": "A baby, a packed lunch and a coat",
+     "text": "Every seed has three parts. There is a baby plant, called the embryo, with a first root and first leaves already made. There is a store of food to live on until she can make her own. And there is a coat to keep her from drying out, from being crushed, and from being eaten by moulds.\n\nIn a peanut, a moong or a chana, the food is packed inside two fat seed leaves. Those are the two halves you pulled apart. Split dal is exactly that: seeds with the coat rubbed off and the two halves separated. That is why whole moong sprouts and yellow moong dal never does. Rice, wheat, maize and coconut pack their lunch differently: they have one thin seed leaf, and the food sits beside the baby. The white flesh and the water of a coconut are a seed's food store.\n\nA dry seed is about one tenth water. You are more than half water. With so little water, the seed's cells almost stop: she breathes very slowly and uses almost no food. That is how she can wait through a dry season, or through years in a tin.\n\nWhen water gets in, everything swells. Your row of ten grew from {dryRow} mm to {wetRow} mm in one night. The coat splits, the cells fill, and the baby starts to use her lunch. From that moment she cannot go back to sleep. If she dries out now, she dies.",
+     "unit": "sci.seeds-and-life-cycles.seeds-and-germination"
+    },
+    {
+     "type": "math",
+     "title": "How much did they swell?",
+     "text": "One moong seed is too small to measure well with a ruler. Ten in a row are easy. Measure the row, then share the length out among the ten.",
+     "worked": [
+      {
+       "t": "Kayal's ten dry seeds made a row 40 mm long. One seed is the row shared among ten.",
+       "eq": "40 ÷ 10 = 4 mm"
+      },
+      {
+       "t": "After a night in water her row was 52 mm long.",
+       "eq": "52 ÷ 10 = 5.2 mm"
+      },
+      {
+       "t": "How much longer is the wet row?",
+       "eq": "52 − 40 = 12 mm"
+      },
+      {
+       "t": "Each seed grew by a little over one millimetre. That is hard to see on one seed and easy to see on ten."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your dry row was {dryRow} mm and your wet row {wetRow} mm. How much longer is the wet row?",
+       "a": "Take the dry length away from the wet length.",
+       "hint": "Bigger number − smaller number."
+      },
+      {
+       "q": "How long is one of your soaked seeds?",
+       "a": "Divide your wet row by 10. To divide by ten, move every digit one place to the right: 52 becomes 5.2.",
+       "hint": "{wetRow} ÷ 10."
+      },
+      {
+       "q": "Kayal's little brother Arun measured only one seed and got 'about 4 or 5 mm'. Why is Kayal's way better?",
+       "a": "A small mistake on one seed is a big part of the answer. The same small mistake on a row of ten is shared among ten seeds, so each seed's length comes out much closer to the truth."
+      }
+     ],
+     "unit": "math.length.comparing-length"
+    },
+    {
+     "type": "people",
+     "who": "Elaine Solowey and Sarah Sallon",
+     "when": "2005",
+     "where": "Kibbutz Ketura in the Arava desert, and Jerusalem",
+     "text": "In the 1960s archaeologists digging at Masada, an old fortress above the Dead Sea, found a jar of date seeds about two thousand years old. The seeds then lay in a drawer for forty years. Sarah Sallon, a doctor who studies healing plants, asked for a few. Elaine Solowey, who grows desert plants, soaked three of them and planted them in 2005, not expecting much. One sprouted. She grew into a tall date palm, named Methuselah, and tests on bits of the seed's shell confirmed the age. Since then the two women have woken more of these old seeds, and dates from the trees have been picked and eaten.",
+     "credit": "The seeds were grown, chosen and stored by farmers of Judea whose names nobody wrote down. Without their work two thousand years ago there would have been nothing to wake."
+    },
+    {
+     "type": "open",
+     "q": "How long can a seed stay alive, and how does she manage it?",
+     "views": [
+      {
+       "who": "Jane Shen-Miller (University of California, Los Angeles)",
+       "view": "She sprouted sacred lotus seeds from a dry lake bed in north-east China that were about 1,300 years old. She thinks the very hard coat and special repair proteins inside the seed are part of the answer, but the full reason is not known."
+      },
+      {
+       "who": "William Beal's buried bottles (Michigan, USA, begun 1879)",
+       "view": "Beal buried 20 bottles of seeds mixed with sand, to be dug up one at a time over many years. The test is still running. In 2021, after more than 140 years in the ground, seeds of one kind of plant still sprouted. Most of the other kinds had stopped sprouting within the first 60 years. So the answer depends very much on which plant."
+      },
+      {
+       "who": "People who run seed banks, such as India's National Gene Bank in New Delhi and the Svalbard vault in Norway (opened 2008)",
+       "view": "Cold and dryness slow a seed's ageing a great deal, but most crop seeds still lose their life within decades. Stored seeds have to be tested and grown out again and again. Nobody can yet look at a seed and say exactly how many years she has left."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "draw",
+     "prompt": "Page 1 of your garden book. Draw your opened peanut, large, and label the coat, the food store and the baby plant. Under it write your two row lengths and how much the row grew. Then write one thing you want to ask a seed."
+    }
+   ]
+  },
+  {
+   "id": "roots",
+   "n": 2,
+   "title": "Root first, and always down",
+   "question": "A seed lies in the dark under the soil. How does she know which way is down?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Open your three lots from the last session and lay them side by side. Two days ago all thirty seeds were the same. Look at what has changed in each lot and what has not. Then look closely at one seed that woke: something white has pushed out, and it came out of the same spot on every seed.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M6 40A16 16 0 1 0 38 40A16 16 0 1 0 6 40ZM44 40A16 16 0 1 0 76 40A16 16 0 1 0 44 40ZM82 40A16 16 0 1 0 114 40A16 16 0 1 0 82 40Z"
+       ],
+       [
+        "fill",
+        "M12.4 35A2.6 2 0 1 0 17.6 35A2.6 2 0 1 0 12.4 35ZM21.4 33A2.6 2 0 1 0 26.6 33A2.6 2 0 1 0 21.4 33ZM27.4 40A2.6 2 0 1 0 32.6 40A2.6 2 0 1 0 27.4 40ZM16.4 43A2.6 2 0 1 0 21.6 43A2.6 2 0 1 0 16.4 43ZM24.4 48A2.6 2 0 1 0 29.6 48A2.6 2 0 1 0 24.4 48ZM10.4 47A2.6 2 0 1 0 15.6 47A2.6 2 0 1 0 10.4 47ZM50.4 35A2.6 2 0 1 0 55.6 35A2.6 2 0 1 0 50.4 35ZM59.4 33A2.6 2 0 1 0 64.6 33A2.6 2 0 1 0 59.4 33ZM65.4 40A2.6 2 0 1 0 70.6 40A2.6 2 0 1 0 65.4 40ZM54.4 43A2.6 2 0 1 0 59.6 43A2.6 2 0 1 0 54.4 43ZM62.4 48A2.6 2 0 1 0 67.6 48A2.6 2 0 1 0 62.4 48ZM48.4 47A2.6 2 0 1 0 53.6 47A2.6 2 0 1 0 48.4 47ZM88.4 35A2.6 2 0 1 0 93.6 35A2.6 2 0 1 0 88.4 35ZM97.4 33A2.6 2 0 1 0 102.6 33A2.6 2 0 1 0 97.4 33ZM103.4 40A2.6 2 0 1 0 108.6 40A2.6 2 0 1 0 103.4 40ZM92.4 43A2.6 2 0 1 0 97.6 43A2.6 2 0 1 0 92.4 43ZM100.4 48A2.6 2 0 1 0 105.6 48A2.6 2 0 1 0 100.4 48ZM86.4 47A2.6 2 0 1 0 91.6 47A2.6 2 0 1 0 86.4 47Z"
+       ],
+       [
+        "cut",
+        "M17 36q4 2 3 7M26 34q4 2 3 7M32 41q4 2 3 7M21 44q4 2 3 7M29 49q4 2 3 7M15 48q4 2 3 7"
+       ]
+      ],
+      "text": [
+       [
+        22,
+        68,
+        "wet, warm"
+       ],
+       [
+        60,
+        68,
+        "dry"
+       ],
+       [
+        98,
+        68,
+        "wet, cold"
+       ],
+       [
+        60,
+        10,
+        "after two days"
+       ]
+      ],
+      "caption": "Three lots of seeds after two days. The seeds kept wet and warm each have a small white tail. The dry seeds and the seeds kept wet in the cold have no tails."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Read the waking test, then build a root window",
+     "need": "Your three lots of moong, a clear glass jar or tumbler, paper napkins or a strip of cotton cloth, water. For the last step: a white flower or a pale leafy stalk (a tuberose, a white chrysanthemum, the pale inner stalk of a cabbage leaf, a stalk of celery) and food colour or fountain-pen ink.",
+     "steps": [
+      {
+       "t": "In each lot, count how many of the ten seeds have a white tail. Write the three numbers down."
+      },
+      {
+       "t": "Pick up one seed with a tail. The tail is her first root. If you see soft white fuzz on it, that is not mould: those are root hairs, and you will meet them below. Find the small pale scar on the seed coat. That is where she was once joined to her mother's pod. The root comes out right beside it, every time."
+      },
+      {
+       "t": "Build the window. Line the inside of the jar with a folded damp napkin or cloth. Stuff the middle with more damp paper so the lining is pressed against the glass. Slide four sprouted seeds between the glass and the paper, halfway up, where you can see them. Point each root a different way: up, down, left, right. Pour a finger's depth of water into the bottom so the paper stays damp.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M40 12H80V66H40Z"
+         ],
+         [
+          "soft",
+          "M37 60H83V66Q83 69 80 69H40Q37 69 37 66Z"
+         ],
+         [
+          "thin",
+          "M36 10V66Q36 70 40 70H80Q84 70 84 66V10"
+         ],
+         [
+          "fill",
+          "M41 24A3 2.3 0 1 0 47 24A3 2.3 0 1 0 41 24ZM73 24A3 2.3 0 1 0 79 24A3 2.3 0 1 0 73 24ZM41 46A3 2.3 0 1 0 47 46A3 2.3 0 1 0 41 46ZM73 46A3 2.3 0 1 0 79 46A3 2.3 0 1 0 73 46Z"
+         ],
+         [
+          "cut",
+          "M44 22L44 15M76 26L76 33M47 46L54 46M73 46L66 46"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          6,
+          "glass jar"
+         ],
+         [
+          60,
+          38,
+          "damp paper"
+         ],
+         [
+          100,
+          24,
+          "seed"
+         ],
+         [
+          60,
+          77,
+          "a little water"
+         ]
+        ],
+        "caption": "A glass jar lined with damp paper. Four sprouted seeds are held between the glass and the paper, with their roots pointing up, down, left and right."
+       }
+      },
+      {
+       "t": "Tomorrow, look. Draw which way each root is pointing now. Then pour out the extra water, lay the jar on its side so that 'down' has changed, and keep the paper damp. Look again the day after."
+      },
+      {
+       "t": "One more thing to set going. Stand the white flower or pale stalk in a glass with two fingers of water and about ten drops of food colour or ink. Leave the glass overnight and look at the petals or the leaf veins in the morning. (Turmeric will not work: it does not dissolve in water.)"
+      }
+     ],
+     "record": [
+      {
+       "k": "wokeWarm",
+       "label": "Woke, wet and warm (out of 10)",
+       "unit": ""
+      },
+      {
+       "k": "wokeDry",
+       "label": "Woke, dry (out of 10)",
+       "unit": ""
+      },
+      {
+       "k": "wokeCold",
+       "label": "Woke, wet and cold (out of 10)",
+       "unit": ""
+      },
+      {
+       "k": "rootDown",
+       "label": "Roots growing down after a day (out of 4)",
+       "unit": ""
+      }
+     ],
+     "safety": "Ink and food colour stain. Work on a plate or newspaper."
+    },
+    {
+     "type": "predict",
+     "q": "You tucked one sprout in with her root pointing straight up at the ceiling. What will that root do?",
+     "options": [
+      "Keep growing upwards",
+      "Stop growing",
+      "Curve round and grow down"
+     ],
+     "answer": 2,
+     "why": "She makes a turn and heads down, usually within a day. And when you lay the jar on its side, every root bends again towards the new 'down'. There is no light inside a seed bed and no map, so this is a fair puzzle, and if you guessed she would keep going the way she was pointed you guessed what most people guess. The root is not following water or darkness. She is feeling the pull of the Earth."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M6 48H114"
+       ],
+       [
+        "cut",
+        "M60 76Q57 62 60 48V20M60 62L48 72M60 58L72 68"
+       ],
+       [
+        "fill",
+        "M60 30Q72 32.1 78.1 21.5Q66.1 19.4 60 30ZM60 24Q53.9 13.4 41.9 15.5Q48 26.1 60 24Z"
+       ],
+       [
+        "soft",
+        "M57.5 76A2.5 2.5 0 1 0 62.5 76A2.5 2.5 0 1 0 57.5 76Z"
+       ]
+      ],
+      "moves": [
+       {
+        "item": 3,
+        "path": "M60 76Q57 62 60 48V30L78 21L92 10",
+        "dur": 5,
+        "loop": true
+       }
+      ],
+      "text": [
+       [
+        20,
+        44,
+        "soil line"
+       ],
+       [
+        98,
+        8,
+        "out to the air"
+       ],
+       [
+        84,
+        74,
+        "in at the root"
+       ]
+      ],
+      "caption": "A small plant with her roots below the soil line and two leaves above. A drop of water enters at the root tip, climbs the stem, goes out along a leaf and leaves into the air."
+     },
+     "do": "Press play and follow one drop of water with your finger: in at the root, up the stem, out through a leaf.",
+     "see": "The water goes one way only: in at the bottom and out at the top. Nothing in the plant is pumping. The drop is pulled from above, by water leaving the leaf. Your coloured flower shows the same road: the colour arrives in the petals because the water carried it up.",
+     "wish": "A jar seen from the side with one sprouted seed and a slider for hours (0 to 24). At hour 0 the child presses a button to tip the jar on its side. As the hours go by the root tip slowly curves until it points to the new down, and small dark grains inside the tip are shown sliding to the new lower side first."
+    },
+    {
+     "type": "know",
+     "title": "What woke her, and how she finds down",
+     "text": "Your test gave three answers. Wet and warm: {wokeWarm} of 10 woke. Dry: {wokeDry} of 10. Wet and cold: {wokeCold} of 10. A moong seed needs water, warmth and air to wake. She did not need soil, and she did not need light: yours woke inside a dark cloth. (Some very small seeds, lettuce among them, do wait for light. Every kind of plant has her own rules.)\n\nThe root comes out first because water is the first thing a new plant must find. Her packed lunch will feed her for days, but nothing can be done with food unless there is water.\n\nHow does a root know down? Right at the tip is a small cap of cells, and inside those cells are heavy grains of starch. They settle to the bottom of each cell, the way sand settles in a tilted bottle. When you lay the jar on its side, the grains slide to the new lower side. The cells notice where the grains now lie.\n\nThe tip then sends a growth messenger, called auxin, back along the root, and more gathers on the lower side. In a root, extra auxin slows growing. So the upper side grows faster than the lower side, and the tip curves down. In a shoot the same messenger does the opposite and speeds growing, so a shoot laid flat curves up.\n\nHere is what we know so far: the grains and the messenger are well tested. Exactly how a cell feels a grain landing, and turns that into a message, is still being worked out.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M22 12V46Q22 66 36 66Q50 66 50 46V12Z"
+       ],
+       [
+        "dark",
+        "M29.4 58A1.6 1.6 0 1 0 32.6 58A1.6 1.6 0 1 0 29.4 58ZM34.4 60A1.6 1.6 0 1 0 37.6 60A1.6 1.6 0 1 0 34.4 60ZM39.4 58A1.6 1.6 0 1 0 42.6 58A1.6 1.6 0 1 0 39.4 58Z"
+       ],
+       [
+        "paper",
+        "M70 28H102Q116 28 116 42Q116 56 102 56H70Z"
+       ],
+       [
+        "dark",
+        "M98.4 52A1.6 1.6 0 1 0 101.6 52A1.6 1.6 0 1 0 98.4 52ZM103.4 51A1.6 1.6 0 1 0 106.6 51A1.6 1.6 0 1 0 103.4 51ZM107.4 48A1.6 1.6 0 1 0 110.6 48A1.6 1.6 0 1 0 107.4 48Z"
+       ],
+       [
+        "red",
+        "M36 68L36 77M37.4 74.4L36 77L34.6 74.4M104 60L104 72M105.4 69.4L104 72L102.6 69.4"
+       ]
+      ],
+      "text": [
+       [
+        36,
+        8,
+        "root tip, upright"
+       ],
+       [
+        92,
+        22,
+        "tipped on her side"
+       ],
+       [
+        70,
+        74,
+        "grains settle low"
+       ]
+      ],
+      "caption": "Two root tips. In the upright tip, heavy grains lie at the very bottom. In the tip lying on her side, the grains have slid to the new lower side."
+     },
+     "unit": "sci.plants.plant-senses"
+    },
+    {
+     "type": "know",
+     "title": "How water climbs with no pump",
+     "text": "Look at your flower or stalk. The colour has travelled up thin lines and into the petals or the leaf veins. Those lines are bundles of very fine tubes that run without a break from the roots to every leaf.\n\nThe tubes have a strange history. Each is built by a row of living cells that make strong walls, join end to end, and then die and empty out. A plant drinks through the hollow walls her own old cells left behind.\n\nWater gets in through root hairs. Each root hair is one single cell that has grown a long thin finger out into the soil. A young root has thousands, and together they touch far more soil than the smooth root could.\n\nWhat lifts the water? Leaves have tiny pores, and water drifts out of them into the air all day. Water molecules cling to one another, so each one that leaves a leaf tugs the next one up behind it, all the way down the tube to the root. It is a pull from the top, powered by the Sun drying the leaves. A plant has no heart and needs none for this. The tallest trees alive, coast redwoods in California, lift water about 115 metres this way.",
+     "unit": "sci.plants.water-transport"
+    },
+    {
+     "type": "math",
+     "title": "Out of ten",
+     "text": "When you say '9 out of 10 woke', you are using a fraction. The bottom number is how many there were. The top number is how many did the thing you are counting.",
+     "worked": [
+      {
+       "t": "Ammu's warm, wet lot: 9 of 10 woke.",
+       "eq": "9/10"
+      },
+      {
+       "t": "Ten tenths is everything. So the part that did not wake is one tenth.",
+       "eq": "10/10 − 9/10 = 1/10"
+      },
+      {
+       "t": "If she had sown 100 seeds and they did the same, about how many would wake? Ten lots of ten.",
+       "eq": "9 × 10 = 90"
+      },
+      {
+       "t": "Farmers call this the germination rate: 90 in every 100, or 90 per cent. Many farmers test a counted handful in a wet cloth before sowing a whole field, exactly as you did."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Write your warm, wet result as a fraction.",
+       "a": "{wokeWarm}/10",
+       "hint": "How many woke, over how many there were."
+      },
+      {
+       "q": "If you sowed 50 seeds from the same packet in the same way, about how many should wake?",
+       "a": "Five times your number out of ten, because 50 is five lots of 10.",
+       "hint": "{wokeWarm} × 5."
+      },
+      {
+       "q": "Why did we use ten seeds in each lot and not one?",
+       "a": "One seed can fail for her own reasons: she may be old, or cracked. With one seed you could not tell bad luck from 'needs water'. With ten, a single unlucky seed does not hide the pattern."
+      }
+     ],
+     "unit": "math.fractions.fractions-of-a-whole"
+    },
+    {
+     "type": "people",
+     "who": "Thomas Andrew Knight",
+     "when": "1806",
+     "where": "Herefordshire, England",
+     "text": "People once argued that roots grow down because they seek damp earth, or flee the light. Knight thought the Earth's pull was the cause, and found a way to test it without being able to switch that pull off. He fixed sprouting beans round the rim of a wheel, turned fast by a stream in his garden, and kept them wet. On a spinning wheel everything is flung outwards, and that outward push was stronger than the Earth's pull. The roots all grew outwards, away from the centre, and the shoots all grew inwards. Roots follow the pull, whichever direction it comes from. In 1880 Charles Darwin and his son Francis showed that the feeling is done at the very tip: a root with her tip removed no longer bends. In 1900 Bohumil Němec in Prague and Gottlieb Haberlandt in Graz, working apart, each proposed the settling starch grains."
+    },
+    {
+     "type": "open",
+     "q": "How does a cell feel her own starch grains settle?",
+     "views": [
+      {
+       "who": "Timothy Caspar and Barbara Pickard (USA, 1989)",
+       "view": "They studied plants that cannot make starch. Those roots still found down, only more slowly and less surely. So the grains help a great deal, but they cannot be the whole story."
+      },
+      {
+       "who": "Miyo Terao Morita's group in Japan, and a group in China (both reported in 2023)",
+       "view": "They found proteins that sit on the grains and move across to the cell's lower wall when the grains land there. That may be the missing step between 'a grain has landed' and 'send the messenger this way'. Other labs are still testing it."
+      },
+      {
+       "who": "Anna-Lisa Paul and Robert Ferl (University of Florida), who grew seedlings on the International Space Station",
+       "view": "With almost no pull to feel, roots still grew away from the seed and away from the light, in patterns much like those on Earth. Roots are reading several signals at once, light and touch among them, and gravity is only one."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "measure",
+     "prompt": "Page 2. Draw your root window twice: the day after you built it, and the day after you tipped it. Use arrows for the way each root points. Write your three 'out of 10' results. Then draw your coloured flower or stalk and mark how high the colour climbed."
+    }
+   ]
+  },
+  {
+   "id": "grow",
+   "n": 3,
+   "title": "How fast does she grow?",
+   "question": "I stare at my plant and nothing moves. Can I catch her growing?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Watch a sprout for a whole minute and you will see nothing happen. Come back tomorrow and she is taller. The change is real, but it is too slow for eyes. A ruler and a table of numbers can see what eyes cannot. This session takes thirty minutes today and then two minutes a day for a week.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M14 56L34 56L31 72L17 72ZM50 56L70 56L67 72L53 72ZM86 56L106 56L103 72L89 72Z"
+       ],
+       [
+        "cut",
+        "M24 56L24 52M60 56L60 38M96 56L96 22"
+       ],
+       [
+        "fill",
+        "M24 52Q27.6 52.6 29.4 49.5Q25.8 48.8 24 52ZM24 52Q22.2 48.8 18.6 49.5Q20.4 52.6 24 52ZM60 38Q63.6 38.6 65.4 35.5Q61.8 34.8 60 38ZM60 38Q58.2 34.8 54.6 35.5Q56.4 38.6 60 38ZM96 22Q99.6 22.6 101.4 19.5Q97.8 18.8 96 22ZM96 22Q94.2 18.8 90.6 19.5Q92.4 22.6 96 22Z"
+       ],
+       [
+        "thin",
+        "M6 72H114"
+       ]
+      ],
+      "text": [
+       [
+        24,
+        78,
+        "day 2"
+       ],
+       [
+        60,
+        78,
+        "day 4"
+       ],
+       [
+        96,
+        78,
+        "day 7"
+       ],
+       [
+        60,
+        8,
+        "the same plant"
+       ]
+      ],
+      "caption": "The same seedling in her cup on day 2, day 4 and day 7. Each time she is taller."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Plant three sprouts and measure them every day",
+     "need": "A paper cup, a steel tumbler or the bottom of a plastic bottle; soil from a pot, a garden or a nursery; three sprouted moong from your root window or your damp cloth; a strip of card; a ruler; a pencil; a plate to stand the cup on.",
+     "steps": [
+      {
+       "t": "A grown-up pokes three small holes in the bottom of the cup so extra water can run out. Your job: fill the cup with soil to two fingers below the rim, and press it down gently."
+      },
+      {
+       "t": "With your finger make three holes, each as deep as your fingertip, well apart. Lay one sprout in each with her root pointing down. Cover lightly. Sprinkle water until the soil is damp all through but not muddy. Stand the cup where it is bright, such as a windowsill, but not in fierce noon sun."
+      },
+      {
+       "t": "Make a measuring strip. Lay the card beside the ruler and copy the marks on to it: a line every half centimetre, a longer line every whole centimetre, numbers from 0 at the bottom. Push the strip into the soil until the 0 is exactly at soil level."
+      },
+      {
+       "t": "Draw a table with four columns: Day, Plant A, Plant B, Plant C. Every day, at about the same time, read how tall each plant is, from the soil to her highest point, and fill in one row. On the days before anything shows, write 0. Water when the top of the soil feels dry."
+      },
+      {
+       "t": "After day 7, draw your line graph (the maths below shows how). Keep the cup: you will use these plants in the next session."
+      }
+     ],
+     "record": [
+      {
+       "k": "h3",
+       "label": "Plant A on day 3",
+       "unit": "cm"
+      },
+      {
+       "k": "h5",
+       "label": "Plant A on day 5",
+       "unit": "cm"
+      },
+      {
+       "k": "h7",
+       "label": "Plant A on day 7",
+       "unit": "cm"
+      }
+     ],
+     "safety": "A grown-up makes the holes in the cup. Wash your hands with soap after handling soil."
+    },
+    {
+     "type": "predict",
+     "q": "Kayal's plant was 2 cm tall on day 3 and 7 cm tall on day 5. How tall will she be on day 7?",
+     "options": [
+      "12 cm, because she grows 5 cm every two days",
+      "7 cm, because she has finished",
+      "Nobody can be sure without measuring. Growth speeds up and slows down"
+     ],
+     "answer": 2,
+     "why": "Guessing 12 cm is good thinking: you found the pattern and carried it on, and scientists do exactly that to make a first guess. But a plant is not a machine. Kayal's plant was 10.5 cm on day 7, because she had begun to slow down. A pattern tells you what to expect. Only the ruler tells you what happened."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Day since the sprout was planted",
+      "min": 0,
+      "max": 14,
+      "start": 0,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         0,
+         2
+        ],
+        "say": "Nothing shows above the soil. All the growing is going on below: the root is pushing down and branching. On your table these days are 0."
+       },
+       {
+        "at": [
+         3,
+         6
+        ],
+        "say": "The fastest days. A bent neck pushes through the soil, straightens, and the stem races up, often 2 or 3 centimetres a day in warm weather. She is still living on the food in her two seed leaves."
+       },
+       {
+        "at": [
+         7,
+         10
+        ],
+        "say": "The first true leaves open and turn dark green. The seed leaves shrivel: the packed lunch is finished. The stem slows down. From now on she must make all her own food from light."
+       },
+       {
+        "at": [
+         11,
+         14
+        ],
+        "say": "She gains height more slowly and puts her effort into new leaves and more roots. In a small cup with weak light she may grow thin and lean over. That is her way of saying she needs more light or more room."
+       }
+      ]
+     },
+     "do": "Slide through the fourteen days. At each change in the words, find the same days in your own table.",
+     "see": "Growth starts slowly, then goes fast, then slows again. On a graph that makes a shape like a stretched letter S. Babies, puppies, trees and sunflowers all grow along some kind of S. Your moong does it in two weeks, so you can watch the whole shape."
+    },
+    {
+     "type": "know",
+     "title": "Where the growing happens",
+     "text": "A child grows all over: legs, arms, head and back all get longer together. A plant does not. She grows at her tips. At the very tip of the shoot, and at the tip of every root, there is a small group of cells that keep dividing. Just behind the tip, each new cell fills with water and stretches to many times their first length. Most of the height your ruler found is cells stretching, not new cells.\n\nYou can test this. With a pen, make a small dot on the stem a little way above the soil and measure how high it is. Measure again in three days. The dot has hardly moved, though the plant is much taller. She is built like a tower that is only ever added to at the top.\n\nBecause the change is small, how you measure matters. Measure at the same time each day, from the same place (the soil), to the same place (the highest point). If you measure in the morning one day and at night the next, you are measuring two things mixed together: her growing, and the hours.",
+     "unit": "sci.how-we-know.measuring-things"
+    },
+    {
+     "type": "math",
+     "title": "A table becomes a line graph",
+     "text": "A line graph turns a column of numbers into a picture. Days go along the bottom. Height goes up the side. Each measurement is one dot, and you join the dots in order.",
+     "worked": [
+      {
+       "t": "Kayal's plant A, days 1 to 7, in centimetres: 0, 0.5, 2, 4.5, 7, 9, 10.5."
+      },
+      {
+       "t": "For day 4, go along the bottom to 4, then straight up to 4.5, and make a dot. Do the same for each day. Join the dots."
+      },
+      {
+       "t": "Where the line is steep, she grew fast. Where it flattens, she slowed down. Flat along the bottom means nothing showed yet."
+      }
+     ],
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "cut",
+        "M24 12V68H112"
+       ],
+       [
+        "thin",
+        "M24 68L24 70M38 68L38 70M52 68L52 70M66 68L66 70M80 68L80 70M94 68L94 70M108 68L108 70M22 43L24 43M22 18L24 18"
+       ],
+       [
+        "red",
+        "M24 68L38 65.5L52 58L66 45.5L80 33L94 23L108 15.5"
+       ],
+       [
+        "dark",
+        "M22.6 68A1.4 1.4 0 1 0 25.4 68A1.4 1.4 0 1 0 22.6 68ZM36.6 65.5A1.4 1.4 0 1 0 39.4 65.5A1.4 1.4 0 1 0 36.6 65.5ZM50.6 58A1.4 1.4 0 1 0 53.4 58A1.4 1.4 0 1 0 50.6 58ZM64.6 45.5A1.4 1.4 0 1 0 67.4 45.5A1.4 1.4 0 1 0 64.6 45.5ZM78.6 33A1.4 1.4 0 1 0 81.4 33A1.4 1.4 0 1 0 78.6 33ZM92.6 23A1.4 1.4 0 1 0 95.4 23A1.4 1.4 0 1 0 92.6 23ZM106.6 15.5A1.4 1.4 0 1 0 109.4 15.5A1.4 1.4 0 1 0 106.6 15.5Z"
+       ]
+      ],
+      "text": [
+       [
+        24,
+        76,
+        "1"
+       ],
+       [
+        66,
+        76,
+        "4"
+       ],
+       [
+        108,
+        76,
+        "7"
+       ],
+       [
+        14,
+        44,
+        "5"
+       ],
+       [
+        14,
+        19,
+        "10"
+       ],
+       [
+        84,
+        76,
+        "day"
+       ],
+       [
+        12,
+        8,
+        "cm"
+       ]
+      ],
+      "caption": "A line graph of a plant's height over seven days. The line lies flat at first, climbs steeply from day 3 to day 5, and climbs more gently by day 7."
+     },
+     "ask": [
+      {
+       "q": "On your own graph, between which two days is the line steepest?",
+       "a": "That is the day your plant grew most. For Kayal it was day 3 to day 4 and day 4 to day 5.",
+       "hint": "Look for the biggest jump between two dots."
+      },
+      {
+       "q": "Why join the dots at all? You did not measure in between.",
+       "a": "The line is your best guess for the times you did not measure. A plant does not jump: she passed through every height between two dots. If you had measured every hour, the dots would nearly fill the line."
+      }
+     ],
+     "unit": "math.data.sorting-and-tallies"
+    },
+    {
+     "type": "math",
+     "title": "Centimetres a day: a speed for a plant",
+     "text": "A speed is how much something changes in each step of time. For a car it is kilometres in each hour. For a plant it can be centimetres in each day.",
+     "worked": [
+      {
+       "t": "Growth in one day is today's height take away yesterday's. Kayal, day 3 to day 4:",
+       "eq": "4.5 − 2 = 2.5 cm"
+      },
+      {
+       "t": "Her six daily growths were 0.5, 1.5, 2.5, 2.5, 2 and 1.5 cm. Add them and you get the whole height.",
+       "eq": "0.5 + 1.5 + 2.5 + 2.5 + 2 + 1.5 = 10.5 cm"
+      },
+      {
+       "t": "The average speed is the whole growth shared equally among the days.",
+       "eq": "10.5 ÷ 6 = 1.75 cm a day"
+      },
+      {
+       "t": "How fast is a fast day in millimetres an hour? 2.4 cm is 24 mm, and a day has 24 hours.",
+       "eq": "24 mm ÷ 24 h = 1 mm an hour"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your plant A was {h3} cm on day 3 and {h7} cm on day 7. What was her average speed over those four days?",
+       "a": "Take {h3} from {h7}, then divide by 4.",
+       "hint": "(day 7 − day 3) ÷ 4."
+      },
+      {
+       "q": "Was she faster from day 3 to day 5, or from day 5 to day 7?",
+       "a": "Compare {h5} − {h3} with {h7} − {h5}. The bigger answer is the faster stretch.",
+       "hint": "Two subtractions, then compare."
+      },
+      {
+       "q": "Some bamboos have been measured growing more than 60 cm in a single day. About how many millimetres an hour is that?",
+       "a": "60 cm is 600 mm. 600 ÷ 24 = 25 mm an hour. That is nearly half a millimetre every minute, fast enough to see if you watch a mark patiently.",
+       "hint": "Change to millimetres, then share among 24 hours."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Jagadish Chandra Bose",
+     "when": "1858 to 1937; the growth recorder was built in the 1910s",
+     "where": "Kolkata",
+     "text": "Bose wanted to do what you wished for at the start: watch a plant grow while it happens. He designed an instrument he called the crescograph. A fine lever rested on the tip of the plant, a second lever multiplied the first one's movement, and the end scratched a line on a plate of smoked glass. By his account the machine made the plant's growth look about ten thousand times larger, so a few seconds of growing drew a line long enough to measure. With it he showed that a plant's growing speeds up and slows down within minutes when she is warmed, cooled, watered or given a chemical. You will meet him again in session 8.",
+     "credit": "By most accounts the instruments were built in Kolkata by local metal-workers whom Bose trained, because fine instruments from Europe cost too much. Their names are hard to find in the books."
+    },
+    {
+     "type": "open",
+     "q": "Does a plant grow more by day or by night?",
+     "views": [
+      {
+       "who": "Kazunari Nozue, Julin Maloof and colleagues (2007)",
+       "view": "They filmed seedlings of a small plant called thale cress in the dark with invisible infrared light. The stems grew fastest at the end of the night, just before dawn. They found that the plant's inner clock and the darkness together set the time."
+      },
+      {
+       "who": "Scientists who study water in plants",
+       "view": "Cells can only stretch when they are full of water. By day the leaves lose water to the air, so many plants are fullest at night. On this view, night growth is partly a matter of plumbing."
+      },
+      {
+       "who": "Researchers who measure leaves and other kinds of plants",
+       "view": "It depends who you ask. Some plants' leaves grow most in the morning, others at dusk, and grasses differ from beans. There is no single rule yet for all plants."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "measure",
+     "prompt": "Page 3. Copy in your table for the three plants and draw the line graph for plant A, with days along the bottom and centimetres up the side. Mark her fastest day with a star. To test the open question yourself, measure once at breakfast and once at bedtime for two days and write what you find."
+    }
+   ]
+  },
+  {
+   "id": "light",
+   "n": 4,
+   "title": "What does a leaf eat?",
+   "question": "My plant is much bigger than her seed was. Where did all that plant come from?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at your cup from the last session. Three plants stand where three small seeds were, and each one is many times the size of her seed. Now look at the soil. It is at the same level as the day you filled the cup. Nobody has eaten the soil. So what are the plants made of? People puzzled over this for a very long time, and one man weighed a tree to find out.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M38 50L82 50L77 72L43 72Z"
+       ],
+       [
+        "cut",
+        "M60 50V26M60 38L46 28M60 34L74 24"
+       ],
+       [
+        "fill",
+        "M44 18A16 11 0 1 0 76 18A16 11 0 1 0 44 18ZM35 25A8 6 0 1 0 51 25A8 6 0 1 0 35 25ZM69 21A8 6 0 1 0 85 21A8 6 0 1 0 69 21Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        78,
+        "soil: 57 g lighter"
+       ],
+       [
+        100,
+        40,
+        "tree: 74 kg"
+       ],
+       [
+        100,
+        47,
+        "heavier"
+       ],
+       [
+        20,
+        12,
+        "after 5 years"
+       ]
+      ],
+      "caption": "A young willow tree growing in a tub of soil. After five years the tree was about 74 kilograms heavier, and the soil was only about 57 grams lighter."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The window test, the dark test and the sun count",
+     "need": "Your cup of seedlings, 20 moong seeds soaked overnight, two plates, two pieces of cotton cloth, a bowl or box to cover one plate, a ruler, a pencil.",
+     "steps": [
+      {
+       "t": "Window test. Stand your cup about an arm's length from a bright window. Make a pencil mark on the side of the cup that faces the window. Tomorrow, look at the plants from the side. Which way are they leaning? Then turn the cup half way round, so the mark faces the room, and look again the next day."
+      },
+      {
+       "t": "Dark test. Put a damp cloth on each plate and 10 soaked moong on each cloth. Cover one plate with an upturned bowl or a box so no light gets in at all. Leave the other open in a bright place out of hot sun. Keep both cloths damp: lift the bowl for a few seconds each day to sprinkle water."
+      },
+      {
+       "t": "After five days, lift the bowl. Measure the tallest sprout on each plate, and write down the colour of each lot. Then put the dark lot in the light and watch them for two more days.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "thin",
+          "M6 60H114"
+         ],
+         [
+          "cut",
+          "M36 60L36 20M86 60L86 44"
+         ],
+         [
+          "soft",
+          "M36 20Q38.4 20.4 39.6 18.3Q37.2 17.9 36 20ZM36 20Q34.8 17.9 32.4 18.3Q33.6 20.4 36 20Z"
+         ],
+         [
+          "fill",
+          "M86 44Q90.8 44.8 93.3 40.6Q88.4 39.8 86 44ZM86 44Q83.6 39.8 78.7 40.6Q81.2 44.8 86 44Z"
+         ]
+        ],
+        "text": [
+         [
+          36,
+          72,
+          "five days in the dark"
+         ],
+         [
+          88,
+          72,
+          "five days in light"
+         ],
+         [
+          36,
+          12,
+          "tall, pale"
+         ],
+         [
+          90,
+          34,
+          "short, green"
+         ]
+        ],
+        "caption": "Two sprouts after five days. The one kept in the dark is tall, thin and pale yellow with tiny leaves. The one kept in the light is short and green with wide leaves."
+       }
+      },
+      {
+       "t": "Sun count. Choose the spot where you would most like to grow a garden: a balcony, a windowsill, a step, a patch of ground. On one clear day, look at that spot at 8, 10, 12, 2 and 4 o'clock. Each time, ask: is the Sun shining straight on to this spot right now? Count the yeses. Each yes stands for about two hours of direct sun."
+      }
+     ],
+     "record": [
+      {
+       "k": "lean",
+       "label": "The plants leaned (towards the window or away)",
+       "unit": ""
+      },
+      {
+       "k": "darkTall",
+       "label": "Tallest sprout kept in the dark",
+       "unit": "cm"
+      },
+      {
+       "k": "lightTall",
+       "label": "Tallest sprout kept in the light",
+       "unit": "cm"
+      },
+      {
+       "k": "sunHours",
+       "label": "Hours of direct sun on my garden spot",
+       "unit": "hours"
+      }
+     ],
+     "safety": "Never look straight at the Sun. Look at the spot on the ground or wall and see whether sunlight is falling on it."
+    },
+    {
+     "type": "predict",
+     "q": "Ten sprouts grow under a bowl in complete darkness, and ten grow in the light. After five days, which lot is taller?",
+     "options": [
+      "The ones in the light, because light feeds them",
+      "The ones in the dark",
+      "Both the same"
+     ],
+     "answer": 1,
+     "why": "The dark ones are taller, often twice as tall. If you chose the light ones, your reason was right even though the answer was not: light does feed a plant, and the dark sprouts are not the healthy ones. They are pale, thin and weak. A sprout who finds no light behaves as if she were still under the soil: she makes no green, opens no leaves, and spends her whole packed lunch racing upward to reach the light before the food runs out. Tall is not the same as well."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Hours of direct sun on your spot each day",
+      "min": 0,
+      "max": 10,
+      "start": 4,
+      "unit": "hours",
+      "show": [
+       {
+        "at": [
+         0,
+         1
+        ],
+        "say": "Almost no direct sun. Food plants will struggle here. Plants from the forest floor do well: money plant, ferns, many house plants. Mint will grow, slowly."
+       },
+       {
+        "at": [
+         2,
+         3
+        ],
+        "say": "A little sun. Good for leaves you eat young: methi, coriander, mint, mustard greens, and spring onions regrown from their roots."
+       },
+       {
+        "at": [
+         4,
+         5
+        ],
+        "say": "Half a day of sun. Leafy plants thrive: palak, amaranth, curry leaf, tulsi. Chillies will fruit, though not heavily."
+       },
+       {
+        "at": [
+         6,
+         8
+        ],
+        "say": "Plenty of sun. Fruiting plants can now do well, because fruit costs a great deal of sugar to make: tomato, brinjal, chilli, beans, lady's finger."
+       },
+       {
+        "at": [
+         9,
+         10
+        ],
+        "say": "Sun nearly all day. Gourds, pumpkins and maize love it. Pots dry out fast here, and tender leaves like coriander may need shade at midday in summer."
+       }
+      ]
+     },
+     "do": "Slide to your own sun count and read what gardeners find grows well there. Then slide to the top and the bottom.",
+     "see": "The more of the plant you want to eat that is fruit or seed, the more sun she needs. Leaves are cheap for a plant to make. Fruits and seeds are stored sugar, and sugar is made of sunlight, air and water. These are gardeners' rules of thumb, not laws: your own balcony may surprise you, and the only way to know is to sow and see."
+    },
+    {
+     "type": "know",
+     "title": "A plant is built mostly out of air",
+     "text": "A leaf is a food workshop. Through tiny pores, mostly on the underside, she takes in a gas from the air called carbon dioxide. From the roots comes water. Inside the leaf's cells are small green bodies called chloroplasts, and they catch sunlight. With the energy of the light they split water, join the pieces to the carbon dioxide, and make sugar. The oxygen left over from the water goes out through the same pores. That is the oxygen you are breathing now.\n\nFrom sugar the plant builds almost everything else: the tough walls of her cells, the starch in a grain of rice, the wood of a tree. She adds small amounts of minerals from the soil, such as nitrogen and potassium. A plant needs those the way you need salt: a little, but she cannot do without it.\n\nSo most of the dry stuff of a plant, the leaves, the stem, the wood, came out of thin air and water. A tree is air and water joined together by light.\n\nLeaves look green because they use the red and blue parts of sunlight most and let more of the green bounce back to your eyes. And your window test showed something else: plants do not only eat light, they go looking for it. On the shaded side of a stem the cells stretch longer, so the whole shoot bends towards the brightness.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M26 46Q60 68 94 46Q60 24 26 46Z"
+       ],
+       [
+        "thin",
+        "M26 46H94"
+       ],
+       [
+        "red",
+        "M60 4L60 24M61.4 21.4L60 24L58.6 21.4M74 4L70 24M71.9 21.7L70 24L69.1 21.1M46 4L50 24M50.9 21.1L50 24L48.1 21.7"
+       ],
+       [
+        "cut",
+        "M8 62L30 50M27 50L30 50L28.4 52.5M60 76L60 60M58.6 62.6L60 60L61.4 62.6M92 58L110 70M108.6 67.3L110 70L107 69.7"
+       ]
+      ],
+      "text": [
+       [
+        92,
+        8,
+        "light"
+       ],
+       [
+        14,
+        70,
+        "water"
+       ],
+       [
+        70,
+        78,
+        "carbon dioxide in"
+       ],
+       [
+        102,
+        78,
+        "oxygen out"
+       ],
+       [
+        60,
+        43,
+        "sugar made here"
+       ]
+      ],
+      "caption": "A leaf. Light arrives from above. Water arrives along the stalk. Carbon dioxide enters from the air below. Sugar is made inside the leaf, and oxygen leaves."
+     },
+     "unit": "sci.plants.photosynthesis"
+    },
+    {
+     "type": "math",
+     "title": "Van Helmont's sum",
+     "text": "About four hundred years ago Jan Baptist van Helmont planted a small willow in a tub of dried, weighed soil. For five years he gave her only rainwater. Then he weighed everything again. Here are his numbers, changed into kilograms and grams.",
+     "worked": [
+      {
+       "t": "The willow weighed about 2.3 kg at the start and about 76.7 kg after five years. How much did she gain?",
+       "eq": "76.7 − 2.3 = 74.4 kg"
+      },
+      {
+       "t": "The soil had lost only about 57 grams. To compare, put both in grams. One kilogram is 1,000 grams.",
+       "eq": "74.4 kg = 74,400 g"
+      },
+      {
+       "t": "How many times as much did the tree gain as the soil lost?",
+       "eq": "74,400 ÷ 57 = about 1,300 times"
+      },
+      {
+       "t": "So the tree was not made out of soil. Van Helmont decided she was made of water alone. He was half right. He never thought to weigh the air."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your dark sprouts reached {darkTall} cm and your light sprouts {lightTall} cm. How much taller were the dark ones?",
+       "a": "Take the smaller from the bigger. Then remember: taller here means hungrier, not healthier.",
+       "hint": "{darkTall} − {lightTall}."
+      },
+      {
+       "q": "You counted yeses at 8, 10, 12, 2 and 4 o'clock. Deepthi got yes at 10, 12 and 2. About how many hours of sun is that?",
+       "a": "3 yeses × 2 hours = about 6 hours.",
+       "hint": "Each yes stands for two hours."
+      },
+      {
+       "q": "The soil lost 57 grams in five years. If those were the minerals the tree took, about how many grams is that in one year?",
+       "a": "57 ÷ 5 = a little over 11 grams a year, about two teaspoons of salt's weight.",
+       "hint": "Share 57 among 5."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Lynn Margulis",
+     "when": "1938 to 2011; her paper came out in 1967",
+     "where": "Boston, USA",
+     "text": "The green bodies inside a leaf cell, the chloroplasts, have a history of their own. Lynn Margulis argued that they were once free-living bacteria. More than a billion years ago, she said, a larger cell took some of these light-catching bacteria in and did not digest them. They stayed, and the two have lived together ever since. Chloroplasts still carry their own DNA, different from the plant's, and they still divide by themselves inside the cell. By her account, about fifteen journals turned her paper down before one printed it. Today her idea is in every biology book: every green leaf is a partnership between two kinds of beings.",
+     "credit": "Konstantin Mereschkowski in Russia proposed much the same thing in 1905, and Ivan Wallin in the USA in the 1920s. Both were laughed at and then forgotten. Margulis found the evidence that made the idea stick, and she named those who came before her."
+    },
+    {
+     "type": "history",
+     "title": "A hundred and fifty years to find the recipe",
+     "when": "1648 to 1804",
+     "text": "No one person discovered how plants feed. Each found one piece, and some of them were wrong about the rest.\n\nVan Helmont's tree, printed in 1648 after his death, showed that a plant is not made of soil. In 1771 in England, Joseph Priestley shut a sprig of mint in a jar of air in which a candle had burnt out. Days later a candle would burn in that air again, and a mouse could breathe in it. Plants, he said, mend the air. In 1779 Jan Ingenhousz, a Dutch doctor, found what Priestley had missed: plants do this only in light, and only with their green parts. In the dark they use up good air as animals do. In 1782 Jean Senebier in Geneva showed that the gas plants take in is the one we now call carbon dioxide, and in 1804 Nicolas-Théodore de Saussure weighed everything carefully and proved that water goes into the making too.\n\nAir, water, light, green leaves: the four pieces took four people and more than a century."
+    },
+    {
+     "type": "open",
+     "q": "Why are plants green, when a black leaf would catch more light?",
+     "views": [
+      {
+       "who": "Nathaniel Gabor and colleagues (University of California, Riverside, 2020)",
+       "view": "Sunlight on a leaf flickers all the time as clouds and other leaves pass. Their model says that taking in two colours, red and blue, and letting the strongest colour, green, go gives a steadier supply of energy. Too much energy arriving in a rush damages a cell. Green, on this view, is the safe choice."
+      },
+      {
+       "who": "Shiladitya DasSarma (University of Maryland)",
+       "view": "The 'purple Earth' idea: perhaps the earliest light-catching microbes used a purple pigment that soaked up green light. The ancestors of chloroplasts, living beneath them, had to use the colours that were left over, red and blue. Green leaves would then be an accident of who came first."
+      },
+      {
+       "who": "Many plant scientists",
+       "view": "Both ideas are hard to test, because nobody can rerun three billion years. It is possible that each is part of the answer. The question is still open."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "draw",
+     "prompt": "Page 4. Draw your dark sprout and your light sprout side by side, in their real colours, with their heights. Draw your cup leaning to the window. Write your sun count in large numbers: you will need it when you plan your garden. Then finish this sentence: 'My plant is made mostly of…'"
+    }
+   ]
+  },
+  {
+   "id": "soil",
+   "n": 5,
+   "title": "Who lives in the soil?",
+   "question": "Is soil only dirt, or is someone living down there?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Take a handful of soil from a pot, a garden or under a tree. Smell it. Rub a pinch between your finger and thumb: is it gritty like sand, smooth like flour, or sticky? Spread a spoonful on white paper and look for a long time. Soil seems like one brown thing. It is at least five things, and one of them is a crowd of living beings.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M40 10H80V70H40Z"
+       ],
+       [
+        "dark",
+        "M40 60H80V70H40Z"
+       ],
+       [
+        "soft",
+        "M40 50H80V60H40Z"
+       ],
+       [
+        "fill",
+        "M40 46H80V50H40Z"
+       ],
+       [
+        "thin",
+        "M38 8V68Q38 72 42 72H78Q82 72 82 68V8M84 65L92 65M84 55L92 55M84 48L92 44"
+       ],
+       [
+        "dark",
+        "M46.5 14A1.5 1.5 0 1 0 49.5 14A1.5 1.5 0 1 0 46.5 14ZM58.8 13A1.2 1.2 0 1 0 61.2 13A1.2 1.2 0 1 0 58.8 13ZM68.5 15A1.5 1.5 0 1 0 71.5 15A1.5 1.5 0 1 0 68.5 15Z"
+       ]
+      ],
+      "text": [
+       [
+        100,
+        66,
+        "sand"
+       ],
+       [
+        100,
+        56,
+        "silt"
+       ],
+       [
+        100,
+        44,
+        "clay"
+       ],
+       [
+        60,
+        30,
+        "water"
+       ],
+       [
+        20,
+        14,
+        "floating bits"
+       ]
+      ],
+      "caption": "A jar of soil and water after settling. Sand lies at the bottom, a layer of silt above the sand, a thin layer of clay on top of that, then water, with dark bits of dead plants floating at the surface."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The soil shake jar, and a compost pot",
+     "need": "A clear jar with a lid, a cup of soil, water, a ruler. For the compost: an earthen pot, an old bucket or a big plastic tub; dry leaves, torn newspaper or cardboard; one day's vegetable and fruit peels; a handful of soil; a stick; an old cloth or a loose lid.",
+     "steps": [
+      {
+       "t": "First look. Search your spoonful of soil on the white paper: stones, sand, bits of root, bits of leaf. You may find someone: an ant, a tiny pale springtail, a mite, a small worm. Watch them, then put them back where the soil came from."
+      },
+      {
+       "t": "Fill the jar one third with soil. Add water almost to the top. Close the lid tightly and shake hard for one whole minute. Stand the jar where nobody will move it."
+      },
+      {
+       "t": "After one minute, measure the layer that has already settled: that is sand. After two hours measure again: the new, finer layer on top is silt. Tomorrow measure the thin, smooth top layer, which is clay. The dark bits floating on the water are dead plant matter."
+      },
+      {
+       "t": "Now the compost pot. A grown-up makes a few holes in the sides and bottom of the bucket or tub (an earthen pot breathes through its walls and needs only one hole at the bottom). You fill it in layers: two handfuls of 'browns' (dry leaves, torn paper), then one handful of 'greens' (peels, torn small by hand), then a sprinkle of soil. Repeat. Finish with browns on top."
+      },
+      {
+       "t": "Sprinkle water until the heap is as damp as a squeezed-out sponge. Cover with the cloth or a loose lid and keep the pot in the shade, standing on two bricks or a plate. Measure how high the heap is."
+      },
+      {
+       "t": "Every three or four days: stir with the stick to let air in, add the new peels with twice as many browns, and measure the height again. Leave out cooked food, oil, milk, meat and fish. In two or three months the bottom will be dark, crumbly and smell like earth after rain."
+      }
+     ],
+     "record": [
+      {
+       "k": "sand",
+       "label": "Sand layer",
+       "unit": "mm"
+      },
+      {
+       "k": "silt",
+       "label": "Silt layer",
+       "unit": "mm"
+      },
+      {
+       "k": "clay",
+       "label": "Clay layer",
+       "unit": "mm"
+      },
+      {
+       "k": "heap",
+       "label": "Compost heap on the first day",
+       "unit": "cm"
+      }
+     ],
+     "safety": "A grown-up makes the holes. Wash your hands with soap after touching soil or compost, and cover any cut with a plaster first. If the pot smells bad, it needs air: stir it and add more browns."
+    },
+    {
+     "type": "predict",
+     "q": "Over the weeks your heap of peels and leaves will sink and turn dark. What does that?",
+     "options": [
+      "The Sun dries the peels up",
+      "A crowd of tiny living beings eat them",
+      "Peels melt by themselves after a while"
+     ],
+     "answer": 1,
+     "why": "They are eaten. Bacteria and fungi arrive first, far too small to see one by one, and then springtails, mites, millipedes and worms who eat the softened pieces and one another. If you chose the Sun, you were thinking of drying, and drying does the opposite: a peel dried in the sun can last for months, because the eaters need water. That is why the heap must stay damp."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Weeks since the pot was started",
+      "min": 0,
+      "max": 12,
+      "start": 0,
+      "unit": "weeks",
+      "show": [
+       {
+        "at": [
+         0,
+         1
+        ],
+        "say": "You can still name every peel. Bacteria, who were on the peels already, begin on the sugars and soft parts. A big heap warms up now. A small pot may feel only a little warm inside."
+       },
+       {
+        "at": [
+         2,
+         4
+        ],
+        "say": "The heap has sunk, often to about half its height. White threads may run through it: those are fungi, who can break down the tough parts of leaves and paper that bacteria cannot."
+       },
+       {
+        "at": [
+         5,
+         8
+        ],
+        "say": "Dark and damp, with few shapes you can name. Small animals have moved in: springtails, mites, tiny flies, perhaps worms. Each is eating, and each is being eaten by someone."
+       },
+       {
+        "at": [
+         9,
+         12
+        ],
+        "say": "The bottom is crumbly and brown-black and smells of rain on dry ground. Eggshells and mango stones are still there: some things take a year or more. What is left is food for roots."
+       }
+      ]
+     },
+     "do": "Slide through twelve weeks. Each time you measure your own heap, come back and see which stage it has reached.",
+     "see": "Nothing was thrown away. The potassium that was in a banana peel is in the dark crumbs at the end, ready for a tomato's roots. In a forest nobody sweeps the floor and nobody adds fertiliser, and this is why. Times here are for warm weather. In a cold month every stage takes longer."
+    },
+    {
+     "type": "know",
+     "title": "Soil is a crowd",
+     "text": "Your jar sorted the soil by size. Sand grains are the biggest and heaviest, so they fell in seconds. Silt grains are like fine flour and took hours. Clay grains are smaller than two thousandths of a millimetre, so light that some were still hanging in the water the next day. All three are broken rock. Sandy soil lets water run straight through. Clay soil holds water and can drown roots. Most plants like a mix.\n\nThe floating dark bits were once alive: old leaves, roots, bodies. Between the grains there is air and water. And there are the living. By common estimates, one teaspoon of rich soil holds billions of bacteria, more than there are people on Earth, along with metres of fungus thread.\n\nEarthworms eat their way through soil and dead leaves and leave behind crumbs richer than what they ate. Their tunnels let air and rain reach the roots. A worm has no lungs: they breathe through their damp skin, which is why a worm on a dry pavement is in danger. Each earthworm is both female and male.\n\nMost plants do not face the soil alone. Fungi wrap or enter their roots and reach out with threads far finer than any root hair, bringing back water and minerals. The plant pays in sugar. Plants of the bean family, moong and methi among them, also house bacteria in little lumps on their roots, and those bacteria take nitrogen from the air and turn it into a form the plant can use. Pull up an old bean plant gently and you can see the lumps.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M6 20H114"
+       ],
+       [
+        "cut",
+        "M60 20V8M60 20Q58 34 50 44M60 20Q64 36 74 48M60 24Q60 40 62 56"
+       ],
+       [
+        "fill",
+        "M60 12Q68.3 14.2 73.2 7.2Q64.9 5 60 12ZM60 10Q55.1 3 46.8 5.2Q51.7 12.2 60 10Z"
+       ],
+       [
+        "fold",
+        "M50 44Q36 52 20 48M74 48Q90 58 108 52M62 56Q56 68 40 72"
+       ],
+       [
+        "red",
+        "M84 34Q90 28 96 34Q102 40 108 34"
+       ],
+       [
+        "dark",
+        "M50.4 36A1.6 1.6 0 1 0 53.6 36A1.6 1.6 0 1 0 50.4 36ZM67.4 38A1.6 1.6 0 1 0 70.6 38A1.6 1.6 0 1 0 67.4 38Z"
+       ]
+      ],
+      "text": [
+       [
+        98,
+        28,
+        "worm"
+       ],
+       [
+        28,
+        60,
+        "fungus threads"
+       ],
+       [
+        38,
+        34,
+        "root lumps"
+       ],
+       [
+        20,
+        14,
+        "soil top"
+       ]
+      ],
+      "caption": "A plant and what lies under the soil: roots with small lumps on them, long dashed fungus threads reaching out from the roots, and an earthworm."
+     },
+     "unit": "sci.planet-earth.soil-and-crops"
+    },
+    {
+     "type": "know",
+     "title": "Compost: nobody's rubbish",
+     "text": "The beings who eat dead things are called decomposers, and without them the world would be buried under every leaf that ever fell. Your pot is a home built for them. They need four things: food, water, air and a balance.\n\nThe balance is between greens and browns. Greens (peels, fresh leaves) are rich in nitrogen, which decomposers need to build their own bodies. Browns (dry leaves, paper) are rich in carbon, which is their fuel. Too many greens and the heap turns wet, airless and smelly, because a different set of microbes who live without air take over, and they give off sour and rotten-egg gases. Too many browns and everything goes very slowly. Two of browns to one of greens is a good start.\n\nAs they eat, decomposers give off heat, the same way your body warms when you run. A heap as tall as a child can reach 50 or 60 degrees Celsius in the middle. The smell of finished compost, and of the first rain on dry ground, comes from a substance called geosmin, made by soil bacteria. Human noses can pick it up when there are only a few parts of it in a trillion parts of air.\n\nMany Indian scientists have studied this work. In Bengaluru, Radha Kale studied how earthworms turn farm and kitchen waste into manure. In Chennai, Sultan Ahmed Ismail showed how to do it with earthworms already living in local soil. In 2006 the designer Poonam Bir Kasturi began making stacked clay composting pots in Bengaluru so that a family in a flat could compost on a balcony.",
+     "unit": "sci.ecology.cycles-and-decomposers"
+    },
+    {
+     "type": "math",
+     "title": "Layers, shares and shrinking",
+     "text": "Your jar turned soil into three numbers. Fractions tell you what kind of soil you have, whatever the size of the jar.",
+     "worked": [
+      {
+       "t": "Sahana's jar: sand 30 mm, silt 15 mm, clay 5 mm. First the total.",
+       "eq": "30 + 15 + 5 = 50 mm"
+      },
+      {
+       "t": "Sand's share of the soil is sand over the total.",
+       "eq": "30/50 = 3/5"
+      },
+      {
+       "t": "Clay's share.",
+       "eq": "5/50 = 1/10"
+      },
+      {
+       "t": "Browns to greens, two to one. For 3 handfuls of peels, how many handfuls of dry leaves?",
+       "eq": "3 × 2 = 6"
+      },
+      {
+       "t": "Her heap was 24 cm high on the first day and 12 cm after four weeks. What fraction was left?",
+       "eq": "12/24 = 1/2"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your layers were sand {sand} mm, silt {silt} mm and clay {clay} mm. What is the total, and which layer is the biggest share?",
+       "a": "Add the three. The biggest number is the biggest share. Mostly sand: water will drain fast. Mostly clay: water will stay.",
+       "hint": "{sand} + {silt} + {clay}."
+      },
+      {
+       "q": "Today you have 5 handfuls of peels. How many handfuls of browns go in with them?",
+       "a": "5 × 2 = 10 handfuls.",
+       "hint": "Twice as many browns."
+      },
+      {
+       "q": "Your heap started at {heap} cm. When it has sunk to half, how high will it be?",
+       "a": "Half of {heap}. The missing half has not vanished: much of it left as water and as the gas carbon dioxide, breathed out by the decomposers.",
+       "hint": "{heap} ÷ 2."
+      }
+     ],
+     "unit": "math.fractions.halves-and-quarters"
+    },
+    {
+     "type": "people",
+     "who": "Gabrielle Howard, Albert Howard and Yeshwant Wad",
+     "when": "1924 to 1931",
+     "where": "Indore, Madhya Pradesh",
+     "text": "Gabrielle Howard was a plant scientist trained at Cambridge, and she and her husband Albert worked in India for about twenty-five years. They noticed that the farmers around them kept soil fertile without bought fertiliser, by returning dung, crop stalks and ash to the land. At Indore they turned this into a careful, tested method, layering plant waste and dung, keeping it damp and turning it. With the chemist Yeshwant Wad they measured what happened inside the heap. It became known round the world as the Indore method, and much of today's composting descends from it.",
+     "credit": "Gabrielle died in 1930, before the books that made the method famous, and her name is often left off. Albert Howard wrote that the Indian farmers were his teachers, yet the method carries the name of a town, not of the farmers. Yeshwant Wad was co-author of the 1931 book on the method and is seldom mentioned."
+    },
+    {
+     "type": "open",
+     "q": "Do trees feed one another through fungus threads under the ground?",
+     "views": [
+      {
+       "who": "Suzanne Simard (University of British Columbia; first report 1997)",
+       "view": "In a Canadian forest she traced marked carbon moving from one tree to another of a different kind, through the fungi joining their roots. She argues that big old trees support seedlings this way, and that a forest is a sharing network."
+      },
+      {
+       "who": "Justine Karst, Melanie Jones and Jason Hoeksema (2023)",
+       "view": "They read all the field studies and concluded that the popular story has run ahead of the evidence. Fungi do link roots, they agree. But how often real amounts of food pass between trees in a forest, and whether seedlings truly gain, has been shown in few places and is far from settled."
+      },
+      {
+       "who": "Researchers who study the fungi themselves",
+       "view": "The fungi are not pipes laid for the trees' use. They are living beings with needs of their own, and may move food to wherever it suits them. The question should be asked from the fungus's side as well."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "measure",
+     "prompt": "Page 5. Draw your settled jar with its layers and their measurements. Write whether your soil is mostly sand, silt or clay. Start a compost table with two columns, Date and Height, and fill in the first row. Draw anyone you met in the soil."
+    }
+   ]
+  },
+  {
+   "id": "bed",
+   "n": 6,
+   "title": "How many plants fit?",
+   "question": "I have one tray of soil. How many seeds should I sow in it?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A full packet of seeds tipped into one pot gives a crowd of thin, weak plants, each stealing light from her neighbours. One seed alone in a big pot wastes the soil and the sun. Somewhere in between is the right number, and you can work it out with a ruler before you sow. Gardeners have always done this maths, often without writing any of it down.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M20 16H100V64H20Z"
+       ],
+       [
+        "thin",
+        "M36 16L36 64M52 16L52 64M68 16L68 64M84 16L84 64M20 32L100 32M20 48L100 48"
+       ],
+       [
+        "fill",
+        "M24.5 24A3.5 3.5 0 1 0 31.5 24A3.5 3.5 0 1 0 24.5 24ZM40.5 24A3.5 3.5 0 1 0 47.5 24A3.5 3.5 0 1 0 40.5 24ZM56.5 24A3.5 3.5 0 1 0 63.5 24A3.5 3.5 0 1 0 56.5 24ZM72.5 24A3.5 3.5 0 1 0 79.5 24A3.5 3.5 0 1 0 72.5 24ZM88.5 24A3.5 3.5 0 1 0 95.5 24A3.5 3.5 0 1 0 88.5 24ZM24.5 40A3.5 3.5 0 1 0 31.5 40A3.5 3.5 0 1 0 24.5 40ZM40.5 40A3.5 3.5 0 1 0 47.5 40A3.5 3.5 0 1 0 40.5 40ZM56.5 40A3.5 3.5 0 1 0 63.5 40A3.5 3.5 0 1 0 56.5 40ZM72.5 40A3.5 3.5 0 1 0 79.5 40A3.5 3.5 0 1 0 72.5 40ZM88.5 40A3.5 3.5 0 1 0 95.5 40A3.5 3.5 0 1 0 88.5 40ZM24.5 56A3.5 3.5 0 1 0 31.5 56A3.5 3.5 0 1 0 24.5 56ZM40.5 56A3.5 3.5 0 1 0 47.5 56A3.5 3.5 0 1 0 40.5 56ZM56.5 56A3.5 3.5 0 1 0 63.5 56A3.5 3.5 0 1 0 56.5 56ZM72.5 56A3.5 3.5 0 1 0 79.5 56A3.5 3.5 0 1 0 72.5 56ZM88.5 56A3.5 3.5 0 1 0 95.5 56A3.5 3.5 0 1 0 88.5 56Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        10,
+        "20 cm long: 5 plants"
+       ],
+       [
+        60,
+        74,
+        "12 cm wide: 3 rows"
+       ]
+      ],
+      "caption": "A tray seen from above, 20 centimetres long and 12 wide, marked into squares 4 centimetres across. One plant sits in the middle of each square: five across and three down, fifteen plants."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Coins on a tray, then sow your eating garden",
+     "need": "A sheet of newspaper, a ruler, a pencil, about 25 coins of the same size (or bottle caps), two spoons of methi seeds soaked overnight (mustard seeds also work), a wide shallow tray or tub with holes in the bottom, soil.",
+     "steps": [
+      {
+       "t": "On the newspaper draw a rectangle 20 cm long and 12 cm wide. This is a pretend bed. Each coin is one plant together with the room she needs."
+      },
+      {
+       "t": "Lay coins inside the rectangle in straight rows and straight columns, each coin touching the next. No coin may cross the line. Count them: count the coins in one row, count the rows, and multiply."
+      },
+      {
+       "t": "Now slide every second row sideways by half a coin, so each coin sits in the dip between two coins of the row before. Push the rows together. Can you fit another row in? Count again.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M5 14H57V62H5ZM63 13H115V61H63Z"
+         ],
+         [
+          "soft",
+          "M7 22A5 5 0 1 0 17 22A5 5 0 1 0 7 22ZM17 22A5 5 0 1 0 27 22A5 5 0 1 0 17 22ZM27 22A5 5 0 1 0 37 22A5 5 0 1 0 27 22ZM37 22A5 5 0 1 0 47 22A5 5 0 1 0 37 22ZM47 22A5 5 0 1 0 57 22A5 5 0 1 0 47 22ZM7 32A5 5 0 1 0 17 32A5 5 0 1 0 7 32ZM17 32A5 5 0 1 0 27 32A5 5 0 1 0 17 32ZM27 32A5 5 0 1 0 37 32A5 5 0 1 0 27 32ZM37 32A5 5 0 1 0 47 32A5 5 0 1 0 37 32ZM47 32A5 5 0 1 0 57 32A5 5 0 1 0 47 32ZM7 42A5 5 0 1 0 17 42A5 5 0 1 0 7 42ZM17 42A5 5 0 1 0 27 42A5 5 0 1 0 17 42ZM27 42A5 5 0 1 0 37 42A5 5 0 1 0 27 42ZM37 42A5 5 0 1 0 47 42A5 5 0 1 0 37 42ZM47 42A5 5 0 1 0 57 42A5 5 0 1 0 47 42ZM7 52A5 5 0 1 0 17 52A5 5 0 1 0 7 52ZM17 52A5 5 0 1 0 27 52A5 5 0 1 0 17 52ZM27 52A5 5 0 1 0 37 52A5 5 0 1 0 27 52ZM37 52A5 5 0 1 0 47 52A5 5 0 1 0 37 52ZM47 52A5 5 0 1 0 57 52A5 5 0 1 0 47 52ZM65 20.5A5 5 0 1 0 75 20.5A5 5 0 1 0 65 20.5ZM75 20.5A5 5 0 1 0 85 20.5A5 5 0 1 0 75 20.5ZM85 20.5A5 5 0 1 0 95 20.5A5 5 0 1 0 85 20.5ZM95 20.5A5 5 0 1 0 105 20.5A5 5 0 1 0 95 20.5ZM105 20.5A5 5 0 1 0 115 20.5A5 5 0 1 0 105 20.5ZM70 29.2A5 5 0 1 0 80 29.2A5 5 0 1 0 70 29.2ZM80 29.2A5 5 0 1 0 90 29.2A5 5 0 1 0 80 29.2ZM90 29.2A5 5 0 1 0 100 29.2A5 5 0 1 0 90 29.2ZM100 29.2A5 5 0 1 0 110 29.2A5 5 0 1 0 100 29.2ZM65 37.8A5 5 0 1 0 75 37.8A5 5 0 1 0 65 37.8ZM75 37.8A5 5 0 1 0 85 37.8A5 5 0 1 0 75 37.8ZM85 37.8A5 5 0 1 0 95 37.8A5 5 0 1 0 85 37.8ZM95 37.8A5 5 0 1 0 105 37.8A5 5 0 1 0 95 37.8ZM105 37.8A5 5 0 1 0 115 37.8A5 5 0 1 0 105 37.8ZM70 46.5A5 5 0 1 0 80 46.5A5 5 0 1 0 70 46.5ZM80 46.5A5 5 0 1 0 90 46.5A5 5 0 1 0 80 46.5ZM90 46.5A5 5 0 1 0 100 46.5A5 5 0 1 0 90 46.5ZM100 46.5A5 5 0 1 0 110 46.5A5 5 0 1 0 100 46.5ZM65 55.1A5 5 0 1 0 75 55.1A5 5 0 1 0 65 55.1ZM75 55.1A5 5 0 1 0 85 55.1A5 5 0 1 0 75 55.1ZM85 55.1A5 5 0 1 0 95 55.1A5 5 0 1 0 85 55.1ZM95 55.1A5 5 0 1 0 105 55.1A5 5 0 1 0 95 55.1ZM105 55.1A5 5 0 1 0 115 55.1A5 5 0 1 0 105 55.1Z"
+         ]
+        ],
+        "text": [
+         [
+          31,
+          72,
+          "straight rows"
+         ],
+         [
+          89,
+          72,
+          "honeycomb rows"
+         ]
+        ],
+        "caption": "Two trays of coins the same size. On the left the coins lie in straight rows and columns: four rows. On the right every second row is shifted half a coin sideways, and five rows fit in the same space."
+       }
+      },
+      {
+       "t": "Now a real bed. A grown-up makes drain holes in your tray. Fill it with soil to a finger below the rim. Measure the tray's length and width and write them down."
+      },
+      {
+       "t": "With the pencil, mark a line across the middle. On one half, poke dots 3 cm apart in honeycomb rows and drop one soaked methi seed on each dot. On the other half, scatter a whole spoonful of seeds thickly. Cover both halves with a thin layer of soil and sprinkle water. Count how many seeds went on the spaced half."
+      },
+      {
+       "t": "Water lightly every day and keep the tray in your sunny spot. This is your eating garden. You will test it in session 8 and harvest it in session 11."
+      }
+     ],
+     "record": [
+      {
+       "k": "coinsSquare",
+       "label": "Coins in straight rows",
+       "unit": ""
+      },
+      {
+       "k": "coinsHoney",
+       "label": "Coins in honeycomb rows",
+       "unit": ""
+      },
+      {
+       "k": "bedLong",
+       "label": "My tray's length",
+       "unit": "cm"
+      },
+      {
+       "k": "bedWide",
+       "label": "My tray's width",
+       "unit": "cm"
+      },
+      {
+       "k": "spaced",
+       "label": "Seeds sown on the spaced half",
+       "unit": ""
+      }
+     ],
+     "safety": "A grown-up makes the holes in the tray."
+    },
+    {
+     "type": "predict",
+     "q": "The same tray and the same coins. Which way of laying them fits more?",
+     "options": [
+      "Straight rows and columns",
+      "Honeycomb rows, each coin in the dip of the row before",
+      "Both fit the same number"
+     ],
+     "answer": 1,
+     "why": "On a large bed the honeycomb wins, by about 15 coins in every 100. In straight rows there is a four-cornered gap between every four coins. In the honeycomb the gaps are smaller and three-cornered, so each row sits closer to the last. On a small tray the edges can spoil it, because every second row is one coin short, and you may have counted the same or even fewer. That is not a mistake: it is the reason to count and not only to trust a rule."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Space between plants, in a bed 60 cm long and 30 cm wide",
+      "min": 5,
+      "max": 30,
+      "start": 10,
+      "unit": "cm",
+      "show": [
+       {
+        "at": [
+         5,
+         5
+        ],
+        "say": "5 cm apart: 12 across and 6 down. 12 × 6 = 72 plants. Right for methi or coriander picked young."
+       },
+       {
+        "at": [
+         6,
+         9
+        ],
+        "say": "Between 6 and 9 cm the bed does not divide evenly. At 6 cm: 10 across and 5 down, 50 plants. At 7 or 8 cm some soil is left over at the edges."
+       },
+       {
+        "at": [
+         10,
+         14
+        ],
+        "say": "10 cm apart: 6 across and 3 down. 6 × 3 = 18 plants. Right for palak or amaranth."
+       },
+       {
+        "at": [
+         15,
+         19
+        ],
+        "say": "15 cm apart: 4 across and 2 down. 4 × 2 = 8 plants. Right for lettuce or a small chilli."
+       },
+       {
+        "at": [
+         20,
+         29
+        ],
+        "say": "20 cm apart: 3 across, and only 1 row, because two rows would need 40 cm. 3 plants."
+       },
+       {
+        "at": [
+         30,
+         30
+        ],
+        "say": "30 cm apart: 2 plants. This is about what one tomato or one brinjal needs each."
+       }
+      ]
+     },
+     "do": "Slide the spacing from 5 cm up to 30 cm and watch the number of plants.",
+     "see": "When the spacing doubles from 5 cm to 10 cm, the number of plants does not halve. It drops to a quarter: 72 to 18. Each plant now has twice the room along the bed and twice the room across it, and 2 × 2 = 4. Area grows much faster than length. That one fact explains why a small change in spacing changes a harvest so much."
+    },
+    {
+     "type": "know",
+     "title": "Why space matters to a plant",
+     "text": "Plants in one pot share three things: the light above, the water and the minerals below. A plant whose neighbours stand too close gets less of all three.\n\nA plant can tell she has neighbours before they shade her. Green leaves soak up red light but bounce back a deeper red that human eyes barely see, called far-red. When a plant catches extra far-red light coming from the side, she starts to stretch upward, the way your sprouts did in the dark test of session 4. In 1990 Carlos Ballaré and his colleagues in Buenos Aires showed that seedlings respond this way while they are still standing in full sun. In a crowd every plant stretches, and all of them end up tall, thin and easily knocked over. Watch for this in the scattered half of your tray.\n\nToo much room is also a loss. Bare soil dries fast in the sun, and other plants soon arrive to use the light you left free.\n\nDifferent plants need different room, and some fit together. A tall plant, a climber and a plant that spreads along the ground can share one bed because they use different layers of light and soil. Farmers in Garhwal sow twelve crops together in one field, a system called baranaja. The Haudenosaunee people of North America, and many other peoples of the Americas, grow maize, beans and squash together and call them the Three Sisters.",
+     "unit": "sci.plants.what-plants-need"
+    },
+    {
+     "type": "math",
+     "title": "Rows, columns and area",
+     "text": "Area is how much flat space a shape covers. For a rectangle, multiply the length by the width. Planting in a grid is the same multiplication.",
+     "worked": [
+      {
+       "t": "The pretend bed is 20 cm long and 12 cm wide.",
+       "eq": "20 × 12 = 240 square cm"
+      },
+      {
+       "t": "With plants 4 cm apart, how many fit along the length, and how many rows?",
+       "eq": "20 ÷ 4 = 5 and 12 ÷ 4 = 3"
+      },
+      {
+       "t": "How many plants altogether?",
+       "eq": "5 × 3 = 15"
+      },
+      {
+       "t": "Check with area. Each plant has a square of her own, 4 cm by 4 cm, which is 16 square cm.",
+       "eq": "15 × 16 = 240 square cm"
+      },
+      {
+       "t": "A string all the way round the bed, to keep a cat out, must be as long as the four sides added together.",
+       "eq": "20 + 12 + 20 + 12 = 64 cm"
+      },
+      {
+       "t": "Honeycomb rows: touching circles in straight rows cover about 79 parts in 100 of a big bed. In honeycomb rows they cover about 91 parts in 100."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your tray is {bedLong} cm long and {bedWide} cm wide. What is its area?",
+       "a": "Multiply the two numbers. The answer is in square centimetres.",
+       "hint": "{bedLong} × {bedWide}."
+      },
+      {
+       "q": "If palak needs 10 cm each way, how many palak plants would your tray hold in straight rows?",
+       "a": "Divide the length by 10 and the width by 10, throw away any remainder, and multiply the two answers.",
+       "hint": "A plant cannot be planted in a leftover 4 cm."
+      },
+      {
+       "q": "You fitted {coinsSquare} coins in straight rows and {coinsHoney} in honeycomb rows. Which won on your tray, and by how many?",
+       "a": "Take the smaller from the bigger. On a big bed the honeycomb wins. On a small one the edges decide."
+      }
+     ],
+     "unit": "math.shapes-2d.recognising-shapes"
+    },
+    {
+     "type": "people",
+     "who": "The women who draw kolam",
+     "when": "For many centuries; nobody knows exactly how long",
+     "where": "Tamil Nadu and across south India",
+     "text": "Every morning, women and girls in Tamil homes lay out a grid of dots in rice flour on the ground by the door and draw a kolam round them. There are two kinds of grid, and they are the two patterns you made with coins. In ner pulli, 'straight dots', the dots stand in rows and columns. In idukku pulli, 'dots in between', each row sits in the gaps of the row before: the honeycomb. A kolam-maker lays out fifteen rows of evenly spaced dots by eye in a minute or two, with nothing to measure with. In the 1970s Rani Siromoney, Kamala Krithivasan and Gift Siromoney in Chennai began describing kolam patterns in the language of computer science, and found deep mathematics in them.",
+     "credit": "This knowledge was built and passed on by women, mother to daughter, and almost none of their names are recorded. When it reached the journals, it was mostly under the names of the researchers who described it."
+    },
+    {
+     "type": "history",
+     "title": "Proving the honeycomb is best",
+     "when": "1611 to 1998",
+     "text": "Gardeners, kolam-makers and bees have long used the honeycomb pattern. Proving that no better pattern can exist took mathematicians a very long time.\n\nIn 1611 Johannes Kepler in Prague wrote a small book about snowflakes, and in it he asked the best way to pack round things. For circles on a flat surface, Joseph-Louis Lagrange showed in 1773 that the honeycomb beats every other regular pattern. But what about irregular ones, all the untidy arrangements nobody has thought of? Axel Thue in Norway offered proofs in 1890 and 1910, and László Fejes Tóth in Hungary gave a complete one in the 1940s.\n\nKepler's harder question, about stacking balls such as oranges, was answered only in 1998 by Thomas Hales in the USA, with a proof so long that computers were needed to check it. A fruit seller's pyramid is the best possible, and it took 387 years to be sure."
+    },
+    {
+     "type": "open",
+     "q": "Is a bed of one kind in neat rows better than a mix of kinds?",
+     "views": [
+      {
+       "who": "Farmers of Garhwal who sow baranaja, and the Beej Bachao Andolan (the Save the Seeds movement, begun in the 1980s)",
+       "view": "A mix is safer. In a dry year some of the twelve crops fail and others still feed the family, and the beans feed the soil for the grains."
+      },
+      {
+       "who": "Many agricultural scientists and large farms",
+       "view": "One crop in even rows is far easier to sow, weed and harvest, especially with machines, and gives the most of that one crop from each field."
+      },
+      {
+       "who": "Researchers who compare mixed and single plantings",
+       "view": "Mixes often give more food in total from the same ground, but not always, and it depends a great deal on which plants are put together. Which mixes work, in which soils, is still being tested field by field."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "draw",
+     "prompt": "Page 6. Draw your two coin patterns and write both counts. Draw your tray from above, to scale if you can (1 cm on paper for every 5 cm of tray), with the spaced half and the scattered half. Write the tray's area and how many seeds you sowed on the spaced half."
+    }
+   ]
+  },
+  {
+   "id": "visitors",
+   "n": 7,
+   "title": "Who visits a flower?",
+   "question": "Why does a plant go to the trouble of making bright, sweet flowers?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A plant cannot walk. Yet to make seeds, most plants need a grain of pollen to travel from one flower to another, sometimes to a plant far away. So they hire carriers, and they pay them. Find any flower near you, a hibiscus by the road, a marigold, tulsi on a balcony, a pumpkin flower, and look closely at what she is offering and who comes to collect.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M60 70Q30 60 24 30Q44 38 60 70ZM60 70Q90 60 96 30Q76 38 60 70Z"
+       ],
+       [
+        "cut",
+        "M60 72V18"
+       ],
+       [
+        "fill",
+        "M53 30A2 2 0 1 0 57 30A2 2 0 1 0 53 30ZM63 30A2 2 0 1 0 67 30A2 2 0 1 0 63 30ZM52 37A2 2 0 1 0 56 37A2 2 0 1 0 52 37ZM64 37A2 2 0 1 0 68 37A2 2 0 1 0 64 37ZM53 44A2 2 0 1 0 57 44A2 2 0 1 0 53 44ZM63 44A2 2 0 1 0 67 44A2 2 0 1 0 63 44Z"
+       ],
+       [
+        "red",
+        "M56 14A4 4 0 1 0 64 14A4 4 0 1 0 56 14Z"
+       ],
+       [
+        "dark",
+        "M55 73A5 4 0 1 0 65 73A5 4 0 1 0 55 73Z"
+       ],
+       [
+        "thin",
+        "M70 36L86 30M65 13L84 10M66 74L84 74"
+       ]
+      ],
+      "text": [
+       [
+        102,
+        30,
+        "pollen"
+       ],
+       [
+        100,
+        10,
+        "sticky tip"
+       ],
+       [
+        102,
+        75,
+        "seeds-to-be"
+       ],
+       [
+        18,
+        24,
+        "petal"
+       ]
+      ],
+      "caption": "A hibiscus flower cut down the middle. A long stalk stands in the centre. Small bags of pollen stand out from its sides. At the very top is a sticky tip. At the base is the part where the seeds will form."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A ten-minute flower watch, and a flower opened by hand",
+     "need": "A plant in flower that you can sit near (in a pot, a garden, a park or by the road), a clock, paper and pencil, one flower that has already fallen (hibiscus is best), a sheet of dark paper.",
+     "steps": [
+      {
+       "t": "Draw a tally table with these rows: bees, butterflies and moths, flies, ants, beetles, birds, others. Sit still, a little more than an arm's length from the flowers, where your shadow does not fall on them."
+      },
+      {
+       "t": "Watch for ten minutes by the clock. Each time someone lands on a flower, make one tally mark in their row. Mark every landing, even if the same bee comes back."
+      },
+      {
+       "t": "Watch one visitor closely. Where on the flower does she land? Where does she push her head? Can you see yellow dust on her legs or her back?"
+      },
+      {
+       "t": "Now take the fallen flower. Pull the petals off gently, one by one, and count them. Find the yellow bags of pollen and dab one on the dark paper: that dust is hundreds of grains. Touch the very tip of the flower's centre. Is it sticky or velvety? Then split the swollen base with your thumbnail and look for the tiny pale beads inside. Those are the seeds-to-be."
+      },
+      {
+       "t": "Do the watch again at a different time of day, early morning or just before dusk, and compare the two tallies."
+      }
+     ],
+     "record": [
+      {
+       "k": "bees",
+       "label": "Bee landings in 10 minutes",
+       "unit": ""
+      },
+      {
+       "k": "others",
+       "label": "All other landings in 10 minutes",
+       "unit": ""
+      },
+      {
+       "k": "petals",
+       "label": "Petals on my flower",
+       "unit": ""
+      }
+     ],
+     "safety": "Watch, do not catch. Bees and wasps at flowers are busy and leave you alone if you sit still and do not wave your arms. Use a flower that has already fallen, or ask whoever looks after the plant before picking one."
+    },
+    {
+     "type": "predict",
+     "q": "A tomato flower hangs downward, and her pollen is locked inside narrow tubes with a small hole at the tip. A honeybee cannot get it out. Who can?",
+     "options": [
+      "A butterfly with a long tongue",
+      "A bee who holds on and shivers her flight muscles until the pollen shakes out",
+      "Nobody: only wind can do it"
+     ],
+     "answer": 1,
+     "why": "Carpenter bees and blue-banded bees grip the flower, hold their wings still, and shiver their flight muscles so hard that the pollen pours out of the tubes like salt from a shaker. You can hear it: a short, high buzz, different from the hum of flying. It is called buzz pollination, and brinjal flowers need it too. Wind and a gardener's gentle tap also shake some pollen loose, so if you chose wind you were partly right. On a balcony with no such bees, gardeners tap or flick tomato flowers at midday to do the bees' work."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M6 70H114"
+       ],
+       [
+        "cut",
+        "M26 70V40M94 70V40"
+       ],
+       [
+        "soft",
+        "M20.4 25A5.6 5.6 0 1 0 31.6 25A5.6 5.6 0 1 0 20.4 25ZM11.9 31.2A5.6 5.6 0 1 0 23 31.2A5.6 5.6 0 1 0 11.9 31.2ZM15.1 41.3A5.6 5.6 0 1 0 26.3 41.3A5.6 5.6 0 1 0 15.1 41.3ZM25.7 41.3A5.6 5.6 0 1 0 36.9 41.3A5.6 5.6 0 1 0 25.7 41.3ZM29 31.2A5.6 5.6 0 1 0 40.1 31.2A5.6 5.6 0 1 0 29 31.2ZM88.4 25A5.6 5.6 0 1 0 99.6 25A5.6 5.6 0 1 0 88.4 25ZM79.9 31.2A5.6 5.6 0 1 0 91 31.2A5.6 5.6 0 1 0 79.9 31.2ZM83.1 41.3A5.6 5.6 0 1 0 94.3 41.3A5.6 5.6 0 1 0 83.1 41.3ZM93.7 41.3A5.6 5.6 0 1 0 104.9 41.3A5.6 5.6 0 1 0 93.7 41.3ZM97 31.2A5.6 5.6 0 1 0 108.1 31.2A5.6 5.6 0 1 0 97 31.2Z"
+       ],
+       [
+        "fill",
+        "M22.8 34A3.2 3.2 0 1 0 29.2 34A3.2 3.2 0 1 0 22.8 34ZM90.8 34A3.2 3.2 0 1 0 97.2 34A3.2 3.2 0 1 0 90.8 34Z"
+       ],
+       [
+        "dark",
+        "M23.6 28A2.4 1.8 0 1 0 28.4 28A2.4 1.8 0 1 0 23.6 28Z"
+       ]
+      ],
+      "moves": [
+       {
+        "item": 4,
+        "path": "M26 28Q60 -4 94 28Q60 8 26 28",
+        "dur": 5,
+        "loop": true
+       }
+      ],
+      "text": [
+       [
+        26,
+        78,
+        "plant one"
+       ],
+       [
+        94,
+        78,
+        "plant two"
+       ],
+       [
+        60,
+        60,
+        "pollen travels both ways"
+       ]
+      ],
+      "caption": "Two flowers on two separate plants. A bee flies in an arc from the middle of one flower to the middle of the other and back again, carrying pollen each way."
+     },
+     "do": "Press play and follow the bee. Each time she lands, say what she is taking away and what she is leaving behind.",
+     "see": "She takes nectar and pollen for herself and her sisters. She leaves a few grains of the last flower's pollen on the sticky tip of this one. Neither side is being kind: the bee comes to eat, and the flower pays in sugar for a delivery she cannot make herself. Both do well out of it, and that is why the arrangement has lasted for more than a hundred million years."
+    },
+    {
+     "type": "know",
+     "title": "A deal, and all the other deals",
+     "text": "A flower holds a plant's male and female parts. Pollen grains carry the male cells. The sticky tip in the centre, the stigma, is the door to the female part, and deep at the base lie the ovules, each with an egg cell inside. When a pollen grain lands on the right kind of stigma, the grain grows a thin tube down through the flower towards an ovule.\n\nFor a long time books described the pollen tube as racing to a waiting egg. That is not what happens. Tetsuya Higashiyama's group in Japan showed, in 2001 and 2009, that two cells beside the egg send out a chemical call, and the tube steers by it. No call, no arrival. The female side chooses and guides. When the two cells join, a seed begins, and the base of the flower swells into a fruit round the seeds.\n\nColour, scent and nectar are advertisements, and each is aimed at someone. Bees see blue, yellow and ultraviolet, which we cannot see, and many flowers carry ultraviolet lines pointing to the nectar. Red tube-shaped flowers suit sunbirds. Pale, strong-smelling flowers that open at dusk are calling moths and bats.\n\nPollination is one deal among many. Every kind of fig tree, the banyan and the peepal among them, usually has her own kind of tiny wasp, who can raise her young nowhere but inside that fig. Birds eat fruit and plant the seeds far away in their droppings. Ants guard some plants in return for sugar. And some visitors only eat. The fat green caterpillar chewing your curry leaf or lemon plant is the child of a swallowtail butterfly, and she has no other food in the world. A few shared leaves buy you butterflies. When aphids crowd a stem, ladybird beetles and their young usually arrive soon after to eat them. A garden with many kinds of beings in it tends to settle its own quarrels.",
+     "unit": "sci.seeds-and-life-cycles.pollination"
+    },
+    {
+     "type": "math",
+     "title": "Tallies, a bar graph and visits a minute",
+     "text": "A tally is the fastest way to count things that will not wait for you. Four upright strokes, and the fifth stroke goes across them, so you can count in fives afterwards.",
+     "worked": [
+      {
+       "t": "Fathima watched a tulsi plant for ten minutes: bees 23, flies 6, butterflies 2, ants 9."
+      },
+      {
+       "t": "All landings together.",
+       "eq": "23 + 6 + 2 + 9 = 40"
+      },
+      {
+       "t": "Landings in one minute: share the total among the ten minutes.",
+       "eq": "40 ÷ 10 = 4 a minute"
+      },
+      {
+       "t": "What fraction of the visitors were bees?",
+       "eq": "23/40, a little more than half"
+      },
+      {
+       "t": "For a bar graph she drew one bar for each kind of visitor, with a height of one small square for every landing. The tallest bar shows who this flower is really feeding."
+      }
+     ],
+     "ask": [
+      {
+       "q": "You counted {bees} bee landings and {others} other landings. How many landings altogether, and how many in one minute?",
+       "a": "Add the two numbers, then divide by 10.",
+       "hint": "({bees} + {others}) ÷ 10."
+      },
+      {
+       "q": "If the flowers are visited at that rate for 6 hours of daylight, about how many landings is that in a day?",
+       "a": "Landings a minute × 60 minutes × 6 hours. For Fathima: 4 × 60 × 6 = 1,440.",
+       "hint": "First find one hour, then six."
+      },
+      {
+       "q": "Your second watch, at a different time of day, gave different numbers. Which watch was right?",
+       "a": "Both. Visitors keep hours. Many bees start when the morning warms up, butterflies like full sun, and moths come at dusk. One count is a photograph of one moment. To know a flower's whole day you need several."
+      }
+     ],
+     "unit": "math.data.sorting-and-tallies"
+    },
+    {
+     "type": "people",
+     "who": "Hema Somanathan and Renee Borges",
+     "when": "2008",
+     "where": "Bhimashankar in the Western Ghats, Maharashtra; the Indian Institute of Science, Bengaluru",
+     "text": "A large Indian carpenter bee flies and feeds at flowers after dark, even on nights with no Moon. Hema Somanathan sat up through such nights in the forest to find out how she manages. With Renee Borges and two colleagues in Sweden, she showed that these bees find their way by landmarks and can tell colours apart by starlight alone, when a human sees only grey. Nobody had known any bee could do that. Renee Borges has spent many years on another partnership too, the figs and their wasps, working out how each wasp finds the one right kind of fig by scent."
+    },
+    {
+     "type": "people",
+     "who": "Charles Henry Turner",
+     "when": "1867 to 1923; the bee experiments were in 1910 and 1911",
+     "where": "St Louis, USA",
+     "text": "Do bees see colours, or only smell their way to flowers? Turner tested it in a city park with coloured discs and little boxes of honey, moving them about so that the bees could not simply remember the place. They followed the colour. A year later he showed they also learn patterns. He found that ants find their way by landmarks and that some insects can hear, and he published more than seventy papers.",
+     "credit": "Turner was a Black scientist with a doctorate from the University of Chicago. No university would give him a post, so he did his research while teaching at a high school, with no laboratory and little money. The discovery that bees see colour is usually credited to Karl von Frisch, whose experiments came a few years later and who won a Nobel Prize in 1973. Turner was rarely mentioned for most of a century."
+    },
+    {
+     "type": "open",
+     "q": "Are India's pollinators disappearing?",
+     "views": [
+      {
+       "who": "Parthiba Basu and the Centre for Pollination Studies, University of Calcutta",
+       "view": "In farms of eastern India they have found fewer pollinators, and smaller harvests of vegetables that need them, where farming is most intensive and sprays are used most."
+      },
+      {
+       "who": "The world panel of scientists on nature (IPBES), in its 2016 report on pollinators",
+       "view": "Wild pollinators have clearly declined in parts of Europe and North America, where they have been counted for many years. For most of Asia, Africa and Latin America there are too few long counts to say what is happening."
+      },
+      {
+       "who": "Beekeepers and farmers in many states",
+       "view": "Many say they see fewer bees than their parents did. Others, in places with hedges, trees and mixed crops, say theirs are doing well. Until there are regular counts across the whole country, nobody can be sure. A child's ten-minute tally, repeated every year in the same place, is real evidence."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "draw",
+     "prompt": "Page 7. Draw your opened flower and label the petals, the pollen, the sticky tip and the seeds-to-be. Copy in your tally table and draw a bar graph of your visitors. Draw the visitor you watched most closely, and write what she took and what she left."
+    }
+   ]
+  },
+  {
+   "id": "sense",
+   "n": 8,
+   "title": "Does a plant feel?",
+   "question": "When I touch my plant, does she know?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "On roadsides and empty plots all over the warmer parts of India grows a low plant with pink puffball flowers: thottal sinungi in Tamil, thottavadi in Malayalam, lajwanti or chhui-mui in Hindi, the touch-me-not. Brush one leaf and she folds every leaflet shut in a second or two, and the stalk drops. Nobody doubts that this plant responds to touch. The harder questions are whether all plants do, quietly, and what it is like, if anything, to be one. Those questions have been argued over for more than a hundred years, and an Indian scientist is at the centre of the story.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "cut",
+        "M10 36L50 36M70 36L110 36"
+       ],
+       [
+        "fill",
+        "M15 36Q18.4 32.5 18.1 27.5Q14.7 31.1 15 36ZM15 36Q14.7 40.9 18.1 44.5Q18.4 39.5 15 36ZM20 36Q23.4 32.5 23.1 27.5Q19.7 31.1 20 36ZM20 36Q19.7 40.9 23.1 44.5Q23.4 39.5 20 36ZM25 36Q28.4 32.5 28.1 27.5Q24.7 31.1 25 36ZM25 36Q24.7 40.9 28.1 44.5Q28.4 39.5 25 36ZM30 36Q33.4 32.5 33.1 27.5Q29.7 31.1 30 36ZM30 36Q29.7 40.9 33.1 44.5Q33.4 39.5 30 36ZM35 36Q38.4 32.5 38.1 27.5Q34.7 31.1 35 36ZM35 36Q34.7 40.9 38.1 44.5Q38.4 39.5 35 36ZM40 36Q43.4 32.5 43.1 27.5Q39.7 31.1 40 36ZM40 36Q39.7 40.9 43.1 44.5Q43.4 39.5 40 36ZM45 36Q48.4 32.5 48.1 27.5Q44.7 31.1 45 36ZM45 36Q44.7 40.9 48.1 44.5Q48.4 39.5 45 36ZM75 36Q79.8 37 83.8 34.1Q79 33.1 75 36ZM75 36Q79 38.9 83.8 37.9Q79.8 35 75 36ZM80 36Q84.8 37 88.8 34.1Q84 33.1 80 36ZM80 36Q84 38.9 88.8 37.9Q84.8 35 80 36ZM85 36Q89.8 37 93.8 34.1Q89 33.1 85 36ZM85 36Q89 38.9 93.8 37.9Q89.8 35 85 36ZM90 36Q94.8 37 98.8 34.1Q94 33.1 90 36ZM90 36Q94 38.9 98.8 37.9Q94.8 35 90 36ZM95 36Q99.8 37 103.8 34.1Q99 33.1 95 36ZM95 36Q99 38.9 103.8 37.9Q99.8 35 95 36ZM100 36Q104.8 37 108.8 34.1Q104 33.1 100 36ZM100 36Q104 38.9 108.8 37.9Q104.8 35 100 36ZM105 36Q109.8 37 113.8 34.1Q109 33.1 105 36ZM105 36Q109 38.9 113.8 37.9Q109.8 35 105 36Z"
+       ],
+       [
+        "red",
+        "M56 36L66 36M63.4 34.6L66 36L63.4 37.4"
+       ]
+      ],
+      "text": [
+       [
+        30,
+        62,
+        "before a touch"
+       ],
+       [
+        90,
+        62,
+        "two seconds after"
+       ],
+       [
+        60,
+        10,
+        "touch-me-not leaf"
+       ]
+      ],
+      "caption": "One leaf of the touch-me-not plant, shown twice. Before a touch, the pairs of leaflets stand wide open. Two seconds after a touch they have folded flat against the stalk."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The stroking test and the night watch",
+     "need": "The spaced half of your methi tray from session 6 (or two cups of young moong seedlings), a soft paintbrush or a feather, a ruler, a torch, a clock.",
+     "steps": [
+      {
+       "t": "Divide the spaced half of your tray into two groups of plants, left and right, with a pencil line in the soil. Measure five plants in each group and write the heights down. The two groups must get the same sun and the same water. Only one thing will differ."
+      },
+      {
+       "t": "Twice a day for seven days, stroke the left group: brush gently across the tops so that every seedling bends over and springs back, twenty strokes each time. Do not touch the right group at all."
+      },
+      {
+       "t": "After seven days measure five plants in each group again. Look at the stems as well as the heights: which group is thicker?"
+      },
+      {
+       "t": "The night watch. At midday, draw how the leaves of one seedling are held: flat, raised or drooping. An hour after dark, look at the same seedling by torchlight for a few seconds and draw her again. Many plants of the bean family fold or droop their leaves at night. Does yours?"
+      },
+      {
+       "t": "If a touch-me-not grows near you: touch one leaf lightly and count the seconds until the leaflets have closed. Then wait, without touching, and time how many minutes she takes to open fully again."
+      }
+     ],
+     "record": [
+      {
+       "k": "strokedTall",
+       "label": "Stroked group, tallest plant after 7 days",
+       "unit": "cm"
+      },
+      {
+       "k": "quietTall",
+       "label": "Untouched group, tallest plant after 7 days",
+       "unit": "cm"
+      },
+      {
+       "k": "night",
+       "label": "Leaves at night (flat, raised or drooping)",
+       "unit": ""
+      }
+     ],
+     "safety": "Stroke gently: the test is of touch, not of damage. A touch-me-not has small thorns on her stems, so touch only the leaf."
+    },
+    {
+     "type": "predict",
+     "q": "One group of seedlings is gently stroked twice a day for a week. The other is left alone. How will the stroked group differ?",
+     "options": [
+      "Taller and thinner",
+      "Shorter and sturdier",
+      "No different: plants do not notice touch"
+     ],
+     "answer": 1,
+     "why": "Shorter, with thicker stems. A seedling who is bent again and again behaves as if she lives in a windy place, and builds herself low and strong. The difference after one week may be small, so measure carefully. If you expected no change, so did most scientists until the 1970s, when Mark Jaffe in the USA measured it in many kinds of plants. Farmers knew earlier: in Japan, families have long walked over young wheat and barley in winter to make the plants sturdier, a custom called mugifumi."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M6 72H114"
+       ],
+       [
+        "cut",
+        "M60 72V14M60 54L30 44M60 44L92 32M60 30L34 18"
+       ],
+       [
+        "fill",
+        "M30 44Q23.1 37.1 14.2 41.2Q21.1 48.1 30 44ZM92 32Q100.9 36.1 107.8 29.2Q98.9 25.1 92 32ZM34 18Q28.5 11.5 20.5 14.4Q26 20.9 34 18ZM60 14Q65.2 8.8 62.1 2.2Q56.9 7.4 60 14Z"
+       ],
+       [
+        "dark",
+        "M16 40L20 44L15 47Z"
+       ],
+       [
+        "red",
+        "M23.4 43A2.6 2.6 0 1 0 28.6 43A2.6 2.6 0 1 0 23.4 43Z"
+       ]
+      ],
+      "moves": [
+       {
+        "item": 4,
+        "path": "M26 43L60 54V44L92 32L60 44V30L34 18L60 30V14",
+        "dur": 6,
+        "loop": true
+       }
+      ],
+      "pulses": [
+       {
+        "item": 3,
+        "dur": 1.5
+       }
+      ],
+      "text": [
+       [
+        22,
+        58,
+        "a bite here"
+       ],
+       [
+        96,
+        22,
+        "the news arrives"
+       ]
+      ],
+      "caption": "A plant with four leaves. One low leaf has a bite taken out of the edge. A red dot starts at the bitten leaf, travels along the stalk to the stem, and goes up the stem to the leaves that have not been touched."
+     },
+     "do": "Press play. The dark notch is a caterpillar's bite. Follow the red dot from the bitten leaf to each of the others.",
+     "see": "In 2018 Masatsugu Toyota and Simon Gilroy filmed this in a real plant. They used plants whose cells glow when a signal passes, and watched the glow leave a wounded leaf and reach distant leaves within about two minutes, moving roughly a millimetre a second. Leaves that the caterpillar had not yet touched began making defence chemicals. The signal travels in the plant's veins. A nerve signal in your arm travels thousands of times faster, but the plant's news does arrive.",
+     "wish": "A plant with several leaves. The child taps any leaf to 'bite' it. A soft glow spreads from that leaf along its vein, down the stalk, through the stem and out into each other leaf in turn, with a seconds counter running, so that the further leaves light up later. Each leaf that the glow reaches changes shade to show that the leaf's defences are switched on."
+    },
+    {
+     "type": "know",
+     "title": "What is known, and where knowing stops",
+     "text": "Here is what careful experiments have shown. Plants sense light: its direction, its colour and how many hours it lasts. They sense which way is down, as your roots showed you. They sense touch, as your stroked seedlings show. They sense heat and cold, water, wounds, and many chemicals in the air and the soil.\n\nThey carry signals through their bodies. Some are chemical messengers. Some are electrical, travelling in the veins. A Venus flytrap counts: one touch on a trigger hair does nothing, and a second touch within about half a minute snaps the trap shut. A leaf being chewed gives off scents, and neighbouring plants that catch those scents ready their own defences. In 2014 Heidi Appel and Rex Cocroft played recordings of a caterpillar chewing to plants that no caterpillar was touching, and those plants made more defence chemicals. In 2019 Lilach Hadany's group reported that evening primrose flowers sweetened their nectar within minutes of hearing a bee's buzz.\n\nPlants keep time. In 1729 Jean-Jacques d'Ortous de Mairan shut a touch-me-not in a dark cupboard and found that she went on opening and closing her leaves on time, with no Sun to tell her. That was the first sign of the inner clock that all living beings, you included, are now known to carry.\n\nHere is where knowing stops. A plant has no nerve cells and no brain of the kind animals have. She does these things with other equipment. Whether there is any feeling that goes with them, whether there is something it is like to be a plant, nobody knows, and nobody has yet found a way to test it. Scientists disagree strongly, as you will read below. It is honest to say: we do not know.",
+     "unit": "sci.plants.plant-senses"
+    },
+    {
+     "type": "people",
+     "who": "Jagadish Chandra Bose",
+     "when": "1858 to 1937",
+     "where": "Born in Mymensingh, Bengal (now in Bangladesh); worked in Kolkata",
+     "text": "Bose trained as a physicist and taught at Presidency College in Kolkata. In the 1890s he made and detected very short radio waves with equipment he designed, and refused to patent most of it, saying knowledge should be free to all.\n\nAround 1900 he turned to plants. He built instruments, the crescograph of session 3 among them, that could record movements and electrical changes far too small to see. He showed that when a plant is touched, cut, heated or given a chemical, an electrical change runs through her tissues, and he argued that plants have something like a nervous system. Many European physiologists of the time would not accept it, and his plant work met strong resistance at the Royal Society in London. In 1917 he founded the Bose Institute in Kolkata, and said its discoveries would belong to everyone.\n\nWhat has held up: plants do carry electrical signals, and they matter. Laboratories all over the world study them now. What has not been shown: that plants feel pain or have emotions, or that metals respond in the way living things do, which Bose also proposed.",
+     "credit": "Outside India, Bose was left out of the story of both radio and plant signals for most of a century. Inside India he is sometimes given credit for more than he showed, such as having proved that plants have feelings. He did not, and nobody has. Sister Nivedita helped to edit his books and to find money for the work, and Abala Bose, a pioneer of girls' education in Bengal, travelled with him on his scientific journeys for fifty years."
+    },
+    {
+     "type": "people",
+     "who": "Monica Gagliano",
+     "when": "2014",
+     "where": "The University of Western Australia",
+     "text": "Gagliano asked whether a plant can learn. She placed potted touch-me-nots on a rail that dropped them about fifteen centimetres on to soft foam: a fright, but harmless. At first they folded their leaves at every drop. After a number of drops they stopped folding. Were they just tired? She shook the same plants sideways, a new kind of disturbance, and they folded at once. So they could still close, and had stopped only for the thing that had proved harmless. Plants tested about a month later still did not fold when dropped. She called it learning and memory. Other scientists accept the measurements but argue about the words, and many want to see the experiment repeated by more laboratories before deciding what it means."
+    },
+    {
+     "type": "history",
+     "title": "The trees that were not believed",
+     "when": "1983",
+     "text": "In 1983 two reports appeared within months of each other. David Rhoades in Seattle found that when caterpillars attacked some willows, nearby willows that had not been touched changed the chemistry of their leaves. Ian Baldwin and Jack Schultz found the same with young poplars and maples kept in separate pots: tearing the leaves of one changed the leaves of another that shared only the air.\n\nNewspapers called it 'talking trees', and many scientists scoffed. The experiments were criticised, money for the work dried up, and by most accounts Rhoades left science. Over the next thirty years other researchers, among them Richard Karban working with sagebrush in the USA, repeated the finding in many plants and identified the airborne chemicals. It is now ordinary textbook science that plants receive and respond to one another's scents. Whether to call that 'talking' is still argued."
+    },
+    {
+     "type": "open",
+     "q": "Do plants have minds?",
+     "views": [
+      {
+       "who": "Monica Gagliano, Stefano Mancuso, František Baluška and Paco Calvo",
+       "view": "Plants sense, remember, weigh up and choose, and they do it without a brain. On this view, thinking is something living bodies do in many ways, and a brain is only one way. They say it is time to study plant behaviour with the same seriousness as animal behaviour."
+      },
+      {
+       "who": "Lincoln Taiz and colleagues (2019), and more than thirty plant scientists who signed a letter in 2007",
+       "view": "The signals and responses are real and remarkable. But in their view the evidence so far does not show awareness, and words like 'neurobiology' and 'intelligence' claim more than has been measured. They hold that plants do superbly well by means of their own."
+      },
+      {
+       "who": "The Jain tradition, as a teaching and not a laboratory finding",
+       "view": "For well over two thousand years Jain teachers have held that plants are living beings with one sense, touch, and that harming them matters. Many Jains shape what they eat and how they farm round this."
+      },
+      {
+       "who": "Robin Wall Kimmerer, a botanist and member of the Citizen Potawatomi Nation (USA)",
+       "view": "In her people's language a plant is spoken of as a 'who', never a 'what'. She argues that science learns more, not less, when it approaches plants as persons to be listened to. Some Adivasi communities in India also speak of trees and plants as kin."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "write",
+     "prompt": "Page 8. Write the heights of your stroked and untouched groups, before and after. Draw your seedling at midday and at night. Then write your own view in three or four sentences: 'I think a plant…' Say what evidence would change your mind. There is no wrong answer here, only careful and careless ones."
+    }
+   ]
+  },
+  {
+   "id": "count",
+   "n": 9,
+   "title": "One seed, how many seeds?",
+   "question": "If I plant one seed, how many seeds do I get back?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Snap a lady's finger across the middle and look at the broken end: a five-sided star with seeds sitting in every arm. Ask a grown-up to cut a tomato across and look again: seeds packed in jelly. One seed went into the ground to make this plant. How many came out? A gardener who saves seed has to know, and counting them needs some clever maths, because there are too many to count one by one.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M30 18L9.1 33.2L17.1 57.8L42.9 57.8L50.9 33.2Z"
+       ],
+       [
+        "thin",
+        "M30 40L19.5 25.6M30 40L13.1 45.5M30 40L30 57.8M30 40L46.9 45.5M30 40L40.5 25.6"
+       ],
+       [
+        "fill",
+        "M27 29A3 3 0 1 0 33 29A3 3 0 1 0 27 29ZM16.5 36.6A3 3 0 1 0 22.5 36.6A3 3 0 1 0 16.5 36.6ZM20.5 48.9A3 3 0 1 0 26.5 48.9A3 3 0 1 0 20.5 48.9ZM33.5 48.9A3 3 0 1 0 39.5 48.9A3 3 0 1 0 33.5 48.9ZM37.5 36.6A3 3 0 1 0 43.5 36.6A3 3 0 1 0 37.5 36.6Z"
+       ],
+       [
+        "soft",
+        "M68 40A22 22 0 1 0 112 40A22 22 0 1 0 68 40Z"
+       ],
+       [
+        "paper",
+        "M72 40A18 18 0 1 0 108 40A18 18 0 1 0 72 40Z"
+       ],
+       [
+        "fill",
+        "M99.5 35.9A1.8 1.3 0 1 0 103.1 35.9A1.8 1.3 0 1 0 99.5 35.9ZM97.2 29.3A1.8 1.3 0 1 0 100.8 29.3A1.8 1.3 0 1 0 97.2 29.3ZM90.1 29.2A1.8 1.3 0 1 0 93.7 29.2A1.8 1.3 0 1 0 90.1 29.2ZM83.4 26.8A1.8 1.3 0 1 0 87 26.8A1.8 1.3 0 1 0 83.4 26.8ZM79 32.3A1.8 1.3 0 1 0 82.6 32.3A1.8 1.3 0 1 0 79 32.3ZM74.4 37.6A1.8 1.3 0 1 0 78 37.6A1.8 1.3 0 1 0 74.4 37.6ZM77.9 43.8A1.8 1.3 0 1 0 81.5 43.8A1.8 1.3 0 1 0 77.9 43.8ZM79.2 50.7A1.8 1.3 0 1 0 82.8 50.7A1.8 1.3 0 1 0 79.2 50.7ZM86.1 51.8A1.8 1.3 0 1 0 89.7 51.8A1.8 1.3 0 1 0 86.1 51.8ZM93 53.2A1.8 1.3 0 1 0 96.6 53.2A1.8 1.3 0 1 0 93 53.2ZM96.6 47.1A1.8 1.3 0 1 0 100.2 47.1A1.8 1.3 0 1 0 96.6 47.1ZM102 42.4A1.8 1.3 0 1 0 105.6 42.4A1.8 1.3 0 1 0 102 42.4ZM93.1 36.6A1.8 1.3 0 1 0 96.7 36.6A1.8 1.3 0 1 0 93.1 36.6ZM82.8 37.5A1.8 1.3 0 1 0 86.4 37.5A1.8 1.3 0 1 0 82.8 37.5ZM88.7 46A1.8 1.3 0 1 0 92.3 46A1.8 1.3 0 1 0 88.7 46Z"
+       ]
+      ],
+      "text": [
+       [
+        30,
+        74,
+        "lady's finger"
+       ],
+       [
+        90,
+        74,
+        "tomato"
+       ],
+       [
+        60,
+        8,
+        "cut across"
+       ]
+      ],
+      "caption": "Two vegetables cut across. A lady's finger shows a five-sided shape with five chambers and a seed in each. A tomato shows a round slice with many small seeds."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Guess, count, estimate, save",
+     "need": "One ripe tomato (or a dried red chilli, a lemon or a ripe capsicum), a plate, a spoon, a tea strainer, a sheet of paper, a pencil, a teaspoon of mustard seeds.",
+     "steps": [
+      {
+       "t": "Guess first. Look at the whole tomato and write down how many seeds you think are inside. A guess written down before counting is how you train your eye."
+      },
+      {
+       "t": "A grown-up cuts the tomato in half across the middle. You scoop the seeds and jelly on to the plate with the spoon and spread them out."
+      },
+      {
+       "t": "Count by making piles of ten. Push ten seeds together, then another ten. When all the seeds are in piles, count the piles and the leftover seeds.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "fill",
+          "M12.5 30A1.5 1.5 0 1 0 15.5 30A1.5 1.5 0 1 0 12.5 30ZM16.5 30A1.5 1.5 0 1 0 19.5 30A1.5 1.5 0 1 0 16.5 30ZM20.5 30A1.5 1.5 0 1 0 23.5 30A1.5 1.5 0 1 0 20.5 30ZM24.5 30A1.5 1.5 0 1 0 27.5 30A1.5 1.5 0 1 0 24.5 30ZM28.5 30A1.5 1.5 0 1 0 31.5 30A1.5 1.5 0 1 0 28.5 30ZM12.5 35A1.5 1.5 0 1 0 15.5 35A1.5 1.5 0 1 0 12.5 35ZM16.5 35A1.5 1.5 0 1 0 19.5 35A1.5 1.5 0 1 0 16.5 35ZM20.5 35A1.5 1.5 0 1 0 23.5 35A1.5 1.5 0 1 0 20.5 35ZM24.5 35A1.5 1.5 0 1 0 27.5 35A1.5 1.5 0 1 0 24.5 35ZM28.5 35A1.5 1.5 0 1 0 31.5 35A1.5 1.5 0 1 0 28.5 35ZM36.5 30A1.5 1.5 0 1 0 39.5 30A1.5 1.5 0 1 0 36.5 30ZM40.5 30A1.5 1.5 0 1 0 43.5 30A1.5 1.5 0 1 0 40.5 30ZM44.5 30A1.5 1.5 0 1 0 47.5 30A1.5 1.5 0 1 0 44.5 30ZM48.5 30A1.5 1.5 0 1 0 51.5 30A1.5 1.5 0 1 0 48.5 30ZM52.5 30A1.5 1.5 0 1 0 55.5 30A1.5 1.5 0 1 0 52.5 30ZM36.5 35A1.5 1.5 0 1 0 39.5 35A1.5 1.5 0 1 0 36.5 35ZM40.5 35A1.5 1.5 0 1 0 43.5 35A1.5 1.5 0 1 0 40.5 35ZM44.5 35A1.5 1.5 0 1 0 47.5 35A1.5 1.5 0 1 0 44.5 35ZM48.5 35A1.5 1.5 0 1 0 51.5 35A1.5 1.5 0 1 0 48.5 35ZM52.5 35A1.5 1.5 0 1 0 55.5 35A1.5 1.5 0 1 0 52.5 35ZM60.5 30A1.5 1.5 0 1 0 63.5 30A1.5 1.5 0 1 0 60.5 30ZM64.5 30A1.5 1.5 0 1 0 67.5 30A1.5 1.5 0 1 0 64.5 30ZM68.5 30A1.5 1.5 0 1 0 71.5 30A1.5 1.5 0 1 0 68.5 30ZM72.5 30A1.5 1.5 0 1 0 75.5 30A1.5 1.5 0 1 0 72.5 30ZM76.5 30A1.5 1.5 0 1 0 79.5 30A1.5 1.5 0 1 0 76.5 30ZM60.5 35A1.5 1.5 0 1 0 63.5 35A1.5 1.5 0 1 0 60.5 35ZM64.5 35A1.5 1.5 0 1 0 67.5 35A1.5 1.5 0 1 0 64.5 35ZM68.5 35A1.5 1.5 0 1 0 71.5 35A1.5 1.5 0 1 0 68.5 35ZM72.5 35A1.5 1.5 0 1 0 75.5 35A1.5 1.5 0 1 0 72.5 35ZM76.5 35A1.5 1.5 0 1 0 79.5 35A1.5 1.5 0 1 0 76.5 35ZM84.5 30A1.5 1.5 0 1 0 87.5 30A1.5 1.5 0 1 0 84.5 30ZM88.5 30A1.5 1.5 0 1 0 91.5 30A1.5 1.5 0 1 0 88.5 30ZM92.5 30A1.5 1.5 0 1 0 95.5 30A1.5 1.5 0 1 0 92.5 30ZM96.5 30A1.5 1.5 0 1 0 99.5 30A1.5 1.5 0 1 0 96.5 30ZM100.5 30A1.5 1.5 0 1 0 103.5 30A1.5 1.5 0 1 0 100.5 30ZM84.5 35A1.5 1.5 0 1 0 87.5 35A1.5 1.5 0 1 0 84.5 35ZM88.5 35A1.5 1.5 0 1 0 91.5 35A1.5 1.5 0 1 0 88.5 35ZM92.5 35A1.5 1.5 0 1 0 95.5 35A1.5 1.5 0 1 0 92.5 35ZM96.5 35A1.5 1.5 0 1 0 99.5 35A1.5 1.5 0 1 0 96.5 35ZM100.5 35A1.5 1.5 0 1 0 103.5 35A1.5 1.5 0 1 0 100.5 35ZM108.5 30A1.5 1.5 0 1 0 111.5 30A1.5 1.5 0 1 0 108.5 30ZM108.5 35A1.5 1.5 0 1 0 111.5 35A1.5 1.5 0 1 0 108.5 35ZM108.5 40A1.5 1.5 0 1 0 111.5 40A1.5 1.5 0 1 0 108.5 40Z"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          12,
+          "4 piles of ten, 3 over"
+         ],
+         [
+          60,
+          62,
+          "4 × 10 + 3 = 43"
+         ]
+        ],
+        "caption": "Seeds pushed into four piles of ten, with three seeds left over. Four tens and three make forty-three."
+       }
+      },
+      {
+       "t": "Now a number too big for piles. How many mustard seeds are in a level teaspoon? Tip the spoonful on to the paper. With the edge of a card, split the heap into two halves that look equal. Push one half away. Halve what is left, and halve once more. You now have one eighth of a spoonful. Count it in tens, and multiply your count by 8."
+      },
+      {
+       "t": "Save your tomato seeds. Rub them in the tea strainer under running water until the jelly is gone. Spread them on paper, one layer deep, and dry them in the shade for four days. Write the date and 'tomato' on the paper. You will sow some in session 12."
+      }
+     ],
+     "record": [
+      {
+       "k": "guess",
+       "label": "My guess for the seeds in one tomato",
+       "unit": ""
+      },
+      {
+       "k": "counted",
+       "label": "Seeds I counted",
+       "unit": ""
+      },
+      {
+       "k": "eighth",
+       "label": "Mustard seeds in one eighth of a teaspoon",
+       "unit": ""
+      }
+     ],
+     "safety": "A grown-up does the cutting. If you use a dried chilli, shake the seeds out without touching them much, wash your hands with soap, and keep your fingers away from your eyes."
+    },
+    {
+     "type": "predict",
+     "q": "Suppose one tomato plant gives 20 tomatoes with 100 seeds each. Suppose every seed grew into a plant that did the same. How many seeds would there be at the end of the second year?",
+     "options": [
+      "4,000",
+      "40,000",
+      "4,000,000"
+     ],
+     "answer": 2,
+     "why": "Year one: 20 × 100 = 2,000 seeds. Year two: 2,000 plants, each giving 2,000 seeds, is 2,000 × 2,000 = 4,000,000. If you chose a smaller number, you added where the world multiplies, and that is the most common mistake people of any age make about growth. So why is the Earth not knee-deep in tomatoes? Because almost none of those seeds get to grow. They are eaten, they rot, they fall where it is too dry or too dark. A plant makes thousands of seeds because thousands are needed for a few to succeed."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "🌱",
+      "total": 30,
+      "pick": "Each sprout stands for one pile of ten seeds. Tap one for every pile you made."
+     },
+     "do": "Tap one sprout for each of your piles of ten. Read the total, then put a zero on the end of it in your head.",
+     "see": "The total on screen is your number of tens. Tens with a zero on the end is the number of seeds: 14 piles is 140 seeds. Then add the leftovers. This is place value at work. Counting 140 single seeds, you would probably lose your place. Counting 14 piles is easy, and each pile can be checked."
+    },
+    {
+     "type": "know",
+     "title": "Many small or a few large",
+     "text": "Every plant has a limited amount of food to spend on seeds, and there are two ways to spend it. She can make a great many tiny seeds with almost no packed lunch each, and trust to numbers. An orchid does this: one pod can hold hundreds of thousands of seeds as fine as dust. Or she can make a few big seeds, each with a large lunch, so that each child has a strong start. A coconut palm and a mango tree do this. Mustard, tomato and moong sit in between.\n\nNeither way is better. Tiny seeds travel far on the wind and reach new ground. Large seeds can sprout in shade and survive being nibbled. Each kind of plant has settled on what works where she lives.\n\nSeeds differ from one another. A seed has two parents, the plant who made the pollen and the plant who made the egg cell, and every seed gets a different mix. The hundred seeds in your tomato are a hundred slightly different individuals. A plant grown from a cutting, like mint from a stem, is a copy of her one parent.\n\nThat difference is what seed savers work with. Year after year they keep seed from the plants that did best in their own soil and weather, and over many plant lifetimes the crop changes. Every vegetable in your kitchen was shaped this way, by people choosing. You will meet some of them in the next session.\n\nOne thing to know before you save seed. Seeds from a ripe tomato or a dried red chilli can grow. Seeds from tender green vegetables, such as lady's finger or green capsicum, were picked before the seeds were finished and usually cannot.",
+     "unit": "sci.seeds-and-life-cycles.plant-life-cycle"
+    },
+    {
+     "type": "math",
+     "title": "Tens, eighths and a chain of multiplying",
+     "text": "Three tools for big numbers: group in tens, count a known part and scale up, and multiply along a chain.",
+     "worked": [
+      {
+       "t": "Yazhini made 13 piles of ten tomato seeds, with 6 left over.",
+       "eq": "13 × 10 + 6 = 136"
+      },
+      {
+       "t": "Her guess had been 60. How far out was she?",
+       "eq": "136 − 60 = 76 too few"
+      },
+      {
+       "t": "Her eighth of a teaspoon of mustard held 95 seeds. The whole spoon is eight eighths.",
+       "eq": "95 × 8 = 760"
+      },
+      {
+       "t": "This is an estimate. She halved by eye, so each 'half' was a little off. To check, she counted a second eighth: 103. The average of the two is a safer number.",
+       "eq": "(95 + 103) ÷ 2 = 99, and 99 × 8 = 792"
+      },
+      {
+       "t": "The chain: one plant, 20 tomatoes, about 136 seeds in each.",
+       "eq": "20 × 136 = 2,720 seeds from one seed"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You guessed {guess} and counted {counted}. How far out was your guess, and was it too high or too low?",
+       "a": "Take the smaller from the bigger. Most people guess far too low the first time.",
+       "hint": "Bigger − smaller."
+      },
+      {
+       "q": "Your eighth of a spoonful held {eighth} mustard seeds. About how many are in the whole teaspoon?",
+       "a": "Multiply by 8. Doubling three times does the same: double, double again, and double again.",
+       "hint": "{eighth} × 8."
+      },
+      {
+       "q": "You sow 10 of your saved seeds and 7 come up. If you sowed all {counted} the same way, about how many plants would you get?",
+       "a": "7 out of every 10. Find how many tens are in {counted} and multiply by 7.",
+       "hint": "For 136 seeds: about 13 tens, 13 × 7 = 91, and a few more."
+      }
+     ],
+     "unit": "math.number-sense.place-value"
+    },
+    {
+     "type": "people",
+     "who": "Barbara McClintock",
+     "when": "1902 to 1992",
+     "where": "Cold Spring Harbor, New York, USA",
+     "text": "McClintock grew maize every summer for decades and knew each plant in her field. She studied cobs whose kernels were spotted and streaked, and she counted: how many kernels of each pattern, on which cob, from which parents. The counts did not fit the rule that a gene stays in one fixed place. In the 1940s she worked out why: some genes move. They jump from one spot on a chromosome to another, and where they land they can switch a neighbouring gene off or on, which paints the spots. She presented this in 1951. Most of her listeners did not understand it or did not believe it, and after a time she stopped publishing on it. Thirty years later, jumping genes were found in bacteria, flies and humans. Nearly half of your own DNA is made of them or their remains. In 1983, aged 81, she was given the Nobel Prize, alone.",
+     "credit": "For three decades her finding was treated as a curiosity of maize or simply ignored, though her counts had been right from the start."
+    },
+    {
+     "type": "people",
+     "who": "Gregor Mendel",
+     "when": "1822 to 1884; the pea experiments ran from 1856 to 1863",
+     "where": "Brno, now in the Czech Republic",
+     "text": "Mendel was a monk and a teacher who grew peas in the monastery garden. He crossed plants with round seeds and plants with wrinkled seeds, sowed their children, and counted the grandchildren's seeds one by one: 5,474 round and 1,850 wrinkled. That is very close to three round for every one wrinkled. He found the same three-to-one pattern for seed colour, pod shape and flower colour. From nothing but counting, he worked out that each parent hands on one of two hidden 'factors' for each feature. We call them genes. He published in 1866, and almost nobody noticed. Three scientists rediscovered his rules in 1900, sixteen years after he died.",
+     "credit": "Farmers in every country had been choosing and crossing seed for thousands of years and knew that features skip a generation and come back. Mendel was the first to count it."
+    },
+    {
+     "type": "open",
+     "q": "Were Mendel's numbers too good to be true?",
+     "views": [
+      {
+       "who": "Ronald Fisher, a statistician (1936)",
+       "view": "Real counts wobble. Toss a coin 100 times and you rarely get exactly 50 heads. Fisher calculated that Mendel's results, taken all together, sit closer to a perfect three to one than chance should allow. He suspected that an assistant, knowing what Mendel hoped for, had tidied the numbers."
+      },
+      {
+       "who": "Daniel Hartl, Daniel Fairbanks, Allan Franklin and others (2000s)",
+       "view": "They went back over the experiments and argue there was no cheating. Some of Fisher's assumptions about how Mendel worked may have been wrong, and peas have quirks that pull the numbers towards the expected ones."
+      },
+      {
+       "who": "Historians of science",
+       "view": "Mendel's notebooks were burnt after his death, so the question may never be closed. Everyone agrees on the main point: his rules were right. The argument is a reminder to write down every count, including the ones that look wrong."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "measure",
+     "prompt": "Page 9. Write your guess and your count, side by side. Draw your piles of ten. Show your mustard estimate as a sum. Tape three dried seeds to the page with a label saying what they are, where the fruit came from and the date. That is your first seed record."
+    }
+   ]
+  },
+  {
+   "id": "keepers",
+   "n": 10,
+   "title": "Who kept the seeds?",
+   "question": "Where were the seeds in my kitchen before they were in a shop?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Hold one grain of rice or one moong seed in your palm. Her parent grew in a field last year. That plant's parent grew the year before. The chain goes back, unbroken, for thousands of years, and at every link somebody chose which seeds to eat and which to keep for sowing. If one generation had eaten everything, the chain would have ended. In most farming families the choosing and keeping was women's work, and it was rarely written down.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M40 14H80V66H40Z"
+       ],
+       [
+        "soft",
+        "M40 14H80L60 34Z"
+       ],
+       [
+        "thin",
+        "M46 44H74M46 50H74M46 56H66"
+       ],
+       [
+        "fill",
+        "M17 60A3 2.2 0 1 0 23 60A3 2.2 0 1 0 17 60ZM24 65A3 2.2 0 1 0 30 65A3 2.2 0 1 0 24 65ZM13 68A3 2.2 0 1 0 19 68A3 2.2 0 1 0 13 68ZM97 62A3 2.2 0 1 0 103 62A3 2.2 0 1 0 97 62ZM103 68A3 2.2 0 1 0 109 68A3 2.2 0 1 0 103 68Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        40,
+        "name"
+       ],
+       [
+        92,
+        50,
+        "who gave it"
+       ],
+       [
+        92,
+        57,
+        "date"
+       ],
+       [
+        60,
+        76,
+        "a seed packet"
+       ]
+      ],
+      "caption": "A paper seed packet with a folded flap and lines for writing the plant's name, who gave the seeds and the date. A few seeds lie beside it."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Ask an elder, fold seed packets, start a swap",
+     "need": "Squares of paper about as wide as your hand, a pencil, your dried seeds from session 9, and a visit or phone call to the oldest gardener or farmer you know.",
+     "steps": [
+      {
+       "t": "Ask your elder four questions and write the answers. What grew around your home when you were my age? Which seeds did your family save, and who did the saving? How were they stored so that insects and damp did not spoil them? Is there a vegetable or a grain you ate then that you never see now?"
+      },
+      {
+       "t": "Fold a packet. Fold a paper square corner to corner to make a triangle, with the long edge towards you. Fold the left point across to touch the middle of the right-hand edge. Fold the right point across to the left in the same way. Fold the top flap of the peak down in front and tuck it into the pocket. Leave the back flap up for now. You have a cup."
+      },
+      {
+       "t": "Put a pinch of dry seeds in. Fold the back flap down over the opening and tuck it in to close the packet."
+      },
+      {
+       "t": "Label every packet: the plant's name in your home language, where the seeds came from, who gave them to you, and the date. A seed without a label is a mystery by next year."
+      },
+      {
+       "t": "Give one packet away, to a neighbour, a cousin or a friend, and ask for a seed in return. Now you are a seed keeper, and the chain has one more link."
+      }
+     ],
+     "record": [
+      {
+       "k": "elderPlants",
+       "label": "Plants my elder named",
+       "unit": ""
+      },
+      {
+       "k": "packets",
+       "label": "Seed packets I made",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Tomato, potato and chilli are in almost every Indian kitchen. For how long have they been there?",
+     "options": [
+      "Always: they are native to India",
+      "About two thousand years",
+      "About five hundred years or less"
+     ],
+     "answer": 2,
+     "why": "All three were first grown by the farmers of Central and South America, over thousands of years. They reached India only after 1498, on Portuguese ships, and tomato did not become common here until the 1800s. Before chilli, the heat in Indian food came from black pepper, long pepper and ginger. If you chose 'always', that shows how completely Indian cooks made these plants their own. Seeds travel, and the people who first bred them, in Mexico, Peru and Bolivia, are almost never thanked."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How many years ago",
+      "min": 0,
+      "max": 10000,
+      "start": 500,
+      "unit": "years",
+      "show": [
+       {
+        "at": [
+         0,
+         60
+        ],
+        "say": "Within living memory. Rahibai Popere, Kamala Pujari and the women of Telangana's sanghams rebuild seed collections. Navdanya begins in 1987. India's law of 2001 protects a farmer's right to save and share seed."
+       },
+       {
+        "at": [
+         61,
+         400
+        ],
+        "say": "Hortus Malabaricus is printed (1678 to 1693) from the knowledge of Kerala's healers. Indian artists paint thousands of plants for botanists. From the 1960s new high-yield wheat and rice spread quickly, harvests rise, and many old kinds stop being sown."
+       },
+       {
+        "at": [
+         401,
+         600
+        ],
+        "say": "Ships cross the oceans. Chilli, tomato, potato, maize, groundnut, guava and papaya come to India from the Americas. Pepper, mango and sugarcane travel outward."
+       },
+       {
+        "at": [
+         601,
+         2500
+        ],
+        "say": "Tamil Sangam poets name five kinds of land after their plants. Farmers across India grow rice, millets, pulses, sesame, cotton, brinjal, gourds and sugarcane, saving seed every year."
+       },
+       {
+        "at": [
+         2501,
+         5500
+        ],
+        "say": "The cities of the Indus valley eat wheat, barley, pulses and sesame. In the south, farmers are growing millets and pulses such as horsegram and moong."
+       },
+       {
+        "at": [
+         5501,
+         10000
+        ],
+        "say": "Farming begins, separately, in several parts of the world: wheat and barley in West Asia, rice in China, maize from a wild grass in Mexico. Everywhere it begins the same way, with someone keeping the best seeds to sow."
+       }
+      ]
+     },
+     "do": "Start at the right, ten thousand years ago, and slide slowly towards today.",
+     "see": "For nearly all of that time, every seed sown anywhere was a seed someone had saved. Buying seed in a packet each year is very new, a few generations old. The moong in your kitchen has been kept by perhaps four thousand years of farmers. Dates this old are worked out from burnt seeds found in ancient villages, and they shift as new digs are made."
+    },
+    {
+     "type": "people",
+     "who": "Rahibai Popere, Kamala Pujari, and the women of the Deccan Development Society sanghams",
+     "when": "From the 1980s to today",
+     "where": "Ahmednagar district, Maharashtra; Koraput, Odisha; Sangareddy district, Telangana",
+     "text": "Rahibai Soma Popere is a farmer of the Mahadeo Koli community. By her own account, she noticed that her family fell ill less often when they ate the old local grains and vegetables. She began collecting those seeds from the villages around her, storing them in her own house, and teaching other women to do the same. She has saved well over a hundred local kinds. She is called Beej Mata, the Seed Mother, and received the Padma Shri in 2020.\n\nKamala Pujari, an Adivasi farmer in Koraput, went from door to door collecting kinds of rice that were disappearing, kept them alive in her fields, and persuaded her neighbours to grow them. She received the Padma Shri in 2019.\n\nIn Telangana, women's village groups called sanghams, most of whose members are Dalit women farming small dry plots, run their own seed banks of millets and pulses. A woman borrows seed at sowing time and returns more after harvest. No money changes hands.\n\nWhy it matters: each local kind carries a skill. Pokkali rice from the Kerala coast grows in salty water. Some millets ripen on very little rain. When weather changes, these are the kinds breeders come looking for.",
+     "credit": "By one much-quoted count, the rice scientist R. H. Richharia gathered about nineteen thousand kinds of rice from the farmers of central India alone. Every one had been bred and kept by farming families, mostly by women, whose names appear nowhere."
+    },
+    {
+     "type": "people",
+     "who": "Vandana Shiva and Navdanya; Nel Jayaraman",
+     "when": "Navdanya from 1987; Jayaraman's seed festivals from the 2000s until his death in 2018",
+     "where": "Dehradun, Uttarakhand; Tiruvarur district, Tamil Nadu",
+     "text": "Vandana Shiva, trained as a physicist, started Navdanya, which means 'nine seeds'. It has helped to set up more than a hundred community seed banks in many states, where farmers keep and exchange their own kinds of grain. She argues that seed is a shared inheritance which no company should own, and she opposes patents on seeds and genetically modified crops.\n\nMany views: a number of plant scientists agree with her about protecting old kinds and farmers' rights but disagree strongly about genetically modified crops, which they regard as safe and useful, and some say she overstates her case. She says they understate the risks. You can admire the seed banks and still weigh each of her arguments for yourself.\n\nIn Tamil Nadu, a farmer named Jayaraman travelled from village to village finding old kinds of paddy, and gathered about 170. Each year he held a seed festival where a farmer took home two kilograms of an old kind free, and promised to bring back four the next year. People called him Nel Jayaraman, 'Paddy Jayaraman'."
+    },
+    {
+     "type": "people",
+     "who": "Itty Achuthan, Ranga Bhat, Vinayaka Pandit and Appu Bhat; the painters Rungiah and Govindoo",
+     "when": "1678 to 1693; and the 1820s to 1850s",
+     "where": "Kochi and the Cherthala coast, Kerala; Chennai and Coimbatore",
+     "text": "The first great printed book on India's plants is Hortus Malabaricus, 'The Garden of Malabar': twelve large volumes describing about 740 plants, printed in Amsterdam. Its title page names the Dutch governor of Kochi, Hendrik van Rheede. The knowledge in it came from Itty Achuthan, a healer of the Ezhava community whose family kept their plant knowledge on palm leaves, and from three Konkani physicians, Ranga Bhat, Vinayaka Pandit and Appu Bhat. Each plant is named in Malayalam, Konkani, Arabic and Latin. Carl Linnaeus, who set up the system of plant names used today, drew on it heavily.\n\nThe book could be read by almost nobody in Kerala for three hundred years, because it was in Latin. The botanist K. S. Manilal of Kozhikode gave decades of his life to translating it into English (2003) and Malayalam (2008).\n\nLater, British botanists in India relied on Indian artists and plant collectors. William Roxburgh in Kolkata had about 2,500 plant paintings made by Indian artists, and did not record one of their names. Robert Wight in Madras did better: he printed the names of his two artists, Rungiah and Govindoo, under their pictures, and named an orchid after Govindoo.",
+     "credit": "The healers of Hortus Malabaricus signed statements inside the first volume, so we know who they were, but for centuries the work was spoken of as van Rheede's. The men and women who climbed for specimens, dried them, carried them and painted them for the colonial botanists are, with rare exceptions like Wight's two artists, unnamed. Plants across India carry the names of Europeans who first saw them in the hands of an Indian collector."
+    },
+    {
+     "type": "history",
+     "title": "The garden round the house",
+     "when": "At least two thousand years, and still going",
+     "text": "In Kerala the land around a house is traditionally a garden in layers. Coconut and jackfruit stand tallest. Under them come mango, banana and papaya, with pepper vines climbing the trunks. Below those grow curry leaf, tapioca and chillies, and at ground level and under the ground, ginger, turmeric, yams and greens. Hens scratch beneath. Researchers who have counted, B. Mohan Kumar and P. K. R. Nair among them, have often found dozens of kinds of useful plants in one small home garden. Almost every level of light is used by someone, in the way you met in session 6.\n\nIn Tamil homes the backyard, the kollai, held drumstick, curry leaf, banana, greens and gourds on a frame, watered by the kitchen's washing water. About two thousand years ago the Tamil Sangam poets divided the whole country into five kinds of land and named each after a plant that grows there: kurinji for the hills, mullai for the forest, marutham for the farmland, neythal for the seashore and paalai for the dry land. To say where you were from, you named a flower.\n\nCities pushed these gardens out, and now they are climbing back on to roofs. Since the 2010s, state governments in Kerala and Tamil Nadu have run schemes handing out grow bags, seeds and seedlings for terrace gardens, and Bengaluru, Chennai, Pune and Kochi have large groups of rooftop gardeners who swap seed. A balcony with four pots belongs to a very old tradition."
+    },
+    {
+     "type": "open",
+     "q": "Who should own a seed?",
+     "views": [
+      {
+       "who": "Vandana Shiva, Navdanya and many farmers' movements",
+       "view": "Nobody. Seeds are the work of thousands of years of farmers and belong to everyone. If a company can own a kind of seed, farmers who have always saved seed can be made to pay, or be taken to court."
+      },
+      {
+       "who": "Seed companies and many plant breeders",
+       "view": "Breeding a new kind takes ten years or more and a great deal of money. If anyone may copy it freely the day it is sold, few will pay for that work, and useful new kinds will not get made."
+      },
+      {
+       "who": "India's law, the Protection of Plant Varieties and Farmers' Rights Act of 2001",
+       "view": "A middle path. Breeders can register and protect a new kind, and farmers keep the right to save, use, sow again, exchange and share seed, including seed of a protected kind, so long as they do not sell it under the brand name. The law was tested in 2019, when a company took potato farmers in Gujarat to court and then withdrew the cases after protests."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "write",
+     "prompt": "Page 10. Write your elder's answers, and the elder's name, the place and the date at the top, so that this elder is credited. Draw the garden they remember. Glue in an empty seed packet as a sample. Then write the name of one plant your elder ate as a child that you have never tasted."
+    }
+   ]
+  },
+  {
+   "id": "body",
+   "n": 11,
+   "title": "The gardener's body",
+   "question": "What does gardening do to my body, and what happens when I eat what I grew?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "For ten sessions you have studied the plant. Today the animal in the garden is you. A gardener squats, lifts, carries water, stands in sunlight, gets soil on her hands and, at the end, eats a leaf that was alive a minute ago. Each of those does something to a human body that can be measured. Your methi from session 6 should be ready: if it was sown less than two weeks ago, do the first four steps today and the tasting later.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "dark",
+        "M18.5 26A3.5 3.5 0 1 0 25.5 26A3.5 3.5 0 1 0 18.5 26ZM78.5 26A3.5 3.5 0 1 0 85.5 26A3.5 3.5 0 1 0 78.5 26Z"
+       ],
+       [
+        "cut",
+        "M22 26V60M82 26V60M22 30L30 40M82 30H108"
+       ],
+       [
+        "fill",
+        "M27 38H34V52H27ZM104 31H111V45H104Z"
+       ],
+       [
+        "thin",
+        "M6 62H114"
+       ]
+      ],
+      "text": [
+       [
+        26,
+        72,
+        "close: easy"
+       ],
+       [
+        92,
+        72,
+        "arm's length: hard"
+       ],
+       [
+        60,
+        10,
+        "the same bottle"
+       ]
+      ],
+      "caption": "Two stick figures holding the same water bottle. One holds the bottle close to the body. The other holds the bottle out at the end of a straight arm, far from the shoulder."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Pulse, carry, pick and taste",
+     "need": "A clock that shows seconds, a one-litre bottle filled with water and closed, your methi tray, a plate, drinking water, soap.",
+     "steps": [
+      {
+       "t": "Sit still for two minutes. Find your pulse: two fingers on the inside of your wrist below the thumb, or at the side of your neck. Count the beats for 30 seconds and double the number."
+      },
+      {
+       "t": "Now garden for five minutes without stopping. Carry the bottle to your plants and water them. Squat down, heels on the ground if you can, and look under the leaves. Stir the compost. Sweep up fallen leaves for the browns pile."
+      },
+      {
+       "t": "Straight away, count your pulse for 30 seconds again and double it."
+      },
+      {
+       "t": "The bottle test. Hold the full bottle against your chest for 20 seconds. Easy. Now hold it straight out to the side at arm's length, level with your shoulder. A helper counts the seconds until your arm starts to shake, then you stop. Do not go past one minute."
+      },
+      {
+       "t": "Wash your hands with soap. Pinch off the tops of your methi between thumb and fingernail, leaving the lowest leaves so the plants can grow again. Rinse the leaves."
+      },
+      {
+       "t": "Chew one leaf slowly with your eyes shut. What is the first taste? What comes after ten seconds? Then eat the rest scattered on dal, curd rice or a roti, and drink a glass of water."
+      },
+      {
+       "t": "Before you finish, compare the two halves of your tray, the spaced and the scattered. Which plants are taller? Which have thicker stems and bigger leaves?"
+      }
+     ],
+     "record": [
+      {
+       "k": "pulseRest",
+       "label": "Pulse sitting still",
+       "unit": "beats a minute"
+      },
+      {
+       "k": "pulseWork",
+       "label": "Pulse after five minutes of gardening",
+       "unit": "beats a minute"
+      },
+      {
+       "k": "armSeconds",
+       "label": "Seconds holding the bottle at arm's length",
+       "unit": "s"
+      },
+      {
+       "k": "taste",
+       "label": "First taste of my methi (one word)",
+       "unit": ""
+      }
+     ],
+     "safety": "Garden in the morning or late afternoon, not in fierce midday sun, and drink water. Wash hands with soap after soil and before eating. Eat only plants you sowed yourself or that a grown-up has named: never taste an unknown leaf or berry."
+    },
+    {
+     "type": "predict",
+     "q": "The bottle felt light against your chest and heavy at arm's length. What changed?",
+     "options": [
+      "The bottle got heavier",
+      "Nothing about the bottle: your arm is a long lever, and your shoulder muscles must pull far harder",
+      "The air pushes down more on things held far out"
+     ],
+     "answer": 1,
+     "why": "One litre of water weighs one kilogram wherever you hold it. But your arm turns at the shoulder, and the further the weight is from that turning point, the more it tries to swing the arm down. Your shoulder muscles are attached very close to the joint, so they must pull many times harder than the bottle's weight to hold it level. That is why experienced gardeners carry a full can close to the body and split a heavy load into two hands."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "lever",
+      "load": [
+       1,
+       10,
+       1
+      ],
+      "pivot": [
+       0.1,
+       0.9,
+       0.2
+      ]
+     },
+     "do": "Think of the bar as your arm seen from the front. The turning point is your shoulder, the weight is the bottle, and the push at the far end is your muscle. Slide the turning point close to the weight, then far away from it. Then change the weight from 1 kg to 5 kg, a full watering can.",
+     "see": "When the weight is close to the turning point, a small push holds it. As the weight moves further away, the push needed grows and grows. Your body is full of levers like this: elbow, knee, jaw, back. Squatting to lift, with the load close, uses the big muscles of your legs and keeps the lever short. Bending over with straight legs makes your back the long lever."
+    },
+    {
+     "type": "know",
+     "title": "Sun, water, heart and eyes",
+     "text": "Your pulse went from {pulseRest} to {pulseWork} beats a minute. Working muscles burn more food and need more oxygen, so the heart beats faster to deliver it. Squatting, carrying and digging use the large muscles of the legs and back, and doing them most days makes muscles and bones stronger. Bone is alive, and it grows denser where it is loaded.\n\nSunlight on bare skin lets your body make vitamin D, which it needs to build bone. A part of sunlight called ultraviolet B changes a substance in the skin into the vitamin. Darker skin has more of the pigment melanin, which shields the skin and also slows this down, so darker skin needs longer in the sun for the same amount. Window glass stops ultraviolet B almost completely, so sun through a closed window does not count. Surveys in India keep finding many children and adults short of vitamin D, even in so sunny a country, partly because so much of life is now lived indoors.\n\nYour eyes gain too. Several large studies, including work by Kathryn Rose and Ian Morgan in Australia and trials in schools in Taiwan led by Pei-Chang Wu, have found that children who spend more time outdoors are less likely to become short-sighted. Bright daylight seems to be what matters. Exactly how it protects the eye is still being worked out.\n\nAnd water. You sweat to stay cool, as a leaf lets water go. A plant that runs short of water droops, and so, in your own way, do you.",
+     "unit": "sci.health.exercise-and-rest"
+    },
+    {
+     "type": "know",
+     "title": "Why your own leaf tastes of something",
+     "text": "Methi is bitter. Chilli burns. Mustard leaves bite the nose. None of these flavours was made for you. A plant cannot run from someone who wants to eat her, so she defends herself with chemistry, and bitterness, heat and sting are her defences. Humans are the odd animals who learnt to enjoy them.\n\nThe chilli's burn has been tested. In 2001 Joshua Tewksbury and Gary Nabhan watched wild chillies in the Arizona desert. Small mammals, whose teeth crush seeds, would not eat them. Birds ate them freely, because birds do not feel the burn, and the seeds passed through the birds unharmed and sprouted. The burn turns away the visitors who destroy seeds and lets through the ones who plant them.\n\nA leaf picked a minute ago is still alive, crisp with water, and has all the vitamin C she had on the plant. Vitamin C falls away during days of travel and storage. Greens are also full of fibre, which you cannot digest but the microbes living in your gut can. They are a crowd of their own, a little like the crowd in the soil, and feeding them well is part of feeding yourself.\n\nAnd children who grow vegetables are usually more willing to taste them. Several school garden studies have reported this, and you have just run the experiment on yourself.",
+     "unit": "sci.food.where-food-comes-from"
+    },
+    {
+     "type": "math",
+     "title": "Beats, litres and kilograms",
+     "text": "You counted for 30 seconds and doubled, because 30 seconds is half a minute. Water gives you another handy fact: one litre of water weighs one kilogram.",
+     "worked": [
+      {
+       "t": "Bhavana counted 41 beats in 30 seconds while resting.",
+       "eq": "41 × 2 = 82 beats a minute"
+      },
+      {
+       "t": "After gardening she counted 58 beats in 30 seconds.",
+       "eq": "58 × 2 = 116 beats a minute"
+      },
+      {
+       "t": "How much faster was her heart beating?",
+       "eq": "116 − 82 = 34 beats a minute more"
+      },
+      {
+       "t": "Her watering can holds 5 litres. How heavy is the water?",
+       "eq": "5 litres = 5 kg"
+      },
+      {
+       "t": "Her six pots need half a litre each, every day. How much water in a week?",
+       "eq": "6 × 0.5 = 3 litres a day, and 3 × 7 = 21 litres a week"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your pulse was {pulseRest} at rest and {pulseWork} after gardening. How many more beats a minute is that?",
+       "a": "Take the resting number from the working number.",
+       "hint": "{pulseWork} − {pulseRest}."
+      },
+      {
+       "q": "At your resting pulse, about how many times does your heart beat in one hour?",
+       "a": "Multiply by 60. For Bhavana: 82 × 60 = 4,920 beats.",
+       "hint": "{pulseRest} × 60."
+      },
+      {
+       "q": "A bucket holds 12 litres. You can comfortably carry 3 kg. How many trips with a 3-litre can does it take to empty the bucket?",
+       "a": "3 litres weighs 3 kg, so one can is one comfortable load. 12 ÷ 3 = 4 trips."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Kamala Sohonie",
+     "when": "1911 to 1998",
+     "where": "Indore, Bengaluru, Cambridge, Coonoor and Mumbai",
+     "text": "In 1933 Kamala Sohonie applied to do research at the Indian Institute of Science in Bengaluru, with the top marks of her university. The director, the Nobel prize-winner C. V. Raman, refused her because she was a woman. She would not leave, and he let her in for a trial year under conditions no man was given. Her work was so good that, by most accounts, the Institute began admitting women the next year. At Cambridge she found that an enzyme then known in animals is in every plant cell too, and in 1939 she became one of the first Indian women with a doctorate in science. Back in India she spent her career on the food of people with little money: which nutrients are in pulses and paddy, and in neera, the fresh sap of palm trees, which she showed was a good, cheap food for children and pregnant women who were not getting enough.",
+     "credit": "Raman is in every Indian schoolbook. Sohonie, who had to protest to be allowed through his door and whose work fed far more people, is in very few."
+    },
+    {
+     "type": "open",
+     "q": "Is getting soil on your hands good for your health?",
+     "views": [
+      {
+       "who": "Erika von Mutius (Munich), and the researchers who compared Amish and Hutterite farm children in the USA (2016)",
+       "view": "Children who grow up on traditional farms, around animals, soil and dust, have much less asthma and allergy than children who do not. Something in that microbe-rich setting seems to train a young body's defences."
+      },
+      {
+       "who": "Graham Rook (University College London)",
+       "view": "The 'old friends' idea: human bodies grew up, over a very long time, alongside the microbes of soil, water and animals, and our defence system expects to meet them in childhood in order to learn what is harmless."
+      },
+      {
+       "who": "Christopher Lowry and colleagues (2007)",
+       "view": "Mice given a harmless soil bacterium behaved as if they were less anxious. This has not been shown in people, and one should be careful with headlines that say soil makes you happy."
+      },
+      {
+       "who": "Doctors who treat infections",
+       "view": "Soil also holds microbes and worm eggs that can make people ill, and tetanus bacteria can enter through a deep cut. So: play in the soil, keep your tetanus injections up to date, cover cuts, and wash with soap before eating. Both things are true at once."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "measure",
+     "prompt": "Page 11. Write your two pulse numbers and the difference. Write how long you held the bottle out. Draw a methi leaf and write three words for her taste. Then write which half of your tray grew better, the spaced or the scattered, and why you think so."
+    }
+   ]
+  },
+  {
+   "id": "diary",
+   "n": 12,
+   "title": "Plant your garden, keep her diary",
+   "question": "Can I plan, plant and look after a small garden of my own, and write down what really happens?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look back through your book. You have opened a seed and woken one. You know which way a root goes and how water climbs. You can measure growth and graph it. You have your spot's hours of sun, a pot of compost on the way, a spacing rule, a tally of visitors, saved seeds in labelled packets and an elder's memories. Every one of those is a tool. Today you use them all at once to make a garden that is yours, and you begin the diary that will tell you, weeks from now, what worked.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M10 46A16 16 0 1 0 42 46A16 16 0 1 0 10 46ZM48 46A16 16 0 1 0 80 46A16 16 0 1 0 48 46ZM87 46A13 13 0 1 0 113 46A13 13 0 1 0 87 46Z"
+       ],
+       [
+        "fill",
+        "M30.8 46A1.8 1.8 0 1 0 34.4 46A1.8 1.8 0 1 0 30.8 46ZM28.3 51.2A1.8 1.8 0 1 0 31.9 51.2A1.8 1.8 0 1 0 28.3 51.2ZM22.7 52.4A1.8 1.8 0 1 0 26.3 52.4A1.8 1.8 0 1 0 22.7 52.4ZM18.3 48.9A1.8 1.8 0 1 0 21.9 48.9A1.8 1.8 0 1 0 18.3 48.9ZM18.3 43.1A1.8 1.8 0 1 0 21.9 43.1A1.8 1.8 0 1 0 18.3 43.1ZM22.7 39.6A1.8 1.8 0 1 0 26.3 39.6A1.8 1.8 0 1 0 22.7 39.6ZM28.3 40.8A1.8 1.8 0 1 0 31.9 40.8A1.8 1.8 0 1 0 28.3 40.8ZM68.8 46A1.8 1.8 0 1 0 72.4 46A1.8 1.8 0 1 0 68.8 46ZM58.9 51.7A1.8 1.8 0 1 0 62.5 51.7A1.8 1.8 0 1 0 58.9 51.7ZM58.9 40.3A1.8 1.8 0 1 0 62.5 40.3A1.8 1.8 0 1 0 58.9 40.3ZM97.6 46A2.4 2.4 0 1 0 102.4 46A2.4 2.4 0 1 0 97.6 46Z"
+       ],
+       [
+        "red",
+        "M95 12A5 5 0 1 0 105 12A5 5 0 1 0 95 12ZM100 4L100 1M108 12L111 12M92 12L89 12M106 6L108 4M94 6L92 4"
+       ]
+      ],
+      "text": [
+       [
+        26,
+        72,
+        "methi: 7"
+       ],
+       [
+        64,
+        72,
+        "chilli: 3"
+       ],
+       [
+        100,
+        68,
+        "tomato: 1"
+       ],
+       [
+        40,
+        12,
+        "my garden, from above"
+       ]
+      ],
+      "caption": "A garden plan seen from above: three round pots. The first holds seven methi plants, the second three chilli plants, the third one tomato plant. The Sun is drawn in one corner."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Plan, plant and begin the diary",
+     "need": "One to three pots, tubs or old buckets with holes in the bottom; soil; your compost if the bottom layer is dark and crumbly; seeds you saved or seeds from the kitchen (methi, coriander, mustard, whole moong, dried red chilli, your tomato seeds); a ruler; a pencil; a notebook, or eight sheets of paper folded in half and stitched or stapled down the fold by a grown-up.",
+     "steps": [
+      {
+       "t": "Choose. Turn back to page 4 for your hours of sun. Fewer than four hours: choose leaves (methi, coriander, mint, mustard greens). Six or more: you can add a fruiting plant (tomato or chilli). Choose at least one plant that will be ready within a month, so that you are not waiting too long for a first harvest."
+      },
+      {
+       "t": "Plan on paper. Stand each pot on a page and draw round it, or measure across it and draw it to scale. Mark where each seed will go, using the spacing you learnt in session 6: about 3 cm for methi and coriander, one tomato or one chilli alone in a pot as wide as your forearm is long. This page is the first page of your diary."
+      },
+      {
+       "t": "Fill. A grown-up makes the drain holes. You mix two measures of soil with one measure of compost, if you have it, and fill each pot to two fingers below the rim. Water the soil and let it drain."
+      },
+      {
+       "t": "Sow. Gardeners' rule: bury a seed about twice as deep as the seed is wide. Tiny seeds are barely covered. For coriander, press the round seeds under a rolling pin first to split each in two. Sow two or three seeds at each mark for tomato and chilli, and later keep the strongest. Label each pot with the plant's name and today's date."
+      },
+      {
+       "t": "Make the diary. On each new page draw the same small table: date, day number since sowing, weather, watered or not, height of the tallest plant, number of leaves, visitors seen. Leave half the page for a drawing and one question."
+      },
+      {
+       "t": "Write the first entry today: day 0, nothing to see, soil damp. Then write in the diary at least twice a week for six weeks. Measure on the same days each week so your graph is honest."
+      }
+     ],
+     "record": [
+      {
+       "k": "sown",
+       "label": "What I sowed",
+       "unit": ""
+      },
+      {
+       "k": "pots",
+       "label": "Number of pots",
+       "unit": ""
+      },
+      {
+       "k": "seedsSown",
+       "label": "Seeds sown altogether",
+       "unit": ""
+      }
+     ],
+     "safety": "A grown-up makes holes in pots and does any cutting or stapling. Pots on a balcony ledge or a window must be fixed so they cannot fall. Wash your hands with soap afterwards."
+    },
+    {
+     "type": "predict",
+     "q": "The top of the soil in your pot looks dry. How should you decide whether to water?",
+     "options": [
+      "Water every day whatever it looks like, to be safe",
+      "Push a finger in up to the first joint. Dry down there: water. Damp: wait",
+      "Wait until the leaves droop, then water"
+     ],
+     "answer": 1,
+     "why": "The finger test. The surface dries in an hour of sun while the soil below, where the roots are, is still wet. Watering every day 'to be safe' is the commonest way to harm a potted plant: roots need air as well as water, and in soil that is always soaked they drown and rot. If you chose to wait for drooping, you were trusting the plant to tell you, which is sensible, but by then she has already lost growing time, and on a hot afternoon leaves can droop for an hour even when the soil is damp."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Weeks since sowing",
+      "min": 0,
+      "max": 12,
+      "start": 0,
+      "unit": "weeks",
+      "show": [
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "Sowing day. Nothing to see. Everything you learnt in sessions 1 and 2 is happening in the dark."
+       },
+       {
+        "at": [
+         1,
+         2
+        ],
+        "say": "Methi, mustard and moong are up within days and growing fast. Coriander takes a week or two to show. Tomato and chilli may take one to two weeks. Empty soil is not failure yet."
+       },
+       {
+        "at": [
+         3,
+         4
+        ],
+        "say": "Methi and mustard greens are ready for a first picking: pinch the tops and they grow again. Coriander has feathery true leaves. Tomato and chilli seedlings have four to six leaves: keep the strongest one in each pot."
+       },
+       {
+        "at": [
+         5,
+         8
+        ],
+        "say": "Second and third pickings of leaves. Sow a new patch of methi so the harvest does not stop. Tomato and chilli are growing bushy. A tomato needs a stick to lean on: tie her loosely with cloth."
+       },
+       {
+        "at": [
+         9,
+         12
+        ],
+        "say": "Tomato and chilli may be flowering. Remember session 7: flick the open tomato flowers at midday if no buzzing bees visit. Green fruit follows. Leave one fruit to ripen fully on the plant, for seed."
+       }
+      ]
+     },
+     "do": "Slide through twelve weeks to see roughly what to expect. Then put this away and let your own diary tell you what actually happens.",
+     "see": "These are usual times in warm weather. Yours will differ, and the difference is the interesting part. A seed that takes three weeks where one week was expected has something to tell you about warmth, depth or water. Your diary, not this slider, is the true record of your garden."
+    },
+    {
+     "type": "know",
+     "title": "A garden is a meeting place",
+     "text": "A pot of soil on a balcony looks like one plant and some dirt. You now know better. In that pot a living seed is breathing slowly, then waking, sending her root down by the feel of gravity and her shoot up towards the light. She is building herself out of air and water with the energy of the Sun. Round her roots, fungi and bacteria are trading minerals for sugar. Decomposers are turning last month's peels into next month's leaves.\n\nAbove the soil she is reading the light for signs of neighbours, bracing against wind and touch, and sending news through her veins when someone bites. When she flowers she will advertise, and bees you never invited will find a fifth-floor balcony. If a caterpillar comes, a butterfly may follow, and perhaps a bird after the caterpillar.\n\nAnd behind her stand thousands of years of people who chose her ancestors' seeds, most of them women whose names nobody kept. When you save her seeds and give some away, you join that line.\n\nYou are part of this garden too: the animal who brings water, moves the pot into the sun, eats some leaves and leaves some for others. Watching closely and writing down honestly what you see is what makes someone both a good gardener and a scientist. They are very nearly the same thing.",
+     "unit": "sci.habitats.city-nature"
+    },
+    {
+     "type": "math",
+     "title": "A garden calendar",
+     "text": "A gardener counts forward to know when to look for a harvest, and counts back to know when to sow.",
+     "worked": [
+      {
+       "t": "Lalremruati sows methi on the 3rd of the month. Methi leaves are usually ready about 25 days after sowing.",
+       "eq": "3 + 25 = 28: the 28th of the same month"
+      },
+      {
+       "t": "She wants fresh coriander for a family lunch on the 30th. Coriander needs about 35 days. A month of 30 days back from the 30th is the 30th of the month before, and 5 days more is the 25th.",
+       "eq": "35 = 30 + 5, so sow by the 25th of the month before"
+      },
+      {
+       "t": "To have methi all the time she sows a new patch every 10 days. How many patches in 60 days?",
+       "eq": "60 ÷ 10 = 6 patches"
+      },
+      {
+       "t": "Her tallest tomato plant was 12 cm in week 4 and 40 cm in week 8. How fast did she grow each week?",
+       "eq": "(40 − 12) ÷ 4 = 7 cm a week"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You sowed today. On what date should you start looking for your first harvest of leaves?",
+       "a": "Count 25 days on from today's date for methi or mustard greens. If that runs past the end of the month, carry on counting into the next month.",
+       "hint": "Use a calendar and count the boxes."
+      },
+      {
+       "q": "You sowed {seedsSown} seeds. If 8 out of every 10 come up, about how many plants should you see?",
+       "a": "Find how many tens are in {seedsSown} and multiply by 8. After two weeks, count the real number and write your own germination rate in the diary.",
+       "hint": "Session 2: out of ten."
+      },
+      {
+       "q": "After six weeks, what graph should the last page of your diary hold?",
+       "a": "A line graph like the one in session 3, with weeks along the bottom and the height of your tallest plant up the side. The steepest part shows her fastest week."
+      }
+     ],
+     "unit": "math.time.daily-time"
+    },
+    {
+     "type": "people",
+     "who": "E. K. Janaki Ammal",
+     "when": "1897 to 1984",
+     "where": "Thalassery in Kerala, Coimbatore, London, and Chennai",
+     "text": "Janaki Ammal grew up in a house with a large garden in Thalassery and chose science at a time when few Indian women went to college at all. At Coimbatore in the 1930s she studied sugarcane, crossing Indian canes to breed sweeter kinds suited to Indian fields, so that the country would not have to bring its best cane from abroad. In England she counted the chromosomes of thousands of plants and was co-author of an atlas of them in 1945. A magnolia she raised still grows at the Wisley garden near London and carries her name. She came home in the 1950s to help rebuild the Botanical Survey of India, travelled to learn from Adivasi communities about the plants they used, and in her eighties spoke out to save the rainforest of Silent Valley in Kerala from a dam. The valley was protected.",
+     "credit": "At Coimbatore she faced hostility as a woman and because of her caste, and left. Her part in India's sweet sugarcane is often passed over in favour of the men who ran the station."
+    },
+    {
+     "type": "open",
+     "q": "What is a weed?",
+     "views": [
+      {
+       "who": "Many gardeners and farmers",
+       "view": "A weed is any plant growing where she was not sown, taking light, water and food from the crop. She should be pulled out early."
+      },
+      {
+       "who": "The women farmers of the Deccan Development Society in Telangana, and cooks across south India",
+       "view": "Many so-called weeds are food. The sanghams have listed dozens of greens that come up by themselves among the crops and are gathered, cooked and eaten, free and full of nourishment. Tamil cooks have a keerai, and Kannada cooks a soppu, for nearly every season. On this view a weed is often a vegetable nobody had to plant."
+      },
+      {
+       "who": "Ecologists",
+       "view": "Plants that arrive by themselves are the first to cover bare soil. They shade it, hold it against rain, feed pollinators and soil life, and show what kind of soil you have. No plant is a weed in her own right. The word describes what a gardener wants, not the plant."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "draw",
+     "prompt": "The first page of your garden diary. Draw your plan from above with every seed marked. Write what you sowed ({sown}), the date, your hours of sun, and a prediction: when you expect the first sprout and the first harvest. Sign it, as every keeper of records does."
+    },
+    {
+     "type": "notebook",
+     "kind": "write",
+     "prompt": "The last page of your garden book (leave it open until your diary has run six weeks). Write a letter to a child who is about to sow a first seed. Tell them three things you found out for yourself, one thing that went wrong and what it taught you, and one question about plants that you still cannot answer. Then give them a packet of your seeds."
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Garden Book",
+  "closing": "By the end your child has a book of about twenty pages in their own hand: an opened seed drawn and labelled, the results of a waking test, a root window, a growth table and line graph, sprouts grown in dark and light, a jar of soil sorted into layers, a compost record, a planting plan with its area worked out, a tally and bar graph of flower visitors, a stroking test, a seed count with saved seeds taped in, an elder's memories written down with the elder's name, and their own pulse before and after garden work. They also have one real thing that goes on after the book is closed: a small garden they planned and planted themselves, with a diary to keep for six weeks, and labelled packets of their own seed to give away. And they have a list of questions about plants that science has not yet answered."
+ }
+}
