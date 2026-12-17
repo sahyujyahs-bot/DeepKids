@@ -169,6 +169,30 @@ const W = +process.env.W || 360;
   );
   t.push(`     ${shut} unit(s) did not open at all (locked for this family)`);
   bad.slice(0, 12).forEach((x) => t.push("     " + x));
+  // 6. every part of every unit, opened in turn: a card must never push the page wider than the screen
+  const wideParts = [];
+  for (const i of ids) {
+    const n = await p.evaluate((i) => {
+      fxOpen(i);
+      return document.querySelectorAll("#fxDlg .fxpart").length;
+    }, i);
+    for (let k = 0; k < n; k++) {
+      const r = await p.evaluate((k) => {
+        document.querySelectorAll("#fxDlg .fxpart")[k]?.querySelector("[data-fx]")?.click();
+        const pg = document.querySelector("#fxDlg .fxpage");
+        return pg ? pg.scrollWidth - pg.clientWidth : 0;
+      }, k);
+      if (r > 1) {
+        wideParts.push(`${i} part ${k + 1} is ${r}px too wide`);
+        break;
+      }
+    }
+  }
+  check(
+    `every part of all ${ids.length} units fits a ${W}px screen` + (wideParts.length ? ` (${wideParts.length} do not)` : ""),
+    !wideParts.length,
+  );
+  wideParts.slice(0, 12).forEach((x) => t.push("     " + x));
   if (errs.length) check("no page errors " + errs.slice(0, 2).join(" | "), false);
   console.log(t.join("\n"));
   const n = t.filter((x) => x.startsWith("FAIL")).length;

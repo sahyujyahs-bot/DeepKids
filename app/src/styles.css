@@ -7296,9 +7296,23 @@ header.top #backTop {
   margin: 0 auto;
   padding: 18px 16px 0;
 }
+/* The one rule for how a unit is laid out: every stack of blocks in it is a single column exactly as wide as its
+   parent. Without it a grid column grows to its widest picture or line, and the unit runs off the screen. A new
+   stack in a unit goes in this list. */
+.fxcol,
+.fxparts,
+.fxstack,
+.fxtxt,
+.fxlistv,
+.fxcount,
+.fxstrips,
+.fxsec,
+.fxlens,
+.fxwhat {
+  grid-template-columns: minmax(0, 1fr);
+}
 .fxcol {
   display: grid;
-  grid-template-columns: minmax(0, 1fr); /* a long word wraps; it never makes the column wider than the screen */
   gap: 12px;
   min-width: 0;
   max-width: 760px;
@@ -7309,6 +7323,12 @@ header.top #backTop {
 }
 .fxstart {
   width: 100%;
+}
+.fxnext {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+  text-align: center;
 }
 /* the kinds of part as a row of round pills; it stays at the top while the list scrolls */
 .fxjump {
@@ -7377,7 +7397,6 @@ header.top #backTop {
   margin: 0;
   padding: 0;
   display: grid;
-  grid-template-columns: minmax(0, 1fr);
   gap: 12px;
 }
 .fxpart {
