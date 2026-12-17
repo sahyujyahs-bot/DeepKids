@@ -120,7 +120,7 @@ def unit_parts(u):
              "challenging": 8, "videos": sum(v.get('mins', 0) for v in u['videos']), "roots": (u['roots'].get('practice', {}).get('mins') or 3) + 8}.get(o, 5)
         req, pre = (sum(1 for i in u['quiz'] if i.get('t') in CHECK_T), "quiz.") if o == 'quiz' else (0, "")
         links = [mm['math_unit'] for mm in u.get('maths', []) if mm.get('math_unit')] if o == 'maths' else []
-        out.append([o, PLAB[o], o, m, req, 1, pre, links, [], []])
+        out.append([o, u['plan'].get('titles', {}).get(o, PLAB[o]), o, m, req, 1, pre, links, [], []])
     # how much of a unit to do (the app shows it as Required, Recommended or Optional): Required is the way in, the core ideas,
     # the quiz, the first experiment and first activity, and any part a quiz question needs; Recommended is Roots, big
     # questions, flashcards and how we found out; everything else is Optional. A unit is done when both are done.
