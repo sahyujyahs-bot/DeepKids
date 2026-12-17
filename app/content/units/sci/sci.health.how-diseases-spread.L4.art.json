@@ -51,6 +51,10 @@
   "src": "media/img/sci.health.how-diseases-spread.L4/flow.e1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.health.how-diseases-spread.L4/intro.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.0": {
   "src": "media/img/sci.health.how-diseases-spread.L4/setup.e1.0.webp",
   "drawn": true

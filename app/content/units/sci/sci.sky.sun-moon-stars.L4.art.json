@@ -31,6 +31,10 @@
   "src": "media/img/sci.sky.sun-moon-stars.L4/flow.p1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.sky.sun-moon-stars.L4/intro.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.10": {
   "src": "media/img/sci.sky.sun-moon-stars.L4/term.10.webp",
   "credit": "NASA, public domain"

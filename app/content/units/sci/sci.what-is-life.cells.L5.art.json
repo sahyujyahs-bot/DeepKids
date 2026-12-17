@@ -35,6 +35,10 @@
   "src": "media/img/sci.what-is-life.cells.L5/flow.p1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.what-is-life.cells.L5/intro.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "summary": {
   "src": "media/img/sci.what-is-life.cells.L5/summary.webp",
   "drawn": true

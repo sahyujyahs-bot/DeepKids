@@ -35,6 +35,10 @@
   "src": "media/img/sci.sound.doppler-and-shock.L4/flow.p1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.sound.doppler-and-shock.L4/intro.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.12": {
   "src": "media/img/sci.sound.doppler-and-shock.L4/term.12.webp",
   "credit": "Morten Ross, CC BY, via iNaturalist"
