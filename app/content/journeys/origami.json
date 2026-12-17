@@ -1,0 +1,2947 @@
+{
+ "id": "origami",
+ "name": "Origami and paper",
+ "for": [
+  "Origami",
+  "Craft"
+ ],
+ "match": [
+  "origami",
+  "paper folding",
+  "fold",
+  "paper craft",
+  "paper",
+  "paper plane",
+  "crane"
+ ],
+ "about": "Twelve sittings that take a child who loves folding paper through everything inside it: why paper folds and how it is made, the fractions, angles and proofs hidden in a crease, how many times a sheet can be folded, a fold that does what a ruler and compass cannot, why pleats are strong, why planes glide, and how folds pack leaves, wings, satellites and stents. Each sitting has something to fold and measure with paper from home, and adds pages to a book the child keeps.",
+ "sessions": [
+  {
+   "id": "fibres",
+   "n": 1,
+   "title": "Why paper folds, and why it tears straight one way",
+   "question": "Why does a crease stay in paper, and why does a strip tear straight one way but wander the other way?",
+   "minutes": 25,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Take a page from an old notebook or a newspaper. Tear a strip off the long side, slowly. Now tear a strip off the short side. One of them runs almost straight, and the other wanders off. Hold the torn edge up to the window: it is fuzzy, not sharp like a cut. What is the fuzz made of?",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M10 10L50 10L50 70L10 70Z"
+       ],
+       [
+        "paper",
+        "M70 10L106 10L101 20L109 29L100 38L108 49L101 59L107 70L70 70Z"
+       ],
+       [
+        "red",
+        "M30 76L30 72M31.2 74.3L30 72L28.8 74.3"
+       ]
+      ],
+      "text": [
+       [
+        30,
+        6,
+        "tore straight"
+       ],
+       [
+        88,
+        6,
+        "wandered"
+       ],
+       [
+        30,
+        79,
+        "smooth edge"
+       ],
+       [
+        88,
+        79,
+        "fuzzy edge"
+       ]
+      ],
+      "caption": "Two torn strips. The left one has a smooth straight torn edge. The right one has a ragged, fuzzy torn edge."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Tear it, bend it, wet it",
+     "need": "A newspaper or old notebook page, a cup of water, a spoon, a ruler, and a magnifying glass if you have one (a phone camera zoomed in works too).",
+     "steps": [
+      {
+       "t": "Tear one strip about 3 cm wide down the long side of the page, and another about 3 cm wide across the short side. Tear slowly, with both hands close together. Which one tore straighter?"
+      },
+      {
+       "t": "Look at a torn edge in bright light through the magnifier or phone zoom. Look for tiny threads sticking out. Draw what you see."
+      },
+      {
+       "t": "Take a third strip and fold it in half and press the crease hard. Open it, then fold it the other way along the same line. Keep folding it back and forth along that one line, counting each time, until the strip splits into two. Stop at 20 if it has not split."
+      },
+      {
+       "t": "Make two more strips. Put one drop of water on the middle of one with the spoon and wait a moment. Now gently pull both strips apart from their ends, the dry one and the damp one. Which gives way more easily?"
+      },
+      {
+       "t": "Stack 20 sheets of the same paper and press them flat with your palm. Measure the height of the stack with the ruler."
+      }
+     ],
+     "record": [
+      {
+       "k": "straighter",
+       "label": "Which strip tore straighter (long side or short side)",
+       "unit": ""
+      },
+      {
+       "k": "splitAt",
+       "label": "Number of bends before the strip split",
+       "unit": "bends"
+      },
+      {
+       "k": "wetEasier",
+       "label": "Which was easier to pull apart (damp or dry)",
+       "unit": ""
+      },
+      {
+       "k": "stack20",
+       "label": "Height of 20 sheets stacked",
+       "unit": "mm"
+      }
+     ],
+     "safety": "Wipe up any water. Paper edges can give a small cut, so tear and fold gently."
+    },
+    {
+     "type": "predict",
+     "q": "You fold a paper strip, press hard and open it again. The crease stays. Why?",
+     "options": [
+      "The paper melts a little where you press",
+      "Tiny plant threads in the paper are bent, and some of the links between them are broken, so the paper cannot spring fully back",
+      "Air gets trapped in the fold"
+     ],
+     "answer": 1,
+     "why": "Paper is a crowd of tiny plant threads, called fibres, lying criss-cross and clinging to one another. When you fold hard, the threads along the line are bent and some of the links between them let go. That part of the paper is changed for good, so it keeps a crease. Nothing melts, and trapped air would just leak out. If you chose the first one, you were thinking of how a crease in a plastic bag can be made with heat. Paper does not need heat for this."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Times you fold and unfold the same crease",
+      "min": 0,
+      "max": 20,
+      "start": 1,
+      "unit": "times",
+      "show": [
+       {
+        "at": [
+         0,
+         0.5
+        ],
+        "say": "A fresh sheet. Its threads are all joined to their neighbours, so it is at its strongest."
+       },
+       {
+        "at": [
+         0.5,
+         3.5
+        ],
+        "say": "One or two folds. Many threads along the line are bent and some links are broken. The crease is already weaker than the rest of the page."
+       },
+       {
+        "at": [
+         3.5,
+         10.5
+        ],
+        "say": "More folds. The threads along the line keep breaking and the crease turns paler and softer. The paper there is wearing out."
+       },
+       {
+        "at": [
+         10.5,
+         20
+        ],
+        "say": "Paper like this will often split along the crease somewhere in this range. Your own count is the real answer. Compare it with your splitAt number."
+       }
+      ]
+     },
+     "do": "Slide the bar to the number of times you folded the crease back and forth, and read what is likely to be happening along the line.",
+     "see": "A crease is not just a line. It is a worn stripe where threads have been bent again and again. That is why a paper map falls apart first along its folds."
+    },
+    {
+     "type": "know",
+     "title": "Paper is a felt of plant threads",
+     "text": "Paper is made of fibres: very thin threads from plants. Wood, cotton, bamboo, grass, rice straw and old cloth all give fibres. The threads in wood paper are about a millimetre or two long, and thinner than a hair. In a sheet they lie in all directions on top of each other, like a flat felt, and where they touch they cling together. Scientists call the tiny links hydrogen bonds. They grip when the water has dried out of the sheet.\n\nThat is why a wet strip gives way more easily: water gets between the threads and loosens the links. Dry it and the grip comes back, though not as strong as before.\n\nFactories make paper in a long moving ribbon, and in a moving ribbon more of the threads end up pointing along the ribbon. That direction is called the grain. A strip tears straighter along the grain, because the tear can follow the threads. Folding is also cleaner along the grain. When you tear across it, the tear has to keep breaking the links and keeps wandering.\n\nPaper is mostly flat air gaps and fibres. A sheet is only a few fibres thick, which is why a whole page is thin and still holds together.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 60,
+      "items": [
+       [
+        "paper",
+        "M6 4L114 4L114 56L6 56Z"
+       ],
+       [
+        "thin",
+        "M40.5 14L33.7 27.3M59.2 22.6L78.9 26.3M15.3 25.3L30 28.6M49.4 41.1L64.8 47.4M67.2 45.9L62.7 54M97.9 9.9L82.1 17.4M24.7 12.7L38.2 32.3M27.9 31.3L20.1 48M60.2 10.5L76.4 13.6M71.9 25.1L83.5 42.6M51.9 20L34 33.5M33.5 31L31.5 54M76.2 19.5L60.8 20.5M48.8 38.3L66.4 47.4M15.5 34.7L8 48.8M89 20.5L76.9 37.8M63 26.2L40.8 38.5M53.7 34.6L75.7 38.8M68.9 47.7L54.2 54M45.9 34.7L65.4 36.1M26.8 12.7L49.6 17M23.4 17.9L31.6 40.9"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        10,
+        "paper, very close up"
+       ]
+      ],
+      "caption": "A very close view of paper: many thin threads lying criss-cross in a flat felt."
+     },
+     "unit": "sci.materials.properties"
+    },
+    {
+     "type": "math",
+     "title": "How many fibres thick is a sheet?",
+     "text": "You can find out how thick one sheet is without a special tool. Measure many sheets stacked together and divide.",
+     "worked": [
+      {
+       "t": "Say 20 sheets measured 2 mm. One sheet is that divided by 20.",
+       "eq": "2 mm ÷ 20 = 0.1 mm"
+      },
+      {
+       "t": "A hair is about 0.07 mm thick, and a wood fibre is much thinner, roughly a third of that. How many fibres thick is the sheet, roughly?",
+       "eq": "0.1 mm ÷ 0.025 mm = about 4"
+      },
+      {
+       "t": "So a sheet of paper is only a few fibres thick. That is a rough answer, because fibres squash flat and sheets differ."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Use your own number. Your 20 sheets measured {stack20} mm. How thick is one sheet?",
+       "a": "Divide your number by 20. Many papers come out near 0.1 mm.",
+       "hint": "Divide by 20, then check that the answer is a small fraction of a millimetre."
+      },
+      {
+       "q": "Why measure 20 sheets and not one?",
+       "a": "One sheet is too thin to read off a ruler. Twenty make a height you can measure, and dividing by 20 shares it out.",
+       "hint": "A ruler has marks only each millimetre."
+      }
+     ]
+    },
+    {
+     "type": "open",
+     "q": "What exactly makes paper strong: the links between threads, or the threads themselves, or how they tangle?",
+     "views": [
+      {
+       "who": "Paper scientists",
+       "view": "The links between threads matter a great deal in dry paper, and the length and strength of the threads matter too. The share each one contributes is still studied and depends on the kind of paper."
+      },
+      {
+       "who": "Papermakers who worked long before these words existed",
+       "view": "They knew by feel that beating the pulp for longer, and choosing long fibres such as cotton or hemp, gave a stronger sheet, without needing the explanation."
+      },
+      {
+       "who": "You, after your tests",
+       "view": "Your strips tell you the paper is weaker when wet, weaker across the grain, and weaker along a worn crease. Which of these tells you most about what holds paper together?"
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your torn edge as it looked through the magnifier. Write which way your strips tore straighter and your number of bends before the split. Stick or draw one strip beside it.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "made",
+   "n": 2,
+   "title": "How a sheet of paper is made, and who first made it",
+   "question": "How do you turn old paper or plants into a new sheet, and whose idea was it first?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at the edge of a sheet of handmade paper if you have seen one, or at the edge of an ordinary page under a light. Hold a page against a window. You can see little clouds and specks: the threads from last time did not lie perfectly flat. Somebody, a long time ago, learned to make a flat sheet from a mush of wet threads. Today you do the same thing at home.",
+     "pic": {
+      "k": "draw",
+      "w": 140,
+      "h": 52,
+      "items": [
+       [
+        "paper",
+        "M6 20L32 20L32 40L6 40Z"
+       ],
+       [
+        "thin",
+        "M9 28L14 26L19 28L24 26L29 28"
+       ],
+       [
+        "paper",
+        "M42 20L68 20L68 40L42 40Z"
+       ],
+       [
+        "thin",
+        "M42 30L68 30"
+       ],
+       [
+        "paper",
+        "M78 14L104 14L104 40L78 40Z"
+       ],
+       [
+        "thin",
+        "M78 20L104 20M78 26L104 26M78 32L104 32"
+       ],
+       [
+        "paper",
+        "M114 20L134 20L134 40L114 40Z"
+       ],
+       [
+        "red",
+        "M32 30L42 30M39.7 31.2L42 30L39.7 28.8"
+       ],
+       [
+        "red",
+        "M68 30L78 30M75.7 31.2L78 30L75.7 28.8"
+       ],
+       [
+        "red",
+        "M104 30L114 30M111.7 31.2L114 30L111.7 28.8"
+       ]
+      ],
+      "text": [
+       [
+        19,
+        48,
+        "mash"
+       ],
+       [
+        55,
+        48,
+        "lift on a screen"
+       ],
+       [
+        91,
+        48,
+        "press"
+       ],
+       [
+        124,
+        48,
+        "dry"
+       ]
+      ],
+      "caption": "Four steps in making a sheet: mash the threads in water, lift them on a flat screen, press out the water, then let it dry."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Make a sheet from scrap paper",
+     "need": "Scrap paper that is not shiny (old notebook pages, newspaper, egg-box card), a big bowl, warm water that a grown-up pours, a spoon, a flat kitchen sieve or a piece of net curtain or mosquito net stretched over a plate or a baking tray, two old cloths or a tea towel, a heavy book, and a flat tray.",
+     "steps": [
+      {
+       "t": "Tear the scrap paper into pieces about as big as a postage stamp. Fill the bowl about a third with torn bits. Ask a grown-up to pour in warm water until the paper is covered. Leave it for a few hours, or overnight, until the paper is soft."
+      },
+      {
+       "t": "Mash the soaked paper with your hands and the spoon until it turns into a grey porridge with no lumps. This mush is called pulp. Each tiny thread has come loose from its neighbours."
+      },
+      {
+       "t": "Add more water so the bowl is about half full. Hold the sieve (or net on a tray) flat and slide it under the pulp. Lift it straight up, level, with a thin layer of pulp on it. Let the water drain away."
+      },
+      {
+       "t": "Lay a cloth on a flat tray. Tip the sieve upside down onto the cloth and press the back of the sieve with a sponge or hand so the sheet drops out. Put the second cloth on top and press with your palms, then lay the heavy book on top for ten minutes."
+      },
+      {
+       "t": "Peel the top cloth away and leave the sheet on the bottom cloth to dry flat somewhere airy. Check it every few hours. When dry, peel it off gently and try to write on it."
+      }
+     ],
+     "record": [
+      {
+       "k": "dryHours",
+       "label": "Hours until your sheet felt completely dry",
+       "unit": "hours"
+      },
+      {
+       "k": "sheetFeel",
+       "label": "What does your sheet feel like (rough, smooth, thick, thin, bumpy)",
+       "unit": ""
+      },
+      {
+       "k": "penTest",
+       "label": "Does a pen write on it without the ink spreading (yes or no)",
+       "unit": ""
+      }
+     ],
+     "safety": "A grown-up pours the warm water. Do not pour leftover pulp down the sink, because it blocks pipes. Put it in the compost or on a garden bed."
+    },
+    {
+     "type": "predict",
+     "q": "Your pulp is threads floating in water, with no glue added. After you lift it and let it dry, what holds the sheet together?",
+     "options": [
+      "Glue hidden in the old paper",
+      "The threads tangle together and, as the water leaves, they cling to each other",
+      "The cloth underneath it"
+     ],
+     "answer": 1,
+     "why": "No glue is needed. The threads lie criss-cross and tangle, and as the last water dries they pull together and cling to each other where they touch. That is the same clinging you read about last time. The first answer is a fair worry, because some paper does contain glue-like starch to stop ink spreading. But your sheet holds together without it. The cloth only carries the wet sheet while it dries."
+    },
+    {
+     "type": "know",
+     "title": "From mush to sheet",
+     "text": "Every paper, handmade or from a huge factory, goes through the same steps. First the fibres are freed from plants, rags or old paper and mixed into water to make pulp. Then a flat screen is lifted through the pulp so that a thin, even layer of threads settles on it while the water runs through. Then the wet sheet is pressed to squeeze out water, and dried.\n\nThe long, thin threads settle in all directions when you lift the screen by hand. So handmade paper has little or no grain, and your sheet should tear about the same way in every direction. Paper made in a factory ribbon has grain, as you found last time.\n\nOne more step is called sizing. A little starch or similar stuff is added so ink does not spread like it does on tissue. Your sheet likely had none, which is why ink may have blurred.\n\nRecycled paper can only go round a number of times. Each trip shortens and weakens the fibres, so after several rounds the threads are too short to hold a good sheet. Then new fibres are added.",
+     "unit": "sci.materials.natural-and-made"
+    },
+    {
+     "type": "people",
+     "who": "Cai Lun, and the unnamed papermakers who worked with him",
+     "when": "About 105 CE",
+     "where": "The Han court at Luoyang, China",
+     "text": "Cai Lun was an official at the court of the Han emperor. The old records say that in the year 105 he presented the emperor with paper made from tree bark, hemp, old cloth and fishing nets. He is remembered as the person who showed that cheap everyday waste could become a good writing surface. Before paper, people in China wrote on strips of bamboo and on silk, and silk was costly.",
+     "credit": "Archaeologists have found sheets of paper that are older than Cai Lun's time, from tombs in parts of China. So he did not invent paper from nothing: he improved how it was made and brought it to the court's notice. The workers who made the sheets, who must have been many, left no names in the records."
+    },
+    {
+     "type": "history",
+     "title": "How paper travelled",
+     "text": "From China, paper-making spread slowly in every direction. By tradition it reached Korea and then Japan, where a Korean monk named Damjing is said to have taught the craft around the year 610. By the 700s there were paper-makers in Samarkand, a city on the Silk Road, and by the 790s a paper mill in Baghdad. From there it went through North Africa to Spain, where paper was made at Xativa by the 1100s, and later on to the rest of Europe.\n\nA famous story says that Chinese paper-makers were captured at a battle near the river Talas in 751 and taught Arab lands their craft. Many historians now think paper was already moving along trade routes and that the story is too simple.\n\nPaper reached India too, and in the next session you follow it there.",
+     "when": "About 105 CE to the 1100s"
+    },
+    {
+     "type": "open",
+     "q": "Who invented paper?",
+     "views": [
+      {
+       "who": "Chinese court records",
+       "view": "They credit Cai Lun, in the year 105."
+      },
+      {
+       "who": "Archaeologists",
+       "view": "Sheets and fragments made from hemp and other fibres have been found that are older than Cai Lun, so the invention was gradual, and nobody knows the first maker."
+      },
+      {
+       "who": "Historians of other writing materials",
+       "view": "Egyptian papyrus is made by laying slices of a reed together, not by mashing threads, so most call it a different thing. Bark papers made by beating bark, such as the amate of the Maya and Aztecs in Mexico, were also different, and show that other people had the same wish to make a flat sheet."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Stick your dried sheet in your book, or draw it. Write how long it took to dry and what it felt like. Then write one sentence about someone who made paper whose name nobody wrote down.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "halves",
+   "n": 3,
+   "title": "Halves, quarters, eighths and thirds",
+   "question": "What does folding teach about fractions, and why is a third so much harder to fold than a half?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Fold a strip of paper in half and the two parts match exactly. Nobody has to measure. Fold it in half again, and again. Now try folding a strip into three equal parts without measuring, and you will find it is much harder. Why is one so easy and the other so hard? Keep your eyes open for this today.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 76,
+      "items": [
+       [
+        "paper",
+        "M10 8L110 8L110 20L10 20Z"
+       ],
+       [
+        "fold",
+        "M60 8L60 20"
+       ],
+       [
+        "paper",
+        "M10 28L110 28L110 40L10 40Z"
+       ],
+       [
+        "fold",
+        "M35 28L35 40M60 28L60 40M85 28L85 40"
+       ],
+       [
+        "paper",
+        "M10 48L110 48L110 60L10 60Z"
+       ],
+       [
+        "fold",
+        "M22.5 48L22.5 60M35 48L35 60M47.5 48L47.5 60M60 48L60 60M72.5 48L72.5 60M85 48L85 60M97.5 48L97.5 60"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        5,
+        "2 parts"
+       ],
+       [
+        60,
+        25,
+        "4 parts"
+       ],
+       [
+        60,
+        45,
+        "8 parts"
+       ]
+      ],
+      "caption": "Three strips. The first has one fold and two parts. The second has three folds and four parts. The third has seven folds and eight parts."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Fold fractions and then try thirds",
+     "need": "A sheet of paper (or old newspaper), a ruler, a pencil.",
+     "steps": [
+      {
+       "t": "Tear a long strip about 5 cm wide from a sheet. Fold it in half so the ends meet exactly. Press the crease. Fold it in half again, and once more. Open it out and count the sections."
+      },
+      {
+       "t": "Write the fraction in pencil on each section: each one is one eighth. Colour two of the eighths. Fold the strip back to find out which bigger piece those two eighths make together. How many eighths make one half?"
+      },
+      {
+       "t": "Tear a second strip and try to fold it into three equal parts using only your eyes and fingers. Fold the left end in over the middle, and the right end over that, like folding a letter, and adjust until the three layers match. Open it and measure the three sections."
+      },
+      {
+       "t": "Last, fold a square sheet (fold a corner over to the opposite edge and cut off the strip that is left, or use a square of origami paper). Fold its lower right corner up to the middle of the left edge. Look at where the folded edge crosses the top edge, and measure from the left."
+      }
+     ],
+     "record": [
+      {
+       "k": "eighths",
+       "label": "Sections you counted after three folds in half",
+       "unit": "sections"
+      },
+      {
+       "k": "halfInEighths",
+       "label": "Eighths that make one half",
+       "unit": "eighths"
+      },
+      {
+       "k": "thirdsGap",
+       "label": "Longest minus shortest of your three letter-fold parts, measured with the ruler",
+       "unit": "mm"
+      },
+      {
+       "k": "hagaCross",
+       "label": "Where the folded edge crossed the top edge, in millimetres from the left (top edge is 100 mm if your square is 10 cm)",
+       "unit": "mm"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "You fold a strip in half three times and open it. Each section is what fraction of the whole strip?",
+     "options": [
+      "One sixth",
+      "One eighth",
+      "One quarter"
+     ],
+     "answer": 1,
+     "why": "Each fold doubles the number of sections. After one fold there are 2, after two folds 4, after three folds 8, so each section is one eighth. If you guessed one sixth, you may have added 2 plus 2 plus 2. But each fold cuts every piece in half, not just one piece, so the number doubles instead of growing by 2."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Times you fold the strip in half",
+      "min": 0,
+      "max": 6,
+      "start": 3,
+      "unit": "folds",
+      "show": [
+       {
+        "at": [
+         0,
+         0.5
+        ],
+        "say": "No folds. One piece, the whole strip, one out of one."
+       },
+       {
+        "at": [
+         0.5,
+         1.5
+        ],
+        "say": "One fold: 2 pieces. Each is one half."
+       },
+       {
+        "at": [
+         1.5,
+         2.5
+        ],
+        "say": "Two folds: 4 pieces. Each is one quarter, and two of them make one half."
+       },
+       {
+        "at": [
+         2.5,
+         3.5
+        ],
+        "say": "Three folds: 8 pieces. Each is one eighth. Four of them make one half."
+       },
+       {
+        "at": [
+         3.5,
+         4.5
+        ],
+        "say": "Four folds: 16 pieces, each one sixteenth."
+       },
+       {
+        "at": [
+         4.5,
+         5.5
+        ],
+        "say": "Five folds: 32 pieces, each one thirty-second."
+       },
+       {
+        "at": [
+         5.5,
+         6
+        ],
+        "say": "Six folds: 64 pieces. Real paper is getting very thick and hard to fold, but the numbers just keep doubling."
+       }
+      ]
+     },
+     "do": "Slide the bar to change how many times you fold the strip. Look at how many pieces there are and what fraction each one is.",
+     "see": "Every fold doubles the pieces and halves the size of each. Two pieces, four, eight, sixteen. This is why halving is easy: the fold lands exactly on the middle without any measuring. A third has no such trick."
+    },
+    {
+     "type": "math",
+     "title": "Equal fractions and the paper in your printer",
+     "text": "Folding shows that different fractions can be the same size. Fold your strip and you can see it: two quarters fit exactly on one half. The sizes of ordinary paper are made from halving in just this way. A4, A5 and A3 are all one sheet halved or doubled. The A0 sheet is one square metre, and every size after that is half the one before.",
+     "worked": [
+      {
+       "t": "Fold shows two quarters make a half, and four eighths make a half:",
+       "eq": "1/2 = 2/4 = 4/8"
+      },
+      {
+       "t": "Halve the area of one square metre four times to find A4:",
+       "eq": "1 ÷ 2 ÷ 2 ÷ 2 ÷ 2 = 1/16 of a square metre"
+      },
+      {
+       "t": "Halving A4 gives A5. The long side is always about 1.4 times the short side, so every size has the same shape:",
+       "eq": "297 ÷ 210 = 1.414"
+      }
+     ],
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 92,
+      "items": [
+       [
+        "paper",
+        "M6 4L124 4L124 87.4L6 87.4Z"
+       ],
+       [
+        "fold",
+        "M65 4L65 87.4"
+       ],
+       [
+        "fold",
+        "M6 45.7L65 45.7"
+       ]
+      ],
+      "text": [
+       [
+        96,
+        44,
+        "A5"
+       ],
+       [
+        35,
+        70,
+        "A6"
+       ],
+       [
+        35,
+        27,
+        "A6"
+       ]
+      ],
+      "caption": "A sheet of A4 paper folded in half gives two A5 sheets of the same shape. Folding one A5 in half gives two A6 sheets."
+     },
+     "ask": [
+      {
+       "q": "How many A6 sheets fit exactly on one A4 sheet?",
+       "a": "Four. A4 halves into two A5, and each A5 halves into two A6.",
+       "hint": "Halve A4 once for A5, and again for A6."
+      },
+      {
+       "q": "What fraction of a square metre is an A3 sheet?",
+       "a": "One eighth of a square metre.",
+       "hint": "Start with A0 as 1 whole, and halve once for each step down: A1, A2, A3."
+      }
+     ]
+    },
+    {
+     "type": "math",
+     "title": "Haga's thirds: a fold that makes exactly one third",
+     "text": "A third cannot be folded by just doubling. But a clever fold can find an exact two-thirds. Take a square. Fold the bottom right corner up and across until it lands on the middle of the left edge. Look at the corner that sticks out at the top: the new folded edge crosses the top of the square. It crosses exactly two thirds of the way along, measured from the left. Fold so the corner lands a quarter of the way up and the crossing is at two fifths. This is the first of Haga's theorems.",
+     "worked": [
+      {
+       "t": "Say the corner lands a fraction m of the way up the left edge. The folded edge crosses the top at:",
+       "eq": "2m ÷ (1 + m)"
+      },
+      {
+       "t": "For the middle of the edge, m = 1/2. Work it out in fractions:",
+       "eq": "(2 × 1/2) ÷ (1 + 1/2) = 1 ÷ 3/2 = 2/3"
+      },
+      {
+       "t": "For a quarter of the way up, m = 1/4:",
+       "eq": "(1/2) ÷ (5/4) = 2/5"
+      }
+     ],
+     "pic": {
+      "k": "draw",
+      "w": 110,
+      "h": 106,
+      "items": [
+       [
+        "paper",
+        "M12 16L92 16L92 96L12 96Z"
+       ],
+       [
+        "fold",
+        "M42 96L82 16"
+       ],
+       [
+        "red",
+        "M12 56L76 8M76 8L82 16"
+       ],
+       [
+        "soft",
+        "M42 96L92 96L92 16L82 16"
+       ],
+       [
+        "dark",
+        "M63.7 16A1.6 1.6 0 1 0 66.9 16A1.6 1.6 0 1 0 63.7 16Z"
+       ],
+       [
+        "dark",
+        "M10.4 56A1.6 1.6 0 1 0 13.6 56A1.6 1.6 0 1 0 10.4 56Z"
+       ]
+      ],
+      "text": [
+       [
+        10,
+        10,
+        "top edge"
+       ],
+       [
+        65.33333333333333,
+        12,
+        "2/3"
+       ],
+       [
+        21,
+        63.0,
+        "middle"
+       ],
+       [
+        60,
+        104,
+        "fold: corner to middle"
+       ]
+      ],
+      "caption": "A square. The lower right corner is folded up to the middle of the left edge. The folded edge crosses the top of the square two thirds of the way across."
+     },
+     "ask": [
+      {
+       "q": "Where does the folded edge cross the top if the corner lands one third of the way up the left edge?",
+       "a": "One half of the way across.",
+       "hint": "Put m = 1/3 in the sum: (2/3) ÷ (4/3)."
+      },
+      {
+       "q": "Once you have two thirds, how can you find one third?",
+       "a": "The other piece of the top edge is one third.",
+       "hint": "The whole edge is 1. If two thirds is on one side, what is left?"
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Kazuo Haga",
+     "when": "Born 1934, worked in the late 1900s",
+     "where": "Japan",
+     "text": "Kazuo Haga is a Japanese scientist, a biologist by training, who taught at the University of Tsukuba. He found these folding facts while playing with paper, and he wrote that discoveries like these can come from the simplest play. He gave the study of the mathematics hidden in folding the name origamics, and he showed that folding can find exact fractions by pure folding, with no ruler.",
+     "credit": "Folders had been folding thirds by eye for a long time. What Haga showed was a way that is exact. Hundreds of people, many of them teachers and children, have since found patterns of their own in his folds."
+    },
+    {
+     "type": "history",
+     "title": "The paper that halves into itself",
+     "text": "In 1786 a German scientist, Georg Christoph Lichtenberg, wrote in a letter that a sheet whose sides are in the ratio of 1 to the square root of 2 stays the same shape when it is folded in half. In 1922 the German engineer Walter Porstmann turned this into a standard for paper sizes, called DIN 476. The world's A-sizes (A4 and the rest) come from it. In India we use the A-sizes for notebooks and printing, and each size is exactly half the one before.",
+     "when": "1786, 1922"
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your eighths strip in your book and write the fraction on every section. Under it write: how many eighths make a half, and how you tried to fold thirds. If you tried Haga's fold, sketch it and mark where the crossing came.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "mirror",
+   "n": 4,
+   "title": "A fold is a mirror",
+   "question": "What does a crease really do, and can folding prove that the angles of a triangle add to a straight line?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Draw two dots on a sheet of paper, far apart. Fold the paper so that one dot lands exactly on the other, and press the crease. Open it out. Where did the crease go? Does it touch either dot? Look at what is on one side of the crease and what is on the other.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "dark",
+        "M18 40A2 2 0 1 0 22 40A2 2 0 1 0 18 40Z"
+       ],
+       [
+        "dark",
+        "M98 40A2 2 0 1 0 102 40A2 2 0 1 0 98 40Z"
+       ],
+       [
+        "cut",
+        "M23 40L97 40M94.7 41.2L97 40L94.7 38.8"
+       ],
+       [
+        "fold",
+        "M60 10L60 70"
+       ],
+       [
+        "cut",
+        "M60 40L66 40L66 34"
+       ]
+      ],
+      "text": [
+       [
+        20,
+        52,
+        "A"
+       ],
+       [
+        100,
+        52,
+        "B"
+       ],
+       [
+        60,
+        7,
+        "crease"
+       ],
+       [
+        78,
+        32,
+        "square"
+       ],
+       [
+        60,
+        78,
+        "A folds onto B"
+       ]
+      ],
+      "caption": "Two dots, A and B, with a straight crease between them that runs halfway between and meets the line from A to B at a right angle."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Find the middle and square corners, then fold a triangle flat",
+     "need": "Two sheets of paper, a pencil, a ruler, a square corner from a book or a card to check right angles, and a grown-up with scissors for the triangle.",
+     "steps": [
+      {
+       "t": "Draw two dots about 12 cm apart on a sheet. Fold so that one dot lies exactly on the other and press the crease. Open it."
+      },
+      {
+       "t": "Measure the distance from each dot to the crease. Lay a square corner (the corner of a book) against the crease where it crosses the line between the dots. Is the corner square?"
+      },
+      {
+       "t": "On a second sheet draw any triangle with a ruler. Make one corner sharp and one wide, so it is not neat. Ask a grown-up to cut it out, or tear it carefully along the lines."
+      },
+      {
+       "t": "Fold the triangle so the top corner lands on the long bottom edge, with the fold line running across level with the bottom. Press the crease.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M10 70L110 70L55 10Z"
+         ],
+         [
+          "fold",
+          "M32.5 40L82.5 40"
+         ],
+         [
+          "fold",
+          "M32.5 40L32.5 70"
+         ],
+         [
+          "fold",
+          "M82.5 40L82.5 70"
+         ],
+         [
+          "dark",
+          "M53.4 70A1.6 1.6 0 1 0 56.6 70A1.6 1.6 0 1 0 53.4 70Z"
+         ],
+         [
+          "cut",
+          "M55 22L55 37M53.8 34.7L55 37L56.2 34.7"
+         ]
+        ],
+        "text": [
+         [
+          55,
+          8,
+          "top corner"
+         ],
+         [
+          55,
+          78,
+          "fold it down to here"
+         ]
+        ],
+        "caption": "A triangle. Its top corner is folded down to a point on the bottom edge. The fold line runs across the middle, level with the bottom."
+       }
+      },
+      {
+       "t": "Now fold the left corner in so it meets the same point on the bottom edge. Then fold the right corner in too. All three corners now meet at one point. Look at how the three corners lie next to each other along the bottom edge."
+      }
+     ],
+     "record": [
+      {
+       "k": "distA",
+       "label": "Distance from dot A to the crease",
+       "unit": "mm"
+      },
+      {
+       "k": "distB",
+       "label": "Distance from dot B to the crease",
+       "unit": "mm"
+      },
+      {
+       "k": "squareCorner",
+       "label": "Was the crease square to the line between the dots (yes or no)",
+       "unit": ""
+      },
+      {
+       "k": "threeCorners",
+       "label": "What shape do the three corners make together along the bottom edge (word)",
+       "unit": ""
+      }
+     ],
+     "safety": "A grown-up uses the scissors."
+    },
+    {
+     "type": "predict",
+     "q": "Three corners of a triangle meet side by side at one point on a straight edge. What do the three corners make together?",
+     "options": [
+      "A corner of a square",
+      "A straight line",
+      "A full circle"
+     ],
+     "answer": 1,
+     "why": "A straight line. The three corners sit side by side along the edge. A straight line is half a turn, which is 180 degrees. This works for every triangle you can draw, whether it is thin, fat, sharp or wide. It is not luck: it is true of all triangles."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Times you fold a square in half before one small notch is cut through the folded edge",
+      "min": 0,
+      "max": 4,
+      "start": 1,
+      "unit": "folds",
+      "show": [
+       {
+        "at": [
+         0,
+         0.5
+        ],
+        "say": "No folds, one notch cut. One notch in the paper."
+       },
+       {
+        "at": [
+         0.5,
+         1.5
+        ],
+        "say": "One fold. Two layers, so one cut makes 2 matching notches, mirror twins on both sides of the crease."
+       },
+       {
+        "at": [
+         1.5,
+         2.5
+        ],
+        "say": "Two folds. Four layers, 4 notches, each pair a mirror image across a crease."
+       },
+       {
+        "at": [
+         2.5,
+         3.5
+        ],
+        "say": "Three folds. Eight layers, 8 notches."
+       },
+       {
+        "at": [
+         3.5,
+         4
+        ],
+        "say": "Four folds. Sixteen layers, 16 notches from one small cut. This is how paper snowflakes and cut-paper garlands are made."
+       }
+      ]
+     },
+     "do": "Slide to choose how many folds before one cut, and read how many notches the open sheet will have. Then try it with a grown-up using scissors on paper folded the same number of times.",
+     "see": "Every layer is a mirror twin of the next across a crease. Fold the paper n times and you get 2 multiplied by itself n times layers. This is called symmetry: both halves match."
+    },
+    {
+     "type": "know",
+     "title": "A crease is a mirror line",
+     "text": "When you fold a dot onto another dot, the crease lies exactly halfway between them and meets the line joining them at a square corner. That is what a mirror does too: the picture you see in a mirror is as far behind the glass as you are in front. The paper's crease is a mirror line, and each point on one side has a twin on the other side, the same distance from it.\n\nThat gives you two tools in one. A fold can find the exact middle of a line. And a fold can make a right angle: fold a straight edge onto itself with the crease touching a point on the edge, and the crease is at a right angle to the edge.\n\nSquare paper has more mirror lines. Fold it corner to corner and the crease makes an angle of 45 degrees with the sides, half of a right angle. Four mirror lines cross at the centre: two along the diagonals and two through the middle of opposite sides.\n\nMathematicians call a fold like this a reflection. It is the first idea in a large part of geometry.",
+     "unit": "math.shapes-2d.recognising-shapes"
+    },
+    {
+     "type": "math",
+     "title": "A proof from your own fingers",
+     "text": "You folded a triangle and saw that the three corners make a straight line. That was a proof you can hold. Here it is as an argument. The first fold is level with the base, so the top corner lands on the base. The two side folds meet the base at the foot of the top corner, so the three corners fill the straight edge together, with no gap and no overlap. A straight line is 180 degrees. So the three angles of any triangle add up to 180 degrees.",
+     "worked": [
+      {
+       "t": "If two angles of a triangle are 70 and 50 degrees, the third must complete the 180:",
+       "eq": "180 - 70 - 50 = 60"
+      },
+      {
+       "t": "A rectangle can be cut by a diagonal into two triangles. Each triangle has 180 degrees, so the four corners of a rectangle total:",
+       "eq": "180 + 180 = 360"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A triangle has angles of 90 and 35 degrees. What is the third?",
+       "a": "55 degrees.",
+       "hint": "Take 90 and 35 away from 180."
+      },
+      {
+       "q": "Any four-sided shape can be cut into two triangles by one diagonal. What do its four angles add to?",
+       "a": "360 degrees.",
+       "hint": "Two triangles, 180 each."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "T. Sundara Row",
+     "when": "1893",
+     "where": "Madras (now Chennai), India",
+     "text": "Sundara Row was an Indian mathematician of Madras who wrote a book called Geometric Exercises in Paper Folding, printed in Madras in 1893. He showed that a sheet of folded paper can make squares, triangles and other shapes, find angles and midpoints, and prove facts of geometry without a ruler or a compass. He drew on the paper-folding of kindergarten schools, an idea that had come from Germany.",
+     "credit": "His book was read in many countries. Two American teachers, Wooster Woodruff Beman and David Eugene Smith, reprinted it in 1901 in Chicago, adding their own notes. Many readers outside India learned this way of doing geometry from a book that came from Madras, and a lot of them forgot where it started."
+    },
+    {
+     "type": "people",
+     "who": "Erik Demaine, Martin Demaine and Joseph Mitchell",
+     "when": "Around 1999",
+     "where": "Massachusetts, USA",
+     "text": "A well-known puzzle asks: can any shape made of straight lines be cut out of a folded sheet with just one straight cut? The answer, proved by Erik Demaine, his father Martin Demaine and Joseph Mitchell, is yes. The folds have to be chosen carefully, and the method is still a fun puzzle for anyone with paper and scissors. A story told in the United States says Betsy Ross cut a five-pointed star from a folded sheet with one cut, although historians are not sure the story is true.",
+     "credit": "People had been doing this with paper for ages. In Japan a craft called monkiri cuts family crests from folded paper. The mathematicians proved that it always works."
+    },
+    {
+     "type": "notebook",
+     "prompt": "Stick your folded triangle in your book, or draw the three corners meeting. Write in your own words why they make a straight line. Then, with a grown-up cutting, try to fold a sheet so that one straight cut makes a star, and draw how you folded it.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "doubling",
+   "n": 5,
+   "title": "How many times can you fold paper in half?",
+   "question": "Why can nobody fold an ordinary sheet in half more than a few times, and what would happen if we could?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Take a sheet and fold it in half. Fold it in half again. Keep going. By the fifth or sixth fold it is hard to press, and soon the folded paper will not bend at all. A thin sheet becomes a stiff block. Why does something so thin stop folding? Count your folds today and keep the number.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M10 68L22 68L22 70L10 70Z"
+       ],
+       [
+        "fill",
+        "M27 66L39 66L39 70L27 70Z"
+       ],
+       [
+        "fill",
+        "M44 62L56 62L56 70L44 70Z"
+       ],
+       [
+        "fill",
+        "M61 54L73 54L73 70L61 70Z"
+       ],
+       [
+        "fill",
+        "M78 38L90 38L90 70L78 70Z"
+       ],
+       [
+        "fill",
+        "M95 10L107 10L107 70L95 70Z"
+       ],
+       [
+        "thin",
+        "M6 70L116 70"
+       ]
+      ],
+      "text": [
+       [
+        16,
+        76,
+        "1"
+       ],
+       [
+        33,
+        76,
+        "2"
+       ],
+       [
+        50,
+        76,
+        "4"
+       ],
+       [
+        67,
+        76,
+        "8"
+       ],
+       [
+        84,
+        76,
+        "16"
+       ],
+       [
+        101,
+        76,
+        "32"
+       ],
+       [
+        60,
+        10,
+        "layers after each fold"
+       ]
+      ],
+      "caption": "Bars that grow taller after each fold in half: 1, 2, 4, 8, 16 and 32 layers of paper."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Fold until you cannot",
+     "need": "A sheet of A4 paper, a sheet of newspaper (the big kind), a ruler, and the stack you measured in the first session if you still have the number.",
+     "steps": [
+      {
+       "t": "Fold the A4 sheet in half. Press the crease flat. Fold it in half again in the same way. Keep folding in half, and count each fold you can press flat. Stop when you really cannot fold again."
+      },
+      {
+       "t": "Do the same with the big newspaper sheet. Count how many folds you reach this time. Is it more, or less, than with A4?"
+      },
+      {
+       "t": "Measure the thickness of your folded block with the ruler. Look at your number from the first session: one sheet was about a tenth of a millimetre. How many layers does your block have after your last fold?"
+      }
+     ],
+     "record": [
+      {
+       "k": "foldsA4",
+       "label": "Folds you made with the A4 sheet",
+       "unit": "folds"
+      },
+      {
+       "k": "foldsNews",
+       "label": "Folds you made with the newspaper sheet",
+       "unit": "folds"
+      },
+      {
+       "k": "blockThick",
+       "label": "Thickness of the block after your last fold",
+       "unit": "mm"
+      }
+     ],
+     "safety": "If folding hurts your fingers, stop. A hard fold needs a grown-up with a flat book to press it."
+    },
+    {
+     "type": "predict",
+     "q": "Suppose you could fold one thin sheet of paper (a tenth of a millimetre thick) in half 42 times. How tall would the folded block be?",
+     "options": [
+      "About as tall as a building",
+      "About as tall as a mountain",
+      "Far taller than the distance from Earth to the Moon"
+     ],
+     "answer": 2,
+     "why": "Far taller than the distance to the Moon. After each fold the number of layers doubles, so after 42 folds there are about 4.4 million million layers. Multiply by a tenth of a millimetre and you get about 440,000 kilometres. The Moon is about 384,000 kilometres away on average. Most people guess a mountain or a building, because we are used to adding. Doubling is much faster."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Times a sheet 0.1 mm thick is folded in half",
+      "min": 0,
+      "max": 42,
+      "start": 10,
+      "unit": "folds",
+      "show": [
+       {
+        "at": [
+         0,
+         0.5
+        ],
+        "say": "No folds. One layer, 0.1 mm thick."
+       },
+       {
+        "at": [
+         0.5,
+         5.5
+        ],
+        "say": "Up to 5 folds: up to 32 layers, about 3 mm. A few sheets of card."
+       },
+       {
+        "at": [
+         5.5,
+         10.5
+        ],
+        "say": "Up to 10 folds: up to 1,024 layers, about 10 cm. A thick book."
+       },
+       {
+        "at": [
+         10.5,
+         15.5
+        ],
+        "say": "Up to 15 folds: 32,768 layers, about 3 metres. As high as a room."
+       },
+       {
+        "at": [
+         15.5,
+         20.5
+        ],
+        "say": "Up to 20 folds: over a million layers, about 105 metres. About as long as a football pitch."
+       },
+       {
+        "at": [
+         20.5,
+         25.5
+        ],
+        "say": "Up to 25 folds: about 3.4 kilometres."
+       },
+       {
+        "at": [
+         25.5,
+         30.5
+        ],
+        "say": "Up to 30 folds: about 107 kilometres."
+       },
+       {
+        "at": [
+         30.5,
+         35.5
+        ],
+        "say": "Up to 35 folds: about 3,400 kilometres. Longer than India is tall (about 3,200 km)."
+       },
+       {
+        "at": [
+         35.5,
+         40.5
+        ],
+        "say": "Up to 40 folds: about 110,000 kilometres, more than a quarter of the way to the Moon."
+       },
+       {
+        "at": [
+         40.5,
+         42
+        ],
+        "say": "41 to 42 folds: up to about 440,000 kilometres. The Moon is about 384,000 km away on average. The stack would reach past it."
+       }
+      ]
+     },
+     "do": "Slide the folds from 0 up to 42 and read how tall the block would be each time. Stop at 10, 20, 30 and 42.",
+     "see": "The numbers start small and then explode. This is doubling. Each fold does not add a little. It multiplies everything so far by two.",
+     "wish": "A square sheet folding in half again and again on screen, with a tower of layers growing beside it. The tower is drawn next to a child, then a house, then a hill, then the Moon, each as the layers double. A slider moves the number of folds from 0 to 42 and the picture shows the stack and its height."
+    },
+    {
+     "type": "know",
+     "title": "Doubling beats adding",
+     "text": "Folding in half does two things at once. The area of the folded block halves, and the number of layers doubles. So the block gets smaller across and taller. After 7 folds a sheet has 128 layers and is a small stiff pad. The edges also take trouble: where the paper bends, the crease is a curve and not a sharp edge, and a curve uses up some paper. The thicker the block, the wider that curve, and the more paper it uses.\n\nThere is another way to see why. To fold a block of thickness t, you need the curve at the fold to have some room. As the thickness doubles every time, the bend takes a bigger and bigger share of the paper.\n\nThe long list of numbers, 1, 2, 4, 8, 16, 32 and so on, is called the powers of 2. They run through all of computing as well, and through the way living things divide: one cell becomes two, two become four.",
+     "unit": "math.patterns.number-patterns"
+    },
+    {
+     "type": "math",
+     "title": "The powers of two",
+     "text": "Doubling is also written with a small raised number: 2 with a 5 above it means 2 doubled five times, which is 32. We write 2^5 here. You can find any power of 2 by doubling the one before. Try them, and then use them to see how big a stack gets.",
+     "worked": [
+      {
+       "t": "Double ten times starting from 1:",
+       "eq": "2^10 = 1,024"
+      },
+      {
+       "t": "Ten folds make a stack of 1,024 sheets. Each is a tenth of a millimetre:",
+       "eq": "1,024 × 0.1 mm = 102.4 mm, about 10 cm"
+      },
+      {
+       "t": "Double ten more times (twenty in all). 1,024 doubled ten times:",
+       "eq": "2^20 = 1,048,576 layers, which is about 105 m"
+      },
+      {
+       "t": "Thirty folds, forty-two folds:",
+       "eq": "2^30 is about 1.07 billion, 2^42 is about 4.4 million million"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A stack has 64 layers. How many folds made it?",
+       "a": "Six folds, because 2 doubled six times is 64.",
+       "hint": "Count doublings from 1: 2, 4, 8, 16, 32, 64."
+      },
+      {
+       "q": "Using your own foldsA4 number ({foldsA4}), how many layers did your block have at the end?",
+       "a": "2 doubled that many times. For 6 folds it is 64 layers.",
+       "hint": "Start at 1 and double once for each fold."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Britney Gallivan",
+     "when": "2002",
+     "where": "California, USA",
+     "text": "For a long time people said that a sheet of paper cannot be folded in half more than 7 times, whatever its size. Britney Gallivan, then a high school student, did not believe it. She worked out a formula for how long a strip of paper must be to fold it a given number of times in one direction, and found that more folds are possible, but they need a lot more paper. Then she tested it, with a very long roll of toilet paper, more than a kilometre long, and folded it in half 12 times.",
+     "credit": "Gallivan did the work as a girl at school, and she worked out the formula herself. Before her the claim was repeated by many adults without anybody trying it. The formula says that one more fold needs about four times as much paper."
+    },
+    {
+     "type": "open",
+     "q": "Could anyone ever fold a sheet in half 42 times?",
+     "views": [
+      {
+       "who": "Britney Gallivan's formula, which works in one direction",
+       "view": "The strip would have to be about a hundred thousand light years long, as wide as our whole galaxy. This is a rough figure for 0.1 mm paper. So it can never be done with real paper."
+      },
+      {
+       "who": "Physicists who study very thin materials",
+       "view": "Materials thinner than paper can be folded more times, but a layer cannot be thinner than its atoms, so there is a limit to how far this trick can go."
+      },
+      {
+       "who": "Mathematicians",
+       "view": "Doubling can go on for ever on paper, in the mind. The limit is in the real world, not in the maths."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write the table of powers of two from 1 up to 1,024 in your book. Next to it write how many folds you reached with each paper, and how many layers your block had at the end.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "hands",
+   "n": 6,
+   "title": "What your hands do when you fold",
+   "question": "How do your fingers know how hard to press and where the edge is, even with your eyes shut?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Pinch a corner of a sheet of paper between your thumb and one finger, as you do when you start any fold. Notice how little force you use, and that you can feel the paper's edge, a tiny roughness, long before you see it. Now close your eyes and run a finger along the edge of the page. Your hands are working very hard, and they are doing it without you thinking.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M20 66L42 56"
+       ],
+       [
+        "paper",
+        "M42 56L66 44"
+       ],
+       [
+        "paper",
+        "M66 44L86 30"
+       ],
+       [
+        "dark",
+        "M17.8 66A2.2 2.2 0 1 0 22.2 66A2.2 2.2 0 1 0 17.8 66ZM39.8 56A2.2 2.2 0 1 0 44.2 56A2.2 2.2 0 1 0 39.8 56ZM63.8 44A2.2 2.2 0 1 0 68.2 44A2.2 2.2 0 1 0 63.8 44ZM83.8 30A2.2 2.2 0 1 0 88.2 30A2.2 2.2 0 1 0 83.8 30Z"
+       ],
+       [
+        "paper",
+        "M10 66L5 50M5 50L7 38"
+       ],
+       [
+        "dark",
+        "M7.8 66A2.2 2.2 0 1 0 12.2 66A2.2 2.2 0 1 0 7.8 66ZM2.8 50A2.2 2.2 0 1 0 7.2 50A2.2 2.2 0 1 0 2.8 50ZM4.8 38A2.2 2.2 0 1 0 9.2 38A2.2 2.2 0 1 0 4.8 38Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        74,
+        "each finger: 3 bones"
+       ],
+       [
+        26,
+        14,
+        "thumb: 2 bones"
+       ],
+       [
+        82,
+        22,
+        "joints"
+       ]
+      ],
+      "caption": "A drawing of a finger with three bones joined at three joints, and the thumb beside it with two bones."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Fingertip map and a blind fold",
+     "need": "A pencil with a blunt end (a pen cap works), a helper, a ruler, a sheet of paper, and a clock or timer.",
+     "steps": [
+      {
+       "t": "Close your eyes. Your helper touches your fingertip with either one or two blunt pencil points, close together, at random. You say 'one' or 'two'. Start with the points 10 mm apart and move them closer until you cannot tell any more. Write the smallest gap where you were right every time."
+      },
+      {
+       "t": "Do the same on the palm of your hand, and then on the inside of your forearm. Write the smallest gap each time."
+      },
+      {
+       "t": "Swap, so your helper is tested as well. Compare numbers."
+      },
+      {
+       "t": "Now fold a square piece of paper in half twice (into quarters) with your eyes open, and time it. Do it again with your eyes closed, and time it. Then try with your other hand only."
+      }
+     ],
+     "record": [
+      {
+       "k": "tipGap",
+       "label": "Smallest gap felt as two points on your fingertip",
+       "unit": "mm"
+      },
+      {
+       "k": "palmGap",
+       "label": "Smallest gap felt as two points on your palm",
+       "unit": "mm"
+      },
+      {
+       "k": "armGap",
+       "label": "Smallest gap felt as two points on your forearm",
+       "unit": "mm"
+      },
+      {
+       "k": "foldOpen",
+       "label": "Time to fold into quarters, eyes open",
+       "unit": "s"
+      },
+      {
+       "k": "foldShut",
+       "label": "Time to fold into quarters, eyes closed",
+       "unit": "s"
+      }
+     ],
+     "safety": "Use only a blunt end, press very gently, and stop if anyone feels uncomfortable."
+    },
+    {
+     "type": "predict",
+     "q": "Where on your body can you feel two points as two, even when they are very close together?",
+     "options": [
+      "On the forearm",
+      "On the palm",
+      "On the fingertip"
+     ],
+     "answer": 2,
+     "why": "The fingertip. Your fingertips are packed with touch sensors, so they can tell two points apart when they are only a few millimetres apart. On the palm the gap has to be much wider, and on the forearm much wider still. Most people guess the palm because it looks bigger and gets so much use, but it is the density of touch sensors, not the size, that matters. Check your own numbers: they will not match any textbook exactly."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "joint",
+      "label": "Middle joint of a finger",
+      "deg": [
+       0,
+       110,
+       45
+      ]
+     },
+     "do": "Drag the angle of the middle joint from straight to bent. Now bend your own finger as far as you can and compare.",
+     "see": "A finger joint is a hinge. It opens and closes in one direction only. It bends to about a hundred degrees. A fold in paper is the same sort of thing: a line where a flat sheet turns, and a straight sheet opens to 180 degrees."
+    },
+    {
+     "type": "know",
+     "title": "A hand is a tool made of bones, strings and sensors",
+     "text": "Each hand has 27 bones, counting the wrist. Each finger has three bones, and the thumb has two. The joints between the bones are hinges. The muscles that bend your fingers sit mostly in the forearm, and they pull on long cords called tendons, like strings pulling a puppet. Press your forearm and wiggle your fingers to feel them slide.\n\nThe thumb is different. The joint at its base is called a saddle joint. It lets the thumb swing across the palm to meet each fingertip, which is called opposition. This is the move that makes a pinch, and so every fold.\n\nThe skin of the fingertip has several kinds of touch sensors. Some feel light touch and fine texture, and some feel pressure. They sit very close together at the tip, which is why a fingertip can feel the edge of a page.\n\nMuch of the brain's touch map belongs to the hands, because the hands do so much of our work and play. This map is rough, and scientists still study how it changes with practice.",
+     "unit": "sci.body.body-parts"
+    },
+    {
+     "type": "math",
+     "title": "How much sharper is a fingertip?",
+     "text": "Your two-point numbers let you compare parts of your body, with a ratio. A ratio says how many times one number fits in another.",
+     "worked": [
+      {
+       "t": "Suppose a fingertip felt two points at 3 mm and the forearm at 30 mm. How many times sharper is the fingertip?",
+       "eq": "30 ÷ 3 = 10 times"
+      },
+      {
+       "t": "In a patch 30 mm across, how many fingertip-sized gaps fit?",
+       "eq": "30 ÷ 3 = 10"
+      },
+      {
+       "t": "Those are made-up numbers for practice. Your own are better, because they came from you."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Use your numbers. Divide your armGap ({armGap} mm) by your tipGap ({tipGap} mm). How many times sharper is your fingertip than your forearm?",
+       "a": "Whatever the result is: it is almost certainly bigger than 1.",
+       "hint": "Arm number divided by fingertip number."
+      },
+      {
+       "q": "If your foldOpen was {foldOpen} s and foldShut was {foldShut} s, how many seconds longer did the blind fold take?",
+       "a": "Take the first number away from the second.",
+       "hint": "Subtract."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Wilder Penfield and Hortense Cantlie",
+     "when": "1930s to 1950",
+     "where": "Montreal, Canada",
+     "text": "The Canadian surgeon Wilder Penfield and his colleague Theodore Rasmussen worked on the brain during operations on people who were awake, to protect speech and movement. When they touched small spots on the surface of the brain, the person felt touches or moved a part of the body. They drew up a map of which brain area goes with which body part, and the map gave much space to the hands and the lips. The picture of a small figure with giant hands and a huge mouth, that you may see in books, was drawn for them.",
+     "credit": "The drawing was made by the medical artist Hortense Cantlie. Her name is much less known than the picture. The patients, who stayed awake and helped, are rarely named at all."
+    },
+    {
+     "type": "open",
+     "q": "Why do most people use one hand more than the other?",
+     "views": [
+      {
+       "who": "Some scientists who study the brain",
+       "view": "The two halves of the brain do slightly different jobs from early in life, so one hand ends up better at fine work. Genes seem to play a part."
+      },
+      {
+       "who": "Researchers who study cultures",
+       "view": "Many places have taught children to use the right hand for eating and writing, and so the numbers of left-handers can look smaller than they are."
+      },
+      {
+       "who": "People who study animals",
+       "view": "Many animals, such as parrots, show a favourite foot or paw. This suggests a one-sided habit is not special to humans, and nobody has settled why it appeared."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw round your hand. On the fingertip, palm and wrist write the smallest gap you could feel there. Under it write what you noticed when you folded with your eyes shut.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "india",
+   "n": 7,
+   "title": "Paper in India: Kashmir, Sanganer and Kalpi",
+   "question": "What did people in India write on before paper, and where does handmade paper come from here today?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look around your home for paper that has a story: an old book, a notebook, a wedding card, a ration card or document, a packing sheet. Now think about palm leaves and tree bark. People in India wrote on both for centuries before paper came. If you have a palm-leaf book or a picture of one, look at its long, narrow shape. Why would a book be long and thin?",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M8 12L108 12L108 20L8 20Z"
+       ],
+       [
+        "paper",
+        "M8 34L50 34L50 58L8 58ZM14 40L44 40"
+       ],
+       [
+        "paper",
+        "M70 32L104 32L104 70L70 70Z"
+       ],
+       [
+        "thin",
+        "M70 40L104 40M70 46L104 46M70 52L104 52"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        9,
+        "palm leaf: long and thin"
+       ],
+       [
+        30,
+        66,
+        "birch bark"
+       ],
+       [
+        88,
+        76,
+        "paper"
+       ]
+      ],
+      "caption": "Three kinds of writing surface: a long thin palm leaf, a piece of birch bark, and a sheet of paper with lines of writing."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Five papers, three tests",
+     "need": "At least four different papers: newspaper, a notebook page, a paper towel or tissue, an envelope or a stiff card. Also your own sheet from session 2 if you made one. A pen, a spoon, a cup of water, a ruler, a clock.",
+     "steps": [
+      {
+       "t": "Absorb test: put one drop of water from the spoon on each paper. Count the seconds until the drop has soaked in. Write each result. Which paper drinks fastest?"
+      },
+      {
+       "t": "Ink test: draw one line with a pen on each paper. Look: does the ink spread into a fuzzy edge or stay sharp? Sizing makes ink stay sharp."
+      },
+      {
+       "t": "Stack test: stack 20 sheets of any two of them and measure the height. Use the way you worked out the thickness of a sheet in the first session. Which is thickest?"
+      }
+     ],
+     "record": [
+      {
+       "k": "drinkFast",
+       "label": "The paper that soaked up the drop fastest",
+       "unit": ""
+      },
+      {
+       "k": "inkSpread",
+       "label": "The paper where ink spread most",
+       "unit": ""
+      },
+      {
+       "k": "thickest",
+       "label": "Which paper was thickest, and its thickness in mm",
+       "unit": ""
+      }
+     ],
+     "safety": "Wipe up the water when you have finished."
+    },
+    {
+     "type": "predict",
+     "q": "Sanganer in Rajasthan is known for handmade paper made from old cotton cloth. Why would old cotton cloth make good paper?",
+     "options": [
+      "Cotton cloth has glue in it",
+      "Cotton has long, strong fibres",
+      "Cotton makes the paper smell sweet"
+     ],
+     "answer": 1,
+     "why": "Cotton fibres are long and strong. Long threads tangle and hold each other better, as you saw in the first session. Old cloth has already been spun and worn, and it makes a tough, smooth paper that lasts a long time. Paper-makers have used rags for centuries, in India and elsewhere."
+    },
+    {
+     "type": "know",
+     "title": "Before and after paper",
+     "text": "Before paper, writing in India was done on many surfaces. In the south, people wrote on strips of palm leaf from the palmyra and talipot palms, with a pointed pen that scratched the letters, and then rubbed ink or soot into the lines. These were tied in bundles with cord through a hole. In the Himalaya and Kashmir people wrote on the inner bark of the birch tree, called bhurjapatra. Metal plates and stone were used for what had to last.\n\nPaper came to India over many centuries from different directions. In Kashmir, tradition says that Sultan Zain-ul-Abidin, who ruled in the 1400s, encouraged paper-making and invited craftspeople from Central Asia. Kashmiri paper became famous for its smoothness and was used for fine manuscripts. Paper manuscripts were also written in Gujarat and Rajasthan in the Jain libraries, and later across the country.\n\nPalm-leaf books went on being made in the south long after paper arrived. At the Thanjavur Saraswathi Mahal Library, thousands of palm-leaf manuscripts are kept next to paper ones.\n\nHandmade paper is still made in India today. In Sanganer, near Jaipur, families of paper-makers known as Kagzis, a name that means paper people, have made sheets from old cotton cloth for a long time. Kalpi, a town on the Yamuna in Uttar Pradesh, was another well-known centre. In Jaipur one workshop even makes paper from the elephant dung that elephants leave behind, since much of it is plant fibre the elephant did not digest.",
+     "unit": "sci.plants.plant-parts"
+    },
+    {
+     "type": "math",
+     "title": "How heavy is a sheet?",
+     "text": "Paper is sold by weight per area, called grams per square metre, or gsm. A page of 80 gsm means a square metre of that paper would weigh 80 grams. A4 is about 0.0624 of a square metre (210 mm by 297 mm).",
+     "worked": [
+      {
+       "t": "Work out the weight of one A4 sheet of 80 gsm paper:",
+       "eq": "80 × 0.0624 = about 5 g"
+      },
+      {
+       "t": "Five hundred sheets in a packet:",
+       "eq": "500 × 5 g = 2,500 g = 2.5 kg"
+      },
+      {
+       "t": "Heavier paper is thicker. A 160 gsm card is twice as heavy per sheet:",
+       "eq": "160 × 0.0624 = about 10 g"
+      }
+     ],
+     "ask": [
+      {
+       "q": "How heavy is a 20-sheet pad of A4 80 gsm?",
+       "a": "About 100 g, because 20 sheets of 5 g each.",
+       "hint": "Multiply 20 by 5."
+      },
+      {
+       "q": "A sheet of A3 is twice the area of A4. If it is 80 gsm, how heavy is it?",
+       "a": "About 10 g.",
+       "hint": "Twice the area means twice the weight."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "J. C. Kumarappa",
+     "when": "1892 to 1960",
+     "where": "Thanjavur, Tamil Nadu, and across India",
+     "text": "Joseph Cornelius Kumarappa was an economist, born in Thanjavur. He worked closely with Mahatma Gandhi, and in the 1930s he took a leading part in an association that supported village industries, among them making paper by hand. He believed that crafts people could earn a good living in their villages, and that using local waste, like old cloth, was good for people and for land. The national institute for handmade paper in Jaipur is named after him.",
+     "credit": "The village industries movement depended on very many craftspeople, women and men, whose names are not in books. Kamaladevi Chattopadhyay (1903 to 1988) is one who is remembered for working to revive crafts across India and to find markets for the people who made them."
+    },
+    {
+     "type": "history",
+     "title": "Handmade paper after machines",
+     "text": "When mills began making paper in huge quantities, handmade paper nearly disappeared in many places. In the 1900s, after the call for village industries, handmade paper was supported again, for the sake of the jobs it gave. Today handmade sheets are used for notebooks, cards, art and wedding invitations, and for packing. Some makers add seeds, flowers or colours to the pulp.",
+     "when": "1800s to now"
+    },
+    {
+     "type": "open",
+     "q": "Is handmade paper better for the world than factory paper?",
+     "views": [
+      {
+       "who": "People who make handmade paper",
+       "view": "It uses waste like old cloth and recycled paper, needs little power and gives work to families in villages."
+      },
+      {
+       "who": "Makers of factory paper",
+       "view": "One big mill can make a huge amount cheaply, and modern mills recycle their water. This means each page can use less than you would think."
+      },
+      {
+       "who": "Environmental scientists",
+       "view": "The answer depends on details such as how much water is used, where the fibre comes from and how far the paper travels, so each case has to be measured."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw a small map of India. Mark Kashmir, Sanganer, Kalpi and Thanjavur. Write one thing you now know about paper or palm leaf from each. Add your results table for the five papers.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "trisect",
+   "n": 8,
+   "title": "Seven folds, and a fold that trisects an angle",
+   "question": "Can folding do something a ruler and compass cannot, like cutting an angle into three equal parts?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Folding an angle in half is easy. Put one edge exactly on top of the other and press: the crease cuts the angle into two equal parts, and you did not measure anything. But what about three equal parts? For more than two thousand years mathematicians knew that this cannot be done with a ruler and a compass alone, for every angle. Today we will see that a fold can do it.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M100 70L15 70L52 9"
+       ],
+       [
+        "fold",
+        "M15 70L88 34"
+       ]
+      ],
+      "text": [
+       [
+        40,
+        40,
+        "angle"
+       ],
+       [
+        84,
+        28,
+        "fold halves it"
+       ],
+       [
+        56,
+        76,
+        "one edge onto the other"
+       ]
+      ],
+      "caption": "An angle with a dashed crease through its middle, folded so one edge lies on the other, cutting the angle into two equal parts."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Trisect an angle by folding",
+     "need": "A sheet of A4 paper, a ruler, a pencil, a blunt pencil point to dent the paper, and some patience. This one takes two or three tries.",
+     "steps": [
+      {
+       "t": "Hold the sheet upright with the long side up. Call the bottom left corner O. Draw a slanted line L from O up to the right, steeper than the diagonal of a square corner (more than 45 degrees, less than 85)."
+      },
+      {
+       "t": "Mark two dots on the left edge, at 3 cm and 6 cm above O. Fold the paper so the left-edge dot at 3 cm meets the right-edge dot at 3 cm, then crease. Do the same with 6 cm. Open it. You now have two level creases: the 3 cm crease and the 6 cm crease."
+      },
+      {
+       "t": "Now the clever fold. Fold the bottom left corner up and across so that two things happen at once: the corner O lands somewhere on the 3 cm crease, and the 6 cm dot on the left edge lands on the slanted line L. Wriggle the paper until both are true, then press the crease flat. It may take a few tries.",
+       "pic": {
+        "k": "draw",
+        "w": 100,
+        "h": 100,
+        "items": [
+         [
+          "paper",
+          "M77.6 92L10 92L10 8.8"
+         ],
+         [
+          "red",
+          "M10 92L43.4 52.2"
+         ],
+         [
+          "thin",
+          "M10 66L72.4 66"
+         ],
+         [
+          "thin",
+          "M10 79L72.4 79"
+         ],
+         [
+          "fold",
+          "M10 13L33.7 92"
+         ],
+         [
+          "fold",
+          "M10 92L64.8 75.6"
+         ],
+         [
+          "fold",
+          "M10 92L57.8 60.6"
+         ],
+         [
+          "dark",
+          "M51.8 79A1.6 1.6 0 1 0 55 79A1.6 1.6 0 1 0 51.8 79ZM37.5 57.3A1.6 1.6 0 1 0 40.7 57.3A1.6 1.6 0 1 0 37.5 57.3Z"
+         ]
+        ],
+        "text": [
+         [
+          22,
+          6,
+          "left edge"
+         ],
+         [
+          24,
+          42,
+          "fold"
+         ],
+         [
+          76,
+          82,
+          "corner here"
+         ],
+         [
+          58,
+          40,
+          "L"
+         ],
+         [
+          78,
+          66,
+          "new lines"
+         ],
+         [
+          58,
+          56,
+          "6 cm dot here"
+         ]
+        ],
+        "caption": "The corner of a sheet at O. The slanted line L is red. Two level creases are marked. The dashed fold sends the corner onto the lower level crease and the end of the upper crease on to the line L."
+       }
+      },
+      {
+       "t": "While the fold is pressed, press hard with a blunt pencil on the spot where the corner landed, and again on the spot where the 3 cm dot from the left edge landed, so a dent goes through to the sheet beneath each. Open the paper and find the two dents. Draw a line from O through each dent."
+      },
+      {
+       "t": "Check with a ruler: mark 10 cm along each of the lines from O (the bottom edge, your new lines, and L). Measure the gaps between neighbouring marks. If the angles are equal, the three gaps are equal."
+      }
+     ],
+     "record": [
+      {
+       "k": "gap1",
+       "label": "Gap between the bottom edge mark and your first new line mark",
+       "unit": "mm"
+      },
+      {
+       "k": "gap2",
+       "label": "Gap between the two new line marks",
+       "unit": "mm"
+      },
+      {
+       "k": "gap3",
+       "label": "Gap between your second new line mark and the L mark",
+       "unit": "mm"
+      }
+     ],
+     "safety": "Press with a blunt pencil, never a sharp point."
+    },
+    {
+     "type": "predict",
+     "q": "Start with a square corner (90 degrees) and keep folding the angle in half: 45, 22.5, 11.25 and so on. Which of these can you never get by halving alone?",
+     "options": [
+      "22.5 degrees",
+      "11.25 degrees",
+      "30 degrees"
+     ],
+     "answer": 2,
+     "why": "30 degrees is one third of 90. Halving gives 90 divided by 2, then by 4, then by 8, and no number of halvings ever reaches one third. To get a third you need a different kind of fold. Do not think 30 degrees is impossible for paper: you can find it with other folds, such as folding a corner onto the middle line of a square. But it cannot come from halving alone."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "The angle you want to trisect",
+      "min": 45,
+      "max": 85,
+      "start": 60,
+      "unit": "degrees",
+      "show": [
+       {
+        "at": [
+         45,
+         55
+        ],
+        "say": "Each third is between 15 and about 18 degrees."
+       },
+       {
+        "at": [
+         55,
+         65
+        ],
+        "say": "Each third is between about 18 and 22 degrees."
+       },
+       {
+        "at": [
+         65,
+         75
+        ],
+        "say": "Each third is between about 22 and 25 degrees."
+       },
+       {
+        "at": [
+         75,
+         85
+        ],
+        "say": "Each third is between 25 and about 28 degrees."
+       }
+      ]
+     },
+     "do": "Slide to an angle and read what each third should measure. Divide the angle by three on your own first.",
+     "see": "The same fold trisects every angle in this range. You do not have to change the folding steps when the angle changes, only where the fold lands.",
+     "wish": "The sheet shown from the front. The corner flies across to the lower level line while the end of the upper line lands on the slanted line, with the crease appearing. Then the sheet unfolds and the three equal wedges light up. A slider changes the angle of the slanted line and the fold shifts to match."
+    },
+    {
+     "type": "know",
+     "title": "Seven simple folds, one extra power",
+     "text": "Mathematicians have listed every kind of single fold you can make on a sheet. There are seven. In plain words, you can fold: through two points; one point onto another; one line onto another; at a right angle to a line through a point; a point onto a line, with the crease through another point; two points onto two lines at once; and a point onto a line at the same time as a second line onto itself. These are called the Huzita-Hatori axioms, after two people who wrote them down.\n\nThe sixth fold is the surprising one. It uses a fold that does two things at once, as you did today. It can solve a kind of puzzle called a cubic equation, which a ruler and compass cannot do. In 1837 the French mathematician Pierre Wantzel proved that a ruler and compass cannot trisect a general angle or double the volume of a cube, two puzzles that Greek mathematicians had tried to solve. A single fold of the sixth kind can do both.\n\nSo paper folding is not a lesser tool than the ruler and compass. In one way it is stronger.",
+     "unit": "math.shapes-2d.recognising-shapes"
+    },
+    {
+     "type": "math",
+     "title": "How to check a trisection: equal gaps",
+     "text": "Equal angles cut equal gaps at equal distances from the corner. You measure the gap between two marks, each the same distance from O. This gap is called a chord. (sin is a button on a calculator. For 10 degrees it gives 0.174.)",
+     "worked": [
+      {
+       "t": "An angle of 60 degrees trisected makes three angles of:",
+       "eq": "60 ÷ 3 = 20 degrees"
+      },
+      {
+       "t": "At 10 cm from the corner, the gap between marks of an angle of 20 degrees is:",
+       "eq": "2 × 10 × sin 10° = 3.47 cm"
+      },
+      {
+       "t": "A 45 degree angle trisects into 15 degrees. The gap at 10 cm is:",
+       "eq": "2 × 10 × sin 7.5° = 2.61 cm"
+      }
+     ],
+     "ask": [
+      {
+       "q": "What is a third of 90 degrees?",
+       "a": "30 degrees.",
+       "hint": "Divide by 3."
+      },
+      {
+       "q": "If the three gaps you measured were 36, 35 and 36 mm, was your trisection good?",
+       "a": "Yes, very close. They differ by only 1 mm.",
+       "hint": "Compare the three numbers."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Margherita Piazzolla Beloch",
+     "when": "1879 to 1976, her folding paper in 1936",
+     "where": "Italy",
+     "text": "Margherita Beloch was an Italian mathematician. In 1936 she showed that folding paper can solve cubic equations, by using the fold that places two points on two lines at once. She understood that this gave folding more power than a ruler and compass. A fold of this kind is called the Beloch fold.",
+     "credit": "For decades her result was almost unknown. In the 1980s and after, people such as Jacques Justin, Humiaki Huzita and Koshiro Hatori set out the folds in their own ways, and Robert Lang later showed that these seven folds are all there are. The name Huzita-Hatori is the one most often used. Many mathematicians now say Beloch's name too."
+    },
+    {
+     "type": "open",
+     "q": "Whose name should the folding rules carry?",
+     "views": [
+      {
+       "who": "Jacques Justin, a French mathematician",
+       "view": "He described all seven folds in 1986, years before the others, so some people call them the Justin axioms."
+      },
+      {
+       "who": "Humiaki Huzita and Koshiro Hatori",
+       "view": "Huzita presented six of the folds around 1989 and Hatori found the seventh in 2001, so the common name Huzita-Hatori credits them."
+      },
+      {
+       "who": "Margherita Beloch's supporters",
+       "view": "She solved the cubic by folding in 1936, long before any of them, and some people want the work called after her first."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Stick or draw your trisected angle in your book. Mark the three angles and write their measured gaps. Write in two sentences why halving is easy and thirds are harder.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "pleats",
+   "n": 9,
+   "title": "Why a folded sheet holds weight",
+   "question": "How can a sheet that sags under a coin hold many coins when it is just folded into pleats?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Lay a sheet of paper across the gap between two books. It sags, even under its own weight. Now fold the same sheet into pleats, like a hand fan, and lay it across the same gap. It stays straight. Not a single bit of paper was added. All that changed was the fold. How can that be?",
+     "pic": {
+      "k": "draw",
+      "w": 100,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M6 12L18 12L18 28L6 28Z"
+       ],
+       [
+        "fill",
+        "M82 12L94 12L94 28L82 28Z"
+       ],
+       [
+        "thin",
+        "M18 14L30 20L50 22L70 20L82 14"
+       ],
+       [
+        "fill",
+        "M6 52L18 52L18 68L6 68Z"
+       ],
+       [
+        "fill",
+        "M82 52L94 52L94 68L82 68Z"
+       ],
+       [
+        "thin",
+        "M18 54L26 60L34 54L42 60L50 54L58 60L66 54L74 60L82 54"
+       ],
+       [
+        "dark",
+        "M48 18A2 2 0 1 0 52 18A2 2 0 1 0 48 18Z"
+       ],
+       [
+        "dark",
+        "M48 51A2 2 0 1 0 52 51A2 2 0 1 0 48 51Z"
+       ]
+      ],
+      "text": [
+       [
+        50,
+        8,
+        "flat sheet sags"
+       ],
+       [
+        50,
+        48,
+        "pleated sheet stays level"
+       ]
+      ],
+      "caption": "Two books with a flat sheet between them that sags in the middle, and below it a pleated sheet between two books that stays level."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A paper bridge",
+     "need": "Three sheets of the same paper (A4 is fine), two thick books, a ruler, and 20 or more identical coins. A clear table.",
+     "steps": [
+      {
+       "t": "Stand the two books on the table 12 cm apart. Cut or tear a strip of paper about 10 cm wide and long enough to reach across with 2 cm on each end. Lay the strip flat across the gap."
+      },
+      {
+       "t": "Put coins on the middle of the strip, one at a time, gently. Count how many it holds before it sags down or slips. If it cannot hold even one, write 0."
+      },
+      {
+       "t": "Take a second strip the same size. Fold it into pleats about 1.5 cm wide, like a fan, and lay it across the same gap with the folds running along the bridge. Add coins one at a time and count how many it holds."
+      },
+      {
+       "t": "Take a third strip. Fold it into a long triangle-shaped tube: fold the strip into three equal parts, bring the two edges together and tuck one inside the other (a little tape is fine). Lay it across and count coins again."
+      },
+      {
+       "t": "Last, try the pleated strip with the pleats folded flat (squashed shut) and see whether the same strip now holds less."
+      }
+     ],
+     "record": [
+      {
+       "k": "coinsFlat",
+       "label": "Coins held by the flat strip",
+       "unit": "coins"
+      },
+      {
+       "k": "coinsPleat",
+       "label": "Coins held by the pleated strip",
+       "unit": "coins"
+      },
+      {
+       "k": "coinsTube",
+       "label": "Coins held by the folded tube",
+       "unit": "coins"
+      }
+     ],
+     "safety": "Keep the books steady and your feet clear in case a pile slides."
+    },
+    {
+     "type": "predict",
+     "q": "All three strips are the same size and made of the same paper. Which holds the most coins?",
+     "options": [
+      "The flat strip, because it is the simplest",
+      "The pleated strip or the folded tube, because folding makes it stiffer",
+      "They all hold the same, because the paper is the same"
+     ],
+     "answer": 1,
+     "why": "The folded ones. The paper is the same and so is its weight, but folding changes its shape, and the shape decides how stiff it is. A flat sheet is very thin, so it bends easily. A pleated sheet or a tube is deep, and a deep shape is much harder to bend."
+    },
+    {
+     "type": "know",
+     "title": "Depth is strength",
+     "text": "When a bridge bends, its top side is squeezed and its bottom side is stretched. The middle layer hardly changes. A thin flat sheet has its top and bottom very close together, so it bends easily. Fold it into pleats and some of the paper stands high above the middle and some far below it, so the squeezing and stretching have much more to fight against.\n\nYou can feel the same thing with a plank of wood. Laid flat across a gap it bends easily, and stood on its edge it barely bends at all. For a solid plank, doubling the depth makes it about eight times as stiff against bending. A pleated sheet does not do quite that, but it gets a big part of the same gain.\n\nThis is why roofing sheets are corrugated in waves and why a cardboard box is made with a wavy layer between two flat ones. A palm leaf is pleated while it is young and opens like a fan. Palm-leaf hand fans, sold in markets across India, are stiff and light for the same reason.\n\nNo extra weight is needed: the strength comes from the shape.",
+     "unit": "sci.forces.balanced-forces"
+    },
+    {
+     "type": "math",
+     "title": "How much paper does a pleat use?",
+     "text": "Pleats make a zigzag. Each sloping side of a pleat is the long side of a right triangle, and you have met the 3, 4, 5 triangle. Suppose a pleat is 6 cm wide and 4 cm deep. Each half of it is a 3, 4, 5 triangle.",
+     "worked": [
+      {
+       "t": "Each side slopes across 3 cm and down 4 cm. Check that its length is 5 cm:",
+       "eq": "3 × 3 + 4 × 4 = 25, and 5 × 5 = 25"
+      },
+      {
+       "t": "One pleat has two sloping sides, so it uses this much paper:",
+       "eq": "2 × 5 = 10 cm"
+      },
+      {
+       "t": "Five pleats cover this much of the table and use this much paper:",
+       "eq": "5 × 6 = 30 cm covered, 5 × 10 = 50 cm of paper"
+      }
+     ],
+     "pic": {
+      "k": "draw",
+      "w": 60,
+      "h": 60,
+      "items": [
+       [
+        "paper",
+        "M10 20L28 44L46 20"
+       ],
+       [
+        "fold",
+        "M28 20L28 44"
+       ],
+       [
+        "cut",
+        "M10 20L46 20"
+       ]
+      ],
+      "text": [
+       [
+        28,
+        16,
+        "6 cm wide"
+       ],
+       [
+        21,
+        38,
+        "4 deep"
+       ],
+       [
+        8,
+        34,
+        "5"
+       ]
+      ],
+      "caption": "One pleat as a zigzag: it is 6 cm wide and 4 cm deep, and each sloping side is 5 cm long."
+     },
+     "ask": [
+      {
+       "q": "How many pleats like this cover 60 cm of table, and how much paper is needed?",
+       "a": "10 pleats and 100 cm of paper.",
+       "hint": "60 divided by 6, and then multiply by 10."
+      },
+      {
+       "q": "Pleats make the paper longer than the space they cover. Is the paper used more, or less, than a flat sheet over the same 30 cm?",
+       "a": "More. Five pleats use 50 cm to cover 30 cm.",
+       "hint": "Compare 30 and 50."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Margaret E. Knight",
+     "when": "1838 to 1914",
+     "where": "Massachusetts, USA",
+     "text": "Margaret Knight was an American inventor who, as a young woman in a paper bag factory, designed a machine that folded and glued flat-bottomed paper bags, the kind used in shops. Before it, bags were folded and pasted by hand. She made a wooden model of the machine, and a patent followed in the early 1870s. She went on to receive many patents for other inventions.",
+     "credit": "A man who had seen her machine in a workshop, Charles Annan, got a patent for it first and claimed the idea was his. She took him to court. She won because she could produce her drawings, notes and the machine itself, which proved she had designed it. Women inventors were often not believed in her time."
+    },
+    {
+     "type": "history",
+     "title": "Pleated paper in the world",
+     "text": "In 1856 two Englishmen took out a patent for corrugated paper, used as a lining for tall hats. In the 1870s, American inventors began using corrugated paper to wrap bottles and lamp chimneys, and then put flat sheets on both sides of the wavy one to make the strong, light board that boxes are made from today. Corrugated metal roofing was patented in Britain in the 1820s.",
+     "when": "1820s to 1870s"
+    },
+    {
+     "type": "open",
+     "q": "Why are the leaves of palm trees pleated?",
+     "views": [
+      {
+       "who": "Botanists who study how leaves grow",
+       "view": "Pleats let a young leaf pack tightly in the bud and then open like a fan as it grows."
+      },
+      {
+       "who": "Botanists who study strength",
+       "view": "The pleats make a wide blade stiff so it stands out in the air and can bear its own weight and the wind."
+      },
+      {
+       "who": "Some botanists who study storms",
+       "view": "A pleated leaf tends to split along its folds in strong wind, which may let the wind pass through instead of snapping the leaf. Several of these reasons could be true together, and the question is still studied."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your three strips side by side with the number of coins each held. Write one sentence about what you changed and what you did not change.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "glide",
+   "n": 10,
+   "title": "Why a folded paper plane glides",
+   "question": "What makes a paper plane float far, dive or loop, and how does a tiny change make it fly better?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Throw a flat sheet and it flutters down. Throw the same sheet crumpled into a ball and it drops fast. Fold the same sheet into a dart and throw it, and it glides across the room. It is the same paper, with the same weight. The fold changed how the air treats it. Keep that in mind as you watch your plane today.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M22 40L92 38L22 34Z"
+       ],
+       [
+        "dark",
+        "M76.2 38A1.8 1.8 0 1 0 79.8 38A1.8 1.8 0 1 0 76.2 38Z"
+       ],
+       [
+        "red",
+        "M58 36L58 14M59.2 16.3L58 14L56.8 16.3"
+       ],
+       [
+        "red",
+        "M58 40L58 66M56.8 63.7L58 66L59.2 63.7"
+       ],
+       [
+        "red",
+        "M22 38L6 38M8.3 36.8L6 38L8.3 39.2"
+       ],
+       [
+        "cut",
+        "M92 38L112 38M109.7 39.2L112 38L109.7 36.8"
+       ]
+      ],
+      "text": [
+       [
+        58,
+        10,
+        "lift: air pushes up"
+       ],
+       [
+        58,
+        76,
+        "weight: pulls down"
+       ],
+       [
+        14,
+        32,
+        "drag"
+       ],
+       [
+        104,
+        32,
+        "throw"
+       ],
+       [
+        78,
+        32,
+        "heavy part"
+       ]
+      ],
+      "caption": "A paper plane seen from the side. Arrows show lift up, weight down, drag backwards and the throw forwards. A dot near the front marks where the weight is."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Fold, throw and tune",
+     "need": "A sheet of paper for a dart plane (see the dart in the Origami pages if you do not know how), a paper clip, a tape measure or string and ruler, and a clear corridor or a quiet outdoor place.",
+     "steps": [
+      {
+       "t": "Fold a dart plane and crease it sharply. Stand at a line and throw it gently and level, straight ahead from the height of your shoulder. Measure the height of your throwing hand from the floor, and measure how far the plane travels before it touches down. Throw three times and keep the middle result."
+      },
+      {
+       "t": "Clip a paper clip on the nose and throw again three times. Does it fly farther, or dive?"
+      },
+      {
+       "t": "Take the clip off. Bend up the back edges of the wings by a few millimetres, like small flaps. These are called elevators. Throw three times and watch what the plane does."
+      },
+      {
+       "t": "Now bend the flaps down instead, and throw three times. Write what changes with the flaps up and down."
+      }
+     ],
+     "record": [
+      {
+       "k": "handHeight",
+       "label": "Height of your hand when you throw",
+       "unit": "cm"
+      },
+      {
+       "k": "dist0",
+       "label": "Distance, plain dart",
+       "unit": "cm"
+      },
+      {
+       "k": "distClip",
+       "label": "Distance, with a paper clip on the nose",
+       "unit": "cm"
+      },
+      {
+       "k": "distUp",
+       "label": "Distance, flaps bent up",
+       "unit": "cm"
+      },
+      {
+       "k": "flapDown",
+       "label": "What the plane did with the flaps bent down (word)",
+       "unit": ""
+      }
+     ],
+     "safety": "Throw along a clear space and never towards a person's face. Paper planes can sting an eye."
+    },
+    {
+     "type": "predict",
+     "q": "You add a paper clip to the nose of a plane that was flying flat. What is most likely to happen?",
+     "options": [
+      "The plane will always fly farther",
+      "A small weight at the nose steadies the plane, but too much makes it dive",
+      "The plane will fall straight down at once"
+     ],
+     "answer": 1,
+     "why": "Weight at the nose pulls the plane's heavy part forward, so it flies straighter and steadier. A little is good. Too much makes the nose drop and the plane dive, because the wings cannot lift that much weight at the front. The answer is found by testing, like you are doing."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "throw",
+      "angle": [
+       10,
+       80,
+       30
+      ],
+      "speed": [
+       3,
+       20,
+       8
+      ],
+      "drag": true
+     },
+     "do": "Throw a lump of paper with no drag. Then add drag, and throw at a gentle angle, as you would a plane.",
+     "see": "This is a falling lump, with no wings. Its path is an arch. A real plane has wings, and the wings make a lift force that lets it travel in a long, shallow slope, far beyond this arch. That is the difference your folds make."
+    },
+    {
+     "type": "know",
+     "title": "Lift, weight, drag and the balance point",
+     "text": "Four pushes act on a plane in the air. Weight pulls it down. Drag, from the air, pushes it back. Your throw pushes it forward at the start, and then lift pushes it up, from the wings. A wing tilted a little upward as it moves pushes the air down, and the air pushes the wing up. A good way to say it is that the air above the wing also moves faster and has lower pressure than the air below. These are two ways of telling one story.\n\nThe plane also has a balance point, the spot where all its weight seems to act, called the centre of gravity. For a steady flight it must be in front of the middle of the lift. That is why a dart has its folds at the front and a paper clip on the nose helps. The small flaps at the back, the elevators, tilt the tail up or down and so tilt the nose.\n\nBirds do it better. Black kites and vultures over Indian cities and fields circle on columns of warm air that rise from sunlit ground, and glide in slow spirals without flapping. Paper planes cannot find rising air, so they come down.\n\nA dart is fast, narrow and heavy for its size. A glider with wide wings is slower and floats longer. Both are paper.",
+     "unit": "sci.forces.flight"
+    },
+    {
+     "type": "math",
+     "title": "The glide ratio",
+     "text": "A plane's glide ratio tells how far it travels forward for each metre it falls. You can find it from your throws. Divide the distance by the height it fell.",
+     "worked": [
+      {
+       "t": "Suppose your hand was 1.5 m high and the plane landed 6 m away. The glide ratio is:",
+       "eq": "6 ÷ 1.5 = 4"
+      },
+      {
+       "t": "That means 4 metres forward for every 1 metre down. A plane with a better ratio, say 8, goes twice as far from the same height:",
+       "eq": "8 × 1.5 = 12 m"
+      },
+      {
+       "t": "Your throw also pushed the plane, so this number is a rough guide, not the real glide ratio. Compare your planes with each other, not with a book."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Use your plain dart: hand height {handHeight} cm, distance {dist0} cm. What is distance divided by height?",
+       "a": "That number is your ratio, roughly.",
+       "hint": "Use the same units for both: centimetres."
+      },
+      {
+       "q": "Which of your four planes had the best ratio?",
+       "a": "The one with the longest distance, since the height is the same.",
+       "hint": "Same height, so just compare distances."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Sarla Thakral, and the record-holders Ken Blackburn and Takuo Toda",
+     "when": "1936; late 1900s and 2000s",
+     "where": "Lahore, India (now Pakistan); the USA and Japan",
+     "text": "In 1936 Sarla Thakral, aged 21, flew a small aeroplane called a Gipsy Moth and earned a flying licence. She was the first Indian woman to do so. At the time of writing, the records for the longest time in the air for a folded paper plane belong to Ken Blackburn of the USA and Takuo Toda of Japan, with throws that lasted about half a minute indoors. Both have worked on improving the folds step by step, much like you did today.",
+     "credit": "Sarla Thakral flew when very few Indian women were allowed to. She left flying after her husband, a pilot, died, and later became a painter and a designer. Records change, so check the current ones if you want to know."
+    },
+    {
+     "type": "history",
+     "title": "Paper in the sky: kites",
+     "text": "Kites were flown in China more than two thousand years ago, first of silk and later of paper over bamboo, and the idea travelled far. In India people fly kites, called patang, for Makar Sankranti, and in Gujarat the festival of Uttarayan fills the sky with them each January. The same lift that holds a kite up holds a plane in the air.",
+     "when": "Over 2,000 years ago to now"
+    },
+    {
+     "type": "open",
+     "q": "Why does a wing lift: because it pushes air down, or because of the pressure above and below it?",
+     "views": [
+      {
+       "who": "Many physics teachers",
+       "view": "A wing tilted to the air pushes air downwards, and by Newton's third law the air pushes the wing up."
+      },
+      {
+       "who": "Many engineers who study air flow",
+       "view": "The air above a wing moves faster and presses less, and the air below presses more, so the wing is pushed up. They call this a pressure difference."
+      },
+      {
+       "who": "Fluid scientists",
+       "view": "These are not two rival answers. They are two ways of describing the same flow of air, and the argument is about which is the best one to teach first."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your best plane from the side and mark where you put the paper clip and the flaps. Write the distance for each of your four tests and the glide ratio for your best one.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "unfold",
+   "n": 11,
+   "title": "Folded to fit: leaves, wings, satellites and stents",
+   "question": "How do leaves, beetles and space machines pack something big into something small, and then open without a fuss?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at a road map, or the pleated fan you made. Now think about a bud on a tree. Inside a tiny bud there is a whole leaf, folded up neatly, waiting. When the bud opens, the leaf unfolds. A ladybird has long wings folded under her hard back covers, and in a second she is flying. These are folds that open by themselves. Engineers have noticed.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M10 40L30 14L50 40L30 66Z"
+       ],
+       [
+        "fold",
+        "M16 32L44 48M20 24L40 56M22 44L38 36"
+       ],
+       [
+        "paper",
+        "M80 14L90 14L90 66L80 66Z"
+       ],
+       [
+        "cut",
+        "M52 40L74 40M71.7 41.2L74 40L71.7 38.8"
+       ]
+      ],
+      "text": [
+       [
+        30,
+        76,
+        "open leaf"
+       ],
+       [
+        85,
+        76,
+        "packed in the bud"
+       ]
+      ],
+      "caption": "A leaf with fold lines drawn on it, and an arrow pointing to a narrow packed bundle, which is how a young leaf is folded inside a bud."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Fold a Miura map",
+     "need": "A sheet of A4 paper (a map or a sheet of newspaper works too), a ruler and a pencil.",
+     "steps": [
+      {
+       "t": "Fold the sheet in half the short way, and again, and once more, to make 8 strips. Open it out and fold the creases back and forth like a concertina, so that it folds flat in a zigzag of pleats."
+      },
+      {
+       "t": "Keep the pleats folded flat. Now fold the whole pleated strip over at a slant, about 80 degrees to the pleats (a little off from square), and crease it hard. Make the next slanted fold a little way along, parallel to the first, folding the other way, like the turns of the letter Z. Keep going in a zigzag, every slanted fold parallel to the others. Make 6 to 8 of them."
+      },
+      {
+       "t": "Unfold the whole thing. You should see creases making a pattern of leaning boxes. Pinch two opposite corners and gently push them together, then pull them apart. If the creases are firm, the whole sheet folds and unfolds at once, in one movement."
+      },
+      {
+       "t": "Measure your sheet when it is open and then when it is folded. If it will not fold, press the creases harder and check that slanted folds are all at the same angle."
+      }
+     ],
+     "record": [
+      {
+       "k": "openLen",
+       "label": "Length of the sheet fully open",
+       "unit": "cm"
+      },
+      {
+       "k": "foldedLen",
+       "label": "Length when folded",
+       "unit": "cm"
+      },
+      {
+       "k": "popped",
+       "label": "Did it fold and open in one movement (yes or no)",
+       "unit": ""
+      }
+     ],
+     "safety": "Paper edges can cut gently, so fold and pull with care."
+    },
+    {
+     "type": "predict",
+     "q": "A Miura-folded map is opened by pulling two opposite corners. How many creases open?",
+     "options": [
+      "One crease at a time, in order",
+      "All of the creases at once",
+      "Only the long creases"
+     ],
+     "answer": 1,
+     "why": "All at once. Every crease in the map is linked to its neighbours, so one pull opens the whole sheet, and one push shuts it. That is why this fold is used for things that must open in one move, in places where there is no room for careful work."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fold",
+        "M15 10L103 10M21 25L109 25M15 40L103 40M21 55L109 55M15 70L103 70"
+       ],
+       [
+        "red",
+        "M15 10L21 25L15 40L21 55L15 70M37 10L43 25L37 40L43 55L37 70M59 10L65 25L59 40L65 55L59 70M81 10L87 25L81 40L87 55L81 70M103 10L109 25L103 40L109 55L103 70"
+       ]
+      ],
+      "pulses": [
+       {
+        "item": 0,
+        "dur": 2
+       },
+       {
+        "item": 1,
+        "dur": 2
+       }
+      ]
+     },
+     "do": "Watch the pattern flex. The dashed creases and the red zigzag creases breathe in and out together.",
+     "see": "The straight creases and the zigzag creases work as a team. The sheet cannot move one part without the whole sheet moving too. That is what makes it open in a single pull.",
+     "wish": "A flat Miura sheet slowly folding down into a thin packed block and opening again, the creases seen from above, with a slider that changes how open it is from fully flat to fully folded. A small solar panel is shown folded and opened in the same way."
+    },
+    {
+     "type": "know",
+     "title": "Folding in nature, in space and in the body",
+     "text": "Leaves are folded in the bud. Researchers who studied the leaves of hornbeam and beech trees, Hiroshi Kobayashi, Biruta Kresling and Julian Vincent, described in 1998 how these leaves are pleated and then folded again in a pattern a bit like the Miura fold. The leaf opens with little effort as it grows.\n\nBeetles do something similar. A ladybird's hind wings are far longer than her body, and she folds them under her hard wing covers. In 2017 Kazuya Saito and colleagues studied how this happens. Earwig wings fold in a fan with a complicated pattern. Researchers who studied them report that the wing opens in a flash and stays open without a muscle holding it.\n\nIn space, a big solar panel must fit inside a small rocket and then open on its own. In 1995 a Japanese space experiment, the Space Flyer Unit, carried a solar panel folded in the Miura way, and it was opened in orbit. The folds also help to design large telescope lenses and sunshields.\n\nIn medicine, a stent is a tiny tube that holds open a blocked blood vessel. It has to be pushed in narrow and then open wide. Researchers, among them Kaori Kuribayashi and Zhong You, have designed and tested folded stents of this kind in the laboratory.",
+     "unit": "sci.animals.insects"
+    },
+    {
+     "type": "math",
+     "title": "Rules for folding flat",
+     "text": "Where creases meet in a point on a flat sheet, two rules decide whether the sheet will fold flat. The first, called Maekawa's rule, counts the creases. If the creases that fold toward you are valleys and those that fold away are mountains, then the number of mountains and the number of valleys differ by exactly 2. The second, called Kawasaki's rule, uses angles. The angles around the point, taken in turn, add up to 180 degrees for the 1st, 3rd, 5th and so on, and also for the 2nd, 4th, 6th and so on.",
+     "worked": [
+      {
+       "t": "A Miura corner has four creases and four angles around it: 80, 100, 100 and 80 degrees. The sum all round:",
+       "eq": "80 + 100 + 100 + 80 = 360"
+      },
+      {
+       "t": "Kawasaki's rule: the 1st with the 3rd, and the 2nd with the 4th:",
+       "eq": "80 + 100 = 180, and 100 + 80 = 180"
+      },
+      {
+       "t": "Maekawa's rule: with 4 creases, 3 mountains and 1 valley differ by 2:",
+       "eq": "3 - 1 = 2"
+      }
+     ],
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "red",
+        "M86 40L60 40"
+       ],
+       [
+        "red",
+        "M34 40L60 40"
+       ],
+       [
+        "red",
+        "M64.5 14.4L60 40"
+       ],
+       [
+        "fold",
+        "M64.5 65.6L60 40"
+       ],
+       [
+        "dark",
+        "M58.2 40A1.8 1.8 0 1 0 61.8 40A1.8 1.8 0 1 0 58.2 40Z"
+       ]
+      ],
+      "text": [
+       [
+        96,
+        40,
+        "M"
+       ],
+       [
+        24,
+        40,
+        "M"
+       ],
+       [
+        66,
+        14,
+        "M"
+       ],
+       [
+        60,
+        70,
+        "V"
+       ],
+       [
+        76,
+        26,
+        "80"
+       ],
+       [
+        44,
+        26,
+        "100"
+       ],
+       [
+        44,
+        58,
+        "100"
+       ],
+       [
+        76,
+        58,
+        "80"
+       ]
+      ],
+      "caption": "A point where four creases meet. Three are mountains, shown red and marked M, and one is a valley, dashed and marked V. The four angles around it are 80, 100, 100 and 80 degrees."
+     },
+     "ask": [
+      {
+       "q": "A point has 6 creases and 4 of them are mountains. How many valleys?",
+       "a": "2 valleys, because 4 take away 2 is 2.",
+       "hint": "There are 6 in all and the difference must be 2."
+      },
+      {
+       "q": "Do angles 90, 90, 90 and 90 degrees satisfy the angle rule?",
+       "a": "Yes. The 1st and 3rd make 180, and the 2nd and 4th make 180.",
+       "hint": "Add the pairs."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Kaori Kuribayashi, Koryo Miura, Toshikazu Kawasaki, Robert Lang and Jun Maekawa",
+     "when": "1970 to now",
+     "where": "Japan, the United States and elsewhere",
+     "text": "Kaori Kuribayashi designed folded stents from thin metal foils for her research in the early 2000s. Koryo Miura, born in 1930, was a Japanese engineer who worked on space structures, and he described the Miura fold in the 1970s. Toshikazu Kawasaki, a Japanese mathematician and origami artist, and Jun Maekawa, a Japanese folder, are two of the people whose names are on the folding rules. Robert Lang, an American, is a physicist who left his job to fold full time. He wrote a computer program called TreeMaker for designing folds, and he helped design how a very large telescope lens could fold for launch.",
+     "credit": "Pleated and zigzag folds were used in crafts and packing long before engineers named them, so the Miura fold stands on the work of many folders whose names are lost. People who study folds in nature, such as Biruta Kresling, found fold patterns in living things and helped engineers to see them."
+    },
+    {
+     "type": "history",
+     "title": "A map that opens with one pull",
+     "text": "After the Miura fold appeared in the 1970s, maps were made to fold in this way, so that they open and shut in one move. In space, folded panels have been tested from the 1990s on, and engineers keep looking for new folding patterns.",
+     "when": "1970s to now"
+    },
+    {
+     "type": "open",
+     "q": "Are plants and insects folding like origami, or are engineers simply copying a look?",
+     "views": [
+      {
+       "who": "Researchers who study folding in nature",
+       "view": "They often find a real match in the geometry and call leaf folding nature's origami, and they study it to design better machines."
+      },
+      {
+       "who": "Careful biologists",
+       "view": "A similar shape does not prove a similar reason. A leaf has folded for its own needs, and other plants solve the same problem in other ways."
+      },
+      {
+       "who": "Engineers",
+       "view": "Whether or not the match is exact, the plants, beetles and engineers all face the same problem: packing something large into something small, and opening it again without breaking it."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your Miura map's crease pattern in your book and mark which creases you think are mountains and which are valleys. Write how much smaller it became when folded, comparing your two lengths.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "mine",
+   "n": 12,
+   "title": "My own model and its fold map",
+   "question": "Can I design a model of my own, fold it, and draw a map that lets someone else fold it too?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Every model you have folded began as someone's idea. Somebody sat with a square of paper and asked: how can I make a flap for a head, a flap for a tail and two for wings? Today it is your turn. Before you fold, look at the origami pages you know. Each step is a fold, and each fold leaves a line. All the lines together, drawn on the opened sheet, are a crease pattern, a map of the model.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 88,
+      "items": [
+       [
+        "paper",
+        "M30 6L100 6L100 76L30 76Z"
+       ],
+       [
+        "fold",
+        "M30 41L65 41M65 6L65 41"
+       ],
+       [
+        "red",
+        "M65 41L65 76"
+       ],
+       [
+        "fold",
+        "M65 41L100 41"
+       ],
+       [
+        "dark",
+        "M63.2 41A1.8 1.8 0 1 0 66.8 41A1.8 1.8 0 1 0 63.2 41Z"
+       ]
+      ],
+      "text": [
+       [
+        65,
+        3,
+        "fold map"
+       ],
+       [
+        16,
+        38,
+        "valley"
+       ],
+       [
+        112,
+        38,
+        "valley"
+       ],
+       [
+        48,
+        14,
+        "valley"
+       ],
+       [
+        65,
+        85,
+        "mountain (red)"
+       ]
+      ],
+      "caption": "A fold map: a square with a horizontal and a vertical crease meeting at the middle. Three of the four creases are valleys, drawn dashed, and one is a mountain, drawn red."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Design, fold and map",
+     "need": "Several squares of paper (origami paper or squares cut from old pages by a grown-up), a pencil, a ruler, a bottle cap or small round object, and a clean page.",
+     "steps": [
+      {
+       "t": "Choose what your model will be: an animal, a flower, a vehicle or a made-up creature. List the parts that stick out: head, tail, legs, wings, ears. Each part is a flap."
+      },
+      {
+       "t": "Plan the paper. Draw your square with a pencil. Decide how long each flap should be. Use the bottle cap to draw circles on the square whose centre is where the tip of each flap will be, and make longer flaps with larger circles. The circles may touch, but they must not overlap. If they do, a flap will not have enough paper.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 92,
+        "items": [
+         [
+          "paper",
+          "M20 6L100 6L100 86L20 86Z"
+         ],
+         [
+          "thin",
+          "M20 21A15 15 0 1 0 50 21A15 15 0 1 0 20 21ZM60 26A20 20 0 1 0 100 26A20 20 0 1 0 60 26ZM33 64A22 22 0 1 0 77 64A22 22 0 1 0 33 64Z"
+         ],
+         [
+          "dark",
+          "M33.4 21A1.6 1.6 0 1 0 36.6 21A1.6 1.6 0 1 0 33.4 21ZM78.4 26A1.6 1.6 0 1 0 81.6 26A1.6 1.6 0 1 0 78.4 26ZM53.4 64A1.6 1.6 0 1 0 56.6 64A1.6 1.6 0 1 0 53.4 64Z"
+         ]
+        ],
+        "text": [
+         [
+          35,
+          34,
+          "tail"
+         ],
+         [
+          80,
+          41,
+          "wing"
+         ],
+         [
+          55,
+          78,
+          "head"
+         ]
+        ],
+        "caption": "A square with three circles inside it, each marking the tip of a flap. The bigger the flap, the bigger the circle. The circles touch or stay apart and do not overlap."
+       }
+      },
+      {
+       "t": "Fold. Start from a shape you know, such as folding in half, in quarters or corner to corner, and see what flaps you can make. Expect to make at least three attempts. Keep every attempt."
+      },
+      {
+       "t": "When a version works, unfold it and look at the creases left in the paper. Copy them on to a clean page: draw the square, then each crease. Use dashes for a valley and a red or double-dotted line for a mountain, and write a number beside each fold for its order."
+      },
+      {
+       "t": "Write the steps in plain words under the map. Give your model a name. Ask someone else to fold it using only your map and words. Watch where they get stuck, and fix your page."
+      }
+     ],
+     "record": [
+      {
+       "k": "modelName",
+       "label": "The name of your model",
+       "unit": ""
+      },
+      {
+       "k": "flapCount",
+       "label": "Number of flaps your model has",
+       "unit": "flaps"
+      },
+      {
+       "k": "attemptCount",
+       "label": "Number of tries it took",
+       "unit": "tries"
+      },
+      {
+       "k": "helperStuck",
+       "label": "The step where your helper got stuck, or none",
+       "unit": ""
+      }
+     ],
+     "safety": "If you cut squares, a grown-up uses the scissors."
+    },
+    {
+     "type": "know",
+     "title": "How to read and draw a fold map",
+     "text": "A fold map shows two kinds of crease. A valley fold bends the paper towards you, so the crease makes a V like a valley. A mountain fold bends it away from you, so the crease sticks up like a ridge. By custom, valleys are drawn as dashed lines and mountains as lines of dots and dashes, or in a second colour.\n\nThe lines have rules. At any point inside the sheet where creases meet, the rules you found last time must hold: the number of mountains and valleys differ by two, and the angles take turns adding to 180 degrees. If your map breaks a rule at a point, then one of the creases is drawn in the wrong place or the wrong kind, and that is where your folder will get stuck.\n\nThe circles you drew are a method used by origami designers. A flap needs a circle of paper as wide as the flap is long. Two flaps cannot share paper, so their circles must not overlap. Robert Lang turned this idea into a computer program in the 1990s, and it can design models of animals with many legs. You do the same on a smaller scale with a bottle cap."
+    },
+    {
+     "type": "math",
+     "title": "Check your map with a rule",
+     "text": "Pick any point on your fold map where two or more creases meet inside the paper, away from the edge. Count the creases of each kind there.",
+     "worked": [
+      {
+       "t": "A point with four creases: three valleys and one mountain.",
+       "eq": "3 - 1 = 2, so it can fold flat"
+      },
+      {
+       "t": "A point with four creases: two valleys and two mountains.",
+       "eq": "2 - 2 = 0, so it cannot fold flat"
+      }
+     ],
+     "ask": [
+      {
+       "q": "In your own map, find one point inside the sheet where creases meet. How many mountains and valleys are there? Does Maekawa's rule hold?",
+       "a": "They should differ by exactly 2. If they do not, look for a crease marked the wrong kind.",
+       "hint": "Count each kind separately and subtract."
+      },
+      {
+       "q": "A point has 8 creases and 5 are valleys. How many are mountains?",
+       "a": "3 mountains, so that 5 take away 3 is 2.",
+       "hint": "8 creases in all."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Tomoko Fuse, Lillian Oppenheimer, Akira Yoshizawa and Sipho Mabona",
+     "when": "1900s to now",
+     "where": "Japan, the United States, Switzerland",
+     "text": "Tomoko Fuse, born in 1951, is a Japanese folder known for her boxes, and models made by joining many identical folded pieces. She has written many books. Lillian Oppenheimer (1898 to 1992) started a centre in New York in 1958 to teach and gather folders, and it helped origami spread across the United States. Akira Yoshizawa (1911 to 2005) left a factory job to make origami his life, and for years had little money. He made lifelike animals, wrote down folding steps with lines and arrows in a book in 1954, and developed wet folding, in which damp paper is shaped by hand. Sipho Mabona, a Swiss folder, is reported to have folded an elephant bigger than a person from a single huge square sheet.",
+     "credit": "The way of drawing steps that you used today is called the Yoshizawa-Randlett system, named for Yoshizawa and the American Samuel Randlett, who spread it, and Robert Harbin helped. Many of the women who passed folding on in homes and schools are not named in any book."
+    },
+    {
+     "type": "history",
+     "title": "A short history of folding",
+     "text": "In Japan, folded paper gifts and ceremonial folded butterflies were used long ago. In 1797 a book called Hiden Senbazuru Orikata, by Akisato Ritō, showed how to fold many linked cranes from one sheet. It is the oldest known book on origami. In Germany in the 1830s and 1840s, Friedrich Froebel put paper folding in the first kindergartens. In the 1890s T. Sundara Row's book from Madras used folding for geometry. In the 1950s Yoshizawa and others made folding into an art with its own notation. In the late 1900s mathematicians and scientists found new rules and uses, from space to medicine. In India, long before any book, people folded leaves and cloth: banana-leaf cups for meals, folded paan leaves, the pleats of a sari, and in Kerala toys woven from coconut leaves.",
+     "when": "1797 to now"
+    },
+    {
+     "type": "open",
+     "q": "Where did folding paper begin?",
+     "views": [
+      {
+       "who": "Japanese tradition",
+       "view": "Many say origami began in Japan, where folding was used in ceremonies and where the first surviving book was printed in 1797."
+      },
+      {
+       "who": "Historians of China",
+       "view": "Paper was invented in China, and folded paper has long been burned there as an offering at funerals. Some argue folding began there, but the exact dates are hard to prove."
+      },
+      {
+       "who": "Historians of Europe and the Middle East",
+       "view": "Folded paper traditions, such as the Spanish paper bird, the pajarita, and the folded paper of Froebel's schools, seem to have grown in their own way, without copying Japan."
+      },
+      {
+       "who": "Anyone who has folded a leaf or a cloth",
+       "view": "People folded leaves and cloth long before paper. So folding may be much older than paper, and nobody can say who first folded anything."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make the last page of your book: your model's name, a picture of it, your fold map, your steps in words, and one thing you would change next time. Then write one sentence about what you learned in these twelve sittings that you did not know before.",
+     "kind": "draw"
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Paper and Folding Book",
+  "closing": "By the end your child has a book of about thirty pages in their own hand: a torn edge drawn close up, their own handmade sheet, a strip of eighths and a test of thirds, a triangle proved by folding, a table of the powers of two with their own fold counts, a map of the touch in their hands, a map of India's paper towns, an angle trisected by a fold with its gaps measured, a paper bridge with its coin counts, a glide ratio for their best plane, a Miura folded map, and one real thing they made at the end: their own model with a fold map and steps written so that someone else can fold it. They also have a list of questions that people have not yet settled."
+ }
+}
