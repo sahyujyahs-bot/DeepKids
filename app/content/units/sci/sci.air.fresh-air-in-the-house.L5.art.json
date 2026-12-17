@@ -87,6 +87,10 @@
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/flow.p1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.air.fresh-air-in-the-house.L5/intro.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.1": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/setup.e1.1.webp",
   "drawn": true

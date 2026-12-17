@@ -67,6 +67,10 @@
   "src": "media/img/sci.body.keeping-balance.L5/flow.p1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.body.keeping-balance.L5/intro.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "story.2": {
   "src": "media/img/sci.body.keeping-balance.L5/story.2.webp",
   "drawn": true

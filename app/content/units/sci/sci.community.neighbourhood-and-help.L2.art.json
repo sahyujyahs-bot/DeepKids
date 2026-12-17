@@ -1,4 +1,8 @@
 {
+ "intro": {
+  "src": "media/img/sci.community.neighbourhood-and-help.L2/intro.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.2": {
   "src": "media/img/sci.community.neighbourhood-and-help.L2/setup.e1.2.webp",
   "drawn": true

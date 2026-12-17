@@ -59,6 +59,10 @@
   "src": "media/img/sci.energy.transfers.L4/flow.p1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.energy.transfers.L4/intro.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "summary": {
   "src": "media/img/sci.energy.transfers.L4/summary.webp",
   "credit": "Source file: Le Grand Portage\nDerivative work: Rehman · CC BY 2.0 · Wikimedia Commons"

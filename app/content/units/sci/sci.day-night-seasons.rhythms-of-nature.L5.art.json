@@ -19,6 +19,10 @@
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L5/expl.3.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L5/intro.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.2": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L5/setup.e1.2.webp",
   "drawn": true

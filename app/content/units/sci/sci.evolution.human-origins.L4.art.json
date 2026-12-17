@@ -47,6 +47,10 @@
   "src": "media/img/sci.evolution.human-origins.L4/flow.e1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.evolution.human-origins.L4/intro.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "summary": {
   "src": "media/img/sci.evolution.human-origins.L4/summary.webp",
   "credit": "120 · CC BY 2.5 · Wikimedia Commons"

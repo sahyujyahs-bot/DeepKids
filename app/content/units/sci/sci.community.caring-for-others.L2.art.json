@@ -11,6 +11,10 @@
   "src": "media/img/sci.community.caring-for-others.L2/expl.8.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.community.caring-for-others.L2/intro.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.0": {
   "src": "media/img/sci.community.caring-for-others.L2/setup.e1.0.webp",
   "drawn": true
