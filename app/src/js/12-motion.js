@@ -128,6 +128,118 @@ const MOSIM = {
       };
     },
   },
+  // rhythm wheels: a ring of beats (and a second ring) with a hand going round each; they meet again on beat one
+  wheel: {
+    sliders: (p) => [
+      ["a", p.b ? "Beats in the outer ring" : "Beats in the cycle", p.a, ""],
+      ...(p.b ? [["b", "Beats in the inner ring", p.b, ""]] : []),
+    ],
+    draw(p, v) {
+      const ring = (n, r, dur) => {
+          const dots = Array.from({ length: n }, (_, i) => {
+              const a = (i / n) * 2 * Math.PI - Math.PI / 2;
+              return `<circle class="${i ? "cdc cdoff" : "cdgoal"}" cx="${(60 + r * Math.cos(a)).toFixed(1)}" cy="${(40 + r * Math.sin(a)).toFixed(1)}" r="${i ? 2.4 : 3.4}"/>`;
+            }).join(""),
+            hand = motionCalm()
+              ? ""
+              : `<line class="cdthread" x1="60" y1="40" x2="60" y2="${40 - r}"><animateTransform attributeName="transform" type="rotate" from="0 60 40" to="360 60 40" dur="${dur}s" repeatCount="indefinite"/></line>`;
+          return dots + hand;
+        },
+        beat = p.beat || 0.4,
+        gcd = (x, y) => (y ? gcd(y, x % y) : x),
+        meet = p.b ? (v.a * v.b) / gcd(v.a, v.b) : v.a;
+      return {
+        svg: ring(v.a, 34, v.a * beat) + (p.b ? ring(v.b, 20, v.b * beat) : ""),
+        say: p.b
+          ? `${v.a} and ${v.b} beats are on beat one together again after ${meet} beats (${(meet * beat).toFixed(0)} s).`
+          : `One round is ${v.a} beats, about ${(v.a * beat).toFixed(1)} s.`,
+      };
+    },
+  },
+  // a dancer or skater seen from above: arms in, the turn speeds up
+  spin: {
+    sliders: (p) => [["reach", "How far the arms reach", p.reach, ""]],
+    draw(p, v) {
+      const f = v.reach / p.reach[1],
+        r = 4 + f * 30,
+        dur = 0.5 + 2.5 * (0.25 + 0.75 * f * f);
+      return {
+        svg: `<g><circle class="cdf" cx="60" cy="40" r="6"/><line class="cdthread" x1="${60 - r}" y1="40" x2="${60 + r}" y2="40"/><circle class="cdgoal" cx="${60 - r}" cy="40" r="2.5"/><circle class="cdgoal" cx="${60 + r}" cy="40" r="2.5"/>${motionCalm() ? "" : `<animateTransform attributeName="transform" type="rotate" from="0 60 40" to="360 60 40" dur="${dur.toFixed(2)}s" repeatCount="indefinite"/>`}</g>`,
+        say: `One turn takes ${dur.toFixed(1)} s. Arms in, and the same push gives a quicker turn.`,
+      };
+    },
+  },
+  // standing on one foot: the weight's plumb line must fall inside the foot
+  balance: {
+    sliders: (p) => [["lean", "Lean", p.lean || [-30, 30, 0], "°"]],
+    draw(p, v) {
+      const a = (v.lean * Math.PI) / 180,
+        at = (h) => [60 + h * Math.sin(a), 70 - h * Math.cos(a)],
+        [hx, hy] = at(36),
+        [cx, cy] = at(18),
+        holds = Math.abs(cx - 60) <= 6;
+      return {
+        svg: `<path class="cdc" d="M52 70H68V73H52Z"/><line class="cdthread" x1="60" y1="70" x2="${hx.toFixed(1)}" y2="${hy.toFixed(1)}"/><circle class="cdf" cx="${hx.toFixed(1)}" cy="${(hy - 4).toFixed(1)}" r="5"/><line class="${holds ? "cdthread" : "cdbad"}" x1="${cx.toFixed(1)}" y1="${cy.toFixed(1)}" x2="${cx.toFixed(1)}" y2="70"/><circle class="cdgoal" cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="3"/>`,
+        say: holds
+          ? "The line from the middle of your weight lands on the foot: you hold."
+          : "The line lands beside the foot: you start to fall.",
+      };
+    },
+  },
+  // a joint opening and closing: the angle is shown as a wedge and in degrees
+  joint: {
+    sliders: (p) => [["deg", p.label || "How far it bends", p.deg || [0, 180, 90], "°"]],
+    draw(p, v) {
+      const a = (v.deg * Math.PI) / 180,
+        [dx, dy] = [-Math.cos(a), Math.sin(a)];
+      return {
+        svg: `<path class="cdc cdoff" d="M60 40L48 40A12 12 0 0 0 ${(60 + 12 * dx).toFixed(1)} ${(40 + 12 * dy).toFixed(1)}Z"/><line class="cdthread" x1="20" y1="40" x2="60" y2="40"/><line class="cdthread" x1="60" y1="40" x2="${(60 + 40 * dx).toFixed(1)}" y2="${(40 + 40 * dy).toFixed(1)}"/><circle class="cdgoal" cx="60" cy="40" r="3"/>`,
+        say: `The joint is open ${v.deg}°${v.deg >= 180 ? ": straight." : v.deg === 90 ? ": a square corner." : "."}`,
+      };
+    },
+  },
+  // a breathing guide: a ring that grows while you breathe in and shrinks while you breathe out, never a hold
+  pacer: {
+    sliders: (p) => [
+      ["inn", "Breathe in (seconds)", p.inn, ""],
+      ["out", "Breathe out (seconds)", p.out, ""],
+    ],
+    draw(p, v) {
+      const T = v.inn + v.out;
+      return {
+        svg: `<circle class="cdc cdoff" cx="60" cy="40" r="30"/><circle class="cdf" cx="60" cy="40" r="10">${motionCalm() ? "" : `<animate attributeName="r" values="10;28;10" keyTimes="0;${(v.inn / T).toFixed(3)};1" dur="${T}s" repeatCount="indefinite"/>`}</circle>`,
+        say: `In for ${v.inn} s, out for ${v.out} s: about ${(60 / T).toFixed(1)} breaths a minute. Stop if you feel dizzy.`,
+      };
+    },
+  },
+  // three side lengths: does it make a square corner, and what is its biggest angle?
+  triangle: {
+    sliders: (p) => [1, 2, 3].map((i, n) => ["s" + i, "Side " + i, p.sides[n], p.unit ? " " + p.unit : ""]),
+    draw(p, v) {
+      const [a, b, c] = [v.s1, v.s2, v.s3].sort((x, y) => x - y);
+      if (a + b <= c)
+        return {
+          svg: `<path class="cdbad" d="M10 70H110"/>`,
+          say: "These three sides cannot meet: the two short ones are not longer than the long one.",
+        };
+      const k = 100 / c,
+        x = (b * b + c * c - a * a) / (2 * c),
+        R = [10 + x * k, 70 - Math.sqrt(Math.max(b * b - x * x, 0)) * k],
+        biggest = (Math.acos((a * a + b * b - c * c) / (2 * a * b)) * 180) / Math.PI,
+        sq = Math.abs(a * a + b * b - c * c) < 0.001,
+        u = (T) => {
+          const d = Math.hypot(T[0] - R[0], T[1] - R[1]);
+          return [((T[0] - R[0]) / d) * 6, ((T[1] - R[1]) / d) * 6];
+        },
+        [m, n] = [u([10, 70]), u([110, 70])];
+      return {
+        svg: `<path class="cdc" d="M10 70L110 70L${R[0].toFixed(1)} ${R[1].toFixed(1)}Z"/>${sq ? `<path class="cdthread" d="M${R[0] + m[0]} ${R[1] + m[1]}L${R[0] + m[0] + n[0]} ${R[1] + m[1] + n[1]}L${R[0] + n[0]} ${R[1] + n[1]}"/>` : ""}`,
+        say: sq
+          ? "A perfect square corner: the two short sides, squared and added, make the long side squared."
+          : `No square corner: the biggest angle is ${biggest.toFixed(0)}°.`,
+      };
+    },
+  },
   slider: {
     sliders: (p) => [["x", p.label, [p.min, p.max, p.start], p.unit ? " " + p.unit : ""]],
     draw(p, v) {
