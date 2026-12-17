@@ -1861,46 +1861,107 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
-      "label": "Years since the young roots were first guided across the river",
+      "k": "morph",
+      "w": 120,
+      "h": 80,
+      "label": "Years since the young roots were first guided",
       "min": 0,
       "max": 30,
       "start": 0,
       "unit": "years",
+      "items": [
+       [
+        "soft",
+        "M0 40L24 40L24 78L0 78Z",
+        "M0 40L24 40L24 78L0 78Z"
+       ],
+       [
+        "soft",
+        "M96 40L120 40L120 78L96 78Z",
+        "M96 40L120 40L120 78L96 78Z"
+       ],
+       [
+        "thin",
+        "M26 52C34 49 42 55 50 52S66 49 74 52S86 55 94 52",
+        "M26 52C34 49 42 55 50 52S66 49 74 52S86 55 94 52"
+       ],
+       [
+        "thin",
+        "M30 60C38 57 46 63 54 60S70 57 78 60S90 63 90 60",
+        "M30 60C38 57 46 63 54 60S70 57 78 60S90 63 90 60"
+       ],
+       [
+        "dark",
+        "M12 12L18 12L18 40L12 40Z",
+        "M12 12L18 12L18 40L12 40Z"
+       ],
+       [
+        "dark",
+        "M102 12L108 12L108 40L102 40Z",
+        "M102 12L108 12L108 40L102 40Z"
+       ],
+       [
+        "fill",
+        "M24 10C24 15 20 19 15 19C10 19 6 15 6 10C6 5 10 1 15 1C20 1 24 5 24 10Z",
+        "M24 10C24 15 20 19 15 19C10 19 6 15 6 10C6 5 10 1 15 1C20 1 24 5 24 10Z"
+       ],
+       [
+        "fill",
+        "M114 10C114 15 110 19 105 19C100 19 96 15 96 10C96 5 100 1 105 1C110 1 114 5 114 10Z",
+        "M114 10C114 15 110 19 105 19C100 19 96 15 96 10C96 5 100 1 105 1C110 1 114 5 114 10Z"
+       ],
+       [
+        "dark",
+        "M18 35.9L19.3 36.2L20.7 36.5L22 36.7L23.3 37L24.7 37.2L26 37.5L26 38.5L24.7 38.4L23.3 38.3L22 38.2L20.7 38.1L19.3 38L18 37.9Z",
+        "M18 32.3L32.3 34.4L46.7 35.8L61 36.4L75.3 36.3L89.7 35.5L104 34L104 39.2L89.7 41.4L75.3 42.9L61 43.6L46.7 43.6L32.3 42.9L18 41.5Z"
+       ],
+       [
+        "dark",
+        "M102 35.9L100.7 36.2L99.3 36.5L98 36.7L96.7 37L95.3 37.2L94 37.5L94 38.5L95.3 38.4L96.7 38.3L98 38.2L99.3 38.1L100.7 38L102 37.9Z",
+        "M102 32.3L87.7 34.4L73.3 35.8L59 36.4L44.7 36.3L30.3 35.5L16 34L16 39.2L30.3 41.4L44.7 42.9L59 43.6L73.3 43.6L87.7 42.9L102 41.5Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        71,
+        "river"
+       ]
+      ],
+      "caption": "A river with a tree on each bank. The slider runs from year 0 to year 30. At the start each tree has a short thin root. As the years pass the roots grow longer and thicker, creep out over the water, meet in the middle and then knit together into one thick deck.",
       "show": [
        {
         "at": [
          0,
          2
         ],
-        "say": "Young roots are guided across the river, along hollow trunks of areca palm that people have laid as channels. They are thin and soft. No one can cross yet."
+        "say": "Young roots are guided out across the river, along hollow trunks of areca palm that people have laid as channels. They are thin and soft. No one can cross yet."
        },
        {
         "at": [
          3,
          9
         ],
-        "say": "The roots grow longer and thicker. They reach the other bank and take hold in the soil there. People keep weaving them together. Crossing is still not safe."
+        "say": "The roots grow longer and thicker and creep out over the water. People keep guiding and weaving them. There is a wide gap, and crossing is still not safe."
        },
        {
         "at": [
          10,
          15
         ],
-        "say": "In many reports a bridge becomes usable somewhere between ten and fifteen years. It varies with the tree, the soil and the care."
+        "say": "The roots close the gap and meet near the middle. In many reports a real bridge becomes usable somewhere between ten and fifteen years. It varies with the tree, the soil and the care."
        },
        {
         "at": [
          16,
          30
         ],
-        "say": "The roots keep thickening. They knit into each other and into the stones. The bridge can grow stronger for many more years, and people go on tending it."
+        "say": "The roots keep thickening and knit into each other and into the stones. The bridge can grow stronger for many more years, and people go on tending it."
        }
       ]
      },
-     "do": "Slide the years from the start. Read what is happening to the bridge.",
-     "see": "A living bridge is a slow building. People start it and the roots do much of the work. It takes years to become strong, and the people who plan it may not be the only ones who use it.",
-     "wish": "Roots creeping out of two trees on opposite river banks across about thirty years, thickening and meeting in the middle, with a small child-sized figure crossing at the end."
+     "do": "Slide the years from the start. Watch the roots grow out over the river, meet and thicken.",
+     "see": "A living bridge is a slow building. People start it and the roots do much of the work. It takes years to become strong, and the people who plan it may not be the only ones who use it. In this picture the roots grow out from a tree on each bank. In many real bridges they come from one bank only."
     },
     {
      "type": "know",
@@ -2478,16 +2539,97 @@
     {
      "type": "play",
      "pic": {
-      "k": "swing",
-      "length": [
-       0.2,
-       2,
-       1
+      "k": "morph",
+      "w": 120,
+      "h": 80,
+      "label": "How strong the shaking is",
+      "min": 0,
+      "max": 10,
+      "start": 0,
+      "unit": "",
+      "items": [
+       [
+        "thin",
+        "M4 62L12 62L20 62L28 62L36 62L44 62L52 62L60 62L68 62L76 62L84 62L92 62L100 62L108 62L116 62",
+        "M4 60.4L12 63.6L20 60.4L28 63.6L36 60.4L44 63.6L52 60.4L60 63.6L68 60.4L76 63.6L84 60.4L92 63.6L100 60.4L108 63.6L116 60.4"
+       ],
+       [
+        "soft",
+        "M7 62L33 62L33 46L20 40L7 46Z",
+        "M7 60.9L33 63.1L34.3 47.2L21.9 40.1L8.4 44.9Z"
+       ],
+       [
+        "soft",
+        "M51 62L61 62L61 22L56 16L51 22Z",
+        "M52.3 58.7L59.7 65.3L86.5 35.6L86.8 27.8L79 28.9Z"
+       ],
+       [
+        "soft",
+        "M92 62L108 62L108 22L100 16L92 22Z",
+        "M92.1 60.7L107.9 63.3L114.2 23.7L107.2 16.6L98.4 21.2Z"
+       ],
+       [
+        "cut",
+        "M92 62L108 22M108 62L92 22",
+        "M92.1 60.7L114.2 23.7M107.9 63.3L98.4 21.2"
+       ],
+       [
+        "dark",
+        "M56 44L56 44L56 44L56 44L56 44L56 44L56 44L56 44L56 44L56 44Z",
+        "M65.9 43.5L64.6 48.7L69.7 46.8L68.3 52.1L73.4 50.2L72.5 51.2L67.4 53L68.8 47.8L63.7 49.7L65.1 44.5Z"
+       ]
+      ],
+      "text": [
+       [
+        20,
+        75,
+        "low"
+       ],
+       [
+        56,
+        75,
+        "tall and thin"
+       ],
+       [
+        100,
+        75,
+        "tall, braced"
+       ]
+      ],
+      "caption": "Three little houses stand on ground that shakes more and more as the slider moves: a low wide one, a tall thin one and a tall one with crossed braces. The low house barely leans, the braced one leans a little, and the tall thin one leans further and further and cracks.",
+      "show": [
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "The ground is still. All three houses stand straight."
+       },
+       {
+        "at": [
+         1,
+         3
+        ],
+        "say": "A gentle shaking. The tall thin house starts to lean. The other two hardly move."
+       },
+       {
+        "at": [
+         4,
+         7
+        ],
+        "say": "A strong shaking. The tall thin house leans a long way and a crack opens in its wall. The braced house leans a little. The low house is hardly bothered."
+       },
+       {
+        "at": [
+         8,
+         10
+        ],
+        "say": "A violent shaking. The tall thin house is leaning too far to come back and would fall. The low house and the braced house are still standing."
+       }
       ]
      },
-     "do": "Change the length of the pendulum and count its swings. A long pendulum is like a tall building, and a short one is like a short building.",
-     "see": "The long one swings slowly, the short one quickly. Buildings also sway at their own rate. A tall building sways slowly and a low one quickly. If the ground shakes at the same rate as the building sways, the swaying builds up, like a push on a swing given at just the right moment. Engineers try to make sure the building's rate does not match the shaking.",
-     "wish": "A town of three little houses (short and wide, tall and thin, and one braced) stands on a shaking ground. The child drags a strength slider to make the shaking stronger and watches which houses lean, crack and fall, and which stay."
+     "do": "Slide the shaking from gentle to violent. Watch the three houses: a low one, a tall thin one and a tall one with crossed braces.",
+     "see": "The low house hardly leans. The tall thin one leans furthest and cracks. The braced one leans a little. This is one made-up shaking, to show that the shape of a house matters. Buildings also sway at their own rate: a tall building sways slowly and a low one quickly. If the ground shakes at the same rate as the building sways, the swaying builds up, like a push on a swing given at just the right moment. Engineers try to make sure the building's rate does not match the shaking."
     },
     {
      "type": "know",
@@ -2763,21 +2905,97 @@
     {
      "type": "play",
      "pic": {
-      "k": "lever",
-      "load": [
-       1,
-       10,
-       5
+      "k": "morph",
+      "w": 120,
+      "h": 80,
+      "label": "How far the tower is tipped",
+      "min": 0,
+      "max": 38,
+      "start": 0,
+      "unit": "°",
+      "items": [
+       [
+        "thin",
+        "M4 64H116",
+        "M4 64H116"
+       ],
+       [
+        "soft",
+        "M18 64L32 64L32 18L18 18Z",
+        "M21 55.4L32 64L60.3 27.8L49.3 19.1Z"
+       ],
+       [
+        "soft",
+        "M58 64L88 64L88 18L58 18Z",
+        "M64.4 45.5L88 64L116.3 27.8L92.7 9.3Z"
+       ],
+       [
+        "red",
+        "M25 41L25 64",
+        "M40.6 41.6L40.6 64"
+       ],
+       [
+        "red",
+        "M26.6 41C26.6 41.9 25.9 42.6 25 42.6C24.1 42.6 23.4 41.9 23.4 41C23.4 40.1 24.1 39.4 25 39.4C25.9 39.4 26.6 40.1 26.6 41Z",
+        "M42.2 41.6C42.2 42.4 41.5 43.2 40.6 43.2C39.8 43.2 39 42.4 39 41.6C39 40.7 39.8 40 40.6 40C41.5 40 42.2 40.7 42.2 41.6Z"
+       ],
+       [
+        "red",
+        "M73 41L73 64",
+        "M90.3 36.6L90.3 64"
+       ],
+       [
+        "red",
+        "M74.6 41C74.6 41.9 73.9 42.6 73 42.6C72.1 42.6 71.4 41.9 71.4 41C71.4 40.1 72.1 39.4 73 39.4C73.9 39.4 74.6 40.1 74.6 41Z",
+        "M91.9 36.6C91.9 37.5 91.2 38.2 90.3 38.2C89.5 38.2 88.7 37.5 88.7 36.6C88.7 35.8 89.5 35 90.3 35C91.2 35 91.9 35.8 91.9 36.6Z"
+       ]
       ],
-      "pivot": [
-       0.1,
-       0.9,
-       0.5
+      "text": [
+       [
+        25,
+        75,
+        "narrow base"
+       ],
+       [
+        73,
+        75,
+        "wide base"
+       ]
+      ],
+      "caption": "Two towers of the same height, one with a narrow base and one with a wide base, each being tipped slowly on the corner of its base. A red dot marks the middle of weight of each tower, and a red line drops straight down from it to the table.",
+      "show": [
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "Both towers stand upright. The red line from the middle of weight drops straight down inside the base."
+       },
+       {
+        "at": [
+         1,
+         17
+        ],
+        "say": "Both towers are tipped, and both red lines still land inside the base. Let go now and each would rock back."
+       },
+       {
+        "at": [
+         18,
+         32
+        ],
+        "say": "The narrow tower's red line has just passed the corner it turns on. Let go now and it falls over. The wide tower's line is still inside its base, so it would still rock back."
+       },
+       {
+        "at": [
+         33,
+         38
+        ],
+        "say": "Both red lines have passed the turning corner. Both towers fall. The narrow one needed far less tipping to get there."
+       }
       ]
      },
-     "do": "Move the pivot, the point the lever turns on, towards the load and then away. Watch how hard you must push.",
-     "see": "A lever balances when the turning effects match: a heavy thing near the pivot balances a light thing far from it. The middle of weight of a ruler is where it would balance on a single finger. It is the same idea, wherever you find it.",
-     "wish": "A tall tower tilting slowly on a flat table with a line dropped from its middle of weight. While the line stays over the base, the tower rocks back. When the line passes the edge of the base, it falls. The child can change the base width and the height."
+     "do": "Tip the two towers slowly. Watch the red line dropped from the middle of weight of each one, and where it lands compared with the corner the tower is turning on.",
+     "see": "A tower rocks back as long as the red line from its middle of weight lands inside its base. When the line passes the corner it is turning on, the tower falls. The narrow tower reaches that point after only a small tip. The wide one has to be tipped much further, which is why wide things are harder to knock over. The middle of weight of a ruler is where it would balance on a single finger. It is the same idea, wherever you find it."
     },
     {
      "type": "know",

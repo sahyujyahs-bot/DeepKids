@@ -182,46 +182,82 @@
     {
      "type": "play",
      "pic": {
-      "k": "anim",
+      "k": "morph",
       "w": 120,
       "h": 80,
+      "label": "Heat inside the roti",
+      "min": 90,
+      "max": 130,
+      "start": 90,
+      "unit": "°C",
       "items": [
        [
         "thin",
-        "M10 68H110"
+        "M10 62H110",
+        "M10 62H110"
+       ],
+       [
+        "cut",
+        "M14 42Q60 42 106 42",
+        "M14 42Q60 6 106 42"
+       ],
+       [
+        "cut",
+        "M14 46Q60 46 106 46",
+        "M14 46Q60 56 106 46"
        ],
        [
         "paper",
-        "M26 62Q60 22 94 62Q60 68 26 62Z"
-       ],
-       [
-        "soft",
-        "M55 40A5 5 0 1 0 65 40A5 5 0 1 0 55 40Z"
-       ],
-       [
-        "fill",
-        "M50 76L54 69L58 76ZM62 76L66 69L70 76Z"
+        "M28.6 44C28.6 43.2 29.2 42.6 30 42.6C30.8 42.6 31.4 43.2 31.4 44C31.4 44.8 30.8 45.4 30 45.4C29.2 45.4 28.6 44.8 28.6 44ZM43.6 44C43.6 43.2 44.2 42.6 45 42.6C45.8 42.6 46.4 43.2 46.4 44C46.4 44.8 45.8 45.4 45 45.4C44.2 45.4 43.6 44.8 43.6 44ZM58.6 44C58.6 43.2 59.2 42.6 60 42.6C60.8 42.6 61.4 43.2 61.4 44C61.4 44.8 60.8 45.4 60 45.4C59.2 45.4 58.6 44.8 58.6 44ZM73.6 44C73.6 43.2 74.2 42.6 75 42.6C75.8 42.6 76.4 43.2 76.4 44C76.4 44.8 75.8 45.4 75 45.4C74.2 45.4 73.6 44.8 73.6 44ZM88.6 44C88.6 43.2 89.2 42.6 90 42.6C90.8 42.6 91.4 43.2 91.4 44C91.4 44.8 90.8 45.4 90 45.4C89.2 45.4 88.6 44.8 88.6 44Z",
+        "M25 40.3C25 37.5 27.2 35.3 30 35.3C32.8 35.3 35 37.5 35 40.3C35 43 32.8 45.3 30 45.3C27.2 45.3 25 43 25 40.3ZM37 38.2C37 33.8 40.6 30.2 45 30.2C49.4 30.2 53 33.8 53 38.2C53 42.6 49.4 46.2 45 46.2C40.6 46.2 37 42.6 37 38.2ZM50 37.5C50 32 54.5 27.5 60 27.5C65.5 27.5 70 32 70 37.5C70 43 65.5 47.5 60 47.5C54.5 47.5 50 43 50 37.5ZM67 38.2C67 33.8 70.6 30.2 75 30.2C79.4 30.2 83 33.8 83 38.2C83 42.6 79.4 46.2 75 46.2C70.6 46.2 67 42.6 67 38.2ZM85 40.3C85 37.5 87.2 35.3 90 35.3C92.8 35.3 95 37.5 95 40.3C95 43 92.8 45.3 90 45.3C87.2 45.3 85 43 85 40.3Z"
        ]
       ],
-      "moves": [
+      "text": [
+       [
+        60,
+        10,
+        "top skin"
+       ],
+       [
+        60,
+        76,
+        "hot pan"
+       ]
+      ],
+      "show": [
        {
-        "item": 2,
-        "path": "M60 40Q52 24 62 6",
-        "dur": 3,
-        "loop": true
+        "at": [
+         90,
+         99
+        ],
+        "say": "The water in the dough is still water: small drops sit between the two skins, and the roti lies flat."
+       },
+       {
+        "at": [
+         100,
+         109
+        ],
+        "say": "Around 100 degrees the water starts to turn into steam, and the drops begin to grow."
+       },
+       {
+        "at": [
+         110,
+         124
+        ],
+        "say": "Steam is made faster than it can leak out through the skins. The bubbles swell and join, and push the top skin up."
+       },
+       {
+        "at": [
+         125,
+         130
+        ],
+        "say": "One big pocket of steam holds the two skins apart from the inside: the roti has puffed."
        }
       ],
-      "pulses": [
-       {
-        "item": 1,
-        "dur": 2
-       }
-      ],
-      "caption": "A roti on a flame swells and sinks, again and again. A small cloud of steam leaves the roti and rises."
+      "caption": "A roti cut through its middle, seen from the side, on a hot pan. Between the two skins, drops of water turn into bubbles of steam that grow and lift the top skin."
      },
-     "do": "Press play. Watch the roti swell, and watch where the little cloud goes. Count how long one swell takes.",
-     "see": "The roti swells while steam is being made inside faster than it can leak out. When a hole opens, or the roti comes off the heat, steam escapes or turns back into water, and the roti sinks. The puff is steam holding the skins apart from the inside.",
-     "wish": "A roti cut through its middle with a heat slider: below 100 degrees the two skins lie flat with small dots of water between them; above 100 the dots turn into growing bubbles that join up and lift the top skin. A button to prick a hole lets the steam out and the roti sinks."
+     "do": "Slide the heat inside the roti from 90 up to 130 degrees. Watch the little drops between the two skins, and where the top skin goes.",
+     "see": "The roti swells while steam is being made inside faster than it can leak out. The puff is steam holding the skins apart from the inside. If a hole opens, or the roti comes off the heat, the steam escapes or turns back into water, and the roti sinks. In this picture the change is smooth, and no hole opens; in a real roti it happens quickly once enough steam is made."
     },
     {
      "type": "know",

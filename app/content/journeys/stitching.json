@@ -730,12 +730,44 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
-      "label": "The angle between your pull and the threads",
+      "k": "morph",
+      "w": 120,
+      "h": 84,
+      "label": "How far your pull is from the threads",
       "min": 0,
-      "max": 90,
+      "max": 45,
       "start": 0,
       "unit": "degrees",
+      "items": [
+       [
+        "fill",
+        "M42.5 24.5L77.5 24.5L77.5 59.5L42.5 59.5Z",
+        "M60 11.7L77.5 42L60 72.3L42.5 42Z"
+       ],
+       [
+        "cut",
+        "M42.5 24.5L42.5 59.5M42.5 24.5L77.5 24.5M49.5 24.5L49.5 59.5M42.5 31.5L77.5 31.5M56.5 24.5L56.5 59.5M42.5 38.5L77.5 38.5M63.5 24.5L63.5 59.5M42.5 45.5L77.5 45.5M70.5 24.5L70.5 59.5M42.5 52.5L77.5 52.5M77.5 24.5L77.5 59.5M42.5 59.5L77.5 59.5",
+        "M60 11.7L42.5 42M60 11.7L77.5 42M63.5 17.8L46 48.1M56.5 17.8L74 48.1M67 23.8L49.5 54.1M53 23.8L70.5 54.1M70.5 29.9L53 60.2M49.5 29.9L67 60.2M74 35.9L56.5 66.2M46 35.9L63.5 66.2M77.5 42L60 72.3M42.5 42L60 72.3"
+       ],
+       [
+        "dark",
+        "M60 3L55 9L65 9Z",
+        "M60 3L55 9L65 9Z"
+       ],
+       [
+        "dark",
+        "M60 81L55 75L65 75Z",
+        "M60 81L55 75L65 75Z"
+       ]
+      ],
+      "text": [
+       [
+        96,
+        43,
+        "pull"
+       ]
+      ],
+      "caption": "A woven cloth of six threads each way, pulled up and down. At 0 degrees the threads run along the pull and the cloth does not change. As the slider turns toward 45 degrees the threads keep their length, the little squares lean into diamonds, and the cloth grows longer and narrower.",
       "show": [
        {
         "at": [
@@ -754,29 +786,14 @@
        {
         "at": [
          35,
-         55
+         45
         ],
         "say": "The bias. At 45 degrees you are pulling exactly between the two sets of threads. Neither set can take the pull, so every square folds into a diamond. This is the greatest stretch."
-       },
-       {
-        "at": [
-         56,
-         80
-        ],
-        "say": "Past the bias. The second set of threads is starting to take the pull, and the stretch gets less."
-       },
-       {
-        "at": [
-         81,
-         90
-        ],
-        "say": "You are now pulling straight along the second set of threads. Firm again."
        }
       ]
      },
-     "do": "Slide the angle from 0 to 90. At each change in the words, pull your handkerchief at about that slant and feel whether the words are right.",
-     "see": "The stretch grows from nothing, is greatest at 45 degrees, and falls away again. It is the same on both sides of 45, because a square looks the same from either of its two thread directions.",
-     "wish": "A woven square of about eight by eight threads that the child drags by one corner. The threads keep their length while the squares between them lean into diamonds, and the cloth grows longer and narrower. Two numbers show the length and the width as they change. A dial turns the direction of the pull from along the threads to the bias."
+     "do": "Slide the angle from 0 to 45. At each change in the words, pull your handkerchief at about that slant and feel whether the words are right. Past 45 it is a mirror image: a pull at 60 degrees feels like a pull at 30.",
+     "see": "The stretch grows from nothing and is greatest at 45 degrees. Past 45 it falls away again, the same on both sides, because a square looks the same from either of its two thread directions. The picture is simplified: its threads keep their length exactly and the squares lean, while real cloth also gives a little in the threads."
     },
     {
      "type": "know",

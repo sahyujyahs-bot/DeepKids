@@ -897,46 +897,117 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
+      "k": "morph",
+      "w": 120,
+      "h": 80,
       "label": "How bright the light is",
       "min": 0,
       "max": 100,
       "start": 50,
       "unit": "",
+      "items": [
+       [
+        "paper",
+        "M5 24C5 13 17.1 4 32 4C46.9 4 59 13 59 24C59 35 46.9 44 32 44C17.1 44 5 35 5 24Z",
+        "M5 24C5 13 17.1 4 32 4C46.9 4 59 13 59 24C59 35 46.9 44 32 44C17.1 44 5 35 5 24Z"
+       ],
+       [
+        "paper",
+        "M61 24C61 13 73.1 4 88 4C102.9 4 115 13 115 24C115 35 102.9 44 88 44C73.1 44 61 35 61 24Z",
+        "M61 24C61 13 73.1 4 88 4C102.9 4 115 13 115 24C115 35 102.9 44 88 44C73.1 44 61 35 61 24Z"
+       ],
+       [
+        "fill",
+        "M15 24C15 14.6 22.6 7 32 7C41.4 7 49 14.6 49 24C49 33.4 41.4 41 32 41C22.6 41 15 33.4 15 24Z",
+        "M15 24C15 14.6 22.6 7 32 7C41.4 7 49 14.6 49 24C49 33.4 41.4 41 32 41C22.6 41 15 33.4 15 24Z"
+       ],
+       [
+        "fill",
+        "M74 24C74 16.3 80.3 10 88 10C95.7 10 102 16.3 102 24C102 31.7 95.7 38 88 38C80.3 38 74 31.7 74 24Z",
+        "M74 24C74 16.3 80.3 10 88 10C95.7 10 102 16.3 102 24C102 31.7 95.7 38 88 38C80.3 38 74 31.7 74 24Z"
+       ],
+       [
+        "dark",
+        "M19 24C19 16.8 24.8 11 32 11C39.2 11 45 16.8 45 24C45 31.2 39.2 37 32 37C24.8 37 19 31.2 19 24Z",
+        "M31.2 24C31.2 15.7 31.6 9 32 9C32.4 9 32.8 15.7 32.8 24C32.8 32.3 32.4 39 32 39C31.6 39 31.2 32.3 31.2 24Z"
+       ],
+       [
+        "dark",
+        "M80 24C80 19.6 83.6 16 88 16C92.4 16 96 19.6 96 24C96 28.4 92.4 32 88 32C83.6 32 80 28.4 80 24Z",
+        "M85.9 24C85.9 22.8 86.8 21.9 88 21.9C89.2 21.9 90.1 22.8 90.1 24C90.1 25.2 89.2 26.1 88 26.1C86.8 26.1 85.9 25.2 85.9 24Z"
+       ],
+       [
+        "soft",
+        "M8 56H58V62H8Z",
+        "M8 56H58V62H8Z"
+       ],
+       [
+        "soft",
+        "M64 56H114V62H64Z",
+        "M64 56H114V62H64Z"
+       ],
+       [
+        "fill",
+        "M8 56H58V62H8Z",
+        "M8 56H8.4V62H8Z"
+       ],
+       [
+        "fill",
+        "M64 56H114V62H64Z",
+        "M64 56H67.3V62H64Z"
+       ]
+      ],
+      "text": [
+       [
+        32,
+        51,
+        "cat"
+       ],
+       [
+        88,
+        51,
+        "you"
+       ],
+       [
+        60,
+        74,
+        "bars: how much light each lets in"
+       ]
+      ],
+      "caption": "Two eyes side by side, a cat's on the left and a person's on the right. As the light grows brighter the cat's round black pupil narrows to a thin upright slit, while the person's round pupil shrinks to a smaller circle. A bar under each eye shows how much of the pupil is open.",
       "show": [
        {
         "at": [
          0,
          10
         ],
-        "say": "A night with only starlight. A cat's pupils are fully round and very large, taking in all the light there is. You see almost nothing. She can see shapes and movement."
+        "say": "A night with only starlight. Her pupil is a big round disc, taking in all the light there is. Yours is wide too, but much smaller."
        },
        {
         "at": [
          11,
          35
         ],
-        "say": "Dusk, or a room lit by one small lamp. Her pupils are wide ovals. This is when cats are most active. Colours have faded for both of you."
+        "say": "Dusk, or a room with one small lamp. Her pupil is a tall oval. Yours has begun to shrink."
        },
        {
         "at": [
          36,
          70
         ],
-        "say": "Indoors by day. Her pupils are narrow upright ovals. Yours are small circles."
+        "say": "Indoors by day. Her pupil is a narrow upright oval. Yours is a small circle."
        },
        {
         "at": [
          71,
          100
         ],
-        "say": "Bright noon sun. Her pupils are thin slits, letting in a sliver of light and protecting eyes that are built for the dark. Your pupils are as small as they can go and you still squint."
+        "say": "Bright noon sun. Her pupil is a thin upright slit and the bar has almost gone: she lets in a sliver of light. Your pupil is as small as it goes, and you still squint."
        }
       ]
      },
-     "do": "Slide from night to noon and back. At each stop, picture the cat's pupil and your own.",
-     "see": "A cat's pupil has much further to travel than yours. From its widest to its narrowest, the area of a cat's pupil changes about 135 times over. A human pupil changes about 15 times over. An eye made for the faintest light needs a much stronger shutter for the day.",
-     "wish": "Draw a cat's eye whose pupil changes smoothly with the slider, from a large round black disc (dark) through an upright oval to a thin upright slit (bright). Beside it draw a human eye whose round pupil only shrinks a little. Under each, show the pupil's area as a bar."
+     "do": "Slide from night to noon and back. Watch her pupil and your own, and the bars under them.",
+     "see": "A cat's pupil has much further to travel than yours. From its widest to its narrowest, the area of a cat's pupil changes about 135 times over. A human pupil changes about 15 times over. An eye made for the faintest light needs a much stronger shutter for the day. Each bar is that eye's own open area, against its own widest. In the picture the thinnest slit is drawn a little fatter than a real one, so that you can see it."
     },
     {
      "type": "know",
@@ -2523,14 +2594,19 @@
     {
      "type": "play",
      "pic": {
-      "k": "count",
-      "items": "🐶",
-      "total": 8,
-      "pick": "One litter of eight. Toss your two coins for each pup. Tap the pup if both coins say tails: that pup is brown."
+      "k": "toss",
+      "sides": [
+       "brown (bb)",
+       "black (BB or Bb)"
+      ],
+      "odds": [
+       1,
+       3
+      ],
+      "pick": "Both parents are black, and each carries one hidden brown copy (Bb). Each press is one pup. It is brown, 'b', only if it gets the brown copy from both parents: one chance in four."
      },
-     "do": "Run one more litter here. Toss both coins for each of the eight pups and tap the ones who come out brown.",
-     "see": "On average 2 pups in 8 come out brown. But a litter is small, and chance has room to play. You will get 0, 1, 2, 3 or 4 quite often, and now and then more. No two litters need be alike, even from the same two parents.",
-     "wish": "A 'new litter' button. Eight pups appear one at a time, each shown with two small letters, one arriving from the mother (B or b) and one from the father. Pups with bb are drawn brown and the rest black. A running tally across all the litters made so far shows the brown share settling towards one in four."
+     "do": "Press 'Toss once' eight times: that is one litter of eight pups. Count the brown ones, the 'b' chips. Then press 'Start again' for a new litter, and press 'Toss 100' to make a hundred pups at once.",
+     "see": "On average 2 pups in 8 come out brown. But a litter is small, and chance has room to play. You will get 0, 1, 2, 3 or 4 quite often, and now and then more. No two litters need be alike, even from the same two parents. Over a hundred pups the brown share settles near one in four, though it never has to land on exactly 25."
     },
     {
      "type": "know",

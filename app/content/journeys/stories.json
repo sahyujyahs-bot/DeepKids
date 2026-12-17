@@ -328,56 +328,80 @@
     {
      "type": "play",
      "pic": {
-      "k": "anim",
-      "w": 100,
-      "h": 122,
+      "k": "morph",
+      "w": 120,
+      "h": 78,
+      "label": "Share of the row the first panel takes",
+      "min": 10,
+      "max": 90,
+      "start": 50,
+      "unit": "%",
       "items": [
        [
-        "paper",
-        "M4 4H96V118H4Z"
+        "fill",
+        "M6 10L14.4 10L14.4 50L6 50Z",
+        "M6 10L81.6 10L81.6 50L6 50Z"
        ],
        [
-        "thin",
-        "M6 6H56V42H6Z"
+        "soft",
+        "M17.4 10L90 10L90 50L17.4 50Z",
+        "M84.6 10L90 10L90 50L84.6 50Z"
        ],
        [
-        "thin",
-        "M60 6H94V42H60Z"
+        "fill",
+        "M6 58L14.4 58L14.4 63L6 63Z",
+        "M6 58L81.6 58L81.6 63L6 63Z"
        ],
        [
-        "thin",
-        "M6 46H94V70H6Z"
+        "soft",
+        "M6 66L81.6 66L81.6 71L6 71Z",
+        "M6 66L14.4 66L14.4 71L6 71Z"
        ],
        [
-        "thin",
-        "M6 74H34V114H6Z"
-       ],
-       [
-        "thin",
-        "M38 74H66V114H38Z"
-       ],
-       [
-        "thin",
-        "M70 74H94V114H70Z"
-       ],
-       [
-        "red",
-        "M28.6 24A2.4 2.4 0 1 0 33.4 24A2.4 2.4 0 1 0 28.6 24Z"
+        "cut",
+        "M6 56V73",
+        "M6 56V73"
        ]
       ],
-      "caption": "A red dot follows the path your eyes take across the page: top left, top right, the wide panel, then the bottom row from left to right.",
-      "moves": [
+      "text": [
+       [
+        105,
+        64,
+        "time"
+       ],
+       [
+        105,
+        71,
+        "felt"
+       ]
+      ],
+      "caption": "A row of two comic panels, the first blue and the second grey. Under them are two bars of the same colours, showing how long each moment feels. When the slider makes a panel wider, its bar gets longer and the other panel's bar shorter.",
+      "show": [
        {
-        "item": 7,
-        "path": "M31 24L77 24L50 58L20 94L52 94L82 94",
-        "dur": 6,
-        "loop": true
+        "at": [
+         10,
+         25
+        ],
+        "say": "A small panel, a quick moment: a blink, a flash. Its time bar is short. The big panel beside it holds the eye and feels long."
+       },
+       {
+        "at": [
+         26,
+         74
+        ],
+        "say": "Two panels about the same size: two moments that feel about equally long."
+       },
+       {
+        "at": [
+         75,
+         90
+        ],
+        "say": "A big panel: a long pause, a held breath. Its time bar is long. The small panel beside it passes in a flash."
        }
       ]
      },
-     "do": "Watch the red dot. It shows the usual reading path for a comic in English or Hindi: left to right, row by row. Think about where YOUR eyes want to go first. Is it always the biggest panel?",
-     "see": "The path zigzags like a Z. A big panel holds the eye longer, which tells you that the moment inside it lasts longer. A tiny panel is a blink. Artists use size to control time. In Japanese manga the rows read right to left, and the dot would run the opposite way. Urdu also reads from right to left.",
-     "wish": "A comic-page builder: the child drags the edges of panels to resize them and a clock beside each panel shows how long a moment it feels, so a big panel shows a long pause and a small panel a flash."
+     "do": "Slide the share of the row that the first panel takes. Watch the time bars: a wide panel is a long moment, a narrow one a blink. Then think about where YOUR eyes go first on a comic page. Is it always the biggest panel?",
+     "see": "A big panel holds the eye longer, which tells you that the moment inside it lasts longer. A tiny panel is a blink. Artists use size to control time. A page in English or Hindi reads left to right, row by row, in a Z. In Japanese manga the rows read right to left, and Urdu also reads from right to left."
     },
     {
      "type": "know",
@@ -2134,12 +2158,59 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
+      "k": "morph",
+      "w": 120,
+      "h": 84,
       "label": "How many times taller than a normal person?",
       "min": 1,
       "max": 10,
       "start": 2,
       "unit": "times taller",
+      "items": [
+       [
+        "thin",
+        "M2 74H118",
+        "M2 74H118"
+       ],
+       [
+        "cut",
+        "M22.6 65.4L22.6 65.8L22.3 66L22 66.1L21.7 66L21.4 65.8L21.4 65.4L21.4 65.1L21.7 64.9L22 64.8L22.3 64.9L22.6 65.1ZM22 66.1L22 68.8L20.9 72M22 68.8L23.1 72M20.4 68.3L22 66.7L23.6 68.3",
+        "M28.5 6.5L27.6 9.7L25.2 12.1L22 13L18.8 12.1L16.4 9.7L15.5 6.5L16.4 3.2L18.8 0.9L22 0L25.2 0.9L27.6 3.2ZM22 13L22 39.6L11.2 72M22 39.6L32.8 72M6.2 34.6L22 18.7L37.8 34.6"
+       ],
+       [
+        "fill",
+        "M52 71.8L54.2 71.8L54.2 74L52 74Z",
+        "M52 52.4L73.6 52.4L73.6 74L52 74Z"
+       ],
+       [
+        "fill",
+        "M86 74L88.2 74L89.2 72.9L89.2 70.8L87.1 70.8L86 71.8Z",
+        "M86 74L107.6 74L118.4 63.2L118.4 41.6L96.8 41.6L86 52.4Z"
+       ],
+       [
+        "cut",
+        "M86 71.8L88.2 71.8L89.2 70.8M88.2 71.8L88.2 74",
+        "M86 52.4L107.6 52.4L118.4 41.6M107.6 52.4L107.6 74"
+       ]
+      ],
+      "text": [
+       [
+        22,
+        82,
+        "height"
+       ],
+       [
+        65,
+        82,
+        "bone"
+       ],
+       [
+        103,
+        82,
+        "weight"
+       ]
+      ],
+      "caption": "A person, a square and a cube, all growing with the slider. The person is the same shape, just taller. The square stands for how strong the bones are, which depends on how thick they are. The cube stands for how heavy the body is, which depends on its whole size.",
       "show": [
        {
         "at": [
@@ -2153,7 +2224,7 @@
          2,
          2
         ],
-        "say": "Twice as tall. Skin and bone grow 4 times, but weight grows 8 times. Every bone carries twice the load per bit of bone."
+        "say": "Twice as tall. Bone strength grows 4 times, but weight grows 8 times. Every bone carries twice the load per bit of bone."
        },
        {
         "at": [
@@ -2178,9 +2249,8 @@
        }
       ]
      },
-     "do": "Slide the height up and read how weight and bone strength change. Where does the 'load on each bone' become too much for a body shaped like ours?",
-     "see": "A bone's strength depends on how thick it is, which grows as height × height. Weight grows as height × height × height. So taller makes weight win. The way out is a different shape: thicker legs. That is why elephants have such wide legs.",
-     "wish": "A simple standing person that grows when the slider moves; beside it, a bar for weight grows much faster than a bar for bone strength, and the legs thicken to show the new shape needed."
+     "do": "Slide the height up and watch the square and the cube. Where does the 'load on each bone' become too much for a body shaped like ours?",
+     "see": "A bone's strength depends on how thick it is, which grows as height × height: that is the square. Weight grows as height × height × height: that is the cube. So taller makes weight win. The picture grows the same person evenly, so it shows a body of the same shape, not one built to cope. The way out is a different shape: thicker legs. That is why elephants have such wide legs."
     },
     {
      "type": "know",

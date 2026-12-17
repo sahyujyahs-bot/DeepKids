@@ -403,57 +403,114 @@
     {
      "type": "play",
      "pic": {
-      "k": "anim",
+      "k": "morph",
       "w": 120,
       "h": 80,
+      "label": "Hours since the jar was tipped",
+      "min": 0,
+      "max": 24,
+      "start": 0,
+      "unit": "hours",
       "items": [
        [
-        "thin",
-        "M6 48H114"
-       ],
-       [
-        "cut",
-        "M60 76Q57 62 60 48V20M60 62L48 72M60 58L72 68"
+        "paper",
+        "M8 12H96Q104 12 104 20V60Q104 68 96 68H8Z",
+        "M8 12H96Q104 12 104 20V60Q104 68 96 68H8Z"
        ],
        [
         "fill",
-        "M60 30Q72 32.1 78.1 21.5Q66.1 19.4 60 30ZM60 24Q53.9 13.4 41.9 15.5Q48 26.1 60 24Z"
+        "M14.5 40C14.5 37.9 17 36.2 20 36.2C23 36.2 25.5 37.9 25.5 40C25.5 42.1 23 43.8 20 43.8C17 43.8 14.5 42.1 14.5 40Z",
+        "M14.5 40C14.5 37.9 17 36.2 20 36.2C23 36.2 25.5 37.9 25.5 40C25.5 42.1 23 43.8 20 43.8C17 43.8 14.5 42.1 14.5 40Z"
+       ],
+       [
+        "cut",
+        "M25 40C42 40 62 40 80 40",
+        "M25 40C48 40 78 42 80 64"
        ],
        [
         "soft",
-        "M57.5 76A2.5 2.5 0 1 0 62.5 76A2.5 2.5 0 1 0 57.5 76Z"
+        "M70 40C70 37.2 73.1 35 77 35C80.9 35 84 37.2 84 40C84 42.8 80.9 45 77 45C73.1 45 70 42.8 70 40Z",
+        "M75 59C75 55.1 77.2 52 80 52C82.8 52 85 55.1 85 59C85 62.9 82.8 66 80 66C77.2 66 75 62.9 75 59Z"
+       ],
+       [
+        "dark",
+        "M80.8 38.3C80.8 37.4 81.5 36.7 82.4 36.7C83.3 36.7 84 37.4 84 38.3C84 39.2 83.3 39.9 82.4 39.9C81.5 39.9 80.8 39.2 80.8 38.3Z",
+        "M76 63.6C76 62.7 76.7 62 77.6 62C78.5 62 79.2 62.7 79.2 63.6C79.2 64.5 78.5 65.2 77.6 65.2C76.7 65.2 76 64.5 76 63.6Z"
+       ],
+       [
+        "dark",
+        "M81.8 40.6C81.8 39.7 82.5 39 83.4 39C84.3 39 85 39.7 85 40.6C85 41.5 84.3 42.2 83.4 42.2C82.5 42.2 81.8 41.5 81.8 40.6Z",
+        "M78.6 64.9C78.6 64 79.3 63.3 80.2 63.3C81.1 63.3 81.8 64 81.8 64.9C81.8 65.8 81.1 66.5 80.2 66.5C79.3 66.5 78.6 65.8 78.6 64.9Z"
+       ],
+       [
+        "dark",
+        "M80.6 42.6C80.6 41.7 81.3 41 82.2 41C83.1 41 83.8 41.7 83.8 42.6C83.8 43.5 83.1 44.2 82.2 44.2C81.3 44.2 80.6 43.5 80.6 42.6Z",
+        "M81 63.8C81 62.9 81.7 62.2 82.6 62.2C83.5 62.2 84.2 62.9 84.2 63.8C84.2 64.7 83.5 65.4 82.6 65.4C81.7 65.4 81 64.7 81 63.8Z"
+       ],
+       [
+        "cut",
+        "M113 16V46M108 40L113 48L118 40",
+        "M113 16V46M108 40L113 48L118 40"
        ]
-      ],
-      "moves": [
-       {
-        "item": 3,
-        "path": "M60 76Q57 62 60 48V30L78 21L92 10",
-        "dur": 5,
-        "loop": true
-       }
       ],
       "text": [
        [
         20,
-        44,
-        "soil line"
+        54,
+        "seed"
        ],
        [
-        98,
-        8,
-        "out to the air"
+        113,
+        60,
+        "down"
        ],
        [
-        84,
-        74,
-        "in at the root"
+        56,
+        78,
+        "grains in her root tip"
        ]
       ],
-      "caption": "A small plant with her roots below the soil line and two leaves above. A drop of water enters at the root tip, climbs the stem, goes out along a leaf and leaves into the air."
+      "caption": "A jar lying on its side with one sprouted seed at the left. Her root starts out pointing sideways, with dark grains at its tip. As the hours go by the root bends round until it points down, and the grains end up on the lower side of their cells. An arrow marks down.",
+      "show": [
+       {
+        "at": [
+         0,
+         2
+        ],
+        "say": "Just tipped. Her root points sideways. The dark grains in the root cap lie at the end of their cells, where they were when she pointed down."
+       },
+       {
+        "at": [
+         3,
+         8
+        ],
+        "say": "The grains slide to the new lower side of their cells. The cells notice where the grains lie, and her root begins to bend."
+       },
+       {
+        "at": [
+         9,
+         17
+        ],
+        "say": "The lower side of the root grows more slowly and the upper side grows faster, so the root curves round."
+       },
+       {
+        "at": [
+         18,
+         23
+        ],
+        "say": "Her root tip is nearly pointing down again."
+       },
+       {
+        "at": [
+         24,
+         24
+        ],
+        "say": "Her root points to the new down."
+       }
+      ]
      },
-     "do": "Press play and follow one drop of water with your finger: in at the root, up the stem, out through a leaf.",
-     "see": "The water goes one way only: in at the bottom and out at the top. Nothing in the plant is pumping. The drop is pulled from above, by water leaving the leaf. Your coloured flower shows the same road: the colour arrives in the petals because the water carried it up.",
-     "wish": "A jar seen from the side with one sprouted seed and a slider for hours (0 to 24). At hour 0 the child presses a button to tip the jar on its side. As the hours go by the root tip slowly curves until it points to the new down, and small dark grains inside the tip are shown sliding to the new lower side first."
+     "do": "Slide the hours from 0 to 24 and watch the tip of her root in the jar lying on its side. Look at the dark grains inside the tip as well.",
+     "see": "She bends her root until it points to the new down. The dark grains are heavy starch. They settle on the lower side of their cells, and the cells notice where they lie. The root then grows faster on its upper side than on its lower side, so the tip curves round. To fit one slider, the picture moves the grains and the bend together; in a real root the grains settle quickly and the bend takes hours."
     },
     {
      "type": "know",

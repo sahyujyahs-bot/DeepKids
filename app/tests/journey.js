@@ -96,6 +96,15 @@ const JOURNEY = {
         { k: "curve" },
         { k: "board" },
         {
+          k: "paint",
+          size: [6, 4],
+          mirror: true,
+          brushes: [
+            ["Red", "cdf"],
+            ["Blue", "cdgoal"],
+          ],
+        },
+        {
           k: "triangle",
           sides: [
             [1, 20, 3],
@@ -207,7 +216,7 @@ const JOURNEY = {
   await shot("1-home");
   await p.click('[data-act="jnygo"][data-s="one"]');
   await p.waitForTimeout(300);
-  check("session draws all block types", (await p.$$eval(".jnyb", (L) => L.length)) === 36);
+  check("session draws all block types", (await p.$$eval(".jnyb", (L) => L.length)) === 37);
   check("the moving drawing has a motion", (await p.$$("animateMotion")).length >= 2);
   check(
     "every slider picture is painted",
@@ -246,6 +255,11 @@ const JOURNEY = {
   check(
     "a rook on the board reaches 14 squares",
     /14 squares/.test(await p.$eval('.mobtn[data-p*="board"] .mosay', (e) => e.textContent)),
+  );
+  await p.click('.mobtn[data-p*="paint"] [data-do="c0,0"]');
+  check(
+    "a stitch on one side is mirrored",
+    /Red: 2 squares/.test(await p.$eval('.mobtn[data-p*="paint"] .mosay', (e) => e.textContent)),
   );
   await p.click('.mobtn[data-p*="hanoi"] [data-do="next"]');
   check(

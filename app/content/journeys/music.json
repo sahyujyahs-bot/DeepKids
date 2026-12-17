@@ -1574,21 +1574,97 @@
     {
      "type": "play",
      "pic": {
-      "k": "wave",
-      "freq": [
-       1,
-       10,
-       2
+      "k": "morph",
+      "w": 120,
+      "h": 88,
+      "label": "How much of the overtones is mixed in",
+      "min": 0,
+      "max": 10,
+      "start": 0,
+      "unit": "",
+      "items": [
+       [
+        "thin",
+        "M34 14H116",
+        "M34 14H116"
+       ],
+       [
+        "thin",
+        "M34 44H116",
+        "M34 44H116"
+       ],
+       [
+        "thin",
+        "M34 74H116",
+        "M34 74H116"
+       ],
+       [
+        "cut",
+        "M34 14L35.1 13L36.3 11.9L37.4 11L38.6 10.1L39.7 9.4L40.8 8.8L42 8.4L43.1 8.1L44.2 8L45.4 8.1L46.5 8.4L47.7 8.8L48.8 9.4L49.9 10.1L51.1 11L52.2 11.9L53.4 13L54.5 14L55.6 15L56.8 16.1L57.9 17L59.1 17.9L60.2 18.6L61.3 19.2L62.5 19.6L63.6 19.9L64.8 20L65.9 19.9L67 19.6L68.2 19.2L69.3 18.6L70.4 17.9L71.6 17L72.7 16.1L73.9 15L75 14L76.1 13L77.3 11.9L78.4 11L79.6 10.1L80.7 9.4L81.8 8.8L83 8.4L84.1 8.1L85.2 8L86.4 8.1L87.5 8.4L88.7 8.8L89.8 9.4L90.9 10.1L92.1 11L93.2 11.9L94.4 13L95.5 14L96.6 15L97.8 16.1L98.9 17L100.1 17.9L101.2 18.6L102.3 19.2L103.5 19.6L104.6 19.9L105.8 20L106.9 19.9L108 19.6L109.2 19.2L110.3 18.6L111.4 17.9L112.6 17L113.7 16.1L114.9 15L116 14",
+        "M34 14L35.1 13L36.3 11.9L37.4 11L38.6 10.1L39.7 9.4L40.8 8.8L42 8.4L43.1 8.1L44.2 8L45.4 8.1L46.5 8.4L47.7 8.8L48.8 9.4L49.9 10.1L51.1 11L52.2 11.9L53.4 13L54.5 14L55.6 15L56.8 16.1L57.9 17L59.1 17.9L60.2 18.6L61.3 19.2L62.5 19.6L63.6 19.9L64.8 20L65.9 19.9L67 19.6L68.2 19.2L69.3 18.6L70.4 17.9L71.6 17L72.7 16.1L73.9 15L75 14L76.1 13L77.3 11.9L78.4 11L79.6 10.1L80.7 9.4L81.8 8.8L83 8.4L84.1 8.1L85.2 8L86.4 8.1L87.5 8.4L88.7 8.8L89.8 9.4L90.9 10.1L92.1 11L93.2 11.9L94.4 13L95.5 14L96.6 15L97.8 16.1L98.9 17L100.1 17.9L101.2 18.6L102.3 19.2L103.5 19.6L104.6 19.9L105.8 20L106.9 19.9L108 19.6L109.2 19.2L110.3 18.6L111.4 17.9L112.6 17L113.7 16.1L114.9 15L116 14"
+       ],
+       [
+        "cut",
+        "M34 44L35.1 44L36.3 44L37.4 44L38.6 44L39.7 44L40.8 44L42 44L43.1 44L44.2 44L45.4 44L46.5 44L47.7 44L48.8 44L49.9 44L51.1 44L52.2 44L53.4 44L54.5 44L55.6 44L56.8 44L57.9 44L59.1 44L60.2 44L61.3 44L62.5 44L63.6 44L64.8 44L65.9 44L67 44L68.2 44L69.3 44L70.4 44L71.6 44L72.7 44L73.9 44L75 44L76.1 44L77.3 44L78.4 44L79.6 44L80.7 44L81.8 44L83 44L84.1 44L85.2 44L86.4 44L87.5 44L88.7 44L89.8 44L90.9 44L92.1 44L93.2 44L94.4 44L95.5 44L96.6 44L97.8 44L98.9 44L100.1 44L101.2 44L102.3 44L103.5 44L104.6 44L105.8 44L106.9 44L108 44L109.2 44L110.3 44L111.4 44L112.6 44L113.7 44L114.9 44L116 44",
+        "M34 44L35.1 41L36.3 38.9L37.4 38.1L38.6 38.8L39.7 40.6L40.8 42.7L42 44.5L43.1 45.7L44.2 46L45.4 45.8L46.5 45.5L47.7 45.3L48.8 45.4L49.9 45.7L51.1 45.9L52.2 45.7L53.4 45L54.5 44L55.6 43L56.8 42.3L57.9 42.1L59.1 42.3L60.2 42.6L61.3 42.7L62.5 42.5L63.6 42.2L64.8 42L65.9 42.3L67 43.5L68.2 45.3L69.3 47.4L70.4 49.2L71.6 49.9L72.7 49.1L73.9 47L75 44L76.1 41L77.3 38.9L78.4 38.1L79.6 38.8L80.7 40.6L81.8 42.7L83 44.5L84.1 45.7L85.2 46L86.4 45.8L87.5 45.5L88.7 45.3L89.8 45.4L90.9 45.7L92.1 45.9L93.2 45.7L94.4 45L95.5 44L96.6 43L97.8 42.3L98.9 42.1L100.1 42.3L101.2 42.6L102.3 42.7L103.5 42.5L104.6 42.2L105.8 42L106.9 42.3L108 43.5L109.2 45.3L110.3 47.4L111.4 49.2L112.6 49.9L113.7 49.1L114.9 47L116 44"
+       ],
+       [
+        "cut",
+        "M34 74L35.1 73L36.3 71.9L37.4 71L38.6 70.1L39.7 69.4L40.8 68.8L42 68.4L43.1 68.1L44.2 68L45.4 68.1L46.5 68.4L47.7 68.8L48.8 69.4L49.9 70.1L51.1 71L52.2 71.9L53.4 73L54.5 74L55.6 75L56.8 76.1L57.9 77L59.1 77.9L60.2 78.6L61.3 79.2L62.5 79.6L63.6 79.9L64.8 80L65.9 79.9L67 79.6L68.2 79.2L69.3 78.6L70.4 77.9L71.6 77L72.7 76.1L73.9 75L75 74L76.1 73L77.3 71.9L78.4 71L79.6 70.1L80.7 69.4L81.8 68.8L83 68.4L84.1 68.1L85.2 68L86.4 68.1L87.5 68.4L88.7 68.8L89.8 69.4L90.9 70.1L92.1 71L93.2 71.9L94.4 73L95.5 74L96.6 75L97.8 76.1L98.9 77L100.1 77.9L101.2 78.6L102.3 79.2L103.5 79.6L104.6 79.9L105.8 80L106.9 79.9L108 79.6L109.2 79.2L110.3 78.6L111.4 77.9L112.6 77L113.7 76.1L114.9 75L116 74",
+        "M34 74L35.1 70L36.3 66.8L37.4 65.1L38.6 64.9L39.7 66L40.8 67.5L42 68.9L43.1 69.8L44.2 70L45.4 69.9L46.5 69.8L47.7 70.1L48.8 70.8L49.9 71.9L51.1 72.9L52.2 73.6L53.4 73.9L54.5 74L55.6 74.1L56.8 74.4L57.9 75.1L59.1 76.1L60.2 77.2L61.3 77.9L62.5 78.2L63.6 78.1L64.8 78L65.9 78.2L67 79.1L68.2 80.5L69.3 82L70.4 83.1L71.6 82.9L72.7 81.2L73.9 78L75 74L76.1 70L77.3 66.8L78.4 65.1L79.6 64.9L80.7 66L81.8 67.5L83 68.9L84.1 69.8L85.2 70L86.4 69.9L87.5 69.8L88.7 70.1L89.8 70.8L90.9 71.9L92.1 72.9L93.2 73.6L94.4 73.9L95.5 74L96.6 74.1L97.8 74.4L98.9 75.1L100.1 76.1L101.2 77.2L102.3 77.9L103.5 78.2L104.6 78.1L105.8 78L106.9 78.2L108 79.1L109.2 80.5L110.3 82L111.4 83.1L112.6 82.9L113.7 81.2L114.9 78L116 74"
+       ]
       ],
-      "amp": [
-       1,
-       10,
-       6
+      "text": [
+       [
+        16,
+        16,
+        "the note"
+       ],
+       [
+        16,
+        46,
+        "overtones"
+       ],
+       [
+        16,
+        76,
+        "you hear"
+       ]
+      ],
+      "caption": "Three waves, one above the other. The top wave is the note you name, a smooth wave that stays the same. The middle wave is three quieter, faster waves added together: 2, 3 and 4 times as fast. The bottom wave is the top one plus the middle one. As the slider moves up, the middle wave grows and the bottom wave turns from smooth to bumpy.",
+      "show": [
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "No overtones: one smooth wave, a thin, pure sound like a tuning fork or a soft flute."
+       },
+       {
+        "at": [
+         1,
+         4
+        ],
+        "say": "A few overtones mixed in. The wave starts to wobble, and the sound gets a little richer."
+       },
+       {
+        "at": [
+         5,
+         9
+        ],
+        "say": "More overtones. The bottom wave is the top wave with the middle waves added to it, point by point. It is bumpy now."
+       },
+       {
+        "at": [
+         10,
+         10
+        ],
+        "say": "All the overtones, each smaller than the one before: 2, 3 and 4 times as fast. This bumpy wave is like the sound of a bowed string. The note is still the top wave's note."
+       }
       ]
      },
-     "do": "Set 'Waves across' to 2 and look. Then 4. Then 6. Now imagine all three happening on the same string at the same moment, the 4 smaller than the 2, and the 6 smaller still.",
-     "see": "A real string does exactly that. It swings as a whole, and at the same time in two halves, in three thirds and in smaller parts. The whole-string swing is the note you name. The others are quieter, higher notes riding on top of it, called overtones. Add them together and the smooth wave becomes a bumpy one, like the violin's wave in the picture above.",
-     "wish": "An overtone mixer. The main wave is shown, with three more sliders for the strength of the overtones at 2, 3 and 4 times its frequency. The child sees the wave's shape change as each is added, and hears the sound change colour while the note stays the same. Buttons load the recipe for a flute, a violin, and a voice singing 'aa' and 'ee'."
+     "do": "Slide the overtones up from nothing to all. The top wave never changes. Watch the middle wave grow, and watch the bottom wave, which is the top one plus the middle one.",
+     "see": "A real string does exactly that. It swings as a whole, and at the same time in two halves, in three thirds and in smaller parts. The whole-string swing is the note you name. The others are quieter, higher notes riding on top of it, called overtones. Add them together and the smooth wave becomes a bumpy one, like the violin's wave in the picture above. The note stays the same; the bumpiness is what your ear hears as the colour of the sound. Here each overtone is as strong as one over its number, a bowed string's recipe. A flute has fewer and weaker overtones."
     },
     {
      "type": "know",

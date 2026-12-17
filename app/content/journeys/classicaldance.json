@@ -405,12 +405,53 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
+      "k": "morph",
+      "w": 120,
+      "h": 84,
       "label": "Seconds since you stopped turning",
       "min": 0,
       "max": 30,
       "start": 0,
       "unit": "s",
+      "items": [
+       [
+        "fill",
+        "M32 42C32 26.5 44.5 14 60 14C75.5 14 88 26.5 88 42C88 57.5 75.5 70 60 70C44.5 70 32 57.5 32 42Z",
+        "M32 42C32 26.5 44.5 14 60 14C75.5 14 88 26.5 88 42C88 57.5 75.5 70 60 70C44.5 70 32 57.5 32 42Z"
+       ],
+       [
+        "paper",
+        "M40 42C40 31 49 22 60 22C71 22 80 31 80 42C80 53 71 62 60 62C49 62 40 53 40 42Z",
+        "M40 42C40 31 49 22 60 22C71 22 80 31 80 42C80 53 71 62 60 62C49 62 40 53 40 42Z"
+       ],
+       [
+        "red",
+        "M68.2 19.4 L75.9 24 L81.4 31.1 L83.9 39.7 L83.1 48.7 L79 56.7 L72.3 62.6 L63.8 65.7 L54.9 65.4 L46.6 61.9 L40.2 55.6 L36.6 47.4 L36.3 38.5 L39.2 30",
+        "M68.2 19.4 L69.4 19.9 L70.6 20.5 L71.7 21.1 L72.8 21.7 L73.9 22.4 L74.9 23.2 L75.9 24 L76.9 24.9 L77.7 25.8 L78.6 26.8 L79.4 27.8 L80.1 28.9 L80.8 30"
+       ],
+       [
+        "dark",
+        "M58.5 14L62 14L71 22L67.5 22Z",
+        "M58.5 14L62 14L62 22L58.5 22Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        7,
+        "liquid in the ring"
+       ],
+       [
+        88,
+        17,
+        "flap"
+       ],
+       [
+        60,
+        80,
+        "the ring has stopped"
+       ]
+      ],
       "show": [
        {
         "at": [
@@ -440,11 +481,11 @@
         ],
         "say": "Liquid still, hairs upright, eyes steady. Ears, eyes and feet all tell the brain the same thing again: standing still."
        }
-      ]
+      ],
+      "caption": "The ear's turning-sensor drawn as a ring with liquid in it and a small flap across it. After you stop, the red curve (how fast the liquid still goes round) shrinks and the flap bends back to upright."
      },
-     "do": "Slide slowly from 0 to 30 seconds. Find your own two times from the test on the slider.",
-     "see": "The dizzy feeling is a disagreement. Your eyes and feet say 'still' while the liquid in your ears says 'turning'. The feeling fades as the liquid stops. The seconds on this slider are for a made-up person. Yours were {spinPlain} and {spinSpot}.",
-     "wish": "A ring-shaped ear tube seen from the side, with liquid inside and a small flap across it. A 'turn' button turns the ring: the liquid lags and the flap bends one way. While the ring keeps turning the liquid catches up and the flap straightens. A 'stop' button stops the ring: the liquid runs on and the flap bends the other way, then slowly straightens."
+     "do": "Slide slowly from 0 to 30 seconds. Watch the red curve, the liquid still going round, shrink, and watch the flap straighten. Find your own two times from the test on the slider.",
+     "see": "The dizzy feeling is a disagreement. Your eyes and feet say 'still' while the liquid in your ears says 'turning'. The feeling fades as the liquid stops. In this picture the liquid slows and the flap straightens in a steady line, which is simpler than the real thing: the real liquid slows in a smooth curve, and the flap also bent the other way while you were turning. The seconds on this slider are for a made-up person. Yours were {spinPlain} and {spinSpot}."
     },
     {
      "type": "know",

@@ -2583,67 +2583,79 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
-      "label": "How far away a girl 120 cm tall is standing",
+      "k": "morph",
+      "w": 120,
+      "h": 80,
+      "label": "Height of your eyes (each step is 10 cm)",
       "min": 1,
-      "max": 20,
-      "start": 4,
-      "unit": "metres",
+      "max": 45,
+      "start": 16,
+      "unit": "× 10 cm",
+      "items": [
+       [
+        "thin",
+        "M0 34H120",
+        "M0 34H120"
+       ],
+       [
+        "cut",
+        "M30 35.5L59.2 34M90 35.5L60.8 34",
+        "M30 101.5L59.2 35.7M90 101.5L60.8 35.7"
+       ],
+       [
+        "cut",
+        "M34 35L34 10M86 35L86 10M47 34.5L47 22M73 34.5L73 22M51.3 34.3L51.3 26M68.7 34.3L68.7 26M53.5 34.2L53.5 28M66.5 34.2L66.5 28M54.8 34.2L54.8 29.2M65.2 34.2L65.2 29.2M55.7 34.2L55.7 30M64.3 34.2L64.3 30",
+        "M34 79L34 54M86 79L86 54M47 56.5L47 44M73 56.5L73 44M51.3 49L51.3 40.7M68.7 49L68.7 40.7M53.5 45.2L53.5 39M66.5 45.2L66.5 39M54.8 43L54.8 38M65.2 43L65.2 38M55.7 41.5L55.7 37.3M64.3 41.5L64.3 37.3"
+       ]
+      ],
+      "text": [
+       [
+        100,
+        31,
+        "horizon"
+       ]
+      ],
+      "caption": "A straight road with poles of the same height along both sides, spaced evenly, drawn as seen from different eye heights. The horizon line stays at eye level. The road edges and the poles meet at one point on the horizon. Near poles are big and far poles small.",
       "show": [
        {
         "at": [
          1,
-         1
+         4
         ],
-        "say": "She fills your view. On a ruler held 60 cm from your eye she looks 72 cm tall, taller than the ruler."
+        "say": "An ant's or a puppy's view, 10 to 40 cm above the road. The road is a thin strip below the horizon and every pole towers above it."
        },
        {
         "at": [
-         2,
-         2
+         5,
+         16
         ],
-        "say": "36 cm on the ruler."
+        "say": "A child standing or crouching, 50 cm to 1.6 m. The road opens out. The poles are 2.5 m tall, so all their tops are above the horizon, and near poles are far taller than far ones."
        },
        {
         "at": [
-         3,
-         3
+         17,
+         24
         ],
-        "say": "24 cm on the ruler."
+        "say": "Up on a ladder or a wall, 1.7 to 2.4 m. The tops of the poles sink closer to the horizon."
        },
        {
         "at": [
-         4,
-         5
+         25,
+         25
         ],
-        "say": "At 4 metres she looks 18 cm tall: half what she was at 2 metres. At 5 metres, 14.4 cm."
+        "say": "2.5 m: your eyes are exactly as high as the tops of the poles. All the tops lie along the horizon line itself."
        },
        {
         "at": [
-         6,
-         9
+         26,
+         45
         ],
-        "say": "At 6 metres, 12 cm. At 8 metres, 9 cm: half what she was at 4."
-       },
-       {
-        "at": [
-         10,
-         15
-        ],
-        "say": "At 10 metres, 7.2 cm. At 12 metres, 6 cm."
-       },
-       {
-        "at": [
-         16,
-         20
-        ],
-        "say": "At 16 metres, 4.5 cm. At 20 metres, 3.6 cm. She is getting smaller more and more slowly."
+        "say": "A balcony, a tree, a bird's view. Your eyes are higher than the poles, so their tops are below the horizon and you look down on the road."
        }
       ]
      },
-     "do": "Slide from 1 metre to 20. Each time you double the distance, check that the size on the ruler halves.",
-     "see": "Going from 1 metre to 2 makes a huge difference. Going from 19 to 20 makes almost none. That is why the poles along a road look far apart near you and crowded together in the distance, even though they are spaced evenly.",
-     "wish": "A straight road with a row of evenly spaced poles and a horizon line. The child drags the meeting point, and the horizon line with it, left, right, up and down, and drags a slider for how far apart the poles are. The road edges, the poles and their shrinking sizes all redraw to match, so the child sees the view from a low eye level (an ant's), a high one (a bird's) and from the side."
+     "do": "Slide your eye height from an ant's view up to a bird's view. Watch the horizon line, the road edges and the poles.",
+     "see": "The horizon always stays at the height of your eyes, and the road edges and the poles all lead to one point on it. Near poles look tall and far ones small, so poles that are evenly spaced look far apart near you and crowded together in the distance. When your eyes are lower than the tops of the poles, the tops are above the horizon. When your eyes are higher, the tops are below it."
     },
     {
      "type": "know",

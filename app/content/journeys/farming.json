@@ -2391,58 +2391,75 @@
     {
      "type": "play",
      "pic": {
-      "k": "anim",
+      "k": "morph",
       "w": 120,
-      "h": 80,
+      "h": 82,
+      "label": "How hard the field is sprayed",
+      "min": 0,
+      "max": 10,
+      "start": 0,
+      "unit": "",
       "items": [
        [
         "thin",
-        "M8 60L112 30"
+        "M14 6V68H112",
+        "M14 6V68H112"
        ],
        [
-        "soft",
-        "M40 51Q42.4 40.2 34 33Q31.6 43.8 40 51ZM80 39Q77.6 49.8 86 57Q88.4 46.2 80 39Z"
+        "red",
+        "M14 56 L28 54 L42 52 L56 53 L70 54 L84 52 L98 53 L112 52",
+        "M14 56 L28 54 L42 64 L56 40 L70 20 L84 10 L98 9 L112 9"
        ],
        [
-        "fill",
-        "M86.4 34A1.6 1.6 0 1 0 89.6 34A1.6 1.6 0 1 0 86.4 34ZM90.4 33A1.6 1.6 0 1 0 93.6 33A1.6 1.6 0 1 0 90.4 33ZM94.4 31.5A1.6 1.6 0 1 0 97.6 31.5A1.6 1.6 0 1 0 94.4 31.5ZM98.4 30.5A1.6 1.6 0 1 0 101.6 30.5A1.6 1.6 0 1 0 98.4 30.5ZM92.4 36A1.6 1.6 0 1 0 95.6 36A1.6 1.6 0 1 0 92.4 36ZM97.4 34.5A1.6 1.6 0 1 0 100.6 34.5A1.6 1.6 0 1 0 97.4 34.5Z"
+        "cut",
+        "M14 58 L28 56 L42 54 L56 55 L70 56 L84 54 L98 55 L112 54",
+        "M14 58 L28 56 L42 65 L56 64 L70 62 L84 59 L98 56 L112 54"
        ],
        [
-        "dark",
-        "M11 55A5 3.6 0 1 0 21 55A5 3.6 0 1 0 11 55Z"
+        "cut",
+        "M42 -30L42 -14L42 -14M38 -19L42 -14L46 -19",
+        "M42 14L42 30L42 30M38 25L42 30L46 25"
        ]
-      ],
-      "moves": [
-       {
-        "item": 3,
-        "path": "M16 55L86 35",
-        "dur": 7,
-        "loop": true
-       }
-      ],
-      "pulses": [
-       {
-        "item": 2,
-        "dur": 1.2
-       }
       ],
       "text": [
        [
-        96,
-        22,
-        "sap drinkers"
+        36,
+        78,
+        "red = planthoppers"
        ],
        [
-        18,
-        68,
-        "ladybird"
+        92,
+        78,
+        "dark = spiders"
        ]
       ],
-      "caption": "A ladybird beetle walks up a plant stem towards a cluster of small sap-drinking insects near the tip."
+      "show": [
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "No spray. Planthoppers and the spiders that eat them rise and fall together, and both stay low through the rice season."
+       },
+       {
+        "at": [
+         1,
+         4
+        ],
+        "say": "A light spray. The spiders drop more than the planthoppers do, and the planthoppers start to climb."
+       },
+       {
+        "at": [
+         5,
+         10
+        ],
+        "say": "A heavy spray (the arrow). Both crash, but the planthoppers come back first and climb far above where they began, while the spiders recover slowly."
+       }
+      ],
+      "caption": "A line graph through one rice season, left to right. Red is planthoppers, dark is their spider hunters. With no spray both lines stay low. With a spray both crash, then red shoots up high while the spider line climbs back slowly."
      },
-     "do": "Press play. Count how many seconds the ladybird takes to reach the cluster.",
-     "see": "A hunter has to find her food on foot or on the wing, one plant at a time, while the eaters sit still and multiply. A field needs many hunters, already living there, before the eaters arrive. That is why hedges, flowering borders and unsprayed corners matter: they are where hunters live between meals.",
-     "wish": "Two sliders, 'planthoppers at the start' and 'spiders at the start', and a 'spray' button. A line graph draws both numbers through one rice season. Without spraying the two lines rise and fall together and stay low; after a spray both crash, then the planthopper line shoots far above where it began while the spider line recovers slowly."
+     "do": "Slide from no spray to a heavy spray and follow the two lines to the right. Which one climbs first after the crash? Which stays low longest?",
+     "see": "A hunter has to find her food on foot or on the wing, one plant at a time, while the eaters sit still and multiply. A spray that kills both leaves the eaters free to rebound, because the hunters are slower to come back. That is why hedges, flowering borders and unsprayed corners matter: they are where hunters live between meals. These lines are a sketch of the idea, not measured counts, and the steps between no spray and heavy spray are drawn as a smooth blend."
     },
     {
      "type": "know",
@@ -3431,14 +3448,41 @@
     {
      "type": "play",
      "pic": {
+      "k": "paint",
+      "size": [
+       10,
+       10
+      ],
+      "cell": 4,
+      "unit": "m²",
+      "brushes": [
+       [
+        "Grain: rice or ragi",
+        "cdf"
+       ],
+       [
+        "Pulses",
+        "cdgoal"
+       ],
+       [
+        "Vegetables and greens",
+        "cdx"
+       ]
+      ]
+     },
+     "do": "Your 20 m by 20 m farm is drawn here as 100 squares, each 2 m by 2 m. Pick a brush and tap squares to plant them; tap a planted square again to clear it. Try to give at least a quarter of the farm to pulses, and watch the totals under the picture.",
+     "see": "The totals tell you how many square metres each crop has. A quarter of 400 m² is 100 m², or 25 squares. Pulses feed the soil as well as the family, so many farmers keep some land for them every year. Your drawing is only a plan: slope, water and shade will change where things really go, and you decide that with your own farm in mind."
+    },
+    {
+     "type": "play",
+     "pic": {
       "k": "count",
       "items": "🥬",
       "total": 20,
       "pick": "Tap one for each bundle you sell on your market day."
      },
      "do": "Keep the phone or tablet beside your stall. Tap a bundle each time a customer buys one.",
-     "see": "The count on the screen should match your account sheet and the bundles left on the table. If the three agree, your accounts are right. Shopkeepers and farmers' markets check their day in exactly this way.",
-     "wish": "A farm planner: a grid of 20 by 20 squares with a slope arrow. The child drags crops (rice, ragi, pulses, vegetables, greens, fruit tree, flowers), a pond and a compost heap onto it. Running totals show the square metres of each, the kilograms of grain expected, whether at least a quarter is pulses, and a warning if the pond is placed uphill."
+     "see": "The count on the screen should match your account sheet and the bundles left on the table. If the three agree, your accounts are right. Shopkeepers and farmers' markets check their day in exactly this way."
     },
     {
      "type": "know",

@@ -1310,7 +1310,9 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
+      "k": "morph",
+      "w": 120,
+      "h": 84,
       "label": "Distance straight out from the middle of the goal",
       "min": 1,
       "max": 40,
@@ -1352,11 +1354,50 @@
         ],
         "say": "A long shot. About 14 degrees at 30 metres and 10 and a half degrees at 40 metres. The goal is a thin slot, and the ball must also stay in the air all that way."
        }
-      ]
+      ],
+      "items": [
+       [
+        "thin",
+        "M10 8H110",
+        "M10 8H110"
+       ],
+       [
+        "soft",
+        "M26 8V36.1H94V8",
+        "M26 8V36.1H94V8"
+       ],
+       [
+        "soft",
+        "M44.4 8V17.4H75.6V8",
+        "M44.4 8V17.4H75.6V8"
+       ],
+       [
+        "fill",
+        "M53.8 5h12.4 v3 h-12.4 Z",
+        "M53.8 5h12.4 v3 h-12.4 Z"
+       ],
+       [
+        "cut",
+        "M53.8 8L60 9.7L66.2 8",
+        "M53.8 8L60 76L66.2 8"
+       ],
+       [
+        "fill",
+        "M58 9.7C58 8.6 58.9 7.7 60 7.7C61.1 7.7 62 8.6 62 9.7C62 10.8 61.1 11.7 60 11.7C58.9 11.7 58 10.8 58 9.7Z",
+        "M58 76C58 74.9 58.9 74 60 74C61.1 74 62 74.9 62 76C62 77.1 61.1 78 60 78C58.9 78 58 77.1 58 76Z"
+       ]
+      ],
+      "text": [
+       [
+        100,
+        5,
+        "goal line"
+       ]
+      ],
+      "caption": "The end of a pitch seen from above, with the goal at the top and its penalty area and goal area drawn faintly. A shooter stands straight out from the middle of the goal. Two lines run from the shooter to the two posts, and the gap between them is the opening."
      },
-     "do": "Slide outward from the goal. Before you read each line, guess: is the opening more or less than your 45 degree fold?",
-     "see": "The opening shrinks quickly at first and then slowly. Going from 3 metres to 11 costs more than 60 degrees. Going from 20 metres to 40 costs only about 10.",
-     "wish": "One end of a pitch from above. The child drags a shooter anywhere. Two lines run from the shooter to the posts and the angle between them is shown in degrees. A button draws the circle through both posts and the shooter, to show that every point on that arc has the same angle."
+     "do": "Slide the shooter outward from the goal and watch the two lines to the posts close together. Before you read each line, guess: is the opening more or less than your 45 degree fold?",
+     "see": "The opening shrinks quickly at first and then slowly. Going from 3 metres to 11 costs more than 60 degrees. Going from 20 metres to 40 costs only about 10. The shooter here stays on the line straight out from the middle of the goal; a shooter off to the side sees a different, smaller opening."
     },
     {
      "type": "know",

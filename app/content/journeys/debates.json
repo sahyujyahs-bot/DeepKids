@@ -122,54 +122,104 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
+      "k": "morph",
+      "w": 120,
+      "h": 82,
       "label": "Rung on the evidence ladder",
       "min": 1,
       "max": 5,
       "start": 1,
       "unit": "",
+      "items": [
+       [
+        "fill",
+        "M14 40 L106 28 L106 33 L14 45 Z",
+        "M14 30 L106 30 L106 35 L14 35 Z"
+       ],
+       [
+        "dark",
+        "M27 45 L28.4 45 L28.4 62 L27 62 Z",
+        "M24 35 L30 35 L30 62 L24 62 Z"
+       ],
+       [
+        "dark",
+        "M86 33 L87.4 33 L87.4 62 L86 62 Z",
+        "M84 35 L90 35 L90 62 L84 62 Z"
+       ],
+       [
+        "paper",
+        "M25.2 68.5 h1.5 v1.5 h-1.5 Z",
+        "M23 62 h8 v8 h-8 Z"
+       ],
+       [
+        "paper",
+        "M85.2 68.5 h1.5 v1.5 h-1.5 Z",
+        "M83 62 h8 v8 h-8 Z"
+       ],
+       [
+        "thin",
+        "M8 70H112",
+        "M8 70H112"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        20,
+        "claim"
+       ],
+       [
+        56,
+        50,
+        "reasons"
+       ],
+       [
+        60,
+        80,
+        "evidence"
+       ]
+      ],
       "show": [
        {
         "at": [
          1,
          1
         ],
-        "say": "'Because I say so.' Nothing to check. The listener can only trust you or not."
+        "say": "'Because I say so.' Nothing to check. The listener can only trust you or not. The table has one thin leg with nothing under it: it tilts."
        },
        {
         "at": [
          2,
          2
         ],
-        "say": "'Someone told me.' Better if that someone checked. Ask: how do they know?"
+        "say": "'Someone told me.' Better if that someone checked. Ask: how do they know? Thin legs: the table wobbles."
        },
        {
         "at": [
          3,
          3
         ],
-        "say": "'I saw it happen once.' Real evidence, but one time may be luck or a mistake."
+        "say": "'I saw it happen once.' Real evidence, but one time may be luck or a mistake. Stronger, but one test is still a single block."
        },
        {
         "at": [
          4,
          4
         ],
-        "say": "'I counted or measured it many times and wrote it down.' Now others can read your numbers."
+        "say": "'I counted or measured it many times and wrote it down.' Now others can read your numbers. Firm: the evidence under each leg is wide."
        },
        {
         "at": [
          5,
          5
         ],
-        "say": "'Other people checked in the same way and found the same.' The strongest rung: the claim no longer rests on one person."
+        "say": "'Other people checked in the same way and found the same.' The strongest rung: the claim no longer rests on one person. Solid, though a new block could still be added."
        }
       ],
-      "caption": "A slider with five steps, from 'because I say so' to 'other people checked and found the same'."
+      "caption": "A table. The top is the claim, the legs are the reasons, and the blocks under the legs are the evidence. As the rung goes up, the blocks grow, the legs thicken and the tilted top levels."
      },
-     "do": "Slide up the ladder one rung at a time. For each rung, think of something you believe that stands on that rung.",
-     "see": "Most of what anyone believes stands on rungs 1 to 3, and that is normal. Nobody can check everything. A careful arguer knows which rung a reason stands on, and says so. Even rung 5 is not the end: new evidence can still arrive.",
-     "wish": "A table the child builds. The claim is the table top. The child drags reasons under it as legs and evidence blocks under each leg. With one leg the table wobbles, a leg with no evidence is drawn thin, and when a leg is taken away the top tilts."
+     "do": "Slide up the ladder one rung at a time and watch the table: its top is your claim, its legs are your reasons, the blocks are the evidence. For each rung, think of something you believe that stands on that rung.",
+     "see": "Most of what anyone believes stands on rungs 1 to 3, and that is normal. Nobody can check everything. A careful arguer knows which rung a reason stands on, and says so. Even rung 5 is not the end: new evidence can still arrive. In the picture the table steadies in a smooth line; real arguments do not firm up so evenly, and one strong reason can matter more than three weak ones."
     },
     {
      "type": "know",
