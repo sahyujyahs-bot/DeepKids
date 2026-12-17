@@ -83,8 +83,8 @@
    "context": "This card says what an antiparticle is, with the electron and the proton as examples.",
    "tier": "req",
    "more": [
-    "Try it with four paper slips. Write electron −1 on one and proton +1 on another. Then make two more slips with the sign flipped on each and the size kept. Those two new slips describe the positron and the antiproton.",
-    "Put an antiproton and a positron together, as a proton and an electron make hydrogen, and you get an atom of antihydrogen, the twin of hydrogen. Scientists at CERN have made it."
+    "Try it with paper slips. On one slip write: electron, charge minus 1. On another write: proton, charge plus 1. Now make a twin for each slip. Keep the weight the same and change only the sign of the charge. The electron's twin says: positron, charge plus 1. The proton's twin says: antiproton, charge minus 1. That is all a twin is: the same weight, the opposite charge.",
+    "A proton and an electron together make a hydrogen atom. An antiproton and a positron together would make an atom of antihydrogen, the twin of hydrogen."
    ],
    "pics": [
     {
