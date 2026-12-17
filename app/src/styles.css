@@ -5956,6 +5956,9 @@ header.top .wrap {
   color: var(--ink);
   cursor: pointer;
   margin-right: auto;
+  min-width: 0; /* on a very narrow screen the logo is clipped, so the header buttons stay on screen */
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 #fxlogo span {
   color: var(--margin);
