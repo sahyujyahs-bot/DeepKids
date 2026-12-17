@@ -1387,6 +1387,16 @@ function fxShowSection(si, ci) {
     rootMargin: "-30% 0px -60% 0px",
   });
   li.querySelectorAll(".fxc").forEach((c) => reading.observe(c));
+  // a guided unit leads on by itself: each part ends with a button into the next one, so there is no list to go back to
+  if (u.plan.required) {
+    const nx = SL.findIndex((x, j) => j > si && fxTierOf(u.id, x.id) !== "opt");
+    li.querySelector(".fxstack").insertAdjacentHTML(
+      "beforeend",
+      nx >= 0
+        ? `<button class="btn big fxstart" data-fx="sec" data-s="${nx}">${icon("next")}Next: ${esc(SL[nx].title)}</button>`
+        : `<button class="btn big fxstart" data-fx="map">${icon("check")}That is the whole path. Back to the unit</button>`,
+    );
+  }
   FXOBS = [reading];
   if (ci > 0) li.querySelector(`.fxc[data-i="${Math.min(ci, last)}"]`)?.scrollIntoView({ block: "start" });
   else fxHoldRow(li, place);
