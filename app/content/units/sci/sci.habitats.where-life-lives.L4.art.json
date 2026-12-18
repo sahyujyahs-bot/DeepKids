@@ -15,12 +15,20 @@
   "src": "media/img/sci.habitats.where-life-lives.L4/expl.12.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "expl.15": {
+  "src": "media/img/sci.habitats.where-life-lives.L4/expl.15.webp",
+  "drawn": true
+ },
  "expl.16": {
   "src": "media/img/sci.habitats.where-life-lives.L4/expl.16.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.19": {
   "src": "media/img/sci.habitats.where-life-lives.L4/expl.19.webp",
+  "drawn": true
+ },
+ "expl.2": {
+  "src": "media/img/sci.habitats.where-life-lives.L4/expl.2.webp",
   "drawn": true
  },
  "expl.20": {
@@ -222,6 +230,10 @@
  "term.6": {
   "src": "media/img/sci.habitats.where-life-lives.L4/term.6.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.7": {
+  "src": "media/img/sci.habitats.where-life-lives.L4/term.7.webp",
+  "drawn": true
  },
  "term.8": {
   "src": "media/img/sci.habitats.where-life-lives.L4/term.8.webp",

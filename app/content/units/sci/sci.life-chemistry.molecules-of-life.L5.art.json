@@ -155,8 +155,16 @@
   "src": "media/img/sci.life-chemistry.molecules-of-life.L5/term.13.webp",
   "drawn": true
  },
+ "term.14": {
+  "src": "media/img/sci.life-chemistry.molecules-of-life.L5/term.14.webp",
+  "drawn": true
+ },
  "term.15": {
   "src": "media/img/sci.life-chemistry.molecules-of-life.L5/term.15.webp",
+  "drawn": true
+ },
+ "term.17": {
+  "src": "media/img/sci.life-chemistry.molecules-of-life.L5/term.17.webp",
   "drawn": true
  },
  "term.18": {
@@ -297,6 +305,10 @@
  },
  "term.7": {
   "src": "media/img/sci.life-chemistry.molecules-of-life.L5/term.7.webp",
+  "drawn": true
+ },
+ "term.8": {
+  "src": "media/img/sci.life-chemistry.molecules-of-life.L5/term.8.webp",
   "drawn": true
  },
  "term.9": {

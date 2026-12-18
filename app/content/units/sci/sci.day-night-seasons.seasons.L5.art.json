@@ -31,6 +31,10 @@
   "src": "media/img/sci.day-night-seasons.seasons.L5/expl.4.webp",
   "drawn": true
  },
+ "expl.5": {
+  "src": "media/img/sci.day-night-seasons.seasons.L5/expl.5.webp",
+  "drawn": true
+ },
  "expl.6": {
   "src": "media/img/sci.day-night-seasons.seasons.L5/expl.6.webp",
   "drawn": true
@@ -107,6 +111,14 @@
   "src": "media/img/sci.day-night-seasons.seasons.L5/term.10.webp",
   "drawn": true
  },
+ "term.12": {
+  "src": "media/img/sci.day-night-seasons.seasons.L5/term.12.webp",
+  "drawn": true
+ },
+ "term.13": {
+  "src": "media/img/sci.day-night-seasons.seasons.L5/term.13.webp",
+  "drawn": true
+ },
  "term.14": {
   "src": "media/img/sci.day-night-seasons.seasons.L5/term.14.webp",
   "drawn": true
@@ -149,6 +161,10 @@
  },
  "term.7": {
   "src": "media/img/sci.day-night-seasons.seasons.L5/term.7.webp",
+  "drawn": true
+ },
+ "term.8": {
+  "src": "media/img/sci.day-night-seasons.seasons.L5/term.8.webp",
   "drawn": true
  },
  "term.9": {

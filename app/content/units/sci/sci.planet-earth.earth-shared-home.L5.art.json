@@ -59,6 +59,10 @@
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/expl.7.webp",
   "drawn": true
  },
+ "expl.8": {
+  "src": "media/img/sci.planet-earth.earth-shared-home.L5/expl.8.webp",
+  "drawn": true
+ },
  "expl.9": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/expl.9.webp",
   "drawn": true
@@ -185,6 +189,10 @@
  },
  "story.0": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/story.0.webp",
+  "drawn": true
+ },
+ "story.2": {
+  "src": "media/img/sci.planet-earth.earth-shared-home.L5/story.2.webp",
   "drawn": true
  },
  "story.3": {

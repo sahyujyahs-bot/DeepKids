@@ -243,6 +243,10 @@
   "src": "media/img/sci.sky.solar-system.L5/story.5.webp",
   "credit": "Illustration made with OpenArt (GPT Image 2.5) from a DeepKids brief"
  },
+ "story.6": {
+  "src": "media/img/sci.sky.solar-system.L5/story.6.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.sky.solar-system.L5/summary.webp",
   "drawn": true

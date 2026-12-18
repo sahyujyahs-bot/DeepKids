@@ -43,6 +43,10 @@
   "src": "media/img/sci.chemistry.reaction-speed.L5/expl.5.webp",
   "drawn": true
  },
+ "expl.6": {
+  "src": "media/img/sci.chemistry.reaction-speed.L5/expl.6.webp",
+  "drawn": true
+ },
  "expl.7": {
   "src": "media/img/sci.chemistry.reaction-speed.L5/expl.7.webp",
   "drawn": true
@@ -99,6 +103,22 @@
   "src": "media/img/sci.chemistry.reaction-speed.L5/term.10.webp",
   "drawn": true
  },
+ "term.12": {
+  "src": "media/img/sci.chemistry.reaction-speed.L5/term.12.webp",
+  "drawn": true
+ },
+ "term.13": {
+  "src": "media/img/sci.chemistry.reaction-speed.L5/term.13.webp",
+  "drawn": true
+ },
+ "term.14": {
+  "src": "media/img/sci.chemistry.reaction-speed.L5/term.14.webp",
+  "drawn": true
+ },
+ "term.16": {
+  "src": "media/img/sci.chemistry.reaction-speed.L5/term.16.webp",
+  "drawn": true
+ },
  "term.18": {
   "src": "media/img/sci.chemistry.reaction-speed.L5/term.18.webp",
   "drawn": true
@@ -109,6 +129,10 @@
  },
  "term.2": {
   "src": "media/img/sci.chemistry.reaction-speed.L5/term.2.webp",
+  "drawn": true
+ },
+ "term.20": {
+  "src": "media/img/sci.chemistry.reaction-speed.L5/term.20.webp",
   "drawn": true
  },
  "term.21": {
@@ -135,17 +159,37 @@
   "src": "media/img/sci.chemistry.reaction-speed.L5/term.27.webp",
   "drawn": true
  },
+ "term.28": {
+  "src": "media/img/sci.chemistry.reaction-speed.L5/term.28.webp",
+  "drawn": true
+ },
  "term.29": {
   "src": "media/img/sci.chemistry.reaction-speed.L5/term.29.webp",
+  "drawn": true
+ },
+ "term.3": {
+  "src": "media/img/sci.chemistry.reaction-speed.L5/term.3.webp",
   "drawn": true
  },
  "term.30": {
   "src": "media/img/sci.chemistry.reaction-speed.L5/term.30.webp",
   "drawn": true
  },
+ "term.31": {
+  "src": "media/img/sci.chemistry.reaction-speed.L5/term.31.webp",
+  "drawn": true
+ },
  "term.32": {
   "src": "media/img/sci.chemistry.reaction-speed.L5/term.32.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.33": {
+  "src": "media/img/sci.chemistry.reaction-speed.L5/term.33.webp",
+  "drawn": true
+ },
+ "term.34": {
+  "src": "media/img/sci.chemistry.reaction-speed.L5/term.34.webp",
+  "drawn": true
  },
  "term.35": {
   "src": "media/img/sci.chemistry.reaction-speed.L5/term.35.webp",
@@ -167,8 +211,16 @@
   "src": "media/img/sci.chemistry.reaction-speed.L5/term.4.webp",
   "drawn": true
  },
+ "term.40": {
+  "src": "media/img/sci.chemistry.reaction-speed.L5/term.40.webp",
+  "drawn": true
+ },
  "term.41": {
   "src": "media/img/sci.chemistry.reaction-speed.L5/term.41.webp",
+  "drawn": true
+ },
+ "term.43": {
+  "src": "media/img/sci.chemistry.reaction-speed.L5/term.43.webp",
   "drawn": true
  },
  "term.44": {
@@ -177,6 +229,14 @@
  },
  "term.45": {
   "src": "media/img/sci.chemistry.reaction-speed.L5/term.45.webp",
+  "drawn": true
+ },
+ "term.46": {
+  "src": "media/img/sci.chemistry.reaction-speed.L5/term.46.webp",
+  "drawn": true
+ },
+ "term.48": {
+  "src": "media/img/sci.chemistry.reaction-speed.L5/term.48.webp",
   "drawn": true
  },
  "term.5": {
@@ -189,6 +249,10 @@
  },
  "term.51": {
   "src": "media/img/sci.chemistry.reaction-speed.L5/term.51.webp",
+  "drawn": true
+ },
+ "term.52": {
+  "src": "media/img/sci.chemistry.reaction-speed.L5/term.52.webp",
   "drawn": true
  },
  "term.6": {
