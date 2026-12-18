@@ -111,6 +111,36 @@
    "meaning": "The study of substances built on chains and rings of carbon atoms.",
    "example": "A chemist who designs a new medicine or a new plastic is doing organic chemistry.",
    "art": "A woman chemist in a lab coat drawing a chain of hexagons on a glass board."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A tiny piece of an atom that moves round the middle. It carries a minus charge.",
+   "example": "A carbon atom has 6 electrons. Two sit in the first shell and four in the second.",
+   "art": "A small ball in the middle with six dots on two rings round it, two on the inner ring and four on the outer."
+  },
+  {
+   "term": "Proton",
+   "meaning": "A tiny piece in the middle of an atom, with a plus charge. The number of protons makes the element.",
+   "example": "Every carbon atom has 6 protons, and every oxygen atom has 8.",
+   "art": "A ball in the middle of an atom with six small plus marks inside it."
+  },
+  {
+   "term": "Neutron",
+   "meaning": "A tiny piece in the middle of an atom, next to the protons. It has no charge.",
+   "example": "The common carbon atom has 6 protons and 6 neutrons.",
+   "art": "The middle of an atom with six plus-marked pieces and six plain pieces packed together."
+  },
+  {
+   "term": "Shell",
+   "meaning": "A ring where electrons sit round the middle of an atom. The first shell holds 2, the second 8 and the third 8.",
+   "example": "Oxygen has 8 electrons: 2 in the first shell and 6 in the second.",
+   "art": "An atom drawn with two rings round the middle, two dots on the inner ring and six on the outer."
+  },
+  {
+   "term": "Outer electrons",
+   "meaning": "The electrons in an atom's outermost shell. They decide how many bonds the atom makes.",
+   "example": "Carbon has 4 outer electrons, so it can make four bonds.",
+   "art": "A carbon atom with its four outer electrons coloured and the two inner ones grey."
   }
  ],
  "explanations": [
@@ -126,7 +156,102 @@
    ],
    "perspectives": [],
    "art": "A pencil, a lump of charcoal and a diamond ring, each with a zoom circle showing black balls joined in a different pattern: flat sheets, a jumble and a tight network.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "Here is what an atom is made of. In the middle are protons, which carry a plus charge, and neutrons, which carry no charge. Round the middle move electrons, which carry a minus charge. An atom has as many electrons as protons, so the charges cancel. The number of protons is what makes the element: carbon always has 6.",
+    "The electrons sit in shells, like rings round the middle. The first shell holds 2 electrons, the second holds 8 and the third holds 8 more. The shells fill in order. The electrons in the outermost shell, the outer electrons, decide what the atom does.",
+    {
+     "type": "atom",
+     "title": "Carbon and oxygen, with every electron counted",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "note": "6 electrons: 2 in the first shell and 4 in the second. Room for 4 more."
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "note": "8 electrons: 2 in the first shell and 6 in the second. Room for 2 more."
+      }
+     ]
+    },
+    "When carbon burns, the atoms rearrange. The picture shows the equation, with the shared pairs drawn.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "C + O2 → CO2",
+       "say": "One carbon atom and one oxygen molecule make one carbon dioxide molecule. Carbon shares two pairs with each oxygen.",
+       "pic": [
+        {
+         "el": "C",
+         "z": 6
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Each carbon atom makes four bonds",
@@ -140,7 +265,554 @@
    ],
    "perspectives": [],
    "art": "Three balls in a row: a small white one with one stick, a red one with two sticks and a black one with four sticks pointing in four directions.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "Why does each atom make its own number of bonds? A bond is made of a pair of electrons shared by two atoms. An atom is happiest with a full outer shell. The number of bonds is how many electrons it needs to share to fill it.",
+    {
+     "type": "atom",
+     "title": "Four atoms and their room for more",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "note": "1 electron in the first shell, which holds 2. Room for 1 more, so 1 bond."
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "note": "6 electrons: 2, then 4. The second shell holds 8, so room for 4 more: 4 bonds."
+      },
+      {
+       "el": "N",
+       "z": 7,
+       "note": "7 electrons: 2, then 5. Room for 3 more: 3 bonds."
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "note": "8 electrons: 2, then 6. Room for 2 more: 2 bonds."
+      }
+     ]
+    },
+    {
+     "type": "molecule",
+     "title": "Two hydrogen atoms share one pair",
+     "formula": "H2",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.15,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ]
+     ],
+     "say": "Each hydrogen brings one electron. The pair belongs to both atoms, so each has a full first shell. Neither has a bond left over, so the molecule stops at two atoms."
+    },
+    {
+     "type": "molecule",
+     "title": "Methane: one carbon, four hydrogens",
+     "formula": "CH4",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": -1.2
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": 1.2
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -1.2,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       0,
+       4,
+       1
+      ]
+     ],
+     "say": "Carbon shares one pair with each of four hydrogens. Carbon now has 4 + 4 = 8 electrons around it, and every hydrogen has 2. This is a flat picture. In real life the four hydrogens spread out in 3D."
+    },
+    {
+     "type": "molecule",
+     "title": "Water: one oxygen, two hydrogens",
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "Oxygen shares one pair with each hydrogen. Oxygen now has 8 electrons around it. The two pairs of dots on top are oxygen's own, not shared."
+    },
+    {
+     "type": "molecule",
+     "title": "Propane: three carbons in a row",
+     "formula": "C3H8",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0.0,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 1.2,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 2.4,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.0,
+       "y": -1.2
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.0,
+       "y": 1.2
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.2,
+       "y": -1.2
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.2,
+       "y": 1.2
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 2.4,
+       "y": -1.2
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 2.4,
+       "y": 1.2
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -1.2,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 3.6,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       0,
+       4,
+       1
+      ],
+      [
+       1,
+       5,
+       1
+      ],
+      [
+       1,
+       6,
+       1
+      ],
+      [
+       2,
+       7,
+       1
+      ],
+      [
+       2,
+       8,
+       1
+      ],
+      [
+       0,
+       9,
+       1
+      ],
+      [
+       2,
+       10,
+       1
+      ]
+     ],
+     "say": "Each carbon in the middle holds two carbon neighbours and two hydrogens. The two end carbons hold one carbon and three hydrogens. Every carbon has four bonds."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "C + 2 H2 → CH4",
+       "say": "One carbon atom and two hydrogen molecules make one methane molecule. Count: 1 carbon and 4 hydrogens on each side.",
+       "pic": [
+        {
+         "el": "C",
+         "z": 6
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 1.2
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "2 H2 + O2 → 2 H2O",
+       "say": "Two hydrogen molecules and one oxygen molecule make two water molecules. Count: 4 hydrogens and 2 oxygens on each side.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Chains, branches and rings",
@@ -154,7 +826,169 @@
    ],
    "perspectives": [],
    "art": "Three skeletons drawn with black balls and sticks: a straight zigzag chain, a chain with a branch and a six-sided ring.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "Here is a chain drawn out. Each carbon in the middle of the chain uses two bonds for its neighbours and two for hydrogens.",
+    {
+     "type": "molecule",
+     "title": "Butane: a chain of four carbons",
+     "formula": "C4H10",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0.0,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 1.2,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 2.4,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 3.6,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.0,
+       "y": -1.2
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.0,
+       "y": 1.2
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.2,
+       "y": -1.2
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.2,
+       "y": 1.2
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 2.4,
+       "y": -1.2
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 2.4,
+       "y": 1.2
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 3.6,
+       "y": -1.2
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 3.6,
+       "y": 1.2
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -1.2,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 4.8,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       2,
+       1
+      ],
+      [
+       2,
+       3,
+       1
+      ],
+      [
+       0,
+       4,
+       1
+      ],
+      [
+       0,
+       5,
+       1
+      ],
+      [
+       1,
+       6,
+       1
+      ],
+      [
+       1,
+       7,
+       1
+      ],
+      [
+       2,
+       8,
+       1
+      ],
+      [
+       2,
+       9,
+       1
+      ],
+      [
+       3,
+       10,
+       1
+      ],
+      [
+       3,
+       11,
+       1
+      ],
+      [
+       0,
+       12,
+       1
+      ],
+      [
+       3,
+       13,
+       1
+      ]
+     ],
+     "say": "Four carbons in a row, with 10 hydrogens round them. Every carbon has four bonds. The two ends hold three hydrogens each, and the two middle carbons hold two each. Butane is the gas in an LPG cylinder."
+    }
+   ]
   },
   {
    "concept": "Why things turn black when heated",
@@ -168,7 +1002,134 @@
    ],
    "perspectives": [],
    "art": "A sugar molecule drawn as rings of black, white and red balls over a flame, with the white and red balls rising as steam and the black balls staying joined below.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "Heat breaks the bonds in sugar. A new bond forms between carbon atoms, and water forms from the hydrogen and oxygen that leave. This is the water molecule that leaves.",
+    {
+     "type": "molecule",
+     "title": "Water leaves the sugar as vapour",
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "Oxygen shares one pair with each hydrogen. Eleven of these leave each sugar molecule that chars."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "C12H22O11 → 12 C + 11 H2O",
+       "say": "One sugar molecule gives 12 carbon atoms and 11 water molecules. Count: 12 carbons, 22 hydrogens and 11 oxygens on each side. A sugar molecule has 45 atoms, too many to draw here."
+      },
+      {
+       "eq": "2 NaHCO3 → Na2CO3 + H2O + CO2",
+       "say": "Two baking soda units give one washing soda unit, one water and one carbon dioxide. Count: 2 sodium, 2 hydrogen, 2 carbon and 6 oxygen on each side. Sodium, hydrogen, carbon and oxygen all take part, and the carbon never turns black.",
+       "pic": [
+        "Na2CO3",
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Fuels are carbon chains",
@@ -182,7 +1143,238 @@
    ],
    "perspectives": [],
    "art": "A row from left to right: a blue gas flame, an LPG cylinder, a petrol pump, a diesel lorry and a candle, with a carbon chain above each one that gets longer along the row.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "Burning a fuel breaks the bonds in the fuel and in oxygen. New bonds form, in carbon dioxide and in water. The new bonds hold less energy, and the difference leaves as heat and light. Here is methane.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CH4 + 2 O2 → CO2 + 2 H2O",
+       "say": "One methane and two oxygen molecules make one carbon dioxide and two water molecules. Count: 1 carbon, 4 hydrogens and 4 oxygens on each side.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 1.2
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "C3H8 + 5 O2 → 3 CO2 + 4 H2O",
+       "say": "One propane and five oxygen molecules make three carbon dioxide and four water molecules. Count: 3 carbons, 8 hydrogens and 10 oxygens on each side. The propane molecule is drawn above."
+      },
+      {
+       "eq": "2 C8H18 + 25 O2 → 16 CO2 + 18 H2O",
+       "say": "Two octane molecules need 25 oxygen molecules. Count: 16 carbons, 36 hydrogens and 50 oxygens on each side."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Sugars are rings that join into chains",
@@ -196,7 +1388,1713 @@
    ],
    "perspectives": [],
    "art": "One small hexagon on the left, a coiled chain of hexagons in the middle and several straight chains of hexagons lying side by side on the right, labelled glucose, starch and cellulose.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "Here is one glucose molecule. The ring is five carbons and one oxygen. Each carbon has four bonds, each oxygen two and each hydrogen one.",
+    {
+     "type": "molecule",
+     "title": "Glucose: a ring of six",
+     "formula": "C6H12O6",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0.0,
+       "y": -1.25
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 1.08,
+       "y": -0.62
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 1.08,
+       "y": 0.62
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0.0,
+       "y": 1.25
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": -1.08,
+       "y": 0.62
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": -1.08,
+       "y": -0.63
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 2.28,
+       "y": -0.73
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 3.22,
+       "y": -0.6
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.37,
+       "y": -1.69
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.77,
+       "y": 1.61
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 2.13,
+       "y": 2.49
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 2.15,
+       "y": 0.34
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": -0.51,
+       "y": 2.34
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -1.09,
+       "y": 3.09
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.78,
+       "y": 2.03
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": -2.28,
+       "y": 0.73
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -3.22,
+       "y": 0.6
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -1.37,
+       "y": 1.69
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": -1.85,
+       "y": -1.54
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -2.18,
+       "y": -0.62
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -1.3,
+       "y": -2.5
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -2.95,
+       "y": -1.54
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": -2.4,
+       "y": -2.5
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -3.22,
+       "y": -2.98
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       2,
+       1
+      ],
+      [
+       2,
+       3,
+       1
+      ],
+      [
+       3,
+       4,
+       1
+      ],
+      [
+       4,
+       5,
+       1
+      ],
+      [
+       5,
+       0,
+       1
+      ],
+      [
+       1,
+       6,
+       1
+      ],
+      [
+       6,
+       7,
+       1
+      ],
+      [
+       1,
+       8,
+       1
+      ],
+      [
+       2,
+       9,
+       1
+      ],
+      [
+       9,
+       10,
+       1
+      ],
+      [
+       2,
+       11,
+       1
+      ],
+      [
+       3,
+       12,
+       1
+      ],
+      [
+       12,
+       13,
+       1
+      ],
+      [
+       3,
+       14,
+       1
+      ],
+      [
+       4,
+       15,
+       1
+      ],
+      [
+       15,
+       16,
+       1
+      ],
+      [
+       4,
+       17,
+       1
+      ],
+      [
+       5,
+       18,
+       1
+      ],
+      [
+       5,
+       19,
+       1
+      ],
+      [
+       18,
+       20,
+       1
+      ],
+      [
+       18,
+       21,
+       1
+      ],
+      [
+       18,
+       22,
+       1
+      ],
+      [
+       22,
+       23,
+       1
+      ]
+     ],
+     "say": "Six carbons, twelve hydrogens and six oxygens. The ring holds five carbons and one oxygen. The sixth carbon hangs off the ring, with its own oxygen and hydrogens. The molecule is flat here and bent in real life."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "6 CO2 + 6 H2O → C6H12O6 + 6 O2",
+       "say": "A plant, using light, turns six carbon dioxide and six water molecules into one glucose and six oxygen molecules. Count: 6 carbons, 12 hydrogens and 18 oxygens on each side. The bonds in carbon dioxide and water are broken, and new ones form.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0.0,
+           "y": -1.25
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 1.08,
+           "y": -0.62
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 1.08,
+           "y": 0.62
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0.0,
+           "y": 1.25
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": -1.08,
+           "y": 0.62
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": -1.08,
+           "y": -0.63
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 2.28,
+           "y": -0.73
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 3.22,
+           "y": -0.6
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.37,
+           "y": -1.69
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.77,
+           "y": 1.61
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.13,
+           "y": 2.49
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.15,
+           "y": 0.34
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -0.51,
+           "y": 2.34
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.09,
+           "y": 3.09
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.78,
+           "y": 2.03
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -2.28,
+           "y": 0.73
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -3.22,
+           "y": 0.6
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.37,
+           "y": 1.69
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": -1.85,
+           "y": -1.54
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -2.18,
+           "y": -0.62
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.3,
+           "y": -2.5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -2.95,
+           "y": -1.54
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -2.4,
+           "y": -2.5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -3.22,
+           "y": -2.98
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           1,
+           2,
+           1
+          ],
+          [
+           2,
+           3,
+           1
+          ],
+          [
+           3,
+           4,
+           1
+          ],
+          [
+           4,
+           5,
+           1
+          ],
+          [
+           5,
+           0,
+           1
+          ],
+          [
+           1,
+           6,
+           1
+          ],
+          [
+           6,
+           7,
+           1
+          ],
+          [
+           1,
+           8,
+           1
+          ],
+          [
+           2,
+           9,
+           1
+          ],
+          [
+           9,
+           10,
+           1
+          ],
+          [
+           2,
+           11,
+           1
+          ],
+          [
+           3,
+           12,
+           1
+          ],
+          [
+           12,
+           13,
+           1
+          ],
+          [
+           3,
+           14,
+           1
+          ],
+          [
+           4,
+           15,
+           1
+          ],
+          [
+           15,
+           16,
+           1
+          ],
+          [
+           4,
+           17,
+           1
+          ],
+          [
+           5,
+           18,
+           1
+          ],
+          [
+           5,
+           19,
+           1
+          ],
+          [
+           18,
+           20,
+           1
+          ],
+          [
+           18,
+           21,
+           1
+          ],
+          [
+           18,
+           22,
+           1
+          ],
+          [
+           22,
+           23,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "C6H12O6 + C6H12O6 → C12H22O11 + H2O",
+       "say": "Two glucose-sized rings join into table sugar and release one water. Count: 12 carbons, 24 hydrogens and 12 oxygens on each side, since 22 + 2 = 24 and 11 + 1 = 12. The picture would need more than 40 atoms, so it is left as symbols.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0.0,
+           "y": -1.25
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 1.08,
+           "y": -0.62
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 1.08,
+           "y": 0.62
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0.0,
+           "y": 1.25
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": -1.08,
+           "y": 0.62
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": -1.08,
+           "y": -0.63
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 2.28,
+           "y": -0.73
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 3.22,
+           "y": -0.6
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.37,
+           "y": -1.69
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.77,
+           "y": 1.61
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.13,
+           "y": 2.49
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.15,
+           "y": 0.34
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -0.51,
+           "y": 2.34
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.09,
+           "y": 3.09
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.78,
+           "y": 2.03
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -2.28,
+           "y": 0.73
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -3.22,
+           "y": 0.6
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.37,
+           "y": 1.69
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": -1.85,
+           "y": -1.54
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -2.18,
+           "y": -0.62
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.3,
+           "y": -2.5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -2.95,
+           "y": -1.54
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -2.4,
+           "y": -2.5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -3.22,
+           "y": -2.98
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           1,
+           2,
+           1
+          ],
+          [
+           2,
+           3,
+           1
+          ],
+          [
+           3,
+           4,
+           1
+          ],
+          [
+           4,
+           5,
+           1
+          ],
+          [
+           5,
+           0,
+           1
+          ],
+          [
+           1,
+           6,
+           1
+          ],
+          [
+           6,
+           7,
+           1
+          ],
+          [
+           1,
+           8,
+           1
+          ],
+          [
+           2,
+           9,
+           1
+          ],
+          [
+           9,
+           10,
+           1
+          ],
+          [
+           2,
+           11,
+           1
+          ],
+          [
+           3,
+           12,
+           1
+          ],
+          [
+           12,
+           13,
+           1
+          ],
+          [
+           3,
+           14,
+           1
+          ],
+          [
+           4,
+           15,
+           1
+          ],
+          [
+           15,
+           16,
+           1
+          ],
+          [
+           4,
+           17,
+           1
+          ],
+          [
+           5,
+           18,
+           1
+          ],
+          [
+           5,
+           19,
+           1
+          ],
+          [
+           18,
+           20,
+           1
+          ],
+          [
+           18,
+           21,
+           1
+          ],
+          [
+           18,
+           22,
+           1
+          ],
+          [
+           22,
+           23,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0.0,
+           "y": -1.25
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 1.08,
+           "y": -0.62
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 1.08,
+           "y": 0.62
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0.0,
+           "y": 1.25
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": -1.08,
+           "y": 0.62
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": -1.08,
+           "y": -0.63
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 2.28,
+           "y": -0.73
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 3.22,
+           "y": -0.6
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.37,
+           "y": -1.69
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.77,
+           "y": 1.61
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.13,
+           "y": 2.49
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.15,
+           "y": 0.34
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -0.51,
+           "y": 2.34
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.09,
+           "y": 3.09
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.78,
+           "y": 2.03
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -2.28,
+           "y": 0.73
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -3.22,
+           "y": 0.6
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.37,
+           "y": 1.69
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": -1.85,
+           "y": -1.54
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -2.18,
+           "y": -0.62
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.3,
+           "y": -2.5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -2.95,
+           "y": -1.54
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -2.4,
+           "y": -2.5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -3.22,
+           "y": -2.98
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           1,
+           2,
+           1
+          ],
+          [
+           2,
+           3,
+           1
+          ],
+          [
+           3,
+           4,
+           1
+          ],
+          [
+           4,
+           5,
+           1
+          ],
+          [
+           5,
+           0,
+           1
+          ],
+          [
+           1,
+           6,
+           1
+          ],
+          [
+           6,
+           7,
+           1
+          ],
+          [
+           1,
+           8,
+           1
+          ],
+          [
+           2,
+           9,
+           1
+          ],
+          [
+           9,
+           10,
+           1
+          ],
+          [
+           2,
+           11,
+           1
+          ],
+          [
+           3,
+           12,
+           1
+          ],
+          [
+           12,
+           13,
+           1
+          ],
+          [
+           3,
+           14,
+           1
+          ],
+          [
+           4,
+           15,
+           1
+          ],
+          [
+           15,
+           16,
+           1
+          ],
+          [
+           4,
+           17,
+           1
+          ],
+          [
+           5,
+           18,
+           1
+          ],
+          [
+           5,
+           19,
+           1
+          ],
+          [
+           18,
+           20,
+           1
+          ],
+          [
+           18,
+           21,
+           1
+          ],
+          [
+           18,
+           22,
+           1
+          ],
+          [
+           22,
+           23,
+           1
+          ]
+         ]
+        },
+        "→",
+        "C12H22O11",
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Plastics are long chains made by people",
@@ -210,7 +3108,90 @@
    ],
    "perspectives": [],
    "art": "A milk packet with a zoom circle showing very long tangled chains of black balls, beside a candle with a zoom circle showing short chains of the same kind.",
-   "tier": "opt"
+   "tier": "opt",
+   "more": [
+    "Ethene is a small molecule with a double bond between its two carbons. When the factory joins thousands, each double bond opens into a single bond.",
+    {
+     "type": "molecule",
+     "title": "Ethene: two carbons joined by a double bond",
+     "formula": "C2H4",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 1.2,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.75,
+       "y": -0.9
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.75,
+       "y": 0.9
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.95,
+       "y": -0.9
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.95,
+       "y": 0.9
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       1,
+       4,
+       1
+      ],
+      [
+       1,
+       5,
+       1
+      ]
+     ],
+     "say": "Two pairs shared between the carbons make a double bond. Each carbon also holds two hydrogens, so each has four bonds."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "n C2H4 → (C2H4)n",
+       "say": "Here n is a huge number, thousands. Every ethene joins to the next, and no atom is lost. Count: 2 carbons and 4 hydrogens in each ethene, on both sides."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Living bodies are built on carbon",
@@ -224,7 +3205,859 @@
    ],
    "perspectives": [],
    "art": "A mango tree, a crow, a mushroom and a child standing together, each with a small chain of black balls drawn inside the outline of the body.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "Our cells run the plant's equation backwards. The glucose and oxygen come apart, new bonds form in carbon dioxide and water, and the cell keeps the energy that comes out.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "C6H12O6 + 6 O2 → 6 CO2 + 6 H2O",
+       "say": "One glucose and six oxygen molecules make six carbon dioxide and six water molecules. Count: 6 carbons, 12 hydrogens and 18 oxygens on each side.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0.0,
+           "y": -1.25
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 1.08,
+           "y": -0.62
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 1.08,
+           "y": 0.62
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0.0,
+           "y": 1.25
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": -1.08,
+           "y": 0.62
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": -1.08,
+           "y": -0.63
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 2.28,
+           "y": -0.73
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 3.22,
+           "y": -0.6
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.37,
+           "y": -1.69
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.77,
+           "y": 1.61
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.13,
+           "y": 2.49
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.15,
+           "y": 0.34
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -0.51,
+           "y": 2.34
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.09,
+           "y": 3.09
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.78,
+           "y": 2.03
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -2.28,
+           "y": 0.73
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -3.22,
+           "y": 0.6
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.37,
+           "y": 1.69
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": -1.85,
+           "y": -1.54
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -2.18,
+           "y": -0.62
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.3,
+           "y": -2.5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -2.95,
+           "y": -1.54
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -2.4,
+           "y": -2.5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -3.22,
+           "y": -2.98
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           1,
+           2,
+           1
+          ],
+          [
+           2,
+           3,
+           1
+          ],
+          [
+           3,
+           4,
+           1
+          ],
+          [
+           4,
+           5,
+           1
+          ],
+          [
+           5,
+           0,
+           1
+          ],
+          [
+           1,
+           6,
+           1
+          ],
+          [
+           6,
+           7,
+           1
+          ],
+          [
+           1,
+           8,
+           1
+          ],
+          [
+           2,
+           9,
+           1
+          ],
+          [
+           9,
+           10,
+           1
+          ],
+          [
+           2,
+           11,
+           1
+          ],
+          [
+           3,
+           12,
+           1
+          ],
+          [
+           12,
+           13,
+           1
+          ],
+          [
+           3,
+           14,
+           1
+          ],
+          [
+           4,
+           15,
+           1
+          ],
+          [
+           15,
+           16,
+           1
+          ],
+          [
+           4,
+           17,
+           1
+          ],
+          [
+           5,
+           18,
+           1
+          ],
+          [
+           5,
+           19,
+           1
+          ],
+          [
+           18,
+           20,
+           1
+          ],
+          [
+           18,
+           21,
+           1
+          ],
+          [
+           18,
+           22,
+           1
+          ],
+          [
+           22,
+           23,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "amino acid + amino acid → joined units + H2O",
+       "say": "When two amino acids join, a water molecule is lost, as in sugar. Count: the atoms of the two units equal the atoms of the joined units plus 2 hydrogens and 1 oxygen."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Carbon atoms were made in stars",
@@ -238,7 +4071,40 @@
    ],
    "perspectives": [],
    "art": "A large red star throwing off shells of glowing gas, with small black balls drifting outward towards a new blue planet.",
-   "tier": "opt"
+   "tier": "opt",
+   "more": [
+    "Here the changes are in the middle of the atom, not in the electrons. Three helium atoms, each with 2 protons, join into one carbon atom with 6 protons. Count: 3 times 2 protons is 6, and 3 times 4 is 12 pieces in all.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "3 He → C",
+       "say": "Three helium atoms join into one carbon atom. Protons: 2 + 2 + 2 = 6. Pieces in the middle: 4 + 4 + 4 = 12. The 6 electrons of the carbon then fill its shells: 2, then 4.",
+       "pic": [
+        {
+         "el": "He",
+         "z": 2
+        },
+        "+",
+        {
+         "el": "He",
+         "z": 2
+        },
+        "+",
+        {
+         "el": "He",
+         "z": 2
+        },
+        "→",
+        {
+         "el": "C",
+         "z": 6
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Could life use another element?",
@@ -265,7 +4131,88 @@
     }
    ],
    "art": "Two imagined creatures side by side under a strange sky, one drawn with black chains inside the body and one with grey crystal shapes, and a large question mark between them.",
-   "tier": "opt"
+   "tier": "opt",
+   "more": [
+    "Carbon and silicon both have 4 outer electrons, which is why both make four bonds. Silicon has 14 electrons in all: 2, 8 and 4. Its outer shell is the third one, which is farther from the middle. Its bonds are longer and weaker.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "C + O2 → CO2",
+       "say": "Carbon with oxygen makes carbon dioxide, a gas that a body can breathe out.",
+       "pic": [
+        {
+         "el": "C",
+         "z": 6
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "Si + O2 → SiO2",
+       "say": "Silicon with oxygen makes silicon dioxide, a solid network, which is sand. Silicon has 14 electrons: 2, 8 and 4. Count: 1 silicon and 2 oxygens on each side."
+      }
+     ]
+    }
+   ]
   }
  ],
  "agreed": [
