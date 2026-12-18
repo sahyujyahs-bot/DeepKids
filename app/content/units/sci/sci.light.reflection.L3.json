@@ -295,7 +295,10 @@
    ],
    "art": "A chimpanzee touching a coloured dot on the chimpanzee's own forehead while looking in a mirror.",
    "context": "This card is about the mirror test, which asks whether an animal knows the face in the mirror is their own. Scientists disagree about what it shows.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    11
+   ]
   },
   {
    "concept": "Is nature the same in a mirror?",
@@ -2812,7 +2815,8 @@
    ],
    "a": 1,
    "why": "Apes, elephants and magpies pass. In 2019 a small fish did too. Scientists still argue about what passing really means.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 11
   }
  ],
  "applications": [

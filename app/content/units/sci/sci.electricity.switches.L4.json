@@ -235,7 +235,10 @@
    ],
    "art": "Three small circuits labelled 'and', 'or' and 'not', each beside a short everyday sentence that uses the same word.",
    "context": "This card links the rules of joined switches to the rules of logic that computers use.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    14
+   ]
   },
   {
    "concept": "A relay is a switch worked by electricity instead of a finger",
@@ -308,7 +311,10 @@
    ],
    "art": "Three paper-clip switches in a row shown in all eight patterns, with the numbers 0 to 7 written beside them.",
    "context": "This card explains why rows of two-state switches can hold numbers, words and pictures.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    8
+   ]
   },
   {
    "concept": "A switch does not close once: its contacts bounce for a few thousandths of a second",
@@ -332,7 +338,10 @@
    ],
    "art": "A graph line that jumps up and down several times in a short stretch before staying up, with a ruler below marked in thousandths of a second.",
    "context": "This card looks closely at the moment a switch closes and finds several bounces where we expected one event.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    5
+   ]
   },
   {
    "concept": "A light can be dimmed using only on and off, by switching very fast",
@@ -1946,7 +1955,8 @@
    ],
    "a": 3,
    "why": "Shaking makes a loose touch connect for a moment. The fault is in the touch. Clean the contacts and press them firmly with a spring.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 15
   },
   {
    "t": "mcq",
@@ -1983,7 +1993,8 @@
    ],
    "a": 1,
    "why": "Side by side, one closed switch is enough. In a row, all three buttons would have to be held at once.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 14
   },
   {
    "t": "mcq",
@@ -2057,7 +2068,8 @@
    ],
    "a": 2,
    "why": "Relays and rows of switches are well understood. Whether the deepest level of nature is made of yes-or-no answers is not known, and some think it is smooth.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 11
   }
  ],
  "worksheets": [

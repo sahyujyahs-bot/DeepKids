@@ -473,7 +473,10 @@
    ],
    "art": "A paper clip being bent back and forth by two fingers, with a magnified view of a tiny crack growing a little at each bend.",
    "context": "A paper clip does not break on the first bend, but it does on the twentieth. This card is about why, and about what scientists still argue over.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    17
+   ]
   },
   {
    "concept": "Testing without breaking: the tap test",
@@ -488,7 +491,10 @@
    "perspectives": [],
    "art": "An old railway platform with a wheel tapper in uniform tapping a train wheel with a long hammer, and sound waves drawn coming from the wheel.",
    "context": "Some tests break the thing being tested. This card is about tests that check materials without harming them, from potters to railways.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    16
+   ]
   },
   {
    "concept": "Why materials hold together at all",
@@ -4710,7 +4716,8 @@
    ],
    "a": 0,
    "why": "Testing a few things until they break means the ones people fly in will not break. Picking 'faulty' gets it backwards. The test was to show the wings were good.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 13
   },
   {
    "t": "mcq",
@@ -4724,7 +4731,8 @@
    "why": "Hidden flaws differ from clip to clip, so scientists can only say what usually happens. Picking 'always 10' means one try was taken as a rule. That is why we repeat tests.",
    "outcome": 6,
    "how": "a6",
-   "context": "In the tap and bend activity, a grown-up bends three paper clips back and forth and counts the bends until each one snaps."
+   "context": "In the tap and bend activity, a grown-up bends three paper clips back and forth and counts the bends until each one snaps.",
+   "card": 12
   },
   {
    "t": "mcq",

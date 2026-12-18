@@ -265,7 +265,10 @@
    ],
    "art": "A tall cloud cut open: ice crystals and small drops at the top, growing crystals falling, and a melting line below which they become raindrops.",
    "context": "This card gives the second way rain begins, through ice, and shows how scientists corrected an idea that went too far.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    10
+   ]
   },
   {
    "concept": "A raindrop is shaped like a bun, and some rain dries up before it lands",
@@ -391,7 +394,10 @@
    ],
    "art": "Three small panels: land and sea with a breeze arrow, a globe with a rain band shifted north over India, and the Himalaya drawn as a wall between cold dry air and moist air.",
    "context": "This card gives the honest state of the science: the monsoon's rain is understood, and its cause is still argued over.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    13
+   ]
   },
   {
    "concept": "Farmers, families and other beings wait for the rain and read its signs",
@@ -419,7 +425,10 @@
    ],
    "art": "A farmer looking at a dark sky over a dry ploughed field, a pied cuckoo on a branch, and a purple frog coming out of wet soil.",
    "context": "This card shows why the monsoon matters so much to people and to other beings, and how its coming is read.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    14
+   ]
   },
   {
    "concept": "The monsoon differs from year to year, and it is changing",
@@ -2846,7 +2855,8 @@
    ],
    "a": 0,
    "why": "The air high up is far below freezing, even in India's summer, so the thin wisps are ice.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 12
   },
   {
    "t": "mcq",
@@ -2882,7 +2892,8 @@
    ],
    "a": 0,
    "why": "Everyone agrees on the vapour and the rain. Scientists have more than one picture of what drives the winds.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 18
   },
   {
    "t": "mcq",
@@ -2894,7 +2905,8 @@
    ],
    "a": 1,
    "why": "A rain-fed field depends on the rain alone, so a late or broken monsoon can decide the whole year.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 19
   },
   {
    "t": "mcq",

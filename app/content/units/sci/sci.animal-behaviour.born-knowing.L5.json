@@ -377,7 +377,10 @@
    "one_view": "These features of habituation have been measured in many kinds of animals and are agreed.",
    "art": "The same falling line chart, with the line jumping back up at the point marked 'band moved to the other wrist', and a flat dotted line marked 'control'.",
    "context": "This card shows how to tell habituation from tiredness, which the Repeat-and-Change Test uses.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    10
+   ]
   },
   {
    "concept": "Getting used to things lets scientists ask a baby what she can tell apart",
@@ -2477,7 +2480,8 @@
    ],
    "a": 0,
    "why": "The change brought the feeling back. So her body had got used to the old touch. It was not tired.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 16
   },
   {
    "t": "mcq",

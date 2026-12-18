@@ -93,7 +93,10 @@
    "one_view": "That one property can be shared by different substances is a measured fact. How many independent tests are enough is a matter of judgement, taken up in the card on honey.",
    "art": "A gold bar and a grey tungsten bar on two balances showing nearly the same reading, with a thermometer and a colour patch beside each that differ clearly.",
    "context": "This card shows why one measurement is never the whole answer, using gold and tungsten.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    4
+   ]
   },
   {
    "concept": "A mixture is taken apart before its parts are named, and each part comes out at its own time",
@@ -252,7 +255,10 @@
    ],
    "art": "Four small portraits in a row, of Kathleen Lonsdale, Dorothy Hodgkin, G. N. Ramachandran and Venkatraman Ramakrishnan, each beside the molecule they mapped.",
    "context": "This card names the people who used X-rays to map the molecules of living things, and a dispute over credit.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    13
+   ]
   },
   {
    "concept": "A light microscope cannot show atoms, because a wave cannot show detail much smaller than itself",
@@ -297,7 +303,10 @@
    "one_view": "The method is in daily use and its results agree with X-ray results where both can be done.",
    "art": "A tiny grid being plunged into a cup of cold liquid, then a computer screen where many fuzzy blobs are stacked into one sharp folded-ribbon shape.",
    "context": "This card explains how freezing and adding up many faint pictures lets chemists map molecules that will not form crystals.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    14
+   ]
   },
   {
    "concept": "Chemists can name what a far-off rock is made of without touching it",
@@ -2564,7 +2573,8 @@
    ],
    "a": 1,
    "why": "Tests that ask the same question share the same blind spot, so agreeing adds little. Independent tests ask different questions.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 4
   },
   {
    "t": "mcq",
@@ -2683,7 +2693,8 @@
    ],
    "a": 2,
    "why": "Nobody looks down an X-ray machine. The picture is calculated from spots and checked against other methods.",
-   "outcome": 7
+   "outcome": 7,
+   "card": 13
   },
   {
    "t": "mcq",
@@ -2696,7 +2707,8 @@
    ],
    "a": 3,
    "why": "Methods that fail in different ways rarely make the same mistake, so agreement raises trust.",
-   "outcome": 7
+   "outcome": 7,
+   "card": 16
   }
  ],
  "applications": [

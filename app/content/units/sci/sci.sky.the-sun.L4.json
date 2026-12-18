@@ -233,7 +233,10 @@
    ],
    "art": "A bright loop of gas rising above a sunspot group, with a flash of white light and a cloud heading away from the Sun.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    9
+   ]
   },
   {
    "concept": "The solar wind: the Earth is inside the Sun's atmosphere",
@@ -2989,7 +2992,8 @@
    ],
    "a": 2,
    "outcome": 5,
-   "why": "A flash of light moves at the speed of light and takes about 8 minutes. The slower cloud takes a day or more."
+   "why": "A flash of light moves at the speed of light and takes about 8 minutes. The slower cloud takes a day or more.",
+   "card": 7
   },
   {
    "t": "mcq",

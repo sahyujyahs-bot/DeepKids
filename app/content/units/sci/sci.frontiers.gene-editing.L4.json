@@ -366,7 +366,10 @@
    ],
    "art": "A hospital scene with a bag of cells going from a patient to a small laboratory bench and back again, and outside the window a distant forest village.",
    "context": "This card describes gene editing as a real medicine, and the gap between those it could help and those who can get it.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    12
+   ]
   },
   {
    "concept": "Changes that end with one body, and changes that are passed on: the 2018 case of edited babies",
@@ -2732,7 +2735,8 @@
    ],
    "a": 2,
    "why": "A patient can be told the risks and agree. An embryo cannot, and a germline edit is in every cell and inherited, so a mistake would be passed on.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 16
   },
   {
    "t": "mcq",

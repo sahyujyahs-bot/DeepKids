@@ -223,7 +223,10 @@
    "one_view": "How a drum makes sound and how sound spreads is measured and agreed. What moving in time does to people is still being studied, and that comes in the card on why people have festivals.",
    "art": "A drummer with a dhak, curved lines of sound spreading out, and a ring of people of different ages clapping at the same moment.",
    "context": "This card looks at the fourth thing many festivals share, which is music and moving together.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    7
+   ]
   },
   {
    "concept": "At a festival, people give",
@@ -275,7 +278,11 @@
    ],
    "art": "Two rows. Top: one bowl of 16 puffed rice pieces becoming four bowls of 4. Bottom: one torch with one bright sheet becoming one torch with four equally bright sheets.",
    "context": "This card gives the main finding of the lesson: sharing divides food, and does not divide light, sound or a pattern.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    4,
+    5
+   ]
   },
   {
    "concept": "Why do people everywhere have festivals? There are several ideas, and no final answer",
@@ -349,7 +356,10 @@
    "one_view": "That leaves and flowers rot and that common plastics do not is seen and measured wherever waste is studied. What each festival should change is argued in the section on views scientists and courts have tested.",
    "art": "Two bins after a feast: one holds banana leaves and flowers with tiny threads of fungus beginning to grow on them, the other holds plastic plates that look just as they did.",
    "context": "This card shows how to care for the ground, water and soil after a festival.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    8
+   ]
   },
   {
    "concept": "No festival is better than another, and you cannot tell by looking which ones a family takes part in",
@@ -374,7 +384,12 @@
    ],
    "art": "A staircase of a block of flats with five different doors, each with a different decoration, and one plain door with none, all drawn the same size.",
    "context": "This card says that festivals cannot be ranked, and that we ask people what they keep and never guess.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    3,
+    9,
+    10
+   ]
   }
  ],
  "agreed": [
@@ -2571,7 +2586,8 @@
    ],
    "a": 0,
    "why": "Lanterns give light, and drums give music. Colour, food and giving are other things that festivals share.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 14
   },
   {
    "t": "mcq",
@@ -2583,7 +2599,8 @@
    ],
    "a": 2,
    "why": "Food is divided. 12 shared among 3 plates gives 4 on each. 12 shared among 6 plates gives 2 on each. More plates means fewer on each.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 10
   },
   {
    "t": "mcq",
@@ -2595,7 +2612,8 @@
    ],
    "a": 1,
    "why": "A torch sends out light whether or not anyone is there. A new watcher catches light that would have gone past anyway. Light is not divided like pori.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 10
   },
   {
    "t": "mcq",
@@ -2619,7 +2637,8 @@
    ],
    "a": 2,
    "why": "Sound cannot be kept to one home. Babies, older people and people who are ill need sleep. Softer sound or set hours shows care for neighbours.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 8
   },
   {
    "t": "mcq",
@@ -2631,7 +2650,8 @@
    ],
    "a": 0,
    "why": "Fungi and bacteria in the soil break the leaf down into soil. Foam stays in the ground for many years.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 13
   },
   {
    "t": "mcq",
@@ -2643,7 +2663,8 @@
    ],
    "a": 1,
    "why": "A name or clothes cannot tell you what a family takes part in. Some families take part in one festival, some in many, and some in none. Only the friend can tell you.",
-   "outcome": 7
+   "outcome": 7,
+   "card": 14
   },
   {
    "t": "mcq",
@@ -2655,7 +2676,8 @@
    ],
    "a": 2,
    "why": "Giving is handing something of yours to another without asking for anything back. The rice is also food, but the handing out is the giving.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 14
   }
  ],
  "maths": [

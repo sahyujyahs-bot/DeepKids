@@ -366,7 +366,10 @@
    ],
    "art": "A lake with a narrow new channel to the sea, fishing boats on the water and dolphins near the mouth.",
    "context": "This card shows that returning the right conditions can bring a habitat back in part, and gives the doubts about restoration.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    6
+   ]
   },
   {
    "concept": "Is a habitat a place on a map, or the world as one living being senses it?",
@@ -2627,7 +2630,8 @@
    ],
    "a": 2,
    "why": "The cubes were alike, so the difference comes from the spots.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 18
   },
   {
    "t": "mcq",

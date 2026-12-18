@@ -212,7 +212,10 @@
    ],
    "art": "A map of India shaded in seven soft colours for its climate regions, with small drawings of a coconut palm, a camel, a snow peak and a paddy field in the matching places.",
    "context": "This card describes India's climate regions and shows that naming regions is something people do in more than one way.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    10
+   ]
   },
   {
    "concept": "The world's climate zones are useful lines that people draw on a smooth change",
@@ -1514,7 +1517,8 @@
    ],
    "a": 2,
    "why": "Latitude, nearness to the sea, height, mountains and wind direction vary across India, so the pattern of heat and rain varies too.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 10
   },
   {
    "t": "mcq",

@@ -420,7 +420,10 @@
    ],
    "art": "A silted, rubbish-strewn old stepwell on the left, and on the right the same stepwell cleaned with people of all kinds sitting on its steps beside clear water.",
    "context": "This card asks why India's old water systems fell out of use, and tells the truth about who was shut out of them.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    15
+   ]
   },
   {
    "concept": "Does catching rain upstream take water from people downstream? Small works and big dams",
@@ -3816,7 +3819,8 @@
    ],
    "a": 0,
    "why": "A shared store is a commons. The old tanks lasted because a village committee agreed on who looked after them, and some tanks were kept from some people. Rules about use and care decide whether a commons lasts and who it serves.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 17
   }
  ],
  "applications": [

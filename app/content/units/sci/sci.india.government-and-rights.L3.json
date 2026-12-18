@@ -335,7 +335,10 @@
    "perspectives": [],
    "art": "A register lying open on a table in the middle of a village meeting, many hands pointing at one line.",
    "context": "This card explains why reading records aloud to the people they are about helps catch mistakes and cheating.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    10
+   ]
   },
   {
    "concept": "Trade with the whole world",
@@ -1978,7 +1981,8 @@
     "The pond is filled with water",
     "Officers check the sums in secret"
    ],
-   "outcome": 4
+   "outcome": 4,
+   "card": 13
   },
   {
    "t": "mcq",

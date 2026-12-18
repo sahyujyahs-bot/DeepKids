@@ -265,7 +265,10 @@
    ],
    "art": "A graph of gravity's strength against distance with two lines that match close in and separate far out, one labelled 'Newton' and one 'MOND'.",
    "context": "This card gives the main rival to dark matter its strongest case, and its real difficulties.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    6
+   ]
   },
   {
    "concept": "History has gone both ways: once the hidden thing was real, and once the law was wrong",
@@ -280,7 +283,10 @@
    "one_view": "Both stories are well-recorded history. They do not tell us which way dark matter will go.",
    "art": "Two panels: a telescope finding a blue planet labelled 'Neptune, found 1846', and an empty patch of sky near the Sun labelled 'Vulcan, never found'.",
    "context": "This card shows why both the dark matter idea and the changed-gravity idea deserve to be taken seriously.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    10
+   ]
   },
   {
    "concept": "A second surprise: the growth of the universe is speeding up",
@@ -2760,7 +2766,8 @@
    ],
    "a": 0,
    "why": "The visible matter would give too little pull for such speeds. So there is more matter, or the law differs. Both are honest ideas.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 13
   },
   {
    "t": "mcq",
@@ -2808,7 +2815,8 @@
    ],
    "a": 1,
    "why": "Neptune was found by the first way. The second way, a new law, fixed Mercury's path. Ignoring the path is not honest.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 14
   },
   {
    "t": "mcq",

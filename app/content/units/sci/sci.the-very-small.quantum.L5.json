@@ -337,7 +337,10 @@
    "one_view": "That these machines rely on quantum rules is plain engineering fact. How useful quantum computers will become is argued, and that argument is listed under the debates.",
    "art": "A phone, an LED bulb, an MRI scanner and a wall clock, each joined by a line to the words 'energy levels'.",
    "context": "This card shows where quantum rules are used in machines that families meet.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    6
+   ]
   },
   {
    "concept": "Living beings and quantum rules: some findings, and some claims still argued",
@@ -1969,7 +1972,8 @@
    ],
    "a": 1,
    "why": "A secret key needs numbers nobody can guess. A formula can be run again and give the same list, and single quantum events have shown no pattern. If you chose the last one, the numbers must differ each time.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 15
   },
   {
    "t": "mcq",

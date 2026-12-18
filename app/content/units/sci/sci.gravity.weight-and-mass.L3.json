@@ -516,7 +516,10 @@
    ],
    "art": "A stretched bedsheet held by four children, a heavy ball making a deep dip, marbles curving towards it.",
    "context": "Weight is the pull of gravity. This card asks a harder question: what is gravity itself? Scientists still argue about it.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    4
+   ]
   },
   {
    "concept": "What gives things mass?",
@@ -3464,7 +3467,8 @@
    ],
    "a": 2,
    "why": "Inside is a spring, or a sensor, that measures the push on it. On a still floor, that push equals your weight. Jump on it and the number changes.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 14
   },
   {
    "t": "mcq",

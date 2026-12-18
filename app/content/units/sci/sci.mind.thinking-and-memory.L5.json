@@ -293,7 +293,10 @@
    ],
    "art": "A brain with a scattered pattern of a few dozen lit neurons joined by thick lines, and beside it a flatworm regrowing a head with a small question mark.",
    "context": "This card follows the hundred-year search for the place where a memory lives, which is not over.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    15
+   ]
   },
   {
    "concept": "A habit is a memory that acts without being called up, and it is tied to a cue",
@@ -476,7 +479,10 @@
    ],
    "art": "A lamp burning at dusk, at midnight and at dawn, with a child, an adult and an elder each sitting beside one of the three flames.",
    "context": "This card follows the science of memory to the question of who is doing the remembering.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    5
+   ]
   }
  ],
  "agreed": [
@@ -2451,7 +2457,8 @@
    ],
    "a": 0,
    "why": "People keep the gist and rebuild the details from what they know. They were not careless.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 20
   },
   {
    "t": "mcq",
@@ -2571,7 +2578,8 @@
    ],
    "a": 2,
    "why": "The first is still being studied. The others have been shown many times.",
-   "outcome": 7
+   "outcome": 7,
+   "card": 12
   }
  ],
  "applications": [

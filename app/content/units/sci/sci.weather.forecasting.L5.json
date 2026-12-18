@@ -96,7 +96,10 @@
    ],
    "art": "A fishing family on a Tamil Nadu beach at dawn, one woman pointing at the swell and the sky, a boat still on the sand.",
    "context": "This card puts instrument forecasting beside the older skill of reading signs, and says how either can be judged.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    12
+   ]
   },
   {
    "concept": "A forecast starts with a snapshot: the four numbers from many places at one moment",
@@ -329,7 +332,10 @@
    "one_view": "That the slow sea shapes the season is measured. How well it can be used for forecasts is still being studied.",
    "art": "A calendar with a fast jagged line marked 'daily weather' and a slow smooth wave marked 'heat of the sea'.",
    "context": "This card shows why a forecast for months ahead is possible when a forecast for the twentieth day is not.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    10
+   ]
   },
   {
    "concept": "A forecast helps only when it becomes a warning that people can act on",
@@ -2359,7 +2365,8 @@
    ],
    "a": 2,
    "why": "Big, slow patterns such as a whole season can be forecast as an average. Small, quick things lose their detail within hours or days.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 18
   },
   {
    "t": "mcq",
@@ -2385,7 +2392,8 @@
    ],
    "a": 1,
    "why": "A sign is worth as much as its score over many days. The same fair test suits instruments and signs.",
-   "outcome": 7
+   "outcome": 7,
+   "card": 4
   }
  ],
  "applications": [

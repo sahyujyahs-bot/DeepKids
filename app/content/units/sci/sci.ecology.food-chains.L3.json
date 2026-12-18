@@ -323,7 +323,10 @@
    ],
    "art": "A long ladder of animals that wobbles and fades out at the top, next to a short, steady chain of three links.",
    "context": "Food chains almost never have more than five or six links. This card is about why, which scientists still argue about.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    15
+   ]
   },
   {
    "concept": "Predators and prey keep changing each other",
@@ -466,7 +469,10 @@
    "art": "A food chain from water to plankton to small fish to big fish to an osprey, with the DDT drawn as red dots, a few at the start and crowds of them in the osprey's cracked egg.",
    "context": "Remember the Poison Climbs the Chain activity, with red dots passed up from plankton to fish to an osprey? This card tells the real story behind it.",
    "how": "a5",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    12
+   ]
   },
   {
    "concept": "India's vultures: a medicine that passed one step up",
@@ -564,7 +570,10 @@
    ],
    "art": "A set of old weighing scales with a tiger on one side and deer on the other, beside a wobbling spinning top made of animals.",
    "context": "Does nature keep itself in balance? This card is about a big idea that scientists still argue about.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    14
+   ]
   }
  ],
  "agreed": [
@@ -3491,7 +3500,8 @@
    "why": "Each eater keeps the poison from everything they ate. So it builds up at every step, and the top eater holds the most. This is called biomagnification.",
    "outcome": 5,
    "how": "a5",
-   "context": "In Poison Climbs the Chain, each plankton had one red dot of poison, and you passed them up to small fish, big fish and an osprey."
+   "context": "In Poison Climbs the Chain, each plankton had one red dot of poison, and you passed them up to small fish, big fish and an osprey.",
+   "card": 11
   },
   {
    "t": "mcq",
@@ -3515,7 +3525,8 @@
    ],
    "a": 0,
    "why": "Fires, floods, droughts and new animals keep changing a place. Many ecologists, like Daniel Botkin, say nature is always shifting. Others still find the idea of balance useful. Ecologists still argue about it.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 15
   },
   {
    "t": "mcq",
@@ -3528,7 +3539,8 @@
    ],
    "a": 2,
    "why": "Energy running out is one reason. Other scientists say long chains are wobbly, or that a place is too small. Which reason matters most is still being argued. The other choices are all settled.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 7
   },
   {
    "t": "mcq",

@@ -361,7 +361,10 @@
    ],
    "art": "Two groups of scientists at one long table signing the same sheet of test rules, and behind them a third group holding up a banner with a single stern word crossed by a question mark.",
    "context": "This card shows that scientists themselves dispute where the line of science lies, in a live argument about consciousness.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    1
+   ]
   },
   {
    "concept": "The easiest person to fool is yourself, and there are habits that guard against it",
@@ -2597,7 +2600,8 @@
    ],
    "a": 1,
    "why": "One small study is a first step. The claim may be settled, or turn out a mistake, once others repeat it. Until then it sits at the frontier.",
-   "outcome": 0
+   "outcome": 0,
+   "card": 17
   },
   {
    "t": "mcq",

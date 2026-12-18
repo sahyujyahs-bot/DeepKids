@@ -383,7 +383,10 @@
    ],
    "art": "A graph whose left half shows small, quick up-and-down waves labelled '41,000 years' and whose right half shows large, slow saw-teeth labelled '100,000 years', with a large question mark at the point where they change.",
    "context": "This card presents the biggest unsolved problem about ice ages, with three ideas that scientists are testing.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    12
+   ]
   },
   {
    "concept": "Stalagmites, tree rings, corals and lake mud keep records too, and scientists trust a date only when several agree",
@@ -486,7 +489,10 @@
    ],
    "art": "A long timeline running from 800,000 years ago to 100,000 years ahead, with the past saw-teeth on the left, a marker at 'now', and to the right a flat dotted line with a faint question mark far along it.",
    "context": "This card asks when the next cold time might come, and gives the calculation, a minority idea and an old news story.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    8
+   ]
   }
  ],
  "agreed": [
@@ -2651,7 +2657,8 @@
    ],
    "a": 0,
    "why": "Snow falls in winter nearly everywhere in the far north. Whether any is left over depends on how much the summer melts.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 21
   },
   {
    "t": "mcq",
@@ -2703,7 +2710,8 @@
    ],
    "a": 0,
    "why": "The orbit's stretch changes sunlight very little, yet the last million years of ice follow it. No explanation has won. The other questions are settled.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 17
   }
  ],
  "applications": [

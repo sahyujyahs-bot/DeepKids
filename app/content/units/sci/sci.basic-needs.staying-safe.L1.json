@@ -283,7 +283,10 @@
    ],
    "art": "A bus stop with people in a queue, a child putting a banana peel in a bin, and a street dog resting undisturbed nearby.",
    "context": "This card explains why kind behaviour in shared places is also a safety habit.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    12
+   ]
   },
   {
    "concept": "Everyone makes mistakes, so engineers build safety into things",
@@ -307,7 +310,10 @@
    ],
    "art": "A row of safety designs: round-tipped scissors, a press-and-turn cap, a stair railing, a pressure cooker valve and a speed breaker.",
    "context": "This card shows that safety is also built into things, and that after an accident we ask what to change and do not blame.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    14
+   ]
   },
   {
    "concept": "How much risk should a child meet? People who study children disagree",
@@ -2351,7 +2357,8 @@
    ],
    "a": 0,
    "why": "In a shared place, what you do reaches other people. Letting people off first keeps the doorway clear and keeps everyone safe.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 12
   },
   {
    "t": "mcq",
@@ -2375,7 +2382,8 @@
    ],
    "a": 2,
    "why": "An accident is nobody's plan. A question about what to change can lead to something useful, such as a firm mat. Blame mends nothing.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 13
   }
  ],
  "applications": [

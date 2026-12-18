@@ -338,7 +338,11 @@
     ],
     "title": "One pencil, standing up and lying down"
    },
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    8,
+    9
+   ]
   },
   {
    "concept": "Shortest to longest: putting things in order",
@@ -2989,7 +2993,8 @@
    ],
    "a": 1,
    "why": "Only the way it points. Tall and long are two words for the same length.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 6
   },
   {
    "t": "mcq",
@@ -3001,7 +3006,8 @@
    ],
    "a": 1,
    "why": "Tall. We say tall for a thing that stands up a long way from the ground. Deep is for going down, as in a well.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 6
   },
   {
    "t": "order",

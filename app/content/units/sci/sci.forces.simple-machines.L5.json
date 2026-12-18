@@ -254,7 +254,10 @@
    "one_view": "That muscles only pull, and so come in opposing pairs, is agreed by everyone who studies bodies.",
    "art": "A side view of an arm pushing down on a table, with the triceps tendon passing behind the elbow to the tip of the forearm bone, and the elbow joint marked as the fulcrum in the middle.",
    "context": "This card explains why every joint has opposing muscles, and finds a first-class lever at the elbow.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    9
+   ]
   },
   {
    "concept": "The knee is a lever, and the kneecap makes the effort arm longer",
@@ -2394,7 +2397,8 @@
    ],
    "a": 1,
    "why": "A muscle shortens only a little, and near the joint that small shortening swings the limb a long way. The price is a stronger pull from the muscle. A muscle can pull and cannot push.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 12
   },
   {
    "t": "mcq",

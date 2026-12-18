@@ -442,7 +442,10 @@
    ],
    "art": "Three overlapping circles, one for each definition, with the proton giver in the Arrhenius and Brønsted circle and the electron-pair taker in the largest Lewis circle.",
    "context": "This card answers the lesson's question about what acids really are, and shows that the answer depends on the job.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    12
+   ]
   },
   {
    "concept": "Superacids",
@@ -2630,7 +2633,8 @@
    ],
    "a": 0,
    "why": "Chemists use three definitions, each for its own job, and no one has a final answer. The other three are settled.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 22
   }
  ],
  "maths": [

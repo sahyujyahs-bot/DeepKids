@@ -402,7 +402,10 @@
    ],
    "art": "Three small tables side by side, with hydrogen, helium and group 3 drawn in different places in each, and arrows showing the differences.",
    "context": "This card shows that the table is a map, and that map-makers still disagree about parts of it.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    11
+   ]
   },
   {
    "concept": "Where the pattern bends",
@@ -426,7 +429,10 @@
    ],
    "art": "A gold ring and a drop of mercury side by side, with a faint picture of a fast electron circling close to a gold nucleus, and a question mark beyond element 118.",
    "context": "This card shows where the neat pattern of the table starts to fail, and where the table is still being extended.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    4
+   ]
   },
   {
    "concept": "Meanings of 'element'",
@@ -2524,7 +2530,8 @@
    ],
    "a": 2,
    "why": "Outer electrons meet other atoms first and decide how an atom reacts. Protons differ from row to row and neutrons do not set the behaviour.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 21
   },
   {
    "t": "mcq",
@@ -2615,7 +2622,8 @@
    ],
    "a": 3,
    "why": "Hydrogen has one outer electron like group 1 but acts like a non-metal gas. Chemists weigh the two and may place it differently.",
-   "outcome": 7
+   "outcome": 7,
+   "card": 20
   },
   {
    "t": "mcq",

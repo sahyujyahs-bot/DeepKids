@@ -442,7 +442,10 @@
    ],
    "art": "Many slightly different DNA strips fanned out like a hand of cards, with no one strip placed above the others.",
    "context": "This card asks what 'mistake' is measured against, and shows that no standard human sequence exists.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    2
+   ]
   }
  ],
  "agreed": [
@@ -1976,7 +1979,8 @@
    ],
    "a": 2,
    "why": "A mutation is any lasting change in the sequence. The word does not say whether the change is good or bad.",
-   "outcome": 0
+   "outcome": 0,
+   "card": 22
   },
   {
    "t": "mcq",

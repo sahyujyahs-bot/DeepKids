@@ -106,7 +106,10 @@
    ],
    "art": "A school gate with children going in, an anganwadi with small children sitting in a circle, a library shelf, and a park with a swing and a tree.",
    "context": "This card looks at the places for learning and play, and the people who work in them.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    1
+   ]
   },
   {
    "concept": "Places for health: the clinic, the health centre and the medical shop",
@@ -136,7 +139,10 @@
    "one_view": "How the post and the PIN code work is a system set by rules, and is agreed.",
    "art": "A red post box, a postal worker on a bicycle with a bag of letters, and an envelope with a six-digit PIN code circled.",
    "context": "This card shows how a letter finds one home among crores, using a number.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    1
+   ]
   },
   {
    "concept": "The police station: people whose work is to keep others safe",
@@ -2368,7 +2374,8 @@
    ],
    "a": 1,
    "why": "The post office sends letters, the medical shop gives medicines and the library lends books. If you chose another set, check what each worker does.",
-   "outcome": 0
+   "outcome": 0,
+   "card": 6
   },
   {
    "t": "mcq",

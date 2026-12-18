@@ -319,7 +319,10 @@
    ],
    "art": "A fish tank under a blue lamp with fluorescent zebrafish, and a plant pot in a dark room with a faintly glowing petunia, with a question mark between them.",
    "context": "This card shows that using glowing proteins in whole living beings is a question of values as well as of science.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    8
+   ]
   },
   {
    "concept": "Every green leaf gives back a little of its sunlight as a faint red glow, and satellites high above the Earth read that glow",
@@ -2609,7 +2612,8 @@
    ],
    "a": 0,
    "why": "Many animals fluoresce, and most were found only when someone shone the right light on them.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 15
   },
   {
    "t": "mcq",

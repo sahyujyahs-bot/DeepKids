@@ -206,7 +206,10 @@
    ],
    "art": "A street dog walking straight past a mirror leaned on a wall, nose down at a lamp post, with wavy scent lines rising from the post.",
    "context": "This card shows why failing the mirror test proves little: the test is written in the language of eyes, and many animals live by other senses.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    5
+   ]
   },
   {
    "concept": "What does passing the mirror test actually show? Three readings",
@@ -390,7 +393,10 @@
    ],
    "art": "A man at a piano with his hands on the keys and a woman entering the room, his face lit with recognition, and behind him a bookshelf drawn with blank pages.",
    "context": "This card uses the case of a real person with severe memory loss, told with respect, to separate the story self from the feeling of being here now.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    14
+   ]
   },
   {
    "concept": "No single spot in the brain holds the self",
@@ -438,7 +444,10 @@
    ],
    "art": "A steel pan of still water on the ground reflecting a child's face, with a second, fainter outline of the child standing behind and looking at the looker.",
    "context": "This card sets out the main views on what the self finally is, from modern philosophers, the Upanishads and Buddhist teaching, and leaves the choice open.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    13
+   ]
   },
   {
    "concept": "Who else has an inner 'me'? What scientists have agreed to say, and what nobody knows",
@@ -462,7 +471,10 @@
    ],
    "art": "A circle of beings seen from above (a child, an elephant, a crow, an octopus, a bee, a small fish), each with a soft glow inside, and a question mark in each glow of a different size.",
    "context": "This card states carefully what scientists have and have not agreed about inner experience in non-human animals.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    14
+   ]
   },
   {
    "concept": "Where the science of self is used: animal care, courts and robots that model their own bodies",
@@ -2092,7 +2104,8 @@
    ],
    "a": 0,
    "why": "A fair test uses the sense that matters most to the animal. A dog may know their own scent even though they ignore a mirror.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 9
   },
   {
    "t": "mcq",
@@ -2196,7 +2209,8 @@
    ],
    "a": 1,
    "why": "The facts about mirrors and memories can be tested. Thinkers still disagree about whether anything lies behind the story.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 19
   },
   {
    "t": "mcq",
@@ -2209,7 +2223,8 @@
    ],
    "a": 0,
    "why": "The body layer, the doer layer and the feelings keep going, so a self is not only a life story.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 20
   }
  ],
  "worksheets": [

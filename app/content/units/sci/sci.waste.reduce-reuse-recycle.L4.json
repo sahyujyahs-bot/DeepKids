@@ -205,7 +205,10 @@
    "one_view": "These are things people make, and anyone can make them. There is no dispute to report.",
    "art": "A table with a paper boat, a jumping frog, a papier-mâché mask drying on a balloon, a greeting card made from an old wedding card and a paper chain.",
    "context": "This card shows creative reuse of paper, with crafts from across India.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    6
+   ]
   },
   {
    "concept": "A 5R plan for paper has one step for each R",
@@ -2599,7 +2602,8 @@
    ],
    "a": 1,
    "why": "Soaking and mashing break paper down into fibres, which is Recycle. A boat or an envelope keeps the sheet whole.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 10
   },
   {
    "t": "mcq",

@@ -258,7 +258,10 @@
    "art": "A matka cut in half: water inside, tiny channels through the clay, little drops on the outside turning into wavy vapour lines, with red heat arrows leaving the pot.",
    "context": "Matka water feels cool on a hot day, without any electricity. This card explains how a clay pot does it.",
    "how": "e3",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    5
+   ]
   },
   {
    "concept": "Clear is not the same as clean",
@@ -3516,7 +3519,8 @@
    ],
    "a": 1,
    "why": "The cooling comes from water evaporating on the outside of the pot. A shiny glaze blocks the tiny holes, so no water seeps out, and the pot stays as warm as a steel one.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 6
   },
   {
    "t": "mcq",

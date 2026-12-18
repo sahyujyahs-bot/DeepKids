@@ -272,7 +272,10 @@
    "perspectives": [],
    "art": "Two magnified panels: in glass, light passing through rows of tightly held electrons; in metal, light bouncing off a crowd of free electrons moving between atoms.",
    "context": "This card zooms inside materials to show why they look and feel the way they do.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    10
+   ]
   },
   {
    "concept": "Waterproof and absorbent",
@@ -3837,7 +3840,8 @@
    ],
    "a": 2,
    "outcome": 6,
-   "why": "Glass is an open puzzle. Its atoms are jumbled like a liquid's but stuck like a solid's. A famous physicist called it one of the deepest unsolved problems of solid matter. The other three have been tested again and again."
+   "why": "Glass is an open puzzle. Its atoms are jumbled like a liquid's but stuck like a solid's. A famous physicist called it one of the deepest unsolved problems of solid matter. The other three have been tested again and again.",
+   "card": 7
   },
   {
    "t": "mcq",

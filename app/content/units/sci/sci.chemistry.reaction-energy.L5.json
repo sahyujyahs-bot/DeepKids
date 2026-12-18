@@ -117,7 +117,10 @@
    ],
    "art": "Three small scenes with blue arrows going in: an ice cube on a palm, a clay water pot with tiny drops on the outside, and a sealed cold pack being squeezed.",
    "context": "This card shows that not every hot or cold change is a reaction. It also shows where chemists argue about the line.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    8
+   ]
   },
   {
    "concept": "What is energy?",
@@ -335,7 +338,10 @@
    ],
    "art": "A bottle of perfume in the corner of a room with dots spreading to fill the whole room, beside a fizzing tumbler with bubbles of gas rising and spreading the same way.",
    "context": "This card gives the second thing that drives changes, the spreading out of matter and energy, and names it entropy.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    7
+   ]
   },
   {
    "concept": "Free energy",
@@ -2853,7 +2859,8 @@
    ],
    "a": 1,
    "why": "Melted water has far more ways to arrange its particles than ice, and that spreading can outweigh the heat cost. If you chose the first, remember that melting takes heat from your hand.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 17
   },
   {
    "t": "mcq",
@@ -2865,7 +2872,8 @@
    ],
    "a": 2,
    "why": "The claim is wrong if a change goes by itself while taking heat in, and melting ice does that. The first two are changes that give out heat, which fit the claim but do not test it.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 5
   },
   {
    "t": "mcq",

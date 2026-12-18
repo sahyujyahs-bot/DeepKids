@@ -122,7 +122,10 @@
    "one_view": "That smoke, damp and breathed-out air build up in a closed room has been measured many times and is agreed.",
    "art": "A closed room with grey smoke, steam and a patch of mould on the wall, beside the same room with windows open and the air clear.",
    "context": "This card says what is in stale air and why a house must let it out.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    3
+   ]
   },
   {
    "concept": "Houses are built from what is near",
@@ -138,7 +141,10 @@
    "one_view": "That people built with nearby materials is plain from old houses in every region. The debate about which material is better comes in a later card.",
    "art": "Four small houses in a row, of bamboo, of stone, of mud with a thatch roof and of red laterite blocks, each with the material lying beside it.",
    "context": "This card explains why old houses in different parts of India are made of different things.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    6
+   ]
   },
   {
    "concept": "Houses are shaped for the weather of their place",
@@ -271,7 +277,11 @@
    ],
    "art": "A mud house and a cement house side by side at noon, with a thermometer in each and a child thinking between them.",
    "context": "This card gives both sides of a question that builders and families in India still argue about.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    9,
+    10
+   ]
   },
   {
    "concept": "A house and a home are not the same thing",
@@ -827,7 +837,8 @@
    ],
    "a": 2,
    "why": "The room is already full of air, so new air can come in only when old air can go out. If you chose the door or the dark, try the Two Windows Test again with a second hole.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 5
   },
   {
    "t": "mcq",
@@ -863,7 +874,8 @@
    ],
    "a": 2,
    "why": "For most of history, people built with what was near. Bamboo grows well in Assam, so it is at hand. It does not mean bamboo is best everywhere. Try finding what grows near you.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 6
   },
   {
    "t": "mcq",
@@ -899,7 +911,8 @@
    ],
    "a": 2,
    "why": "A thick wall takes a long time to heat through, so the inside stays cooler for hours. The wall is not wet and does not make cold. Try touching a thick wall and a thin tin sheet in the Sun.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 12
   },
   {
    "t": "mcq",
@@ -911,7 +924,8 @@
    ],
    "a": 1,
    "why": "Making cement gives off a great deal of carbon dioxide, a gas that is warming the Earth. Cement is strong, and it does not wash away. So each kind of house has gains and costs.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 12
   },
   {
    "t": "mcq",

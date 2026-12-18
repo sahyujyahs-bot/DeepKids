@@ -323,7 +323,10 @@
    "one_view": "This is the agreed meaning of the term in engineering. The uncertainty lies in the records, which are often short.",
    "art": "A cloth bag with 99 white beads and 1 red bead beside a river map with a shaded band labelled '1 chance in a hundred each year'.",
    "context": "This card explains how the size of a rare flood is described on paper, and corrects a common mistake about it.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    16
+   ]
   },
   {
    "concept": "Should a river be walled in, or given room? Engineers disagree",
@@ -350,7 +353,10 @@
    ],
    "art": "Two cross-sections of a river: one squeezed between high walls with its bed raised above the fields, one with walls set far back and a wide green strip that is allowed to flood.",
    "context": "This card gives a real disagreement among engineers about how to live beside rivers.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    15
+   ]
   },
   {
    "concept": "Is a warmer world making these events stronger? Partly yes, and scientists are still measuring",
@@ -2683,14 +2689,16 @@
    ],
    "a": 2,
    "why": "Walls keep floods out of homes but can raise the river bed and fail suddenly. Room for the river is cheaper in land but needs space. Neither is best everywhere.",
-   "outcome": 7
+   "outcome": 7,
+   "card": 18
   },
   {
    "t": "truefalse",
    "p": "A '100-year flood' cannot come two years in a row.",
    "a": false,
    "why": "It means a 1 in a hundred chance in any year. The chance is the same each year, like drawing the one red bead from a bag of 100 again.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 17
   }
  ],
  "applications": [

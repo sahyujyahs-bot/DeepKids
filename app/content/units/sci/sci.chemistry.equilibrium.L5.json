@@ -352,7 +352,10 @@
    "one_view": "The behaviour is measured and agreed. The usual wording of the rule for this push is what some teachers criticise.",
    "art": "A thermometer beside a bar, with the settling-point marker on the bar sliding as the reading on the thermometer changes.",
    "context": "This card explains the second kind of push, and the trade between how much product and how long the wait.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    8
+   ]
   },
   {
    "concept": "Push three: squeeze the gases",
@@ -2302,7 +2305,8 @@
    ],
    "a": 0,
    "why": "Squeezing favours ammonia in N2 + 3 H2 ⇌ 2 NH3, and a hotter reactor gives less of it.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 10
   },
   {
    "t": "mcq",

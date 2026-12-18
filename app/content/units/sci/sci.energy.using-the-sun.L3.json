@@ -415,7 +415,10 @@
    ],
    "art": "A child holding a hand in sunlight with a large question mark drawn in the beam, and small labels 'light', 'heat', 'electricity', 'movement' around it.",
    "context": "This card says honestly that energy, the main word of this lesson, has no final definition in science.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    9
+   ]
   },
   {
    "concept": "The Sun as the life of the world: what old texts in India, Egypt and China said",
@@ -3192,7 +3195,8 @@
    ],
    "a": 3,
    "why": "With no air between the walls, very little heat can pass through. The water stays hot. The tubes are made to hold heat, not to cool.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 19
   },
   {
    "t": "mcq",

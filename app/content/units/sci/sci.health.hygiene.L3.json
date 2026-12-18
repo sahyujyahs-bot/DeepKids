@@ -265,7 +265,10 @@
    ],
    "art": "A child happily digging in a garden with muddy hands, then washing them with soap before eating an idli, with a question mark between the two pictures.",
    "context": "This card is about a real argument among scientists: can a home be too clean?",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    18
+   ]
   },
   {
    "concept": "Caring for the outside of your body",
@@ -2947,7 +2950,8 @@
    ],
    "a": 0,
    "why": "The hygiene hypothesis and the 'old friends' idea are still debated. Picking the others misses that germs and soap are well understood.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 7
   }
  ],
  "applications": [

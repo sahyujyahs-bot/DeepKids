@@ -147,7 +147,10 @@
    ],
    "art": "An older woman eating curd rice with dal from a steel plate, a tumbler of buttermilk beside her, and next to her an older man happily biting a murukku.",
    "context": "This card explains why soft food suits many older people, and why age alone does not settle it.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    8
+   ]
   },
   {
    "concept": "Two pipes share one throat, so food can go the wrong way",
@@ -216,7 +219,11 @@
    ],
    "art": "A circle of small scenes: a crow feeding a chick, a man spoon-feeding a baby, a child feeding themselves, and a girl holding a spoon for an older person who is smiling.",
    "context": "This card shows that being fed is part of every life, and how to help someone eat with respect.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    7,
+    14
+   ]
   },
   {
    "concept": "Families feed each other in different ways, and bodies grow well on many kinds of plates",
@@ -1794,7 +1801,8 @@
    ],
    "a": 2,
    "why": "The person is in charge of the meal and the helper lends the hands. Being fed is care and nobody is made small by it.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 10
   },
   {
    "t": "mcq",
@@ -1806,7 +1814,8 @@
    ],
    "a": 1,
    "why": "Many older people feel thirst less sharply, so a drink kept in reach helps them to drink enough.",
-   "outcome": 0
+   "outcome": 0,
+   "card": 7
   },
   {
    "t": "mcq",
@@ -1878,7 +1887,8 @@
    ],
    "a": 1,
    "why": "Everyone is fed at the start of life, and anyone may need help later. The person being fed keeps the right to choose.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 10
   }
  ],
  "worksheets": [

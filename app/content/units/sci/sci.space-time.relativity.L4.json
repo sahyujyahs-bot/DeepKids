@@ -279,7 +279,10 @@
    ],
    "art": "A looping arrow that leaves a clock, curls back and points at its own starting point, with a small key lying at the join.",
    "context": "This card explains why travel to the past raises problems that travel to the future does not.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    11
+   ]
   },
   {
    "concept": "Three proposed ways out of the paradoxes, and no agreement",
@@ -2533,7 +2536,8 @@
    ],
    "a": 1,
    "why": "Travel to the future has no paradox. Travel to the past could undo the very trip that made it.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 16
   },
   {
    "t": "mcq",

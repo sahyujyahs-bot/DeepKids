@@ -484,7 +484,10 @@
    ],
    "art": "A cow in a field, a vulture eating from a carcass and, in a third frame, an empty tree where vultures once sat, with a small diagram of the medicine passing along each step.",
    "context": "This card gives an Indian case of a medicine that harmed other beings, and what was done about it.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    11
+   ]
   },
   {
    "concept": "A poison can come from the ground itself: arsenic in the well water of Bengal",
@@ -3011,7 +3014,8 @@
    ],
    "a": 2,
    "why": "Diclofenac did not harm the cattle. Vultures who fed on a treated cow died of kidney failure within days.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 20
   },
   {
    "t": "mcq",

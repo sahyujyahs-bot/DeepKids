@@ -444,7 +444,10 @@
    ],
    "art": "A bucket of water hanging on a twisted rope and spinning, its water surface curved up at the sides, with a ring of faint stars drawn round the whole scene.",
    "context": "This card raises a deep unsettled question: what a spin is measured against.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    12
+   ]
   },
   {
    "concept": "Electrons and particles of light have a 'spin' that is not a little ball turning, and nobody can picture what it is",
@@ -2675,7 +2678,8 @@
    ],
    "a": 1,
    "why": "Newton said absolute space, and Mach said all the other matter in the universe. The question is still argued. The other three are settled.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 21
   }
  ],
  "applications": [

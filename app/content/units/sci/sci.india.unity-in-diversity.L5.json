@@ -343,7 +343,10 @@
    ],
    "art": "Two writers at opposite ends of a court, one writing openly in a large book under a lamp, the other writing in a small book hidden behind a curtain.",
    "context": "This card weighs Akbar's record, with voices from his own court and from historians.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    11
+   ]
   },
   {
    "concept": "Peace and equal respect were also built from below, by poets, teachers and reformers",
@@ -2560,7 +2563,8 @@
    ],
    "a": 0,
    "why": "Historians weigh both. A ruler can build peace in one place and cause harm in another.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 17
   },
   {
    "t": "mcq",

@@ -84,7 +84,10 @@
    "one_view": "What cellulose is and how its chains are built is settled chemistry. How the cell lays the threads in exactly the right directions is still being worked out.",
    "art": "A chain of beads becoming a bundle, the bundle becoming a thread, and threads laid crosswise into a sheet, beside a cotton boll, a sheet of paper and a log.",
    "context": "This card says what the cell wall is made of, and shows that familiar things are made of it.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    4
+   ]
   },
   {
    "concept": "Water pressing on the walls from inside keeps a plant firm",
@@ -205,7 +208,10 @@
    "one_view": "Open stomata let water out. This is measured with instruments clipped to leaves, and it is agreed. Whether transpiration is only a cost to the plant, or also useful, is discussed. It cools the leaf and helps carry minerals up.",
    "art": "A cut-away leaf with an open pore, a red arrow of carbon dioxide going in and many blue arrows of water vapour going out.",
    "context": "This card gives the central trade of a leaf: opening for air means losing water.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    9
+   ]
   },
   {
    "concept": "Different plants place and time their stomata differently, and old leaves record old air",
@@ -293,7 +299,10 @@
    ],
    "art": "A tall tree with a single blue thread running from a root hair to a leaf pore, a small Sun pulling water vapour off the leaf, and a drinking straw beside the trunk marked '10 metres at most'.",
    "context": "This card gives the main explanation of how water climbs a tree, the evidence, and the scientists who questioned it, including J. C. Bose.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    14
+   ]
   },
   {
    "concept": "Roots also push water up a little",
@@ -2145,7 +2154,8 @@
    ],
    "a": 1,
    "why": "Cotton and paper are both mostly cellulose, the material of plant cell walls. The cells that made the walls have died or been removed. Neither is wax.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 4
   },
   {
    "t": "mcq",
@@ -2205,7 +2215,8 @@
    ],
    "a": 2,
    "why": "Open pores let carbon dioxide in, which the plant needs, but they also let water out. In hot dry air the plant loses water fast and may wilt. It still makes sugar, and it does not stop taking in air.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 10
   },
   {
    "t": "mcq",
@@ -2265,7 +2276,8 @@
    ],
    "a": 2,
    "why": "Scientists disagree about whether plants refill pipes blocked by air and how. Water taken in through the roots and given off by leaves is measured and agreed.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 14
   },
   {
    "t": "mcq",

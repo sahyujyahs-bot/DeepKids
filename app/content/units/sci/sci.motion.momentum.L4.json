@@ -99,7 +99,10 @@
    "one_view": "This follows directly from the definition of momentum, so there is one view to give.",
    "art": "A parked truck marked 'momentum 0' and a mosquito in flight marked 'momentum: tiny, but more than 0'.",
    "context": "This card separates momentum from heaviness: a thing at rest has none.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    2
+   ]
   },
   {
    "concept": "Momentum is not force. A force is what changes momentum",
@@ -2877,7 +2880,8 @@
    ],
    "a": 2,
    "why": "Momentum is mass times velocity. A parked lorry has a velocity of zero, so its momentum is zero. Mass alone does not give momentum.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 4
   },
   {
    "t": "mcq",

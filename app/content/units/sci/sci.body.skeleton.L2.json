@@ -262,7 +262,10 @@
     }
    ],
    "art": "A baby lying on a mat with a grown-up's hand gently resting on the top of the baby's head.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    2
+   ]
   },
   {
    "concept": "Skeletons in other animals",
@@ -1914,7 +1917,8 @@
    ],
    "a": 0,
    "why": "A grown-up has about 206 bones. A newborn baby has more pieces, about 300, and many of them join as the child grows.",
-   "outcome": 0
+   "outcome": 0,
+   "card": 7
   },
   {
    "t": "mcq",

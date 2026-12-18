@@ -187,7 +187,10 @@
    ],
    "perspectives": [],
    "art": "A grandmother rocking a baby to a slow beat, next to a group of children dancing to a fast one.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    10
+   ]
   },
   {
    "concept": "Tala: counting beats in a cycle",
@@ -229,7 +232,11 @@
     }
    ],
    "art": "A white cockatoo with a yellow crest bobbing his head on a perch beside a speaker, and a sea lion bobbing her head by a pool.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    7,
+    11
+   ]
   }
  ],
  "agreed": [
@@ -1532,7 +1539,8 @@
    ],
    "a": 1,
    "why": "A beat repeats steadily. Loudness and highness are about other things.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 9
   },
   {
    "t": "mcq",
@@ -1569,7 +1577,8 @@
    "a": 1,
    "why": "A dance song usually has a faster tempo, so it has more beats in 15 seconds. Lullabies are slow, to help a baby calm down.",
    "outcome": 3,
-   "how": "e2"
+   "how": "e2",
+   "card": 7
   },
   {
    "t": "mcq",
@@ -1581,7 +1590,8 @@
    ],
    "a": 2,
    "why": "If a bird only bobs at their own speed, they might match the music by luck. If their bobbing changes speed when the music changes, they are following the beat. A cockatoo has really been seen doing this.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 9
   },
   {
    "t": "mcq",

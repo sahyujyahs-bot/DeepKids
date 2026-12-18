@@ -68,7 +68,10 @@
    "one_view": "These distances are measured, and the speed of light is known very exactly. There is no serious other view.",
    "art": "A long dotted line from the Sun to a small red star marked 4.24 light-years, with a tiny spacecraft near the Sun and the label 75,000 years.",
    "context": "This card shows how far apart stars are, and why starlight always shows the past.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    2
+   ]
   },
   {
    "concept": "Stars differ in mass, and most stars are small, dim and red",
@@ -355,7 +358,10 @@
    "one_view": "Neutron stars and black holes of this kind have been measured in several ways. What matter is like deep inside a neutron star is not yet known.",
    "art": "A city map with a neutron star drawn as a tiny ball the width of the city, with two beams of light sweeping out like a lighthouse.",
    "context": "This card shows what remains at the centre after a heavy star explodes.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    7
+   ]
   },
   {
    "concept": "A spinning neutron star can blink like a lighthouse, and Jocelyn Bell found the first one",
@@ -558,7 +564,10 @@
    ],
    "art": "A pinwheel galaxy with a road drawn along an arm and little cars entering and leaving a jam in the arm.",
    "context": "This card shows that the pattern of an arm can stay while the stars in it keep changing.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    12
+   ]
   },
   {
    "concept": "Galaxies collide and merge, yet their stars almost never hit one another",
@@ -2349,7 +2358,8 @@
    ],
    "a": 0,
    "why": "Light from a star 12 light-years away takes 12 years to reach us, so we see the flash 12 years after it happened. If you chose tonight, the light would need to travel at no time at all.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 3
   },
   {
    "t": "mcq",
@@ -2414,7 +2424,8 @@
    ],
    "a": 3,
    "why": "A glowing shell with a white dwarf at the centre is the end of a star like the Sun. A star 30 times heavier would leave a neutron star or a black hole after an explosion.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 18
   },
   {
    "t": "mcq",
@@ -2479,7 +2490,8 @@
    ],
    "a": 1,
    "why": "If the Sun were a marble in Chennai, the nearest star would be another marble in Bengaluru. Most of a galaxy is empty space, so stars rarely meet.",
-   "outcome": 7
+   "outcome": 7,
+   "card": 26
   }
  ],
  "worksheets": [

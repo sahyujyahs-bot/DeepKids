@@ -149,7 +149,10 @@
    "one_view": "That self-report is our main window on another's experience, and that newborns respond to pain, are both accepted in medicine today.",
    "art": "A row of six simple faces from a wide smile to tears, numbered 0 to 10 in twos, with a child's finger pointing at one, and beside it a tiny baby in a hospital cot.",
    "context": "This card shows the practical ways we share experience, and what happened when a wrong belief about another's feeling went unchecked.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    5
+   ]
   },
   {
    "concept": "Brain scans can find signs of awareness in people who cannot move or speak",
@@ -2325,7 +2328,8 @@
    ],
    "a": 2,
    "why": "A chart turns a private feeling into a picture that a nurse can use. It does not measure the pain itself, and it does not check honesty.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 6
   },
   {
    "t": "mcq",

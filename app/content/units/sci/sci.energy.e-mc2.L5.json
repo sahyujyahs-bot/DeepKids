@@ -254,7 +254,10 @@
    ],
    "art": "A large nucleus splitting into two unequal pieces with small neutrons flying off, and beside it a hand writing a short sum on a scrap of paper.",
    "context": "This card shows the equation used to explain fission, and a credit dispute that is still discussed.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    6
+   ]
   },
   {
    "concept": "The equation keeps the accounts for a bomb and for a power station alike, and people disagree about using either",
@@ -384,7 +387,10 @@
    ],
    "art": "A balance with a question mark on each pan and a child looking at it, with the faint outline of stars and galaxies in the background.",
    "context": "This card says plainly where science runs out on mass and energy, and names one unsolved puzzle.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    9
+   ]
   }
  ],
  "agreed": [
@@ -2488,7 +2494,8 @@
    ],
    "a": 0,
    "why": "Every piece is still there. The pieces together are lighter, because the binding energy that left carried its mass.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 13
   },
   {
    "t": "mcq",
@@ -2524,7 +2531,8 @@
    ],
    "a": 2,
    "why": "The sum says the change is about 7 trillionths of a gram, far below the smallest step of a kitchen scale. A test that cannot see the effect cannot rule it out.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 19
   },
   {
    "t": "mcq",

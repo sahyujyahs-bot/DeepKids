@@ -125,7 +125,10 @@
    "perspectives": [],
    "context": "This card is about body parts in humans and in other animals.",
    "art": "A child with arms out like wings next to a crow with wings open, with the arm bones and the wing bones drawn faintly in matching colours.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    10
+   ]
   },
   {
    "concept": "Does only your brain think?",
@@ -1856,7 +1859,8 @@
    ],
    "a": 1,
    "why": "An ant has six legs and two feelers. A crow has two legs and a cat has four.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 5
   }
  ],
  "applications": [

@@ -167,7 +167,11 @@
    ],
    "art": "A covered clay pot with a tap and a long-handled ladle hanging beside it, and next to it a pot of water at a full boil with a small clock showing one minute.",
    "context": "This card explains how tummy germs travel in water and food, and how clean water stops them.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    5,
+    10
+   ]
   },
   {
    "concept": "Path four: flies and mosquitoes",
@@ -191,7 +195,10 @@
    ],
    "art": "A fly with hairy feet standing on uncovered food with tiny dots left behind. Next to the picture, the same food under a mesh cover with the fly outside.",
    "context": "This card explains how flies and mosquitoes can carry germs, and what keeps them from doing so.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    10
+   ]
   },
   {
    "concept": "Washing hands with soap breaks the hand path",
@@ -231,7 +238,11 @@
    ],
    "art": "A child sneezing into a bent elbow beside an open window, with small arrows showing air moving through the room and out.",
    "context": "This card shows how to cover a cough or sneeze, and why open windows help.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    9,
+    12
+   ]
   },
   {
    "concept": "Nobody is to blame for being ill, and resting at home helps everyone",
@@ -255,7 +266,11 @@
    ],
    "art": "A child resting at home by a window, waving to a friend at the gate who holds up a drawing.",
    "context": "This card explains why no one is at fault for catching an illness, and why staying home is a kindness.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    6,
+    13
+   ]
   },
   {
    "concept": "The body remembers a germ, and a vaccine teaches the body safely",
@@ -307,7 +322,11 @@
    ],
    "art": "An ASHA worker in a pink sari at a doorway talking with a family, a packet of ORS and a tumbler of water on a stool, and a phone showing 1-1-2.",
    "context": "This card names the people who help when we are ill, explains ORS, and says when to call 112.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    7,
+    14
+   ]
   },
   {
    "concept": "Are viruses alive? Scientists do not agree",
@@ -2080,7 +2099,8 @@
    ],
    "a": 2,
    "why": "A cover keeps out flies and a long ladle or a tap keeps hands out of the water. A dipped hand can leave germs behind.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 7
   },
   {
    "t": "mcq",
@@ -2092,7 +2112,8 @@
    ],
    "a": 1,
    "why": "Nobody chooses to catch a germ, so blame is unfair. A card or a wave shows care and spreads nothing.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 11
   },
   {
    "t": "mcq",
@@ -2104,7 +2125,8 @@
    ],
    "a": 0,
    "why": "A grown-up can decide whether to rest at home or see a doctor. Telling a grown-up early is the safest thing.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 13
   },
   {
    "t": "mcq",
@@ -2128,7 +2150,8 @@
    ],
    "a": 1,
    "why": "The elbow catches the droplets as they leave the mouth, at the start of the journey.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 10
   },
   {
    "t": "mcq",
@@ -2140,7 +2163,8 @@
    ],
    "a": 2,
    "why": "Open food can gather germs from flies and from hands. A cover or a fresh cook keeps the food safer.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 8
   },
   {
    "t": "mcq",
@@ -2164,7 +2188,8 @@
    ],
    "a": 1,
    "why": "Moving air takes the smallest floating droplets out and spreads the rest thin. It does not stop every cold.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 10
   },
   {
    "t": "mcq",
@@ -2176,7 +2201,8 @@
    ],
    "a": 0,
    "why": "A cough comes from a germ that the child did not choose. Teasing hurts and does not stop germs. Kind help does.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 11
   },
   {
    "t": "mcq",
@@ -2188,7 +2214,8 @@
    ],
    "a": 2,
    "why": "A person who cannot be woken needs help at once. A grown-up is told first, and 112 is free from any phone.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 13
   }
  ],
  "worksheets": [

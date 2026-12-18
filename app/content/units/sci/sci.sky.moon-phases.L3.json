@@ -441,7 +441,11 @@
    "perspectives": [],
    "art": "A grown-up and a child holding hands and spinning, beside a drawing of the Earth and the Moon both circling a small dot just inside the Earth.",
    "context": "We say the Moon goes round the Earth. This card shows that the Earth and the Moon both move, round a point they share.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    6,
+    7
+   ]
   },
   {
    "concept": "The perfect eclipse will not last for ever",
@@ -2871,7 +2875,8 @@
    ],
    "a": 1,
    "why": "The Earth spins once a day, so the whole sky seems to move across us. The Moon also goes round the Earth, which is why it rises about 50 minutes later each day. Flying round the Sun or being pulled by it does not make the Moon rise and set.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 15
   },
   {
    "t": "mcq",
@@ -2883,7 +2888,8 @@
    ],
    "a": 1,
    "outcome": 2,
-   "why": "We see one face only because the Moon spins exactly once for each trip round us. Spinning twice, it would turn all its sides towards us in a month. Picking 'the same face' forgets that the match between spin and trip is what keeps one face towards us."
+   "why": "We see one face only because the Moon spins exactly once for each trip round us. Spinning twice, it would turn all its sides towards us in a month. Picking 'the same face' forgets that the match between spin and trip is what keeps one face towards us.",
+   "card": 15
   },
   {
    "t": "mcq",

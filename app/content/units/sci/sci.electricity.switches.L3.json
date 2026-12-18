@@ -149,7 +149,10 @@
    "one_view": "That a two-state part stores one bit is the agreed starting point of computer science.",
    "art": "A row of eight rocker switches, some up and some down, with a 1 or a 0 written under each.",
    "context": "This card shows that a switch which stays put is a tiny memory, which leads towards computers.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    8
+   ]
   },
   {
    "concept": "Two switches in a row need both closed, and two side by side need only one",
@@ -1430,7 +1433,8 @@
    ],
    "a": 1,
    "why": "A slide switch stays where it was left, so it holds one yes-or-no answer. A doorbell button springs back and remembers nothing. If you chose the torch button, notice that it works only while your finger holds it.",
-   "outcome": 0
+   "outcome": 0,
+   "card": 8
   },
   {
    "t": "mcq",

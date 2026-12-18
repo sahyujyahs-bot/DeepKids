@@ -249,7 +249,10 @@
    ],
    "art": "Four steps drawn as stairs: a dish of cells, a mouse, one adult volunteer, and a group of patients, with a question mark over the second step.",
    "context": "This card says how safe doses are found, tells of the woman who stopped a harmful medicine, and gives the argument about animals.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    15
+   ]
   },
   {
    "concept": "Antibiotics act on bacteria and do nothing to viruses",
@@ -2303,7 +2306,8 @@
    ],
    "a": 2,
    "why": "A fair test shows whether people do better with the remedy than without it. Long use shows only that it is probably not quickly harmful. Feeling better can come from expecting a cure, or from the illness passing.",
-   "outcome": 7
+   "outcome": 7,
+   "card": 12
   },
   {
    "t": "mcq",

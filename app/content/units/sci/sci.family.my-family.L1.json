@@ -100,7 +100,10 @@
    ],
    "art": "A baby in the middle with five pairs of hands around: one feeding, one bathing, one rocking, one holding a picture book, one waving a rattle.",
    "context": "This card shows that raising a child is shared by many carers of every age, women and men, girls and boys.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    11
+   ]
   },
   {
    "concept": "Care goes both ways: I am cared for, and I care",
@@ -155,7 +158,10 @@
    ],
    "art": "Two grandmothers on either side of a child, one labelled Nani and Ammamma, the other labelled Dadi and Nanamma, with the English word 'grandmother' under both.",
    "context": "This card shows how languages sort family members in different ways, with words a child can try.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    9
+   ]
   },
   {
    "concept": "What is the same in every family, and what is different",
@@ -170,7 +176,11 @@
    "one_view": "These are things a child can see by visiting a friend's home.",
    "art": "Two homes side by side at dinner time: a family of three eating idli at a table, and a family of ten eating rice and fish on the floor, both with someone serving and someone laughing.",
    "context": "This card helps a child sort what all families share from what makes each family its own.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    10,
+    11
+   ]
   },
   {
    "concept": "A family is made by caring, and not only by birth",
@@ -614,7 +624,8 @@
    ],
    "a": 2,
    "why": "Many Indian languages mark older and younger, and the mother's side and the father's side, in their words. English marks it less. Neither is wrong, they are different habits.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 7
   },
   {
    "t": "mcq",
@@ -626,7 +637,8 @@
    ],
    "a": 1,
    "why": "Families differ in food, size and language. But every one feeds, shelters and teaches its children. If you chose food or size, those change from home to home.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 8
   },
   {
    "t": "mcq",
@@ -638,7 +650,8 @@
    ],
    "a": 2,
    "why": "A custom is a way a group does things. Different does not mean wrong. The Khasi people of Meghalaya follow the mother's line.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 8
   },
   {
    "t": "mcq",

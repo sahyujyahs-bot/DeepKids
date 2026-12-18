@@ -387,7 +387,10 @@
    ],
    "art": "A falling stone drawn three ways side by side: with a downward force arrow, with two bars labelled energy changing height, and on a curved grid with no arrow.",
    "context": "This card says where the science runs out: arrows are a description that works, and what a force is remains open.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    14
+   ]
   }
  ],
  "agreed": [
@@ -2620,7 +2623,8 @@
    ],
    "a": 0,
    "why": "The other two have clear answers. What a force finally is has no agreed answer.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 19
   }
  ],
  "maths": [

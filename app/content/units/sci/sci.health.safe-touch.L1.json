@@ -130,7 +130,10 @@
    ],
    "art": "A plain outline of a child in a vest and shorts, with the covered areas shaded and the mouth marked with a small star.",
    "context": "This card names the private parts, because we cannot make a rule about parts that have no names.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    5
+   ]
   },
   {
    "concept": "The rule for private parts",
@@ -217,7 +220,11 @@
    ],
    "art": "Two pictures side by side: a nurse giving an injection with a parent holding the child, and a hand offering a chocolate with a question mark above it.",
    "context": "This card pushes against the idea that a bad touch always feels bad, and gives a surer test.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    2,
+    4
+   ]
   },
   {
    "concept": "No, Go, Tell",
@@ -357,7 +364,10 @@
    ],
    "art": "Two children facing each other, one with arms half open asking, the other holding up a hand and smiling.",
    "context": "This card turns the rule around: I also ask, and I also stop.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    13
+   ]
   },
   {
    "concept": "Other animals and plants say yes and no to touch",
@@ -2457,7 +2467,8 @@
    ],
    "a": 1,
    "why": "A safe touch is not about whether it hurts. It is about who knows, why it happens and that nothing is hidden.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 9
   },
   {
    "t": "mcq",
@@ -2481,7 +2492,8 @@
    ],
    "a": 2,
    "why": "Some unsafe touches do not hurt. So we check the three signs and not only the feeling. A secret about touch is never kept.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 9
   },
   {
    "t": "mcq",
@@ -2493,7 +2505,8 @@
    ],
    "a": 2,
    "why": "Real names help a child tell a grown-up exactly what they mean, and help a doctor understand. We cannot make a rule about parts that have no names.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 5
   },
   {
    "t": "mcq",
@@ -2589,7 +2602,8 @@
    ],
    "a": 2,
    "why": "Other people's bodies belong to them, so we stop when they say no. The body rules work in both directions.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 16
   }
  ],
  "spotted": [

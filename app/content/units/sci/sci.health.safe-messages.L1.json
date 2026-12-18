@@ -52,7 +52,10 @@
    "one_view": "These are the plain, known ways that messages travel. People only differ in which ones they use most.",
    "art": "Four panels: a person speaking to a child, a letter with a stamp, a phone showing a text, and a tablet with a pop-up box.",
    "context": "This card lists the four ways a message can reach a child, and which ones can hide the sender.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    1
+   ]
   },
   {
    "concept": "Other living beings send messages too",
@@ -132,7 +135,12 @@
    "one_view": "That a name can be written or spoken by anyone is a plain fact about how messages are made, and nobody disputes it.",
    "art": "A hand writing 'From: the Moon' at the bottom of a note, with the real Moon looking surprised in the window.",
    "context": "This card shows why you cannot trust a message only because of the name on it.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    5,
+    7,
+    8
+   ]
   },
   {
    "concept": "Your body sends you a message too: the odd feeling",
@@ -261,7 +269,10 @@
    ],
    "art": "A shiny advertisement of a giant toy robot beside the real small robot in a child's hand.",
    "context": "This card shows that sellers also send messages that are made to pull at you, on screens and on packets.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    6
+   ]
   },
   {
    "concept": "People invented seals, signatures and passwords to show who really sent a message",
@@ -1403,7 +1414,8 @@
    ],
    "a": 1,
    "why": "A note in a bag is written on paper. A phone voice is by phone. A pop-up is on a screen.",
-   "outcome": 0
+   "outcome": 0,
+   "card": 2
   },
   {
    "t": "mcq",
@@ -1451,7 +1463,8 @@
    ],
    "a": 2,
    "why": "True and false notes are made of the same marks. You find out by going to look or by asking a trusted grown-up.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 6
   },
   {
    "t": "mcq",
@@ -1463,7 +1476,8 @@
    ],
    "a": 0,
    "why": "An advertisement is made by a seller to make people want something. Ask a grown-up before you tap.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 13
   },
   {
    "t": "mcq",
@@ -1475,7 +1489,8 @@
    ],
    "a": 1,
    "why": "The sender writes every part of a message, including the name. So a name alone proves nothing.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 6
   },
   {
    "t": "mcq",
@@ -1487,7 +1502,8 @@
    ],
    "a": 2,
    "why": "Anyone can say this. You stay where you are, and a trusted grown-up checks first.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 6
   },
   {
    "t": "mcq",

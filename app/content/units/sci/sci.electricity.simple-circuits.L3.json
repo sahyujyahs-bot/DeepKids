@@ -334,7 +334,10 @@
    ],
    "art": "A touch-me-not plant folding their leaves as a finger touches them, with a faint zig-zag line running along the stem, next to an ECG line on a screen.",
    "context": "Wires and cells are not the only places with electricity. This card is about the electricity inside living things.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    11
+   ]
   }
  ],
  "agreed": [
@@ -2312,7 +2315,8 @@
    ],
    "a": 1,
    "why": "Electricity appeared with no frog, so the frog was not needed to make it. That pile of discs was the first battery, built in 1799. Galvani was partly right too, because nerves really do use electrical signals. Picking 'frogs make no electricity' goes too far.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 9
   }
  ],
  "worksheets": [

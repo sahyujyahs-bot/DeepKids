@@ -489,7 +489,10 @@
    "one_view": "The figure of 1 in 12 is written in India's Harmonised Guidelines for accessibility and in the rules of many other countries.",
    "art": "A scale drawing of a ramp with a height of 1 block and a length of 12 blocks, a wheelchair user halfway up and a handrail along the side.",
    "context": "This card gives the real number that decides if a ramp works, so the child can judge the ramps they see.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    4
+   ]
   },
   {
    "concept": "The wheelchair was improved again and again by the people who used it",
@@ -545,7 +548,10 @@
    "one_view": "How Braille works and who made it are recorded facts. The story of how sighted teachers resisted it is told under 'How we found out'.",
    "art": "A fingertip resting on a Braille cell drawn large, with the six dot positions numbered, beside a strip of tablets with Braille bumps.",
    "context": "This card introduces aids for people who cannot see, starting with one the child can find at home.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    5
+   ]
   },
   {
    "concept": "A sign language is a full language made with the hands, face and body",
@@ -569,7 +575,10 @@
    ],
    "art": "Two children signing to each other across a classroom, hands drawn in motion, with a third child watching and copying.",
    "context": "This card introduces aids and language for people who cannot hear, and corrects the idea that signing is less than speech.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    6
+   ]
   },
   {
    "concept": "Is deafness something to be fixed? Deaf people and doctors do not all agree",
@@ -664,7 +673,10 @@
    ],
    "art": "An old man holding a newspaper at arm's length with a child fetching his spectacles, and a handrail on the wall behind.",
    "context": "This card gives the body changes of old age and what the old give to everyone else.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    10
+   ]
   },
   {
    "concept": "A sick person needs rest, water, food and company, and care must not spread the illness",
@@ -3059,7 +3071,8 @@
    ],
    "a": 2,
    "why": "15 x 12 = 180. Adding 12 to 15 gives 27, and mixing up the numbers gives 90. For each 1 centimetre up, the ramp must go at least 12 along.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 6
   },
   {
    "t": "mcq",
@@ -3071,7 +3084,8 @@
    ],
    "a": 1,
    "why": "The cane gives her news of the ground ahead through touch. It is a tool for finding the way and does not warn others off.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 9
   },
   {
    "t": "mcq",
@@ -3083,7 +3097,8 @@
    ],
    "a": 1,
    "why": "Many people in India sit on the floor, squat, and work barefoot in fields. A foot that bends and grips matches how they really live.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 10
   },
   {
    "t": "mcq",
@@ -3131,7 +3146,8 @@
    ],
    "a": 0,
    "why": "Falls are a danger in old age, so light, a dry floor and a rough mat prevent them. A smooth floor and things moved around cause trips.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 14
   },
   {
    "t": "mcq",

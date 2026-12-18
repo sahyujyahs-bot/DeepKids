@@ -163,7 +163,10 @@
    ],
    "art": "A red rose and a blue cornflower with a line from each to the same small pigment shape, the cornflower's shown clustered with others around four metal dots.",
    "context": "This card shows how one pigment gives many flower colours, and tells a debate that took ninety years to settle.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    14
+   ]
   },
   {
    "concept": "One kind of plant can be white, pink or deep red, because a pigment is made in steps",
@@ -3499,7 +3502,8 @@
    ],
    "a": 1,
    "why": "Some patterns hold, such as red for birds, but most flowers have many visitors. A clue is not a rule.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 7
   },
   {
    "t": "mcq",

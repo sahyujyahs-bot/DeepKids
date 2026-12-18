@@ -151,7 +151,10 @@
    "one_view": "What an equation shows and leaves out is a matter of definition.",
    "art": "A balanced equation on a blackboard with three sticky notes beside it reading 'How fast?', 'What steps?' and 'How much heat?'",
    "context": "This card sets the limits of what a balanced equation can say.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    10
+   ]
   },
   {
    "concept": "Counting by weighing",
@@ -2596,7 +2599,8 @@
    ],
    "a": 2,
    "why": "A leaf builds sugar from carbon dioxide and water, so most of a tree's mass was once carbon dioxide in the air. Jan van Helmont's willow gained about 74 kilograms while its soil lost only about 57 grams.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 8
   },
   {
    "t": "mcq",

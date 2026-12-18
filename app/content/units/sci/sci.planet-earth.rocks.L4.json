@@ -404,7 +404,10 @@
    "one_view": "How fossil fuels form, and that burning them heats the Earth, are both agreed by scientists. What to do about it is a matter of many views.",
    "art": "A cut-away of sea and rock in three time steps: tiny beings sinking to the sea floor, mud burying them, and a drill reaching dark oil held in the pores of a sandstone layer.",
    "context": "This card teaches that oil and natural gas come from the Earth, how they formed, and why they can run out.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    6
+   ]
   },
   {
    "concept": "Mining: who digs, who pays the cost, and who decides",
@@ -2631,7 +2634,8 @@
    ],
    "a": 0,
    "why": "Oil and natural gas formed from tiny sea beings buried over millions of years. People burn them in a few hundred, so the Earth cannot refill them in time.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 19
   },
   {
    "t": "mcq",

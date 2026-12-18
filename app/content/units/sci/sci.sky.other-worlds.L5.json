@@ -115,7 +115,10 @@
    ],
    "art": "Two versions of young Venus side by side: one with a bright cloud shade on the sunlit side and blue seas below, one wrapped in steam over glowing rock, with a question mark between them.",
    "context": "This card gives the open argument about Venus's past: lost oceans, or steam that never became oceans.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    12
+   ]
   },
   {
    "concept": "Mars is a frozen desert that once had rivers and lakes",
@@ -1270,7 +1273,8 @@
    ],
    "a": 1,
    "why": "The warning is smaller in scale than a runaway, but it is real. If you chose nothing at all, check the rise in carbon dioxide since 1750.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 5
   },
   {
    "t": "mcq",

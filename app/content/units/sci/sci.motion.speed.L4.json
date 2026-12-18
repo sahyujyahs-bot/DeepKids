@@ -478,7 +478,10 @@
    "art": "A tall ladder of speeds: a walker, a car, a jet, sound, the Earth's spin, escape from Earth, Earth round the Sun, the Parker Solar Probe, and at the very top a beam of light, each with its fraction of light's speed.",
    "context": "This card puts the speeds from daily life and the sky in one line, and shows how far light is above all of them.",
    "one_view": "These are measured values that scientists agree on, so there is no rival view of the numbers themselves.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    11
+   ]
   },
   {
    "concept": "Light is the fastest thing we know, and 'light' includes light we cannot see",
@@ -640,7 +643,10 @@
    ],
    "art": "Two photons leaving a glowing source in opposite directions, each reaching a detector, with two lists of ups and downs that match when laid side by side.",
    "context": "This card is here because entanglement looks like instant communication, which would break the speed limit of light. It shows why it does not.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    9
+   ]
   },
   {
    "concept": "Is time a basic part of the world, or does it come from something deeper?",
@@ -2108,7 +2114,8 @@
    ],
    "a": 0,
    "why": "A speed always needs 'compared with what'. She is still compared with the seat, and she is moving compared with the ground. Being asleep changes nothing about the numbers.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 14
   },
   {
    "t": "mcq",
@@ -2132,7 +2139,8 @@
    ],
    "a": 0,
    "why": "The sum is the same for all of them. Only the size of the distance and the time changes, which is why we use millimetres per second for one and kilometres per second for another.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 7
   },
   {
    "t": "mcq",

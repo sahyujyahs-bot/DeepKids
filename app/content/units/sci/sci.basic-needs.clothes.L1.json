@@ -173,7 +173,10 @@
    ],
    "art": "Three women of different times and places: a woman in a draped cloth, a woman with a head covering, a woman with her hair loose, each looking at a signpost that says 'You choose'.",
    "context": "This card asks who makes the rules about what women wear, and when a rule takes away a choice.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    13
+   ]
   },
   {
    "concept": "In Afghanistan, in recent years, women have had to cover their faces in public, whatever the weather",
@@ -200,7 +203,10 @@
    ],
    "art": "A street in a hot Afghan city at noon, with women in full face coverings, and a thermometer showing a very high number.",
    "context": "This card shows a place where the rules about women's clothes ignore the weather.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    14
+   ]
   },
   {
    "concept": "Cloth is made of threads, and threads are made of fibres",
@@ -316,7 +322,10 @@
    ],
    "art": "A washing machine with tiny coloured threads flowing out of its pipe towards a river, and a cotton field with a water pump on the other side.",
    "context": "This card looks at factory-made cloth and at an open debate about which cloth harms the Earth least.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    3
+   ]
   },
   {
    "concept": "Different parts of India dress differently, for weather, material and custom",
@@ -356,7 +365,11 @@
    ],
    "art": "A washing line with a frock, shorts, a lungi, a nightie, a T-shirt, a pavadai and a kurta, and children of all kinds choosing from it.",
    "context": "This card names the clothes worn at home and asks who decided which clothes are for whom.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    4,
+    11
+   ]
   },
   {
    "concept": "Caring for cotton clothes and silk clothes",
@@ -1051,7 +1064,8 @@
    ],
    "a": 2,
    "why": "Polyester is a synthetic fibre made in a factory from oil. Wool comes from a sheep and cotton from a plant. Look at the label on your own clothes.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 13
   },
   {
    "t": "mcq",
@@ -1063,7 +1077,8 @@
    ],
    "a": 0,
    "why": "Who wears what is a custom, and customs differ and change. Cloth does not know who is wearing it.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 15
   },
   {
    "t": "mcq",
@@ -1147,7 +1162,8 @@
    ],
    "a": 0,
    "why": "T-shirts and pyjamas are worn by girls, boys and grown-ups. No cloth belongs to one sex only.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 15
   },
   {
    "t": "mcq",
@@ -1171,7 +1187,8 @@
    ],
    "a": 1,
    "why": "The first woman chose, so it is her own decision. The second cannot say no without being punished, so someone else decides for her. If you chose that both have a choice, ask: can each woman say no?",
-   "outcome": 6
+   "outcome": 6,
+   "card": 7
   },
   {
    "t": "mcq",
@@ -1183,7 +1200,8 @@
    ],
    "a": 1,
    "why": "On a hot day, light clothes that let air reach the skin suit the weather. The order ignores the weather. If you chose custom, remember that a custom is followed by choice, but an order is not a choice.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 8
   }
  ],
  "worksheets": [

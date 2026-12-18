@@ -219,7 +219,11 @@
    ],
    "art": "The same child singing in a tiled bathroom with many bouncing lines, and in an open field with lines fading away.",
    "context": "This card explains why one sound is heard differently in different places: the path changes it.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    7,
+    12
+   ]
   },
   {
    "concept": "Different beings hear different parts of the same sound",
@@ -2186,7 +2190,8 @@
    ],
    "a": 0,
    "why": "Hard, smooth walls bounce sound back again and again. Soft, thick things soak it up.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 10
   },
   {
    "t": "mcq",
@@ -2246,7 +2251,8 @@
    ],
    "a": 2,
    "why": "What reaches the ear depends on the path. A door lets low sounds through more easily than high ones.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 10
   },
   {
    "t": "mcq",

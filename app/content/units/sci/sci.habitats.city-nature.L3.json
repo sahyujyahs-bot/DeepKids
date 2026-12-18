@@ -128,7 +128,10 @@
    ],
    "art": "A sparrow pair at a hole under a roof tile, one carrying a caterpillar, with a small diagram linking three needs: a hole, grain and insects.",
    "context": "This card shows what a sparrow family needs and gives the competing explanations for their fall in numbers.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    2
+   ]
   },
   {
    "concept": "Geckos hunt where our lamps gather insects",
@@ -413,7 +416,10 @@
    "one_view": "Wildlife rescuers, vets and doctors agree on these steps for children.",
    "art": "A child standing well back and pointing a grown-up towards a small bird on the ground, with a dotted line marking the distance.",
    "context": "This card says what to do when a wild animal is hurt or lost, and when a person is bitten or scratched.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    12
+   ]
   },
   {
    "concept": "Is feeding birds and street animals a kindness? People disagree",
@@ -482,7 +488,10 @@
    "one_view": "That shared records from many watchers give scientists knowledge they could not gather alone is shown by the published results of these projects.",
    "art": "A child's notebook page with columns for what, how many, where and when, a few entries filled in, and a small pencil drawing of a myna.",
    "context": "This card shows how a child's careful notes add to what scientists know about city nature.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    14
+   ]
   },
   {
    "concept": "Is a city part of nature? There is no agreed answer",
@@ -2247,7 +2256,8 @@
    ],
    "a": 2,
    "why": "A sparrow nests in a hole, such as one under a roof tile or in a nest box. A bin gives food, and a smooth wall gives no hole.",
-   "outcome": 0
+   "outcome": 0,
+   "card": 5
   },
   {
    "t": "mcq",
@@ -2367,7 +2377,8 @@
    ],
    "a": 0,
    "why": "A bat on the ground may be ill or hurt, and she may carry germs, as any wild animal can. A grown-up can call a wildlife rescue group.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 18
   },
   {
    "t": "mcq",
@@ -2391,7 +2402,8 @@
    ],
    "a": 2,
    "why": "'No sparrows in 15 minutes' tells scientists where sparrows are not, and is as useful as a count of six.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 21
   },
   {
    "t": "mcq",

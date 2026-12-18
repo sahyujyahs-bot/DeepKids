@@ -377,7 +377,10 @@
    ],
    "art": "Two boys and an elder reciting with their right hands marking the rhythm, and beside them a scribe scratching letters on a palm leaf with a metal stylus.",
    "context": "This card explains how exact handing-down is possible, and what it cost.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    11
+   ]
   },
   {
    "concept": "Living heritage or museum piece? The same bronze means different things in a temple and in a glass case",
@@ -2592,7 +2595,8 @@
    ],
    "a": 3,
    "why": "A fair test changes one thing and keeps the rest the same. The look time and the row counts both changed.",
-   "outcome": 7
+   "outcome": 7,
+   "card": 16
   },
   {
    "t": "mcq",

@@ -365,7 +365,10 @@
      "explanation": "For them the Traps are not a disaster of the past. They are regur, the black cotton soil. Farmers know how it swells when wet and cracks when dry, and which crops it suits. The lava is the ground of their living."
     }
    ],
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    8
+   ]
   },
   {
    "concept": "Tsunami: when the sea floor moves the sea",
@@ -2447,7 +2450,8 @@
    ],
    "a": 1,
    "why": "A volcano's life is far longer than 300 years. Barren Island was quiet for well over a century before 1991.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 9
   },
   {
    "t": "mcq",
