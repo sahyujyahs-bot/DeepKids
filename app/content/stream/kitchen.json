@@ -2335,5 +2335,1027 @@
    "fair test",
    "microb"
   ]
+ },
+ {
+  "id": "warmcup",
+  "name": "Design a cup that keeps a drink warm",
+  "level": 3,
+  "idea": "A warm drink cools because its heat leaves: off the top, through the walls and into the table. A good cup slows each way out. You find the best design by testing fairly, not by guessing.",
+  "need": "three cups or tumblers that are exactly alike (steel tumblers, glasses or paper cups; five if you have them), one more cup for room water, a bigger mug or dabba that a cup fits inside, an old woollen sock or a thick cloth, rubber bands, newspaper or cotton wool, thick cardboard, scissors, a pencil, a small towel, a steel spoon and a wooden spoon, a steel plate, a clock, paper and colour pencils, and a grown-up to warm and pour the water. If you have them: a kitchen thermometer (a fever thermometer will not do, because most read only close to body warmth) and kitchen foil",
+  "about": "Here is a design challenge: make a cup that keeps hot chocolate warm for the longest time. You will not be told the answer. First you collect clues with your hands. Then you build four ideas, test them fairly, and put the best parts together. Then you design a cup of your own and test that too. All the tests use warm water, never hot, and a grown-up warms and pours it. The work takes about five days, with an hour of waiting on the test days. Real hot chocolate comes at the end.",
+  "cover": {
+   "k": "draw",
+   "w": 150,
+   "h": 88,
+   "items": [
+    [
+     "soft",
+     "M59 27h32v38h-32Z"
+    ],
+    [
+     "cut",
+     "M58 22V66H92V22"
+    ],
+    [
+     "fill",
+     "M54 32h42v26h-42Z"
+    ],
+    [
+     "dark",
+     "M52 17h46v5h-46Z"
+    ],
+    [
+     "paper",
+     "M48 66h54v6h-54Z"
+    ]
+   ],
+   "text": [
+    [
+     75,
+     84,
+     "keep it warm"
+    ],
+    [
+     124,
+     48,
+     "sleeve"
+    ],
+    [
+     116,
+     23,
+     "lid"
+    ],
+    [
+     122,
+     72,
+     "base"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Before you build anything, collect clues with your hands. Touch a steel plate, then a wooden board or a book. Both have been in the same room all day, so both are equally warm. But one feels colder. Which? Now ask a grown-up to pour warm water into a tumbler, half full. Warm means water you can keep your whole hand in comfortably, like bath water. The grown-up tests it with their own hand first. Never use water from a kettle or straight off the stove. Stand a steel spoon and a wooden spoon in the water. Wait two minutes, then feel each handle just above the water. Write down what you felt.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 88,
+     "items": [
+      [
+       "soft",
+       "M75 39h50v34h-50Z"
+      ],
+      [
+       "cut",
+       "M74 34V74H126V34"
+      ],
+      [
+       "dark",
+       "M86 70L70 8l4 -1l16 62Z"
+      ],
+      [
+       "paper",
+       "M114 70L130 8l-4 -1l-16 62Z"
+      ],
+      [
+       "thin",
+       "M30 74H170"
+      ]
+     ],
+     "text": [
+      [
+       52,
+       30,
+       "steel"
+      ],
+      [
+       150,
+       30,
+       "wood"
+      ],
+      [
+       100,
+       84,
+       "warm water, not hot"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Things that carry heat along quickly are called conductors. The steel plate felt cold because it carried heat away from your hand quickly. Things that carry heat slowly are called insulators. Wood is one. Now make two lists on paper: conductors and insulators. Test six more things by touch and put each in a list: a woollen sock, a cotton cloth, newspaper, cardboard, a steel lid, a stone or tile floor. If a thing feels cold at once, where does it go?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "conductors (feel cold at once):",
+      "  steel plate, ____, ____",
+      "insulators (do not feel cold):",
+      "  wood, ____, ____"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Now find out where the heat of a warm drink goes. A grown-up fills a cup with warm water and puts it on the table. Hold your palm a little above the top without touching. What do you feel? Touch the side of the cup. After two minutes, lift the cup and feel the table where it stood. Heat was leaving in three ways: off the top, through the walls, and into the table. Write on your paper which of the three you think is the biggest way out. This is your first guess. Keep it. You will check it later.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 92,
+     "items": [
+      [
+       "soft",
+       "M79 35h42v34h-42Z"
+      ],
+      [
+       "cut",
+       "M78 30V70H122V30"
+      ],
+      [
+       "thin",
+       "M30 70H170"
+      ],
+      [
+       "red",
+       "M100 26L100 8M98.3 11.1L100 8L101.7 11.1"
+      ],
+      [
+       "red",
+       "M126 50L142 50M138.9 48.3L142 50L138.9 51.7"
+      ],
+      [
+       "red",
+       "M74 50L58 50M61.1 51.7L58 50L61.1 48.3"
+      ],
+      [
+       "red",
+       "M100 72L100 86M101.7 82.9L100 86L98.3 82.9"
+      ]
+     ],
+     "text": [
+      [
+       142,
+       12,
+       "1 off the top"
+      ],
+      [
+       172,
+       46,
+       "2 through"
+      ],
+      [
+       172,
+       56,
+       "the walls"
+      ],
+      [
+       146,
+       84,
+       "3 into the table"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "So here is the question an engineer asks: what would slow the heat down on each of its three ways out? Look at your two lists and think before you read on. Now here are four ideas that people really use. Each one answers a clue you found. Idea 1 is a sleeve, for the walls. Pull an old woollen sock over a cup, or wrap a thick cloth twice round it and hold it with two rubber bands. Leave the rim bare so that you could drink. Your clue was that wool and cloth did not feel cold: they carry heat slowly.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 84,
+     "items": [
+      [
+       "soft",
+       "M41 25h32v40h-32Z"
+      ],
+      [
+       "cut",
+       "M40 20V66H74V20"
+      ],
+      [
+       "thin",
+       "M82 43L108 43M104.9 41.3L108 43L104.9 44.7"
+      ],
+      [
+       "soft",
+       "M123 25h32v40h-32Z"
+      ],
+      [
+       "cut",
+       "M122 20V66H156V20"
+      ],
+      [
+       "fill",
+       "M117 26h44v40h-44Z"
+      ],
+      [
+       "thin",
+       "M30 66H170"
+      ]
+     ],
+     "text": [
+      [
+       57,
+       80,
+       "plain cup"
+      ],
+      [
+       139,
+       80,
+       "sock or cloth"
+      ],
+      [
+       139,
+       12,
+       "rim left bare"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Idea 2 is a double wall, for the walls and the table together. Find a mug, a dabba or a bigger cup that your cup fits inside with a gap all round. Scrunch newspaper into loose balls, or use cotton wool. Put a layer in the bottom, stand your cup on it, and pack more round the sides, loosely. Do not press it hard: the air in the gaps is doing the work. Your clue was the wooden spoon and the newspaper. Air that is held still carries heat even more slowly than they do.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 88,
+     "items": [
+      [
+       "cut",
+       "M64 18V72H136V18"
+      ],
+      [
+       "soft",
+       "M79 23h42v38h-42Z"
+      ],
+      [
+       "cut",
+       "M78 18V62H122V18"
+      ],
+      [
+       "dark",
+       "M69.4 30a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "dark",
+       "M69.4 42a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "dark",
+       "M69.4 54a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "dark",
+       "M127.4 30a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "dark",
+       "M127.4 42a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "dark",
+       "M127.4 54a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "dark",
+       "M80.4 67a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "dark",
+       "M92.4 67a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "dark",
+       "M104.4 67a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "dark",
+       "M116.4 67a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "thin",
+       "M30 72H170"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       84,
+       "small cup inside a big one"
+      ],
+      [
+       34,
+       44,
+       "scrunched"
+      ],
+      [
+       34,
+       54,
+       "paper"
+      ],
+      [
+       166,
+       44,
+       "air in"
+      ],
+      [
+       166,
+       54,
+       "the gaps"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Idea 3 is a lid, for the top. Draw round the rim of a cup on thick cardboard, then draw a bigger circle round that one. A grown-up helps you cut it out. Push a pencil through near the edge to make a small hole for sipping. Your clue was the warmth you felt above the cup. Idea 4 is a base, for the table. Fold a small towel in four, or stack three squares of cardboard, and stand a cup on it. Your clue was the warm patch on the table. Nobody can tell you yet which idea is best for your cups in your kitchen. Lids and trapped air usually help a lot. Your test will decide.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 86,
+     "items": [
+      [
+       "soft",
+       "M35 31h38v34h-38Z"
+      ],
+      [
+       "cut",
+       "M34 26V66H74V26"
+      ],
+      [
+       "dark",
+       "M28 20h52v5h-52Z"
+      ],
+      [
+       "paper",
+       "M51 20h6v5h-6Z"
+      ],
+      [
+       "thin",
+       "M54 16V4"
+      ],
+      [
+       "thin",
+       "M14 66H96"
+      ],
+      [
+       "soft",
+       "M127 27h38v34h-38Z"
+      ],
+      [
+       "cut",
+       "M126 22V62H166V22"
+      ],
+      [
+       "fill",
+       "M116 62h60v8h-60Z"
+      ],
+      [
+       "thin",
+       "M104 70H190"
+      ]
+     ],
+     "text": [
+      [
+       54,
+       80,
+       "lid, small hole"
+      ],
+      [
+       146,
+       82,
+       "folded cloth under"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Set up a fair test. In a fair test you change one thing and keep everything else the same. Use cups that are exactly alike. Every cup gets the same amount of water, measured with the same small tumbler, from the same jug, at the same time, on the same table, away from the fan and the window. One cup stays plain, with nothing added. That plain cup is your measuring stick: without it you cannot tell whether an idea helped. If you have three cups, test in two rounds: the plain cup with ideas 1 and 3, then the plain cup with ideas 2 and 4. Put one more cup of tap water beside them, to show what room warmth feels like. Now draw this table, with one row for each cup.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "cup     | 0 | 15 | 30 | 60 min",
+      "plain   | 5 | __ | __ | __",
+      "sleeve  | 5 | __ | __ | __",
+      "lid     | 5 | __ | __ | __",
+      "room water: this is 1"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Run the test. A grown-up warms one jug of water and checks it with their hand: warm means water you can keep your whole hand in comfortably, like bath water. They fill the cups quickly, one after another. Start the clock. Check at the start, then after 15, 30 and 60 minutes. The feel way: dip one clean finger in each cup for three seconds and give a warm rank. 5 is as warm as at the start. 1 is the same as the room water. A grown-up dips too, and you agree on the number. Lift each lid for the same short time. The feel way is rough, because fingers get used to warmth, so also put the cups in order from warmest to coolest. The thermometer way, if you have a kitchen thermometer: start at 40 to 45 degrees Celsius, and write the number each time, holding the tip in the middle of the water.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M23 31h24v28h-24Z"
+      ],
+      [
+       "cut",
+       "M22 26V60H48V26"
+      ],
+      [
+       "soft",
+       "M67 31h24v28h-24Z"
+      ],
+      [
+       "cut",
+       "M66 26V60H92V26"
+      ],
+      [
+       "fill",
+       "M62 31h34v29h-34Z"
+      ],
+      [
+       "soft",
+       "M111 31h24v28h-24Z"
+      ],
+      [
+       "cut",
+       "M110 26V60H136V26"
+      ],
+      [
+       "dark",
+       "M106 21h34v5h-34Z"
+      ],
+      [
+       "thin",
+       "M154 26V60H180V26"
+      ],
+      [
+       "thin",
+       "M10 60H190"
+      ]
+     ],
+     "text": [
+      [
+       35,
+       74,
+       "plain"
+      ],
+      [
+       79,
+       74,
+       "sleeve"
+      ],
+      [
+       123,
+       74,
+       "lid"
+      ],
+      [
+       167,
+       74,
+       "room"
+      ],
+      [
+       100,
+       12,
+       "same table, same time"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Draw your results. Make one bar for each cup, as tall as its warm rank after 60 minutes. Colour each bar differently and write the cup's name under it. If you used a thermometer, you can draw a line for each cup instead: time along the bottom, degrees up the side, a dot for each reading, and the dots joined. Now read your own picture. Which cup stayed warmest? Which idea helped least? Look back at your first guess about the biggest way out. Were you right? A wrong guess is useful: it shows that the test taught you something you did not know.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 86,
+     "items": [
+      [
+       "thin",
+       "M22 8V68H190"
+      ],
+      [
+       "soft",
+       "M29 46h22v22h-22Z"
+      ],
+      [
+       "fill",
+       "M69 35h22v33h-22Z"
+      ],
+      [
+       "fill",
+       "M109 24h22v44h-22Z"
+      ],
+      [
+       "dark",
+       "M149 24h22v44h-22Z"
+      ],
+      [
+       "thin",
+       "M19 57H22"
+      ],
+      [
+       "thin",
+       "M19 46H22"
+      ],
+      [
+       "thin",
+       "M19 35H22"
+      ],
+      [
+       "thin",
+       "M19 24H22"
+      ],
+      [
+       "thin",
+       "M19 13H22"
+      ]
+     ],
+     "text": [
+      [
+       40,
+       80,
+       "plain"
+      ],
+      [
+       80,
+       80,
+       "sleeve"
+      ],
+      [
+       120,
+       80,
+       "lid"
+      ],
+      [
+       160,
+       80,
+       "double"
+      ],
+      [
+       12,
+       16,
+       "5"
+      ],
+      [
+       12,
+       60,
+       "1"
+      ],
+      [
+       110,
+       10,
+       "warm rank after 60 minutes"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Now build the best cup you can from what your test showed. Engineers do this: they keep the parts that worked and put them together. If the lid and the double wall did well, make one cup with both. Add the base too if it helped. Then test again with the same rules: the plain cup, your best single idea, and the new cup with the parts together. Does the new cup beat each part alone? It often does, because each part closes a different way out. But check: your results are what count.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 90,
+     "items": [
+      [
+       "cut",
+       "M64 22V68H136V22"
+      ],
+      [
+       "soft",
+       "M79 27h42v30h-42Z"
+      ],
+      [
+       "cut",
+       "M78 22V58H122V22"
+      ],
+      [
+       "dark",
+       "M69.4 32a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "dark",
+       "M69.4 46a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "dark",
+       "M127.4 32a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "dark",
+       "M127.4 46a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "dark",
+       "M86.4 63a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "dark",
+       "M98.4 63a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "dark",
+       "M110.4 63a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "dark",
+       "M58 16h84v5h-84Z"
+      ],
+      [
+       "fill",
+       "M50 68h100v7h-100Z"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       10,
+       "the best parts together"
+      ],
+      [
+       100,
+       86,
+       "then test it again"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Your own idea. Now design a cup nobody has shown you. A box of dry rice round the cup? Coconut fibre? Two socks? Kitchen foil with the shiny side out? A cup inside a cup inside a cup? Before you build, fill in a fair-test card. What is the one thing I changed? Which of the three ways out does it block: the top, the walls or the table? What do I guess will happen, and why? Then test your cup with the same rules, against two others: the plain cup, and the best cup so far. Change only one thing at a time, or you will not know what did the work.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Name of my cup: ________",
+      "The one thing I changed: ____",
+      "Which way out it blocks: ____",
+      "My guess and why: ________",
+      "Tested against: plain, best"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Read what happened to your idea. Whatever it is, it is a real result. If your cup wins: test it again tomorrow, to check it was not luck. If it wins twice, write down why you think it works, give it a name, and show someone how to build it. If your cup loses: it has told you something true about heat. Ask which of the three ways out it left open. Change one thing and test again. If the results are muddled, with cups too close to tell apart: check the rules. Was the water the same amount and the same warmth? Was one lid off for longer? Was one cup nearer the fan? Fix that and run it again. Engineers also test many designs, and many of their designs lose. There is more than one good cup.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "It wins: test again tomorrow",
+      "It loses: find the open way",
+      "Muddled: check the rules"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Now the real thing. Ask a grown-up to make hot chocolate, or warm milk with a little jaggery, and pour it into your best cup. The grown-up carries it and tells you when it is cool enough to sip. Drink it slowly and notice how long it stays warm. Show your table, your bars and your cup to someone at home, and tell them which way out was the biggest."
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "What heat is, and why cold does not come in",
+    "text": "Everything is made of particles far too small to see, and they never stop jiggling. In warm water they jiggle faster than in cool water. When a warm thing touches a cooler thing, the fast particles knock into the slow ones and pass some of their movement on. The energy handed over like this is what scientists call heat.\n\nHeat goes one way by itself: from the warmer thing to the cooler one. It keeps going until both are equally warm. That is why your cup of warm water ends up as warm as the room and no cooler.\n\nSo a cup does not let cold come in. Cold is not a stuff that moves. A drink cools because its heat goes out into the cup, the air and the table. A good cup cannot stop this. It can only slow it down. The steel plate felt colder than the wooden board for the same reason: both were as warm as the room, but steel took heat from your warm hand faster.\n\nThis picture of jiggling particles is a simple one, and it explains a great deal. It is not the whole story: scientists use more exact ideas of energy when they need them.",
+    "unit": "sci.energy.heat"
+   },
+   {
+    "kind": "science",
+    "t": "How heat travels: touch, flow and rays",
+    "text": "Off the top, through the walls and into the table are the places where heat gets out of your cup. How does it get through them? Heat travels in three ways, and your cup loses heat by all three at once.\n\nBy touch: particles pass their jiggling to the particles next to them. This is called conduction. It is how heat goes through the wall of the cup and into the table. Metals do it quickly. Wood, cloth, paper and air do it slowly.\n\nBy flowing: air warmed by the cup becomes lighter for its size and rises, and cooler air moves in to take its place. The moving air carries heat away. This is called convection. Water flows in the same way inside the cup.\n\nAs rays: every warm thing sends out heat rays that you cannot see. They are a kind of light called infrared, and they can cross empty space. This is called radiation. It is how the Sun warms your face.\n\nThere is one more thing at the top of an open cup. Some of the water leaves as vapour, water that has become a gas, and each bit that leaves takes a lot of heat with it. This is the same cooling you feel when sweat dries on your skin. A lid keeps the warm air and the vapour in. That is why the top is often a big way out. Your test shows how big it is for your cup.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 76,
+     "items": [
+      [
+       "soft",
+       "M81 33h38v34h-38Z"
+      ],
+      [
+       "cut",
+       "M80 28V68H120V28"
+      ],
+      [
+       "thin",
+       "M20 68H180"
+      ],
+      [
+       "red",
+       "M124 48L138 48M134.9 46.3L138 48L134.9 49.7"
+      ],
+      [
+       "red",
+       "M92 24q-5 -6 0 -11q5 -5 0 -10"
+      ],
+      [
+       "red",
+       "M108 24q-5 -6 0 -11q5 -5 0 -10"
+      ],
+      [
+       "red",
+       "M76 36l-12 -4M76 48h-13M76 60l-12 4"
+      ]
+     ],
+     "text": [
+      [
+       168,
+       51,
+       "by touch"
+      ],
+      [
+       152,
+       14,
+       "by moving air"
+      ],
+      [
+       36,
+       51,
+       "as rays"
+      ]
+     ]
+    },
+    "unit": "sci.energy.heat-moves"
+   },
+   {
+    "kind": "science",
+    "t": "Why trapped air keeps things warm",
+    "text": "Air is a poor conductor: heat passes through still air very slowly. But air that is free to move carries heat away by flowing. So the trick is to hold air still.\n\nWool does this. A woollen sock is mostly air, held in thousands of tiny spaces between the fibres. Wool does not make any heat. It slows your own heat from leaving. Sheep grow wool, and the wool keeps them warm in the same way. Birds fluff up their feathers in the cold to hold more air. Cotton wool, scrunched newspaper, a quilt and the two panes of a double window all work like this. It is also why you were told not to pack the paper hard: squashed paper has less air in it.\n\nShiny foil is different. Foil is metal, so heat passes through it easily by touch. It does not hold air. What a shiny surface does well is send out fewer heat rays than a dull one, and turn back rays that fall on it. So foil can help against one of the three ways, and not against the other two. Whether it helps your cup enough to notice is something to test.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M20 14q20 14 40 0q20 -14 40 0q20 14 40 0q20 -14 40 0"
+      ],
+      [
+       "thin",
+       "M20 30q20 -14 40 0q20 14 40 0q20 -14 40 0q20 14 40 0"
+      ],
+      [
+       "thin",
+       "M20 44q20 14 40 0q20 -14 40 0q20 14 40 0q20 -14 40 0"
+      ],
+      [
+       "thin",
+       "M20 58q20 -14 40 0q20 14 40 0q20 -14 40 0q20 14 40 0"
+      ],
+      [
+       "soft",
+       "M36 22a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "soft",
+       "M76 22a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "soft",
+       "M116 22a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "soft",
+       "M156 22a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "soft",
+       "M56 37a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "soft",
+       "M96 37a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "soft",
+       "M136 37a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "soft",
+       "M36 51a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "soft",
+       "M76 51a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "soft",
+       "M116 51a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "soft",
+       "M156 51a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       74,
+       "fibres, with still air between"
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "maths",
+    "t": "Reading the table: how much warmth was lost?",
+    "text": "A table lets you compare cups at a glance. Read along a row to see one cup over time. Read down a column to see all the cups at one moment.\n\nTo find how much a cup cooled, take the later number away from the earlier one. Here are Kayal's thermometer readings for her plain cup, in degrees Celsius. They are an example to show the sums. Your numbers will be different.\n\nA warm rank from the feel way is not the same kind of number. It tells you the order of the cups, but a rank of 4 is not twice as warm as a rank of 2. So with ranks, compare which is higher and do not subtract.",
+    "worked": [
+     {
+      "t": "Plain cup at the start, and after 15 minutes",
+      "eq": "45 and 37"
+     },
+     {
+      "t": "Cooling in the first 15 minutes",
+      "eq": "45 − 37 = 8 degrees"
+     },
+     {
+      "t": "After 30 minutes",
+      "eq": "33"
+     },
+     {
+      "t": "Cooling in the second 15 minutes",
+      "eq": "37 − 33 = 4 degrees"
+     },
+     {
+      "t": "Her cup with a lid and a double wall after 15 minutes",
+      "eq": "42"
+     },
+     {
+      "t": "Its cooling in the first 15 minutes",
+      "eq": "45 − 42 = 3 degrees"
+     }
+    ],
+    "ask": [
+     {
+      "q": "In the first 15 minutes, how many degrees did the lid and double wall save, compared with the plain cup?",
+      "a": "5 degrees. The plain cup lost 8 and the other lost 3, and 8 − 3 = 5.",
+      "hint": "Compare what each cup lost."
+     },
+     {
+      "q": "Kayal's plain cup read 33 at 30 minutes and 29 at 60 minutes. It lost 4 degrees again. Did it cool as fast as in the 15 minutes before?",
+      "a": "No. This time 4 degrees took 30 minutes, not 15. It cooled half as fast.",
+      "hint": "Look at how long each gap is."
+     }
+    ],
+    "unit": "sci.how-we-know.fair-tests"
+   },
+   {
+    "kind": "maths",
+    "t": "Why the line falls fast, then slowly",
+    "text": "If you join the dots for a cooling cup, the line is not straight. It drops steeply at first and then flattens out. In Kayal's example the plain cup lost 8 degrees in the first 15 minutes and only 4 in the next 15.\n\nThe reason is the gap between the water and the room. When the water is much warmer than the room, heat leaves quickly. As the water gets closer to room warmth, the gap is smaller and heat leaves more slowly. The line bends towards the room's temperature and stops there. It never goes below it.\n\nIsaac Newton wrote about this in 1701, and the rule carries his name: the bigger the gap, the faster the cooling. It works well when the gap is small. With big gaps or a wind it is only roughly right, and scientists use fuller rules.\n\nOn a graph, put 60 minutes twice as far along as 30, not right next to it. If the marks are spaced evenly when the times are not, the line will look wrong.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 88,
+     "items": [
+      [
+       "thin",
+       "M30 6V74H188"
+      ],
+      [
+       "thin",
+       "M30 74v3M67.5 74v3M105 74v3M180 74v3"
+      ],
+      [
+       "fold",
+       "M30 64.4H186"
+      ],
+      [
+       "red",
+       "M30 10L67.5 35.6L105 48.4L180 61.2"
+      ],
+      [
+       "cut",
+       "M30 10L67.5 19.6L105 29.2L180 42"
+      ],
+      [
+       "dark",
+       "M28.4 10a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "dark",
+       "M65.9 35.6a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "dark",
+       "M103.4 48.4a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "dark",
+       "M178.4 61.2a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "dark",
+       "M28.4 10a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "dark",
+       "M65.9 19.6a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "dark",
+       "M103.4 29.2a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "dark",
+       "M178.4 42a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ]
+     ],
+     "text": [
+      [
+       30,
+       85,
+       "0"
+      ],
+      [
+       67,
+       85,
+       "15"
+      ],
+      [
+       105,
+       85,
+       "30"
+      ],
+      [
+       178,
+       85,
+       "60 min"
+      ],
+      [
+       16,
+       13,
+       "45"
+      ],
+      [
+       16,
+       67,
+       "28"
+      ],
+      [
+       130,
+       13,
+       "lid and double wall"
+      ],
+      [
+       172,
+       53,
+       "plain"
+      ],
+      [
+       62,
+       61,
+       "the room"
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "history",
+    "t": "The cup depends on the job",
+    "when": "from very old times to today",
+    "text": "People have made cups for different jobs for a very long time, and not every cup is meant to keep a drink hot.\n\nIn South India, filter coffee comes in a metal tumbler standing in a wide, low metal bowl with a lip, called a dabarah or davara. The coffee is poured from one to the other and back, from a height. This cools the coffee and makes it frothy. So this pair is designed to get heat out of the drink, quickly, until it is right for drinking. Stainless steel is the usual metal now. Many families also keep older brass ones.\n\nAcross much of India, tea is sold in a kulhad: a small clay cup with no handle and no glaze. Some of the tea soaks into the clay, and many people like the earthy taste it gives. Clay cups of much the same shape are said to have been found at the cities of the Indus valley, so the shape may be thousands of years old. The railways have tried more than once to bring kulhads back in place of plastic cups, and people argue about the cost, the fuel for firing and the potters' pay.\n\nDoes a thick clay kulhad keep tea warm longer than a thin steel tumbler? We did not find a careful test of this. If you have both at home, you now know how to run one."
+   },
+   {
+    "kind": "people",
+    "who": "James Dewar, Reinhold Burger and Albert Aschenbrenner",
+    "when": "1892 to 1904",
+    "where": "London and Germany",
+    "text": "The flask that keeps tea hot for hours began as laboratory equipment. In 1892 the Scottish scientist James Dewar made a vessel with two walls and pumped the air out of the gap between them. Almost nothing is left in the gap, so heat cannot cross it by touch or by flowing air. The walls facing the gap can be made shiny, to cut down heat rays. Dewar used it for his experiments and did not take out a patent.\n\nIn 1904 two German glassblowers, Reinhold Burger and Albert Aschenbrenner, saw that the same flask could keep drinks hot or cold at home. They made a stronger one for everyday use and sold it under the name Thermos. Dewar went to court over it and lost.\n\nLook at the flask again and you will find your own three ideas: a double wall, a tight lid, and something better than trapped air in the gap, which is no air at all. Most of the heat that still escapes goes out through the neck and the stopper, where there is no gap.\n\nAccounts of who first made such a vessel do not all agree. Some name the German scientist Adolf Weinhold, about ten years before Dewar. We could not settle it.",
+    "credit": "The glassblowers. The first flasks were made of glass, by people skilled at blowing it. Burger and Aschenbrenner are two whose names we know. The laboratory flask still carries only Dewar's name."
+   }
+  ],
+  "try_next": "Turn the challenge round: design a cup that keeps a cold drink cold for the longest time. Use water from the fridge and the same fair-test rules. Before you test, guess: will the same designs win? Then find out. Or test a clay cup against a steel tumbler, both plain, and see which keeps warm water warm longer.",
+  "after": "You found where the heat of a drink goes, and you slowed it down with things from your own home. You also did what engineers do: guess, build, test fairly, and change one thing at a time. Which of the three ways out was the biggest for your cup? Would the answer be the same for a wide bowl of soup? Look at a flask, a tiffin carrier, a quilt and a winter jacket. Which of your ideas can you find in each?",
+  "topics": [
+   "sci.energy",
+   "sci.how-we-know"
+  ],
+  "words": [
+   "heat moves",
+   "heat and temperature",
+   "fair test"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Clues and a first guess",
+    "text": "Do the touch tests and the spoon test. Make your lists of conductors and insulators. Find the three ways heat leaves a cup, and write your guess for the biggest.",
+    "wait": "Collect the cups, sock, paper and cardboard for tomorrow."
+   },
+   {
+    "day": 2,
+    "t": "Build and test",
+    "text": "Build the sleeve and the lid. Draw your table. Test them beside the plain cup at 0, 15, 30 and 60 minutes.",
+    "wait": "The test takes one hour. You can build the double wall and the base while you wait."
+   },
+   {
+    "day": 3,
+    "t": "Test the rest, then draw",
+    "text": "Test the double wall and the base beside the plain cup. Draw the bars for all the cups. Check your first guess.",
+    "wait": "One hour for the test."
+   },
+   {
+    "day": 4,
+    "t": "Best parts together",
+    "text": "Build one cup from the parts that worked. Test it against the plain cup and your best single idea."
+   },
+   {
+    "day": 5,
+    "t": "Your own idea",
+    "text": "Fill in the fair-test card. Build your own cup and test it against the plain cup and the best cup so far. Read what happened.",
+    "wait": "Test a winner again another day, to check it was not luck. Then ask for hot chocolate."
+   }
+  ]
  }
 ]

@@ -1,0 +1,3250 @@
+[
+ {
+  "id": "pinwheel",
+  "name": "A pinwheel the wind turns",
+  "level": 1,
+  "idea": "Wind is moving air, and moving air pushes. A paper blade set at a slant takes that straight push and turns it into a spin.",
+  "need": "one square of paper 15 cm by 15 cm (gift paper or an old calendar page is stiff enough), a pencil with an eraser on the end, one pin or a brass paper fastener, a bead or a button, a ruler, scissors, a pen, a clock or phone with seconds, a notebook",
+  "about": "You will make a paper pinwheel, the kind sold at fairs, and find out what turns it. It takes 30 minutes to make, and the tests spread over three days. The easy way is to make one pinwheel and watch it turn in a breeze. The harder way is to make two and count the turns, so that you can say which is better. A grown-up pushes the pin in. The pin is the only sharp thing.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M150 36L150 14L167 25Z"
+    ],
+    [
+     "paper",
+     "M150 36L172 36L161 53Z"
+    ],
+    [
+     "paper",
+     "M150 36L150 58L133 47Z"
+    ],
+    [
+     "paper",
+     "M150 36L128 36L139 19Z"
+    ],
+    [
+     "thin",
+     "M150 36L150 74"
+    ],
+    [
+     "thin",
+     "M20 36H100"
+    ],
+    [
+     "cut",
+     "M30 20L70 20M66.8 18.3L70 20L66.8 21.7"
+    ],
+    [
+     "cut",
+     "M30 30L70 30M66.8 28.3L70 30L66.8 31.7"
+    ]
+   ],
+   "text": [
+    [
+     60,
+     56,
+     "wind"
+    ],
+    [
+     150,
+     78,
+     "a pinwheel"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Make the square into a cross of folds. Fold the paper corner to corner, open it, then fold the other two corners together and open it. The two folds cross in the middle. Put a dot on the crossing with the pen. The folds tell you where to cut and where the middle is.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M60 6h56v56h-56Z"
+      ],
+      [
+       "fold",
+       "M60 6L116 62M116 6L60 62"
+      ],
+      [
+       "fill",
+       "M86 34a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ]
+     ],
+     "text": [
+      [
+       88,
+       76,
+       "fold both ways, dot the middle"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Cut along each fold from the corner towards the middle. Stop when you are two finger-widths from the dot, about 2 cm. Do not cut the dot. You now have four flaps joined in the middle. Stiff paper is hard to cut, so ask a grown-up to start the cut if your scissors struggle.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M60 6h56v56h-56Z"
+      ],
+      [
+       "cut",
+       "M60 6L78 24M116 6L98 24M60 62L78 44M116 62L98 44"
+      ],
+      [
+       "fill",
+       "M86 34a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ]
+     ],
+     "text": [
+      [
+       88,
+       76,
+       "four cuts, stop 2 cm short"
+      ],
+      [
+       150,
+       24,
+       "do not cut"
+      ],
+      [
+       150,
+       34,
+       "the middle"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Bring every second corner to the middle. Pick up one corner and bend it over to the dot. Do not crease it hard. Go round the square the same way each time: the next flap is skipped, the one after is bent. You bend four corners in all, and all of them the same way round. If you bend one the other way round, that blade will push against the others.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M60 6h56v56h-56Z"
+      ],
+      [
+       "fold",
+       "M60 6L116 62M116 6L60 62"
+      ],
+      [
+       "cut",
+       "M64 10L82 28M81.0 24.5L82 28L78.5 27.0"
+      ],
+      [
+       "cut",
+       "M112 10L94 28M97.5 27.0L94 28L95.0 24.5"
+      ],
+      [
+       "cut",
+       "M112 58L94 40M95.0 43.5L94 40L97.5 41.0"
+      ],
+      [
+       "cut",
+       "M64 58L82 40M78.5 41.0L82 40L81.0 43.5"
+      ]
+     ],
+     "text": [
+      [
+       88,
+       76,
+       "all four corners, same way round"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Pin it. A grown-up pushes the pin through the four bent corners and the middle, then through the bead, and into the pencil's eraser. Leave a little room so that the pinwheel can turn: if it grips the pin it will not spin. Hold the pencil and puff on the blades. If it does not turn, back the pin out a little.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 38h70v4h-70Z"
+      ],
+      [
+       "thin",
+       "M100 40H190"
+      ],
+      [
+       "fill",
+       "M109 40a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "cut",
+       "M122 40L142 40"
+      ],
+      [
+       "soft",
+       "M160 36h28v8h-28Z"
+      ]
+     ],
+     "text": [
+      [
+       66,
+       28,
+       "pinwheel"
+      ],
+      [
+       112,
+       28,
+       "bead"
+      ],
+      [
+       142,
+       26,
+       "pin"
+      ],
+      [
+       174,
+       60,
+       "pencil"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Test it in the wind. Stand in a breeze, by a window or by a fan on slow, and face the pinwheel into it. Then turn it side-on. When does it spin fastest? Now turn it round and put your back to the wind. Which way does it turn now? Write down what you see.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M14 28H70"
+      ],
+      [
+       "thin",
+       "M14 40H70"
+      ],
+      [
+       "thin",
+       "M14 52H70"
+      ],
+      [
+       "cut",
+       "M14 28L70 28M66.8 26.3L70 28L66.8 29.7"
+      ],
+      [
+       "cut",
+       "M14 40L70 40M66.8 38.3L70 40L66.8 41.7"
+      ],
+      [
+       "cut",
+       "M14 52L70 52M66.8 50.3L70 52L66.8 53.7"
+      ],
+      [
+       "paper",
+       "M130 40L130 18L147 29Z"
+      ],
+      [
+       "paper",
+       "M130 40L152 40L141 57Z"
+      ],
+      [
+       "paper",
+       "M130 40L130 62L113 51Z"
+      ],
+      [
+       "paper",
+       "M130 40L108 40L119 23Z"
+      ],
+      [
+       "thin",
+       "M130 40L130 76"
+      ]
+     ],
+     "text": [
+      [
+       42,
+       20,
+       "wind"
+      ],
+      [
+       130,
+       78,
+       "face the wind"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Easy way: you are done. Hold it up and run with it. Harder way: make a second pinwheel from a square of 10 cm. Hold each one a hand-length from your mouth. Blow one puff, as even as you can. Watch a coloured dot on one blade and count the turns in the puff. Do it three times for each pinwheel and write the numbers down. The numbers tell you which is better, and a feeling cannot.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "big pinwheel: puff 1 __, puff 2 __, puff 3 __",
+      "small pinwheel: puff 1 __, puff 2 __, puff 3 __",
+      "same distance, same breath, same count each time"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Why a slanted blade spins",
+    "text": "Wind pushes on a blade the way your hand pushes a closed door. If a blade faced the wind square on, it would only be pushed backwards. The bent corner slants each blade, so the wind strikes it at an angle and slides off to one side. Four blades slant the same way round, so they are pushed round the middle together, and the pinwheel turns.\n\nThe pin is a bearing. A pin that grips is friction, and friction holds the pinwheel back. That is why you gave it a little room. Moving air has a push you cannot see, and it is real: the harder the wind blows, the faster the spin.\n\nA spinning pinwheel also shows what the wind is doing. Hold it in a room with no one moving and it is still. Open a door, and it may begin to turn slowly. Air is moving, even if you cannot feel it.",
+    "unit": "sci.weather.wind-and-air",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M50 22L110 22L110 40L50 40Z"
+      ],
+      [
+       "thin",
+       "M20 12L50 40"
+      ],
+      [
+       "cut",
+       "M10 8L34 28M32.7 24.7L34 28L30.5 27.3"
+      ],
+      [
+       "cut",
+       "M84 40L84 66M85.7 62.8L84 66L82.3 62.8"
+      ]
+     ],
+     "text": [
+      [
+       24,
+       6,
+       "wind"
+      ],
+      [
+       84,
+       76,
+       "pushed sideways"
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "maths",
+    "t": "Counting turns in ten seconds",
+    "text": "A pinwheel turns too fast to count in a minute, and you would lose count. So count for ten seconds and then work out the rest. Ten seconds go into a minute six times, so the turns in a minute are the turns in ten seconds times 6. This only works while the wind stays about the same, so say 'about'.",
+    "unit": "math.number-sense.counting",
+    "worked": [
+     {
+      "t": "Rani counts 14 turns in 10 seconds",
+      "eq": "14 turns"
+     },
+     {
+      "t": "A minute is six lots of 10 seconds",
+      "eq": "14 × 6 = 84"
+     },
+     {
+      "t": "So about",
+      "eq": "84 turns in a minute"
+     }
+    ],
+    "ask": [
+     {
+      "q": "Arun counts 9 turns in 10 seconds. About how many in a minute?",
+      "a": "About 54 turns.",
+      "hint": "9 × 6."
+     },
+     {
+      "q": "A pinwheel makes 20 turns in 10 seconds. About how many in 30 seconds?",
+      "a": "About 60 turns.",
+      "hint": "30 seconds is three lots of 10."
+     }
+    ]
+   },
+   {
+    "kind": "history",
+    "t": "People have used the wind for a very long time",
+    "when": "dates uncertain",
+    "text": "Sailors had been using the wind for thousands of years before anyone built a windmill. A wheel that the wind turns, to do work on land, is harder to date. The earliest windmills that we have records for stood in the east of Iran and the west of Afghanistan, in the region called Khorasan. They turned on a straight pole standing upright, with sails around it. A writer of the time mentioned them in the 9th century CE. People who study the question say the invention was somewhere around 700 to 900 CE, and that no one knows who first made one.\n\nWindmills with sails like a pinwheel, turning on a horizontal pole, appear in northern Europe in the 12th century. It is not settled whether that idea travelled from Persia or was worked out again by someone else. A Greek writer, Hero of Alexandria, described a wind-turned wheel in the first century CE, but historians are not sure whether it was a working machine or a toy."
+   },
+   {
+    "kind": "people",
+    "who": "The pinwheel sellers of India's towns",
+    "t": "The people who make and sell the firki",
+    "text": "In many Indian towns and cities, street sellers carry bunches of paper pinwheels on a pole, and families buy them at fairs, at festivals and on the road. In Hindi, a paper pinwheel is often called a firki. These toys are made by hand and sold for very little. The people who make them are almost never named in books about toys or about art.",
+    "credit": "Makers and sellers of cheap toys, whose names are almost never written down, though children all over India have played with their work."
+   }
+  ],
+  "try_next": "Cut the blades from thin card instead of paper. Does it turn better or worse? Then bend the blades the other way round on a second pinwheel. Which way does it turn in the same wind?",
+  "after": "You can now turn the wind's push into a spin, and you counted turns to compare two pinwheels. Here is a question to think about. A real windmill and your pinwheel catch wind in the same way. What would you change to make the real one lift water from a well?",
+  "topics": [
+   "sci.weather",
+   "sci.air",
+   "sci.motion"
+  ],
+  "words": [
+   "wind",
+   "air around",
+   "spinning"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Make it and make it turn",
+    "text": "Fold, cut, bend and pin one pinwheel. Make it turn by blowing on it and by walking with it."
+   },
+   {
+    "day": 2,
+    "t": "The wind test",
+    "text": "Take it to a window, a fan or a breeze outdoors. Try facing it, side-on and back-to. Write down what each does."
+   },
+   {
+    "day": 3,
+    "t": "Two pinwheels, one count",
+    "text": "Make a smaller second one. Blow three equal puffs on each and count the turns in each puff."
+   }
+  ]
+ },
+ {
+  "id": "balancebird",
+  "name": "A paper bird that balances on one fingertip",
+  "level": 1,
+  "idea": "Every thing has a balance point, the one place where all its weight seems to sit. Put the point below the place the bird rests, and the bird stays up and rocks when you tap her.",
+  "need": "a piece of thin card or a cereal box about 20 cm by 15 cm, a pencil, scissors, two coins (a 5 rupee and a 10 rupee will do), tape, a pin and a piece of thread about 25 cm, a small weight such as a nut or a key for the thread (the plumb line), a ruler, a notebook",
+  "about": "You will cut a bird out of card and make her balance on the tip of your finger by putting weight on her wing tips. It takes 30 minutes. The easy way is to draw the bird from the picture and add coins until she balances. The harder way is to find the balance point of three shapes by hanging them, and to check your guess with a plumb line. It takes three days only because the tests are best done one at a time.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M54 44L84 26L158 30L140 44L100 48Z"
+    ],
+    [
+     "paper",
+     "M54 44L26 60L48 64L80 48Z"
+    ],
+    [
+     "fill",
+     "M25 62a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+    ],
+    [
+     "thin",
+     "M54 44L54 62"
+    ],
+    [
+     "soft",
+     "M46 62h16v12h-16Z"
+    ]
+   ],
+   "text": [
+    [
+     150,
+     58,
+     "a bird on a finger"
+    ],
+    [
+     30,
+     76,
+     "coin"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Draw the bird. Look at the picture. The bird is seen from the side, with the beak at the front. The wings are long and sweep forward, so their tips reach out past the beak and a little below it. That is the trick: the weight at the wing tips pulls the balance point forward and down. Draw it big, as long as your hand, and cut it out.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M54 34L84 16L158 20L140 34L100 38Z"
+      ],
+      [
+       "paper",
+       "M54 34L26 50L48 54L80 38Z"
+      ],
+      [
+       "fold",
+       "M10 34H190"
+      ]
+     ],
+     "text": [
+      [
+       28,
+       66,
+       "wing tip goes past the beak"
+      ],
+      [
+       120,
+       12,
+       "tail"
+      ],
+      [
+       54,
+       26,
+       "beak"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Add weight to the wing tips. Tape one coin to the tip of each wing, one on each side, on the back. Use the same coin on both sides. Coins that are not the same would tip the bird over. Press the tape down well.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M54 34L84 16L158 20L140 34L100 38Z"
+      ],
+      [
+       "paper",
+       "M54 34L26 50L48 54L80 38Z"
+      ],
+      [
+       "soft",
+       "M25 56a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ],
+      [
+       "fill",
+       "M41 58a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ]
+     ],
+     "text": [
+      [
+       30,
+       74,
+       "coin"
+      ],
+      [
+       100,
+       60,
+       "same coin both sides"
+      ],
+      [
+       46,
+       74,
+       "coin"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Find her balance. Rest the bird's beak on your fingertip, or on the end of a pencil held upright. Slide her gently forward or back until she stays. If she tips her nose down, move the coins out further. If she tips her tail down, move them in. When she stays up, give the tail a very light tap. She rocks, and then she settles.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M58 24L88 6L162 10L144 24L104 28Z"
+      ],
+      [
+       "paper",
+       "M58 24L30 40L52 44L84 28Z"
+      ],
+      [
+       "soft",
+       "M29 46a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ],
+      [
+       "fill",
+       "M54 26h8v36h-8Z"
+      ],
+      [
+       "soft",
+       "M48 60h20v6h-20Z"
+      ],
+      [
+       "cut",
+       "M150 50L150 32M148.3 35.2L150 32L151.7 35.2"
+      ]
+     ],
+     "text": [
+      [
+       160,
+       64,
+       "tap here"
+      ],
+      [
+       58,
+       76,
+       "balance on the beak"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Find the balance point of a shape without a bird. Easy way: skip to step 6. Harder way: cut out a card triangle, a card circle and a card in any shape you like. Push the pin through near one edge and hang the card from it on a nail or a pencil held over the table's edge. Let it hang until it stops. Hang the thread and weight from the same pin so that it hangs in front of the card, and draw a line along the thread on the card. Do this again from two other corners.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M70 4V60"
+      ],
+      [
+       "paper",
+       "M50 16L100 16L75 60Z"
+      ],
+      [
+       "fold",
+       "M75 16V58"
+      ],
+      [
+       "fill",
+       "M73 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ]
+     ],
+     "text": [
+      [
+       120,
+       24,
+       "hang it,"
+      ],
+      [
+       120,
+       36,
+       "mark the line"
+      ],
+      [
+       120,
+       48,
+       "the lines cross at the balance point"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Check the balance point. The three lines you drew cross at one spot. Put the tip of a pencil under that spot and the shape should rest flat on the pencil, level. If the lines do not cross in exactly one spot, hang the shape again more carefully. Try it on your bird without the coins. Where is her balance point, and is it on the card at all?",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M50 10L100 10L75 52Z"
+      ],
+      [
+       "fold",
+       "M60 10L80 52M90 10L66 52M75 10V52"
+      ],
+      [
+       "fill",
+       "M72 28a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "soft",
+       "M66 54h18v8h-18Z"
+      ]
+     ],
+     "text": [
+      [
+       150,
+       22,
+       "the lines cross"
+      ],
+      [
+       150,
+       34,
+       "here: put a pencil"
+      ],
+      [
+       150,
+       46,
+       "tip under this spot"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Change one thing at a time. Move both coins nearer the beak and look at how the rocking changes. Then add a second coin to each wing. Does a heavier bird rock faster or slower, longer or shorter? Write down each change and what you saw. A fair test changes only one thing each time.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "coins at the tips: rocks ___ times",
+      "coins nearer the beak: rocks ___ times",
+      "two coins each side: rocks ___ times",
+      "count rocks from one tap until she stops"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Balance point, and why the bird stays up",
+    "text": "Every thing has a balance point. Scientists call it the centre of mass. It is the one point where all of the thing seems to sit, as if all its weight were gathered in a tiny dot. For an even, flat card shape, the point is in the middle of the shape. For your bird, the coins on the wings pull the point far forward, and a little below the beak.\n\nWhen the balance point hangs below the place a thing rests, the thing is steady. Tip the bird a little, and her balance point swings up on one side. Gravity then pulls the point back down, past the middle, and she rocks to and fro until the rocking dies away. If the balance point were above the beak, the same tip would make her fall.\n\nA tall thing on a small base, like a stack of coins, topples because its balance point is high. A wide, heavy base keeps the point low and the thing stays up. The same idea works for a cyclist on a bicycle and for a person on one leg.",
+    "unit": "sci.forces.balanced-forces",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M20 34L66 14L120 18L104 32L66 36Z"
+      ],
+      [
+       "fill",
+       "M23 46a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "cut",
+       "M26 46L26 70M27.7 66.8L26 70L24.3 66.8"
+      ],
+      [
+       "soft",
+       "M18 34h12v3h-12Z"
+      ]
+     ],
+     "text": [
+      [
+       120,
+       56,
+       "the balance point is below the beak"
+      ],
+      [
+       26,
+       78,
+       "gravity"
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "people",
+    "who": "The doll makers of Thanjavur",
+    "t": "The doll that dances when you tap it",
+    "text": "In Thanjavur in Tamil Nadu, doll makers make a doll called the thalaiyatti bommai, the nodding doll. The doll has a heavy rounded base and a lighter body and head. If you push it, it sways and nods for a long time and then stands straight again, with no string or spring. The weight sits low in the base, so the balance point is low, the way it is in your bird. The doll has a Geographical Indication tag, which says that it belongs to Thanjavur.",
+    "credit": "The families of Thanjavur who make these dolls, often passed down through generations, but rarely named outside their town."
+   }
+  ],
+  "try_next": "Try a different animal: a bat, a butterfly, a fish with a long tail. Where must the balance point be so that it rests on a fingertip? Make two and see which rocks longer.",
+  "after": "You can now find a balance point, and move it so that a thing stays up. Here is a question to think about. A person carrying a pot of water on her head walks with her back very straight. Where is the balance point of the pot, and why does she keep it above her spine?",
+  "topics": [
+   "sci.forces",
+   "sci.motion"
+  ],
+  "words": [
+   "balanc",
+   "toys"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Cut and balance",
+    "text": "Draw and cut the bird. Tape on two coins and slide her on your finger until she stays."
+   },
+   {
+    "day": 2,
+    "t": "Find the balance point",
+    "text": "Hang three card shapes from a pin, draw the thread's line each time, and see where the lines cross."
+   },
+   {
+    "day": 3,
+    "t": "Change one thing at a time",
+    "text": "Move the coins, then add more, and count how many rocks each change makes. Write each result down.",
+    "wait": "Tape holds best if you press it down and leave it overnight before the test."
+   }
+  ]
+ },
+ {
+  "id": "hingedtriangles",
+  "name": "Hinged triangles that fold and flip",
+  "level": 2,
+  "idea": "Cut out triangles, join them with tape hinges, and a flat strip becomes a toy that folds, flips and makes shapes you did not plan. What the strip can do depends on where the hinges are.",
+  "need": "a sheet of thin card or a cereal box, a ruler, a pencil, scissors, strong clear tape (or masking tape), coloured pens or paper scraps to decorate, a notebook",
+  "about": "You will cut equal triangles and tape them edge to edge in a strip, so that every join is a hinge, then play with it and see what shapes it makes. It takes 40 minutes to make and a day or two to explore. The easy way is a strip of four triangles. The harder way is a strip of eight, joined into a ring. We have not predicted every shape it can make: finding them is the project.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M20 44L50 44L35.0 18Z"
+    ],
+    [
+     "paper",
+     "M35 18L65 18L50.0 44Z"
+    ],
+    [
+     "paper",
+     "M50 44L80 44L65.0 18Z"
+    ],
+    [
+     "thin",
+     "M96 38H112"
+    ],
+    [
+     "paper",
+     "M126 52L150 52L140 30Z"
+    ],
+    [
+     "paper",
+     "M150 52L176 52L164 36Z"
+    ],
+    [
+     "paper",
+     "M140 30L150 52L164 36Z"
+    ]
+   ],
+   "text": [
+    [
+     65,
+     70,
+     "flat strip"
+    ],
+    [
+     150,
+     70,
+     "folded"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Make a triangle pattern. On the card, draw one triangle with three equal sides, each 6 cm. Measure each side with the ruler. Cut it out. This is your pattern. Draw round it on the card until you have 8 triangles, then cut them out. Triangles with sides that are exactly the same will fit every way you turn them.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M40 60L100 60L70 10Z"
+      ],
+      [
+       "thin",
+       "M40 66H100M40 63V69M100 63V69"
+      ],
+      [
+       "paper",
+       "M130 57L150 57L140.0 40Z"
+      ],
+      [
+       "paper",
+       "M155 57L175 57L165.0 40Z"
+      ]
+     ],
+     "text": [
+      [
+       70,
+       76,
+       "6 cm on every side"
+      ],
+      [
+       150,
+       32,
+       "draw round it 8 times"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Lay out the strip. Put the triangles in a row on the table, one pointing up and the next pointing down, so that each touches the next along a whole edge. Leave a hair of space between neighbours, as thin as a pencil line. Easy way: use four triangles. Harder way: use eight.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M10 37L30 37L20.0 20Z"
+      ],
+      [
+       "paper",
+       "M20 20L40 20L30.0 37Z"
+      ],
+      [
+       "paper",
+       "M30 37L50 37L40.0 20Z"
+      ],
+      [
+       "paper",
+       "M40 20L60 20L50.0 37Z"
+      ],
+      [
+       "paper",
+       "M50 37L70 37L60.0 20Z"
+      ],
+      [
+       "paper",
+       "M60 20L80 20L70.0 37Z"
+      ]
+     ],
+     "text": [
+      [
+       70,
+       70,
+       "one up, one down, edges touching"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Tape every join. Cut tape pieces as long as a triangle's edge. Stick one piece along each join on the front. Then turn the whole strip over and tape every join again on the back. Tape on both sides lets each join bend either way. A join with tape on one side only bends one way.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M10 37L30 37L20.0 20Z"
+      ],
+      [
+       "paper",
+       "M20 20L40 20L30.0 37Z"
+      ],
+      [
+       "paper",
+       "M30 37L50 37L40.0 20Z"
+      ],
+      [
+       "paper",
+       "M40 20L60 20L50.0 37Z"
+      ],
+      [
+       "paper",
+       "M50 37L70 37L60.0 20Z"
+      ],
+      [
+       "paper",
+       "M60 20L80 20L70.0 37Z"
+      ],
+      [
+       "fold",
+       "M20 10H70"
+      ],
+      [
+       "thin",
+       "M20 8V12M70 8V12"
+      ]
+     ],
+     "text": [
+      [
+       45,
+       6,
+       "front"
+      ],
+      [
+       70,
+       70,
+       "tape each join on both sides"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Play. Fold the strip in half. Fold it into a zigzag. Curl it round into a tube. Hold the ends and twist. Draw each shape you find in your notebook. Name them as you like: the stair, the fan, the tent. How many different shapes can you make from four triangles? Count them.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "zigzag: every join folded the opposite way to the next",
+      "tent: fold two joins the same way and stand it up",
+      "tube: curl the strip round and tuck the end in",
+      "draw each shape you find; count them"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Close a ring (harder way). Join the first triangle to the last with tape, front and back, so that the eight triangles make a ring. Push and squeeze it, and turn it inside out if you can. Does the ring make shapes that the strip could not? Put a coloured dot on one triangle so that you can follow it as the ring moves.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M74 38a26 26 0 1 0 52 0a26 26 0 1 0 -52 0"
+      ],
+      [
+       "fold",
+       "M100 12V64M74 38H126M82 20L118 56M118 20L82 56"
+      ],
+      [
+       "fill",
+       "M98 22a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "eight triangles in a ring"
+      ],
+      [
+       150,
+       22,
+       "follow the dot"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Decorate and look at the pattern. Colour the triangles. Colour each one so that, when you fold the strip, a pattern appears: stripes that line up, or colours that meet. Fold on the line between two colours. Where do the same colours meet? You have made a toy that is also a picture that changes. Hold it up to a window and see which colours are in front.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M20 43L46 43L33.0 20Z"
+      ],
+      [
+       "fill",
+       "M33 20L59 20L46.0 43Z"
+      ],
+      [
+       "paper",
+       "M46 43L72 43L59.0 20Z"
+      ],
+      [
+       "fill",
+       "M59 20L85 20L72.0 43Z"
+      ],
+      [
+       "thin",
+       "M110 40H130"
+      ],
+      [
+       "fill",
+       "M150 52L176 52L164 26Z"
+      ],
+      [
+       "paper",
+       "M140 30L150 52L164 26Z"
+      ]
+     ],
+     "text": [
+      [
+       50,
+       70,
+       "stripes lined up"
+      ],
+      [
+       150,
+       70,
+       "folded: a new pattern"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "maths",
+    "t": "Mirror lines and turns in a triangle",
+    "text": "Fold a triangle with three equal sides so that one half lies on the other. It fits exactly, and the fold is a line of symmetry. Because all three sides are equal, you can fold it three ways: it has three lines of symmetry. You can also turn the triangle on a pin through its middle, a third of a turn, and it looks the same as before: that is a second kind of symmetry. Squares have four lines of symmetry. A circle has no end of them.\n\nSymmetry is why your hinged strip folds so neatly. Because every triangle is the same, every hinge behaves in the same way.",
+    "unit": "math.shapes-2d.recognising-shapes",
+    "worked": [
+     {
+      "t": "An equilateral triangle has 3 equal sides",
+      "eq": "3 lines of symmetry"
+     },
+     {
+      "t": "A full turn is 360 degrees, and three equal turns fill it",
+      "eq": "360 ÷ 3 = 120"
+     },
+     {
+      "t": "So the triangle looks the same after a turn of",
+      "eq": "120 degrees"
+     }
+    ],
+    "ask": [
+     {
+      "q": "How many lines of symmetry does a square have?",
+      "a": "4: two through the middles of opposite sides, and two through opposite corners.",
+      "hint": "Fold a paper square every way you can."
+     },
+     {
+      "q": "A hexagon has six equal sides. At what turn does it look the same as it began?",
+      "a": "Every 60 degrees, a sixth of a turn.",
+      "hint": "360 ÷ 6."
+     }
+    ]
+   },
+   {
+    "kind": "science",
+    "t": "What a hinge does",
+    "text": "A hinge lets two things turn about one line and stops them sliding. A door has hinges, and so does your elbow, and so does your tape. A stiff card triangle never bends, so all the bending is at the tape. A strip of triangles can move in many ways because it has many hinges. Each hinge can be open, shut or in between, and each hinge's angle changes the shape of the whole.\n\nWhat the strip can do is limited by its pieces, which are rigid. A triangle keeps its shape: its angles cannot change unless a side bends or breaks. A frame with four sides can be pushed over into a slanted shape, but a triangle holds. That is why bridges and cranes are full of triangles."
+   },
+   {
+    "kind": "people",
+    "who": "Lygia Clark (1920 to 1988)",
+    "t": "Art made of hinges",
+    "text": "Lygia Clark was an artist from Belo Horizonte in Brazil. In 1960 she began a series of metal sculptures that she called Bichos, which means Critters. Each is made of flat metal plates joined by hinges, so that it can fold flat or open into many shapes. She wanted people to pick them up and move them. She called the people who handled her work not viewers but participants. She died in Rio de Janeiro in 1988. Much of the early story of moving sculpture is told as the story of men, such as Alexander Calder. Clark's hinged pieces were moved by hands, not by wind or a motor, and a child's hands can do what hers asked.",
+    "credit": "A woman artist whose hand-moved sculptures are less often named than the moving sculptures of men."
+   }
+  ],
+  "try_next": "Cut a new set of triangles that are not equal on every side, with two sides long and one short. Does the strip still fold into neat shapes? What changes, and why?",
+  "after": "You can now make hinges and find the shapes a strip of triangles can make. Here is a question to think about. A sculpture that you must touch to move is a different thing from one that the wind moves. Which would you rather make, and why?",
+  "topics": [
+   "math.shapes-2d",
+   "math.shapes-3d",
+   "sci.motion"
+  ],
+  "words": [
+   "shape",
+   "move"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Cut and tape",
+    "text": "Cut the triangles. Lay them out, tape each join front and back, and make your first folds."
+   },
+   {
+    "day": 2,
+    "t": "Find the shapes",
+    "text": "Play with the strip and draw every shape you find. Make the ring if you chose the harder way.",
+    "wait": "If you glued paper on the triangles, leave it flat under a book overnight."
+   },
+   {
+    "day": 3,
+    "t": "Make a pattern",
+    "text": "Colour the triangles so that folding the strip makes a new picture. Show it to someone and ask them to guess how it folds."
+   }
+  ]
+ },
+ {
+  "id": "mobile",
+  "name": "A mobile that hangs level",
+  "level": 2,
+  "idea": "A mobile hangs level when the turning pull on each side of the thread is equal. A heavy thing close to the thread can balance a light thing far from it.",
+  "need": "three straws, thin sticks or ice-cream sticks (the same length is best), thread, tape, scissors, card or old greeting cards for shapes, a pencil, a ruler, a few paper clips or coins for tests, a notebook",
+  "about": "You will make a mobile that hangs level and moves in the breeze. It takes about an hour. The easy way is one bar with two shapes. The harder way is three bars that hang from each other, where you work out the balance with the rule. The rule is simple, and it is a true rule of nature. Work from the bottom up.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "thin",
+     "M100 6V14"
+    ],
+    [
+     "paper",
+     "M60 14H140"
+    ],
+    [
+     "thin",
+     "M60 14V30M140 14V24"
+    ],
+    [
+     "paper",
+     "M50 30L70 30L60 46Z"
+    ],
+    [
+     "thin",
+     "M140 24V34"
+    ],
+    [
+     "paper",
+     "M110 34H170"
+    ],
+    [
+     "paper",
+     "M104 50a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+    ],
+    [
+     "paper",
+     "M160 44h14v12h-14Z"
+    ]
+   ],
+   "text": [
+    [
+     100,
+     76,
+     "a mobile"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Find the balance of one bar. Tie a thread round the middle of a straw with a loose knot, and hold the thread up. The straw should hang level. If it dips on one side, slide the thread towards that side until it is level. Put a small dot of tape over the knot to stop it sliding. Use a straw, a stick or a bamboo skewer with the point snipped off by a grown-up.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M100 4V22"
+      ],
+      [
+       "paper",
+       "M40 22H160"
+      ],
+      [
+       "fill",
+       "M98 22a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       10,
+       "thread"
+      ],
+      [
+       100,
+       40,
+       "level, with nothing hung"
+      ],
+      [
+       100,
+       52,
+       "slide the thread to fix it"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Two shapes the same. Cut two shapes of exactly the same size, for example two circles of card. Hang one at each end of the bar on a short thread, the same length each side. If the bar is level, the two sides pull equally. If it is not, you cut the shapes differently or the thread is not in the middle.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M100 4V16"
+      ],
+      [
+       "paper",
+       "M40 16H160"
+      ],
+      [
+       "thin",
+       "M40 16V36M160 16V36"
+      ],
+      [
+       "paper",
+       "M32 44a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ],
+      [
+       "paper",
+       "M152 44a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       64,
+       "same size, same distance from the thread: level"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "One heavy, one light. Stick the two circles together so that one end has two circles, and the other end has one. The heavy end drops. Slide the thread towards the heavy end until the bar is level again. The heavy end is close to the thread and the light end is far. Measure from the thread to each end with the ruler. How many times longer is the light side?",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M74 4V16"
+      ],
+      [
+       "paper",
+       "M40 16H160"
+      ],
+      [
+       "thin",
+       "M40 16V36M160 16V36"
+      ],
+      [
+       "paper",
+       "M32 44a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ],
+      [
+       "fill",
+       "M32 48a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ],
+      [
+       "paper",
+       "M152 44a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ],
+      [
+       "cut",
+       "M40 70H74M74 70H160"
+      ],
+      [
+       "thin",
+       "M40 66V74M74 66V74M160 66V74"
+      ]
+     ],
+     "text": [
+      [
+       57,
+       66,
+       "short side"
+      ],
+      [
+       117,
+       66,
+       "long side"
+      ],
+      [
+       40,
+       32,
+       "2 circles"
+      ],
+      [
+       160,
+       32,
+       "1 circle"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Do the numbers. Write down the distance from the thread to each end and how many circles hang there. Multiply the number of circles by the distance for each side. Are the two numbers the same, or nearly? Try again with three circles on one end and one on the other. Where should the thread go? Check it before you tie it. The rule: weight times distance on the left equals weight times distance on the right.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "left: 2 circles × 10 cm = 20",
+      "right: 1 circle × 20 cm = 20",
+      "equal, so the bar hangs level",
+      "try 3 circles and 1 circle"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Build it up from the bottom. Make one small bar, with two shapes, balanced. Now hang the whole small bar from one end of a bigger bar. A bar with its shapes counts as one weight, hanging from its thread. Slide the bigger bar's thread until it is level. Then hang that bigger bar from a third bar, and so on. Always do the lowest bar first. If you change a low bar, you must balance the higher bars again.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M100 4V10"
+      ],
+      [
+       "paper",
+       "M60 10H140"
+      ],
+      [
+       "thin",
+       "M60 10V22M140 10V22"
+      ],
+      [
+       "paper",
+       "M30 22H90"
+      ],
+      [
+       "paper",
+       "M134 32a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "thin",
+       "M30 22V34M90 22V34"
+      ],
+      [
+       "paper",
+       "M25 42a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ],
+      [
+       "paper",
+       "M84 34h12v10h-12Z"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       62,
+       "bottom bar first, then the one above"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Hang it and watch. Choose a spot with a gentle breeze, by a window or a fan on slow, and hang the mobile from a hook or doorframe with a long thread. Watch how it moves. Shapes turn, bars swing, and the whole mobile settles and starts again. If it hangs lopsided, add a small piece of tape to a shape to bring it level. Easy way: stop here. Harder way: add a fourth bar, or a shape of a different weight, and balance it with the rule.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M100 4V16"
+      ],
+      [
+       "paper",
+       "M70 16H130"
+      ],
+      [
+       "thin",
+       "M70 16V26M130 16V26"
+      ],
+      [
+       "paper",
+       "M62 34a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ],
+      [
+       "paper",
+       "M120 26h20v16h-20Z"
+      ],
+      [
+       "thin",
+       "M30 60H60M140 60H170"
+      ],
+      [
+       "cut",
+       "M30 52L60 52M56.8 50.3L60 52L56.8 53.7"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "a breeze moves it"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "maths",
+    "t": "The balance rule: weight times distance",
+    "text": "A thread holds a bar up, and each end of the bar tries to turn it, one way or the other. How hard an end turns the bar depends on two things: how heavy the load is and how far it is from the thread. Multiply them. If the two sides come to the same number, the bar stays level. This is a ratio at work. If one side has twice the weight, it must hang half as far from the thread, so the distances are in the ratio 1 to 2. This is the rule for a seesaw, and it also works for a spanner and a crowbar.",
+    "unit": "math.algebra.balance-and-missing-numbers",
+    "worked": [
+     {
+      "t": "Left: 3 circles, 10 cm from the thread",
+      "eq": "3 × 10 = 30"
+     },
+     {
+      "t": "Right: 2 circles, 15 cm from the thread",
+      "eq": "2 × 15 = 30"
+     },
+     {
+      "t": "Both sides are equal, so the bar",
+      "eq": "hangs level"
+     }
+    ],
+    "ask": [
+     {
+      "q": "One circle hangs 24 cm from the thread. How far must a pair of circles hang on the other side to balance it?",
+      "a": "12 cm. The pair is twice as heavy, so it sits half as far away.",
+      "hint": "1 × 24 = 2 × ?"
+     },
+     {
+      "q": "A bar is 30 cm long, with 2 circles on one end and 1 on the other. Where does the thread go from the 2-circle end?",
+      "a": "At 10 cm from the 2-circle end. The long side is 20 cm and 2 × 10 = 1 × 20.",
+      "hint": "Call the 2-circle side d. The other side is 30 − d. Then 2 × d = 1 × (30 − d)."
+     }
+    ]
+   },
+   {
+    "kind": "science",
+    "t": "Centre of mass in a hanging thing",
+    "text": "Every thing has a point that acts as if all its weight were gathered there: the centre of mass. A bar with weights on it has a centre of mass too. When you hang the bar from its centre of mass, it hangs level, and you can add or remove weights and find the new point again. When a whole small mobile hangs from one end of a bar, the bar sees it as one weight at the place where its thread is tied. That is why you can build one mobile as a chain of simple balances.\n\nA mobile turns in a breeze because air pushes its shapes. A shape that is balanced still moves, but it is very easily turned, and that makes it a good thing to watch.",
+    "unit": "sci.forces.balanced-forces"
+   },
+   {
+    "kind": "history",
+    "t": "Calder and the name 'mobile'",
+    "when": "1926 to 1976",
+    "text": "Alexander Calder was born in Philadelphia in 1898 into a family of artists: his mother, Nanette Lederer, was a painter and his father, Alexander Stirling Calder, was a sculptor. In 1926 he began a tiny circus in Paris, made of wire, cloth, string and cork, which he could carry in suitcases and perform. After a visit to the studio of the painter Piet Mondrian in 1930 he turned to abstract art. In 1931 the artist Marcel Duchamp suggested the word 'mobile' for his early moving pieces. Calder's hanging sculptures made of shapes and wire became what most people mean by a mobile today. He died in New York in 1976."
+   },
+   {
+    "kind": "people",
+    "who": "Alexander Calder (1898 to 1976), and makers of hanging toys",
+    "t": "Moving art that hangs from a thread",
+    "text": "Calder made a small brass duck, around 1907 as a child, with a curved base that let it rock. Some people call that duck his first mobile. As a grown man he made mobiles from wire and metal shapes that move with the air, and sometimes with a motor.",
+    "credit": "People have hung balanced, turning ornaments in many places for much longer than the word 'mobile' has existed. Their makers are mostly not named. Calder is remembered because his work gave the idea its name."
+   }
+  ],
+  "try_next": "Make a mobile with a pattern you choose: five birds, or five different leaves, each balanced on its own bar. Can you work out where the thread goes before you hang it? Check with the rule.",
+  "after": "You can now balance a bar by working out weight times distance, and hang bars from bars. Here is a question to think about. A cook weighs rice on a hanging scale with a bar and a movable weight. How is that a mobile bar with one weight that slides?",
+  "topics": [
+   "sci.forces",
+   "math.algebra"
+  ],
+  "words": [
+   "balanc"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "One bar, one rule",
+    "text": "Find the balance of a bar. Hang equal shapes, then a heavy and a light one, and write the distances."
+   },
+   {
+    "day": 2,
+    "t": "Three bars",
+    "text": "Build the mobile from the bottom bar up. Tape each knot.",
+    "wait": "If you glued paper shapes on, leave the mobile flat to dry overnight."
+   },
+   {
+    "day": 3,
+    "t": "Hang and trim",
+    "text": "Hang it in a gentle breeze. Add small tape pieces to level it, and write down what you changed."
+   }
+  ]
+ },
+ {
+  "id": "comebackcan",
+  "name": "A can that rolls away and comes back",
+  "level": 3,
+  "idea": "A rubber band twisted inside a rolling can stores up the can's movement. When the can stops, the band untwists and sends it back to you.",
+  "need": "a round cardboard tube with lids (an oats, chips or tea tube; not a metal tin, whose edges are sharp), three or four rubber bands, a heavy small thing such as a nut, a big key or a stack of coins held with tape, a piece of thread, two short pieces of stick or pencil (3 cm), tape, a pin, a pencil, a ruler or tape measure, a smooth floor, a notebook",
+  "about": "You will build a can that you roll away on the floor, and then it stops and rolls back to your feet by itself. It takes about 45 minutes to build, and a grown-up makes the two small holes. The easy way is to roll it and watch. The harder way is to measure how far it goes and how far it returns, and to find what makes it return further.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M20 22h44v28h-44Z"
+    ],
+    [
+     "thin",
+     "M64 22a4 14.0 0 0 1 0 28"
+    ],
+    [
+     "cut",
+     "M74 36L112 36M108.8 34.3L112 36L108.8 37.7"
+    ],
+    [
+     "cut",
+     "M112 46L74 46M77.2 47.7L74 46L77.2 44.3"
+    ],
+    [
+     "paper",
+     "M122 22h44v28h-44Z"
+    ],
+    [
+     "thin",
+     "M166 22a4 14.0 0 0 1 0 28"
+    ],
+    [
+     "thin",
+     "M26 36H62"
+    ],
+    [
+     "fill",
+     "M40 46a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+    ]
+   ],
+   "text": [
+    [
+     44,
+     70,
+     "rolls away"
+    ],
+    [
+     144,
+     70,
+     "and comes back"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Find the middle of each lid. Place the ruler across a lid and draw a line through the middle, then turn the ruler a quarter-turn and draw another. They cross in the middle. A grown-up pushes a pin through the cross to make a small hole in each lid. Widen each hole with a pencil until it is about as big as a pea. Metal lids and tins have sharp edges, so use card or plastic ones.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M34 38a26 26 0 1 0 52 0a26 26 0 1 0 -52 0"
+      ],
+      [
+       "fold",
+       "M34 38H86M60 12V64"
+      ],
+      [
+       "fill",
+       "M58 38a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "paper",
+       "M120 22h50v32h-50Z"
+      ],
+      [
+       "fill",
+       "M167 38a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ]
+     ],
+     "text": [
+      [
+       60,
+       76,
+       "two lines cross in the middle"
+      ],
+      [
+       145,
+       70,
+       "hole in each lid"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make a chain of rubber bands. Join three bands loop through loop, until the chain is as long as the can, or a little longer. If it is shorter than the can, join another band. The chain will be stretched only a little when it runs from end to end.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M20 34a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "thin",
+       "M44 34a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "thin",
+       "M68 34a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "paper",
+       "M110 22h60v24h-60Z"
+      ]
+     ],
+     "text": [
+      [
+       54,
+       56,
+       "loop through loop"
+      ],
+      [
+       140,
+       56,
+       "as long as the can"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Thread the chain through the can. Push one end of the chain through the hole in one lid, then through the hole in the other lid. At each end, tie the band round a short piece of stick so that the stick sits across the hole on the outside and the band cannot pull back in. Tie the heavy thing to the middle of the chain with thread, so that it hangs freely in the middle of the can, and close the lids. Check that nothing touches the inside wall.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 16h120v34h-120Z"
+      ],
+      [
+       "thin",
+       "M10 33H170"
+      ],
+      [
+       "fill",
+       "M6 29h6v8h-6Z"
+      ],
+      [
+       "fill",
+       "M166 29h6v8h-6Z"
+      ],
+      [
+       "fill",
+       "M85 48a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ],
+      [
+       "thin",
+       "M90 33V43"
+      ]
+     ],
+     "text": [
+      [
+       90,
+       66,
+       "the weight hangs below the band"
+      ],
+      [
+       30,
+       10,
+       "stick"
+      ],
+      [
+       150,
+       10,
+       "stick"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Test it. Put the can on a smooth floor and give it a gentle push away from you, like rolling a ball. Watch what the can does. The hanging weight tries to stay still, but the can rolls round it, so the rubber band twists. When the can slows and stops, the band untwists and the can rolls back. If it does not come back, tighten the chain or hang a heavier weight.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M14 24h36v26h-36Z"
+      ],
+      [
+       "thin",
+       "M50 24a4 13.0 0 0 1 0 26"
+      ],
+      [
+       "cut",
+       "M54 36L92 36M88.8 34.3L92 36L88.8 37.7"
+      ],
+      [
+       "paper",
+       "M100 24h30v26h-30Z"
+      ],
+      [
+       "thin",
+       "M100 37H130"
+      ],
+      [
+       "cut",
+       "M160 50L128 50M131.2 51.7L128 50L131.2 48.3"
+      ]
+     ],
+     "text": [
+      [
+       30,
+       66,
+       "push"
+      ],
+      [
+       114,
+       66,
+       "stops, band untwists"
+      ],
+      [
+       160,
+       66,
+       "back"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Measure the rolling. Make a mark on the floor with tape. Roll the can from the mark with a soft push, a medium push and a hard push. Measure how far it went out and how far it came back for each. Write the numbers in a table. Easy way: stop after one try with each push.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "soft push: out __ cm, back __ cm",
+      "medium push: out __ cm, back __ cm",
+      "hard push: out __ cm, back __ cm",
+      "roll from the same mark each time"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Find what changes the return. Harder way: change only one thing each time. Try a heavier weight. Try a shorter chain. Try a rougher floor, like a mat. Which gives the biggest return? Record each result. Then sort your results from the best return to the worst. What do the best ones have in common?",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "fill",
+       "M20 20h10v40h-10Z"
+      ],
+      [
+       "fill",
+       "M40 34h10v26h-10Z"
+      ],
+      [
+       "fill",
+       "M60 44h10v16h-10Z"
+      ],
+      [
+       "thin",
+       "M14 62H90"
+      ],
+      [
+       "fill",
+       "M110 24h10v36h-10Z"
+      ],
+      [
+       "fill",
+       "M130 36h10v24h-10Z"
+      ],
+      [
+       "fill",
+       "M150 50h10v10h-10Z"
+      ],
+      [
+       "thin",
+       "M104 62H170"
+      ]
+     ],
+     "text": [
+      [
+       52,
+       76,
+       "tile floor"
+      ],
+      [
+       140,
+       76,
+       "rough mat"
+      ],
+      [
+       52,
+       12,
+       "how far back"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Where does the movement go?",
+    "text": "When you push the can, you give it energy of movement. As the can rolls, the weight stays hanging in the middle while the can turns round it, so the rubber band twists. A twisted rubber band stores energy, just as a stretched one does. When the can stops, most of the energy that was in the movement is stored in the twist. The band then untwists and turns the can the other way, and the stored energy becomes movement again.\n\nThe can never comes back as far as you pushed it. Some of the energy is lost to friction, the rubbing between the can and the floor, and to the bending of the rubber, and goes to warm the floor and the band by a tiny amount. A smooth, hard floor has less friction than a mat or carpet, which is why the can goes further on a smooth floor.\n\nEnergy is not made or destroyed in this toy. It changes from one kind into another, and a little goes to heat.",
+    "unit": "sci.energy.stored-energy",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M14 22h46v28h-46Z"
+      ],
+      [
+       "thin",
+       "M60 22a4 14.0 0 0 1 0 28"
+      ],
+      [
+       "fill",
+       "M33 50a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "cut",
+       "M68 36L104 36M100.8 34.3L104 36L100.8 37.7"
+      ],
+      [
+       "paper",
+       "M110 22h46v28h-46Z"
+      ],
+      [
+       "thin",
+       "M110 36H156"
+      ],
+      [
+       "cut",
+       "M190 66L150 66M153.2 67.7L150 66L153.2 64.3"
+      ]
+     ],
+     "text": [
+      [
+       37,
+       68,
+       "weight stays down"
+      ],
+      [
+       133,
+       12,
+       "band twisted: energy stored"
+      ],
+      [
+       170,
+       76,
+       "unwinds"
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "maths",
+    "t": "Out and back",
+    "text": "To compare how far the can goes out with how far it comes back, you can use a fraction or a ratio. If it goes out 100 cm and comes back 60 cm, it came back 60 out of 100, which is 6 out of 10. In a table you can put the out and back numbers beside each other and look at the differences. A bar chart shows the same thing as a picture, with one bar for out and one for back.",
+    "unit": "math.length.comparing-length",
+    "worked": [
+     {
+      "t": "Out 150 cm, back 90 cm. How much was left behind?",
+      "eq": "150 − 90 = 60 cm"
+     },
+     {
+      "t": "Back as a fraction of out",
+      "eq": "90 out of 150"
+     },
+     {
+      "t": "Divide both by 30",
+      "eq": "3 out of 5"
+     }
+    ],
+    "ask": [
+     {
+      "q": "A can goes out 80 cm and comes back 60 cm. How far from the start does it end?",
+      "a": "20 cm from the start, still on the far side.",
+      "hint": "80 − 60."
+     },
+     {
+      "q": "A second can goes out 200 cm and comes back 100 cm. What fraction of the way does it come back?",
+      "a": "Half.",
+      "hint": "100 out of 200."
+     }
+    ]
+   }
+  ],
+  "try_next": "Hang two weights instead of one, in two places in the can, and see how the can moves. Or change the can for a longer tube. Does a longer tube come back further, or less?",
+  "after": "You can now store a push in a twist and get it back. Here is a question to think about. A top spins for a long time, and your can comes back only once. What does a top do with its energy that the can does not?",
+  "topics": [
+   "sci.energy",
+   "sci.forces",
+   "sci.motion"
+  ],
+  "words": [
+   "stored",
+   "spring",
+   "roll",
+   "toys"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Build it",
+    "text": "A grown-up makes the holes. Make the chain, thread it through the can, tie on the weight and test the first roll."
+   },
+   {
+    "day": 2,
+    "t": "Measure the return",
+    "text": "Roll it with three different pushes and write down how far out and how far back. Draw a bar chart."
+   },
+   {
+    "day": 3,
+    "t": "Change one thing",
+    "text": "Try a heavier weight, a shorter chain and a rougher floor, one at a time. Which gave the best return?"
+   }
+  ]
+ },
+ {
+  "id": "pendulumdraw",
+  "name": "A swinging cone that draws in powder",
+  "level": 3,
+  "idea": "A weight on a string swings back and forth with a steady beat. Let it trickle powder as it swings and it draws a line, an oval or a loop on the floor.",
+  "need": "a stick or a broom handle, two chairs (or a table with a doorframe), thread or thin string about 2 metres, a sheet of paper or newspaper rolled into a cone, tape, rice flour (the powder used for kolam) or fine salt, a big sheet of dark paper or a dark cloth for the floor, a ruler or tape measure, a clock with seconds, scissors, a notebook",
+  "about": "You will build a swing, hang a paper cone full of powder from it, and let it draw on the floor. It takes about an hour. The easy way is a single string that draws lines and ovals. The harder way is a string split into a V that makes two different swings at once, so that the cone draws curves with loops in them. Swing it over a floor you do not mind sweeping.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "thin",
+     "M20 8H180"
+    ],
+    [
+     "thin",
+     "M100 8L100 40"
+    ],
+    [
+     "paper",
+     "M92 40L108 40L100 56Z"
+    ],
+    [
+     "fill",
+     "M99 60a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+    ],
+    [
+     "thin",
+     "M60 72Q100 62 140 72"
+    ],
+    [
+     "thin",
+     "M70 74Q100 66 130 74"
+    ]
+   ],
+   "text": [
+    [
+     100,
+     78,
+     "a swing that draws"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Set up the frame. Lay a stick across the backs of two chairs, or across two stacked boxes, so that it is about a metre or more above the floor. Tape the stick down at both ends so that it cannot roll. Put the dark paper on the floor under the middle of the stick. Check that nothing else can swing into the stick.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M30 12H170"
+      ],
+      [
+       "paper",
+       "M24 12h8v60h-8Z"
+      ],
+      [
+       "paper",
+       "M168 12h8v60h-8Z"
+      ],
+      [
+       "fold",
+       "M60 70H140"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       8,
+       "stick"
+      ],
+      [
+       100,
+       78,
+       "dark paper on the floor"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make the cone. Roll a half sheet of newspaper or paper into a cone, with a pointed bottom. Tape the seam well. A grown-up snips the very tip off to make a hole about as big as a grain of rice. Hold a finger over the hole. Tape three threads to the rim, spaced round it like a cradle, and tie them together a hand above the cone.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M80 22L120 22L100 60Z"
+      ],
+      [
+       "thin",
+       "M80 22L100 6M120 22L100 6M100 22L100 6"
+      ],
+      [
+       "fill",
+       "M98.5 60a1.5 1.5 0 1 0 3.0 0a1.5 1.5 0 1 0 -3.0 0"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "snip the tip: a grain-sized hole"
+      ],
+      [
+       100,
+       2,
+       "three threads, one knot"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Hang the cone. Tie the cradle to a long thread, and tie the thread to the stick, so that the middle of the cone is about 1 metre below the stick. Measure it. Close the hole with your finger and fill the cone halfway with rice flour. Pull the cone to one side, lift your finger and let go. The powder trickles down while the cone swings. Draw a picture of what the powder made.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M20 8H180"
+      ],
+      [
+       "thin",
+       "M100 8L100 30M100 30L88 40M100 30L112 40"
+      ],
+      [
+       "paper",
+       "M88 40L112 40L100 58Z"
+      ],
+      [
+       "thin",
+       "M100 8L130 50"
+      ],
+      [
+       "paper",
+       "M118 52L142 52L130 70Z"
+      ],
+      [
+       "cut",
+       "M112 16L128 34M127.2 30.5L128 34L124.6 32.8"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       78,
+       "let go: it draws a line"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Draw an oval. Pull the cone back and, as you let go, give it a little push sideways. The line turns to an oval. Pull and push more, and the oval gets rounder. Draw each shape in your notebook. Can you make a line? An oval? A circle? A loop that closes up and starts again? Write down how you let go to make each.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M20 40H80"
+      ],
+      [
+       "thin",
+       "M114 40a26 26 0 1 0 52 0a26 26 0 1 0 -52 0"
+      ],
+      [
+       "thin",
+       "M114 40Q140 20 166 40Q140 62 114 40"
+      ]
+     ],
+     "text": [
+      [
+       50,
+       60,
+       "a line"
+      ],
+      [
+       140,
+       76,
+       "an oval"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Count swings. A swing is one trip out and back to where you began. Count swings for 10 seconds with the thread 25 cm long, then with it 100 cm long. Easy way: a friend counts while you watch. Harder way: repeat three times for each length and take the middle number. Write the numbers in a table. Which length makes more swings in 10 seconds?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "25 cm long: __ swings in 10 s",
+      "100 cm long: __ swings in 10 s",
+      "a swing: out and back to where you began",
+      "heavier cone or lighter: does it change?"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Make a V (harder way). Tie two threads to the stick, about 40 cm apart. Bring them together in a knot about 75 cm below the stick. Hang the cone on a thread of 25 cm from that knot. Now swing the cone sideways along the stick and count the swings in 10 seconds. Then swing it towards you and away, at right angles to the stick, and count again. One swing is quick and the other slow. Let it swing diagonally and see what it draws.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M20 6H180"
+      ],
+      [
+       "thin",
+       "M70 6L100 44M130 6L100 44"
+      ],
+      [
+       "thin",
+       "M100 44V58"
+      ],
+      [
+       "paper",
+       "M92 58L108 58L100 72Z"
+      ],
+      [
+       "cut",
+       "M78 48L122 48M118.8 46.3L122 48L118.8 49.7"
+      ]
+     ],
+     "text": [
+      [
+       60,
+       16,
+       "40 cm apart"
+      ],
+      [
+       100,
+       78,
+       "V strings, knot 75 cm down; cone 25 cm below the knot"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "What decides how fast a swing goes",
+    "text": "A swing moves back and forth because gravity pulls the cone back to the middle, and it is going too fast to stop there. It goes past, slows down, stops, and falls back. The cone is fastest at the bottom of the swing and slowest at each end.\n\nThe time of a swing depends on the length of the string. A longer string swings more slowly. It does not depend much on how heavy the cone is, or on how wide the swing is, as long as the swing is small. If you make the string four times as long, each swing takes twice as long. A string 25 cm long takes about one second for a swing, and a string 1 metre long takes about two.\n\nWith the V, the cone has two different lengths. When it swings sideways, along the stick, the knot stays in place and only the short string below the knot swings. When it swings towards you and away, the whole V swings with it, so the length is the long one, from the stick to the cone. Each way has its own beat, and the cone does both at once, which draws the curve.",
+    "unit": "sci.motion.swings-and-pendulums",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M20 8H80M120 8H180"
+      ],
+      [
+       "thin",
+       "M50 8V40"
+      ],
+      [
+       "fill",
+       "M46 44a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "thin",
+       "M150 8V70"
+      ],
+      [
+       "fill",
+       "M146 74a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ]
+     ],
+     "text": [
+      [
+       50,
+       64,
+       "short: quick"
+      ],
+      [
+       150,
+       12,
+       "four times longer: twice as slow"
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "maths",
+    "t": "Four times longer, twice as slow",
+    "text": "Count swings in 10 seconds for a short string and a long one. When the string is four times as long, the swings are half as many. This is a pattern between two numbers. You can use it to say what a pendulum will do before you build it.",
+    "unit": "math.patterns.number-patterns",
+    "worked": [
+     {
+      "t": "25 cm string: about 10 swings in 10 seconds",
+      "eq": "1 second a swing"
+     },
+     {
+      "t": "100 cm is 4 times as long, so each swing is 2 times as slow",
+      "eq": "2 seconds a swing"
+     },
+     {
+      "t": "In 10 seconds",
+      "eq": "10 ÷ 2 = 5 swings"
+     }
+    ],
+    "ask": [
+     {
+      "q": "A pendulum is 4 metres long: 4 times as long as 1 metre. About how long does each swing take?",
+      "a": "About 4 seconds. A string 1 metre long takes 2 seconds, and four times as long takes twice as many.",
+      "hint": "1 metre gives 2 seconds."
+     },
+     {
+      "q": "How many swings of the 4-metre pendulum fit into 20 seconds?",
+      "a": "About 5.",
+      "hint": "20 ÷ 4."
+     }
+    ]
+   },
+   {
+    "kind": "people",
+    "who": "Hugh Blackburn, James Dean and Nathaniel Bowditch",
+    "t": "The first V pendulum",
+    "text": "Hugh Blackburn was a professor of mathematics at the University of Glasgow. In 1844 he described the pendulum that hangs from a V of strings, now called the Blackburn pendulum. It draws curves with sand and belongs to the family of harmonograph machines. Nobody can say for certain who invented the harmonograph, and Blackburn is only the person most often named. The pendulum with two strings was first written about in 1815 by James Dean, and Nathaniel Bowditch worked out the maths of it in the same year.",
+    "credit": "James Dean and Nathaniel Bowditch, who studied the V pendulum nearly thirty years before the name 'Blackburn' was put to it."
+   },
+   {
+    "kind": "history",
+    "t": "Galileo and the swinging lamp",
+    "when": "about 1600",
+    "text": "Galileo Galilei, an Italian scientist, studied pendulums around the year 1600. He found that a swing takes nearly the same time whether it is wide or narrow. The story that he found this by watching a lamp swing in a cathedral in Pisa is told in many books. It was written down long after his life, and historians doubt it. Even so, the finding is real, and it is why pendulums were later used to keep time in clocks."
+   }
+  ],
+  "try_next": "Try two cones joined by one string at different heights, or tie a second pendulum next to the first and let them swing together. Do they stay together? For how long?",
+  "after": "You can now say what a longer string does to a swing, and you have drawn the motion in powder. Here is a question to think about. A child on a swing in a park is a pendulum. What can she do to make her swing go faster or slower, and what is she changing?",
+  "topics": [
+   "sci.motion"
+  ],
+  "words": [
+   "pendulum",
+   "swing"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Build the swing",
+    "text": "Set up the stick and the cone, and test it with one thread. Draw a line and an oval.",
+    "wait": "Let the cone's tape dry overnight if you used paste."
+   },
+   {
+    "day": 2,
+    "t": "Count the swings",
+    "text": "Count swings in 10 seconds at 25 cm and at 100 cm. Write them in a table and check the four-times rule."
+   },
+   {
+    "day": 3,
+    "t": "The V",
+    "text": "Hang the cone from a V and draw the curves. Sweep up the powder and photograph or draw what you got."
+   }
+  ]
+ },
+ {
+  "id": "lightcatcher",
+  "name": "A window light-catcher that turns",
+  "level": 4,
+  "idea": "A shiny shape hung in a sunny window throws a spot of light across the room. When the shape turns, the spot travels, and it moves twice as far as the shape turns.",
+  "need": "kitchen foil or shiny sweet wrappers, thin card, a glue stick or tape, scissors, thread, a chopstick or a thin stick about 30 cm long, a ruler, a pencil, a protractor if you have one, a hook or the top of a window to hang from, paper and chalk or tape to mark the wall, a notebook. An old CD, whole and not broken, is nice too if one is at home",
+  "about": "You will make shapes that shine, hang them from a stick in a sunny window and watch the spots of light travel across the room as the stick turns. It takes about an hour to make. The easy way is to hang one shape and watch its spot. The harder way is to measure how far the spot moves for each turn of a mirror, and to test the rule that the light turns twice as far. Choose a window with sun. Safety comes first: never point a shining shape at anyone's eyes, at a neighbour's window, or at the road.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "thin",
+     "M20 6H100"
+    ],
+    [
+     "thin",
+     "M60 6V20"
+    ],
+    [
+     "paper",
+     "M60 22L74 36L60 50L46 36Z"
+    ],
+    [
+     "paper",
+     "M36 43L45 52L36 61L27 52Z"
+    ],
+    [
+     "paper",
+     "M86 43L95 52L86 61L77 52Z"
+    ],
+    [
+     "cut",
+     "M78 38L130 28M126.6 26.9L130 28L127.2 30.3"
+    ],
+    [
+     "cut",
+     "M94 56L138 56M134.8 54.3L138 56L134.8 57.7"
+    ],
+    [
+     "soft",
+     "M145 28a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+    ],
+    [
+     "soft",
+     "M151 56a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+    ]
+   ],
+   "text": [
+    [
+     60,
+     76,
+     "shiny shapes"
+    ],
+    [
+     150,
+     74,
+     "spots of light"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Pick a window and a wall. Find a window where the sun comes in for part of the day. Stand with your back to the window and see which wall or floor the light lands on. Stick a sheet of paper where you want the spot to land, or mark it with chalk. Look at the sky and notice where the sun is now. In an hour it will have moved. Safety: never point the light at a person's eyes, at a neighbour's window, or at a road with traffic on it.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M10 8h10v60h-10Z"
+      ],
+      [
+       "thin",
+       "M22 8V68"
+      ],
+      [
+       "cut",
+       "M40 16L60 28M58.2 24.9L60 28L56.4 27.9"
+      ],
+      [
+       "cut",
+       "M40 40L60 40M56.8 38.3L60 40L56.8 41.7"
+      ],
+      [
+       "soft",
+       "M160 24h10v32h-10Z"
+      ]
+     ],
+     "text": [
+      [
+       15,
+       76,
+       "window"
+      ],
+      [
+       100,
+       76,
+       "light comes in"
+      ],
+      [
+       165,
+       18,
+       "wall"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Cut the shapes. Cut six shapes from the card, each about as big as your palm: circles, diamonds and triangles. Make some flat and some a little curved. Cover each shape with foil, shiny side out. Smooth the foil gently with the back of a spoon, so that it has no wrinkles. A smooth shape gives a clear spot. Crumple the foil on one of them, on purpose.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M14 34a16 16 0 1 0 32 0a16 16 0 1 0 -32 0"
+      ],
+      [
+       "paper",
+       "M80 18L96 34L80 50L64 34Z"
+      ],
+      [
+       "paper",
+       "M112 48L142 48L127 22Z"
+      ],
+      [
+       "fold",
+       "M20 56L40 56"
+      ]
+     ],
+     "text": [
+      [
+       30,
+       64,
+       "smooth"
+      ],
+      [
+       80,
+       64,
+       "diamond"
+      ],
+      [
+       127,
+       64,
+       "triangle"
+      ],
+      [
+       168,
+       34,
+       "one crumpled"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Hang them. Tie a thread to the top of each shape with a small hole that a grown-up helps you make. Tie the other end of each thread to the stick, at different spots and different lengths. Tie a longer thread to the middle of the stick, and hang the whole thing from a hook, the top of the window or a curtain rod, facing the sun. The shapes should be able to turn freely and not knock each other.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M100 4V16"
+      ],
+      [
+       "paper",
+       "M40 16H160"
+      ],
+      [
+       "thin",
+       "M52 16V30M100 16V38M148 16V28"
+      ],
+      [
+       "paper",
+       "M52 30L62 40L52 50L42 40Z"
+      ],
+      [
+       "paper",
+       "M90 50a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "paper",
+       "M148 28L158 38L148 48L138 38Z"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "on the stick, different lengths"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Watch the light travel. Wind the thread by turning the stick round several times, then let go. It spins one way and then back as it unwinds, and the spots of light run round the wall. Mark the path of one spot with chalk or pencil. Is the path a line, a curve or a circle? Do the spots of different shapes move at the same speed? How many spots do you see for each shape?",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M100 6V30"
+      ],
+      [
+       "paper",
+       "M70 30H130"
+      ],
+      [
+       "cut",
+       "M70 46L130 46M126.8 44.3L130 46L126.8 47.7"
+      ],
+      [
+       "cut",
+       "M140 46L170 46M166.8 44.3L170 46L166.8 47.7"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "the stick turns, the light spots run"
+      ],
+      [
+       165,
+       40,
+       "spots"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Test the rule: the light turns twice as far. Hold a small flat foil mirror (or the CD) and aim its spot at a mark on a wall about 2 metres away. Turn the mirror by a small amount, a quarter of the way to a right angle, and watch the spot. Easy way: notice that a small turn of your hand sends the spot jumping a long way. Harder way: mark where the spot starts and where it lands, and measure the distance between the marks. Repeat with half of the turn and with double the turn. Does half the turn give half the move?",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M70 34h30v4h-30Z"
+      ],
+      [
+       "cut",
+       "M20 16L70 34M67.6 31.3L70 34L66.4 34.6"
+      ],
+      [
+       "cut",
+       "M100 34L150 16M146.4 15.4L150 16L147.6 18.7"
+      ],
+      [
+       "cut",
+       "M100 38L150 52M147.4 49.5L150 52L146.5 52.8"
+      ],
+      [
+       "fill",
+       "M147 16a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "fill",
+       "M147 52a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ]
+     ],
+     "text": [
+      [
+       42,
+       10,
+       "light in"
+      ],
+      [
+       160,
+       12,
+       "spot A"
+      ],
+      [
+       160,
+       60,
+       "spot B"
+      ],
+      [
+       85,
+       52,
+       "turn the mirror a little"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Add shadow shapes. Cut shapes from plain, dark card and hang some of them from the stick as well. They have no shiny face, so they throw shadows, not spots of light. Watch the shadow shapes and the light spots together. Which are sharp-edged? Which one is bigger when it is close to the wall and which when it is far away? Write down what you see, and draw one of the shapes with its shadow and its light spot.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 14h10v40h-10Z"
+      ],
+      [
+       "soft",
+       "M60 14h10v40h-10Z"
+      ],
+      [
+       "fill",
+       "M140 26h24v26h-24Z"
+      ],
+      [
+       "cut",
+       "M80 34L126 34M122.8 32.3L126 34L122.8 35.7"
+      ]
+     ],
+     "text": [
+      [
+       40,
+       66,
+       "shiny: a spot of light"
+      ],
+      [
+       66,
+       66,
+       "dark: a shadow"
+      ],
+      [
+       150,
+       66,
+       "wall"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "How a mirror throws light",
+    "text": "Light travels in straight lines. When it meets a smooth, shiny surface, it bounces off like a ball off a wall. The rule is simple: the angle at which light arrives equals the angle at which it leaves. Both are measured from an imaginary line standing straight out of the mirror. A flat mirror sends all the light the same way, so you get one clear spot. Crumpled foil is made of many tiny flat patches, each facing a different way, so the light scatters in many directions and the spot is faint and spread out. Paper is made of fibres that scatter light in every direction, which is why you can see paper from anywhere in the room but a flat mirror only from one place.\n\nThe moving spot also has to do with the Sun. The Sun moves across the sky during the day, so the spots move slowly even if the stick is still. The twisting thread then adds a faster movement on top.",
+    "unit": "sci.light.reflection",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M40 50h120v4h-120Z"
+      ],
+      [
+       "thin",
+       "M100 14V50"
+      ],
+      [
+       "cut",
+       "M50 12L100 50M98.5 46.7L100 50L96.4 49.5"
+      ],
+      [
+       "cut",
+       "M100 50L150 12M146.4 12.5L150 12L148.5 15.3"
+      ]
+     ],
+     "text": [
+      [
+       46,
+       8,
+       "in"
+      ],
+      [
+       156,
+       8,
+       "out"
+      ],
+      [
+       100,
+       70,
+       "angle in = angle out"
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "maths",
+    "t": "The mirror turns, the light turns twice",
+    "text": "Turn a flat mirror by some angle and the beam bouncing off it turns by twice that angle. Turn the mirror by 10 degrees, and the beam turns by 20. Turn the mirror by 45 degrees, and the beam turns by 90 degrees, a right angle. This is why a tiny wobble of the mirror sends the spot of light a long way along a wall far away. The further the wall, the further the spot jumps for the same turn.",
+    "worked": [
+     {
+      "t": "The mirror turns 10 degrees",
+      "eq": "10°"
+     },
+     {
+      "t": "The beam turns twice as much",
+      "eq": "10 × 2 = 20°"
+     },
+     {
+      "t": "To turn the beam a right angle, the mirror turns",
+      "eq": "90 ÷ 2 = 45°"
+     }
+    ],
+    "ask": [
+     {
+      "q": "The mirror turns 15 degrees. How far does the beam turn?",
+      "a": "30 degrees.",
+      "hint": "Double it."
+     },
+     {
+      "q": "You want the beam to turn 60 degrees. How far do you turn the mirror?",
+      "a": "30 degrees.",
+      "hint": "Halve it."
+     }
+    ]
+   },
+   {
+    "kind": "people",
+    "who": "The Aranmula kannadi makers of Kerala",
+    "t": "A mirror made of metal, not glass",
+    "text": "In Aranmula, in Kerala, families make a mirror from metal. It is not a glass mirror with a silver back. It is made from a mixture of metals, which people who have studied it think is mostly copper and tin, cast and then rubbed smooth by hand until the metal itself shines. Because the shine is on the front surface, there is no second image from a glass layer. The exact recipe is kept as a family secret. The craft was given a Geographical Indication tag, which says the true mirror comes from Aranmula.",
+    "credit": "The Aranmula families, who keep their recipe secret and have been making their mirrors for generations."
+   },
+   {
+    "kind": "people",
+    "who": "The Rabari and Ahir women of Kutch",
+    "t": "Mirrors sewn into cloth",
+    "text": "In Kutch in Gujarat, women stitch small mirrors into cloth with thread, in a kind of embroidery called shisha work. Women of the Rabari and Ahir communities are especially known for it. Early mirrors were not glass: people used mica, a shiny mineral that splits into thin sheets, and some say beetle wings. The skill is passed from mother to daughter, and the women sew by hand. Every mirror catches light, just as your shapes do, and moves with the person who wears the cloth.",
+    "credit": "The women of Kutch, who made this craft and passed it down, and who are rarely the names we know when the story of mirrors is told."
+   }
+  ],
+  "try_next": "Hang a ring of eight small shapes from a ring of card and see what pattern of light they draw when the ring turns. How many spots can you see on the wall at once?",
+  "after": "You can now throw light with a mirror, and you know that the beam turns twice as far as the mirror. Here is a question to think about. A woman in Kutch stitches mirrors into a skirt, and the skirt turns when she dances. What happens to all the spots of light, and why would they run faster across a far wall?",
+  "topics": [
+   "sci.light"
+  ],
+  "words": [
+   "reflect",
+   "shadow"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Make the shapes",
+    "text": "Cut six card shapes and cover them with smooth foil. Cover one with crumpled foil to compare.",
+    "wait": "Leave the glued foil flat under a book to dry overnight."
+   },
+   {
+    "day": 2,
+    "t": "Hang and watch",
+    "text": "Hang the shapes in a sunny window. Mark the light spots and see how they travel."
+   },
+   {
+    "day": 3,
+    "t": "Test the rule",
+    "text": "Turn a flat mirror a little and measure how far the spot moves. Check that half the turn gives half the move."
+   }
+  ]
+ },
+ {
+  "id": "camfigure",
+  "name": "A cam that makes a paper figure rise",
+  "level": 5,
+  "idea": "A cam is a wheel with its axle off to one side. As the wheel turns, it pushes a stick up and lets it fall again. A turn of a handle becomes an up-and-down movement.",
+  "need": "a shoebox or a card box with a lid, card for the cams, two plastic or paper straws, a pencil or a thin round stick longer than the box is wide, a lolly stick, a clothespin, glue or strong tape, a jar lid or a bangle to draw round, a ruler, a compass if you have one, scissors, a pen, small paper figures (a bird, a drummer, a face), a notebook",
+  "about": "You will build a hand-cranked automaton: a box with a handle that you turn, and a figure on top that rises and falls. It takes about two hours, over two or three days, because glue needs time to dry. A grown-up pokes the holes and cuts the thick card. The easy way is one cam and one figure. The harder way is two cams on one axle so that two figures take turns, and a cam that is not a circle.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M36 34h100v30h-100Z"
+    ],
+    [
+     "thin",
+     "M50 38L50 64M122 38L122 64"
+    ],
+    [
+     "paper",
+     "M72 50a14 14 0 1 0 28 0a14 14 0 1 0 -28 0"
+    ],
+    [
+     "fill",
+     "M88 50a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+    ],
+    [
+     "thin",
+     "M86 36V22"
+    ],
+    [
+     "paper",
+     "M78 22L94 22L86 10Z"
+    ],
+    [
+     "thin",
+     "M136 50H168"
+    ],
+    [
+     "paper",
+     "M164 44h10v12h-10Z"
+    ]
+   ],
+   "text": [
+    [
+     86,
+     78,
+     "a box with a turning cam"
+    ],
+    [
+     170,
+     38,
+     "handle"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Plan it on paper. Draw the box from the side. Mark where the axle goes: through the middle of the two long sides, near the top. The axle is a pencil or stick that passes through the box from one side to the other and sticks out a few centimetres on one side, where the handle goes. Draw the cam on the axle and a stick standing on top of it, passing up through the lid. Draw it with a pencil first.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 28h110v34h-110Z"
+      ],
+      [
+       "thin",
+       "M10 44H170"
+      ],
+      [
+       "paper",
+       "M74 44a12 12 0 1 0 24 0a12 12 0 1 0 -24 0"
+      ],
+      [
+       "thin",
+       "M86 32V10"
+      ],
+      [
+       "paper",
+       "M160 40h16v8h-16Z"
+      ]
+     ],
+     "text": [
+      [
+       86,
+       74,
+       "side view"
+      ],
+      [
+       26,
+       38,
+       "axle"
+      ],
+      [
+       86,
+       6,
+       "follower"
+      ],
+      [
+       168,
+       34,
+       "handle"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make the axle holes. A grown-up pokes a hole in the middle of each long side of the box, at the same height, with a pencil point, so that the axle will run straight across. Widen each hole until the pencil turns freely in it. Push a short piece of straw through each hole and tape it in place. It makes a smooth bearing, so that the pencil does not scrape the box. Slide the axle in and spin it.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 20h110v40h-110Z"
+      ],
+      [
+       "thin",
+       "M20 40H150"
+      ],
+      [
+       "paper",
+       "M30 36h6v8h-6Z"
+      ],
+      [
+       "paper",
+       "M134 36h6v8h-6Z"
+      ]
+     ],
+     "text": [
+      [
+       33,
+       62,
+       "straw"
+      ],
+      [
+       137,
+       62,
+       "straw"
+      ],
+      [
+       85,
+       12,
+       "the pencil is the axle"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make the cam. Draw round a jar lid or a bangle on the card to make a disc about 6 cm across. Cut it out; ask a grown-up to cut if the card is thick. Now mark a spot 1 cm from the middle and push the axle through it, not through the middle. A grown-up makes the hole. This disc is off-balance, and that is the point. The distance from the middle to the axle hole is the offset.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M36 36a24 24 0 1 0 48 0a24 24 0 1 0 -48 0"
+      ],
+      [
+       "fill",
+       "M58 36a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "fill",
+       "M58 26a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "cut",
+       "M60 36L60 26"
+      ],
+      [
+       "paper",
+       "M126 36a24 24 0 1 0 48 0a24 24 0 1 0 -48 0"
+      ],
+      [
+       "fill",
+       "M148 36a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ]
+     ],
+     "text": [
+      [
+       60,
+       70,
+       "centre ... 1 cm ... axle hole"
+      ],
+      [
+       150,
+       70,
+       "a plain disc: nothing rises"
+      ],
+      [
+       78,
+       22,
+       "axle"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Fix the cam. Slide the disc onto the axle so that it sits in the middle of the box. Glue it with a ring of glue on each side, or a ring of tape. Let it dry for an hour. Turn the axle with your fingers. The edge of the disc should swing nearer to the pencil and further from it as you turn. If the disc leans and wobbles from side to side, it is not square to the axle, so push it straight and let it dry again.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M20 36H180"
+      ],
+      [
+       "paper",
+       "M82 36a18 18 0 1 0 36 0a18 18 0 1 0 -36 0"
+      ],
+      [
+       "fill",
+       "M102 36a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "fold",
+       "M100 10V62"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       72,
+       "glue on both sides of the disc"
+      ],
+      [
+       100,
+       6,
+       "wait for the glue"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Add the follower. A grown-up makes a hole in the lid above the cam, wide enough for a lolly stick. Tape a short piece of straw to the inside of the lid round the hole, as a guide, so the stick goes up and down in a straight line. Put the stick in from above so that its foot rests on the cam. The stick has a small card flat at its foot so that it does not slip. Stick a paper figure on the top of the stick.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M40 30h100v34h-100Z"
+      ],
+      [
+       "paper",
+       "M40 26h100v4h-100Z"
+      ],
+      [
+       "paper",
+       "M80 46a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "thin",
+       "M90 36V10"
+      ],
+      [
+       "paper",
+       "M82 10L98 10L90 0Z"
+      ]
+     ],
+     "text": [
+      [
+       90,
+       78,
+       "the stick rides on the cam"
+      ],
+      [
+       130,
+       16,
+       "straw guide in the lid"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Add the handle and turn it. Clip a clothespin on the end of the axle, outside the box, so that you can grip it. Turn it slowly. The figure rises and falls once with each turn. Measure the highest and the lowest height of the figure with the ruler. Subtract. How far does it rise? The harder way: add a second cam on the axle, glued so that its thick side points the other way, with a second stick and figure. When one is up, the other is down.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 28h100v30h-100Z"
+      ],
+      [
+       "paper",
+       "M50 44a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "paper",
+       "M90 44a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "fill",
+       "M58 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "fill",
+       "M98 48a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "thin",
+       "M60 34V12M100 34V22"
+      ],
+      [
+       "paper",
+       "M130 38h14v8h-14Z"
+      ]
+     ],
+     "text": [
+      [
+       80,
+       70,
+       "two cams, half a turn apart"
+      ],
+      [
+       60,
+       6,
+       "up"
+      ],
+      [
+       100,
+       16,
+       "down"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "From turning to rising",
+    "text": "A cam is a part that turns and pushes. A plain disc on its middle just turns, and nothing else moves. Put the axle off to one side, and the edge of the disc comes nearer to and further from the axle as it turns. A stick standing on the edge is lifted when the far edge comes round and falls when the near edge comes round.\n\nThe part pushed by the cam is called the follower. Cams are found in many machines: the valves of an engine open and close this way, and the toys of a fair move this way. A cam turns a smooth round movement into an up-and-down one. A cam can make a figure stop and rest too, if the disc is shaped so that part of the edge is the same distance from the axle all the way along.\n\nFriction is a problem with a cam. The stick's foot rubs along the edge. A little soap or a smear of pencil lead on the edge makes it slide more smoothly. In Rajasthan, a puppeteer moves a kathputli, a string puppet, with a hand and strings. A cam moves a figure with a turn of a crank instead of a hand. The motion is different but the idea is similar: move a figure by a mechanism.",
+    "unit": "sci.forces.simple-machines",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M20 40a20 20 0 1 0 40 0a20 20 0 1 0 -40 0"
+      ],
+      [
+       "fill",
+       "M44 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "thin",
+       "M40 20V6"
+      ],
+      [
+       "paper",
+       "M110 40a20 20 0 1 0 40 0a20 20 0 1 0 -40 0"
+      ],
+      [
+       "fill",
+       "M122 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "thin",
+       "M130 20V6"
+      ]
+     ],
+     "text": [
+      [
+       40,
+       72,
+       "edge far from the axle: up"
+      ],
+      [
+       130,
+       72,
+       "edge near the axle: down"
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "maths",
+    "t": "How far does it rise?",
+    "text": "The edge of the disc at the top of its turn is as far from the axle as the radius plus the offset. At the bottom of its turn, it is as far as the radius minus the offset. The figure rises the difference between the two, which is twice the offset. So with an offset of 1 cm the figure rises 2 cm, whatever the size of the disc. If you want a bigger rise, move the axle hole further from the middle. The offset must stay smaller than the radius, or the hole will be off the disc.",
+    "worked": [
+     {
+      "t": "Disc radius 3 cm, offset 1 cm. Highest",
+      "eq": "3 + 1 = 4 cm from the axle"
+     },
+     {
+      "t": "Lowest",
+      "eq": "3 − 1 = 2 cm from the axle"
+     },
+     {
+      "t": "The rise is the difference",
+      "eq": "4 − 2 = 2 cm"
+     }
+    ],
+    "ask": [
+     {
+      "q": "The offset is 1.5 cm. How far does the figure rise?",
+      "a": "3 cm.",
+      "hint": "Twice the offset."
+     },
+     {
+      "q": "You want a rise of 4 cm. How big must the offset be, and what is the smallest radius of the disc?",
+      "a": "An offset of 2 cm. The radius must be more than 2 cm, so a disc 6 cm across works.",
+      "hint": "Half of the rise, and the hole must still be on the disc."
+     }
+    ]
+   },
+   {
+    "kind": "history",
+    "t": "Cams in machines and in toys",
+    "when": "about 2,200 years ago to 1206",
+    "text": "Cams are old. Han-dynasty makers in China used them to lift the hammers of water-driven machines, more than 2,000 years ago, in the years between about 206 BCE and 8 CE. In the Greek-speaking world, makers built automata, figures that moved by themselves, run by water and by turning cams, from about the 3rd century BCE. In 1206 Al-Jazari, an engineer who worked in the north of Mesopotamia, wrote a book on clever machines that describes cams and camshafts in his automata. The date for each place is the earliest record we have, and earlier cams may have been made."
+   },
+   {
+    "kind": "people",
+    "who": "Theo Jansen (born 1948)",
+    "t": "Beasts that walk on the wind",
+    "text": "Theo Jansen is a Dutch artist, born in 1948. Since 1990 he has built big walking sculptures called Strandbeests, which means beach beasts. They are made of plastic (PVC) pipe, with legs that are made of triangles and links joined together, so that the turn of an axle becomes a stepping walk. Some are pushed by the wind.",
+    "credit": "The makers of cam and linkage machines in China, the Greek-speaking world and the Islamic world, long before Jansen, whose names are mostly lost."
+   }
+  ],
+  "try_next": "Make the cam egg-shaped, not round, and drive it with the same axle. Does the figure rise quickly and fall slowly, or the other way round? Draw a sketch of your cam and say why.",
+  "after": "You can now turn a handle into an up-and-down movement and calculate the rise. Here is a question to think about. A strandbeest walks with a turn of an axle, like your cam, but it has many legs. What does a figure that walks need that a figure that rises and falls does not?",
+  "topics": [
+   "sci.forces",
+   "sci.motion"
+  ],
+  "words": [
+   "machine",
+   "spinning",
+   "going round",
+   "toys"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Box and axle",
+    "text": "Plan the box, make the axle holes with a grown-up, fit the straw bearings and test that the axle spins.",
+    "wait": "Leave the taped bearings for an hour before spinning the axle."
+   },
+   {
+    "day": 2,
+    "t": "Cam and follower",
+    "text": "Cut the cam, make the off-centre hole and glue it on the axle. Fit the follower stick.",
+    "wait": "Leave the glue overnight."
+   },
+   {
+    "day": 3,
+    "t": "Turn the handle",
+    "text": "Add the clothespin handle and the figure. Measure the rise, then try a second cam if you chose the harder way."
+   }
+  ]
+ }
+]
