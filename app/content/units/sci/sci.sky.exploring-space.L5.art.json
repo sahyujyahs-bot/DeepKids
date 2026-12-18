@@ -1,10 +1,22 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.sky.exploring-space.L5/expl.0.webp",
+  "drawn": true
+ },
  "expl.1": {
   "src": "media/img/sci.sky.exploring-space.L5/expl.1.webp",
   "drawn": true
  },
  "expl.11": {
   "src": "media/img/sci.sky.exploring-space.L5/expl.11.webp",
+  "drawn": true
+ },
+ "expl.22": {
+  "src": "media/img/sci.sky.exploring-space.L5/expl.22.webp",
+  "drawn": true
+ },
+ "expl.23": {
+  "src": "media/img/sci.sky.exploring-space.L5/expl.23.webp",
   "drawn": true
  },
  "expl.7": {

@@ -3,6 +3,18 @@
   "src": "media/img/sci.body.organs-inside.L5/expl.0.webp",
   "drawn": true
  },
+ "expl.10": {
+  "src": "media/img/sci.body.organs-inside.L5/expl.10.webp",
+  "drawn": true
+ },
+ "expl.11": {
+  "src": "media/img/sci.body.organs-inside.L5/expl.11.webp",
+  "drawn": true
+ },
+ "expl.12": {
+  "src": "media/img/sci.body.organs-inside.L5/expl.12.webp",
+  "drawn": true
+ },
  "expl.2": {
   "src": "media/img/sci.body.organs-inside.L5/expl.2.webp",
   "drawn": true
@@ -21,6 +33,10 @@
  },
  "expl.6": {
   "src": "media/img/sci.body.organs-inside.L5/expl.6.webp",
+  "drawn": true
+ },
+ "expl.7": {
+  "src": "media/img/sci.body.organs-inside.L5/expl.7.webp",
   "drawn": true
  },
  "flow.a2": {

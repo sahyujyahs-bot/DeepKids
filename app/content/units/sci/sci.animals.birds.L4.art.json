@@ -7,8 +7,16 @@
   "src": "media/img/sci.animals.birds.L4/expl.1.webp",
   "drawn": true
  },
+ "expl.2": {
+  "src": "media/img/sci.animals.birds.L4/expl.2.webp",
+  "drawn": true
+ },
  "expl.4": {
   "src": "media/img/sci.animals.birds.L4/expl.4.webp",
+  "drawn": true
+ },
+ "expl.8": {
+  "src": "media/img/sci.animals.birds.L4/expl.8.webp",
   "drawn": true
  },
  "flow.c1": {

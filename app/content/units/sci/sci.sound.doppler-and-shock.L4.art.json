@@ -3,6 +3,10 @@
   "src": "media/img/sci.sound.doppler-and-shock.L4/expl.10.webp",
   "drawn": true
  },
+ "expl.13": {
+  "src": "media/img/sci.sound.doppler-and-shock.L4/expl.13.webp",
+  "drawn": true
+ },
  "expl.14": {
   "src": "media/img/sci.sound.doppler-and-shock.L4/expl.14.webp",
   "drawn": true
@@ -37,6 +41,10 @@
  },
  "expl.7": {
   "src": "media/img/sci.sound.doppler-and-shock.L4/expl.7.webp",
+  "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.sound.doppler-and-shock.L4/expl.9.webp",
   "drawn": true
  },
  "flow.a1": {
