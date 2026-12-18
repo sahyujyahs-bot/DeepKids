@@ -968,6 +968,12 @@ const STREAMS = [
     about:
       "Maps of your room, your street and a river, a compass you make, and whose map it is: finding your way, and where things come from.",
   },
+  {
+    k: "kinetic",
+    name: "Kinetic sculpture",
+    about:
+      "Art that moves: spinners, mobiles, rocking birds and a drawing machine, made from paper, string and things from home.",
+  },
 ];
 const strmAll = (k) => DATA.stream?.[k] || [];
 // the stream a thing to make belongs to
