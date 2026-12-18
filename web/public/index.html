@@ -336,6 +336,7 @@ nav.nav {
 }
 nav.nav button {
   flex: 1;
+  min-width: 0; /* on a very narrow screen a tab gives up its label's end, never pushes the bar off the screen */
   border: 0;
   background: 0 0;
   color: var(--muted);
@@ -350,6 +351,11 @@ nav.nav button {
 nav.nav button .ico {
   width: 23px;
   height: 23px;
+}
+nav.nav button span {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 nav.nav button[aria-current="page"] {
   background: var(--sun);
@@ -2861,6 +2867,9 @@ dialog #voxbar {
   font: 600 var(--fs-2) var(--display);
   padding: 0 6px;
   white-space: nowrap;
+  min-width: 0; /* on a narrow screen the label gives way, never the buttons */
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 #voxbar button {
   width: 36px;
@@ -5994,6 +6003,9 @@ header.top .wrap {
   color: var(--ink);
   cursor: pointer;
   margin-right: auto;
+  min-width: 0; /* on a very narrow screen the logo is clipped, so the header buttons stay on screen */
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 #fxlogo span {
   color: var(--margin);
@@ -9565,9 +9577,9 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   </div>
 </dialog>
 
-<script>window.DK_BUILD="f65d014ffde179f9f6";window.DK_APPV="f65d014ffd";window.DK_DATAV="e1791d2262";window.DK_ITEMPARTS=4</script>
-<script src="/config.js?v=f65d014ffde179f9f6"></script>
+<script>window.DK_BUILD="1cb2950287e179f9f6";window.DK_APPV="1cb2950287";window.DK_DATAV="e1791d2262";window.DK_ITEMPARTS=4</script>
+<script src="/config.js?v=1cb2950287e179f9f6"></script>
 <script src="/vendor/supabase-2.118.0.js"></script>
-<script src="/platform.js?v=f65d014ffde179f9f6"></script>
+<script src="/platform.js?v=1cb2950287e179f9f6"></script>
 </body>
 </html>

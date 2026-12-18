@@ -310,6 +310,7 @@ nav.nav {
 }
 nav.nav button {
   flex: 1;
+  min-width: 0; /* on a very narrow screen a tab gives up its label's end, never pushes the bar off the screen */
   border: 0;
   background: 0 0;
   color: var(--muted);
@@ -324,6 +325,11 @@ nav.nav button {
 nav.nav button .ico {
   width: 23px;
   height: 23px;
+}
+nav.nav button span {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 nav.nav button[aria-current="page"] {
   background: var(--sun);
@@ -2835,6 +2841,9 @@ dialog #voxbar {
   font: 600 var(--fs-2) var(--display);
   padding: 0 6px;
   white-space: nowrap;
+  min-width: 0; /* on a narrow screen the label gives way, never the buttons */
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 #voxbar button {
   width: 36px;
@@ -5968,6 +5977,9 @@ header.top .wrap {
   color: var(--ink);
   cursor: pointer;
   margin-right: auto;
+  min-width: 0; /* on a very narrow screen the logo is clipped, so the header buttons stay on screen */
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 #fxlogo span {
   color: var(--margin);
@@ -17417,7 +17429,7 @@ function fxMcq(u, key, q, opts, a, why, it) {
   return `<div class="fxq" data-key="${esc(key)}" data-a="${a}" data-why="${esc(why || "")}">${fxLook(u, it)}${fxChart(it?.chart)}<p class="fxqq">${esc(q)}</p>${opts.map((o, i) => `<button class="fxopt" data-fx="opt" data-i="${i}">${esc(String(o))}</button>`).join("")}<p class="fxwhy" hidden></p>${it?.answer_chart ? `<div class="fxach" hidden>${fxChart(it.answer_chart)}</div>` : ""}</div>`;
 }
 function fxItem(u, key, it, i, n) {
-  const head = `<span class="fxeb">Question ${i + 1} of ${n}</span>`,
+  const head = `<span class="fxeb">Question ${i + 1} of ${n}${it.card ? ` · from More core ideas, card ${u.explanations.slice(0, it.card).filter((x) => x.tier === "opt").length}` : ""}</span>`,
     opts = it.opts || it.options || (it.t === "odd" ? it.items : null),
     // an odd-one-out gives its answer as a place in the list or as the words themselves
     at =
