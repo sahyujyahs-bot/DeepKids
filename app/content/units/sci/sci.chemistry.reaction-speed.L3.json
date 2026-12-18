@@ -81,6 +81,30 @@
    "meaning": "The outside of a thing, where it touches whatever is around it. Breaking a thing into small pieces gives it much more surface.",
    "example": "Powdered eggshell has far more surface than one big piece of shell, so vinegar can touch more of it at once.",
    "art": "One big piece of eggshell next to a heap of eggshell powder, with arrows showing liquid touching each grain."
+  },
+  {
+   "term": "Atom",
+   "meaning": "The smallest piece of an element. It has a tiny centre with protons, and electrons around it.",
+   "example": "A water molecule has 3 atoms: 1 oxygen and 2 hydrogen.",
+   "art": "A small centre with a few dots around it."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A very tiny particle with a minus electric charge. Electrons move around the centre of every atom.",
+   "example": "An oxygen atom has 8 electrons.",
+   "art": "A small centre marked plus, with dots marked minus around it."
+  },
+  {
+   "term": "Shell",
+   "meaning": "A layer around the centre of an atom where electrons sit. The first shell holds 2 electrons, and the next two hold 8 each.",
+   "example": "An oxygen atom has 2 electrons in its first shell and 6 in its second.",
+   "art": "A small centre with two rings around it, two dots on the inner ring and six on the outer ring."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A group of atoms joined by sharing pairs of electrons. It is the smallest piece of a substance such as water.",
+   "example": "A water molecule, H2O, is one oxygen atom joined to two hydrogen atoms.",
+   "art": "One large ball with two small balls attached to it at an angle."
   }
  ],
  "explanations": [
@@ -97,7 +121,156 @@
    "perspectives": [],
    "art": "Two panels: an ice cube melting into water, labelled 'same substance', and a dosa browning on a tava, labelled 'new substances'.",
    "context": "This card is about what a chemical reaction is, so you can spot one.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "Everything in a reaction is made of atoms. An atom has a tiny centre with protons. Electrons sit around the centre in layers called shells. An atom has as many electrons as protons.",
+    "The first shell holds 2 electrons. The next two shells hold 8 each. Electrons fill the inner shell first. Hydrogen has 1 proton, so 1 electron. Carbon has 6 protons, so 6 electrons: 2, then 4. Oxygen has 8 protons, so 8 electrons: 2, then 6.",
+    {
+     "type": "atom",
+     "title": "Three atoms, with every electron counted",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "note": "1 electron, in the first shell. Room for 1 more."
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "note": "6 electrons: 2, then 4 in the outer shell. Room for 4 more."
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "note": "8 electrons: 2, then 6 in the outer shell. Room for 2 more."
+      }
+     ]
+    },
+    "The outer shell decides what an atom does. Atoms join by sharing outer electrons. A group of atoms joined by sharing is a molecule. In the picture, oxygen shares two pairs with another oxygen to make oxygen gas, O2. Oxygen also shares one pair with each of two hydrogens to make water, H2O.",
+    {
+     "type": "molecule",
+     "title": "Oxygen gas: a double bond",
+     "formula": "O2",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ]
+     ],
+     "say": "Two shared pairs make a double bond. Each oxygen now has 8 electrons around it."
+    },
+    {
+     "type": "molecule",
+     "title": "A water molecule",
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "Oxygen shares one pair with each hydrogen. The two pairs of dots on top are the oxygen's own electrons, not shared."
+    },
+    "In a reaction, no atom is lost or made. The atoms only change partners. That is why each side of an equation has the same number of each kind of atom. In rusting, 4 iron atoms, 12 oxygen atoms and 12 hydrogen atoms are on each side. Iron is too big to draw here, so this equation is written in words and symbols.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "4 Fe + 3 O2 + 6 H2O → 4 Fe(OH)3",
+       "say": "Four iron atoms, three oxygen molecules and six water molecules make four rust units. Each side has 4 Fe, 12 O and 12 H."
+      }
+     ]
+    },
+    "The vinegar and eggshell reaction makes a new gas, carbon dioxide. Carbon shares two pairs with each oxygen, so every atom ends with 8 electrons around it.",
+    {
+     "type": "molecule",
+     "title": "Carbon dioxide: two double bonds",
+     "formula": "CO2",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.25,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.25,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       1,
+       2,
+       2
+      ]
+     ],
+     "say": "Carbon has 4 outer electrons and shares two pairs with each oxygen. Every atom ends with 8 around it."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CaCO3 + 2 CH3COOH → Ca(CH3COO)2 + H2O + CO2",
+       "say": "Eggshell and vinegar make a new salt, water and carbon dioxide. Each side has 1 Ca, 5 C, 8 H and 7 O."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Fast and slow reactions",
@@ -112,7 +285,68 @@
    "perspectives": [],
    "art": "A long ribbon from left to right with pictures on it: a cracker, a sparkler, a dosa, a banana, a rusty gate and a green statue, with labels from 'a second' to 'years'.",
    "context": "This card is about how reactions can take a second or many years.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "Fast and slow reactions use the same kind of equation. Each equation shows which atoms change partners. The only difference is how quickly it happens.",
+    "Silver darkens when it meets hydrogen sulfide, a gas with a rotten-egg smell. Hydrogen sulfide is a molecule of one sulfur atom sharing a pair with each of two hydrogen atoms. Sulfur has 16 electrons: 2, 8, then 6 in the outer shell. Silver is too big to draw here.",
+    {
+     "type": "molecule",
+     "title": "Hydrogen sulfide",
+     "formula": "H2S",
+     "atoms": [
+      {
+       "el": "S",
+       "z": 16,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "Sulfur shares one pair with each hydrogen. This is the same shape as water."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "4 Ag + 2 H2S + O2 → 2 Ag2S + 2 H2O",
+       "say": "Silver, hydrogen sulfide and oxygen make black silver sulfide and water. Each side has 4 Ag, 4 H, 2 S and 2 O."
+      }
+     ]
+    },
+    "The fizz of baking soda in vinegar is a fast reaction. It makes the same carbon dioxide gas that is drawn on the first card.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "NaHCO3 + CH3COOH → CH3COONa + H2O + CO2",
+       "say": "Baking soda and vinegar make a salt, water and carbon dioxide. Each side has 1 Na, 3 C, 5 H and 5 O."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Heat and small pieces",
@@ -127,7 +361,19 @@
    "perspectives": [],
    "art": "A zoomed-in picture of particles in a cold cup moving slowly with few bumps, and particles in a warm cup moving fast with many bumps marked by little stars.",
    "context": "This card explains why warmth and small pieces make reactions faster.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "Warmth and small pieces change only the speed. Eggshell powder and a big piece of eggshell both follow this one equation. In the powder, many more calcium carbonate particles touch the vinegar at once.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CaCO3 + 2 CH3COOH → Ca(CH3COO)2 + H2O + CO2",
+       "say": "Same atoms on each side whether the eggshell is powder or a big piece: 1 Ca, 5 C, 8 H and 7 O. Only the speed changes."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "What a catalyst does",
@@ -142,7 +388,465 @@
    "perspectives": [],
    "art": "A cartoon of a catalase shape like a cupped hand holding a small peroxide particle, then the particle breaking in two, then the hand empty and ready again.",
    "context": "This card explains what raw potato does to hydrogen peroxide in the Potato and the Peroxide test.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "Hydrogen peroxide is a molecule like water with one more oxygen. Two oxygens share one pair with each other, and each oxygen shares one pair with a hydrogen.",
+    {
+     "type": "molecule",
+     "title": "Hydrogen peroxide",
+     "formula": "H2O2",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.2,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 2.1,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       2,
+       1
+      ],
+      [
+       2,
+       3,
+       1
+      ]
+     ],
+     "say": "Each oxygen shares one pair with a hydrogen and one pair with the other oxygen. The two oxygens joined to each other are the weak spot, so it breaks apart easily."
+    },
+    "With or without catalase, the peroxide breaks the same way. The two oxygens separate. Each pair of oxygens ends up as an oxygen molecule, and the rest forms water. The catalyst only makes this much faster. The picture shows each molecule.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 H2O2 → 2 H2O + O2",
+       "say": "Two peroxide molecules make two water molecules and one oxygen molecule. Each side has 4 H and 4 O.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.1,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           1,
+           2,
+           1
+          ],
+          [
+           2,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.1,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           1,
+           2,
+           1
+          ],
+          [
+           2,
+           3,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "The car catalyst turns two poisonous gases into two harmless ones. Carbon monoxide has a carbon and an oxygen sharing three pairs. Nitrogen oxide is harder to draw, so it is written in symbols only.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 CO + 2 NO → 2 CO2 + N2",
+       "say": "Carbon monoxide and nitrogen oxide become carbon dioxide and nitrogen gas. Each side has 2 C, 2 N and 4 O."
+      }
+     ]
+    },
+    "Making ammonia uses nitrogen gas, which has three shared pairs, and hydrogen gas. The iron catalyst helps break nitrogen's strong triple bond. Ammonia is a nitrogen sharing one pair with each of three hydrogens.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "N2 + 3 H2 → 2 NH3",
+       "say": "One nitrogen molecule and three hydrogen molecules make two ammonia molecules. Each side has 2 N and 6 H.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "N",
+           "z": 7,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           3
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.0,
+           "y": 0.7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.0,
+           "y": 0.7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": -1.2
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.0,
+           "y": 0.7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.0,
+           "y": 0.7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": -1.2
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Enzymes",
@@ -157,7 +861,216 @@
    "perspectives": [],
    "art": "A plant cell, a yeast cell and a human blood cell side by side, each with a little catalase shape inside breaking a peroxide particle.",
    "context": "This card is about the catalysts that living beings make, and why they need them.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "Enzymes speed up the same reactions that happen without them. Catalase breaks peroxide exactly as on the last card.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 H2O2 → 2 H2O + O2",
+       "say": "Catalase in a cell does this same job, so peroxide never builds up. Each side has 4 H and 4 O.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.1,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           1,
+           2,
+           1
+          ],
+          [
+           2,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.1,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           1,
+           2,
+           1
+          ],
+          [
+           2,
+           3,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "Starch is a very long chain of sugar units. Amylase breaks the chain, one unit at a time, with water. The n means the chain can have thousands of units. The chain is too big to draw, so this equation is written in symbols.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "(C6H10O5)n + n H2O → n C6H12O6",
+       "say": "Starch and water make sugar. For each sugar piece, 6 C, 12 H and 6 O are on each side."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Catalysts made of RNA?",
