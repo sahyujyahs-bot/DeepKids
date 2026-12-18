@@ -130,6 +130,42 @@
    "meaning": "Different substances that have the same formula. The same atoms are joined in a different arrangement.",
    "example": "Glucose and fructose are two sugars. Both have the formula C₆H₁₂O₆.",
    "art": "Two different shapes built from the same set of coloured balls, side by side."
+  },
+  {
+   "term": "Proton",
+   "meaning": "A tiny particle in the nucleus of an atom. The number of protons decides which element the atom is.",
+   "example": "Hydrogen has 1 proton and oxygen has 8.",
+   "art": "A tiny nucleus with one dot for each proton, and a name label."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A tiny particle that sits around the nucleus of an atom. An atom has as many electrons as protons.",
+   "example": "A sodium atom has 11 electrons.",
+   "art": "An atom drawn as dots on rings around a middle ball."
+  },
+  {
+   "term": "Shell",
+   "meaning": "A layer around the nucleus where electrons sit. The first shell holds 2 electrons, and the second and third hold 8 each for the first 20 elements.",
+   "example": "Oxygen has 2 electrons in its first shell and 6 in its second.",
+   "art": "Three rings around a middle ball, with 2, 8 and 1 dots on them."
+  },
+  {
+   "term": "Outer electron",
+   "meaning": "An electron in the outermost shell of an atom, also called a valence electron. It decides how the atom joins with others.",
+   "example": "Sodium has 1 outer electron and chlorine has 7.",
+   "art": "An atom with its outer ring dots coloured red and the inner dots blue."
+  },
+  {
+   "term": "Ion",
+   "meaning": "An atom that has gained or lost electrons, so it has an electric charge.",
+   "example": "Sodium loses one electron and becomes a sodium ion, with charge plus 1.",
+   "art": "A sodium atom giving one dot to a chlorine atom, and a plus and a minus sign above the two."
+  },
+  {
+   "term": "Shared pair",
+   "meaning": "Two electrons that two atoms hold together. Sharing pairs joins atoms into a molecule.",
+   "example": "Each hydrogen atom in water shares one pair with the oxygen atom.",
+   "art": "Two balls with two dots between them."
   }
  ],
  "explanations": [
@@ -145,7 +181,72 @@
    ],
    "perspectives": [],
    "art": "A row of element cards reading H, O, C, Na, Fe and Au, each with its English name and its old Latin name underneath.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "Every atom has a middle part, called the nucleus. Inside it are protons. The number of protons decides which element the atom is. Hydrogen has 1 proton, carbon has 6 and oxygen has 8.",
+    "An atom has as many electrons as protons. Electrons are tiny and they sit around the nucleus in layers called shells. The first shell holds 2 electrons. The second holds 8. The third holds 8 as well, for the first 20 elements.",
+    "To find where an atom's electrons sit, fill the shells in order. Oxygen has 8 electrons. Two fill the first shell, and the other 6 go into the second. Sodium has 11: 2, then 8, then 1.",
+    {
+     "type": "atom",
+     "title": "Five atoms, with every electron counted",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "note": "1 proton, so 1 electron: 1 in the first shell."
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "note": "6 electrons: 2, then 4."
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "note": "8 electrons: 2, then 6."
+      },
+      {
+       "el": "Na",
+       "z": 11,
+       "note": "11 electrons: 2, 8, then 1."
+      },
+      {
+       "el": "Cl",
+       "z": 17,
+       "note": "17 electrons: 2, 8, then 7."
+      }
+     ]
+    },
+    "The letters on the page stand for these atoms. The red electrons in the picture are the outer ones. They are called outer electrons, or valence electrons, and they decide how an atom joins with others.",
+    "Now the capital letter rule. CO with a capital O is a molecule. One carbon atom and one oxygen atom share three pairs of electrons. Co with a small o is a different thing: one atom of the metal cobalt.",
+    {
+     "type": "molecule",
+     "title": "Carbon monoxide, CO: two atoms share three pairs",
+     "formula": "CO",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       3
+      ]
+     ],
+     "say": "The carbon atom and the oxygen atom share three pairs of electrons. That is a triple bond."
+    }
+   ]
   },
   {
    "concept": "What a formula tells you",
@@ -159,7 +260,516 @@
    ],
    "perspectives": [],
    "art": "The formula H₂O with a line from the H and the small 2 to two small white balls, and a line from the O to one red ball.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "Each formula below is drawn as a molecule. Every line of dots and crosses between two atoms is a pair of electrons that the two atoms share. In water, the oxygen atom shares one pair with each hydrogen atom.",
+    {
+     "type": "molecule",
+     "title": "Water, H2O: 2 hydrogen atoms and 1 oxygen atom",
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "The oxygen atom shares one pair of electrons with each hydrogen atom. The 2 in the formula counts the hydrogen atoms."
+    },
+    "In carbon dioxide, the carbon atom shares two pairs with each oxygen atom. That is two double bonds.",
+    {
+     "type": "molecule",
+     "title": "Carbon dioxide, CO2: 1 carbon atom and 2 oxygen atoms",
+     "formula": "CO2",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.2,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       2,
+       2
+      ]
+     ],
+     "say": "The carbon atom shares two pairs of electrons with each oxygen atom."
+    },
+    "Methane has one carbon atom. It shares one pair with each of four hydrogen atoms.",
+    {
+     "type": "molecule",
+     "title": "Methane, CH4: 1 carbon atom and 4 hydrogen atoms",
+     "formula": "CH4",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": 1.15
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": -1.15
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -1.15,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.15,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       0,
+       4,
+       1
+      ]
+     ],
+     "say": "The carbon atom shares one pair with each hydrogen atom. The drawing is flat. A real methane molecule is a small pyramid."
+    },
+    "Now the equations, drawn.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 H2 + O2 → 2 H2O",
+       "say": "Two hydrogen molecules and one oxygen molecule make two water molecules. Each side has 4 hydrogen atoms and 2 oxygen atoms.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "CH4 + 2 O2 → CO2 + 2 H2O",
+       "say": "Methane burns with two oxygen molecules and makes carbon dioxide and water. Each side has 1 carbon, 4 hydrogen and 4 oxygen atoms.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 1.15
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": -1.15
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.15,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Elements have formulas too",
@@ -173,7 +783,110 @@
    ],
    "perspectives": [],
    "art": "A room with a child in it, and three kinds of small molecule floating: many blue pairs, fewer red pairs, and one black ball with two red balls.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "Oxygen atoms come in pairs because one oxygen atom has 6 outer electrons and room for 2 more. Two oxygen atoms share two pairs, and both atoms then have a full outer shell.",
+    {
+     "type": "molecule",
+     "title": "Oxygen gas, O2: two atoms share two pairs",
+     "formula": "O2",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ]
+     ],
+     "say": "Each oxygen atom shares two pairs of electrons with the other. That is a double bond."
+    },
+    "Nitrogen has 7 electrons: 2, then 5. It has room for 3 more, so two nitrogen atoms share three pairs. Hydrogen has 1 electron and room for 1 more, so two hydrogen atoms share one pair.",
+    {
+     "type": "molecule",
+     "title": "Nitrogen gas, N2: two atoms share three pairs",
+     "formula": "N2",
+     "atoms": [
+      {
+       "el": "N",
+       "z": 7,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "N",
+       "z": 7,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       3
+      ]
+     ],
+     "say": "Each nitrogen atom shares three pairs of electrons with the other. That is a triple bond, and it is very strong."
+    },
+    {
+     "type": "molecule",
+     "title": "Hydrogen gas, H2: two atoms share one pair",
+     "formula": "H2",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.15,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ]
+     ],
+     "say": "The two hydrogen atoms share one pair of electrons."
+    },
+    "In a metal, the atoms hold each other in a crowd. Each atom gives its outer electrons to a shared sea of electrons that moves between all the atoms.",
+    {
+     "type": "metal",
+     "title": "Inside a metal: plus ions in rows, with free electrons moving between them",
+     "rows": 3,
+     "cols": 5,
+     "say": "The blue circles are atoms that have let go of their outer electrons. The red dots are the free electrons. They belong to no one atom, so the formula of a metal is just its symbol."
+    },
+    "Iron has 26 electrons, more than the first 20 elements, so it is not drawn here. The equation for rust has the same counts on both sides.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "4 Fe + 3 O2 → 2 Fe2O3",
+       "say": "Four iron atoms and three oxygen molecules make two units of rust. Each side has 4 iron atoms and 6 oxygen atoms."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "One number changes the substance",
@@ -187,7 +900,217 @@
    ],
    "perspectives": [],
    "art": "Two pairs of molecule drawings side by side: water beside hydrogen peroxide, and carbon dioxide beside carbon monoxide, with the extra atom in each pair circled.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "Here are the pairs, drawn. The extra atom in each second molecule changes how the electrons are shared, and so changes what the substance does.",
+    {
+     "type": "molecule",
+     "title": "Hydrogen peroxide, H2O2: water with one more oxygen atom",
+     "formula": "H2O2",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": -0.6,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0.6,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -1.2,
+       "y": 0.9
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.2,
+       "y": 0.9
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       1,
+       3,
+       1
+      ]
+     ],
+     "say": "The two oxygen atoms share one pair. Each also shares one pair with a hydrogen atom."
+    },
+    {
+     "type": "molecule",
+     "title": "Carbon monoxide, CO: one oxygen atom",
+     "formula": "CO",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       3
+      ]
+     ],
+     "say": "The carbon and oxygen atoms share three pairs. Carbon is left without a full outer shell, so this gas is ready to join to other things, and that is why it is so harmful."
+    },
+    {
+     "type": "molecule",
+     "title": "Ozone, O3: three oxygen atoms",
+     "formula": "O3",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.0,
+       "y": 0.7
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.0,
+       "y": 0.7
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "One oxygen atom sits in the middle. The drawing shows one double bond and one single bond. In a real ozone molecule the two bonds are the same, each in between."
+    },
+    "Here is the equation for the poison gas. It uses less oxygen than burning to carbon dioxide.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 C + O2 → 2 CO",
+       "say": "Two carbon atoms and one oxygen molecule make two carbon monoxide molecules. Each side has 2 carbon atoms and 2 oxygen atoms.",
+       "pic": [
+        {
+         "el": "C",
+         "z": 6
+        },
+        "+",
+        {
+         "el": "C",
+         "z": 6
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           3
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           3
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "The formula of salt",
@@ -201,7 +1124,135 @@
    ],
    "perspectives": [],
    "art": "A cube-shaped salt grain, and beside it an enlarged corner showing two colours of balls alternating in rows.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "Here is why salt is not made of molecules. A sodium atom has 11 electrons: 2, 8, then 1 on its own in the outer shell. A chlorine atom has 17: 2, 8, then 7. Chlorine needs 1 more to fill its outer shell.",
+    {
+     "type": "atom",
+     "title": "Sodium and chlorine, with every electron counted",
+     "atoms": [
+      {
+       "el": "Na",
+       "z": 11,
+       "note": "11 electrons: 2, 8, then 1 alone in the outer shell."
+      },
+      {
+       "el": "Cl",
+       "z": 17,
+       "note": "17 electrons: 2, 8, then 7 in the outer shell. Room for 1 more."
+      }
+     ]
+    },
+    "So sodium hands its one outer electron to chlorine. An atom that has gained or lost electrons has an electric charge. It is called an ion. Sodium loses one electron, which has a minus charge, so it ends up plus 1. Chlorine gains one, so it ends up minus 1.",
+    {
+     "type": "transfer",
+     "title": "Sodium gives an electron to chlorine",
+     "from": {
+      "el": "Na",
+      "z": 11
+     },
+     "to": {
+      "el": "Cl",
+      "z": 17
+     },
+     "n": 1
+    },
+    "After the move, each ion has a full outer shell: sodium with 2 and 8, chlorine with 2, 8 and 8. Plus and minus pull on each other, and that pull holds the crystal together.",
+    {
+     "type": "atom",
+     "title": "The two ions of salt",
+     "atoms": [
+      {
+       "el": "Na",
+       "z": 11,
+       "charge": 1,
+       "note": "10 electrons: 2 and 8. Charge plus 1."
+      },
+      {
+       "el": "Cl",
+       "z": 17,
+       "charge": -1,
+       "note": "18 electrons: 2, 8 and 8. Charge minus 1."
+      }
+     ]
+    },
+    {
+     "type": "lattice",
+     "title": "Salt crystal: a flat slice of the lattice",
+     "rows": 3,
+     "cols": 5,
+     "say": "Blue circles are sodium ions, plus. Orange circles are chloride ions, minus. Each ion is held by the opposite ions around it, so there is no single molecule."
+    },
+    "The equation for making salt shows the same electron move, twice over.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 Na + Cl2 → 2 Na^+ + 2 Cl^−",
+       "say": "Two sodium atoms each give one electron to the two atoms of one chlorine molecule. The ions then pack into salt, 2 NaCl. Each side has 2 sodium and 2 chlorine atoms.",
+       "pic": [
+        {
+         "el": "Na",
+         "z": 11
+        },
+        "+",
+        {
+         "el": "Na",
+         "z": 11
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        "+",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Why the numbers in a formula are fixed",
@@ -215,7 +1266,200 @@
    ],
    "perspectives": [],
    "art": "Two glasses of pale liquid, the second holding twice as much lemon juice, with eight drops falling into the first and sixteen into the second.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "Atoms join in whole numbers because each atom has a fixed number of electrons to share. Hydrogen has room for 1 more, so it makes one bond. Oxygen has room for 2, so it makes two bonds. One oxygen atom therefore holds exactly two hydrogen atoms.",
+    {
+     "type": "molecule",
+     "title": "Water has the same proportions every time",
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "One oxygen atom shares one pair with each of two hydrogen atoms. There is no way to join with half an atom."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 H2 + O2 → 2 H2O",
+       "say": "Two hydrogen molecules take one oxygen molecule. The count is always 2 hydrogen for each oxygen, in every drop of water.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Everyday names, chemical names and formulas",
@@ -229,7 +1473,94 @@
    ],
    "perspectives": [],
    "art": "A packet of baking soda with three labels beside it: an everyday name, a chemical name and a formula.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "Names count atoms, and so do the drawings. Carbon dioxide has two oxygen atoms. Carbon monoxide has one.",
+    {
+     "type": "molecule",
+     "title": "Carbon dioxide: di means two",
+     "formula": "CO2",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.2,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       2,
+       2
+      ]
+     ],
+     "say": "Two oxygen atoms, each sharing two pairs with the carbon atom."
+    },
+    {
+     "type": "molecule",
+     "title": "Carbon monoxide: mono means one",
+     "formula": "CO",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       3
+      ]
+     ],
+     "say": "One oxygen atom, sharing three pairs with the carbon atom."
+    },
+    "The ending ide tells you that a metal has joined a non-metal. In sodium chloride the metal sodium has given an electron to chlorine, so the salt holds a sodium ion and a chloride ion.",
+    {
+     "type": "atom",
+     "title": "Sodium chloride: a sodium ion and a chloride ion",
+     "atoms": [
+      {
+       "el": "Na",
+       "z": 11,
+       "charge": 1,
+       "note": "Sodium ion: 2 and 8."
+      },
+      {
+       "el": "Cl",
+       "z": 17,
+       "charge": -1,
+       "note": "Chloride ion: 2, 8 and 8."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "What a formula rules out",
@@ -243,7 +1574,96 @@
    ],
    "perspectives": [],
    "art": "Two small pans on a stove, one with a cold steel plate above it covered in tiny drops, and the other with a plate that is dry.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "Here are the two substances that baking soda can build, drawn. Water has hydrogen and oxygen. Carbon dioxide has carbon and oxygen. Salt has only sodium and chlorine, so it has none of these atoms.",
+    {
+     "type": "molecule",
+     "title": "Water, H2O: what baking soda gives off",
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "Two hydrogen atoms and one oxygen atom."
+    },
+    {
+     "type": "molecule",
+     "title": "Carbon dioxide, CO2: the other gas",
+     "formula": "CO2",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.2,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       2,
+       2
+      ]
+     ],
+     "say": "One carbon atom and two oxygen atoms."
+    },
+    "Baking soda also holds a hydrogen carbonate ion, which is too big to draw atom by atom here. Count the atoms in the equation instead.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 NaHCO3 → Na2CO3 + H2O + CO2",
+       "say": "Two units of baking soda make one washing soda, one water and one carbon dioxide. Each side has 2 sodium, 2 hydrogen, 2 carbon and 6 oxygen atoms."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "What a formula leaves out",
@@ -257,7 +1677,219 @@
    ],
    "perspectives": [],
    "art": "Two different ball-and-stick shapes built from the same set of balls, with the same formula written under each.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "Two different molecules can have the same formula. A small pair shows how. Ethanol, in spirits, and dimethyl ether are both C2H6O. Each has 2 carbon, 6 hydrogen and 1 oxygen atom. In ethanol the oxygen atom joins a carbon and a hydrogen. In dimethyl ether it sits between two carbons.",
+    {
+     "type": "molecule",
+     "title": "Ethanol, C2H6O: oxygen joined to a carbon and a hydrogen",
+     "formula": "C2H6O",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 1.2,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 2.4,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": 1.15
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": -1.15
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -1.15,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.2,
+       "y": 1.15
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.2,
+       "y": -1.15
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 2.4,
+       "y": 1.15
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       0,
+       4,
+       1
+      ],
+      [
+       0,
+       5,
+       1
+      ],
+      [
+       1,
+       6,
+       1
+      ],
+      [
+       1,
+       7,
+       1
+      ],
+      [
+       2,
+       8,
+       1
+      ]
+     ],
+     "say": "Nine atoms, joined by single bonds. The oxygen atom has a hydrogen atom on one side."
+    },
+    {
+     "type": "molecule",
+     "title": "Dimethyl ether, C2H6O: oxygen between two carbons",
+     "formula": "C2H6O",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.2,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 2.4,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": 1.15
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": -1.15
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -1.15,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 2.4,
+       "y": 1.15
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 2.4,
+       "y": -1.15
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 3.55,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       0,
+       4,
+       1
+      ],
+      [
+       0,
+       5,
+       1
+      ],
+      [
+       2,
+       6,
+       1
+      ],
+      [
+       2,
+       7,
+       1
+      ],
+      [
+       2,
+       8,
+       1
+      ]
+     ],
+     "say": "The same nine atoms, joined in a different order. It is a different substance, with a different smell and a different boiling point."
+    },
+    "Glucose and fructose have 24 atoms each, too many to draw clearly here. Their story is the same: the same atoms in a different arrangement."
+   ]
   },
   {
    "concept": "Formulas in living bodies, on the Earth and in space",
@@ -271,7 +1903,23 @@
    ],
    "perspectives": [],
    "art": "A child, a mango tree, the Moon and a distant planet in one picture, each tagged with a small label reading H₂O or CO₂.",
-   "tier": "opt"
+   "tier": "opt",
+   "more": [
+    "The three substances in these equations are all drawn above: carbon dioxide, water and oxygen. Glucose has 24 atoms, so it is written but not drawn. Count the atoms on each side. Nothing is lost.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "6 CO2 + 6 H2O → C6H12O6 + 6 O2",
+       "say": "A plant, using light, builds one glucose and six oxygen molecules from six carbon dioxide and six water. Each side has 6 carbon, 12 hydrogen and 18 oxygen atoms."
+      },
+      {
+       "eq": "C6H12O6 + 6 O2 → 6 CO2 + 6 H2O",
+       "say": "Your body uses glucose and oxygen, and makes carbon dioxide and water. The same counts hold: 6 carbon, 12 hydrogen and 18 oxygen atoms on each side."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Fact of nature or human tool?",

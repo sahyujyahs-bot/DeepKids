@@ -42,7 +42,58 @@
    ],
    "art": "A blue crystal on a market cloth with three name tags tied to it in English, Sanskrit and Tamil.",
    "context": "This card shows the problem that shared chemical names were invented to solve.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "Water, H2O, is a molecule: one oxygen atom shares one pair of electrons with each of two hydrogen atoms. Water is part of the blue crystal.",
+    {
+     "type": "molecule",
+     "title": "A water molecule",
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "Each dot and cross is a pair shared by oxygen and one hydrogen. Oxygen keeps 4 more outer electrons as 2 lone pairs. Hydrogen has no lone pairs."
+    },
+    "Copper is element 29, so its shells are not drawn here. The equation below shows the water leaving the crystal.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CuSO4·5H2O → CuSO4 + 5 H2O",
+       "say": "The blue crystal, copper sulfate with five waters built in, gives white copper sulfate and five water molecules. Copper 1, sulfur 1, oxygen 9 and hydrogen 10 are on each side."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Naming in rasashastra",
@@ -65,7 +116,19 @@
    ],
    "art": "An open palm-leaf manuscript with small drawings of a furnace, a lump of yellow sulfur and a blue crystal, grouped in two rows.",
    "context": "This card shows that India had its own careful system of naming and grouping substances, and what that system was built on.",
-   "tier": "opt"
+   "tier": "opt",
+   "more": [
+    "Mercury and sulfur join as one equation. Mercury is element 80, so it is written in plain letters and not drawn with shells.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "Hg + S → HgS",
+       "say": "One mercury atom and one sulfur atom join to make mercury sulfide. Each side has 1 mercury and 1 sulfur."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Names that show the parts",
@@ -89,7 +152,46 @@
    ],
    "art": "A woman at a desk drawing laboratory glassware with a fine pen, while four men behind her argue over a long list of words.",
    "context": "This card tells when and why chemists first agreed to name substances by rule.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "Zinc is element 30, so it is shown as an equation only. The oxygen is a molecule of two atoms, O2, sharing two pairs.",
+    {
+     "type": "molecule",
+     "title": "An oxygen molecule",
+     "formula": "O2",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ]
+     ],
+     "say": "Two oxygen atoms share two pairs of electrons. That is a double bond."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 Zn + O2 → 2 ZnO",
+       "say": "Two zinc atoms and one oxygen molecule make two zinc oxide units. Each side has 2 zinc and 2 oxygen."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Metal plus non-metal: the -ide rule",
@@ -105,7 +207,232 @@
    "one_view": "This is a naming rule that chemists everywhere have agreed to follow, so there is one view of how to apply it.",
    "art": "Two word cards, 'sodium' and 'chlorine', with scissors cutting '-ine' off the second and a new '-ide' card taking its place.",
    "context": "This card gives the first naming rule, for a metal joined to a non-metal.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "Every atom has a nucleus with protons, and the same number of electrons around it. The electrons sit in shells. The first shell holds 2, the second 8 and the third 8 (for the first 20 elements). The outer shell decides what the atom does.",
+    {
+     "type": "atom",
+     "title": "Four atoms and their shells",
+     "atoms": [
+      {
+       "el": "Na",
+       "z": 11,
+       "note": "11 electrons: 2, 8, 1. One electron alone in the outer shell."
+      },
+      {
+       "el": "Cl",
+       "z": 17,
+       "note": "17 electrons: 2, 8, 7. Room for 1 more."
+      },
+      {
+       "el": "Mg",
+       "z": 12,
+       "note": "12 electrons: 2, 8, 2. Two outer electrons."
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "note": "8 electrons: 2, 6. Room for 2 more."
+      }
+     ]
+    },
+    "A metal atom has few outer electrons and gives them away. A non-metal atom has nearly full shells and takes electrons. This is why the metal comes first and the non-metal ends in -ide.",
+    {
+     "type": "transfer",
+     "title": "Magnesium gives two electrons to oxygen",
+     "from": {
+      "el": "Mg",
+      "z": 12
+     },
+     "to": {
+      "el": "O",
+      "z": 8
+     },
+     "n": 2
+    },
+    "The same happens for sodium and chlorine, one electron at a time. For calcium chloride, the calcium does this twice, once to each of two chlorine atoms.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 Na + Cl2 → 2 NaCl",
+       "say": "Two sodium atoms each give one electron to a chlorine molecule. Each side has 2 sodium and 2 chlorine.",
+       "pic": [
+        {
+         "el": "Na",
+         "z": 11
+        },
+        "+",
+        {
+         "el": "Na",
+         "z": 11
+        },
+        "+",
+        {
+         "type": "molecule",
+         "formula": "Cl2",
+         "atoms": [
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        },
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        }
+       ]
+      },
+      {
+       "eq": "2 Mg + O2 → 2 MgO",
+       "say": "Two magnesium atoms each give two electrons to an oxygen molecule. Each side has 2 magnesium and 2 oxygen.",
+       "pic": [
+        {
+         "el": "Mg",
+         "z": 12
+        },
+        "+",
+        {
+         "el": "Mg",
+         "z": 12
+        },
+        "+",
+        {
+         "type": "molecule",
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "Mg",
+         "z": 12,
+         "charge": 2
+        },
+        {
+         "el": "O",
+         "z": 8,
+         "charge": -2
+        },
+        {
+         "el": "Mg",
+         "z": 12,
+         "charge": 2
+        },
+        {
+         "el": "O",
+         "z": 8,
+         "charge": -2
+        }
+       ]
+      },
+      {
+       "eq": "Ca + F2 → CaF2",
+       "say": "One calcium atom gives one electron to each of two fluorine atoms. Each side has 1 calcium and 2 fluorine.",
+       "pic": [
+        {
+         "el": "Ca",
+         "z": 20
+        },
+        "+",
+        {
+         "type": "molecule",
+         "formula": "F2",
+         "atoms": [
+          {
+           "el": "F",
+           "z": 9,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "F",
+           "z": 9,
+           "x": 1.1,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "Ca",
+         "z": 20,
+         "charge": 2
+        },
+        {
+         "el": "F",
+         "z": 9,
+         "charge": -1
+        },
+        {
+         "el": "F",
+         "z": 9,
+         "charge": -1
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "What an ion is",
@@ -121,7 +448,165 @@
    "one_view": "That ions exist and carry these charges has been measured in many ways, so chemists hold one view on it. How the idea was fought over comes in a later card.",
    "art": "A sodium atom handing one small electron to a chlorine atom, with a plus sign appearing on the first and a minus sign on the second.",
    "context": "This card explains what an ion is, which the next rules all depend on.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "Count to see why an atom is neutral: sodium has 11 protons (plus) and 11 electrons (minus). The charges cancel. An ion forms when electrons are gained or lost, and the protons stay the same.",
+    {
+     "type": "atom",
+     "title": "Sodium and chlorine atoms, before",
+     "atoms": [
+      {
+       "el": "Na",
+       "z": 11,
+       "note": "11 plus, 11 minus. The outer shell has 1 electron."
+      },
+      {
+       "el": "Cl",
+       "z": 17,
+       "note": "17 plus, 17 minus. The outer shell has 7 electrons."
+      }
+     ]
+    },
+    "Sodium has one electron alone in its outer shell. Giving it away leaves a full second shell of 8. Chlorine has 7 and takes 1 to make 8. A full outer shell is a calm, steady state.",
+    {
+     "type": "transfer",
+     "title": "Sodium gives an electron to chlorine",
+     "from": {
+      "el": "Na",
+      "z": 11
+     },
+     "to": {
+      "el": "Cl",
+      "z": 17
+     },
+     "n": 1
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "Na → Na^+ + e^−",
+       "say": "Sodium loses one electron, so it has 11 plus and 10 minus: charge +1.",
+       "pic": [
+        {
+         "el": "Na",
+         "z": 11
+        },
+        "→",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        "+",
+        "e−"
+       ]
+      },
+      {
+       "eq": "Cl + e^− → Cl^−",
+       "say": "Chlorine gains that electron, so it has 17 plus and 18 minus: charge −1.",
+       "pic": [
+        {
+         "el": "Cl",
+         "z": 17
+        },
+        "+",
+        "e−",
+        "→",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        }
+       ]
+      }
+     ]
+    },
+    "The other examples work in the same way, with more electrons moving at once.",
+    {
+     "type": "atom",
+     "title": "Ions with two or three charges",
+     "atoms": [
+      {
+       "el": "Mg",
+       "z": 12,
+       "charge": 2,
+       "note": "12 plus, 10 minus. Lost its 2 outer electrons."
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "charge": -2,
+       "note": "8 plus, 10 minus. Gained 2 electrons."
+      },
+      {
+       "el": "Al",
+       "z": 13,
+       "charge": 3,
+       "note": "13 plus, 10 minus. Lost 3 outer electrons."
+      }
+     ]
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "Mg → Mg^2+ + 2 e^−",
+       "say": "Magnesium loses two electrons.",
+       "pic": [
+        {
+         "el": "Mg",
+         "z": 12
+        },
+        "→",
+        {
+         "el": "Mg",
+         "z": 12,
+         "charge": 2
+        },
+        "+",
+        "2 e−"
+       ]
+      },
+      {
+       "eq": "O + 2 e^− → O^2−",
+       "say": "Oxygen gains two electrons.",
+       "pic": [
+        {
+         "el": "O",
+         "z": 8
+        },
+        "+",
+        "2 e−",
+        "→",
+        {
+         "el": "O",
+         "z": 8,
+         "charge": -2
+        }
+       ]
+      },
+      {
+       "eq": "Al → Al^3+ + 3 e^−",
+       "say": "Aluminium loses three electrons.",
+       "pic": [
+        {
+         "el": "Al",
+         "z": 13
+        },
+        "→",
+        {
+         "el": "Al",
+         "z": 13,
+         "charge": 3
+        },
+        "+",
+        "3 e−"
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Charges add up to zero",
@@ -137,7 +622,101 @@
    "one_view": "This is arithmetic that follows from the measured charges, and every measured salt agrees with it.",
    "art": "A balance with one large '2+' weight on the left pan and two small '1−' weights on the right pan, level.",
    "context": "This card shows how the charges of ions decide the small numbers in a formula.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "Each ion is drawn with its charge. The pictures below show how many ions of each kind make the charges cancel.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "Na^+ + Cl^− → NaCl",
+       "say": "One plus and one minus cancel.",
+       "pic": [
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        },
+        "→",
+        "NaCl"
+       ]
+      },
+      {
+       "eq": "Mg^2+ + 2 Cl^− → MgCl2",
+       "say": "Two plus are cancelled by two chloride ions with one minus each.",
+       "pic": [
+        {
+         "el": "Mg",
+         "z": 12,
+         "charge": 2
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        },
+        "→",
+        "MgCl2"
+       ]
+      },
+      {
+       "eq": "2 Al^3+ + 3 O^2− → Al2O3",
+       "say": "Six plus from two aluminium ions cancel six minus from three oxide ions.",
+       "pic": [
+        {
+         "el": "Al",
+         "z": 13,
+         "charge": 3
+        },
+        {
+         "el": "Al",
+         "z": 13,
+         "charge": 3
+        },
+        "+",
+        {
+         "el": "O",
+         "z": 8,
+         "charge": -2
+        },
+        {
+         "el": "O",
+         "z": 8,
+         "charge": -2
+        },
+        {
+         "el": "O",
+         "z": 8,
+         "charge": -2
+        },
+        "→",
+        "Al2O3"
+       ]
+      }
+     ]
+    },
+    "In a crystal of salt the ions sit in rows, each plus ion between minus ions. That is why the whole crystal has no charge.",
+    {
+     "type": "lattice",
+     "title": "A flat slice of a salt crystal",
+     "rows": 3,
+     "cols": 5,
+     "say": "Blue circles are plus ions. Orange circles are minus ions. Each ion is held by the opposite ions around it, so the charges cancel."
+    }
+   ]
   },
   {
    "concept": "Atoms and ions behave differently",
@@ -153,7 +732,117 @@
    "one_view": "The difference between an atom and its ion is measured and agreed.",
    "art": "Left: a lump of silvery metal under oil in a jar with a warning sign. Right: a pinch of table salt on idli, with a small Na⁺ label on both.",
    "context": "This card clears up a common mix-up between an element and its ion.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "The sodium atom and the sodium ion have the same 11 protons, but different electrons. The atom has 11 and wants to lose one. The ion has 10 in full shells and is calm.",
+    {
+     "type": "atom",
+     "title": "Atom or ion: the same nucleus, different electrons",
+     "atoms": [
+      {
+       "el": "Na",
+       "z": 11,
+       "note": "Sodium metal: 2, 8, 1. Reacts strongly."
+      },
+      {
+       "el": "Na",
+       "z": 11,
+       "charge": 1,
+       "note": "Sodium ion: 2, 8. Full shells, calm."
+      },
+      {
+       "el": "Cl",
+       "z": 17,
+       "note": "Chlorine gas: 2, 8, 7. Poisonous."
+      },
+      {
+       "el": "Cl",
+       "z": 17,
+       "charge": -1,
+       "note": "Chloride ion: 2, 8, 8. Full shells, calm."
+      }
+     ]
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 Na + 2 H2O → 2 NaOH + H2",
+       "say": "Sodium metal reacts with water to make sodium hydroxide and hydrogen gas. Each side has 2 sodium, 4 hydrogen and 2 oxygen."
+      },
+      {
+       "eq": "Ca + 2 H2O → Ca(OH)2 + H2",
+       "say": "Calcium reacts with water. Each side has 1 calcium, 4 hydrogen and 2 oxygen."
+      }
+     ]
+    },
+    "Water is the molecule in these equations. Hydrogen gas is a pair of hydrogen atoms sharing one pair of electrons.",
+    {
+     "type": "molecule",
+     "title": "Hydrogen gas",
+     "formula": "H2",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.15,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ]
+     ],
+     "say": "Two hydrogen atoms share one pair."
+    },
+    {
+     "type": "molecule",
+     "title": "Water",
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "Oxygen shares one pair with each hydrogen."
+    }
+   ]
   },
   {
    "concept": "Ions that are groups of atoms",
@@ -169,7 +858,69 @@
    "one_view": "These groups have been weighed, measured and pictured with X-rays, and chemists agree on them.",
    "art": "A copper ion beside a cluster of one yellow ball and four red balls ringed by a dotted line marked '2−'.",
    "context": "This card introduces ions made of several atoms and shows how brackets are used in a formula.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "These groups are drawn as equations. Each group keeps its atoms together, and the whole group carries the charge.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CuSO4 → Cu^2+ + SO4^2−",
+       "say": "Dissolved copper sulfate splits into a copper ion and a sulfate group. Each side has 1 copper, 1 sulfur and 4 oxygen."
+      },
+      {
+       "eq": "Ca^2+ + 2 OH^− → Ca(OH)2",
+       "say": "One calcium ion with two plus cancels two hydroxide groups with one minus each. Each side has 1 calcium, 2 oxygen and 2 hydrogen."
+      },
+      {
+       "eq": "2 NH4^+ + SO4^2− → (NH4)2SO4",
+       "say": "Two ammonium groups cancel one sulfate group. Each side has 2 nitrogen, 8 hydrogen, 1 sulfur and 4 oxygen."
+      },
+      {
+       "eq": "CaCO3 → CaO + CO2",
+       "say": "Heat splits chalk into quicklime and carbon dioxide. Each side has 1 calcium, 1 carbon and 3 oxygen."
+      }
+     ]
+    },
+    {
+     "type": "molecule",
+     "title": "Carbon dioxide",
+     "formula": "CO2",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.2,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       2,
+       2
+      ]
+     ],
+     "say": "Carbon shares two pairs with each oxygen, so every atom has a full outer shell."
+    }
+   ]
   },
   {
    "concept": "The endings -ide, -ate and -ite tell you about oxygen",
@@ -185,7 +936,23 @@
    "one_view": "This is an agreed naming rule with a few old exceptions, which the card names.",
    "art": "Three jars labelled sulfide, sulfite and sulfate, each with a small picture of a sulfur ball holding zero, three and four oxygen balls.",
    "context": "This card shows how the ending of a name tells you if oxygen is present.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "The sulfate and sulfite groups differ by one oxygen atom, so their charges and their formulas are not the same.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 Na^+ + SO4^2− → Na2SO4",
+       "say": "Sodium sulfate: two sodium ions cancel one sulfate group. Each side has 2 sodium, 1 sulfur and 4 oxygen."
+      },
+      {
+       "eq": "2 Na^+ + SO3^2− → Na2SO3",
+       "say": "Sodium sulfite: one oxygen fewer. Each side has 2 sodium, 1 sulfur and 3 oxygen."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Roman numerals for metals",
@@ -209,7 +976,35 @@
    ],
    "art": "Two heaps of powder, one black and one red-brown, labelled iron(II) oxide and iron(III) oxide, with Fe²⁺ and Fe³⁺ drawn above them.",
    "context": "This card explains the Roman numerals you see in some chemical names.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "Iron is element 26, so it is shown in equations. Iron can lose 2 electrons or 3, so there are two ions with different charges.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "Fe^2+ + O^2− → FeO",
+       "say": "Iron(II) oxide: two plus cancel two minus."
+      },
+      {
+       "eq": "2 Fe^3+ + 3 O^2− → Fe2O3",
+       "say": "Iron(III) oxide: six plus cancel six minus."
+      }
+     ]
+    },
+    {
+     "type": "atom",
+     "title": "The oxide ion",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "charge": -2,
+       "note": "8 plus, 10 minus. 2, 8: full shells."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Two non-metals: counting words",
@@ -225,7 +1020,309 @@
    "one_view": "This is an agreed naming rule.",
    "art": "A row of Greek counting words on cards, mono to hexa, each with that many dots, and two gas cylinders labelled CO and CO₂.",
    "context": "This card gives the naming rule for compounds of two non-metals.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "Two non-metals both want to gain electrons, so neither gives them away. They share pairs, and each shared pair counts for both atoms.",
+    {
+     "type": "molecule",
+     "title": "Carbon dioxide",
+     "formula": "CO2",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.2,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       2,
+       2
+      ]
+     ],
+     "say": "Carbon shares two pairs with each oxygen. That is two double bonds."
+    },
+    {
+     "type": "molecule",
+     "title": "Carbon monoxide",
+     "formula": "CO",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       3
+      ]
+     ],
+     "say": "One carbon and one oxygen share three pairs."
+    },
+    {
+     "type": "molecule",
+     "title": "Carbon tetrachloride",
+     "formula": "CCl4",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "Cl",
+       "z": 17,
+       "x": 0,
+       "y": -1.2
+      },
+      {
+       "el": "Cl",
+       "z": 17,
+       "x": 0,
+       "y": 1.2
+      },
+      {
+       "el": "Cl",
+       "z": 17,
+       "x": -1.2,
+       "y": 0
+      },
+      {
+       "el": "Cl",
+       "z": 17,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       0,
+       4,
+       1
+      ]
+     ],
+     "say": "Carbon shares one pair with each of four chlorine atoms."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 C + O2 → 2 CO",
+       "say": "Two carbon atoms and one oxygen molecule make two carbon monoxide molecules. Each side has 2 carbon and 2 oxygen.",
+       "pic": [
+        {
+         "el": "C",
+         "z": 6
+        },
+        "+",
+        {
+         "el": "C",
+         "z": 6
+        },
+        "+",
+        {
+         "type": "molecule",
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "type": "molecule",
+         "formula": "CO",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           3
+          ]
+         ]
+        },
+        {
+         "type": "molecule",
+         "formula": "CO",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           3
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "C + O2 → CO2",
+       "say": "One carbon atom and one oxygen molecule make one carbon dioxide molecule. Each side has 1 carbon and 2 oxygen.",
+       "pic": [
+        {
+         "el": "C",
+         "z": 6
+        },
+        "+",
+        {
+         "type": "molecule",
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "type": "molecule",
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "SO3 + H2O → H2SO4",
+       "say": "Sulfur trioxide and water make sulfuric acid. Each side has 1 sulfur, 4 oxygen and 2 hydrogen."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Counting carbons: meth, eth, prop, but",
@@ -241,7 +1338,432 @@
    "one_view": "This is an agreed naming rule.",
    "art": "Four short chains of 1, 2, 3 and 4 black balls, labelled meth, eth, prop and but, beside a red LPG cylinder.",
    "context": "This card shows how the names of carbon compounds count carbon atoms.",
-   "tier": "opt"
+   "tier": "opt",
+   "more": [
+    "Methane has one carbon atom sharing a pair with each of four hydrogen atoms.",
+    {
+     "type": "molecule",
+     "title": "Methane",
+     "formula": "CH4",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": -1.15
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": 1.15
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -1.15,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.15,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       0,
+       4,
+       1
+      ]
+     ],
+     "say": "Carbon has 4 outer electrons and shares each one with a hydrogen atom."
+    },
+    {
+     "type": "molecule",
+     "title": "Propane",
+     "formula": "C3H8",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": -1.2,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 1.2,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -1.2,
+       "y": -1.15
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -1.2,
+       "y": 1.15
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -2.35,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.2,
+       "y": -1.15
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.2,
+       "y": 1.15
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 2.35,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": -1.15
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": 1.15
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       0,
+       4,
+       1
+      ],
+      [
+       0,
+       5,
+       1
+      ],
+      [
+       2,
+       6,
+       1
+      ],
+      [
+       2,
+       7,
+       1
+      ],
+      [
+       2,
+       8,
+       1
+      ],
+      [
+       1,
+       9,
+       1
+      ],
+      [
+       1,
+       10,
+       1
+      ]
+     ],
+     "say": "Three carbon atoms in a chain, each with four shared pairs."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CH4 + 2 O2 → CO2 + 2 H2O",
+       "say": "Methane burns in oxygen. Each side has 1 carbon, 4 hydrogen and 4 oxygen.",
+       "pic": [
+        {
+         "type": "molecule",
+         "formula": "CH4",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": -1.15
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 1.15
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.15,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "type": "molecule",
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "type": "molecule",
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "type": "molecule",
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "type": "molecule",
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "type": "molecule",
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "C3H8 + 5 O2 → 3 CO2 + 4 H2O",
+       "say": "Propane burns. Each side has 3 carbon, 8 hydrogen and 10 oxygen."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Ions in salt water: Arrhenius",
@@ -268,7 +1790,59 @@
    ],
    "art": "A beaker of salt water with small plus and minus particles drifting freely, and no battery or wire anywhere in the picture.",
    "context": "This card tells how the idea of free ions in water was first doubted and then accepted.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "Salt is already made of ions. Water pulls them apart, and no electric current is needed.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "NaCl → Na^+ + Cl^−",
+       "say": "Dissolved salt splits into a sodium ion and a chloride ion. Each side has 1 sodium and 1 chlorine.",
+       "pic": [
+        "NaCl",
+        "→",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        }
+       ]
+      },
+      {
+       "eq": "CaCl2 → Ca^2+ + 2 Cl^−",
+       "say": "Calcium chloride gives one calcium ion and two chloride ions. Each side has 1 calcium and 2 chlorine.",
+       "pic": [
+        "CaCl2",
+        "→",
+        {
+         "el": "Ca",
+         "z": 20,
+         "charge": 2
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "IUPAC keeps the rule book",
@@ -307,7 +1881,95 @@
    ],
    "art": "One box of baking soda with four luggage tags tied to it: a kitchen name, a systematic name, an old name and a number.",
    "context": "This card explains why having several names is allowed, and what keeps them from causing confusion.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "Every name for baking soda describes the same substance. Heat splits it into three products.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 NaHCO3 → Na2CO3 + H2O + CO2",
+       "say": "Baking soda gives washing soda, water and carbon dioxide. Each side has 2 sodium, 2 hydrogen, 6 oxygen and 2 carbon."
+      }
+     ]
+    },
+    {
+     "type": "molecule",
+     "title": "Water",
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "Oxygen shares a pair with each hydrogen."
+    },
+    {
+     "type": "molecule",
+     "title": "Carbon dioxide",
+     "formula": "CO2",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.2,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       2,
+       2
+      ]
+     ],
+     "say": "Carbon shares two pairs with each oxygen."
+    }
+   ]
   },
   {
    "concept": "Shared names for safety",
@@ -350,7 +2012,171 @@
    ],
    "art": "The symbol O in the centre, with speech bubbles around it holding the word for oxygen in Tamil, Hindi, German, Chinese and English.",
    "context": "This card sets out a real argument about chemical words in Indian languages, with the reasons on each side.",
-   "tier": "opt"
+   "tier": "opt",
+   "more": [
+    "The equation for water reads the same in any language. The pictures show what it says.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 H2 + O2 → 2 H2O",
+       "say": "Two hydrogen molecules and one oxygen molecule make two water molecules. Each side has 4 hydrogen and 2 oxygen.",
+       "pic": [
+        {
+         "type": "molecule",
+         "formula": "H2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "type": "molecule",
+         "formula": "H2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "type": "molecule",
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "type": "molecule",
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        {
+         "type": "molecule",
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Who names a new element",
@@ -404,6 +2230,56 @@
    "tier": "opt",
    "quiz": [
     11
+   ],
+   "more": [
+    "In pure water, a few molecules pass a hydrogen ion to a neighbour. Water is a molecule, and oxygen shares a pair with each hydrogen.",
+    {
+     "type": "molecule",
+     "title": "A water molecule",
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "Oxygen shares one pair with each hydrogen."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 H2O ⇌ H3O^+ + OH^−",
+       "say": "Two water molecules sometimes swap one hydrogen ion and become two ions. The arrows go both ways because it happens in both directions. Each side has 4 hydrogen and 2 oxygen."
+      }
+     ]
+    }
    ]
   }
  ],
@@ -913,6 +2789,24 @@
    "meaning": "A heavier kind of hydrogen atom, whose nucleus holds one neutron as well as one proton.",
    "example": "About one hydrogen atom in every 6,400 in tap water is deuterium, so water is never only H₂O.",
    "art": "Two hydrogen atoms, one marked heavy."
+  },
+  {
+   "term": "shell",
+   "meaning": "A layer around the nucleus where electrons sit. The first shell holds 2 electrons, the second 8 and the third 8, for the first 20 elements.",
+   "example": "Sodium has 11 electrons: 2 in the first shell, 8 in the second and 1 in the third.",
+   "art": "An atom drawn as circles inside circles, with dots on each circle."
+  },
+  {
+   "term": "outer electron",
+   "meaning": "An electron in the outermost shell of an atom. These are the electrons that move or are shared when atoms join.",
+   "example": "Chlorine has 7 outer electrons and takes 1 to fill its shell.",
+   "art": "A chlorine atom with its outer shell ringed."
+  },
+  {
+   "term": "bond",
+   "meaning": "What holds atoms together. In a molecule it is a pair of electrons shared by two atoms.",
+   "example": "In water, oxygen shares one pair with each of two hydrogen atoms.",
+   "art": "Two circles with a dot and a cross between them."
   }
  ],
  "experiments": [
