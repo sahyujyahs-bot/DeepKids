@@ -3,6 +3,14 @@
   "src": "media/img/sci.states.liquids-up-close.L4/expl.0.webp",
   "drawn": true
  },
+ "expl.10": {
+  "src": "media/img/sci.states.liquids-up-close.L4/expl.10.webp",
+  "drawn": true
+ },
+ "expl.11": {
+  "src": "media/img/sci.states.liquids-up-close.L4/expl.11.webp",
+  "drawn": true
+ },
  "expl.2": {
   "src": "media/img/sci.states.liquids-up-close.L4/expl.2.webp",
   "drawn": true
@@ -17,6 +25,10 @@
  },
  "expl.5": {
   "src": "media/img/sci.states.liquids-up-close.L4/expl.5.webp",
+  "drawn": true
+ },
+ "expl.6": {
+  "src": "media/img/sci.states.liquids-up-close.L4/expl.6.webp",
   "drawn": true
  },
  "expl.7": {

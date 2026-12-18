@@ -1,4 +1,8 @@
 {
+ "expl.13": {
+  "src": "media/img/sci.microorganisms.parasites.L4/expl.13.webp",
+  "drawn": true
+ },
  "expl.2": {
   "src": "media/img/sci.microorganisms.parasites.L4/expl.2.webp",
   "drawn": true
@@ -9,6 +13,14 @@
  },
  "expl.5": {
   "src": "media/img/sci.microorganisms.parasites.L4/expl.5.webp",
+  "drawn": true
+ },
+ "expl.6": {
+  "src": "media/img/sci.microorganisms.parasites.L4/expl.6.webp",
+  "drawn": true
+ },
+ "expl.8": {
+  "src": "media/img/sci.microorganisms.parasites.L4/expl.8.webp",
   "drawn": true
  },
  "expl.9": {

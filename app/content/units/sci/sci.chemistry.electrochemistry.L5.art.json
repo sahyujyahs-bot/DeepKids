@@ -1,4 +1,8 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.chemistry.electrochemistry.L5/expl.0.webp",
+  "drawn": true
+ },
  "expl.1": {
   "src": "media/img/sci.chemistry.electrochemistry.L5/expl.1.webp",
   "drawn": true
@@ -7,8 +11,24 @@
   "src": "media/img/sci.chemistry.electrochemistry.L5/expl.11.webp",
   "drawn": true
  },
+ "expl.13": {
+  "src": "media/img/sci.chemistry.electrochemistry.L5/expl.13.webp",
+  "drawn": true
+ },
+ "expl.16": {
+  "src": "media/img/sci.chemistry.electrochemistry.L5/expl.16.webp",
+  "drawn": true
+ },
+ "expl.2": {
+  "src": "media/img/sci.chemistry.electrochemistry.L5/expl.2.webp",
+  "drawn": true
+ },
  "expl.5": {
   "src": "media/img/sci.chemistry.electrochemistry.L5/expl.5.webp",
+  "drawn": true
+ },
+ "expl.8": {
+  "src": "media/img/sci.chemistry.electrochemistry.L5/expl.8.webp",
   "drawn": true
  },
  "intro": {

@@ -7,12 +7,20 @@
   "src": "media/img/sci.light.living-light.L4/expl.1.webp",
   "drawn": true
  },
+ "expl.10": {
+  "src": "media/img/sci.light.living-light.L4/expl.10.webp",
+  "drawn": true
+ },
  "expl.11": {
   "src": "media/img/sci.light.living-light.L4/expl.11.webp",
   "drawn": true
  },
  "expl.12": {
   "src": "media/img/sci.light.living-light.L4/expl.12.webp",
+  "drawn": true
+ },
+ "expl.13": {
+  "src": "media/img/sci.light.living-light.L4/expl.13.webp",
   "drawn": true
  },
  "expl.2": {
@@ -37,6 +45,10 @@
  },
  "expl.8": {
   "src": "media/img/sci.light.living-light.L4/expl.8.webp",
+  "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.light.living-light.L4/expl.9.webp",
   "drawn": true
  },
  "flow.a2": {
