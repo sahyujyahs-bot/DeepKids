@@ -115,6 +115,10 @@
   "src": "media/img/sci.weather.clouds-and-rain.L4/setup.e2.0.webp",
   "drawn": true
  },
+ "summary": {
+  "src": "media/img/sci.weather.clouds-and-rain.L4/summary.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.16": {
   "src": "media/img/sci.weather.clouds-and-rain.L4/term.16.webp",
   "credit": "jimmy_tst, CC BY, via Openverse (flickr)"
