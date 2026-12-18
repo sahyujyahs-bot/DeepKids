@@ -63,6 +63,10 @@
   "src": "media/img/sci.evolution.story-of-life.L2/intro.webp",
   "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief"
  },
+ "roots.0": {
+  "src": "media/img/sci.evolution.story-of-life.L2/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.a1.0": {
   "src": "media/img/sci.evolution.story-of-life.L2/setup.a1.0.webp",
   "drawn": true
@@ -151,6 +155,10 @@
   "src": "media/img/sci.evolution.story-of-life.L2/setup.p1.1.webp",
   "drawn": true
  },
+ "summary": {
+  "src": "media/img/sci.evolution.story-of-life.L2/summary.webp",
+  "credit": "PaleoNeolitic (montage creator) · CC BY 4.0 · Wikimedia Commons"
+ },
  "term.0": {
   "src": "media/img/sci.evolution.story-of-life.L2/term.0.webp",
   "drawn": true
@@ -171,6 +179,10 @@
   "src": "media/img/sci.evolution.story-of-life.L2/term.4.webp",
   "credit": "James St. John (jsj1771) https://www.flickr.com/people/jsjgeology/, CC BY 2.0, via Wikimedia Commons"
  },
+ "term.5": {
+  "src": "media/img/sci.evolution.story-of-life.L2/term.5.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.6": {
   "src": "media/img/sci.evolution.story-of-life.L2/term.6.webp",
   "drawn": true
@@ -182,9 +194,5 @@
  "term.8": {
   "src": "media/img/sci.evolution.story-of-life.L2/term.8.webp",
   "drawn": true
- },
- "summary": {
-  "src": "media/img/sci.evolution.story-of-life.L2/summary.webp",
-  "credit": "PaleoNeolitic (montage creator) · CC BY 4.0 · Wikimedia Commons"
  }
 }

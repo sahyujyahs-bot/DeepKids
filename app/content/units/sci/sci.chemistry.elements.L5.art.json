@@ -19,6 +19,10 @@
   "src": "media/img/sci.chemistry.elements.L5/expl.12.webp",
   "drawn": true
  },
+ "expl.13": {
+  "src": "media/img/sci.chemistry.elements.L5/expl.13.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.14": {
   "src": "media/img/sci.chemistry.elements.L5/expl.14.webp",
   "drawn": true
@@ -107,6 +111,10 @@
   "src": "media/img/sci.chemistry.elements.L5/intro.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "roots.0": {
+  "src": "media/img/sci.chemistry.elements.L5/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.1": {
   "src": "media/img/sci.chemistry.elements.L5/setup.e1.1.webp",
   "drawn": true
@@ -122,6 +130,10 @@
  "term.1": {
   "src": "media/img/sci.chemistry.elements.L5/term.1.webp",
   "drawn": true
+ },
+ "term.10": {
+  "src": "media/img/sci.chemistry.elements.L5/term.10.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.11": {
   "src": "media/img/sci.chemistry.elements.L5/term.11.webp",
@@ -158,6 +170,10 @@
  "term.30": {
   "src": "media/img/sci.chemistry.elements.L5/term.30.webp",
   "drawn": true
+ },
+ "term.32": {
+  "src": "media/img/sci.chemistry.elements.L5/term.32.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.35": {
   "src": "media/img/sci.chemistry.elements.L5/term.35.webp",

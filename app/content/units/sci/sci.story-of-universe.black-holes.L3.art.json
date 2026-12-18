@@ -55,6 +55,10 @@
   "src": "media/img/sci.story-of-universe.black-holes.L3/intro.webp",
   "credit": "NASA/JPL-Caltech, public domain"
  },
+ "roots.0": {
+  "src": "media/img/sci.story-of-universe.black-holes.L3/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.a1.0": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/setup.a1.0.webp",
   "drawn": true

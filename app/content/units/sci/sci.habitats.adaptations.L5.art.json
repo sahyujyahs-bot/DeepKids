@@ -75,6 +75,10 @@
   "src": "media/img/sci.habitats.adaptations.L5/intro.webp",
   "credit": "CaracalShan, CC BY, via iNaturalist (right half recoloured)"
  },
+ "roots.0": {
+  "src": "media/img/sci.habitats.adaptations.L5/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.a1.0": {
   "src": "media/img/sci.habitats.adaptations.L5/setup.a1.0.webp",
   "drawn": true
@@ -251,6 +255,22 @@
   "src": "media/img/sci.habitats.adaptations.L5/summary.webp",
   "credit": "Ramesh Shenai and renjus box, CC BY, via iNaturalist"
  },
+ "term.0": {
+  "src": "media/img/sci.habitats.adaptations.L5/term.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.1": {
+  "src": "media/img/sci.habitats.adaptations.L5/term.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.10": {
+  "src": "media/img/sci.habitats.adaptations.L5/term.10.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.11": {
+  "src": "media/img/sci.habitats.adaptations.L5/term.11.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.12": {
   "src": "media/img/sci.habitats.adaptations.L5/term.12.webp",
   "credit": "harry beaman and Gianni Del Bufalo, CC BY, via iNaturalist"
@@ -271,6 +291,10 @@
   "src": "media/img/sci.habitats.adaptations.L5/term.16.webp",
   "credit": "Tejas M, CC BY, via iNaturalist"
  },
+ "term.3": {
+  "src": "media/img/sci.habitats.adaptations.L5/term.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.4": {
   "src": "media/img/sci.habitats.adaptations.L5/term.4.webp",
   "credit": "Jonathan Maitrot, CC BY, via iNaturalist"
@@ -278,6 +302,10 @@
  "term.5": {
   "src": "media/img/sci.habitats.adaptations.L5/term.5.webp",
   "credit": "Corey Farwell, CC BY, via iNaturalist"
+ },
+ "term.6": {
+  "src": "media/img/sci.habitats.adaptations.L5/term.6.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.7": {
   "src": "media/img/sci.habitats.adaptations.L5/term.7.webp",

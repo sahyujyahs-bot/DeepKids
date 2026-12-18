@@ -55,6 +55,18 @@
   "src": "media/img/sci.light.living-light.L5/expl.21.webp",
   "drawn": true
  },
+ "expl.22": {
+  "src": "media/img/sci.light.living-light.L5/expl.22.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.23": {
+  "src": "media/img/sci.light.living-light.L5/expl.23.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.24": {
+  "src": "media/img/sci.light.living-light.L5/expl.24.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.3": {
   "src": "media/img/sci.light.living-light.L5/expl.3.webp",
   "drawn": true
@@ -111,6 +123,10 @@
   "src": "media/img/sci.light.living-light.L5/intro.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "roots.0": {
+  "src": "media/img/sci.light.living-light.L5/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.0": {
   "src": "media/img/sci.light.living-light.L5/setup.e1.0.webp",
   "drawn": true
@@ -139,9 +155,21 @@
   "src": "media/img/sci.light.living-light.L5/term.14.webp",
   "drawn": true
  },
+ "term.20": {
+  "src": "media/img/sci.light.living-light.L5/term.20.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.27": {
+  "src": "media/img/sci.light.living-light.L5/term.27.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.31": {
   "src": "media/img/sci.light.living-light.L5/term.31.webp",
   "credit": "Santiago Martín-Bravo, CC BY, via iNaturalist"
+ },
+ "term.32": {
+  "src": "media/img/sci.light.living-light.L5/term.32.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.6": {
   "src": "media/img/sci.light.living-light.L5/term.6.webp",

@@ -1,4 +1,8 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.light.reflection.L4/expl.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.1": {
   "src": "media/img/sci.light.reflection.L4/expl.1.webp",
   "drawn": true
@@ -90,6 +94,10 @@
  "intro": {
   "src": "media/img/sci.light.reflection.L4/intro.webp",
   "drawn": true
+ },
+ "roots.0": {
+  "src": "media/img/sci.light.reflection.L4/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
   "src": "media/img/sci.light.reflection.L4/setup.a1.0.webp",
@@ -307,6 +315,10 @@
   "src": "media/img/sci.light.reflection.L4/term.2.webp",
   "drawn": true
  },
+ "term.3": {
+  "src": "media/img/sci.light.reflection.L4/term.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.4": {
   "src": "media/img/sci.light.reflection.L4/term.4.webp",
   "drawn": true
@@ -322,6 +334,10 @@
  "term.7": {
   "src": "media/img/sci.light.reflection.L4/term.7.webp",
   "drawn": true
+ },
+ "term.8": {
+  "src": "media/img/sci.light.reflection.L4/term.8.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.9": {
   "src": "media/img/sci.light.reflection.L4/term.9.webp",

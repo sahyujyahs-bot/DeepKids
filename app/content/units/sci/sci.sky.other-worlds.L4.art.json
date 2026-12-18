@@ -111,6 +111,10 @@
   "src": "media/img/sci.sky.other-worlds.L4/intro.webp",
   "drawn": true
  },
+ "roots.0": {
+  "src": "media/img/sci.sky.other-worlds.L4/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "story.0": {
   "src": "media/img/sci.sky.other-worlds.L4/story.0.webp",
   "drawn": true
@@ -214,6 +218,10 @@
  "term.3": {
   "src": "media/img/sci.sky.other-worlds.L4/term.3.webp",
   "drawn": true
+ },
+ "term.30": {
+  "src": "media/img/sci.sky.other-worlds.L4/term.30.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.31": {
   "src": "media/img/sci.sky.other-worlds.L4/term.31.webp",

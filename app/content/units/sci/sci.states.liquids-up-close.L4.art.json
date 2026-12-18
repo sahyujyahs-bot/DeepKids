@@ -3,6 +3,10 @@
   "src": "media/img/sci.states.liquids-up-close.L4/expl.0.webp",
   "drawn": true
  },
+ "expl.1": {
+  "src": "media/img/sci.states.liquids-up-close.L4/expl.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.10": {
   "src": "media/img/sci.states.liquids-up-close.L4/expl.10.webp",
   "drawn": true
@@ -77,6 +81,10 @@
  },
  "intro": {
   "src": "media/img/sci.states.liquids-up-close.L4/intro.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "roots.0": {
+  "src": "media/img/sci.states.liquids-up-close.L4/roots.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
@@ -207,13 +215,29 @@
   "src": "media/img/sci.states.liquids-up-close.L4/summary.webp",
   "credit": "José Manuel Suárez from Spain · CC BY 2.0 · Wikimedia Commons"
  },
+ "term.1": {
+  "src": "media/img/sci.states.liquids-up-close.L4/term.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.11": {
+  "src": "media/img/sci.states.liquids-up-close.L4/term.11.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.13": {
   "src": "media/img/sci.states.liquids-up-close.L4/term.13.webp",
   "drawn": true
  },
+ "term.15": {
+  "src": "media/img/sci.states.liquids-up-close.L4/term.15.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.3": {
   "src": "media/img/sci.states.liquids-up-close.L4/term.3.webp",
   "drawn": true
+ },
+ "term.4": {
+  "src": "media/img/sci.states.liquids-up-close.L4/term.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.5": {
   "src": "media/img/sci.states.liquids-up-close.L4/term.5.webp",

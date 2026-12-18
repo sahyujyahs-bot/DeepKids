@@ -27,6 +27,10 @@
   "src": "media/img/sci.the-very-small.nucleus.L5/expl.14.webp",
   "drawn": true
  },
+ "expl.15": {
+  "src": "media/img/sci.the-very-small.nucleus.L5/expl.15.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.16": {
   "src": "media/img/sci.the-very-small.nucleus.L5/expl.16.webp",
   "drawn": true
@@ -102,6 +106,10 @@
  "intro": {
   "src": "media/img/sci.the-very-small.nucleus.L5/intro.webp",
   "drawn": true
+ },
+ "roots.0": {
+  "src": "media/img/sci.the-very-small.nucleus.L5/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
   "src": "media/img/sci.the-very-small.nucleus.L5/setup.a1.0.webp",
@@ -290,6 +298,10 @@
  "term.24": {
   "src": "media/img/sci.the-very-small.nucleus.L5/term.24.webp",
   "drawn": true
+ },
+ "term.25": {
+  "src": "media/img/sci.the-very-small.nucleus.L5/term.25.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.26": {
   "src": "media/img/sci.the-very-small.nucleus.L5/term.26.webp",

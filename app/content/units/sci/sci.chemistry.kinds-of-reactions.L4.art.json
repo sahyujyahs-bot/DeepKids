@@ -3,6 +3,10 @@
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/expl.0.webp",
   "drawn": true
  },
+ "expl.1": {
+  "src": "media/img/sci.chemistry.kinds-of-reactions.L4/expl.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.2": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/expl.2.webp",
   "drawn": true
@@ -26,6 +30,10 @@
  "expl.7": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/expl.7.webp",
   "drawn": true
+ },
+ "expl.8": {
+  "src": "media/img/sci.chemistry.kinds-of-reactions.L4/expl.8.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.9": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/expl.9.webp",
@@ -62,6 +70,10 @@
  "intro": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/intro.webp",
   "drawn": true
+ },
+ "roots.0": {
+  "src": "media/img/sci.chemistry.kinds-of-reactions.L4/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/setup.a1.0.webp",
@@ -198,6 +210,14 @@
  "summary": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/summary.webp",
   "drawn": true
+ },
+ "term.14": {
+  "src": "media/img/sci.chemistry.kinds-of-reactions.L4/term.14.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.15": {
+  "src": "media/img/sci.chemistry.kinds-of-reactions.L4/term.15.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.3": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/term.3.webp",

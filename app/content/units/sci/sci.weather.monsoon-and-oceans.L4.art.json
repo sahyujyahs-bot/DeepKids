@@ -23,6 +23,10 @@
   "src": "media/img/sci.weather.monsoon-and-oceans.L4/expl.17.webp",
   "drawn": true
  },
+ "expl.18": {
+  "src": "media/img/sci.weather.monsoon-and-oceans.L4/expl.18.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.2": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L4/expl.2.webp",
   "drawn": true
@@ -59,6 +63,10 @@
   "src": "media/img/sci.weather.monsoon-and-oceans.L4/intro.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "roots.0": {
+  "src": "media/img/sci.weather.monsoon-and-oceans.L4/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.0": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L4/setup.e1.0.webp",
   "drawn": true
@@ -67,9 +75,21 @@
   "src": "media/img/sci.weather.monsoon-and-oceans.L4/summary.webp",
   "credit": "ABI imagery from NOAA's GOES-18 satellite · Public domain · Wikimedia Commons"
  },
+ "term.15": {
+  "src": "media/img/sci.weather.monsoon-and-oceans.L4/term.15.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.37": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L4/term.37.webp",
   "credit": "Aleatoric Consonance, CC BY, via Openverse (flickr)"
+ },
+ "term.38": {
+  "src": "media/img/sci.weather.monsoon-and-oceans.L4/term.38.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.4": {
+  "src": "media/img/sci.weather.monsoon-and-oceans.L4/term.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.48": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L4/term.48.webp",
@@ -79,6 +99,14 @@
   "src": "media/img/sci.weather.monsoon-and-oceans.L4/term.49.webp",
   "credit": "Bernt Rostad, CC BY, via Openverse (flickr)"
  },
+ "term.50": {
+  "src": "media/img/sci.weather.monsoon-and-oceans.L4/term.50.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.52": {
+  "src": "media/img/sci.weather.monsoon-and-oceans.L4/term.52.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.53": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L4/term.53.webp",
   "credit": "David Barrie, CC BY, via Openverse (flickr)"
@@ -86,5 +114,9 @@
  "term.57": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L4/term.57.webp",
   "credit": "NASA Goddard Photo and Video, CC BY, via Openverse (nasa)"
+ },
+ "term.6": {
+  "src": "media/img/sci.weather.monsoon-and-oceans.L4/term.6.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  }
 }

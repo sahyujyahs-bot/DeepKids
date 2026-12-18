@@ -15,6 +15,10 @@
   "src": "media/img/sci.forces.air-water-resistance.L5/expl.11.webp",
   "drawn": true
  },
+ "expl.2": {
+  "src": "media/img/sci.forces.air-water-resistance.L5/expl.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.3": {
   "src": "media/img/sci.forces.air-water-resistance.L5/expl.3.webp",
   "drawn": true
@@ -81,6 +85,10 @@
  },
  "intro": {
   "src": "media/img/sci.forces.air-water-resistance.L5/intro.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "roots.0": {
+  "src": "media/img/sci.forces.air-water-resistance.L5/roots.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
@@ -227,6 +235,14 @@
   "src": "media/img/sci.forces.air-water-resistance.L5/summary.webp",
   "credit": "Capt Raymond Geoffroy · Public domain · Wikimedia Commons"
  },
+ "term.0": {
+  "src": "media/img/sci.forces.air-water-resistance.L5/term.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.1": {
+  "src": "media/img/sci.forces.air-water-resistance.L5/term.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.10": {
   "src": "media/img/sci.forces.air-water-resistance.L5/term.10.webp",
   "drawn": true
@@ -263,6 +279,10 @@
   "src": "media/img/sci.forces.air-water-resistance.L5/term.18.webp",
   "drawn": true
  },
+ "term.2": {
+  "src": "media/img/sci.forces.air-water-resistance.L5/term.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.4": {
   "src": "media/img/sci.forces.air-water-resistance.L5/term.4.webp",
   "drawn": true
@@ -274,6 +294,10 @@
  "term.6": {
   "src": "media/img/sci.forces.air-water-resistance.L5/term.6.webp",
   "drawn": true
+ },
+ "term.7": {
+  "src": "media/img/sci.forces.air-water-resistance.L5/term.7.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.8": {
   "src": "media/img/sci.forces.air-water-resistance.L5/term.8.webp",

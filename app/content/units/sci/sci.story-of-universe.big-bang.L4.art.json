@@ -11,6 +11,10 @@
   "src": "media/img/sci.story-of-universe.big-bang.L4/expl.10.webp",
   "drawn": true
  },
+ "expl.11": {
+  "src": "media/img/sci.story-of-universe.big-bang.L4/expl.11.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.12": {
   "src": "media/img/sci.story-of-universe.big-bang.L4/expl.12.webp",
   "drawn": true
@@ -55,9 +59,17 @@
   "src": "media/img/sci.story-of-universe.big-bang.L4/expl.4.webp",
   "drawn": true
  },
+ "expl.5": {
+  "src": "media/img/sci.story-of-universe.big-bang.L4/expl.5.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.6": {
   "src": "media/img/sci.story-of-universe.big-bang.L4/expl.6.webp",
   "drawn": true
+ },
+ "expl.7": {
+  "src": "media/img/sci.story-of-universe.big-bang.L4/expl.7.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.9": {
   "src": "media/img/sci.story-of-universe.big-bang.L4/expl.9.webp",
@@ -95,6 +107,10 @@
   "src": "media/img/sci.story-of-universe.big-bang.L4/intro.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "roots.0": {
+  "src": "media/img/sci.story-of-universe.big-bang.L4/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.0": {
   "src": "media/img/sci.story-of-universe.big-bang.L4/setup.e1.0.webp",
   "drawn": true
@@ -118,5 +134,9 @@
  "term.3": {
   "src": "media/img/sci.story-of-universe.big-bang.L4/term.3.webp",
   "credit": "NASA, public domain"
+ },
+ "term.33": {
+  "src": "media/img/sci.story-of-universe.big-bang.L4/term.33.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  }
 }

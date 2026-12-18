@@ -19,6 +19,10 @@
   "src": "media/img/sci.chemistry.names-and-formulas.L5/expl.12.webp",
   "drawn": true
  },
+ "expl.13": {
+  "src": "media/img/sci.chemistry.names-and-formulas.L5/expl.13.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.14": {
   "src": "media/img/sci.chemistry.names-and-formulas.L5/expl.14.webp",
   "drawn": true
@@ -38,6 +42,10 @@
  "expl.18": {
   "src": "media/img/sci.chemistry.names-and-formulas.L5/expl.18.webp",
   "drawn": true
+ },
+ "expl.2": {
+  "src": "media/img/sci.chemistry.names-and-formulas.L5/expl.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.3": {
   "src": "media/img/sci.chemistry.names-and-formulas.L5/expl.3.webp",
@@ -214,6 +222,10 @@
  "spot.5": {
   "src": "media/img/sci.chemistry.names-and-formulas.L5/spot.5.webp",
   "drawn": true
+ },
+ "summary": {
+  "src": "media/img/sci.chemistry.names-and-formulas.L5/summary.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.0": {
   "src": "media/img/sci.chemistry.names-and-formulas.L5/term.0.webp",

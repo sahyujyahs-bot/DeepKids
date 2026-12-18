@@ -15,6 +15,10 @@
   "src": "media/img/sci.the-very-small.quantum.L5/expl.2.webp",
   "drawn": true
  },
+ "expl.9": {
+  "src": "media/img/sci.the-very-small.quantum.L5/expl.9.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "flow.a1": {
   "src": "media/img/sci.the-very-small.quantum.L5/flow.a1.webp",
   "drawn": true
@@ -43,6 +47,10 @@
   "src": "media/img/sci.the-very-small.quantum.L5/intro.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "term.0": {
+  "src": "media/img/sci.the-very-small.quantum.L5/term.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.1": {
   "src": "media/img/sci.the-very-small.quantum.L5/term.1.webp",
   "drawn": true
@@ -55,9 +63,17 @@
   "src": "media/img/sci.the-very-small.quantum.L5/term.14.webp",
   "drawn": true
  },
+ "term.16": {
+  "src": "media/img/sci.the-very-small.quantum.L5/term.16.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.18": {
   "src": "media/img/sci.the-very-small.quantum.L5/term.18.webp",
   "drawn": true
+ },
+ "term.2": {
+  "src": "media/img/sci.the-very-small.quantum.L5/term.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.20": {
   "src": "media/img/sci.the-very-small.quantum.L5/term.20.webp",
@@ -78,6 +94,10 @@
  "term.34": {
   "src": "media/img/sci.the-very-small.quantum.L5/term.34.webp",
   "drawn": true
+ },
+ "term.35": {
+  "src": "media/img/sci.the-very-small.quantum.L5/term.35.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.38": {
   "src": "media/img/sci.the-very-small.quantum.L5/term.38.webp",

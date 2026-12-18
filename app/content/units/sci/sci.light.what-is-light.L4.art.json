@@ -7,6 +7,10 @@
   "src": "media/img/sci.light.what-is-light.L4/expl.1.webp",
   "drawn": true
  },
+ "expl.10": {
+  "src": "media/img/sci.light.what-is-light.L4/expl.10.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.11": {
   "src": "media/img/sci.light.what-is-light.L4/expl.11.webp",
   "drawn": true
@@ -46,6 +50,10 @@
  "expl.8": {
   "src": "media/img/sci.light.what-is-light.L4/expl.8.webp",
   "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.light.what-is-light.L4/expl.9.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "flow.a1": {
   "src": "media/img/sci.light.what-is-light.L4/flow.a1.webp",
@@ -89,6 +97,10 @@
  },
  "intro": {
   "src": "media/img/sci.light.what-is-light.L4/intro.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "roots.0": {
+  "src": "media/img/sci.light.what-is-light.L4/roots.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
@@ -255,6 +267,10 @@
   "src": "media/img/sci.light.what-is-light.L4/term.11.webp",
   "drawn": true
  },
+ "term.12": {
+  "src": "media/img/sci.light.what-is-light.L4/term.12.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.14": {
   "src": "media/img/sci.light.what-is-light.L4/term.14.webp",
   "drawn": true
@@ -307,6 +323,10 @@
   "src": "media/img/sci.light.what-is-light.L4/term.5.webp",
   "drawn": true
  },
+ "term.6": {
+  "src": "media/img/sci.light.what-is-light.L4/term.6.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.7": {
   "src": "media/img/sci.light.what-is-light.L4/term.7.webp",
   "drawn": true
@@ -314,5 +334,9 @@
  "term.8": {
   "src": "media/img/sci.light.what-is-light.L4/term.8.webp",
   "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.light.what-is-light.L4/term.9.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  }
 }

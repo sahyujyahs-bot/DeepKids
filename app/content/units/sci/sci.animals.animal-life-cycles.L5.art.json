@@ -75,6 +75,10 @@
   "src": "media/img/sci.animals.animal-life-cycles.L5/intro.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "roots.0": {
+  "src": "media/img/sci.animals.animal-life-cycles.L5/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "summary": {
   "src": "media/img/sci.animals.animal-life-cycles.L5/summary.webp",
   "credit": "Clinton & Charles Robertson from Del Rio, Texas & College… · CC BY 2.0 · Wikimedia Commons"
@@ -83,8 +87,20 @@
   "src": "media/img/sci.animals.animal-life-cycles.L5/term.14.webp",
   "credit": "Falk Viczian Solarboot-Projekte gGmbH, CC BY, via iNaturalist"
  },
+ "term.19": {
+  "src": "media/img/sci.animals.animal-life-cycles.L5/term.19.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.2": {
   "src": "media/img/sci.animals.animal-life-cycles.L5/term.2.webp",
   "credit": "Lexi Amico, CC BY, via iNaturalist"
+ },
+ "term.5": {
+  "src": "media/img/sci.animals.animal-life-cycles.L5/term.5.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.9": {
+  "src": "media/img/sci.animals.animal-life-cycles.L5/term.9.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  }
 }

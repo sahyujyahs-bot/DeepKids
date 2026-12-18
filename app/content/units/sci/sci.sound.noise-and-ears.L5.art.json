@@ -1,7 +1,19 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/expl.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.1": {
   "src": "media/img/sci.sound.noise-and-ears.L5/expl.1.webp",
   "drawn": true
+ },
+ "expl.10": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/expl.10.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.11": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/expl.11.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.12": {
   "src": "media/img/sci.sound.noise-and-ears.L5/expl.12.webp",
@@ -10,6 +22,10 @@
  "expl.14": {
   "src": "media/img/sci.sound.noise-and-ears.L5/expl.14.webp",
   "drawn": true
+ },
+ "expl.15": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/expl.15.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.16": {
   "src": "media/img/sci.sound.noise-and-ears.L5/expl.16.webp",
@@ -31,6 +47,14 @@
   "src": "media/img/sci.sound.noise-and-ears.L5/expl.20.webp",
   "drawn": true
  },
+ "expl.21": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/expl.21.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.22": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/expl.22.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.3": {
   "src": "media/img/sci.sound.noise-and-ears.L5/expl.3.webp",
   "drawn": true
@@ -50,6 +74,10 @@
  "expl.8": {
   "src": "media/img/sci.sound.noise-and-ears.L5/expl.8.webp",
   "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/expl.9.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "flow.a1": {
   "src": "media/img/sci.sound.noise-and-ears.L5/flow.a1.webp",
@@ -87,6 +115,10 @@
   "src": "media/img/sci.sound.noise-and-ears.L5/intro.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "roots.0": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e2.0": {
   "src": "media/img/sci.sound.noise-and-ears.L5/setup.e2.0.webp",
   "drawn": true
@@ -94,6 +126,10 @@
  "summary": {
   "src": "media/img/sci.sound.noise-and-ears.L5/summary.webp",
   "drawn": true
+ },
+ "term.0": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/term.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.1": {
   "src": "media/img/sci.sound.noise-and-ears.L5/term.1.webp",
@@ -114,6 +150,30 @@
  "term.15": {
   "src": "media/img/sci.sound.noise-and-ears.L5/term.15.webp",
   "drawn": true
+ },
+ "term.16": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/term.16.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.17": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/term.17.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.19": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/term.19.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.2": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/term.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.20": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/term.20.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.21": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/term.21.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.23": {
   "src": "media/img/sci.sound.noise-and-ears.L5/term.23.webp",
@@ -147,6 +207,10 @@
   "src": "media/img/sci.sound.noise-and-ears.L5/term.30.webp",
   "drawn": true
  },
+ "term.31": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/term.31.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.35": {
   "src": "media/img/sci.sound.noise-and-ears.L5/term.35.webp",
   "drawn": true
@@ -166,6 +230,14 @@
  "term.39": {
   "src": "media/img/sci.sound.noise-and-ears.L5/term.39.webp",
   "drawn": true
+ },
+ "term.41": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/term.41.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.42": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/term.42.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.43": {
   "src": "media/img/sci.sound.noise-and-ears.L5/term.43.webp",
@@ -194,6 +266,22 @@
  "term.5": {
   "src": "media/img/sci.sound.noise-and-ears.L5/term.5.webp",
   "drawn": true
+ },
+ "term.51": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/term.51.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.52": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/term.52.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.55": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/term.55.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.56": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/term.56.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.7": {
   "src": "media/img/sci.sound.noise-and-ears.L5/term.7.webp",

@@ -27,6 +27,14 @@
   "src": "media/img/sci.forces.everyday-forces.L4/expl.14.webp",
   "drawn": true
  },
+ "expl.15": {
+  "src": "media/img/sci.forces.everyday-forces.L4/expl.15.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.16": {
+  "src": "media/img/sci.forces.everyday-forces.L4/expl.16.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.17": {
   "src": "media/img/sci.forces.everyday-forces.L4/expl.17.webp",
   "drawn": true
@@ -62,6 +70,10 @@
  "expl.7": {
   "src": "media/img/sci.forces.everyday-forces.L4/expl.7.webp",
   "drawn": true
+ },
+ "expl.8": {
+  "src": "media/img/sci.forces.everyday-forces.L4/expl.8.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.9": {
   "src": "media/img/sci.forces.everyday-forces.L4/expl.9.webp",
@@ -131,6 +143,10 @@
   "src": "media/img/sci.forces.everyday-forces.L4/intro.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "roots.0": {
+  "src": "media/img/sci.forces.everyday-forces.L4/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e2.0": {
   "src": "media/img/sci.forces.everyday-forces.L4/setup.e2.0.webp",
   "drawn": true
@@ -147,9 +163,21 @@
   "src": "media/img/sci.forces.everyday-forces.L4/summary.webp",
   "drawn": true
  },
+ "term.0": {
+  "src": "media/img/sci.forces.everyday-forces.L4/term.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.1": {
+  "src": "media/img/sci.forces.everyday-forces.L4/term.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.10": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.10.webp",
   "drawn": true
+ },
+ "term.11": {
+  "src": "media/img/sci.forces.everyday-forces.L4/term.11.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.12": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.12.webp",
@@ -163,6 +191,10 @@
   "src": "media/img/sci.forces.everyday-forces.L4/term.15.webp",
   "drawn": true
  },
+ "term.16": {
+  "src": "media/img/sci.forces.everyday-forces.L4/term.16.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.17": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.17.webp",
   "drawn": true
@@ -174,6 +206,10 @@
  "term.19": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.19.webp",
   "drawn": true
+ },
+ "term.2": {
+  "src": "media/img/sci.forces.everyday-forces.L4/term.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.20": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.20.webp",
@@ -259,6 +295,10 @@
   "src": "media/img/sci.forces.everyday-forces.L4/term.4.webp",
   "drawn": true
  },
+ "term.40": {
+  "src": "media/img/sci.forces.everyday-forces.L4/term.40.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.41": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.41.webp",
   "drawn": true
@@ -310,6 +350,10 @@
  "term.7": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.7.webp",
   "drawn": true
+ },
+ "term.8": {
+  "src": "media/img/sci.forces.everyday-forces.L4/term.8.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.9": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.9.webp",

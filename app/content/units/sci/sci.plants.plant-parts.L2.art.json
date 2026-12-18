@@ -35,6 +35,10 @@
   "src": "media/img/sci.plants.plant-parts.L2/intro.webp",
   "drawn": true
  },
+ "roots.0": {
+  "src": "media/img/sci.plants.plant-parts.L2/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.a1.0": {
   "src": "media/img/sci.plants.plant-parts.L2/setup.a1.0.webp",
   "drawn": true

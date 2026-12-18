@@ -1,4 +1,8 @@
 {
+ "expl.1": {
+  "src": "media/img/sci.chemistry.reaction-energy.L5/expl.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.10": {
   "src": "media/img/sci.chemistry.reaction-energy.L5/expl.10.webp",
   "drawn": true
@@ -15,6 +19,14 @@
   "src": "media/img/sci.chemistry.reaction-energy.L5/expl.13.webp",
   "drawn": true
  },
+ "expl.14": {
+  "src": "media/img/sci.chemistry.reaction-energy.L5/expl.14.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.15": {
+  "src": "media/img/sci.chemistry.reaction-energy.L5/expl.15.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.16": {
   "src": "media/img/sci.chemistry.reaction-energy.L5/expl.16.webp",
   "drawn": true
@@ -30,6 +42,26 @@
  "expl.19": {
   "src": "media/img/sci.chemistry.reaction-energy.L5/expl.19.webp",
   "drawn": true
+ },
+ "expl.2": {
+  "src": "media/img/sci.chemistry.reaction-energy.L5/expl.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.20": {
+  "src": "media/img/sci.chemistry.reaction-energy.L5/expl.20.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.3": {
+  "src": "media/img/sci.chemistry.reaction-energy.L5/expl.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.5": {
+  "src": "media/img/sci.chemistry.reaction-energy.L5/expl.5.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.6": {
+  "src": "media/img/sci.chemistry.reaction-energy.L5/expl.6.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.7": {
   "src": "media/img/sci.chemistry.reaction-energy.L5/expl.7.webp",
@@ -67,6 +99,10 @@
   "src": "media/img/sci.chemistry.reaction-energy.L5/intro.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "roots.0": {
+  "src": "media/img/sci.chemistry.reaction-energy.L5/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.0": {
   "src": "media/img/sci.chemistry.reaction-energy.L5/setup.e1.0.webp",
   "drawn": true
@@ -95,6 +131,10 @@
   "src": "media/img/sci.chemistry.reaction-energy.L5/term.1.webp",
   "drawn": true
  },
+ "term.10": {
+  "src": "media/img/sci.chemistry.reaction-energy.L5/term.10.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.11": {
   "src": "media/img/sci.chemistry.reaction-energy.L5/term.11.webp",
   "drawn": true
@@ -114,6 +154,10 @@
  "term.18": {
   "src": "media/img/sci.chemistry.reaction-energy.L5/term.18.webp",
   "drawn": true
+ },
+ "term.19": {
+  "src": "media/img/sci.chemistry.reaction-energy.L5/term.19.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.2": {
   "src": "media/img/sci.chemistry.reaction-energy.L5/term.2.webp",
@@ -139,6 +183,10 @@
   "src": "media/img/sci.chemistry.reaction-energy.L5/term.26.webp",
   "drawn": true
  },
+ "term.27": {
+  "src": "media/img/sci.chemistry.reaction-energy.L5/term.27.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.28": {
   "src": "media/img/sci.chemistry.reaction-energy.L5/term.28.webp",
   "drawn": true
@@ -147,6 +195,10 @@
   "src": "media/img/sci.chemistry.reaction-energy.L5/term.29.webp",
   "drawn": true
  },
+ "term.3": {
+  "src": "media/img/sci.chemistry.reaction-energy.L5/term.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.32": {
   "src": "media/img/sci.chemistry.reaction-energy.L5/term.32.webp",
   "drawn": true
@@ -154,6 +206,10 @@
  "term.33": {
   "src": "media/img/sci.chemistry.reaction-energy.L5/term.33.webp",
   "drawn": true
+ },
+ "term.35": {
+  "src": "media/img/sci.chemistry.reaction-energy.L5/term.35.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.36": {
   "src": "media/img/sci.chemistry.reaction-energy.L5/term.36.webp",

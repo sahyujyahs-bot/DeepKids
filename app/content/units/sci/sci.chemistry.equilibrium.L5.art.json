@@ -55,6 +55,14 @@
   "src": "media/img/sci.chemistry.equilibrium.L5/expl.5.webp",
   "drawn": true
  },
+ "expl.6": {
+  "src": "media/img/sci.chemistry.equilibrium.L5/expl.6.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.7": {
+  "src": "media/img/sci.chemistry.equilibrium.L5/expl.7.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.8": {
   "src": "media/img/sci.chemistry.equilibrium.L5/expl.8.webp",
   "drawn": true
@@ -111,6 +119,10 @@
   "src": "media/img/sci.chemistry.equilibrium.L5/setup.e2.1.webp",
   "drawn": true
  },
+ "summary": {
+  "src": "media/img/sci.chemistry.equilibrium.L5/summary.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.11": {
   "src": "media/img/sci.chemistry.equilibrium.L5/term.11.webp",
   "drawn": true
@@ -118,6 +130,10 @@
  "term.12": {
   "src": "media/img/sci.chemistry.equilibrium.L5/term.12.webp",
   "drawn": true
+ },
+ "term.13": {
+  "src": "media/img/sci.chemistry.equilibrium.L5/term.13.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.26": {
   "src": "media/img/sci.chemistry.equilibrium.L5/term.26.webp",
@@ -130,5 +146,9 @@
  "term.5": {
   "src": "media/img/sci.chemistry.equilibrium.L5/term.5.webp",
   "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.chemistry.equilibrium.L5/term.9.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  }
 }

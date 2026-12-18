@@ -87,6 +87,10 @@
   "src": "media/img/sci.food.food-safety.L4/intro.webp",
   "drawn": true
  },
+ "roots.0": {
+  "src": "media/img/sci.food.food-safety.L4/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.a1.0": {
   "src": "media/img/sci.food.food-safety.L4/setup.a1.0.webp",
   "drawn": true
@@ -299,13 +303,37 @@
   "src": "media/img/sci.food.food-safety.L4/term.15.webp",
   "drawn": true
  },
+ "term.16": {
+  "src": "media/img/sci.food.food-safety.L4/term.16.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.17": {
   "src": "media/img/sci.food.food-safety.L4/term.17.webp",
   "drawn": true
  },
+ "term.18": {
+  "src": "media/img/sci.food.food-safety.L4/term.18.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.19": {
+  "src": "media/img/sci.food.food-safety.L4/term.19.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.2": {
   "src": "media/img/sci.food.food-safety.L4/term.2.webp",
   "drawn": true
+ },
+ "term.3": {
+  "src": "media/img/sci.food.food-safety.L4/term.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.5": {
+  "src": "media/img/sci.food.food-safety.L4/term.5.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.6": {
+  "src": "media/img/sci.food.food-safety.L4/term.6.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.7": {
   "src": "media/img/sci.food.food-safety.L4/term.7.webp",

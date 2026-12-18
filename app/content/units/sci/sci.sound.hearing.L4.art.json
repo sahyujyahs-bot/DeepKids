@@ -7,6 +7,10 @@
   "src": "media/img/sci.sound.hearing.L4/expl.1.webp",
   "drawn": true
  },
+ "expl.10": {
+  "src": "media/img/sci.sound.hearing.L4/expl.10.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.11": {
   "src": "media/img/sci.sound.hearing.L4/expl.11.webp",
   "drawn": true
@@ -14,6 +18,14 @@
  "expl.12": {
   "src": "media/img/sci.sound.hearing.L4/expl.12.webp",
   "drawn": true
+ },
+ "expl.13": {
+  "src": "media/img/sci.sound.hearing.L4/expl.13.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.14": {
+  "src": "media/img/sci.sound.hearing.L4/expl.14.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.2": {
   "src": "media/img/sci.sound.hearing.L4/expl.2.webp",
@@ -38,6 +50,10 @@
  "expl.7": {
   "src": "media/img/sci.sound.hearing.L4/expl.7.webp",
   "drawn": true
+ },
+ "expl.8": {
+  "src": "media/img/sci.sound.hearing.L4/expl.8.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.9": {
   "src": "media/img/sci.sound.hearing.L4/expl.9.webp",
@@ -81,6 +97,10 @@
  },
  "intro": {
   "src": "media/img/sci.sound.hearing.L4/intro.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "roots.0": {
+  "src": "media/img/sci.sound.hearing.L4/roots.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
@@ -230,5 +250,29 @@
  "summary": {
   "src": "media/img/sci.sound.hearing.L4/summary.webp",
   "drawn": true
+ },
+ "term.0": {
+  "src": "media/img/sci.sound.hearing.L4/term.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.10": {
+  "src": "media/img/sci.sound.hearing.L4/term.10.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.14": {
+  "src": "media/img/sci.sound.hearing.L4/term.14.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.15": {
+  "src": "media/img/sci.sound.hearing.L4/term.15.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.17": {
+  "src": "media/img/sci.sound.hearing.L4/term.17.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.6": {
+  "src": "media/img/sci.sound.hearing.L4/term.6.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  }
 }

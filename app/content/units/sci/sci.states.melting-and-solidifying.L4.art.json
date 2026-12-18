@@ -35,6 +35,10 @@
   "src": "media/img/sci.states.melting-and-solidifying.L4/expl.6.webp",
   "drawn": true
  },
+ "expl.7": {
+  "src": "media/img/sci.states.melting-and-solidifying.L4/expl.7.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.8": {
   "src": "media/img/sci.states.melting-and-solidifying.L4/expl.8.webp",
   "drawn": true
@@ -79,6 +83,10 @@
   "src": "media/img/sci.states.melting-and-solidifying.L4/intro.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "roots.0": {
+  "src": "media/img/sci.states.melting-and-solidifying.L4/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.0": {
   "src": "media/img/sci.states.melting-and-solidifying.L4/setup.e1.0.webp",
   "drawn": true
@@ -90,5 +98,9 @@
  "summary": {
   "src": "media/img/sci.states.melting-and-solidifying.L4/summary.webp",
   "credit": "Sharon Mollerus · CC BY 2.0 · Wikimedia Commons"
+ },
+ "term.11": {
+  "src": "media/img/sci.states.melting-and-solidifying.L4/term.11.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  }
 }

@@ -19,6 +19,10 @@
   "src": "media/img/sci.habitats.where-life-lives.L5/expl.12.webp",
   "drawn": true
  },
+ "expl.13": {
+  "src": "media/img/sci.habitats.where-life-lives.L5/expl.13.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.14": {
   "src": "media/img/sci.habitats.where-life-lives.L5/expl.14.webp",
   "drawn": true
@@ -71,13 +75,41 @@
   "src": "media/img/sci.habitats.where-life-lives.L5/intro.webp",
   "credit": "Seig, CC BY, via iNaturalist"
  },
+ "roots.0": {
+  "src": "media/img/sci.habitats.where-life-lives.L5/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "summary": {
   "src": "media/img/sci.habitats.where-life-lives.L5/summary.webp",
   "drawn": true
  },
+ "term.11": {
+  "src": "media/img/sci.habitats.where-life-lives.L5/term.11.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.12": {
+  "src": "media/img/sci.habitats.where-life-lives.L5/term.12.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.13": {
+  "src": "media/img/sci.habitats.where-life-lives.L5/term.13.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.15": {
+  "src": "media/img/sci.habitats.where-life-lives.L5/term.15.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.17": {
+  "src": "media/img/sci.habitats.where-life-lives.L5/term.17.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.18": {
   "src": "media/img/sci.habitats.where-life-lives.L5/term.18.webp",
   "drawn": true
+ },
+ "term.2": {
+  "src": "media/img/sci.habitats.where-life-lives.L5/term.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.3": {
   "src": "media/img/sci.habitats.where-life-lives.L5/term.3.webp",

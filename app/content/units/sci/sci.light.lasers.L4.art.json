@@ -23,6 +23,10 @@
   "src": "media/img/sci.light.lasers.L4/expl.13.webp",
   "drawn": true
  },
+ "expl.14": {
+  "src": "media/img/sci.light.lasers.L4/expl.14.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.15": {
   "src": "media/img/sci.light.lasers.L4/expl.15.webp",
   "drawn": true
@@ -118,6 +122,10 @@
  "setup.e2.2": {
   "src": "media/img/sci.light.lasers.L4/setup.e2.2.webp",
   "drawn": true
+ },
+ "summary": {
+  "src": "media/img/sci.light.lasers.L4/summary.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.0": {
   "src": "media/img/sci.light.lasers.L4/term.0.webp",

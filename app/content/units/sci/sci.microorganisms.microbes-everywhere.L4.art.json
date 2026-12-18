@@ -19,6 +19,14 @@
   "src": "media/img/sci.microorganisms.microbes-everywhere.L4/expl.12.webp",
   "drawn": true
  },
+ "expl.13": {
+  "src": "media/img/sci.microorganisms.microbes-everywhere.L4/expl.13.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.14": {
+  "src": "media/img/sci.microorganisms.microbes-everywhere.L4/expl.14.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.15": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L4/expl.15.webp",
   "drawn": true
@@ -95,6 +103,10 @@
   "src": "media/img/sci.microorganisms.microbes-everywhere.L4/intro.webp",
   "credit": "Christine Young, CC BY, via iNaturalist"
  },
+ "roots.0": {
+  "src": "media/img/sci.microorganisms.microbes-everywhere.L4/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.0": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L4/setup.e1.0.webp",
   "drawn": true
@@ -138,6 +150,10 @@
  "term.0": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L4/term.0.webp",
   "drawn": true
+ },
+ "term.1": {
+  "src": "media/img/sci.microorganisms.microbes-everywhere.L4/term.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.11": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L4/term.11.webp",
@@ -183,9 +199,17 @@
   "src": "media/img/sci.microorganisms.microbes-everywhere.L4/term.25.webp",
   "drawn": true
  },
+ "term.27": {
+  "src": "media/img/sci.microorganisms.microbes-everywhere.L4/term.27.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.28": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L4/term.28.webp",
   "drawn": true
+ },
+ "term.29": {
+  "src": "media/img/sci.microorganisms.microbes-everywhere.L4/term.29.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.3": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L4/term.3.webp",
@@ -198,6 +222,10 @@
  "term.32": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L4/term.32.webp",
   "drawn": true
+ },
+ "term.33": {
+  "src": "media/img/sci.microorganisms.microbes-everywhere.L4/term.33.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.35": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L4/term.35.webp",

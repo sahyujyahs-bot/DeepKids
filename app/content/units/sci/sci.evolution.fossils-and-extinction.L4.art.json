@@ -7,6 +7,18 @@
   "src": "media/img/sci.evolution.fossils-and-extinction.L4/expl.1.webp",
   "drawn": true
  },
+ "expl.11": {
+  "src": "media/img/sci.evolution.fossils-and-extinction.L4/expl.11.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.12": {
+  "src": "media/img/sci.evolution.fossils-and-extinction.L4/expl.12.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.14": {
+  "src": "media/img/sci.evolution.fossils-and-extinction.L4/expl.14.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.15": {
   "src": "media/img/sci.evolution.fossils-and-extinction.L4/expl.15.webp",
   "drawn": true
@@ -31,6 +43,10 @@
   "src": "media/img/sci.evolution.fossils-and-extinction.L4/expl.2.webp",
   "drawn": true
  },
+ "expl.3": {
+  "src": "media/img/sci.evolution.fossils-and-extinction.L4/expl.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.4": {
   "src": "media/img/sci.evolution.fossils-and-extinction.L4/expl.4.webp",
   "drawn": true
@@ -42,6 +58,10 @@
  "expl.6": {
   "src": "media/img/sci.evolution.fossils-and-extinction.L4/expl.6.webp",
   "drawn": true
+ },
+ "expl.7": {
+  "src": "media/img/sci.evolution.fossils-and-extinction.L4/expl.7.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.8": {
   "src": "media/img/sci.evolution.fossils-and-extinction.L4/expl.8.webp",
@@ -83,6 +103,10 @@
   "src": "media/img/sci.evolution.fossils-and-extinction.L4/intro.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "roots.0": {
+  "src": "media/img/sci.evolution.fossils-and-extinction.L4/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.0": {
   "src": "media/img/sci.evolution.fossils-and-extinction.L4/setup.e1.0.webp",
   "drawn": true
@@ -99,6 +123,10 @@
   "src": "media/img/sci.evolution.fossils-and-extinction.L4/term.0.webp",
   "drawn": true
  },
+ "term.1": {
+  "src": "media/img/sci.evolution.fossils-and-extinction.L4/term.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.10": {
   "src": "media/img/sci.evolution.fossils-and-extinction.L4/term.10.webp",
   "drawn": true
@@ -110,6 +138,14 @@
  "term.12": {
   "src": "media/img/sci.evolution.fossils-and-extinction.L4/term.12.webp",
   "drawn": true
+ },
+ "term.13": {
+  "src": "media/img/sci.evolution.fossils-and-extinction.L4/term.13.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.14": {
+  "src": "media/img/sci.evolution.fossils-and-extinction.L4/term.14.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.15": {
   "src": "media/img/sci.evolution.fossils-and-extinction.L4/term.15.webp",
@@ -131,6 +167,10 @@
   "src": "media/img/sci.evolution.fossils-and-extinction.L4/term.19.webp",
   "drawn": true
  },
+ "term.2": {
+  "src": "media/img/sci.evolution.fossils-and-extinction.L4/term.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.20": {
   "src": "media/img/sci.evolution.fossils-and-extinction.L4/term.20.webp",
   "drawn": true
@@ -139,13 +179,45 @@
   "src": "media/img/sci.evolution.fossils-and-extinction.L4/term.21.webp",
   "drawn": true
  },
+ "term.22": {
+  "src": "media/img/sci.evolution.fossils-and-extinction.L4/term.22.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.24": {
+  "src": "media/img/sci.evolution.fossils-and-extinction.L4/term.24.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.27": {
   "src": "media/img/sci.evolution.fossils-and-extinction.L4/term.27.webp",
   "credit": "Siya ul haque, CC BY, via iNaturalist"
  },
+ "term.28": {
+  "src": "media/img/sci.evolution.fossils-and-extinction.L4/term.28.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.29": {
+  "src": "media/img/sci.evolution.fossils-and-extinction.L4/term.29.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.3": {
   "src": "media/img/sci.evolution.fossils-and-extinction.L4/term.3.webp",
   "drawn": true
+ },
+ "term.34": {
+  "src": "media/img/sci.evolution.fossils-and-extinction.L4/term.34.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.36": {
+  "src": "media/img/sci.evolution.fossils-and-extinction.L4/term.36.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.38": {
+  "src": "media/img/sci.evolution.fossils-and-extinction.L4/term.38.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.39": {
+  "src": "media/img/sci.evolution.fossils-and-extinction.L4/term.39.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.4": {
   "src": "media/img/sci.evolution.fossils-and-extinction.L4/term.4.webp",
@@ -178,6 +250,14 @@
  "term.47": {
   "src": "media/img/sci.evolution.fossils-and-extinction.L4/term.47.webp",
   "drawn": true
+ },
+ "term.48": {
+  "src": "media/img/sci.evolution.fossils-and-extinction.L4/term.48.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.49": {
+  "src": "media/img/sci.evolution.fossils-and-extinction.L4/term.49.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.5": {
   "src": "media/img/sci.evolution.fossils-and-extinction.L4/term.5.webp",

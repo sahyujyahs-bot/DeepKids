@@ -47,6 +47,10 @@
   "src": "media/img/sci.electricity.uses-of-electricity.L2/flow.p1.webp",
   "drawn": true
  },
+ "roots.0": {
+  "src": "media/img/sci.electricity.uses-of-electricity.L2/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.a1.0": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/setup.a1.0.webp",
   "drawn": true
@@ -123,6 +127,10 @@
   "src": "media/img/sci.electricity.uses-of-electricity.L2/setup.p1.1.webp",
   "drawn": true
  },
+ "summary": {
+  "src": "media/img/sci.electricity.uses-of-electricity.L2/summary.webp",
+  "drawn": true
+ },
  "term.0": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/term.0.webp",
   "drawn": true
@@ -153,10 +161,6 @@
  },
  "term.7": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/term.7.webp",
-  "drawn": true
- },
- "summary": {
-  "src": "media/img/sci.electricity.uses-of-electricity.L2/summary.webp",
   "drawn": true
  }
 }

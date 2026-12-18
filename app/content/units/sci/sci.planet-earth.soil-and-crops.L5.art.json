@@ -1,4 +1,8 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.planet-earth.soil-and-crops.L5/expl.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.10": {
   "src": "media/img/sci.planet-earth.soil-and-crops.L5/expl.10.webp",
   "drawn": true
@@ -11,9 +15,17 @@
   "src": "media/img/sci.planet-earth.soil-and-crops.L5/expl.12.webp",
   "drawn": true
  },
+ "expl.13": {
+  "src": "media/img/sci.planet-earth.soil-and-crops.L5/expl.13.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.14": {
   "src": "media/img/sci.planet-earth.soil-and-crops.L5/expl.14.webp",
   "drawn": true
+ },
+ "expl.15": {
+  "src": "media/img/sci.planet-earth.soil-and-crops.L5/expl.15.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.16": {
   "src": "media/img/sci.planet-earth.soil-and-crops.L5/expl.16.webp",
@@ -51,9 +63,17 @@
   "src": "media/img/sci.planet-earth.soil-and-crops.L5/expl.6.webp",
   "drawn": true
  },
+ "expl.7": {
+  "src": "media/img/sci.planet-earth.soil-and-crops.L5/expl.7.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.8": {
   "src": "media/img/sci.planet-earth.soil-and-crops.L5/expl.8.webp",
   "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.planet-earth.soil-and-crops.L5/expl.9.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "flow.a3": {
   "src": "media/img/sci.planet-earth.soil-and-crops.L5/flow.a3.webp",
@@ -83,6 +103,10 @@
   "src": "media/img/sci.planet-earth.soil-and-crops.L5/intro.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "roots.0": {
+  "src": "media/img/sci.planet-earth.soil-and-crops.L5/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.0": {
   "src": "media/img/sci.planet-earth.soil-and-crops.L5/setup.e1.0.webp",
   "drawn": true
@@ -103,16 +127,80 @@
   "src": "media/img/sci.planet-earth.soil-and-crops.L5/summary.webp",
   "credit": "HolgerK at English Wikipedia · Public domain · Wikimedia Commons"
  },
+ "term.0": {
+  "src": "media/img/sci.planet-earth.soil-and-crops.L5/term.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.1": {
+  "src": "media/img/sci.planet-earth.soil-and-crops.L5/term.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.10": {
   "src": "media/img/sci.planet-earth.soil-and-crops.L5/term.10.webp",
   "credit": "NASA, public domain"
+ },
+ "term.13": {
+  "src": "media/img/sci.planet-earth.soil-and-crops.L5/term.13.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.16": {
   "src": "media/img/sci.planet-earth.soil-and-crops.L5/term.16.webp",
   "credit": "葉子, CC0, via iNaturalist"
  },
+ "term.22": {
+  "src": "media/img/sci.planet-earth.soil-and-crops.L5/term.22.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.25": {
+  "src": "media/img/sci.planet-earth.soil-and-crops.L5/term.25.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.26": {
+  "src": "media/img/sci.planet-earth.soil-and-crops.L5/term.26.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.30": {
+  "src": "media/img/sci.planet-earth.soil-and-crops.L5/term.30.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.35": {
+  "src": "media/img/sci.planet-earth.soil-and-crops.L5/term.35.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.38": {
+  "src": "media/img/sci.planet-earth.soil-and-crops.L5/term.38.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.4": {
+  "src": "media/img/sci.planet-earth.soil-and-crops.L5/term.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.5": {
+  "src": "media/img/sci.planet-earth.soil-and-crops.L5/term.5.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.51": {
+  "src": "media/img/sci.planet-earth.soil-and-crops.L5/term.51.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.55": {
+  "src": "media/img/sci.planet-earth.soil-and-crops.L5/term.55.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.58": {
+  "src": "media/img/sci.planet-earth.soil-and-crops.L5/term.58.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.69": {
+  "src": "media/img/sci.planet-earth.soil-and-crops.L5/term.69.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.74": {
   "src": "media/img/sci.planet-earth.soil-and-crops.L5/term.74.webp",
   "credit": "Sushant More, CC0, via iNaturalist"
+ },
+ "term.78": {
+  "src": "media/img/sci.planet-earth.soil-and-crops.L5/term.78.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  }
 }

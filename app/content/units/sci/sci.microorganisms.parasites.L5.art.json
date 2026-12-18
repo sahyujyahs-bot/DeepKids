@@ -15,9 +15,21 @@
   "src": "media/img/sci.microorganisms.parasites.L5/expl.11.webp",
   "drawn": true
  },
+ "expl.12": {
+  "src": "media/img/sci.microorganisms.parasites.L5/expl.12.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.14": {
+  "src": "media/img/sci.microorganisms.parasites.L5/expl.14.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.15": {
   "src": "media/img/sci.microorganisms.parasites.L5/expl.15.webp",
   "drawn": true
+ },
+ "expl.16": {
+  "src": "media/img/sci.microorganisms.parasites.L5/expl.16.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.17": {
   "src": "media/img/sci.microorganisms.parasites.L5/expl.17.webp",
@@ -51,6 +63,10 @@
   "src": "media/img/sci.microorganisms.parasites.L5/expl.8.webp",
   "drawn": true
  },
+ "expl.9": {
+  "src": "media/img/sci.microorganisms.parasites.L5/expl.9.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "flow.a1": {
   "src": "media/img/sci.microorganisms.parasites.L5/flow.a1.webp",
   "drawn": true
@@ -82,6 +98,10 @@
  "intro": {
   "src": "media/img/sci.microorganisms.parasites.L5/intro.webp",
   "credit": "Kristof Zyskowski, CC BY, via iNaturalist"
+ },
+ "roots.0": {
+  "src": "media/img/sci.microorganisms.parasites.L5/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.e1.0": {
   "src": "media/img/sci.microorganisms.parasites.L5/setup.e1.0.webp",
@@ -115,6 +135,10 @@
   "src": "media/img/sci.microorganisms.parasites.L5/term.1.webp",
   "drawn": true
  },
+ "term.10": {
+  "src": "media/img/sci.microorganisms.parasites.L5/term.10.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.11": {
   "src": "media/img/sci.microorganisms.parasites.L5/term.11.webp",
   "drawn": true
@@ -131,9 +155,25 @@
   "src": "media/img/sci.microorganisms.parasites.L5/term.14.webp",
   "drawn": true
  },
+ "term.15": {
+  "src": "media/img/sci.microorganisms.parasites.L5/term.15.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.16": {
+  "src": "media/img/sci.microorganisms.parasites.L5/term.16.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.18": {
   "src": "media/img/sci.microorganisms.parasites.L5/term.18.webp",
   "drawn": true
+ },
+ "term.19": {
+  "src": "media/img/sci.microorganisms.parasites.L5/term.19.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.2": {
+  "src": "media/img/sci.microorganisms.parasites.L5/term.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.20": {
   "src": "media/img/sci.microorganisms.parasites.L5/term.20.webp",
@@ -158,5 +198,13 @@
  "term.7": {
   "src": "media/img/sci.microorganisms.parasites.L5/term.7.webp",
   "drawn": true
+ },
+ "term.8": {
+  "src": "media/img/sci.microorganisms.parasites.L5/term.8.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.9": {
+  "src": "media/img/sci.microorganisms.parasites.L5/term.9.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  }
 }

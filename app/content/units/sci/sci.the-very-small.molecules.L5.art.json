@@ -23,6 +23,10 @@
   "src": "media/img/sci.the-very-small.molecules.L5/expl.5.webp",
   "drawn": true
  },
+ "expl.7": {
+  "src": "media/img/sci.the-very-small.molecules.L5/expl.7.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "flow.a1": {
   "src": "media/img/sci.the-very-small.molecules.L5/flow.a1.webp",
   "drawn": true
@@ -49,6 +53,10 @@
  },
  "intro": {
   "src": "media/img/sci.the-very-small.molecules.L5/intro.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "roots.0": {
+  "src": "media/img/sci.the-very-small.molecules.L5/roots.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.e1.1": {
@@ -102,6 +110,10 @@
  "term.2": {
   "src": "media/img/sci.the-very-small.molecules.L5/term.2.webp",
   "drawn": true
+ },
+ "term.21": {
+  "src": "media/img/sci.the-very-small.molecules.L5/term.21.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.32": {
   "src": "media/img/sci.the-very-small.molecules.L5/term.32.webp",

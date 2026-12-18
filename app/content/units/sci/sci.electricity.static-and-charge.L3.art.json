@@ -19,6 +19,10 @@
   "src": "media/img/sci.electricity.static-and-charge.L3/expl.4.webp",
   "drawn": true
  },
+ "expl.5": {
+  "src": "media/img/sci.electricity.static-and-charge.L3/expl.5.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.6": {
   "src": "media/img/sci.electricity.static-and-charge.L3/expl.6.webp",
   "credit": "NASA, public domain"
@@ -94,6 +98,10 @@
  "intro": {
   "src": "media/img/sci.electricity.static-and-charge.L3/intro.webp",
   "credit": "Piper from Colorado, CC BY 2.0, via Wikimedia Commons"
+ },
+ "roots.0": {
+  "src": "media/img/sci.electricity.static-and-charge.L3/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
   "src": "media/img/sci.electricity.static-and-charge.L3/setup.a1.0.webp",

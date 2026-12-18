@@ -43,6 +43,10 @@
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/expl.2.webp",
   "drawn": true
  },
+ "expl.3": {
+  "src": "media/img/sci.how-we-know.questioning-evidence.L5/expl.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.4": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/expl.4.webp",
   "drawn": true
@@ -62,6 +66,10 @@
  "expl.8": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/expl.8.webp",
   "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.how-we-know.questioning-evidence.L5/expl.9.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "flow.a1": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/flow.a1.webp",
@@ -98,6 +106,10 @@
  "intro": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/intro.webp",
   "drawn": true
+ },
+ "roots.0": {
+  "src": "media/img/sci.how-we-know.questioning-evidence.L5/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/setup.a1.0.webp",
@@ -219,6 +231,10 @@
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/spot.5.webp",
   "drawn": true
  },
+ "summary": {
+  "src": "media/img/sci.how-we-know.questioning-evidence.L5/summary.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.0": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.0.webp",
   "drawn": true
@@ -227,9 +243,17 @@
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.1.webp",
   "drawn": true
  },
+ "term.10": {
+  "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.10.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.12": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.12.webp",
   "drawn": true
+ },
+ "term.13": {
+  "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.13.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.14": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.14.webp",
@@ -263,9 +287,17 @@
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.20.webp",
   "drawn": true
  },
+ "term.21": {
+  "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.21.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.22": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.22.webp",
   "drawn": true
+ },
+ "term.23": {
+  "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.23.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.24": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.24.webp",
@@ -315,6 +347,10 @@
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.34.webp",
   "drawn": true
  },
+ "term.35": {
+  "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.35.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.36": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.36.webp",
   "drawn": true
@@ -343,8 +379,28 @@
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.41.webp",
   "drawn": true
  },
+ "term.42": {
+  "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.42.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.5": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.5.webp",
   "drawn": true
+ },
+ "term.6": {
+  "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.6.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.7": {
+  "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.7.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.8": {
+  "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.8.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.9": {
+  "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.9.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  }
 }

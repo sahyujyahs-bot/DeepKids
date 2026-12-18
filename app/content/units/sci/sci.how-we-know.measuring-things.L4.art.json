@@ -19,6 +19,10 @@
   "src": "media/img/sci.how-we-know.measuring-things.L4/expl.12.webp",
   "drawn": true
  },
+ "expl.13": {
+  "src": "media/img/sci.how-we-know.measuring-things.L4/expl.13.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.14": {
   "src": "media/img/sci.how-we-know.measuring-things.L4/expl.14.webp",
   "drawn": true
@@ -34,6 +38,10 @@
  "expl.18": {
   "src": "media/img/sci.how-we-know.measuring-things.L4/expl.18.webp",
   "drawn": true
+ },
+ "expl.19": {
+  "src": "media/img/sci.how-we-know.measuring-things.L4/expl.19.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.2": {
   "src": "media/img/sci.how-we-know.measuring-things.L4/expl.2.webp",
@@ -111,6 +119,10 @@
   "src": "media/img/sci.how-we-know.measuring-things.L4/intro.webp",
   "drawn": true
  },
+ "roots.0": {
+  "src": "media/img/sci.how-we-know.measuring-things.L4/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.0": {
   "src": "media/img/sci.how-we-know.measuring-things.L4/setup.e1.0.webp",
   "drawn": true
@@ -126,6 +138,14 @@
  "summary": {
   "src": "media/img/sci.how-we-know.measuring-things.L4/summary.webp",
   "drawn": true
+ },
+ "term.0": {
+  "src": "media/img/sci.how-we-know.measuring-things.L4/term.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.1": {
+  "src": "media/img/sci.how-we-know.measuring-things.L4/term.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.10": {
   "src": "media/img/sci.how-we-know.measuring-things.L4/term.10.webp",
@@ -150,6 +170,10 @@
  "term.15": {
   "src": "media/img/sci.how-we-know.measuring-things.L4/term.15.webp",
   "drawn": true
+ },
+ "term.16": {
+  "src": "media/img/sci.how-we-know.measuring-things.L4/term.16.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.18": {
   "src": "media/img/sci.how-we-know.measuring-things.L4/term.18.webp",
@@ -198,6 +222,14 @@
  "term.28": {
   "src": "media/img/sci.how-we-know.measuring-things.L4/term.28.webp",
   "drawn": true
+ },
+ "term.29": {
+  "src": "media/img/sci.how-we-know.measuring-things.L4/term.29.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.3": {
+  "src": "media/img/sci.how-we-know.measuring-things.L4/term.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.30": {
   "src": "media/img/sci.how-we-know.measuring-things.L4/term.30.webp",
@@ -259,6 +291,14 @@
   "src": "media/img/sci.how-we-know.measuring-things.L4/term.43.webp",
   "drawn": true
  },
+ "term.44": {
+  "src": "media/img/sci.how-we-know.measuring-things.L4/term.44.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.45": {
+  "src": "media/img/sci.how-we-know.measuring-things.L4/term.45.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.47": {
   "src": "media/img/sci.how-we-know.measuring-things.L4/term.47.webp",
   "drawn": true
@@ -295,6 +335,10 @@
   "src": "media/img/sci.how-we-know.measuring-things.L4/term.54.webp",
   "drawn": true
  },
+ "term.55": {
+  "src": "media/img/sci.how-we-know.measuring-things.L4/term.55.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.56": {
   "src": "media/img/sci.how-we-know.measuring-things.L4/term.56.webp",
   "drawn": true
@@ -310,5 +354,9 @@
  "term.8": {
   "src": "media/img/sci.how-we-know.measuring-things.L4/term.8.webp",
   "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.how-we-know.measuring-things.L4/term.9.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  }
 }

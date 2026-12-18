@@ -11,6 +11,10 @@
   "src": "media/img/sci.weather.weather.L4/expl.10.webp",
   "drawn": true
  },
+ "expl.11": {
+  "src": "media/img/sci.weather.weather.L4/expl.11.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.12": {
   "src": "media/img/sci.weather.weather.L4/expl.12.webp",
   "drawn": true
@@ -42,6 +46,10 @@
  "expl.3": {
   "src": "media/img/sci.weather.weather.L4/expl.3.webp",
   "drawn": true
+ },
+ "expl.4": {
+  "src": "media/img/sci.weather.weather.L4/expl.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.5": {
   "src": "media/img/sci.weather.weather.L4/expl.5.webp",
@@ -91,6 +99,10 @@
   "src": "media/img/sci.weather.weather.L4/intro.webp",
   "credit": "NASA, public domain"
  },
+ "roots.0": {
+  "src": "media/img/sci.weather.weather.L4/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e2.0": {
   "src": "media/img/sci.weather.weather.L4/setup.e2.0.webp",
   "drawn": true
@@ -99,6 +111,18 @@
   "src": "media/img/sci.weather.weather.L4/summary.webp",
   "credit": "Maxime Raynal from France · CC BY 2.0 · Wikimedia Commons"
  },
+ "term.11": {
+  "src": "media/img/sci.weather.weather.L4/term.11.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.16": {
+  "src": "media/img/sci.weather.weather.L4/term.16.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.19": {
+  "src": "media/img/sci.weather.weather.L4/term.19.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.23": {
   "src": "media/img/sci.weather.weather.L4/term.23.webp",
   "credit": "pingnews.com, Public domain, via Openverse (flickr)"
@@ -106,5 +130,9 @@
  "term.29": {
   "src": "media/img/sci.weather.weather.L4/term.29.webp",
   "credit": "NASA, public domain"
+ },
+ "term.6": {
+  "src": "media/img/sci.weather.weather.L4/term.6.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  }
 }

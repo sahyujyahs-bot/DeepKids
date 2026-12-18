@@ -11,6 +11,14 @@
   "src": "media/img/sci.changes.fire.L3/expl.10.webp",
   "credit": "MarkBuckawicki, CC0, via Wikimedia Commons"
  },
+ "expl.11": {
+  "src": "media/img/sci.changes.fire.L3/expl.11.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.12": {
+  "src": "media/img/sci.changes.fire.L3/expl.12.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.2": {
   "src": "media/img/sci.changes.fire.L3/expl.2.webp",
   "credit": "derivative work: Forrestjunky Candle-flame-and-reflection.jpg: Richard W.M. Jone, Public domain, via Wikimedia Commons"
@@ -94,6 +102,10 @@
  "intro": {
   "src": "media/img/sci.changes.fire.L3/intro.webp",
   "credit": "Richard W.M. Jones, Public domain, via Wikimedia Commons"
+ },
+ "roots.0": {
+  "src": "media/img/sci.changes.fire.L3/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
   "src": "media/img/sci.changes.fire.L3/setup.a1.0.webp",
@@ -235,6 +247,10 @@
   "src": "media/img/sci.changes.fire.L3/term.13.webp",
   "credit": "Jon Sullivan, Public domain, via Wikimedia Commons"
  },
+ "term.14": {
+  "src": "media/img/sci.changes.fire.L3/term.14.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.15": {
   "src": "media/img/sci.changes.fire.L3/term.15.webp",
   "drawn": true
@@ -246,6 +262,10 @@
  "term.17": {
   "src": "media/img/sci.changes.fire.L3/term.17.webp",
   "drawn": true
+ },
+ "term.19": {
+  "src": "media/img/sci.changes.fire.L3/term.19.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.2": {
   "src": "media/img/sci.changes.fire.L3/term.2.webp",

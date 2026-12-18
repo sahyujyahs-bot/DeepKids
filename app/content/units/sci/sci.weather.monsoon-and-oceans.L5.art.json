@@ -3,6 +3,10 @@
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/expl.1.webp",
   "drawn": true
  },
+ "expl.10": {
+  "src": "media/img/sci.weather.monsoon-and-oceans.L5/expl.10.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.2": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/expl.2.webp",
   "drawn": true
@@ -50,6 +54,10 @@
  "intro": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/intro.webp",
   "credit": "NASA/JPL Ocean Surface Topography Team, public domain"
+ },
+ "roots.0": {
+  "src": "media/img/sci.weather.monsoon-and-oceans.L5/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.e1.0": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/setup.e1.0.webp",

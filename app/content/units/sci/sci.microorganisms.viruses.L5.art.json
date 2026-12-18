@@ -7,6 +7,10 @@
   "src": "media/img/sci.microorganisms.viruses.L5/expl.1.webp",
   "drawn": true
  },
+ "expl.10": {
+  "src": "media/img/sci.microorganisms.viruses.L5/expl.10.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.12": {
   "src": "media/img/sci.microorganisms.viruses.L5/expl.12.webp",
   "drawn": true
@@ -47,6 +51,14 @@
   "src": "media/img/sci.microorganisms.viruses.L5/expl.7.webp",
   "drawn": true
  },
+ "expl.8": {
+  "src": "media/img/sci.microorganisms.viruses.L5/expl.8.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.9": {
+  "src": "media/img/sci.microorganisms.viruses.L5/expl.9.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "flow.a3": {
   "src": "media/img/sci.microorganisms.viruses.L5/flow.a3.webp",
   "drawn": true
@@ -78,6 +90,10 @@
  "intro": {
   "src": "media/img/sci.microorganisms.viruses.L5/intro.webp",
   "drawn": true
+ },
+ "roots.0": {
+  "src": "media/img/sci.microorganisms.viruses.L5/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.e1.0": {
   "src": "media/img/sci.microorganisms.viruses.L5/setup.e1.0.webp",
@@ -130,6 +146,14 @@
  "term.14": {
   "src": "media/img/sci.microorganisms.viruses.L5/term.14.webp",
   "drawn": true
+ },
+ "term.15": {
+  "src": "media/img/sci.microorganisms.viruses.L5/term.15.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.16": {
+  "src": "media/img/sci.microorganisms.viruses.L5/term.16.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.17": {
   "src": "media/img/sci.microorganisms.viruses.L5/term.17.webp",

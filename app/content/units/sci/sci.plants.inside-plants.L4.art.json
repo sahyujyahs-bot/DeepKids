@@ -107,8 +107,20 @@
   "src": "media/img/sci.plants.inside-plants.L4/intro.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "roots.0": {
+  "src": "media/img/sci.plants.inside-plants.L4/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "summary": {
   "src": "media/img/sci.plants.inside-plants.L4/summary.webp",
   "drawn": true
+ },
+ "term.1": {
+  "src": "media/img/sci.plants.inside-plants.L4/term.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.31": {
+  "src": "media/img/sci.plants.inside-plants.L4/term.31.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  }
 }

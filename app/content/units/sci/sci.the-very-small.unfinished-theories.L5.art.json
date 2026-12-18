@@ -23,9 +23,17 @@
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/expl.19.webp",
   "drawn": true
  },
+ "expl.3": {
+  "src": "media/img/sci.the-very-small.unfinished-theories.L5/expl.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.4": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/expl.4.webp",
   "drawn": true
+ },
+ "expl.7": {
+  "src": "media/img/sci.the-very-small.unfinished-theories.L5/expl.7.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.9": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/expl.9.webp",
@@ -49,6 +57,10 @@
  },
  "intro": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/intro.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "roots.0": {
+  "src": "media/img/sci.the-very-small.unfinished-theories.L5/roots.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.0": {

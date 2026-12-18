@@ -23,6 +23,10 @@
   "src": "media/img/sci.forces.balanced-forces.L5/expl.13.webp",
   "drawn": true
  },
+ "expl.14": {
+  "src": "media/img/sci.forces.balanced-forces.L5/expl.14.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.15": {
   "src": "media/img/sci.forces.balanced-forces.L5/expl.15.webp",
   "drawn": true
@@ -58,6 +62,10 @@
  "expl.6": {
   "src": "media/img/sci.forces.balanced-forces.L5/expl.6.webp",
   "drawn": true
+ },
+ "expl.7": {
+  "src": "media/img/sci.forces.balanced-forces.L5/expl.7.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.8": {
   "src": "media/img/sci.forces.balanced-forces.L5/expl.8.webp",
@@ -99,6 +107,10 @@
   "src": "media/img/sci.forces.balanced-forces.L5/intro.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "roots.0": {
+  "src": "media/img/sci.forces.balanced-forces.L5/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.0": {
   "src": "media/img/sci.forces.balanced-forces.L5/setup.e1.0.webp",
   "drawn": true
@@ -122,6 +134,26 @@
  "summary": {
   "src": "media/img/sci.forces.balanced-forces.L5/summary.webp",
   "drawn": true
+ },
+ "term.0": {
+  "src": "media/img/sci.forces.balanced-forces.L5/term.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.1": {
+  "src": "media/img/sci.forces.balanced-forces.L5/term.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.11": {
+  "src": "media/img/sci.forces.balanced-forces.L5/term.11.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.12": {
+  "src": "media/img/sci.forces.balanced-forces.L5/term.12.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.13": {
+  "src": "media/img/sci.forces.balanced-forces.L5/term.13.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.14": {
   "src": "media/img/sci.forces.balanced-forces.L5/term.14.webp",
@@ -166,6 +198,10 @@
  "term.3": {
   "src": "media/img/sci.forces.balanced-forces.L5/term.3.webp",
   "drawn": true
+ },
+ "term.30": {
+  "src": "media/img/sci.forces.balanced-forces.L5/term.30.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.32": {
   "src": "media/img/sci.forces.balanced-forces.L5/term.32.webp",

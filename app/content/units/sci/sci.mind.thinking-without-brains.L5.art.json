@@ -31,6 +31,18 @@
   "src": "media/img/sci.mind.thinking-without-brains.L5/expl.15.webp",
   "drawn": true
  },
+ "expl.16": {
+  "src": "media/img/sci.mind.thinking-without-brains.L5/expl.16.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.17": {
+  "src": "media/img/sci.mind.thinking-without-brains.L5/expl.17.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.18": {
+  "src": "media/img/sci.mind.thinking-without-brains.L5/expl.18.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.19": {
   "src": "media/img/sci.mind.thinking-without-brains.L5/expl.19.webp",
   "drawn": true
@@ -38,6 +50,10 @@
  "expl.2": {
   "src": "media/img/sci.mind.thinking-without-brains.L5/expl.2.webp",
   "drawn": true
+ },
+ "expl.3": {
+  "src": "media/img/sci.mind.thinking-without-brains.L5/expl.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.4": {
   "src": "media/img/sci.mind.thinking-without-brains.L5/expl.4.webp",
@@ -63,6 +79,10 @@
   "src": "media/img/sci.mind.thinking-without-brains.L5/intro.webp",
   "credit": "Pavel Borodin, CC BY, via iNaturalist"
  },
+ "roots.0": {
+  "src": "media/img/sci.mind.thinking-without-brains.L5/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.0": {
   "src": "media/img/sci.mind.thinking-without-brains.L5/setup.e1.0.webp",
   "drawn": true
@@ -75,6 +95,10 @@
   "src": "media/img/sci.mind.thinking-without-brains.L5/setup.e1.3.webp",
   "drawn": true
  },
+ "summary": {
+  "src": "media/img/sci.mind.thinking-without-brains.L5/summary.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.11": {
   "src": "media/img/sci.mind.thinking-without-brains.L5/term.11.webp",
   "credit": "Garrett Taylor, CC0, via iNaturalist"
@@ -82,5 +106,13 @@
  "term.21": {
   "src": "media/img/sci.mind.thinking-without-brains.L5/term.21.webp",
   "credit": "Subash Jeyan, CC0, via iNaturalist"
+ },
+ "term.28": {
+  "src": "media/img/sci.mind.thinking-without-brains.L5/term.28.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.6": {
+  "src": "media/img/sci.mind.thinking-without-brains.L5/term.6.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  }
 }

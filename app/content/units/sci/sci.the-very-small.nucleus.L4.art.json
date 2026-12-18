@@ -35,6 +35,10 @@
   "src": "media/img/sci.the-very-small.nucleus.L4/expl.16.webp",
   "drawn": true
  },
+ "expl.17": {
+  "src": "media/img/sci.the-very-small.nucleus.L4/expl.17.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.18": {
   "src": "media/img/sci.the-very-small.nucleus.L4/expl.18.webp",
   "drawn": true
@@ -42,6 +46,10 @@
  "expl.19": {
   "src": "media/img/sci.the-very-small.nucleus.L4/expl.19.webp",
   "drawn": true
+ },
+ "expl.2": {
+  "src": "media/img/sci.the-very-small.nucleus.L4/expl.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.20": {
   "src": "media/img/sci.the-very-small.nucleus.L4/expl.20.webp",
@@ -63,9 +71,17 @@
   "src": "media/img/sci.the-very-small.nucleus.L4/expl.5.webp",
   "drawn": true
  },
+ "expl.6": {
+  "src": "media/img/sci.the-very-small.nucleus.L4/expl.6.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.7": {
   "src": "media/img/sci.the-very-small.nucleus.L4/expl.7.webp",
   "drawn": true
+ },
+ "expl.8": {
+  "src": "media/img/sci.the-very-small.nucleus.L4/expl.8.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.9": {
   "src": "media/img/sci.the-very-small.nucleus.L4/expl.9.webp",
@@ -111,8 +127,36 @@
   "src": "media/img/sci.the-very-small.nucleus.L4/summary.webp",
   "drawn": true
  },
+ "term.13": {
+  "src": "media/img/sci.the-very-small.nucleus.L4/term.13.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.17": {
+  "src": "media/img/sci.the-very-small.nucleus.L4/term.17.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.18": {
+  "src": "media/img/sci.the-very-small.nucleus.L4/term.18.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.19": {
+  "src": "media/img/sci.the-very-small.nucleus.L4/term.19.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.20": {
+  "src": "media/img/sci.the-very-small.nucleus.L4/term.20.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.32": {
+  "src": "media/img/sci.the-very-small.nucleus.L4/term.32.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.36": {
   "src": "media/img/sci.the-very-small.nucleus.L4/term.36.webp",
   "credit": "Unknown, CC0, via Openverse (rawpixel)"
+ },
+ "term.38": {
+  "src": "media/img/sci.the-very-small.nucleus.L4/term.38.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  }
 }

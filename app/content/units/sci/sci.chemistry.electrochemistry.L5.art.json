@@ -75,6 +75,10 @@
   "src": "media/img/sci.chemistry.electrochemistry.L5/intro.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "roots.0": {
+  "src": "media/img/sci.chemistry.electrochemistry.L5/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.36": {
   "src": "media/img/sci.chemistry.electrochemistry.L5/term.36.webp",
   "credit": "Elcobbola, Public domain, via Wikimedia Commons"
@@ -82,5 +86,9 @@
  "term.37": {
   "src": "media/img/sci.chemistry.electrochemistry.L5/term.37.webp",
   "credit": "User:Paulnasca, CC BY 2.0, via Wikimedia Commons"
+ },
+ "term.44": {
+  "src": "media/img/sci.chemistry.electrochemistry.L5/term.44.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  }
 }
