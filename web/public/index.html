@@ -6990,7 +6990,7 @@ header.top #backTop {
 .fxlearn li::marker {
   color: var(--margin);
 }
-/* Required, Recommended, Optional: the same three colours wherever a part is named */
+/* Required, Recommended, Optional, and a card a quiz question tests: the same colours wherever a part is named */
 .fxtier {
   display: inline-block;
   padding: 1px 8px;
@@ -7009,6 +7009,16 @@ header.top #backTop {
   background: color-mix(in srgb, var(--sun) 25%, #fff);
   border-color: var(--sun);
   color: var(--ink);
+}
+.fxtier[data-t="opt"] {
+  background: var(--aqua);
+  border-color: var(--aqua);
+  color: #fff;
+}
+.fxtier[data-t="quiz"] {
+  background: var(--sky);
+  border-color: var(--sky);
+  color: #fff;
 }
 .fxway {
   margin: 16px 0;
@@ -9567,9 +9577,9 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   </div>
 </dialog>
 
-<script>window.DK_BUILD="1cb29502875d27f9f6";window.DK_APPV="1cb2950287";window.DK_DATAV="5d27f8c3a1";window.DK_ITEMPARTS=4</script>
-<script src="/config.js?v=1cb29502875d27f9f6"></script>
+<script>window.DK_BUILD="057bcd33595d27f9f6";window.DK_APPV="057bcd3359";window.DK_DATAV="5d27f8c3a1";window.DK_ITEMPARTS=4</script>
+<script src="/config.js?v=057bcd33595d27f9f6"></script>
 <script src="/vendor/supabase-2.118.0.js"></script>
-<script src="/platform.js?v=1cb29502875d27f9f6"></script>
+<script src="/platform.js?v=057bcd33595d27f9f6"></script>
 </body>
 </html>

@@ -6964,7 +6964,7 @@ header.top #backTop {
 .fxlearn li::marker {
   color: var(--margin);
 }
-/* Required, Recommended, Optional: the same three colours wherever a part is named */
+/* Required, Recommended, Optional, and a card a quiz question tests: the same colours wherever a part is named */
 .fxtier {
   display: inline-block;
   padding: 1px 8px;
@@ -6983,6 +6983,16 @@ header.top #backTop {
   background: color-mix(in srgb, var(--sun) 25%, #fff);
   border-color: var(--sun);
   color: var(--ink);
+}
+.fxtier[data-t="opt"] {
+  background: var(--aqua);
+  border-color: var(--aqua);
+  color: #fff;
+}
+.fxtier[data-t="quiz"] {
+  background: var(--sky);
+  border-color: var(--sky);
+  color: #fff;
 }
 .fxway {
   margin: 16px 0;
@@ -17419,7 +17429,7 @@ function fxMcq(u, key, q, opts, a, why, it) {
   return `<div class="fxq" data-key="${esc(key)}" data-a="${a}" data-why="${esc(why || "")}">${fxLook(u, it)}${fxChart(it?.chart)}<p class="fxqq">${esc(q)}</p>${opts.map((o, i) => `<button class="fxopt" data-fx="opt" data-i="${i}">${esc(String(o))}</button>`).join("")}<p class="fxwhy" hidden></p>${it?.answer_chart ? `<div class="fxach" hidden>${fxChart(it.answer_chart)}</div>` : ""}</div>`;
 }
 function fxItem(u, key, it, i, n) {
-  const head = `<span class="fxeb">Question ${i + 1} of ${n}${it.card ? ` · from More core ideas, card ${u.explanations.slice(0, it.card).filter((x) => x.tier === "opt").length}` : ""}</span>`,
+  const head = `<span class="fxeb">Question ${i + 1} of ${n}${it.card ? ` · from <i class="fxtier" data-t="opt">More core ideas, card ${u.explanations.slice(0, it.card).filter((x) => x.tier === "opt").length}</i>` : ""}</span>`,
     opts = it.opts || it.options || (it.t === "odd" ? it.items : null),
     // an odd-one-out gives its answer as a place in the list or as the words themselves
     at =
