@@ -36,7 +36,86 @@
    "one_view": "The shapes of small molecules have been measured many times with X-rays and other methods, and chemists agree on them.",
    "art": "A straight carbon dioxide molecule beside a bent water molecule, each drawn as balls joined by sticks, with the angle marked.",
    "context": "This card shows that two molecules with three atoms each can have different shapes.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "The pictures show both molecules. Each line of dots between two atoms is a shared pair of electrons.",
+    {
+     "type": "molecule",
+     "title": "Carbon dioxide: a straight line",
+     "formula": "CO2",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.25,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.25,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       1,
+       2,
+       2
+      ]
+     ],
+     "say": "Carbon shares two pairs with each oxygen. The three atoms sit in a straight line, with 180 degrees between the bonds."
+    },
+    {
+     "type": "molecule",
+     "title": "Water: a bend",
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "Oxygen shares one pair with each hydrogen. The two pairs of dots on the oxygen are its own and are not shared. They bend the molecule."
+    }
+   ]
   },
   {
    "concept": "Electron pairs push apart",
@@ -60,7 +139,64 @@
    ],
    "art": "Three sets of long balloons tied at the knots: two in a line, three in a flat triangle, four pointing to the corners of a pyramid.",
    "context": "This card gives the one rule behind every molecule's shape: electron pairs push each other apart.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "First, why each atom has the outer electrons it has. An atom has as many electrons as protons. The electrons fill shells around the centre. The first shell holds 2. The second holds up to 8. The third holds up to 8 too, for the first 20 atoms. Whatever is left over sits in the outer shell, and these outer electrons make the bonds.",
+    {
+     "type": "atom",
+     "title": "Four atoms, with every electron counted",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "note": "1 electron, in the first shell. Room for 1 more."
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "note": "6 electrons: 2 in the first shell and 4 in the second. Room for 4 more."
+      },
+      {
+       "el": "N",
+       "z": 7,
+       "note": "7 electrons: 2 and 5. Room for 3 more."
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "note": "8 electrons: 2 and 6. Room for 2 more."
+      }
+     ]
+    },
+    "A bond is a pair of electrons shared by two atoms. Each atom adds one electron to the pair. Two hydrogen atoms share one pair, and each then has the full first shell of 2.",
+    {
+     "type": "molecule",
+     "title": "Two hydrogen atoms share one pair",
+     "formula": "H2",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.15,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ]
+     ],
+     "say": "Each atom adds one electron to the pair. Both electrons now belong to both atoms. That is one bond."
+    }
+   ]
   },
   {
    "concept": "Methane and the tetrahedron",
@@ -81,7 +217,291 @@
    "art": "A marshmallow-and-toothpick methane model standing on three legs, with the angle 109.5 degrees marked between two toothpicks.",
    "context": "This card shows that molecules are not flat: methane's four bonds point to the corners of a tetrahedron.",
    "one_view": "The shape of methane has been measured by many methods in many laboratories, and no scientist argues for a different shape.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "Here is methane with every shared pair drawn. Carbon has 4 outer electrons and each hydrogen has 1, so carbon shares one pair with each of four hydrogens.",
+    {
+     "type": "molecule",
+     "title": "Methane: the gas in a kitchen cylinder",
+     "formula": "CH4",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": -1.2
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": 1.2
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -1.2,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       0,
+       4,
+       1
+      ]
+     ],
+     "say": "Carbon shares one pair with each of four hydrogen atoms. This is a flat picture. In real life the four hydrogens spread out in 3D."
+    },
+    "Now the burning, with every molecule drawn. Count the atoms on each side: 1 carbon, 4 hydrogen and 4 oxygen before, and the same after.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CH4 + 2 O2 → CO2 + 2 H2O",
+       "say": "One methane and two oxygen molecules break apart and join again as one carbon dioxide and two water molecules. No atom is lost.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 1.2
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Lone pairs: ammonia and water",
@@ -98,7 +518,98 @@
    "one_view": "These angles are measured values, and the lone-pair explanation is the one chemists agree on for these three molecules.",
    "art": "Three models in a row, methane, ammonia and water, with bare toothpicks drawn as pale clouds where the lone pairs are.",
    "context": "This card explains why water is bent: two of oxygen's four electron pairs are not bonds.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "Ammonia has one nitrogen with 5 outer electrons. Three of them are shared with hydrogens, and the other two stay as a lone pair. In the drawing the lone pair is the two dots on the nitrogen that are not between atoms.",
+    {
+     "type": "molecule",
+     "title": "Ammonia: three bonds and one lone pair",
+     "formula": "NH3",
+     "atoms": [
+      {
+       "el": "N",
+       "z": 7,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -1.2,
+       "y": 0.6
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": -1.2
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.2,
+       "y": 0.6
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ]
+     ],
+     "say": "Nitrogen shares one pair with each of three hydrogens. The pair of dots left on the nitrogen is the lone pair. The picture is flat, but the real molecule is a low pyramid."
+    },
+    "Water has two lone pairs on the oxygen. Oxygen has 6 outer electrons, and 2 are shared with hydrogens, so 4 are left. They make two lone pairs.",
+    {
+     "type": "molecule",
+     "title": "Water: two bonds and two lone pairs",
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "The two pairs of dots on the oxygen are the lone pairs. They push the two bonds closer and make the bend."
+    }
+   ]
   },
   {
    "concept": "Electronegativity and polar bonds",
@@ -122,7 +633,74 @@
    ],
    "art": "An oxygen atom and a hydrogen atom sharing two dots, with the dots drawn nearer the oxygen and small signs 'slightly minus' and 'slightly plus'.",
    "context": "This card explains unequal sharing, the reason one end of a bond can be slightly negative.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "Here are the atoms in a few bonds, with the electrons that decide how hard each pulls. A hydrogen atom has 1 electron and a small pull. An oxygen atom has 6 outer electrons and a strong pull.",
+    {
+     "type": "atom",
+     "title": "Four atoms and their pull on a shared pair",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "note": "Electronegativity about 2.2."
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "note": "Electronegativity about 2.6."
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "note": "Electronegativity about 3.4."
+      },
+      {
+       "el": "F",
+       "z": 9,
+       "note": "9 electrons: 2 and 7. Electronegativity about 4.0, the highest."
+      }
+     ]
+    },
+    {
+     "type": "molecule",
+     "title": "Water: the shared pairs sit closer to oxygen",
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "Each shared pair is pulled toward the oxygen. So the oxygen end is slightly negative and each hydrogen end is slightly positive."
+    }
+   ]
   },
   {
    "concept": "Shape and polar molecules",
@@ -146,7 +724,86 @@
    ],
    "art": "A straight carbon dioxide molecule with two equal arrows pointing outwards and cancelling, beside a bent water molecule with two arrows adding up to one arrow towards the oxygen.",
    "context": "This card joins shape and unequal sharing to show why water is polar and carbon dioxide is not.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "Draw both molecules and look at the pulls. In each bond the shared pair is pulled toward the oxygen.",
+    {
+     "type": "molecule",
+     "title": "Carbon dioxide: two pulls that cancel",
+     "formula": "CO2",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.25,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.25,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       1,
+       2,
+       2
+      ]
+     ],
+     "say": "Each oxygen pulls the shared pairs away from the carbon. The two pulls point opposite ways and cancel. The molecule has no charged side."
+    },
+    {
+     "type": "molecule",
+     "title": "Water: two pulls that do not cancel",
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "The pulls both point to the oxygen corner, because the molecule is bent. So the oxygen side is slightly negative and the hydrogen side slightly positive."
+    }
+   ]
   },
   {
    "concept": "The hydrogen bond",
@@ -167,7 +824,90 @@
    "art": "Five bent water molecules, with dotted lines from each hydrogen to a neighbour's oxygen, and solid lines for the bonds inside each molecule.",
    "context": "This card says what a hydrogen bond is and how weak and brief each one is.",
    "one_view": "A hydrogen bond between water molecules is measured with many methods, and chemists agree on what it is. Where it ends is argued in the last card.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "Here two water molecules are drawn side by side. The dots mark the hydrogen bond. It is between the molecules, not inside either one.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "H2O ··· H2O",
+       "say": "The left molecule's slightly positive hydrogen is attracted to the right molecule's slightly negative oxygen. The dots are the hydrogen bond.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "···",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Cohesion and surface tension",
@@ -228,7 +968,248 @@
    "one_view": "These boiling points are measured, and chemists agree that hydrogen bonding explains water's high value.",
    "art": "A thermometer with three marks: methane at minus 162, hydrogen sulphide at minus 60 and water at 100 degrees Celsius.",
    "context": "This card compares water with a similar molecule to show how much hydrogen bonds change its boiling point.",
-   "tier": "opt"
+   "tier": "opt",
+   "more": [
+    "Boiling only parts the molecules. Each one stays whole.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "H2O(l) → H2O(g)",
+       "say": "One water molecule leaves the liquid and becomes gas. It is still H2O. Only the hydrogen bonds between molecules break.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "CH4(l) → CH4(g)",
+       "say": "Methane boils in the same way, but its molecules hold each other much more weakly, so it boils far lower.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 1.2
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 1.2
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "Hydrogen sulphide is drawn below. Sulphur has 6 outer electrons, like oxygen, so the molecule is bent in the same way. Its sulphur pulls less strongly, so it forms almost no hydrogen bonds.",
+    {
+     "type": "molecule",
+     "title": "Hydrogen sulphide: bent like water",
+     "formula": "H2S",
+     "atoms": [
+      {
+       "el": "S",
+       "z": 16,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -1.0,
+       "y": 0.8
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.0,
+       "y": 0.8
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "Sulphur shares one pair with each hydrogen and keeps two lone pairs. It is bent, but sulphur pulls the shared pairs less than oxygen does."
+    }
+   ]
   },
   {
    "concept": "Why ice floats",
@@ -244,7 +1225,90 @@
    "one_view": "The structure of ordinary ice has been measured with X-rays, and its lower density follows from that structure.",
    "art": "On the left, liquid water molecules crowded close. On the right, the same number of molecules in an open pattern of six-sided rings, taking more space.",
    "context": "This card explains why ice floats, using the four hydrogen bonds each molecule holds in ice.",
-   "tier": "opt"
+   "tier": "opt",
+   "more": [
+    "Freezing changes how the molecules sit, not what they are.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "H2O(l) → H2O(s)",
+       "say": "A water molecule in liquid water settles into a steady place in ice. It is still H2O. Each one now holds four hydrogen bonds.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Dispersion forces",
@@ -268,7 +1332,134 @@
    ],
    "art": "Two round molecules side by side, each with its electron cloud bunched a little to the left, and a dotted line of attraction between them.",
    "context": "This card introduces the weakest pulls, which act between all molecules, even those with no charged sides.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "Methane has no charged side. Cooling it still brings the molecules together.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CH4(g) → CH4(l)",
+       "say": "Methane gas becomes liquid. Each molecule stays CH4. Only the weak pulls between molecules have changed the way they hold.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 1.2
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 1.2
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "How a gecko sticks",
@@ -308,7 +1499,54 @@
    "one_view": "Chemists agree on this explanation. The details of how water molecules arrange themselves around an oil molecule are still studied.",
    "art": "A tumbler with a yellow oil layer on water, and a zoom showing soap molecules with their tails in an oil droplet and their heads in the water.",
    "context": "This card explains why oil and water separate, and how soap, with two different ends, joins them.",
-   "tier": "opt"
+   "tier": "opt",
+   "more": [
+    "Salt is made of ions. An ion is an atom that has lost or gained electrons, so it has a charge. A sodium atom gives one electron to a chlorine atom. Sodium then has 11 protons and 10 electrons, so it is Na plus. Chlorine has 17 protons and 18 electrons, so it is Cl minus.",
+    {
+     "type": "atom",
+     "title": "The two ions in salt",
+     "atoms": [
+      {
+       "el": "Na",
+       "z": 11,
+       "charge": 1,
+       "note": "11 plus charges and 10 electrons: 2 and 8. The full outer shell of 8 makes it steady."
+      },
+      {
+       "el": "Cl",
+       "z": 17,
+       "charge": -1,
+       "note": "17 plus charges and 18 electrons: 2, 8 and 8. The full outer shell of 8 makes it steady."
+      }
+     ]
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "NaCl(s) → Na^+(aq) + Cl^−(aq)",
+       "say": "A crystal of salt dissolves into one sodium ion and one chloride ion in water. Water's charged sides pull them apart.",
+       "pic": [
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        }
+       ]
+      },
+      {
+       "eq": "C12H22O11(s) → C12H22O11(aq)",
+       "say": "Sugar dissolves as whole molecules. It does not split into ions. A molecule of sugar has 12 carbon, 22 hydrogen and 11 oxygen atoms, too many to draw here."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "DNA and hydrogen bonds",
@@ -329,7 +1567,27 @@
    "art": "A short piece of DNA drawn as a twisted ladder, with solid lines along the sides and dotted lines for the rungs: two dots between A and T, three between G and C.",
    "context": "This card shows hydrogen bonds at work in every living cell, joining the two strands of DNA.",
    "one_view": "The pairing of DNA strands by hydrogen bonds was shown by X-ray pictures and by later measurements, and no rival explanation is held.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "The bases pair through hydrogen bonds. They are large molecules, so here they are written, not drawn atom by atom.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "A ··· T",
+       "say": "Base A and base T join by two hydrogen bonds."
+      },
+      {
+       "eq": "G ··· C",
+       "say": "Base G and base C join by three hydrogen bonds."
+      },
+      {
+       "eq": "double strand → two single strands",
+       "say": "Heat parts the hydrogen bonds between the strands. Each strand stays whole, because its strong bonds are not broken."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Weak pulls fold proteins",
@@ -353,7 +1611,19 @@
    ],
    "art": "A straight bead chain on the left folding into a compact knot-like shape on the right, with dotted lines where parts of the chain attract each other.",
    "context": "This card shows that the shapes of proteins, which run every living body, are held by weak pulls.",
-   "tier": "opt"
+   "tier": "opt",
+   "more": [
+    "Cooking an egg changes the shape of its proteins and nothing else.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "folded protein → unfolded, tangled protein",
+       "say": "Heat breaks the weak pulls that held the chain in shape. The strong bonds of each chain stay whole, so every amino acid is still there."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "How the nose tells smells apart",
@@ -981,6 +2251,24 @@
    "meaning": "The world body of chemists, which agrees on names and definitions.",
    "example": "IUPAC wrote a new definition of the hydrogen bond in 2011.",
    "art": "A simple drawing for the card 'IUPAC': IUPAC wrote a new definition of the hydrogen bond in 2011."
+  },
+  {
+   "term": "Shell",
+   "meaning": "One ring of electrons around the centre of an atom. The first shell holds 2 electrons, the second holds up to 8 and the third up to 8 for the first 20 atoms.",
+   "example": "Oxygen has 8 electrons: 2 in the first shell and 6 in the second.",
+   "art": "An atom drawn as a round centre with rings around it, and a few dots on each ring."
+  },
+  {
+   "term": "Outer electron",
+   "meaning": "An electron in the outermost shell of an atom. Outer electrons are the ones that make bonds.",
+   "example": "Carbon has 4 outer electrons, so it can share four pairs.",
+   "art": "An atom with its outermost ring of dots in a brighter colour."
+  },
+  {
+   "term": "Ion",
+   "meaning": "An atom that has gained or lost electrons, so it has a charge.",
+   "example": "A sodium atom that loses one electron becomes a sodium ion, Na plus.",
+   "art": "A round atom with a plus or minus sign at its top corner and its rings drawn around it."
   }
  ],
  "experiments": [

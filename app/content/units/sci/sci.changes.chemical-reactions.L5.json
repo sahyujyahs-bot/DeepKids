@@ -48,7 +48,316 @@
    ],
    "art": "A log with arrows of oxygen going in and arrows of carbon dioxide and water vapour going out, with heat and light drawn as rays and a small heap of ash below.",
    "context": "This card says what burning is: a reaction with oxygen that makes new substances and gives out heat and light.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "Burning is atoms changing partners. Every atom has a tiny centre made of protons, with electrons around it. An atom has as many electrons as protons.",
+    "The electrons sit in layers called shells. The first shell holds 2 electrons and the next two hold 8 each. Shells fill from the inside.",
+    "Hydrogen has 1 proton, so 1 electron. Carbon has 6, and they go 2 in the first shell and 4 in the second. Oxygen has 8, and they go 2 and 6.",
+    {
+     "type": "atom",
+     "title": "Three atoms in burning, with every electron counted",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "note": "1 electron, in the first shell."
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "note": "6 electrons: 2, then 4."
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "note": "8 electrons: 2, then 6."
+      }
+     ]
+    },
+    "The outer electrons are called valence electrons. They are the ones that meet other atoms, so they decide how atoms join.",
+    "Cooking gas is mostly methane, CH4. One carbon atom shares a pair of electrons with each of four hydrogen atoms.",
+    {
+     "type": "molecule",
+     "title": "Methane, the fuel in a kitchen cylinder",
+     "formula": "CH4",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": -1.2
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": 1.2
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -1.2,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       0,
+       4,
+       1
+      ]
+     ],
+     "say": "Carbon shares one pair with each hydrogen. This flat picture spreads the four hydrogens out in 3D in real life."
+    },
+    "Here is burning methane as an equation. Each side has 1 carbon, 4 hydrogen and 4 oxygen atoms. The atoms are the same, with new partners.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CH4 + 2 O2 → CO2 + 2 H2O",
+       "say": "One methane joins two oxygen molecules. The atoms swap partners and make one carbon dioxide and two water molecules.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 1.2
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Burning needs three things together: a fuel, oxygen and heat",
@@ -80,7 +389,76 @@
    "one_view": "The make-up of air has been measured many thousands of times and is agreed.",
    "art": "A row of 100 small circles: 78 grey for nitrogen, 21 red for oxygen and 1 yellow for the other gases, with a flame touching only the red ones.",
    "context": "This card says which part of the air a fire uses, and how small that part is.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "The two big gases of the air are molecules, each made of two atoms that share electrons. Oxygen shares two pairs, and nitrogen shares three.",
+    {
+     "type": "molecule",
+     "title": "Oxygen gas: a double bond",
+     "formula": "O2",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ]
+     ],
+     "say": "Two shared pairs make a double bond. Each oxygen has 8 electrons around it, so its outer shell is full."
+    },
+    {
+     "type": "molecule",
+     "title": "Nitrogen gas: a triple bond",
+     "formula": "N2",
+     "atoms": [
+      {
+       "el": "N",
+       "z": 7,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "N",
+       "z": 7,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       3
+      ]
+     ],
+     "say": "Three shared pairs make a triple bond. This holds the two nitrogen atoms so firmly that nitrogen does not help things burn."
+    },
+    "Argon is the last gas in the list. Each argon atom already has a full outer shell, so it does not join with anything.",
+    {
+     "type": "atom",
+     "title": "Argon: a full outer shell",
+     "atoms": [
+      {
+       "el": "Ar",
+       "z": 18,
+       "note": "18 electrons: 2, 8 and 8. All the shells are full, so it makes no bonds."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Each fuel has its own starting heat, called its ignition temperature",
@@ -112,7 +490,19 @@
    "one_view": "Whether a reaction gives out or takes in heat can be measured with a thermometer, and chemists agree on the results.",
    "art": "Two cups side by side: one with a burning match above it and heat arrows going outward, one with fizzing vinegar and baking soda and heat arrows going inward from a hand.",
    "context": "This card shows that a reaction can make heat or use heat, and why a fire needs only one match.",
-   "tier": "opt"
+   "tier": "opt",
+   "more": [
+    "Vinegar and baking soda swap atoms and make a new gas. Vinegar holds acetic acid, and baking soda is sodium bicarbonate. We write only the formulas, because these molecules are large.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "NaHCO3 + CH3COOH → CH3COONa + H2O + CO2",
+       "say": "Baking soda and the acid in vinegar make a salt, water and carbon dioxide. Each side has 1 sodium, 3 carbon, 5 hydrogen and 5 oxygen atoms."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Take away any one of the three and the fire goes out",
@@ -128,7 +518,48 @@
    "one_view": "Every method of fire fighting works by removing a side of the triangle. The next card gives the one addition fire scientists have made.",
    "art": "Three small pictures: a hand closing a gas knob marked fuel, a lid going on a pan marked oxygen, and water falling on burning wood marked heat.",
    "context": "This card turns the fire triangle into the three ways of putting a fire out.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "A carbon dioxide extinguisher sprays carbon dioxide. Here is that molecule: one carbon atom sharing two pairs with each of two oxygen atoms.",
+    {
+     "type": "molecule",
+     "title": "Carbon dioxide: two double bonds",
+     "formula": "CO2",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.25,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.25,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       1,
+       2,
+       2
+      ]
+     ],
+     "say": "Carbon has 4 outer electrons and shares two pairs with each oxygen. Every atom ends with 8 around it."
+    }
+   ]
   },
   {
    "concept": "Fire fighters now draw a fourth side: the chain of reactions inside the flame",
@@ -151,7 +582,70 @@
    ],
    "art": "A pyramid with four triangular faces labelled fuel, oxygen, heat and chain reaction, and a puff of powder knocking out the fourth face.",
    "context": "This card adds what the fire triangle leaves out, and shows that a good picture in science can still be improved.",
-   "tier": "opt"
+   "tier": "opt",
+   "more": [
+    "A molecule in a flame is a group of atoms joined by shared electrons. Here is the fuel molecule before the flame breaks it into fragments.",
+    {
+     "type": "molecule",
+     "title": "Methane before it breaks",
+     "formula": "CH4",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": -1.2
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": 1.2
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -1.2,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       0,
+       4,
+       1
+      ]
+     ],
+     "say": "Each line is a shared pair. The flame breaks some of these pairs and makes fragments that react at once."
+    }
+   ]
   },
   {
    "concept": "With too little oxygen, burning is incomplete and makes soot and a poisonous gas",
@@ -167,7 +661,291 @@
    "one_view": "The products of complete and incomplete burning are measured and agreed. Doctors and fire services give the same warning about carbon monoxide.",
    "art": "Two stove flames: a blue one with arrows labelled carbon dioxide and water, and a yellow sooty one with arrows labelled soot and carbon monoxide, under a closed window with a red cross.",
    "context": "This card shows that the amount of oxygen changes what a fire makes, and why a closed room is dangerous.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "With too little oxygen, a carbon atom of the fuel meets only one oxygen atom. Then carbon monoxide forms. Here is the molecule.",
+    {
+     "type": "molecule",
+     "title": "Carbon monoxide: one carbon and one oxygen",
+     "formula": "CO",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       3
+      ]
+     ],
+     "say": "The two atoms share three pairs. Only one oxygen is there, so the carbon is not as fully joined as in carbon dioxide."
+    },
+    "Here are both half-burnt results as equations. Soot is carbon atoms by themselves.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 C + O2 → 2 CO",
+       "say": "Two carbon atoms and one oxygen molecule make two carbon monoxide molecules. Each side has 2 carbon and 2 oxygen atoms.",
+       "pic": [
+        {
+         "el": "C",
+         "z": 6
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "el": "C",
+         "z": 6
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           3
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           3
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "CH4 + O2 → C + 2 H2O",
+       "say": "Methane with too little oxygen leaves carbon as soot and makes water. Each side has 1 carbon, 4 hydrogen and 2 oxygen atoms.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 1.2
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "C",
+         "z": 6
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "How fast a reaction goes depends on heat, on how finely the fuel is divided, and on how much oxygen reaches it",
@@ -207,7 +985,19 @@
    ],
    "art": "A rusty gate and a burning match joined by a long arrow marked 'the same kind of reaction, slow to fast', with a hand-warmer packet in the middle of the arrow.",
    "context": "This card shows that rusting and burning are the same kind of reaction at very different speeds.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "Iron and oxygen swap partners slowly, and rust forms. Iron has 26 electrons, too many to draw here, so we write the equation in words and symbols.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "4 Fe + 3 O2 → 2 Fe2O3",
+       "say": "Four iron atoms join three oxygen molecules and make two rust units. Each side has 4 iron and 6 oxygen atoms."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Your cells run a slow reaction between food and oxygen, called respiration",
@@ -236,7 +1026,96 @@
    ],
    "art": "A child, a mango tree and a crow, each with an arrow of sugar and oxygen going in and an arrow of carbon dioxide, water and heat going out, and a small flame doing the same beside them.",
    "context": "This card shows the reaction with oxygen that keeps every living cell going, and how it compares with a flame.",
-   "tier": "opt"
+   "tier": "opt",
+   "more": [
+    "Your cells use this reaction. Sugar, called glucose, is a big molecule of 6 carbon, 12 hydrogen and 6 oxygen atoms, so we write it as a formula only.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "C6H12O6 + 6 O2 → 6 CO2 + 6 H2O",
+       "say": "One sugar and six oxygen molecules make six carbon dioxide and six water molecules. Each side has 6 carbon, 12 hydrogen and 18 oxygen atoms."
+      }
+     ]
+    },
+    "The two products are the same small molecules as in a flame.",
+    {
+     "type": "molecule",
+     "title": "Carbon dioxide, breathed out",
+     "formula": "CO2",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.25,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.25,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       1,
+       2,
+       2
+      ]
+     ],
+     "say": "One carbon shares two pairs with each oxygen."
+    },
+    {
+     "type": "molecule",
+     "title": "Water, made in your cells",
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "Oxygen shares one pair with each hydrogen."
+    }
+   ]
   },
   {
    "concept": "Catalysts and enzymes speed up a reaction and are not used up",
@@ -260,7 +1139,162 @@
    ],
    "art": "Two hills side by side with a ball rolling over each: a tall hill marked 'without a catalyst, needs much heat' and a low hill marked 'with an enzyme, needs little heat'.",
    "context": "This card explains how living cells run at body temperature the reactions that otherwise need a flame.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "A catalytic converter turns carbon monoxide into carbon dioxide. The metal helps the atoms swap partners and is not used up.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 CO + O2 → 2 CO2",
+       "say": "Two carbon monoxide molecules join one oxygen molecule and make two carbon dioxide molecules. Each side has 2 carbon and 4 oxygen atoms.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           3
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           3
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Green leaves run the reaction of burning backwards, using sunlight",
@@ -276,7 +1310,19 @@
    "one_view": "The overall reaction of photosynthesis and its link with respiration have been measured in detail and are agreed.",
    "art": "A circle with a leaf on one side and a flame and a child on the other, arrows carrying oxygen and sugar one way and carbon dioxide and water back, and the Sun shining on the leaf.",
    "context": "This card shows where fuel and oxygen come from, and that burning and photosynthesis are opposite reactions.",
-   "tier": "opt"
+   "tier": "opt",
+   "more": [
+    "Photosynthesis is the same equation as respiration, written the other way round. Sunlight gives the energy.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "6 CO2 + 6 H2O → C6H12O6 + 6 O2",
+       "say": "Six carbon dioxide and six water molecules make one sugar and six oxygen molecules. Each side has 6 carbon, 12 hydrogen and 18 oxygen atoms."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Useful reactions: cooking, curd, cement and medicines",
@@ -340,7 +1386,48 @@
    ],
    "art": "A low line of small flames under tall trees on one side and a wall of fire reaching the treetops on the other, with a question mark between them.",
    "context": "This card asks who decides if a reaction is useful or harmful, and gives a real disagreement about fire in forests.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "Ozone is a form of oxygen with three atoms in each molecule. The bonds are drawn as one double and one single, but the electrons are really spread over both.",
+    {
+     "type": "molecule",
+     "title": "Ozone: three oxygen atoms",
+     "formula": "O3",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.0,
+       "y": 0.7
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.0,
+       "y": 0.7
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "The ordinary oxygen we breathe has two atoms joined, and ozone has three."
+    }
+   ]
   },
   {
    "concept": "What is a flame? Hot reacting gas, glowing soot, and an argument about a fourth state of matter",
@@ -394,7 +1481,219 @@
    ],
    "art": "Two pairs of atoms drawn as circles with small dots for electrons, swapping partners, with heat and light rays coming out and a large question mark over the word energy.",
    "context": "This card says what happens to atoms in a reaction, and marks the point where science has a working word and no final answer.",
-   "tier": "opt"
+   "tier": "opt",
+   "more": [
+    "Atoms change partners because of their outer shells. Hydrogen has 1 electron and room for 1 more in its first shell. Oxygen has 6 in its outer shell and room for 2 more.",
+    {
+     "type": "atom",
+     "title": "Hydrogen and oxygen, with room to fill",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "note": "1 electron. Room for 1 more."
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "note": "8 electrons: 2, then 6. Room for 2 more."
+      }
+     ]
+    },
+    "Two atoms can each fill their shell by sharing a pair of electrons. That is a covalent bond. Lewis drew it as a pair of dots.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "H + H → H2",
+       "say": "Two hydrogen atoms share one pair of electrons. Each now has a full first shell.",
+       "pic": [
+        {
+         "el": "H",
+         "z": 1
+        },
+        "+",
+        {
+         "el": "H",
+         "z": 1
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "2 H2 + O2 → 2 H2O",
+       "say": "Two hydrogen molecules and one oxygen molecule make two water molecules. Each side has 4 hydrogen and 2 oxygen atoms.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "A gold atom has 79 electrons in many shells, too many to draw here."
+   ]
   },
   {
    "concept": "Did life begin as a chain of chemical reactions? Scientists think so and disagree about where",
@@ -989,6 +2288,36 @@
    "meaning": "How hard a gas or a liquid pushes on each bit of the surface it touches.",
    "example": "The sealed pot of a pressure cooker holds steam at a higher pressure than the open air.",
    "art": "A pressure cooker with arrows pushing out from the steam inside."
+  },
+  {
+   "term": "Shell",
+   "meaning": "A layer around the middle of an atom where electrons sit. The first shell holds 2 electrons, and the next two hold 8 each.",
+   "example": "An oxygen atom has 2 electrons in its first shell and 6 in its second.",
+   "art": "A small centre with two rings around it, two dots on the inner ring and six on the outer ring."
+  },
+  {
+   "term": "Valence electron",
+   "meaning": "An electron in the outermost shell of an atom. These are the electrons that meet other atoms and make bonds.",
+   "example": "Carbon has 4 valence electrons and oxygen has 6.",
+   "art": "An atom with its outer ring of dots coloured and the inner dots left grey."
+  },
+  {
+   "term": "Covalent bond",
+   "meaning": "A bond made when two atoms share a pair of electrons.",
+   "example": "In a hydrogen molecule, H2, two hydrogen atoms share one pair of electrons.",
+   "art": "Two overlapping circles with two dots drawn in the part where they overlap."
+  },
+  {
+   "term": "Proton",
+   "meaning": "A tiny particle with a plus charge in the middle of an atom. An atom has as many electrons as protons.",
+   "example": "Carbon has 6 protons, so a carbon atom has 6 electrons.",
+   "art": "A small centre with six plus signs, and six dots around it."
+  },
+  {
+   "term": "Chemical equation",
+   "meaning": "A short way to write a reaction: the starting substances, an arrow, and the new substances. Each side has the same atoms.",
+   "example": "2 H2 + O2 → 2 H2O says two hydrogen molecules and one oxygen molecule make two water molecules.",
+   "art": "Two balls joined to a larger ball, then an arrow, then two water molecules."
   }
  ],
  "experiments": [
