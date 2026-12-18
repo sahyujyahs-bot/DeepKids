@@ -36,7 +36,27 @@
    "one_view": "The make-up of stars is measured from their light and has been checked in many ways. The open part, what the unseen 95 parts are, is listed in the open questions.",
    "art": "A large jar of 1,000 grains with 920 coloured pale blue, 79 yellow and a single red grain, beside a small ball marked Earth coloured mostly red and grey.",
    "context": "This card compares what the universe is made of with what the Earth is made of.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "First, what an atom looks like. Every atom has a centre with protons (plus) and the same number of electrons (minus) around it. The electrons sit in shells. The first shell holds 2, and the next two hold 8 each.",
+    {
+     "type": "atom",
+     "title": "Hydrogen and helium, the two commonest atoms",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "note": "1 proton, so 1 electron: 1"
+      },
+      {
+       "el": "He",
+       "z": 2,
+       "note": "2 protons, so 2 electrons: 2. The first shell is full."
+      }
+     ]
+    },
+    "The picture shows hydrogen with one electron and helium with two. Helium's only shell is full, so it hardly joins with other atoms. That is why a helium balloon never makes a new substance."
+   ]
   },
   {
    "concept": "Made in the first minutes",
@@ -60,7 +80,27 @@
    ],
    "art": "A timeline strip: a bright hot flash at the left, small paired and four-part clusters forming in the first minutes, then a long dark stretch.",
    "context": "This card says where hydrogen and helium came from, and tells how one discoverer's credit was hidden.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "These sums are about the centres of atoms, the nuclei. The atoms we meet later, with electrons in shells, came after, when the universe had cooled.",
+    {
+     "type": "atom",
+     "title": "The atoms that form once it is cool: hydrogen and helium",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "note": "1 proton in the nucleus, 1 electron: 1"
+      },
+      {
+       "el": "He",
+       "z": 2,
+       "note": "2 protons and 2 neutrons in the nucleus, 2 electrons: 2"
+      }
+     ]
+    },
+    "The picture shows the two atoms made from these nuclei. The electrons joined them much later, about 3.8 lakh years after the start."
+   ]
   },
   {
    "concept": "Stars build elements up to iron",
@@ -84,7 +124,27 @@
    ],
    "art": "A cut-away of a huge star with rings like an onion labelled from the outside in: hydrogen, helium, carbon, oxygen, silicon, and an iron centre.",
    "context": "This card explains how stars build elements up to iron, and who was and was not credited.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "Stars join nuclei. Each new nucleus has more protons, so the finished atom holds more electrons in its shells. Here are carbon and oxygen, the two atoms the stars make most of after helium.",
+    {
+     "type": "atom",
+     "title": "Carbon and oxygen atoms",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "note": "6 protons, so 6 electrons: 2, 4. Four outer electrons."
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "note": "8 protons, so 8 electrons: 2, 6. Six outer electrons."
+      }
+     ]
+    },
+    "The picture shows how the electrons fill the shells: 2 in the first shell, and the rest in the second. These outer electrons decide how carbon and oxygen join other atoms."
+   ]
   },
   {
    "concept": "Technetium proves stars build now",
@@ -156,7 +216,173 @@
    "one_view": "The radio fingerprints of these molecules are matched against laboratory measurements, and the detections are accepted. How the molecules form is less settled, and the next card takes that up.",
    "art": "A large radio dish pointed at a dark cloud among stars, with small drawings of a water molecule, an ammonia molecule and a carbon ball floating in the cloud.",
    "context": "This card tells how molecules were found in the gas between the stars, and how many are now known.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "A molecule is atoms joined by sharing electrons. Each shared pair is one bond. The pictures show the molecules found in space. Each dot and cross between two atoms is one electron from each, shared.",
+    {
+     "type": "molecule",
+     "title": "Hydroxyl, the first one found (1963)",
+     "formula": "OH",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.1,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ]
+     ],
+     "say": "Oxygen and hydrogen share one pair. Oxygen has one electron left over on its own, so it is eager to join more."
+    },
+    {
+     "type": "molecule",
+     "title": "Water",
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "One oxygen shares a pair with each of two hydrogens."
+    },
+    {
+     "type": "molecule",
+     "title": "Ammonia",
+     "formula": "NH3",
+     "atoms": [
+      {
+       "el": "N",
+       "z": 7,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -1.1,
+       "y": 0.6
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.1,
+       "y": 0.6
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": -1.15
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ]
+     ],
+     "say": "Nitrogen shares one pair with each of three hydrogens."
+    },
+    {
+     "type": "molecule",
+     "title": "Formaldehyde",
+     "formula": "H2CO",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": -1.15
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -1.0,
+       "y": 0.7
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.0,
+       "y": 0.7
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ]
+     ],
+     "say": "Carbon shares two pairs with oxygen, which is a double bond, and one pair with each hydrogen."
+    }
+   ]
   },
   {
    "concept": "Dust grains and cold chemistry",
@@ -180,7 +406,58 @@
    ],
    "art": "A greatly enlarged dust grain with a coat of ice, and single atoms landing on it, sliding about and joining into small molecules.",
    "context": "This card gives the main ideas for how molecules form in space, and the unexplained bands found by Mary Lea Heger.",
-   "tier": "opt"
+   "tier": "opt",
+   "more": [
+    "On the grain, two hydrogen atoms meet and each shares its one electron. The shared pair is a bond.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "H + H → H2",
+       "say": "Two hydrogen atoms share one pair of electrons and become one hydrogen molecule.",
+       "pic": [
+        {
+         "el": "H",
+         "z": 1
+        },
+        "+",
+        {
+         "el": "H",
+         "z": 1
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "H2^+ + H2 → H3^+ + H",
+       "say": "A hydrogen molecule that has lost one electron meets a whole one. A molecule of three hydrogens with a plus charge forms, and one hydrogen is left. Three nuclei share only two electrons, so this one is not drawn with pairs."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Carbon chemistry from meteorites",
@@ -324,7 +601,140 @@
    "one_view": "That the sea's salt is in near balance is shown by old sea-floor sediments. The exact size of each way out is still being measured.",
    "art": "A sea in cross-section with arrows bringing salt in from a river, and arrows taking it out as spray, as a buried salt bed, and into a hot spring on the sea floor.",
    "context": "This card explains why the sea's saltiness stays steady, and why an early attempt to date the ocean by its salt failed.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "Salt is made of ions. An ion is an atom that has gained or lost electrons. Sodium has 11 electrons: 2, 8 and 1. Chlorine has 17: 2, 8 and 7. The picture shows the two atoms.",
+    {
+     "type": "atom",
+     "title": "Sodium and chlorine atoms",
+     "atoms": [
+      {
+       "el": "Na",
+       "z": 11,
+       "note": "11 electrons: 2, 8, 1. One outer electron."
+      },
+      {
+       "el": "Cl",
+       "z": 17,
+       "note": "17 electrons: 2, 8, 7. Needs one more for 8."
+      }
+     ]
+    },
+    "Sodium has one outer electron to give. Chlorine has seven and takes one. Each ends with a full outer shell of 8.",
+    {
+     "type": "transfer",
+     "title": "Sodium gives one electron to chlorine",
+     "from": {
+      "el": "Na",
+      "z": 11
+     },
+     "to": {
+      "el": "Cl",
+      "z": 17
+     },
+     "n": 1
+    },
+    "A grain of salt is a crystal. Plus and minus ions sit side by side in rows, and their opposite charges hold them together.",
+    {
+     "type": "lattice",
+     "title": "Ions of a salt crystal, plus and minus in rows",
+     "rows": 3,
+     "cols": 5,
+     "say": "Each plus ion is next to minus ions, and each minus ion is next to plus ions."
+    },
+    "In water the crystal comes apart into free ions. This is the equation in the text, drawn.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "NaCl → Na^+ + Cl^−",
+       "say": "One salt unit splits in water into a sodium ion with one plus charge and a chloride ion with one minus charge.",
+       "pic": [
+        "NaCl",
+        "→",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        }
+       ]
+      }
+     ]
+    },
+    "Shell-builders use ions too. Calcium has 20 electrons: 2, 8, 8, 2. It loses its two outer ones and becomes Ca with two plus charges. A carbonate ion has two extra electrons, so two minus charges.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "Ca^2+ + CO3^2− → CaCO3",
+       "say": "A calcium ion with two plus charges and a carbonate ion with two minus charges pull together and make solid shell. The charges cancel.",
+       "pic": [
+        {
+         "el": "Ca",
+         "z": 20,
+         "charge": 2
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.15
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.05,
+           "y": 0.65,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.05,
+           "y": 0.65,
+           "valence": 7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "→",
+        "CaCO3"
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "The sea takes up carbon dioxide",
@@ -340,7 +750,449 @@
    "one_view": "The fall in pH is measured directly at long-running ocean stations. How each kind of sea being will respond over many generations is an open question, listed below.",
    "art": "A cross-section of sea surface with carbon dioxide molecules crossing from air to water, a pH strip showing 8.2 and 8.1, and a small spiral-shelled snail swimming.",
    "context": "This card explains what happens to sea water as it takes up carbon dioxide, with the measured numbers and without alarm.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "Here are the molecules in the first reaction. Carbon dioxide has a carbon sharing two pairs with each of two oxygens. Water is the bent molecule you have seen. Carbonic acid has a carbon, three oxygens and two hydrogens.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CO2 + H2O → H2CO3",
+       "say": "Carbon dioxide and water join into carbonic acid. There are 1 carbon, 3 oxygens and 2 hydrogens on each side.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.15
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.05,
+           "y": 0.65
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.05,
+           "y": 0.65
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.05,
+           "y": 1.8
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.05,
+           "y": 1.8
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           2,
+           4,
+           1
+          ],
+          [
+           3,
+           5,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "Now the acid lets go of one hydrogen. The hydrogen leaves without its electron, as a hydrogen ion with one plus charge. The electron stays behind, so the rest has one minus charge.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "H2CO3 → H^+ + HCO3^−",
+       "say": "Carbonic acid gives a hydrogen ion to the water. What is left is bicarbonate, which keeps the extra electron. Charges: 0 on the left, plus one and minus one on the right.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.15
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.05,
+           "y": 0.65
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.05,
+           "y": 0.65
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.05,
+           "y": 1.8
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.05,
+           "y": 1.8
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           2,
+           4,
+           1
+          ],
+          [
+           3,
+           5,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "H",
+         "z": 1,
+         "charge": 1
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.15
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.05,
+           "y": 0.65
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.05,
+           "y": 0.65,
+           "valence": 7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.05,
+           "y": 1.8
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           2,
+           4,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "Acid water also dissolves shell. Shell is calcium carbonate, which is calcium ions and carbonate ions held together. Here is that reaction.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CaCO3 + CO2 + H2O → Ca^2+ + 2 HCO3^−",
+       "say": "Shell, carbon dioxide and water turn into a dissolved calcium ion and two bicarbonate ions. Calcium: 1 on each side. Carbon: 2 on each side. Charge: 0 on the left and 2 plus with 2 minus on the right.",
+       "pic": [
+        "CaCO3",
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "Ca",
+         "z": 20,
+         "charge": 2
+        },
+        "+",
+        "2",
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.15
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.05,
+           "y": 0.65
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.05,
+           "y": 0.65,
+           "valence": 7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.05,
+           "y": 1.8
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           2,
+           4,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Argon and the one-second cleaner",
@@ -356,7 +1208,387 @@
    "one_view": "The sources of argon and the role of hydroxyl are measured and agreed. How hydroxyl levels are changing is harder to measure and is still studied.",
    "art": "A slice of rock with small arrows of argon rising from it into the sky, and high above, a tiny two-atom fragment bumping into a methane molecule.",
    "context": "This card shows two surprising parts of the air's chemistry: argon that leaked from rocks, and the short-lived cleaner called hydroxyl.",
-   "tier": "opt"
+   "tier": "opt",
+   "more": [
+    "Argon has 18 electrons: 2, 8, 8. Its outer shell is full, so it does not join with anything and is harmless. Potassium has 19: 2, 8, 8, 1.",
+    {
+     "type": "atom",
+     "title": "Potassium and argon atoms",
+     "atoms": [
+      {
+       "el": "K",
+       "z": 19,
+       "note": "19 electrons: 2, 8, 8, 1"
+      },
+      {
+       "el": "Ar",
+       "z": 18,
+       "note": "18 electrons: 2, 8, 8. Every shell is full."
+      }
+     ]
+    },
+    "The hydroxyl radical is an oxygen and a hydrogen sharing one pair. Oxygen keeps one electron unpaired, which makes it very eager to react. Here are its reactions drawn.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "O + H2O → 2 OH",
+       "say": "One oxygen atom meets a water molecule. They swap partners and make two hydroxyl radicals. Oxygen: 2 on each side. Hydrogen: 2 on each side.",
+       "pic": [
+        {
+         "el": "O",
+         "z": 8
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.1,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.1,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "OH + CH4 → CH3 + H2O",
+       "say": "Hydroxyl pulls one hydrogen off methane and makes water. What is left of methane, CH3, has one electron unpaired. Atoms: 1 carbon, 5 hydrogens, 1 oxygen on each side.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.1,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.85,
+           "y": -0.8
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.85,
+           "y": -0.8
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.85,
+           "y": 0.8
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.85,
+           "y": 0.8
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": -1.15
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.0,
+           "y": 0.6
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.0,
+           "y": 0.6
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "OH + CO → CO2 + H",
+       "say": "Hydroxyl hands its oxygen to carbon monoxide and makes carbon dioxide, and a hydrogen atom is left over. Atoms: 1 carbon, 2 oxygens, 1 hydrogen on each side.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.1,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0,
+           "valence": 5
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0,
+           "valence": 5
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           3
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "el": "H",
+         "z": 1
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Reading far worlds, and errors",
@@ -380,7 +1612,157 @@
    ],
    "art": "A radio dish aimed at a pale cloudy planet, and beside it a wiggly graph with one small dip circled and a question mark.",
    "context": "This card gives two recent disputed claims about the chemistry of Venus and Mars, to show how remote readings are tested.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "The gases in this card are molecules, drawn here. Each pair of dots is a bond.",
+    {
+     "type": "molecule",
+     "title": "Phosphine",
+     "formula": "PH3",
+     "atoms": [
+      {
+       "el": "P",
+       "z": 15,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -1.1,
+       "y": 0.6
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.1,
+       "y": 0.6
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": -1.15
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ]
+     ],
+     "say": "Phosphorus has 5 outer electrons. It shares one pair with each of three hydrogens and keeps one pair."
+    },
+    {
+     "type": "molecule",
+     "title": "Sulphur dioxide",
+     "formula": "SO2",
+     "atoms": [
+      {
+       "el": "S",
+       "z": 16,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.1,
+       "y": 0.75
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.1,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       2,
+       2
+      ]
+     ],
+     "say": "Sulphur shares two pairs with each oxygen, and keeps one pair."
+    },
+    {
+     "type": "molecule",
+     "title": "Methane",
+     "formula": "CH4",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.85,
+       "y": -0.8
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.85,
+       "y": -0.8
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.85,
+       "y": 0.8
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.85,
+       "y": 0.8
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       0,
+       4,
+       1
+      ]
+     ],
+     "say": "Carbon shares one pair with each of four hydrogens."
+    }
+   ]
   }
  ],
  "agreed": [
@@ -970,6 +2352,36 @@
    "meaning": "A word for living things. Science has no agreed definition of life, only working definitions.",
    "example": "Amino acids form in space with no life to make them.",
    "art": "A seedling beside a stone."
+  },
+  {
+   "term": "Atom",
+   "meaning": "The smallest piece of an element. It has a centre with protons and, around it, the same number of electrons.",
+   "example": "A hydrogen atom has one proton and one electron.",
+   "art": "A centre with a few dots circling it."
+  },
+  {
+   "term": "Shell",
+   "meaning": "A layer where electrons sit around the centre of an atom. The first holds 2, the next two hold 8 each.",
+   "example": "Carbon has 6 electrons: 2 in the first shell and 4 in the second.",
+   "art": "Rings around a centre with dots on them."
+  },
+  {
+   "term": "Outer electron",
+   "meaning": "An electron in the outermost shell of an atom. These are the ones that make bonds.",
+   "example": "Sodium has one outer electron.",
+   "art": "The outer ring of an atom with its dots in a brighter colour."
+  },
+  {
+   "term": "Ion",
+   "meaning": "An atom or group of atoms that has gained or lost electrons, so it has an electric charge.",
+   "example": "A sodium ion has lost one electron and has one plus charge.",
+   "art": "An atom with a plus or minus sign beside it."
+  },
+  {
+   "term": "Bond",
+   "meaning": "What holds atoms together. In a molecule it is a pair of shared electrons.",
+   "example": "In water, oxygen shares one pair with each of two hydrogens.",
+   "art": "Two atoms with a pair of dots between them."
   }
  ],
  "experiments": [

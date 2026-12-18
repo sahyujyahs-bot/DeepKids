@@ -118,6 +118,42 @@
    "meaning": "To use up an acid by reacting it with a base or with limestone. The liquid is then no longer acid.",
    "example": "Powdered limestone spread on a sour lake neutralises the acid in the water: CaCO3 + 2 H+ → Ca2+ + H2O + CO2.",
    "art": "A small boat on a lake with a person scattering white powder on the water."
+  },
+  {
+   "term": "Atom",
+   "meaning": "The tiny building block of everything. It has a centre with protons and neutrons, and electrons around it. It has as many electrons as protons.",
+   "example": "One atom of oxygen has 8 protons and 8 electrons.",
+   "art": "A small ball with a dark centre and a few dots circling it in rings."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A tiny particle with minus charge that sits around the centre of an atom. Atoms join by moving or sharing electrons.",
+   "example": "The 1 outer electron of sodium is the one it gives to chlorine in salt.",
+   "art": "One atom with rings, and dots on each ring."
+  },
+  {
+   "term": "Shell",
+   "meaning": "A ring around the centre of an atom where electrons sit. The first shell holds 2 electrons, the second holds 8 and the third holds 8 for the first 20 atoms.",
+   "example": "Argon has 2, 8 and 8 electrons, so its three shells are full.",
+   "art": "Three rings around a centre, with 2, 8 and 8 dots."
+  },
+  {
+   "term": "Bond",
+   "meaning": "A pair of electrons shared by two atoms, or a pull between a plus ion and a minus ion. It holds the atoms together.",
+   "example": "In water, each hydrogen shares one pair with oxygen.",
+   "art": "Two atoms touching, with two dots between them."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A group of atoms joined by shared pairs of electrons. It acts as one piece.",
+   "example": "A water molecule is one oxygen and two hydrogen atoms.",
+   "art": "Three round atoms joined in a bent shape."
+  },
+  {
+   "term": "Ion",
+   "meaning": "An atom or group of atoms that has gained or lost electrons, so it carries a charge.",
+   "example": "Sodium loses 1 electron and becomes the plus ion Na+.",
+   "art": "Two atoms, one with a plus sign and one with a minus sign, side by side."
   }
  ],
  "explanations": [
@@ -133,7 +169,175 @@
    ],
    "perspectives": [],
    "art": "A square of 100 dots: 78 pale dots, 21 red dots and 1 black dot, with a child breathing in beside it.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "Everything in air is made of atoms. An atom has a centre with protons, which carry plus charge. Around the centre are electrons, which carry minus charge.",
+    "An atom has as many electrons as protons, so the plus and minus cancel. The electrons sit in shells around the centre. The first shell holds 2 electrons. The second holds 8, and so does the third. A shell fills up before the next one starts.",
+    "The electrons in the outermost shell decide what an atom does. Here are three atoms of the air, with every electron counted.",
+    {
+     "type": "atom",
+     "title": "Nitrogen, oxygen and argon",
+     "atoms": [
+      {
+       "el": "N",
+       "z": 7,
+       "note": "7 protons, so 7 electrons: 2, then 5. Room for 3 more."
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "note": "8 electrons: 2, then 6. Room for 2 more."
+      },
+      {
+       "el": "Ar",
+       "z": 18,
+       "note": "18 electrons: 2, 8 and 8. Every shell is full."
+      }
+     ]
+    },
+    "Argon has full shells, which is why argon reacts with nothing. Nitrogen and oxygen have room left, so they join with other atoms by sharing electrons.",
+    "Two atoms can each put one electron into a shared pair. A shared pair holds the two atoms together, and it is called a bond. A group of atoms joined by bonds is a molecule.",
+    {
+     "type": "molecule",
+     "title": "Nitrogen gas: a triple bond",
+     "formula": "N2",
+     "atoms": [
+      {
+       "el": "N",
+       "z": 7,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "N",
+       "z": 7,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       3
+      ]
+     ],
+     "say": "Each nitrogen needs 3 more electrons, so the two atoms share 3 pairs. This holds them so tightly that nitrogen hardly reacts."
+    },
+    {
+     "type": "molecule",
+     "title": "Oxygen gas: a double bond",
+     "formula": "O2",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ]
+     ],
+     "say": "Each oxygen needs 2 more electrons, so the two atoms share 2 pairs. Each oxygen now has 8 electrons around it."
+    },
+    {
+     "type": "molecule",
+     "title": "Carbon dioxide: two double bonds",
+     "formula": "CO2",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.25,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.25,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       1,
+       2,
+       2
+      ]
+     ],
+     "say": "Carbon has 4 outer electrons and shares 2 pairs with each oxygen. Every atom ends with 8 around it."
+    },
+    {
+     "type": "molecule",
+     "title": "Water: two single bonds",
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "Oxygen shares one pair with each hydrogen. The pairs of dots on top are oxygen's own electrons, not shared."
+    },
+    "The breath equation joins these molecules. Sugar is too big to draw atom by atom, since one sugar molecule holds 24 atoms.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "C6H12O6 + 6 O2 → 6 CO2 + 6 H2O",
+       "say": "One sugar molecule and 6 oxygen molecules go in. 6 carbon dioxide and 6 water molecules come out. Every atom on the left is on the right too."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "The small parts of air that matter",
@@ -147,7 +351,60 @@
    ],
    "perspectives": [],
    "art": "A sunbeam crossing a dim room with specks of dust shining in it, and a misted steel tumbler on the table.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "Ozone is a molecule of three oxygen atoms.",
+    {
+     "type": "molecule",
+     "title": "Ozone, O3",
+     "formula": "O3",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.1,
+       "y": 0.7,
+       "valence": 7
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0,
+       "valence": 5
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.1,
+       "y": 0.7
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       2,
+       2
+      ]
+     ],
+     "say": "The bonds are really the same two, in between a single and a double. A flat picture can show only one way of drawing them."
+    },
+    "Plants join carbon dioxide and water into sugar. This is the breath equation run the other way.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "6 CO2 + 6 H2O → C6H12O6 + 6 O2",
+       "say": "Carbon dioxide and water, with light from the Sun, become one sugar molecule and 6 oxygen molecules. The atoms are only moved into new groups."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Sea water: water with salts in it",
@@ -161,7 +418,93 @@
    ],
    "perspectives": [],
    "art": "A one-litre bottle of sea water beside a small heap of salt on a kitchen scale reading 35 grams.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "Salt is made of sodium and chlorine atoms that have passed an electron between them. Sodium has 11 electrons, with 1 alone in its outer shell. Chlorine has 17, with 7 in its outer shell and room for 1 more.",
+    {
+     "type": "atom",
+     "title": "Sodium and chlorine",
+     "atoms": [
+      {
+       "el": "Na",
+       "z": 11,
+       "note": "11 electrons: 2, 8 and 1 alone in the outer shell."
+      },
+      {
+       "el": "Cl",
+       "z": 17,
+       "note": "17 electrons: 2, 8 and 7. Room for 1 more."
+      }
+     ]
+    },
+    "Sodium hands its outer electron to chlorine. Then sodium has a full second shell, and chlorine has a full third shell.",
+    {
+     "type": "transfer",
+     "title": "Sodium gives one electron to chlorine",
+     "from": {
+      "el": "Na",
+      "z": 11
+     },
+     "to": {
+      "el": "Cl",
+      "z": 17
+     },
+     "n": 1
+    },
+    "An atom that has gained or lost electrons is called an ion. Its protons no longer match its electrons, so it has a charge. Sodium lost 1 electron and is Na+. Chlorine gained 1 and is Cl−.",
+    "Plus and minus pull together. In dry salt the ions sit in rows, and each plus ion has minus ions around it.",
+    {
+     "type": "lattice",
+     "title": "A crystal of salt",
+     "rows": 3,
+     "cols": 5,
+     "say": "The small circles are plus ions of sodium. The large circles are minus ions of chlorine. Rows like this make one grain of salt."
+    },
+    "In water, the rows come apart into single ions. No electron moves in this step.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "NaCl → Na^+ + Cl^−",
+       "say": "One pair of ions in the crystal becomes two free ions in the water. The count of atoms and the charge are the same on both sides.",
+       "pic": [
+        {
+         "formula": "NaCl",
+         "atoms": [
+          {
+           "el": "Na",
+           "z": 11,
+           "x": 0,
+           "y": 0,
+           "valence": 0
+          },
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 1.15,
+           "y": 0,
+           "valence": 8
+          }
+         ],
+         "bonds": []
+        },
+        "→",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Why the sea is salty and rivers are not",
@@ -189,7 +532,193 @@
    ],
    "perspectives": [],
    "art": "A magnified view of soil showing grains of three sizes, dark crumbs of humus, a film of water around the grains, air gaps and a root hair.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "Limestone is made of calcium ions and carbonate ions side by side. Calcium has 20 electrons: 2, 8, 8 and 2. It loses its 2 outer electrons and becomes Ca2+.",
+    {
+     "type": "atom",
+     "title": "Calcium and hydrogen, as atoms and as ions",
+     "atoms": [
+      {
+       "el": "Ca",
+       "z": 20,
+       "note": "20 electrons: 2, 8, 8 and 2 in the outer shell."
+      },
+      {
+       "el": "Ca",
+       "z": 20,
+       "charge": 2,
+       "note": "Lost 2 electrons. Now 18: 2, 8 and 8, with a charge of 2+."
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "note": "1 electron."
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "charge": 1,
+       "note": "Lost its only electron, so it is a bare centre with a charge of 1+."
+      }
+     ]
+    },
+    "Acid is water with H+ ions in it. A carbonate ion is a carbon atom and three oxygen atoms with 2 extra electrons, so its charge is 2−.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CaCO3 + 2 H^+ → Ca^2+ + H2O + CO2",
+       "say": "The 2 H+ ions take an oxygen from the carbonate. They make water and carbon dioxide gas. The calcium ion goes free.",
+       "pic": [
+        {
+         "el": "Ca",
+         "z": 20,
+         "charge": 2
+        },
+        {
+         "formula": "CO3^2−",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.7,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.7,
+           "valence": 7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "el": "H",
+         "z": 1,
+         "charge": 1
+        },
+        "+",
+        {
+         "el": "H",
+         "z": 1,
+         "charge": 1
+        },
+        "→",
+        {
+         "el": "Ca",
+         "z": 20,
+         "charge": 2
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Clean rain is a weak acid",
@@ -203,7 +732,422 @@
    ],
    "perspectives": [],
    "art": "A raindrop falling through air with small dots entering it, landing on a rock whose surface is crumbling into grains.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "Carbon dioxide and water can join into carbonic acid. All three are molecules, drawn here with their shared pairs.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CO2 + H2O ⇌ H2CO3",
+       "say": "Carbon dioxide and water join into carbonic acid. The two-way arrow means the change runs both ways. All the atoms of the two molecules are in the acid.",
+       "pic": [
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "⇌",
+        {
+         "formula": "H2CO3",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.9,
+           "y": 1.4
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.9,
+           "y": 1.4
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           2,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ],
+          [
+           4,
+           5,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "Rain then dissolves limestone. The carbonate ion takes a hydrogen and becomes a hydrogen carbonate ion, HCO3−.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CaCO3 + CO2 + H2O → Ca^2+ + 2 HCO3^−",
+       "say": "Limestone, carbon dioxide and water become a calcium ion and 2 hydrogen carbonate ions. The 2+ and the two 1− charges cancel.",
+       "pic": [
+        {
+         "el": "Ca",
+         "z": 20,
+         "charge": 2
+        },
+        {
+         "formula": "CO3^2−",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.7,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.7,
+           "valence": 7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "Ca",
+         "z": 20,
+         "charge": 2
+        },
+        "+",
+        {
+         "formula": "HCO3^−",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.7,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.9,
+           "y": 1.4
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           3,
+           4,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "HCO3^−",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.7,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.9,
+           "y": 1.4
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           3,
+           4,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "How smoke makes acid rain",
@@ -217,7 +1161,1003 @@
    ],
    "perspectives": [],
    "art": "A power station chimney on the left, an arrow of wind carrying its smoke across a border to a cloud on the right, and rain falling on a forest lake.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "In each picture below, a dot and a cross between two atoms are one shared pair. Sulfur has 16 electrons: 2, 8 and 6, so it needs 2 more.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "S + O2 → SO2",
+       "say": "One sulfur atom and one oxygen molecule make one sulfur dioxide molecule. Sulfur shares 2 pairs with each oxygen.",
+       "pic": [
+        {
+         "el": "S",
+         "z": 16
+        },
+        "+",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "SO2",
+         "atoms": [
+          {
+           "el": "S",
+           "z": 16,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.75
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "N2 + O2 → 2 NO",
+       "say": "In a very hot flame the strong nitrogen bond breaks. The atoms regroup into 2 nitrogen oxide molecules. Each has one lonely electron on nitrogen.",
+       "pic": [
+        {
+         "formula": "N2",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "N",
+           "z": 7,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           3
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "NO",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        {
+         "formula": "NO",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "2 SO2 + O2 → 2 SO3",
+       "say": "Two sulfur dioxide molecules take one more oxygen molecule each. They make 2 sulfur trioxide molecules.",
+       "pic": [
+        {
+         "formula": "SO2",
+         "atoms": [
+          {
+           "el": "S",
+           "z": 16,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.75
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ]
+         ]
+        },
+        {
+         "formula": "SO2",
+         "atoms": [
+          {
+           "el": "S",
+           "z": 16,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.75
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "SO3",
+         "atoms": [
+          {
+           "el": "S",
+           "z": 16,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ],
+          [
+           0,
+           3,
+           2
+          ]
+         ]
+        },
+        {
+         "formula": "SO3",
+         "atoms": [
+          {
+           "el": "S",
+           "z": 16,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ],
+          [
+           0,
+           3,
+           2
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "SO3 + H2O → H2SO4",
+       "say": "Sulfur trioxide and water join into sulfuric acid. All 6 atoms are in the acid.",
+       "pic": [
+        {
+         "formula": "SO3",
+         "atoms": [
+          {
+           "el": "S",
+           "z": 16,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ],
+          [
+           0,
+           3,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "H2SO4",
+         "atoms": [
+          {
+           "el": "S",
+           "z": 16,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -2.2,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           3,
+           4,
+           1
+          ],
+          [
+           0,
+           5,
+           1
+          ],
+          [
+           5,
+           6,
+           1
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "2 NO + O2 → 2 NO2",
+       "say": "Two nitrogen oxide molecules and one oxygen molecule make 2 nitrogen dioxide molecules.",
+       "pic": [
+        {
+         "formula": "NO",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        {
+         "formula": "NO",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "NO2",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0,
+           "valence": 4
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.75
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.75,
+           "valence": 7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        {
+         "formula": "NO2",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0,
+           "valence": 4
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.75
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.75,
+           "valence": 7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "3 NO2 + H2O → 2 HNO3 + NO",
+       "say": "Three nitrogen dioxide molecules and water make 2 nitric acid molecules and 1 nitrogen oxide. The count of every atom is the same on both sides.",
+       "pic": [
+        {
+         "formula": "NO2",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0,
+           "valence": 4
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.75
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.75,
+           "valence": 7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        {
+         "formula": "NO2",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0,
+           "valence": 4
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.75
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.75,
+           "valence": 7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        {
+         "formula": "NO2",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0,
+           "valence": 4
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.75
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.75,
+           "valence": 7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "HNO3",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0,
+           "valence": 4
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.7,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.9,
+           "y": 1.4
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           3,
+           4,
+           1
+          ]
+         ]
+        },
+        {
+         "formula": "HNO3",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0,
+           "valence": 4
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.7,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.9,
+           "y": 1.4
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           3,
+           4,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "NO",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "What acid rain harms",
@@ -231,7 +2171,291 @@
    ],
    "perspectives": [],
    "art": "Two lakes side by side in the rain: one on pale limestone with fish and water plants, and one on grey granite with clear, empty water.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "Marble and limestone are calcium ions next to carbonate ions. Sulfuric acid takes the carbonate apart.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CaCO3 + H2SO4 → CaSO4 + H2O + CO2",
+       "say": "Acid and limestone make calcium sulfate, water and carbon dioxide. The calcium ion stays and takes the sulfate ion's place beside it. Every atom is counted on both sides.",
+       "pic": [
+        {
+         "el": "Ca",
+         "z": 20,
+         "charge": 2
+        },
+        {
+         "formula": "CO3^2−",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.7,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.7,
+           "valence": 7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2SO4",
+         "atoms": [
+          {
+           "el": "S",
+           "z": 16,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -2.2,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           3,
+           4,
+           1
+          ],
+          [
+           0,
+           5,
+           1
+          ],
+          [
+           5,
+           6,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "Ca",
+         "z": 20,
+         "charge": 2
+        },
+        {
+         "formula": "SO4^2−",
+         "atoms": [
+          {
+           "el": "S",
+           "z": 16,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0,
+           "valence": 7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "How acid rain was cut",
@@ -245,7 +2469,308 @@
    ],
    "perspectives": [],
    "art": "A power station with a tall chimney and a box-shaped scrubber beside it, with pale powder being sprayed inside and a lorry carrying away white boards.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "A scrubber uses limestone to catch sulfur dioxide, so the gas does not reach the sky.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CaCO3 + SO2 → CaSO3 + CO2",
+       "say": "Limestone takes in sulfur dioxide and gives out carbon dioxide. The sulfur stays behind in the solid.",
+       "pic": [
+        {
+         "el": "Ca",
+         "z": 20,
+         "charge": 2
+        },
+        {
+         "formula": "CO3^2−",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.7,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.7,
+           "valence": 7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "SO2",
+         "atoms": [
+          {
+           "el": "S",
+           "z": 16,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.75
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "Ca",
+         "z": 20,
+         "charge": 2
+        },
+        {
+         "formula": "SO3^2−",
+         "atoms": [
+          {
+           "el": "S",
+           "z": 16,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.7,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.7,
+           "valence": 7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "2 CaSO3 + O2 + 4 H2O → 2 CaSO4·2H2O",
+       "say": "With oxygen and water, the solid becomes gypsum. Gypsum holds 2 water molecules for every calcium sulfate in its crystal. Gypsum is too big to draw here atom by atom."
+      },
+      {
+       "eq": "2 NO → N2 + O2",
+       "say": "The catalytic converter splits 2 nitrogen oxide molecules. Their atoms regroup into one nitrogen and one oxygen molecule, which are harmless.",
+       "pic": [
+        {
+         "formula": "NO",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        {
+         "formula": "NO",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "N2",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "N",
+           "z": 7,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           3
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "The sea takes in carbon dioxide too",
@@ -259,7 +2784,518 @@
    ],
    "perspectives": [],
    "art": "A coral reef under water with small dots of gas passing from the air down through the surface of the sea.",
-   "tier": "opt"
+   "tier": "opt",
+   "more": [
+    "The sea takes in carbon dioxide in the same way a raindrop does.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CO2 + H2O ⇌ H2CO3",
+       "say": "Carbon dioxide and water make carbonic acid, and the change runs back too.",
+       "pic": [
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "⇌",
+        {
+         "formula": "H2CO3",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.9,
+           "y": 1.4
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.9,
+           "y": 1.4
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           2,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ],
+          [
+           4,
+           5,
+           1
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "Ca^2+ + CO3^2− → CaCO3",
+       "say": "A calcium ion and a carbonate ion pull together, plus to minus, and build solid shell.",
+       "pic": [
+        {
+         "el": "Ca",
+         "z": 20,
+         "charge": 2
+        },
+        "+",
+        {
+         "formula": "CO3^2−",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.7,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.7,
+           "valence": 7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "Ca",
+         "z": 20,
+         "charge": 2
+        },
+        {
+         "formula": "CO3^2−",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.7,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.7,
+           "valence": 7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "CO2 + CO3^2− + H2O → 2 HCO3^−",
+       "say": "Extra carbon dioxide uses up carbonate and makes hydrogen carbonate. Then less carbonate is left for shell builders.",
+       "pic": [
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "CO3^2−",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.7,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.7,
+           "valence": 7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "HCO3^−",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.7,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.9,
+           "y": 1.4
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           3,
+           4,
+           1
+          ]
+         ]
+        },
+        {
+         "formula": "HCO3^−",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.7,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.9,
+           "y": 1.4
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           3,
+           4,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Air, seas and soils on other worlds",
@@ -300,7 +3336,26 @@
     }
    ],
    "art": "The young Earth glowing red, with a rocky asteroid and an icy comet both heading towards it.",
-   "tier": "opt"
+   "tier": "opt",
+   "more": [
+    "Both kinds of hydrogen atom have 1 electron and behave the same in chemistry. The heavy kind has an extra particle in its centre, called a neutron, so it weighs about twice as much.",
+    {
+     "type": "atom",
+     "title": "Light hydrogen and heavy hydrogen",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "note": "Light hydrogen. 1 proton and 1 electron."
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "note": "Heavy hydrogen, or deuterium. 1 proton, 1 neutron and 1 electron."
+      }
+     ]
+    }
+   ]
   }
  ],
  "agreed": [
