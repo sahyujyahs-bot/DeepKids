@@ -300,6 +300,7 @@ nav.nav {
 }
 nav.nav button {
   flex: 1;
+  min-width: 0; /* on a very narrow screen a tab gives up its label's end, never pushes the bar off the screen */
   border: 0;
   background: 0 0;
   color: var(--muted);
@@ -314,6 +315,11 @@ nav.nav button {
 nav.nav button .ico {
   width: 23px;
   height: 23px;
+}
+nav.nav button span {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 nav.nav button[aria-current="page"] {
   background: var(--sun);
