@@ -59,6 +59,10 @@
   "src": "media/img/sci.body.how-babies-grow.L5/flow.a3.webp",
   "drawn": true
  },
+ "flow.a6": {
+  "src": "media/img/sci.body.how-babies-grow.L5/flow.a6.webp",
+  "drawn": true
+ },
  "flow.e1": {
   "src": "media/img/sci.body.how-babies-grow.L5/flow.e1.webp",
   "drawn": true
@@ -81,6 +85,10 @@
  },
  "setup.e2.0": {
   "src": "media/img/sci.body.how-babies-grow.L5/setup.e2.0.webp",
+  "drawn": true
+ },
+ "story.2": {
+  "src": "media/img/sci.body.how-babies-grow.L5/story.2.webp",
   "drawn": true
  },
  "story.5": {
@@ -143,8 +151,20 @@
   "src": "media/img/sci.body.how-babies-grow.L5/term.5.webp",
   "drawn": true
  },
+ "term.6": {
+  "src": "media/img/sci.body.how-babies-grow.L5/term.6.webp",
+  "drawn": true
+ },
  "term.7": {
   "src": "media/img/sci.body.how-babies-grow.L5/term.7.webp",
+  "drawn": true
+ },
+ "term.8": {
+  "src": "media/img/sci.body.how-babies-grow.L5/term.8.webp",
+  "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.body.how-babies-grow.L5/term.9.webp",
   "drawn": true
  }
 }

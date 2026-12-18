@@ -111,6 +111,10 @@
   "src": "media/img/sci.food.is-my-food-pure.L5/flow.ch1.webp",
   "drawn": true
  },
+ "flow.ch2": {
+  "src": "media/img/sci.food.is-my-food-pure.L5/flow.ch2.webp",
+  "drawn": true
+ },
  "flow.e1": {
   "src": "media/img/sci.food.is-my-food-pure.L5/flow.e1.webp",
   "drawn": true
@@ -159,6 +163,10 @@
   "src": "media/img/sci.food.is-my-food-pure.L5/term.10.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "term.12": {
+  "src": "media/img/sci.food.is-my-food-pure.L5/term.12.webp",
+  "drawn": true
+ },
  "term.13": {
   "src": "media/img/sci.food.is-my-food-pure.L5/term.13.webp",
   "drawn": true
@@ -166,6 +174,10 @@
  "term.14": {
   "src": "media/img/sci.food.is-my-food-pure.L5/term.14.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.16": {
+  "src": "media/img/sci.food.is-my-food-pure.L5/term.16.webp",
+  "drawn": true
  },
  "term.17": {
   "src": "media/img/sci.food.is-my-food-pure.L5/term.17.webp",
@@ -181,6 +193,10 @@
  },
  "term.2": {
   "src": "media/img/sci.food.is-my-food-pure.L5/term.2.webp",
+  "drawn": true
+ },
+ "term.20": {
+  "src": "media/img/sci.food.is-my-food-pure.L5/term.20.webp",
   "drawn": true
  },
  "term.21": {
@@ -201,6 +217,10 @@
  },
  "term.26": {
   "src": "media/img/sci.food.is-my-food-pure.L5/term.26.webp",
+  "drawn": true
+ },
+ "term.27": {
+  "src": "media/img/sci.food.is-my-food-pure.L5/term.27.webp",
   "drawn": true
  },
  "term.28": {
@@ -235,6 +255,14 @@
   "src": "media/img/sci.food.is-my-food-pure.L5/term.34.webp",
   "drawn": true
  },
+ "term.35": {
+  "src": "media/img/sci.food.is-my-food-pure.L5/term.35.webp",
+  "drawn": true
+ },
+ "term.36": {
+  "src": "media/img/sci.food.is-my-food-pure.L5/term.36.webp",
+  "drawn": true
+ },
  "term.38": {
   "src": "media/img/sci.food.is-my-food-pure.L5/term.38.webp",
   "drawn": true
@@ -267,6 +295,18 @@
   "src": "media/img/sci.food.is-my-food-pure.L5/term.45.webp",
   "drawn": true
  },
+ "term.47": {
+  "src": "media/img/sci.food.is-my-food-pure.L5/term.47.webp",
+  "drawn": true
+ },
+ "term.49": {
+  "src": "media/img/sci.food.is-my-food-pure.L5/term.49.webp",
+  "drawn": true
+ },
+ "term.5": {
+  "src": "media/img/sci.food.is-my-food-pure.L5/term.5.webp",
+  "drawn": true
+ },
  "term.50": {
   "src": "media/img/sci.food.is-my-food-pure.L5/term.50.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
@@ -274,6 +314,18 @@
  "term.52": {
   "src": "media/img/sci.food.is-my-food-pure.L5/term.52.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.53": {
+  "src": "media/img/sci.food.is-my-food-pure.L5/term.53.webp",
+  "drawn": true
+ },
+ "term.54": {
+  "src": "media/img/sci.food.is-my-food-pure.L5/term.54.webp",
+  "drawn": true
+ },
+ "term.55": {
+  "src": "media/img/sci.food.is-my-food-pure.L5/term.55.webp",
+  "drawn": true
  },
  "term.56": {
   "src": "media/img/sci.food.is-my-food-pure.L5/term.56.webp",
@@ -309,6 +361,14 @@
  },
  "term.64": {
   "src": "media/img/sci.food.is-my-food-pure.L5/term.64.webp",
+  "drawn": true
+ },
+ "term.65": {
+  "src": "media/img/sci.food.is-my-food-pure.L5/term.65.webp",
+  "drawn": true
+ },
+ "term.67": {
+  "src": "media/img/sci.food.is-my-food-pure.L5/term.67.webp",
   "drawn": true
  },
  "term.68": {

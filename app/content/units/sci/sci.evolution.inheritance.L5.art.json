@@ -51,6 +51,14 @@
   "src": "media/img/sci.evolution.inheritance.L5/flow.a1.webp",
   "drawn": true
  },
+ "flow.a3": {
+  "src": "media/img/sci.evolution.inheritance.L5/flow.a3.webp",
+  "drawn": true
+ },
+ "flow.a4": {
+  "src": "media/img/sci.evolution.inheritance.L5/flow.a4.webp",
+  "drawn": true
+ },
  "flow.a5": {
   "src": "media/img/sci.evolution.inheritance.L5/flow.a5.webp",
   "drawn": true
@@ -111,8 +119,16 @@
   "src": "media/img/sci.evolution.inheritance.L5/term.13.webp",
   "drawn": true
  },
+ "term.14": {
+  "src": "media/img/sci.evolution.inheritance.L5/term.14.webp",
+  "drawn": true
+ },
  "term.16": {
   "src": "media/img/sci.evolution.inheritance.L5/term.16.webp",
+  "drawn": true
+ },
+ "term.18": {
+  "src": "media/img/sci.evolution.inheritance.L5/term.18.webp",
   "drawn": true
  },
  "term.2": {
@@ -129,6 +145,10 @@
  },
  "term.5": {
   "src": "media/img/sci.evolution.inheritance.L5/term.5.webp",
+  "drawn": true
+ },
+ "term.6": {
+  "src": "media/img/sci.evolution.inheritance.L5/term.6.webp",
   "drawn": true
  },
  "term.7": {

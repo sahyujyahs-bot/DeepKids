@@ -47,6 +47,14 @@
   "src": "media/img/sci.evolution.family-tree-of-life.L5/expl.9.webp",
   "drawn": true
  },
+ "flow.a1": {
+  "src": "media/img/sci.evolution.family-tree-of-life.L5/flow.a1.webp",
+  "drawn": true
+ },
+ "flow.a4": {
+  "src": "media/img/sci.evolution.family-tree-of-life.L5/flow.a4.webp",
+  "drawn": true
+ },
  "flow.c1": {
   "src": "media/img/sci.evolution.family-tree-of-life.L5/flow.c1.webp",
   "drawn": true
@@ -105,6 +113,10 @@
  },
  "term.14": {
   "src": "media/img/sci.evolution.family-tree-of-life.L5/term.14.webp",
+  "drawn": true
+ },
+ "term.15": {
+  "src": "media/img/sci.evolution.family-tree-of-life.L5/term.15.webp",
   "drawn": true
  },
  "term.16": {

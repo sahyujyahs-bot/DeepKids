@@ -99,12 +99,20 @@
   "src": "media/img/sci.light.colour.L5/intro.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "roots.0": {
+  "src": "media/img/sci.light.colour.L5/roots.0.webp",
+  "drawn": true
+ },
  "setup.e1.0": {
   "src": "media/img/sci.light.colour.L5/setup.e1.0.webp",
   "drawn": true
  },
  "setup.e1.3": {
   "src": "media/img/sci.light.colour.L5/setup.e1.3.webp",
+  "drawn": true
+ },
+ "story.3": {
+  "src": "media/img/sci.light.colour.L5/story.3.webp",
   "drawn": true
  },
  "summary": {
@@ -131,8 +139,16 @@
   "src": "media/img/sci.light.colour.L5/term.12.webp",
   "drawn": true
  },
+ "term.13": {
+  "src": "media/img/sci.light.colour.L5/term.13.webp",
+  "drawn": true
+ },
  "term.14": {
   "src": "media/img/sci.light.colour.L5/term.14.webp",
+  "drawn": true
+ },
+ "term.15": {
+  "src": "media/img/sci.light.colour.L5/term.15.webp",
   "drawn": true
  },
  "term.16": {
@@ -189,6 +205,10 @@
  },
  "term.3": {
   "src": "media/img/sci.light.colour.L5/term.3.webp",
+  "drawn": true
+ },
+ "term.30": {
+  "src": "media/img/sci.light.colour.L5/term.30.webp",
   "drawn": true
  },
  "term.31": {

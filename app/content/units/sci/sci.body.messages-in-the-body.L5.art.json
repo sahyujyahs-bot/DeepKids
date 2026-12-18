@@ -55,8 +55,16 @@
   "src": "media/img/sci.body.messages-in-the-body.L5/flow.a3.webp",
   "drawn": true
  },
+ "flow.a4": {
+  "src": "media/img/sci.body.messages-in-the-body.L5/flow.a4.webp",
+  "drawn": true
+ },
  "flow.c1": {
   "src": "media/img/sci.body.messages-in-the-body.L5/flow.c1.webp",
+  "drawn": true
+ },
+ "flow.c2": {
+  "src": "media/img/sci.body.messages-in-the-body.L5/flow.c2.webp",
   "drawn": true
  },
  "flow.e1": {
@@ -143,6 +151,10 @@
   "src": "media/img/sci.body.messages-in-the-body.L5/term.17.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "term.18": {
+  "src": "media/img/sci.body.messages-in-the-body.L5/term.18.webp",
+  "drawn": true
+ },
  "term.19": {
   "src": "media/img/sci.body.messages-in-the-body.L5/term.19.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
@@ -177,6 +189,10 @@
  },
  "term.7": {
   "src": "media/img/sci.body.messages-in-the-body.L5/term.7.webp",
+  "drawn": true
+ },
+ "term.8": {
+  "src": "media/img/sci.body.messages-in-the-body.L5/term.8.webp",
   "drawn": true
  },
  "term.9": {

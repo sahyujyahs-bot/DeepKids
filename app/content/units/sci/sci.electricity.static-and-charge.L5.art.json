@@ -75,6 +75,10 @@
   "src": "media/img/sci.electricity.static-and-charge.L5/expl.9.webp",
   "drawn": true
  },
+ "flow.a1": {
+  "src": "media/img/sci.electricity.static-and-charge.L5/flow.a1.webp",
+  "drawn": true
+ },
  "flow.a2": {
   "src": "media/img/sci.electricity.static-and-charge.L5/flow.a2.webp",
   "drawn": true
@@ -151,6 +155,14 @@
   "src": "media/img/sci.electricity.static-and-charge.L5/term.14.webp",
   "drawn": true
  },
+ "term.15": {
+  "src": "media/img/sci.electricity.static-and-charge.L5/term.15.webp",
+  "drawn": true
+ },
+ "term.16": {
+  "src": "media/img/sci.electricity.static-and-charge.L5/term.16.webp",
+  "drawn": true
+ },
  "term.17": {
   "src": "media/img/sci.electricity.static-and-charge.L5/term.17.webp",
   "drawn": true
@@ -187,6 +199,22 @@
   "src": "media/img/sci.electricity.static-and-charge.L5/term.24.webp",
   "drawn": true
  },
+ "term.25": {
+  "src": "media/img/sci.electricity.static-and-charge.L5/term.25.webp",
+  "drawn": true
+ },
+ "term.26": {
+  "src": "media/img/sci.electricity.static-and-charge.L5/term.26.webp",
+  "drawn": true
+ },
+ "term.27": {
+  "src": "media/img/sci.electricity.static-and-charge.L5/term.27.webp",
+  "drawn": true
+ },
+ "term.28": {
+  "src": "media/img/sci.electricity.static-and-charge.L5/term.28.webp",
+  "drawn": true
+ },
  "term.29": {
   "src": "media/img/sci.electricity.static-and-charge.L5/term.29.webp",
   "drawn": true
@@ -199,12 +227,28 @@
   "src": "media/img/sci.electricity.static-and-charge.L5/term.30.webp",
   "drawn": true
  },
+ "term.31": {
+  "src": "media/img/sci.electricity.static-and-charge.L5/term.31.webp",
+  "drawn": true
+ },
+ "term.34": {
+  "src": "media/img/sci.electricity.static-and-charge.L5/term.34.webp",
+  "drawn": true
+ },
+ "term.35": {
+  "src": "media/img/sci.electricity.static-and-charge.L5/term.35.webp",
+  "drawn": true
+ },
  "term.36": {
   "src": "media/img/sci.electricity.static-and-charge.L5/term.36.webp",
   "drawn": true
  },
  "term.38": {
   "src": "media/img/sci.electricity.static-and-charge.L5/term.38.webp",
+  "drawn": true
+ },
+ "term.39": {
+  "src": "media/img/sci.electricity.static-and-charge.L5/term.39.webp",
   "drawn": true
  },
  "term.4": {

@@ -127,6 +127,10 @@
   "src": "media/img/sci.chemistry.elements.L5/setup.e1.3.webp",
   "drawn": true
  },
+ "term.0": {
+  "src": "media/img/sci.chemistry.elements.L5/term.0.webp",
+  "drawn": true
+ },
  "term.1": {
   "src": "media/img/sci.chemistry.elements.L5/term.1.webp",
   "drawn": true
@@ -139,12 +143,24 @@
   "src": "media/img/sci.chemistry.elements.L5/term.11.webp",
   "drawn": true
  },
+ "term.13": {
+  "src": "media/img/sci.chemistry.elements.L5/term.13.webp",
+  "drawn": true
+ },
+ "term.14": {
+  "src": "media/img/sci.chemistry.elements.L5/term.14.webp",
+  "drawn": true
+ },
  "term.16": {
   "src": "media/img/sci.chemistry.elements.L5/term.16.webp",
   "drawn": true
  },
  "term.20": {
   "src": "media/img/sci.chemistry.elements.L5/term.20.webp",
+  "drawn": true
+ },
+ "term.22": {
+  "src": "media/img/sci.chemistry.elements.L5/term.22.webp",
   "drawn": true
  },
  "term.23": {
@@ -190,5 +206,21 @@
  "term.40": {
   "src": "media/img/sci.chemistry.elements.L5/term.40.webp",
   "credit": "NASA/Joel Kowsky, public domain"
+ },
+ "term.5": {
+  "src": "media/img/sci.chemistry.elements.L5/term.5.webp",
+  "drawn": true
+ },
+ "term.6": {
+  "src": "media/img/sci.chemistry.elements.L5/term.6.webp",
+  "drawn": true
+ },
+ "term.8": {
+  "src": "media/img/sci.chemistry.elements.L5/term.8.webp",
+  "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.chemistry.elements.L5/term.9.webp",
+  "drawn": true
  }
 }

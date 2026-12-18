@@ -51,6 +51,10 @@
   "src": "media/img/sci.animals.vertebrate-groups.L5/expl.9.webp",
   "drawn": true
  },
+ "flow.a1": {
+  "src": "media/img/sci.animals.vertebrate-groups.L5/flow.a1.webp",
+  "drawn": true
+ },
  "flow.a2": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/flow.a2.webp",
   "drawn": true
@@ -107,6 +111,10 @@
   "src": "media/img/sci.animals.vertebrate-groups.L5/term.11.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "term.12": {
+  "src": "media/img/sci.animals.vertebrate-groups.L5/term.12.webp",
+  "drawn": true
+ },
  "term.14": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/term.14.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
@@ -141,6 +149,10 @@
  },
  "term.7": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/term.7.webp",
+  "drawn": true
+ },
+ "term.8": {
+  "src": "media/img/sci.animals.vertebrate-groups.L5/term.8.webp",
   "drawn": true
  },
  "term.9": {

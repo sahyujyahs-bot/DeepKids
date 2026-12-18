@@ -51,12 +51,28 @@
   "src": "media/img/sci.evolution.fossils-and-extinction.L5/flow.a2.webp",
   "drawn": true
  },
+ "flow.a3": {
+  "src": "media/img/sci.evolution.fossils-and-extinction.L5/flow.a3.webp",
+  "drawn": true
+ },
+ "flow.a4": {
+  "src": "media/img/sci.evolution.fossils-and-extinction.L5/flow.a4.webp",
+  "drawn": true
+ },
  "flow.a5": {
   "src": "media/img/sci.evolution.fossils-and-extinction.L5/flow.a5.webp",
   "drawn": true
  },
+ "flow.c1": {
+  "src": "media/img/sci.evolution.fossils-and-extinction.L5/flow.c1.webp",
+  "drawn": true
+ },
  "flow.e1": {
   "src": "media/img/sci.evolution.fossils-and-extinction.L5/flow.e1.webp",
+  "drawn": true
+ },
+ "flow.e2": {
+  "src": "media/img/sci.evolution.fossils-and-extinction.L5/flow.e2.webp",
   "drawn": true
  },
  "flow.p1": {
@@ -83,6 +99,10 @@
   "src": "media/img/sci.evolution.fossils-and-extinction.L5/setup.e2.1.webp",
   "drawn": true
  },
+ "story.7": {
+  "src": "media/img/sci.evolution.fossils-and-extinction.L5/story.7.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.evolution.fossils-and-extinction.L5/summary.webp",
   "credit": "PaleoNeolitic (montage creator) · CC BY 4.0 · Wikimedia Commons"
@@ -102,6 +122,10 @@
  "term.13": {
   "src": "media/img/sci.evolution.fossils-and-extinction.L5/term.13.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.14": {
+  "src": "media/img/sci.evolution.fossils-and-extinction.L5/term.14.webp",
+  "drawn": true
  },
  "term.2": {
   "src": "media/img/sci.evolution.fossils-and-extinction.L5/term.2.webp",
@@ -129,6 +153,10 @@
  },
  "term.8": {
   "src": "media/img/sci.evolution.fossils-and-extinction.L5/term.8.webp",
+  "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.evolution.fossils-and-extinction.L5/term.9.webp",
   "drawn": true
  }
 }
