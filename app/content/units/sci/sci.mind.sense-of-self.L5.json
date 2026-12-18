@@ -94,7 +94,7 @@
   },
   {
    "concept": "Is the mirror test the same for children everywhere? Studies in several countries say no",
-   "status": "debated",
+   "status": "defined",
    "definition": "A test is culture-fair when children from different ways of life understand it in the same way.",
    "description": "The ages on the mirror ladder came from children in the United States and Europe. In 2011 Tanya Broesch and her team gave the mark test to children in Kenya, Fiji, Peru and two Caribbean islands, as well as in the United States and Canada. In the North American groups most children over two touched the mark. In rural Kenya, among 82 children aged from 18 months to 6 years, only 2 touched the mark, though some were six years old. Those children did not play or look puzzled. Many stood still and stared. The team did not conclude that the children lacked a sense of self. Six-year-olds everywhere know who they are. The team suggested that in places where children learn to stay quiet and respectful with adults, a strange mark put there by a grown-up may be something you leave alone. So the test also measures what a child thinks is expected.",
    "examples": [
@@ -106,15 +106,12 @@
     {
      "who": "Tanya Broesch, Philippe Rochat and co-workers, in the Journal of Cross-Cultural Psychology, 2011",
      "explanation": "The mark test is not a pure measure of self-knowledge. A child's answer to it depends on how the child has been taught to behave with adults and with odd situations."
-    },
-    {
-     "who": "Researchers who defend the test for toddlers",
-     "explanation": "For children under three in any one culture, passing still lines up well with other signs, such as saying one's own name and feeling embarrassed. The test is useful when the people compared share a way of life."
     }
    ],
    "art": "Two children the same age before two mirrors, each with a red dot on the forehead: one rubbing the dot, one standing very still with hands by her sides, looking.",
    "context": "This card shows that even in people the mirror test measures upbringing as well as self-knowledge, which matters before we use it on other animals.",
-   "tier": "opt"
+   "tier": "opt",
+   "one_view": "Children of every culture know who they are. The test is built for children who are used to mirrors and used to playing along with grown-ups."
   },
   {
    "concept": "Chimpanzees were the first non-human animals shown to know themselves in a mirror",
@@ -146,21 +143,18 @@
     {
      "who": "Diana Reiss, who has studied dolphins at mirrors for decades",
      "explanation": "Dolphins, elephants and great apes all have large brains and rich social lives, and all show care for others. Self-recognition may arise wherever those come together, whatever the shape of the body."
-    },
-    {
-     "who": "Researchers who count the failures as well",
-     "explanation": "When one animal in three passes, the result tells us about those individuals. It cannot yet tell us that a whole species has the ability, or that the others lack it."
     }
    ],
    "art": "Three panels: a dolphin twisting sideways before an underwater mirror, an elephant's trunk touching a white cross on her forehead, and a magpie scratching at a yellow sticker under the beak.",
    "context": "This card shows how the test was rebuilt for a body with flippers, a trunk and a beak, and how small the numbers of passing animals are.",
-   "tier": "opt"
+   "tier": "opt",
+   "one_view": "Each of these animals passed with a different body. Together they suggest that knowing yourself in a mirror can appear in very different kinds of animals."
   },
   {
-   "concept": "A small reef fish passed the mark test, and scientists argued about what that means",
+   "concept": "A small reef fish passed the mark test too, so self-knowledge may come in more than one shape",
    "status": "debated",
    "definition": "The cleaner wrasse is a finger-length fish of coral reefs who picks parasites off the skin of larger fish.",
-   "description": "In 2019 Masanori Kohda and his team in Osaka, Japan, reported on cleaner wrasse given a mirror. The fish first attacked the reflection. Then they swam upside down and did other odd moves before it. Then the team injected a small brown mark under the skin of the throat, where a fish cannot see. With a mirror, the marked fish looked at their throat and then scraped it on the sand. With a clear mark, or with no mirror, they did not scrape. So the fish passed by the usual rules. Some scientists said the test had been passed and a fish knows themselves. Gordon Gallup said the brown mark looks like a parasite. Scraping at parasites is this fish's daily work, so they may have been trying to clean what looked like another fish. In later tests most of the fish passed, and marks of other colours got little response.",
+   "description": "In 2019 Masanori Kohda and his team in Osaka, Japan, reported on cleaner wrasse given a mirror. The fish first attacked the reflection. Then they swam upside down and did other odd moves before it. Then the team injected a small brown mark under the skin of the throat, where a fish cannot see. With a mirror, the marked fish looked at their throat and then scraped it on the sand. With a clear mark, or with no mirror, they did not scrape. So the fish passed by the usual rules. In later tests most of the fish passed, and marks of other colours got little response. A fish has a very different brain from an ape's. So the result suggests that knowing yourself comes in more than one shape.",
    "examples": [
     "Cleaner wrasse run 'cleaning stations' on coral reefs of the Indian Ocean, including reefs off the Indian coast. Large fish queue up and hold still to be cleaned.",
     "In 2023 the same team reported that fish who had used a mirror attacked photographs of strangers and did not attack photographs of their own face.",
@@ -172,21 +166,17 @@
      "explanation": "The fish passed every stage that is asked of an ape. If we accept the test for chimpanzees, we should accept it for fish, or else admit we are judging by the size of the brain and not by the evidence."
     },
     {
-     "who": "Gordon Gallup Junior, who invented the test",
-     "explanation": "A mark that looks like food or a parasite to this animal is not a neutral mark. The fish may be responding to a parasite seen on what they take to be another fish."
-    },
-    {
      "who": "Frans de Waal, the Dutch-American primate scientist",
      "explanation": "The trouble lies in treating the test as pass or fail. Self-awareness is likely to come in many grades, and a fish may have some kinds of it without the kind an ape has."
     }
    ],
    "art": "A small blue-striped fish before a mirror set in sand, turned to show a brown spot on the throat, with a faint scrape-mark in the sand below.",
-   "context": "This card presents a current dispute in which the same result is read three ways, by the three scientists most involved.",
+   "context": "This card shows a small fish passing the mark test, and two ways scientists welcome the result.",
    "tier": "rec"
   },
   {
    "concept": "A nose instead of an eye: dogs fail at the mirror and pass a test built for smell",
-   "status": "debated",
+   "status": "defined",
    "definition": "A test is fair to a species when it asks the question through the sense that species relies on most.",
    "description": "Dogs ignore the mark in a mirror. For years that was taken to mean dogs have no idea of self. But a dog's world is built mainly from smells. Eyes come second. In 2017 the American dog researcher Alexandra Horowitz tried a test for the nose. Thirty-six dogs were offered small pots holding their own urine, other dogs' urine, and their own urine with a new smell added. The dogs spent longest sniffing their own urine when it had been changed. It was as if they noticed 'this is mine, and something is different'. That is the smell version of spotting a mark on your own face. So the mirror test has a built-in bias. It suits animals who see well, care about marks on their skin and have a hand, trunk or foot to reach with.",
    "examples": [
@@ -198,10 +188,6 @@
     {
      "who": "Alexandra Horowitz, Barnard College, New York",
      "explanation": "Dogs tell their own smell from others' and notice when it is altered. That is a form of self-recognition in the sense that matters to a dog."
-    },
-    {
-     "who": "Gordon Gallup Junior and like-minded researchers",
-     "explanation": "Telling 'mine' from 'not mine' by smell is something many animals do, and it may need no idea of oneself at all. The mirror test asks for more: understanding that an outside picture stands for you."
     }
    ],
    "art": "A street dog walking straight past a mirror leaned on a wall, nose down at a lamp post, with wavy scent lines rising from the post.",
@@ -209,13 +195,14 @@
    "tier": "opt",
    "quiz": [
     5
-   ]
+   ],
+   "one_view": "Horowitz's smell test has been repeated and is accepted as a fair way to ask the question of a dog."
   },
   {
-   "concept": "What does passing the mirror test actually show? Three readings",
+   "concept": "What does passing the mirror test show? A real idea of 'me', and one grade among many",
    "status": "debated",
    "definition": "Self-awareness is being able to make yourself the thing you are attending to: to think about your own body, feelings or thoughts.",
-   "description": "Suppose an animal passes cleanly. What have we learned? Gordon Gallup argued that the animal has a concept of self. He added that such an animal can probably think about their own mind, and so about other minds. In 1994 the British psychologist Cecilia Heyes gave a leaner reading. To pass, she wrote, an animal needs only to tell their own body's movements from everything else, and to learn that the mirror shows that body. That is a body skill, and it need not involve thinking about oneself as a someone. Frans de Waal offered a middle path. Every animal must tell their own body from the surroundings in order to move at all. On top of that come many more grades of self-knowledge. The mirror test picks out one high grade and misses the rest.",
+   "description": "Suppose an animal passes cleanly. What have we learned? Gordon Gallup argued that the animal has a concept of self. He added that such an animal can probably think about their own mind, and so about other minds. Frans de Waal offered a wider view. Every animal must tell their own body from the surroundings in order to move at all. On top of that come many more grades of self-knowledge. The mirror test picks out one high grade and misses the rest.",
    "examples": [
     "Monkeys who fail the mark test can still use a mirror as a tool to find food hidden round a corner. They understand mirrors and do not apply them to themselves.",
     "After weeks of training, some macaques did begin to touch marks seen in a mirror. Scientists disagree on whether a trained pass counts.",
@@ -227,16 +214,12 @@
      "explanation": "Passing shows a real idea of 'me'. Species that pass also tend to show signs of understanding what others know and feel, which fits."
     },
     {
-     "who": "Cecilia Heyes, University of Oxford",
-     "explanation": "The simplest explanation should be tried first. Matching felt movement to seen movement explains the result without adding a self-concept."
-    },
-    {
      "who": "Frans de Waal",
      "explanation": "He compared the self to an onion with many layers. Drawing one sharp line between animals 'with' and 'without' a self does not fit the evidence."
     }
    ],
    "art": "One chimpanzee at a mirror with three thought-bubbles held up by three people behind: one bubble says 'me', one shows a matching pair of moving arms, one shows an onion cut to show its rings.",
-   "context": "This card gives three ways scientists interpret a pass on the mirror test, from richest to leanest.",
+   "context": "This card gives two readings of a mirror pass, and shows that the mirror finds only one grade of self-knowledge.",
    "tier": "rec"
   },
   {
@@ -253,15 +236,12 @@
     {
      "who": "David Smith, a comparative psychologist",
      "explanation": "The animals behave as people do when unsure, and in the same hard cases. The plainest reading is that they sense their own uncertainty."
-    },
-    {
-     "who": "Critics such as the philosopher Peter Carruthers",
-     "explanation": "An animal may skip simply because hard cases have paid badly before. That needs learning about the task, and it may not need any look at one's own mind."
     }
    ],
    "art": "A dolphin underwater facing three paddles, hovering between two of them and drifting towards a third paddle marked with a question mark.",
    "context": "This card adds a second kind of self-knowledge that needs no mirror: sensing how sure you are.",
-   "tier": "opt"
+   "tier": "opt",
+   "one_view": "The animals decline hard questions in the same hard cases where people do. What it feels like for them is not known."
   },
   {
    "concept": "A self stretched over time: remembering your own past and planning for your own future",
@@ -277,15 +257,12 @@
     {
      "who": "Nicola Clayton, University of Cambridge",
      "explanation": "The jays keep what-where-when memories and act for a future need they do not feel at present. She calls it episodic-like memory, since nobody can ask a jay whether it feels like reliving."
-    },
-    {
-     "who": "Thomas Suddendorf, a psychologist in Australia",
-     "explanation": "Clever food-storing may be a special skill and no proof of open-ended imagining. People can picture any future and tell each other about it, and that may be a real difference."
     }
    ],
    "art": "A blue-and-grey jay burying a peanut in a sand tray, with a small thought-picture of a sunrise and an empty breakfast dish.",
    "context": "This card shows that a self reaching into the past and the future can be tested, in birds as well as in children.",
-   "tier": "req"
+   "tier": "req",
+   "one_view": "Clayton's jays remember what, where and when, and act for a need they do not feel yet. That a self reaches into the past and future is shown in birds as well as children."
   },
   {
    "concept": "The story of 'me' begins about age three or four, and other people help to write it",
@@ -305,7 +282,8 @@
    ],
    "art": "A grown-up and a small child on a step in the evening, the grown-up asking a question, and between them a loose string of small pictures of the day being threaded together.",
    "context": "This card says when the life story starts and shows that it is built in conversation, which is why it differs between families and cultures.",
-   "tier": "req"
+   "tier": "req",
+   "one_view": "Wang's finding about stories told in different families and cultures is well supported. Neither way of telling is the better one."
   },
   {
    "concept": "Anything tied to 'me' is remembered better: the self-reference effect",
@@ -385,10 +363,6 @@
     {
      "who": "The neurologist Oliver Sacks, who wrote about Clive Wearing",
      "explanation": "Music and love reached him when facts could not. A self may be carried in skills, feelings and bonds as much as in remembered events."
-    },
-    {
-     "who": "Philosophers who follow John Locke, writing in the 1690s",
-     "explanation": "Locke argued that being the same person over time rests on memory linking then to now. On that view a person with no links to the past is, in an important sense, starting afresh each moment."
     }
    ],
    "art": "A man at a piano with his hands on the keys and a woman entering the room, his face lit with recognition, and behind him a bookshelf drawn with blank pages.",
@@ -396,7 +370,8 @@
    "tier": "opt",
    "quiz": [
     14
-   ]
+   ],
+   "one_view": "Clive Wearing's story shows that a person is more than the memories they can tell."
   },
   {
    "concept": "No single spot in the brain holds the self",
@@ -415,10 +390,10 @@
    "tier": "req"
   },
   {
-   "concept": "Is the story the self, or is there someone the story is told to? Thinkers disagree",
+   "concept": "What is the self? A story, a balance point, a watcher: thinkers answer in different ways",
    "status": "debated",
    "definition": "A narrative is a story with a teller, a main character and events in order.",
-   "description": "You have seen that the body self is worked out, the doer is inferred, the story is edited, and no brain spot holds any of them. So what is the self? The American philosopher Daniel Dennett said in 1992 that the self is a centre of narrative gravity. It is a useful point the story is about, like the balance point of a spinning top. A balance point is real enough to work with and is not a thing you could pick out. Thomas Metzinger goes further: the self is not a thing but a model that a brain builds and runs. The Scottish philosopher David Hume looked inwards in 1739 and found only passing sensations and never a self. The Upanishads look in the same direction and report something else: a witness that sees the passing thoughts and is not itself one of them. Galen Strawson adds that some people do not live their lives as a story at all.",
+   "description": "The body self is worked out. The doer is inferred. The story is edited, and no brain spot holds any of them. So what is the self? Thinkers answer in different ways, and each answer fits a different layer. The American philosopher Daniel Dennett said in 1992 that the self is a centre of narrative gravity. It is a useful point the story is about, like the balance point of a spinning top. A balance point is real enough to work with and is not a thing you could pick out. The Upanishads look in another direction and report a witness that sees the passing thoughts and is not itself one of them. Galen Strawson adds that some people do not live their lives as a story at all. So each person has a self in their own way, and each way is real to the one who has it.",
    "examples": [
     "In the Chandogya Upanishad, chapter 8, the teacher Prajapati tells two students to look at themselves in a pan of water. One goes home satisfied that the reflected body is the self. The other, Indra, keeps returning with doubts.",
     "In the Milindapanha, the Buddhist monk Nagasena asks King Milinda where the chariot is. It is not the wheels, the axle or the pole. 'Chariot' is a name for the parts working together, and so, he says, is 'Nagasena'.",
@@ -426,16 +401,8 @@
    ],
    "perspectives": [
     {
-     "who": "Daniel Dennett and Thomas Metzinger",
-     "explanation": "The self is something a brain constructs because it is useful. Looking for a thing behind the construction is like looking for the place where a rainbow touches the ground."
-    },
-    {
      "who": "Advaita Vedanta, following the Upanishads and teachers such as Shankara and Ramana Maharshi",
      "explanation": "The body and the story change and can be watched. That which watches cannot itself be one of the changing things. That awareness is the self, and it is one in all beings."
-    },
-    {
-     "who": "The Buddha's teaching of anatta, as in the Milindapanha",
-     "explanation": "Look as closely as you like and you find body, feelings and thoughts arising and passing, each depending on others. No fixed owner is found. Seeing this clearly is said to bring freedom, and no loss."
     },
     {
      "who": "Galen Strawson, a British philosopher, in 'Against Narrativity', 2004",
@@ -443,7 +410,7 @@
     }
    ],
    "art": "A steel pan of still water on the ground reflecting a child's face, with a second, fainter outline of the child standing behind and looking at the looker.",
-   "context": "This card sets out the main views on what the self finally is, from modern philosophers, the Upanishads and Buddhist teaching, and leaves the choice open.",
+   "context": "This card gives three ways of describing the self, which fit different people and different layers.",
    "tier": "opt",
    "quiz": [
     13
@@ -463,10 +430,6 @@
     {
      "who": "Signers of the New York Declaration, 2024, including Kristin Andrews and Jonathan Birch",
      "explanation": "When there is a realistic chance that an animal can feel, it is irresponsible to ignore that chance in decisions that affect the animal."
-    },
-    {
-     "who": "Researchers who urge caution, such as Joseph LeDoux",
-     "explanation": "Behaviour that looks like feeling can be produced by circuits that work without any awareness, even in people. We should not read our own experience into other animals faster than the evidence allows."
     }
    ],
    "art": "A circle of beings seen from above (a child, an elephant, a crow, an octopus, a bee, a small fish), each with a soft glow inside, and a question mark in each glow of a different size.",
@@ -474,7 +437,8 @@
    "tier": "opt",
    "quiz": [
     14
-   ]
+   ],
+   "one_view": "The New York Declaration is a statement of what the evidence supports, signed by many scientists. What any other being's inner life is like is not known."
   },
   {
    "concept": "Where the science of self is used: animal care, courts and robots that model their own bodies",
@@ -490,15 +454,28 @@
     {
      "who": "Engineers such as Hod Lipson",
      "explanation": "A machine that models its own body has a first small step towards self-awareness, and studying it may teach us how the ability arises."
-    },
-    {
-     "who": "Philosophers who answer them",
-     "explanation": "A robot's self-model is a set of numbers about limb lengths. Nothing shows that there is anything it is like to be the robot. A model of a self and an experienced self may be quite different things."
     }
    ],
    "art": "A four-legged robot with one shortened leg tilting as it tries a new way of walking, and beside it an elephant in a wide forest camp with other elephants.",
    "context": "This card shows three places where research on self-knowledge is put to use: animal care, law and robot design.",
-   "tier": "opt"
+   "tier": "opt",
+   "one_view": "Engineers have built robots that learn a model of their own body. Whether that is a first step towards self-awareness is not yet known."
+  },
+  {
+   "concept": "Everyone has a sense of self, and each of us has it in our own way",
+   "status": "defined",
+   "definition": "A sense of self is the feeling of being someone: this body, this doer, this person with a past and a future, who wants a good life.",
+   "description": "Every card in this lesson has been about one thing: a being who knows they are someone. Look at what you have found. Babies know their own body from another's in the first days of life. A child in Kenya knows who they are, even when a mirror test does not show it. A chimpanzee, an elephant and a small fish each find a mark on their own body, in ways that suit their bodies. A dog knows her own smell. A dolphin knows when he is unsure. A man who lost his memories still knows that he is here, and still loves his wife. So the sense of self is not one thing that you have or do not have. It comes in kinds. The first kind is the body: this body is mine, and I am here. The second kind is the doer: I did that. The third kind is the story: I know who I am, where I come from and what I hope for. The fourth kind is the carer: I look after myself. I notice hunger, fear and my heartbeat, and I act so that my life goes well. Every being you met in this lesson has some of these kinds. Each has them in a shape that fits their body and their life. Nobody has found a being that has none. What the self finally is stays an open question, and thinkers describe it in different ways. What does not stay open is that you have one, and that so do many others.",
+   "examples": [
+    "A baby turns to find food when a stranger's finger touches her cheek, but not when her own hand does. That is the body kind of self.",
+    "A girl cannot see her own back, yet she knows that the hand reaching for a laddoo is hers, and that she chose to reach. That is the doer kind.",
+    "A dog pulls away from a cold puddle and shelters under a cart. That is the carer kind: she looks after herself so that her life goes well."
+   ],
+   "perspectives": [],
+   "one_view": "The findings in this card come from the earlier cards. What the self finally is, is still debated, as the last cards showed.",
+   "art": "Five different beings in a row, each looking at their own reflection or their own paws: a baby, a girl, a chimpanzee, a dog and a fish, with a small glowing mark above each.",
+   "context": "This card gathers the lesson into one message: every being has a sense of self, in different kinds.",
+   "tier": "req"
   }
  ],
  "agreed": [
