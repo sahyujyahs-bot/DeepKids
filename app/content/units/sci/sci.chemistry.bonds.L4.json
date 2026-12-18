@@ -118,6 +118,18 @@
    "meaning": "A metal made by mixing a metal with one or more other elements.",
    "example": "Steel is an alloy of iron. Brass is an alloy of copper and zinc.",
    "art": "A brass lamp, with a magnified circle showing two sizes of atoms mixed in neat rows."
+  },
+  {
+   "term": "Shell",
+   "meaning": "A layer around the nucleus where electrons sit. The first shell holds 2 electrons, and the next two hold 8 each.",
+   "example": "An oxygen atom has 2 electrons in its first shell and 6 in its second.",
+   "art": "A small centre with two rings around it, two dots on the inner ring and six on the outer ring."
+  },
+  {
+   "term": "Valence electron",
+   "meaning": "An electron in the outermost shell of an atom. These are the electrons that make bonds.",
+   "example": "Sodium has 1 valence electron and chlorine has 7.",
+   "art": "An atom with its outer ring of dots coloured, and the inner dots left grey."
   }
  ],
  "explanations": [
@@ -125,7 +137,7 @@
    "concept": "One attraction makes every bond",
    "status": "defined",
    "definition": "A chemical bond is the way atoms hold on to each other. Every bond comes from the attraction between plus charges and minus charges.",
-   "description": "Every chemical bond comes from plus attracting minus. Every atom has a centre called the nucleus, which has a plus charge. Around it move electrons, which have a minus charge. Plus and minus attract each other. An electron is attracted to its own nucleus. If another atom comes close, the electron is attracted to that nucleus too. That double attraction is what holds atoms together. Only the outer electrons take part, because they are the furthest from their own nucleus. There are three main things the outer electrons can do. One atom can give electrons to another. That makes an ionic bond. For example, Na + Cl → Na+ + Cl−: a sodium atom hands one electron to a chlorine atom. Two atoms can share electrons between them. That makes a covalent bond. For example, H + H → H2: two hydrogen atoms share one pair of electrons. A whole crowd of atoms can share their electrons together. That makes a metallic bond. Salt, water and copper are held in these three ways.",
+   "description": "Every chemical bond comes from plus attracting minus. Every atom has a centre called the nucleus, which has a plus charge. Around it move electrons, which have a minus charge. Plus and minus attract each other. An electron is attracted to its own nucleus. If another atom comes close, the electron is attracted to that nucleus too. That double attraction is what holds atoms together. Only the outer electrons take part, because they are the furthest from their own nucleus.",
    "examples": [
     "Salt is held by ionic bonds.",
     "Water, wax and sugar are held by covalent bonds.",
@@ -133,13 +145,100 @@
    ],
    "perspectives": [],
    "art": "Three small panels: one atom handing a dot to another, two atoms with two dots between them, and a row of atoms with many dots loose among them.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "There are three main things the outer electrons can do.",
+    "One atom can give electrons to another. That makes an ionic bond. A sodium atom hands one electron to a chlorine atom.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "Na + Cl → Na^+ + Cl^−",
+       "say": "Sodium gives one electron to chlorine. Sodium becomes a plus ion and chlorine becomes a minus ion."
+      }
+     ]
+    },
+    "Two atoms can share electrons between them. That makes a covalent bond. Two hydrogen atoms share one pair of electrons.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "H + H → H2",
+       "say": "Two hydrogen atoms join and share one pair of electrons. The two atoms together are one hydrogen molecule."
+      }
+     ]
+    },
+    "A whole crowd of atoms can share their electrons together. That makes a metallic bond. Salt, water and copper are held in these three ways."
+   ]
+  },
+  {
+   "concept": "Electrons sit in shells, and the outer shell decides what an atom does",
+   "status": "defined",
+   "definition": "Electrons move around the nucleus in layers called shells. The first shell holds 2 electrons, and the next two hold 8 each. The electrons in the outermost shell are the ones that make bonds.",
+   "description": "Electrons do not move around the nucleus anywhere they like. They sit in layers called shells, a little like the layers of an onion. The shell nearest the nucleus is the first shell, and it holds only 2 electrons. The second shell holds up to 8, and so does the third shell, for the first twenty elements. Electrons fill the shell nearest the nucleus first. Only when it is full do they start the next shell.",
+   "examples": [
+    "Hydrogen has 1 outer electron, oxygen has 6, sodium has 1 and chlorine has 7.",
+    "Helium and neon have full outer shells, so they do not make bonds.",
+    "Carbon has 4 outer electrons, which is why it can make four bonds, as in the gas in a kitchen cylinder."
+   ],
+   "perspectives": [],
+   "art": "An atom drawn as a small nucleus with rings around it, the outer ring's electrons coloured red.",
+   "tier": "req",
+   "more": [
+    "Count them for hydrogen. A hydrogen atom has 1 proton, so it has 1 electron. That electron sits in the first shell. The first shell holds 2, so it has room for 1 more.",
+    "Now oxygen. An oxygen atom has 8 protons, so it has 8 electrons. Two of them fill the first shell. The other 6 go into the second shell, which holds 8. So oxygen has 6 electrons in its outer shell, and room for 2 more.",
+    {
+     "type": "atom",
+     "title": "Four atoms, with every electron counted",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "note": "1 electron. It is in the outer shell, and there is room for 1 more."
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "note": "8 electrons: 2 in the first shell and 6 in the second. Room for 2 more."
+      },
+      {
+       "el": "Na",
+       "z": 11,
+       "note": "11 electrons: 2, then 8, then 1 left alone in the third shell."
+      },
+      {
+       "el": "Cl",
+       "z": 17,
+       "note": "17 electrons: 2, then 8, then 7 in the third shell. Room for 1 more."
+      }
+     ]
+    },
+    "The red electrons are the outer electrons. They are called valence electrons. They are the furthest from the nucleus, so they are the ones that meet other atoms. The blue electrons are tucked inside and stay at home.",
+    "Here is why the outer shell matters. An atom with a full outer shell is very steady, and it hardly ever reacts. Helium has 2 electrons, which fill its first shell. Neon has 10: 2 and 8, which fill its first two shells. Both are gases that almost never make bonds.",
+    {
+     "type": "atom",
+     "title": "Two atoms with full outer shells",
+     "atoms": [
+      {
+       "el": "He",
+       "z": 2,
+       "note": "2 electrons fill the first shell. It makes no bonds."
+      },
+      {
+       "el": "Ne",
+       "z": 10,
+       "note": "2 and 8 fill two shells. It makes no bonds."
+      }
+     ]
+    },
+    "Every other atom is less steady on its own. It can become steadier by giving electrons away, taking electrons, or sharing electrons, until its outer shell is full. That is what a bond is. So to know what an atom will do, count its outer electrons and see how many it needs to fill the shell. Sodium has 1 outer electron, so giving it away leaves a full shell below. Chlorine has 7 and needs 1. Oxygen has 6 and needs 2. Hydrogen has 1 and needs 1. Carbon has 6 electrons, 2 and 4, so its outer shell is half full, and it can share four electrons. That is why carbon makes four bonds."
+   ]
   },
   {
    "concept": "Ionic bonds: one atom gives, another takes",
    "status": "defined",
    "definition": "An ion is an atom with an electric charge, because it has lost or gained electrons. An ionic bond is the attraction between plus ions and minus ions.",
-   "description": "An ionic bond is the attraction between plus ions and minus ions, and it starts when a metal atom gives an electron to a non-metal atom. A sodium atom holds its one outer electron weakly. A chlorine atom attracts one more electron strongly. When they meet, the electron moves from the sodium to the chlorine. In symbols, Na → Na+ + e− and Cl + e− → Cl−, so 2 Na + Cl2 → 2 NaCl. These show sodium losing one electron and chlorine gaining it. The sodium now has one electron too few, so it has a plus charge. The chlorine has one too many, so it has a minus charge. Both are now ions. The chlorine ion is called chloride. A sodium ion is not like a sodium atom. The atom reacts fiercely because it gives its electron away so easily. The ion has already given it away, so it does not react in that way. This is how a fiery metal and a poisonous gas become table salt. The ions do not pair off. Each plus ion attracts every minus ion near it. So they pack into a pattern called a lattice, plus next to minus in every direction. In salt, every sodium ion has six chloride ions around it. Every chloride ion has six sodium ions around it. There is no salt molecule. The formula NaCl only says there is one sodium ion for every chloride ion.",
+   "description": "An ionic bond is the attraction between plus ions and minus ions, and it starts when a metal atom gives an electron to a non-metal atom. A sodium atom holds its one outer electron weakly. A chlorine atom attracts one more electron strongly.",
    "examples": [
     "Table salt is sodium ions and chloride ions.",
     "Baking soda, NaHCO3, is made of Na+ ions and HCO3− ions. Toothpaste often has sodium fluoride, which is made of ions too.",
@@ -147,7 +246,50 @@
    ],
    "perspectives": [],
    "art": "A cube of small and large balls placed in turns, with one small ball in the middle picked out and lines drawn to its six nearest large neighbours.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    {
+     "type": "transfer",
+     "title": "Sodium gives an electron to chlorine",
+     "from": {
+      "el": "Na",
+      "z": 11
+     },
+     "to": {
+      "el": "Cl",
+      "z": 17
+     },
+     "n": 1
+    },
+    "When they meet, the electron moves from the sodium to the chlorine. Count again. Sodium now has 10 electrons, 2 and 8, a full outer shell. It still has 11 protons, so it has one more plus than minus. That gives it a plus charge, and it is now an ion, written Na+. Chlorine now has 18 electrons, 2, 8 and 8, a full outer shell. It still has 17 protons, so it has one more minus than plus. That gives it a minus charge. The chlorine ion is called chloride, written Cl−.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "Na → Na^+ + e^−",
+       "say": "Sodium loses one electron. The e− is the electron that leaves."
+      },
+      {
+       "eq": "Cl + e^− → Cl^−",
+       "say": "Chlorine gains that electron."
+      },
+      {
+       "eq": "2 Na + Cl2 → 2 NaCl",
+       "say": "Put together: sodium metal and chlorine gas make salt. The 2 is there because chlorine gas comes in pairs, Cl2, so two sodium atoms are needed for the two chlorine atoms."
+      }
+     ]
+    },
+    "A sodium ion is not like a sodium atom. The atom reacts fiercely because it gives its electron away so easily. The ion has already given it away, so it does not react in that way. This is how a fiery metal and a poisonous gas become table salt.",
+    "The ions do not pair off. Each plus ion attracts every minus ion near it. So they pack into a pattern called a lattice, plus next to minus in every direction.",
+    {
+     "type": "lattice",
+     "title": "Salt crystal: a flat slice of the lattice",
+     "rows": 3,
+     "cols": 5,
+     "say": "Blue circles are sodium ions, plus. Orange circles are chloride ions, minus. Every ion is held by the ions of the opposite charge around it."
+    },
+    "In salt, every sodium ion has six chloride ions around it. Every chloride ion has six sodium ions around it. There is no salt molecule. The formula NaCl only says there is one sodium ion for every chloride ion."
+   ]
   },
   {
    "concept": "Why salt is hard, brittle and hard to melt",
@@ -168,7 +310,7 @@
    "concept": "Covalent bonds: two atoms share",
    "status": "defined",
    "definition": "A covalent bond is a pair of electrons shared by two atoms. Atoms joined by covalent bonds make a molecule.",
-   "description": "A covalent bond is a pair of electrons shared by two atoms, and it forms between non-metal atoms. Non-metal atoms all attract electrons strongly, so neither atom can take an electron from the other. They share. In a water molecule, the oxygen atom shares a pair of electrons with each of two hydrogen atoms. The shared pair is attracted by both atoms, and that holds them together. The sharing in water is 2 H2 + O2 → 2 H2O, which shows hydrogen and oxygen atoms joining by sharing. Covalent bonds inside a molecule are very strong. But one molecule attracts the next molecule only weakly. Melting does not break any covalent bonds. It only lets whole molecules slide past each other. So most substances made of molecules melt easily. Ice melts at 0 degrees Celsius, and candle wax at about 60. In Three Solids, Three Tests, the wax melted within seconds. Molecules have no charge, and their electrons stay in their bonds. So wax and sugar do not carry electricity. A few covalent solids are not made of small molecules. In a diamond, every carbon atom is bonded to four others, all through the stone. To break or melt a diamond, covalent bonds themselves must break. That is why diamond is the hardest natural material.",
+   "description": "A covalent bond is a pair of electrons shared by two atoms, and it forms between non-metal atoms. Non-metal atoms all attract electrons strongly, so neither atom can take an electron from the other. They share.",
    "examples": [
     "Water, H2O, sugar, C12H22O11, cooking oil, wax and plastic are made of covalent molecules.",
     "The oxygen and nitrogen in air are molecules of two atoms each, O2 and N2.",
@@ -176,13 +318,247 @@
    ],
    "perspectives": [],
    "art": "A water molecule drawn as one large ball and two small balls, with two dots in each place where the balls overlap, beside a candle with a magnified circle showing long chain molecules lying side by side.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "Start with the simplest. A hydrogen atom has 1 electron and room for 1 more. Another hydrogen atom is in the same position. Neither can take the other's electron, so they share them. Now each atom counts 2 electrons around it, which is a full first shell. The shared pair is attracted by both nuclei, and that holds the atoms together.",
+    {
+     "type": "molecule",
+     "title": "Two hydrogen atoms share one pair",
+     "formula": "H2",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.15,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ]
+     ],
+     "say": "The dot is the electron from the left atom and the cross is the electron from the right atom. Both now belong to both atoms. A pair shared like this is one bond."
+    },
+    "Now water. Oxygen has 6 outer electrons and room for 2 more. Hydrogen has 1 and room for 1 more. So one oxygen atom shares a pair of electrons with each of two hydrogen atoms. Oxygen then has 8 around it, a full shell, and each hydrogen has 2, a full shell. The shared pair is attracted by both atoms, and that holds them together. The four electrons left at the top of the oxygen stay with oxygen. They are two lone pairs.",
+    {
+     "type": "molecule",
+     "title": "A water molecule",
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "Oxygen shares one pair with each hydrogen. The two pairs of dots on top are the oxygen's own electrons, not shared."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 H2 + O2 → 2 H2O",
+       "say": "Hydrogen and oxygen join by sharing. The sharing in water is shown by this equation: 2 hydrogen molecules and 1 oxygen molecule make 2 water molecules."
+      }
+     ]
+    },
+    "Atoms can share more than one pair. Oxygen in the air is two oxygen atoms. Each needs 2 more electrons, so they share two pairs. That is a double bond. Nitrogen in the air is two nitrogen atoms. Each needs 3 more, so they share three pairs: a triple bond.",
+    {
+     "type": "molecule",
+     "title": "Oxygen gas: a double bond",
+     "formula": "O2",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ]
+     ],
+     "say": "Two shared pairs make a double bond. Each oxygen now has 8 electrons around it."
+    },
+    {
+     "type": "molecule",
+     "title": "Nitrogen gas: a triple bond",
+     "formula": "N2",
+     "atoms": [
+      {
+       "el": "N",
+       "z": 7,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "N",
+       "z": 7,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       3
+      ]
+     ],
+     "say": "Three shared pairs make a triple bond. This is why the nitrogen in the air is so hard to break apart."
+    },
+    {
+     "type": "molecule",
+     "title": "Carbon dioxide: two double bonds",
+     "formula": "CO2",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.25,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.25,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       1,
+       2,
+       2
+      ]
+     ],
+     "say": "Carbon has 4 outer electrons and shares two with each oxygen. Every atom ends with 8 around it."
+    },
+    {
+     "type": "molecule",
+     "title": "Methane: the gas in a kitchen cylinder",
+     "formula": "CH4",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": -1.2
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": 1.2
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -1.2,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       0,
+       4,
+       1
+      ]
+     ],
+     "say": "Carbon shares one pair with each of four hydrogen atoms. This is a flat picture. In real life the four hydrogens spread out in 3D."
+    },
+    "Covalent bonds inside a molecule are very strong. But one molecule attracts the next molecule only weakly. Melting does not break any covalent bonds. It only lets whole molecules slide past each other.",
+    "So most substances made of molecules melt easily. Ice melts at 0 degrees Celsius, and candle wax at about 60. In Three Solids, Three Tests, the wax melted within seconds. Molecules have no charge, and their electrons stay in their bonds. So wax and sugar do not carry electricity.",
+    "A few covalent solids are not made of small molecules. In a diamond, every carbon atom is bonded to four others, all through the stone. To break or melt a diamond, covalent bonds themselves must break. That is why diamond is the hardest natural material."
+   ]
   },
   {
    "concept": "Metallic bonds: all the atoms share",
    "status": "defined",
    "definition": "In a metallic bond, every atom gives its outer electrons to a pool shared by the whole piece of metal. The electrons move freely, and they hold all the atoms together.",
-   "description": "In a metallic bond, every atom gives its outer electrons to a pool shared by the whole piece of metal. Metal atoms hold their outer electrons weakly. In a piece of metal, these electrons leave their own atoms. They move freely among all the atoms. In sodium metal each atom lets one go: Na → Na+ + e−, which shows one atom giving an electron to the pool. What is left of each atom has a plus charge. The plus atoms are held together by the minus electrons moving between them. This explains what metals do. A metal bends because its atoms can slide to new places and the electrons still hold them. So a ball of foil flattens and a paper clip bends. A metal carries electricity because its free electrons can flow along it. A metal shines because the free electrons send light back from its surface. Free electrons carry heat too, so a steel spoon in hot rasam soon feels hot. Metals melt at very different temperatures. Mercury is a liquid at room temperature. Aluminium melts at 660 degrees Celsius, and iron at about 1,540. An alloy is a metal mixed with other elements. Atoms of a different size make it harder for the layers to slide. So steel is harder than pure iron.",
+   "description": "In a metallic bond, every atom gives its outer electrons to a pool shared by the whole piece of metal. Metal atoms hold their outer electrons weakly. In a piece of metal, these electrons leave their own atoms. They move freely among all the atoms.",
    "examples": [
     "Gold is beaten into leaf only a few hundred atoms thick.",
     "Copper is pulled into wire for every house.",
@@ -190,7 +566,28 @@
    ],
    "perspectives": [],
    "art": "Rows of identical plus circles with many small dots between them, drawn twice: once in a straight block and once with the top rows slid sideways, with the dots still filling every gap.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "In sodium metal each atom lets one go. What is left of each atom has a plus charge. The plus atoms are held together by the minus electrons moving between them.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "Na → Na^+ + e^−",
+       "say": "One sodium atom gives one electron to the pool. Every atom in the metal does the same."
+      }
+     ]
+    },
+    {
+     "type": "metal",
+     "title": "Inside a metal: plus ions in rows, with free electrons moving between them",
+     "rows": 3,
+     "cols": 5,
+     "say": "The blue circles are the atoms that have lost their outer electrons. The red dots are the free electrons. They are not stuck to any one atom."
+    },
+    "This explains what metals do. A metal bends because its atoms can slide to new places and the electrons still hold them. So a ball of foil flattens and a paper clip bends. A metal carries electricity because its free electrons can flow along it. A metal shines because the free electrons send light back from its surface. Free electrons carry heat too, so a steel spoon in hot rasam soon feels hot.",
+    "Metals melt at very different temperatures. Mercury is a liquid at room temperature. Aluminium melts at 660 degrees Celsius, and iron at about 1,540. An alloy is a metal mixed with other elements. Atoms of a different size make it harder for the layers to slide. So steel is harder than pure iron."
+   ]
   },
   {
    "concept": "When salt carries electricity, and when it does not",
@@ -3349,5 +3746,5 @@
   ],
   "art": "A child holding a single salt crystal up to the light between finger and thumb, with a faint pattern of plus and minus signs drawn inside the crystal."
  },
- "playtest": "Every experiment, activity and game was reasoned through step by step against its materials list. None of them was tried in a kitchen. Bend or Break and Three Solids, Three Tests need crystal salt, a candle, foil and old spoons. Salt cracks best as a big crystal. With fine salt, press a pinch between two spoons. Over a candle, wax melts in about 15 seconds, and salt and foil stay solid. A hot salt grain can crack and jump, so heat only about ten grains and keep faces away. Dry Salt, Wet Salt needs a 9-volt battery with a snap clip, which most families must buy. The tester gives fine bubbles at both pencil tips within seconds when the probes touch. The saucers and cups must not be metal, or the tester bubbles all the time. Tap water and borewell water hold some salts, so plain water and wet sugar may give a few slow bubbles. Count that as 'few'. Salt goes damp in the monsoon and may then give a few bubbles when 'dry'. Warm it in a dry pan first. The wet salt test is kept to a count of 20, in an airy room. Electricity in salt water can make a trace of chlorine. In Powder Detective, lemon juice and vinegar are meant to surprise. Vinegar may give only a few bubbles. In the Tank-Full Alarm, the tank must be glass or plastic, and the bubbles are slow, so use a torch. Slide a Row works with any 16 coins. Give and Take can be finished alone with no card left over. Facts checked on 17 Nov 2026: the melting points, the dates, names and papers of the scientists, the Bragg ages and Nobel Prize, and the Jupiter magnetism. Softened or removed: the gold-leaf area was corrected, the Armstrong quote was removed, the Arrhenius date and the 2017 metallic hydrogen claim were softened, the spoon temperature, the Vedaranyam and doorbell lines and the museum description were softened. The million ions along a 0.3 millimetre grain was worked out from the salt lattice spacing. Liquid metallic hydrogen inside Jupiter comes from models and brief laboratory tests. The Upanishad, Nagarjuna and Jain teachings are given as paraphrases. The three videos have no address yet."
+ "playtest": "Every experiment, activity and game was reasoned through step by step against its materials list. None of them was tried in a kitchen. Bend or Break and Three Solids, Three Tests need crystal salt, a candle, foil and old spoons. Salt cracks best as a big crystal. With fine salt, press a pinch between two spoons. Over a candle, wax melts in about 15 seconds, and salt and foil stay solid. A hot salt grain can crack and jump, so heat only about ten grains and keep faces away. Dry Salt, Wet Salt needs a 9-volt battery with a snap clip, which most families must buy. The tester gives fine bubbles at both pencil tips within seconds when the probes touch. The saucers and cups must not be metal, or the tester bubbles all the time. Tap water and borewell water hold some salts, so plain water and wet sugar may give a few slow bubbles. Count that as 'few'. Salt goes damp in the monsoon and may then give a few bubbles when 'dry'. Warm it in a dry pan first. The wet salt test is kept to a count of 20, in an airy room. Electricity in salt water can make a trace of chlorine. In Powder Detective, lemon juice and vinegar are meant to surprise. Vinegar may give only a few bubbles. In the Tank-Full Alarm, the tank must be glass or plastic, and the bubbles are slow, so use a torch. Slide a Row works with any 16 coins. Give and Take can be finished alone with no card left over. Facts checked on 17 Nov 2026: the melting points, the dates, names and papers of the scientists, the Bragg ages and Nobel Prize, and the Jupiter magnetism. Softened or removed: the gold-leaf area was corrected, the Armstrong quote was removed, the Arrhenius date and the 2017 metallic hydrogen claim were softened, the spoon temperature, the Vedaranyam and doorbell lines and the museum description were softened. The million ions along a 0.3 millimetre grain was worked out from the salt lattice spacing. Liquid metallic hydrogen inside Jupiter comes from models and brief laboratory tests. The Upanishad, Nagarjuna and Jain teachings are given as paraphrases. The three videos have no address yet. Chemistry pilot: the bond cards now show the atoms with their shells, electrons moving or shared, and the equations as pictures, with a card on shells added."
 }
