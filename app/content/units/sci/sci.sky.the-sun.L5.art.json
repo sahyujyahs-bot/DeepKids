@@ -7,6 +7,10 @@
   "src": "media/img/sci.sky.the-sun.L5/expl.10.webp",
   "drawn": true
  },
+ "expl.11": {
+  "src": "media/img/sci.sky.the-sun.L5/expl.11.webp",
+  "drawn": true
+ },
  "expl.13": {
   "src": "media/img/sci.sky.the-sun.L5/expl.13.webp",
   "drawn": true
@@ -35,6 +39,14 @@
   "src": "media/img/sci.sky.the-sun.L5/expl.2.webp",
   "drawn": true
  },
+ "expl.20": {
+  "src": "media/img/sci.sky.the-sun.L5/expl.20.webp",
+  "drawn": true
+ },
+ "expl.21": {
+  "src": "media/img/sci.sky.the-sun.L5/expl.21.webp",
+  "drawn": true
+ },
  "expl.22": {
   "src": "media/img/sci.sky.the-sun.L5/expl.22.webp",
   "drawn": true
@@ -59,8 +71,24 @@
   "src": "media/img/sci.sky.the-sun.L5/expl.27.webp",
   "drawn": true
  },
+ "expl.28": {
+  "src": "media/img/sci.sky.the-sun.L5/expl.28.webp",
+  "drawn": true
+ },
+ "expl.29": {
+  "src": "media/img/sci.sky.the-sun.L5/expl.29.webp",
+  "drawn": true
+ },
+ "expl.3": {
+  "src": "media/img/sci.sky.the-sun.L5/expl.3.webp",
+  "drawn": true
+ },
  "expl.30": {
   "src": "media/img/sci.sky.the-sun.L5/expl.30.webp",
+  "drawn": true
+ },
+ "expl.31": {
+  "src": "media/img/sci.sky.the-sun.L5/expl.31.webp",
   "drawn": true
  },
  "expl.4": {

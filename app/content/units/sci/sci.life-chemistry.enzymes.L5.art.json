@@ -1,4 +1,8 @@
 {
+ "expl.10": {
+  "src": "media/img/sci.life-chemistry.enzymes.L5/expl.10.webp",
+  "drawn": true
+ },
  "expl.12": {
   "src": "media/img/sci.life-chemistry.enzymes.L5/expl.12.webp",
   "drawn": true
@@ -25,6 +29,10 @@
  },
  "expl.18": {
   "src": "media/img/sci.life-chemistry.enzymes.L5/expl.18.webp",
+  "drawn": true
+ },
+ "expl.19": {
+  "src": "media/img/sci.life-chemistry.enzymes.L5/expl.19.webp",
   "drawn": true
  },
  "expl.2": {
