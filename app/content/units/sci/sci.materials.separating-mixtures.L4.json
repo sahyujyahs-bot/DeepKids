@@ -501,7 +501,10 @@
    ],
    "art": "Three tumblers in a row: a blue drop just entering clear water, the blue spreading in threads, and the whole tumbler pale blue, with a crossed-out arrow pointing back from the third to the first.",
    "context": "This card explains why unmixing is so much harder than mixing, with a real number for the cost.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    9
+   ]
   },
   {
    "concept": "Why does mixing go only one way? Science has a partial answer and then runs out",
@@ -528,7 +531,10 @@
    ],
    "art": "A film strip of an ink drop spreading in water, with a second strip below showing the same frames in reverse order and a large question mark between them.",
    "context": "This card says plainly what science can explain about one-way mixing and where it has no answer.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    13
+   ]
   },
   {
    "concept": "Is 'mixed' a fact about the materials, or about what a test can tell apart?",
@@ -3965,7 +3971,8 @@
    ],
    "a": 2,
    "why": "Mixing happens by itself, but taking things apart needs effort from a hand, a machine or the Sun.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 19
   },
   {
    "t": "mcq",
@@ -4013,7 +4020,8 @@
    ],
    "a": 1,
    "why": "Physicists can explain why mixing is likely, but not yet why the universe began so orderly.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 20
   },
   {
    "t": "mcq",

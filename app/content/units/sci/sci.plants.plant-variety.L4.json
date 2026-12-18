@@ -223,7 +223,10 @@
    "perspectives": [],
    "art": "A row of five things: a wooden door, a coil of brown coir rope, a cotton shirt, a jute sack and a rubber tyre, each with an arrow to the plant part it comes from.",
    "context": "Many things at home start as plant parts. This card shows how wood, coir, cotton, jute and rubber come from plants.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    16
+   ]
   },
   {
    "concept": "Medicines that came from Indian plants",
@@ -375,7 +378,10 @@
    ],
    "art": "A cut-away drawing of a pot showing soil grains with water and air between them, roots reaching into the gaps, and a drainage hole at the bottom.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    12
+   ]
   },
   {
    "concept": "A new plant from a node",
@@ -3201,7 +3207,8 @@
    ],
    "a": 0,
    "why": "Water slowly escapes through the walls of a clay pot as well as from the soil surface. So a clay pot dries out faster, and the finger test matters even more.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 15
   },
   {
    "t": "mcq",
@@ -3252,7 +3259,8 @@
    ],
    "a": 3,
    "why": "The husk fibre of the coconut is called coir. Jute is a fibre from a stem. Latex is milky sap. Cotton fibre grows round the cotton seed.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 6
   },
   {
    "t": "mcq",

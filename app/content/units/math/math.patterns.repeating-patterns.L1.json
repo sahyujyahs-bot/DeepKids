@@ -294,7 +294,10 @@
      ]
     ]
    },
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    5
+   ]
   },
   {
    "concept": "Finding a wrong piece or a missing piece",
@@ -3054,7 +3057,8 @@
    ],
    "a": 1,
    "why": "Ta, ki, ta. It is 3 sounds long and it comes twice. Picking 'ta, ki' leaves out the last ta of each part.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 5
   },
   {
    "t": "mcq",

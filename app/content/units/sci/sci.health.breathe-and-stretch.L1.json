@@ -127,7 +127,10 @@
    "one_view": "The link between breath and heartbeat is measured every day in hospitals. Why it helps the body is still studied, and the next card takes that up.",
    "art": "A wavy line for breath with heart shapes along it, close together on the rising part and spread apart on the falling part.",
    "context": "This card shows that breath and heartbeat are joined, which is the first clue to why slow breathing feels different.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    5
+   ]
   },
   {
    "concept": "Slow breathing often makes people feel calmer, and scientists are still working out why",
@@ -253,7 +256,10 @@
    ],
    "art": "A child sitting with legs straight reaching along a ruler on two different days, with a question mark over the back of the leg.",
    "context": "This card takes a thing everyone believes, that stretching lengthens muscles, and shows what scientists found when they measured.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    5
+   ]
   },
   {
    "concept": "Dogs, cats and many other animals stretch after resting, and nobody taught them",
@@ -333,7 +339,10 @@
    ],
    "art": "Four children in tree, cobra, cat and mountain poses, each beside a small drawing of the tree, cobra, cat and mountain.",
    "context": "This card introduces yoga, names four poses a child can try, and shows that historians debate how old the poses are.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    12
+   ]
   },
   {
    "concept": "Kabaddi is a game played on one breath, and India has many games that stretch and bend the body",
@@ -351,7 +360,10 @@
    "one_view": "These are games and practices as people play them today. Their rules differ from place to place, and that is variety, not disagreement about facts.",
    "art": "A sandy kabaddi ground with a raider mid-chant, a speech ribbon of 'kabaddi kabaddi kabaddi' trailing behind like a streamer.",
    "context": "This card shows breath and stretching inside the games children already play.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    11
+   ]
   },
   {
    "concept": "Your body needs both moving and resting, and rest is not the same as doing nothing",
@@ -2725,7 +2737,8 @@
    ],
    "a": 0,
    "why": "Many people feel calmer after slow breathing, and the heartbeat slows a little. It does not work for everyone every time. Scientists still argue about why.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 11
   },
   {
    "t": "mcq",
@@ -2797,7 +2810,8 @@
    ],
    "a": 2,
    "why": "If she stops chanting, it means she has taken a breath, and the raid is over.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 15
   },
   {
    "t": "mcq",
@@ -2809,7 +2823,8 @@
    ],
    "a": 1,
    "why": "The cobra pose is Bhujangasana, and many poses are named after beings.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 14
   },
   {
    "t": "mcq",

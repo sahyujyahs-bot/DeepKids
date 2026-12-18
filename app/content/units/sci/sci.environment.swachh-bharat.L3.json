@@ -440,7 +440,10 @@
    ],
    "art": "A sky with circling vultures and kites above a field, a crow and a line of ants on the ground, and in a faded inset the same field with no birds, a carcass and several stray dogs.",
    "context": "This card shows that other animals do much of India's cleaning, and what happened when vultures were lost.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    13
+   ]
   },
   {
    "concept": "The cleanest waste is the waste never made: refuse and reuse come before recycle",
@@ -3006,7 +3009,8 @@
    ],
    "a": 0,
    "why": "Scavengers remove dead animals fast. Without them, the bodies lie longer, and dogs and flies gather. If you chose nothing, you may have forgotten that scavengers are part of the cleaning.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 17
   },
   {
    "t": "mcq",

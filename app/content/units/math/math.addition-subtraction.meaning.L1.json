@@ -339,7 +339,10 @@
      }
     ]
    },
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    13
+   ]
   },
   {
    "concept": "Before you add: one name for both heaps",
@@ -371,7 +374,10 @@
      }
     ]
    },
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    15
+   ]
   },
   {
    "concept": "When 1 and 1 do not make 2: drops and dough",
@@ -399,7 +405,10 @@
      }
     ]
    },
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    16
+   ]
   },
   {
    "concept": "Adding and taking away are happening all around you",
@@ -3182,7 +3191,8 @@
       "n": 4
      }
     ]
-   }
+   },
+   "card": 8
   },
   {
    "t": "truefalse",
@@ -3214,7 +3224,8 @@
       "n": 3
      }
     ]
-   }
+   },
+   "card": 9
   },
   {
    "t": "mcq",
@@ -3226,7 +3237,8 @@
    ],
    "a": 2,
    "why": "2 beans. Beans stay separate, so you can still count two. Drops and dough join into one.",
-   "outcome": 7
+   "outcome": 7,
+   "card": 10
   }
  ],
  "videos": [

@@ -392,7 +392,10 @@
     }
    ],
    "art": "A large ring magnet with small dots circling inside it, each dot carrying a tiny arrow that slowly turns, and two number lines above it that almost meet.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    13
+   ]
   }
  ],
  "agreed": [
@@ -2593,7 +2596,8 @@
    ],
    "a": 1,
    "why": "We can calculate an electron's magnetism very exactly, but we cannot say in everyday words what makes it a magnet. That is an open question.",
-   "outcome": 7
+   "outcome": 7,
+   "card": 20
   },
   {
    "t": "mcq",

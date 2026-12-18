@@ -466,7 +466,10 @@
    ],
    "art": "A farmer standing between two fields: one of tall wheat with a water pump, and one of mixed millets, pulses and trees.",
    "context": "Feeding billions of people is one of the biggest problems in the world. This card looks at how India solved one food crisis, and why people still argue about what to do next.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    18
+   ]
   }
  ],
  "agreed": [
@@ -3450,7 +3453,8 @@
    ],
    "a": 1,
    "why": "Water and warmth start a seed growing. Kept dry and cold, the baby plant inside stays dormant and alive for a very long time. Picking 'to kill the seeds' is the opposite of the plan. A dead seed can never be grown again.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 15
   }
  ],
  "applications": [

@@ -172,7 +172,10 @@
    ],
    "art": "A child holding up one finger, with a line of numbers flowing out from it into the distance.",
    "context": "This card asks how anyone can know the numbers never end, since nobody can count them all.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    8
+   ]
   }
  ],
  "agreed": [
@@ -2138,7 +2141,8 @@
    ],
    "a": 0,
    "why": "The list of names ends, but the numbers do not. Parardha plus one is a bigger number, and so on for ever.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 5
   },
   {
    "t": "mcq",

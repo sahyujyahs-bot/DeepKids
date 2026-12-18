@@ -201,7 +201,10 @@
    ],
    "art": "A square of woven cloth with threads shown and a diagonal pull turning the squares of the weave into long thin diamonds.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    8
+   ]
   },
   {
    "concept": "Crossed layers cancel the direction",
@@ -2862,7 +2865,8 @@
    ],
    "a": 2,
    "why": "The strips came from one cloth and carried the same bottle. The only difference was the direction of the cut. So the difference in stretch comes from the direction.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 5
   },
   {
    "t": "truefalse",

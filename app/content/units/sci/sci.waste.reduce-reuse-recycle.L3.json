@@ -293,7 +293,10 @@
    "perspectives": [],
    "art": "A row of repairs: a kantha quilt with running stitches, a rafoogar darning a shawl, a cobbler under an umbrella, and a cup with shining gold cracks.",
    "context": "Long before the word recycling, many Indian homes reused and repaired almost everything. This card looks at how.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    11
+   ]
   },
   {
    "concept": "Plastic-eating microbes and worms",
@@ -385,7 +388,10 @@
    ],
    "art": "One broken green bangle shown twice: in a dustbin, and set into the skirt of a mosaic dancer sculpture.",
    "context": "This card asks a thinking question: is waste really a kind of thing, or just a word we use?",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    9
+   ]
   }
  ],
  "agreed": [
@@ -3088,7 +3094,8 @@
    ],
    "a": 2,
    "why": "Rotting is microbes feeding. With no microbes, the peel stays almost whole for a long time. Picking 'just as fast' means thinking the soil itself does the rotting. This is how people keep food from rotting: heating and sealing it, as in a jar of pickle or a sealed tin.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 13
   },
   {
    "t": "mcq",
@@ -3112,7 +3119,8 @@
    ],
    "a": 0,
    "why": "Kabadiwalas buy, weigh and sort old paper, metal and bottles, then sell them on. That is how a lot of India's waste paper gets back to the mills.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 9
   },
   {
    "t": "mcq",

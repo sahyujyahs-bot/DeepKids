@@ -86,7 +86,10 @@
    ],
    "art": "A sequence of four pictures: scattered single cells, cells streaming to a centre, a tiny slug, and a stalk with a round ball on top.",
    "context": "This card shows a living being who lives as separate cells and also as one body, to test the line between the first two levels.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    5
+   ]
   },
   {
    "concept": "You are one organism who carries a community",
@@ -2494,7 +2497,8 @@
    ],
    "a": 2,
    "why": "A lichen fits some tests for one organism and some for a community. This is why scientists have no single rule.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 3
   },
   {
    "t": "mcq",

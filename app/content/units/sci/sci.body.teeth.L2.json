@@ -250,7 +250,10 @@
    ],
    "perspectives": [],
    "art": "Two smiles side by side: one with plain white teeth, and one with small brown spots on the front teeth, with a borewell pump in the background.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    11
+   ]
   },
   {
    "concept": "Why humans get only two sets",
@@ -1920,7 +1923,8 @@
    ],
    "a": 1,
    "why": "A pea-sized blob of fluoride toothpaste is enough. Too much fluoride swallowed while teeth are growing can leave spots on them.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 8
   },
   {
    "t": "mcq",

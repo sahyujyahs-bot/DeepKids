@@ -200,7 +200,10 @@
    "perspectives": [],
    "art": "A zoom-in from a sleeping fruit fly into one of their cells, where a tiny clock face is drawn inside.",
    "context": "This card goes deeper. It explains how an animal keeps track of the time of day, even without a watch.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    14
+   ]
   },
   {
    "concept": "Keeping clean is a habit too",
@@ -215,7 +218,10 @@
    "perspectives": [],
    "art": "Two monkeys on a wall, one picking through the other's fur, and a crow on a branch running a feather through her beak.",
    "context": "This card shows how monkeys and birds keep clean, and compares it with our own habits.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    20
+   ]
   },
   {
    "concept": "What animal homes are for",
@@ -336,7 +342,12 @@
    "perspectives": [],
    "art": "A wide map-like picture of India in three bands: a town with crows and dogs, a village with egrets and cows, a forest with a tiger and hornbills, and a leopard walking between them.",
    "context": "This card is a tour of the animals you can meet in Indian towns, villages and forests.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    6,
+    22,
+    23
+   ]
   },
   {
    "concept": "Watching an animal like a scientist",
@@ -376,7 +387,10 @@
    ],
    "art": "A line of geese flying over the Himalayas at night, with faint magnetic field lines and stars drawn in the sky.",
    "context": "This card is about animals that travel far every year, and the open question of how they find their way.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    14
+   ]
   },
   {
    "concept": "Watching kindly",
@@ -3237,7 +3251,8 @@
    ],
    "a": 3,
    "why": "Rubbish feeds stray dogs, and dogs draw leopards. So clearing rubbish is one way to keep leopards away from homes. Wild animals near people usually come for food.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 12
   },
   {
    "t": "mcq",
@@ -3343,7 +3358,8 @@
    ],
    "a": 1,
    "why": "Birds may use the Sun, the stars, smells and Earth's magnetism. How they put these together is still being worked out. The other three are well known.",
-   "outcome": 7
+   "outcome": 7,
+   "card": 14
   },
   {
    "t": "mcq",
@@ -3421,7 +3437,8 @@
    ],
    "a": 0,
    "why": "Monkeys groom each other to take off dirt and tiny insects. Grooming also keeps friends close, and the monkey being groomed sits calm.",
-   "outcome": 0
+   "outcome": 0,
+   "card": 4
   },
   {
    "t": "mcq",
@@ -3447,7 +3464,8 @@
    ],
    "a": 2,
    "why": "The Indian giant squirrel is much bigger than the palm squirrel and lives in forests. The sparrow and the kite are birds.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 12
   },
   {
    "t": "mcq",
@@ -3460,7 +3478,8 @@
    ],
    "a": 0,
    "why": "The spectacled monkey, with pale rings round the eyes, is the state animal of Tripura. The tiger is the national animal of all India.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 12
   }
  ],
  "videos": [

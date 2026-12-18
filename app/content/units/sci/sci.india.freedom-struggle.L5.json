@@ -201,7 +201,10 @@
    ],
    "art": "A large set of scales with sacks of grain, cotton and coins sliding towards a ship on one side, and a railway engine and a telegraph pole on the other.",
    "context": "This card sets out the strongest views in the argument about the cost of British rule.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    10
+   ]
   },
   {
    "concept": "Adivasi peoples rose again and again to defend forest and land",
@@ -614,7 +617,10 @@
    ],
    "art": "A polling booth with a long mixed queue of voters, the first of them showing an inked finger, and a child watching from the gate.",
    "context": "This card asks what freedom means and says how it is kept.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    7
+   ]
   }
  ],
  "agreed": [
@@ -2611,7 +2617,8 @@
    ],
    "a": 0,
    "why": "Many reformers held that freedom had to include freedom at home. Others held that foreign rule had to end first.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 24
   },
   {
    "t": "mcq",
@@ -2650,7 +2657,8 @@
    ],
    "a": 0,
    "why": "Both wanted freedom, and they chose different paths.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 7
   },
   {
    "t": "mcq",

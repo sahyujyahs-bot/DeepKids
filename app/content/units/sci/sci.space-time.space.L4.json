@@ -369,7 +369,10 @@
    ],
    "art": "A magnifying glass over a smooth grid of space, showing inside the glass a woven mesh of tiny linked loops with a question mark.",
    "context": "This card takes the question 'what is space?' to the edge of today's physics and says plainly that nothing here is tested.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    5
+   ]
   },
   {
    "concept": "Old Indian thinkers disagreed about space, as physicists do now",
@@ -2233,7 +2236,8 @@
    ],
    "a": 0,
    "why": "Small triangles hide the curve. She needs a very large triangle, or a very fine tool. If you chose that it is certainly flat, remember how the ground looks flat to you.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 17
   },
   {
    "t": "mcq",

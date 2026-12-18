@@ -349,7 +349,10 @@
     ],
     "title": "The sum needs only the mangoes"
    },
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    14
+   ]
   },
   {
    "concept": "Story sums at home and in the sky",
@@ -3240,7 +3243,8 @@
    ],
    "a": 1,
    "why": "5 laddus. The sum is 3 + 2 = 5. Her age, 6, is an extra number. It is about years, not laddus.",
-   "outcome": 7
+   "outcome": 7,
+   "card": 9
   },
   {
    "t": "fill",

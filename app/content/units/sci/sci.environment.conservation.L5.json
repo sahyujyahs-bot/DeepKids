@@ -228,7 +228,10 @@
    ],
    "art": "A forest slope with tall trees, a woman collecting gooseberries into a basket, thick thorny shrub covering the ground behind her, and a camera trap on a nearby trunk.",
    "context": "This card tells how the Soliga people won forest rights inside a tiger reserve, and what is argued about the case.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    7
+   ]
   },
   {
    "concept": "Minerals: the hill that is ore to some and home to others",
@@ -2477,7 +2480,8 @@
    ],
    "a": 0,
    "why": "This is a claim that is still argued about, so it is not settled. It shows why local knowledge is asked about and tested, not ignored.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 9
   },
   {
    "t": "mcq",

@@ -363,7 +363,10 @@
    ],
    "art": "A funnel-shaped grid narrowing to a point that is covered by a large question mark.",
    "context": "This card says where the best theory of gravity is known to break down, and why physicists take that as a clue.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    11
+   ]
   },
   {
    "concept": "The rivals at their strongest: other theories of gravity that have been tried or are still alive",
@@ -2630,7 +2633,8 @@
    ],
    "a": 0,
    "why": "The equation showed that paths crowd together in ordinary matter, which leads to points where the sums give endless density.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 19
   },
   {
    "t": "mcq",

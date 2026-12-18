@@ -449,7 +449,10 @@
    ],
    "art": "A map of the Atlantic Ocean with three spots, each labelled with a different pair of numbers, and a hatchling turtle swimming a different way at each.",
    "context": "This card moves from sensing a direction to sensing a position, which is a larger ability.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    10
+   ]
   },
   {
    "concept": "A moth, a mole-rat and a bird: the field is one guide among several, and animals check their guides against each other",
@@ -491,7 +494,10 @@
    ],
    "art": "A view from above of cattle in a field, most facing along one line, with a question mark, next to a person seated inside a frame of coils with brain-wave lines.",
    "context": "This card keeps two surprising claims open and shows how such claims are tested.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    11
+   ]
   },
   {
    "concept": "Older views of the magnet: a stone that loves iron, a stone with a soul, and a spoon that points south",
@@ -2701,7 +2707,8 @@
    ],
    "a": 1,
    "why": "Strength and dip differ from place to place, like a pin code. The hatchlings seem to read them as a sign of place, so this is a map sense.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 21
   },
   {
    "t": "mcq",
@@ -2714,7 +2721,8 @@
    ],
    "a": 2,
    "why": "The reversals are recorded in cooled lava and in the sea floor. The cattle, the brain and the sensor are all still being tested.",
-   "outcome": 7
+   "outcome": 7,
+   "card": 23
   },
   {
    "t": "mcq",

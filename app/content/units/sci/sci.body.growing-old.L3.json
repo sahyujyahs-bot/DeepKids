@@ -209,7 +209,10 @@
    "perspectives": [],
    "art": "Two drawings of skin cut open: young skin with tight, springy coils, and older skin with thinner, looser coils and soft folds on top.",
    "context": "This card explains why skin gets wrinkles as people grow old.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    5
+   ]
   },
   {
    "concept": "Why older eyes hold books far away",
@@ -2805,7 +2808,8 @@
    "a": 1,
    "why": "In a fair test you change only the thing you are testing, here the age. Everything else, like the place and time of the pinch, stays the same.",
    "outcome": 2,
-   "how": "e1"
+   "how": "e1",
+   "card": 6
   },
   {
    "t": "mcq",

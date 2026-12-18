@@ -368,7 +368,10 @@
    ],
    "art": "A dupatta held stretched by four hands, a heavy ball making a deep dent in the middle, a marble curving in towards it.",
    "context": "Is gravity really a pull? This card gives Einstein's answer: mass bends space and time, and falling things follow the bends.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    10
+   ]
   },
   {
    "concept": "Falling together feels like floating",
@@ -3670,7 +3673,8 @@
    "a": 0,
    "why": "The heavy ball bends the sheet and makes a dent, so the marbles roll down into it. This is a model of Einstein's idea that mass bends space.",
    "outcome": 4,
-   "how": "a2"
+   "how": "a2",
+   "card": 10
   },
   {
    "t": "mcq",

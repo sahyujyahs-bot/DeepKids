@@ -268,7 +268,10 @@
    ],
    "art": "A fountain keeping the same shape while water flows through, and beside it the outline of a child with small coloured dots entering from a plate of food and other dots leaving.",
    "context": "This card replaces the picture of the body as a fixed thing with the measured fact that its molecules are constantly exchanged with food.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    13
+   ]
   },
   {
    "concept": "Nucleic acids carry the instructions: three letters of DNA or RNA stand for one amino acid",
@@ -355,7 +358,10 @@
    ],
    "art": "A tiger, a tamarind tree, a mushroom and a bacterium in the four corners, each joined by a line to the same small set of symbols in the centre: a DNA ladder, a ribosome, a bead chain, a membrane and ATP.",
    "context": "This card steps back to show that the four families and the code are shared by all known life.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    10
+   ]
   },
   {
    "concept": "Life uses left-handed amino acids and right-handed sugars, and nobody knows why",
@@ -378,7 +384,10 @@
    ],
    "art": "Two hands held up palm to palm with a mirror line between them, and under each hand a small molecule drawn as a mirror image of the other, one ticked 'used by life' and one marked with a question mark.",
    "context": "This card tells the child about a plain fact of life's molecules that science cannot yet explain.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    11
+   ]
   },
   {
    "concept": "Which came first? Proteins need nucleic acids to be built, and nucleic acids need proteins to be copied",
@@ -2895,7 +2904,8 @@
    ],
    "a": 1,
    "why": "The shared chemistry is strong evidence for a shared origin, but how life began is still an open question. Proves goes further than the evidence, and the same chemistry does not make beings the same.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 19
   },
   {
    "t": "mcq",
@@ -2907,7 +2917,8 @@
    ],
    "a": 0,
    "why": "Nobody knows why life chose one hand of the mirror-image forms. The other two questions have been answered by many tests.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 20
   },
   {
    "t": "mcq",
@@ -2931,7 +2942,8 @@
    ],
    "a": 1,
    "why": "The spot shows that fat is likely present and says nothing about how much. A bigger spot could come from more food or harder rubbing.",
-   "outcome": 7
+   "outcome": 7,
+   "card": 14
   }
  ],
  "cards_mins": 20,

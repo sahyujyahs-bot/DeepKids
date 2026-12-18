@@ -152,7 +152,12 @@
    ],
    "art": "A street dog with a notched ear drinking from a bowl outside a gate, and a child watching from a few steps away without touching.",
    "context": "This card says how to be kind and safe with street animals, and what to do after a bite or scratch.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    8,
+    9,
+    13
+   ]
   },
   {
    "concept": "Hens and cows: pet, farm animal or worker is a line that people draw",
@@ -225,7 +230,11 @@
    ],
    "art": "A shallow clay dish with a flat stone and a sparrow standing on it, on a shaded wall, with a hibiscus plant beside it.",
    "context": "This card says how to help free birds, and gives both sides of the argument about feeding them.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    3,
+    11
+   ]
   },
   {
    "concept": "When an animal needs a vet",
@@ -2401,7 +2410,8 @@
    ],
    "a": 2,
    "why": "Water that evaporates takes warmth with it. If you chose the first option, remember that both started with the same warm water, so the cloth's own temperature is not the reason. Try the test with a dry cloth to see.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 10
   },
   {
    "t": "mcq",
@@ -2461,7 +2471,8 @@
    ],
    "a": 2,
    "why": "Any bite or scratch can pass on germs, even from a small animal. Waiting or hiding it loses time. Wash and tell, so that a grown-up can decide if a doctor is needed.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 7
   },
   {
    "t": "mcq",
@@ -2473,7 +2484,8 @@
    ],
    "a": 0,
    "why": "Rabies is a deadly illness that spreads in the spit of a sick animal, and the injections stop rabies before it takes hold. They do not close the wound, and they do not affect the dog. Always see a doctor after a bite.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 7
   },
   {
    "t": "mcq",
@@ -2497,7 +2509,8 @@
    ],
    "a": 2,
    "why": "Birds drink from shallow dishes and need shade, so the water stays cool. Sweets and a deep sunny bucket do not help. Wash and refill the dish every day, so that mosquitoes cannot breed.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 10
   },
   {
    "t": "mcq",
@@ -2521,7 +2534,8 @@
    ],
    "a": 0,
    "why": "Kind people disagree here. One looks at the hunger now, and the other at the crowds, fights and dirt that can come later. Both agree that water and vaccines help.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 7
   },
   {
    "t": "truefalse",

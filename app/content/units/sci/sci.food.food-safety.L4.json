@@ -336,7 +336,10 @@
      "explanation": "Learn what each date means. Trust the use by date on fresh foods that spoil fast. For dry foods, check how they look and how they have been stored. Always be more careful with food for babies, pregnant women and the old."
     }
    ],
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    8
+   ]
   }
  ],
  "agreed": [
@@ -2964,7 +2967,8 @@
    ],
    "a": 2,
    "outcome": 5,
-   "why": "A use by date is about safety on foods that spoil easily. Boiling does not remove toxins. A use by date is a limit, not a guess."
+   "why": "A use by date is about safety on foods that spoil easily. Boiling does not remove toxins. A use by date is a limit, not a guess.",
+   "card": 12
   },
   {
    "t": "mcq",

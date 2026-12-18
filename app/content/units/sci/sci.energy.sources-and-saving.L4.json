@@ -189,7 +189,10 @@
    "one_view": "The efficiency of power stations is measured and published. The best new coal stations reach a little over 40 parts out of every 100, and no design can reach 100.",
    "art": "A flow picture: coal into a furnace, pipes of water turning to steam, a turbine and generator, then three equal blocks of energy leaving, one along the wires and two as heat from a cooling tower.",
    "context": "This card shows how a coal power station works and that two-thirds of the coal's heat never becomes electricity.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    13
+   ]
   },
   {
    "concept": "Falling water spins a turbine without burning anything, because the Sun lifted the water first",
@@ -1125,7 +1128,8 @@
    ],
    "a": 1,
    "why": "For each unit of electricity, about three units of heat are burned. So saving one unit at home saves about three at the station.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 9
   },
   {
    "t": "mcq",

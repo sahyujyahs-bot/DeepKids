@@ -179,7 +179,10 @@
    "one_view": "How to tell stars, planets and satellites apart is agreed and can be checked with a telescope.",
    "art": "A night sky with labelled dots: a twinkling star, steady bright Venus near the horizon, a satellite with a straight dotted trail and an aeroplane with red and green lights.",
    "context": "This card helps the child sort the lights of the night sky into stars, planets, satellites and aeroplanes.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    8
+   ]
   },
   {
    "concept": "Calendars come from the sky, and twelve Moons do not quite make a year",
@@ -207,7 +210,10 @@
    ],
    "art": "A row of twelve Moons adding up to 354 days beside a circle of seasons marked 365 days, with a gap of 11 days shaded between them.",
    "context": "This card shows where the day, month and year come from, and why calendar makers had a puzzle to solve.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    8
+   ]
   },
   {
    "concept": "Many festivals are set by the Moon's shape or the Sun's place",
@@ -239,7 +245,10 @@
    "one_view": "That farmers and sailors used the sky is recorded in many lands. The details of some old methods are less well recorded and are given as reported.",
    "art": "A farmer looking at stars low in the dawn sky over a paddy field, and a sailor on a wooden ship holding a small card on a string up to a star.",
    "context": "This card shows how sky watching fed people and guided ships, in India and elsewhere.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    11
+   ]
   },
   {
    "concept": "Astronomy and astrology both look at the sky, but they are different things",
@@ -267,7 +276,11 @@
    ],
    "art": "Two tables side by side: on one a telescope, a notebook of numbers and a Moon calendar, on the other a hand-drawn birth chart, with the same starry sky above both.",
    "context": "This card says plainly and respectfully how astronomy and astrology differ, and that they began together.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    13,
+    14
+   ]
   },
   {
    "concept": "People in every land have watched the sky, and many who did so in India are named here",
@@ -2181,7 +2194,8 @@
    ],
    "a": 2,
    "why": "The Moon is always a round ball. We see more or less of the lit side as the month goes by.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 10
   },
   {
    "t": "mcq",
@@ -2217,7 +2231,8 @@
    ],
    "a": 2,
    "why": "The Pole Star stays almost still in the north, so it shows the way.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 12
   },
   {
    "t": "mcq",
@@ -2241,7 +2256,8 @@
    ],
    "a": 1,
    "why": "Astronomy measures and tests. Astrology is a tradition about people's lives.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 13
   },
   {
    "t": "mcq",
@@ -2253,7 +2269,8 @@
    ],
    "a": 2,
    "why": "Age and the Moon are not what settle it. The tests did. Many families keep the tradition for other reasons.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 13
   }
  ],
  "maths": [

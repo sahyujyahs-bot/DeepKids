@@ -229,7 +229,11 @@
    ],
    "perspectives": [],
    "art": "A balance with one large ball marked O on one pan and sixteen small balls marked H on the other pan, level.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    9,
+    10
+   ]
   },
   {
    "concept": "Carbon, the element of life",
@@ -2464,7 +2468,8 @@
    ],
    "a": 0,
    "why": "Water is most of your body, and oxygen is eight ninths of the weight of water. The oxygen you breathe in is a tiny amount at any moment.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 8
   },
   {
    "t": "mcq",
@@ -2477,7 +2482,8 @@
    ],
    "a": 1,
    "why": "About 62 of every 100 atoms in you are hydrogen. Oxygen wins by weight, because each oxygen atom is 16 times as heavy.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 8
   },
   {
    "t": "mcq",

@@ -591,7 +591,10 @@
    ],
    "art": "A pair of hands holding a ring of string around some objects, and a second pair of hands drawing a different ring around the same objects.",
    "context": "Every sort needs someone to choose the rule. Are groups found in nature, or made by us? This card also asks what happens when the sorter is unfair.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    12
+   ]
   },
   {
    "concept": "Other ways to sort the world",
@@ -3714,7 +3717,8 @@
    ],
    "a": 2,
    "why": "A good pattern can point to things nobody has found yet. Mendeleev left gaps like this, and gallium, scandium and germanium were later found and matched his predictions.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 16
   },
   {
    "t": "mcq",

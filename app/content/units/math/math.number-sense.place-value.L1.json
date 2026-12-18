@@ -338,7 +338,10 @@
      }
     ]
    },
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    8
+   ]
   },
   {
    "concept": "Nine loose and one more: a new ten",
@@ -2945,7 +2948,8 @@
     "15",
     "51",
     "They are equal"
-   ]
+   ],
+   "card": 6
   },
   {
    "t": "truefalse",

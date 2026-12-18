@@ -169,7 +169,10 @@
    ],
    "art": "A father feeding a baby from a small steel paladai cup, and beside them a row of labelled bottles in a hospital milk bank fridge.",
    "context": "This card shows that there is more than one honest way to feed a baby, and what each needs to be safe.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    5
+   ]
   },
   {
    "concept": "At about six months a baby is ready for the first soft foods",
@@ -387,7 +390,10 @@
    ],
    "art": "Two bowls of kanji that look the same from above, with a side view showing one is plain rice water and the other has dal, greens and a spoon of curd.",
    "context": "This card pushes against the idea that old people need little, and shows where scientists disagree.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    9
+   ]
   },
   {
    "concept": "Why do human grandmothers live so long? One answer is: to feed grandchildren",
@@ -446,7 +452,10 @@
    ],
    "art": "A child in bed with a cloth on the forehead, and beside the bed a tray with a bowl of rasam rice, a banana and a glass of water.",
    "context": "This card names foods for the sick and shows that the reason a sick body refuses food is still argued over.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    12
+   ]
   },
   {
    "concept": "Water with a little sugar and salt saves the lives of people with bad loose motions",
@@ -3061,7 +3070,8 @@
    ],
    "a": 1,
    "why": "Formula is made to be close to human milk. Plain cow's milk is made for a calf, and is not right for a young baby.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 7
   },
   {
    "t": "mcq",
@@ -3109,7 +3119,8 @@
    ],
    "a": 2,
    "why": "Soft only means easy to eat. Old muscles need body-building food as much as before. Dal, egg or curd makes a small bowl rich.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 17
   },
   {
    "t": "mcq",
@@ -3145,7 +3156,8 @@
    ],
    "a": 1,
    "why": "Light foods like kanji and khichdi are easy to digest. A sick person must keep drinking. Scientists still argue about how much food is best.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 19
   },
   {
    "t": "mcq",

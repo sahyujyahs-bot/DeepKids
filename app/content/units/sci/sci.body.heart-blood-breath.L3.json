@@ -313,7 +313,11 @@
    "perspectives": [],
    "art": "A child sitting cross-legged with eyes closed, one hand on the belly, a soft wave line showing a long slow breath out and a calm heart beside it.",
    "context": "This card explains how breathing runs by itself, and how slow breathing can calm the heart.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    4,
+    10
+   ]
   },
   {
    "concept": "Why hearts beat at different speeds",
@@ -2821,7 +2825,8 @@
    ],
    "a": 1,
    "why": "Anyone can lose count once. Two counts that agree make us more sure. Picking 'two wrists' is a funny guess, but we count on the same wrist both times.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 11
   },
   {
    "t": "mcq",
@@ -2899,7 +2904,8 @@
    ],
    "a": 0,
    "why": "A long, slow breath out sends a calming message to the heart. Holding your breath as long as you can is not a good idea. It can make you feel worse.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 11
   },
   {
    "t": "mcq",

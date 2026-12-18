@@ -469,7 +469,10 @@
    ],
    "art": "A cross-section of a hillside: a sunlit river with dark-backed fish above, and a black cave pool with white, eyeless fish of the same shape below.",
    "context": "This card takes up the lesson's open question, why some living beings lose a colour and keep living, with the views scientists hold.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    15
+   ]
   },
   {
    "concept": "There is no sharp line between 'pale' and 'albinism'",
@@ -3330,7 +3333,8 @@
    ],
    "a": 1,
    "why": "Scientists disagree about whether losing pigment helped cave animals or simply did them no harm. The other two questions have clear answers.",
-   "outcome": 7
+   "outcome": 7,
+   "card": 21
   },
   {
    "t": "mcq",

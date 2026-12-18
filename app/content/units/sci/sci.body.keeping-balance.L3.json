@@ -319,7 +319,10 @@
    ],
    "art": "A child drinking water, with a little arrow from the throat to the brain saying 'water coming!' while the water is still in the tummy.",
    "context": "This card is about a new way of looking at homeostasis: the body may predict, not only react.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    5
+   ]
   },
   {
    "concept": "Staying steady costs energy",
@@ -2654,7 +2657,8 @@
    ],
    "a": 0,
    "why": "Sweat takes water out of the body. The blood gets a little too salty, and the hypothalamus makes him feel thirsty. Picking 'tummy is empty' mixes up thirst with hunger.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 10
   },
   {
    "t": "mcq",

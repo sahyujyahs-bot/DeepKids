@@ -151,7 +151,10 @@
    ],
    "art": "A crow on a signal post dropping a walnut on to a road, and another crow on the kerb watching.",
    "context": "This card shows city animals learning new ways to find food, and how such habits spread.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    8
+   ]
   },
   {
    "concept": "Over many generations, cities change bodies too",
@@ -385,7 +388,10 @@
    "one_view": "Each of these measures has been tested where it was installed. They are less well known than tree planting, not more disputed.",
    "art": "A rope bridge between two trees over a hill road with a macaque crossing, a shaded street lamp pointing down, and a leafy unswept park corner with a butterfly.",
    "context": "This card adds three less obvious parts of a greener town: ways to cross, darker nights and wild corners.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    13
+   ]
   },
   {
    "concept": "Ordinary people, including children, do much of the counting that shows who lives in a city",
@@ -427,7 +433,10 @@
    ],
    "art": "A termite mound, a coral reef and a city skyline drawn in a row at the same size, with a question mark above them.",
    "context": "This card asks if the line between city and nature is real, and gives three ways of answering.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    10
+   ]
   }
  ],
  "agreed": [
@@ -2562,7 +2571,8 @@
    ],
    "a": 0,
    "why": "Learning is a change in behaviour from experience. Inherited changes happen over generations.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 8
   },
   {
    "t": "mcq",
@@ -2586,7 +2596,8 @@
    ],
    "a": 1,
    "why": "Many things that nature does in a city help people too. The other facts do not argue against the claim.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 21
   },
   {
    "t": "mcq",
@@ -2622,7 +2633,8 @@
    ],
    "a": 1,
    "why": "A lamp that sends light down and not up or out to sea lights the road without misleading hatchlings.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 19
   },
   {
    "t": "mcq",

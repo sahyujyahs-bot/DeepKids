@@ -313,7 +313,10 @@
    ],
    "art": "A skate blade on ice with a magnified strip showing a thin layer of loose molecules lying on an ordered ice pattern.",
    "context": "This card takes an everyday fact about ice and shows that its explanation is still being worked out.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    15
+   ]
   },
   {
    "concept": "Can hot water freeze faster than cold water? The Mpemba effect",
@@ -2752,7 +2755,8 @@
    ],
    "a": 0,
    "why": "That water is made of molecules and that ice floats are measured and agreed. The two-liquid idea for very cold water is a hypothesis that is hard to test.",
-   "outcome": 7
+   "outcome": 7,
+   "card": 15
   }
  ],
  "applications": [

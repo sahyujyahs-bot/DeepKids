@@ -349,7 +349,10 @@
    ],
    "art": "Two speech bubbles from the word 'karma': one shows a path worn smooth by many footsteps, the other shows a large ledger book with a question mark over it.",
    "context": "This card separates two meanings of karma and names the harm that one of them has been used for.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    14
+   ]
   },
   {
    "concept": "Newton's action and reaction is not karma, though people often say it is",
@@ -3038,7 +3041,8 @@
    ],
    "a": 2,
    "why": "Many troubles have causes that can be found, such as germs, accidents and chance. Asking looks for real causes.",
-   "outcome": 7
+   "outcome": 7,
+   "card": 17
   }
  ]
 }

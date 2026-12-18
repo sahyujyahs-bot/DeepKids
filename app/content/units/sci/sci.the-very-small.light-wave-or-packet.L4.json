@@ -379,7 +379,10 @@
    "one_view": "These are working designs that follow the agreed rules for waves and for packets.",
    "art": "A cut-away phone camera with wave lines passing through a coated lens at the top and single packets landing on a grid chip at the bottom.",
    "context": "This card shows that both pictures are used together every day, even while the deeper question stays open.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    9
+   ]
   }
  ],
  "agreed": [
@@ -2546,7 +2549,8 @@
    ],
    "a": 1,
    "why": "Both designs work. Wave rules suit lenses and packet rules suit cells.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 19
   },
   {
    "t": "mcq",

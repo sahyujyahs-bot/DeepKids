@@ -401,7 +401,10 @@
    ],
    "art": "A glass of water under a magnifier that shows mostly H₂O molecules, with one or two odd ones marked with question marks.",
    "context": "This card asks where the idea of 'one substance with one name' stops working, and gives three views.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    11
+   ]
   }
  ],
  "agreed": [
@@ -2855,7 +2858,8 @@
    ],
    "a": 1,
    "why": "A name assumes one pure substance. Some real materials do not fit that, so a name for them is only a rough guide.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 19
   },
   {
    "t": "mcq",

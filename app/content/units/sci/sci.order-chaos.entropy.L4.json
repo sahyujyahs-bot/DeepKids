@@ -60,7 +60,10 @@
    ],
    "art": "A strip of film showing two carrom coins meeting and parting, with arrows under it pointing both ways and a tick under each arrow.",
    "context": "This card states the puzzle exactly: two-way rules for molecules, one-way behaviour for cups of tea.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    1
+   ]
   },
   {
    "concept": "Count the arrangements: mixed rows are far more common than neat ones",
@@ -1911,7 +1914,8 @@
    ],
    "a": 1,
    "why": "Each single bump could run backwards. But with so many molecules, nearly every arrangement is mixed and almost none is unmixed. If you chose different rules, remember that the rules for single molecules work both ways.",
-   "outcome": 0
+   "outcome": 0,
+   "card": 2
   },
   {
    "t": "mcq",

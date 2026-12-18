@@ -431,7 +431,10 @@
    ],
    "art": "A child looking into a still pond, with six small reflections each drawn in a different style around the child's own.",
    "context": "This card gathers the main answers people have given to 'what is a self?' and leaves the choice to the reader.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    9
+   ]
   }
  ],
  "agreed": [
@@ -2638,7 +2641,8 @@
    ],
    "a": 2,
    "why": "A wiggle sends fresh signals from muscles and joints, and the brain redraws the map. The true spot never changed.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 19
   },
   {
    "t": "mcq",

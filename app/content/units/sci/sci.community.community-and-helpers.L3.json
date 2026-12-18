@@ -204,7 +204,10 @@
    "perspectives": [],
    "art": "A doctor with a thermometer, a farmer with soil in her hand, an engineer with a plan and a scientist with a flask.",
    "context": "This card names people who use science in their work.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    13
+   ]
   },
   {
    "concept": "Public services",
@@ -247,7 +250,10 @@
    "perspectives": [],
    "art": "A police officer helping a child, and a judge at a desk listening to two people.",
    "context": "This card explains what the police and the courts do for a community.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    17
+   ]
   },
   {
    "concept": "Who to call in an emergency",
@@ -276,7 +282,11 @@
    "perspectives": [],
    "art": "A mela with a Ferris wheel, an ambulance, a police jeep, a fire engine and a booth with a 'Lost and Found' board.",
    "context": "This card shows which services work at a crowd and in hard times.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    16,
+    20
+   ]
   },
   {
    "concept": "Shared resources",
@@ -1914,7 +1924,8 @@
    ],
    "a": 0,
    "why": "A farmer who tests the soil uses science to choose seeds and care for the crop.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 5
   },
   {
    "t": "mcq",
@@ -1953,7 +1964,8 @@
    ],
    "a": 1,
    "why": "A mela has a lost-and-found booth where a lost child is looked after until the family comes.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 10
   },
   {
    "t": "mcq",
@@ -1966,7 +1978,8 @@
    ],
    "a": 3,
    "why": "The police bring a matter, and the court decides. The judge listens to both sides.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 8
   },
   {
    "t": "mcq",
@@ -2005,7 +2018,8 @@
    ],
    "a": 1,
    "why": "Health workers treated the sick, and sanitation workers kept the streets clean.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 10
   }
  ],
  "worksheets": [

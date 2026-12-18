@@ -284,7 +284,10 @@
    ],
    "art": "A cut-away Sun with a tiny light dot zigzagging through a crowd of particles from the centre to the edge.",
    "context": "This card is about how the inside of the Sun is not see-through, and how long light takes to escape it.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    3
+   ]
   },
   {
    "concept": "The universe was once a glowing fog",
@@ -298,7 +301,10 @@
    "perspectives": [],
    "art": "A timeline from left to right: a bright foggy glow, then a clearing where light rays shoot freely across to a tiny modern Earth.",
    "context": "This card follows the idea of opaque and transparent all the way out to the whole universe.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    10
+   ]
   },
   {
    "concept": "Matter that is perfectly see-through: dark matter",
@@ -342,7 +348,10 @@
    ],
    "art": "A window at night faintly showing the lit room, with a few tiny light dots bouncing back and most passing through.",
    "context": "This card is about how even clear glass is not perfectly see-through, and the chance involved.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    4
+   ]
   }
  ],
  "agreed": [
@@ -2785,7 +2794,8 @@
    "a": 2,
    "why": "A hand can wobble, or someone can say 'stop' too late. Three tries, and taking the middle result, give a fairer answer.",
    "outcome": 1,
-   "how": "e1"
+   "how": "e1",
+   "card": 11
   },
   {
    "t": "mcq",
@@ -2797,7 +2807,8 @@
    ],
    "a": 2,
    "why": "The rough surface has many tiny bumps with air between them, and each edge scatters light. Water fills the gaps, so light is scattered less and the patch looks clearer.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 14
   },
   {
    "t": "mcq",
@@ -2869,7 +2880,8 @@
    ],
    "a": 1,
    "why": "Everyone agrees glass is transparent and can break. But glass is stiff like a solid while its atoms are jumbled like a liquid's, and scientists still study what kind of material that makes it.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 12
   },
   {
    "t": "mcq",

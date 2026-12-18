@@ -367,7 +367,10 @@
    "one_view": "This card describes the law as it stands. Opinions on who ought to decide come in the next card.",
    "art": "A diagram with a seed at the centre and four arrows pointing to it from a laboratory committee, a ministry building, a state map and a court's scales, with a farmer's hand holding the seed.",
    "context": "This card names the bodies that decide about changed genes in India, and one case that farmers won.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    4
+   ]
   },
   {
    "concept": "Who should decide? Scientists, elected governments, markets and citizens' juries have each been tried",
@@ -2456,7 +2459,8 @@
    ],
    "a": 1,
    "why": "A patent is a legal right to stop others using an invention without paying, so a fee could pass into the price of seed.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 17
   },
   {
    "t": "mcq",

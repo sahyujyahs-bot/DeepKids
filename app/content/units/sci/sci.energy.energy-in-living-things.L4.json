@@ -297,7 +297,10 @@
    "one_view": "Heat given off by people, other animals, seeds and flowers has been measured directly, and matches the energy of the food used.",
    "art": "A heat-camera style picture of a child after running, glowing brightest at the head and chest, with a lotus flower glowing beside a cool pond.",
    "context": "This card answers the opening question: why your cheek is warm.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    7
+   ]
   },
   {
    "concept": "Living beings store energy for later, in seeds, roots and fat",
@@ -314,7 +317,10 @@
    "one_view": "Stored starch, oil and fat can be weighed and measured before and after use, and the account is agreed.",
    "art": "A moong seed split open to show the tiny baby plant between two thick halves, and the same seed five days later with a long shoot and shrunken halves.",
    "context": "This card explains how a seed can grow with no sunlight, which the main test shows.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    10
+   ]
   },
   {
    "concept": "A food chain shows who gets energy from whom, and each chain starts with a being who makes food",
@@ -459,7 +465,10 @@
    ],
    "art": "One field drawn twice: on the left the grain goes straight to ten plates, on the right the grain goes to chickens and then to a single plate, with a dry hillside and a goat herder at the edge.",
    "context": "This card takes the one-tenth sum to the dinner plate and gives four honest views on what it means.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    9
+   ]
   },
   {
    "concept": "Plants sense light and choose how to grow towards it",
@@ -487,7 +496,10 @@
    ],
    "art": "A seedling on a windowsill bending to the light, and beside it a cupboard seedling with a long pale stem and tiny folded yellow leaves.",
    "context": "This card explains why the moong in the cupboard grows long and pale, and gives the debate about plant choices.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    10
+   ]
   },
   {
    "concept": "What is life? Science has no agreed definition, and the flow of energy is one of the best clues",
@@ -3414,7 +3426,8 @@
    ],
    "a": 2,
    "why": "A body uses food energy for staying alive and moving, and most of it ends up as heat. Muscles hold some fat or sugar, but most of the energy leaves.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 13
   },
   {
    "t": "mcq",
@@ -3438,7 +3451,8 @@
    ],
    "a": 0,
    "why": "Each step in a chain uses most of the energy to keep the being alive, so less is left for the next eater.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 20
   },
   {
    "t": "mcq",
@@ -3450,7 +3464,8 @@
    ],
    "a": 2,
    "why": "The seed halves hold a store of food. The shoot grows on it until she reaches the light.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 21
   },
   {
    "t": "mcq",

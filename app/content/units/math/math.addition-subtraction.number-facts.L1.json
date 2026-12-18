@@ -305,7 +305,10 @@
     ],
     "title": "10 and 0"
    },
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    8
+   ]
   },
   {
    "concept": "Why do we practise making ten?",
@@ -2804,7 +2807,8 @@
    ],
    "a": 1,
    "why": "Double 5 is 5 and 5, which is 10. Picking 55 means the 5 was written twice, not added.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 6
   },
   {
    "t": "mcq",

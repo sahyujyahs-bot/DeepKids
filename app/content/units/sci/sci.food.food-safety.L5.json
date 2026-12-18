@@ -374,7 +374,10 @@
     }
    ],
    "art": "A woman holding a pot of steaming dal in front of an open fridge, looking at a clock on the wall.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    9
+   ]
   }
  ],
  "agreed": [
@@ -3015,7 +3018,8 @@
    ],
    "a": 1,
    "why": "A large amount cooked hours ahead cools slowly, and many people will eat it. The other three are fresh and hot, or protected by a peel, or dry.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 14
   },
   {
    "t": "mcq",

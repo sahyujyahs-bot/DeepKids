@@ -163,7 +163,10 @@
    ],
    "art": "Three world maps in a row, Mercator, Gall-Peters and Equal Earth, with Africa shaded the same colour on each.",
    "context": "This card sets out the argument between equal-area maps and compromise maps, and leaves the choice open.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    5
+   ]
   },
   {
    "concept": "North at the top is a habit, and the centre of the map is a choice too",
@@ -2614,7 +2617,8 @@
    ],
    "a": 0,
    "why": "Russia lies far from the equator, where a Mercator-style map stretches areas most. An equal-area map would show the real proportion.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 7
   },
   {
    "t": "mcq",

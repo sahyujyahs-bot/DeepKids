@@ -183,7 +183,10 @@
    ],
    "art": "Three small drawings of two surfaces: bumps catching on bumps, atoms of two surfaces holding on to each other, and a thin layer of molecules between them.",
    "context": "This card is about the question that remains after the Press Harder test: what happens at the touching spots? Scientists still discuss it.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    4
+   ]
   },
   {
    "concept": "Starting friction, sliding friction and stick-slip",
@@ -2213,7 +2216,8 @@
    ],
    "a": 0,
    "why": "Pressing squashes the peaks a little, and more of them touch. More touching spots give more grip.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 4
   },
   {
    "t": "mcq",

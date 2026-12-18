@@ -344,7 +344,11 @@
    ],
    "art": "A zoom-in on a fingertip pressing a table: at the largest zoom, fuzzy clouds of electrons from the finger and from the wood facing each other across a small gap.",
    "context": "This card shows that the long list of everyday forces is really two forces, and that you never quite touch anything.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    11,
+    14
+   ]
   },
   {
    "concept": "What is gravity? We know how it acts, and nobody knows what it finally is",
@@ -379,7 +383,10 @@
    ],
    "art": "A stretched cloth with a heavy ball in the middle making a dip and a marble circling the dip, beside a plain drawing of two balls joined by a pulling arrow, with a question mark between the two drawings.",
    "context": "This card says plainly where science runs out on gravity, with Indian and European views side by side.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    15
+   ]
   },
   {
    "concept": "What is a force, really? A useful idea that may not be basic",
@@ -3666,7 +3673,8 @@
    ],
    "a": 2,
    "why": "The feather is held back by the push of the air, which is big for its weight. With no air there is only gravity, and everything falls at the same rate. On the Moon in 1971 the astronaut David Scott showed this.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 17
   },
   {
    "t": "truefalse",
@@ -3699,7 +3707,8 @@
    ],
    "a": 3,
    "why": "Friction, tension, the push of a table and a muscle's pull all come from the electromagnetic force between atoms. That force also gives a magnet's pull. Gravity is a separate force.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 17
   },
   {
    "t": "mcq",
@@ -3712,7 +3721,8 @@
    ],
    "a": 0,
    "why": "Scientists can predict gravity's effects very exactly but have no agreed account that joins gravity with the physics of tiny particles. The other three are measured and agreed.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 18
   }
  ],
  "applications": [

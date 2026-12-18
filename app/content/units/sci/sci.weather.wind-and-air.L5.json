@@ -324,7 +324,10 @@
    "art": "A line of hills with one gap, wind arrows crowding and lengthening through the gap, and rows of wind turbines on the far side all facing the gap.",
    "context": "This card turns monsoon winds into an engineering use, and brings in the real maths of wind power.",
    "perspectives": [],
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    15
+   ]
   },
   {
    "concept": "Builders, and termites, use rising hot air to cool their homes",
@@ -347,7 +350,10 @@
    ],
    "art": "A cut-away courtyard house with cool air entering low and hot air leaving from the open court, beside a cut-away termite mound with tunnels and small two-way arrows.",
    "context": "This card shows people and termites both using the rise of hot air, and a correction to a popular story about mounds.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    16
+   ]
   },
   {
    "concept": "Sailors crossed the Indian Ocean on the monsoon winds for over two thousand years",
@@ -2910,7 +2916,8 @@
    ],
    "a": 0,
    "why": "The same air must pass through a smaller opening, so it moves faster. A turbine gets far more power from faster wind.",
-   "outcome": 7
+   "outcome": 7,
+   "card": 16
   },
   {
    "t": "mcq",
@@ -2922,7 +2929,8 @@
    ],
    "a": 1,
    "why": "This is the stack effect. Hot air leaves high up, and cooler air must enter lower down.",
-   "outcome": 7
+   "outcome": 7,
+   "card": 17
   }
  ],
  "applications": [

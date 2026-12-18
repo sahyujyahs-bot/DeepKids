@@ -104,7 +104,10 @@
    "one_view": "Cooling by evaporation has been measured and is agreed.",
    "art": "A clay pot with tiny beads of water on its outer wall and small wavy arrows of warmth leaving it into the air.",
    "context": "This card explains how a clay pot keeps water cool with no electricity.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    9
+   ]
   },
   {
    "concept": "Clear water is not always clean water",
@@ -157,7 +160,10 @@
    ],
    "art": "A steel bowl of cloudy rice water being poured onto a potted tulsi plant.",
    "context": "This card shows that 'dirty' depends on what the water is needed for next.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    8
+   ]
   },
   {
    "concept": "Wasted water is clean water that did no job",
@@ -220,7 +226,11 @@
    ],
    "art": "A girl, a boy and a man each carrying a bright plastic kudam along a lane, with a weighing scale showing 15 kilograms.",
    "context": "This card lets you feel how heavy water is, and asks who does the carrying.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    7,
+    11
+   ]
   },
   {
    "concept": "Other beings store and carry water too",
@@ -852,7 +862,8 @@
    ],
    "a": 2,
    "why": "A nearer tap gives back the hours that were spent carrying. Bigger pots are heavier, and asking a child to carry more takes away time from school.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 11
   },
   {
    "t": "mcq",
@@ -864,7 +875,8 @@
    ],
    "a": 1,
    "why": "Water is dirty only for the next job. A plant will take rinse water gladly. It is not for drinking, because it carries dirt.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 8
   },
   {
    "t": "mcq",
@@ -876,7 +888,8 @@
    ],
    "a": 0,
    "why": "A little water seeps through the clay and evaporates from the outside. Evaporating water takes warmth with it, so the pot cools. Clay does not make cold.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 5
   },
   {
    "t": "mcq",
@@ -900,7 +913,8 @@
    ],
    "a": 1,
    "why": "One litre of water weighs about one kilogram. So 10 litres weigh about 10 kilograms, which is as heavy as a full school bag.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 11
   },
   {
    "t": "mcq",

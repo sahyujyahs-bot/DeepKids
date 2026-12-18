@@ -209,7 +209,10 @@
     }
    ],
    "art": "A balcony with a crow drinking from a steel bowl, a line of ants carrying crumbs, a pigeon on a ledge and a tulsi plant in a pot.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    11
+   ]
   }
  ],
  "agreed": [
@@ -1291,7 +1294,8 @@
    ],
    "a": 2,
    "why": "Humans are animals. Crows, cats, ants and people all need air, water and food. Plants need air, water and light.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 7
   },
   {
    "t": "mcq",

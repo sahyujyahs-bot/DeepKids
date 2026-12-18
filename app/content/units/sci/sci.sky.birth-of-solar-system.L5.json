@@ -501,7 +501,10 @@
    ],
    "art": "A row of small star systems, a hot Jupiter close to its star, a tight row of seven Earth-size planets and the Sun's family drawn for comparison.",
    "context": "This card tests the lesson's answer against other planet families, and shows where it may fail.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    12
+   ]
   }
  ],
  "agreed": [
@@ -2012,7 +2015,8 @@
    ],
    "a": 1,
    "why": "Our family looked like a rule until we saw others. A giant close to its star may have formed far out and moved in, or the rule may not hold.",
-   "outcome": 7
+   "outcome": 7,
+   "card": 23
   }
  ],
  "worksheets": [

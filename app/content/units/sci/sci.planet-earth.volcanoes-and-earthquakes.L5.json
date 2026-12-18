@@ -367,7 +367,10 @@
    "one_view": "Resonance is agreed physics. The one-tenth rule is only rough, and cracking changes a building's sway, so engineers calculate each building separately.",
    "art": "A row of buildings of different heights on shaking ground, with the middle-height ones swaying wildly and the others barely moving.",
    "context": "This card explains resonance, which the Swaying Strings experiment shows.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    6
+   ]
   },
   {
    "concept": "Buildings cause most of the harm in an earthquake, so India maps the risk and sets building rules",
@@ -2284,7 +2287,8 @@
    ],
    "a": 0,
    "why": "Pushes in time with the sway make it grow.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 9
   },
   {
    "t": "mcq",

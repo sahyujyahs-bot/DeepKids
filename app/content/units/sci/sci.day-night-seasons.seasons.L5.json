@@ -432,7 +432,10 @@
    ],
    "art": "A flock of small falcons over a reservoir in green hills at dusk, with a faint dotted route leading away over the sea.",
    "context": "This card asks how living beings know what time of year it is. It builds on what you may know about plants measuring the length of the day.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    5
+   ]
   },
   {
    "concept": "Other planets, other seasons",
@@ -3039,7 +3042,8 @@
    ],
    "a": 3,
    "why": "When the northern end of the axis leans away from the Sun, the southern end leans towards it. If you chose winter, picture the leaning ball at place 3.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 12
   },
   {
    "t": "mcq",

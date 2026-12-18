@@ -203,7 +203,11 @@
    "one_view": "That life uses one hand is measured in every organism tested. Why this is so is a different matter, and the next card takes it up.",
    "art": "A spiral staircase in which every step turns the same way, beside a broken staircase with steps turning both ways.",
    "context": "This card states one of the most striking facts about the chemistry of living things.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    7,
+    12
+   ]
   },
   {
    "concept": "Why one hand? Nobody knows",
@@ -230,7 +234,10 @@
    ],
    "art": "A balance with a left hand and a right hand on its pans, almost level, and a meteorite, a dice and an atom drawn above with question marks.",
    "context": "This card sets out an unsolved question and the main ideas about it.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    12
+   ]
   },
   {
    "concept": "Handedness in medicine",
@@ -2513,7 +2520,8 @@
    ],
    "a": 3,
    "why": "A mirror turns a spiral the other way. A left-hand spiral and a right-hand spiral are mirror twins, and no turning makes one into the other.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 12
   },
   {
    "t": "mcq",
@@ -2578,7 +2586,8 @@
    ],
    "a": 2,
    "why": "The other questions have answers. Nobody knows why life uses one hand, and several ideas are still being tested.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 13
   }
  ],
  "maths": [

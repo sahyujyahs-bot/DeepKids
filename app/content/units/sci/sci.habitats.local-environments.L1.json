@@ -149,7 +149,10 @@
    ],
    "context": "This card asks if small animals choose where they live.",
    "art": "Pill bugs crossing a dry tile floor quickly, with motion lines, and several pill bugs resting together under the edge of a flowerpot.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    10
+   ]
   }
  ],
  "agreed": [
@@ -1577,7 +1580,8 @@
    ],
    "a": 0,
    "why": "Ant young ones are kept in the dark and damp. When the pot was lifted, the ants moved them to a darker place.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 6
   },
   {
    "t": "mcq",

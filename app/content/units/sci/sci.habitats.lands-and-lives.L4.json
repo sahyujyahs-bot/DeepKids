@@ -192,7 +192,10 @@
    "one_view": "These ways of building and living can be seen today. Engineers who study earthquakes have studied the kath-kuni wall in laboratories and in villages, and many think it stands up well to shaking.",
    "art": "Three small scenes: a wood-and-stone kath-kuni house with a slate roof, a barrel-shaped Toda house with a tiny door, and a bridge of living tree roots over a stream.",
    "context": "This card shows how people in three different mountain regions have made steep, cold land a home.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    12
+   ]
   },
   {
    "concept": "A roof follows the rain and the snow",
@@ -2726,7 +2729,8 @@
    ],
    "a": 1,
    "why": "A table gathers examples from named places and compares them. Every land holds many peoples and many ways of living, so the table is never the whole of a land.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 10
   }
  ],
  "worksheets": [

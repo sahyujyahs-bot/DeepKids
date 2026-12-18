@@ -339,7 +339,10 @@
     }
    ],
    "art": "A child's hand with a small plaster on one fingertip next to an axolotl's hand with a regrowing bud, and a question mark between them.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    12
+   ]
   },
   {
    "concept": "Is the plan of the body written in the DNA?",
@@ -2812,7 +2815,8 @@
    ],
    "a": 0,
    "why": "One idea is that mammals close wounds fast with a scar, and scar tissue blocks the signals a blastema needs. Humans do have stem cells and nearly all the genes an axolotl uses.",
-   "outcome": 7
+   "outcome": 7,
+   "card": 14
   }
  ],
  "videos": [

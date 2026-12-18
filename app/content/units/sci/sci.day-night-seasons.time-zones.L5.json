@@ -200,7 +200,10 @@
    ],
    "art": "A map of South India with a grid of latitude and longitude lines, and a finger tracing along 80 degrees East and up to 13 degrees North to land on Chennai.",
    "context": "This card puts the two numbers together into an address for any place on Earth.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    13
+   ]
   },
   {
    "concept": "The Earth turns 360 degrees in 24 hours, so the Sun's noon moves west by one degree every 4 minutes",
@@ -2448,7 +2451,8 @@
    ],
    "a": 2,
    "why": "Latitude and longitude together fit one point on the Earth. One number alone only gives a line of places.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 9
   },
   {
    "t": "mcq",

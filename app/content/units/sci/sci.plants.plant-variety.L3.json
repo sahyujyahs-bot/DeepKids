@@ -280,7 +280,10 @@
    "perspectives": [],
    "art": "A line from a tiny duckweed to a tall bamboo, with three leaves showing rough, smooth and hairy textures.",
    "context": "This card shows how much plants differ and how to describe the differences.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    14
+   ]
   },
   {
    "concept": "Why climb? Why creep? Getting leaves into the light",
@@ -333,7 +336,10 @@
    "perspectives": [],
    "art": "A zoom in three steps: a log, the rings, then a bundle of tiny tube-shaped cells with thick walls.",
    "context": "This card zooms into a tree trunk to find out what wood really is.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    7
+   ]
   },
   {
    "concept": "Wood took millions of years to appear",
@@ -363,7 +369,10 @@
    "perspectives": [],
    "art": "A big family tree of plants where the 'tree' shape pops up in many separate branches, each marked with a little tree icon.",
    "context": "This card is about a surprising fact: trees are not one family. Many kinds of plants became trees separately.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    9
+   ]
   },
   {
    "concept": "One plant or a whole forest?",
@@ -490,7 +499,10 @@
    "perspectives": [],
    "art": "A botanist with a hand lens in a misty forest, looking at a small unknown flower, with a notebook marked with a big question mark.",
    "context": "This card is about something nobody knows yet: how many kinds of plants there really are.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    10
+   ]
   }
  ],
  "agreed": [
@@ -3333,7 +3345,8 @@
    "outcome": 4,
    "why": "A thermometer takes a little time to reach the temperature around it. If you read it at once, it still shows the last place. Waiting the same time everywhere also keeps the test fair.",
    "how": "e2",
-   "context": "In Shade Detective, you measure how hot the ground is in the sun and in a tree's shade."
+   "context": "In Shade Detective, you measure how hot the ground is in the sun and in a tree's shade.",
+   "card": 12
   },
   {
    "t": "mcq",
@@ -3357,7 +3370,8 @@
    ],
    "a": 2,
    "why": "'Tree' is a way of growing. Plants from many unrelated families began to grow this way. Tiny land plants came long before trees.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 14
   },
   {
    "t": "mcq",
@@ -3369,7 +3383,8 @@
    ],
    "a": 1,
    "why": "More than 350,000 plant species are named, and about 2,000 new ones are named each year. Nobody knows the true total.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 22
   },
   {
    "t": "mcq",
@@ -3420,7 +3435,8 @@
    ],
    "a": 0,
    "why": "Touch is one way to describe a leaf. We can also look at shape and smell.",
-   "outcome": 0
+   "outcome": 0,
+   "card": 9
   },
   {
    "t": "mcq",

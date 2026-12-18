@@ -373,7 +373,10 @@
    "one_view": "Liquid crystals are measured, manufactured and classified. Their existence as a separate state is not disputed.",
    "art": "Three boxes of small rods: neat rows and columns (crystal), rods all pointing one way but scattered (liquid crystal), rods pointing every way (liquid).",
    "context": "This card gives the first state that is truly a fourth kind, found by accident and now in every pocket.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    11
+   ]
   },
   {
    "concept": "Plasma: a gas so energetic that its atoms are pulled apart, and the most common state among the stars",
@@ -396,7 +399,10 @@
    ],
    "art": "A staircase of four steps labelled solid, liquid, gas, plasma, with a flame under it, and on the top step a small Sun and a lightning flash.",
    "context": "This card follows heating beyond a gas and finds a state that is rare in a kitchen and common among the stars.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    10
+   ]
   },
   {
    "concept": "At the coldest end, atoms can merge into one shared state that Satyendra Nath Bose's work predicted",
@@ -2797,7 +2803,8 @@
    ],
    "a": 2,
    "why": "Hot air is a gas and cold water is a liquid. Plasma is a gas so energetic that its atoms lose electrons.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 20
   },
   {
    "t": "mcq",
@@ -2809,7 +2816,8 @@
    ],
    "a": 0,
    "why": "Some materials sit between the usual states, so the three are a useful start and not the whole list.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 19
   },
   {
    "t": "mcq",

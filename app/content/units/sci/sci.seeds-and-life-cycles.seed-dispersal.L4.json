@@ -151,7 +151,10 @@
    "one_view": "The slower fall is measured, and the ring of swirling air was filmed and has been confirmed by others.",
    "art": "A tridax seed with a ring of hairs drifting sideways, with a small swirl of air drawn just above the hairs.",
    "context": "This card explains how a tuft of hairs lets wind carry a seed that is too heavy to float as dust.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    6
+   ]
   },
   {
    "concept": "Water carries seeds and fruits that float and keep water out",
@@ -2569,7 +2572,8 @@
    ],
    "a": 2,
    "why": "A tuft of hairs slows the fall so that the wind can carry the seed.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 8
   },
   {
    "t": "mcq",

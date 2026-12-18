@@ -186,7 +186,10 @@
    ],
    "perspectives": [],
    "art": "A toy lit by two torches from different sides, with two pale grey shadows on the wall and a darker patch where they overlap.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    6
+   ]
   },
   {
    "concept": "Is a shadow a thing?",
@@ -1646,7 +1649,8 @@
    "a": 1,
    "why": "Each shadow is lit by the other torch. Only where the two shadows overlap does no light get in, so that part is dark.",
    "outcome": 4,
-   "how": "e2"
+   "how": "e2",
+   "card": 7
   },
   {
    "t": "mcq",

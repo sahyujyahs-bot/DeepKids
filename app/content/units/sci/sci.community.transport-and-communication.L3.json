@@ -186,7 +186,10 @@
    "perspectives": [],
    "art": "A dark road at night with a car's headlights shining on two walkers: one in white, clearly lit, and one in black, almost invisible.",
    "context": "This card explains what the Seen in the Dark test showed: why a driver can see some clothes from much further away than others.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    3
+   ]
   },
   {
    "concept": "How transport grew",
@@ -246,7 +249,12 @@
    "perspectives": [],
    "art": "A map of India with the Grand Trunk Road, the Ganga and the Hooghly, and a helicopter over the hills.",
    "context": "This card tells about old roads, rivers and air routes in India.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    22,
+    23,
+    24
+   ]
   },
   {
    "concept": "How communication grew",
@@ -274,7 +282,10 @@
    "perspectives": [],
    "art": "A carved wooden block with ink, a tray of metal letters, and a computer screen with a page.",
    "context": "This card shows how printing helped messages reach many people.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    25
+   ]
   },
   {
    "concept": "The post office and a letter's journey",
@@ -389,7 +400,11 @@
    "perspectives": [],
    "art": "A busy crossing: a traffic policewoman with raised hand, a mechanic at a garage, a bus conductor, and an ambulance with its light flashing as cars make way.",
    "context": "This card tells who works on the roads and how emergency vehicles are given the way.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    16,
+    17
+   ]
   },
   {
    "concept": "How transport affects the air and our health",
@@ -420,7 +435,10 @@
    "perspectives": [],
    "art": "A busy crossing with a flyover: vehicles stuck below, a bus and cars flowing smoothly on the bridge above, and a metro on a higher bridge.",
    "context": "This card explains why roads get jammed and what helps.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    14
+   ]
   },
   {
    "concept": "How a radio message gets past the curve of the Earth",
@@ -2135,7 +2153,8 @@
    "a": 3,
    "why": "White reflects much more of a car's headlight than dark colours, and a reflective strip sends the light straight back to the driver. A driver sees a person only by the light that comes back from them, and dark clothes send back very little.",
    "outcome": 4,
-   "how": "e1"
+   "how": "e1",
+   "card": 1
   },
   {
    "t": "mcq",
@@ -2278,7 +2297,8 @@
    ],
    "a": 1,
    "why": "A flyover lets many vehicles go over the crossing without stopping. Horns and parked cars do not help, and a narrower road makes the jam worse.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 17
   },
   {
    "t": "mcq",
@@ -2304,7 +2324,8 @@
    ],
    "a": 0,
    "why": "An ambulance may be carrying someone in danger. Drivers must make way.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 15
   },
   {
    "t": "mcq",
@@ -2317,7 +2338,8 @@
    ],
    "a": 3,
    "why": "A mechanic mends engines. A porter carries bags, a conductor sells tickets, and a postman brings letters.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 15
   },
   {
    "t": "mcq",
@@ -2382,7 +2404,8 @@
    ],
    "a": 1,
    "why": "Sher Shah Suri, a ruler in the 1500s, rebuilt this very old road across north India with trees, wells and rest houses.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 5
   },
   {
    "t": "mcq",
@@ -2395,7 +2418,8 @@
    ],
    "a": 1,
    "why": "Water transport started with small fishing boats. Later, bigger ships carried trade between countries.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 5
   },
   {
    "t": "mcq",
@@ -2408,7 +2432,8 @@
    ],
    "a": 3,
    "why": "Air transport can reach far hill places. It costs a lot and uses fuel, and a helicopter is loud.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 5
   },
   {
    "t": "mcq",
@@ -2421,7 +2446,8 @@
    ],
    "a": 3,
    "why": "In China, people carved words into wood, inked them and pressed paper on them. Metal letters and computers came later.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 7
   },
   {
    "t": "mcq",

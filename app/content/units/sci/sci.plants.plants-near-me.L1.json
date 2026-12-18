@@ -166,7 +166,10 @@
    ],
    "art": "A pond half covered by a green mat of water hyacinth with purple flowers, a boat stuck at its edge, and a woman on the bank weaving a basket from dried stalks.",
    "context": "This card shows a floating water plant, and how one plant can be a trouble and a help in the same pond.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    7
+   ]
   },
   {
    "concept": "Families have used healing plants for thousands of years",
@@ -911,7 +914,8 @@
    ],
    "a": 0,
    "why": "A thick mat shuts out light and air from the water. The fish and other water plants below suffer.",
-   "outcome": 0
+   "outcome": 0,
+   "card": 8
   },
   {
    "t": "mcq",

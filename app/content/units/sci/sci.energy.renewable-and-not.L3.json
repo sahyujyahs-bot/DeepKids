@@ -211,7 +211,10 @@
    "one_view": "A unit is an agreed way to count, so that a bill means the same thing in every home. Its other name is the kilowatt-hour, and electricity bills around the world use it.",
    "art": "A home electricity meter with a small iron on one side and a clock at one hour on the other.",
    "context": "This card gives the unit that the bill uses, so that the later numbers about India and about saving make sense.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    14
+   ]
   },
   {
    "concept": "Two ways to catch sunlight: as heat and as electricity",
@@ -257,7 +260,10 @@
    "one_view": "How turbines and generators work is engineering that has been built and measured for more than a hundred years. The arguments about dams and wind farms come in a later card.",
    "art": "A cut-away drawing of a dam with water falling through a pipe onto a turbine wheel, beside a wind turbine with a small generator box behind its blades.",
    "context": "This card explains how wind and water become electricity, and shows that the idea is old.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    2
+   ]
   },
   {
    "concept": "Biomass and biogas: energy from beings that lived recently",
@@ -422,7 +428,10 @@
    "one_view": "That sunlight and wind vary, and that electricity must be made at the moment it is used unless it is stored, are plain facts of engineering. How to store it best is an open problem, listed among the open questions.",
    "art": "Two lakes on a hillside joined by a pipe, with a sun and an arrow going up on the left half and a moon and an arrow going down on the right half.",
    "context": "This card explains the main difficulty with Sun and wind, and how people get round it.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    13
+   ]
   },
   {
    "concept": "Using less is the quickest way to make a source last",
@@ -3044,7 +3053,8 @@
    ],
    "a": 2,
    "why": "Nobody makes energy out of nothing. A power station collects energy from coal, falling water, wind, sunlight or nuclear fuel and turns it into electricity. It is not mainly a store, because most of the energy leaves at once.",
-   "outcome": 0
+   "outcome": 0,
+   "card": 11
   },
   {
    "t": "mcq",
@@ -3179,7 +3189,8 @@
    ],
    "a": 1,
    "why": "A panel makes electricity only while light falls on it. To light a street at night we need a store, such as a battery, that was charged in the day. Panels do not use themselves up, and street lights can run on any source.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 18
   },
   {
    "t": "mcq",
@@ -3191,7 +3202,8 @@
    ],
    "a": 0,
    "why": "The old bulb uses 60 times 5, which is 300 watt-hours. The LED uses 9 times 5, which is 45. The difference is 255. If you chose 51, you found the difference in watts and forgot the hours. If you chose 300, you gave the old bulb's total and did not subtract the LED's.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 9
   },
   {
    "t": "mcq",

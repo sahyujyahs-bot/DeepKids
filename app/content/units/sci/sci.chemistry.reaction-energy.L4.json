@@ -156,7 +156,10 @@
    "one_view": "Control of a reaction by limiting the supply of one substance is ordinary engineering and is agreed.",
    "art": "A greatly enlarged view of the pouch cloth with a few tiny holes, oxygen particles queuing outside and passing through one at a time to reach the iron powder.",
    "context": "This card explains how the pouch's cloth controls the rusting, so the heat is steady and safe and does not come out all at once.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    7
+   ]
   },
   {
    "concept": "Where the heat was stored",
@@ -239,7 +242,10 @@
    "one_view": "The heating and cooling of water by dissolving these powders is measured in school laboratories and agreed.",
    "art": "Five steel tumblers in a row labelled plain water, washing powder, baking soda, glucose powder and salt, with a small red up-arrow or blue down-arrow above each and a hand touching two tumblers to compare.",
    "context": "This card connects the shop pouches to the kitchen: common powders heat or cool water when they are stirred in.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    4
+   ]
   },
   {
    "concept": "Amount of powder and water",
@@ -2392,7 +2398,8 @@
     "Use hot water for one powder and cold water for another.",
     "Equal room-temperature water, with one tumbler left plain."
    ],
-   "a": 2
+   "a": 2,
+   "card": 13
   },
   {
    "t": "mcq",
@@ -2428,7 +2435,8 @@
     "Less air reaches the iron, so it rusts more slowly.",
     "The iron is damp in a pocket."
    ],
-   "a": 1
+   "a": 1,
+   "card": 8
   },
   {
    "t": "mcq",

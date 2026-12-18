@@ -259,7 +259,10 @@
    ],
    "art": "A drop of water in the middle with arrows to a bacterium, a leaf and a fish, and a second, greyed-out drop labelled 'methane?' with a question mark.",
    "context": "This card says plainly that life has no final definition, and explains why the search for living worlds begins with liquid water.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    12
+   ]
   },
   {
    "concept": "The Goldilocks zone is the band of distances where a planet's water could be liquid",
@@ -2532,7 +2535,8 @@
    ],
    "a": 0,
    "why": "For the first living beings on the Earth, oxygen was a poison. 'Just right' depends on who is asking.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 12
   }
  ],
  "applications": [

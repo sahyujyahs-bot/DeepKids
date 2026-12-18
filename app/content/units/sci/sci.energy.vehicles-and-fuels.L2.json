@@ -225,7 +225,10 @@
    ],
    "art": "A Delhi street with a green CNG bus and a green-and-yellow auto, clear air behind them, and a faded picture of an old bus trailing black smoke.",
    "context": "This card explains the third road fuel and tells how citizens, scientists and a court changed a city's fuel.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    4
+   ]
   },
   {
    "concept": "An electric vehicle has a battery and a motor in place of a fuel tank and an engine",
@@ -398,7 +401,10 @@
    ],
    "art": "A picture split down the middle: on one side a crowded city crossing with signals, a flyover and a metro, on the other a village road with a tractor, a bullock cart, cyclists and a goat crossing.",
    "context": "This card delivers the board point of comparing traffic in cities and villages, without treating either as the better place.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    11
+   ]
   },
   {
    "concept": "Why jams happen, and why building wider roads often brings them back",
@@ -3072,7 +3078,8 @@
    ],
    "a": 1,
    "why": "CNG is natural gas squeezed into a strong cylinder. Petrol and diesel are liquids, and coal is a hard black rock.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 10
   },
   {
    "t": "mcq",
@@ -3163,7 +3170,8 @@
    ],
    "a": 1,
    "why": "A village road has fewer vehicles. It has more cycles, walkers, tractors and animal carts. A metro, a jam and hundreds of vehicles belong to a city.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 18
   },
   {
    "t": "mcq",

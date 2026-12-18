@@ -403,7 +403,10 @@
    "perspectives": [],
    "art": "A money plant in a glass jar of water beside a plant in soil, with arrows showing that both get water, air, minerals and support.",
    "context": "Most plants grow in soil. This card asks whether soil itself is a need, or only what soil gives.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    13
+   ]
   },
   {
    "concept": "Light comes from a star",
@@ -4019,7 +4022,8 @@
    ],
    "a": 2,
    "why": "The lamps give light, mostly red and blue, the colours leaves use most. Water and minerals come from a pillow of soil-like material. Picking 'water' mixes up what a lamp gives with what a watering can gives.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 11
   },
   {
    "t": "mcq",

@@ -192,7 +192,10 @@
    ],
    "art": "A grandmother and a child on a balcony, with speech bubbles showing a red sunset, a peacock and a line of ants carrying white eggs.",
    "context": "This card is about old weather sayings, and how to tell which ones work.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    2
+   ]
   },
   {
    "concept": "How weather offices forecast",
@@ -2000,7 +2003,8 @@
    ],
    "a": 0,
    "why": "One time can be luck. Counting the times a saying comes true and the times it fails, over many tries, shows how good it is.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 5
   },
   {
    "t": "mcq",

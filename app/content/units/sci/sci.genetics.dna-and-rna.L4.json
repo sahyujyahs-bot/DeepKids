@@ -356,7 +356,10 @@
    "one_view": "What Photo 51 shows and who took it are matters of record. The argument is about what happened next, in the following card.",
    "art": "A dark square photograph with a cross of smudges forming an X, beside a sketch of an X-ray beam passing through a thin fibre onto a film.",
    "context": "This card tells how the shape of DNA was first captured, and what the famous photograph actually shows.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    9
+   ]
   },
   {
    "concept": "Who found the double helix? Four names, one prize and a long argument about credit",
@@ -2141,7 +2144,8 @@
    ],
    "a": 2,
    "why": "The photograph is a pattern of smudges. A helix scatters X-rays into such a pattern, and the spacing shows the width and the turn. A light microscope cannot see DNA.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 19
   },
   {
    "t": "mcq",

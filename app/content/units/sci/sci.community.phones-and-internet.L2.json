@@ -72,7 +72,10 @@
    ],
    "art": "A phone in a child's hand, with curved wave lines going out through a window to a tall tower. A cable runs from the foot of the tower into the ground.",
    "context": "This card explains how a phone with no wire still sends a signal: with radio waves, which are light we cannot see.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    2
+   ]
   },
   {
    "concept": "The internet is millions of computers joined together, and many of the cables lie under the sea",
@@ -111,7 +114,10 @@
    "one_view": "How packets work is a design that engineers chose and wrote down, so there is one account of it. Radia Perlman, an engineer, wrote a set of rules in 1985 that helps networks find a road with no loops, and it is still in use.",
    "art": "A photo of a mango cut into eight numbered squares. The squares fly along three different winding roads, and the whole mango photo is rebuilt on a second phone.",
    "context": "This card shows that a message is cut into pieces and rebuilt, which is why the internet keeps working when one road is blocked.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    4
+   ]
   },
   {
    "concept": "A phone is made from sand, rock and metals taken out of the Earth",
@@ -175,7 +181,11 @@
    ],
    "art": "The word 'Okay.' in the middle, with three different faces around it: a smiling one, a sad one and a busy one.",
    "context": "This card explains why kind people still hurt each other by message: the reader cannot see the face or hear the voice.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    5,
+    6
+   ]
   },
   {
    "concept": "Unkind messages hurt a real person, and doing it again and again is bullying",
@@ -406,7 +416,10 @@
    "one_view": "These are agreed safety habits. The disagreements about how much freedom a child should have with devices are given in the card on screen time.",
    "art": "A phone, a tablet, a laptop, a television and a round speaker in a row, each with a small padlock and a small 'ask first' hand.",
    "context": "This card lists the habits that guard a device from misuse, and shows they apply to every device that joins the internet.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    10
+   ]
   },
   {
    "concept": "A phone used well saves lives and joins people, and not everyone has one",
@@ -2580,7 +2593,8 @@
    ],
    "a": 1,
    "why": "Radio waves are light that our eyes cannot see, and they carry the signal to a tower. If you chose the wire, think about where the wire would be when you walk.",
-   "outcome": 0
+   "outcome": 0,
+   "card": 2
   },
   {
    "t": "mcq",
@@ -2604,7 +2618,8 @@
    ],
    "a": 1,
    "why": "Pieces may travel by different roads and arrive in a mixed order. The numbers let the phone build the photo again.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 4
   },
   {
    "t": "mcq",
@@ -2616,7 +2631,8 @@
    ],
    "a": 1,
    "why": "A typed word carries no tone. The reader has to guess the feeling, and guesses often miss. Blaming the friend skips the main point.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 7
   },
   {
    "t": "mcq",
@@ -2628,7 +2644,8 @@
    ],
    "a": 0,
    "why": "A voice note carries the voice, so the reader hears the feeling. A typed word has none, and capital letters can sound angry.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 7
   },
   {
    "t": "mcq",
@@ -2676,7 +2693,8 @@
    ],
    "a": 1,
    "why": "Misuse means using a device to harm, to trick, to spy or without leave. A lock and a call with a parent are safe.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 17
   },
   {
    "t": "mcq",

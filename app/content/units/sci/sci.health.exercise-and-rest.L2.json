@@ -200,7 +200,10 @@
     }
    ],
    "art": "A circle of sleepers: an elephant standing with eyes closed, a bat hanging upside down, a dolphin with one eye open, a jellyfish, a cat curled up, and a child in bed.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    8
+   ]
   }
  ],
  "agreed": [
@@ -1575,7 +1578,8 @@
    ],
    "a": 2,
    "why": "The four ways are exercise, rest and sleep, good food, and keeping clean. Staying up late takes away sleep.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 7
   },
   {
    "t": "mcq",

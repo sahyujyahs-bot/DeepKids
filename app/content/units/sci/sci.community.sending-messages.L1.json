@@ -91,7 +91,10 @@
    ],
    "art": "A woman playing a flat parai drum in a lane, with windows opening, and small pictures of a bell, a conch, a flag and a lighthouse.",
    "context": "This card explains why people invented loud and far-reaching carriers, and why their messages are short and agreed beforehand.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    5
+   ]
   },
   {
    "concept": "Writing lets a message wait, and travel without the sender",
@@ -243,7 +246,11 @@
    ],
    "art": "A child making a greeting card, a radio playing music notes, and two dogs in a play bow.",
    "context": "This card shows that people and other animals also send messages for play and joy.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    8,
+    9
+   ]
   },
   {
    "concept": "A message can change each time it is passed on",
@@ -2380,7 +2387,8 @@
    ],
    "a": 2,
    "why": "A phone carries a voice in both directions. A newspaper and a television send their news one way, and you cannot answer them.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 3
   },
   {
    "t": "mcq",
@@ -2416,7 +2424,8 @@
    ],
    "a": 0,
    "why": "A greeting card is sent to give joy. A notice and a timetable tell people what to do or when to go.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 10
   },
   {
    "t": "mcq",
@@ -2428,7 +2437,8 @@
    ],
    "a": 1,
    "why": "Fun messages need care too. Eyes and ears rest well when we take breaks and keep the sound low.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 10
   },
   {
    "t": "mcq",

@@ -463,7 +463,10 @@
      }
     ]
    },
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    5
+   ]
   }
  ],
  "agreed": [
@@ -2877,7 +2880,8 @@
    "p": "A cup has red and blue chits. Before you pick, you can know the colour you will get.",
    "a": false,
    "why": "False. With both colours in the cup, nobody can tell which one comes this time.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 8
   },
   {
    "t": "mcq",

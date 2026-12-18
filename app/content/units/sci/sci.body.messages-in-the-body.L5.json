@@ -375,7 +375,10 @@
     }
    ],
    "art": "Two bedrooms side by side at night: in one a child reads a paper book under a small warm lamp, and in the other a child's face is lit blue-white by a tablet.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    8
+   ]
   }
  ],
  "agreed": [
@@ -2753,7 +2756,8 @@
    ],
    "a": 0,
    "why": "Bright light tells the body clock that it is still day, so the pineal gland holds back melatonin. Choosing 'rise sooner' has the signal the wrong way round. Melatonin is made in the dark.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 14
   },
   {
    "t": "mcq",

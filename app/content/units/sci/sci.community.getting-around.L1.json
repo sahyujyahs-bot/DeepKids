@@ -66,7 +66,11 @@
    ],
    "art": "A walker, a bus full of people and a train drawn to scale beside each other, with the number of people each one carries written above.",
    "context": "This card shows that each kind of transport is good for some trips and poor for others.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    1,
+    8
+   ]
   },
   {
    "concept": "Something must push or pull every traveller",
@@ -229,7 +233,10 @@
    ],
    "art": "Three Indian road signs side by side, labelled: the eight-sided red stop sign, the red triangle with a schoolchild, and a red circle with a speed limit.",
    "context": "This card shows how a sign gives its message, and teaches the stop sign and the school-ahead sign.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    4
+   ]
   },
   {
    "concept": "A road rule works because everyone shares it",
@@ -336,7 +343,10 @@
    ],
    "art": "The same street drawn twice: once with wide fast lanes and a foot overbridge, and once with wide footpaths, trees, a cycle track, vendors and a ground-level crossing.",
    "context": "This card gives three views on how a street should be shared, and leaves the question open.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    1
+   ]
   }
  ],
  "agreed": [
@@ -1893,7 +1903,8 @@
    ],
    "a": 1,
    "why": "Here the water is the road, so a boat or ferry suits the trip. A cycle or a walker would have to carry the load round by land, which could take very long.",
-   "outcome": 0
+   "outcome": 0,
+   "card": 14
   },
   {
    "t": "mcq",
@@ -1929,7 +1940,8 @@
    ],
    "a": 2,
    "why": "The red triangle warns, and the child tells you who may be near. Slowing down gives the driver room to stop. A horn or more speed makes things more dangerous.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 9
   },
   {
    "t": "mcq",
@@ -1977,7 +1989,8 @@
    ],
    "a": 1,
    "why": "The best transport is one you can get into. A bus with a ramp and a low floor suits everyone, but a bus with tall steps suits only some people.",
-   "outcome": 0
+   "outcome": 0,
+   "card": 2
   },
   {
    "t": "mcq",

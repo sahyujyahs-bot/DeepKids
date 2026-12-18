@@ -228,7 +228,10 @@
    ],
    "art": "A timeline strip with a punched loom card, a handwritten page of notes, a drum with pegs, and two women at a wall of cables.",
    "context": "This card shows that the idea in a chip's program is old, and who took part in it.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    9
+   ]
   },
   {
    "concept": "The first microcontrollers came in the 1970s, and the Arduino made them easy for everyone in the 2000s",
@@ -251,7 +254,10 @@
    ],
    "art": "A short timeline with a calculator, a toy, a classroom of children holding small blue boards and wires.",
    "context": "This card sets out the history of the chip and who is credited in it, so the idea does not seem to come from nowhere.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    9
+   ]
   },
   {
    "concept": "India designs its own chips, and its older science helped begin the age of the semiconductor",
@@ -266,7 +272,10 @@
    "art": "A galena crystal on a wooden bench at left, and a modern chip designed at a university at right, with a line between them.",
    "context": "This card puts Indian makers into the story of the chip, with only the facts we can check.",
    "one_view": "This card only reports who did what. People differ on how much a country should spend to make its own chips, which is an open question below.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    11
+   ]
   }
  ],
  "agreed": [
@@ -1739,7 +1748,8 @@
     "Toasters get too hot for a chip",
     "Nobody had electricity",
     "Bread cannot be sensed"
-   ]
+   ],
+   "card": 12
   },
   {
    "t": "mcq",
@@ -1765,7 +1775,8 @@
     "The chip runs faster",
     "The chip has more pins",
     "The chip is painted black"
-   ]
+   ],
+   "card": 13
   },
   {
    "t": "mcq",

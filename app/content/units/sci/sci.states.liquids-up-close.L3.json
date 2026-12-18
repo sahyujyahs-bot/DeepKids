@@ -212,7 +212,10 @@
    "perspectives": [],
    "art": "Top view of a water strider sweeping their middle legs back, with small curled swirls drawn in the water behind each leg and an arrow showing the strider moving forward.",
    "context": "This card explains how a water strider moves across water, and how scientists found out.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    12
+   ]
   },
   {
    "concept": "Other lives that use the water's skin",
@@ -1886,7 +1889,8 @@
    ],
    "a": 2,
    "why": "Hit fast, pitch breaks like a solid. Over years, it flows like a liquid. The time you watch for decides what you see.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 8
   }
  ],
  "worksheets": [

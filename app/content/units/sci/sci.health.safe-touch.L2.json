@@ -44,7 +44,10 @@
    ],
    "art": "A zoomed-in drawing of a fingertip crowded with small dots for sensors, beside a patch of skin from the back with the dots far apart.",
    "context": "This card explains how skin feels touch, and why a fingertip feels more than the back does.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    1
+   ]
   },
   {
    "concept": "Your brain can tell your own touch from someone else's touch",
@@ -104,7 +107,10 @@
    "one_view": "Doctors, teachers and child-safety workers agree on what makes a touch safe. The three signs are care, comfort and no secrecy.",
    "art": "Three small scenes: a grown-up and child holding hands at a zebra crossing, two friends hugging, and a nurse with a child whose trusted grown-up sits beside them.",
    "context": "This card says what safe touch is, with examples from an ordinary day.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    4
+   ]
   },
   {
    "concept": "Unsafe touch hurts, or touches private parts, or has to be kept secret",
@@ -277,7 +283,10 @@
    ],
    "art": "A child holding out a hand to a dog sniffing the child's fingers, with a cat with flat ears walking away, and a touch-me-not plant with folded leaves.",
    "context": "This card turns the rule round: the child also asks before touching people and other animals.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    14
+   ]
   },
   {
    "concept": "112 and 1098 are numbers that bring help",
@@ -1648,7 +1657,8 @@
    ],
    "a": 1,
    "why": "Touch sensors are not spread evenly. The fingertip has many close together, and the back has far fewer, so two close touches land on one sensor.",
-   "outcome": 0
+   "outcome": 0,
+   "card": 1
   },
   {
    "t": "mcq",
@@ -1684,7 +1694,8 @@
    ],
    "a": 1,
    "why": "A safe touch keeps you cared for and is never a secret. An injection hurts for a moment, but it is still safe touch.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 4
   },
   {
    "t": "mcq",
@@ -1804,7 +1815,8 @@
    ],
    "a": 2,
    "why": "Every body belongs to its owner. So you ask before you touch, and you stop at once if the answer is no.",
-   "outcome": 7
+   "outcome": 7,
+   "card": 13
   }
  ],
  "worksheets": [

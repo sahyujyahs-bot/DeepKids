@@ -334,7 +334,10 @@
    "perspectives": [],
    "art": "A long path of light from the sun splitting in two: one ray straight onto a basking lizard, the other into a rice field, an idli and then a warm child.",
    "context": "This card follows body heat all the way back to atoms and the sun.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    5
+   ]
   },
   {
    "concept": "When did animals first make their own heat?",
@@ -361,7 +364,10 @@
    ],
    "art": "Three dinosaurs in a row: one cold and sluggish, one middle-warm, one fluffy and warm like a bird, each with a question mark.",
    "context": "This card is about a question scientists still argue about: when did warm bodies begin, and were dinosaurs warm?",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    11
+   ]
   }
  ],
  "agreed": [
@@ -2876,7 +2882,8 @@
    ],
    "a": 0,
    "why": "A lizard's body cannot make much heat or cool itself the way a sparrow's can. So the lizard moves: into the sun to warm up, and into the shade before they get too hot. Moving about does the job that a bird's or a mammal's body does from inside.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 12
   },
   {
    "t": "mcq",
@@ -2949,7 +2956,8 @@
    ],
    "a": 0,
    "why": "We know fish have gills and that all birds lay eggs. But nobody is sure when, or why, warm bodies began, or how warm the dinosaurs were.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 13
   }
  ],
  "videos": [

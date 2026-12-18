@@ -112,7 +112,12 @@
    ],
    "context": "This card is about how other living beings sense. Scientists still argue about what each one feels.",
    "art": "Four small scenes in a row: a dog sniffing a path, an ant touching a sugar grain with her feelers, a fly standing on a sweet, and a touch-me-not plant folding their leaves at a child's finger.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    8,
+    9,
+    11
+   ]
   }
  ],
  "agreed": [
@@ -1757,7 +1762,8 @@
    ],
    "a": 1,
    "why": "An ant smells with the two feelers on her head. That is how ants follow a smell trail to food.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 4
   },
   {
    "t": "mcq",
@@ -1769,7 +1775,8 @@
    ],
    "a": 2,
    "why": "The leaves fold right after a touch, so the plant sensed the touch and answered.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 4
   },
   {
    "t": "mcq",
@@ -1793,7 +1800,8 @@
    ],
    "a": 0,
    "why": "If every round starts at the same line, a different number of steps means a different distance. That makes the test fair.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 4
   }
  ],
  "applications": [

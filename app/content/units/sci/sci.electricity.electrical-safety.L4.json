@@ -226,7 +226,10 @@
    "one_view": "The currents are printed on each appliance and each socket, so this is a matter of adding numbers.",
    "art": "An extension board with four plugs, each labelled with its current in amperes, a sum at the side, and the wall socket marked '6 A' glowing orange.",
    "context": "This card shows that currents add, which is the second reason a home needs something that cuts the supply.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    5
+   ]
   },
   {
    "concept": "A fuse is a thin wire made to melt first, and an MCB is a switch that turns itself off",
@@ -319,7 +322,10 @@
    "one_view": "The spreading of current through the ground is measured by power engineers, who call the danger step voltage. There is no second view of it.",
    "art": "A flooded lane seen from above with a fallen wire at the centre, rings spreading outwards coloured from red to pale yellow, and a child standing well outside the last ring.",
    "context": "This card carries the idea that the ground is part of the circuit out to the street and the monsoon.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    11
+   ]
   },
   {
    "concept": "Lightning is a giant current finding a path to the ground",
@@ -2487,7 +2493,8 @@
    ],
    "a": 1,
    "why": "Wet ground and wet feet have low resistance, so the loop through the puddle is easier. Dry wood adds resistance, though it does not make anyone safe.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 12
   },
   {
    "t": "mcq",
@@ -2559,7 +2566,8 @@
    ],
    "a": 0,
    "why": "Current spreads through the water for many metres, so everyone must move back. The grown-up cuts the risk by calling the people who can cut the supply.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 17
   },
   {
    "t": "mcq",

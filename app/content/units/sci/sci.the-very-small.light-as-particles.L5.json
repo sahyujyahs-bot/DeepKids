@@ -334,7 +334,10 @@
    ],
    "art": "A half-silvered mirror with one photon arriving, two detectors beyond it, and only one detector lit, with a faint crossed-out drawing of a wave splitting towards both.",
    "context": "This card is honest about which evidence really proves light packets and which only suggests them.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    9
+   ]
   },
   {
    "concept": "A photon is a whole step of energy handed over, not a tiny ball",
@@ -373,7 +376,10 @@
    "one_view": "These effects are measured in biology and medicine, and they follow directly from the photon energies.",
    "art": "Three zoom-in circles: a chlorophyll molecule taking a red photon, a rod cell taking one photon, and a strand of DNA struck by an ultraviolet photon with a repair molecule nearby.",
    "context": "This card shows that the packet rule matters for every leaf, eye and skin cell, not only in laboratories.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    5
+   ]
   },
   {
    "concept": "Where the science runs out: why steps, and what is energy?",
@@ -396,7 +402,10 @@
    ],
    "art": "A staircase rising into mist, each step labelled h, with a child at the bottom looking up and a question mark where the stairs vanish.",
    "context": "This card says plainly what nobody knows: why energy comes in steps, and what energy is.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    14
+   ]
   }
  ],
  "agreed": [
@@ -2427,7 +2436,8 @@
    ],
    "a": 2,
    "why": "Packets do not add up. A violet packet is big enough, and a red one is not, however many arrive.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 19
   },
   {
    "t": "mcq",
@@ -2475,7 +2485,8 @@
    ],
    "a": 1,
    "why": "Without name tags, head-tail and tail-head are one arrangement. This three-way count matches a hot object's glow.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 17
   },
   {
    "t": "mcq",
@@ -2530,7 +2541,8 @@
    ],
    "a": 0,
    "why": "Physics can measure and use the steps. It has no accepted reason for why they exist.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 20
   }
  ],
  "spotted": [

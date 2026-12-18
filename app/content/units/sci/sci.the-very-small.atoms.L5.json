@@ -436,7 +436,10 @@
    ],
    "art": "A red bead made of three small beads, two marked up and one marked down, beside a white bead made of one up and two downs.",
    "context": "This card gives the pieces inside protons and neutrons, and shows that their charges add up correctly.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    9
+   ]
   },
   {
    "concept": "A neutron becomes a proton when one down quark turns into an up quark",
@@ -460,7 +463,10 @@
    ],
    "art": "A white bead of one up and two down beads, with an arrow flipping one down bead to up, and a tiny black bead and a faint neutrino leaving.",
    "context": "This card shows what really changes when a neutron turns into a proton.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    10
+   ]
   },
   {
    "concept": "Quarks group in other ways too: in pairs, and since 2015 in fives",
@@ -536,7 +542,10 @@
    ],
    "art": "A huge water tank deep under a mountain, lined with round light sensors, with a tiny question mark in the middle of the water.",
    "context": "This card says how long protons last, how that is measured, and what physicists argue about.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    3
+   ]
   },
   {
    "concept": "The same pieces give the same colours everywhere, and that lets us read the stars",
@@ -2684,7 +2693,8 @@
    ],
    "a": 3,
    "why": "The heavy pieces, the protons and neutrons, are in the nucleus. An electron is far lighter. The cloud sets the width, and the nucleus sets the weight.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 22
   },
   {
    "t": "mcq",
@@ -2762,7 +2772,8 @@
    ],
    "a": 1,
    "why": "One up and two down give +2 −1 −1, which is 0 thirds. Two up and one down give +3 thirds, which is a whole amount. Three down give −3 thirds. Three up give +6 thirds.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 18
   },
   {
    "t": "mcq",
@@ -2775,7 +2786,8 @@
    ],
    "a": 0,
    "why": "One down quark becomes an up quark. The electron that leaves is made at the moment of the change, and was not there before.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 19
   },
   {
    "t": "mcq",

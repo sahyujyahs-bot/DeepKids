@@ -414,7 +414,10 @@
    ],
    "art": "A child with soil on their hands from a potted plant, next to a sink with soap, with a balance scale between them.",
    "context": "This card is about a question scientists still argue about: is it possible to be too clean?",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    10
+   ]
   }
  ],
  "agreed": [
@@ -3029,7 +3032,8 @@
    ],
    "a": 3,
    "why": "Scientists agree skin is an organ, hair grows and brushing helps. They still argue whether ridges are mainly for grip, feeling or both.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 15
   },
   {
    "t": "mcq",

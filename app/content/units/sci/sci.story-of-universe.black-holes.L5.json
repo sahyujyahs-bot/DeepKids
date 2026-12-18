@@ -99,7 +99,10 @@
    ],
    "art": "A wood-panelled meeting room with a young man standing at a blackboard and an older man in the front row rising to speak.",
    "context": "This card tells how the limit was received, and gives both men's reasoning fairly.",
-   "tier": "opt"
+   "tier": "opt",
+   "quiz": [
+    12
+   ]
   },
   {
    "concept": "Above the limit, a second opponent takes over: neutrons, in a neutron star",
@@ -2392,7 +2395,8 @@
     "The telescopes are too far from M87",
     "The ring is too bright to record"
    ],
-   "a": 0
+   "a": 0,
+   "card": 4
   },
   {
    "t": "mcq",
