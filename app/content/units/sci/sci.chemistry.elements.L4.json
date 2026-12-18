@@ -106,6 +106,36 @@
    "meaning": "An element that the body needs in a very small amount, such as iron or iodine.",
    "example": "Your body holds only a few grams of iron, but your blood needs it to carry oxygen.",
    "art": "A small iron nail beside a drop of blood."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A tiny particle with a minus charge that moves around the centre of an atom.",
+   "example": "A hydrogen atom has 1 electron. A carbon atom has 6.",
+   "art": "A small ball circling a bigger ball at the centre of an atom."
+  },
+  {
+   "term": "Shell",
+   "meaning": "One layer of electrons around the centre of an atom. The first shell holds 2, and the second and third hold 8.",
+   "example": "Oxygen has 8 electrons: 2 in the first shell and 6 in the second.",
+   "art": "An atom drawn as rings around a centre, with dots on each ring."
+  },
+  {
+   "term": "Valence electron",
+   "meaning": "An electron in the outer shell of an atom. It is the one that meets other atoms.",
+   "example": "Sodium has 1 outer electron and chlorine has 7.",
+   "art": "An atom with its outer ring of dots coloured red."
+  },
+  {
+   "term": "Ion",
+   "meaning": "An atom that has lost or gained electrons, so it carries a charge.",
+   "example": "Sodium gives up 1 electron and becomes Na+. Chlorine takes it and becomes Cl−.",
+   "art": "Two circles, one marked plus and one marked minus, side by side."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A group of atoms joined by sharing electrons.",
+   "example": "Water, H2O, is two hydrogen atoms joined to one oxygen atom.",
+   "art": "Two small balls joined to one larger ball."
   }
  ],
  "explanations": [
@@ -121,7 +151,310 @@
    ],
    "perspectives": [],
    "art": "A sugar crystal with a zoom circle showing black, white and red balls joined in a group.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "Every atom has a centre with protons, and electrons around it. A whole atom has as many electrons as protons. The electrons sit in layers called shells. The first shell holds 2 electrons, the second holds 8, and the third holds 8 for the first 20 elements. The picture below shows three elements, with the electrons of each one counted.",
+    {
+     "type": "atom",
+     "title": "Three elements, shell by shell",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "note": "1 proton, so 1 electron. It sits alone in the first shell."
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "note": "8 protons, so 8 electrons: 2, then 6 in the second shell."
+      },
+      {
+       "el": "Na",
+       "z": 11,
+       "note": "11 protons, so 11 electrons: 2, 8, then 1 in the third shell."
+      }
+     ]
+    },
+    "Now the joining from this card. In water, each oxygen atom shares a pair of electrons with each of two hydrogen atoms. Count the atoms in the equation: 4 hydrogen and 2 oxygen on each side.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 H2 + O2 → 2 H2O",
+       "say": "The 2 in front of a formula counts whole molecules. Each side has 4 hydrogen atoms and 2 oxygen atoms.",
+       "pic": [
+        {
+         "formula": "H2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "type": "molecule",
+     "title": "A water molecule",
+     "say": "Oxygen shares one pair of electrons with each hydrogen. The oxygen has 6 outer electrons of its own and now has 8 around it."
+    },
+    "Salt is different. Sodium has 1 outer electron and chlorine has 7. A sodium atom gives one electron to a chlorine atom, so salt is made of ions, not molecules. An ion is an atom that has lost or gained electrons, so it carries a charge.",
+    {
+     "type": "transfer",
+     "title": "Sodium gives one electron to chlorine",
+     "from": {
+      "el": "Na",
+      "z": 11
+     },
+     "to": {
+      "el": "Cl",
+      "z": 17
+     },
+     "n": 1
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 Na + Cl2 → 2 NaCl",
+       "say": "Chlorine gas comes as Cl2, two atoms joined. So two sodium atoms each give one electron, one to each chlorine atom. Each side has 2 sodium and 2 chlorine.",
+       "pic": [
+        {
+         "el": "Na",
+         "z": 11
+        },
+        "+",
+        {
+         "el": "Na",
+         "z": 11
+        },
+        "+",
+        {
+         "formula": "Cl2",
+         "atoms": [
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 1.3,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        },
+        "+",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "118 elements, numbered",
@@ -135,7 +468,32 @@
    ],
    "perspectives": [],
    "art": "A long strip of 118 small numbered squares, with square 1, square 6, square 8, square 79 and square 118 picked out in colour.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "The atomic number is the number of protons. A whole atom has the same number of electrons. So the atomic number also tells you how many electrons fill the shells. Carbon is number 6, so it has 6 electrons: 2 in the first shell and 4 in the second.",
+    {
+     "type": "atom",
+     "title": "Atomic number 1, 6 and 8",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "note": "Number 1: 1 proton, 1 electron."
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "note": "Number 6: 6 protons, 6 electrons: 2, 4."
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "note": "Number 8: 8 protons, 8 electrons: 2, 6."
+      }
+     ]
+    },
+    "Gold has 79 protons, so it has 79 electrons, more than the first 20 elements, so we do not draw its shells here."
+   ]
   },
   {
    "concept": "Every element has a symbol",
@@ -149,7 +507,56 @@
    ],
    "perspectives": [],
    "art": "Six cards in two rows, showing H, C, O above and Na, K, Fe below.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "A formula uses the symbols too. H2O means two hydrogen atoms joined to one oxygen atom. The picture shows the joining.",
+    {
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "type": "molecule",
+     "title": "H2O: the small number 2 is the two hydrogen atoms",
+     "say": "Oxygen shares one pair of electrons with each hydrogen. Each shared pair is one bond."
+    },
+    "NaCl is different, because salt is a lattice of ions, not a molecule. The formula says there is one sodium ion for every chloride ion.",
+    {
+     "type": "lattice",
+     "title": "NaCl: a flat slice of a salt crystal",
+     "rows": 3,
+     "cols": 5,
+     "say": "Blue circles are sodium ions, plus. Orange circles are chloride ions, minus. There is one of each for every pair, so the formula is NaCl."
+    }
+   ]
   },
   {
    "concept": "What most metals share",
@@ -164,7 +571,168 @@
    ],
    "perspectives": [],
    "art": "A copper wire, a sheet of foil, a temple bell and a shining steel plate, each with a one-word label: wire, sheet, ring, shine.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "In a metal, the outer electrons are not held by one atom. They roam between the atoms. That is why metals carry electricity and heat so well.",
+    {
+     "type": "metal",
+     "title": "Inside a metal: plus ions with free electrons between them",
+     "rows": 3,
+     "cols": 5,
+     "say": "The blue circles are the atoms that have lost their outer electrons. The red dots are the free electrons. They are not stuck to any one atom."
+    },
+    "Sodium has 1 outer electron, which is held loosely. That is why it reacts so fiercely with water. Keep sodium away from water at home. The sodium gives its outer electron away and becomes an ion.",
+    {
+     "type": "atom",
+     "title": "Sodium atom and sodium ion",
+     "atoms": [
+      {
+       "el": "Na",
+       "z": 11,
+       "note": "11 electrons: 2, 8, 1. The 1 outer electron is easy to lose."
+      },
+      {
+       "el": "Na",
+       "z": 11,
+       "charge": 1,
+       "note": "After losing it: 10 electrons, 2 and 8. 11 protons, so the charge is plus 1."
+      }
+     ]
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 Na + 2 H2O → 2 NaOH + H2",
+       "say": "Two sodium atoms push out the hydrogen of two water molecules. Each side has 2 sodium, 4 hydrogen and 2 oxygen. NaOH is an ionic compound: Na+ and OH−.",
+       "pic": [
+        {
+         "el": "Na",
+         "z": 11
+        },
+        "+",
+        {
+         "el": "Na",
+         "z": 11
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        "+",
+        "OH−",
+        "+",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        "+",
+        "OH−",
+        "+",
+        {
+         "formula": "H2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Non-metals",
@@ -178,7 +746,150 @@
    ],
    "perspectives": [],
    "art": "A row of four things: a balloon, a lump of charcoal, a yellow lump of sulfur and a matchbox with its striking strip marked.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "Most non-metals need to gain or share electrons to fill their outer shell. Oxygen has 6 outer electrons and needs 2 more. Carbon has 4 outer electrons and shares them. When charcoal burns, the carbon shares two pairs with each of two oxygen atoms.",
+    {
+     "type": "atom",
+     "title": "Carbon and oxygen",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "note": "6 electrons: 2, 4. Room for 4 more, so it shares four."
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "note": "8 electrons: 2, 6. Room for 2 more."
+      }
+     ]
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "C + O2 → CO2",
+       "say": "Burning charcoal uses up one oxygen molecule for each carbon atom. Each side has 1 carbon and 2 oxygen atoms.",
+       "pic": [
+        {
+         "el": "C",
+         "z": 6
+        },
+        "+",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "formula": "CO2",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.25,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.25,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       1,
+       2,
+       2
+      ]
+     ],
+     "type": "molecule",
+     "title": "Carbon dioxide: two double bonds",
+     "say": "Carbon shares two pairs with each oxygen. Every atom ends with 8 electrons around it."
+    },
+    "Silicon, number 14, is a metalloid. It has 2, 8 and 4 electrons. Its reaction with carbon is written as a plain equation, because the furnace is far too hot to show as a simple picture.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "SiO2 + 2 C → Si + 2 CO",
+       "say": "In the furnace the carbon pulls the oxygen off the sand. Each side has 1 silicon, 2 carbon and 2 oxygen atoms."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Between metal and non-metal",
@@ -201,7 +912,21 @@
     }
    ],
    "art": "A pencil lead and a diamond side by side, each with a zoom circle: flat sheets of balls for the pencil lead and a tight three-way frame of balls for the diamond.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "Carbon is the best example between metal and non-metal. Its atoms can join in different patterns. In diamond every carbon shares one pair with each of four neighbours. In pencil lead each carbon shares with three neighbours in a flat sheet, and one electron per atom roams free. That roaming electron is why graphite carries electricity.",
+    {
+     "type": "atom",
+     "title": "A carbon atom",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "note": "6 electrons: 2, 4. The 4 outer electrons are the ones that join to other carbon atoms."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Elements in your body by weight",
@@ -215,7 +940,74 @@
    ],
    "perspectives": [],
    "art": "An outline of a child filled with a hundred small squares in bands of colour, the largest band labelled oxygen.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "These four elements join in the body mostly as water and carbon chains. In water, each oxygen shares a pair of electrons with each of two hydrogen atoms.",
+    {
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "type": "molecule",
+     "title": "Water, the oxygen and hydrogen of the body",
+     "say": "Oxygen shares one pair with each hydrogen. This one oxygen atom holds most of the weight of the molecule."
+    },
+    {
+     "type": "atom",
+     "title": "Four elements of your body",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "note": "1 electron."
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "note": "6 electrons: 2, 4."
+      },
+      {
+       "el": "N",
+       "z": 7,
+       "note": "7 electrons: 2, 5."
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "note": "8 electrons: 2, 6."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Weighing atoms or counting atoms",
@@ -233,6 +1025,166 @@
    "quiz": [
     9,
     10
+   ],
+   "more": [
+    "Count the atoms in one water molecule to see why.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 H2 + O2 → 2 H2O",
+       "say": "Each water molecule has 2 hydrogen atoms and 1 oxygen atom. So 2 of every 3 atoms are hydrogen, but the oxygen weighs more.",
+       "pic": [
+        {
+         "formula": "H2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
    ]
   },
   {
@@ -247,7 +1199,103 @@
    ],
    "perspectives": [],
    "art": "Six small heaps on foil, five of them black and one white, with labels sugar, rice, bread, cotton, paper and salt.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "A carbon atom has 4 outer electrons and room for 4 more. So it shares four pairs, and can join to four other atoms at once. This is why carbon makes long chains and rings.",
+    {
+     "type": "atom",
+     "title": "Carbon: 4 outer electrons",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "note": "6 electrons: 2, 4. Half-full outer shell."
+      }
+     ]
+    },
+    {
+     "formula": "CH4",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": -1.2
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": 1.2
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -1.2,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       0,
+       4,
+       1
+      ]
+     ],
+     "type": "molecule",
+     "title": "Methane: carbon joined to four hydrogens",
+     "say": "Carbon shares one pair with each of four hydrogen atoms. This is a flat picture. In real life the four hydrogens spread out in 3D."
+    },
+    "The equations in this card are plain rows. Their molecules are too large to draw simply. Each has the same number of every atom on both sides.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "C12H22O11 → 12 C + 11 H2O",
+       "say": "Strong heat drives the water out of sugar and leaves black carbon. Each side has 12 carbon, 22 hydrogen and 11 oxygen atoms."
+      },
+      {
+       "eq": "CaCO3 → CaO + CO2",
+       "say": "Chalk breaks only far above tawa heat. Each side has 1 calcium, 1 carbon and 3 oxygen atoms."
+      },
+      {
+       "eq": "2 NaHCO3 → Na2CO3 + H2O + CO2",
+       "say": "Cooking soda breaks more easily. Each side has 2 sodium, 2 hydrogen, 2 carbon and 6 oxygen atoms."
+      },
+      {
+       "eq": "C6H12O6 + 6 O2 → 6 CO2 + 6 H2O",
+       "say": "In your body, sugar burns slowly with oxygen. Each side has 6 carbon, 12 hydrogen and 18 oxygen atoms."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Where the elements were made",
@@ -261,7 +1309,27 @@
    ],
    "perspectives": [],
    "art": "A star throwing out a cloud of glowing gas, with an arrow from the cloud to a small Earth and a child standing on it.",
-   "tier": "opt"
+   "tier": "opt",
+   "more": [
+    "In a star, atoms are crushed so hard that their centres join, and this is not like the sharing of electrons in a bond. The next rows are plain equations, not drawn atoms. The small raised number counts all the particles in the centre of an atom.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "4 ¹H → ⁴He + 2 e⁺ + 2 ν + energy",
+       "say": "Four hydrogen centres make one helium centre. The e⁺ and ν are tiny particles that escape."
+      },
+      {
+       "eq": "3 ⁴He → ¹²C",
+       "say": "Three helium centres join to make one carbon centre. The raised numbers add up: 12 on each side."
+      },
+      {
+       "eq": "¹²C + ⁴He → ¹⁶O",
+       "say": "A carbon centre and a helium centre make an oxygen centre. 12 + 4 is 16."
+      }
+     ]
+    }
+   ]
   }
  ],
  "agreed": [

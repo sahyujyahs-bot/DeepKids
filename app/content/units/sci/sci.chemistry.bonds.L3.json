@@ -98,6 +98,30 @@
    "meaning": "A soft, grey form of carbon. Its atoms are held in flat sheets that slide over each other. Pencil lead is graphite mixed with clay.",
    "example": "When you write, sheets of graphite slide off the pencil and stay on the paper.",
    "art": "A pencil tip on paper, with a zoomed circle showing flat sheets of carbon rings sliding off."
+  },
+  {
+   "term": "Shell",
+   "meaning": "A layer around the centre of an atom where electrons sit. The first shell holds 2 electrons, and the next two hold 8 each.",
+   "example": "An oxygen atom has 2 electrons in its first shell and 6 in its second.",
+   "art": "A small centre with two rings around it, two dots on the inner ring and six on the outer ring."
+  },
+  {
+   "term": "Valence electron",
+   "meaning": "An electron in the outermost shell of an atom. These are the electrons that make bonds.",
+   "example": "Sodium has 1 valence electron and chlorine has 7.",
+   "art": "An atom with its outer ring of dots coloured, and the inner dots left grey."
+  },
+  {
+   "term": "Ion",
+   "meaning": "An atom that has lost or gained electrons, so it has an electric charge. Losing electrons makes a plus ion. Gaining electrons makes a minus ion.",
+   "example": "A sodium atom that gives away one electron becomes a sodium ion, Na+, with a plus charge.",
+   "art": "A circle marked Na with a plus sign beside a larger circle marked Cl with a minus sign."
+  },
+  {
+   "term": "Proton",
+   "meaning": "A tiny particle with a plus electric charge, in the centre of every atom. An atom has as many electrons as protons.",
+   "example": "Hydrogen has 1 proton and 1 electron. Oxygen has 8 of each.",
+   "art": "A small centre with plus signs, and the same number of minus dots around it."
   }
  ],
  "explanations": [
@@ -113,7 +137,133 @@
    ],
    "perspectives": [],
    "art": "Two atoms close together, each with a plus sign in the centre, and a pair of small dots between them, with arrows from both centres to the dots.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "Before bonds, we need to know where the electrons sit. An atom has a centre with protons, which have a plus charge. It has the same number of electrons, which have a minus charge. Hydrogen has 1 proton, so it has 1 electron. Oxygen has 8 protons, so it has 8 electrons.",
+    "Electrons sit in layers called shells. The first shell holds 2 electrons. The next shell holds 8. Fill the first shell, then put the rest in the next one.",
+    {
+     "type": "atom",
+     "title": "Hydrogen and oxygen, with every electron counted",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "note": "1 electron, in the first shell. There is room for 1 more."
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "note": "8 electrons: 2 in the first shell and 6 in the second. There is room for 2 more."
+      }
+     ]
+    },
+    "The outer electrons are the ones that meet other atoms. A bond forms when two atoms both attract the same electrons. Here is how three separate atoms become one water molecule.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 H + O → H2O",
+       "say": "Two hydrogen atoms and one oxygen atom join. The oxygen shares one pair of electrons with each hydrogen, so there are two bonds.",
+       "pic": [
+        {
+         "el": "H",
+         "z": 1
+        },
+        "+",
+        {
+         "el": "H",
+         "z": 1
+        },
+        "+",
+        {
+         "el": "O",
+         "z": 8
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "Two oxygen atoms can bond too. They share two pairs of electrons between them.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "O + O → O2",
+       "say": "Two oxygen atoms join and share two pairs of electrons. The two atoms together are one oxygen molecule.",
+       "pic": [
+        {
+         "el": "O",
+         "z": 8
+        },
+        "+",
+        {
+         "el": "O",
+         "z": 8
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Molecules: atoms in a group",
@@ -128,7 +278,307 @@
    ],
    "perspectives": [],
    "art": "Three molecule models in a row: a water molecule, a carbon dioxide molecule in a straight line, and a big sugar molecule with many balls.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "Here are the molecules named on this card, drawn as atoms with their shared pairs of electrons. Each stick is one shared pair.",
+    {
+     "type": "molecule",
+     "title": "A water molecule",
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "One oxygen atom shares a pair of electrons with each of two hydrogen atoms. That is 3 atoms and 2 bonds."
+    },
+    {
+     "type": "molecule",
+     "title": "A carbon dioxide molecule",
+     "formula": "CO2",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.15,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.15,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       2,
+       2
+      ]
+     ],
+     "say": "One carbon atom shares two pairs of electrons with each oxygen atom. That is 3 atoms in a straight line."
+    },
+    "A sugar molecule has 45 atoms, too many to draw here. It is built the same way: every bond is a shared pair of electrons. Now see how burning methane rebuilds molecules.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CH4 + 2 O2 → CO2 + 2 H2O",
+       "say": "One methane and two oxygen molecules turn into one carbon dioxide and two water molecules. There is 1 carbon, 4 hydrogen and 4 oxygen on each side.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.8,
+           "y": -0.8
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.8,
+           "y": -0.8
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.8,
+           "y": 0.8
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.8,
+           "y": 0.8
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.15,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Bonds are like hands",
@@ -143,7 +593,283 @@
    ],
    "perspectives": [],
    "art": "Four balls with sticks for hands: white hydrogen with 1, red oxygen with 2, blue nitrogen with 3, black carbon with 4.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "The number of hands comes from the outer electrons. An atom shares electrons until its outer shell is full. Hydrogen needs 1 more, oxygen needs 2, nitrogen needs 3 and carbon needs 4. Each shared pair is one bond.",
+    {
+     "type": "atom",
+     "title": "Four atoms, and how many electrons each one needs",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "note": "1 electron. It needs 1 more, so it makes 1 bond."
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "note": "8 electrons: 2 and 6. It needs 2 more, so it makes 2 bonds."
+      },
+      {
+       "el": "N",
+       "z": 7,
+       "note": "7 electrons: 2 and 5. It needs 3 more, so it makes 3 bonds."
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "note": "6 electrons: 2 and 4. It needs 4 more, so it makes 4 bonds."
+      }
+     ]
+    },
+    "Carbon has four hands, so it holds four hydrogens. Each hydrogen has one hand.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "C + 2 H2 → CH4",
+       "say": "One carbon atom and two hydrogen molecules make one methane molecule. There is 1 carbon and 4 hydrogen on each side.",
+       "pic": [
+        {
+         "el": "C",
+         "z": 6
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.8,
+           "y": -0.8
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.8,
+           "y": -0.8
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.8,
+           "y": 0.8
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.8,
+           "y": 0.8
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "molecule",
+     "title": "A methane molecule",
+     "formula": "CH4",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.8,
+       "y": -0.8
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.8,
+       "y": -0.8
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.8,
+       "y": 0.8
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.8,
+       "y": 0.8
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       0,
+       4,
+       1
+      ]
+     ],
+     "say": "Carbon shares one pair with each of four hydrogens. All four of its hands are held."
+    },
+    "Double and triple bonds share more than one pair between the same two atoms.",
+    {
+     "type": "molecule",
+     "title": "Carbon dioxide, with double bonds",
+     "formula": "CO2",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.15,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.15,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       2,
+       2
+      ]
+     ],
+     "say": "Carbon holds each oxygen with two shared pairs. That uses all four of carbon's hands."
+    },
+    {
+     "type": "molecule",
+     "title": "Nitrogen gas, with a triple bond",
+     "formula": "N2",
+     "atoms": [
+      {
+       "el": "N",
+       "z": 7,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "N",
+       "z": 7,
+       "x": 1.15,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       3
+      ]
+     ],
+     "say": "Two nitrogen atoms share three pairs of electrons. Each uses all three of its hands."
+    }
+   ]
   },
   {
    "concept": "Inside and between molecules",
@@ -157,7 +883,238 @@
    ],
    "perspectives": [],
    "art": "Three boxes: ice with molecules packed in a pattern, water with them close but jumbled, steam with them far apart. Each molecule is a red ball with two white balls.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "Both changes can be drawn. Melting and boiling only move whole molecules apart. The bonds inside each molecule stay.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "H2O (liquid) → H2O (steam)",
+       "say": "The same water molecule is on both sides. Only the spacing and the movement change. No bond breaks.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "2 H2O → 2 H2 + O2",
+       "say": "Two water molecules break their bonds. The atoms join in new ways as two hydrogen molecules and one oxygen molecule. There are 4 hydrogen and 2 oxygen on each side.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "Sugar dissolving is the same as melting: each sugar molecule has 45 atoms, too many to draw, and it stays whole."
+   ]
   },
   {
    "concept": "Breaking and making bonds",
@@ -172,7 +1129,240 @@
    ],
    "perspectives": [],
    "art": "A pan with a golden dosa, a rusty balcony grill and a blue gas flame, each with a small circle showing atoms joined in new pairs.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "In a chemical change, bonds break and new bonds form, and every atom is still there. Count the atoms on each side of the gas flame.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CH4 + 2 O2 → CO2 + 2 H2O",
+       "say": "The methane bonds and the oxygen bonds break. The carbon makes two bonds with each of two oxygens, and the hydrogens bond with the other oxygens. Heat is given out. There is 1 carbon, 4 hydrogen and 4 oxygen on each side.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.8,
+           "y": -0.8
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.8,
+           "y": -0.8
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.8,
+           "y": 0.8
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.8,
+           "y": 0.8
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.15,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "Iron is element 26, with more electrons than we draw here. So rusting is shown as a plain equation.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "4 Fe + 3 O2 + 6 H2O → 4 Fe(OH)3",
+       "say": "Four iron atoms, three oxygen molecules and six water molecules make four rust units. There is 4 iron, 12 oxygen and 12 hydrogen on each side."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Pencil lead and diamond",
@@ -186,7 +1376,96 @@
    ],
    "perspectives": [],
    "art": "Left: a diamond with a zoomed view of a 3D frame of carbon atoms. Right: a pencil with a zoomed view of flat sheets stacked like pages.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "Carbon has 6 electrons: 2 in the first shell and 4 in the second. Diamond and graphite are both made of this same atom.",
+    {
+     "type": "atom",
+     "title": "A carbon atom",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "note": "6 electrons: 2 and 4. It shares its 4 outer electrons, so it makes 4 bonds."
+      }
+     ]
+    },
+    "Both burn to the same gas, because the atoms are the same carbon.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "C + O2 → CO2",
+       "say": "One carbon atom joins an oxygen molecule and makes one carbon dioxide. There is 1 carbon and 2 oxygen on each side.",
+       "pic": [
+        {
+         "el": "C",
+         "z": 6
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.15,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Water that carries electricity",
@@ -200,7 +1479,96 @@
    ],
    "perspectives": [],
    "art": "Two glasses: one with plus and minus dots drifting towards two pencils and many bubbles, one with plain sugar molecules and almost no bubbles.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "Salt is made of sodium and chlorine. Sodium has 11 electrons: 2, 8 and 1 alone in the outer shell. Chlorine has 17: 2, 8 and 7, so it has room for 1 more.",
+    {
+     "type": "atom",
+     "title": "Sodium and chlorine",
+     "atoms": [
+      {
+       "el": "Na",
+       "z": 11,
+       "note": "11 electrons: 2, 8 and 1. Giving away the 1 leaves a full shell below."
+      },
+      {
+       "el": "Cl",
+       "z": 17,
+       "note": "17 electrons: 2, 8 and 7. It needs 1 more to fill its outer shell."
+      }
+     ]
+    },
+    "Sodium hands its outer electron to chlorine. Each atom then has a full outer shell, and each has an electric charge.",
+    {
+     "type": "transfer",
+     "title": "Sodium gives one electron to chlorine",
+     "from": {
+      "el": "Na",
+      "z": 11
+     },
+     "to": {
+      "el": "Cl",
+      "z": 17
+     },
+     "n": 1
+    },
+    "An atom with a charge is called an ion. Sodium lost a minus electron, so it is a plus ion. Chlorine gained one, so it is a minus ion. In a salt crystal, plus and minus ions hold each other in a pattern.",
+    {
+     "type": "lattice",
+     "title": "A salt crystal, as plus and minus ions",
+     "rows": 3,
+     "cols": 5,
+     "say": "Plus and minus ions take turns in rows. Opposite charges hold them together."
+    },
+    "In water, the ions move apart and can carry the electricity.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "NaCl → Na^+ + Cl^−",
+       "say": "Salt comes apart in water into a sodium plus ion and a chlorine minus ion. There is 1 sodium and 1 chlorine on each side.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "Na",
+           "z": 11,
+           "charge": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "Cl",
+           "z": 17,
+           "charge": -1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": []
+        },
+        "→",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        }
+       ]
+      },
+      {
+       "eq": "NaHCO3 → Na^+ + HCO3^−",
+       "say": "Cooking soda also comes apart into a sodium plus ion and a charged group of hydrogen, carbon and oxygen atoms."
+      }
+     ]
+    },
+    "Sugar stays as whole molecules with no charge, so it carries almost no electricity."
+   ]
   },
   {
    "concept": "Is a bond real?",
