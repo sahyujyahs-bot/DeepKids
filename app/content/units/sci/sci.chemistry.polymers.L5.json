@@ -34,7 +34,158 @@
    "one_view": "Both ways of growing a chain are well studied and agreed.",
    "art": "Top: paper clips being added one by one to a chain. Bottom: two hands joining while each drops a small droplet of water.",
    "context": "This card explains the two ways in which long chain molecules are built.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "Every picture in this card shows atoms with shells. A shell is a ring of room round the middle of an atom, and electrons sit in the rings. The first ring holds 2 electrons. The second holds 8. The third holds 8 more, for the first 20 elements.",
+    "Each element has as many electrons as it has protons in the middle, and the atomic number z counts them. Hydrogen has 1, carbon 6, nitrogen 7 and oxygen 8. Electrons fill the rings from the inside out. The electrons in the last ring are the outer ones, and they do the joining.",
+    {
+     "type": "atom",
+     "title": "The four atoms that most polymers are made of",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "note": "1 electron, in the first shell. There is room for 1 more."
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "note": "6 electrons: 2, then 4. Room for 4 more, so carbon can join to four others."
+      },
+      {
+       "el": "N",
+       "z": 7,
+       "note": "7 electrons: 2, then 5. Room for 3 more."
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "note": "8 electrons: 2, then 6. Room for 2 more."
+      }
+     ]
+    },
+    "A bond made by sharing means two atoms hold a pair of electrons between them. Each atom counts the pair as its own, and so its outer shell fills up. Ethene, the gas in polythene, is drawn below.",
+    {
+     "type": "molecule",
+     "title": "Ethene: the monomer of polythene",
+     "formula": "C2H4",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": -0.65,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0.65,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -1.25,
+       "y": 0.95
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -1.25,
+       "y": -0.95
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.25,
+       "y": 0.95
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.25,
+       "y": -0.95
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       1,
+       4,
+       1
+      ],
+      [
+       1,
+       5,
+       1
+      ]
+     ],
+     "say": "Each carbon shares two pairs with the other carbon, which is the double bond, and one pair with each of two hydrogens. Every carbon then has 8 around it."
+    },
+    "The double bond is two shared pairs between the two carbons. This is the pair of linked arms that can open to let a chain grow. In the second way of growing, the small molecule that is let go is water.",
+    {
+     "type": "molecule",
+     "title": "Water: one oxygen, two hydrogens",
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.95,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.95,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "Oxygen has 6 outer electrons and shares one pair with each hydrogen. That fills its outer shell to 8, and each hydrogen to 2."
+    },
+    "Here is the small sugar example from the text, with every atom counted on both sides. Glucose has 24 atoms, so it is written but not drawn.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 C6H12O6 → C12H22O11 + H2O",
+       "say": "Two glucose molecules join into one maltose molecule and let go of one water. Both sides have 12 carbon, 24 hydrogen and 12 oxygen atoms."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Same monomer, different material",
@@ -49,7 +200,169 @@
    "one_view": "The link between chain shape and material is measured and agreed.",
    "art": "Two bundles of chains: one of neat straight lines packed close, one of branched lines with gaps, labelled 'pipe' and 'milk packet'.",
    "context": "This card shows that the shape of a chain matters as much as what the chain is made of.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "Here is a short piece of a polythene chain. Whether a chain is branched or straight, every join in it is one shared pair between two carbon atoms.",
+    {
+     "type": "molecule",
+     "title": "A short piece of a polythene chain",
+     "formula": "C4H10",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 1.1,
+       "y": 0.65
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 2.2,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 3.3,
+       "y": 0.65
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.55,
+       "y": -1.0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.55,
+       "y": -1.0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -1.1,
+       "y": 0.0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.55,
+       "y": 1.65
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.65,
+       "y": 1.65
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.65,
+       "y": -1.0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 2.75,
+       "y": -1.0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 2.75,
+       "y": 1.65
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 3.85,
+       "y": 1.65
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 4.4,
+       "y": 0.65
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       2,
+       1
+      ],
+      [
+       2,
+       3,
+       1
+      ],
+      [
+       0,
+       4,
+       1
+      ],
+      [
+       0,
+       5,
+       1
+      ],
+      [
+       0,
+       6,
+       1
+      ],
+      [
+       1,
+       7,
+       1
+      ],
+      [
+       1,
+       8,
+       1
+      ],
+      [
+       2,
+       9,
+       1
+      ],
+      [
+       2,
+       10,
+       1
+      ],
+      [
+       3,
+       11,
+       1
+      ],
+      [
+       3,
+       12,
+       1
+      ],
+      [
+       3,
+       13,
+       1
+      ]
+     ],
+     "say": "Four carbons in a row, each joined to the next by one shared pair. The ends are capped with hydrogen here so the piece can be drawn. In a real chain, the carbons go on for thousands."
+    }
+   ]
   },
   {
    "concept": "Cells build exact chains",
@@ -64,7 +377,134 @@
    "one_view": "The exact sequences of proteins and DNA have been read directly and are agreed.",
    "art": "Top: a heap of plain chains of many different lengths. Bottom: three identical chains of coloured beads in exactly the same order.",
    "context": "This card compares how exactly a living cell builds a polymer with how a factory does.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "Here is glycine drawn atom by atom, with the equation for one join. The equation is written in letters only, because the joined piece has 18 atoms.",
+    {
+     "type": "molecule",
+     "title": "Glycine, the simplest amino acid",
+     "formula": "C2H5NO2",
+     "atoms": [
+      {
+       "el": "N",
+       "z": 7,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 1.1,
+       "y": 0.65
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 2.2,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 2.2,
+       "y": -1.25
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 3.3,
+       "y": 0.65
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 4.4,
+       "y": 0.65
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.55,
+       "y": 1.65
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.65,
+       "y": 1.65
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -1.0,
+       "y": 0.5
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.55,
+       "y": -1.0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       2,
+       1
+      ],
+      [
+       2,
+       3,
+       2
+      ],
+      [
+       2,
+       4,
+       1
+      ],
+      [
+       4,
+       5,
+       1
+      ],
+      [
+       1,
+       6,
+       1
+      ],
+      [
+       1,
+       7,
+       1
+      ],
+      [
+       0,
+       8,
+       1
+      ],
+      [
+       0,
+       9,
+       1
+      ]
+     ],
+     "say": "Nitrogen holds two hydrogens at one end. The carbon at the other end has a double bond to one oxygen and a single bond to an oxygen with a hydrogen. This end is where a join is made, and the water is lost."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 C2H5NO2 → C4H8N2O3 + H2O",
+       "say": "Two glycine molecules join into one piece and let go of one water. Both sides have 4 carbon, 10 hydrogen, 2 nitrogen and 4 oxygen atoms."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Proteins fold by themselves",
@@ -102,7 +542,90 @@
    "one_view": "That weak attractions can build ordered structures is measured and agreed. How far the idea reaches is taken up in later cards.",
    "art": "Puzzle pieces drifting in a tray, a few already clicked together correctly, and one ill-fitting pair drifting apart again.",
    "context": "This card introduces molecules that build structures by themselves.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "Water molecules are drawn below. Inside each one the bonds are strong. Between molecules the hold is weak, and that is the hold that builds a snowflake.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "H2O → H2O",
+       "say": "A water molecule is the same before and after. In ice it is only held in a pattern with its neighbours by weak attractions.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.95,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.95,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.95,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.95,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Self-assembly in every cell",
@@ -132,7 +655,63 @@
    "one_view": "Host and guest chemistry is well established, and Pedersen, Lehn and Donald Cram shared a Nobel Prize for it in 1987.",
    "art": "A crown-shaped ring of atoms with one round ion sitting snugly in the centre, and a smaller ion slipping through a second, larger ring.",
    "context": "This card shows how chemists learned to design molecules that recognise and hold a partner.",
-   "tier": "opt"
+   "tier": "opt",
+   "more": [
+    "A potassium ion is a potassium atom that has lost its one outer electron. The atom has 19 electrons: 2, 8, 8 and 1 alone in the fourth shell. Without that one, the ion has 19 protons and 18 electrons, with the outer shell of 8 full.",
+    {
+     "type": "atom",
+     "title": "Potassium and sodium, before and after losing an electron",
+     "atoms": [
+      {
+       "el": "K",
+       "z": 19,
+       "note": "19 electrons: 2, 8, 8, then 1 alone."
+      },
+      {
+       "el": "K",
+       "z": 19,
+       "charge": 1,
+       "note": "18 electrons: 2, 8, 8. One more proton than electrons, so the charge is plus 1."
+      },
+      {
+       "el": "Na",
+       "z": 11,
+       "note": "11 electrons: 2, 8, then 1 alone."
+      },
+      {
+       "el": "Na",
+       "z": 11,
+       "charge": 1,
+       "note": "10 electrons: 2, 8. Plus 1. This ion is smaller, so it fits a smaller ring."
+      }
+     ]
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "K → K^+ + e^−",
+       "say": "A potassium atom lets go of one electron (e^−) and becomes a plus ion. The charges balance: 0 on the left, plus 1 and minus 1 on the right.",
+       "pic": [
+        {
+         "el": "K",
+         "z": 19
+        },
+        "→",
+        {
+         "el": "K",
+         "z": 19,
+         "charge": 1
+        }
+       ]
+      },
+      {
+       "eq": "crown ring + K^+ ⇌ [crown ring · K^+]",
+       "say": "The ring holds the ion in its hole. The ring is a long carbon and oxygen ring, so it is written in words, not drawn."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Molecular machines",
@@ -147,7 +726,36 @@
    "one_view": "These molecules have been made and watched moving. What they will be used for is not yet known.",
    "art": "Two rings linked like chain links, a ring sliding along a rod with a stopper at each end, and a tiny four-wheeled frame on a flat surface.",
    "context": "This card describes the smallest machines people have built, and the cell's machines that came first.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "A hydrogen ion is a hydrogen atom that has lost its only electron. What is left is one proton. Below it is drawn next to the atom, so you can see the empty shell.",
+    {
+     "type": "atom",
+     "title": "A hydrogen atom and a hydrogen ion",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "note": "1 proton and 1 electron."
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "charge": 1,
+       "note": "1 proton and no electron, so the charge is plus 1. The shell is empty."
+      }
+     ]
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "ADP + phosphate → ATP + H2O",
+       "say": "A small molecule, phosphate, is added to ADP and one water is let go. This makes ATP, the cell's energy carrier. Each is too big to draw atom by atom."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Polymers that heal themselves",
@@ -201,7 +809,59 @@
    "one_view": "These materials are in everyday use and their chemistry is agreed.",
    "art": "Three small pictures in a row: a plastic film lighting a bulb, a pinch of powder swelling into a mound of gel, and a surgical thread fading away in tissue.",
    "context": "This card gives examples of new materials designed by choosing the right chain.",
-   "tier": "opt"
+   "tier": "opt",
+   "more": [
+    "Ethyne is the monomer of the conducting polymer. It has a triple bond, which is three shared pairs between the two carbons.",
+    {
+     "type": "molecule",
+     "title": "Ethyne: a triple bond",
+     "formula": "C2H2",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "x": -1.95,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": -0.65,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0.65,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.95,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       2,
+       3
+      ],
+      [
+       2,
+       3,
+       1
+      ]
+     ],
+     "say": "Each carbon shares three pairs with the other carbon and one pair with a hydrogen. That gives each carbon 8 around it."
+    }
+   ]
   },
   {
    "concept": "How much plastic there is",
@@ -216,7 +876,300 @@
    "one_view": "These are the best published estimates. Later studies give somewhat different totals and the same overall picture.",
    "art": "A bar divided into 100 small squares: 9 green for recycled, 12 orange for burned, and 79 grey for dumped or lost.",
    "context": "This card gives the size of the plastic question in numbers.",
-   "tier": "opt"
+   "tier": "opt",
+   "more": [
+    "Burning breaks every bond in the chain and makes new ones. Here is the burning of one unit of the chain, which is one ethene, drawn with all the atoms counted.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "C2H4 + 3 O2 → 2 CO2 + 2 H2O",
+       "say": "One ethene unit and 3 oxygen molecules become 2 carbon dioxide and 2 water. Both sides have 2 carbon, 4 hydrogen and 6 oxygen atoms.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": -0.65,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0.65,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.25,
+           "y": 0.95
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.25,
+           "y": -0.95
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.25,
+           "y": 0.95
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.25,
+           "y": -0.95
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           1,
+           4,
+           1
+          ],
+          [
+           1,
+           5,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -0.6,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0.6,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -0.6,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0.6,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -0.6,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0.6,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.95,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.95,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.95,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.95,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Why plastics last",
@@ -231,7 +1184,19 @@
    "one_view": "The chemistry of why these chains resist enzymes is agreed.",
    "art": "An enzyme drawn as scissors cutting a starch chain at a marked link, and the same scissors sliding uselessly along a smooth polythene chain.",
    "context": "This card explains why most plastics do not rot.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "The equations in the text are written in letters, because cellulose and glucose are far too big to draw atom by atom. Each one has the same count of atoms on both sides.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "C6H12O6 + 6 O2 → 6 CO2 + 6 H2O",
+       "say": "One glucose and 6 oxygen molecules become 6 carbon dioxide and 6 water. Both sides have 6 carbon, 12 hydrogen and 18 oxygen atoms."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Microplastics",
@@ -317,7 +1282,134 @@
    ],
    "art": "A bacterium beside a bottle, with small scissor-shaped enzymes snipping a chain into single units that drift back towards a new bottle mould.",
    "context": "This card describes a hopeful method of recycling, and its limits.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "Here is one of the two monomers of bottle polyester. Water goes back in to cut the join, and each cut gives back one of each monomer.",
+    {
+     "type": "molecule",
+     "title": "Ethylene glycol, one of the two monomers of bottle polyester",
+     "formula": "C2H6O2",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 1.15,
+       "y": 0.65
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 2.3,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 3.45,
+       "y": 0.65
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.6,
+       "y": -0.95
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 4.05,
+       "y": 1.6
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.6,
+       "y": 1.65
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.7,
+       "y": 1.65
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.75,
+       "y": -1.0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 2.85,
+       "y": -1.0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       2,
+       1
+      ],
+      [
+       2,
+       3,
+       1
+      ],
+      [
+       0,
+       4,
+       1
+      ],
+      [
+       3,
+       5,
+       1
+      ],
+      [
+       1,
+       6,
+       1
+      ],
+      [
+       1,
+       7,
+       1
+      ],
+      [
+       2,
+       8,
+       1
+      ],
+      [
+       2,
+       9,
+       1
+      ]
+     ],
+     "say": "Two carbons in a row, with an oxygen and hydrogen (an OH group) at each end. The other monomer, terephthalic acid, has 18 atoms and is left out of the pictures."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "C10H8O4 + 2 H2O → C8H6O4 + C2H6O2",
+       "say": "One unit of the chain takes in 2 water and becomes terephthalic acid and ethylene glycol. Both sides have 10 carbon, 12 hydrogen and 6 oxygen atoms."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Indian answers, old and new",
@@ -882,6 +1974,30 @@
    "meaning": "What makes things change or move. Physicists calculate a number called energy that stays the same when things change, but science has no final definition of what energy is.",
    "example": "A small motor in a molecule needs energy to turn.",
    "art": "A tiny motor with arrows."
+  },
+  {
+   "term": "shell",
+   "meaning": "A ring of room round the middle of an atom where electrons sit. The first shell holds 2, the second 8, and the third 8 for the first 20 elements.",
+   "example": "Oxygen has 8 electrons: 2 in the first shell and 6 in the second.",
+   "art": "An atom drawn as a dot with rings round it and small dots on the rings."
+  },
+  {
+   "term": "ion",
+   "meaning": "An atom that has lost or gained electrons, so it has an electric charge.",
+   "example": "A potassium atom that loses one electron becomes a potassium ion with charge plus 1.",
+   "art": "An atom with rings, and a plus sign beside it."
+  },
+  {
+   "term": "triple bond",
+   "meaning": "A very strong join between two atoms made by sharing three pairs of electrons.",
+   "example": "Ethyne, H-C≡C-H, has a triple bond between its two carbon atoms.",
+   "art": "Two carbon dots joined by three lines."
+  },
+  {
+   "term": "proton",
+   "meaning": "A tiny piece in the middle of every atom that carries a plus charge. An atom has as many electrons as protons, so it has no charge overall.",
+   "example": "A carbon atom has 6 protons and 6 electrons.",
+   "art": "An atom with six plus signs in the middle and six dots on rings."
   }
  ],
  "experiments": [

@@ -238,6 +238,24 @@
    "meaning": "A temperature scale that starts at the coldest possible temperature, about 273 degrees below zero Celsius.",
    "example": "A molecule reported in 2018 keeps its direction below about 80 kelvin.",
    "art": "A thermometer that starts at the coldest point."
+  },
+  {
+   "term": "Proton",
+   "meaning": "A tiny piece in the centre of an atom, the nucleus, that carries a plus charge. An atom has as many protons as electrons.",
+   "example": "Sodium has 11 protons and 11 electrons.",
+   "art": "A small ball in the middle with 11 plus signs and 11 dots around it."
+  },
+  {
+   "term": "Shell",
+   "meaning": "One of the layers where an atom's electrons sit around its centre. In the first 20 elements the shells hold 2, 8 and 8.",
+   "example": "Sodium has 2, then 8, then 1 electron in its shells. The 1 in the outer shell is the one it gives away.",
+   "art": "Rings around a dot with small dots on each ring."
+  },
+  {
+   "term": "Ion",
+   "meaning": "An atom that has lost or gained electrons, so it has a charge. Losing electrons makes it plus. Gaining them makes it minus.",
+   "example": "Salt is made of sodium ions, Na+, and chloride ions, Cl−.",
+   "art": "An atom with a plus sign and one dot missing from its outer ring."
   }
  ],
  "explanations": [
@@ -255,7 +273,39 @@
    "one_view": "That matter is made of atoms and that metals are a family of elements is measured and agreed. What matter finally is, deep down, science cannot yet say.",
    "art": "A copper wire, an iron nail and a gold bangle, each with a magnified circle showing neat rows of identical balls labelled 'copper atoms', 'iron atoms', 'gold atoms'.",
    "context": "This card gives the first words the lesson needs: atom, element and metal.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "Every atom has a centre called the nucleus. In it are protons, which carry a plus charge. Around it are electrons, which carry a minus charge. A whole atom has as many electrons as protons, so the charges cancel.",
+    "The electrons sit in shells around the nucleus. The first shell holds 2 electrons. In the first 20 elements, the next two shells hold up to 8 each. An atom fills the inner shells first.",
+    "The picture shows four atoms with every electron counted. Oxygen has 8 protons, so 8 electrons: 2, then 6. Sodium has 11: 2, 8, then 1 alone. Magnesium has 12: 2, 8, then 2. Aluminium has 13: 2, 8, then 3.",
+    {
+     "type": "atom",
+     "title": "Four atoms, with every electron counted",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "note": "8 electrons: 2 in the first shell and 6 in the second. Room for 2 more. Not a metal."
+      },
+      {
+       "el": "Na",
+       "z": 11,
+       "note": "11 electrons: 2, 8, then 1 alone in the outer shell. A metal."
+      },
+      {
+       "el": "Mg",
+       "z": 12,
+       "note": "12 electrons: 2, 8, then 2 in the outer shell. A metal."
+      },
+      {
+       "el": "Al",
+       "z": 13,
+       "note": "13 electrons: 2, 8, then 3 in the outer shell. A metal."
+      }
+     ]
+    },
+    "The outer electrons decide what an atom does. Metal atoms such as these have only a few outer electrons, and they give them away easily. That is why metals join with other atoms in the ways this lesson shows."
+   ]
   },
   {
    "concept": "Compounds look different",
@@ -271,7 +321,332 @@
    "one_view": "That compounds differ from their elements is measured and agreed. It was one of the first findings of chemistry.",
    "art": "An iron nail beside a pile of orange rust with a plus sign and a puff of air between them, and a copper wire beside blue crystals and a green stone.",
    "context": "This card says what a compound is, because every colour in this lesson comes from metal atoms inside compounds.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "Salt shows what joining means. A sodium atom has 1 outer electron. A chlorine atom has 7 and room for 1 more. Sodium gives its electron to chlorine.",
+    {
+     "type": "transfer",
+     "title": "Sodium gives an electron to chlorine",
+     "from": {
+      "el": "Na",
+      "z": 11
+     },
+     "to": {
+      "el": "Cl",
+      "z": 17
+     },
+     "n": 1
+    },
+    "Each atom is now an ion, which is an atom with a charge. Sodium has lost a minus charge, so it is Na+. Chlorine has gained one, so it is Cl−. Plus and minus pull together, and that pull is the join. In a salt crystal every ion is held by ions of the opposite charge.",
+    {
+     "type": "lattice",
+     "title": "Salt crystal: a flat slice",
+     "rows": 3,
+     "cols": 5,
+     "say": "Small circles are sodium ions, plus. Large circles are chloride ions, minus. Each ion is held by the opposite ions around it."
+    },
+    "Chlorine gas comes in pairs of atoms. Each pair shares one pair of electrons, which is why it is written Cl2.",
+    {
+     "type": "molecule",
+     "title": "Chlorine gas: two atoms share one pair",
+     "formula": "Cl2",
+     "atoms": [
+      {
+       "el": "Cl",
+       "z": 17,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "Cl",
+       "z": 17,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ]
+     ],
+     "say": "Each chlorine has 7 outer electrons. Sharing one pair gives each atom 8 around it."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 Na + Cl2 → 2 NaCl",
+       "say": "Two sodium atoms and one chlorine pair make two units of salt. Each sodium gives one electron and each chlorine takes one. Atoms on both sides: 2 Na and 2 Cl.",
+       "pic": [
+        {
+         "el": "Na",
+         "z": 11
+        },
+        "+",
+        {
+         "el": "Na",
+         "z": 11
+        },
+        "+",
+        {
+         "formula": "Cl2",
+         "atoms": [
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        },
+        "+",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        }
+       ]
+      }
+     ]
+    },
+    "Iron is element 26 and copper is 29. They are past the first 20, so their atoms are not drawn here. Their joins are shown as equations with a line saying what each part means.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "4 Fe + 3 O2 + 6 H2O → 4 Fe(OH)3",
+       "say": "Iron joins with oxygen gas and water to make rust. Count the atoms: 4 Fe, 12 O and 12 H on each side.",
+       "pic": [
+        "4 Fe",
+        "+",
+        "3 ×",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "+",
+        "6 ×",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "→",
+        "4 Fe(OH)3"
+       ]
+      },
+      {
+       "eq": "Cu2(OH)2CO3 → 2 CuO + H2O + CO2",
+       "say": "Heat splits green malachite into black copper oxide, water and carbon dioxide. Atoms on each side: 2 Cu, 5 O, 2 H, 1 C.",
+       "pic": [
+        "Cu2(OH)2CO3",
+        "→",
+        "2 CuO",
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "2 CuO + C → 2 Cu + CO2",
+       "say": "Charcoal takes the oxygen from the copper oxide and leaves copper metal. Atoms on each side: 2 Cu, 2 O, 1 C.",
+       "pic": [
+        "2 CuO",
+        "+",
+        "C",
+        "→",
+        "2 Cu",
+        "+",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Colour is light taken away",
@@ -295,7 +670,18 @@
    ],
    "art": "A beam of white light drawn as a bundle of rainbow stripes hitting a red hibiscus, with the green and blue stripes stopping inside the petal and the red stripe bouncing to an eye.",
    "context": "This card explains what colour is, so that the lesson can ask what metals do to it.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "white light + coloured thing → left-over colours + absorbed light",
+       "say": "The thing keeps some colours of the light. They turn into a little heat. Your eye gets the colours that are left."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Single metal atoms give colour",
@@ -335,7 +721,49 @@
    ],
    "art": "One copper atom drawn three times: ringed by six water molecules and coloured blue, ringed by a different set and coloured blue-green, ringed by another set and coloured green.",
    "context": "This card gives the central idea: colour belongs to the metal and its neighbours together.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "Water is the neighbour in the blue copper. A water molecule is one oxygen atom sharing a pair of electrons with each of two hydrogen atoms.",
+    {
+     "type": "molecule",
+     "title": "A water molecule",
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "Oxygen shares one pair of electrons with each hydrogen. The other four oxygen electrons stay as two pairs on top."
+    },
+    "In [Cu(H2O)6]2+ the 2+ means the copper atom has lost two electrons, so it is an ion. Six water molecules crowd around it, each with its oxygen end facing the copper. Copper is element 29, so its atom is not drawn."
+   ]
   },
   {
    "concept": "Copper sulphate needs water",
@@ -351,7 +779,145 @@
    "one_view": "The measurements are settled and no second view exists. Chemists write the blue form as copper sulphate with five waters.",
    "art": "A blue crystal and a small heap of white powder with a two-way arrow between them, labelled 'water out' one way and 'water in' the other, under a banner 'laboratory only'.",
    "context": "This card shows the neighbour idea in its simplest case: with water it is blue, and without water it is white.",
-   "tier": "opt"
+   "tier": "opt",
+   "more": [
+    "Each of the five water molecules in the blue crystal is a whole molecule like this one. The water is held next to the copper, and it is not joined into it.",
+    {
+     "type": "molecule",
+     "title": "A water molecule",
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "Oxygen shares one pair of electrons with each hydrogen. The other four oxygen electrons stay as two pairs on top."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CuSO4·5H2O → CuSO4 + 5 H2O",
+       "say": "Heat drives the five water molecules out as steam and leaves white powder. Atoms on each side: 1 Cu, 1 S, 9 O and 10 H.",
+       "pic": [
+        "CuSO4·5H2O",
+        "→",
+        "CuSO4",
+        "+",
+        "5 ×",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "CuSO4 + 5 H2O → CuSO4·5H2O",
+       "say": "Water brings the blue back. It is the same equation read the other way. Atoms on each side: 1 Cu, 1 S, 9 O and 10 H.",
+       "pic": [
+        "CuSO4",
+        "+",
+        "5 ×",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "→",
+        "CuSO4·5H2O"
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Why ruby is red and emerald green",
@@ -375,7 +941,55 @@
    ],
    "art": "A red stone and a green stone, each with a small diagram of one chromium atom ringed by six oxygen atoms, with thicker arrows pressing inward on the atom under the red stone.",
    "context": "This card answers the opening question about the ruby and the emerald.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "A ruby crystal is built of ions. Aluminium has 3 outer electrons and gives them away, so it becomes Al3+. Oxygen takes 2 electrons, so it becomes O2−. Chromium takes the place of a few Al3+ ions.",
+    {
+     "type": "atom",
+     "title": "The two ions in corundum",
+     "atoms": [
+      {
+       "el": "Al",
+       "z": 13,
+       "charge": 3,
+       "note": "13 protons and 10 electrons: 2 and 8. It lost its 3 outer electrons, so it has a charge of 3+."
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "charge": -2,
+       "note": "8 protons and 10 electrons: 2 and 8. It took 2 electrons, so it has a charge of 2−."
+      }
+     ]
+    },
+    "Two Al3+ carry 6 plus. Three O2− carry 6 minus. The charges cancel, so the crystal is Al2O3.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 Al^3+ + 3 O^2− → Al2O3",
+       "say": "Two aluminium ions and three oxygen ions make one unit of corundum. The plus and minus charges add to zero.",
+       "pic": [
+        "2 ×",
+        {
+         "el": "Al",
+         "z": 13,
+         "charge": 3
+        },
+        "+",
+        "3 ×",
+        {
+         "el": "O",
+         "z": 8,
+         "charge": -2
+        },
+        "→",
+        "Al2O3"
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Six neighbours in a fixed shape",
@@ -422,7 +1036,113 @@
    ],
    "art": "A metal atom with two shelves drawn beside it, an electron on the lower shelf and an arrow to the upper shelf. Two versions: shelves far apart with a blue light ray absorbed, shelves close with a red light ray absorbed.",
    "context": "This card gives the reason behind the neighbour rule, and says plainly that it is a model.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "The charge number tells how many electrons an atom has lost. In Cr3+ the chromium has lost three. Chromium is element 24, so its atom is not drawn. The lifted electron is one of those left behind.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "Cr^3+ + light → Cr^3+ with one electron lifted",
+       "say": "The light is used up in lifting one electron to the upper shelf. The charge does not change, because the electron stays in the atom."
+      },
+      {
+       "eq": "[Cu(H2O)6]^2+ + 4 NH3 → [Cu(NH3)4(H2O)2]^2+ + 4 H2O",
+       "say": "Four ammonia molecules push out four of the six waters. Atoms on each side: 1 Cu, 6 O, 4 N and 24 H. The charge 2+ is the same on both sides.",
+       "pic": [
+        "[Cu(H2O)6]2+",
+        "+",
+        "4 ×",
+        {
+         "formula": "NH3",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.05,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 1.1
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.05,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "→",
+        "[Cu(NH3)4(H2O)2]2+",
+        "+",
+        "4 ×",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Electrons hopping between atoms",
@@ -438,7 +1158,23 @@
    "one_view": "That these colours come from an electron moving between two metal atoms is measured and agreed. Beginners' books often leave it out, which makes one rule seem to cover every colour.",
    "art": "Two metal atoms side by side, labelled 'iron' and 'titanium', with a small electron drawn mid-hop between them and a deep blue stone above.",
    "context": "This card adds a second way metals make colour, so that the first way is not taken for the whole account.",
-   "tier": "opt"
+   "tier": "opt",
+   "more": [
+    "The charge numbers show the hop. Iron goes from 2+ to 3+, so it lost an electron. Titanium goes from 4+ to 3+, so it gained one. Iron and titanium are past element 20, so their atoms are not drawn.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "Fe^2+ + Ti^4+ + light → Fe^3+ + Ti^3+",
+       "say": "Light moves one electron from iron to titanium. Total charge is 6+ on each side."
+      },
+      {
+       "eq": "4 Fe^3+ + 3 [Fe(CN)6]^4− → Fe4[Fe(CN)6]3",
+       "say": "Iron ions with a 3+ charge join with iron held in a ring of cyanide groups with a 4− charge. Charges: 12+ and 12− cancel. Fe: 7 on each side."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Metals that give out light",
@@ -462,7 +1198,47 @@
    ],
    "art": "A night sky with red, green and blue firework bursts, each labelled with a metal: strontium, barium, copper, and a small gas flame flashing yellow labelled 'sodium'.",
    "context": "This card shows the opposite process to absorbing: metal atoms giving out coloured light when heated.",
-   "tier": "opt"
+   "tier": "opt",
+   "more": [
+    "A sodium atom has one outer electron. Heat lifts it to a higher shell. When it falls back, the energy leaves as yellow light.",
+    {
+     "type": "atom",
+     "title": "Sodium, the atom that gives yellow",
+     "atoms": [
+      {
+       "el": "Na",
+       "z": 11,
+       "note": "11 electrons: 2, 8, then 1 alone. Heat lifts that lone electron. Falling back, it gives out yellow light."
+      }
+     ]
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "Na + heat → Na* → Na + yellow light",
+       "say": "Na* is a sodium atom with its outer electron lifted. It falls back and gives out the energy as light. Na is the same atom before and after.",
+       "pic": [
+        {
+         "el": "Na",
+         "z": 11
+        },
+        "+",
+        "heat",
+        "→",
+        "Na*",
+        "→",
+        {
+         "el": "Na",
+         "z": 11
+        },
+        "+",
+        "yellow light"
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Leaf green and blood red",
@@ -486,7 +1262,158 @@
    ],
    "art": "Two identical flat rings side by side, one with a green centre labelled 'magnesium' under a leaf, one with a red centre labelled 'iron' under a drop of blood.",
    "context": "This card finds the same metal-in-a-ring plan in plants and in animals, including people.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "Magnesium has 12 electrons: 2, 8, then 2 in the outer shell. In chlorophyll it has given up those 2 and is the ion Mg2+. A hydrogen ion, H+, is a hydrogen atom that lost its one electron, so only its proton is left.",
+    {
+     "type": "atom",
+     "title": "Magnesium atom and magnesium ion",
+     "atoms": [
+      {
+       "el": "Mg",
+       "z": 12,
+       "note": "12 electrons: 2, 8, then 2 in the outer shell."
+      },
+      {
+       "el": "Mg",
+       "z": 12,
+       "charge": 2,
+       "note": "It lost the 2 outer electrons: 10 electrons are left, 2 and 8. The charge is 2+."
+      }
+     ]
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "6 CO2 + 6 H2O + light → C6H12O6 + 6 O2",
+       "say": "Six carbon dioxide and six water make one sugar and six oxygen. Atoms on each side: 6 C, 18 O and 12 H. Chlorophyll catches the light.",
+       "pic": [
+        "6 ×",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        "6 ×",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        "light",
+        "→",
+        "C6H12O6",
+        "+",
+        "6 ×",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "chlorophyll(Mg) + 2 H^+ → chlorophyll(2 H) + Mg^2+",
+       "say": "Two hydrogen ions take the magnesium's place. The magnesium leaves as an ion. Charge: 2+ on each side.",
+       "pic": [
+        "chlorophyll(Mg)",
+        "+",
+        "2 H+",
+        "→",
+        "chlorophyll(2 H)",
+        "+",
+        {
+         "el": "Mg",
+         "z": 12,
+         "charge": 2
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Blue blood and copper",
@@ -510,7 +1437,110 @@
    ],
    "art": "An octopus with blue vessels drawn inside one arm, beside a pair of copper atoms holding an oxygen molecule between them, and a small human hand with red vessels for comparison.",
    "context": "This card compares iron blood with copper blood, and clears up the idea that human blood is ever blue.",
-   "tier": "opt"
+   "tier": "opt",
+   "more": [
+    "Oxygen gas is two oxygen atoms sharing two pairs of electrons. The copper pair in haemocyanin holds one of these molecules and lets it go again.",
+    {
+     "type": "molecule",
+     "title": "Oxygen gas: a double bond",
+     "formula": "O2",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ]
+     ],
+     "say": "Two shared pairs make a double bond. Each oxygen has 8 electrons around it."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "haemocyanin + O2 ⇌ haemocyanin·O2",
+       "say": "Oxygen sticks to the copper pair and comes off again. The two arrows mean the change runs both ways.",
+       "pic": [
+        "haemocyanin",
+        "+",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "⇌",
+        "haemocyanin·O2"
+       ]
+      },
+      {
+       "eq": "haemoglobin + O2 ⇌ haemoglobin·O2",
+       "say": "The same in human blood, with iron holding the oxygen. Bright red with oxygen, dark red without.",
+       "pic": [
+        "haemoglobin",
+        "+",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "⇌",
+        "haemoglobin·O2"
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Iron and tea make black ink",
@@ -526,7 +1556,67 @@
    "one_view": "That iron and tannins form a dark compound is measured and agreed. Which mixture gives the best ink was worked out by makers through trial, long before the chemistry was known.",
    "art": "Four clear cups in a row: plain brown tea, black tea-and-iron, a paler cup marked 'lemon first', and a fourth cup, with a jar of rusty nails in vinegar behind them.",
    "context": "This card explains the main home test of the lesson, which uses only cold tea, vinegar and rusty nails.",
-   "tier": "opt"
+   "tier": "opt",
+   "more": [
+    "Rust is iron joined with oxygen. Acid, here vinegar, has hydrogen ions, H+. They take the oxygen away from the iron as water, and the iron goes into the liquid as ions.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "Fe2O3 + 6 H^+ → 2 Fe^3+ + 3 H2O",
+       "say": "Rust and acid make iron ions and water. Atoms on each side: 2 Fe, 3 O, 6 H. Charge: 6+ on each side.",
+       "pic": [
+        "Fe2O3",
+        "+",
+        "6 H+",
+        "→",
+        "2 Fe3+",
+        "+",
+        "3 ×",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "Fe^3+ + tannin → iron-tannin compound (black)",
+       "say": "Tannin molecules pack around the iron ion. The new neighbours change which light is taken in, so the liquid looks black."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Mordants fix dyes",
@@ -550,7 +1640,49 @@
    ],
    "art": "A strand of cotton fibre, a metal atom gripping it, and a dye molecule gripped on the atom's other side, with two finished cloth squares beside it: yellow labelled 'alum' and black labelled 'iron'.",
    "context": "This card shows the neighbour idea at work in dyeing, which the story and the dye project use.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "Aluminium in alum is the ion Al3+: it gave away its 3 outer electrons. That plus charge helps it grip the cloth on one side and the dye on the other.",
+    {
+     "type": "atom",
+     "title": "Aluminium atom and aluminium ion",
+     "atoms": [
+      {
+       "el": "Al",
+       "z": 13,
+       "note": "13 electrons: 2, 8, then 3 in the outer shell."
+      },
+      {
+       "el": "Al",
+       "z": 13,
+       "charge": 3,
+       "note": "It lost the 3 outer electrons: 10 left, 2 and 8. The charge is 3+."
+      }
+     ]
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "cloth + Al^3+ + dye → cloth–Al–dye",
+       "say": "The aluminium ion is a bridge. Cloth is on one side and dye on the other, so the dye cannot wash away.",
+       "pic": [
+        "cloth",
+        "+",
+        {
+         "el": "Al",
+         "z": 13,
+         "charge": 3
+        },
+        "+",
+        "dye",
+        "→",
+        "cloth–Al–dye"
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Copper left in air and damp grows a blue-green crust",
@@ -566,7 +1698,243 @@
    "one_view": "Chemists agree that the crust is a compound of copper with substances from air and water. Should an old bronze be cleaned, or its patina left? Museum workers and temple caretakers decide differently.",
    "art": "Three shallow dishes each with a piece of copper wire on tissue: one with a blue-green crust marked 'vinegar and salt', one dull marked 'water', one bright marked 'dry'.",
    "context": "This card explains the second home test, the crust grown on copper over three days.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "Carbon dioxide is one carbon atom sharing two pairs of electrons with each of two oxygen atoms.",
+    {
+     "type": "molecule",
+     "title": "Carbon dioxide",
+     "formula": "CO2",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.2,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       1,
+       2,
+       2
+      ]
+     ],
+     "say": "Carbon has 4 outer electrons and shares them all, two pairs on each side. Each oxygen shares two pairs too."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 Cu + O2 + H2O + CO2 → Cu2(OH)2CO3",
+       "say": "Copper joins with oxygen, water and carbon dioxide to make the blue-green crust. Atoms on each side: 2 Cu, 5 O, 2 H, 1 C.",
+       "pic": [
+        "2 Cu",
+        "+",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        },
+        "→",
+        "Cu2(OH)2CO3"
+       ]
+      },
+      {
+       "eq": "Cu2(OH)2CO3 + 4 H^+ → 2 Cu^2+ + 3 H2O + CO2",
+       "say": "Acid from tamarind or lemon dissolves the crust. Atoms on each side: 2 Cu, 5 O, 6 H, 1 C. Charge: 4+ on each side.",
+       "pic": [
+        "Cu2(OH)2CO3",
+        "+",
+        "4 H+",
+        "→",
+        "2 Cu2+",
+        "+",
+        "3 ×",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Rust and the Delhi pillar",
@@ -590,7 +1958,86 @@
    ],
    "art": "The Delhi iron pillar in a courtyard, with a magnified circle of its surface showing grey iron, a thin dark tight layer above it, and rain drops stopped at the layer.",
    "context": "This card shows a surface compound that protects, and credits the makers of the pillar.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "4 Fe + 3 O2 + 6 H2O → 4 Fe(OH)3",
+       "say": "Iron, oxygen and water make rust. Atoms on each side: 4 Fe, 12 O, 12 H.",
+       "pic": [
+        "4 Fe",
+        "+",
+        "3 ×",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "+",
+        "6 ×",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "→",
+        "4 Fe(OH)3"
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Alloys: metals mixed",
@@ -638,7 +2085,163 @@
    ],
    "art": "A cutaway furnace with clay pots upside down in the hot upper chamber, tubes leading down through a plate, and drops of metal falling into bowls in a cool lower chamber.",
    "context": "This card credits the zinc smelters of Zawar and explains why their method was needed.",
-   "tier": "opt"
+   "tier": "opt",
+   "more": [
+    "Sulphur dioxide is one sulphur atom sharing two pairs of electrons with each of two oxygen atoms. It is the gas given off when zinc ore is heated in air.",
+    {
+     "type": "molecule",
+     "title": "Sulphur dioxide",
+     "formula": "SO2",
+     "atoms": [
+      {
+       "el": "S",
+       "z": 16,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.1,
+       "y": 0.7
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.1,
+       "y": 0.7
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       2,
+       2
+      ]
+     ],
+     "say": "Sulphur has 6 outer electrons. It shares four of them in two double bonds and keeps one pair."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 ZnS + 3 O2 → 2 ZnO + 2 SO2",
+       "say": "Heating zinc ore in air makes zinc oxide and sulphur dioxide. Atoms on each side: 2 Zn, 2 S, 6 O.",
+       "pic": [
+        "2 ZnS",
+        "+",
+        "3 ×",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        "2 ZnO",
+        "+",
+        "2 ×",
+        {
+         "formula": "SO2",
+         "atoms": [
+          {
+           "el": "S",
+           "z": 16,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "ZnO + C → Zn + CO",
+       "say": "Charcoal takes the oxygen from zinc oxide and leaves zinc. Atoms on each side: 1 Zn, 1 O, 1 C."
+      },
+      {
+       "eq": "2 Zn + O2 → 2 ZnO",
+       "say": "Zinc vapour meets air and burns back to zinc oxide. This is why the smelters kept air out. Atoms on each side: 2 Zn, 2 O.",
+       "pic": [
+        "2 Zn",
+        "+",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        "2 ZnO"
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Bidri ware's black",
@@ -725,7 +2328,18 @@
    ],
    "art": "A laboratory bench with a tray of small heaps of powder in dull colours and one brilliant blue heap, and a computer screen beside it showing a question mark over a molecule.",
    "context": "This card ends the ladder at the edge of what chemists can do: explaining a colour is easier than predicting one.",
-   "tier": "opt"
+   "tier": "opt",
+   "more": [
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "Y2O3 + (1−x) In2O3 + x Mn2O3 → 2 YIn(1−x)Mn(x)O3",
+       "say": "Three oxides heated together join into one blue crystal. The x is the share of manganese. Atoms on each side: 2 Y, 6 O, 2(1−x) In and 2x Mn."
+      }
+     ]
+    }
+   ]
   }
  ],
  "agreed": [
