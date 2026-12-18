@@ -154,7 +154,30 @@
      "rows": [
       {
        "eq": "Na + Cl → Na^+ + Cl^−",
-       "say": "Sodium gives one electron to chlorine. Sodium becomes a plus ion and chlorine becomes a minus ion."
+       "say": "Sodium gives one electron to chlorine. Sodium becomes a plus ion and chlorine becomes a minus ion.",
+       "pic": [
+        {
+         "el": "Na",
+         "z": 11
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17
+        },
+        "→",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        }
+       ]
       }
      ]
     },
@@ -164,7 +187,42 @@
      "rows": [
       {
        "eq": "H + H → H2",
-       "say": "Two hydrogen atoms join and share one pair of electrons. The two atoms together are one hydrogen molecule."
+       "say": "Two hydrogen atoms join and share one pair of electrons. The two atoms together are one hydrogen molecule.",
+       "pic": [
+        {
+         "el": "H",
+         "z": 1
+        },
+        "+",
+        {
+         "el": "H",
+         "z": 1
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        }
+       ]
       }
      ]
     },
@@ -267,11 +325,39 @@
      "rows": [
       {
        "eq": "Na → Na^+ + e^−",
-       "say": "Sodium loses one electron. The e− is the electron that leaves."
+       "say": "Sodium loses one electron. The e− is the electron that leaves.",
+       "pic": [
+        {
+         "el": "Na",
+         "z": 11
+        },
+        "→",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        "+",
+        "e−"
+       ]
       },
       {
        "eq": "Cl + e^− → Cl^−",
-       "say": "Chlorine gains that electron."
+       "say": "Chlorine gains that electron.",
+       "pic": [
+        {
+         "el": "Cl",
+         "z": 17
+        },
+        "+",
+        "e−",
+        "→",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        }
+       ]
       },
       {
        "eq": "2 Na + Cl2 → 2 NaCl",
@@ -392,7 +478,150 @@
      "rows": [
       {
        "eq": "2 H2 + O2 → 2 H2O",
-       "say": "Hydrogen and oxygen join by sharing. The sharing in water is shown by this equation: 2 hydrogen molecules and 1 oxygen molecule make 2 water molecules."
+       "say": "Hydrogen and oxygen join by sharing. The sharing in water is shown by this equation: 2 hydrogen molecules and 1 oxygen molecule make 2 water molecules.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
       }
      ]
     },

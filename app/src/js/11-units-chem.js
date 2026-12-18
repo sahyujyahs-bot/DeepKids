@@ -26,7 +26,8 @@ function fxAtom(a) {
       .map((k, i) =>
         Array.from({ length: k }, (_, j) => {
           const t = (2 * Math.PI * j) / k - Math.PI / 2 + (i % 2) * (Math.PI / k);
-          return `<circle class="${i === sh.length - 1 ? "fxev" : "fxe"}" cx="${(half + r(i) * Math.cos(t)).toFixed(1)}" cy="${(half + r(i) * Math.sin(t)).toFixed(1)}" r="4.2"/>`;
+          const outer = i === sh.length - 1;
+          return `<circle class="${outer ? (j < (a.hi || 0) ? "fxev fxem" : "fxev") : "fxe"}" cx="${(half + r(i) * Math.cos(t)).toFixed(1)}" cy="${(half + r(i) * Math.sin(t)).toFixed(1)}" r="4.2"/>`;
         }).join(""),
       )
       .join(""),
@@ -113,19 +114,33 @@ function fxLattice(c) {
     }
   return `<div class="fxat fxmol"><svg viewBox="0 0 ${60 + (cols - 1) * S} ${60 + (rows - 1) * S}" role="img" aria-label="${esc(c.title || "lattice")}">${out}</svg></div>`;
 }
+// a line of pictures under an equation: atoms or molecules in the order the equation names them, with "+" and "→" between
+function fxPic(items) {
+  return `<div class="fxatoms fxpic">${items
+    .map((it) =>
+      typeof it === "string" ? `<span class="fxop">${esc(it)}</span>` : it.atoms ? fxMolecule(it) : fxAtom(it),
+    )
+    .join("")}</div>`;
+}
+// an electron moving from one atom to another: the equation, the atoms before, the electron crossing, the ions after, and the count
+function fxTransfer(c, T) {
+  const n = c.n || 1,
+    [f, t] = [c.from, c.to],
+    out = (z) => fxShells(z).at(-1),
+    eq = `${f.el} + ${t.el} \u2192 ${f.el}^${n > 1 ? n : ""}+ + ${t.el}^${n > 1 ? n : ""}\u2212`,
+    count = (a, ch) =>
+      `${a.el}: ${a.z} plus, ${a.z - ch} minus, so the charge is ${ch > 0 ? "+" : "\u2212"}${Math.abs(ch)}`;
+  return `<figure class="fxchart">${T}<p class="fxeqf">${fxFormula(eq)}</p><p class="fxsm"><b>1. Before.</b> ${esc(f.el)} has ${out(f.z)} outer electron${out(f.z) > 1 ? "s" : ""} (ringed). ${esc(t.el)} has ${out(t.z)} and room for ${8 - out(t.z)} more.</p><div class="fxatoms fxtr">${fxAtom({ ...f, hi: n })}<span class="fxmove">${n} electron${n > 1 ? "s" : ""} move across \u2192</span>${fxAtom(t)}</div><p class="fxsm"><b>2. After.</b> The electron${n > 1 ? "s are" : " is"} now in the outer shell of ${esc(t.el)} (ringed). ${esc(f.el)} is left with a full outer shell of ${out(f.z - n)}.</p><div class="fxatoms fxtr">${fxAtom({ ...f, charge: n })}<span class="fxmove">plus and minus pull together</span>${fxAtom({ ...t, charge: -n, hi: n })}</div><p class="fxsm"><b>3. Count the charges.</b> ${esc(count(f, n))}. ${esc(count(t, -n))}.</p></figure>`;
+}
 // the pictures a chart of type atom, transfer, molecule, lattice, metal or equation draws
 function fxChem(c) {
   const T = c.title ? `<p class="fxct">${esc(c.title)}</p>` : "";
   if (c.type === "atom")
     return `<figure class="fxchart">${T}<div class="fxatoms">${c.atoms.map(fxAtom).join("")}</div></figure>`;
-  if (c.type === "transfer") {
-    const n = c.n || 1,
-      [f, t] = [c.from, c.to];
-    return `<figure class="fxchart">${T}<p class="fxsm">Before</p><div class="fxatoms">${fxAtom(f)}<span class="fxmove">${n} electron${n > 1 ? "s" : ""} move across →</span>${fxAtom(t)}</div><p class="fxsm">After</p><div class="fxatoms">${fxAtom({ ...f, charge: n })}<span class="fxmove">+ and − pull together</span>${fxAtom({ ...t, charge: -n })}</div></figure>`;
-  }
+  if (c.type === "transfer") return fxTransfer(c, T);
   if (c.type === "lattice" || c.type === "metal")
     return `<figure class="fxchart">${T}<div class="fxatoms">${fxLattice(c)}</div>${c.say ? `<p class="fxsm">${esc(c.say)}</p>` : ""}</figure>`;
   if (c.type === "molecule")
     return `<figure class="fxchart">${T}<div class="fxatoms">${fxMolecule(c)}</div>${c.say ? `<p class="fxsm">${esc(c.say)}</p>` : ""}</figure>`;
-  return `<figure class="fxchart">${T}${c.rows.map((r) => `<div class="fxeq"><p class="fxeqf">${fxFormula(r.eq)}</p><p class="fxsm">${esc(r.say || "")}</p></div>`).join("")}</figure>`;
+  return `<figure class="fxchart">${T}${c.rows.map((r) => `<div class="fxeq"><p class="fxeqf">${fxFormula(r.eq)}</p>${r.pic ? fxPic(r.pic) : ""}<p class="fxsm">${esc(r.say || "")}</p></div>`).join("")}</figure>`;
 }
