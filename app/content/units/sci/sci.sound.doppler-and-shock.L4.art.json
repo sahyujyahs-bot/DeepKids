@@ -1,4 +1,12 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.sound.doppler-and-shock.L4/expl.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.1": {
+  "src": "media/img/sci.sound.doppler-and-shock.L4/expl.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.10": {
   "src": "media/img/sci.sound.doppler-and-shock.L4/expl.10.webp",
   "drawn": true
@@ -39,6 +47,10 @@
   "src": "media/img/sci.sound.doppler-and-shock.L4/expl.4.webp",
   "drawn": true
  },
+ "expl.5": {
+  "src": "media/img/sci.sound.doppler-and-shock.L4/expl.5.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.6": {
   "src": "media/img/sci.sound.doppler-and-shock.L4/expl.6.webp",
   "drawn": true
@@ -46,6 +58,10 @@
  "expl.7": {
   "src": "media/img/sci.sound.doppler-and-shock.L4/expl.7.webp",
   "drawn": true
+ },
+ "expl.8": {
+  "src": "media/img/sci.sound.doppler-and-shock.L4/expl.8.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.9": {
   "src": "media/img/sci.sound.doppler-and-shock.L4/expl.9.webp",
@@ -75,20 +91,64 @@
   "src": "media/img/sci.sound.doppler-and-shock.L4/intro.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "roots.0": {
+  "src": "media/img/sci.sound.doppler-and-shock.L4/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "summary": {
   "src": "media/img/sci.sound.doppler-and-shock.L4/summary.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.10": {
+  "src": "media/img/sci.sound.doppler-and-shock.L4/term.10.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.11": {
+  "src": "media/img/sci.sound.doppler-and-shock.L4/term.11.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.12": {
   "src": "media/img/sci.sound.doppler-and-shock.L4/term.12.webp",
   "credit": "Morten Ross, CC BY, via iNaturalist"
  },
+ "term.14": {
+  "src": "media/img/sci.sound.doppler-and-shock.L4/term.14.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.16": {
+  "src": "media/img/sci.sound.doppler-and-shock.L4/term.16.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.17": {
+  "src": "media/img/sci.sound.doppler-and-shock.L4/term.17.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.18": {
+  "src": "media/img/sci.sound.doppler-and-shock.L4/term.18.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.19": {
   "src": "media/img/sci.sound.doppler-and-shock.L4/term.19.webp",
   "credit": "Sushant More, CC0, via iNaturalist"
  },
+ "term.24": {
+  "src": "media/img/sci.sound.doppler-and-shock.L4/term.24.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.25": {
   "src": "media/img/sci.sound.doppler-and-shock.L4/term.25.webp",
   "credit": "NASA/JPL-Caltech, public domain"
+ },
+ "term.3": {
+  "src": "media/img/sci.sound.doppler-and-shock.L4/term.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.40": {
+  "src": "media/img/sci.sound.doppler-and-shock.L4/term.40.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.44": {
+  "src": "media/img/sci.sound.doppler-and-shock.L4/term.44.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  }
 }

@@ -1,7 +1,43 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.seeds-and-life-cycles.seed-dispersal.L3/expl.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.1": {
   "src": "media/img/sci.seeds-and-life-cycles.seed-dispersal.L3/expl.1.webp",
   "drawn": true
+ },
+ "expl.10": {
+  "src": "media/img/sci.seeds-and-life-cycles.seed-dispersal.L3/expl.10.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.11": {
+  "src": "media/img/sci.seeds-and-life-cycles.seed-dispersal.L3/expl.11.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.12": {
+  "src": "media/img/sci.seeds-and-life-cycles.seed-dispersal.L3/expl.12.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.13": {
+  "src": "media/img/sci.seeds-and-life-cycles.seed-dispersal.L3/expl.13.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.14": {
+  "src": "media/img/sci.seeds-and-life-cycles.seed-dispersal.L3/expl.14.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.16": {
+  "src": "media/img/sci.seeds-and-life-cycles.seed-dispersal.L3/expl.16.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.8": {
+  "src": "media/img/sci.seeds-and-life-cycles.seed-dispersal.L3/expl.8.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.9": {
+  "src": "media/img/sci.seeds-and-life-cycles.seed-dispersal.L3/expl.9.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "flow.e2": {
   "src": "media/img/sci.seeds-and-life-cycles.seed-dispersal.L3/flow.e2.webp",
@@ -9,6 +45,10 @@
  },
  "intro": {
   "src": "media/img/sci.seeds-and-life-cycles.seed-dispersal.L3/intro.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "roots.0": {
+  "src": "media/img/sci.seeds-and-life-cycles.seed-dispersal.L3/roots.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.e1.0": {
@@ -63,6 +103,10 @@
   "src": "media/img/sci.seeds-and-life-cycles.seed-dispersal.L3/term.18.webp",
   "drawn": true
  },
+ "term.19": {
+  "src": "media/img/sci.seeds-and-life-cycles.seed-dispersal.L3/term.19.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.2": {
   "src": "media/img/sci.seeds-and-life-cycles.seed-dispersal.L3/term.2.webp",
   "drawn": true
@@ -70,6 +114,10 @@
  "term.20": {
   "src": "media/img/sci.seeds-and-life-cycles.seed-dispersal.L3/term.20.webp",
   "drawn": true
+ },
+ "term.22": {
+  "src": "media/img/sci.seeds-and-life-cycles.seed-dispersal.L3/term.22.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.23": {
   "src": "media/img/sci.seeds-and-life-cycles.seed-dispersal.L3/term.23.webp",
@@ -82,6 +130,10 @@
  "term.26": {
   "src": "media/img/sci.seeds-and-life-cycles.seed-dispersal.L3/term.26.webp",
   "drawn": true
+ },
+ "term.29": {
+  "src": "media/img/sci.seeds-and-life-cycles.seed-dispersal.L3/term.29.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.3": {
   "src": "media/img/sci.seeds-and-life-cycles.seed-dispersal.L3/term.3.webp",
@@ -98,6 +150,10 @@
  "term.32": {
   "src": "media/img/sci.seeds-and-life-cycles.seed-dispersal.L3/term.32.webp",
   "drawn": true
+ },
+ "term.34": {
+  "src": "media/img/sci.seeds-and-life-cycles.seed-dispersal.L3/term.34.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.35": {
   "src": "media/img/sci.seeds-and-life-cycles.seed-dispersal.L3/term.35.webp",
@@ -118,6 +174,10 @@
  "term.5": {
   "src": "media/img/sci.seeds-and-life-cycles.seed-dispersal.L3/term.5.webp",
   "drawn": true
+ },
+ "term.6": {
+  "src": "media/img/sci.seeds-and-life-cycles.seed-dispersal.L3/term.6.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.8": {
   "src": "media/img/sci.seeds-and-life-cycles.seed-dispersal.L3/term.8.webp",

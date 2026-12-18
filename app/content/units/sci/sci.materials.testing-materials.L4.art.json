@@ -23,6 +23,18 @@
   "src": "media/img/sci.materials.testing-materials.L4/expl.4.webp",
   "drawn": true
  },
+ "expl.5": {
+  "src": "media/img/sci.materials.testing-materials.L4/expl.5.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.6": {
+  "src": "media/img/sci.materials.testing-materials.L4/expl.6.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.7": {
+  "src": "media/img/sci.materials.testing-materials.L4/expl.7.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.8": {
   "src": "media/img/sci.materials.testing-materials.L4/expl.8.webp",
   "drawn": true
@@ -254,6 +266,10 @@
  "term.14": {
   "src": "media/img/sci.materials.testing-materials.L4/term.14.webp",
   "drawn": true
+ },
+ "term.15": {
+  "src": "media/img/sci.materials.testing-materials.L4/term.15.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.16": {
   "src": "media/img/sci.materials.testing-materials.L4/term.16.webp",

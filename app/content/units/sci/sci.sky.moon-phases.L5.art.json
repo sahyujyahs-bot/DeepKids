@@ -1,4 +1,8 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.sky.moon-phases.L5/expl.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.1": {
   "src": "media/img/sci.sky.moon-phases.L5/expl.1.webp",
   "drawn": true
@@ -10,6 +14,10 @@
  "expl.12": {
   "src": "media/img/sci.sky.moon-phases.L5/expl.12.webp",
   "credit": "NASA/Carla Thomas, public domain"
+ },
+ "expl.13": {
+  "src": "media/img/sci.sky.moon-phases.L5/expl.13.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.2": {
   "src": "media/img/sci.sky.moon-phases.L5/expl.2.webp",
@@ -90,6 +98,10 @@
  "intro": {
   "src": "media/img/sci.sky.moon-phases.L5/intro.webp",
   "credit": "Illustration made with OpenArt (GPT Image 2.5) from a DeepKids brief"
+ },
+ "roots.0": {
+  "src": "media/img/sci.sky.moon-phases.L5/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
   "src": "media/img/sci.sky.moon-phases.L5/setup.a1.0.webp",
@@ -295,9 +307,17 @@
   "src": "media/img/sci.sky.moon-phases.L5/term.4.webp",
   "drawn": true
  },
+ "term.5": {
+  "src": "media/img/sci.sky.moon-phases.L5/term.5.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.6": {
   "src": "media/img/sci.sky.moon-phases.L5/term.6.webp",
   "drawn": true
+ },
+ "term.7": {
+  "src": "media/img/sci.sky.moon-phases.L5/term.7.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.8": {
   "src": "media/img/sci.sky.moon-phases.L5/term.8.webp",

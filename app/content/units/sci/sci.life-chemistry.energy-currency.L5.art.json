@@ -7,6 +7,10 @@
   "src": "media/img/sci.life-chemistry.energy-currency.L5/expl.1.webp",
   "drawn": true
  },
+ "expl.10": {
+  "src": "media/img/sci.life-chemistry.energy-currency.L5/expl.10.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.11": {
   "src": "media/img/sci.life-chemistry.energy-currency.L5/expl.11.webp",
   "drawn": true
@@ -14,6 +18,10 @@
  "expl.12": {
   "src": "media/img/sci.life-chemistry.energy-currency.L5/expl.12.webp",
   "drawn": true
+ },
+ "expl.13": {
+  "src": "media/img/sci.life-chemistry.energy-currency.L5/expl.13.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.14": {
   "src": "media/img/sci.life-chemistry.energy-currency.L5/expl.14.webp",
@@ -23,9 +31,17 @@
   "src": "media/img/sci.life-chemistry.energy-currency.L5/expl.15.webp",
   "drawn": true
  },
+ "expl.16": {
+  "src": "media/img/sci.life-chemistry.energy-currency.L5/expl.16.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.17": {
   "src": "media/img/sci.life-chemistry.energy-currency.L5/expl.17.webp",
   "drawn": true
+ },
+ "expl.18": {
+  "src": "media/img/sci.life-chemistry.energy-currency.L5/expl.18.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.19": {
   "src": "media/img/sci.life-chemistry.energy-currency.L5/expl.19.webp",
@@ -51,6 +67,10 @@
   "src": "media/img/sci.life-chemistry.energy-currency.L5/expl.6.webp",
   "drawn": true
  },
+ "expl.7": {
+  "src": "media/img/sci.life-chemistry.energy-currency.L5/expl.7.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.8": {
   "src": "media/img/sci.life-chemistry.energy-currency.L5/expl.8.webp",
   "drawn": true
@@ -61,6 +81,10 @@
  },
  "intro": {
   "src": "media/img/sci.life-chemistry.energy-currency.L5/intro.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "roots.0": {
+  "src": "media/img/sci.life-chemistry.energy-currency.L5/roots.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.e1.1": {
@@ -103,6 +127,10 @@
   "src": "media/img/sci.life-chemistry.energy-currency.L5/term.14.webp",
   "drawn": true
  },
+ "term.15": {
+  "src": "media/img/sci.life-chemistry.energy-currency.L5/term.15.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.16": {
   "src": "media/img/sci.life-chemistry.energy-currency.L5/term.16.webp",
   "drawn": true
@@ -131,13 +159,25 @@
   "src": "media/img/sci.life-chemistry.energy-currency.L5/term.27.webp",
   "drawn": true
  },
+ "term.29": {
+  "src": "media/img/sci.life-chemistry.energy-currency.L5/term.29.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.34": {
   "src": "media/img/sci.life-chemistry.energy-currency.L5/term.34.webp",
   "drawn": true
  },
+ "term.36": {
+  "src": "media/img/sci.life-chemistry.energy-currency.L5/term.36.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.37": {
   "src": "media/img/sci.life-chemistry.energy-currency.L5/term.37.webp",
   "drawn": true
+ },
+ "term.38": {
+  "src": "media/img/sci.life-chemistry.energy-currency.L5/term.38.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.39": {
   "src": "media/img/sci.life-chemistry.energy-currency.L5/term.39.webp",

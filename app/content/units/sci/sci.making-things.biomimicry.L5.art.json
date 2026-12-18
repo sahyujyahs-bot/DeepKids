@@ -31,6 +31,10 @@
   "src": "media/img/sci.making-things.biomimicry.L5/expl.15.webp",
   "drawn": true
  },
+ "expl.16": {
+  "src": "media/img/sci.making-things.biomimicry.L5/expl.16.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.17": {
   "src": "media/img/sci.making-things.biomimicry.L5/expl.17.webp",
   "drawn": true
@@ -38,6 +42,10 @@
  "expl.18": {
   "src": "media/img/sci.making-things.biomimicry.L5/expl.18.webp",
   "drawn": true
+ },
+ "expl.19": {
+  "src": "media/img/sci.making-things.biomimicry.L5/expl.19.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.2": {
   "src": "media/img/sci.making-things.biomimicry.L5/expl.2.webp",
@@ -163,17 +171,45 @@
   "src": "media/img/sci.making-things.biomimicry.L5/term.11.webp",
   "drawn": true
  },
+ "term.13": {
+  "src": "media/img/sci.making-things.biomimicry.L5/term.13.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.14": {
+  "src": "media/img/sci.making-things.biomimicry.L5/term.14.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.15": {
   "src": "media/img/sci.making-things.biomimicry.L5/term.15.webp",
   "drawn": true
+ },
+ "term.16": {
+  "src": "media/img/sci.making-things.biomimicry.L5/term.16.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.18": {
   "src": "media/img/sci.making-things.biomimicry.L5/term.18.webp",
   "drawn": true
  },
+ "term.19": {
+  "src": "media/img/sci.making-things.biomimicry.L5/term.19.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.2": {
+  "src": "media/img/sci.making-things.biomimicry.L5/term.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.20": {
+  "src": "media/img/sci.making-things.biomimicry.L5/term.20.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.21": {
   "src": "media/img/sci.making-things.biomimicry.L5/term.21.webp",
   "drawn": true
+ },
+ "term.22": {
+  "src": "media/img/sci.making-things.biomimicry.L5/term.22.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.23": {
   "src": "media/img/sci.making-things.biomimicry.L5/term.23.webp",
@@ -195,9 +231,25 @@
   "src": "media/img/sci.making-things.biomimicry.L5/term.3.webp",
   "drawn": true
  },
+ "term.30": {
+  "src": "media/img/sci.making-things.biomimicry.L5/term.30.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.33": {
   "src": "media/img/sci.making-things.biomimicry.L5/term.33.webp",
   "drawn": true
+ },
+ "term.35": {
+  "src": "media/img/sci.making-things.biomimicry.L5/term.35.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.38": {
+  "src": "media/img/sci.making-things.biomimicry.L5/term.38.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.5": {
+  "src": "media/img/sci.making-things.biomimicry.L5/term.5.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.6": {
   "src": "media/img/sci.making-things.biomimicry.L5/term.6.webp",
@@ -206,5 +258,9 @@
  "term.7": {
   "src": "media/img/sci.making-things.biomimicry.L5/term.7.webp",
   "drawn": true
+ },
+ "term.8": {
+  "src": "media/img/sci.making-things.biomimicry.L5/term.8.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  }
 }

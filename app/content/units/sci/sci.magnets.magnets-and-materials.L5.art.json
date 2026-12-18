@@ -103,6 +103,10 @@
   "src": "media/img/sci.magnets.magnets-and-materials.L5/intro.webp",
   "drawn": true
  },
+ "roots.0": {
+  "src": "media/img/sci.magnets.magnets-and-materials.L5/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.a1.0": {
   "src": "media/img/sci.magnets.magnets-and-materials.L5/setup.a1.0.webp",
   "drawn": true
@@ -270,6 +274,10 @@
  "term.12": {
   "src": "media/img/sci.magnets.magnets-and-materials.L5/term.12.webp",
   "drawn": true
+ },
+ "term.14": {
+  "src": "media/img/sci.magnets.magnets-and-materials.L5/term.14.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.2": {
   "src": "media/img/sci.magnets.magnets-and-materials.L5/term.2.webp",

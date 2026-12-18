@@ -7,6 +7,10 @@
   "src": "media/img/sci.body.kidneys-and-waste.L4/expl.10.webp",
   "drawn": true
  },
+ "expl.2": {
+  "src": "media/img/sci.body.kidneys-and-waste.L4/expl.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.3": {
   "src": "media/img/sci.body.kidneys-and-waste.L4/expl.3.webp",
   "drawn": true
@@ -18,6 +22,10 @@
  "expl.5": {
   "src": "media/img/sci.body.kidneys-and-waste.L4/expl.5.webp",
   "drawn": true
+ },
+ "expl.6": {
+  "src": "media/img/sci.body.kidneys-and-waste.L4/expl.6.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.7": {
   "src": "media/img/sci.body.kidneys-and-waste.L4/expl.7.webp",
@@ -66,6 +74,10 @@
  "intro": {
   "src": "media/img/sci.body.kidneys-and-waste.L4/intro.webp",
   "drawn": true
+ },
+ "roots.0": {
+  "src": "media/img/sci.body.kidneys-and-waste.L4/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
   "src": "media/img/sci.body.kidneys-and-waste.L4/setup.a1.0.webp",
@@ -199,9 +211,21 @@
   "src": "media/img/sci.body.kidneys-and-waste.L4/term.0.webp",
   "drawn": true
  },
+ "term.1": {
+  "src": "media/img/sci.body.kidneys-and-waste.L4/term.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.10": {
   "src": "media/img/sci.body.kidneys-and-waste.L4/term.10.webp",
   "drawn": true
+ },
+ "term.11": {
+  "src": "media/img/sci.body.kidneys-and-waste.L4/term.11.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.13": {
+  "src": "media/img/sci.body.kidneys-and-waste.L4/term.13.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.3": {
   "src": "media/img/sci.body.kidneys-and-waste.L4/term.3.webp",

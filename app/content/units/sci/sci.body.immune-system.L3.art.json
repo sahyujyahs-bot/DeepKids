@@ -115,6 +115,10 @@
   "src": "media/img/sci.body.immune-system.L3/intro.webp",
   "drawn": true
  },
+ "roots.0": {
+  "src": "media/img/sci.body.immune-system.L3/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.a1.0": {
   "src": "media/img/sci.body.immune-system.L3/setup.a1.0.webp",
   "drawn": true
@@ -314,6 +318,10 @@
  "term.17": {
   "src": "media/img/sci.body.immune-system.L3/term.17.webp",
   "drawn": true
+ },
+ "term.18": {
+  "src": "media/img/sci.body.immune-system.L3/term.18.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.19": {
   "src": "media/img/sci.body.immune-system.L3/term.19.webp",

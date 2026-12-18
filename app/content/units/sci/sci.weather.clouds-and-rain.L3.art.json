@@ -15,13 +15,25 @@
   "src": "media/img/sci.weather.clouds-and-rain.L3/expl.14.webp",
   "drawn": true
  },
+ "expl.18": {
+  "src": "media/img/sci.weather.clouds-and-rain.L3/expl.18.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.2": {
   "src": "media/img/sci.weather.clouds-and-rain.L3/expl.2.webp",
   "drawn": true
  },
+ "expl.21": {
+  "src": "media/img/sci.weather.clouds-and-rain.L3/expl.21.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "intro": {
   "src": "media/img/sci.weather.clouds-and-rain.L3/intro.webp",
   "drawn": true
+ },
+ "roots.0": {
+  "src": "media/img/sci.weather.clouds-and-rain.L3/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.weather.clouds-and-rain.L3/summary.webp",
@@ -95,6 +107,10 @@
   "src": "media/img/sci.weather.clouds-and-rain.L3/term.27.webp",
   "drawn": true
  },
+ "term.29": {
+  "src": "media/img/sci.weather.clouds-and-rain.L3/term.29.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.3": {
   "src": "media/img/sci.weather.clouds-and-rain.L3/term.3.webp",
   "drawn": true
@@ -127,6 +143,10 @@
   "src": "media/img/sci.weather.clouds-and-rain.L3/term.36.webp",
   "drawn": true
  },
+ "term.38": {
+  "src": "media/img/sci.weather.clouds-and-rain.L3/term.38.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.40": {
   "src": "media/img/sci.weather.clouds-and-rain.L3/term.40.webp",
   "drawn": true
@@ -142,6 +162,10 @@
  "term.44": {
   "src": "media/img/sci.weather.clouds-and-rain.L3/term.44.webp",
   "drawn": true
+ },
+ "term.6": {
+  "src": "media/img/sci.weather.clouds-and-rain.L3/term.6.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.7": {
   "src": "media/img/sci.weather.clouds-and-rain.L3/term.7.webp",

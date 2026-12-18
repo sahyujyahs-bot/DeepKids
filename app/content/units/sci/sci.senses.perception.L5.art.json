@@ -19,9 +19,21 @@
   "src": "media/img/sci.senses.perception.L5/expl.12.webp",
   "drawn": true
  },
+ "expl.13": {
+  "src": "media/img/sci.senses.perception.L5/expl.13.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.14": {
+  "src": "media/img/sci.senses.perception.L5/expl.14.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.15": {
   "src": "media/img/sci.senses.perception.L5/expl.15.webp",
   "drawn": true
+ },
+ "expl.16": {
+  "src": "media/img/sci.senses.perception.L5/expl.16.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.17": {
   "src": "media/img/sci.senses.perception.L5/expl.17.webp",
@@ -47,9 +59,21 @@
   "src": "media/img/sci.senses.perception.L5/expl.3.webp",
   "drawn": true
  },
+ "expl.4": {
+  "src": "media/img/sci.senses.perception.L5/expl.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.5": {
   "src": "media/img/sci.senses.perception.L5/expl.5.webp",
   "drawn": true
+ },
+ "expl.7": {
+  "src": "media/img/sci.senses.perception.L5/expl.7.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.8": {
+  "src": "media/img/sci.senses.perception.L5/expl.8.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.9": {
   "src": "media/img/sci.senses.perception.L5/expl.9.webp",
@@ -74,6 +98,10 @@
  "intro": {
   "src": "media/img/sci.senses.perception.L5/intro.webp",
   "drawn": true
+ },
+ "roots.0": {
+  "src": "media/img/sci.senses.perception.L5/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.e1.0": {
   "src": "media/img/sci.senses.perception.L5/setup.e1.0.webp",
@@ -119,6 +147,10 @@
   "src": "media/img/sci.senses.perception.L5/term.12.webp",
   "drawn": true
  },
+ "term.13": {
+  "src": "media/img/sci.senses.perception.L5/term.13.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.14": {
   "src": "media/img/sci.senses.perception.L5/term.14.webp",
   "drawn": true
@@ -135,13 +167,29 @@
   "src": "media/img/sci.senses.perception.L5/term.17.webp",
   "drawn": true
  },
+ "term.18": {
+  "src": "media/img/sci.senses.perception.L5/term.18.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.19": {
+  "src": "media/img/sci.senses.perception.L5/term.19.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.2": {
   "src": "media/img/sci.senses.perception.L5/term.2.webp",
   "drawn": true
  },
+ "term.20": {
+  "src": "media/img/sci.senses.perception.L5/term.20.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.21": {
   "src": "media/img/sci.senses.perception.L5/term.21.webp",
   "drawn": true
+ },
+ "term.22": {
+  "src": "media/img/sci.senses.perception.L5/term.22.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.23": {
   "src": "media/img/sci.senses.perception.L5/term.23.webp",
@@ -158,6 +206,10 @@
  "term.26": {
   "src": "media/img/sci.senses.perception.L5/term.26.webp",
   "drawn": true
+ },
+ "term.27": {
+  "src": "media/img/sci.senses.perception.L5/term.27.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.28": {
   "src": "media/img/sci.senses.perception.L5/term.28.webp",
@@ -179,6 +231,14 @@
   "src": "media/img/sci.senses.perception.L5/term.31.webp",
   "drawn": true
  },
+ "term.32": {
+  "src": "media/img/sci.senses.perception.L5/term.32.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.33": {
+  "src": "media/img/sci.senses.perception.L5/term.33.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.34": {
   "src": "media/img/sci.senses.perception.L5/term.34.webp",
   "drawn": true
@@ -186,6 +246,10 @@
  "term.4": {
   "src": "media/img/sci.senses.perception.L5/term.4.webp",
   "drawn": true
+ },
+ "term.5": {
+  "src": "media/img/sci.senses.perception.L5/term.5.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.6": {
   "src": "media/img/sci.senses.perception.L5/term.6.webp",

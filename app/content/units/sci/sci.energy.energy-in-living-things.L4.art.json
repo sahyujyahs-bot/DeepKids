@@ -1,4 +1,12 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.energy.energy-in-living-things.L4/expl.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.1": {
+  "src": "media/img/sci.energy.energy-in-living-things.L4/expl.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.10": {
   "src": "media/img/sci.energy.energy-in-living-things.L4/expl.10.webp",
   "drawn": true
@@ -6,6 +14,14 @@
  "expl.11": {
   "src": "media/img/sci.energy.energy-in-living-things.L4/expl.11.webp",
   "drawn": true
+ },
+ "expl.12": {
+  "src": "media/img/sci.energy.energy-in-living-things.L4/expl.12.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.13": {
+  "src": "media/img/sci.energy.energy-in-living-things.L4/expl.13.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.14": {
   "src": "media/img/sci.energy.energy-in-living-things.L4/expl.14.webp",
@@ -22,6 +38,10 @@
  "expl.17": {
   "src": "media/img/sci.energy.energy-in-living-things.L4/expl.17.webp",
   "drawn": true
+ },
+ "expl.18": {
+  "src": "media/img/sci.energy.energy-in-living-things.L4/expl.18.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.19": {
   "src": "media/img/sci.energy.energy-in-living-things.L4/expl.19.webp",
@@ -54,6 +74,10 @@
  "expl.6": {
   "src": "media/img/sci.energy.energy-in-living-things.L4/expl.6.webp",
   "drawn": true
+ },
+ "expl.7": {
+  "src": "media/img/sci.energy.energy-in-living-things.L4/expl.7.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.8": {
   "src": "media/img/sci.energy.energy-in-living-things.L4/expl.8.webp",
@@ -99,6 +123,10 @@
   "src": "media/img/sci.energy.energy-in-living-things.L4/intro.webp",
   "credit": "swanand kesari, CC BY, via iNaturalist"
  },
+ "roots.0": {
+  "src": "media/img/sci.energy.energy-in-living-things.L4/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.0": {
   "src": "media/img/sci.energy.energy-in-living-things.L4/setup.e1.0.webp",
   "drawn": true
@@ -127,6 +155,10 @@
   "src": "media/img/sci.energy.energy-in-living-things.L4/summary.webp",
   "drawn": true
  },
+ "term.0": {
+  "src": "media/img/sci.energy.energy-in-living-things.L4/term.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.1": {
   "src": "media/img/sci.energy.energy-in-living-things.L4/term.1.webp",
   "drawn": true
@@ -134,6 +166,10 @@
  "term.10": {
   "src": "media/img/sci.energy.energy-in-living-things.L4/term.10.webp",
   "drawn": true
+ },
+ "term.11": {
+  "src": "media/img/sci.energy.energy-in-living-things.L4/term.11.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.12": {
   "src": "media/img/sci.energy.energy-in-living-things.L4/term.12.webp",
@@ -167,6 +203,10 @@
   "src": "media/img/sci.energy.energy-in-living-things.L4/term.19.webp",
   "drawn": true
  },
+ "term.2": {
+  "src": "media/img/sci.energy.energy-in-living-things.L4/term.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.20": {
   "src": "media/img/sci.energy.energy-in-living-things.L4/term.20.webp",
   "drawn": true
@@ -183,6 +223,14 @@
   "src": "media/img/sci.energy.energy-in-living-things.L4/term.23.webp",
   "drawn": true
  },
+ "term.24": {
+  "src": "media/img/sci.energy.energy-in-living-things.L4/term.24.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.25": {
+  "src": "media/img/sci.energy.energy-in-living-things.L4/term.25.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.26": {
   "src": "media/img/sci.energy.energy-in-living-things.L4/term.26.webp",
   "drawn": true
@@ -195,9 +243,21 @@
   "src": "media/img/sci.energy.energy-in-living-things.L4/term.28.webp",
   "drawn": true
  },
+ "term.29": {
+  "src": "media/img/sci.energy.energy-in-living-things.L4/term.29.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.3": {
+  "src": "media/img/sci.energy.energy-in-living-things.L4/term.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.30": {
   "src": "media/img/sci.energy.energy-in-living-things.L4/term.30.webp",
   "drawn": true
+ },
+ "term.31": {
+  "src": "media/img/sci.energy.energy-in-living-things.L4/term.31.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.32": {
   "src": "media/img/sci.energy.energy-in-living-things.L4/term.32.webp",
@@ -243,9 +303,21 @@
   "src": "media/img/sci.energy.energy-in-living-things.L4/term.41.webp",
   "drawn": true
  },
+ "term.42": {
+  "src": "media/img/sci.energy.energy-in-living-things.L4/term.42.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.43": {
+  "src": "media/img/sci.energy.energy-in-living-things.L4/term.43.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.44": {
   "src": "media/img/sci.energy.energy-in-living-things.L4/term.44.webp",
   "drawn": true
+ },
+ "term.45": {
+  "src": "media/img/sci.energy.energy-in-living-things.L4/term.45.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.5": {
   "src": "media/img/sci.energy.energy-in-living-things.L4/term.5.webp",

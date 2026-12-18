@@ -39,6 +39,10 @@
   "src": "media/img/sci.what-is-life.cells.L3/expl.7.webp",
   "drawn": true
  },
+ "expl.8": {
+  "src": "media/img/sci.what-is-life.cells.L3/expl.8.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.9": {
   "src": "media/img/sci.what-is-life.cells.L3/expl.9.webp",
   "credit": "OpenStax, Chemistry: Atoms First (2016), CC BY 4.0, Figure 2.29"
@@ -66,6 +70,10 @@
  "intro": {
   "src": "media/img/sci.what-is-life.cells.L3/intro.webp",
   "drawn": true
+ },
+ "roots.0": {
+  "src": "media/img/sci.what-is-life.cells.L3/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
   "src": "media/img/sci.what-is-life.cells.L3/setup.a1.0.webp",
@@ -254,6 +262,10 @@
  "term.0": {
   "src": "media/img/sci.what-is-life.cells.L3/term.0.webp",
   "credit": "loganrickert, CC BY 2.0, via Wikimedia Commons"
+ },
+ "term.1": {
+  "src": "media/img/sci.what-is-life.cells.L3/term.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.10": {
   "src": "media/img/sci.what-is-life.cells.L3/term.10.webp",

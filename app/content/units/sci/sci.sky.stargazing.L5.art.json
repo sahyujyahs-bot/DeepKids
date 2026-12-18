@@ -11,6 +11,14 @@
   "src": "media/img/sci.sky.stargazing.L5/expl.10.webp",
   "drawn": true
  },
+ "expl.11": {
+  "src": "media/img/sci.sky.stargazing.L5/expl.11.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.12": {
+  "src": "media/img/sci.sky.stargazing.L5/expl.12.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.13": {
   "src": "media/img/sci.sky.stargazing.L5/expl.13.webp",
   "drawn": true
@@ -30,6 +38,10 @@
  "expl.17": {
   "src": "media/img/sci.sky.stargazing.L5/expl.17.webp",
   "drawn": true
+ },
+ "expl.18": {
+  "src": "media/img/sci.sky.stargazing.L5/expl.18.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.19": {
   "src": "media/img/sci.sky.stargazing.L5/expl.19.webp",
@@ -106,6 +118,10 @@
  "intro": {
   "src": "media/img/sci.sky.stargazing.L5/intro.webp",
   "credit": "NASA, public domain"
+ },
+ "roots.0": {
+  "src": "media/img/sci.sky.stargazing.L5/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
   "src": "media/img/sci.sky.stargazing.L5/setup.a1.0.webp",

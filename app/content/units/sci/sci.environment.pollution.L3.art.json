@@ -27,6 +27,14 @@
   "src": "media/img/sci.environment.pollution.L3/expl.6.webp",
   "drawn": true
  },
+ "expl.7": {
+  "src": "media/img/sci.environment.pollution.L3/expl.7.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.8": {
+  "src": "media/img/sci.environment.pollution.L3/expl.8.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "flow.a1": {
   "src": "media/img/sci.environment.pollution.L3/flow.a1.webp",
   "drawn": true
@@ -70,6 +78,10 @@
  "intro": {
   "src": "media/img/sci.environment.pollution.L3/intro.webp",
   "drawn": true
+ },
+ "roots.0": {
+  "src": "media/img/sci.environment.pollution.L3/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
   "src": "media/img/sci.environment.pollution.L3/setup.a1.0.webp",
@@ -186,6 +198,10 @@
  "term.1": {
   "src": "media/img/sci.environment.pollution.L3/term.1.webp",
   "drawn": true
+ },
+ "term.10": {
+  "src": "media/img/sci.environment.pollution.L3/term.10.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.2": {
   "src": "media/img/sci.environment.pollution.L3/term.2.webp",

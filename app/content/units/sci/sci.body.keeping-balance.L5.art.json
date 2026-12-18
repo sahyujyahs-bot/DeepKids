@@ -27,6 +27,10 @@
   "src": "media/img/sci.body.keeping-balance.L5/expl.3.webp",
   "drawn": true
  },
+ "expl.4": {
+  "src": "media/img/sci.body.keeping-balance.L5/expl.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.5": {
   "src": "media/img/sci.body.keeping-balance.L5/expl.5.webp",
   "drawn": true
@@ -42,6 +46,10 @@
  "expl.8": {
   "src": "media/img/sci.body.keeping-balance.L5/expl.8.webp",
   "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.body.keeping-balance.L5/expl.9.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "flow.a2": {
   "src": "media/img/sci.body.keeping-balance.L5/flow.a2.webp",
@@ -71,6 +79,10 @@
   "src": "media/img/sci.body.keeping-balance.L5/intro.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "roots.0": {
+  "src": "media/img/sci.body.keeping-balance.L5/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "story.2": {
   "src": "media/img/sci.body.keeping-balance.L5/story.2.webp",
   "drawn": true
@@ -86,6 +98,14 @@
  "summary": {
   "src": "media/img/sci.body.keeping-balance.L5/summary.webp",
   "drawn": true
+ },
+ "term.0": {
+  "src": "media/img/sci.body.keeping-balance.L5/term.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.1": {
+  "src": "media/img/sci.body.keeping-balance.L5/term.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.10": {
   "src": "media/img/sci.body.keeping-balance.L5/term.10.webp",
@@ -143,6 +163,10 @@
   "src": "media/img/sci.body.keeping-balance.L5/term.22.webp",
   "drawn": true
  },
+ "term.23": {
+  "src": "media/img/sci.body.keeping-balance.L5/term.23.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.3": {
   "src": "media/img/sci.body.keeping-balance.L5/term.3.webp",
   "drawn": true
@@ -158,6 +182,10 @@
  "term.6": {
   "src": "media/img/sci.body.keeping-balance.L5/term.6.webp",
   "drawn": true
+ },
+ "term.7": {
+  "src": "media/img/sci.body.keeping-balance.L5/term.7.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.8": {
   "src": "media/img/sci.body.keeping-balance.L5/term.8.webp",

@@ -1,4 +1,8 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.gravity.orbits.L4/expl.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.1": {
   "src": "media/img/sci.gravity.orbits.L4/expl.1.webp",
   "drawn": true
@@ -55,6 +59,10 @@
   "src": "media/img/sci.gravity.orbits.L4/expl.3.webp",
   "drawn": true
  },
+ "expl.4": {
+  "src": "media/img/sci.gravity.orbits.L4/expl.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.5": {
   "src": "media/img/sci.gravity.orbits.L4/expl.5.webp",
   "drawn": true
@@ -107,6 +115,10 @@
   "src": "media/img/sci.gravity.orbits.L4/intro.webp",
   "credit": "NASA, public domain"
  },
+ "roots.0": {
+  "src": "media/img/sci.gravity.orbits.L4/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.2": {
   "src": "media/img/sci.gravity.orbits.L4/setup.e1.2.webp",
   "drawn": true
@@ -119,6 +131,10 @@
   "src": "media/img/sci.gravity.orbits.L4/summary.webp",
   "credit": "NASA · Public domain · Wikimedia Commons"
  },
+ "term.0": {
+  "src": "media/img/sci.gravity.orbits.L4/term.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.1": {
   "src": "media/img/sci.gravity.orbits.L4/term.1.webp",
   "drawn": true
@@ -126,6 +142,10 @@
  "term.10": {
   "src": "media/img/sci.gravity.orbits.L4/term.10.webp",
   "drawn": true
+ },
+ "term.11": {
+  "src": "media/img/sci.gravity.orbits.L4/term.11.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.15": {
   "src": "media/img/sci.gravity.orbits.L4/term.15.webp",
@@ -142,6 +162,14 @@
  "term.18": {
   "src": "media/img/sci.gravity.orbits.L4/term.18.webp",
   "drawn": true
+ },
+ "term.2": {
+  "src": "media/img/sci.gravity.orbits.L4/term.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.20": {
+  "src": "media/img/sci.gravity.orbits.L4/term.20.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.21": {
   "src": "media/img/sci.gravity.orbits.L4/term.21.webp",

@@ -63,6 +63,10 @@
   "src": "media/img/sci.ecology.interdependence.L5/intro.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "roots.0": {
+  "src": "media/img/sci.ecology.interdependence.L5/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.0": {
   "src": "media/img/sci.ecology.interdependence.L5/setup.e1.0.webp",
   "drawn": true
@@ -95,8 +99,20 @@
   "src": "media/img/sci.ecology.interdependence.L5/term.11.webp",
   "credit": "🪶🐾☘️Nandan Sreejith🦌🍄🌍, CC BY, via iNaturalist"
  },
+ "term.13": {
+  "src": "media/img/sci.ecology.interdependence.L5/term.13.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.2": {
   "src": "media/img/sci.ecology.interdependence.L5/term.2.webp",
   "drawn": true
+ },
+ "term.4": {
+  "src": "media/img/sci.ecology.interdependence.L5/term.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.7": {
+  "src": "media/img/sci.ecology.interdependence.L5/term.7.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  }
 }

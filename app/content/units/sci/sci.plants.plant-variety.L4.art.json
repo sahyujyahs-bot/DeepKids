@@ -3,6 +3,10 @@
   "src": "media/img/sci.plants.plant-variety.L4/expl.0.webp",
   "drawn": true
  },
+ "expl.1": {
+  "src": "media/img/sci.plants.plant-variety.L4/expl.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.10": {
   "src": "media/img/sci.plants.plant-variety.L4/expl.10.webp",
   "credit": "Morten Ross, CC BY, via iNaturalist"
@@ -26,6 +30,10 @@
  "expl.15": {
   "src": "media/img/sci.plants.plant-variety.L4/expl.15.webp",
   "drawn": true
+ },
+ "expl.16": {
+  "src": "media/img/sci.plants.plant-variety.L4/expl.16.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.17": {
   "src": "media/img/sci.plants.plant-variety.L4/expl.17.webp",
@@ -51,9 +59,17 @@
   "src": "media/img/sci.plants.plant-variety.L4/expl.6.webp",
   "drawn": true
  },
+ "expl.7": {
+  "src": "media/img/sci.plants.plant-variety.L4/expl.7.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.8": {
   "src": "media/img/sci.plants.plant-variety.L4/expl.8.webp",
   "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.plants.plant-variety.L4/expl.9.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "flow.a2": {
   "src": "media/img/sci.plants.plant-variety.L4/flow.a2.webp",
@@ -282,6 +298,10 @@
  "term.13": {
   "src": "media/img/sci.plants.plant-variety.L4/term.13.webp",
   "credit": "🪶🐾☘️Nandan Sreejith🦌🍄🌍, CC BY, via iNaturalist"
+ },
+ "term.3": {
+  "src": "media/img/sci.plants.plant-variety.L4/term.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.9": {
   "src": "media/img/sci.plants.plant-variety.L4/term.9.webp",

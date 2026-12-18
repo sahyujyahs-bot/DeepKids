@@ -7,6 +7,10 @@
   "src": "media/img/sci.planet-earth.maps-and-directions.L5/expl.1.webp",
   "drawn": true
  },
+ "expl.10": {
+  "src": "media/img/sci.planet-earth.maps-and-directions.L5/expl.10.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.11": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L5/expl.11.webp",
   "drawn": true
@@ -26,6 +30,10 @@
  "expl.15": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L5/expl.15.webp",
   "drawn": true
+ },
+ "expl.16": {
+  "src": "media/img/sci.planet-earth.maps-and-directions.L5/expl.16.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.2": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L5/expl.2.webp",
@@ -85,6 +93,10 @@
  },
  "intro": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L5/intro.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "roots.0": {
+  "src": "media/img/sci.planet-earth.maps-and-directions.L5/roots.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
@@ -207,6 +219,10 @@
   "src": "media/img/sci.planet-earth.maps-and-directions.L5/story.4.webp",
   "drawn": true
  },
+ "summary": {
+  "src": "media/img/sci.planet-earth.maps-and-directions.L5/summary.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.0": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L5/term.0.webp",
   "drawn": true
@@ -247,6 +263,10 @@
   "src": "media/img/sci.planet-earth.maps-and-directions.L5/term.17.webp",
   "drawn": true
  },
+ "term.18": {
+  "src": "media/img/sci.planet-earth.maps-and-directions.L5/term.18.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.2": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L5/term.2.webp",
   "drawn": true
@@ -271,9 +291,17 @@
   "src": "media/img/sci.planet-earth.maps-and-directions.L5/term.24.webp",
   "drawn": true
  },
+ "term.25": {
+  "src": "media/img/sci.planet-earth.maps-and-directions.L5/term.25.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.26": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L5/term.26.webp",
   "drawn": true
+ },
+ "term.27": {
+  "src": "media/img/sci.planet-earth.maps-and-directions.L5/term.27.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.28": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L5/term.28.webp",

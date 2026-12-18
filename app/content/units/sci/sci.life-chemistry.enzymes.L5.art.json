@@ -1,7 +1,15 @@
 {
+ "expl.1": {
+  "src": "media/img/sci.life-chemistry.enzymes.L5/expl.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.10": {
   "src": "media/img/sci.life-chemistry.enzymes.L5/expl.10.webp",
   "drawn": true
+ },
+ "expl.11": {
+  "src": "media/img/sci.life-chemistry.enzymes.L5/expl.11.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.12": {
   "src": "media/img/sci.life-chemistry.enzymes.L5/expl.12.webp",
@@ -77,6 +85,10 @@
  },
  "intro": {
   "src": "media/img/sci.life-chemistry.enzymes.L5/intro.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "roots.0": {
+  "src": "media/img/sci.life-chemistry.enzymes.L5/roots.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.e1.0": {

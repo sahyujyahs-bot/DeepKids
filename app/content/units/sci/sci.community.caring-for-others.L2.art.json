@@ -1,4 +1,32 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.community.caring-for-others.L2/expl.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.1": {
+  "src": "media/img/sci.community.caring-for-others.L2/expl.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.10": {
+  "src": "media/img/sci.community.caring-for-others.L2/expl.10.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.11": {
+  "src": "media/img/sci.community.caring-for-others.L2/expl.11.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.12": {
+  "src": "media/img/sci.community.caring-for-others.L2/expl.12.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.13": {
+  "src": "media/img/sci.community.caring-for-others.L2/expl.13.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.14": {
+  "src": "media/img/sci.community.caring-for-others.L2/expl.14.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.15": {
   "src": "media/img/sci.community.caring-for-others.L2/expl.15.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
@@ -19,12 +47,20 @@
   "src": "media/img/sci.community.caring-for-others.L2/expl.19.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "expl.2": {
+  "src": "media/img/sci.community.caring-for-others.L2/expl.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.20": {
   "src": "media/img/sci.community.caring-for-others.L2/expl.20.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.21": {
   "src": "media/img/sci.community.caring-for-others.L2/expl.21.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.3": {
+  "src": "media/img/sci.community.caring-for-others.L2/expl.3.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.4": {
@@ -35,12 +71,28 @@
   "src": "media/img/sci.community.caring-for-others.L2/expl.5.webp",
   "drawn": true
  },
+ "expl.6": {
+  "src": "media/img/sci.community.caring-for-others.L2/expl.6.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.7": {
+  "src": "media/img/sci.community.caring-for-others.L2/expl.7.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.8": {
   "src": "media/img/sci.community.caring-for-others.L2/expl.8.webp",
   "drawn": true
  },
+ "expl.9": {
+  "src": "media/img/sci.community.caring-for-others.L2/expl.9.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "intro": {
   "src": "media/img/sci.community.caring-for-others.L2/intro.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "roots.0": {
+  "src": "media/img/sci.community.caring-for-others.L2/roots.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.e1.0": {

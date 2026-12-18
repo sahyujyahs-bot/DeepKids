@@ -23,6 +23,10 @@
   "src": "media/img/sci.animals.birds.L4/expl.5.webp",
   "drawn": true
  },
+ "expl.7": {
+  "src": "media/img/sci.animals.birds.L4/expl.7.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.8": {
   "src": "media/img/sci.animals.birds.L4/expl.8.webp",
   "drawn": true
@@ -46,6 +50,10 @@
  "intro": {
   "src": "media/img/sci.animals.birds.L4/intro.webp",
   "credit": "Parth Kansara, CC BY, via iNaturalist"
+ },
+ "roots.0": {
+  "src": "media/img/sci.animals.birds.L4/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
   "src": "media/img/sci.animals.birds.L4/setup.a1.0.webp",
@@ -199,6 +207,10 @@
   "src": "media/img/sci.animals.birds.L4/term.1.webp",
   "drawn": true
  },
+ "term.10": {
+  "src": "media/img/sci.animals.birds.L4/term.10.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.11": {
   "src": "media/img/sci.animals.birds.L4/term.11.webp",
   "drawn": true
@@ -206,6 +218,10 @@
  "term.12": {
   "src": "media/img/sci.animals.birds.L4/term.12.webp",
   "drawn": true
+ },
+ "term.2": {
+  "src": "media/img/sci.animals.birds.L4/term.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.3": {
   "src": "media/img/sci.animals.birds.L4/term.3.webp",

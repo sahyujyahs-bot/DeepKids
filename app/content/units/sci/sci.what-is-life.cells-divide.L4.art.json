@@ -1,4 +1,8 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.what-is-life.cells-divide.L4/expl.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.1": {
   "src": "media/img/sci.what-is-life.cells-divide.L4/expl.1.webp",
   "drawn": true
@@ -69,6 +73,10 @@
  },
  "intro": {
   "src": "media/img/sci.what-is-life.cells-divide.L4/intro.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "roots.0": {
+  "src": "media/img/sci.what-is-life.cells-divide.L4/roots.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {

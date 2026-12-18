@@ -19,6 +19,14 @@
   "src": "media/img/sci.food.where-food-comes-from.L4/expl.13.webp",
   "drawn": true
  },
+ "expl.15": {
+  "src": "media/img/sci.food.where-food-comes-from.L4/expl.15.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.16": {
+  "src": "media/img/sci.food.where-food-comes-from.L4/expl.16.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.17": {
   "src": "media/img/sci.food.where-food-comes-from.L4/expl.17.webp",
   "drawn": true
@@ -30,6 +38,10 @@
  "expl.19": {
   "src": "media/img/sci.food.where-food-comes-from.L4/expl.19.webp",
   "drawn": true
+ },
+ "expl.2": {
+  "src": "media/img/sci.food.where-food-comes-from.L4/expl.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.3": {
   "src": "media/img/sci.food.where-food-comes-from.L4/expl.3.webp",
@@ -51,8 +63,20 @@
   "src": "media/img/sci.food.where-food-comes-from.L4/expl.7.webp",
   "drawn": true
  },
+ "expl.8": {
+  "src": "media/img/sci.food.where-food-comes-from.L4/expl.8.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.9": {
+  "src": "media/img/sci.food.where-food-comes-from.L4/expl.9.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "intro": {
   "src": "media/img/sci.food.where-food-comes-from.L4/intro.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "roots.0": {
+  "src": "media/img/sci.food.where-food-comes-from.L4/roots.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.e1.0": {
@@ -95,9 +119,25 @@
   "src": "media/img/sci.food.where-food-comes-from.L4/term.10.webp",
   "drawn": true
  },
+ "term.11": {
+  "src": "media/img/sci.food.where-food-comes-from.L4/term.11.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.12": {
   "src": "media/img/sci.food.where-food-comes-from.L4/term.12.webp",
   "drawn": true
+ },
+ "term.14": {
+  "src": "media/img/sci.food.where-food-comes-from.L4/term.14.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.15": {
+  "src": "media/img/sci.food.where-food-comes-from.L4/term.15.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.16": {
+  "src": "media/img/sci.food.where-food-comes-from.L4/term.16.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.17": {
   "src": "media/img/sci.food.where-food-comes-from.L4/term.17.webp",
@@ -163,6 +203,10 @@
   "src": "media/img/sci.food.where-food-comes-from.L4/term.33.webp",
   "drawn": true
  },
+ "term.34": {
+  "src": "media/img/sci.food.where-food-comes-from.L4/term.34.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.35": {
   "src": "media/img/sci.food.where-food-comes-from.L4/term.35.webp",
   "drawn": true
@@ -187,6 +231,10 @@
   "src": "media/img/sci.food.where-food-comes-from.L4/term.4.webp",
   "drawn": true
  },
+ "term.40": {
+  "src": "media/img/sci.food.where-food-comes-from.L4/term.40.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.41": {
   "src": "media/img/sci.food.where-food-comes-from.L4/term.41.webp",
   "drawn": true
@@ -202,6 +250,10 @@
  "term.44": {
   "src": "media/img/sci.food.where-food-comes-from.L4/term.44.webp",
   "drawn": true
+ },
+ "term.45": {
+  "src": "media/img/sci.food.where-food-comes-from.L4/term.45.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.46": {
   "src": "media/img/sci.food.where-food-comes-from.L4/term.46.webp",

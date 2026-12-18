@@ -1,4 +1,8 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.energy.sources-and-saving.L5/expl.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.1": {
   "src": "media/img/sci.energy.sources-and-saving.L5/expl.1.webp",
   "drawn": true
@@ -18,6 +22,10 @@
  "expl.13": {
   "src": "media/img/sci.energy.sources-and-saving.L5/expl.13.webp",
   "drawn": true
+ },
+ "expl.14": {
+  "src": "media/img/sci.energy.sources-and-saving.L5/expl.14.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.15": {
   "src": "media/img/sci.energy.sources-and-saving.L5/expl.15.webp",
@@ -42,6 +50,10 @@
  "expl.2": {
   "src": "media/img/sci.energy.sources-and-saving.L5/expl.2.webp",
   "drawn": true
+ },
+ "expl.20": {
+  "src": "media/img/sci.energy.sources-and-saving.L5/expl.20.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.21": {
   "src": "media/img/sci.energy.sources-and-saving.L5/expl.21.webp",
@@ -103,6 +115,10 @@
   "src": "media/img/sci.energy.sources-and-saving.L5/intro.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "roots.0": {
+  "src": "media/img/sci.energy.sources-and-saving.L5/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.0": {
   "src": "media/img/sci.energy.sources-and-saving.L5/setup.e1.0.webp",
   "drawn": true
@@ -126,6 +142,10 @@
  "summary": {
   "src": "media/img/sci.energy.sources-and-saving.L5/summary.webp",
   "credit": "Zátonyi Sándor, (ifj.) Fizped · CC BY 3.0 · Wikimedia Commons"
+ },
+ "term.0": {
+  "src": "media/img/sci.energy.sources-and-saving.L5/term.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.10": {
   "src": "media/img/sci.energy.sources-and-saving.L5/term.10.webp",
@@ -167,6 +187,10 @@
   "src": "media/img/sci.energy.sources-and-saving.L5/term.31.webp",
   "drawn": true
  },
+ "term.33": {
+  "src": "media/img/sci.energy.sources-and-saving.L5/term.33.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.34": {
   "src": "media/img/sci.energy.sources-and-saving.L5/term.34.webp",
   "drawn": true
@@ -198,6 +222,10 @@
  "term.45": {
   "src": "media/img/sci.energy.sources-and-saving.L5/term.45.webp",
   "drawn": true
+ },
+ "term.46": {
+  "src": "media/img/sci.energy.sources-and-saving.L5/term.46.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.47": {
   "src": "media/img/sci.energy.sources-and-saving.L5/term.47.webp",

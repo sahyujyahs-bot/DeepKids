@@ -51,9 +51,21 @@
   "src": "media/img/sci.light.invisible-light.L5/expl.20.webp",
   "drawn": true
  },
+ "expl.21": {
+  "src": "media/img/sci.light.invisible-light.L5/expl.21.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.22": {
+  "src": "media/img/sci.light.invisible-light.L5/expl.22.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.3": {
   "src": "media/img/sci.light.invisible-light.L5/expl.3.webp",
   "drawn": true
+ },
+ "expl.4": {
+  "src": "media/img/sci.light.invisible-light.L5/expl.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.5": {
   "src": "media/img/sci.light.invisible-light.L5/expl.5.webp",
@@ -66,6 +78,10 @@
  "expl.7": {
   "src": "media/img/sci.light.invisible-light.L5/expl.7.webp",
   "drawn": true
+ },
+ "expl.8": {
+  "src": "media/img/sci.light.invisible-light.L5/expl.8.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.9": {
   "src": "media/img/sci.light.invisible-light.L5/expl.9.webp",
@@ -90,6 +106,10 @@
  "intro": {
   "src": "media/img/sci.light.invisible-light.L5/intro.webp",
   "credit": "NASA/JPL-Caltech, public domain"
+ },
+ "roots.0": {
+  "src": "media/img/sci.light.invisible-light.L5/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.e1.0": {
   "src": "media/img/sci.light.invisible-light.L5/setup.e1.0.webp",
@@ -127,9 +147,17 @@
   "src": "media/img/sci.light.invisible-light.L5/term.13.webp",
   "drawn": true
  },
+ "term.20": {
+  "src": "media/img/sci.light.invisible-light.L5/term.20.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.22": {
   "src": "media/img/sci.light.invisible-light.L5/term.22.webp",
   "drawn": true
+ },
+ "term.29": {
+  "src": "media/img/sci.light.invisible-light.L5/term.29.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.3": {
   "src": "media/img/sci.light.invisible-light.L5/term.3.webp",

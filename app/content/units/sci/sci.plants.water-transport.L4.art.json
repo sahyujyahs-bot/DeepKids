@@ -1,4 +1,8 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.plants.water-transport.L4/expl.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.1": {
   "src": "media/img/sci.plants.water-transport.L4/expl.1.webp",
   "drawn": true
@@ -158,6 +162,10 @@
  "summary": {
   "src": "media/img/sci.plants.water-transport.L4/summary.webp",
   "drawn": true
+ },
+ "term.0": {
+  "src": "media/img/sci.plants.water-transport.L4/term.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.1": {
   "src": "media/img/sci.plants.water-transport.L4/term.1.webp",

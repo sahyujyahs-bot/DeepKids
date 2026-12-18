@@ -55,6 +55,10 @@
   "src": "media/img/sci.energy.engines-and-fridges.L4/expl.4.webp",
   "drawn": true
  },
+ "expl.5": {
+  "src": "media/img/sci.energy.engines-and-fridges.L4/expl.5.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.6": {
   "src": "media/img/sci.energy.engines-and-fridges.L4/expl.6.webp",
   "drawn": true
@@ -74,6 +78,10 @@
  "intro": {
   "src": "media/img/sci.energy.engines-and-fridges.L4/intro.webp",
   "drawn": true
+ },
+ "roots.0": {
+  "src": "media/img/sci.energy.engines-and-fridges.L4/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.e1.2": {
   "src": "media/img/sci.energy.engines-and-fridges.L4/setup.e1.2.webp",
@@ -190,6 +198,10 @@
  "term.31": {
   "src": "media/img/sci.energy.engines-and-fridges.L4/term.31.webp",
   "drawn": true
+ },
+ "term.32": {
+  "src": "media/img/sci.energy.engines-and-fridges.L4/term.32.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.33": {
   "src": "media/img/sci.energy.engines-and-fridges.L4/term.33.webp",

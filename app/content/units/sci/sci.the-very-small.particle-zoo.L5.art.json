@@ -1,4 +1,12 @@
 {
+ "expl.4": {
+  "src": "media/img/sci.the-very-small.particle-zoo.L5/expl.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.7": {
+  "src": "media/img/sci.the-very-small.particle-zoo.L5/expl.7.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "flow.a1": {
   "src": "media/img/sci.the-very-small.particle-zoo.L5/flow.a1.webp",
   "drawn": true
@@ -17,6 +25,14 @@
  },
  "intro": {
   "src": "media/img/sci.the-very-small.particle-zoo.L5/intro.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "roots.0": {
+  "src": "media/img/sci.the-very-small.particle-zoo.L5/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.14": {
+  "src": "media/img/sci.the-very-small.particle-zoo.L5/term.14.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  }
 }

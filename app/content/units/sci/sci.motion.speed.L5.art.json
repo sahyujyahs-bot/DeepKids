@@ -107,6 +107,10 @@
   "src": "media/img/sci.motion.speed.L5/intro.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "roots.0": {
+  "src": "media/img/sci.motion.speed.L5/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.0": {
   "src": "media/img/sci.motion.speed.L5/setup.e1.0.webp",
   "drawn": true
@@ -123,9 +127,17 @@
   "src": "media/img/sci.motion.speed.L5/story.2.webp",
   "drawn": true
  },
+ "term.0": {
+  "src": "media/img/sci.motion.speed.L5/term.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.1": {
   "src": "media/img/sci.motion.speed.L5/term.1.webp",
   "drawn": true
+ },
+ "term.10": {
+  "src": "media/img/sci.motion.speed.L5/term.10.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.16": {
   "src": "media/img/sci.motion.speed.L5/term.16.webp",
@@ -151,6 +163,18 @@
   "src": "media/img/sci.motion.speed.L5/term.21.webp",
   "credit": "NASA, public domain"
  },
+ "term.25": {
+  "src": "media/img/sci.motion.speed.L5/term.25.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.26": {
+  "src": "media/img/sci.motion.speed.L5/term.26.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.27": {
+  "src": "media/img/sci.motion.speed.L5/term.27.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.31": {
   "src": "media/img/sci.motion.speed.L5/term.31.webp",
   "drawn": true
@@ -163,9 +187,17 @@
   "src": "media/img/sci.motion.speed.L5/term.36.webp",
   "drawn": true
  },
+ "term.37": {
+  "src": "media/img/sci.motion.speed.L5/term.37.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.4": {
   "src": "media/img/sci.motion.speed.L5/term.4.webp",
   "drawn": true
+ },
+ "term.40": {
+  "src": "media/img/sci.motion.speed.L5/term.40.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.41": {
   "src": "media/img/sci.motion.speed.L5/term.41.webp",
@@ -183,6 +215,10 @@
   "src": "media/img/sci.motion.speed.L5/term.46.webp",
   "drawn": true
  },
+ "term.49": {
+  "src": "media/img/sci.motion.speed.L5/term.49.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.5": {
   "src": "media/img/sci.motion.speed.L5/term.5.webp",
   "drawn": true
@@ -190,5 +226,9 @@
  "term.54": {
   "src": "media/img/sci.motion.speed.L5/term.54.webp",
   "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.motion.speed.L5/term.9.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  }
 }

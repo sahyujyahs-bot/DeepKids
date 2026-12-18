@@ -1,4 +1,8 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.the-very-small.balls-and-ripples.L3/expl.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.10": {
   "src": "media/img/sci.the-very-small.balls-and-ripples.L3/expl.10.webp",
   "drawn": true
@@ -23,6 +27,14 @@
   "src": "media/img/sci.the-very-small.balls-and-ripples.L3/expl.15.webp",
   "drawn": true
  },
+ "expl.16": {
+  "src": "media/img/sci.the-very-small.balls-and-ripples.L3/expl.16.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.17": {
+  "src": "media/img/sci.the-very-small.balls-and-ripples.L3/expl.17.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.2": {
   "src": "media/img/sci.the-very-small.balls-and-ripples.L3/expl.2.webp",
   "drawn": true
@@ -42,6 +54,10 @@
  "expl.6": {
   "src": "media/img/sci.the-very-small.balls-and-ripples.L3/expl.6.webp",
   "drawn": true
+ },
+ "expl.7": {
+  "src": "media/img/sci.the-very-small.balls-and-ripples.L3/expl.7.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.8": {
   "src": "media/img/sci.the-very-small.balls-and-ripples.L3/expl.8.webp",
@@ -99,9 +115,21 @@
   "src": "media/img/sci.the-very-small.balls-and-ripples.L3/term.19.webp",
   "drawn": true
  },
+ "term.2": {
+  "src": "media/img/sci.the-very-small.balls-and-ripples.L3/term.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.20": {
   "src": "media/img/sci.the-very-small.balls-and-ripples.L3/term.20.webp",
   "drawn": true
+ },
+ "term.22": {
+  "src": "media/img/sci.the-very-small.balls-and-ripples.L3/term.22.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.26": {
+  "src": "media/img/sci.the-very-small.balls-and-ripples.L3/term.26.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.28": {
   "src": "media/img/sci.the-very-small.balls-and-ripples.L3/term.28.webp",

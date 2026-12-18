@@ -1,4 +1,12 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.the-very-small.atoms.L5/expl.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.1": {
+  "src": "media/img/sci.the-very-small.atoms.L5/expl.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.10": {
   "src": "media/img/sci.the-very-small.atoms.L5/expl.10.webp",
   "drawn": true
@@ -30,6 +38,10 @@
  "expl.22": {
   "src": "media/img/sci.the-very-small.atoms.L5/expl.22.webp",
   "drawn": true
+ },
+ "expl.3": {
+  "src": "media/img/sci.the-very-small.atoms.L5/expl.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.4": {
   "src": "media/img/sci.the-very-small.atoms.L5/expl.4.webp",
@@ -73,6 +85,10 @@
  },
  "intro": {
   "src": "media/img/sci.the-very-small.atoms.L5/intro.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "roots.0": {
+  "src": "media/img/sci.the-very-small.atoms.L5/roots.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.e1.1": {

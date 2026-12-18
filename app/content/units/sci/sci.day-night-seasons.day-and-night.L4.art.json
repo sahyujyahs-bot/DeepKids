@@ -31,6 +31,10 @@
   "src": "media/img/sci.day-night-seasons.day-and-night.L4/expl.8.webp",
   "drawn": true
  },
+ "expl.9": {
+  "src": "media/img/sci.day-night-seasons.day-and-night.L4/expl.9.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "flow.a1": {
   "src": "media/img/sci.day-night-seasons.day-and-night.L4/flow.a1.webp",
   "drawn": true
@@ -247,6 +251,10 @@
   "src": "media/img/sci.day-night-seasons.day-and-night.L4/term.2.webp",
   "drawn": true
  },
+ "term.3": {
+  "src": "media/img/sci.day-night-seasons.day-and-night.L4/term.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.4": {
   "src": "media/img/sci.day-night-seasons.day-and-night.L4/term.4.webp",
   "drawn": true
@@ -266,5 +274,9 @@
  "term.8": {
   "src": "media/img/sci.day-night-seasons.day-and-night.L4/term.8.webp",
   "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.day-night-seasons.day-and-night.L4/term.9.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  }
 }

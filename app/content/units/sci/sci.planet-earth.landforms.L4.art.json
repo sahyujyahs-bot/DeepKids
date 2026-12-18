@@ -83,9 +83,17 @@
   "src": "media/img/sci.planet-earth.landforms.L4/intro.webp",
   "credit": "NASA, public domain"
  },
+ "roots.0": {
+  "src": "media/img/sci.planet-earth.landforms.L4/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "summary": {
   "src": "media/img/sci.planet-earth.landforms.L4/summary.webp",
   "credit": "NASA Landsat image · Public domain · Wikimedia Commons"
+ },
+ "term.1": {
+  "src": "media/img/sci.planet-earth.landforms.L4/term.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.15": {
   "src": "media/img/sci.planet-earth.landforms.L4/term.15.webp",
@@ -103,6 +111,10 @@
   "src": "media/img/sci.planet-earth.landforms.L4/term.30.webp",
   "credit": "r-z, CC BY, via Openverse (flickr)"
  },
+ "term.31": {
+  "src": "media/img/sci.planet-earth.landforms.L4/term.31.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.4": {
   "src": "media/img/sci.planet-earth.landforms.L4/term.4.webp",
   "credit": "Tuor, via Pixabay"
@@ -111,9 +123,17 @@
   "src": "media/img/sci.planet-earth.landforms.L4/term.42.webp",
   "credit": "WikiImages, via Pixabay"
  },
+ "term.43": {
+  "src": "media/img/sci.planet-earth.landforms.L4/term.43.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.47": {
   "src": "media/img/sci.planet-earth.landforms.L4/term.47.webp",
   "credit": "Morten Ross, CC BY, via iNaturalist"
+ },
+ "term.50": {
+  "src": "media/img/sci.planet-earth.landforms.L4/term.50.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.54": {
   "src": "media/img/sci.planet-earth.landforms.L4/term.54.webp",

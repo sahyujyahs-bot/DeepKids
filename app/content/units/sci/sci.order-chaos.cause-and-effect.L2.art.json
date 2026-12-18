@@ -59,6 +59,10 @@
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/intro.webp",
   "credit": "yoppy from Kawasaki, Kanagawa, Japan, CC BY 2.0, via Wikimedia Commons"
  },
+ "roots.0": {
+  "src": "media/img/sci.order-chaos.cause-and-effect.L2/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.a1.0": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/setup.a1.0.webp",
   "drawn": true
@@ -139,6 +143,10 @@
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/setup.p1.0.webp",
   "drawn": true
  },
+ "summary": {
+  "src": "media/img/sci.order-chaos.cause-and-effect.L2/summary.webp",
+  "drawn": true
+ },
  "term.0": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/term.0.webp",
   "drawn": true
@@ -157,10 +165,6 @@
  },
  "term.5": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/term.5.webp",
-  "drawn": true
- },
- "summary": {
-  "src": "media/img/sci.order-chaos.cause-and-effect.L2/summary.webp",
   "drawn": true
  }
 }

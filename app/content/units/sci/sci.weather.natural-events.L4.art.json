@@ -3,9 +3,29 @@
   "src": "media/img/sci.weather.natural-events.L4/expl.0.webp",
   "drawn": true
  },
+ "expl.1": {
+  "src": "media/img/sci.weather.natural-events.L4/expl.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.10": {
   "src": "media/img/sci.weather.natural-events.L4/expl.10.webp",
   "drawn": true
+ },
+ "expl.12": {
+  "src": "media/img/sci.weather.natural-events.L4/expl.12.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.13": {
+  "src": "media/img/sci.weather.natural-events.L4/expl.13.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.14": {
+  "src": "media/img/sci.weather.natural-events.L4/expl.14.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.15": {
+  "src": "media/img/sci.weather.natural-events.L4/expl.15.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.17": {
   "src": "media/img/sci.weather.natural-events.L4/expl.17.webp",
@@ -22,6 +42,10 @@
  "expl.2": {
   "src": "media/img/sci.weather.natural-events.L4/expl.2.webp",
   "drawn": true
+ },
+ "expl.20": {
+  "src": "media/img/sci.weather.natural-events.L4/expl.20.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.3": {
   "src": "media/img/sci.weather.natural-events.L4/expl.3.webp",
@@ -86,5 +110,13 @@
  "term.2": {
   "src": "media/img/sci.weather.natural-events.L4/term.2.webp",
   "credit": "NASA Goddard Photo and Video, CC BY, via Openverse (nasa)"
+ },
+ "term.23": {
+  "src": "media/img/sci.weather.natural-events.L4/term.23.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.36": {
+  "src": "media/img/sci.weather.natural-events.L4/term.36.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  }
 }

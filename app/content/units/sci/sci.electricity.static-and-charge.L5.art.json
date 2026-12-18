@@ -63,6 +63,10 @@
   "src": "media/img/sci.electricity.static-and-charge.L5/expl.6.webp",
   "drawn": true
  },
+ "expl.7": {
+  "src": "media/img/sci.electricity.static-and-charge.L5/expl.7.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.8": {
   "src": "media/img/sci.electricity.static-and-charge.L5/expl.8.webp",
   "drawn": true
@@ -97,6 +101,10 @@
  },
  "intro": {
   "src": "media/img/sci.electricity.static-and-charge.L5/intro.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "roots.0": {
+  "src": "media/img/sci.electricity.static-and-charge.L5/roots.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.e1.0": {
@@ -135,6 +143,10 @@
   "src": "media/img/sci.electricity.static-and-charge.L5/term.11.webp",
   "drawn": true
  },
+ "term.13": {
+  "src": "media/img/sci.electricity.static-and-charge.L5/term.13.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.14": {
   "src": "media/img/sci.electricity.static-and-charge.L5/term.14.webp",
   "drawn": true
@@ -158,6 +170,10 @@
  "term.20": {
   "src": "media/img/sci.electricity.static-and-charge.L5/term.20.webp",
   "drawn": true
+ },
+ "term.21": {
+  "src": "media/img/sci.electricity.static-and-charge.L5/term.21.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.22": {
   "src": "media/img/sci.electricity.static-and-charge.L5/term.22.webp",

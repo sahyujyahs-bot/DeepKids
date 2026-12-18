@@ -23,9 +23,17 @@
   "src": "media/img/sci.how-we-know.stories-of-discovery.L5/expl.14.webp",
   "drawn": true
  },
+ "expl.15": {
+  "src": "media/img/sci.how-we-know.stories-of-discovery.L5/expl.15.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.16": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L5/expl.16.webp",
   "drawn": true
+ },
+ "expl.17": {
+  "src": "media/img/sci.how-we-know.stories-of-discovery.L5/expl.17.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.2": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L5/expl.2.webp",
@@ -46,6 +54,10 @@
  "expl.6": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L5/expl.6.webp",
   "drawn": true
+ },
+ "expl.7": {
+  "src": "media/img/sci.how-we-know.stories-of-discovery.L5/expl.7.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.8": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L5/expl.8.webp",
@@ -223,6 +235,10 @@
   "src": "media/img/sci.how-we-know.stories-of-discovery.L5/summary.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "term.0": {
+  "src": "media/img/sci.how-we-know.stories-of-discovery.L5/term.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.1": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L5/term.1.webp",
   "drawn": true
@@ -322,6 +338,10 @@
  "term.31": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L5/term.31.webp",
   "credit": "NASA/JPL-Caltech/SSC, public domain"
+ },
+ "term.32": {
+  "src": "media/img/sci.how-we-know.stories-of-discovery.L5/term.32.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.33": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L5/term.33.webp",

@@ -1,4 +1,8 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.sky.the-sun.L5/expl.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.1": {
   "src": "media/img/sci.sky.the-sun.L5/expl.1.webp",
   "drawn": true
@@ -11,9 +15,17 @@
   "src": "media/img/sci.sky.the-sun.L5/expl.11.webp",
   "drawn": true
  },
+ "expl.12": {
+  "src": "media/img/sci.sky.the-sun.L5/expl.12.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.13": {
   "src": "media/img/sci.sky.the-sun.L5/expl.13.webp",
   "drawn": true
+ },
+ "expl.14": {
+  "src": "media/img/sci.sky.the-sun.L5/expl.14.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.15": {
   "src": "media/img/sci.sky.the-sun.L5/expl.15.webp",
@@ -107,6 +119,10 @@
   "src": "media/img/sci.sky.the-sun.L5/expl.7.webp",
   "drawn": true
  },
+ "expl.8": {
+  "src": "media/img/sci.sky.the-sun.L5/expl.8.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.9": {
   "src": "media/img/sci.sky.the-sun.L5/expl.9.webp",
   "drawn": true
@@ -138,6 +154,10 @@
  "intro": {
   "src": "media/img/sci.sky.the-sun.L5/intro.webp",
   "credit": "NASA, public domain"
+ },
+ "roots.0": {
+  "src": "media/img/sci.sky.the-sun.L5/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.e1.0": {
   "src": "media/img/sci.sky.the-sun.L5/setup.e1.0.webp",
@@ -174,6 +194,10 @@
  "term.1": {
   "src": "media/img/sci.sky.the-sun.L5/term.1.webp",
   "drawn": true
+ },
+ "term.10": {
+  "src": "media/img/sci.sky.the-sun.L5/term.10.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.11": {
   "src": "media/img/sci.sky.the-sun.L5/term.11.webp",
@@ -218,6 +242,10 @@
  "term.21": {
   "src": "media/img/sci.sky.the-sun.L5/term.21.webp",
   "drawn": true
+ },
+ "term.22": {
+  "src": "media/img/sci.sky.the-sun.L5/term.22.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.26": {
   "src": "media/img/sci.sky.the-sun.L5/term.26.webp",

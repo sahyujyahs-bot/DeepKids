@@ -31,6 +31,10 @@
   "src": "media/img/sci.order-chaos.order-and-chaos.L2/intro.webp",
   "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist"
  },
+ "roots.0": {
+  "src": "media/img/sci.order-chaos.order-and-chaos.L2/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.a1.0": {
   "src": "media/img/sci.order-chaos.order-and-chaos.L2/setup.a1.0.webp",
   "drawn": true
@@ -170,6 +174,10 @@
  "term.3": {
   "src": "media/img/sci.order-chaos.order-and-chaos.L2/term.3.webp",
   "drawn": true
+ },
+ "term.4": {
+  "src": "media/img/sci.order-chaos.order-and-chaos.L2/term.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.5": {
   "src": "media/img/sci.order-chaos.order-and-chaos.L2/term.5.webp",

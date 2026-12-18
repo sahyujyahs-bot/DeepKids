@@ -1,11 +1,23 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.animals.animal-minds.L4/expl.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.1": {
   "src": "media/img/sci.animals.animal-minds.L4/expl.1.webp",
   "drawn": true
  },
+ "expl.10": {
+  "src": "media/img/sci.animals.animal-minds.L4/expl.10.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.2": {
   "src": "media/img/sci.animals.animal-minds.L4/expl.2.webp",
   "drawn": true
+ },
+ "expl.3": {
+  "src": "media/img/sci.animals.animal-minds.L4/expl.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.4": {
   "src": "media/img/sci.animals.animal-minds.L4/expl.4.webp",
@@ -61,6 +73,10 @@
  },
  "intro": {
   "src": "media/img/sci.animals.animal-minds.L4/intro.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "roots.0": {
+  "src": "media/img/sci.animals.animal-minds.L4/roots.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
@@ -195,6 +211,14 @@
   "src": "media/img/sci.animals.animal-minds.L4/term.1.webp",
   "drawn": true
  },
+ "term.10": {
+  "src": "media/img/sci.animals.animal-minds.L4/term.10.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.11": {
+  "src": "media/img/sci.animals.animal-minds.L4/term.11.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.2": {
   "src": "media/img/sci.animals.animal-minds.L4/term.2.webp",
   "drawn": true
@@ -206,5 +230,17 @@
  "term.4": {
   "src": "media/img/sci.animals.animal-minds.L4/term.4.webp",
   "drawn": true
+ },
+ "term.5": {
+  "src": "media/img/sci.animals.animal-minds.L4/term.5.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.6": {
+  "src": "media/img/sci.animals.animal-minds.L4/term.6.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.9": {
+  "src": "media/img/sci.animals.animal-minds.L4/term.9.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  }
 }

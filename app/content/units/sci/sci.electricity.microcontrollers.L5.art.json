@@ -7,6 +7,14 @@
   "src": "media/img/sci.electricity.microcontrollers.L5/expl.1.webp",
   "drawn": true
  },
+ "expl.10": {
+  "src": "media/img/sci.electricity.microcontrollers.L5/expl.10.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.11": {
+  "src": "media/img/sci.electricity.microcontrollers.L5/expl.11.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.12": {
   "src": "media/img/sci.electricity.microcontrollers.L5/expl.12.webp",
   "drawn": true
@@ -35,6 +43,10 @@
   "src": "media/img/sci.electricity.microcontrollers.L5/expl.8.webp",
   "drawn": true
  },
+ "expl.9": {
+  "src": "media/img/sci.electricity.microcontrollers.L5/expl.9.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "flow.a1": {
   "src": "media/img/sci.electricity.microcontrollers.L5/flow.a1.webp",
   "drawn": true
@@ -49,6 +61,10 @@
  },
  "intro": {
   "src": "media/img/sci.electricity.microcontrollers.L5/intro.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "roots.0": {
+  "src": "media/img/sci.electricity.microcontrollers.L5/roots.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.e1.0": {
@@ -107,6 +123,14 @@
   "src": "media/img/sci.electricity.microcontrollers.L5/term.25.webp",
   "drawn": true
  },
+ "term.27": {
+  "src": "media/img/sci.electricity.microcontrollers.L5/term.27.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.28": {
+  "src": "media/img/sci.electricity.microcontrollers.L5/term.28.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.29": {
   "src": "media/img/sci.electricity.microcontrollers.L5/term.29.webp",
   "drawn": true
@@ -114,6 +138,18 @@
  "term.3": {
   "src": "media/img/sci.electricity.microcontrollers.L5/term.3.webp",
   "drawn": true
+ },
+ "term.4": {
+  "src": "media/img/sci.electricity.microcontrollers.L5/term.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.5": {
+  "src": "media/img/sci.electricity.microcontrollers.L5/term.5.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.6": {
+  "src": "media/img/sci.electricity.microcontrollers.L5/term.6.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.7": {
   "src": "media/img/sci.electricity.microcontrollers.L5/term.7.webp",
