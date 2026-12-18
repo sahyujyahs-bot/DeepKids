@@ -1,14 +1,30 @@
 {
+ "expl.1": {
+  "src": "media/img/sci.energy.work-and-power.L5/expl.1.webp",
+  "drawn": true
+ },
  "expl.10": {
   "src": "media/img/sci.energy.work-and-power.L5/expl.10.webp",
+  "drawn": true
+ },
+ "expl.13": {
+  "src": "media/img/sci.energy.work-and-power.L5/expl.13.webp",
   "drawn": true
  },
  "expl.14": {
   "src": "media/img/sci.energy.work-and-power.L5/expl.14.webp",
   "drawn": true
  },
+ "expl.15": {
+  "src": "media/img/sci.energy.work-and-power.L5/expl.15.webp",
+  "drawn": true
+ },
  "expl.16": {
   "src": "media/img/sci.energy.work-and-power.L5/expl.16.webp",
+  "drawn": true
+ },
+ "expl.17": {
+  "src": "media/img/sci.energy.work-and-power.L5/expl.17.webp",
   "drawn": true
  },
  "expl.18": {
@@ -21,6 +37,18 @@
  },
  "expl.2": {
   "src": "media/img/sci.energy.work-and-power.L5/expl.2.webp",
+  "drawn": true
+ },
+ "expl.4": {
+  "src": "media/img/sci.energy.work-and-power.L5/expl.4.webp",
+  "drawn": true
+ },
+ "expl.6": {
+  "src": "media/img/sci.energy.work-and-power.L5/expl.6.webp",
+  "drawn": true
+ },
+ "expl.8": {
+  "src": "media/img/sci.energy.work-and-power.L5/expl.8.webp",
   "drawn": true
  },
  "expl.9": {

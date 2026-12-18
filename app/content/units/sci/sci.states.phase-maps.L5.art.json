@@ -19,8 +19,20 @@
   "src": "media/img/sci.states.phase-maps.L5/expl.15.webp",
   "drawn": true
  },
+ "expl.2": {
+  "src": "media/img/sci.states.phase-maps.L5/expl.2.webp",
+  "drawn": true
+ },
+ "expl.22": {
+  "src": "media/img/sci.states.phase-maps.L5/expl.22.webp",
+  "drawn": true
+ },
  "expl.3": {
   "src": "media/img/sci.states.phase-maps.L5/expl.3.webp",
+  "drawn": true
+ },
+ "expl.4": {
+  "src": "media/img/sci.states.phase-maps.L5/expl.4.webp",
   "drawn": true
  },
  "expl.5": {
@@ -118,6 +130,10 @@
  "term.30": {
   "src": "media/img/sci.states.phase-maps.L5/term.30.webp",
   "drawn": true
+ },
+ "term.35": {
+  "src": "media/img/sci.states.phase-maps.L5/term.35.webp",
+  "credit": "Collier Sparks, CC0, via iNaturalist"
  },
  "term.39": {
   "src": "media/img/sci.states.phase-maps.L5/term.39.webp",

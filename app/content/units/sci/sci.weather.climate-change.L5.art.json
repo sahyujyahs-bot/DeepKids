@@ -51,6 +51,14 @@
   "src": "media/img/sci.weather.climate-change.L5/expl.6.webp",
   "drawn": true
  },
+ "expl.8": {
+  "src": "media/img/sci.weather.climate-change.L5/expl.8.webp",
+  "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.weather.climate-change.L5/expl.9.webp",
+  "drawn": true
+ },
  "intro": {
   "src": "media/img/sci.weather.climate-change.L5/intro.webp",
   "credit": "NASA/Joel Kowsky, public domain"

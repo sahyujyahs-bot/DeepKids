@@ -15,6 +15,10 @@
   "src": "media/img/sci.water.water-sources-and-uses.L5/expl.11.webp",
   "drawn": true
  },
+ "expl.12": {
+  "src": "media/img/sci.water.water-sources-and-uses.L5/expl.12.webp",
+  "drawn": true
+ },
  "expl.13": {
   "src": "media/img/sci.water.water-sources-and-uses.L5/expl.13.webp",
   "drawn": true
@@ -31,8 +35,16 @@
   "src": "media/img/sci.water.water-sources-and-uses.L5/expl.4.webp",
   "drawn": true
  },
+ "expl.5": {
+  "src": "media/img/sci.water.water-sources-and-uses.L5/expl.5.webp",
+  "drawn": true
+ },
  "expl.6": {
   "src": "media/img/sci.water.water-sources-and-uses.L5/expl.6.webp",
+  "drawn": true
+ },
+ "expl.7": {
+  "src": "media/img/sci.water.water-sources-and-uses.L5/expl.7.webp",
   "drawn": true
  },
  "flow.a1": {

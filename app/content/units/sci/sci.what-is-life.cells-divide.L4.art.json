@@ -1,6 +1,14 @@
 {
+ "expl.1": {
+  "src": "media/img/sci.what-is-life.cells-divide.L4/expl.1.webp",
+  "drawn": true
+ },
  "expl.10": {
   "src": "media/img/sci.what-is-life.cells-divide.L4/expl.10.webp",
+  "drawn": true
+ },
+ "expl.2": {
+  "src": "media/img/sci.what-is-life.cells-divide.L4/expl.2.webp",
   "drawn": true
  },
  "expl.3": {
@@ -13,6 +21,18 @@
  },
  "expl.5": {
   "src": "media/img/sci.what-is-life.cells-divide.L4/expl.5.webp",
+  "drawn": true
+ },
+ "expl.7": {
+  "src": "media/img/sci.what-is-life.cells-divide.L4/expl.7.webp",
+  "drawn": true
+ },
+ "expl.8": {
+  "src": "media/img/sci.what-is-life.cells-divide.L4/expl.8.webp",
+  "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.what-is-life.cells-divide.L4/expl.9.webp",
   "drawn": true
  },
  "flow.a1": {

@@ -1,4 +1,8 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.chemistry.counting-atoms.L5/expl.0.webp",
+  "drawn": true
+ },
  "expl.1": {
   "src": "media/img/sci.chemistry.counting-atoms.L5/expl.1.webp",
   "drawn": true
@@ -65,6 +69,10 @@
  },
  "expl.7": {
   "src": "media/img/sci.chemistry.counting-atoms.L5/expl.7.webp",
+  "drawn": true
+ },
+ "expl.8": {
+  "src": "media/img/sci.chemistry.counting-atoms.L5/expl.8.webp",
   "drawn": true
  },
  "expl.9": {

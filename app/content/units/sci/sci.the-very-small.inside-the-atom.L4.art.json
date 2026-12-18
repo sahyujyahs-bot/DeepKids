@@ -1,4 +1,8 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.the-very-small.inside-the-atom.L4/expl.0.webp",
+  "drawn": true
+ },
  "expl.1": {
   "src": "media/img/sci.the-very-small.inside-the-atom.L4/expl.1.webp",
   "drawn": true
@@ -13,6 +17,10 @@
  },
  "expl.12": {
   "src": "media/img/sci.the-very-small.inside-the-atom.L4/expl.12.webp",
+  "drawn": true
+ },
+ "expl.13": {
+  "src": "media/img/sci.the-very-small.inside-the-atom.L4/expl.13.webp",
   "drawn": true
  },
  "expl.14": {
@@ -33,6 +41,10 @@
  },
  "expl.19": {
   "src": "media/img/sci.the-very-small.inside-the-atom.L4/expl.19.webp",
+  "drawn": true
+ },
+ "expl.2": {
+  "src": "media/img/sci.the-very-small.inside-the-atom.L4/expl.2.webp",
   "drawn": true
  },
  "expl.20": {

@@ -1,6 +1,22 @@
 {
+ "expl.10": {
+  "src": "media/img/sci.body.skeleton.L5/expl.10.webp",
+  "drawn": true
+ },
+ "expl.11": {
+  "src": "media/img/sci.body.skeleton.L5/expl.11.webp",
+  "drawn": true
+ },
+ "expl.12": {
+  "src": "media/img/sci.body.skeleton.L5/expl.12.webp",
+  "drawn": true
+ },
  "expl.13": {
   "src": "media/img/sci.body.skeleton.L5/expl.13.webp",
+  "drawn": true
+ },
+ "expl.14": {
+  "src": "media/img/sci.body.skeleton.L5/expl.14.webp",
   "drawn": true
  },
  "expl.2": {
@@ -17,6 +33,10 @@
  },
  "expl.6": {
   "src": "media/img/sci.body.skeleton.L5/expl.6.webp",
+  "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.body.skeleton.L5/expl.9.webp",
   "drawn": true
  },
  "flow.a1": {

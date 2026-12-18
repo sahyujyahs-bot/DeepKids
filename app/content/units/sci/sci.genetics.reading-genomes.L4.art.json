@@ -7,8 +7,16 @@
   "src": "media/img/sci.genetics.reading-genomes.L4/expl.1.webp",
   "drawn": true
  },
+ "expl.10": {
+  "src": "media/img/sci.genetics.reading-genomes.L4/expl.10.webp",
+  "drawn": true
+ },
  "expl.13": {
   "src": "media/img/sci.genetics.reading-genomes.L4/expl.13.webp",
+  "drawn": true
+ },
+ "expl.15": {
+  "src": "media/img/sci.genetics.reading-genomes.L4/expl.15.webp",
   "drawn": true
  },
  "expl.2": {
@@ -25,6 +33,10 @@
  },
  "expl.5": {
   "src": "media/img/sci.genetics.reading-genomes.L4/expl.5.webp",
+  "drawn": true
+ },
+ "expl.6": {
+  "src": "media/img/sci.genetics.reading-genomes.L4/expl.6.webp",
   "drawn": true
  },
  "expl.7": {

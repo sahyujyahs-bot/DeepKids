@@ -3,6 +3,18 @@
   "src": "media/img/sci.health.how-diseases-spread.L5/expl.1.webp",
   "drawn": true
  },
+ "expl.15": {
+  "src": "media/img/sci.health.how-diseases-spread.L5/expl.15.webp",
+  "drawn": true
+ },
+ "expl.16": {
+  "src": "media/img/sci.health.how-diseases-spread.L5/expl.16.webp",
+  "drawn": true
+ },
+ "expl.17": {
+  "src": "media/img/sci.health.how-diseases-spread.L5/expl.17.webp",
+  "drawn": true
+ },
  "expl.2": {
   "src": "media/img/sci.health.how-diseases-spread.L5/expl.2.webp",
   "drawn": true
@@ -13,6 +25,10 @@
  },
  "expl.5": {
   "src": "media/img/sci.health.how-diseases-spread.L5/expl.5.webp",
+  "drawn": true
+ },
+ "expl.8": {
+  "src": "media/img/sci.health.how-diseases-spread.L5/expl.8.webp",
   "drawn": true
  },
  "flow.a3": {

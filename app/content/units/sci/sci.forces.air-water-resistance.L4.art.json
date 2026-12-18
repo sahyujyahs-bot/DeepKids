@@ -19,6 +19,10 @@
   "src": "media/img/sci.forces.air-water-resistance.L4/expl.13.webp",
   "drawn": true
  },
+ "expl.15": {
+  "src": "media/img/sci.forces.air-water-resistance.L4/expl.15.webp",
+  "drawn": true
+ },
  "expl.16": {
   "src": "media/img/sci.forces.air-water-resistance.L4/expl.16.webp",
   "drawn": true
@@ -35,8 +39,16 @@
   "src": "media/img/sci.forces.air-water-resistance.L4/expl.3.webp",
   "drawn": true
  },
+ "expl.4": {
+  "src": "media/img/sci.forces.air-water-resistance.L4/expl.4.webp",
+  "drawn": true
+ },
  "expl.5": {
   "src": "media/img/sci.forces.air-water-resistance.L4/expl.5.webp",
+  "drawn": true
+ },
+ "expl.7": {
+  "src": "media/img/sci.forces.air-water-resistance.L4/expl.7.webp",
   "drawn": true
  },
  "expl.8": {

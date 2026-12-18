@@ -1,4 +1,8 @@
 {
+ "expl.1": {
+  "src": "media/img/sci.electricity.electrical-safety.L4/expl.1.webp",
+  "drawn": true
+ },
  "expl.10": {
   "src": "media/img/sci.electricity.electrical-safety.L4/expl.10.webp",
   "drawn": true
@@ -21,6 +25,10 @@
  },
  "expl.17": {
   "src": "media/img/sci.electricity.electrical-safety.L4/expl.17.webp",
+  "drawn": true
+ },
+ "expl.19": {
+  "src": "media/img/sci.electricity.electrical-safety.L4/expl.19.webp",
   "drawn": true
  },
  "expl.3": {

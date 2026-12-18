@@ -1,4 +1,16 @@
 {
+ "expl.1": {
+  "src": "media/img/sci.me-and-others.human-nature.L5/expl.1.webp",
+  "drawn": true
+ },
+ "expl.10": {
+  "src": "media/img/sci.me-and-others.human-nature.L5/expl.10.webp",
+  "drawn": true
+ },
+ "expl.11": {
+  "src": "media/img/sci.me-and-others.human-nature.L5/expl.11.webp",
+  "drawn": true
+ },
  "expl.14": {
   "src": "media/img/sci.me-and-others.human-nature.L5/expl.14.webp",
   "drawn": true
@@ -7,8 +19,16 @@
   "src": "media/img/sci.me-and-others.human-nature.L5/expl.15.webp",
   "drawn": true
  },
+ "expl.17": {
+  "src": "media/img/sci.me-and-others.human-nature.L5/expl.17.webp",
+  "drawn": true
+ },
  "expl.18": {
   "src": "media/img/sci.me-and-others.human-nature.L5/expl.18.webp",
+  "drawn": true
+ },
+ "expl.19": {
+  "src": "media/img/sci.me-and-others.human-nature.L5/expl.19.webp",
   "drawn": true
  },
  "expl.2": {
@@ -21,6 +41,14 @@
  },
  "expl.5": {
   "src": "media/img/sci.me-and-others.human-nature.L5/expl.5.webp",
+  "drawn": true
+ },
+ "expl.8": {
+  "src": "media/img/sci.me-and-others.human-nature.L5/expl.8.webp",
+  "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.me-and-others.human-nature.L5/expl.9.webp",
   "drawn": true
  },
  "flow.a1": {
@@ -162,6 +190,10 @@
  "spot.5": {
   "src": "media/img/sci.me-and-others.human-nature.L5/spot.5.webp",
   "drawn": true
+ },
+ "term.17": {
+  "src": "media/img/sci.me-and-others.human-nature.L5/term.17.webp",
+  "credit": "Wairambar Rainforest, CC BY, via iNaturalist"
  },
  "term.2": {
   "src": "media/img/sci.me-and-others.human-nature.L5/term.2.webp",

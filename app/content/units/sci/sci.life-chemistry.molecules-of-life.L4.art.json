@@ -1,10 +1,26 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.life-chemistry.molecules-of-life.L4/expl.0.webp",
+  "drawn": true
+ },
  "expl.1": {
   "src": "media/img/sci.life-chemistry.molecules-of-life.L4/expl.1.webp",
   "drawn": true
  },
+ "expl.10": {
+  "src": "media/img/sci.life-chemistry.molecules-of-life.L4/expl.10.webp",
+  "drawn": true
+ },
+ "expl.11": {
+  "src": "media/img/sci.life-chemistry.molecules-of-life.L4/expl.11.webp",
+  "drawn": true
+ },
  "expl.12": {
   "src": "media/img/sci.life-chemistry.molecules-of-life.L4/expl.12.webp",
+  "drawn": true
+ },
+ "expl.13": {
+  "src": "media/img/sci.life-chemistry.molecules-of-life.L4/expl.13.webp",
   "drawn": true
  },
  "expl.14": {
@@ -21,6 +37,10 @@
  },
  "expl.17": {
   "src": "media/img/sci.life-chemistry.molecules-of-life.L4/expl.17.webp",
+  "drawn": true
+ },
+ "expl.19": {
+  "src": "media/img/sci.life-chemistry.molecules-of-life.L4/expl.19.webp",
   "drawn": true
  },
  "expl.2": {
@@ -45,6 +65,10 @@
  },
  "expl.8": {
   "src": "media/img/sci.life-chemistry.molecules-of-life.L4/expl.8.webp",
+  "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.life-chemistry.molecules-of-life.L4/expl.9.webp",
   "drawn": true
  },
  "flow.a1": {

@@ -3,8 +3,20 @@
   "src": "media/img/sci.the-very-small.nucleus.L4/expl.0.webp",
   "drawn": true
  },
+ "expl.1": {
+  "src": "media/img/sci.the-very-small.nucleus.L4/expl.1.webp",
+  "drawn": true
+ },
+ "expl.10": {
+  "src": "media/img/sci.the-very-small.nucleus.L4/expl.10.webp",
+  "drawn": true
+ },
  "expl.11": {
   "src": "media/img/sci.the-very-small.nucleus.L4/expl.11.webp",
+  "drawn": true
+ },
+ "expl.12": {
+  "src": "media/img/sci.the-very-small.nucleus.L4/expl.12.webp",
   "drawn": true
  },
  "expl.13": {
@@ -15,8 +27,28 @@
   "src": "media/img/sci.the-very-small.nucleus.L4/expl.14.webp",
   "drawn": true
  },
+ "expl.15": {
+  "src": "media/img/sci.the-very-small.nucleus.L4/expl.15.webp",
+  "drawn": true
+ },
+ "expl.16": {
+  "src": "media/img/sci.the-very-small.nucleus.L4/expl.16.webp",
+  "drawn": true
+ },
  "expl.18": {
   "src": "media/img/sci.the-very-small.nucleus.L4/expl.18.webp",
+  "drawn": true
+ },
+ "expl.19": {
+  "src": "media/img/sci.the-very-small.nucleus.L4/expl.19.webp",
+  "drawn": true
+ },
+ "expl.20": {
+  "src": "media/img/sci.the-very-small.nucleus.L4/expl.20.webp",
+  "drawn": true
+ },
+ "expl.21": {
+  "src": "media/img/sci.the-very-small.nucleus.L4/expl.21.webp",
   "drawn": true
  },
  "expl.3": {
@@ -29,6 +61,14 @@
  },
  "expl.5": {
   "src": "media/img/sci.the-very-small.nucleus.L4/expl.5.webp",
+  "drawn": true
+ },
+ "expl.7": {
+  "src": "media/img/sci.the-very-small.nucleus.L4/expl.7.webp",
+  "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.the-very-small.nucleus.L4/expl.9.webp",
   "drawn": true
  },
  "flow.a1": {

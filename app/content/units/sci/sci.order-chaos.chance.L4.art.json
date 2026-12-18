@@ -3,6 +3,18 @@
   "src": "media/img/sci.order-chaos.chance.L4/expl.0.webp",
   "drawn": true
  },
+ "expl.10": {
+  "src": "media/img/sci.order-chaos.chance.L4/expl.10.webp",
+  "drawn": true
+ },
+ "expl.12": {
+  "src": "media/img/sci.order-chaos.chance.L4/expl.12.webp",
+  "drawn": true
+ },
+ "expl.13": {
+  "src": "media/img/sci.order-chaos.chance.L4/expl.13.webp",
+  "drawn": true
+ },
  "expl.2": {
   "src": "media/img/sci.order-chaos.chance.L4/expl.2.webp",
   "drawn": true
@@ -21,6 +33,10 @@
  },
  "expl.7": {
   "src": "media/img/sci.order-chaos.chance.L4/expl.7.webp",
+  "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.order-chaos.chance.L4/expl.9.webp",
   "drawn": true
  },
  "flow.a2": {

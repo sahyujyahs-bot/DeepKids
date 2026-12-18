@@ -7,6 +7,14 @@
   "src": "media/img/sci.forces.simple-machines.L4/expl.1.webp",
   "drawn": true
  },
+ "expl.10": {
+  "src": "media/img/sci.forces.simple-machines.L4/expl.10.webp",
+  "drawn": true
+ },
+ "expl.11": {
+  "src": "media/img/sci.forces.simple-machines.L4/expl.11.webp",
+  "drawn": true
+ },
  "expl.2": {
   "src": "media/img/sci.forces.simple-machines.L4/expl.2.webp",
   "drawn": true
@@ -25,6 +33,10 @@
  },
  "expl.6": {
   "src": "media/img/sci.forces.simple-machines.L4/expl.6.webp",
+  "drawn": true
+ },
+ "expl.7": {
+  "src": "media/img/sci.forces.simple-machines.L4/expl.7.webp",
   "drawn": true
  },
  "expl.9": {

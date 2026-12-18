@@ -11,12 +11,24 @@
   "src": "media/img/sci.planet-earth.landforms.L5/expl.10.webp",
   "drawn": true
  },
+ "expl.11": {
+  "src": "media/img/sci.planet-earth.landforms.L5/expl.11.webp",
+  "drawn": true
+ },
  "expl.13": {
   "src": "media/img/sci.planet-earth.landforms.L5/expl.13.webp",
   "drawn": true
  },
  "expl.14": {
   "src": "media/img/sci.planet-earth.landforms.L5/expl.14.webp",
+  "drawn": true
+ },
+ "expl.15": {
+  "src": "media/img/sci.planet-earth.landforms.L5/expl.15.webp",
+  "drawn": true
+ },
+ "expl.18": {
+  "src": "media/img/sci.planet-earth.landforms.L5/expl.18.webp",
   "drawn": true
  },
  "expl.2": {
@@ -63,13 +75,33 @@
   "src": "media/img/sci.planet-earth.landforms.L5/story.3.webp",
   "drawn": true
  },
+ "term.15": {
+  "src": "media/img/sci.planet-earth.landforms.L5/term.15.webp",
+  "credit": "NASA, public domain"
+ },
+ "term.20": {
+  "src": "media/img/sci.planet-earth.landforms.L5/term.20.webp",
+  "credit": "NASA, public domain"
+ },
  "term.28": {
   "src": "media/img/sci.planet-earth.landforms.L5/term.28.webp",
   "drawn": true
  },
+ "term.29": {
+  "src": "media/img/sci.planet-earth.landforms.L5/term.29.webp",
+  "credit": "NASA, public domain"
+ },
+ "term.30": {
+  "src": "media/img/sci.planet-earth.landforms.L5/term.30.webp",
+  "credit": "NASA, public domain"
+ },
  "term.34": {
   "src": "media/img/sci.planet-earth.landforms.L5/term.34.webp",
   "drawn": true
+ },
+ "term.35": {
+  "src": "media/img/sci.planet-earth.landforms.L5/term.35.webp",
+  "credit": "portioid, CC BY, via iNaturalist"
  },
  "term.36": {
   "src": "media/img/sci.planet-earth.landforms.L5/term.36.webp",

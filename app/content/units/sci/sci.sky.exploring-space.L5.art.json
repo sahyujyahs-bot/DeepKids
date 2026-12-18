@@ -1,14 +1,94 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.sky.exploring-space.L5/expl.0.webp",
+  "drawn": true
+ },
  "expl.1": {
   "src": "media/img/sci.sky.exploring-space.L5/expl.1.webp",
+  "drawn": true
+ },
+ "expl.10": {
+  "src": "media/img/sci.sky.exploring-space.L5/expl.10.webp",
   "drawn": true
  },
  "expl.11": {
   "src": "media/img/sci.sky.exploring-space.L5/expl.11.webp",
   "drawn": true
  },
+ "expl.14": {
+  "src": "media/img/sci.sky.exploring-space.L5/expl.14.webp",
+  "drawn": true
+ },
+ "expl.15": {
+  "src": "media/img/sci.sky.exploring-space.L5/expl.15.webp",
+  "drawn": true
+ },
+ "expl.16": {
+  "src": "media/img/sci.sky.exploring-space.L5/expl.16.webp",
+  "drawn": true
+ },
+ "expl.17": {
+  "src": "media/img/sci.sky.exploring-space.L5/expl.17.webp",
+  "drawn": true
+ },
+ "expl.18": {
+  "src": "media/img/sci.sky.exploring-space.L5/expl.18.webp",
+  "drawn": true
+ },
+ "expl.19": {
+  "src": "media/img/sci.sky.exploring-space.L5/expl.19.webp",
+  "drawn": true
+ },
+ "expl.20": {
+  "src": "media/img/sci.sky.exploring-space.L5/expl.20.webp",
+  "drawn": true
+ },
+ "expl.21": {
+  "src": "media/img/sci.sky.exploring-space.L5/expl.21.webp",
+  "drawn": true
+ },
+ "expl.22": {
+  "src": "media/img/sci.sky.exploring-space.L5/expl.22.webp",
+  "drawn": true
+ },
+ "expl.23": {
+  "src": "media/img/sci.sky.exploring-space.L5/expl.23.webp",
+  "drawn": true
+ },
+ "expl.24": {
+  "src": "media/img/sci.sky.exploring-space.L5/expl.24.webp",
+  "drawn": true
+ },
+ "expl.25": {
+  "src": "media/img/sci.sky.exploring-space.L5/expl.25.webp",
+  "drawn": true
+ },
+ "expl.26": {
+  "src": "media/img/sci.sky.exploring-space.L5/expl.26.webp",
+  "drawn": true
+ },
+ "expl.3": {
+  "src": "media/img/sci.sky.exploring-space.L5/expl.3.webp",
+  "drawn": true
+ },
+ "expl.4": {
+  "src": "media/img/sci.sky.exploring-space.L5/expl.4.webp",
+  "drawn": true
+ },
+ "expl.5": {
+  "src": "media/img/sci.sky.exploring-space.L5/expl.5.webp",
+  "drawn": true
+ },
+ "expl.6": {
+  "src": "media/img/sci.sky.exploring-space.L5/expl.6.webp",
+  "drawn": true
+ },
  "expl.7": {
   "src": "media/img/sci.sky.exploring-space.L5/expl.7.webp",
+  "drawn": true
+ },
+ "expl.8": {
+  "src": "media/img/sci.sky.exploring-space.L5/expl.8.webp",
   "drawn": true
  },
  "expl.9": {
@@ -79,6 +159,10 @@
   "src": "media/img/sci.sky.exploring-space.L5/term.14.webp",
   "drawn": true
  },
+ "term.16": {
+  "src": "media/img/sci.sky.exploring-space.L5/term.16.webp",
+  "credit": "NASA, public domain"
+ },
  "term.17": {
   "src": "media/img/sci.sky.exploring-space.L5/term.17.webp",
   "drawn": true
@@ -135,9 +219,17 @@
   "src": "media/img/sci.sky.exploring-space.L5/term.34.webp",
   "drawn": true
  },
+ "term.35": {
+  "src": "media/img/sci.sky.exploring-space.L5/term.35.webp",
+  "credit": "NASA/JPL-Caltech, public domain"
+ },
  "term.36": {
   "src": "media/img/sci.sky.exploring-space.L5/term.36.webp",
   "drawn": true
+ },
+ "term.37": {
+  "src": "media/img/sci.sky.exploring-space.L5/term.37.webp",
+  "credit": "NASA, public domain"
  },
  "term.38": {
   "src": "media/img/sci.sky.exploring-space.L5/term.38.webp",

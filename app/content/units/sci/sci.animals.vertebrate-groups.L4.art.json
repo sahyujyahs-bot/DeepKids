@@ -1,10 +1,26 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.animals.vertebrate-groups.L4/expl.0.webp",
+  "drawn": true
+ },
  "expl.1": {
   "src": "media/img/sci.animals.vertebrate-groups.L4/expl.1.webp",
   "drawn": true
  },
+ "expl.2": {
+  "src": "media/img/sci.animals.vertebrate-groups.L4/expl.2.webp",
+  "drawn": true
+ },
  "expl.6": {
   "src": "media/img/sci.animals.vertebrate-groups.L4/expl.6.webp",
+  "drawn": true
+ },
+ "expl.8": {
+  "src": "media/img/sci.animals.vertebrate-groups.L4/expl.8.webp",
+  "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.animals.vertebrate-groups.L4/expl.9.webp",
   "drawn": true
  },
  "flow.a1": {

@@ -7,8 +7,24 @@
   "src": "media/img/sci.sky.other-worlds.L5/expl.1.webp",
   "drawn": true
  },
+ "expl.10": {
+  "src": "media/img/sci.sky.other-worlds.L5/expl.10.webp",
+  "drawn": true
+ },
+ "expl.11": {
+  "src": "media/img/sci.sky.other-worlds.L5/expl.11.webp",
+  "drawn": true
+ },
+ "expl.12": {
+  "src": "media/img/sci.sky.other-worlds.L5/expl.12.webp",
+  "drawn": true
+ },
  "expl.13": {
   "src": "media/img/sci.sky.other-worlds.L5/expl.13.webp",
+  "drawn": true
+ },
+ "expl.15": {
+  "src": "media/img/sci.sky.other-worlds.L5/expl.15.webp",
   "drawn": true
  },
  "expl.16": {
@@ -17,6 +33,10 @@
  },
  "expl.17": {
   "src": "media/img/sci.sky.other-worlds.L5/expl.17.webp",
+  "drawn": true
+ },
+ "expl.18": {
+  "src": "media/img/sci.sky.other-worlds.L5/expl.18.webp",
   "drawn": true
  },
  "expl.19": {
@@ -31,8 +51,20 @@
   "src": "media/img/sci.sky.other-worlds.L5/expl.3.webp",
   "drawn": true
  },
+ "expl.4": {
+  "src": "media/img/sci.sky.other-worlds.L5/expl.4.webp",
+  "drawn": true
+ },
+ "expl.5": {
+  "src": "media/img/sci.sky.other-worlds.L5/expl.5.webp",
+  "drawn": true
+ },
  "expl.6": {
   "src": "media/img/sci.sky.other-worlds.L5/expl.6.webp",
+  "drawn": true
+ },
+ "expl.7": {
+  "src": "media/img/sci.sky.other-worlds.L5/expl.7.webp",
   "drawn": true
  },
  "expl.8": {
@@ -123,6 +155,10 @@
   "src": "media/img/sci.sky.other-worlds.L5/term.17.webp",
   "drawn": true
  },
+ "term.19": {
+  "src": "media/img/sci.sky.other-worlds.L5/term.19.webp",
+  "credit": "NASA/JPL-Caltech/MSSS, public domain"
+ },
  "term.2": {
   "src": "media/img/sci.sky.other-worlds.L5/term.2.webp",
   "drawn": true
@@ -179,6 +215,10 @@
   "src": "media/img/sci.sky.other-worlds.L5/term.32.webp",
   "drawn": true
  },
+ "term.34": {
+  "src": "media/img/sci.sky.other-worlds.L5/term.34.webp",
+  "credit": "NASA/GSFC/METI/ERSDAC/JAROS, and U.S./Japan ASTER Science Team, public domain"
+ },
  "term.36": {
   "src": "media/img/sci.sky.other-worlds.L5/term.36.webp",
   "drawn": true
@@ -214,6 +254,10 @@
  "term.51": {
   "src": "media/img/sci.sky.other-worlds.L5/term.51.webp",
   "drawn": true
+ },
+ "term.53": {
+  "src": "media/img/sci.sky.other-worlds.L5/term.53.webp",
+  "credit": "NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team, public domain"
  },
  "term.56": {
   "src": "media/img/sci.sky.other-worlds.L5/term.56.webp",
