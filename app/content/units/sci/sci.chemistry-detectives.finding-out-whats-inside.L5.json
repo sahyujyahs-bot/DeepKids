@@ -134,7 +134,71 @@
    "one_view": "This is settled history of how chemistry was done. It is here so that the speed of the newer instruments can be judged.",
    "art": "A woman chemist in a sari at a wooden laboratory bench with flasks and dried plants, and on the board behind her a molecule drawn as pieces with arrows joining them.",
    "context": "This card tells how the structure of a molecule was worked out before modern instruments, and credits Asima Chatterjee.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "To see what a molecule is, count its electrons. Every atom has as many electrons as protons. Hydrogen has 1 proton, so 1 electron. Carbon has 6 and oxygen has 8.",
+    "The electrons sit in shells around the centre. The first shell holds 2. The second holds 8. The third holds 8 more, for the first 20 elements.",
+    {
+     "type": "atom",
+     "title": "Three atoms, with every electron counted",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "note": "1 electron, in the first shell. Room for 1 more."
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "note": "6 electrons: 2, then 4. Room for 4 more in the outer shell."
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "note": "8 electrons: 2, then 6. Room for 2 more in the outer shell."
+      }
+     ]
+    },
+    "The red electrons are the outer ones, and they are the ones that make bonds. In a molecule, atoms share outer electrons. One shared pair of electrons is one bond.",
+    {
+     "type": "molecule",
+     "title": "A water molecule: one oxygen and two hydrogens",
+     "say": "Oxygen shares one pair with each hydrogen. Each hydrogen now has 2 electrons around it, and oxygen has 8.",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "formula": "H2O"
+    }
+   ]
   },
   {
    "concept": "Infrared light makes the bonds in a molecule shake, and each kind of bond takes in its own colours",
@@ -149,7 +213,49 @@
    "one_view": "Which bonds take in which infrared waves has been measured for a great many substances since about 1905, and laboratories agree on the charts.",
    "art": "A molecule drawn as balls joined by springs, with a wavy red beam passing through and one spring shaking, and a chart below with dips at two places.",
    "context": "This card shows how invisible infrared light tells a chemist which kinds of bond a molecule holds.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "A bond is a shared pair of electrons, and the pair is what shakes like a spring. Here are the two bonds the card names.",
+    "The bond between oxygen and hydrogen is the one in water, drawn on the last card. The bond between carbon and oxygen is in carbon dioxide, the gas we breathe out.",
+    {
+     "type": "molecule",
+     "title": "Carbon dioxide: one carbon and two oxygens",
+     "formula": "CO2",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.2,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       1,
+       2,
+       2
+      ]
+     ],
+     "say": "Carbon shares two pairs with each oxygen. That is a double bond. A double bond shakes at a different rate from a single bond."
+    }
+   ]
   },
   {
    "concept": "A mass spectrometer weighs single molecules by seeing how sharply a magnet bends their path",
@@ -164,7 +270,130 @@
    "one_view": "How a magnet sorts charged particles by mass is agreed physics, used daily in hospitals, food laboratories and spacecraft.",
    "art": "A curved tube passing between the poles of a magnet, with three streams of dots bending by different amounts and landing at three places on a strip.",
    "context": "This card explains how a mass spectrometer sorts molecules by mass, by bending their path with a magnet.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "An atom has as many electrons as protons, so it has no charge. Knock one electron off and it is left with one more plus than minus. That is an ion. A sodium atom shows it simply.",
+    {
+     "type": "atom",
+     "title": "A sodium atom and the sodium ion left behind",
+     "atoms": [
+      {
+       "el": "Na",
+       "z": 11,
+       "note": "11 electrons: 2, 8, 1. The lone outer electron is the easiest to knock off."
+      },
+      {
+       "el": "Na",
+       "z": 11,
+       "charge": 1,
+       "note": "10 electrons: 2, 8. It has 11 plus and 10 minus, so its charge is plus 1."
+      }
+     ]
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "Na → Na^+ + e−",
+       "say": "A sodium atom loses one electron (e−). It becomes a sodium ion with a plus charge.",
+       "pic": [
+        {
+         "el": "Na",
+         "z": 11
+        },
+        "→",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        "+",
+        "e−"
+       ]
+      },
+      {
+       "eq": "H2O → H2O^+ + e−",
+       "say": "The instrument does the same to a whole water molecule. It loses one electron and becomes an ion that a magnet can steer.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ],
+         "formula": "H2O"
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ],
+         "formula": "H2O^+"
+        },
+        "+",
+        "e−"
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Weighing atoms showed that one element can have atoms of different masses, called isotopes",
@@ -179,7 +408,35 @@
    "one_view": "That elements have isotopes has been measured countless times and is not disputed.",
    "art": "A beam of neon atoms splitting into two landing spots labelled 20 and 22 on a photographic plate.",
    "context": "This card tells how weighing atoms overturned the belief that all atoms of an element are alike.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "Neon has 10 protons, so every neon atom has 10 electrons: 2 in the first shell and 8 in the second. That fills both shells, so neon hardly reacts.",
+    {
+     "type": "atom",
+     "title": "Two kinds of neon atom, with the same electrons",
+     "atoms": [
+      {
+       "el": "Ne-20",
+       "z": 10,
+       "shells": [
+        2,
+        8
+       ],
+       "note": "10 protons, 10 neutrons and 10 electrons: 2 and 8."
+      },
+      {
+       "el": "Ne-22",
+       "z": 10,
+       "shells": [
+        2,
+        8
+       ],
+       "note": "10 protons, 12 neutrons and 10 electrons: 2 and 8."
+      }
+     ]
+    },
+    "The two atoms differ only in neutrons. Neutrons have no charge and no electrons, so both atoms act the same in a reaction. That is why chemists can only tell them apart by weighing."
+   ]
   },
   {
    "concept": "A molecule breaks into pieces inside the instrument, and the pattern of pieces is matched against a library",
@@ -194,7 +451,88 @@
    "one_view": "That fragment patterns repeat is measured fact. The limits of matching against a library are also agreed, and chemists report a match as a level of confidence.",
    "art": "A molecule drawn as a chain snapping into three pieces, above a bar chart of the pieces' masses, next to a shelf of similar charts with one glowing as the match.",
    "context": "This card explains how the pieces a molecule breaks into become a fingerprint, and where matching against a library can go wrong.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "Here is how a water molecule can break inside the instrument. First an electron is knocked off. Then the ion breaks into a charged piece and a plain hydrogen atom.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "H2O^+ → OH^+ + H",
+       "say": "The water ion drops one hydrogen atom. The piece OH^+ has a mass of 17 and the whole ion has 18, so they land in different places.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ],
+         "formula": "H2O^+"
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ],
+         "formula": "OH^+"
+        },
+        "+",
+        {
+         "el": "H",
+         "z": 1
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "The centres of some atoms act as tiny magnets, and their answers to radio waves show which atoms are neighbours",
@@ -232,7 +570,31 @@
    ],
    "art": "A beam of X-rays entering a cube-shaped crystal and fanning out into a pattern of dots on a plate, with a small drawing of the salt grid beside it.",
    "context": "This card explains how X-rays and a crystal show where atoms sit, and how the first result upset what chemists believed about salt.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "Sodium has 11 electrons: 2, 8 and 1 alone in the outer shell. Chlorine has 17: 2, 8 and 7, with room for 1 more. So sodium gives its lone electron to chlorine.",
+    {
+     "type": "transfer",
+     "title": "Sodium gives one electron to chlorine",
+     "from": {
+      "el": "Na",
+      "z": 11
+     },
+     "to": {
+      "el": "Cl",
+      "z": 17
+     },
+     "n": 1
+    },
+    "That makes a plus ion and a minus ion, and plus and minus pull together. So the crystal is a grid of ions, not pairs of atoms. This flat slice of it shows each plus ion with minus ions around it.",
+    {
+     "type": "lattice",
+     "title": "A slice of a salt crystal",
+     "rows": 3,
+     "cols": 5,
+     "say": "Plus and minus ions take turns in every row. In the real crystal the grid goes in three directions, so each ion has six neighbours."
+    }
+   ]
   },
   {
    "concept": "Crystallographers mapped the molecules of life, and several of the leaders were women and Indians",
@@ -258,6 +620,151 @@
    "tier": "opt",
    "quiz": [
     13
+   ],
+   "more": [
+    "Here is the benzene ring that Kathleen Lonsdale showed to be flat. Each carbon shares electrons with two carbons and one hydrogen.",
+    {
+     "type": "molecule",
+     "title": "Benzene: six carbons in a flat ring",
+     "formula": "C6H6",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0.0,
+       "y": -1.2
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 1.04,
+       "y": -0.6
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 1.04,
+       "y": 0.6
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0.0,
+       "y": 1.2
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": -1.04,
+       "y": 0.6
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": -1.04,
+       "y": -0.6
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.0,
+       "y": -2.3
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.99,
+       "y": -1.15
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.99,
+       "y": 1.15
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.0,
+       "y": 2.3
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -1.99,
+       "y": 1.15
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -1.99,
+       "y": -1.15
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       1,
+       2,
+       1
+      ],
+      [
+       2,
+       3,
+       2
+      ],
+      [
+       3,
+       4,
+       1
+      ],
+      [
+       4,
+       5,
+       2
+      ],
+      [
+       5,
+       0,
+       1
+      ],
+      [
+       0,
+       6,
+       1
+      ],
+      [
+       1,
+       7,
+       1
+      ],
+      [
+       2,
+       8,
+       1
+      ],
+      [
+       3,
+       9,
+       1
+      ],
+      [
+       4,
+       10,
+       1
+      ],
+      [
+       5,
+       11,
+       1
+      ]
+     ],
+     "say": "Every carbon has 4 bonds in all. The drawing shows alternate single and double bonds, but in the real ring all six bonds are the same, and the shared electrons spread right around."
+    }
    ]
   },
   {
@@ -288,7 +795,31 @@
    "one_view": "That electrons can form images far finer than light can is shown every day in thousands of laboratories.",
    "art": "A tall metal column with a beam passing down through ring-shaped magnets onto a thin sample, and a screen below showing neat rows of dots.",
    "context": "This card tells how electrons replaced light in microscopes, so that atoms came within reach.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "Every atom has electrons, and they are the same light particle in every atom. Hydrogen has 1, helium has 2 and lithium has 3.",
+    {
+     "type": "atom",
+     "title": "The electrons of three atoms",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "note": "1 electron."
+      },
+      {
+       "el": "He",
+       "z": 2,
+       "note": "2 electrons fill the first shell."
+      },
+      {
+       "el": "Li",
+       "z": 3,
+       "note": "3 electrons: 2, then 1 in the second shell."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Freezing molecules in a film of glassy ice lets an electron microscope map a protein that will not form a crystal",
@@ -321,7 +852,75 @@
    "one_view": "Both findings were reported by the teams and checked against other instruments. How much water the Moon holds, and where, is still being worked out.",
    "art": "A small six-wheeled rover on grey lunar soil with a thin beam touching the ground and a bright speck of light, and a strip of coloured lines above it labelled with element names.",
    "context": "This card shows the same methods working at a distance, on India's Moon missions.",
-   "tier": "opt"
+   "tier": "opt",
+   "more": [
+    "Water is one oxygen and two hydrogens. The pair in the card, one oxygen with one hydrogen, is called hydroxyl.",
+    {
+     "type": "molecule",
+     "title": "Water",
+     "say": "Oxygen shares one pair of electrons with each hydrogen.",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "formula": "H2O"
+    },
+    {
+     "type": "molecule",
+     "title": "Hydroxyl: one oxygen and one hydrogen",
+     "formula": "OH",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.15,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ]
+     ],
+     "say": "Hydroxyl shares one pair and has one electron on oxygen with no partner. That lone electron is why it takes part in reactions so easily."
+    }
+   ]
   },
   {
    "concept": "Careful scientists have named substances wrongly, and independent tests caught the mistakes",
@@ -417,7 +1016,28 @@
    ],
    "art": "A grain of salt at the top with four zoom circles below it in a line: a grid of atoms, a single atom, a proton with three dots, and a final circle left empty with a question mark.",
    "context": "This card shows that 'what is inside' depends on how deep you ask, and says plainly that matter has no final definition.",
-   "tier": "opt"
+   "tier": "opt",
+   "more": [
+    "In a grain of salt the sodium and chlorine are ions. Each sodium atom gave an electron to a chlorine atom, so the grid is plus and minus ions.",
+    {
+     "type": "atom",
+     "title": "The two ions inside a grain of salt",
+     "atoms": [
+      {
+       "el": "Na",
+       "z": 11,
+       "charge": 1,
+       "note": "Sodium ion: 10 electrons, 2 and 8. Plus 1."
+      },
+      {
+       "el": "Cl",
+       "z": 17,
+       "charge": -1,
+       "note": "Chloride ion: 18 electrons, 2, 8 and 8. Minus 1."
+      }
+     ]
+    }
+   ]
   }
  ],
  "agreed": [
@@ -964,6 +1584,24 @@
    "meaning": "How hard something pushes on each patch of a surface.",
    "example": "Air in a bicycle tyre pushes on the inside of the tyre with pressure.",
    "art": "A pump pushing air into a tyre with small arrows pushing outwards."
+  },
+  {
+   "term": "Shell",
+   "meaning": "One of the rings around the centre of an atom where its electrons sit. The first holds 2, the second 8, and the third 8 more for the first 20 elements.",
+   "example": "Oxygen has 2 electrons in its first shell and 6 in its second.",
+   "art": "An atom drawn as a dot with two rings, and 2 and 6 small dots on them."
+  },
+  {
+   "term": "Valence electron",
+   "meaning": "An electron in the outermost shell of an atom. These are the electrons that make bonds.",
+   "example": "Sodium has 1 valence electron and chlorine has 7.",
+   "art": "An atom with its outer ring of electrons coloured red."
+  },
+  {
+   "term": "Hydroxyl",
+   "meaning": "A pair of one oxygen atom and one hydrogen atom joined by one shared pair of electrons.",
+   "example": "Hydroxyl is found in water and in many things made from water.",
+   "art": "An oxygen ball joined to a hydrogen ball by two dots."
   }
  ],
  "experiments": [

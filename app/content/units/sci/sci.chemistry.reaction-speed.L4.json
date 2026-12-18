@@ -111,6 +111,30 @@
    "meaning": "The orange-brown flaky substance that forms when iron slowly reacts with oxygen and water.",
    "example": "A balcony grill in Chennai, near the sea, rusts faster than one in a dry town. Simply written, 4 Fe + 3 O2 → 2 Fe2O3: iron and oxygen make iron oxide.",
    "art": "An iron nail half covered with orange-brown rust, beside a bright new nail."
+  },
+  {
+   "term": "Electron shell",
+   "meaning": "A ring around the middle of an atom that holds electrons. The first shell holds 2, the next holds 8, and the third holds 8 for the first 20 atoms.",
+   "example": "Sodium has 11 electrons: 2 in the first shell, 8 in the second and 1 in the third.",
+   "art": "A small plus centre with three rings around it, holding 2, 8 and 1 dots."
+  },
+  {
+   "term": "Proton",
+   "meaning": "A tiny part in the middle of an atom that carries a plus charge. An atom has as many protons as electrons, so its charge is zero.",
+   "example": "Sodium has 11 protons in the middle and 11 electrons around it.",
+   "art": "A small centre with plus signs, and minus dots in rings around it."
+  },
+  {
+   "term": "Ion",
+   "meaning": "An atom that has lost or gained electrons, so it has a charge. Losing electrons makes it plus, and gaining makes it minus.",
+   "example": "Sodium in baking soda is Na+, a sodium atom that gave away its one outer electron.",
+   "art": "A round atom with a plus sign, and a dot leaving from its outer ring."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "Two or more atoms joined by shared pairs of electrons, and moving as one piece.",
+   "example": "Water is a molecule of one oxygen atom and two hydrogen atoms. Oxygen in the air is a molecule of two oxygen atoms.",
+   "art": "Three round atoms joined by short bars, in the shape of a bent water molecule."
   }
  ],
  "explanations": [
@@ -135,7 +159,179 @@
      "explanation": "In 1935 he added that particles in a bump form a brief, unstable joined state before turning into the new substances. This transition-state theory explains details that simple collisions cannot."
     }
    ],
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "Every atom has a middle with protons, and the same number of electrons around it. The electrons sit in shells. The first shell holds 2, the next holds 8, and the third holds 8 for the first 20 atoms.",
+    {
+     "type": "atom",
+     "title": "Four atoms, with every electron counted",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "note": "1 electron, alone in the first shell."
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "note": "6 electrons: 2 in the first shell and 4 in the second."
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "note": "8 electrons: 2 in the first shell and 6 in the second."
+      },
+      {
+       "el": "Na",
+       "z": 11,
+       "note": "11 electrons: 2, then 8, then 1 alone in the third shell."
+      }
+     ]
+    },
+    "Baking soda holds sodium as an ion. Sodium gave away its lone outer electron, so it has 11 protons and 10 electrons. That is a plus charge. Hydrogen in an acid can be an ion too, with its one electron gone.",
+    {
+     "type": "atom",
+     "title": "Two ions: sodium and hydrogen",
+     "atoms": [
+      {
+       "el": "Na",
+       "z": 11,
+       "charge": 1,
+       "note": "11 protons, 10 electrons: 2 and 8. Its full outer shell has 8. The charge is plus 1."
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "charge": 1,
+       "note": "1 proton and no electrons. This is the plus ion of hydrogen, written H+."
+      }
+     ]
+    },
+    "The fizz gas is carbon dioxide, and the other new substance is water. Here are both, with each shared pair of electrons drawn as a bond.",
+    {
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "type": "molecule",
+     "title": "Water",
+     "say": "Water has two single bonds. Each shares one pair of electrons between oxygen and a hydrogen."
+    },
+    {
+     "formula": "CO2",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.2,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       2,
+       2
+      ]
+     ],
+     "type": "molecule",
+     "title": "Carbon dioxide",
+     "say": "Carbon dioxide has two double bonds. Each shares two pairs of electrons between carbon and an oxygen."
+    },
+    "The full fruit salt reaction has big pieces, so it is written in symbols below. The salt sodium citrate is a formula only.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "3 NaHCO3 + C6H8O7 → Na3C6H5O7 + 3 H2O + 3 CO2",
+       "say": "Soda and citric acid make a salt, water and gas. The atoms on the left and right match: 3 sodium, 6 carbon, 13 hydrogen, 16 oxygen."
+      }
+     ]
+    },
+    "Rust forms when iron meets oxygen in the air. The oxygen in the air is a molecule of two oxygen atoms sharing two pairs of electrons.",
+    {
+     "formula": "O2",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.15,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ]
+     ],
+     "type": "molecule",
+     "title": "Oxygen, a molecule from the air",
+     "say": "Two oxygen atoms share two pairs of electrons in a double bond."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "4 Fe + 3 O2 → 2 Fe2O3",
+       "say": "Four iron atoms and three oxygen molecules make two units of iron oxide, which is rust. Iron has 26 electrons, more than we draw, so this row is shown in words. Each side has 4 iron and 6 oxygen."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Reaction rate",
@@ -150,7 +346,46 @@
    "art": "A long line from 'a cracker bang' on the left to 'diamond becoming graphite' on the right, with a kitchen fizz and a rusting gate placed along it.",
    "perspectives": [],
    "one_view": "I asked about scale, scientists, traditions, other beings and history and found no second view. Rate is a measuring rule, an amount of change divided by time, and every chemist uses it in exactly the same way.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "Rust shows a slow reaction. Iron meets the oxygen molecule, and the atoms rearrange into iron oxide.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "4 Fe + 3 O2 → 2 Fe2O3",
+       "say": "Iron and oxygen make rust. Iron is past atom 20, so it is drawn in words. Each side has 4 iron and 6 oxygen."
+      }
+     ]
+    },
+    {
+     "formula": "O2",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.15,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ]
+     ],
+     "type": "molecule",
+     "title": "Oxygen, a molecule from the air",
+     "say": "Two oxygen atoms share two pairs of electrons in a double bond."
+    }
+   ]
   },
   {
    "concept": "Fast at first, then slower",
@@ -173,7 +408,113 @@
      "explanation": "In the 1950s this Soviet chemist found a mixture whose colour kept swinging between yellow and clear, so its rate rose and fell. His work was doubted for years. Not every reaction just slows down."
     }
    ],
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "Lime juice holds an acid. An acid gives away hydrogen ions, written H+. This is a hydrogen atom that has lost its one electron.",
+    {
+     "type": "atom",
+     "title": "The hydrogen ion and the sodium ion",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "charge": 1,
+       "note": "1 proton and no electrons: the plus ion of hydrogen, H+."
+      },
+      {
+       "el": "Na",
+       "z": 11,
+       "charge": 1,
+       "note": "11 protons and 10 electrons: 2 and 8. This is Na+, the sodium in baking soda."
+      }
+     ]
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "NaHCO3 + H^+ → Na^+ + H2O + CO2",
+       "say": "Baking soda meets a hydrogen ion from the acid. They make a sodium ion, water and carbon dioxide. Each side has 1 sodium, 2 hydrogen, 1 carbon and 3 oxygen."
+      }
+     ]
+    },
+    {
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "type": "molecule",
+     "title": "Water, a product",
+     "say": "Each hydrogen shares one pair of electrons with oxygen."
+    },
+    {
+     "formula": "CO2",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.2,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       2,
+       2
+      ]
+     ],
+     "type": "molecule",
+     "title": "Carbon dioxide, the fizz",
+     "say": "Carbon shares two pairs with each oxygen."
+    }
+   ]
   },
   {
    "concept": "Warmth speeds things up",
@@ -197,7 +538,95 @@
      "explanation": "Note that this fails for living things when heat goes too far. An enzyme, the helper protein in a cell, loses its shape in high heat and stops working. Past a point warmth slows a living reaction."
     }
    ],
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "Warm particles move faster. Here is the reaction that goes faster in warm fruit salt, with the molecules it makes.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "3 NaHCO3 + C6H8O7 → Na3C6H5O7 + 3 H2O + 3 CO2",
+       "say": "Soda and citric acid make a salt, water and gas. Warmth only makes the meetings faster."
+      }
+     ]
+    },
+    {
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "type": "molecule",
+     "title": "Water",
+     "say": "Two single bonds between oxygen and hydrogen."
+    },
+    {
+     "formula": "CO2",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.2,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       2,
+       2
+      ]
+     ],
+     "type": "molecule",
+     "title": "Carbon dioxide",
+     "say": "Two double bonds between carbon and oxygen."
+    }
+   ]
   },
   {
    "concept": "Stirring brings fresh particles",
@@ -220,7 +649,95 @@
      "explanation": "Find that in big factory tanks, how fast things mix is often the limit, more than the chemistry. They design the stirring and pumps as carefully as the recipe."
     }
    ],
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "Stirring does not change the reaction. It changes how often fresh powder meets fresh water. Here is the reaction again, with its two gas and liquid molecules.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "3 NaHCO3 + C6H8O7 → Na3C6H5O7 + 3 H2O + 3 CO2",
+       "say": "Soda and citric acid make a salt, water and gas."
+      }
+     ]
+    },
+    {
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "type": "molecule",
+     "title": "Water",
+     "say": "Two single bonds between oxygen and hydrogen."
+    },
+    {
+     "formula": "CO2",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.2,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       2,
+       2
+      ]
+     ],
+     "type": "molecule",
+     "title": "Carbon dioxide",
+     "say": "Two double bonds between carbon and oxygen."
+    }
+   ]
   },
   {
    "concept": "Smaller pieces, more surface",
@@ -243,7 +760,97 @@
      "explanation": "Know that fine dust, such as flour or coal dust, can catch fire and explode, because every tiny grain burns at once. Many accidents have taught this."
     }
    ],
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "Coal is mostly carbon. When it burns, each carbon atom joins two oxygen atoms and makes carbon dioxide.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "C + O2 → CO2",
+       "say": "One carbon atom and one oxygen molecule make one carbon dioxide molecule. The atoms before and after are 1 carbon and 2 oxygen.",
+       "pic": [
+        {
+         "el": "C",
+         "z": 6
+        },
+        "+",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "atom",
+     "title": "Carbon, with every electron counted",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "note": "6 electrons: 2 in the first shell and 4 in the second. Room for 4 more."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Crowding: more particles per space",
@@ -266,7 +873,189 @@
      "explanation": "Point out that the inside of a cell is very crowded with proteins. This crowding changes how fast reactions inside cells go, and so a test tube is a poor copy of a cell."
     }
    ],
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "Strong vinegar has more acid particles in each spoon. Vinegar is acetic acid in water. This is one acetic acid molecule.",
+    {
+     "formula": "CH3COOH",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": 1.15
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -1.15,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": -1.15
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 1.2,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.8,
+       "y": 1.0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.8,
+       "y": -1.0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 2.7,
+       "y": -1.4
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       0,
+       4,
+       1
+      ],
+      [
+       4,
+       5,
+       2
+      ],
+      [
+       4,
+       6,
+       1
+      ],
+      [
+       6,
+       7,
+       1
+      ]
+     ],
+     "type": "molecule",
+     "title": "Acetic acid, the acid of vinegar",
+     "say": "Carbon shares one pair with each of three hydrogens and one pair with the next carbon. The second carbon shares two pairs with one oxygen and one pair with another."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "NaHCO3 + CH3COOH → CH3COONa + H2O + CO2",
+       "say": "Baking soda and acetic acid make sodium acetate, water and carbon dioxide. Each side has 1 sodium, 3 carbon, 5 hydrogen and 5 oxygen."
+      }
+     ]
+    },
+    "Burning carbon in pure oxygen is the same reaction as in air, only with more oxygen to meet.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "C + O2 → CO2",
+       "say": "One carbon atom and one oxygen molecule make one carbon dioxide molecule. Each side has 1 carbon and 2 oxygen.",
+       "pic": [
+        {
+         "el": "C",
+         "z": 6
+        },
+        "+",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "A catalyst speeds up and is not used up",
@@ -289,7 +1078,574 @@
      "explanation": "Defined a catalyst in 1894 as something that speeds a reaction without being used up, and received the Nobel Prize in 1909. Today we say it gives the reaction an easier path."
     }
    ],
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "A catalyst changes the speed, not the sum. The same atoms are on both sides. Hydrogen peroxide breaks into water and oxygen, with or without catalase.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 H2O2 → 2 H2O + O2",
+       "say": "Two peroxide molecules make two water molecules and one oxygen molecule. Both sides have 4 hydrogen and 4 oxygen.",
+       "pic": [
+        {
+         "formula": "H2O2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.05,
+           "y": 0.7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           1,
+           2,
+           1
+          ],
+          [
+           2,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.05,
+           "y": 0.7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           1,
+           2,
+           1
+          ],
+          [
+           2,
+           3,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "The car exhaust catalyst turns carbon monoxide into carbon dioxide. Carbon shares three pairs with oxygen in carbon monoxide.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 CO + O2 → 2 CO2",
+       "say": "Two carbon monoxide molecules and one oxygen molecule make two carbon dioxide molecules. Both sides have 2 carbon and 4 oxygen.",
+       "pic": [
+        {
+         "formula": "CO",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           3
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "CO",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           3
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "The factory reaction joins nitrogen from the air with hydrogen. Nitrogen atoms share three pairs, and each ammonia has three single bonds.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "N2 + 3 H2 → 2 NH3",
+       "say": "One nitrogen molecule and three hydrogen molecules make two ammonia molecules. Both sides have 2 nitrogen and 6 hydrogen.",
+       "pic": [
+        {
+         "formula": "N2",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "N",
+           "z": 7,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           3
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "NH3",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.0,
+           "y": 0.8
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 1.15
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.0,
+           "y": 0.8
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "NH3",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.0,
+           "y": 0.8
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 1.15
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.0,
+           "y": 0.8
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Enzymes: living catalysts",
@@ -312,7 +1668,211 @@
      "explanation": "Showed that juice pressed from dead yeast still ferments. Enzymes are chemicals, and cells make them."
     }
    ],
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "Catalase does the same job inside your body and in a potato. Peroxide, water and oxygen are the molecules.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 H2O2 → 2 H2O + O2",
+       "say": "Two peroxide molecules make two water molecules and one oxygen molecule. Both sides have 4 hydrogen and 4 oxygen.",
+       "pic": [
+        {
+         "formula": "H2O2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.05,
+           "y": 0.7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           1,
+           2,
+           1
+          ],
+          [
+           2,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.05,
+           "y": 0.7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           1,
+           2,
+           1
+          ],
+          [
+           2,
+           3,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Slowing a change on purpose",
@@ -335,7 +1895,248 @@
      "explanation": "Add substances called inhibitors, such as antioxidants, that block the particles that cause spoiling. It is the same goal reached with different tools."
     }
    ],
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "Paint keeps the oxygen molecules away from the iron, so less rust forms.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "4 Fe + 3 O2 → 2 Fe2O3",
+       "say": "Iron and oxygen make rust. Iron is past atom 20, so it is drawn in words. Each side has 4 iron and 6 oxygen."
+      }
+     ]
+    },
+    {
+     "formula": "O2",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.15,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ]
+     ],
+     "type": "molecule",
+     "title": "Oxygen, a molecule from the air",
+     "say": "Two oxygen atoms share two pairs of electrons in a double bond."
+    },
+    "Peroxide in a brown bottle keeps its molecules from breaking down in light.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 H2O2 → 2 H2O + O2",
+       "say": "Two peroxide molecules make two water molecules and one oxygen molecule. Both sides have 4 hydrogen and 4 oxygen.",
+       "pic": [
+        {
+         "formula": "H2O2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.05,
+           "y": 0.7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           1,
+           2,
+           1
+          ],
+          [
+           2,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.05,
+           "y": 0.7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           1,
+           2,
+           1
+          ],
+          [
+           2,
+           3,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Changes too slow to see",
@@ -358,7 +2159,39 @@
      "explanation": "Find that rocks are slowly changing all the time, as rain and air dissolve and rust them over thousands of years. Slow is not the same as still."
     }
    ],
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "Diamond and graphite are both made only of carbon atoms. Only the way the atoms join is different.",
+    {
+     "type": "atom",
+     "title": "Carbon, with every electron counted",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "note": "6 electrons: 2 in the first shell and 4 in the second. Room for 4 more."
+      }
+     ]
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "C (diamond) → C (graphite)",
+       "say": "The same carbon atoms, joined in a different pattern. Nothing is added or lost, so the count of carbon is the same on both sides."
+      }
+     ]
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "4 Fe + 3 O2 → 2 Fe2O3",
+       "say": "Iron and oxygen make rust. Iron is past atom 20, so it is drawn in words. Each side has 4 iron and 6 oxygen."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Not every bump reacts",
@@ -381,7 +2214,167 @@
      "explanation": "Looks at the short-lived half-formed shape that particles pass through. Chemists use both views."
     }
    ],
-   "tier": "opt"
+   "tier": "opt",
+   "more": [
+    "Hydrogen and oxygen can sit together in a jar. The hill is high, so most bumps do nothing. A spark lets them make water.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 H2 + O2 → 2 H2O",
+       "say": "Two hydrogen molecules and one oxygen molecule make two water molecules. Each side has 4 hydrogen and 2 oxygen.",
+       "pic": [
+        {
+         "formula": "H2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "agreed": [
