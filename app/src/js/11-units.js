@@ -447,7 +447,7 @@ function fxMcq(u, key, q, opts, a, why, it) {
   return `<div class="fxq" data-key="${esc(key)}" data-a="${a}" data-why="${esc(why || "")}">${fxLook(u, it)}${fxChart(it?.chart)}<p class="fxqq">${esc(q)}</p>${opts.map((o, i) => `<button class="fxopt" data-fx="opt" data-i="${i}">${esc(String(o))}</button>`).join("")}<p class="fxwhy" hidden></p>${it?.answer_chart ? `<div class="fxach" hidden>${fxChart(it.answer_chart)}</div>` : ""}</div>`;
 }
 function fxItem(u, key, it, i, n) {
-  const head = `<span class="fxeb">Question ${i + 1} of ${n}</span>`,
+  const head = `<span class="fxeb">Question ${i + 1} of ${n}${it.card ? ` · from More core ideas, card ${u.explanations.slice(0, it.card).filter((x) => x.tier === "opt").length}` : ""}</span>`,
     opts = it.opts || it.options || (it.t === "odd" ? it.items : null),
     // an odd-one-out gives its answer as a place in the list or as the words themselves
     at =
