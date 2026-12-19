@@ -3443,7 +3443,7 @@ function prepView() {
 // on the website AI is paid for with credits; elsewhere it can be switched on by hand for testing
 const fxAIRow = () =>
   window.DK_PLATFORM
-    ? `<div class="field"><label>AI features (chat, checking a photo of a worksheet)</label><p class="sm">${fxAIOn() ? `<b>${window.DK_PLATFORM.plus().credits}</b> AI credits left. Each AI answer uses one.` : "No AI credits yet. Lessons, plans and worksheets work without them."}</p><div class="row"><button class="btn soft sm" data-act="plus" data-r="chat">Top up AI credits</button><button class="btn line sm" data-act="billing">Where credits went</button></div></div>`
+    ? `<div class="field"><label>AI features (chat, checking a photo of a worksheet)</label><p class="sm">${fxAIOn() ? `<b>${window.DK_PLATFORM.plus().credits}</b> AI credits left. Each AI answer uses one.` : "No AI credits yet. Lessons, plans and worksheets work without them."}</p><div class="row"><button class="btn soft sm" data-act="plus" data-r="chat">Top up AI credits</button><button class="btn line sm" data-act="billing">AI Tutor and where credits went</button></div></div>`
     : `<div class="field"><label>AI features (chat, checking a photo of a worksheet)</label><button class="chip" data-fxai="1">${fxAIOn() ? "🔓 Unlocked" : "🔒 Locked"}</button><p class="xs muted">For testing.</p></div>`;
 
 /* What this file's buttons do, by their data-act name; the click handler in 21-actions.js calls ACT[name](button, event, name, b.dataset.k) */
@@ -27248,7 +27248,7 @@ function billingBody() {
   const hist = (P.history || [])
     .map(
       (h) =>
-        `<div class="row" style="justify-content:space-between"><span class="xs">${dayOf(h.paid_at)} · ${h.kind === "ai" ? `${h.credits} AI credits` : h.months === 12 ? "Yearly membership" : "Monthly membership"}</span><span class="xs">${rupees(h.amount)}</span></div>`,
+        `<div class="row" style="justify-content:space-between"><span class="xs">${dayOf(h.paid_at)} · ${h.kind === "ai" ? `${h.credits} AI credits` : h.kind === "tutor" ? `${h.credits} AI Tutor credits` : h.months === 12 ? "Yearly membership" : "Monthly membership"}</span><span class="xs">${rupees(h.amount)}</span></div>`,
     )
     .join("");
   const email = window.DK_PLATFORM?.user?.()?.email;
@@ -27260,9 +27260,21 @@ function billingBody() {
     ${switches ? `<div class="col" style="gap:8px">${switches}</div><p class="xs muted">Nothing extra is charged today. You confirm auto-pay once more (₹5, refunded), and the new plan starts on ${dayOf(sub.current_end || P.trial)}, when your ${sub.current_end ? "current period" : "free trial period"} ends. Until then you keep your current plan.</p>` : ""}
     ${live && !ending ? "" : `${chargeNote}<div class="col" style="gap:8px">${plans || `<p class="sm">Plans open soon.</p>`}</div>`}
     <p class="xs muted">${cancellable ? "A subscription renews by itself until you cancel it here, any time, and you keep what you paid for until the period ends." : "A subscription renews by itself (card or UPI AutoPay) and you can cancel it here, any time."} Payments are taken by Razorpay. <a href="/terms.html" target="_blank" rel="noopener">Terms</a> · <a href="/privacy.html" target="_blank" rel="noopener">Privacy</a></p>${ui.bill?.err ? `<p class="sm err">${esc(ui.bill.err)}</p>` : ""}</section>
-  <section class="card"><span class="eyebrow">AI credits</span><b class="h4">${P.credits > 0 ? `${P.credits} left` : "None yet"}</b><p class="xs muted">The lessons, plans and worksheets never need credits. Only the AI helpers do. A short answer takes one credit, a long one a few.</p><button class="btn soft sm self-start" data-act="plus" data-r="chat">Top up AI credits</button></section>
+  <section class="card"><span class="eyebrow">AI credits · for everyday help</span><b class="h4">${P.credits > 0 ? `${P.credits} left` : "None yet"}</b><p class="xs muted">For clearing doubts with IAm, checking notes and photos of work, and the like. The lessons, plans and worksheets never need credits. A short answer takes one credit, a long one a few.</p><button class="btn soft sm self-start" data-act="plus" data-r="chat">Top up AI credits</button></section>
+  ${tutorCard(P)}
   <section class="card"><span class="eyebrow">Where your credits went · last 30 days</span>${usageBody()}</section>
   ${hist ? `<section class="card"><span class="eyebrow">Payments</span><div class="col" style="gap:6px">${hist}</div></section>` : ""}`;
+}
+// IAm teaching a whole unit by talking has its own credits: the family picks the phone's voice or IAm's deep voice, hears each, sees what a unit costs, and tops up once for either
+function tutorCard(P) {
+  const first = P.tutorPacks?.[0],
+    rs = (v) => (first ? ` (about ₹${Math.round((TUT_UNIT_CREDITS[v] * first.inr) / first.credits)})` : ""),
+    opt = (v, title, blurb) =>
+      `<div class="tutopt${!!S.tutorPhone === (v === "phone") ? " on" : ""}"><b>${title}</b><p class="xs muted">${blurb}</p><p class="sm">A whole unit takes about <b>${TUT_UNIT_CREDITS[v]} credits</b>${rs(v)}.</p><div class="row"><button class="btn line sm" data-act="tutsample" data-v="${v}">▶ Hear it</button><button class="btn soft sm" data-act="tutchoose" data-v="${v}">${!!S.tutorPhone === (v === "phone") ? "Chosen ✓" : "Choose"}</button></div></div>`;
+  return `<section class="card"><span class="eyebrow">AI Tutor credits · IAm teaching a unit</span><b class="h4">${P.tutorCredits > 0 ? `${P.tutorCredits} left` : "None yet"}</b><p class="xs muted">When IAm teaches a whole unit by talking, he thinks, answers and speaks. This uses its own credits, apart from the ones above. Pick how he sounds:</p>
+    ${opt("phone", "The phone's voice", "IAm thinks and answers, and your phone's own voice reads it out. Cheapest.")}
+    ${opt("iam", "IAm's deep voice", "The same, in IAm's own deep, steady voice. It costs more because the voice is made as he speaks. Only the words he says are used, never your child's name.")}
+    <button class="btn accent self-start" data-act="tutorup" ${ui.bill?.busy ? "disabled" : ""}>Top up AI Tutor credits</button></section>`;
 }
 // what the family's credits paid for, by lesson, by IAm chat and by everything else; only what and how much, never the words
 function usageBody() {
@@ -27286,8 +27298,10 @@ function usageBody() {
             ? "IAm's deep voice"
             : "Other AI helpers",
     one = (n) => Math.round(n * 10) / 10,
-    total = one(rows.reduce((a, r) => a + Number(r.credits), 0));
-  return `<b class="h4">${total} credits used</b><div class="col" style="gap:6px">${Object.values(by)
+    tutorKind = (r) => r.kind === "tutor" || r.kind === "voice",
+    sum = (f) => one(rows.filter(f).reduce((a, r) => a + Number(r.credits), 0)),
+    total = `${sum(tutorKind)} AI Tutor credits and ${sum((r) => !tutorKind(r))} AI credits`;
+  return `<b class="h4">${total} used</b><div class="col" style="gap:6px">${Object.values(by)
     .sort((a, b) => b.credits - a.credits)
     .map(
       (g) =>
@@ -27894,6 +27908,17 @@ Object.assign(ACT, {
   billing(b, e, a, k) {
     openSheet({ mode: "billing" });
   },
+  tutsample(b) {
+    tutSample(b.dataset.v);
+  },
+  tutchoose(b) {
+    S.tutorPhone = b.dataset.v === "phone";
+    commit();
+    renderSheet();
+  },
+  tutorup() {
+    billingDo(() => window.DK_PLATFORM.upgrade({ kind: "tutor" }));
+  },
   subscribe(b, e, a, k) {
     billingDo(() => window.DK_PLATFORM.subscribe(+b.dataset.m), +b.dataset.m);
   },
@@ -28422,9 +28447,11 @@ async function tutTurn(said, start = false, carry = false) {
       t:
         e?.code === "invalid_json"
           ? "Sorry, I lost my words for a second. Could you say that again?"
-          : e?.code === "none"
-            ? "DeepKids AI isn't switched on for this account yet."
-            : aiError(e),
+          : e?.code === "needs_plan"
+            ? "The AI Tutor credits have run out. A grown-up can top them up in Settings, under Plan and subscription."
+            : e?.code === "none"
+              ? "DeepKids AI isn't switched on for this account yet."
+              : aiError(e),
       err: 1,
     });
   }
@@ -28501,7 +28528,7 @@ function tutDraw() {
 }
 // the running count in the header: credits left, and what this sitting has used
 function tutCredits() {
-  const left = window.DK_PLATFORM?.plus?.().credits,
+  const left = window.DK_PLATFORM?.plus?.().tutorCredits,
     el = document.querySelector("#fxTutor .tutcr");
   if (typeof left !== "number" || !el) return;
   TUT.from ??= left;
@@ -28657,6 +28684,10 @@ function tutSpeakPart(sy) {
    sentence at a time, and the next sentence is asked for while this one plays. If it fails, the phone's voice takes over. */
 const TUT_SILENCE =
   "data:audio/wav;base64," + btoa("RIFF$\0\0\0WAVEfmt \x10\0\0\0\1\0\1\0@\x1f\0\0@\x1f\0\0\1\0\x08\0data\0\0\0\0");
+// AI Tutor credits for one whole unit (about 50 replies): the phone's voice is only Claude's thinking; IAm's deep voice adds Google's
+const TUT_UNIT_CREDITS = { phone: 3, iam: 18 };
+// the lessons run on their own credits, apart from the AI credits for doubts and notes
+const fxTutorOn = () => (window.DK_PLATFORM ? window.DK_PLATFORM.plus().tutorCredits > 0 : S.aiPlan === "on");
 const TUT_DEEP = 0.8; // IAm plays a fifth lower and slower than Google makes him: deeper, like a guru
 const tutGoogle = () => !!window.DK_PLATFORM?.speak && !S.tutorPhone && !TUT?.nog;
 // one sound player for the whole lesson, started by a tap so the phone lets it play later without one
@@ -28691,13 +28722,19 @@ function tutPhoneVoice(sy) {
   sy.wait = setTimeout(() => sy.shown || tutGiveUp(sy, "it did not start"), TUT_START);
   tutSpeakPart(sy);
 }
-// a button on the first card, so a parent can hear that this phone speaks before starting
-function tutHear() {
-  if (tutGoogle()) return tutHearGoogle();
+// hear a voice before choosing it. IAm's deep voice is a short recording that comes with the app, so listening costs nothing.
+let TUT_CLIP = null;
+function tutSample(which) {
+  TUT_CLIP?.pause();
+  if ("speechSynthesis" in window) speechSynthesis.cancel();
+  if (which === "iam") {
+    TUT_CLIP = new Audio("media/ui/iam-voice.mp3");
+    TUT_CLIP.play().catch(() => toast("The sample didn't play. Check the volume.", 5000));
+    return;
+  }
   if (!("speechSynthesis" in window))
     return toast("This phone's browser can't speak. IAm's words will show to read.", 5000);
-  if (speechSynthesis.speaking) speechSynthesis.cancel();
-  const u = voxUtter("Hello, I'm IAm. Can you hear me?"),
+  const u = voxUtter("Hello, I'm IAm. Can you hear me? Today we will learn something wonderful together."),
     quiet = setTimeout(
       () => toast("Nothing yet. Check the media volume, and that this phone has a text-to-speech voice.", 7000),
       4000,
@@ -28709,21 +28746,6 @@ function tutHear() {
       toast(`IAm couldn't speak (${e.error || "the phone refused"}).`, 6000);
   };
   speechSynthesis.speak(u);
-}
-// the test button, with IAm's own voice
-async function tutHearGoogle() {
-  tutUnlock();
-  const a = tutAudio();
-  try {
-    const blob = await window.DK_PLATFORM.speak("Hello, I am IAm. Can you hear me?", S.tutorVoice);
-    URL.revokeObjectURL(a.src);
-    a.src = URL.createObjectURL(blob);
-    tutDeepen(a);
-    await a.play();
-  } catch (e) {
-    TUT.nog = true;
-    toast("IAm's new voice isn't answering. The phone's voice will be used.", 6000);
-  }
 }
 // he has finished a line: with the microphone on, it is the child's turn
 function tutAfterTalk() {
@@ -28824,7 +28846,7 @@ function tutDialog() {
     if (b?.dataset.tut === "go") tutBegin();
     if (b?.dataset.tut === "mic") tutMicTap();
     if (b?.dataset.tut === "mute") tutMuteTap();
-    if (b?.dataset.tut === "hear") tutHear();
+    if (b?.dataset.tut === "hear") tutSample(tutGoogle() ? "iam" : "phone");
     if (b?.dataset.tut === "phone") tutVoiceTap(b);
   });
   d.addEventListener("input", () => TUT?.say && tutStopTalk());
@@ -28847,7 +28869,7 @@ function tutDialog() {
 // when a unit opens, the lion already on screen offers to teach it: a cloud by him, said aloud; once for each unit while the app stays open
 function tutOffer(u) {
   const fab = document.getElementById("fxFab");
-  if (!fab || !fxAIOn() || ui.tutOffered?.has(u.id)) return;
+  if (!fab || !fxTutorOn() || ui.tutOffered?.has(u.id)) return;
   (ui.tutOffered ||= new Set()).add(u.id);
   const say = tutSt().units[u.id]?.ts
       ? "Welcome back! Shall we carry on with this lesson?"
@@ -28876,8 +28898,8 @@ function tutOfferAnswer(u, yes) {
 const tutVoiceSay = () =>
   window.DK_PLATFORM?.speak
     ? S.tutorPhone
-      ? "Voice: the phone's own, free. Tap for IAm's deep voice."
-      : "Voice: IAm's deep voice, about 15 credits for a whole lesson. Tap to use the phone's free voice."
+      ? `Voice: the phone's own, about ${TUT_UNIT_CREDITS.phone} credits for a whole lesson. Tap for IAm's deep voice.`
+      : `Voice: IAm's deep voice, about ${TUT_UNIT_CREDITS.iam} credits for a whole lesson. Tap to use the phone's cheaper voice.`
     : "";
 function tutVoiceTap(b) {
   S.tutorPhone = !S.tutorPhone;
@@ -28886,7 +28908,11 @@ function tutVoiceTap(b) {
 }
 // the button on a unit's page
 function fxTutor(u) {
-  if (!fxAIOn()) return fxChat("");
+  if (!fxTutorOn()) {
+    toast("IAm's lessons use AI Tutor credits. Top them up here.", 5000);
+    fxClose();
+    return openSheet({ mode: "billing" });
+  }
   const M = tutSt().units[u.id],
     d = tutDialog();
   FXU = u;
