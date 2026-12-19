@@ -18521,7 +18521,7 @@ const FXSTAGE = {
 const FXSTAGEKC = { Do: "activities", Think: "think", Learn: "idea", Play: "games", Test: "quiz" };
 // the parts of a unit's Main flow (Required and Recommended, plus the story, and an Optional experiment, activity and game when
 // the unit has no other of that kind) or Optional tab (everything else), in the order they are taught there (indexes into the
-// unit's parts); a unit can name its own flow
+// unit's parts)
 const fxTabOrder = (u, SL, f) => {
   if (f === "all") return [];
   const at = (k) => {
@@ -18530,13 +18530,11 @@ const fxTabOrder = (u, SL, f) => {
     },
     inMain = (s) => fxTierOf(u.id, s.id) !== "opt" || s.kind === "story",
     pick = SL.map((s, i) => i).filter((i) => inMain(SL[i])),
-    main = u.plan.main_order
-      ? u.plan.main_order.map((id) => SL.findIndex((s) => s.id === id)).filter((i) => i >= 0)
-      : ["activities", "experiments", "games"]
-          .map((k) => SL.findIndex((s, i) => s.kind === k && !pick.includes(i) && !pick.some((j) => SL[j].kind === k)))
-          .filter((i) => i >= 0)
-          .concat(pick)
-          .sort((a, b) => at(SL[a].kind) - at(SL[b].kind) || a - b);
+    main = ["activities", "experiments", "games"]
+      .map((k) => SL.findIndex((s, i) => s.kind === k && !pick.some((j) => SL[j].kind === k)))
+      .filter((i) => i >= 0)
+      .concat(pick)
+      .sort((a, b) => at(SL[a].kind) - at(SL[b].kind) || a - b);
   return f === "main"
     ? main
     : SL.map((s, i) => i)
@@ -18557,7 +18555,7 @@ function fxHowTo(u, SL, TR) {
     const L = SL.filter((s) => TR[s.id] === t);
     return `<li><i class="fxtier" data-t="${t}">${FXTIER[t]}</i> ${what} <span class="fxsm">${L.length} part${L.length === 1 ? "" : "s"} · ${L.reduce((n, s) => n + s.mins, 0)} min</span></li>`;
   };
-  return `<section class="fxway"><h2>You don't have to do everything</h2><ul>${line("req", u.plan.main_order ? "The main flow: the way in, the core ideas, one activity, one experiment and the check." : "The core: Learn, one experiment, one activity and the check, plus any part the quiz asks about.")}${line("rec", u.plan.main_order ? "The deepest thinking: Roots. Best when there is time and mood." : "The deepest thinking: Roots, Think questions and terms. Best when there is time and mood.")}${line("opt", "Stories, games, projects, worksheets and more. Pick by interest.")}</ul><p class="fxsm">Doing the whole unit gives more ways to meet the same ideas.</p><button class="link xs" data-fx="way">Hide this</button></section>`;
+  return `<section class="fxway"><h2>You don't have to do everything</h2><ul>${line("req", "The core: Learn, one experiment, one activity and the check, plus any part the quiz asks about.")}${line("rec", "The deepest thinking: Roots, big questions, the questions for the day and how we found out. Best when there is time and mood.")}${line("opt", "Flashcards, the story, games, projects, worksheets and more. Pick by interest.")}</ul><p class="fxsm">Doing the whole unit gives more ways to meet the same ideas.</p><button class="link xs" data-fx="way">Hide this</button></section>`;
 }
 // a video's thumbnail becomes the YouTube player (unit cards and chapter pages)
 function ytPlay(b) {
@@ -18699,7 +18697,7 @@ function fxShowSection(si, ci) {
     ui.fxF = fxTabOrder(u, SL, "main").includes(si) ? "main" : "opt";
   FXSI = si;
   fxUnwatch();
-  // on a guided unit's All parts tab the optional core ideas return to their place, so the part holds every card
+  // on the All parts tab the optional core ideas return to their place, so the part holds every card
   const joined = ui.fxF === "all" && s.id === "explanations",
     pos = (c) => (c.key.startsWith("expl.") ? +c.key.split(".")[1] : c.key === "agreed" ? 1e3 : -1),
     body = FXALL.filter((c) => c.sec === s.id || (joined && c.sec === "explanations_more")).sort((x, y) =>
