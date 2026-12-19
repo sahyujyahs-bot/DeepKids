@@ -1,0 +1,33 @@
+<!doctype html><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#14183a;font-family:"Inter","DejaVu Sans",sans-serif}
+body{background:radial-gradient(1200px 900px at 20% 0%,#2b2f6b 0,#14183a 60%,#0c0f26 100%)}
+.star{position:absolute;width:6px;height:6px;border-radius:50%;background:#ffe9a8;opacity:.7}
+#cap{position:absolute;left:60px;right:60px;top:90px;height:240px;display:flex;align-items:center;justify-content:center;text-align:center;
+ color:#fff;font-weight:800;font-size:84px;line-height:1.08;letter-spacing:-1px;transition:opacity .35s,transform .35s}
+#cap.out{opacity:0;transform:translateY(24px)}
+#cap em{font-style:normal;color:#ffd24a}
+#phone{position:absolute;left:150px;top:360px;width:780px;height:1500px;border-radius:70px;background:#fff;border:14px solid #0a0c1c;
+ box-shadow:0 40px 90px #0009;overflow:hidden}
+#app{width:390px;height:750px;border:0;transform:scale(2);transform-origin:0 0;display:block}
+#tap{position:absolute;width:110px;height:110px;margin:-55px 0 0 -55px;border-radius:50%;background:#ffd24a99;border:6px solid #ffd24a;opacity:0;pointer-events:none}
+#tap.go{animation:rip .55s ease-out}
+@keyframes rip{0%{opacity:1;transform:scale(.4)}100%{opacity:0;transform:scale(1.5)}}
+#end{position:absolute;inset:0;background:#14183a;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:34px;color:#fff;text-align:center;opacity:0;pointer-events:none;transition:opacity .5s}
+#end.on{opacity:1}
+#end h1{font-size:120px;letter-spacing:-2px;font-family:"DejaVu Serif",serif;color:#ff5a47}
+#end h1 span{color:#fff}
+#end p{font-size:64px;font-weight:800;line-height:1.15;padding:0 80px}
+#end b{display:block;margin-top:20px;background:#ffd24a;color:#14183a;font-size:60px;padding:28px 56px;border-radius:80px}
+</style>
+<div id="stars"></div>
+<div id="cap" class="out"></div>
+<div id="phone"><iframe id="app" src="app.html"></iframe></div>
+<div id="tap"></div>
+<div id="end"><h1>Deep<span>Kids</span></h1><p>A homeschool app for children aged 6 to 10</p><b>Try the free week: app.deepkids.in</b></div>
+<script>
+for(let i=0;i<40;i++){const s=document.createElement("div");s.className="star";s.style.left=Math.random()*1080+"px";s.style.top=Math.random()*1920+"px";s.style.opacity=.2+Math.random()*.6;document.getElementById("stars").appendChild(s)}
+function caption(h){const c=document.getElementById("cap");c.classList.add("out");setTimeout(()=>{c.innerHTML="<div>"+h+"</div>";h&&c.classList.remove("out")},350)}
+function tapAt(x,y){const t=document.getElementById("tap");t.style.left=x+"px";t.style.top=y+"px";t.classList.remove("go");void t.offsetWidth;t.classList.add("go")}
+</script>
