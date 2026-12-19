@@ -1440,10 +1440,10 @@
   },
   {
    "id": "a3",
-   "title": "A kinder summary: rewriting a hard sentence in a made-up story",
+   "title": "Two summaries: a hard sentence and a kind one about a made-up girl",
    "mins": 20,
    "days": 1,
-   "context": "In this activity you take a hard sentence about a made-up girl, count the real moments behind it, and rewrite the sentence so that it says more of what happened. A hard sentence is a summary, and a summary can be rewritten.",
+   "context": "In this activity you take two sentences about a made-up girl, one hard and one kind, and count the real moments behind each. Both are summaries, and neither is the whole truth.",
    "materials": [
     {
      "item": "paper and a pencil",
@@ -1461,53 +1461,55 @@
      "what": "Read the made-up sentence, list the moments behind it, and write a fuller sentence."
     }
    ],
-   "record": "Write the hard sentence, three moments that it leaves out, and your new sentence.",
+   "record": "Write the two sentences, three moments that each one leaves out, and a fuller sentence for each.",
    "setup": [
     {
-     "art": "A made-up girl, Meena, saying a hard sentence about herself, with a speech bubble on the paper.",
-     "caption": "1. Read about Meena. She says: 'I always lose at carrom.'"
+     "art": "A made-up girl, Meena, with two speech bubbles on the paper: one hard, one kind.",
+     "caption": "1. Read about Meena. She says: 'I always lose at carrom.' Her cousin says: 'Meena is the carrom champion.'"
     },
     {
-     "art": "A list of moments with three tick marks and three small stars.",
-     "caption": "2. List what really happened: games she lost, games she almost won, and one she won."
+     "art": "A list of moments with ticks for games won and crosses for games lost, with three nearly-won games marked with a star.",
+     "caption": "2. List what really happened: games she lost, games she almost won, and games she won."
     },
     {
-     "art": "A fuller sentence written under the first one.",
-     "caption": "3. Write a sentence that is kinder and also more exact."
+     "art": "Two fuller sentences written under the first two, side by side.",
+     "caption": "3. Write a fuller sentence for each of the two."
     }
    ],
    "flow": [
     {
      "id": "a3s1",
      "mins": 8,
-     "do": "Read this made-up story aloud. Meena, aged ten, has played carrom 12 times this month. She lost 9 times. She lost twice by one coin. She won 3 times. She says, 'I always lose at carrom.' Ask: is 'always' true? Write the numbers.",
-     "say": "Meena says 'I always lose at carrom.' Is that true? What really happened?",
+     "do": "Read this made-up story aloud. Meena, aged ten, has played carrom 12 times this month. She lost 9 times. She lost twice by one coin. She won 3 times, and one win was against the school champion. She says, 'I always lose at carrom.' Her cousin saw that one win. He says, 'Meena is the carrom champion.' Ask: is either sentence the whole truth? Write the numbers.",
+     "say": "Meena says 'I always lose at carrom.' Her cousin says 'Meena is the carrom champion.' Is either one the whole truth? What really happened?",
      "kid": "Read about Meena. Work out how many games she won and how many she lost.",
      "adult": false,
      "ask": [
       {
-       "q": "Is 'always' true for Meena?",
+       "q": "Is either sentence the whole truth about Meena?",
        "good": [
-        "No. She won 3 of 12 games and nearly won 2 more.",
-        "The sentence leaves out games she won and games she nearly won."
+        "No. She won 3 of 12 games, so 'always lose' leaves out her wins.",
+        "No. She lost 9 of 12 games, so 'champion' leaves out her losses.",
+        "Each sentence is built from the moments that stood out, and it leaves out the rest."
        ]
       }
      ],
-     "parent": "This is a made-up story, so nobody's feelings are on show. The sentence 'I always lose' is a summary built from a few strong memories. It leaves out the other moments."
+     "parent": "This is a made-up story, so nobody's feelings are on show. Both sentences are summaries built from a few strong memories. The hard one and the kind one each leave out other moments. Neither is the plain truth, and neither has to be fought or kept."
     },
     {
      "id": "a3s2",
      "mins": 8,
-     "do": "List three moments the sentence leaves out. Then write a new sentence about Meena that is true and leaves room to change. For example: 'I have lost most of my carrom games this month, but I won 3 and nearly won 2 more.' Say how the new sentence feels different.",
-     "say": "What could Meena say that is true and fair? How is the new sentence different from the first?",
-     "kid": "Write a new sentence that says what really happened.",
+     "do": "For each sentence, list three moments it leaves out. Then write a fuller sentence for each that is true. For example: 'I lost 9 of my 12 carrom games this month, I nearly won 2 more, and I won 3.' Say how the fuller sentences feel different from the first two.",
+     "say": "What could be said about Meena that is true and fair? How is it different from the first two sentences?",
+     "kid": "Write a fuller sentence for each of the two that says what really happened.",
      "adult": false,
      "ask": [
       {
-       "q": "How does the new sentence change what Meena might try next?",
+       "q": "What changes when the sentence says what really happened, instead of 'always' or 'champion'?",
        "good": [
         "She sees that she is close, so she might practise one shot.",
-        "The first sentence closes the story and the new one leaves it open."
+        "The first two sentences close the story. The fuller one leaves it open.",
+        "The fuller sentence has no big word like 'always' or 'champion' that hides the moments left out."
        ]
       }
      ],
@@ -1516,14 +1518,14 @@
     {
      "id": "a3s3",
      "mins": 4,
-     "do": "Say that everyone has a few hard sentences about themselves. Notice, without saying it aloud, whether one of yours is a summary. Ask: what could I add to make it more exact?",
-     "say": "A summary leaves things out. Who could help you add the missing moments?",
-     "kid": "Think of one hard sentence. What could you add to it?",
+     "do": "Say that everyone has some hard sentences and some kind sentences about themselves. Notice, without saying it aloud, whether one of yours is a summary. Ask: what moments does it leave out?",
+     "say": "A summary leaves things out, whether it is kind or hard. Who could help you see the missing moments?",
+     "kid": "Think of one sentence about yourself, kind or hard. What does it leave out?",
      "adult": false,
      "think": "If your story can be rewritten, who gets to write it?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"A kinder summary: rewriting a hard sentence in a made-up story\": paper and a pencil, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "A tidy flat-lay on a plain table of everything for \"Two summaries: a hard sentence and a kind one about a made-up girl\": paper and a pencil, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1869,7 +1871,7 @@
   "Teachers use the self-reference effect when they ask children to link a new word to their own life. Look at your own notes. Try writing one new word with an example about you and see whether you remember it better.",
   "Doctors treat people who have lost their memories by giving them photographs, notes and familiar music to help them keep the story of their lives. Ask a grown-up whether they have seen a photograph album help someone remember.",
   "Robot makers build robots that keep a map of their own bodies so that they can move well and mend themselves. Look at a video of a robot arm. Notice how it knows where its own joints are.",
-  "A kind sentence about yourself can help you try again. Teachers and counsellors help children rewrite hard sentences into more exact ones. If a sentence about yourself keeps coming back and feels heavy, tell a trusted grown-up.",
+  "Teachers and counsellors help children see that a sentence about themselves, kind or unkind, is a summary that leaves moments out. If a sentence about yourself keeps coming back and feels heavy, tell a trusted grown-up.",
   "Photographers and artists make self-portraits. Look at a self-portrait in a book or a museum, such as one by Amrita Sher-Gil, and notice what the artist chose to show and what to leave out."
  ],
  "ask_kids": [
@@ -1878,7 +1880,7 @@
   "Which layer of you feels strongest right now: your body, the doer or your story?",
   "A magpie scratches at a sticker she sees in a mirror. What does that tell you about the magpie? What does it leave out?",
   "Do you think a dog knows who they are? How could you tell?",
-  "If a sentence about yourself is a summary, which one would you like to rewrite?",
+  "If a sentence about yourself, kind or unkind, is a summary, what moments does it leave out?",
   "Everyone's story changes each time it is told. Does that make it less true?",
   "Who helps write the story of you?"
  ],
@@ -2133,7 +2135,7 @@
     "A summary made from a few strong memories"
    ],
    "a": 3,
-   "why": "A summary leaves out the many moments that do not fit. It can be rewritten as the story grows.",
+   "why": "A summary leaves out the many moments that do not fit. A kind sentence about yourself is a summary too.",
    "outcome": 3
   },
   {
@@ -2452,7 +2454,7 @@
      "t": "truefalse",
      "p": "One bad day tells the whole story, so 'I always spoil things' must be true.",
      "a": false,
-     "why": "False. A summary leaves out the many moments that do not fit, so it can be rewritten.",
+     "why": "False. A summary leaves out the many moments that do not fit, so it is not the whole truth. This is as true of kind sentences as of hard ones.",
      "outcome": 3
     },
     {
