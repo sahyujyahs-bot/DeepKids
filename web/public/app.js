@@ -24110,6 +24110,7 @@ function tutSend() {
    fast can listen and one who can reads along. The microphone lets a child answer by talking; with it on, he listens
    when he has finished and they go back and forth hands-free. (A better voice can replace tutSpeakPart later.) */
 const TUT_WPS = 2.6; // words a second at normal speed, to time the words when the phone gives no word marks
+const TUT_START = 6000; // how long to wait for the phone's voice to start before showing the words anyway
 const TUT_SILENT = 3; // quiet listens in a row before the microphone is switched off
 const TUT_RECOGNISE = window.SpeechRecognition || window.webkitSpeechRecognition;
 // the words of a line to show now: all of them, or those said so far
@@ -24132,6 +24133,7 @@ function tutStopTalk() {
   T.say = null;
   clearInterval(sy?.tick);
   clearTimeout(sy?.wait);
+  clearTimeout(sy?.dog);
   if ("speechSynthesis" in window) speechSynthesis.cancel();
   tutStopListen();
   if (sy) {
@@ -24144,14 +24146,17 @@ function tutSay(i) {
     line = tutName(T.chat[i].t),
     parts = voxSentences(line);
   if (T.chat[i].err || S.tutorMute || !("speechSynthesis" in window) || !parts.length) return tutAfterTalk();
-  speechSynthesis.cancel();
   const sy = (T.say = { i, shown: 0, parts, at: 0, base: 0 });
-  // if the phone never starts speaking (sound blocked, no voice), show the words anyway
-  sy.wait = setTimeout(() => sy.shown || tutGiveUp(sy), 2000);
+  // a phone's voice can be slow to start; if it never does (sound blocked, no voice), show the words anyway and say why
+  sy.wait = setTimeout(() => sy.shown || tutGiveUp(sy, "it did not start"), TUT_START);
+  tutGrow(sy);
   tutSpeakPart(sy);
 }
-function tutGiveUp(sy) {
+function tutGiveUp(sy, why) {
   if (TUT?.say !== sy) return;
+  if (!TUT.toldQuiet)
+    toast(`IAm couldn't speak (${why}). Check this phone's volume. His words are here to read.`, 7000);
+  TUT.toldQuiet = true;
   tutStopTalk();
   tutAfterTalk();
 }
@@ -24159,10 +24164,14 @@ function tutSpeakPart(sy) {
   const T = TUT,
     part = sy.parts[sy.at],
     n = part.split(/\s+/).length,
-    u = voxUtter(part);
+    // second try, if the phone refused: no chosen voice or language, whatever it speaks by default
+    u = sy.plain ? Object.assign(new SpeechSynthesisUtterance(part), { rate: voxRate() }) : voxUtter(part);
   let marks = false;
   u.onstart = () => {
     clearTimeout(sy.wait);
+    // if the phone starts but never says it has finished, move on a little after it should have
+    clearTimeout(sy.dog);
+    sy.dog = setTimeout(() => next(), (n / (TUT_WPS * voxRate()) + 4) * 1000);
     const t0 = Date.now();
     sy.shown = Math.max(sy.shown, sy.base + 1);
     tutGrow();
@@ -24183,6 +24192,7 @@ function tutSpeakPart(sy) {
   };
   const next = () => {
     if (T.say !== sy) return;
+    clearTimeout(sy.dog);
     clearInterval(sy.tick);
     sy.shown = sy.base += n;
     tutGrow();
@@ -24191,7 +24201,33 @@ function tutSpeakPart(sy) {
     tutAfterTalk();
   };
   u.onend = next;
-  u.onerror = (e) => (e.error === "canceled" || e.error === "interrupted" ? 0 : tutGiveUp(sy));
+  u.onerror = (e) => {
+    if (T.say !== sy || e.error === "canceled" || e.error === "interrupted") return;
+    clearTimeout(sy.dog);
+    if (!sy.plain) {
+      sy.plain = true;
+      return tutSpeakPart(sy);
+    }
+    tutGiveUp(sy, e.error || "the phone refused");
+  };
+  speechSynthesis.speak(u);
+}
+// a button on the first card, so a parent can hear that this phone speaks before starting
+function tutHear() {
+  if (!("speechSynthesis" in window))
+    return toast("This phone's browser can't speak. IAm's words will show to read.", 5000);
+  if (speechSynthesis.speaking) speechSynthesis.cancel();
+  const u = voxUtter("Hello, I'm IAm. Can you hear me?"),
+    quiet = setTimeout(
+      () => toast("Nothing yet. Check the media volume, and that this phone has a text-to-speech voice.", 7000),
+      4000,
+    );
+  u.onstart = () => clearTimeout(quiet);
+  u.onerror = (e) => {
+    clearTimeout(quiet);
+    if (e.error !== "canceled" && e.error !== "interrupted")
+      toast(`IAm couldn't speak (${e.error || "the phone refused"}).`, 6000);
+  };
   speechSynthesis.speak(u);
 }
 // he has finished a line: with the microphone on, it is the child's turn
@@ -24289,6 +24325,7 @@ function tutDialog() {
     if (b?.dataset.tut === "go") tutBegin();
     if (b?.dataset.tut === "mic") tutMicTap();
     if (b?.dataset.tut === "mute") tutMuteTap();
+    if (b?.dataset.tut === "hear") tutHear();
   });
   d.addEventListener("input", () => TUT?.say && tutStopTalk());
   d.addEventListener("keydown", (e) => {
@@ -24320,7 +24357,8 @@ function fxTutor(u) {
   d.querySelector(".fxmsgs").innerHTML =
     `<div class="fxm ai tutok"><b>${M?.ts ? "Welcome back!" : "IAm will teach this unit by talking with your child."}</b>
     <br>Each reply uses one AI credit. What your child says and types is sent to Claude, an AI model made by Anthropic, through DeepKids, and is saved so you can read it. IAm speaks aloud; if you use the microphone, your phone's browser turns the voice into words (Chrome sends the sound to Google to do this). We never send your child's name to IAm, and nothing is kept by Claude for training.
-    <br><button class="btn big" data-tut="go">${M?.ts ? "Carry on" : "Start"}</button></div>`;
+    <br><button class="btn big" data-tut="go">${M?.ts ? "Carry on" : "Start"}</button>
+    <br><button class="link sm" data-tut="hear">🔊 Test IAm's voice</button></div>`;
   d.querySelector(".tutnow").textContent = u.title;
   d.querySelector("textarea").disabled = false;
   d.querySelector('[data-tut="send"]').disabled = false;
