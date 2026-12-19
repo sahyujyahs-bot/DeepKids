@@ -535,6 +535,7 @@ const FXORDER = [
   "did_you_know",
   "ask_kids",
   "photos",
+  "sims",
   "models",
   "jokes",
   "song",
@@ -564,6 +565,7 @@ function fxCards(u) {
     "maths",
     "applications",
     "photos",
+    "sims",
     "models",
     "spotted",
     "did_you_know",
@@ -794,6 +796,16 @@ function fxCards(u) {
             { wide: 1 },
           );
         break;
+      // our own 3D scenes the child changes (12-sim-engine.js), opened only when tapped
+      case "sims":
+        if (u.sims?.length)
+          add(
+            "sims",
+            `<div class="fxtxt"><span class="fxeb">🔬 Try it in 3D</span><div class="fxlistv">${simCards(u)}</div><p class="fxsm">Drag to turn it. Use the sliders to change it.</p></div>`,
+            u.sims.map((m) => m.title).join(". "),
+            { wide: 1 },
+          );
+        break;
       // free 3D models (CC BY or CC0 on Sketchfab, app/build/free_models.py), opened only when tapped
       case "models":
         if (u.models?.length)
@@ -1014,6 +1026,7 @@ const FXSHOW = [
   "links",
   "song",
   "photos",
+  "sims",
   "models",
   "buy",
 ];
@@ -1992,6 +2005,8 @@ function fxClick(e) {
     return nx && setTimeout(() => fxScrollTo(nx), 250);
   }
   if (a === "play") return ytPlay(b);
+  if (a === "sim") return simOpen(b);
+  if (a === "simreset") return simReset(b);
   if (a === "m3d") {
     const v = b.parentNode;
     v.innerHTML = `<iframe src="https://sketchfab.com/models/${encodeURIComponent(v.dataset.sk)}/embed?autostart=1&ui_infos=0&ui_hint=2" allow="autoplay; fullscreen; xr-spatial-tracking" allowfullscreen title="3D model"></iframe>`;
