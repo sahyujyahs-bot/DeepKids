@@ -111,7 +111,7 @@ function billingBody() {
   const hist = (P.history || [])
     .map(
       (h) =>
-        `<div class="row" style="justify-content:space-between"><span class="xs">${dayOf(h.paid_at)} · ${h.kind === "ai" ? `${h.credits} AI credits` : h.months === 12 ? "Yearly membership" : "Monthly membership"}</span><span class="xs">${rupees(h.amount)}</span></div>`,
+        `<div class="row" style="justify-content:space-between"><span class="xs">${dayOf(h.paid_at)} · ${h.kind === "ai" ? `${h.credits} AI credits` : h.kind === "tutor" ? `${h.credits} AI Tutor credits` : h.months === 12 ? "Yearly membership" : "Monthly membership"}</span><span class="xs">${rupees(h.amount)}</span></div>`,
     )
     .join("");
   const email = window.DK_PLATFORM?.user?.()?.email;
@@ -123,9 +123,21 @@ function billingBody() {
     ${switches ? `<div class="col" style="gap:8px">${switches}</div><p class="xs muted">Nothing extra is charged today. You confirm auto-pay once more (₹5, refunded), and the new plan starts on ${dayOf(sub.current_end || P.trial)}, when your ${sub.current_end ? "current period" : "free trial period"} ends. Until then you keep your current plan.</p>` : ""}
     ${live && !ending ? "" : `${chargeNote}<div class="col" style="gap:8px">${plans || `<p class="sm">Plans open soon.</p>`}</div>`}
     <p class="xs muted">${cancellable ? "A subscription renews by itself until you cancel it here, any time, and you keep what you paid for until the period ends." : "A subscription renews by itself (card or UPI AutoPay) and you can cancel it here, any time."} Payments are taken by Razorpay. <a href="/terms.html" target="_blank" rel="noopener">Terms</a> · <a href="/privacy.html" target="_blank" rel="noopener">Privacy</a></p>${ui.bill?.err ? `<p class="sm err">${esc(ui.bill.err)}</p>` : ""}</section>
-  <section class="card"><span class="eyebrow">AI credits</span><b class="h4">${P.credits > 0 ? `${P.credits} left` : "None yet"}</b><p class="xs muted">The lessons, plans and worksheets never need credits. Only the AI helpers do. A short answer takes one credit, a long one a few.</p><button class="btn soft sm self-start" data-act="plus" data-r="chat">Top up AI credits</button></section>
+  <section class="card"><span class="eyebrow">AI credits · for everyday help</span><b class="h4">${P.credits > 0 ? `${P.credits} left` : "None yet"}</b><p class="xs muted">For clearing doubts with IAm, checking notes and photos of work, and the like. The lessons, plans and worksheets never need credits. A short answer takes one credit, a long one a few.</p><button class="btn soft sm self-start" data-act="plus" data-r="chat">Top up AI credits</button></section>
+  ${tutorCard(P)}
   <section class="card"><span class="eyebrow">Where your credits went · last 30 days</span>${usageBody()}</section>
   ${hist ? `<section class="card"><span class="eyebrow">Payments</span><div class="col" style="gap:6px">${hist}</div></section>` : ""}`;
+}
+// IAm teaching a whole unit by talking has its own credits: the family picks the phone's voice or IAm's deep voice, hears each, sees what a unit costs, and tops up once for either
+function tutorCard(P) {
+  const first = P.tutorPacks?.[0],
+    rs = (v) => (first ? ` (about ₹${Math.round((TUT_UNIT_CREDITS[v] * first.inr) / first.credits)})` : ""),
+    opt = (v, title, blurb) =>
+      `<div class="tutopt${!!S.tutorPhone === (v === "phone") ? " on" : ""}"><b>${title}</b><p class="xs muted">${blurb}</p><p class="sm">A whole unit takes about <b>${TUT_UNIT_CREDITS[v]} credits</b>${rs(v)}.</p><div class="row"><button class="btn line sm" data-act="tutsample" data-v="${v}">▶ Hear it</button><button class="btn soft sm" data-act="tutchoose" data-v="${v}">${!!S.tutorPhone === (v === "phone") ? "Chosen ✓" : "Choose"}</button></div></div>`;
+  return `<section class="card"><span class="eyebrow">AI Tutor credits · IAm teaching a unit</span><b class="h4">${P.tutorCredits > 0 ? `${P.tutorCredits} left` : "None yet"}</b><p class="xs muted">When IAm teaches a whole unit by talking, he thinks, answers and speaks. This uses its own credits, apart from the ones above. Pick how he sounds:</p>
+    ${opt("phone", "The phone's voice", "IAm thinks and answers, and your phone's own voice reads it out. Cheapest.")}
+    ${opt("iam", "IAm's deep voice", "The same, in IAm's own deep, steady voice. It costs more because the voice is made as he speaks. Only the words he says are used, never your child's name.")}
+    <button class="btn accent self-start" data-act="tutorup" ${ui.bill?.busy ? "disabled" : ""}>Top up AI Tutor credits</button></section>`;
 }
 // what the family's credits paid for, by lesson, by IAm chat and by everything else; only what and how much, never the words
 function usageBody() {
@@ -149,8 +161,10 @@ function usageBody() {
             ? "IAm's deep voice"
             : "Other AI helpers",
     one = (n) => Math.round(n * 10) / 10,
-    total = one(rows.reduce((a, r) => a + Number(r.credits), 0));
-  return `<b class="h4">${total} credits used</b><div class="col" style="gap:6px">${Object.values(by)
+    tutorKind = (r) => r.kind === "tutor" || r.kind === "voice",
+    sum = (f) => one(rows.filter(f).reduce((a, r) => a + Number(r.credits), 0)),
+    total = `${sum(tutorKind)} AI Tutor credits and ${sum((r) => !tutorKind(r))} AI credits`;
+  return `<b class="h4">${total} used</b><div class="col" style="gap:6px">${Object.values(by)
     .sort((a, b) => b.credits - a.credits)
     .map(
       (g) =>
@@ -756,6 +770,17 @@ Object.assign(ACT, {
   },
   billing(b, e, a, k) {
     openSheet({ mode: "billing" });
+  },
+  tutsample(b) {
+    tutSample(b.dataset.v);
+  },
+  tutchoose(b) {
+    S.tutorPhone = b.dataset.v === "phone";
+    commit();
+    renderSheet();
+  },
+  tutorup() {
+    billingDo(() => window.DK_PLATFORM.upgrade({ kind: "tutor" }));
   },
   subscribe(b, e, a, k) {
     billingDo(() => window.DK_PLATFORM.subscribe(+b.dataset.m), +b.dataset.m);

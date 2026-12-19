@@ -1,5 +1,5 @@
 // DeepKids: IAm's voice. The app sends { text, voice }; this function checks the signed-in family, needs credits, asks Google's
-// speech model to say it, charges the family for the seconds spoken, and returns the sound (a WAV). The child's name is never in the
+// speech model to say it, charges the family's AI Tutor wallet for the seconds spoken, and returns the sound (a WAV). The child's name is never in the
 // text (the app takes it out first).
 // Secret (Supabase dashboard -> Edge Functions -> Secrets): GEMINI_API_KEY. Optional: SPEAK_MODEL, SPEAK_VOICE, SPEAK_DAILY,
 // VOICE_USD_PER_M (Google's price for a million seconds-of-sound tokens, 9 now, 18 from 2027-01-01), USD_INR, INR_PER_CREDIT
@@ -58,8 +58,8 @@ Deno.serve(async (req) => {
   const key = Deno.env.get("GEMINI_API_KEY");
   if (!key) return fail(req, 500, "unavailable", "The voice isn't set up.");
 
-  // the voice is paid for in credits: none left, no voice
-  const { data: cr } = await admin.from("ai_credits").select("credits").eq("user_id", user.id).maybeSingle();
+  // the voice is paid for from the AI Tutor wallet: none left, no voice
+  const { data: cr } = await admin.from("tutor_credits").select("credits").eq("user_id", user.id).maybeSingle();
   if (!cr || cr.credits <= 0) return fail(req, 402, "needs_plan", "IAm's voice needs credits.");
   const day = new Date().toISOString().slice(0, 10);
   const { count } = await admin.from("ai_ledger").select("id", { count: "exact", head: true }).eq("user_id", user.id).eq("kind", "voice").gte("at", day + "T00:00:00Z");
@@ -80,9 +80,9 @@ Deno.serve(async (req) => {
     if (!part?.data) return fail(req, 502, "unavailable", "The voice didn't answer.");
     const bytes = Uint8Array.from(atob(part.data), (c) => c.charCodeAt(0));
     const sound = /wav|wave/i.test(part.mimeType ?? "") || String.fromCharCode(...bytes.slice(0, 4)) === "RIFF" ? bytes : wav(bytes);
-    // charge the seconds spoken: a credit covers many, so the part of a credit not yet charged is kept
+    // charge the seconds spoken: a credit covers many, so the part of a credit not yet charged is kept (charge_tutor)
     const secs = Math.max(0, (sound.length - 44) / 48000);
-    const { data: left } = await admin.rpc("charge_voice", { p_user: user.id, p_secs: secs, p_per: SECS_PER_CREDIT });
+    const { data: left } = await admin.rpc("charge_tutor", { p_user: user.id, p_amt: secs / SECS_PER_CREDIT });
     // only that a voice was used and what it cost, never the words
     await admin.from("ai_ledger").insert({ user_id: user.id, kind: "voice", place: "speak", credits: Math.round(secs / SECS_PER_CREDIT * 100) / 100, in_tokens: text.length, out_tokens: Math.round(secs * 25), model: MODEL }).then(() => {}, () => {});
     return new Response(sound, { headers: { ...cors(req), "content-type": "audio/wav", "cache-control": "no-store", "x-credits": String(left ?? "") } });

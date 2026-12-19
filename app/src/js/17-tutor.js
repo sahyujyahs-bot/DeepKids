@@ -308,9 +308,11 @@ async function tutTurn(said, start = false, carry = false) {
       t:
         e?.code === "invalid_json"
           ? "Sorry, I lost my words for a second. Could you say that again?"
-          : e?.code === "none"
-            ? "DeepKids AI isn't switched on for this account yet."
-            : aiError(e),
+          : e?.code === "needs_plan"
+            ? "The AI Tutor credits have run out. A grown-up can top them up in Settings, under Plan and subscription."
+            : e?.code === "none"
+              ? "DeepKids AI isn't switched on for this account yet."
+              : aiError(e),
       err: 1,
     });
   }
@@ -387,7 +389,7 @@ function tutDraw() {
 }
 // the running count in the header: credits left, and what this sitting has used
 function tutCredits() {
-  const left = window.DK_PLATFORM?.plus?.().credits,
+  const left = window.DK_PLATFORM?.plus?.().tutorCredits,
     el = document.querySelector("#fxTutor .tutcr");
   if (typeof left !== "number" || !el) return;
   TUT.from ??= left;
@@ -543,6 +545,10 @@ function tutSpeakPart(sy) {
    sentence at a time, and the next sentence is asked for while this one plays. If it fails, the phone's voice takes over. */
 const TUT_SILENCE =
   "data:audio/wav;base64," + btoa("RIFF$\0\0\0WAVEfmt \x10\0\0\0\1\0\1\0@\x1f\0\0@\x1f\0\0\1\0\x08\0data\0\0\0\0");
+// AI Tutor credits for one whole unit (about 50 replies): the phone's voice is only Claude's thinking; IAm's deep voice adds Google's
+const TUT_UNIT_CREDITS = { phone: 3, iam: 18 };
+// the lessons run on their own credits, apart from the AI credits for doubts and notes
+const fxTutorOn = () => (window.DK_PLATFORM ? window.DK_PLATFORM.plus().tutorCredits > 0 : S.aiPlan === "on");
 const TUT_DEEP = 0.8; // IAm plays a fifth lower and slower than Google makes him: deeper, like a guru
 const tutGoogle = () => !!window.DK_PLATFORM?.speak && !S.tutorPhone && !TUT?.nog;
 // one sound player for the whole lesson, started by a tap so the phone lets it play later without one
@@ -577,13 +583,19 @@ function tutPhoneVoice(sy) {
   sy.wait = setTimeout(() => sy.shown || tutGiveUp(sy, "it did not start"), TUT_START);
   tutSpeakPart(sy);
 }
-// a button on the first card, so a parent can hear that this phone speaks before starting
-function tutHear() {
-  if (tutGoogle()) return tutHearGoogle();
+// hear a voice before choosing it. IAm's deep voice is a short recording that comes with the app, so listening costs nothing.
+let TUT_CLIP = null;
+function tutSample(which) {
+  TUT_CLIP?.pause();
+  if ("speechSynthesis" in window) speechSynthesis.cancel();
+  if (which === "iam") {
+    TUT_CLIP = new Audio("media/ui/iam-voice.mp3");
+    TUT_CLIP.play().catch(() => toast("The sample didn't play. Check the volume.", 5000));
+    return;
+  }
   if (!("speechSynthesis" in window))
     return toast("This phone's browser can't speak. IAm's words will show to read.", 5000);
-  if (speechSynthesis.speaking) speechSynthesis.cancel();
-  const u = voxUtter("Hello, I'm IAm. Can you hear me?"),
+  const u = voxUtter("Hello, I'm IAm. Can you hear me? Today we will learn something wonderful together."),
     quiet = setTimeout(
       () => toast("Nothing yet. Check the media volume, and that this phone has a text-to-speech voice.", 7000),
       4000,
@@ -595,21 +607,6 @@ function tutHear() {
       toast(`IAm couldn't speak (${e.error || "the phone refused"}).`, 6000);
   };
   speechSynthesis.speak(u);
-}
-// the test button, with IAm's own voice
-async function tutHearGoogle() {
-  tutUnlock();
-  const a = tutAudio();
-  try {
-    const blob = await window.DK_PLATFORM.speak("Hello, I am IAm. Can you hear me?", S.tutorVoice);
-    URL.revokeObjectURL(a.src);
-    a.src = URL.createObjectURL(blob);
-    tutDeepen(a);
-    await a.play();
-  } catch (e) {
-    TUT.nog = true;
-    toast("IAm's new voice isn't answering. The phone's voice will be used.", 6000);
-  }
 }
 // he has finished a line: with the microphone on, it is the child's turn
 function tutAfterTalk() {
@@ -710,7 +707,7 @@ function tutDialog() {
     if (b?.dataset.tut === "go") tutBegin();
     if (b?.dataset.tut === "mic") tutMicTap();
     if (b?.dataset.tut === "mute") tutMuteTap();
-    if (b?.dataset.tut === "hear") tutHear();
+    if (b?.dataset.tut === "hear") tutSample(tutGoogle() ? "iam" : "phone");
     if (b?.dataset.tut === "phone") tutVoiceTap(b);
   });
   d.addEventListener("input", () => TUT?.say && tutStopTalk());
@@ -733,7 +730,7 @@ function tutDialog() {
 // when a unit opens, the lion already on screen offers to teach it: a cloud by him, said aloud; once for each unit while the app stays open
 function tutOffer(u) {
   const fab = document.getElementById("fxFab");
-  if (!fab || !fxAIOn() || ui.tutOffered?.has(u.id)) return;
+  if (!fab || !fxTutorOn() || ui.tutOffered?.has(u.id)) return;
   (ui.tutOffered ||= new Set()).add(u.id);
   const say = tutSt().units[u.id]?.ts
       ? "Welcome back! Shall we carry on with this lesson?"
@@ -762,8 +759,8 @@ function tutOfferAnswer(u, yes) {
 const tutVoiceSay = () =>
   window.DK_PLATFORM?.speak
     ? S.tutorPhone
-      ? "Voice: the phone's own, free. Tap for IAm's deep voice."
-      : "Voice: IAm's deep voice, about 15 credits for a whole lesson. Tap to use the phone's free voice."
+      ? `Voice: the phone's own, about ${TUT_UNIT_CREDITS.phone} credits for a whole lesson. Tap for IAm's deep voice.`
+      : `Voice: IAm's deep voice, about ${TUT_UNIT_CREDITS.iam} credits for a whole lesson. Tap to use the phone's cheaper voice.`
     : "";
 function tutVoiceTap(b) {
   S.tutorPhone = !S.tutorPhone;
@@ -772,7 +769,11 @@ function tutVoiceTap(b) {
 }
 // the button on a unit's page
 function fxTutor(u) {
-  if (!fxAIOn()) return fxChat("");
+  if (!fxTutorOn()) {
+    toast("IAm's lessons use AI Tutor credits. Top them up here.", 5000);
+    fxClose();
+    return openSheet({ mode: "billing" });
+  }
   const M = tutSt().units[u.id],
     d = tutDialog();
   FXU = u;

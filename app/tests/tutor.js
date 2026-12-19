@@ -77,11 +77,11 @@ const ID = "sci.food.healthy-food.L1";
   ok("button on the unit page", !!(await p.$('#fxDlg [data-fx="tutor"]')));
   await p.click('#fxDlg [data-fx="tutor"]');
   await p.waitForTimeout(300);
-  ok(
-    "AI locked: Plus page, no lesson",
-    await p.evaluate(() => !!document.querySelector("#fxChat [data-cx=plus]") && !TUT),
-  );
-  await p.evaluate(() => document.getElementById("fxChat").close());
+  ok("AI locked: the credits screen opens, no lesson", await p.evaluate(() => ui.sheet?.mode === "billing" && !TUT));
+  await p.evaluate(() => goBack());
+  await p.waitForTimeout(600);
+  await p.evaluate((id) => fxOpen(id), ID);
+  await p.waitForTimeout(900);
 
   // 2. AI on: a first sitting asks the parent once, then IAm starts with the whole unit in front of him
   await p.evaluate(() => (S.aiPlan = "on"));
@@ -321,7 +321,7 @@ const ID = "sci.food.healthy-food.L1";
   );
   // the running count of credits in the lesson
   await p.evaluate(() => {
-    window.DK_PLATFORM = { plus: () => ({ credits: window.CR }) };
+    window.DK_PLATFORM = { plus: () => ({ tutorCredits: window.CR }) };
     window.CR = 100;
     TUT.from = undefined;
     tutDraw();
@@ -359,10 +359,66 @@ const ID = "sci.food.healthy-food.L1";
   const use = await p.evaluate(() => usageBody());
   ok(
     "credits are listed by lesson and by chat",
-    /10.5 credits used/.test(use) &&
+    /6.5 AI Tutor credits and 4 AI credits used/.test(use) &&
       /Chatting with IAm/.test(use) &&
       /2 answers/.test(use) &&
       /IAm's deep voice/.test(use),
+  );
+
+  // the AI Tutor part of the credits screen: two voices to hear and choose, a forecast for each, one top-up button
+  const card = await p.evaluate(() => {
+    window.UP = [];
+    window.PLAYED = [];
+    window.DK_PLATFORM = {
+      plus: () => ({
+        loaded: true,
+        credits: 5,
+        tutorCredits: 40,
+        tutorPacks: [{ credits: 50, inr: 150 }],
+        prices: [],
+        history: [],
+      }),
+      upgrade: async (o) => (UP.push(o.kind), true),
+    };
+    window.Audio = class {
+      constructor(src) {
+        PLAYED.push(src);
+      }
+      play() {
+        return Promise.resolve();
+      }
+      pause() {}
+    };
+    S.tutorPhone = false;
+    return tutorCard(window.DK_PLATFORM.plus());
+  });
+  ok(
+    "the AI Tutor card shows credits left, a forecast per voice and one top-up",
+    /40 left/.test(card) &&
+      /3 credits<\/b> \(about ₹9\)/.test(card) &&
+      /18 credits<\/b> \(about ₹54\)/.test(card) &&
+      (card.match(/data-act="tutorup"/g) || []).length === 1 &&
+      (card.match(/data-act="tutsample"/g) || []).length === 2,
+  );
+  await p.evaluate(() => {
+    ACT.tutchoose({ dataset: { v: "phone" } });
+    ACT.tutsample({ dataset: { v: "iam" } });
+    ACT.tutorup();
+  });
+  await p.waitForTimeout(300);
+  ok(
+    "choosing, hearing and topping up work",
+    await p.evaluate(() => S.tutorPhone === true && PLAYED[0] === "media/ui/iam-voice.mp3" && UP[0] === "tutor"),
+  );
+  // a lesson without AI Tutor credits sends the parent to the top-up instead of starting
+  await p.evaluate((id) => {
+    document.getElementById("fxTutor")?.close();
+    DK_PLATFORM.plus = () => ({ loaded: true, credits: 5, tutorCredits: 0, tutorPacks: [], prices: [], history: [] });
+    fxTutor(DATA.units[id]);
+  }, ID);
+  ok(
+    "no tutor credits: the credits screen opens",
+    await p.evaluate(() => !document.getElementById("fxTutor")?.open && ui.sheet?.mode === "billing"),
   );
 
   console.log(out.join("\n"));

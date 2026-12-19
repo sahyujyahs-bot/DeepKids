@@ -321,27 +321,49 @@ create policy "own ledger is readable" on public.ai_ledger for select using (aut
 revoke all on public.ai_ledger from anon;
 revoke insert, update, delete on public.ai_ledger from authenticated;
 
--- 13. IAm's voice is paid for in credits by the second it speaks (a credit covers many seconds; the rest is kept here)
-create table if not exists public.voice_owed (
+-- 13. AI Tutor credits: their own wallet, apart from the AI credits for doubts, notes checking and the like.
+-- IAm's replies and his voice are charged by what they really cost, so a part of a credit not yet charged is kept in tutor_owed.
+create table if not exists public.tutor_credits (
   user_id uuid primary key references auth.users(id) on delete cascade,
-  secs real not null default 0
+  credits int not null default 0,
+  updated_at timestamptz not null default now()
 );
-alter table public.voice_owed enable row level security;
-revoke all on public.voice_owed from anon, authenticated;
+create table if not exists public.tutor_owed (
+  user_id uuid primary key references auth.users(id) on delete cascade,
+  part real not null default 0
+);
+alter table public.tutor_credits enable row level security;
+alter table public.tutor_owed enable row level security;
+create policy "own tutor credits are readable" on public.tutor_credits for select using (auth.uid() = user_id);
+revoke all on public.tutor_credits from anon;
+revoke insert, update, delete on public.tutor_credits from authenticated;
+revoke all on public.tutor_owed from anon, authenticated;
 alter table public.ai_ledger alter column credits type numeric(10,2);
-create or replace function public.charge_voice(p_user uuid, p_secs real, p_per real)
+
+create or replace function public.add_tutor_credits(p_user uuid, p_n integer)
+returns integer language plpgsql security definer set search_path to 'public' as $$
+declare total int;
+begin
+  insert into public.tutor_credits (user_id, credits) values (p_user, p_n)
+  on conflict (user_id) do update set credits = public.tutor_credits.credits + p_n, updated_at = now() returning credits into total;
+  return total;
+end $$;
+
+-- charge p_amt credits (a part of one is fine): whole credits are taken, the rest is kept for next time; returns the credits left
+create or replace function public.charge_tutor(p_user uuid, p_amt real)
 returns integer language plpgsql security definer set search_path to 'public' as $$
 declare owed real; due int; left_ int;
 begin
-  insert into public.voice_owed (user_id, secs) values (p_user, p_secs)
-  on conflict (user_id) do update set secs = public.voice_owed.secs + p_secs returning secs into owed;
-  due := floor(owed / p_per);
+  insert into public.tutor_owed (user_id, part) values (p_user, p_amt)
+  on conflict (user_id) do update set part = public.tutor_owed.part + p_amt returning part into owed;
+  due := floor(owed);
   if due > 0 then
-    update public.voice_owed set secs = secs - due * p_per where user_id = p_user;
-    update public.ai_credits set credits = greatest(credits - due, 0), updated_at = now() where user_id = p_user returning credits into left_;
+    update public.tutor_owed set part = part - due where user_id = p_user;
+    update public.tutor_credits set credits = greatest(credits - due, 0), updated_at = now() where user_id = p_user returning credits into left_;
   else
-    select credits into left_ from public.ai_credits where user_id = p_user;
+    select credits into left_ from public.tutor_credits where user_id = p_user;
   end if;
   return coalesce(left_, 0);
 end $$;
-revoke all on function public.charge_voice(uuid, real, real) from public, anon, authenticated;
+revoke all on function public.add_tutor_credits(uuid, integer) from public, anon, authenticated;
+revoke all on function public.charge_tutor(uuid, real) from public, anon, authenticated;

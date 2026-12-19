@@ -22,11 +22,14 @@ const MODELS: Record<string, string> = {
 const USD_INR = Number(Deno.env.get("USD_INR") ?? "90");
 const INR_PER_CREDIT = Number(Deno.env.get("INR_PER_CREDIT") ?? "2");
 const PRICE: Record<string, [number, number]> = { "claude-haiku-5-5": [0.1, 0.5], "claude-sonnet-5-5": [2, 10], "claude-sonnet-5": [2, 10], "claude-opus-5-5": [4, 20] };
-export function creditsFor(model: string, inTok: number, outTok: number) {
+// what a call really costs, in credits (a part of one is fine: the tutor is charged this)
+function costIn(model: string, inTok: number, outTok: number) {
   let [i, o] = PRICE[model] ?? [2, 10];
   if (model === "claude-haiku-5-5" && inTok > 100000) [i, o] = [0.5, 2.5];
-  return Math.max(1, Math.ceil(((inTok * i + outTok * o) / 1e6 * USD_INR) / INR_PER_CREDIT));
+  return ((inTok * i + outTok * o) / 1e6 * USD_INR) / INR_PER_CREDIT;
 }
+// other AI is sold in whole credits, at least one
+export const creditsFor = (model: string, inTok: number, outTok: number) => Math.max(1, Math.ceil(costIn(model, inTok, outTok)));
 const DAILY_CALLS = Number(Deno.env.get("DAILY_CALLS") ?? "80");
 // IAm teaching a unit by talking is many short turns, so it has its own daily count and never uses up the 80 above
 const TUTOR_DAILY_CALLS = Number(Deno.env.get("TUTOR_DAILY_CALLS") ?? "400");
@@ -126,14 +129,18 @@ Deno.serve(async (req) => {
   const tier = tutor && body.tier === "complex" ? "default" : body.tier ?? "default",
     model = MODELS[tier] ?? MODELS.default;
 
-  // one credit per call, taken now and given back if Claude could not answer
+  // one credit per call, taken now and given back if Claude could not answer. IAm's lessons are paid from the AI Tutor wallet
+  // instead, by what each reply really costs after it is written, so they only need the wallet not to be empty.
   let credits: number | null = null;
-  if (REQUIRE_PLUS) {
+  if (tutor) {
+    const { data: tc } = await admin.from("tutor_credits").select("credits").eq("user_id", user.id).maybeSingle();
+    if (REQUIRE_PLUS && (!tc || tc.credits <= 0)) return reply(req, 402, { code: "needs_plan", message: "AI Tutor needs credits. Top up to use it." });
+  } else if (REQUIRE_PLUS) {
     const { data: left } = await admin.rpc("use_ai_credit", { p_user: user.id });
     if (left === null || left < 0) return reply(req, 402, { code: "needs_plan", message: "AI needs credits. Top up to use it." });
     credits = left;
   }
-  const giveBack = async () => { if (credits !== null) await admin.rpc("add_ai_credits", { p_user: user.id, p_n: 1 }); };
+  const giveBack = async () => { if (!tutor && credits !== null) await admin.rpc("add_ai_credits", { p_user: user.id, p_n: 1 }); };
 
   try {
     const stream = anthropic.beta.messages.stream({
@@ -157,12 +164,15 @@ Deno.serve(async (req) => {
         out_tokens: (use?.out_tokens ?? 0) + outTok,
       });
       // the credit taken up front covers a typical answer; a costlier one takes the rest now
-      if (credits !== null) {
+      if (tutor) {
+        const { data: left } = await admin.rpc("charge_tutor", { p_user: user.id, p_amt: costIn(msg.model, inTok, outTok) });
+        if (typeof left === "number") credits = left;
+      } else if (credits !== null) {
         const more = creditsFor(msg.model, inTok, outTok) - 1;
         if (more > 0) { const { data: left } = await admin.rpc("take_ai_credits", { p_user: user.id, p_n: more }); if (typeof left === "number") credits = left; }
       }
       // the family's own record of where credits went: what it was for and what it cost, never the words
-      const used = creditsFor(msg.model, inTok, outTok);
+      const used = tutor ? Math.round(costIn(msg.model, inTok, outTok) * 1000) / 1000 : creditsFor(msg.model, inTok, outTok);
       await admin.from("ai_ledger").insert({ user_id: user.id, kind: tutor ? "tutor" : body.log?.kind === "iam" ? "iam" : "other", place: String(body.log?.place || body.purpose || "").slice(0, 120), credits: used, in_tokens: inTok, out_tokens: outTok, model: String(msg.model) }).then(() => {}, () => {});
       if (msg.stop_reason === "refusal") return { refused: true as const };
       const text = msg.content.filter((b) => b.type === "text").map((b) => (b as { text: string }).text).join("\n").trim();

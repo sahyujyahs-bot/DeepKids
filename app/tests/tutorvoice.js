@@ -267,7 +267,7 @@ const ID = "sci.food.healthy-food.L1";
   await p.evaluate(() => (SAID.length = 0));
   await p.click('#fxTutor [data-tut="hear"]');
   await p.waitForTimeout(200);
-  ok("the Test voice button speaks a sample", (await said()).includes("Hello, I'm IAm. Can you hear me?"));
+  ok("the Test voice button speaks a sample", (await said()).some((t) => t.startsWith("Hello, I'm IAm. Can you hear me?")));
   await p.evaluate(() => document.getElementById("fxTutor").close());
   await p.waitForTimeout(100);
 
@@ -386,7 +386,7 @@ const ID = "sci.food.healthy-food.L1";
     window.FAILVOICE = false;
     URL.revokeObjectURL = () => {};
     window.DK_PLATFORM = {
-      plus: () => ({ credits: 50, on: true, loaded: true }),
+      plus: () => ({ tutorCredits: 50, on: true, loaded: true }),
       speak: async (t) => {
         ASKED.push(t);
         if (FAILVOICE) throw new Error("no");

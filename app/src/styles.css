@@ -9719,3 +9719,13 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   margin-top: 12px;
   scroll-margin-top: 72px; /* clear of the header when a moment is scrolled to */
 }
+.tutopt {
+  display: grid;
+  gap: 6px;
+  padding: 12px;
+  border: 2px solid var(--line);
+  border-radius: 14px;
+}
+.tutopt.on {
+  border-color: var(--peri);
+}
