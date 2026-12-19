@@ -1,0 +1,8 @@
+{
+  "sci.magnets.poles": [
+    { "id": "magnet-field", "title": "The field round a bar magnet", "why": "See the field lines and compass needles round a magnet, flip the magnet, and drag a compass through the field." }
+  ],
+  "sci.magnets.electromagnets": [
+    { "id": "coil-magnet", "title": "A coil of wire becomes a magnet", "why": "Reverse the current, add turns or current, and switch the coil off, and watch the compass needles answer." }
+  ]
+}
