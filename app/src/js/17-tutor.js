@@ -84,6 +84,15 @@ function tutFits(said) {
 }
 const tutLine = (s, gist) =>
   `${s.id}: ${s.title} (${FXKC[s.kind]?.[0] || s.kind}, ${s.mins} min)${gist ? " - " + tutGist(s) : ""}`;
+// the lessons IAm taught most recently, for the plain IAm chat to know about
+function tutRecent() {
+  const L = Object.entries(tutSt().units)
+    .filter(([id, m]) => m.ts && DATA.units[id])
+    .sort((a, b) => b[1].ts - a[1].ts)
+    .slice(0, 3);
+  if (!L.length) return "";
+  return `\nIAm has been teaching this child by talking, in the Teach-me lessons (newest first). You are the same IAm, so remember them:\n${L.map(([id, m]) => `- ${DATA.units[id].title}, ${m.last || ""}: ${m.sum || "just started"}${m.tail?.length ? ` The last thing said: ${m.tail[m.tail.length - 1].r === "ai" ? "you" : "they"} said "${m.tail[m.tail.length - 1].t}"` : ""}`).join("\n")}\n${tutKid()}`;
+}
 const tutKid = () => {
   const k = tutSt().kid;
   return [
@@ -300,6 +309,15 @@ function tutDraw() {
     (T.busy ? '<p class="fxm ai fxwait">…</p>' : "");
   box.scrollTop = 1e9;
   d.classList.toggle("iamthink", T.busy);
+  tutCredits();
+}
+// the running count in the header: credits left, and what this sitting has used
+function tutCredits() {
+  const left = window.DK_PLATFORM?.plus?.().credits,
+    el = document.querySelector("#fxTutor .tutcr");
+  if (typeof left !== "number" || !el) return;
+  TUT.from ??= left;
+  el.textContent = `${left} credits left · ${Math.max(0, TUT.from - left)} used now`;
 }
 function tutSend() {
   const d = document.getElementById("fxTutor"),
@@ -522,7 +540,7 @@ function tutDialog() {
   d = document.createElement("dialog");
   d.id = "fxTutor";
   d.className = "fxchat";
-  d.innerHTML = `<div class="fxcbox"><div class="fxchead">${iamFace("big")}<b>IAm</b><button class="fxx" data-tut="mute"></button><button class="fxx" data-tut="x" aria-label="Pause the lesson">✕</button></div>
+  d.innerHTML = `<div class="fxcbox"><div class="fxchead">${iamFace("big")}<b>IAm</b><span class="tutcr xs muted"></span><button class="fxx" data-tut="mute"></button><button class="fxx" data-tut="x" aria-label="Pause the lesson">✕</button></div>
     <div class="fxmsgs"></div>
     <div class="fxcin">${TUT_RECOGNISE ? '<button class="fxb tutmic" data-tut="mic" aria-label="Talk to IAm" aria-pressed="false">🎤</button>' : ""}<textarea rows="2" placeholder="${TUT_RECOGNISE ? "Talk or type here…" : "Type here…"}"></textarea><button class="fxb" data-tut="send">Send</button></div></div>`;
   document.body.appendChild(d);
@@ -552,6 +570,29 @@ function tutDialog() {
   });
   return d;
 }
+// when a unit opens, IAm offers to teach it: a cloud by his face, said aloud; once for each unit while the app stays open
+function tutOffer(u) {
+  if (!fxAIOn() || ui.tutOffered?.has(u.id)) return;
+  (ui.tutOffered ||= new Set()).add(u.id);
+  const say = tutSt().units[u.id]?.ts
+    ? "Welcome back! Shall we carry on with this lesson?"
+    : "Hello! Shall I teach you this lesson?";
+  document
+    .getElementById("fxDlg")
+    .insertAdjacentHTML(
+      "beforeend",
+      `<div class="tutoffer">${iamFace("big")}<div class="fxm ai">${say}<div class="row"><button class="btn sm" data-fx="tutoryes">Yes, teach me</button><button class="btn line sm" data-fx="tutorno">Not now</button></div></div></div>`,
+    );
+  if (!S.tutorMute && "speechSynthesis" in window) {
+    speechSynthesis.cancel();
+    speechSynthesis.speak(voxUtter(say));
+  }
+}
+function tutOfferAnswer(u, yes) {
+  document.querySelector("#fxDlg .tutoffer")?.remove();
+  if ("speechSynthesis" in window) speechSynthesis.cancel();
+  if (yes) fxTutor(u);
+}
 // the button on a unit's page
 function fxTutor(u) {
   if (!fxAIOn()) return fxChat("");
@@ -562,11 +603,12 @@ function fxTutor(u) {
   TUT = { u, flow: tutFlow(u), chat: [], txt: {} };
   d.querySelector(".fxmsgs").innerHTML =
     `<div class="fxm ai tutok"><b>${M?.ts ? "Welcome back!" : "IAm will teach this unit by talking with your child."}</b>
-    <br>Each reply uses one AI credit. What your child says and types is sent to Claude, an AI model made by Anthropic, through DeepKids, and is saved so you can read it. IAm speaks aloud; if you use the microphone, your phone's browser turns the voice into words (Chrome sends the sound to Google to do this). We never send your child's name to IAm, and nothing is kept by Claude for training.
+    <br>A reply takes a credit or so; the count at the top shows what is left. What your child says and types is sent to Claude, an AI model made by Anthropic, through DeepKids, and is saved so you can read it. IAm speaks aloud; if you use the microphone, your phone's browser turns the voice into words (Chrome sends the sound to Google to do this). We never send your child's name to IAm, and nothing is kept by Claude for training.
     <br><button class="btn big" data-tut="go">${M?.ts ? "Carry on" : "Start"}</button>
     <br><button class="link sm" data-tut="hear">🔊 Test IAm's voice</button></div>`;
   tutMuteDraw();
   tutMic();
+  tutCredits();
   d.showModal();
 }
 function tutBegin() {

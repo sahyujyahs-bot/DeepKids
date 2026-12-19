@@ -123,8 +123,37 @@ function billingBody() {
     ${switches ? `<div class="col" style="gap:8px">${switches}</div><p class="xs muted">Nothing extra is charged today. You confirm auto-pay once more (₹5, refunded), and the new plan starts on ${dayOf(sub.current_end || P.trial)}, when your ${sub.current_end ? "current period" : "free trial period"} ends. Until then you keep your current plan.</p>` : ""}
     ${live && !ending ? "" : `${chargeNote}<div class="col" style="gap:8px">${plans || `<p class="sm">Plans open soon.</p>`}</div>`}
     <p class="xs muted">${cancellable ? "A subscription renews by itself until you cancel it here, any time, and you keep what you paid for until the period ends." : "A subscription renews by itself (card or UPI AutoPay) and you can cancel it here, any time."} Payments are taken by Razorpay. <a href="/terms.html" target="_blank" rel="noopener">Terms</a> · <a href="/privacy.html" target="_blank" rel="noopener">Privacy</a></p>${ui.bill?.err ? `<p class="sm err">${esc(ui.bill.err)}</p>` : ""}</section>
-  <section class="card"><span class="eyebrow">AI credits</span><b class="h4">${P.credits > 0 ? `${P.credits} left` : "None yet"}</b><p class="xs muted">The lessons, plans and worksheets never need credits. Only the AI helpers do, one credit each time.</p><button class="btn soft sm self-start" data-act="plus" data-r="chat">Top up AI credits</button></section>
+  <section class="card"><span class="eyebrow">AI credits</span><b class="h4">${P.credits > 0 ? `${P.credits} left` : "None yet"}</b><p class="xs muted">The lessons, plans and worksheets never need credits. Only the AI helpers do. A short answer takes one credit, a long one a few.</p><button class="btn soft sm self-start" data-act="plus" data-r="chat">Top up AI credits</button></section>
+  <section class="card"><span class="eyebrow">Where your credits went · last 30 days</span>${usageBody()}</section>
   ${hist ? `<section class="card"><span class="eyebrow">Payments</span><div class="col" style="gap:6px">${hist}</div></section>` : ""}`;
+}
+// what the family's credits paid for, by lesson, by IAm chat and by everything else; only what and how much, never the words
+function usageBody() {
+  const rows = ui.usage;
+  if (!rows) return `<button class="btn soft sm self-start" data-act="usage">Show where they went</button>`;
+  if (rows === "err") return `<p class="sm">Couldn't load this just now. Try again in a moment.</p>`;
+  if (!rows.length) return `<p class="sm muted">No AI used yet.</p>`;
+  const by = {};
+  for (const r of rows) {
+    const k = r.kind === "tutor" ? r.place : r.kind,
+      g = (by[k] ||= { kind: r.kind, place: r.place, credits: 0, n: 0 });
+    g.credits += r.credits;
+    g.n++;
+  }
+  const name = (g) =>
+      g.kind === "tutor"
+        ? "IAm teaching: " + (DATA.units[g.place.slice(6)]?.title || "a lesson")
+        : g.kind === "iam"
+          ? "Chatting with IAm"
+          : "Other AI helpers",
+    total = rows.reduce((a, r) => a + r.credits, 0);
+  return `<b class="h4">${total} credits used</b><div class="col" style="gap:6px">${Object.values(by)
+    .sort((a, b) => b.credits - a.credits)
+    .map(
+      (g) =>
+        `<div class="row" style="justify-content:space-between"><span class="xs">${esc(name(g))} · ${g.n} ${g.n > 1 ? "answers" : "answer"}</span><span class="xs"><b>${g.credits}</b></span></div>`,
+    )
+    .join("")}</div>`;
 }
 async function billingDo(fn, m) {
   ui.bill = { busy: true, m };
@@ -610,7 +639,7 @@ async function fxSend() {
   const hits = q ? topicHits(q).slice(0, 3) : [];
   const input = `You are IAm, the Guru in DeepKids Gurukul, a homeschool app for an Indian family. IAm is a calm, kind lion-man from a world beyond ours where everyone is called IAm; he asks as much as he tells, and never pretends: if asked, say you are an AI speaking as IAm. Be a warm, honest science and learning guide. ${IAM_VOICE}
 Reply to ${F.mode === "child" ? `a child aged about ${age}: short sentences, simple words, one idea at a time, end with a question back to them` : "the parent who is teaching: clear, accurate, practical, with one way to explain it to a child"}. Say plainly when scientists don't know or disagree. Lead step by step: give one small step, one idea or one question at a time and wait for their reply before the next. Never write a whole lesson, plan, worksheet or long explanation in one reply; if they ask for one, give the first step and say what the next steps will be. Keep every reply under 120 words. Hold yourself to the rigour of a DeepKids unit: no simplification that is false, no talking down, and the same values as above.
-${u ? `They are studying: ${u.title} (${u.id}). Unit summary: ${u.summary.text}${u.roots?.deep_truth ? `\nThe deep truth of this unit: ${u.roots.deep_truth.truth}` : ""}${u.open_questions?.length ? `\nStill unknown: ${u.open_questions.map((o) => o.q).join(" ")}` : ""}${u.challenging?.length ? `\nStill argued about: ${u.challenging.map((c) => c.claim).join("; ")}` : ""}` : ""}${d.dataset.where ? `\nThey opened you from ${d.dataset.where} in the app.` : ""}${d.dataset.about ? `\nThe card on their screen says: ${d.dataset.about.slice(0, 1500)}` : ""}${d.dataset.think ? `\nThey tapped "Think it through" on this big question: "${d.dataset.think}". Do not give the answer. Guide them to it in their own words: ask ONE short, concrete question that makes them look at something they know (the beans, the chappals, what they did in the unit). When they reply, respond to exactly what they said, then ask the next small question. If they are stuck, give a smaller step, not the answer. When they reach the idea, say it back in one plain sentence and ask one deeper question.` : ""}${hits.length ? `\nDeepKids has units on this: ${hits.map((h) => h.title).join("; ")}. Name one when it fits, and offer to start it.` : ""}${pic ? "\nThey sent a photo of finished work. Mark it kindly: say what is right, what to fix, and why." : ""}
+${u ? `They are studying: ${u.title} (${u.id}). Unit summary: ${u.summary.text}${u.roots?.deep_truth ? `\nThe deep truth of this unit: ${u.roots.deep_truth.truth}` : ""}${u.open_questions?.length ? `\nStill unknown: ${u.open_questions.map((o) => o.q).join(" ")}` : ""}${u.challenging?.length ? `\nStill argued about: ${u.challenging.map((c) => c.claim).join("; ")}` : ""}` : ""}${tutRecent()}${d.dataset.where ? `\nThey opened you from ${d.dataset.where} in the app.` : ""}${d.dataset.about ? `\nThe card on their screen says: ${d.dataset.about.slice(0, 1500)}` : ""}${d.dataset.think ? `\nThey tapped "Think it through" on this big question: "${d.dataset.think}". Do not give the answer. Guide them to it in their own words: ask ONE short, concrete question that makes them look at something they know (the beans, the chappals, what they did in the unit). When they reply, respond to exactly what they said, then ask the next small question. If they are stuck, give a smaller step, not the answer. When they reach the idea, say it back in one plain sentence and ask one deeper question.` : ""}${hits.length ? `\nDeepKids has units on this: ${hits.map((h) => h.title).join("; ")}. Name one when it fits, and offer to start it.` : ""}${pic ? "\nThey sent a photo of finished work. Mark it kindly: say what is right, what to fix, and why." : ""}
 Conversation so far:\n${FXCHAT.slice(-8)
     .map((m) => (m.r === "me" ? "Them: " : "You: ") + m.t)
     .join("\n")}`;
@@ -713,6 +742,14 @@ Object.assign(ACT, {
   },
   plusgo(b, e, a, k) {
     plusGo();
+  },
+  async usage(b, e, a, k) {
+    try {
+      ui.usage = await window.DK_PLATFORM.usage();
+    } catch (x) {
+      ui.usage = "err";
+    }
+    renderSheet();
   },
   billing(b, e, a, k) {
     openSheet({ mode: "billing" });

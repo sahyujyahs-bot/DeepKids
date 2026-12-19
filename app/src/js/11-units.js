@@ -1142,6 +1142,7 @@ async function fxOpen(id, straightIn, from, part) {
       pos = fxSt().pos[id];
     if (n) fxGo(n.i, pos?.s === n.i ? pos.c || 0 : 0);
   }
+  if (FXSI < 0) tutOffer(u);
   updBack(); // the Back button at the top shows while a unit is open
   clearInterval(FXTICK);
   FXTICK = setInterval(() => {
@@ -1903,6 +1904,7 @@ function fxClick(e) {
     d = document.getElementById("fxDlg");
   if (a === "close") return fxExit(true);
   if (a === "tutor") return fxTutor(u);
+  if (a === "tutoryes" || a === "tutorno") return tutOfferAnswer(u, a === "tutoryes");
   // a link to another unit opens it; its Back button returns here
   if (a === "like") {
     likeToggle("unit|" + u.id);

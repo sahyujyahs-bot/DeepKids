@@ -4916,6 +4916,23 @@ dialog .fxfab {
   flex: 1;
   font-size: var(--fs-3);
 }
+.tutoffer {
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: calc(14px + env(safe-area-inset-bottom, 0));
+  z-index: 5;
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+}
+.tutoffer .fxm {
+  box-shadow: var(--shadow);
+}
+.fxchead .tutcr {
+  flex: 1;
+  text-align: right;
+}
 .fxchead .fxx {
   background: var(--sunk);
   color: var(--ink);

@@ -85,7 +85,7 @@ Deno.serve(async (req) => {
     if (!inv) return reply(req, 403, { code: "not_granted", message: "DeepKids is invite-only for now." });
   }
 
-  let body: { input?: string | Turn[]; context?: string; images?: Img[]; docs?: Img[]; tier?: string; log?: { kind?: string; question?: string; place?: string } };
+  let body: { input?: string | Turn[]; context?: string; purpose?: string; images?: Img[]; docs?: Img[]; tier?: string; log?: { kind?: string; question?: string; place?: string } };
   try { body = await req.json(); } catch { return reply(req, 400, { code: "bad_request", message: "Bad JSON" }); }
   const tutor = body.log?.kind === "tutor";
 
@@ -160,6 +160,9 @@ Deno.serve(async (req) => {
       const more = creditsFor(msg.model, inTok, outTok) - 1;
       if (more > 0) { const { data: left } = await admin.rpc("take_ai_credits", { p_user: user.id, p_n: more }); if (typeof left === "number") credits = left; }
     }
+    // the family's own record of where credits went: what it was for and what it cost, never the words
+    const used = creditsFor(msg.model, inTok, outTok);
+    await admin.from("ai_ledger").insert({ user_id: user.id, kind: tutor ? "tutor" : body.log?.kind === "iam" ? "iam" : "other", place: String(body.log?.place || body.purpose || "").slice(0, 120), credits: used, in_tokens: inTok, out_tokens: outTok, model: String(msg.model) }).then(() => {}, () => {});
     if (msg.stop_reason === "refusal") return reply(req, 422, { code: "refused", message: "Claude couldn't help with that one. Try wording it differently." });
     const text = msg.content.filter((b) => b.type === "text").map((b) => (b as { text: string }).text).join("\n").trim();
     // IAm conversations are kept for the family (and as totals for DeepKids); a failure to save never stops the answer

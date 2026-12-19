@@ -301,3 +301,22 @@ revoke all on public.visits from anon;
 grant insert on public.visits to authenticated;
 -- One family's stay: select at, kind, name, seconds from public.visits
 --   where user_id = (select id from auth.users where email = '<their email>') order by at;
+
+-- 12. Where each family's AI credits went: one row per AI call, written by the claude edge function (what it was for and what it cost,
+-- never the words); a family can read its own rows.
+create table if not exists public.ai_ledger (
+  id         bigint generated always as identity primary key,
+  user_id    uuid not null references auth.users(id) on delete cascade,
+  at         timestamptz not null default now(),
+  kind       text not null,           -- tutor, iam, or other
+  place      text not null default '', -- the unit for a lesson, or what the call was for
+  credits    int  not null,
+  in_tokens  int  not null default 0,
+  out_tokens int  not null default 0,
+  model      text not null default ''
+);
+create index if not exists ai_ledger_user_at on public.ai_ledger (user_id, at desc);
+alter table public.ai_ledger enable row level security;
+create policy "own ledger is readable" on public.ai_ledger for select using (auth.uid() = user_id);
+revoke all on public.ai_ledger from anon;
+revoke insert, update, delete on public.ai_ledger from authenticated;

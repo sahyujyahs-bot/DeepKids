@@ -94,7 +94,7 @@ const ID = "sci.food.healthy-food.L1";
   ]);
   await p.click('#fxDlg [data-fx="tutor"]');
   await p.waitForTimeout(300);
-  ok("parent is told what is sent", /one AI credit/.test((await state()).screen));
+  ok("parent is told what is sent", /credit/.test((await state()).screen));
   ok("nothing sent before the parent says Start", (await p.evaluate(() => SENT.length)) === 0);
   await p.click('#fxTutor [data-tut="go"]');
   await p.waitForTimeout(400);
@@ -290,6 +290,71 @@ const ID = "sci.food.healthy-food.L1";
       );
       return m.units.x.sum === "new" && !!m.units.y && m.kid.likes.includes("a") && m.kid.likes.includes("b");
     }),
+  );
+
+  // IAm offers the lesson when a unit opens, once for each unit while the app stays open
+  await p.evaluate(() => (S.tutorMute = false));
+  await p.evaluate(() => document.getElementById("fxTutor")?.close());
+  await p.waitForTimeout(600);
+  await p.evaluate((id) => (ui.tutOffered = new Set()) && fxOpen(id), ID);
+  await p.waitForTimeout(900);
+  ok(
+    "IAm offers the lesson in a cloud, and welcomes the child back",
+    await p.evaluate(() => /Welcome back/.test(document.querySelector("#fxDlg .tutoffer .fxm")?.innerText || "")),
+  );
+  await p.click('#fxDlg [data-fx="tutorno"]');
+  ok("Not now takes the cloud away", !(await p.$("#fxDlg .tutoffer")));
+  await p.evaluate((id) => fxOpen(id), ID);
+  await p.waitForTimeout(700);
+  ok("he does not ask again for the same unit", !(await p.$("#fxDlg .tutoffer")));
+  await p.evaluate((id) => (ui.tutOffered = new Set()) && fxOpen(id), ID);
+  await p.waitForTimeout(900);
+  await p.click('#fxDlg [data-fx="tutoryes"]');
+  await p.waitForTimeout(300);
+  ok(
+    "Yes opens the lesson",
+    await p.evaluate(() => document.getElementById("fxTutor").open && !document.querySelector("#fxDlg .tutoffer")),
+  );
+  // the running count of credits in the lesson
+  await p.evaluate(() => {
+    window.DK_PLATFORM = { plus: () => ({ credits: window.CR }) };
+    window.CR = 100;
+    TUT.from = undefined;
+    tutDraw();
+    window.CR = 97;
+    tutDraw();
+  });
+  ok(
+    "the lesson shows credits left and used",
+    (await p.evaluate(() => document.querySelector("#fxTutor .tutcr").innerText)) === "97 credits left · 3 used now",
+  );
+  // the plain IAm chat knows about the lessons
+  const recent = await p.evaluate((id) => {
+    S.tutor = { kid: { likes: ["space"], hard: [], style: "", notes: [] }, units: {} };
+    S.tutor.units[id] = {
+      ts: 5,
+      last: "2026-12-19",
+      sum: "Talked about biscuits and water.",
+      tail: [{ r: "ai", t: "So where did the water go?" }],
+    };
+    return tutRecent();
+  }, ID);
+  ok(
+    "the IAm chat is told about recent lessons",
+    /biscuits and water/.test(recent) && /where did the water go/.test(recent) && /newest first/.test(recent),
+  );
+  // where credits went
+  await p.evaluate(() => {
+    ui.usage = [
+      { kind: "tutor", place: "tutor:" + "sci.food.healthy-food.L1", credits: 3 },
+      { kind: "tutor", place: "tutor:" + "sci.food.healthy-food.L1", credits: 2 },
+      { kind: "iam", place: "", credits: 4 },
+    ];
+  });
+  const use = await p.evaluate(() => usageBody());
+  ok(
+    "credits are listed by lesson and by chat",
+    /9 credits used/.test(use) && /Chatting with IAm/.test(use) && /2 answers/.test(use),
   );
 
   console.log(out.join("\n"));
