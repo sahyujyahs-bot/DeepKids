@@ -13,11 +13,11 @@ fs.cpSync(path.join(__dirname, "assets"), path.join(SITE, "assets"), { recursive
 const wait = (p, ms) => p.waitForTimeout(ms);
 // project id, subject, what the child makes (the project's own title), what they learn
 const CUTS = [
-  ["handshadows", "Light and shadow", "Make shadows with your hand", "You learn: why shadows have the shape of your hand"],
+  ["handshadows", "Light and shadow", "Make animal shadows with your hand", "You learn: why shadows grow near the light"],
   ["liquidtower", "Kitchen science", "Stack three liquids in a glass", "You learn: density, why oil floats on water"],
-  ["reaction", "Electronics and code", "Build a reaction-time game with a light and a button", "You learn: how a circuit and code work together"],
-  ["predict", "Kolam and maths", "Find the rule for counting loops in a kolam", "You learn: a hidden rule in patterns"],
-  ["treeheight", "Measuring", "Measure a tree by its shadow", "You learn: shadows and proportion"],
+  ["reaction", "Electronics and code", "Build a reaction-time game with a light and a button", "You learn: how fast you really react"],
+  ["predict", "Kolam and maths", "Find the rule for counting loops in a kolam", "You learn: a rule that counts loops for you"],
+  ["treeheight", "Measuring", "Measure a tree by its shadow", "You learn: find a height you cannot reach"],
 ];
 (async () => {
   const b = await chromium.launch();
