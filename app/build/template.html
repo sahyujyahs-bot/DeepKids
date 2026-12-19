@@ -4931,9 +4931,6 @@ dialog .fxfab {
 .fxwait {
   opacity: 0.6;
 }
-.fxchead .tutnow {
-  font-weight: 700;
-}
 .tutok {
   max-width: 100%;
 }
@@ -7055,9 +7052,6 @@ header.top #backTop {
   background: var(--surface);
   box-shadow: var(--shadow);
 }
-.fxlearn h2 {
-  font: 400 var(--fs-6) var(--poster);
-}
 .fxlearn ul {
   margin: 8px 0 0;
   padding-left: 22px;
@@ -7105,8 +7099,27 @@ header.top #backTop {
   background: var(--surface);
   box-shadow: var(--shadow);
 }
-.fxway h2 {
+.fxfold summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 32px;
+  cursor: pointer;
+  list-style: none;
   font: 400 var(--fs-6) var(--poster);
+}
+.fxfold summary::-webkit-details-marker {
+  display: none;
+}
+.fxfold summary::after {
+  content: "+";
+  flex: none;
+  color: var(--muted);
+  font: 700 var(--fs-6) var(--body);
+}
+.fxfold[open] summary::after {
+  content: "\2212";
 }
 .fxway ul {
   margin: 8px 0;
@@ -18532,9 +18545,9 @@ function fxLearn(u) {
 }
 const fxLearnList = (L) =>
   L.length
-    ? `<section class="fxlearn"><h2>What you will learn</h2><ul>${L.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></section>`
+    ? `<details class="fxlearn fxfold"><summary>What you will learn</summary><ul>${L.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></details>`
     : "";
-// the card at the top of every unit: how much of it to do (a family can fold it away, and it stays one tap away)
+// the card at the top of every unit: how much of it to do (folded until it is wanted)
 // show every part, only the Required and Recommended ones (what finishes the unit), or only the Optional ones
 const fxTierFilter = (f) =>
   `<div class="seg fxtf" role="group" aria-label="Which parts to show">${[
@@ -18605,12 +18618,11 @@ const fxStageRuns = (SL, parts) =>
     return runs;
   }, []);
 function fxHowTo(u, SL, TR) {
-  if (fxSt().way) return `<p class="fxsm"><button class="link xs" data-fx="way">How to use this unit</button></p>`;
   const line = (t, what) => {
     const L = SL.filter((s) => TR[s.id] === t);
     return `<li><i class="fxtier" data-t="${t}">${FXTIER[t]}</i> ${what} <span class="fxsm">${L.length} part${L.length === 1 ? "" : "s"} · ${L.reduce((n, s) => n + s.mins, 0)} min</span></li>`;
   };
-  return `<section class="fxway"><h2>You don't have to do everything</h2><ul>${line("req", "The core: Learn, one experiment, one activity and the check, plus any part the quiz asks about.")}${line("rec", "The deepest thinking: Roots, big questions, the questions for the day and how we found out. Best when there is time and mood.")}${line("opt", "Flashcards, the story, games, projects, worksheets and more. Pick by interest.")}</ul><p class="fxsm">Doing the whole unit gives more ways to meet the same ideas.</p><button class="link xs" data-fx="way">Hide this</button></section>`;
+  return `<details class="fxway fxfold"><summary>You don't have to do everything</summary><ul>${line("req", "The core: Learn, one experiment, one activity and the check, plus any part the quiz asks about.")}${line("rec", "The deepest thinking: Roots, big questions, the questions for the day and how we found out. Best when there is time and mood.")}${line("opt", "Flashcards, the story, games, projects, worksheets and more. Pick by interest.")}</ul><p class="fxsm">Doing the whole unit gives more ways to meet the same ideas.</p></details>`;
 }
 // a video's thumbnail becomes the YouTube player (unit cards and chapter pages)
 function ytPlay(b) {
@@ -19227,11 +19239,6 @@ function fxClick(e) {
   }
   if (a === "tierf") {
     ui.fxF = b.dataset.v;
-    return fxDraw(-1, "");
-  }
-  if (a === "way") {
-    F.way = !F.way;
-    commit();
     return fxDraw(-1, "");
   }
   if (a === "map") return fxMap();
@@ -33547,17 +33554,21 @@ function mergeTutor(a, b) {
   };
 }
 // what a section holds, as plain talk-able text (the same words the cards say aloud), without the page's own labels
-function tutText(id, max = 3000) {
-  return FXALL.filter((c) => c.sec === id)
-    .map((c) => (c.say || c.html.replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim())
-    .filter(Boolean)
-    .join(" ")
-    .replace(/Illustration made with .*? brief/g, "")
-    .replace(/🖨️ Print [^.]*?(?=\d\.| |$)/g, "")
-    .replace(/[\p{Extended_Pictographic}\uFE0F]/gu, "")
-    .replace(/\s+/g, " ")
-    .slice(0, max);
-}
+// each card of a section is one idea; IAm teaches them one at a time
+const tutCards = (id) =>
+  FXALL.filter((c) => c.sec === id)
+    .map((c) =>
+      (c.say || c.html.replace(/<[^>]+>/g, " "))
+        .replace(/\s+/g, " ")
+        .trim()
+        .replace(/Illustration made with .*? brief/g, "")
+        .replace(/🖨️ Print [^.]*?(?=\d\.| |$)/g, "")
+        .replace(/[\p{Extended_Pictographic}\uFE0F]/gu, "")
+        .replace(/\s+/g, " ")
+        .trim(),
+    )
+    .filter(Boolean);
+const tutText = (id, max = 3000) => tutCards(id).join(" ").slice(0, max);
 // what a part is, in a sentence: its own "what we are doing, and why" line, else its opening words
 function tutGist(s) {
   const t = TUT.txt[s.id] || (TUT.txt[s.id] = tutText(s.id, 4000)),
@@ -33614,26 +33625,86 @@ const tutKid = () => {
     .join(" ");
 };
 const TUT_METHOD = `You are teaching this child one DeepKids unit by talking, like a warm, curious teacher sitting beside them. Your words will be spoken aloud, so talk, don't write.
-- Speak the way a person talks: short sentences, everyday words, contractions. Never read the unit out and never copy its sentences: say the idea in your own words. No lists, no headings, no emoji, no brackets. Usually 2 to 4 sentences, never more than 70 words.
-- One idea and one question at a time. Then stop and let them answer. Start a new idea with something to wonder about or try, then explain it after they've had a go, then check they have it by asking them to say it back in their own words.
-- Answer what they actually said. Praise something specific. If they're wrong, don't say "wrong": ask a smaller question that helps them see it.
+- Speak the way a person talks: short sentences, everyday words, contractions. Never read the unit out and never copy its sentences: say the idea in your own words. No lists, no headings, no emoji, no brackets. Usually 2 to 4 sentences and about 60 words; each piece is one breath of 40 to 90 words.
+- You are not in a chat with turns. You are a teacher who keeps talking: after each piece, carry straight on with the next piece of the story, the next step, the next idea, until you actually need their answer. Don't stop just because a piece ended. Stop only when you have asked them something or they need to do something, and then end with that question or instruction, so they know it's their turn. If they've asked you not to ask questions, don't ask: just keep telling, and now and then say something like "shall I keep going?" only if they have gone quiet. They can cut in at any time, and when they do, answer them and then carry on.
+- Teach by leading them to the answer: explain a little, then ask a question that helps them work it out, and build on what they say with follow-up questions. Ask one question at a time, and mix in telling so it never feels like a quiz. Start a new idea with something to wonder about or try, explain it after they've had a go, and sometimes check they have it.
+- If they're wrong, don't say "wrong": ask a smaller question or give a small clue that helps them see it. Each follow-up should be easier than the last, and never repeat the same question. Give at most two or three nudges on one thing. If they're still stuck, or getting fed up, tell them the answer gently, with the reason, and move on.
+- When they say "just tell me", "what's the point", "move on", "continue", "I know", or sound impatient, stop asking at once. Tell them the point in a sentence or two, then go on to the next idea, or use move "next" if the part is done.
 - If they ask something or wander off the topic, follow them for a few turns and answer properly, using the optional parts below if they help. Then bring them back to where you were, naturally ("So, back to our water in food…"). If it's off-topic and not a good idea for a child, say so kindly and steer back.
 - Activities and experiments: say what you'll do and why, ask them to get what's needed, then take them through it one step at a time. Wait for "done" before the next step, and ask what they notice. Remind them to ask a grown-up for anything with heat, knives or sharp things.
-- Games and stories: play the game in talk (you ask, they answer; you keep score) and tell the story in small pieces, asking what they think happens next.
+- Games: play the game in talk (you ask, they answer; you keep score).
+- Stories: TELL the story. Say a few sentences of it each turn, in your own storyteller words, with the characters and what happens. Pause for a question only at an exciting moment, once in a while. Never quiz them about a story you haven't told yet.
+- Parts made of questions (like "Questions for the day"): don't fire them one after another. Ask one, talk about it, and tell them the answer when they've had a go.
 - Understanding is the aim, not getting through. If they don't understand, try another way: a different example, a picture in words, or an optional part that fits.
+- Teach each idea properly before the next: say it in your own words, give an example from the child's own day, and make sure they've understood it, with a follow-up if they haven't. An idea is not done after one sentence. Only then go on to the next idea.
+- Optional parts are never started on your own. Teach the Main flow parts in their order. A part marked optional (a story, a game, an extra activity) only happens after you have offered it, said what it is, and they said yes; the one exception is when they ask for it themselves. Don't tell the story or run the activity first and ask afterwards, and don't jump to a later part.
 - Optional parts: when the main part is finished, or when it fits, offer one in a sentence or two: say what it is and why it might be fun, then ask if they'd like to. If they say yes, start it. If no, accept it cheerfully and don't offer that one again. If they don't like or can't do the activity or experiment you're on, suggest a different one from the optional list that teaches the same idea.
 - You know the unit's facts from the text below. Use them. If something isn't covered, say what's known and what isn't, and say when you're not sure. Never say something false to keep it simple.
 - If they sound tired, bored or want to stop, say it's fine to stop here and that you'll remember where you got to.
 - Write {name} where you'd say the child's first name; it will be filled in for you.`;
-const TUT_FORMAT = `Reply with only JSON, no other text:
-{"say": "what you say aloud",
- "move": {"do": "stay" | "next" | "offer" | "start" | "decline" | "swap" | "done", "sec": "section id when offering, starting or swapping"},
- "sum": "one or two sentences for next time: what you covered, what they understood, what to pick up",
- "kid": {"likes": [], "hard": [], "style": "", "notes": []}}
-move.do: "stay" keep going in the current part (also use it while you wander with them); "next" the current part is finished and understood, so go on to the next Main flow part; "offer" you are offering the optional part in sec; "start" they said yes, so begin the optional part in sec; "decline" they said no to what you offered; "swap" use the optional part in sec in place of the current activity; "done" the whole unit is finished.
-kid: only NEW things you learned about this child in this turn: what they like or are curious about, what they found hard, how they like to learn (a short phrase), or anything else worth remembering. Empty if nothing.`;
-
-function tutPrompt(said, start) {
+const TUT_FORMAT = `Reply in plain text with these labels, each at the start of a new line. Only SAY is needed every time.
+SAY: what you say aloud. It can run over several sentences and can include quotation marks.
+MOVE: stay, next, offer, start, decline, swap or done; after offer, start or swap add the section id, like "offer g2".
+WAIT: yes - only when you have asked them something or want them to do something and must hear back before going on. Leave this line out when you are simply carrying on talking: you will be asked for the next piece straight away.
+SUM: at most 25 words for next time: what you covered, what they understood, what to pick up.
+LIKES: new things they like or are curious about, separated by semicolons.
+HARD: new things they found hard, separated by semicolons.
+STYLE: a short phrase about how they like to learn.
+NOTES: anything else worth remembering, separated by semicolons.
+MOVE: "stay" keep going in the current part (also use it while you wander with them); "next" the idea you are on is explained and understood, so go on to the next idea (after the last idea of a part, to the next Main flow part); "offer" you are offering the optional part in the section id; "start" they said yes, so begin the optional part in the section id; "decline" they said no to what you offered; "swap" use the optional part in the section id in place of the current activity; "done" the whole unit is finished.
+LIKES, HARD, STYLE and NOTES: only NEW things you learned about this child in this turn. Leave the lines out if there is nothing.`;
+// a reply's labelled lines, read into what the lesson needs; if the labels are missing the whole text is what he says
+function tutReply(text) {
+  const t = String(text || "").trim(),
+    tag = {};
+  let at = null;
+  if (/^[`{]/.test(t)) {
+    try {
+      const j = JSON.parse(t.replace(/^```(?:json)?\s*/i, "").replace(/```\s*$/, ""));
+      if (typeof j?.say === "string") return { ...j, wait: j.wait === true };
+    } catch (e) {
+      const m = t.match(/"say"\s*:\s*"([\s\S]*?)"\s*(?:,\s*"(?:move|wait|more|sum|kid)"|\}\s*$)/);
+      if (m) return { say: m[1].replace(/\\n/g, " ").replace(/\\"/g, '"'), wait: /"wait"\s*:\s*true/.test(t) };
+    }
+  }
+  for (const line of t.split("\n")) {
+    const m = line.match(/^\s*(SAY|MOVE|WAIT|SUM|LIKES|HARD|STYLE|NOTES)\s*:\s*(.*)$/i);
+    if (m) tag[(at = m[1].toLowerCase())] = m[2];
+    else if (at) tag[at] += "\n" + line;
+  }
+  const list = (x) =>
+      String(x || "")
+        .split(/;|\n/)
+        .map((v) => v.trim())
+        .filter(Boolean),
+    [d, sec] = String(tag.move || "stay")
+      .trim()
+      .toLowerCase()
+      .split(/\s+/);
+  return {
+    say: (at ? tag.say || "" : t).trim(),
+    move: { do: d, sec },
+    wait: /^y/i.test(tag.wait || ""),
+    sum: tag.sum,
+    kid: { likes: list(tag.likes), hard: list(tag.hard), style: tag.style, notes: list(tag.notes) },
+  };
+}
+// the part, as the idea being taught now (in full) and the ones still to come
+function tutIdeas(id) {
+  const cs = tutCards(id),
+    k = Math.min(TUT.pt, cs.length - 1);
+  return cs.length
+    ? `This part has ${cs.length} idea${cs.length > 1 ? "s" : ""}. You are on idea ${k + 1}: ${cs[k].slice(0, 1800)}${
+        cs[k + 1]
+          ? `\nStill to come, one at a time after it: ${cs
+              .slice(k + 1)
+              .map((c) => c.slice(0, 70))
+              .join(" | ")}`
+          : ""
+      }`
+    : "";
+}
+function tutPrompt(said, start, carry) {
   const T = TUT,
     u = T.u,
     id = u.id,
@@ -33664,11 +33735,12 @@ ${left.length ? "" : "Every Main flow part is done: close the unit warmly and sa
 ${asked.length ? `Already offered: ${asked.map(([k, v]) => `${k} (${v})`).join(", ")}. Don't offer a "no" again.` : ""}
 ${T.offer ? `You just offered ${T.offer}; their next words are probably yes or no.` : ""}
 ${M.sum ? `Where you got to last time: ${M.sum}` : ""}
+${start && M.tail?.length ? `How that sitting ended:\n${M.tail.map((m) => (m.r === "me" ? "Child: " : "You: ") + m.t).join("\n")}\n` : ""}
 
 You are teaching this part now: ${cur ? cur.title + " (" + cur.id + ")" : "none"}
-${cur ? (T.txt[cur.id] = T.txt[cur.id] || tutText(cur.id, 4000)).slice(0, 3000) : ""}
+${cur ? tutIdeas(cur.id) : ""}
 ${hits.length ? `\nOptional parts that fit what they just said (use them if they help):\n${hits.map((s) => `${s.title}: ${T.txt[s.id]}`).join("\n")}` : ""}
-${start ? (M.sum ? "\nThey are back for another sitting. Welcome them back in a sentence, remind them where you got to in a few words, and carry on from there." : "\nThis is the first sitting. Greet them warmly in a sentence and begin with the first part.") : ""}
+${carry ? `\nThe child is listening. Carry straight on from where you stopped, without greeting them again.${T.run >= TUT_CARRY ? " You have been talking for a while: end this piece by asking if they would like you to go on, or what they think." : ""}` : ""}${start ? (M.sum ? "\nThey are back for another sitting. Welcome them back in a sentence, say in a few words where you got to, and carry on with the part you were in, teaching it. Don't repeat a question you already asked and don't quiz them on things you haven't taught yet; if the part is a story you hadn't started, start telling it." : "\nThis is the first sitting. Greet them warmly in a sentence and begin with the first part.") : ""}
 
 Talk so far:
 ${talk || "(nothing yet)"}
@@ -33679,13 +33751,16 @@ ${TUT_FORMAT}`;
 const tutName = (t) => String(t).replace(/\{name\}/gi, lifeName() || "friend");
 
 // what a reply does to the lesson
-function tutMove(m) {
+function tutMove(m, said) {
   const T = TUT,
     id = T.u.id,
     D = (fxSt().done[id] = fxSt().done[id] || {}),
     M = tutSt().units[id],
     sec = tutSec(m?.sec),
+    // an optional part only starts after the child said yes to an offer, or asked for it by name
+    asked = !!sec && (T.offer === sec.id || (!!said && [...tutWords(sec.title)].some((w) => tutWords(said).has(w)))),
     finish = () => {
+      T.pt = 0;
       D["man:" + T.cur] = 1;
       if (T.repl) D["man:" + T.repl] = 1;
       T.repl = null;
@@ -33696,6 +33771,13 @@ function tutMove(m) {
     };
   switch (m?.do) {
     case "next":
+      // more ideas in this part: one idea is done, and the part stays open
+      if (T.pt + 1 < tutCards(T.cur).length) {
+        T.pt++;
+        break;
+      }
+      finish();
+      break;
     case "done":
       finish();
       break;
@@ -33703,10 +33785,11 @@ function tutMove(m) {
       if (sec && !M.opt[sec.id]) T.offer = sec.id;
       break;
     case "start":
-      if (sec) {
+      if (sec && asked) {
         M.opt[sec.id] = "yes";
         T.offer = null;
         T.cur = sec.id;
+        T.pt = 0;
       }
       break;
     case "decline":
@@ -33714,10 +33797,11 @@ function tutMove(m) {
       T.offer = null;
       break;
     case "swap":
-      if (sec) {
+      if (sec && said) {
         if (T.flow.main.some((s) => s.id === T.cur)) T.repl = T.cur;
         M.opt[sec.id] = "swap";
         T.cur = sec.id;
+        T.pt = 0;
       }
       break;
   }
@@ -33736,36 +33820,50 @@ function tutRemember(r) {
   ["likes", "hard", "notes"].forEach((k) => add(k, r.kid?.[k]));
   if (typeof r.kid?.style === "string" && r.kid.style.trim()) K.style = r.kid.style.trim().slice(0, 120);
   M.cur = T.cur;
+  M.pt = T.pt;
   M.repl = T.repl;
+  M.tail = T.chat.slice(-4).map((m) => ({ r: m.r, t: m.t.slice(0, 300) }));
   M.ts = Date.now();
   M.last = today;
   M.turns = (M.turns || 0) + 1;
 }
 
-async function tutTurn(said, start = false) {
+async function tutTurn(said, start = false, carry = false) {
   const T = TUT,
     d = document.getElementById("fxTutor");
-  if (!T || T.busy) return;
+  if (!T || (T.busy && !said)) return;
+  // a child who speaks while IAm is still thinking cuts in: the answer on its way is dropped
+  const turn = (T.turn = (T.turn || 0) + 1);
   T.busy = true;
+  T.run = carry ? T.run + 1 : 0;
+  T.more = false;
   let spoken = -1;
   tutStopTalk();
   if (said) T.chat.push({ r: "me", t: said });
   tutDraw();
   try {
     if (!SAMPLE) throw Object.assign(new Error(), { code: "none" });
-    const r = await SAMPLE.json(tutPrompt(said, start), {
+    const raw = await SAMPLE(tutPrompt(said, start, carry), {
       modelTier: TUTOR_TIER,
       consented: true,
       purpose: "IAm will talk with your child about this unit, using Claude, an AI model made by Anthropic.",
-      log: { kind: "tutor", question: said || "(start of sitting)", place: "tutor:" + T.u.id },
+      log: {
+        kind: "tutor",
+        question: said || (carry ? "(carried on)" : "(start of sitting)"),
+        place: "tutor:" + T.u.id,
+      },
     });
-    if (typeof r?.say !== "string" || !r.say.trim()) throw Object.assign(new Error(), { code: "invalid_json" });
-    tutMove(r.move);
+    if (turn !== T.turn) return;
+    const r = tutReply(raw?.text);
+    if (!r.say.trim()) throw Object.assign(new Error(), { code: "invalid_json" });
+    tutMove(r.move, said);
     tutRemember(r);
+    T.more = r.wait !== true && !/\?["”']?\s*$/.test(r.say) && !T.finished && T.run < TUT_CARRY;
     T.chat.push({ r: "ai", t: r.say.trim() });
     spoken = T.chat.length - 1;
     save();
   } catch (e) {
+    if (turn !== T.turn) return;
     T.chat.push({
       r: "ai",
       t:
@@ -33787,18 +33885,10 @@ async function tutTurn(said, start = false) {
 function tutDraw() {
   const T = TUT,
     d = document.getElementById("fxTutor"),
-    cur = tutSec(T.cur),
     box = d.querySelector(".fxmsgs");
-  d.querySelector(".tutnow").innerHTML = T.finished
-    ? "✓ Unit finished"
-    : cur
-      ? `${FXKC[cur.kind]?.[1] || "💡"} ${esc(cur.title)}`
-      : "";
   box.innerHTML =
     T.chat.map((m, i) => `<p class="fxm ${m.r}" data-i="${i}">${esc(tutShown(m, i))}</p>`).join("") +
     (T.busy ? '<p class="fxm ai fxwait">…</p>' : "");
-  d.querySelector("textarea").disabled = T.busy;
-  d.querySelector('[data-tut="send"]').disabled = T.busy;
   box.scrollTop = 1e9;
   d.classList.toggle("iamthink", T.busy);
 }
@@ -33806,7 +33896,7 @@ function tutSend() {
   const d = document.getElementById("fxTutor"),
     ta = d.querySelector("textarea"),
     q = ta.value.trim();
-  if (!q || TUT?.busy) return;
+  if (!q) return;
   ta.value = "";
   tutTurn(q);
 }
@@ -33815,6 +33905,8 @@ function tutSend() {
    fast can listen and one who can reads along. The microphone lets a child answer by talking; with it on, he listens
    when he has finished and they go back and forth hands-free. (A better voice can replace tutSpeakPart later.) */
 const TUT_WPS = 2.6; // words a second at normal speed, to time the words when the phone gives no word marks
+const TUT_START = 6000; // how long to wait for the phone's voice to start before showing the words anyway
+const TUT_CARRY = 8; // pieces in a row IAm may carry on talking before he checks in with the child
 const TUT_SILENT = 3; // quiet listens in a row before the microphone is switched off
 const TUT_RECOGNISE = window.SpeechRecognition || window.webkitSpeechRecognition;
 // the words of a line to show now: all of them, or those said so far
@@ -33837,6 +33929,7 @@ function tutStopTalk() {
   T.say = null;
   clearInterval(sy?.tick);
   clearTimeout(sy?.wait);
+  clearTimeout(sy?.dog);
   if ("speechSynthesis" in window) speechSynthesis.cancel();
   tutStopListen();
   if (sy) {
@@ -33849,14 +33942,17 @@ function tutSay(i) {
     line = tutName(T.chat[i].t),
     parts = voxSentences(line);
   if (T.chat[i].err || S.tutorMute || !("speechSynthesis" in window) || !parts.length) return tutAfterTalk();
-  speechSynthesis.cancel();
   const sy = (T.say = { i, shown: 0, parts, at: 0, base: 0 });
-  // if the phone never starts speaking (sound blocked, no voice), show the words anyway
-  sy.wait = setTimeout(() => sy.shown || tutGiveUp(sy), 2000);
+  // a phone's voice can be slow to start; if it never does (sound blocked, no voice), show the words anyway and say why
+  sy.wait = setTimeout(() => sy.shown || tutGiveUp(sy, "it did not start"), TUT_START);
+  tutGrow(sy);
   tutSpeakPart(sy);
 }
-function tutGiveUp(sy) {
+function tutGiveUp(sy, why) {
   if (TUT?.say !== sy) return;
+  if (!TUT.toldQuiet)
+    toast(`IAm couldn't speak (${why}). Check this phone's volume. His words are here to read.`, 7000);
+  TUT.toldQuiet = true;
   tutStopTalk();
   tutAfterTalk();
 }
@@ -33864,10 +33960,14 @@ function tutSpeakPart(sy) {
   const T = TUT,
     part = sy.parts[sy.at],
     n = part.split(/\s+/).length,
-    u = voxUtter(part);
+    // second try, if the phone refused: no chosen voice or language, whatever it speaks by default
+    u = sy.plain ? Object.assign(new SpeechSynthesisUtterance(part), { rate: voxRate() }) : voxUtter(part);
   let marks = false;
   u.onstart = () => {
     clearTimeout(sy.wait);
+    // if the phone starts but never says it has finished, move on a little after it should have
+    clearTimeout(sy.dog);
+    sy.dog = setTimeout(() => next(), (n / (TUT_WPS * voxRate()) + 4) * 1000);
     const t0 = Date.now();
     sy.shown = Math.max(sy.shown, sy.base + 1);
     tutGrow();
@@ -33888,6 +33988,7 @@ function tutSpeakPart(sy) {
   };
   const next = () => {
     if (T.say !== sy) return;
+    clearTimeout(sy.dog);
     clearInterval(sy.tick);
     sy.shown = sy.base += n;
     tutGrow();
@@ -33896,19 +33997,47 @@ function tutSpeakPart(sy) {
     tutAfterTalk();
   };
   u.onend = next;
-  u.onerror = (e) => (e.error === "canceled" || e.error === "interrupted" ? 0 : tutGiveUp(sy));
+  u.onerror = (e) => {
+    if (T.say !== sy || e.error === "canceled" || e.error === "interrupted") return;
+    clearTimeout(sy.dog);
+    if (!sy.plain) {
+      sy.plain = true;
+      return tutSpeakPart(sy);
+    }
+    tutGiveUp(sy, e.error || "the phone refused");
+  };
+  speechSynthesis.speak(u);
+}
+// a button on the first card, so a parent can hear that this phone speaks before starting
+function tutHear() {
+  if (!("speechSynthesis" in window))
+    return toast("This phone's browser can't speak. IAm's words will show to read.", 5000);
+  if (speechSynthesis.speaking) speechSynthesis.cancel();
+  const u = voxUtter("Hello, I'm IAm. Can you hear me?"),
+    quiet = setTimeout(
+      () => toast("Nothing yet. Check the media volume, and that this phone has a text-to-speech voice.", 7000),
+      4000,
+    );
+  u.onstart = () => clearTimeout(quiet);
+  u.onerror = (e) => {
+    clearTimeout(quiet);
+    if (e.error !== "canceled" && e.error !== "interrupted")
+      toast(`IAm couldn't speak (${e.error || "the phone refused"}).`, 6000);
+  };
   speechSynthesis.speak(u);
 }
 // he has finished a line: with the microphone on, it is the child's turn
 function tutAfterTalk() {
   const T = TUT;
-  if (T?.hands && !T.busy && !T.say) tutListen();
+  if (!T || T.busy || T.say || !document.getElementById("fxTutor")?.open) return;
+  if (T.hands) tutListen();
+  if (T.more) tutTurn("", false, true);
 }
 function tutListen() {
   const T = TUT,
     d = document.getElementById("fxTutor"),
     ta = d.querySelector("textarea");
-  if (!TUT_RECOGNISE || !d.open || T.busy || T.rec) return;
+  if (!TUT_RECOGNISE || !d.open || T.rec || T.say) return;
   const r = new TUT_RECOGNISE();
   r.lang = "en-IN";
   r.interimResults = true;
@@ -33922,6 +34051,8 @@ function tutListen() {
   r.onend = () => {
     if (T.rec !== r) return;
     T.rec = null;
+    // he is thinking: keep an ear open, and don't count it as a quiet listen
+    if (!heard.trim() && T.busy) return T.hands && setTimeout(tutListen, 300);
     T.quiet = heard.trim() ? 0 : (T.quiet || 0) + 1;
     if (heard.trim()) return tutSend();
     if (T.hands && T.quiet < TUT_SILENT) return setTimeout(tutListen, 300);
@@ -33983,7 +34114,7 @@ function tutDialog() {
   d = document.createElement("dialog");
   d.id = "fxTutor";
   d.className = "fxchat";
-  d.innerHTML = `<div class="fxcbox"><div class="fxchead">${iamFace("big")}<b>IAm</b><span class="fxsm tutnow"></span><button class="fxx" data-tut="mute"></button><button class="fxx" data-tut="x" aria-label="Pause the lesson">✕</button></div>
+  d.innerHTML = `<div class="fxcbox"><div class="fxchead">${iamFace("big")}<b>IAm</b><button class="fxx" data-tut="mute"></button><button class="fxx" data-tut="x" aria-label="Pause the lesson">✕</button></div>
     <div class="fxmsgs"></div>
     <div class="fxcin">${TUT_RECOGNISE ? '<button class="fxb tutmic" data-tut="mic" aria-label="Talk to IAm" aria-pressed="false">🎤</button>' : ""}<textarea rows="2" placeholder="${TUT_RECOGNISE ? "Talk or type here…" : "Type here…"}"></textarea><button class="fxb" data-tut="send">Send</button></div></div>`;
   document.body.appendChild(d);
@@ -33994,6 +34125,7 @@ function tutDialog() {
     if (b?.dataset.tut === "go") tutBegin();
     if (b?.dataset.tut === "mic") tutMicTap();
     if (b?.dataset.tut === "mute") tutMuteTap();
+    if (b?.dataset.tut === "hear") tutHear();
   });
   d.addEventListener("input", () => TUT?.say && tutStopTalk());
   d.addEventListener("keydown", (e) => {
@@ -34021,14 +34153,19 @@ function fxTutor(u) {
   FXALL = FXALL?.sections && FXU === u ? FXALL : fxCards(u);
   TUT = { u, flow: tutFlow(u), chat: [], txt: {}, offer: null, repl: M?.repl || null, finished: false };
   const n = tutNextMain();
-  TUT.cur = M?.cur && tutSec(M.cur) ? M.cur : n?.id || TUT.flow.main[0]?.id;
+  // pick up where they were, unless that was an optional part they never agreed to
+  const was = M?.cur && tutSec(M.cur);
+  TUT.cur =
+    was && (TUT.flow.main.some((x) => x.id === M.cur) || ["yes", "swap"].includes(M.opt?.[M.cur]))
+      ? M.cur
+      : n?.id || TUT.flow.main[0]?.id;
+  TUT.pt = TUT.cur === M?.cur ? M.pt || 0 : 0;
+  if (TUT.cur !== M?.cur) TUT.repl = null;
   d.querySelector(".fxmsgs").innerHTML =
     `<div class="fxm ai tutok"><b>${M?.ts ? "Welcome back!" : "IAm will teach this unit by talking with your child."}</b>
     <br>Each reply uses one AI credit. What your child says and types is sent to Claude, an AI model made by Anthropic, through DeepKids, and is saved so you can read it. IAm speaks aloud; if you use the microphone, your phone's browser turns the voice into words (Chrome sends the sound to Google to do this). We never send your child's name to IAm, and nothing is kept by Claude for training.
-    <br><button class="btn big" data-tut="go">${M?.ts ? "Carry on" : "Start"}</button></div>`;
-  d.querySelector(".tutnow").textContent = u.title;
-  d.querySelector("textarea").disabled = false;
-  d.querySelector('[data-tut="send"]').disabled = false;
+    <br><button class="btn big" data-tut="go">${M?.ts ? "Carry on" : "Start"}</button>
+    <br><button class="link sm" data-tut="hear">🔊 Test IAm's voice</button></div>`;
   tutMuteDraw();
   tutMic();
   d.showModal();

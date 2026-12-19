@@ -8827,9 +8827,9 @@ function fxLearn(u) {
 }
 const fxLearnList = (L) =>
   L.length
-    ? `<section class="fxlearn"><h2>What you will learn</h2><ul>${L.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></section>`
+    ? `<details class="fxlearn fxfold"><summary>What you will learn</summary><ul>${L.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></details>`
     : "";
-// the card at the top of every unit: how much of it to do (a family can fold it away, and it stays one tap away)
+// the card at the top of every unit: how much of it to do (folded until it is wanted)
 // show every part, only the Required and Recommended ones (what finishes the unit), or only the Optional ones
 const fxTierFilter = (f) =>
   `<div class="seg fxtf" role="group" aria-label="Which parts to show">${[
@@ -8900,12 +8900,11 @@ const fxStageRuns = (SL, parts) =>
     return runs;
   }, []);
 function fxHowTo(u, SL, TR) {
-  if (fxSt().way) return `<p class="fxsm"><button class="link xs" data-fx="way">How to use this unit</button></p>`;
   const line = (t, what) => {
     const L = SL.filter((s) => TR[s.id] === t);
     return `<li><i class="fxtier" data-t="${t}">${FXTIER[t]}</i> ${what} <span class="fxsm">${L.length} part${L.length === 1 ? "" : "s"} · ${L.reduce((n, s) => n + s.mins, 0)} min</span></li>`;
   };
-  return `<section class="fxway"><h2>You don't have to do everything</h2><ul>${line("req", "The core: Learn, one experiment, one activity and the check, plus any part the quiz asks about.")}${line("rec", "The deepest thinking: Roots, big questions, the questions for the day and how we found out. Best when there is time and mood.")}${line("opt", "Flashcards, the story, games, projects, worksheets and more. Pick by interest.")}</ul><p class="fxsm">Doing the whole unit gives more ways to meet the same ideas.</p><button class="link xs" data-fx="way">Hide this</button></section>`;
+  return `<details class="fxway fxfold"><summary>You don't have to do everything</summary><ul>${line("req", "The core: Learn, one experiment, one activity and the check, plus any part the quiz asks about.")}${line("rec", "The deepest thinking: Roots, big questions, the questions for the day and how we found out. Best when there is time and mood.")}${line("opt", "Flashcards, the story, games, projects, worksheets and more. Pick by interest.")}</ul><p class="fxsm">Doing the whole unit gives more ways to meet the same ideas.</p></details>`;
 }
 // a video's thumbnail becomes the YouTube player (unit cards and chapter pages)
 function ytPlay(b) {
@@ -9522,11 +9521,6 @@ function fxClick(e) {
   }
   if (a === "tierf") {
     ui.fxF = b.dataset.v;
-    return fxDraw(-1, "");
-  }
-  if (a === "way") {
-    F.way = !F.way;
-    commit();
     return fxDraw(-1, "");
   }
   if (a === "map") return fxMap();
