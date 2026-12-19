@@ -27274,7 +27274,7 @@ function usageBody() {
   for (const r of rows) {
     const k = r.kind === "tutor" ? r.place : r.kind,
       g = (by[k] ||= { kind: r.kind, place: r.place, credits: 0, n: 0 });
-    g.credits += r.credits;
+    g.credits += Number(r.credits);
     g.n++;
   }
   const name = (g) =>
@@ -27282,13 +27282,16 @@ function usageBody() {
         ? "IAm teaching: " + (DATA.units[g.place.slice(6)]?.title || "a lesson")
         : g.kind === "iam"
           ? "Chatting with IAm"
-          : "Other AI helpers",
-    total = rows.reduce((a, r) => a + r.credits, 0);
+          : g.kind === "voice"
+            ? "IAm's deep voice"
+            : "Other AI helpers",
+    one = (n) => Math.round(n * 10) / 10,
+    total = one(rows.reduce((a, r) => a + Number(r.credits), 0));
   return `<b class="h4">${total} credits used</b><div class="col" style="gap:6px">${Object.values(by)
     .sort((a, b) => b.credits - a.credits)
     .map(
       (g) =>
-        `<div class="row" style="justify-content:space-between"><span class="xs">${esc(name(g))} · ${g.n} ${g.n > 1 ? "answers" : "answer"}</span><span class="xs"><b>${g.credits}</b></span></div>`,
+        `<div class="row" style="justify-content:space-between"><span class="xs">${esc(name(g))} · ${g.n} ${g.kind === "voice" ? "sentences" : g.n > 1 ? "answers" : "answer"}</span><span class="xs"><b>${one(g.credits)}</b></span></div>`,
     )
     .join("")}</div>`;
 }
@@ -28612,12 +28615,20 @@ function tutSpeakPart(sy) {
         if (gone()) return;
         URL.revokeObjectURL(a.src);
         a.src = URL.createObjectURL(blob);
-        a.onplaying = () => !gone() && begin((a.duration || n / TUT_WPS) * 1000);
+        tutDeepen(a);
+        a.onplaying = () => !gone() && begin(((a.duration || n / TUT_WPS) / TUT_DEEP) * 1000);
         a.onended = () => !gone() && next();
         a.onerror = () => !gone() && tutPhoneVoice(sy);
         a.play().catch(() => !gone() && tutPhoneVoice(sy));
       },
-      () => !gone() && tutPhoneVoice(sy),
+      (e) => {
+        if (gone()) return;
+        if (e?.code === "needs_plan") {
+          TUT.nog = true;
+          toast("IAm's deep voice needs credits. The phone's voice will be used.", 6000);
+        }
+        tutPhoneVoice(sy);
+      },
     );
     return;
   }
@@ -28646,10 +28657,16 @@ function tutSpeakPart(sy) {
    sentence at a time, and the next sentence is asked for while this one plays. If it fails, the phone's voice takes over. */
 const TUT_SILENCE =
   "data:audio/wav;base64," + btoa("RIFF$\0\0\0WAVEfmt \x10\0\0\0\1\0\1\0@\x1f\0\0@\x1f\0\0\1\0\x08\0data\0\0\0\0");
-const tutGoogle = () => !!window.DK_PLATFORM?.speak && !TUT?.nog;
+const TUT_DEEP = 0.8; // IAm plays a fifth lower and slower than Google makes him: deeper, like a guru
+const tutGoogle = () => !!window.DK_PLATFORM?.speak && !S.tutorPhone && !TUT?.nog;
 // one sound player for the whole lesson, started by a tap so the phone lets it play later without one
 function tutAudio() {
   return (TUT.audio ||= new Audio());
+}
+// the sound plays slower with its pitch lowered, not just slower
+function tutDeepen(a) {
+  a.preservesPitch = a.mozPreservesPitch = a.webkitPreservesPitch = false;
+  a.playbackRate = TUT_DEEP;
 }
 function tutUnlock() {
   if (!window.DK_PLATFORM?.speak || S.tutorMute) return;
@@ -28701,6 +28718,7 @@ async function tutHearGoogle() {
     const blob = await window.DK_PLATFORM.speak("Hello, I am IAm. Can you hear me?", S.tutorVoice);
     URL.revokeObjectURL(a.src);
     a.src = URL.createObjectURL(blob);
+    tutDeepen(a);
     await a.play();
   } catch (e) {
     TUT.nog = true;
@@ -28807,6 +28825,7 @@ function tutDialog() {
     if (b?.dataset.tut === "mic") tutMicTap();
     if (b?.dataset.tut === "mute") tutMuteTap();
     if (b?.dataset.tut === "hear") tutHear();
+    if (b?.dataset.tut === "phone") tutVoiceTap(b);
   });
   d.addEventListener("input", () => TUT?.say && tutStopTalk());
   d.addEventListener("keydown", (e) => {
@@ -28853,6 +28872,18 @@ function tutOfferAnswer(u, yes) {
   if ("speechSynthesis" in window) speechSynthesis.cancel();
   if (yes) fxTutor(u);
 }
+// the parent chooses IAm's deep voice (paid in credits) or the phone's own (free)
+const tutVoiceSay = () =>
+  window.DK_PLATFORM?.speak
+    ? S.tutorPhone
+      ? "Voice: the phone's own, free. Tap for IAm's deep voice."
+      : "Voice: IAm's deep voice, about 15 credits for a whole lesson. Tap to use the phone's free voice."
+    : "";
+function tutVoiceTap(b) {
+  S.tutorPhone = !S.tutorPhone;
+  save();
+  b.textContent = tutVoiceSay();
+}
 // the button on a unit's page
 function fxTutor(u) {
   if (!fxAIOn()) return fxChat("");
@@ -28865,7 +28896,8 @@ function fxTutor(u) {
     `<div class="fxm ai tutok"><b>${M?.ts ? "Welcome back!" : "IAm will teach this unit by talking with your child."}</b>
     <br>A reply takes a credit or so; the count at the top shows what is left. What your child says and types is sent to Claude, an AI model made by Anthropic, through DeepKids, and is saved so you can read it. IAm speaks aloud in a voice made by Google: the words he says (never your child's name) are sent to Google to be spoken. If you use the microphone, your phone's browser turns the voice into words (Chrome sends the sound to Google to do this). We never send your child's name to IAm, and nothing is kept by Claude for training.
     <br><button class="btn big" data-tut="go">${M?.ts ? "Carry on" : "Start"}</button>
-    <br><button class="link sm" data-tut="hear">🔊 Test IAm's voice</button></div>`;
+    <br><button class="link sm" data-tut="hear">🔊 Test IAm's voice</button>
+    <br><button class="link sm" data-tut="phone">${tutVoiceSay()}</button></div>`;
   tutMuteDraw();
   tutMic();
   tutCredits();
