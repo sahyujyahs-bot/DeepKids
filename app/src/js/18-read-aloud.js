@@ -79,6 +79,8 @@ const VOX_MALE =
   VOX_FEMALE =
     /female|woman|veena|heera|neerja|kajal|aditi|swara|lekha|priya|isha|samantha|zira|susan|karen|moira|tessa|fiona|kate|serena|hazel|sonia|libby|natasha|victoria/i;
 const voxGender = (v) => (VOX_MALE.test(v.name) ? "m" : VOX_FEMALE.test(v.name) ? "f" : "");
+// a phone can have several voices with one name, so a voice is known by its address
+const voxKey = (v) => v.voiceURI || v.name;
 // the English voices on this phone, Indian English first
 const voxVoices = () =>
   ("speechSynthesis" in window ? speechSynthesis.getVoices() : [])
@@ -87,7 +89,9 @@ const voxVoices = () =>
 // the voice the family chose by name, else the first one that is a woman (or a man) as they asked; a voice of unknown sex counts as a woman's
 function pickVoice() {
   const V = voxVoices();
-  const chosen = ("speechSynthesis" in window ? speechSynthesis.getVoices() : []).find((v) => v.name === S.phoneVoice);
+  const chosen = ("speechSynthesis" in window ? speechSynthesis.getVoices() : []).find(
+    (v) => voxKey(v) === S.phoneVoice || v.name === S.phoneVoice,
+  );
   if (chosen) return chosen;
   const g = S.phoneGender || "f",
     pick = (L) => L.find((v) => voxGender(v) === g) || (g === "f" ? L.find((v) => !voxGender(v)) : null);
@@ -99,8 +103,8 @@ function voxNextVoice() {
     V = voxVoices().filter((v) => !voxGender(v) || voxGender(v) === g);
   if (!V.length)
     return toast("This phone has no other English voice. Its settings (Text-to-speech) can add one.", 6000);
-  const at = V.findIndex((v) => v.name === (_vv || (_vv = pickVoice()))?.name);
-  S.phoneVoice = V[(at + 1) % V.length].name;
+  const at = V.findIndex((v) => voxKey(v) === voxKey(_vv || (_vv = pickVoice()) || {}));
+  S.phoneVoice = voxKey(V[(at + 1) % V.length]);
   _vv = null;
   save();
 }
@@ -111,7 +115,7 @@ function voxSetGender(g) {
   _vv = null;
   if (g === "m" && !voxVoices().some((v) => voxGender(v) === "m"))
     toast(
-      "This phone shows no man's voice by name. Try another voice, or add one in its settings (Text-to-speech).",
+      "This phone's voices don't say man or woman, so Man makes the voice deeper. Or pick one by ear in the list.",
       7000,
     );
   commit();
@@ -144,7 +148,7 @@ function voxUtter(t) {
       u.voice = v;
     } catch (e) {}
   u.rate = voxRate();
-  u.pitch = 1.05;
+  u.pitch = S.phoneGender === "m" && voxGender(v || {}) !== "m" ? 0.6 : 1.05;
   return u;
 }
 function speak(text) {

@@ -144,7 +144,7 @@ function phoneVoiceChoice() {
     <div class="field"><label for="tutVoice">Or pick this phone's voice by name</label><select class="inp" id="tutVoice"><option value="">Let DeepKids choose</option>${voxVoices()
       .map(
         (v) =>
-          `<option value="${esc(v.name)}" ${v.name === S.phoneVoice ? "selected" : ""}>${esc(v.name)} · ${esc(v.lang)}</option>`,
+          `<option value="${esc(voxKey(v))}" ${voxKey(v) === S.phoneVoice ? "selected" : ""}>${esc(v.name)} · ${esc(voxKey(v) === v.name ? v.lang : voxKey(v))}</option>`,
       )
       .join("")}</select></div>${now ? "" : `<p class="xs muted">This phone has no English voice yet.</p>`}`;
 }
