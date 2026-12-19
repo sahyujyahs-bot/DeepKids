@@ -103,8 +103,8 @@ const ID = "sci.food.healthy-food.L1";
   ok("first reply shows, with the child's name filled in", /Hi Liri!/.test(st.screen));
   ok("the name never goes to the AI", !/Liri/.test(first.prompt));
   ok(
-    "same model as the IAm chat, no second consent box",
-    first.opts.modelTier === "default" && first.opts.consented === true,
+    "the cheap model (Haiku), no second consent box",
+    first.opts.modelTier === "quick" && first.opts.consented === true,
   );
   ok("logged as the tutor", first.opts.log.kind === "tutor" && first.opts.log.place === "tutor:" + ID);
   const order = await p.evaluate(() => TUT.flow.main.map((s) => s.id));

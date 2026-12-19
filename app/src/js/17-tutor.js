@@ -2,7 +2,7 @@
    in the order the app shows it, in full, and the Optional parts to offer or use when a question fits. He teaches every
    Main flow part in order and says which he has finished. He remembers the child: where they stopped in each unit, and
    what they like and find hard. S.tutor = { kid: {likes, hard, style, notes}, units: {id: {sum, tail, ts, ...}} }. */
-const TUTOR_TIER = "default"; // the same model as the IAm chat (Sonnet); "quick" is the cheaper Haiku
+const TUTOR_TIER = "quick"; // Haiku, the cheap model, for teaching; "default" is Sonnet, the one the IAm chat uses
 const TUTOR_KEEP = 12; // how many likes, hard things and notes the memory holds
 const TUTOR_TURNS = 10; // how many of the last lines of talk go with each question
 let TUT = null; // the lesson going now: { u, flow, chat, busy, txt }
