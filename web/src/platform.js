@@ -158,14 +158,23 @@
       try{return await callAI(input,opts)}finally{run.remove()}}
     async function callAI(input,opts={}){const imgs=[];for(const b of (opts.images||[]).slice(0,8)){const s=await shrink(b,1568,.85);imgs.push({media_type:s.type&&s.type.startsWith("image/")?s.type:"image/jpeg",data:await toB64(s)})}
       const docs=[];for(const b of (opts.docs||[]).slice(0,2))docs.push({media_type:"application/pdf",data:await toB64(b)});
-      const body={input,context:opts.context,images:imgs,docs,tier:opts.modelTier||"default",log:opts.log};
+      const body={input,context:opts.context,images:imgs,docs,tier:opts.modelTier||"default",log:opts.log,stream:!!opts.onText&&opts.log?.kind==="tutor"};
       let r;try{r=await fetch(C.functionsUrl||(C.supabaseUrl+"/functions/v1/claude"),{method:"POST",headers:{"content-type":"application/json",authorization:"Bearer "+await token(),apikey:C.supabaseAnonKey||""},body:JSON.stringify(body),signal:opts.signal})}catch(e){throw err("unavailable","Couldn't reach DeepKids just now.")}
+      /* a lesson reply arrives as lines while it is written: {"d":words}, then {"done":true,...} or {"error":{...}} */
+      if(r.ok&&(r.headers.get("content-type")||"").includes("ndjson")){let acc="",buf="",fin=null;const rd=r.body.getReader(),dec=new TextDecoder();
+        for(;;){const {value,done}=await rd.read();if(value)buf+=dec.decode(value,{stream:true});const ls=buf.split("\n");buf=done?"":ls.pop();
+          for(const l of ls){if(!l.trim())continue;let o;try{o=JSON.parse(l)}catch(e){continue}
+            if(o.d){acc+=o.d;try{opts.onText({text:acc,delta:o.d})}catch(e){}}else if(o.error)throw err(o.error.code||"unavailable",o.error.message);else if(o.done)fin=o}
+          if(done)break}
+        if(!fin)throw err("unavailable","Claude didn't answer. Try again.");
+        if(typeof fin.credits==="number")plus.credits=fin.credits;
+        return {text:fin.text,truncated:fin.truncated,streamed:true}}
       let j=null;try{j=await r.json()}catch(e){}
       if(r.status===402){plus.credits=0;window.dispatchEvent(new Event("dk-needs-credits"))}
       if(j&&typeof j.credits==="number")plus.credits=j.credits;
       if(!r.ok)throw err(j?.code||(r.status===429?"rate_limited":r.status===401?"not_granted":"unavailable"),j?.message||("HTTP "+r.status));
       return j}
-    const sample=async(input,opts)=>{const j=await call(input,opts);if(opts?.onText)try{opts.onText({text:j.text,delta:j.text})}catch(e){}return {text:j.text||"",truncated:!!j.truncated}};
+    const sample=async(input,opts)=>{const j=await call(input,opts);if(opts?.onText&&!j.streamed)try{opts.onText({text:j.text,delta:j.text})}catch(e){}return {text:j.text||"",truncated:!!j.truncated}};
     sample.json=async(input,opts)=>{const j=await call(input,{...opts,json:true});if(j.json===undefined||j.json===null)throw err("invalid_json","No JSON in the answer");return j.json};
     sample.limits=async()=>({images:true,docs:true});
     return Object.freeze(sample)}

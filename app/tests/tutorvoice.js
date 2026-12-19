@@ -114,6 +114,7 @@ const ID = "sci.food.healthy-food.L1";
     await p.evaluate((id) => fxOpen(id), ID);
     await p.waitForTimeout(700);
     await p.evaluate(() => fxTutor(FXU));
+    await p.evaluate(() => (SAID.length = 0)); // the offer cloud spoke when the unit opened
   };
   const LINE = "Hi {name}! Is there water in a biscuit? Think about it, and tell me what you guess.";
 
@@ -342,6 +343,40 @@ const ID = "sci.food.healthy-food.L1";
   ok(
     "if the voice never starts, the words appear anyway",
     (await lastAi()) === "The sound is blocked on this phone but you can still read me.",
+  );
+  await p.evaluate(() => document.getElementById("fxTutor").close());
+
+  // 10. a reply that is written word by word: he starts talking at the first sentence, before the rest is written
+  await fake({ start: true, marks: true, hear: "" });
+  await p.evaluate(() => {
+    S.tutorMute = false;
+    SAID.length = 0;
+    SAMPLE = async (prompt, o) => {
+      const full = "SAY: First sentence here. Second sentence follows now. Third one ends it.\nWAIT: yes\nSUM: x";
+      for (let n = 12; n < full.length + 12; n += 12) {
+        o.onText({ text: full.slice(0, n) });
+        await new Promise((r) => setTimeout(r, 90));
+      }
+      return { text: full, streamed: true };
+    };
+  });
+  await open();
+  await p.click('#fxTutor [data-tut="go"]');
+  await p.waitForTimeout(500);
+  const firstWords = await said();
+  ok(
+    "he starts on the first sentence while the rest is still being written",
+    firstWords[0] === "First sentence here." && !firstWords.includes("Third one ends it."),
+  );
+  await p.waitForTimeout(4500);
+  ok(
+    "every sentence is said once, in order",
+    JSON.stringify(await said()) ===
+      JSON.stringify(["First sentence here.", "Second sentence follows now.", "Third one ends it."]),
+  );
+  ok(
+    "the whole reply is on the screen",
+    (await lastAi()) === "First sentence here. Second sentence follows now. Third one ends it.",
   );
   await p.evaluate(() => document.getElementById("fxTutor").close());
 
