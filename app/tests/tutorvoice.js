@@ -34,13 +34,21 @@ const ID = "sci.food.healthy-food.L1";
         const me = (synth.cur = { dead: false }),
           words = u.text.split(/\s+/);
         if (!FAKE.start) return;
-        setTimeout(() => !me.dead && u.onstart?.({}), 10);
+        // a phone that refuses a chosen language (but speaks by default), or always refuses
+        if (FAKE.alwaysFail || (FAKE.langFail && u.lang)) {
+          setTimeout(() => !me.dead && u.onerror?.({ error: "language-unavailable" }), 10);
+          return;
+        }
+        setTimeout(() => !me.dead && u.onstart?.({}), FAKE.startDelay || 10);
         let at = 0;
         words.forEach((w, i) => {
-          setTimeout(() => !me.dead && FAKE.marks && u.onboundary?.({ name: "word", charIndex: at }), 20 + i * 60);
+          setTimeout(
+            () => !me.dead && FAKE.marks && u.onboundary?.({ name: "word", charIndex: at }),
+            (FAKE.startDelay || 0) + 20 + i * 60,
+          );
           at += w.length + 1;
         });
-        setTimeout(() => !me.dead && u.onend?.({}), 20 + words.length * 60);
+        if (!FAKE.noEnd) setTimeout(() => !me.dead && u.onend?.({}), (FAKE.startDelay || 0) + 20 + words.length * 60);
       },
     };
     Object.defineProperty(window, "speechSynthesis", { value: synth, configurable: true });
@@ -215,13 +223,84 @@ const ID = "sci.food.healthy-food.L1";
   await p.waitForTimeout(150);
   ok("closing stops everything", await p.evaluate(() => !TUT.say && !TUT.rec && !TUT.hands));
 
+  // 8b. the Test voice button on the first card speaks a sample, so a parent hears it works before starting
+  await open();
+  await p.evaluate(() => (SAID.length = 0));
+  await p.click('#fxTutor [data-tut="hear"]');
+  await p.waitForTimeout(200);
+  ok("the Test voice button speaks a sample", (await said()).includes("Hello, I'm IAm. Can you hear me?"));
+  await p.evaluate(() => document.getElementById("fxTutor").close());
+  await p.waitForTimeout(100);
+
+  // 8c. a phone that refuses the chosen voice and language but speaks by default: the second try is plain and works
+  await fake({ langFail: true, hear: "" });
+  await p.evaluate(() => (SAID.length = 0));
+  await open();
+  await reply("This phone is fussy about voices. Let us see.");
+  await p.click('#fxTutor [data-tut="go"]');
+  await p.waitForTimeout(900);
+  ok(
+    "a refused voice is tried again without the choice and then speaks",
+    (await said()).length >= 2 && (await p.evaluate(() => !!TUT.say || TUT.chat.length > 0)),
+  );
+  await p.waitForTimeout(1500);
+  ok("and the words still arrive whole", (await lastAi()) === "This phone is fussy about voices. Let us see.");
+  await p.evaluate(() => document.getElementById("fxTutor").close());
+  await p.waitForTimeout(100);
+  await fake({ langFail: false });
+
+  // 8d. a voice that is slow to start (3 s) is waited for, not given up on
+  await fake({ startDelay: 3000 });
+  await open();
+  await reply("Slow phones take a while to find their voice.");
+  await p.click('#fxTutor [data-tut="go"]');
+  await p.waitForTimeout(2800);
+  ok("before it starts, the bubble shows dots, not the whole line", (await lastAi()) === "…");
+  await p.waitForTimeout(2200);
+  ok(
+    "a slow voice still speaks, and the words follow it",
+    (await lastAi()) === "Slow phones take a while to find their voice.",
+  );
+  ok("and nobody was told it failed", await p.evaluate(() => !document.querySelector(".toast")));
+  await p.evaluate(() => document.getElementById("fxTutor").close());
+  await p.waitForTimeout(100);
+  await fake({ startDelay: 0 });
+
+  // 8e. a voice that starts but never says it has finished: IAm moves on by himself
+  await fake({ noEnd: true });
+  await open();
+  await reply("Hi there.");
+  await p.click('#fxTutor [data-tut="go"]');
+  await p.waitForTimeout(6500);
+  ok("a voice that never ends does not freeze him", await p.evaluate(() => !TUT.say));
+  await p.evaluate(() => document.getElementById("fxTutor").close());
+  await p.waitForTimeout(100);
+  await fake({ noEnd: false });
+
+  // 8f. a phone that always refuses: the words show and the parent is told why, once
+  await fake({ alwaysFail: true });
+  await open();
+  await reply("No voice on this phone at all, sorry.");
+  await p.click('#fxTutor [data-tut="go"]');
+  await p.waitForTimeout(600);
+  ok("the words show anyway", (await lastAi()) === "No voice on this phone at all, sorry.");
+  ok(
+    "and the parent is told why",
+    await p.evaluate(() =>
+      /couldn't speak \(language-unavailable\)/.test(document.querySelector(".toast")?.textContent || ""),
+    ),
+  );
+  await p.evaluate(() => document.getElementById("fxTutor").close());
+  await p.waitForTimeout(100);
+  await fake({ alwaysFail: false });
+
   // 9. a phone that never starts speaking: the words still show
   await open();
   await fake({ start: false, hear: "" });
   await p.evaluate(() => (S.tutorMute = false));
   await reply("The sound is blocked on this phone but you can still read me.");
   await p.click('#fxTutor [data-tut="go"]');
-  await p.waitForTimeout(2600);
+  await p.waitForTimeout(6600);
   ok(
     "if the voice never starts, the words appear anyway",
     (await lastAi()) === "The sound is blocked on this phone but you can still read me.",
