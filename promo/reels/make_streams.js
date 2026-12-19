@@ -55,7 +55,7 @@ const CUTS = [
   // 1. how much there is
   await f.evaluate(() => scrollTo(0, 0));
   await tap('[data-tab="stream"]'); await wait(p, 500);
-  await cap("<em>23 streams.</em> 229 projects.<small>Science, maths, music, code, craft</small>");
+  await cap("<em>23 streams.</em> 229 projects to build.<small>Science, maths, music, code, craft</small>");
   const intro = say("intro");
   await wait(p, 600); await glide(1800, DUR.intro * 1000 - 1800); await intro;
 
