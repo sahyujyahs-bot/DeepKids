@@ -1,5 +1,10 @@
 {
-  "intro": "DeepKids Streams. Twenty-three streams, and two hundred and twenty-nine projects to build.",
+  "feat1": "DeepKids does a lot.",
+  "feat2": "Daily plans.",
+  "feat3": "Progress.",
+  "feat4": "A library.",
+  "feat5": "And Streams.",
+  "intro": "Streams is one of many things DeepKids offers. Twenty-three streams, and two hundred and twenty-nine projects to build.",
   "handshadows": "Make shadows with your hand, and learn why shadows have the shape of your hand.",
   "liquidtower": "Stack three liquids in a glass, and learn why oil floats on water.",
   "reaction": "Build a reaction game with a light and a button, and learn how a circuit and code work together.",
@@ -10,5 +15,5 @@
   "levels5": "Then build a pan flute, and play a tune.",
   "further": "Every project ends with a question, to take you further.",
   "lessons": "And it links to the lessons that explain why it works.",
-  "end": "DeepKids. Try the free week, at app dot deepkids dot in."
+  "end": "DeepKids. A homeschool app for children aged 6 to 10. Try the free week, at app dot deepkids dot in."
 }
