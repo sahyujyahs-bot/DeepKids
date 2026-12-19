@@ -19,6 +19,7 @@ const ID = "sci.food.healthy-food.L1";
   await p.evaluate(() => {
     Object.assign(S, { setup: true, child: "Liri", age: 6, board: "combined", subjects: ["sci"], levels: { sci: 1 } });
     S.guide = { on: false };
+    S.tutorMute = true; // voice has its own test (tutorvoice.js)
     ob = null;
     render();
   });

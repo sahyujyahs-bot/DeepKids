@@ -4928,6 +4928,16 @@ dialog .fxfab {
 .tutok {
   max-width: 100%;
 }
+.tutmic[aria-pressed="true"] {
+  background: var(--peri);
+  color: #fff;
+}
+.tutmic.on {
+  outline: 3px solid var(--peri);
+}
+body:has(#fxTutor[open]) #fxFab {
+  display: none;
+}
 .fxcin {
   display: flex;
   gap: 8px;

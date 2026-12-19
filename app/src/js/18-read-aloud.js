@@ -90,18 +90,36 @@ function pickVoice() {
   );
 }
 const voxRate = () => S.voiceRate || 0.8;
+// the sentences of a text, one by one: the phone's voice does better with short pieces
+const voxSentences = (text) =>
+  (
+    String(text)
+      .replace(/\s+/g, " ")
+      .replace(/ ?([·•]) ?/g, ". ")
+      .match(/[^.!?।:;]+[.!?।:;]*/g) || []
+  )
+    .map((x) => x.trim())
+    .filter((x) => x.length > 1);
+// one piece to say, in the voice and speed the family has chosen
+function voxUtter(t) {
+  const u = new SpeechSynthesisUtterance(t),
+    v = _vv || (_vv = pickVoice());
+  u.lang = v?.lang || "en-IN";
+  if (v)
+    try {
+      u.voice = v;
+    } catch (e) {}
+  u.rate = voxRate();
+  u.pitch = 1.05;
+  return u;
+}
 function speak(text) {
   if (!("speechSynthesis" in window)) {
     toast("Read-aloud isn't available on this phone's browser.");
     return;
   }
   speechSynthesis.cancel();
-  const parts =
-    String(text)
-      .replace(/\s+/g, " ")
-      .replace(/ ?([·•]) ?/g, ". ")
-      .match(/[^.!?।:;]+[.!?।:;]*/g) || [];
-  voxQ = parts.map((x) => x.trim()).filter((x) => x.length > 1);
+  voxQ = voxSentences(text);
   voxDone = [];
   voxOn = !!voxQ.length;
   voxPaused = false;
@@ -118,15 +136,7 @@ function voxNext() {
   }
   voxCur = t;
   voxDone.push(t);
-  const u = new SpeechSynthesisUtterance(t),
-    v = _vv || (_vv = pickVoice());
-  u.lang = v?.lang || "en-IN";
-  if (v)
-    try {
-      u.voice = v;
-    } catch (e) {}
-  u.rate = voxRate();
-  u.pitch = 1.05;
+  const u = voxUtter(t);
   u.onend = () => {
     if (voxCur === t) setTimeout(voxNext, S.voiceGap ?? 450);
   };
