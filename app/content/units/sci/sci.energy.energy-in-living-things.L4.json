@@ -1134,15 +1134,27 @@
      "items": [
       {
        "f": "PADDY FIELD. Step 1: Paddy plant",
-       "b": "A producer. Makes food from sunlight. Gives energy to the grasshopper."
+       "b": "A producer. Makes food from sunlight. Gives energy to the grasshopper.",
+       "img": {
+        "src": "media/cards/energy-in-living-things-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "PADDY FIELD. Step 2: Grasshopper",
-       "b": "A consumer. Eats paddy leaves. Gives energy to the frog."
+       "b": "A consumer. Eats paddy leaves. Gives energy to the frog.",
+       "img": {
+        "src": "media/cards/energy-in-living-things-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "PADDY FIELD. Step 3: Frog",
-       "b": "A consumer. Eats grasshoppers and other insects. Gives energy to the snake."
+       "b": "A consumer. Eats grasshoppers and other insects. Gives energy to the snake.",
+       "img": {
+        "src": "media/cards/energy-in-living-things-L4-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "PADDY FIELD. Decomposer: Mushrooms and bacteria in the mud",
@@ -1150,15 +1162,27 @@
       },
       {
        "f": "SEA OFF KERALA. Step 1: Floating algae",
-       "b": "A producer. Makes food from sunlight. Gives energy to the sardine."
+       "b": "A producer. Makes food from sunlight. Gives energy to the sardine.",
+       "img": {
+        "src": "media/cards/energy-in-living-things-L4-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "SEA OFF KERALA. Step 2: Sardine",
-       "b": "A consumer. Eats floating algae and tiny drifting animals. Gives energy to the seer fish."
+       "b": "A consumer. Eats floating algae and tiny drifting animals. Gives energy to the seer fish.",
+       "img": {
+        "src": "media/cards/energy-in-living-things-L4-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "SEA OFF KERALA. Step 3: Seer fish",
-       "b": "A consumer. Hunts sardines. Gives energy to the fisher family who catches her."
+       "b": "A consumer. Hunts sardines. Gives energy to the fisher family who catches her.",
+       "img": {
+        "src": "media/cards/energy-in-living-things-L4-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "SEA OFF KERALA. Decomposer: Bacteria in the water and on the sea floor",
@@ -1170,27 +1194,51 @@
       },
       {
        "f": "WESTERN GHATS FOREST. Step 2: Chital deer",
-       "b": "A consumer. Eats grass. Gives energy to the tiger."
+       "b": "A consumer. Eats grass. Gives energy to the tiger.",
+       "img": {
+        "src": "media/cards/energy-in-living-things-L4-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "WESTERN GHATS FOREST. Step 3: Tiger",
-       "b": "A consumer. Hunts chital and other animals."
+       "b": "A consumer. Hunts chital and other animals.",
+       "img": {
+        "src": "media/cards/energy-in-living-things-L4-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "WESTERN GHATS FOREST. Decomposer: Dung beetles and fungi",
-       "b": "Decomposers. Feed on dung and dead wood, and give the materials back to the soil."
+       "b": "Decomposers. Feed on dung and dead wood, and give the materials back to the soil.",
+       "img": {
+        "src": "media/cards/energy-in-living-things-L4-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "VILLAGE POND. Step 1: Algae in the water",
-       "b": "A producer. Makes food from sunlight. Gives energy to the tadpole."
+       "b": "A producer. Makes food from sunlight. Gives energy to the tadpole.",
+       "img": {
+        "src": "media/cards/energy-in-living-things-L4-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "VILLAGE POND. Step 2: Tadpole",
-       "b": "A consumer. Eats algae. Gives energy to the pond heron."
+       "b": "A consumer. Eats algae. Gives energy to the pond heron.",
+       "img": {
+        "src": "media/cards/energy-in-living-things-L4-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "VILLAGE POND. Step 3: Pond heron",
-       "b": "A consumer. Can eat tadpoles, small fish and insects."
+       "b": "A consumer. Can eat tadpoles, small fish and insects.",
+       "img": {
+        "src": "media/cards/energy-in-living-things-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "VILLAGE POND. Decomposer: Bacteria in the pond mud",
@@ -1206,7 +1254,11 @@
       },
       {
        "f": "DEEP-SEA HOT VENT. Step 3: Vent crabs",
-       "b": "Consumers. Feed on the animals around the vent."
+       "b": "Consumers. Feed on the animals around the vent.",
+       "img": {
+        "src": "media/cards/energy-in-living-things-L4-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "DEEP-SEA HOT VENT. Decomposer: Bacteria on dead vent animals",
@@ -1218,11 +1270,19 @@
       },
       {
        "f": "TERRACE POT GARDEN. Step 2: Aphids",
-       "b": "Consumers. Tiny insects who suck the sap of plants. Give energy to the ladybird."
+       "b": "Consumers. Tiny insects who suck the sap of plants. Give energy to the ladybird.",
+       "img": {
+        "src": "media/cards/energy-in-living-things-L4-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "TERRACE POT GARDEN. Step 3: Ladybird",
-       "b": "A consumer. Eats aphids."
+       "b": "A consumer. Eats aphids.",
+       "img": {
+        "src": "media/cards/energy-in-living-things-L4-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "TERRACE POT GARDEN. Decomposer: Earthworms and bacteria in the pot soil",

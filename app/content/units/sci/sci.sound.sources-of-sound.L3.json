@@ -564,19 +564,35 @@
      "items": [
       {
        "f": "A veena being played",
-       "b": "STRING"
+       "b": "STRING",
+       "img": {
+        "src": "media/cards/sources-of-sound-L3-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A tabla",
-       "b": "SKIN"
+       "b": "SKIN",
+       "img": {
+        "src": "media/cards/sources-of-sound-L3-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bansuri flute",
-       "b": "AIR"
+       "b": "AIR",
+       "img": {
+        "src": "media/cards/sources-of-sound-L3-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A temple bell",
-       "b": "SOLID"
+       "b": "SOLID",
+       "img": {
+        "src": "media/cards/sources-of-sound-L3-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You singing",
@@ -584,11 +600,19 @@
       },
       {
        "f": "A dhol at a wedding",
-       "b": "SKIN"
+       "b": "SKIN",
+       "img": {
+        "src": "media/cards/sources-of-sound-L3-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pressure cooker whistle",
-       "b": "AIR"
+       "b": "AIR",
+       "img": {
+        "src": "media/cards/sources-of-sound-L3-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A conch shell being blown",
@@ -612,7 +636,11 @@
       },
       {
        "f": "A steel tumbler tapped with a spoon",
-       "b": "SOLID"
+       "b": "SOLID",
+       "img": {
+        "src": "media/cards/sources-of-sound-L3-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A sitar",
@@ -620,7 +648,11 @@
       },
       {
        "f": "A ghatam clay pot drum",
-       "b": "SOLID, and the air inside"
+       "b": "SOLID, and the air inside",
+       "img": {
+        "src": "media/cards/sources-of-sound-L3-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mosquito whining",
@@ -632,7 +664,11 @@
       },
       {
        "f": "A shehnai",
-       "b": "AIR, made to vibrate by a reed"
+       "b": "AIR, made to vibrate by a reed",
+       "img": {
+        "src": "media/cards/sources-of-sound-L3-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A guitar",
@@ -640,7 +676,11 @@
       },
       {
        "f": "A damru",
-       "b": "SKIN"
+       "b": "SKIN",
+       "img": {
+        "src": "media/cards/sources-of-sound-L3-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A dog barking",
@@ -652,7 +692,11 @@
       },
       {
        "f": "Manjira cymbals",
-       "b": "SOLID"
+       "b": "SOLID",
+       "img": {
+        "src": "media/cards/sources-of-sound-L3-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An elephant rumbling",

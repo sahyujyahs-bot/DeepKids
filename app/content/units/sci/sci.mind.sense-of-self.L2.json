@@ -861,7 +861,11 @@
       },
       {
        "f": "Your voice on a phone recording",
-       "b": "Your family hears this voice. You hear a deeper one, through the bones of your head."
+       "b": "Your family hears this voice. You hear a deeper one, through the bones of your head.",
+       "img": {
+        "src": "media/cards/sense-of-self-L2-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Your face in a mirror",
@@ -869,7 +873,11 @@
       },
       {
        "f": "A milk tooth that fell out",
-       "b": "A milk tooth grew in your mouth for years. Now a new tooth grows in its place."
+       "b": "A milk tooth grew in your mouth for years. Now a new tooth grows in its place.",
+       "img": {
+        "src": "media/cards/sense-of-self-L2-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The breath you just breathed out",
@@ -889,11 +897,19 @@
       },
       {
        "f": "A drawing you made",
-       "b": "You made it with your hand and your ideas. It is outside your body now."
+       "b": "You made it with your hand and your ideas. It is outside your body now.",
+       "img": {
+        "src": "media/cards/sense-of-self-L2-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The food you ate at lunch",
-       "b": "Food you eat is broken down and becomes part of your body."
+       "b": "Food you eat is broken down and becomes part of your body.",
+       "img": {
+        "src": "media/cards/sense-of-self-L2-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

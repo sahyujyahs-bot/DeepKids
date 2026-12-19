@@ -1245,19 +1245,35 @@
      "items": [
       {
        "f": "My room",
-       "b": "Number 1 of 12, counting from the smallest"
+       "b": "Number 1 of 12, counting from the smallest",
+       "img": {
+        "src": "media/cards/galaxies-L3-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "My home",
-       "b": "Number 2 of 12, counting from the smallest"
+       "b": "Number 2 of 12, counting from the smallest",
+       "img": {
+        "src": "media/cards/galaxies-L3-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "My street",
-       "b": "Number 3 of 12, counting from the smallest"
+       "b": "Number 3 of 12, counting from the smallest",
+       "img": {
+        "src": "media/cards/galaxies-L3-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "My city",
-       "b": "Number 4 of 12, counting from the smallest"
+       "b": "Number 4 of 12, counting from the smallest",
+       "img": {
+        "src": "media/cards/galaxies-L3-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "My state",
@@ -1277,19 +1293,35 @@
       },
       {
        "f": "The solar system",
-       "b": "Number 8 of 12, counting from the smallest"
+       "b": "Number 8 of 12, counting from the smallest",
+       "img": {
+        "src": "media/cards/galaxies-L3-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Orion Arm of the Milky Way",
-       "b": "Number 9 of 12, counting from the smallest"
+       "b": "Number 9 of 12, counting from the smallest",
+       "img": {
+        "src": "media/cards/galaxies-L3-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Milky Way galaxy",
-       "b": "Number 10 of 12, counting from the smallest"
+       "b": "Number 10 of 12, counting from the smallest",
+       "img": {
+        "src": "media/cards/galaxies-L3-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Local Group of galaxies",
-       "b": "Number 11 of 12, counting from the smallest"
+       "b": "Number 11 of 12, counting from the smallest",
+       "img": {
+        "src": "media/cards/galaxies-L3-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The universe",
@@ -1311,11 +1343,19 @@
       },
       {
        "f": "The flat or house where your family lives.",
-       "b": "My home"
+       "b": "My home",
+       "img": {
+        "src": "media/cards/galaxies-L3-g1-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The road where you and your neighbours live.",
-       "b": "My street"
+       "b": "My street",
+       "img": {
+        "src": "media/cards/galaxies-L3-g1-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Where thousands or lakhs of people live: your town or city.",
@@ -1335,7 +1375,11 @@
       },
       {
        "f": "The Sun and its eight planets.",
-       "b": "The solar system"
+       "b": "The solar system",
+       "img": {
+        "src": "media/cards/galaxies-L3-g1-1-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A small arm of our galaxy, where the Sun is.",

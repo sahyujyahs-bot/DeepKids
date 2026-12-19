@@ -611,7 +611,11 @@
       },
       {
        "f": "The first oceans",
-       "b": "The first oceans: about 4.4 billion years ago"
+       "b": "The first oceans: about 4.4 billion years ago",
+       "img": {
+        "src": "media/cards/story-of-life-L3-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The oldest stromatolites",

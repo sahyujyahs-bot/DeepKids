@@ -493,7 +493,11 @@
       },
       {
        "f": "Name a moon of Jupiter.",
-       "b": "Io, Europa, Ganymede or Callisto"
+       "b": "Io, Europa, Ganymede or Callisto",
+       "img": {
+        "src": "media/cards/moons-asteroids-comets-L3-g1-2-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "How many moons does Mars have?",
@@ -620,7 +624,11 @@
       },
       {
        "f": "A grain of dust drifts past the Moon.",
-       "b": "Meteoroid"
+       "b": "Meteoroid",
+       "img": {
+        "src": "media/cards/moons-asteroids-comets-L3-g2-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "It is a heavy black stone with a smooth crust, found on the ground after a bright flash in the sky.",
@@ -628,7 +636,11 @@
       },
       {
        "f": "It glows about 100 km above the ground.",
-       "b": "Meteor"
+       "b": "Meteor",
+       "img": {
+        "src": "media/cards/moons-asteroids-comets-L3-g2-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "It is in a museum, and you can touch it.",
@@ -656,7 +668,11 @@
       },
       {
        "f": "It was found on the ice in Antarctica.",
-       "b": "Meteorite"
+       "b": "Meteorite",
+       "img": {
+        "src": "media/cards/moons-asteroids-comets-L3-g2-1-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "It is floating in the asteroid belt and is too small to be called an asteroid.",

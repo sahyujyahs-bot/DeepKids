@@ -473,7 +473,11 @@
       },
       {
        "f": "Frog eggs in jelly",
-       "b": "POND. Frogs lay their eggs in still fresh water."
+       "b": "POND. Frogs lay their eggs in still fresh water.",
+       "img": {
+        "src": "media/cards/water-habitats-L3-g1-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Green threads of paasi, or algae",
@@ -493,7 +497,11 @@
       },
       {
        "f": "Tadpole",
-       "b": "POND. Tadpoles live in still fresh water until they become frogs."
+       "b": "POND. Tadpoles live in still fresh water until they become frogs.",
+       "img": {
+        "src": "media/cards/water-habitats-L3-g1-1-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Water lily",

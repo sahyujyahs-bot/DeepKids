@@ -833,43 +833,83 @@
       },
       {
        "f": "The deep sea, one kilometre down",
-       "b": "DARK. So much water above stops all the sunlight."
+       "b": "DARK. So much water above stops all the sunlight.",
+       "img": {
+        "src": "media/cards/transparent-opaque-L2-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "One paper napkin",
-       "b": "GLOWS. One napkin is translucent."
+       "b": "GLOWS. One napkin is translucent.",
+       "img": {
+        "src": "media/cards/transparent-opaque-L2-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A whole roll of toilet paper",
-       "b": "DARK. Enough layers stop all the light."
+       "b": "DARK. Enough layers stop all the light.",
+       "img": {
+        "src": "media/cards/transparent-opaque-L2-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A paper-thin slice of cucumber",
-       "b": "GLOWS. A thin slice is translucent."
+       "b": "GLOWS. A thin slice is translucent.",
+       "img": {
+        "src": "media/cards/transparent-opaque-L2-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A whole cucumber",
-       "b": "DARK. A thick piece is opaque."
+       "b": "DARK. A thick piece is opaque.",
+       "img": {
+        "src": "media/cards/transparent-opaque-L2-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Gold leaf, hammered much thinner than paper",
-       "b": "GLOWS. Very thin gold lets green light through."
+       "b": "GLOWS. Very thin gold lets green light through.",
+       "img": {
+        "src": "media/cards/transparent-opaque-L2-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A gold bangle",
-       "b": "DARK. Thick gold is opaque."
+       "b": "DARK. Thick gold is opaque.",
+       "img": {
+        "src": "media/cards/transparent-opaque-L2-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A slice of rock, ground thinner than paper",
-       "b": "GLOWS. Most rocks let light through when they are this thin."
+       "b": "GLOWS. Most rocks let light through when they are this thin.",
+       "img": {
+        "src": "media/cards/transparent-opaque-L2-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A big rock",
-       "b": "DARK. A thick rock is opaque."
+       "b": "DARK. A thick rock is opaque.",
+       "img": {
+        "src": "media/cards/transparent-opaque-L2-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A clear window pane",
-       "b": "SEE THROUGH. Window glass is transparent."
+       "b": "SEE THROUGH. Window glass is transparent.",
+       "img": {
+        "src": "media/cards/transparent-opaque-L2-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Your closed eyelids, facing a bright window",
@@ -957,23 +997,43 @@
       },
       {
        "f": "A wooden door",
-       "b": "Wall"
+       "b": "Wall",
+       "img": {
+        "src": "media/cards/transparent-opaque-L2-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A thin cotton dupatta",
-       "b": "Curtain"
+       "b": "Curtain",
+       "img": {
+        "src": "media/cards/transparent-opaque-L2-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A clear polythene bag",
-       "b": "Window"
+       "b": "Window",
+       "img": {
+        "src": "media/cards/transparent-opaque-L2-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel almirah",
-       "b": "Wall"
+       "b": "Wall",
+       "img": {
+        "src": "media/cards/transparent-opaque-L2-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "One paper napkin",
-       "b": "Curtain"
+       "b": "Curtain",
+       "img": {
+        "src": "media/cards/transparent-opaque-L2-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A whole packet of paper napkins",
@@ -985,23 +1045,43 @@
       },
       {
        "f": "A dry onion skin",
-       "b": "Curtain"
+       "b": "Curtain",
+       "img": {
+        "src": "media/cards/transparent-opaque-L2-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Clean water in a bucket",
-       "b": "Window"
+       "b": "Window",
+       "img": {
+        "src": "media/cards/transparent-opaque-L2-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A thick quilt",
-       "b": "Wall"
+       "b": "Wall",
+       "img": {
+        "src": "media/cards/transparent-opaque-L2-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A leaf held up to the sky",
-       "b": "Curtain"
+       "b": "Curtain",
+       "img": {
+        "src": "media/cards/transparent-opaque-L2-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Your spectacles, or a pair of reading glasses",
-       "b": "Window"
+       "b": "Window",
+       "img": {
+        "src": "media/cards/transparent-opaque-L2-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

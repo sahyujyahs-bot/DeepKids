@@ -372,7 +372,11 @@
       },
       {
        "f": "Crow chick",
-       "b": "Young. Grows feathers and learns to fly."
+       "b": "Young. Grows feathers and learns to fly.",
+       "img": {
+        "src": "media/cards/signs-of-life-L1-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mother",
@@ -544,7 +548,11 @@
       },
       {
        "f": "A cotton towel",
-       "b": "Once alive: sit down"
+       "b": "Once alive: sit down",
+       "img": {
+        "src": "media/cards/signs-of-life-L1-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A newspaper",
@@ -556,39 +564,75 @@
       },
       {
        "f": "A dry tej patta",
-       "b": "Once alive: sit down"
+       "b": "Once alive: sit down",
+       "img": {
+        "src": "media/cards/signs-of-life-L1-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A coconut shell",
-       "b": "Once alive: sit down"
+       "b": "Once alive: sit down",
+       "img": {
+        "src": "media/cards/signs-of-life-L1-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An empty snail shell",
-       "b": "Once alive: sit down"
+       "b": "Once alive: sit down",
+       "img": {
+        "src": "media/cards/signs-of-life-L1-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel tumbler",
-       "b": "Never alive: freeze like a statue"
+       "b": "Never alive: freeze like a statue",
+       "img": {
+        "src": "media/cards/signs-of-life-L1-g2-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A stone",
-       "b": "Never alive: freeze like a statue"
+       "b": "Never alive: freeze like a statue",
+       "img": {
+        "src": "media/cards/signs-of-life-L1-g2-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Salt",
-       "b": "Never alive: freeze like a statue"
+       "b": "Never alive: freeze like a statue",
+       "img": {
+        "src": "media/cards/signs-of-life-L1-g2-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The ceiling fan",
-       "b": "Never alive: freeze like a statue"
+       "b": "Never alive: freeze like a statue",
+       "img": {
+        "src": "media/cards/signs-of-life-L1-g2-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rain",
-       "b": "Never alive: freeze like a statue"
+       "b": "Never alive: freeze like a statue",
+       "img": {
+        "src": "media/cards/signs-of-life-L1-g2-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A glass marble",
-       "b": "Never alive: freeze like a statue"
+       "b": "Never alive: freeze like a statue",
+       "img": {
+        "src": "media/cards/signs-of-life-L1-g2-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

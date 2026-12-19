@@ -875,23 +875,43 @@
      "items": [
       {
        "f": "The Sun shining through a window",
-       "b": "Makes warmth"
+       "b": "Makes warmth",
+       "img": {
+        "src": "media/cards/heat-L2-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A gas flame under the dosa tawa",
-       "b": "Makes warmth"
+       "b": "Makes warmth",
+       "img": {
+        "src": "media/cards/heat-L2-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A lit diya (oil lamp) on Karthigai Deepam",
-       "b": "Makes warmth"
+       "b": "Makes warmth",
+       "img": {
+        "src": "media/cards/heat-L2-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An iron box switched on",
-       "b": "Makes warmth"
+       "b": "Makes warmth",
+       "img": {
+        "src": "media/cards/heat-L2-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An electric kettle boiling water",
-       "b": "Makes warmth"
+       "b": "Makes warmth",
+       "img": {
+        "src": "media/cards/heat-L2-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rubbing your hands together fast",
@@ -903,19 +923,35 @@
       },
       {
        "f": "A hen sitting on her eggs",
-       "b": "Makes warmth"
+       "b": "Makes warmth",
+       "img": {
+        "src": "media/cards/heat-L2-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A woollen sweater",
-       "b": "Keeps warmth in"
+       "b": "Keeps warmth in",
+       "img": {
+        "src": "media/cards/heat-L2-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A quilt on the bed",
-       "b": "Keeps warmth in"
+       "b": "Keeps warmth in",
+       "img": {
+        "src": "media/cards/heat-L2-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A woollen cap",
-       "b": "Keeps warmth in"
+       "b": "Keeps warmth in",
+       "img": {
+        "src": "media/cards/heat-L2-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cotton cloth around hot chapatis",
@@ -923,7 +959,11 @@
       },
       {
        "f": "A lid on a pot of rasam",
-       "b": "Keeps warmth in"
+       "b": "Keeps warmth in",
+       "img": {
+        "src": "media/cards/heat-L2-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A flask of hot tea",
@@ -931,7 +971,11 @@
       },
       {
        "f": "A pair of socks",
-       "b": "Keeps warmth in"
+       "b": "Keeps warmth in",
+       "img": {
+        "src": "media/cards/heat-L2-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A crow's fluffed-up feathers",
@@ -943,7 +987,11 @@
       },
       {
        "f": "A ceiling fan blowing on you",
-       "b": "Cools you down"
+       "b": "Cools you down",
+       "img": {
+        "src": "media/cards/heat-L2-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The shade of a neem tree",
@@ -967,7 +1015,11 @@
       },
       {
        "f": "Sucking on an ice lolly",
-       "b": "Cools you down"
+       "b": "Cools you down",
+       "img": {
+        "src": "media/cards/heat-L2-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Running up and down the stairs",

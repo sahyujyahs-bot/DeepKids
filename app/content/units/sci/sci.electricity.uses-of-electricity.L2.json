@@ -828,99 +828,195 @@
      "items": [
       {
        "f": "Ceiling fan",
-       "b": "Plug: stops in a power cut"
+       "b": "Plug: stops in a power cut",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fridge",
-       "b": "Plug: stops in a power cut"
+       "b": "Plug: stops in a power cut",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mixie",
-       "b": "Plug: stops in a power cut"
+       "b": "Plug: stops in a power cut",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "TV",
-       "b": "Plug: stops in a power cut"
+       "b": "Plug: stops in a power cut",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tube light",
-       "b": "Plug: stops in a power cut"
+       "b": "Plug: stops in a power cut",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Geyser",
-       "b": "Plug: stops in a power cut"
+       "b": "Plug: stops in a power cut",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Iron",
-       "b": "Plug: stops in a power cut"
+       "b": "Plug: stops in a power cut",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Washing machine",
-       "b": "Plug: stops in a power cut"
+       "b": "Plug: stops in a power cut",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Water pump",
-       "b": "Plug: stops in a power cut"
+       "b": "Plug: stops in a power cut",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lift",
-       "b": "Plug: stops in a power cut"
+       "b": "Plug: stops in a power cut",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Wi-Fi box",
-       "b": "Plug: stops in a power cut"
+       "b": "Plug: stops in a power cut",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Electric kettle",
-       "b": "Plug: stops in a power cut"
+       "b": "Plug: stops in a power cut",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Torch",
-       "b": "Cell: keeps working"
+       "b": "Cell: keeps working",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Wall clock",
-       "b": "Cell: keeps working"
+       "b": "Cell: keeps working",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "TV remote",
-       "b": "Cell: keeps working"
+       "b": "Cell: keeps working",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Toy car",
-       "b": "Cell: keeps working"
+       "b": "Cell: keeps working",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Kitchen weighing scale",
-       "b": "Cell: keeps working"
+       "b": "Cell: keeps working",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Small radio",
-       "b": "Cell: keeps working"
+       "b": "Cell: keeps working",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Wrist watch",
-       "b": "Cell: keeps working"
+       "b": "Cell: keeps working",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Thermometer for fever",
-       "b": "Cell: keeps working"
+       "b": "Cell: keeps working",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mobile phone",
-       "b": "Charged battery: keeps working"
+       "b": "Charged battery: keeps working",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Laptop",
-       "b": "Charged battery: keeps working"
+       "b": "Charged battery: keeps working",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Emergency lamp",
-       "b": "Charged battery: keeps working"
+       "b": "Charged battery: keeps working",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Power bank",
-       "b": "Charged battery: keeps working"
+       "b": "Charged battery: keeps working",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1012,67 +1108,131 @@
      "items": [
       {
        "f": "Ceiling fan",
-       "b": "Movement"
+       "b": "Movement",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mixie",
-       "b": "Movement"
+       "b": "Movement",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Washing machine",
-       "b": "Movement"
+       "b": "Movement",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Toy car",
-       "b": "Movement"
+       "b": "Movement",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Iron",
-       "b": "Heat"
+       "b": "Heat",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Geyser",
-       "b": "Heat"
+       "b": "Heat",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Electric kettle",
-       "b": "Heat"
+       "b": "Heat",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Hair dryer",
-       "b": "Heat and movement"
+       "b": "Heat and movement",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fridge",
-       "b": "Cold"
+       "b": "Cold",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Air conditioner",
-       "b": "Cold"
+       "b": "Cold",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Doorbell",
-       "b": "Sound"
+       "b": "Sound",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Radio",
-       "b": "Sound"
+       "b": "Sound",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Torch",
-       "b": "Light"
+       "b": "Light",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g2-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tube light",
-       "b": "Light"
+       "b": "Light",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g2-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "TV",
-       "b": "Light and sound"
+       "b": "Light and sound",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g2-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Phone ringing",
-       "b": "Sound and light"
+       "b": "Sound and light",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g2-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

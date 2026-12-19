@@ -497,15 +497,27 @@
       },
       {
        "f": "Drops under the lid of an idli steamer",
-       "b": "C, condensation. The water is coming out of the air."
+       "b": "C, condensation. The water is coming out of the air.",
+       "img": {
+        "src": "media/cards/evaporation-and-condensation-L3-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A puddle shrinking on a sunny road",
-       "b": "E, evaporation. The water is going into the air."
+       "b": "E, evaporation. The water is going into the air.",
+       "img": {
+        "src": "media/cards/evaporation-and-condensation-L3-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A misty bathroom mirror",
-       "b": "C, condensation. The water is coming out of the air."
+       "b": "C, condensation. The water is coming out of the air.",
+       "img": {
+        "src": "media/cards/evaporation-and-condensation-L3-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mopped floor drying",
@@ -513,7 +525,11 @@
       },
       {
        "f": "A cold bottle wet on the outside",
-       "b": "C, condensation. The water is coming out of the air."
+       "b": "C, condensation. The water is coming out of the air.",
+       "img": {
+        "src": "media/cards/evaporation-and-condensation-L3-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sweat drying on your arm",
@@ -541,11 +557,19 @@
       },
       {
        "f": "Water dripping from an AC pipe",
-       "b": "C, condensation. The water is coming out of the air."
+       "b": "C, condensation. The water is coming out of the air.",
+       "img": {
+        "src": "media/cards/evaporation-and-condensation-L3-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Salt left behind in a dry salt pan",
-       "b": "E, evaporation. The water is going into the air."
+       "b": "E, evaporation. The water is going into the air.",
+       "img": {
+        "src": "media/cards/evaporation-and-condensation-L3-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fog on a winter morning",
@@ -573,7 +597,11 @@
       },
       {
        "f": "A wet umbrella drying open on the balcony",
-       "b": "E, evaporation. The water is going into the air."
+       "b": "E, evaporation. The water is going into the air.",
+       "img": {
+        "src": "media/cards/evaporation-and-condensation-L3-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A misty window in a bus on a rainy day",

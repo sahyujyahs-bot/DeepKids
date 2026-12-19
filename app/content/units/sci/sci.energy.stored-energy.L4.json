@@ -442,11 +442,19 @@
      "items": [
       {
        "f": "A coconut hangs high on a palm.",
-       "b": "Height store. The trigger is the stalk giving way or a gust of wind. The energy comes out as a fall and a thud."
+       "b": "Height store. The trigger is the stalk giving way or a gust of wind. The energy comes out as a fall and a thud.",
+       "img": {
+        "src": "media/cards/stored-energy-L4-g1-1-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bow is pulled back and held.",
-       "b": "Stretch store, in a bend. The trigger is letting go of the string. The energy comes out as the movement of the arrow."
+       "b": "Stretch store, in a bend. The trigger is letting go of the string. The energy comes out as the movement of the arrow.",
+       "img": {
+        "src": "media/cards/stored-energy-L4-g1-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A kitchen gas cylinder with the regulator turned off.",
@@ -454,7 +462,11 @@
       },
       {
        "f": "A phone that shows 100 percent.",
-       "b": "Chemical store, in the battery. The trigger is switching the phone on. The energy comes out as light, sound and a little heat."
+       "b": "Chemical store, in the battery. The trigger is switching the phone on. The energy comes out as light, sound and a little heat.",
+       "img": {
+        "src": "media/cards/stored-energy-L4-g1-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The water in a roof tank, with the tap closed.",
@@ -470,11 +482,19 @@
       },
       {
        "f": "A door closer with its arm pulled open.",
-       "b": "Stretch or squash store, in a spring. The trigger is letting go of the door. The energy comes out as the door swinging shut."
+       "b": "Stretch or squash store, in a spring. The trigger is letting go of the door. The energy comes out as the door swinging shut.",
+       "img": {
+        "src": "media/cards/stored-energy-L4-g1-1-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A heap of firewood in a yard.",
-       "b": "Chemical store. The trigger is a lit match or any strong heat. The energy comes out as heat and light."
+       "b": "Chemical store. The trigger is a lit match or any strong heat. The energy comes out as heat and light.",
+       "img": {
+        "src": "media/cards/stored-energy-L4-g1-1-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plate of rice and sambar in front of you.",
@@ -510,11 +530,19 @@
       },
       {
        "f": "The head of an unlit matchstick.",
-       "b": "Chemical store. The trigger is rubbing it on the box, which makes heat. The energy comes out as flame."
+       "b": "Chemical store. The trigger is rubbing it on the box, which makes heat. The energy comes out as flame.",
+       "img": {
+        "src": "media/cards/stored-energy-L4-g1-1-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A camel's hump.",
-       "b": "Chemical store, in fat. The trigger is the body needing energy when food and water are short. The energy comes out as fuel for the camel's body."
+       "b": "Chemical store, in fat. The trigger is the body needing energy when food and water are short. The energy comes out as fuel for the camel's body.",
+       "img": {
+        "src": "media/cards/stored-energy-L4-g1-1-18.jpg",
+        "credit": "Tejas M, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A catapult (a Y-shaped slingshot) pulled back and held.",
@@ -522,19 +550,35 @@
       },
       {
        "f": "A book lying flat on the floor.",
-       "b": "Not a store, compared with this floor, because the book cannot fall any further. It would store energy if there were a hole below it."
+       "b": "Not a store, compared with this floor, because the book cannot fall any further. It would store energy if there were a hole below it.",
+       "img": {
+        "src": "media/cards/stored-energy-L4-g1-1-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A football rolling across a field.",
-       "b": "Not a store. It holds movement energy, which is energy that is already out."
+       "b": "Not a store. It holds movement energy, which is energy that is already out.",
+       "img": {
+        "src": "media/cards/stored-energy-L4-g1-1-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A rubber band lying loose on a table.",
-       "b": "Not a store, because it is not stretched. Stretch it and it becomes one."
+       "b": "Not a store, because it is not stretched. Stretch it and it becomes one.",
+       "img": {
+        "src": "media/cards/stored-energy-L4-g1-1-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A hot cup of chai on a table.",
-       "b": "Not a store you can release as a push. The heat is spread among the chai's tiny particles, and it slowly spreads out into the air."
+       "b": "Not a store you can release as a push. The heat is spread among the chai's tiny particles, and it slowly spreads out into the air.",
+       "img": {
+        "src": "media/cards/stored-energy-L4-g1-1-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -623,7 +667,11 @@
      "items": [
       {
        "f": "A hot idli on your plate.",
-       "b": "Sunlight, then rice and dal plants that build their grain from light, then the grain, then the idli, then you."
+       "b": "Sunlight, then rice and dal plants that build their grain from light, then the grain, then the idli, then you.",
+       "img": {
+        "src": "media/cards/stored-energy-L4-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An LED bulb lit by a coal power station.",
@@ -631,7 +679,11 @@
       },
       {
        "f": "An auto-rickshaw running on petrol.",
-       "b": "Sunlight long ago, then tiny sea plants and animals, then oil, then petrol, then the engine."
+       "b": "Sunlight long ago, then tiny sea plants and animals, then oil, then petrol, then the engine.",
+       "img": {
+        "src": "media/cards/stored-energy-L4-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Water falling through a hydro power station, such as the one at Idukki in Kerala.",
@@ -643,19 +695,35 @@
       },
       {
        "f": "A lamp lit by a rooftop solar panel.",
-       "b": "Sunlight, then the panel, then electricity, then the lamp. This is the shortest chain."
+       "b": "Sunlight, then the panel, then electricity, then the lamp. This is the shortest chain.",
+       "img": {
+        "src": "media/cards/stored-energy-L4-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A lit diya of ghee.",
-       "b": "Sunlight, then grass, then a cow, then milk, then butter, then ghee, then the flame."
+       "b": "Sunlight, then grass, then a cow, then milk, then butter, then ghee, then the flame.",
+       "img": {
+        "src": "media/cards/stored-energy-L4-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You throw a cricket ball.",
-       "b": "Sunlight, then plants, then your food, then your muscles, then the throw."
+       "b": "Sunlight, then plants, then your food, then your muscles, then the throw.",
+       "img": {
+        "src": "media/cards/stored-energy-L4-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Firewood burning in a chulha.",
-       "b": "Sunlight, then a tree that builds wood, then the dry wood, then the fire."
+       "b": "Sunlight, then a tree that builds wood, then the dry wood, then the fire.",
+       "img": {
+        "src": "media/cards/stored-energy-L4-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Biogas burning in a village kitchen.",
@@ -663,11 +731,19 @@
       },
       {
        "f": "A migrating bar-headed goose flying over the Himalayas.",
-       "b": "Sunlight, then plants, then seeds and grass, then the goose's fat, then her flight."
+       "b": "Sunlight, then plants, then seeds and grass, then the goose's fat, then her flight.",
+       "img": {
+        "src": "media/cards/stored-energy-L4-g2-0-10.jpg",
+        "credit": "Aryan K, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A coconut hanging high on a palm.",
-       "b": "Sunlight, then the palm. She uses the light to build her tall trunk and to raise her coconuts high, and that height is where the energy is stored."
+       "b": "Sunlight, then the palm. She uses the light to build her tall trunk and to raise her coconuts high, and that height is where the energy is stored.",
+       "img": {
+        "src": "media/cards/stored-energy-L4-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A nuclear power station, such as the one at Kudankulam in Tamil Nadu.",
@@ -675,15 +751,27 @@
       },
       {
        "f": "The tide coming in at a beach.",
-       "b": "Not the Sun alone. The tides come mostly from the Moon's pull and the Earth's spinning, and the Sun adds a little. Score 3 for spotting this."
+       "b": "Not the Sun alone. The tides come mostly from the Moon's pull and the Earth's spinning, and the Sun adds a little. Score 3 for spotting this.",
+       "img": {
+        "src": "media/cards/stored-energy-L4-g2-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A hot spring at Manikaran in Himachal Pradesh.",
-       "b": "Not the Sun. The heat comes from inside the Earth, left over from when the Earth formed, and from the slow breakdown of radioactive atoms. Score 3 for spotting this."
+       "b": "Not the Sun. The heat comes from inside the Earth, left over from when the Earth formed, and from the slow breakdown of radioactive atoms. Score 3 for spotting this.",
+       "img": {
+        "src": "media/cards/stored-energy-L4-g2-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A phone charging from the mains.",
-       "b": "It depends on the power station. In India most mains electricity comes from coal, which is ancient sunlight. Trace as far as you can."
+       "b": "It depends on the power station. In India most mains electricity comes from coal, which is ancient sunlight. Trace as far as you can.",
+       "img": {
+        "src": "media/cards/stored-energy-L4-g2-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

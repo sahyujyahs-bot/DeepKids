@@ -737,11 +737,19 @@
      "items": [
       {
        "f": "A mosquito near your ear",
-       "b": "The wings shake very fast. Soft and high."
+       "b": "The wings shake very fast. Soft and high.",
+       "img": {
+        "src": "media/cards/sound-moves-L2-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A big dhol, struck hard",
-       "b": "The drum skin shakes. Loud and low."
+       "b": "The drum skin shakes. Loud and low.",
+       "img": {
+        "src": "media/cards/sound-moves-L2-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pin dropped on a tiled floor",
@@ -749,23 +757,43 @@
       },
       {
        "f": "Thunder overhead",
-       "b": "The air shakes in a huge way. Loud and low."
+       "b": "The air shakes in a huge way. Loud and low.",
+       "img": {
+        "src": "media/cards/sound-moves-L2-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cycle bell, rung once",
-       "b": "The metal shakes fast. Loud and high."
+       "b": "The metal shakes fast. Loud and high.",
+       "img": {
+        "src": "media/cards/sound-moves-L2-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cat's purr",
-       "b": "The throat shakes slowly. Soft and low."
+       "b": "The throat shakes slowly. Soft and low.",
+       "img": {
+        "src": "media/cards/sound-moves-L2-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A guard's whistle",
-       "b": "The air inside the whistle shakes fast. Loud and high."
+       "b": "The air inside the whistle shakes fast. Loud and high.",
+       "img": {
+        "src": "media/cards/sound-moves-L2-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A tabla's deep drum, tapped gently",
-       "b": "The drum skin shakes slowly. Soft and low."
+       "b": "The drum skin shakes slowly. Soft and low.",
+       "img": {
+        "src": "media/cards/sound-moves-L2-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A long, thick string on a veena, plucked gently",
@@ -773,7 +801,11 @@
       },
       {
        "f": "A short, thin string, plucked hard",
-       "b": "The string shakes fast. Loud and high."
+       "b": "The string shakes fast. Loud and high.",
+       "img": {
+        "src": "media/cards/sound-moves-L2-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A shout across a playground",
@@ -781,31 +813,59 @@
       },
       {
        "f": "A tap dripping into a steel sink",
-       "b": "Drops make the sink shake. Soft and high."
+       "b": "Drops make the sink shake. Soft and high.",
+       "img": {
+        "src": "media/cards/sound-moves-L2-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A truck's horn",
-       "b": "The horn shakes the air slowly. Loud and low."
+       "b": "The horn shakes the air slowly. Loud and low.",
+       "img": {
+        "src": "media/cards/sound-moves-L2-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rain on a tin roof",
-       "b": "The roof shakes with many drops. Loud. Either high or low is fine, if you give a reason."
+       "b": "The roof shakes with many drops. Loud. Either high or low is fine, if you give a reason.",
+       "img": {
+        "src": "media/cards/sound-moves-L2-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A baby bird's peeping",
-       "b": "The throat shakes fast. Soft and high."
+       "b": "The throat shakes fast. Soft and high.",
+       "img": {
+        "src": "media/cards/sound-moves-L2-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cow's moo",
-       "b": "The throat shakes slowly. Loud and low."
+       "b": "The throat shakes slowly. Loud and low.",
+       "img": {
+        "src": "media/cards/sound-moves-L2-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel tumbler tapped with a spoon",
-       "b": "The steel shakes. Soft and high."
+       "b": "The steel shakes. Soft and high.",
+       "img": {
+        "src": "media/cards/sound-moves-L2-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bus engine running while the bus waits",
-       "b": "The engine shakes slowly. Loud and low."
+       "b": "The engine shakes slowly. Loud and low.",
+       "img": {
+        "src": "media/cards/sound-moves-L2-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A clap of two hands",
@@ -813,7 +873,11 @@
       },
       {
        "f": "A stretched rubber band, plucked",
-       "b": "The band shakes fast. Soft and high."
+       "b": "The band shakes fast. Soft and high.",
+       "img": {
+        "src": "media/cards/sound-moves-L2-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

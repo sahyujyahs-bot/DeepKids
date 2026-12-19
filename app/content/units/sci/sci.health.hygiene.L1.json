@@ -293,11 +293,19 @@
      "items": [
       {
        "f": "Just before eating lunch",
-       "b": "Wash! Your fingers will carry food to your mouth."
+       "b": "Wash! Your fingers will carry food to your mouth.",
+       "img": {
+        "src": "media/cards/hygiene-L1-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Just after using the toilet",
-       "b": "Wash! Germs from the toilet can get on your hands."
+       "b": "Wash! Germs from the toilet can get on your hands.",
+       "img": {
+        "src": "media/cards/hygiene-L1-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "After playing in the park or on the balcony",
@@ -305,7 +313,11 @@
       },
       {
        "f": "After blowing your nose",
-       "b": "Wash! Germs from your nose are now on your hands."
+       "b": "Wash! Germs from your nose are now on your hands.",
+       "img": {
+        "src": "media/cards/hygiene-L1-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "After sneezing into your hands",
@@ -313,47 +325,91 @@
       },
       {
        "f": "After stroking a dog or a cat",
-       "b": "Wash! Fur carries dirt and tiny beings."
+       "b": "Wash! Fur carries dirt and tiny beings.",
+       "img": {
+        "src": "media/cards/hygiene-L1-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Before helping to make chapatis or dosa batter",
-       "b": "Wash! Your hands will touch food that others eat."
+       "b": "Wash! Your hands will touch food that others eat.",
+       "img": {
+        "src": "media/cards/hygiene-L1-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "After carrying out the rubbish",
-       "b": "Wash! Rubbish is full of germs."
+       "b": "Wash! Rubbish is full of germs.",
+       "img": {
+        "src": "media/cards/hygiene-L1-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "After coming home from the market",
-       "b": "Wash! You touched many things that many people touched."
+       "b": "Wash! You touched many things that many people touched.",
+       "img": {
+        "src": "media/cards/hygiene-L1-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Before eating a banana",
-       "b": "Wash! Even if you peel it, your fingers touch the fruit you eat."
+       "b": "Wash! Even if you peel it, your fingers touch the fruit you eat.",
+       "img": {
+        "src": "media/cards/hygiene-L1-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Reading a book on the sofa",
-       "b": "No wash needed now. Wash before you eat later."
+       "b": "No wash needed now. Wash before you eat later.",
+       "img": {
+        "src": "media/cards/hygiene-L1-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Singing a song",
-       "b": "No wash needed. Singing does not make hands dirty."
+       "b": "No wash needed. Singing does not make hands dirty.",
+       "img": {
+        "src": "media/cards/hygiene-L1-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Looking out of the window",
-       "b": "No wash needed."
+       "b": "No wash needed.",
+       "img": {
+        "src": "media/cards/hygiene-L1-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Just after washing your hands",
-       "b": "No wash needed. They are already clean!"
+       "b": "No wash needed. They are already clean!",
+       "img": {
+        "src": "media/cards/hygiene-L1-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Listening to a story",
-       "b": "No wash needed."
+       "b": "No wash needed.",
+       "img": {
+        "src": "media/cards/hygiene-L1-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Waking up and stretching",
-       "b": "No wash needed yet. Brush your teeth soon!"
+       "b": "No wash needed yet. Brush your teeth soon!",
+       "img": {
+        "src": "media/cards/hygiene-L1-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

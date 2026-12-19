@@ -2058,7 +2058,11 @@
       },
       {
        "f": "You want to download a new game.",
-       "b": "ASK FIRST. Ask a grown-up, because a game can have a link that does harm or cost real money."
+       "b": "ASK FIRST. Ask a grown-up, because a game can have a link that does harm or cost real money.",
+       "img": {
+        "src": "media/cards/phones-and-internet-L2-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A grown-up is beside you. You want to send your drawing of a peacock to your grandmother.",
@@ -2078,11 +2082,19 @@
       },
       {
        "f": "You find a phone on the road.",
-       "b": "STOP AND TELL. Do not open it. Give it to a grown-up, so that it can go back to its owner."
+       "b": "STOP AND TELL. Do not open it. Give it to a grown-up, so that it can go back to its owner.",
+       "img": {
+        "src": "media/cards/phones-and-internet-L2-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A game says, 'Buy 500 coins now.'",
-       "b": "ASK FIRST. Coins cost real money from a real bank account. A grown-up decides."
+       "b": "ASK FIRST. Coins cost real money from a real bank account. A grown-up decides.",
+       "img": {
+        "src": "media/cards/phones-and-internet-L2-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A forwarded message says, 'Send this to ten people in one minute or you will have bad luck.'",

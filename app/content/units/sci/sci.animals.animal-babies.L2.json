@@ -752,27 +752,51 @@
      "items": [
       {
        "f": "Calf",
-       "b": "Ready. A calf stands within about an hour and follows her mother."
+       "b": "Ready. A calf stands within about an hour and follows her mother.",
+       "img": {
+        "src": "media/cards/animal-babies-L2-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Goat kid",
-       "b": "Ready. A goat kid stands and drinks milk within about an hour."
+       "b": "Ready. A goat kid stands and drinks milk within about an hour.",
+       "img": {
+        "src": "media/cards/animal-babies-L2-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Hen's chick",
-       "b": "Ready. A chick walks and pecks on the day she hatches. Her mother still keeps her warm."
+       "b": "Ready. A chick walks and pecks on the day she hatches. Her mother still keeps her warm.",
+       "img": {
+        "src": "media/cards/animal-babies-L2-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Duckling",
-       "b": "Ready. A duckling walks and swims within a day of hatching."
+       "b": "Ready. A duckling walks and swims within a day of hatching.",
+       "img": {
+        "src": "media/cards/animal-babies-L2-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Baby gecko",
-       "b": "Ready. A baby gecko hatches and hunts insects alone."
+       "b": "Ready. A baby gecko hatches and hunts insects alone.",
+       "img": {
+        "src": "media/cards/animal-babies-L2-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Baby fish",
-       "b": "Ready. Most baby fish swim off and feed alone."
+       "b": "Ready. Most baby fish swim off and feed alone.",
+       "img": {
+        "src": "media/cards/animal-babies-L2-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Elephant calf",
@@ -784,35 +808,67 @@
       },
       {
        "f": "Baby spider",
-       "b": "Ready. Baby spiders hatch and soon spread out to live alone."
+       "b": "Ready. Baby spiders hatch and soon spread out to live alone.",
+       "img": {
+        "src": "media/cards/animal-babies-L2-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Kitten",
-       "b": "Needs help. A newborn kitten has shut eyes and cannot walk properly."
+       "b": "Needs help. A newborn kitten has shut eyes and cannot walk properly.",
+       "img": {
+        "src": "media/cards/animal-babies-L2-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Puppy",
-       "b": "Needs help. A newborn puppy has shut eyes and drinks only milk."
+       "b": "Needs help. A newborn puppy has shut eyes and drinks only milk.",
+       "img": {
+        "src": "media/cards/animal-babies-L2-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sparrow chick",
-       "b": "Needs help. A sparrow chick hatches with almost no feathers and shut eyes."
+       "b": "Needs help. A sparrow chick hatches with almost no feathers and shut eyes.",
+       "img": {
+        "src": "media/cards/animal-babies-L2-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Crow chick",
-       "b": "Needs help. A crow chick is fed by both parents in the nest for weeks."
+       "b": "Needs help. A crow chick is fed by both parents in the nest for weeks.",
+       "img": {
+        "src": "media/cards/animal-babies-L2-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Baby mouse",
-       "b": "Needs help. A baby mouse is born pink, with no fur and shut eyes."
+       "b": "Needs help. A baby mouse is born pink, with no fur and shut eyes.",
+       "img": {
+        "src": "media/cards/animal-babies-L2-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Bat pup",
-       "b": "Needs help. A bat pup clings to the mother and drinks her milk."
+       "b": "Needs help. A bat pup clings to the mother and drinks her milk.",
+       "img": {
+        "src": "media/cards/animal-babies-L2-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Honeybee young",
-       "b": "Needs help. A young bee is a tiny grub, fed by older sister bees."
+       "b": "Needs help. A young bee is a tiny grub, fed by older sister bees.",
+       "img": {
+        "src": "media/cards/animal-babies-L2-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Human baby",

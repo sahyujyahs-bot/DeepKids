@@ -935,15 +935,27 @@
      "items": [
       {
        "f": "Carrot",
-       "b": "Root"
+       "b": "Root",
+       "img": {
+        "src": "media/cards/plant-parts-L2-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Radish (mullangi)",
-       "b": "Root"
+       "b": "Root",
+       "img": {
+        "src": "media/cards/plant-parts-L2-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Beetroot",
-       "b": "Root"
+       "b": "Root",
+       "img": {
+        "src": "media/cards/plant-parts-L2-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sugarcane",
@@ -951,43 +963,83 @@
       },
       {
        "f": "Lotus stem (thamarai thandu)",
-       "b": "Stem"
+       "b": "Stem",
+       "img": {
+        "src": "media/cards/plant-parts-L2-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Potato",
-       "b": "Stem. A potato is a stem that grows under the ground."
+       "b": "Stem. A potato is a stem that grows under the ground.",
+       "img": {
+        "src": "media/cards/plant-parts-L2-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Palak",
-       "b": "Leaf"
+       "b": "Leaf",
+       "img": {
+        "src": "media/cards/plant-parts-L2-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Curry leaves",
-       "b": "Leaf"
+       "b": "Leaf",
+       "img": {
+        "src": "media/cards/plant-parts-L2-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cabbage",
-       "b": "Leaf. A cabbage is many leaves wrapped tight."
+       "b": "Leaf. A cabbage is many leaves wrapped tight.",
+       "img": {
+        "src": "media/cards/plant-parts-L2-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cauliflower",
-       "b": "Flower. It is a bunch of tiny flower buds."
+       "b": "Flower. It is a bunch of tiny flower buds.",
+       "img": {
+        "src": "media/cards/plant-parts-L2-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Banana flower (vazhaipoo)",
-       "b": "Flower"
+       "b": "Flower",
+       "img": {
+        "src": "media/cards/plant-parts-L2-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Clove",
-       "b": "Flower. A clove is a dried flower bud."
+       "b": "Flower. A clove is a dried flower bud.",
+       "img": {
+        "src": "media/cards/plant-parts-L2-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tomato",
-       "b": "Fruit. It grew from a flower and has seeds inside."
+       "b": "Fruit. It grew from a flower and has seeds inside.",
+       "img": {
+        "src": "media/cards/plant-parts-L2-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Bhindi",
-       "b": "Fruit"
+       "b": "Fruit",
+       "img": {
+        "src": "media/cards/plant-parts-L2-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Drumstick",
@@ -999,15 +1051,27 @@
       },
       {
        "f": "Rice",
-       "b": "Seed"
+       "b": "Seed",
+       "img": {
+        "src": "media/cards/plant-parts-L2-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Peanut",
-       "b": "Seed"
+       "b": "Seed",
+       "img": {
+        "src": "media/cards/plant-parts-L2-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Toor dal",
-       "b": "Seed"
+       "b": "Seed",
+       "img": {
+        "src": "media/cards/plant-parts-L2-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

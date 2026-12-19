@@ -448,7 +448,11 @@
       },
       {
        "f": "A dosa turns golden on a hot tawa.",
-       "b": "Heat browning. The dry surface gets far hotter than boiling water."
+       "b": "Heat browning. The dry surface gets far hotter than boiling water.",
+       "img": {
+        "src": "media/cards/kitchen-science-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A puri blows up into a ball in hot oil.",
@@ -512,7 +516,11 @@
       },
       {
        "f": "A grain of maize bursts into popcorn.",
-       "b": "Gas rise. Water inside the grain turns to steam and bursts the hard shell."
+       "b": "Gas rise. Water inside the grain turns to steam and bursts the hard shell.",
+       "img": {
+        "src": "media/cards/kitchen-science-L4-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A blunt knife makes more onion tears than a sharp one.",
@@ -520,7 +528,11 @@
       },
       {
        "f": "A phulka puffs up over the flame.",
-       "b": "Gas rise. Steam forms between the two layers and pushes them apart."
+       "b": "Gas rise. Steam forms between the two layers and pushes them apart.",
+       "img": {
+        "src": "media/cards/kitchen-science-L4-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

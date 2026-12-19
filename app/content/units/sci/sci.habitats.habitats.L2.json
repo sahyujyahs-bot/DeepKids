@@ -316,15 +316,27 @@
      "items": [
       {
        "f": "A fish flapping on desert sand",
-       "b": "A fish breathes with gills, which work only in water. Rescue: the pond."
+       "b": "A fish breathes with gills, which work only in water. Rescue: the pond.",
+       "img": {
+        "src": "media/cards/habitats-L2-g1-1-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A camel standing in a pond",
-       "b": "A camel lives on dry land. Wide, padded feet help a camel walk on sand. Rescue: the desert."
+       "b": "A camel lives on dry land. Wide, padded feet help a camel walk on sand. Rescue: the desert.",
+       "img": {
+        "src": "media/cards/habitats-L2-g1-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A lotus planted in dry sand",
-       "b": "A lotus needs mud under water for the roots, and water for the leaves to float on. Rescue: the pond."
+       "b": "A lotus needs mud under water for the roots, and water for the leaves to float on. Rescue: the pond.",
+       "img": {
+        "src": "media/cards/habitats-L2-g1-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A hornbill on a beach with no trees",
@@ -336,11 +348,19 @@
       },
       {
        "f": "A cactus in a pond",
-       "b": "A cactus stores water in a thick stem, and the roots rot if they stay wet. Rescue: the desert."
+       "b": "A cactus stores water in a thick stem, and the roots rot if they stay wet. Rescue: the desert.",
+       "img": {
+        "src": "media/cards/habitats-L2-g1-1-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A frog in the hot desert sand",
-       "b": "A frog's skin must stay damp, and frog eggs need water. Rescue: the pond."
+       "b": "A frog's skin must stay damp, and frog eggs need water. Rescue: the pond.",
+       "img": {
+        "src": "media/cards/habitats-L2-g1-1-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A lion-tailed macaque in the desert",
@@ -348,11 +368,19 @@
       },
       {
        "f": "A coconut palm in a thick, dark forest",
-       "b": "A coconut palm needs bright sun and grows well in sandy soil near the sea. Rescue: the seashore."
+       "b": "A coconut palm needs bright sun and grows well in sandy soil near the sea. Rescue: the seashore.",
+       "img": {
+        "src": "media/cards/habitats-L2-g1-1-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Moss on a hot, dry desert rock",
-       "b": "Moss drinks water through their leaves, so they need a damp place. Rescue: the forest, on a wet stone."
+       "b": "Moss drinks water through their leaves, so they need a damp place. Rescue: the forest, on a wet stone.",
+       "img": {
+        "src": "media/cards/habitats-L2-g1-1-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

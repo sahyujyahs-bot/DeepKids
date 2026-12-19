@@ -637,7 +637,11 @@
      "items": [
       {
        "f": "Red circle with a crossed-out horn",
-       "b": "No horn. Do not sound your horn here."
+       "b": "No horn. Do not sound your horn here.",
+       "img": {
+        "src": "media/cards/transport-and-communication-L3-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Filled red circle with a white bar across the middle",
@@ -645,11 +649,19 @@
       },
       {
        "f": "Red circle with '40' inside",
-       "b": "Speed limit. Do not go faster than 40 kilometres an hour."
+       "b": "Speed limit. Do not go faster than 40 kilometres an hour.",
+       "img": {
+        "src": "media/cards/transport-and-communication-L3-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Red circle with a U-shaped arrow crossed out",
-       "b": "No U-turn."
+       "b": "No U-turn.",
+       "img": {
+        "src": "media/cards/transport-and-communication-L3-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Blue circle with a white arrow pointing straight up",
@@ -657,15 +669,27 @@
       },
       {
        "f": "Blue circle with a white cycle",
-       "b": "Cycle track. This path is for cycles."
+       "b": "Cycle track. This path is for cycles.",
+       "img": {
+        "src": "media/cards/transport-and-communication-L3-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Red eight-sided sign with the word STOP",
-       "b": "Stop. Come to a full stop, then go only when it is safe."
+       "b": "Stop. Come to a full stop, then go only when it is safe.",
+       "img": {
+        "src": "media/cards/transport-and-communication-L3-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Upside-down triangle with a red border",
-       "b": "Give way. Let the other traffic go first."
+       "b": "Give way. Let the other traffic go first.",
+       "img": {
+        "src": "media/cards/transport-and-communication-L3-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Red-bordered triangle with two children",
@@ -677,35 +701,67 @@
       },
       {
        "f": "Red-bordered triangle with a bump",
-       "b": "Speed breaker ahead. Slow down."
+       "b": "Speed breaker ahead. Slow down.",
+       "img": {
+        "src": "media/cards/transport-and-communication-L3-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Red-bordered triangle with a road bending sharply",
-       "b": "Sharp bend ahead. Slow down."
+       "b": "Sharp bend ahead. Slow down.",
+       "img": {
+        "src": "media/cards/transport-and-communication-L3-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Red-bordered triangle with a cow",
-       "b": "Cattle may be on the road. Drive carefully."
+       "b": "Cattle may be on the road. Drive carefully.",
+       "img": {
+        "src": "media/cards/transport-and-communication-L3-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Blue rectangle with a fuel pump",
-       "b": "Petrol pump this way."
+       "b": "Petrol pump this way.",
+       "img": {
+        "src": "media/cards/transport-and-communication-L3-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Blue rectangle with a knife and fork",
-       "b": "Place to eat this way."
+       "b": "Place to eat this way.",
+       "img": {
+        "src": "media/cards/transport-and-communication-L3-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Blue rectangle with a big white P",
-       "b": "Parking here."
+       "b": "Parking here.",
+       "img": {
+        "src": "media/cards/transport-and-communication-L3-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Red circle with a crossed-out letter P",
-       "b": "No parking. Do not leave your vehicle here."
+       "b": "No parking. Do not leave your vehicle here.",
+       "img": {
+        "src": "media/cards/transport-and-communication-L3-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Blue rectangle with a white H",
-       "b": "Hospital this way."
+       "b": "Hospital this way.",
+       "img": {
+        "src": "media/cards/transport-and-communication-L3-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Blue rectangle with a walking person",
@@ -824,7 +880,11 @@
       },
       {
        "f": "Get from Kochi to Delhi by tomorrow morning.",
-       "b": "An aeroplane: the fastest over long distances, though it uses a lot of fuel."
+       "b": "An aeroplane: the fastest over long distances, though it uses a lot of fuel.",
+       "img": {
+        "src": "media/cards/transport-and-communication-L3-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Buy milk from the shop at the end of your lane.",

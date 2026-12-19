@@ -1029,63 +1029,123 @@
      "items": [
       {
        "f": "A steel spoon",
-       "b": "Solid. It keeps its own shape."
+       "b": "Solid. It keeps its own shape.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L2-g1-1-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An ice cube",
-       "b": "Solid. Ice is water as a solid."
+       "b": "Solid. Ice is water as a solid.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L2-g1-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A coconut shell",
-       "b": "Solid. It keeps its own shape."
+       "b": "Solid. It keeps its own shape.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L2-g1-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A wooden rolling pin",
-       "b": "Solid. It keeps its own shape."
+       "b": "Solid. It keeps its own shape.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L2-g1-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A stone",
-       "b": "Solid. It keeps its own shape."
+       "b": "Solid. It keeps its own shape.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L2-g1-1-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A kulfi on a stick",
-       "b": "Solid, while it is frozen. When it melts, it becomes a liquid."
+       "b": "Solid, while it is frozen. When it melts, it becomes a liquid.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L2-g1-1-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Milk",
-       "b": "Liquid. It flows and takes the shape of the glass."
+       "b": "Liquid. It flows and takes the shape of the glass.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L2-g1-1-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rasam",
-       "b": "Liquid. It takes the shape of each bowl."
+       "b": "Liquid. It takes the shape of each bowl.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L2-g1-1-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Coconut water",
-       "b": "Liquid. It takes the shape of the inside of the coconut."
+       "b": "Liquid. It takes the shape of the inside of the coconut.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L2-g1-1-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Honey",
-       "b": "Liquid. It flows slowly, but it still takes the shape of its jar."
+       "b": "Liquid. It flows slowly, but it still takes the shape of its jar.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L2-g1-1-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Melted ghee",
-       "b": "Liquid. When it cools, it can set into a soft solid."
+       "b": "Liquid. When it cools, it can set into a soft solid.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L2-g1-1-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rain",
-       "b": "Liquid. Rain is drops of liquid water."
+       "b": "Liquid. Rain is drops of liquid water.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L2-g1-1-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The air in a balloon",
-       "b": "Gas. It fills the whole balloon."
+       "b": "Gas. It fills the whole balloon.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L2-g1-1-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The bubbles in a glass of soda",
-       "b": "Gas. The bubbles are a gas called carbon dioxide."
+       "b": "Gas. The bubbles are a gas called carbon dioxide.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L2-g1-1-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The clear gap above a kettle spout",
-       "b": "Gas. That is real steam, which is invisible."
+       "b": "Gas. That is real steam, which is invisible.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L2-g1-1-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Your breath",

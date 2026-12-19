@@ -510,7 +510,11 @@
       },
       {
        "f": "You eat one laddu. Move up 4.",
-       "b": "A laddu is mostly sugar and fat. The sugar enters the blood fast."
+       "b": "A laddu is mostly sugar and fat. The sugar enters the blood fast.",
+       "img": {
+        "src": "media/cards/keeping-balance-L4-g1-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You eat a bowl of plain curd. Move up 1.",
@@ -542,7 +546,11 @@
       },
       {
        "f": "You eat one guava. Move up 1.",
-       "b": "A guava has little sugar and a lot of fibre, which slows the rise."
+       "b": "A guava has little sugar and a lot of fibre, which slows the rise.",
+       "img": {
+        "src": "media/cards/keeping-balance-L4-g1-1-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You eat a big plate of biryani. Move up 4.",
@@ -550,7 +558,11 @@
       },
       {
        "f": "You play cricket all afternoon. Move down 3.",
-       "b": "Hours of running burn a lot of sugar."
+       "b": "Hours of running burn a lot of sugar.",
+       "img": {
+        "src": "media/cards/keeping-balance-L4-g1-1-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You feel scared before a test. Move up 2.",
@@ -586,7 +598,11 @@
       },
       {
        "f": "You eat one banana. Move up 2.",
-       "b": "A banana has natural sugar, so the level rises."
+       "b": "A banana has natural sugar, so the level rises.",
+       "img": {
+        "src": "media/cards/keeping-balance-L4-g1-1-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You swim for an hour. Move down 3.",

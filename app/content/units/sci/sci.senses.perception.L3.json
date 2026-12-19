@@ -569,7 +569,11 @@
       },
       {
        "f": "A circle looks bigger among small circles.",
-       "b": "Clue: Neighbours"
+       "b": "Clue: Neighbours",
+       "img": {
+        "src": "media/cards/perception-L3-g2-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A shaded circle turns from a bump into a dent when the page is turned upside down.",

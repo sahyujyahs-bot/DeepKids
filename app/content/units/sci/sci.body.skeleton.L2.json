@@ -1160,11 +1160,19 @@
      "items": [
       {
        "f": "Skull",
-       "b": "Question: what does your skull keep safe? Answer: your brain."
+       "b": "Question: what does your skull keep safe? Answer: your brain.",
+       "img": {
+        "src": "media/cards/skeleton-L2-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Backbone",
-       "b": "Question: where can you feel your backbone? Answer: the row of bumps down the middle of your back."
+       "b": "Question: where can you feel your backbone? Answer: the row of bumps down the middle of your back.",
+       "img": {
+        "src": "media/cards/skeleton-L2-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ribs",
@@ -1172,15 +1180,27 @@
       },
       {
        "f": "Collarbones",
-       "b": "Question: where are your collarbones? Answer: across the top of your chest, out to your shoulders."
+       "b": "Question: where are your collarbones? Answer: across the top of your chest, out to your shoulders.",
+       "img": {
+        "src": "media/cards/skeleton-L2-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Upper arm bone",
-       "b": "Question: is the shoulder a hinge or a ball and socket joint? Answer: a ball and socket joint."
+       "b": "Question: is the shoulder a hinge or a ball and socket joint? Answer: a ball and socket joint.",
+       "img": {
+        "src": "media/cards/skeleton-L2-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Two forearm bones",
-       "b": "Question: which joint is between the upper arm and the forearm? Answer: the elbow."
+       "b": "Question: which joint is between the upper arm and the forearm? Answer: the elbow.",
+       "img": {
+        "src": "media/cards/skeleton-L2-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Hand bones",
@@ -1192,7 +1212,11 @@
       },
       {
        "f": "Thigh bone",
-       "b": "Question: which is the longest bone in your body? Answer: the thigh bone."
+       "b": "Question: which is the longest bone in your body? Answer: the thigh bone.",
+       "img": {
+        "src": "media/cards/skeleton-L2-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Kneecap",
@@ -1200,7 +1224,11 @@
       },
       {
        "f": "Two shin bones",
-       "b": "Question: can your knee make a circle? Answer: no, it is a hinge joint. It bends one way and back."
+       "b": "Question: can your knee make a circle? Answer: no, it is a hinge joint. It bends one way and back.",
+       "img": {
+        "src": "media/cards/skeleton-L2-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Foot bones",

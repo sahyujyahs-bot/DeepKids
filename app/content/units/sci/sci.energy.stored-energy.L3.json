@@ -411,19 +411,35 @@
       },
       {
        "f": "A coconut falling from the tree",
-       "b": "Moving. The stored energy of its height is now movement."
+       "b": "Moving. The stored energy of its height is now movement.",
+       "img": {
+        "src": "media/cards/stored-energy-L3-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plate of idli",
-       "b": "Waiting. Store: FOOD AND FUEL. Your body lets the energy out as you digest it."
+       "b": "Waiting. Store: FOOD AND FUEL. Your body lets the energy out as you digest it.",
+       "img": {
+        "src": "media/cards/stored-energy-L3-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A full gas cylinder in the kitchen",
-       "b": "Waiting. Store: FOOD AND FUEL. Burning the gas lets the energy out."
+       "b": "Waiting. Store: FOOD AND FUEL. Burning the gas lets the energy out.",
+       "img": {
+        "src": "media/cards/stored-energy-L3-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A blue flame on the gas stove",
-       "b": "Moving. The energy is coming out as heat and light."
+       "b": "Moving. The energy is coming out as heat and light.",
+       "img": {
+        "src": "media/cards/stored-energy-L3-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A wound-up toy car held still in a hand",
@@ -431,15 +447,27 @@
       },
       {
        "f": "A toy car racing across the floor",
-       "b": "Moving. The wound spring's energy is now movement."
+       "b": "Moving. The wound spring's energy is now movement.",
+       "img": {
+        "src": "media/cards/stored-energy-L3-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A water tank on the roof",
-       "b": "Waiting. Store: HEIGHT. Opening a tap below lets the energy out."
+       "b": "Waiting. Store: HEIGHT. Opening a tap below lets the energy out.",
+       "img": {
+        "src": "media/cards/stored-energy-L3-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Water rushing out of a tap",
-       "b": "Moving. The energy of the water's height is now movement."
+       "b": "Moving. The energy of the water's height is now movement.",
+       "img": {
+        "src": "media/cards/stored-energy-L3-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An AA cell lying on the table",
@@ -451,7 +479,11 @@
       },
       {
        "f": "A torch shining",
-       "b": "Moving. The cell's energy is coming out as light."
+       "b": "Moving. The cell's energy is coming out as light.",
+       "img": {
+        "src": "media/cards/stored-energy-L3-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A child standing at the top of a slide",
@@ -463,15 +495,27 @@
       },
       {
        "f": "A bow pulled back and held still",
-       "b": "Waiting. Store: SHAPE (bent). Letting go lets the energy out."
+       "b": "Waiting. Store: SHAPE (bent). Letting go lets the energy out.",
+       "img": {
+        "src": "media/cards/stored-energy-L3-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An arrow flying through the air",
-       "b": "Moving. The bow's energy is now the arrow's movement."
+       "b": "Moving. The bow's energy is now the arrow's movement.",
+       "img": {
+        "src": "media/cards/stored-energy-L3-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A phone on its charger",
-       "b": "Moving. Energy is flowing from the wall into the phone's battery, filling a CELL store."
+       "b": "Moving. Energy is flowing from the wall into the phone's battery, filling a CELL store.",
+       "img": {
+        "src": "media/cards/stored-energy-L3-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mattress with a child sitting on it",
@@ -479,15 +523,27 @@
       },
       {
        "f": "A groundnut seed",
-       "b": "Waiting. Store: FOOD AND FUEL (oil). The oil feeds the young plant while they grow."
+       "b": "Waiting. Store: FOOD AND FUEL (oil). The oil feeds the young plant while they grow.",
+       "img": {
+        "src": "media/cards/stored-energy-L3-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A ceiling fan turning",
-       "b": "Moving. Electricity's energy is now movement."
+       "b": "Moving. Electricity's energy is now movement.",
+       "img": {
+        "src": "media/cards/stored-energy-L3-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A candle that is not lit",
-       "b": "Waiting. Store: FOOD AND FUEL (wax). Lighting it lets the energy out as heat and light."
+       "b": "Waiting. Store: FOOD AND FUEL (wax). Lighting it lets the energy out as heat and light.",
+       "img": {
+        "src": "media/cards/stored-energy-L3-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A twisted rubber band inside a roll-back jar",

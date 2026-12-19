@@ -730,7 +730,11 @@
      "items": [
       {
        "f": "Good morning! I like your drawing.",
-       "b": "Fine. A kind message that asks for nothing. Enjoy it."
+       "b": "Fine. A kind message that asks for nothing. Enjoy it.",
+       "img": {
+        "src": "media/cards/safe-messages-L1-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A friend sends a picture of her new puppy.",
@@ -738,7 +742,11 @@
       },
       {
        "f": "Come to the park gate after school.",
-       "b": "Stop, breathe, tell. It asks you to go somewhere. A trusted grown-up decides."
+       "b": "Stop, breathe, tell. It asks you to go somewhere. A trusted grown-up decides.",
+       "img": {
+        "src": "media/cards/safe-messages-L1-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "This is our secret. Do not tell anyone.",
@@ -750,15 +758,27 @@
       },
       {
        "f": "Click here to win free coins!",
-       "b": "Stop, breathe, tell. It is an advertisement. Ask a grown-up before you click."
+       "b": "Stop, breathe, tell. It is an advertisement. Ask a grown-up before you click.",
+       "img": {
+        "src": "media/cards/safe-messages-L1-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Thank you for helping me with my bag.",
-       "b": "Fine. A kind message that asks for nothing."
+       "b": "Fine. A kind message that asks for nothing.",
+       "img": {
+        "src": "media/cards/safe-messages-L1-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Send me a photo of yourself.",
-       "b": "Stop, breathe, tell. It asks you to give something."
+       "b": "Stop, breathe, tell. It asks you to give something.",
+       "img": {
+        "src": "media/cards/safe-messages-L1-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Nobody likes you.",
@@ -766,7 +786,11 @@
       },
       {
        "f": "Dinner is ready!",
-       "b": "Fine. Someone is calling you to eat, and asks for nothing hidden."
+       "b": "Fine. Someone is calling you to eat, and asks for nothing hidden.",
+       "img": {
+        "src": "media/cards/safe-messages-L1-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Your grown-up sent me to fetch you.",

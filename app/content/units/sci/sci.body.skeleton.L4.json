@@ -483,7 +483,11 @@
       },
       {
        "f": "A cockroach, who runs under the kitchen shelf.",
-       "b": "Outside. A young cockroach moults several times as she grows."
+       "b": "Outside. A young cockroach moults several times as she grows.",
+       "img": {
+        "src": "media/cards/skeleton-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An earthworm, who comes up from wet soil after rain.",
@@ -503,7 +507,11 @@
       },
       {
        "f": "A rohu fish, who swims in a river.",
-       "b": "Inside. A fish has a skull, a backbone and many fine bones that hold the muscles."
+       "b": "Inside. A fish has a skull, a backbone and many fine bones that hold the muscles.",
+       "img": {
+        "src": "media/cards/skeleton-L4-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A black ant, who carries a grain of sugar.",
@@ -519,11 +527,19 @@
       },
       {
        "f": "A garden snail, who climbs a wet wall.",
-       "b": "Outside. The shell is a hard outside part. A snail does not moult, and adds to the rim of the shell while growing."
+       "b": "Outside. The shell is a hard outside part. A snail does not moult, and adds to the rim of the shell while growing.",
+       "img": {
+        "src": "media/cards/skeleton-L4-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A shark, who swims in the open sea.",
-       "b": "Inside. A shark's skeleton is made of cartilage, the bendy material in your ear, with no bone."
+       "b": "Inside. A shark's skeleton is made of cartilage, the bendy material in your ear, with no bone.",
+       "img": {
+        "src": "media/cards/skeleton-L4-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A house spider, who waits in the corner of a window.",

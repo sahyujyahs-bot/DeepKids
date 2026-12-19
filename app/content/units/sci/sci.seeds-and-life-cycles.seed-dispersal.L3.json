@@ -983,11 +983,19 @@
      "items": [
       {
        "f": "A drumstick seed with papery wings",
-       "b": "Wind. The wings catch the air when the dry pod splits."
+       "b": "Wind. The wings catch the air when the dry pod splits.",
+       "img": {
+        "src": "media/cards/seed-dispersal-L3-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Erukku seeds on white silk",
-       "b": "Wind. The silk tuft is a parachute that slows the fall."
+       "b": "Wind. The silk tuft is a parachute that slows the fall.",
+       "img": {
+        "src": "media/cards/seed-dispersal-L3-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A sal fruit with five wings that spin as it falls",
@@ -1007,15 +1015,27 @@
       },
       {
        "f": "A burr covered in tiny hooks",
-       "b": "Animals. The hooks catch in fur or socks, and the burr falls off somewhere else."
+       "b": "Animals. The hooks catch in fur or socks, and the burr falls off somewhere else.",
+       "img": {
+        "src": "media/cards/seed-dispersal-L3-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A small peepal fig full of tiny seeds",
-       "b": "Animals. A bird eats the fig, and the seeds fall in her droppings, even in a crack in a wall."
+       "b": "Animals. A bird eats the fig, and the seeds fall in her droppings, even in a crack in a wall.",
+       "img": {
+        "src": "media/cards/seed-dispersal-L3-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A balsam pod, tight and swollen",
-       "b": "Bursting. At a touch the pod walls curl in and throw the seeds."
+       "b": "Bursting. At a touch the pod walls curl in and throw the seeds.",
+       "img": {
+        "src": "media/cards/seed-dispersal-L3-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A castor fruit that cracks open and throws its seeds",
@@ -1023,7 +1043,11 @@
       },
       {
        "f": "A chilli that sailors carried across the ocean",
-       "b": "People. People have carried seeds of food plants across oceans."
+       "b": "People. People have carried seeds of food plants across oceans.",
+       "img": {
+        "src": "media/cards/seed-dispersal-L3-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Clay seed balls thrown onto bare land before the rains",

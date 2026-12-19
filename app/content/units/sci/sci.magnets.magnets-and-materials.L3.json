@@ -650,7 +650,11 @@
       },
       {
        "f": "Name one metal a magnet attracts.",
-       "b": "Iron, steel, nickel or cobalt"
+       "b": "Iron, steel, nickel or cobalt",
+       "img": {
+        "src": "media/cards/magnets-and-materials-L3-g1-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Will a magnet attract aluminium foil?",

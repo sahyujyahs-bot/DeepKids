@@ -935,39 +935,75 @@
       },
       {
        "f": "A sheet of paper resting on your hand",
-       "b": "About one twentieth of a newton"
+       "b": "About one twentieth of a newton",
+       "img": {
+        "src": "media/cards/measuring-forces-L3-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A one-rupee coin resting on your hand",
-       "b": "About three hundredths of a newton"
+       "b": "About three hundredths of a newton",
+       "img": {
+        "src": "media/cards/measuring-forces-L3-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tapping a phone screen",
-       "b": "About 1 newton"
+       "b": "About 1 newton",
+       "img": {
+        "src": "media/cards/measuring-forces-L3-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A small apple on your hand",
-       "b": "About 1 newton"
+       "b": "About 1 newton",
+       "img": {
+        "src": "media/cards/measuring-forces-L3-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cricket ball on your hand",
-       "b": "About 1.6 newtons"
+       "b": "About 1.6 newtons",
+       "img": {
+        "src": "media/cards/measuring-forces-L3-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Opening a kitchen drawer",
-       "b": "About 5 newtons"
+       "b": "About 5 newtons",
+       "img": {
+        "src": "media/cards/measuring-forces-L3-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A 1 litre water bottle on your hand",
-       "b": "About 10 newtons"
+       "b": "About 10 newtons",
+       "img": {
+        "src": "media/cards/measuring-forces-L3-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Opening a fridge door",
-       "b": "About 20 newtons"
+       "b": "About 20 newtons",
+       "img": {
+        "src": "media/cards/measuring-forces-L3-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A full school bag on your back",
-       "b": "About 30 newtons"
+       "b": "About 30 newtons",
+       "img": {
+        "src": "media/cards/measuring-forces-L3-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pet cat sitting on your lap",
@@ -991,11 +1027,19 @@
       },
       {
        "f": "A scooter standing on its wheels",
-       "b": "About 1,000 newtons"
+       "b": "About 1,000 newtons",
+       "img": {
+        "src": "media/cards/measuring-forces-L3-g2-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A small car resting on the road",
-       "b": "About 10,000 newtons"
+       "b": "About 10,000 newtons",
+       "img": {
+        "src": "media/cards/measuring-forces-L3-g2-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A big saltwater crocodile's bite",

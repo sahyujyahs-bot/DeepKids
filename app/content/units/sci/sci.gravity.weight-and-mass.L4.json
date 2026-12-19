@@ -531,7 +531,11 @@
       },
       {
        "f": "The weight of that same bag of rice.",
-       "b": "Different. It is about 20 newtons on Earth and about 3 newtons on the Moon."
+       "b": "Different. It is about 20 newtons on Earth and about 3 newtons on the Moon.",
+       "img": {
+        "src": "media/cards/weight-and-mass-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The reading of a digital kitchen scale for 500 grams of sugar.",
@@ -551,7 +555,11 @@
       },
       {
        "f": "The balance point of a cardboard ring.",
-       "b": "Same on the Moon. It depends on the shape of the ring, not on how hard the world pulls."
+       "b": "Same on the Moon. It depends on the shape of the ring, not on how hard the world pulls.",
+       "img": {
+        "src": "media/cards/weight-and-mass-L4-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The angle at which a tall vase tips over.",
@@ -571,7 +579,11 @@
       },
       {
        "f": "The mass of a shopkeeper's iron one-kilogram weight.",
-       "b": "Same on the Moon. It is still 1 kilogram of iron."
+       "b": "Same on the Moon. It is still 1 kilogram of iron.",
+       "img": {
+        "src": "media/cards/weight-and-mass-L4-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "What a bathroom scale shows when you stand on it, in kilograms.",
@@ -583,7 +595,11 @@
       },
       {
        "f": "How long a pendulum takes to swing once.",
-       "b": "Different. With less pull, it swings back more slowly, about 2.5 times as long."
+       "b": "Different. With less pull, it swings back more slowly, about 2.5 times as long.",
+       "img": {
+        "src": "media/cards/weight-and-mass-L4-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The size of the dent a ball makes in dough when it is dropped.",
@@ -591,7 +607,11 @@
       },
       {
        "f": "The mass of a litre of water.",
-       "b": "Same on the Moon. It is still about 1 kilogram of water."
+       "b": "Same on the Moon. It is still about 1 kilogram of water.",
+       "img": {
+        "src": "media/cards/weight-and-mass-L4-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The weight of an astronaut wearing a heavy space suit.",
@@ -607,11 +627,19 @@
       },
       {
        "f": "The sugar in a cup of tea.",
-       "b": "Same on the Moon. Sugar does not change with the world."
+       "b": "Same on the Moon. Sugar does not change with the world.",
+       "img": {
+        "src": "media/cards/weight-and-mass-L4-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "How fast a dropped pencil reaches the floor.",
-       "b": "Different. It falls more slowly on the Moon, so it takes longer to land."
+       "b": "Different. It falls more slowly on the Moon, so it takes longer to land.",
+       "img": {
+        "src": "media/cards/weight-and-mass-L4-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -621,35 +649,67 @@
      "items": [
       {
        "f": "Earth",
-       "b": "about 9.8 newtons for each kilogram"
+       "b": "about 9.8 newtons for each kilogram",
+       "img": {
+        "src": "media/cards/weight-and-mass-L4-g1-1-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon",
-       "b": "about 1.6 newtons for each kilogram"
+       "b": "about 1.6 newtons for each kilogram",
+       "img": {
+        "src": "media/cards/weight-and-mass-L4-g1-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mars",
-       "b": "about 3.7 newtons for each kilogram"
+       "b": "about 3.7 newtons for each kilogram",
+       "img": {
+        "src": "media/cards/weight-and-mass-L4-g1-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Venus",
-       "b": "about 8.9 newtons for each kilogram"
+       "b": "about 8.9 newtons for each kilogram",
+       "img": {
+        "src": "media/cards/weight-and-mass-L4-g1-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Jupiter, at the cloud tops",
-       "b": "about 25 newtons for each kilogram"
+       "b": "about 25 newtons for each kilogram",
+       "img": {
+        "src": "media/cards/weight-and-mass-L4-g1-1-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Saturn, at the cloud tops",
-       "b": "about 10 newtons for each kilogram"
+       "b": "about 10 newtons for each kilogram",
+       "img": {
+        "src": "media/cards/weight-and-mass-L4-g1-1-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mercury",
-       "b": "about 3.7 newtons for each kilogram"
+       "b": "about 3.7 newtons for each kilogram",
+       "img": {
+        "src": "media/cards/weight-and-mass-L4-g1-1-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The surface of the Sun",
-       "b": "about 274 newtons for each kilogram"
+       "b": "about 274 newtons for each kilogram",
+       "img": {
+        "src": "media/cards/weight-and-mass-L4-g1-1-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

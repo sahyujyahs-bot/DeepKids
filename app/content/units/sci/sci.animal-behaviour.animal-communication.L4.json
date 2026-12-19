@@ -435,7 +435,11 @@
       },
       {
        "f": "A peacock raises his train and shakes it.",
-       "b": "Sight. The display is for a peahen who is choosing a mate."
+       "b": "Sight. The display is for a peahen who is choosing a mate.",
+       "img": {
+        "src": "media/cards/animal-communication-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A koel calls 'ku-oo, ku-oo' from a mango tree at dawn.",

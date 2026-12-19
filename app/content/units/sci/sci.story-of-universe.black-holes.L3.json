@@ -998,7 +998,11 @@
       },
       {
        "f": "A black hole, at its edge",
-       "b": "Escape speed: the speed of light, about 3 lakh kilometres a second. Light goes at exactly this speed, so it just fails to get out. To escape, a traveller must be faster than this, and nothing is."
+       "b": "Escape speed: the speed of light, about 3 lakh kilometres a second. Light goes at exactly this speed, so it just fails to get out. To escape, a traveller must be faster than this, and nothing is.",
+       "img": {
+        "src": "media/cards/black-holes-L3-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1008,15 +1012,27 @@
      "items": [
       {
        "f": "A cricket ball from a fast bowler",
-       "b": "About 40 metres a second, less than one twentieth of a kilometre a second"
+       "b": "About 40 metres a second, less than one twentieth of a kilometre a second",
+       "img": {
+        "src": "media/cards/black-holes-L3-g1-1-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bullet",
-       "b": "About 1 kilometre a second"
+       "b": "About 1 kilometre a second",
+       "img": {
+        "src": "media/cards/black-holes-L3-g1-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A spacecraft leaving for Mars",
-       "b": "A little over 11 kilometres a second"
+       "b": "A little over 11 kilometres a second",
+       "img": {
+        "src": "media/cards/black-holes-L3-g1-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Parker Solar Probe, the fastest spacecraft so far",
@@ -1024,7 +1040,11 @@
       },
       {
        "f": "A beam of light",
-       "b": "About 3 lakh kilometres a second"
+       "b": "About 3 lakh kilometres a second",
+       "img": {
+        "src": "media/cards/black-holes-L3-g1-1-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A jet aeroplane at top speed",

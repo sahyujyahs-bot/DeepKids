@@ -587,7 +587,11 @@
       },
       {
        "f": "A woollen sweater",
-       "b": "Air is trapped between the woollen fibres."
+       "b": "Air is trapped between the woollen fibres.",
+       "img": {
+        "src": "media/cards/air-around-us-L3-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Bubble wrap",
@@ -599,35 +603,67 @@
       },
       {
        "f": "A fluffy idli",
-       "b": "Gas is in its many holes. That is why it is fluffy."
+       "b": "Gas is in its many holes. That is why it is fluffy.",
+       "img": {
+        "src": "media/cards/air-around-us-L3-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A glass of water",
-       "b": "A little air is dissolved in the water. Fish take oxygen from that air."
+       "b": "A little air is dissolved in the water. Fish take oxygen from that air.",
+       "img": {
+        "src": "media/cards/air-around-us-L3-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel spoon",
-       "b": "No air inside. Air is only around it."
+       "b": "No air inside. Air is only around it.",
+       "img": {
+        "src": "media/cards/air-around-us-L3-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A glass marble",
-       "b": "No air inside. Air is only around it."
+       "b": "No air inside. Air is only around it.",
+       "img": {
+        "src": "media/cards/air-around-us-L3-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A brick",
-       "b": "Air is in its tiny holes."
+       "b": "Air is in its tiny holes.",
+       "img": {
+        "src": "media/cards/air-around-us-L3-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pillow",
-       "b": "Air is between the cotton fibres."
+       "b": "Air is between the cotton fibres.",
+       "img": {
+        "src": "media/cards/air-around-us-L3-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cycle tyre",
-       "b": "Compressed air is inside."
+       "b": "Compressed air is inside.",
+       "img": {
+        "src": "media/cards/air-around-us-L3-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mangrove breathing root",
-       "b": "Air goes down the breathing root to the roots in the mud."
+       "b": "Air goes down the breathing root to the roots in the mud.",
+       "img": {
+        "src": "media/cards/air-around-us-L3-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A leaf",
@@ -639,23 +675,43 @@
       },
       {
        "f": "A balloon",
-       "b": "Air is inside."
+       "b": "Air is inside.",
+       "img": {
+        "src": "media/cards/air-around-us-L3-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A packet of chips",
-       "b": "Gas is inside, so the chips do not break."
+       "b": "Gas is inside, so the chips do not break.",
+       "img": {
+        "src": "media/cards/air-around-us-L3-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mattress",
-       "b": "Air is in the foam or coir."
+       "b": "Air is in the foam or coir.",
+       "img": {
+        "src": "media/cards/air-around-us-L3-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A coconut, before you shake it",
-       "b": "Air is above the water inside, which is why it sloshes when you shake it."
+       "b": "Air is above the water inside, which is why it sloshes when you shake it.",
+       "img": {
+        "src": "media/cards/air-around-us-L3-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A stone",
-       "b": "Very little or no air inside."
+       "b": "Very little or no air inside.",
+       "img": {
+        "src": "media/cards/air-around-us-L3-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

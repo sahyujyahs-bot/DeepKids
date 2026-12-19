@@ -619,27 +619,51 @@
       },
       {
        "f": "An empty glass jam jar",
-       "b": "REUSE. It can store rava, dal or pencils."
+       "b": "REUSE. It can store rava, dal or pencils.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L3-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Yesterday's newspaper",
-       "b": "KABADIWALA. It is sold and made into new paper."
+       "b": "KABADIWALA. It is sold and made into new paper.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L3-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plastic straw",
-       "b": "REDUCE. Say 'No straw, please', so it is never used."
+       "b": "REDUCE. Say 'No straw, please', so it is never used.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L3-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A shirt with a missing button",
-       "b": "REPAIR. Five minutes with a needle and thread, and the shirt works again."
+       "b": "REPAIR. Five minutes with a needle and thread, and the shirt works again.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L3-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A rinsed, dry milk packet",
-       "b": "KABADIWALA. Clean, dry plastic can be sold and recycled."
+       "b": "KABADIWALA. Clean, dry plastic can be sold and recycled.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L3-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A chips packet, shiny inside",
-       "b": "DUMP. Its layers of plastic and metal are stuck together, so almost nobody recycles it. The real answer comes earlier: REDUCE, by not buying it."
+       "b": "DUMP. Its layers of plastic and metal are stuck together, so almost nobody recycles it. The real answer comes earlier: REDUCE, by not buying it.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L3-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel tumbler with a dent",
@@ -647,35 +671,67 @@
       },
       {
        "f": "A cardboard shoebox",
-       "b": "REUSE. It can keep toys or school things."
+       "b": "REUSE. It can keep toys or school things.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L3-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Coffee grounds after making filter coffee",
-       "b": "COMPOST. Microbes feed on them and make soil."
+       "b": "COMPOST. Microbes feed on them and make soil.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L3-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An old AA battery",
-       "b": "HAZARD. It holds harmful chemicals. It must go to a special collection point, never in the dustbin."
+       "b": "HAZARD. It holds harmful chemicals. It must go to a special collection point, never in the dustbin.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L3-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A broken glass bangle",
-       "b": "REUSE. Press the pieces into a mosaic, as Nek Chand did. If you cannot, wrap them in paper so nobody is cut."
+       "b": "REUSE. Press the pieces into a mosaic, as Nek Chand did. If you cannot, wrap them in paper so nobody is cut.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L3-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cotton T-shirt that is too small",
-       "b": "REUSE. Give it to a younger child, or use it as a duster."
+       "b": "REUSE. Give it to a younger child, or use it as a duster.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L3-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plastic water bottle",
-       "b": "KABADIWALA. Hard plastic is sold on to be recycled."
+       "b": "KABADIWALA. Hard plastic is sold on to be recycled.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L3-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A drinks can",
-       "b": "KABADIWALA. Metal can be melted and made into new cans again and again."
+       "b": "KABADIWALA. Metal can be melted and made into new cans again and again.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L3-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cycle tube with a puncture",
-       "b": "REPAIR. A puncture shop finds the hole with bubbles in water and patches it."
+       "b": "REPAIR. A puncture shop finds the hole with bubbles in water and patches it.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L3-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A school notebook with empty pages at the back",
@@ -683,7 +739,11 @@
       },
       {
        "f": "Dry fallen leaves",
-       "b": "COMPOST. They rot into soil."
+       "b": "COMPOST. They rot into soil.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L3-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A torn chappal strap",
@@ -691,11 +751,19 @@
       },
       {
        "f": "A pooja flower garland",
-       "b": "COMPOST. Flowers rot into soil."
+       "b": "COMPOST. Flowers rot into soil.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L3-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A used tube light",
-       "b": "HAZARD. An old tube light holds a little mercury, a harmful metal. It needs a special collection point."
+       "b": "HAZARD. An old tube light holds a little mercury, a harmful metal. It needs a special collection point.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L3-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pizza box with cheese stuck on it",
@@ -703,19 +771,35 @@
       },
       {
        "f": "A toy car with one wheel missing",
-       "b": "REPAIR. Make or glue on a new wheel, for example from a bottle cap."
+       "b": "REPAIR. Make or glue on a new wheel, for example from a bottle cap.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L3-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Shiny gift-wrapping paper",
-       "b": "REDUCE. Shiny paper cannot be recycled. Wrap gifts in cloth or newspaper instead."
+       "b": "REDUCE. Shiny paper cannot be recycled. Wrap gifts in cloth or newspaper instead.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L3-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A thin plastic carry bag",
-       "b": "REDUCE. Carry a cloth bag, so you never need it."
+       "b": "REDUCE. Carry a cloth bag, so you never need it.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L3-g1-0-24.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Eggshells",
-       "b": "COMPOST. They rot into soil."
+       "b": "COMPOST. They rot into soil.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L3-g1-0-25.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "TEST IT: knock a glass bottle and a plastic bottle with your fingernail. Can you hear which is which?",

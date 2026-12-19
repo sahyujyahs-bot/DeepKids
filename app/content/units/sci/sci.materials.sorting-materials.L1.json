@@ -946,31 +946,59 @@
      "items": [
       {
        "f": "A steel tumbler",
-       "b": "Metal"
+       "b": "Metal",
+       "img": {
+        "src": "media/cards/sorting-materials-L1-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pencil",
-       "b": "Not metal. It is mostly wood."
+       "b": "Not metal. It is mostly wood.",
+       "img": {
+        "src": "media/cards/sorting-materials-L1-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A key",
-       "b": "Metal"
+       "b": "Metal",
+       "img": {
+        "src": "media/cards/sorting-materials-L1-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cotton towel",
-       "b": "Not metal. It is cloth."
+       "b": "Not metal. It is cloth.",
+       "img": {
+        "src": "media/cards/sorting-materials-L1-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A one-rupee coin",
-       "b": "Metal"
+       "b": "Metal",
+       "img": {
+        "src": "media/cards/sorting-materials-L1-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plastic bucket",
-       "b": "Not metal. It is plastic."
+       "b": "Not metal. It is plastic.",
+       "img": {
+        "src": "media/cards/sorting-materials-L1-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A safety pin",
-       "b": "Metal"
+       "b": "Metal",
+       "img": {
+        "src": "media/cards/sorting-materials-L1-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A newspaper",
@@ -978,35 +1006,67 @@
       },
       {
        "f": "A steel katori",
-       "b": "Metal"
+       "b": "Metal",
+       "img": {
+        "src": "media/cards/sorting-materials-L1-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A glass bangle",
-       "b": "Not metal. It is glass."
+       "b": "Not metal. It is glass.",
+       "img": {
+        "src": "media/cards/sorting-materials-L1-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pressure cooker",
-       "b": "Mostly metal, with a plastic handle and a rubber ring. Both baskets are right."
+       "b": "Mostly metal, with a plastic handle and a rubber ring. Both baskets are right.",
+       "img": {
+        "src": "media/cards/sorting-materials-L1-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A wooden rolling pin",
-       "b": "Not metal. It is wood."
+       "b": "Not metal. It is wood.",
+       "img": {
+        "src": "media/cards/sorting-materials-L1-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Kitchen foil",
-       "b": "Metal. It is a very thin sheet of aluminium."
+       "b": "Metal. It is a very thin sheet of aluminium.",
+       "img": {
+        "src": "media/cards/sorting-materials-L1-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A chips packet",
-       "b": "Not metal. It is mostly plastic, with a very thin shiny coat inside."
+       "b": "Not metal. It is mostly plastic, with a very thin shiny coat inside.",
+       "img": {
+        "src": "media/cards/sorting-materials-L1-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel spoon",
-       "b": "Metal"
+       "b": "Metal",
+       "img": {
+        "src": "media/cards/sorting-materials-L1-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A chiratta ladle made from a coconut shell",
-       "b": "Not metal. The bowl is coconut shell and the handle is wood."
+       "b": "Not metal. The bowl is coconut shell and the handle is wood.",
+       "img": {
+        "src": "media/cards/sorting-materials-L1-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1098,11 +1158,19 @@
      "items": [
       {
        "f": "A steel spoon",
-       "b": "Metal. Stand stiff and straight, like a steel rod."
+       "b": "Metal. Stand stiff and straight, like a steel rod.",
+       "img": {
+        "src": "media/cards/sorting-materials-L1-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A dupatta",
-       "b": "Cloth. Flop and wave your arms softly, like cloth in the wind."
+       "b": "Cloth. Flop and wave your arms softly, like cloth in the wind.",
+       "img": {
+        "src": "media/cards/sorting-materials-L1-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A newspaper",
@@ -1110,23 +1178,43 @@
       },
       {
        "f": "A rubber band",
-       "b": "Rubber. Stretch your arms wide, then spring back in."
+       "b": "Rubber. Stretch your arms wide, then spring back in.",
+       "img": {
+        "src": "media/cards/sorting-materials-L1-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A wooden plank",
-       "b": "Wood. Lie flat and stiff on the floor, like a plank."
+       "b": "Wood. Lie flat and stiff on the floor, like a plank.",
+       "img": {
+        "src": "media/cards/sorting-materials-L1-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plastic bottle",
-       "b": "Plastic. Squeeze in a little, then pop back out."
+       "b": "Plastic. Squeeze in a little, then pop back out.",
+       "img": {
+        "src": "media/cards/sorting-materials-L1-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A glass bangle",
-       "b": "Glass. Stay very, very still and careful, so you don't break."
+       "b": "Glass. Stay very, very still and careful, so you don't break.",
+       "img": {
+        "src": "media/cards/sorting-materials-L1-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A ball of atta dough",
-       "b": "Dough. Squash down slowly and stay squashed."
+       "b": "Dough. Squash down slowly and stay squashed.",
+       "img": {
+        "src": "media/cards/sorting-materials-L1-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

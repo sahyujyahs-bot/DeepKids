@@ -783,7 +783,11 @@
      "items": [
       {
        "f": "Small stones in a plate of rice.",
-       "b": "PHYSICAL. A hard object that can break a tooth. Pick and wash the rice before cooking."
+       "b": "PHYSICAL. A hard object that can break a tooth. Pick and wash the rice before cooking.",
+       "img": {
+        "src": "media/cards/food-safety-L4-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cooked rice left in a pot on the counter all night in May.",
@@ -791,7 +795,11 @@
       },
       {
        "f": "Groundnuts with grey-green dust on them.",
-       "b": "CHEMICAL. A mould has made a toxin called aflatoxin, and cooking does not remove it. Throw them away."
+       "b": "CHEMICAL. A mould has made a toxin called aflatoxin, and cooking does not remove it. Throw them away.",
+       "img": {
+        "src": "media/cards/food-safety-L4-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pesticide spray still on the skin of an unwashed brinjal.",
@@ -811,7 +819,11 @@
       },
       {
        "f": "A long hair in the dal.",
-       "b": "PHYSICAL. It is rarely harmful, but it shows the cook's hair was not tied back or covered. Tie back or cover the hair."
+       "b": "PHYSICAL. It is rarely harmful, but it shows the cook's hair was not tied back or covered. Tie back or cover the hair.",
+       "img": {
+        "src": "media/cards/food-safety-L4-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cook with an uncovered cut on her finger mixing a salad.",
@@ -843,7 +855,11 @@
       },
       {
        "f": "A potato with green patches and sprouts.",
-       "b": "CHEMICAL. The green parts hold a natural poison called solanine. Cut away the green parts and the sprouts, or throw the potato away."
+       "b": "CHEMICAL. The green parts hold a natural poison called solanine. Cut away the green parts and the sprouts, or throw the potato away.",
+       "img": {
+        "src": "media/cards/food-safety-L4-g2-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Salad washed with water from a tank that has not been cleaned for years.",

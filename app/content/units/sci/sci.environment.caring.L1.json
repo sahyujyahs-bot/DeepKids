@@ -277,15 +277,27 @@
      "items": [
       {
        "f": "Toffee wrapper",
-       "b": "Wind: flies far. Rain: floats away to the drain."
+       "b": "Wind: flies far. Rain: floats away to the drain.",
+       "img": {
+        "src": "media/cards/caring-L1-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Thin plastic bag",
-       "b": "Wind: flies and catches on trees. Rain: floats far."
+       "b": "Wind: flies and catches on trees. Rain: floats far.",
+       "img": {
+        "src": "media/cards/caring-L1-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Paper cup",
-       "b": "Wind: tumbles along the ground. Rain: floats a little way, then goes soggy and stays."
+       "b": "Wind: tumbles along the ground. Rain: floats a little way, then goes soggy and stays.",
+       "img": {
+        "src": "media/cards/caring-L1-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Chips packet",
@@ -293,27 +305,51 @@
       },
       {
        "f": "Dry leaf",
-       "b": "Wind: flies. Rain: floats a little way."
+       "b": "Wind: flies. Rain: floats a little way.",
+       "img": {
+        "src": "media/cards/caring-L1-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Scrap of newspaper",
-       "b": "Wind: flies. Rain: goes soggy and sticks down, so it stays."
+       "b": "Wind: flies. Rain: goes soggy and sticks down, so it stays.",
+       "img": {
+        "src": "media/cards/caring-L1-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pebble",
-       "b": "Wind: stays. Rain: stays."
+       "b": "Wind: stays. Rain: stays.",
+       "img": {
+        "src": "media/cards/caring-L1-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Banana peel",
-       "b": "Wind: stays. Rain: stays, or slides a tiny bit."
+       "b": "Wind: stays. Rain: stays, or slides a tiny bit.",
+       "img": {
+        "src": "media/cards/caring-L1-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Steel spoon",
-       "b": "Wind: stays. Rain: stays."
+       "b": "Wind: stays. Rain: stays.",
+       "img": {
+        "src": "media/cards/caring-L1-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Coconut shell",
-       "b": "Wind: stays. Rain: stays."
+       "b": "Wind: stays. Rain: stays.",
+       "img": {
+        "src": "media/cards/caring-L1-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

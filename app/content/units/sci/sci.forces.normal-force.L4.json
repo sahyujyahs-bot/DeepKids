@@ -1764,7 +1764,11 @@
      "items": [
       {
        "f": "FORCE. The table pushes the book up.",
-       "b": "Partner: The book pushes the table down."
+       "b": "Partner: The book pushes the table down.",
+       "img": {
+        "src": "media/cards/normal-force-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "FORCE. Your back foot pushes the ground backward.",
@@ -1780,11 +1784,19 @@
       },
       {
        "f": "FORCE. The Earth pulls an apple down.",
-       "b": "Partner: The apple pulls the Earth up."
+       "b": "Partner: The apple pulls the Earth up.",
+       "img": {
+        "src": "media/cards/normal-force-L4-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "FORCE. A magnet pulls a steel pin.",
-       "b": "Partner: The pin pulls the magnet."
+       "b": "Partner: The pin pulls the magnet.",
+       "img": {
+        "src": "media/cards/normal-force-L4-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "FORCE. A bat hits a ball with 500 newtons.",
@@ -1792,7 +1804,11 @@
       },
       {
        "f": "FORCE. A crow's feet push the branch down.",
-       "b": "Partner: The branch pushes the crow's feet up."
+       "b": "Partner: The branch pushes the crow's feet up.",
+       "img": {
+        "src": "media/cards/normal-force-L4-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "FORCE. The wall pushes your hands away.",

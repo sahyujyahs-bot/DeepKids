@@ -1099,11 +1099,19 @@
      "items": [
       {
        "f": "a banana peel",
-       "b": "Wet bin. Next stop: a compost pit or a gas plant. Bacteria and fungi eat the peel."
+       "b": "Wet bin. Next stop: a compost pit or a gas plant. Bacteria and fungi eat the peel.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "leftover sambar rice",
-       "b": "Wet bin. Next stop: compost, a gas plant or an animal's bowl. Cooked food rots fast."
+       "b": "Wet bin. Next stop: compost, a gas plant or an animal's bowl. Cooked food rots fast.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "used tea leaves",
@@ -1111,27 +1119,51 @@
       },
       {
        "f": "a wilted marigold garland",
-       "b": "Wet bin. Next stop: compost. Flowers rot and become soil."
+       "b": "Wet bin. Next stop: compost. Flowers rot and become soil.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "onion skins",
-       "b": "Wet bin. Next stop: compost. Skins rot slowly but they do rot."
+       "b": "Wet bin. Next stop: compost. Skins rot slowly but they do rot.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "eggshells",
-       "b": "Wet bin. Next stop: compost. The shell gives soil a little calcium."
+       "b": "Wet bin. Next stop: compost. The shell gives soil a little calcium.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "dried curry leaves",
-       "b": "Wet bin. Next stop: compost. They crumble into the heap."
+       "b": "Wet bin. Next stop: compost. They crumble into the heap.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a stale roti",
-       "b": "Wet bin. Next stop: compost, or a cow or crow if put out clean. Hungry animals eat it fast."
+       "b": "Wet bin. Next stop: compost, or a cow or crow if put out clean. Hungry animals eat it fast.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "lemon peels",
-       "b": "Wet bin. Next stop: compost. A few peels at a time is fine."
+       "b": "Wet bin. Next stop: compost. A few peels at a time is fine.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "vegetable cuttings",
@@ -1139,35 +1171,67 @@
       },
       {
        "f": "a clean plastic bottle with its cap",
-       "b": "Dry bin. Next stop: a waste picker, then a dealer, then a factory that makes thread."
+       "b": "Dry bin. Next stop: a waste picker, then a dealer, then a factory that makes thread.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a milk packet, rinsed and dried",
-       "b": "Dry bin. Next stop: a waste picker, then a factory that makes pipes and sheets. Rinsing keeps the sack clean."
+       "b": "Dry bin. Next stop: a waste picker, then a factory that makes pipes and sheets. Rinsing keeps the sack clean.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a newspaper",
-       "b": "Dry bin. Next stop: a waste picker, then a paper mill. It must stay dry."
+       "b": "Dry bin. Next stop: a waste picker, then a paper mill. It must stay dry.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "an empty steel tin",
-       "b": "Dry bin. Next stop: a waste picker, then a metal dealer who melts it."
+       "b": "Dry bin. Next stop: a waste picker, then a metal dealer who melts it.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a cardboard box, flattened",
-       "b": "Dry bin. Next stop: a waste picker, then a paper mill. Flat boxes are easy to carry."
+       "b": "Dry bin. Next stop: a waste picker, then a paper mill. Flat boxes are easy to carry.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a torn cotton T-shirt",
-       "b": "Dry bin. Next stop: a cloth dealer or a rag shop. It can also be cut up and reused at home."
+       "b": "Dry bin. Next stop: a cloth dealer or a rag shop. It can also be cut up and reused at home.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a whole glass jar, rinsed",
-       "b": "Dry bin, handed over with care. Next stop: a waste picker and a glass factory. A grown-up carries glass."
+       "b": "Dry bin, handed over with care. Next stop: a waste picker and a glass factory. A grown-up carries glass.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a shiny chips packet",
-       "b": "Dry bin. Next stop: very often none. It is plastic and foil stuck together, so almost nobody can recycle it."
+       "b": "Dry bin. Next stop: very often none. It is plastic and foil stuck together, so almost nobody can recycle it.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a broken plastic toy",
@@ -1175,15 +1239,27 @@
       },
       {
        "f": "a worn-out chappal",
-       "b": "Dry bin. Next stop: a waste picker or a cobbler's scrap heap. Rubber and cloth parts can be used again."
+       "b": "Dry bin. Next stop: a waste picker or a cobbler's scrap heap. Rubber and cloth parts can be used again.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "an egg tray made of pressed paper",
-       "b": "Dry bin. Next stop: a paper mill, or the garden, where it breaks down in damp soil."
+       "b": "Dry bin. Next stop: a paper mill, or the garden, where it breaks down in damp soil.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a finished school notebook",
-       "b": "Dry bin. Next stop: a waste picker, then a paper mill. Better still, use the clean pages first."
+       "b": "Dry bin. Next stop: a waste picker, then a paper mill. Better still, use the clean pages first.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a clean steel spoon with a bent handle",
@@ -1191,23 +1267,43 @@
       },
       {
        "f": "an old rubber band",
-       "b": "Dry bin. Next stop: very often a dump. Reusing it is better."
+       "b": "Dry bin. Next stop: very often a dump. Reusing it is better.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a used bandage, wrapped in paper",
-       "b": "Harmful bin. Next stop: a sealed bag taken by the city's special van. Only a grown-up handles it."
+       "b": "Harmful bin. Next stop: a sealed bag taken by the city's special van. Only a grown-up handles it.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-24.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "an old medicine strip with tablets left",
-       "b": "Harmful bin. Next stop: a special collection point. Some pharmacies and health centres take old medicine, so ask. Never throw tablets into the drain."
+       "b": "Harmful bin. Next stop: a special collection point. Some pharmacies and health centres take old medicine, so ask. Never throw tablets into the drain.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-25.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a small battery from a clock",
-       "b": "Harmful bin. Next stop: an e-waste collection point. Batteries hold metals that poison soil."
+       "b": "Harmful bin. Next stop: an e-waste collection point. Batteries hold metals that poison soil.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-26.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a broken tube light, wrapped in newspaper",
-       "b": "Harmful bin. Next stop: a collection point for lamps. A grown-up wraps it and carries it."
+       "b": "Harmful bin. Next stop: a collection point for lamps. A grown-up wraps it and carries it.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-27.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a used sanitary pad, wrapped",
@@ -1231,11 +1327,19 @@
       },
       {
        "f": "Argue card: a coconut shell",
-       "b": "Both answers can be defended. A shell comes from a coconut palm, so the shell counts as wet waste, but it rots very slowly. Many towns ask for shells in dry waste. Your town's rule decides, so find out what it is."
+       "b": "Both answers can be defended. A shell comes from a coconut palm, so the shell counts as wet waste, but it rots very slowly. Many towns ask for shells in dry waste. Your town's rule decides, so find out what it is.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-33.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Argue card: a used paper tea bag",
-       "b": "Both answers can be defended. The tea inside is wet waste. Many tea bags have a plastic mesh, which is dry waste. Empty the leaves into wet and put the bag where your town says."
+       "b": "Both answers can be defended. The tea inside is wet waste. Many tea bags have a plastic mesh, which is dry waste. Empty the leaves into wet and put the bag where your town says.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-34.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Argue card: a banana-leaf plate with food stuck on it",

@@ -450,11 +450,19 @@
      "items": [
       {
        "f": "A red blood cell.",
-       "b": "STOPPED. A red blood cell is far too big for the holes in the filter. It stays in the blood."
+       "b": "STOPPED. A red blood cell is far too big for the holes in the filter. It stays in the blood.",
+       "img": {
+        "src": "media/cards/kidneys-and-waste-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A white blood cell, which fights germs.",
-       "b": "STOPPED. A white blood cell is even bigger than a red one. It stays in the blood."
+       "b": "STOPPED. A white blood cell is even bigger than a red one. It stays in the blood.",
+       "img": {
+        "src": "media/cards/kidneys-and-waste-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A platelet, a tiny piece of a cell that helps blood to clot.",
@@ -470,7 +478,11 @@
       },
       {
        "f": "Sugar, on an ordinary day.",
-       "b": "BACK. Sugar passes the filter. Then the tube takes all of it back, because cells need sugar for energy."
+       "b": "BACK. Sugar passes the filter. Then the tube takes all of it back, because cells need sugar for energy.",
+       "img": {
+        "src": "media/cards/kidneys-and-waste-L4-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sugar, just after you have eaten a ripe banana.",
@@ -498,7 +510,11 @@
       },
       {
        "f": "Water, on an ordinary day.",
-       "b": "BACK. On an ordinary day about 99 of every 100 parts of the water return to the blood."
+       "b": "BACK. On an ordinary day about 99 of every 100 parts of the water return to the blood.",
+       "img": {
+        "src": "media/cards/kidneys-and-waste-L4-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Urea, the waste from using protein.",
@@ -518,7 +534,11 @@
       },
       {
        "f": "Potassium. You have just drunk two tender coconuts.",
-       "b": "OUT. Tender coconut water is rich in potassium. The tube sends the extra out."
+       "b": "OUT. Tender coconut water is rich in potassium. The tube sends the extra out.",
+       "img": {
+        "src": "media/cards/kidneys-and-waste-L4-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Vitamin C. You have just eaten four amla, far more than you need.",
@@ -679,7 +699,11 @@
       },
       {
        "f": "The extra water from three tumblers of buttermilk.",
-       "b": "KIDNEYS. The kidneys take back less water, and you pass more urine."
+       "b": "KIDNEYS. The kidneys take back less water, and you pass more urine.",
+       "img": {
+        "src": "media/cards/kidneys-and-waste-L4-g2-1-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The mist on a cold steel tumbler when you breathe on it.",

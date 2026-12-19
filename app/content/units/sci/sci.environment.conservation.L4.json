@@ -814,23 +814,43 @@
      "items": [
       {
        "f": "Njavara",
-       "b": "A rice of Kerala with a red-brown grain, used in food and in traditional Ayurvedic treatment."
+       "b": "A rice of Kerala with a red-brown grain, used in food and in traditional Ayurvedic treatment.",
+       "img": {
+        "src": "media/cards/conservation-L4-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mapillai Samba",
-       "b": "A red rice of Tamil Nadu. Its name means the groom's samba."
+       "b": "A red rice of Tamil Nadu. Its name means the groom's samba.",
+       "img": {
+        "src": "media/cards/conservation-L4-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Gobindobhog",
-       "b": "A small, sweet-smelling white rice of West Bengal, used for payesh. In this game it sells for double."
+       "b": "A small, sweet-smelling white rice of West Bengal, used for payesh. In this game it sells for double.",
+       "img": {
+        "src": "media/cards/conservation-L4-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Chak-hao",
-       "b": "A black rice of Manipur that turns purple when cooked."
+       "b": "A black rice of Manipur that turns purple when cooked.",
+       "img": {
+        "src": "media/cards/conservation-L4-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Kala Namak",
-       "b": "A scented rice grown in the Terai region of Uttar Pradesh."
+       "b": "A scented rice grown in the Terai region of Uttar Pradesh.",
+       "img": {
+        "src": "media/cards/conservation-L4-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

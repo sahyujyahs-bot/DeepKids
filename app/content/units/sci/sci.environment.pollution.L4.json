@@ -481,15 +481,27 @@
      "items": [
       {
        "f": "A plastic bag floating on a pond.",
-       "b": "Net or skimmer. It floats and it is big, so a net lifts it out."
+       "b": "Net or skimmer. It floats and it is big, so a net lifts it out.",
+       "img": {
+        "src": "media/cards/pollution-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mud washed into a stream by monsoon rain.",
-       "b": "Settle, then cloth. Mud grains sink if the water stands still, and a cloth catches the grains that are left."
+       "b": "Settle, then cloth. Mud grains sink if the water stands still, and a cloth catches the grains that are left.",
+       "img": {
+        "src": "media/cards/pollution-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Salt dissolved in a tumbler of water.",
-       "b": "Neither works. Dissolved salt is split into single tiny pieces. No net or cloth can hold them. Evaporation or special filters are needed."
+       "b": "Neither works. Dissolved salt is split into single tiny pieces. No net or cloth can hold them. Evaporation or special filters are needed.",
+       "img": {
+        "src": "media/cards/pollution-L4-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Coconut shells and flower garlands left floating on a lake after a festival.",
@@ -501,7 +513,11 @@
       },
       {
        "f": "Tea leaves floating in a cup of tea.",
-       "b": "Net or skimmer. A tea strainer is a tiny net. It catches the big bits."
+       "b": "Net or skimmer. A tea strainer is a tiny net. It catches the big bits.",
+       "img": {
+        "src": "media/cards/pollution-L4-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fine silt from a building site that makes rainwater cloudy.",
@@ -521,7 +537,11 @@
       },
       {
        "f": "Dead leaves floating on a stream.",
-       "b": "Net or skimmer. They float and they are big, so a net lifts them out."
+       "b": "Net or skimmer. They float and they are big, so a net lifts them out.",
+       "img": {
+        "src": "media/cards/pollution-L4-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Turmeric powder stirred into a glass of water so that it turns yellow and cloudy.",
@@ -537,7 +557,11 @@
       },
       {
        "f": "Pieces of thermocol floating on a lake.",
-       "b": "Net or skimmer. They float and are big, so a net lifts them out."
+       "b": "Net or skimmer. They float and are big, so a net lifts them out.",
+       "img": {
+        "src": "media/cards/pollution-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Germs from sewage swimming in a pond.",
@@ -557,7 +581,11 @@
       },
       {
        "f": "Rice husk and straw floating on a canal.",
-       "b": "Net or skimmer. They float and they are big, so a net lifts them out."
+       "b": "Net or skimmer. They float and they are big, so a net lifts them out.",
+       "img": {
+        "src": "media/cards/pollution-L4-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Arsenic dissolved in well water in parts of the Ganga plains.",
@@ -565,7 +593,11 @@
       },
       {
        "f": "Chalk dust shaken into a bucket of water.",
-       "b": "Settle, then cloth. The dust sinks slowly. A cloth or filter paper catches what is left once it settles."
+       "b": "Settle, then cloth. The dust sinks slowly. A cloth or filter paper catches what is left once it settles.",
+       "img": {
+        "src": "media/cards/pollution-L4-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Plastic bottles and rubbish stuck at a drain grill.",

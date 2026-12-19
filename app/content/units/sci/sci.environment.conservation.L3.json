@@ -1016,7 +1016,11 @@
       },
       {
        "f": "Name one thing bees do for crops.",
-       "b": "They pollinate the flowers, so the crops make fruit and seed."
+       "b": "They pollinate the flowers, so the crops make fruit and seed.",
+       "img": {
+        "src": "media/cards/conservation-L3-g1-2-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Name an Indian law that protects animals from cruelty.",

@@ -979,15 +979,27 @@
       },
       {
        "f": "The door of your room",
-       "b": "A few steps away."
+       "b": "A few steps away.",
+       "img": {
+        "src": "media/cards/space-L2-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The nearest shop",
-       "b": "Usually a short walk, a few minutes away."
+       "b": "Usually a short walk, a few minutes away.",
+       "img": {
+        "src": "media/cards/space-L2-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plane high in the sky",
-       "b": "About 10 kilometres up. That is a walk of about 2 hours, if you could walk straight up."
+       "b": "About 10 kilometres up. That is a walk of about 2 hours, if you could walk straight up.",
+       "img": {
+        "src": "media/cards/space-L2-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The International Space Station",
@@ -1019,7 +1031,11 @@
       },
       {
        "f": "The nearest star after the Sun",
-       "b": "So far that its light takes more than 4 years to reach us."
+       "b": "So far that its light takes more than 4 years to reach us.",
+       "img": {
+        "src": "media/cards/space-L2-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Andromeda galaxy",

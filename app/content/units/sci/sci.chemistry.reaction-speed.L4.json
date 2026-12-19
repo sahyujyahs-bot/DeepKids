@@ -2687,7 +2687,11 @@
       },
       {
        "f": "A dosa cooks faster on a hotter tawa.",
-       "b": "Warmth. A hotter tawa gives more particles enough energy to react."
+       "b": "Warmth. A hotter tawa gives more particles enough energy to react.",
+       "img": {
+        "src": "media/cards/reaction-speed-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Swirling a glass of fruit salt makes the fizz stop sooner.",

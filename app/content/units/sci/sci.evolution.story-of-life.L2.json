@@ -936,11 +936,19 @@
      "items": [
       {
        "f": "The Earth forms, hot and rocky.",
-       "b": "1 January on the Year of Life. About 4.5 billion years ago."
+       "b": "1 January on the Year of Life. About 4.5 billion years ago.",
+       "img": {
+        "src": "media/cards/story-of-life-L2-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The first oceans.",
-       "b": "About 9 January. About 4.4 billion years ago."
+       "b": "About 9 January. About 4.4 billion years ago.",
+       "img": {
+        "src": "media/cards/story-of-life-L2-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The first signs of tiny cells, in stromatolites.",
@@ -960,11 +968,19 @@
       },
       {
        "f": "Sea animals with shells, eyes and legs.",
-       "b": "About 18 November. About 540 million years ago."
+       "b": "About 18 November. About 540 million years ago.",
+       "img": {
+        "src": "media/cards/story-of-life-L2-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The first small plants on land.",
-       "b": "About 24 November. About 470 million years ago."
+       "b": "About 24 November. About 470 million years ago.",
+       "img": {
+        "src": "media/cards/story-of-life-L2-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The first animals with four legs walk onto land.",
@@ -972,11 +988,19 @@
       },
       {
        "f": "The first dinosaurs.",
-       "b": "About 13 December. About 230 million years ago."
+       "b": "About 13 December. About 230 million years ago.",
+       "img": {
+        "src": "media/cards/story-of-life-L2-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The first flowers.",
-       "b": "About 21 December. About 130 million years ago."
+       "b": "About 21 December. About 130 million years ago.",
+       "img": {
+        "src": "media/cards/story-of-life-L2-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A huge rock from space hits the Earth. Most dinosaurs die out, but birds live on.",

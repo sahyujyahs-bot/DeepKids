@@ -251,11 +251,19 @@
      "items": [
       {
        "f": "A rainbow in the sky",
-       "b": "Eyes"
+       "b": "Eyes",
+       "img": {
+        "src": "media/cards/five-senses-L1-g1-1-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pressure cooker whistle",
-       "b": "Ears"
+       "b": "Ears",
+       "img": {
+        "src": "media/cards/five-senses-L1-g1-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Jasmine flowers",
@@ -267,7 +275,11 @@
       },
       {
        "f": "A spoon of sugar in your mouth",
-       "b": "Tongue"
+       "b": "Tongue",
+       "img": {
+        "src": "media/cards/five-senses-L1-g1-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A soft kitten",
@@ -287,23 +299,43 @@
       },
       {
        "f": "A hot cup of tea",
-       "b": "Skin, nose and tongue"
+       "b": "Skin, nose and tongue",
+       "img": {
+        "src": "media/cards/five-senses-L1-g1-1-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rain on the window",
-       "b": "Ears and eyes"
+       "b": "Ears and eyes",
+       "img": {
+        "src": "media/cards/five-senses-L1-g1-1-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A lemon cut in half",
-       "b": "Eyes, nose and tongue"
+       "b": "Eyes, nose and tongue",
+       "img": {
+        "src": "media/cards/five-senses-L1-g1-1-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A rough coconut shell",
-       "b": "Skin and eyes"
+       "b": "Skin and eyes",
+       "img": {
+        "src": "media/cards/five-senses-L1-g1-1-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A temple bell",
-       "b": "Ears"
+       "b": "Ears",
+       "img": {
+        "src": "media/cards/five-senses-L1-g1-1-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cold water on your feet",
@@ -311,11 +343,19 @@
       },
       {
        "f": "Fresh dosa on the tawa",
-       "b": "Nose, ears and eyes"
+       "b": "Nose, ears and eyes",
+       "img": {
+        "src": "media/cards/five-senses-L1-g1-1-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Bitter karela",
-       "b": "Tongue"
+       "b": "Tongue",
+       "img": {
+        "src": "media/cards/five-senses-L1-g1-1-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The smell of rain on hot ground",
@@ -323,7 +363,11 @@
       },
       {
        "f": "A mango",
-       "b": "All five best-known senses can tell you something"
+       "b": "All five best-known senses can tell you something",
+       "img": {
+        "src": "media/cards/five-senses-L1-g1-1-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -412,11 +456,19 @@
       },
       {
        "f": "Tear a sheet of newspaper slowly.",
-       "b": "Tearing paper"
+       "b": "Tearing paper",
+       "img": {
+        "src": "media/cards/five-senses-L1-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Stir a spoon round inside a steel tumbler.",
-       "b": "A spoon in a tumbler"
+       "b": "A spoon in a tumbler",
+       "img": {
+        "src": "media/cards/five-senses-L1-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Shake a closed dabba with a little rice in it.",
@@ -428,7 +480,11 @@
       },
       {
        "f": "Close a door gently.",
-       "b": "A door closing"
+       "b": "A door closing",
+       "img": {
+        "src": "media/cards/five-senses-L1-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Brush your hair with a comb near the listener.",
@@ -436,15 +492,27 @@
       },
       {
        "f": "Bite into an apple or a carrot.",
-       "b": "Biting a fruit"
+       "b": "Biting a fruit",
+       "img": {
+        "src": "media/cards/five-senses-L1-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Open and shut a zip on a bag.",
-       "b": "A zip"
+       "b": "A zip",
+       "img": {
+        "src": "media/cards/five-senses-L1-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Bounce a ball on the floor three times.",
-       "b": "A bouncing ball"
+       "b": "A bouncing ball",
+       "img": {
+        "src": "media/cards/five-senses-L1-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rub your palms together fast.",

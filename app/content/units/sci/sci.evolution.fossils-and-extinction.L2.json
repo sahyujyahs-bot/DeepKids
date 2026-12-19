@@ -316,7 +316,11 @@
       },
       {
        "f": "Flat, wide teeth with rough tops.",
-       "b": "The animal ate plants. Flat teeth grind up leaves."
+       "b": "The animal ate plants. Flat teeth grind up leaves.",
+       "img": {
+        "src": "media/cards/fossils-and-extinction-L2-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Many dinosaur eggs in nests close together, in Gujarat.",
@@ -332,7 +336,11 @@
       },
       {
        "f": "Footprints of the same dinosaur, very far apart.",
-       "b": "The dinosaur was moving fast. Longer steps mean faster."
+       "b": "The dinosaur was moving fast. Longer steps mean faster.",
+       "img": {
+        "src": "media/cards/fossils-and-extinction-L2-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A whole tree trunk made of stone, at Sattanur in Tamil Nadu.",
@@ -340,7 +348,11 @@
       },
       {
        "f": "An insect trapped inside a clear yellow lump.",
-       "b": "Sticky tree resin trapped the insect, then went hard. This is called amber."
+       "b": "Sticky tree resin trapped the insect, then went hard. This is called amber.",
+       "img": {
+        "src": "media/cards/fossils-and-extinction-L2-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Feathers pressed into a rock, next to small dinosaur bones.",

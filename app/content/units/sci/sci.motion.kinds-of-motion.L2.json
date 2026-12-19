@@ -898,7 +898,11 @@
      "items": [
       {
        "f": "A Mumbai local train on a straight track",
-       "b": "STRAIGHT"
+       "b": "STRAIGHT",
+       "img": {
+        "src": "media/cards/kinds-of-motion-L2-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A seat on a giant wheel at a mela",
@@ -910,31 +914,59 @@
       },
       {
        "f": "A cradle rocking in the hall",
-       "b": "BACK AND FORTH"
+       "b": "BACK AND FORTH",
+       "img": {
+        "src": "media/cards/kinds-of-motion-L2-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A lift going up",
-       "b": "STRAIGHT"
+       "b": "STRAIGHT",
+       "img": {
+        "src": "media/cards/kinds-of-motion-L2-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The tip of a ceiling fan blade",
-       "b": "ROUND"
+       "b": "ROUND",
+       "img": {
+        "src": "media/cards/kinds-of-motion-L2-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A toothbrush scrubbing teeth",
-       "b": "BACK AND FORTH"
+       "b": "BACK AND FORTH",
+       "img": {
+        "src": "media/cards/kinds-of-motion-L2-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A drawer sliding open",
-       "b": "STRAIGHT"
+       "b": "STRAIGHT",
+       "img": {
+        "src": "media/cards/kinds-of-motion-L2-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The hands of a clock",
-       "b": "ROUND"
+       "b": "ROUND",
+       "img": {
+        "src": "media/cards/kinds-of-motion-L2-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An oar rowing a boat across a river",
-       "b": "BACK AND FORTH"
+       "b": "BACK AND FORTH",
+       "img": {
+        "src": "media/cards/kinds-of-motion-L2-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A coconut falling from a tree",
@@ -946,7 +978,11 @@
       },
       {
        "f": "A cycle on a straight road",
-       "b": "STRAIGHT for the cycle, ROUND for the wheels"
+       "b": "STRAIGHT for the cycle, ROUND for the wheels",
+       "img": {
+        "src": "media/cards/kinds-of-motion-L2-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A sewing machine needle",
@@ -1048,11 +1084,19 @@
       },
       {
        "f": "A football after a kick",
-       "b": "PUSHED"
+       "b": "PUSHED",
+       "img": {
+        "src": "media/cards/kinds-of-motion-L2-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A ceiling fan",
-       "b": "MOTOR"
+       "b": "MOTOR",
+       "img": {
+        "src": "media/cards/kinds-of-motion-L2-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A crow flying off the window grille",
@@ -1064,7 +1108,11 @@
       },
       {
        "f": "A kite in the sky at Sankranti",
-       "b": "PUSHED by the wind, and PULLED by the string"
+       "b": "PUSHED by the wind, and PULLED by the string",
+       "img": {
+        "src": "media/cards/kinds-of-motion-L2-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An auto on the road",
@@ -1076,11 +1124,19 @@
       },
       {
        "f": "A door closing in the wind",
-       "b": "PUSHED by the wind"
+       "b": "PUSHED by the wind",
+       "img": {
+        "src": "media/cards/kinds-of-motion-L2-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A lift going up",
-       "b": "MOTOR"
+       "b": "MOTOR",
+       "img": {
+        "src": "media/cards/kinds-of-motion-L2-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A fish swimming in a pond",
@@ -1096,7 +1152,11 @@
       },
       {
        "f": "Mustard seedlings leaning to the window",
-       "b": "BY THEMSELVES, very slowly"
+       "b": "BY THEMSELVES, very slowly",
+       "img": {
+        "src": "media/cards/kinds-of-motion-L2-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

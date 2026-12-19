@@ -312,47 +312,91 @@
       },
       {
        "f": "Dry onion skin (star card)",
-       "b": "Wet bin. It feels dry, but it rots."
+       "b": "Wet bin. It feels dry, but it rots.",
+       "img": {
+        "src": "media/cards/sorting-waste-L2-g1-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rinsed milk packet",
-       "b": "Dry bin. Plastic does not rot."
+       "b": "Dry bin. Plastic does not rot.",
+       "img": {
+        "src": "media/cards/sorting-waste-L2-g1-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Milk packet with milk inside (star card)",
-       "b": "Rinse it first. Then dry bin."
+       "b": "Rinse it first. Then dry bin.",
+       "img": {
+        "src": "media/cards/sorting-waste-L2-g1-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Old newspaper",
-       "b": "Dry bin. It can be made into new paper."
+       "b": "Dry bin. It can be made into new paper.",
+       "img": {
+        "src": "media/cards/sorting-waste-L2-g1-1-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Leftover rice",
-       "b": "Wet bin. It rots."
+       "b": "Wet bin. It rots.",
+       "img": {
+        "src": "media/cards/sorting-waste-L2-g1-1-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Used tea leaves",
-       "b": "Wet bin. They rot."
+       "b": "Wet bin. They rot.",
+       "img": {
+        "src": "media/cards/sorting-waste-L2-g1-1-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Dry leaf from a pot (star card)",
-       "b": "Wet bin. It feels dry, but it rots."
+       "b": "Wet bin. It feels dry, but it rots.",
+       "img": {
+        "src": "media/cards/sorting-waste-L2-g1-1-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Glass jam jar",
-       "b": "Dry bin. Glass does not rot."
+       "b": "Dry bin. Glass does not rot.",
+       "img": {
+        "src": "media/cards/sorting-waste-L2-g1-1-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Empty tin",
-       "b": "Dry bin. Metal does not rot."
+       "b": "Dry bin. Metal does not rot.",
+       "img": {
+        "src": "media/cards/sorting-waste-L2-g1-1-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Groundnut shells (star card)",
-       "b": "Wet bin. They feel dry, but they rot."
+       "b": "Wet bin. They feel dry, but they rot.",
+       "img": {
+        "src": "media/cards/sorting-waste-L2-g1-1-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Eggshell",
-       "b": "Wet bin. It rots slowly."
+       "b": "Wet bin. It rots slowly.",
+       "img": {
+        "src": "media/cards/sorting-waste-L2-g1-1-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Old marigold garland",
@@ -364,7 +408,11 @@
       },
       {
        "f": "Cardboard box",
-       "b": "Dry bin. It can be made into new cardboard."
+       "b": "Dry bin. It can be made into new cardboard.",
+       "img": {
+        "src": "media/cards/sorting-waste-L2-g1-1-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Coconut water carton (star card)",
@@ -372,15 +420,27 @@
       },
       {
        "f": "Mango stone",
-       "b": "Wet bin. It rots, slowly."
+       "b": "Wet bin. It rots, slowly.",
+       "img": {
+        "src": "media/cards/sorting-waste-L2-g1-1-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Old torn T-shirt",
-       "b": "Dry bin. Cloth can be reused as rags."
+       "b": "Dry bin. Cloth can be reused as rags.",
+       "img": {
+        "src": "media/cards/sorting-waste-L2-g1-1-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Plastic pen with no ink",
-       "b": "Dry bin. Plastic does not rot."
+       "b": "Dry bin. Plastic does not rot.",
+       "img": {
+        "src": "media/cards/sorting-waste-L2-g1-1-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Curry leaves left on the plate",
@@ -392,7 +452,11 @@
       },
       {
        "f": "Dosa wrapped in greasy paper (star card)",
-       "b": "Greasy paper is soaked with food, so it goes with wet waste."
+       "b": "Greasy paper is soaked with food, so it goes with wet waste.",
+       "img": {
+        "src": "media/cards/sorting-waste-L2-g1-1-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

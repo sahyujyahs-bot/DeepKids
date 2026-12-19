@@ -961,7 +961,11 @@
      "items": [
       {
        "f": "Take a tissue out of its box",
-       "b": "PULL. The tissue comes towards you."
+       "b": "PULL. The tissue comes towards you.",
+       "img": {
+        "src": "media/cards/push-and-pull-L1-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Walk behind a cycle and move it along the road",
@@ -969,7 +973,11 @@
       },
       {
        "f": "Kick a ball",
-       "b": "PUSH. Your foot sends the ball away."
+       "b": "PUSH. Your foot sends the ball away.",
+       "img": {
+        "src": "media/cards/push-and-pull-L1-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Bring a toy car to you with its string",
@@ -985,7 +993,11 @@
       },
       {
        "f": "Press a lift button",
-       "b": "PUSH. Your finger presses it away."
+       "b": "PUSH. Your finger presses it away.",
+       "img": {
+        "src": "media/cards/push-and-pull-L1-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Get a bucket of water up from a well with a rope",
@@ -993,19 +1005,35 @@
       },
       {
        "f": "Open a drawer",
-       "b": "PULL. The drawer slides out towards you."
+       "b": "PULL. The drawer slides out towards you.",
+       "img": {
+        "src": "media/cards/push-and-pull-L1-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Throw a ball to a friend",
-       "b": "PUSH. Your hand sends the ball away."
+       "b": "PUSH. Your hand sends the ball away.",
+       "img": {
+        "src": "media/cards/push-and-pull-L1-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fly a kite and bring it in",
-       "b": "PULL. You pull the string towards you."
+       "b": "PULL. You pull the string towards you.",
+       "img": {
+        "src": "media/cards/push-and-pull-L1-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Roll a chapati with a rolling pin",
-       "b": "BOTH. You push the pin away and pull it back."
+       "b": "BOTH. You push the pin away and pull it back.",
+       "img": {
+        "src": "media/cards/push-and-pull-L1-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

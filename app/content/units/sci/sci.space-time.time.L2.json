@@ -502,23 +502,43 @@
       },
       {
        "f": "Brushing your teeth well",
-       "b": "Minutes: about 2 minutes."
+       "b": "Minutes: about 2 minutes.",
+       "img": {
+        "src": "media/cards/time-L2-g2-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Boiling an egg",
-       "b": "Minutes: about 10 minutes."
+       "b": "Minutes: about 10 minutes.",
+       "img": {
+        "src": "media/cards/time-L2-g2-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A night's sleep for a child of 7",
-       "b": "Hours or days: about 9 to 12 hours."
+       "b": "Hours or days: about 9 to 12 hours.",
+       "img": {
+        "src": "media/cards/time-L2-g2-1-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Warm milk setting into curd",
-       "b": "Hours or days: several hours, often overnight."
+       "b": "Hours or days: several hours, often overnight.",
+       "img": {
+        "src": "media/cards/time-L2-g2-1-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Moong seeds sprouting in a wet cloth",
-       "b": "Hours or days: about one to two days."
+       "b": "Hours or days: about one to two days.",
+       "img": {
+        "src": "media/cards/time-L2-g2-1-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon going from full moon to the next full moon",
@@ -546,7 +566,11 @@
       },
       {
        "f": "Rice cooking in a pressure cooker",
-       "b": "Minutes: about 10 to 20 minutes."
+       "b": "Minutes: about 10 to 20 minutes.",
+       "img": {
+        "src": "media/cards/time-L2-g2-1-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

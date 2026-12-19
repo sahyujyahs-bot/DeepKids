@@ -868,15 +868,27 @@
       },
       {
        "f": "Heavy rain falls all afternoon.",
-       "b": "Rain chain, card 2 of 6"
+       "b": "Rain chain, card 2 of 6",
+       "img": {
+        "src": "media/cards/cause-and-effect-L2-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Water fills the lane outside the flats.",
-       "b": "Rain chain, card 3 of 6"
+       "b": "Rain chain, card 3 of 6",
+       "img": {
+        "src": "media/cards/cause-and-effect-L2-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The school van has to drive very slowly.",
-       "b": "Rain chain, card 4 of 6"
+       "b": "Rain chain, card 4 of 6",
+       "img": {
+        "src": "media/cards/cause-and-effect-L2-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Asha reaches school late.",
@@ -888,11 +900,19 @@
       },
       {
        "f": "Amma lights the gas under the tawa.",
-       "b": "Dosa chain, card 1 of 6"
+       "b": "Dosa chain, card 1 of 6",
+       "img": {
+        "src": "media/cards/cause-and-effect-L2-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The tawa gets hot.",
-       "b": "Dosa chain, card 2 of 6"
+       "b": "Dosa chain, card 2 of 6",
+       "img": {
+        "src": "media/cards/cause-and-effect-L2-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Amma pours dosa batter onto the hot tawa.",
@@ -900,11 +920,19 @@
       },
       {
        "f": "The batter cooks and turns crisp and brown.",
-       "b": "Dosa chain, card 4 of 6"
+       "b": "Dosa chain, card 4 of 6",
+       "img": {
+        "src": "media/cards/cause-and-effect-L2-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The smell of dosa fills the flat.",
-       "b": "Dosa chain, card 5 of 6"
+       "b": "Dosa chain, card 5 of 6",
+       "img": {
+        "src": "media/cards/cause-and-effect-L2-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Thatha comes into the kitchen, hungry.",
@@ -912,7 +940,11 @@
       },
       {
        "f": "A ripe mango falls from the tree.",
-       "b": "Mango chain, card 1 of 6"
+       "b": "Mango chain, card 1 of 6",
+       "img": {
+        "src": "media/cards/cause-and-effect-L2-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A squirrel eats the mango and leaves the seed.",
@@ -924,7 +956,11 @@
       },
       {
        "f": "Rain soaks the seed lying in the soil.",
-       "b": "Mango chain, card 3 of 6"
+       "b": "Mango chain, card 3 of 6",
+       "img": {
+        "src": "media/cards/cause-and-effect-L2-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The seed sends out a root and a shoot.",
@@ -940,7 +976,11 @@
       },
       {
        "f": "The young tree grows ripe mangoes.",
-       "b": "Mango chain, card 6 of 6. This leads back to card 1, so the chain is a loop."
+       "b": "Mango chain, card 6 of 6. This leads back to card 1, so the chain is a loop.",
+       "img": {
+        "src": "media/cards/cause-and-effect-L2-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

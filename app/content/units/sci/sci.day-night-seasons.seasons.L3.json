@@ -411,7 +411,11 @@
      "items": [
       {
        "f": "Mangoes are piled high in the market.",
-       "b": "Summer"
+       "b": "Summer",
+       "img": {
+        "src": "media/cards/seasons-L3-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Your noon shadow is so short it hides under your feet.",
@@ -423,7 +427,11 @@
       },
       {
        "f": "Families drink neer mor and tender coconut water.",
-       "b": "Summer"
+       "b": "Summer",
+       "img": {
+        "src": "media/cards/seasons-L3-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Vadams dry on the terrace in a few hours.",
@@ -443,7 +451,11 @@
       },
       {
        "f": "Frogs croak all night from the puddles.",
-       "b": "Rainy season"
+       "b": "Rainy season",
+       "img": {
+        "src": "media/cards/seasons-L3-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Winged termites fly round the street light after a big rain.",
@@ -451,7 +463,11 @@
       },
       {
        "f": "Farmers plant rice seedlings in flooded fields.",
-       "b": "Rainy season"
+       "b": "Rainy season",
+       "img": {
+        "src": "media/cards/seasons-L3-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Hilsa fish swim up the rivers of Bengal, and the fish market is full of them.",
@@ -471,7 +487,11 @@
       },
       {
        "f": "Mushrooms pop up in the park.",
-       "b": "Rainy season"
+       "b": "Rainy season",
+       "img": {
+        "src": "media/cards/seasons-L3-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pintail ducks swim on the lake, far from Central Asia.",
@@ -479,7 +499,11 @@
       },
       {
        "f": "Sevanthi garlands are cheap in the flower market.",
-       "b": "Winter"
+       "b": "Winter",
+       "img": {
+        "src": "media/cards/seasons-L3-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fog hides the tops of buildings in Delhi in the morning.",

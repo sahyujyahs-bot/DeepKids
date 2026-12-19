@@ -1186,27 +1186,51 @@
      "items": [
       {
        "f": "One house crow on a wire in Chennai",
-       "b": "Organism. One living being."
+       "b": "Organism. One living being.",
+       "img": {
+        "src": "media/cards/levels-of-life-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "One neem tree outside a school",
-       "b": "Organism. One living being."
+       "b": "Organism. One living being.",
+       "img": {
+        "src": "media/cards/levels-of-life-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "One earthworm in a flower pot",
-       "b": "Organism. One living being."
+       "b": "Organism. One living being.",
+       "img": {
+        "src": "media/cards/levels-of-life-L4-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "One tigress in Tadoba forest",
-       "b": "Organism. One living being."
+       "b": "Organism. One living being.",
+       "img": {
+        "src": "media/cards/levels-of-life-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "All the house sparrows of one village",
-       "b": "Population. Many of one species in one place."
+       "b": "Population. Many of one species in one place.",
+       "img": {
+        "src": "media/cards/levels-of-life-L4-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The tulsi plants growing on one street",
-       "b": "Population. Many of one species in one place."
+       "b": "Population. Many of one species in one place.",
+       "img": {
+        "src": "media/cards/levels-of-life-L4-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "All the Asiatic lions of Gir forest",
@@ -1214,7 +1238,11 @@
       },
       {
        "f": "The mosquitoes of one village pond",
-       "b": "Population. Many of one species in one place."
+       "b": "Population. Many of one species in one place.",
+       "img": {
+        "src": "media/cards/levels-of-life-L4-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The crabs, mudskippers, mangrove trees and mud bacteria of one creek",
@@ -1250,11 +1278,19 @@
       },
       {
        "f": "Every place on Earth where life is found",
-       "b": "Biosphere. The whole living layer of the Earth."
+       "b": "Biosphere. The whole living layer of the Earth.",
+       "img": {
+        "src": "media/cards/levels-of-life-L4-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "All the ecosystems on Earth, added together",
-       "b": "Biosphere. The whole living layer of the Earth."
+       "b": "Biosphere. The whole living layer of the Earth.",
+       "img": {
+        "src": "media/cards/levels-of-life-L4-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The living layer that stretches from the deepest sea trench to the sky where bar-headed geese fly",

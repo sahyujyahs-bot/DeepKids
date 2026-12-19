@@ -395,7 +395,11 @@
       },
       {
        "f": "A row of autos",
-       "b": "Make loud noise for 8 seconds."
+       "b": "Make loud noise for 8 seconds.",
+       "img": {
+        "src": "media/cards/city-nature-L2-g1-2-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Early morning, empty road",

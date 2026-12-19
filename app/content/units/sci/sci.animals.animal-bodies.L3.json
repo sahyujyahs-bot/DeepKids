@@ -578,7 +578,11 @@
       },
       {
        "f": "Tadpole",
-       "b": "GILLS"
+       "b": "GILLS",
+       "img": {
+        "src": "media/cards/animal-bodies-L3-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ganges river dolphin",

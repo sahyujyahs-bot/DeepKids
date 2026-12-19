@@ -661,7 +661,11 @@
       },
       {
        "f": "Octopus: a body with no bones.",
-       "b": "Problem: hiding in cracks and gaps. Price: she has no armour and no stiff levers, so she cannot run or swim far."
+       "b": "Problem: hiding in cracks and gaps. Price: she has no armour and no stiff levers, so she cannot run or swim far.",
+       "img": {
+        "src": "media/cards/animal-bodies-L4-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Octopus: a jet of water from a funnel.",
@@ -669,11 +673,19 @@
       },
       {
        "f": "Octopus: three hearts and blue blood.",
-       "b": "Problem: carrying oxygen in cold sea water. Price: blue blood carries less oxygen than red blood in warm water, so she tires easily."
+       "b": "Problem: carrying oxygen in cold sea water. Price: blue blood carries less oxygen than red blood in warm water, so she tires easily.",
+       "img": {
+        "src": "media/cards/animal-bodies-L4-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Octopus: eight arms lined with suckers that taste.",
-       "b": "Problem: finding food in dark cracks by touch. Price: so many arms need a huge number of nerve cells, and nerves cost a lot of food energy."
+       "b": "Problem: finding food in dark cracks by touch. Price: so many arms need a huge number of nerve cells, and nerves cost a lot of food energy.",
+       "img": {
+        "src": "media/cards/animal-bodies-L4-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Giraffe: a very long neck.",
@@ -753,7 +765,11 @@
       },
       {
        "f": "Human: a big brain.",
-       "b": "Problem: learning, planning and making things. Price: the brain is only about 2 percent of the body's weight, but it uses about 20 percent of the body's energy."
+       "b": "Problem: learning, planning and making things. Price: the brain is only about 2 percent of the body's weight, but it uses about 20 percent of the body's energy.",
+       "img": {
+        "src": "media/cards/animal-bodies-L4-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Peacock: a long, bright tail.",

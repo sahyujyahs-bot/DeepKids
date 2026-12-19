@@ -986,47 +986,91 @@
      "items": [
       {
        "f": "A football kicked along the ground",
-       "b": "ROLL. It is round all over."
+       "b": "ROLL. It is round all over.",
+       "img": {
+        "src": "media/cards/how-toys-work-L1-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A rubber ball dropped on tiles",
-       "b": "BOUNCE. It squashes and springs back up."
+       "b": "BOUNCE. It squashes and springs back up.",
+       "img": {
+        "src": "media/cards/how-toys-work-L1-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A top spun on the floor",
-       "b": "SPIN. It turns round its middle."
+       "b": "SPIN. It turns round its middle.",
+       "img": {
+        "src": "media/cards/how-toys-work-L1-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A book on a steep slope",
-       "b": "SLIDE. Its flat side stays on the slope."
+       "b": "SLIDE. Its flat side stays on the slope.",
+       "img": {
+        "src": "media/cards/how-toys-work-L1-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bangle let go on its edge",
-       "b": "ROLL. It is round like a wheel."
+       "b": "ROLL. It is round like a wheel.",
+       "img": {
+        "src": "media/cards/how-toys-work-L1-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A ceiling fan switched on",
-       "b": "SPIN. The blades turn round the middle."
+       "b": "SPIN. The blades turn round the middle.",
+       "img": {
+        "src": "media/cards/how-toys-work-L1-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cycle going down the road",
-       "b": "ROLL. Its round wheels roll."
+       "b": "ROLL. Its round wheels roll.",
+       "img": {
+        "src": "media/cards/how-toys-work-L1-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A child going down a playground slide",
-       "b": "SLIDE. You slide down on your bottom."
+       "b": "SLIDE. You slide down on your bottom.",
+       "img": {
+        "src": "media/cards/how-toys-work-L1-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A coin spun on a table",
-       "b": "SPIN. It spins, then wobbles and falls."
+       "b": "SPIN. It spins, then wobbles and falls.",
+       "img": {
+        "src": "media/cards/how-toys-work-L1-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A tennis ball thrown at a wall",
-       "b": "BOUNCE. It springs back off the wall."
+       "b": "BOUNCE. It springs back off the wall.",
+       "img": {
+        "src": "media/cards/how-toys-work-L1-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel plate pushed across the table",
-       "b": "SLIDE. Its flat bottom slides along."
+       "b": "SLIDE. Its flat bottom slides along.",
+       "img": {
+        "src": "media/cards/how-toys-work-L1-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A ball of wet atta dough dropped on the floor",

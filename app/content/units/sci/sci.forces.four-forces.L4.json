@@ -3187,7 +3187,11 @@
       },
       {
        "f": "Wind pushes a kite up into the sky.",
-       "b": "Electromagnetic. The wind's push is air molecules hitting the kite, and each hit is an electric push."
+       "b": "Electromagnetic. The wind's push is air molecules hitting the kite, and each hit is an electric push.",
+       "img": {
+        "src": "media/cards/four-forces-L4-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The sea rises and falls twice a day at Marina Beach in Chennai.",
@@ -3195,7 +3199,11 @@
       },
       {
        "f": "A gecko walks upside down across a ceiling.",
-       "b": "Electromagnetic. The tiny hairs on her toes attract the ceiling by electric attraction between molecules."
+       "b": "Electromagnetic. The tiny hairs on her toes attract the ceiling by electric attraction between molecules.",
+       "img": {
+        "src": "media/cards/four-forces-L4-g1-0-10.jpg",
+        "credit": "R K, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A steel box slides across a floor and slows down and stops.",
@@ -3211,7 +3219,11 @@
       },
       {
        "f": "Sunlight reaches your window after crossing space.",
-       "b": "Electromagnetic. Light is a wave of electric and magnetic force and is carried by photons."
+       "b": "Electromagnetic. Light is a wave of electric and magnetic force and is carried by photons.",
+       "img": {
+        "src": "media/cards/four-forces-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A boat floats on the backwaters at Alappuzha. Which force is the water's upward push?",
@@ -3235,7 +3247,11 @@
       },
       {
        "f": "A dosa sticks to an unoiled tava.",
-       "b": "Electromagnetic. The batter's molecules attract the metal's molecules."
+       "b": "Electromagnetic. The batter's molecules attract the metal's molecules.",
+       "img": {
+        "src": "media/cards/four-forces-L4-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You throw a ball straight up. It slows down, stops and comes back down.",
@@ -3243,7 +3259,11 @@
       },
       {
        "f": "Raindrops fall from a monsoon cloud.",
-       "b": "Gravity. The Earth attracts every drop. The air pushes up on each drop, and that push is electromagnetic, but the question asks about the fall."
+       "b": "Gravity. The Earth attracts every drop. The air pushes up on each drop, and that push is electromagnetic, but the question asks about the fall.",
+       "img": {
+        "src": "media/cards/four-forces-L4-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Gluons hold the three quarks of a neutron together.",

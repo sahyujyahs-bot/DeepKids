@@ -676,7 +676,11 @@
      "items": [
       {
        "f": "Carrot: fat and orange, under the ground",
-       "b": "ROOT"
+       "b": "ROOT",
+       "img": {
+        "src": "media/cards/plant-parts-L3-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Potato: has eyes that sprout in a dark basket",
@@ -740,7 +744,11 @@
       },
       {
        "f": "Mangrove pencil: pokes up out of salty mud",
-       "b": "ROOT"
+       "b": "ROOT",
+       "img": {
+        "src": "media/cards/plant-parts-L3-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Money plant grip: little brown fingers clinging to a wall",
@@ -792,11 +800,19 @@
       },
       {
        "f": "Turmeric: orange inside, with rings, underground",
-       "b": "STEM"
+       "b": "STEM",
+       "img": {
+        "src": "media/cards/plant-parts-L3-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sweet potato: fat and sweet, underground",
-       "b": "ROOT"
+       "b": "ROOT",
+       "img": {
+        "src": "media/cards/plant-parts-L3-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Beetroot: round and deep red, under the ground, with no eyes",

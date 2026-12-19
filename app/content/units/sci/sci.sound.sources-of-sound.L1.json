@@ -912,11 +912,19 @@
      "items": [
       {
        "f": "Shake a bunch of keys.",
-       "b": "Keys. The keys hit each other."
+       "b": "Keys. The keys hit each other.",
+       "img": {
+        "src": "media/cards/sources-of-sound-L1-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tear a sheet of newspaper.",
-       "b": "Paper. The paper rips apart."
+       "b": "Paper. The paper rips apart.",
+       "img": {
+        "src": "media/cards/sources-of-sound-L1-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pour water from a jug into a steel tumbler.",
@@ -928,15 +936,27 @@
       },
       {
        "f": "Close a door gently.",
-       "b": "A door. The door hits its frame."
+       "b": "A door. The door hits its frame.",
+       "img": {
+        "src": "media/cards/sources-of-sound-L1-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tap a pencil on a table.",
-       "b": "A pencil. The pencil hits the table."
+       "b": "A pencil. The pencil hits the table.",
+       "img": {
+        "src": "media/cards/sources-of-sound-L1-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Open and close a zip on a bag.",
-       "b": "A zip. Its little teeth click together."
+       "b": "A zip. Its little teeth click together.",
+       "img": {
+        "src": "media/cards/sources-of-sound-L1-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rub your hands together fast.",
@@ -944,7 +964,11 @@
       },
       {
        "f": "Crumple a plastic bag.",
-       "b": "A plastic bag. It crinkles as it folds."
+       "b": "A plastic bag. It crinkles as it folds.",
+       "img": {
+        "src": "media/cards/sources-of-sound-L1-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Blow out a long breath: whoosh.",
@@ -952,11 +976,19 @@
       },
       {
        "f": "Drop a coin on the floor.",
-       "b": "A coin. It hits the floor and bounces."
+       "b": "A coin. It hits the floor and bounces.",
+       "img": {
+        "src": "media/cards/sources-of-sound-L1-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Shake a closed bottle with chana inside.",
-       "b": "A bottle of chana. The chana hits the inside of the bottle."
+       "b": "A bottle of chana. The chana hits the inside of the bottle.",
+       "img": {
+        "src": "media/cards/sources-of-sound-L1-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

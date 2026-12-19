@@ -215,59 +215,115 @@
      "items": [
       {
        "f": "Sunlight through a window",
-       "b": "Green label. Methi needs this. Plants make their food using light."
+       "b": "Green label. Methi needs this. Plants make their food using light.",
+       "img": {
+        "src": "media/cards/what-plants-need-L1-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A spoon of water",
-       "b": "Green label. Methi needs this. Seeds need water to sprout, and plants need water to grow."
+       "b": "Green label. Methi needs this. Seeds need water to sprout, and plants need water to grow.",
+       "img": {
+        "src": "media/cards/what-plants-need-L1-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rain falling",
-       "b": "Green label. Methi needs this. Rain is water for plants."
+       "b": "Green label. Methi needs this. Rain is water for plants.",
+       "img": {
+        "src": "media/cards/what-plants-need-L1-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bright lamp",
-       "b": "Green label. Light from a bright lamp also works, though sunlight is stronger."
+       "b": "Green label. Light from a bright lamp also works, though sunlight is stronger.",
+       "img": {
+        "src": "media/cards/what-plants-need-L1-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Air around the plant",
-       "b": "Green label. Methi needs this. Plants use air to make food, and their roots need air too."
+       "b": "Green label. Methi needs this. Plants use air to make food, and their roots need air too.",
+       "img": {
+        "src": "media/cards/what-plants-need-L1-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A packet of sugar",
-       "b": "Grey label. Not needed. Plants make their own sugar in their leaves. We do not have to feed them sugar."
+       "b": "Grey label. Not needed. Plants make their own sugar in their leaves. We do not have to feed them sugar.",
+       "img": {
+        "src": "media/cards/what-plants-need-L1-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A glass of milk",
-       "b": "Grey label. Not needed. Milk is food for young mammals, not for plants."
+       "b": "Grey label. Not needed. Milk is food for young mammals, not for plants.",
+       "img": {
+        "src": "media/cards/what-plants-need-L1-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A toy car",
-       "b": "Grey label. Not needed. A plant has no use for a toy car."
+       "b": "Grey label. Not needed. A plant has no use for a toy car.",
+       "img": {
+        "src": "media/cards/what-plants-need-L1-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An upturned steel bowl over the plant",
-       "b": "Grey label. Not good. The bowl blocks the light, and the sprouts come up yellow."
+       "b": "Grey label. Not good. The bowl blocks the light, and the sprouts come up yellow.",
+       "img": {
+        "src": "media/cards/what-plants-need-L1-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A dark cupboard",
-       "b": "Grey label. Not good. In the dark, a plant cannot make food."
+       "b": "Grey label. Not good. In the dark, a plant cannot make food.",
+       "img": {
+        "src": "media/cards/what-plants-need-L1-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A puddle that never dries",
-       "b": "Grey label. Too much. Roots that sit in soggy soil for days can rot. Damp soil is just right."
+       "b": "Grey label. Too much. Roots that sit in soggy soil for days can rot. Damp soil is just right.",
+       "img": {
+        "src": "media/cards/what-plants-need-L1-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A dry, cracked pot",
-       "b": "Grey label. Not good. A plant in dry soil wilts."
+       "b": "Grey label. Not good. A plant in dry soil wilts.",
+       "img": {
+        "src": "media/cards/what-plants-need-L1-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plate of biscuits",
-       "b": "Grey label. Not needed. Plants make their own food."
+       "b": "Grey label. Not needed. Plants make their own food.",
+       "img": {
+        "src": "media/cards/what-plants-need-L1-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A watering can",
-       "b": "Green label. This gives the plant the water they need."
+       "b": "Green label. This gives the plant the water they need.",
+       "img": {
+        "src": "media/cards/what-plants-need-L1-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -354,23 +410,43 @@
      "items": [
       {
        "f": "On a sunny windowsill",
-       "b": "Green. There is lots of light."
+       "b": "Green. There is lots of light.",
+       "img": {
+        "src": "media/cards/what-plants-need-L1-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Under an upturned steel bowl",
-       "b": "Yellow. Steel blocks all the light."
+       "b": "Yellow. Steel blocks all the light.",
+       "img": {
+        "src": "media/cards/what-plants-need-L1-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Under an upturned clear glass bowl",
-       "b": "Green. Light goes through clear glass."
+       "b": "Green. Light goes through clear glass.",
+       "img": {
+        "src": "media/cards/what-plants-need-L1-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Inside a closed steel dabba",
-       "b": "Yellow. No light gets in."
+       "b": "Yellow. No light gets in.",
+       "img": {
+        "src": "media/cards/what-plants-need-L1-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "In a closed cupboard",
-       "b": "Yellow. It is dark inside."
+       "b": "Yellow. It is dark inside.",
+       "img": {
+        "src": "media/cards/what-plants-need-L1-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "On a table under a bright lamp, all day",
@@ -378,19 +454,35 @@
       },
       {
        "f": "Under a clear plastic bag",
-       "b": "Green. Light goes through clear plastic."
+       "b": "Green. Light goes through clear plastic.",
+       "img": {
+        "src": "media/cards/what-plants-need-L1-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Inside a cardboard shoebox with the lid shut",
-       "b": "Yellow. Cardboard blocks the light."
+       "b": "Yellow. Cardboard blocks the light.",
+       "img": {
+        "src": "media/cards/what-plants-need-L1-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "On the balcony, in the morning sun",
-       "b": "Green. There is lots of light."
+       "b": "Green. There is lots of light.",
+       "img": {
+        "src": "media/cards/what-plants-need-L1-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Under a thick doormat for a week",
-       "b": "Yellow. The mat blocks the light."
+       "b": "Yellow. The mat blocks the light.",
+       "img": {
+        "src": "media/cards/what-plants-need-L1-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Under a bowl for 4 days, then on the windowsill for 1 day",

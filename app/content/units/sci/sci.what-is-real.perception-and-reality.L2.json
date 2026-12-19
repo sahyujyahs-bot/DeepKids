@@ -1116,11 +1116,19 @@
      "items": [
       {
        "f": "Air inside a balloon",
-       "b": "Clue Pairs"
+       "b": "Clue Pairs",
+       "img": {
+        "src": "media/cards/perception-and-reality-L2-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The balloon is round and fat.",
-       "b": "Clue Pairs"
+       "b": "Clue Pairs",
+       "img": {
+        "src": "media/cards/perception-and-reality-L2-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Wind outside",
@@ -1128,11 +1136,19 @@
       },
       {
        "f": "Clothes on the balcony line are flapping.",
-       "b": "Clue Pairs"
+       "b": "Clue Pairs",
+       "img": {
+        "src": "media/cards/perception-and-reality-L2-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pressure cooker in the next flat",
-       "b": "Clue Pairs"
+       "b": "Clue Pairs",
+       "img": {
+        "src": "media/cards/perception-and-reality-L2-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You hear a whistle through the wall.",
@@ -1152,15 +1168,27 @@
       },
       {
        "f": "Rain in the night",
-       "b": "Clue Pairs"
+       "b": "Clue Pairs",
+       "img": {
+        "src": "media/cards/perception-and-reality-L2-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The road is wet in the morning.",
-       "b": "Clue Pairs"
+       "b": "Clue Pairs",
+       "img": {
+        "src": "media/cards/perception-and-reality-L2-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Air inside an 'empty' bottle",
-       "b": "Clue Pairs"
+       "b": "Clue Pairs",
+       "img": {
+        "src": "media/cards/perception-and-reality-L2-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bubble comes out when you tip the bottle under water.",
@@ -1180,7 +1208,11 @@
       },
       {
        "f": "Someone frying vadas in the kitchen",
-       "b": "Clue Pairs"
+       "b": "Clue Pairs",
+       "img": {
+        "src": "media/cards/perception-and-reality-L2-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You hear sizzling and smell hot oil.",
@@ -1277,11 +1309,19 @@
       },
       {
        "f": "An elephant fits in your pocket.",
-       "b": "Dream sign: an elephant is far too big for a pocket."
+       "b": "Dream sign: an elephant is far too big for a pocket.",
+       "img": {
+        "src": "media/cards/perception-and-reality-L2-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rain starts, and soon the road is wet.",
-       "b": "Awake: this happens every monsoon."
+       "b": "Awake: this happens every monsoon.",
+       "img": {
+        "src": "media/cards/perception-and-reality-L2-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You drop a steel tumbler and it clangs on the floor.",

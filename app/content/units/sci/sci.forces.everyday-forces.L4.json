@@ -1065,7 +1065,11 @@
      "items": [
       {
        "f": "A book lying on a table.",
-       "b": "Weight, down. Support force, up. Equal and opposite, so the forces on the book are balanced."
+       "b": "Weight, down. Support force, up. Equal and opposite, so the forces on the book are balanced.",
+       "img": {
+        "src": "media/cards/everyday-forces-L4-g1-1-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A school bag hanging on a hook by its strap.",
@@ -1081,7 +1085,11 @@
       },
       {
        "f": "A big raindrop falling at its steady speed.",
-       "b": "Weight, down. Air resistance, up. They are equal, so the raindrop stops speeding up."
+       "b": "Weight, down. Air resistance, up. They are equal, so the raindrop stops speeding up.",
+       "img": {
+        "src": "media/cards/everyday-forces-L4-g1-1-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A skydiver falling under an open parachute at a steady speed.",
@@ -1105,7 +1113,11 @@
       },
       {
        "f": "A boat floating still on a lake.",
-       "b": "Weight, down. Upthrust, up. They are equal."
+       "b": "Weight, down. Upthrust, up. They are equal.",
+       "img": {
+        "src": "media/cards/everyday-forces-L4-g1-1-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A ceiling fan hanging from its rod and not turning.",

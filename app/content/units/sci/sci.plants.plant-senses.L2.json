@@ -1153,7 +1153,11 @@
       },
       {
        "f": "Night time.",
-       "b": "Touch-me-not: fold your arms and keep still."
+       "b": "Touch-me-not: fold your arms and keep still.",
+       "img": {
+        "src": "media/cards/plant-senses-L2-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "It is morning, and nobody has touched you for a while.",
@@ -1161,7 +1165,11 @@
       },
       {
        "f": "The Sun rises in the east.",
-       "b": "Young sunflower: turn your face to the east wall."
+       "b": "Young sunflower: turn your face to the east wall.",
+       "img": {
+        "src": "media/cards/plant-senses-L2-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

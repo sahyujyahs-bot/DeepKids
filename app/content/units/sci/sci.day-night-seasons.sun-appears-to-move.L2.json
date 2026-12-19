@@ -333,7 +333,11 @@
      "items": [
       {
        "f": "Your shadow is very long and points west.",
-       "b": "Morning. The Sun is low in the east, so the shadow is long and points the other way, west."
+       "b": "Morning. The Sun is low in the east, so the shadow is long and points the other way, west.",
+       "img": {
+        "src": "media/cards/sun-appears-to-move-L2-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Your shadow is tiny and hides round your feet.",
@@ -341,7 +345,11 @@
       },
       {
        "f": "Your shadow is very long and points east.",
-       "b": "Evening. The Sun is low in the west, so the shadow points east."
+       "b": "Evening. The Sun is low in the west, so the shadow points east.",
+       "img": {
+        "src": "media/cards/sun-appears-to-move-L2-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The sunlight comes in sideways through the east window.",
@@ -464,35 +472,67 @@
      "items": [
       {
        "f": "Sunrise",
-       "b": "The Sun is very low, by the East sign. The shadow is very long and points to West."
+       "b": "The Sun is very low, by the East sign. The shadow is very long and points to West.",
+       "img": {
+        "src": "media/cards/sun-appears-to-move-L2-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "8 in the morning",
-       "b": "The Sun is low in the east. The shadow is long and points west."
+       "b": "The Sun is low in the east. The shadow is long and points west.",
+       "img": {
+        "src": "media/cards/sun-appears-to-move-L2-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "10 in the morning",
-       "b": "The Sun is higher in the east. The shadow is shorter, pointing west."
+       "b": "The Sun is higher in the east. The shadow is shorter, pointing west.",
+       "img": {
+        "src": "media/cards/sun-appears-to-move-L2-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Noon",
-       "b": "The Sun is high overhead. The shadow curls up at the person's feet."
+       "b": "The Sun is high overhead. The shadow curls up at the person's feet.",
+       "img": {
+        "src": "media/cards/sun-appears-to-move-L2-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "2 in the afternoon",
-       "b": "The Sun is a little way towards the west. The shadow is short and points east."
+       "b": "The Sun is a little way towards the west. The shadow is short and points east.",
+       "img": {
+        "src": "media/cards/sun-appears-to-move-L2-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "4 in the afternoon",
-       "b": "The Sun is lower in the west. The shadow is longer, pointing east."
+       "b": "The Sun is lower in the west. The shadow is longer, pointing east.",
+       "img": {
+        "src": "media/cards/sun-appears-to-move-L2-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sunset",
-       "b": "The Sun is very low, by the West sign. The shadow is very long and points to East."
+       "b": "The Sun is very low, by the West sign. The shadow is very long and points to East.",
+       "img": {
+        "src": "media/cards/sun-appears-to-move-L2-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Midnight",
-       "b": "There is no Sun in the sky, so there is no sunshine and no shadow from the Sun. The shadow player hides."
+       "b": "There is no Sun in the sky, so there is no sunshine and no shadow from the Sun. The shadow player hides.",
+       "img": {
+        "src": "media/cards/sun-appears-to-move-L2-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

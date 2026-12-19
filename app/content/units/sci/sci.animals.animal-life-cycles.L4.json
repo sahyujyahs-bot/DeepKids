@@ -591,7 +591,11 @@
       },
       {
        "f": "A chick hatches from a hen's egg.",
-       "b": "Ready. A chick walks and pecks at food on the same day."
+       "b": "Ready. A chick walks and pecks at food on the same day.",
+       "img": {
+        "src": "media/cards/animal-life-cycles-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A baby tortoise hatches from an egg buried in the ground.",
@@ -607,11 +611,19 @@
       },
       {
        "f": "A tadpole hatches in a pond.",
-       "b": "Ready. Tadpoles swim and eat algae without any help."
+       "b": "Ready. Tadpoles swim and eat algae without any help.",
+       "img": {
+        "src": "media/cards/animal-life-cycles-L4-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A caterpillar hatches on a curry leaf.",
-       "b": "Ready. She starts to eat the leaf right away."
+       "b": "Ready. She starts to eat the leaf right away.",
+       "img": {
+        "src": "media/cards/animal-life-cycles-L4-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A baby grasshopper hatches from an egg in the soil.",
@@ -619,15 +631,27 @@
       },
       {
        "f": "A baby spider hatches from an egg sac.",
-       "b": "Ready. Spiderlings spread out and hunt for themselves."
+       "b": "Ready. Spiderlings spread out and hunt for themselves.",
+       "img": {
+        "src": "media/cards/animal-life-cycles-L4-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A baby elephant is born.",
-       "b": "Mostly ready. A calf stands within hours, but she needs her mother's milk and care for years."
+       "b": "Mostly ready. A calf stands within hours, but she needs her mother's milk and care for years.",
+       "img": {
+        "src": "media/cards/animal-life-cycles-L4-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A duckling hatches.",
-       "b": "Ready. Ducklings walk and swim within hours."
+       "b": "Ready. Ducklings walk and swim within hours.",
+       "img": {
+        "src": "media/cards/animal-life-cycles-L4-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A baby mugger crocodile hatches from a nest in the sand.",
@@ -639,7 +663,11 @@
       },
       {
        "f": "A kitten is born.",
-       "b": "Helpless. A kitten is blind and cannot walk. Her eyes open after about a week."
+       "b": "Helpless. A kitten is blind and cannot walk. Her eyes open after about a week.",
+       "img": {
+        "src": "media/cards/animal-life-cycles-L4-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A human baby is born.",
@@ -647,19 +675,35 @@
       },
       {
        "f": "A puppy is born.",
-       "b": "Helpless. A puppy is blind and deaf for about two weeks and drinks her mother's milk."
+       "b": "Helpless. A puppy is blind and deaf for about two weeks and drinks her mother's milk.",
+       "img": {
+        "src": "media/cards/animal-life-cycles-L4-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mouse pup is born.",
-       "b": "Helpless. A pup is naked, blind and no bigger than a thumb."
+       "b": "Helpless. A pup is naked, blind and no bigger than a thumb.",
+       "img": {
+        "src": "media/cards/animal-life-cycles-L4-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pigeon squab hatches.",
-       "b": "Helpless. A squab is naked and blind. Both parents feed her 'pigeon milk'."
+       "b": "Helpless. A squab is naked and blind. Both parents feed her 'pigeon milk'.",
+       "img": {
+        "src": "media/cards/animal-life-cycles-L4-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A kangaroo joey is born.",
-       "b": "Helpless. A joey is the size of a jelly bean and must crawl into her mother's pouch to grow."
+       "b": "Helpless. A joey is the size of a jelly bean and must crawl into her mother's pouch to grow.",
+       "img": {
+        "src": "media/cards/animal-life-cycles-L4-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A honeybee grub hatches from an egg in the wax.",
@@ -667,7 +711,11 @@
       },
       {
        "f": "A crow chick hatches in a nest.",
-       "b": "Helpless. She is naked and blind, and both parents bring food for weeks."
+       "b": "Helpless. She is naked and blind, and both parents bring food for weeks.",
+       "img": {
+        "src": "media/cards/animal-life-cycles-L4-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A rose-ringed parakeet chick hatches in a tree hole.",
@@ -675,11 +723,19 @@
       },
       {
        "f": "A tiger cub is born in a den.",
-       "b": "Helpless. A cub is born blind and stays hidden for weeks, drinking her mother's milk."
+       "b": "Helpless. A cub is born blind and stays hidden for weeks, drinking her mother's milk.",
+       "img": {
+        "src": "media/cards/animal-life-cycles-L4-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A swallow chick hatches in a mud nest.",
-       "b": "Helpless. She is naked and blind, and both parents bring insects."
+       "b": "Helpless. She is naked and blind, and both parents bring insects.",
+       "img": {
+        "src": "media/cards/animal-life-cycles-L4-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

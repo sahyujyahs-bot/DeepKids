@@ -870,11 +870,19 @@
       },
       {
        "f": "A bright blue sky",
-       "b": "DAY. Sunlight lights up the air and makes the sky blue."
+       "b": "DAY. Sunlight lights up the air and makes the sky blue.",
+       "img": {
+        "src": "media/cards/sun-moon-stars-L1-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Many twinkling stars",
-       "b": "NIGHT is when we can see them. The stars are there all day too, but the bright sky hides them."
+       "b": "NIGHT is when we can see them. The stars are there all day too, but the bright sky hides them.",
+       "img": {
+        "src": "media/cards/sun-moon-stars-L1-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A full Moon",
@@ -886,11 +894,19 @@
       },
       {
        "f": "A pale half Moon",
-       "b": "BOTH. A half Moon can often be seen in the afternoon sky, and in the evening too."
+       "b": "BOTH. A half Moon can often be seen in the afternoon sky, and in the evening too.",
+       "img": {
+        "src": "media/cards/sun-moon-stars-L1-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Clothes drying in the sunshine",
-       "b": "DAY. The Sun's heat dries them."
+       "b": "DAY. The Sun's heat dries them.",
+       "img": {
+        "src": "media/cards/sun-moon-stars-L1-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An owl hunting",
@@ -910,15 +926,27 @@
       },
       {
        "f": "Street lights switched on",
-       "b": "NIGHT. We switch on lights when the Sun's light is gone."
+       "b": "NIGHT. We switch on lights when the Sun's light is gone.",
+       "img": {
+        "src": "media/cards/sun-moon-stars-L1-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A shadow on the floor from the window",
-       "b": "DAY. Sunlight through the window makes the shadow."
+       "b": "DAY. Sunlight through the window makes the shadow.",
+       "img": {
+        "src": "media/cards/sun-moon-stars-L1-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Clouds",
-       "b": "BOTH. Clouds float in the sky by day and by night."
+       "b": "BOTH. Clouds float in the sky by day and by night.",
+       "img": {
+        "src": "media/cards/sun-moon-stars-L1-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bat flying",
@@ -930,7 +958,11 @@
       },
       {
        "f": "Fireflies flashing",
-       "b": "NIGHT. Fireflies make their own light. We see it best in the dark."
+       "b": "NIGHT. Fireflies make their own light. We see it best in the dark.",
+       "img": {
+        "src": "media/cards/sun-moon-stars-L1-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -992,15 +1024,27 @@
      "items": [
       {
        "f": "Sun up!",
-       "b": "Stand tall and stretch your arms wide. Light and heat are coming."
+       "b": "Stand tall and stretch your arms wide. Light and heat are coming.",
+       "img": {
+        "src": "media/cards/sun-moon-stars-L1-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sun down!",
-       "b": "Crouch down low. It is getting dark."
+       "b": "Crouch down low. It is getting dark.",
+       "img": {
+        "src": "media/cards/sun-moon-stars-L1-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Stars at night!",
-       "b": "Open and close your fingers fast, like twinkling stars."
+       "b": "Open and close your fingers fast, like twinkling stars.",
+       "img": {
+        "src": "media/cards/sun-moon-stars-L1-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Stars in the day!",
@@ -1008,11 +1052,19 @@
       },
       {
        "f": "The Moon!",
-       "b": "Make a big circle with your arms. Turn your face towards the paper Sun, because your light comes from the Sun."
+       "b": "Make a big circle with your arms. Turn your face towards the paper Sun, because your light comes from the Sun.",
+       "img": {
+        "src": "media/cards/sun-moon-stars-L1-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Hot sunshine!",
-       "b": "Fan your face. Phew, it is warm."
+       "b": "Fan your face. Phew, it is warm.",
+       "img": {
+        "src": "media/cards/sun-moon-stars-L1-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Into the shade!",
@@ -1020,15 +1072,27 @@
       },
       {
        "f": "Ice in the sun!",
-       "b": "Melt slowly down to the floor."
+       "b": "Melt slowly down to the floor.",
+       "img": {
+        "src": "media/cards/sun-moon-stars-L1-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A crow in the morning sun!",
-       "b": "Puff yourself up and flap once. Warm feathers!"
+       "b": "Puff yourself up and flap once. Warm feathers!",
+       "img": {
+        "src": "media/cards/sun-moon-stars-L1-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plant by the window!",
-       "b": "Lean your whole body towards the window, like leaves turning to the light."
+       "b": "Lean your whole body towards the window, like leaves turning to the light.",
+       "img": {
+        "src": "media/cards/sun-moon-stars-L1-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

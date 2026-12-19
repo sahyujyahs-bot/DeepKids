@@ -866,15 +866,27 @@
       },
       {
        "f": "A chappal",
-       "b": "No. Each chappal is shaped for one foot."
+       "b": "No. Each chappal is shaped for one foot.",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L1-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel spoon",
-       "b": "Two halves, along its length."
+       "b": "Two halves, along its length.",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L1-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Your hand",
-       "b": "No. Your thumb is on one side only."
+       "b": "No. Your thumb is on one side only.",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L1-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A hibiscus flower",
@@ -886,15 +898,27 @@
       },
       {
        "f": "The letter A",
-       "b": "Two halves, down the middle."
+       "b": "Two halves, down the middle.",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L1-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The letter F",
-       "b": "No. No line works."
+       "b": "No. No line works.",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L1-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A flat steel plate (thali)",
-       "b": "Two halves, down the middle."
+       "b": "Two halves, down the middle.",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L1-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A curry leaf",
@@ -906,7 +930,11 @@
       },
       {
        "f": "A door key",
-       "b": "No, for most keys."
+       "b": "No, for most keys.",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L1-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Your face",
@@ -914,7 +942,11 @@
       },
       {
        "f": "A question mark",
-       "b": "No. No line works."
+       "b": "No. No line works.",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L1-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

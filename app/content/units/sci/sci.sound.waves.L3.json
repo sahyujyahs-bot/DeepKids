@@ -443,7 +443,11 @@
       },
       {
        "f": "A cricket ball thrown to the batter",
-       "b": "Not a wave. The ball itself travels from the bowler to the batter."
+       "b": "Not a wave. The ball itself travels from the bowler to the batter.",
+       "img": {
+        "src": "media/cards/waves-L3-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A Mexican wave at Chepauk stadium",
@@ -451,7 +455,11 @@
       },
       {
        "f": "The river Kaveri flowing to the sea",
-       "b": "Not a wave. The water itself travels all the way to the sea."
+       "b": "Not a wave. The water itself travels all the way to the sea.",
+       "img": {
+        "src": "media/cards/waves-L3-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The sound of a dhak drum at Durga Puja",
@@ -459,7 +467,11 @@
       },
       {
        "f": "Wind blowing a kite along",
-       "b": "Not a wave. The air itself is moving."
+       "b": "Not a wave. The air itself is moving.",
+       "img": {
+        "src": "media/cards/waves-L3-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bump running along a dupatta tied to a door",
@@ -467,15 +479,27 @@
       },
       {
        "f": "A train going from Chennai to Madurai",
-       "b": "Not a wave. The train itself travels from one city to the other."
+       "b": "Not a wave. The train itself travels from one city to the other.",
+       "img": {
+        "src": "media/cards/waves-L3-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The ground shaking in an earthquake",
-       "b": "Wave. The shaking travels through the rock. The rock only shakes in its place."
+       "b": "Wave. The shaking travels through the rock. The rock only shakes in its place.",
+       "img": {
+        "src": "media/cards/waves-L3-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Water running from a tap into a bucket",
-       "b": "Not a wave. The water itself travels from the tap to the bucket."
+       "b": "Not a wave. The water itself travels from the tap to the bucket.",
+       "img": {
+        "src": "media/cards/waves-L3-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A squeeze running along a spring toy",
@@ -511,7 +535,11 @@
       },
       {
        "f": "Rice poured from a sack",
-       "b": "Not a wave. The grains themselves move from the sack to the floor."
+       "b": "Not a wave. The grains themselves move from the sack to the floor.",
+       "img": {
+        "src": "media/cards/waves-L3-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A tsunami crossing the deep ocean",

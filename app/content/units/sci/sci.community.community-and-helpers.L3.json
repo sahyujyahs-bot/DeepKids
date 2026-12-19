@@ -506,7 +506,11 @@
       },
       {
        "f": "Smoke is coming out of a flat downstairs.",
-       "b": "The fire service. Call 112 or 101."
+       "b": "The fire service. Call 112 or 101.",
+       "img": {
+        "src": "media/cards/community-and-helpers-L3-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A letter must reach a relative in another town.",
@@ -514,11 +518,19 @@
       },
       {
        "f": "The street light outside has stopped working.",
-       "b": "The municipality, which looks after street lights."
+       "b": "The municipality, which looks after street lights.",
+       "img": {
+        "src": "media/cards/community-and-helpers-L3-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Garbage bags are piling up at the corner.",
-       "b": "The municipal garbage collectors. Tell the ward office if they have not come."
+       "b": "The municipal garbage collectors. Tell the ward office if they have not come.",
+       "img": {
+        "src": "media/cards/community-and-helpers-L3-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A chappal strap has broken.",
@@ -546,7 +558,11 @@
       },
       {
        "f": "Someone's bicycle was stolen from the gate.",
-       "b": "The police. A complaint can be made at the police station."
+       "b": "The police. A complaint can be made at the police station.",
+       "img": {
+        "src": "media/cards/community-and-helpers-L3-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A grandparent wants to save money safely and earn a little extra.",
@@ -554,7 +570,11 @@
       },
       {
        "f": "The village pond is full of plastic.",
-       "b": "The gram panchayat, with the villagers working together."
+       "b": "The gram panchayat, with the villagers working together.",
+       "img": {
+        "src": "media/cards/community-and-helpers-L3-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You have a high fever and a sore throat.",

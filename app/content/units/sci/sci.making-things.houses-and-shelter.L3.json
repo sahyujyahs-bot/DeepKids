@@ -586,19 +586,35 @@
      "items": [
       {
        "f": "a square",
-       "b": "LEAN. Its corners can turn."
+       "b": "LEAN. Its corners can turn.",
+       "img": {
+        "src": "media/cards/houses-and-shelter-L3-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a triangle",
-       "b": "STAND. Three fixed sides make only one shape."
+       "b": "STAND. Three fixed sides make only one shape.",
+       "img": {
+        "src": "media/cards/houses-and-shelter-L3-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a square with one diagonal strip",
-       "b": "STAND. The strip splits it into two triangles."
+       "b": "STAND. The strip splits it into two triangles.",
+       "img": {
+        "src": "media/cards/houses-and-shelter-L3-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a rectangle",
-       "b": "LEAN. Its corners can turn."
+       "b": "LEAN. Its corners can turn.",
+       "img": {
+        "src": "media/cards/houses-and-shelter-L3-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a rectangle with a cross of two diagonal strips",
@@ -606,11 +622,19 @@
       },
       {
        "f": "a row of three squares",
-       "b": "LEAN. Every square can turn into a diamond."
+       "b": "LEAN. Every square can turn into a diamond.",
+       "img": {
+        "src": "media/cards/houses-and-shelter-L3-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a row of three triangles",
-       "b": "STAND. Every part is a triangle."
+       "b": "STAND. Every part is a triangle.",
+       "img": {
+        "src": "media/cards/houses-and-shelter-L3-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a ladder-shaped frame: two long sides joined by three rungs",
@@ -618,19 +642,35 @@
       },
       {
        "f": "a gate with no diagonal plank",
-       "b": "LEAN. It is only a rectangle."
+       "b": "LEAN. It is only a rectangle.",
+       "img": {
+        "src": "media/cards/houses-and-shelter-L3-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a gate with a diagonal plank",
-       "b": "STAND. The plank is a brace."
+       "b": "STAND. The plank is a brace.",
+       "img": {
+        "src": "media/cards/houses-and-shelter-L3-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a tall thin rectangle",
-       "b": "LEAN. A tall rectangle still has turning corners."
+       "b": "LEAN. A tall rectangle still has turning corners.",
+       "img": {
+        "src": "media/cards/houses-and-shelter-L3-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a pentagon (five sides)",
-       "b": "LEAN. It has no strips inside."
+       "b": "LEAN. It has no strips inside.",
+       "img": {
+        "src": "media/cards/houses-and-shelter-L3-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a pentagon with two diagonal strips from one corner",
@@ -638,7 +678,11 @@
       },
       {
        "f": "a hexagon (six sides)",
-       "b": "LEAN. It has no strips inside."
+       "b": "LEAN. It has no strips inside.",
+       "img": {
+        "src": "media/cards/houses-and-shelter-L3-g2-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

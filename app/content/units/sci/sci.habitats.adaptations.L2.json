@@ -511,7 +511,11 @@
       },
       {
        "f": "Shark!",
-       "b": "A shark has no swim bladder. March on the spot until the next card. If you stop, sink down into a crouch."
+       "b": "A shark has no swim bladder. March on the spot until the next card. If you stop, sink down into a crouch.",
+       "img": {
+        "src": "media/cards/adaptations-L2-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Hover!",
@@ -519,11 +523,19 @@
       },
       {
        "f": "Sandstorm!",
-       "b": "You are a camel now. Shut your eyes and pinch your nose for a count of three."
+       "b": "You are a camel now. Shut your eyes and pinch your nose for a count of three.",
+       "img": {
+        "src": "media/cards/adaptations-L2-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Hot sand!",
-       "b": "You are a camel. Kneel down on your knee pads."
+       "b": "You are a camel. Kneel down on your knee pads.",
+       "img": {
+        "src": "media/cards/adaptations-L2-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Out of the water!",

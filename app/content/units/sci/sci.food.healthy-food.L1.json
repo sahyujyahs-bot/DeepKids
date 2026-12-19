@@ -967,27 +967,51 @@
       },
       {
        "f": "You drank a tumbler of water.",
-       "b": "Put in 2 beans."
+       "b": "Put in 2 beans.",
+       "img": {
+        "src": "media/cards/healthy-food-L1-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You drank a glass of buttermilk.",
-       "b": "Put in 2 beans."
+       "b": "Put in 2 beans.",
+       "img": {
+        "src": "media/cards/healthy-food-L1-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You drank coconut water.",
-       "b": "Put in 2 beans."
+       "b": "Put in 2 beans.",
+       "img": {
+        "src": "media/cards/healthy-food-L1-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You ate slices of cucumber.",
-       "b": "Put in 1 bean."
+       "b": "Put in 1 bean.",
+       "img": {
+        "src": "media/cards/healthy-food-L1-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You ate a big piece of watermelon.",
-       "b": "Put in 1 bean."
+       "b": "Put in 1 bean.",
+       "img": {
+        "src": "media/cards/healthy-food-L1-g2-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You ate curd rice.",
-       "b": "Put in 1 bean."
+       "b": "Put in 1 bean.",
+       "img": {
+        "src": "media/cards/healthy-food-L1-g2-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You ate a biscuit.",

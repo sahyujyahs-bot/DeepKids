@@ -1601,7 +1601,11 @@
      "items": [
       {
        "f": "A laddu cut for six guests",
-       "b": "Shrinks. Each guest's piece is smaller than if there were only two guests."
+       "b": "Shrinks. Each guest's piece is smaller than if there were only two guests.",
+       "img": {
+        "src": "media/cards/festivals-around-me-L1-g2-1-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A song sung to a whole room",
@@ -1609,11 +1613,19 @@
       },
       {
        "f": "A pot of pongal ladled into bowls",
-       "b": "Shrinks. The more bowls, the less in each."
+       "b": "Shrinks. The more bowls, the less in each.",
+       "img": {
+        "src": "media/cards/festivals-around-me-L1-g2-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The light of a torch on a wall",
-       "b": "Stays whole. More people looking does not make the light less."
+       "b": "Stays whole. More people looking does not make the light less.",
+       "img": {
+        "src": "media/cards/festivals-around-me-L1-g2-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A kolam that a whole lane looks at",
@@ -1633,7 +1645,11 @@
       },
       {
        "f": "The coloured powder at Holi",
-       "b": "Shrinks. Each handful is used up."
+       "b": "Shrinks. Each handful is used up.",
+       "img": {
+        "src": "media/cards/festivals-around-me-L1-g2-1-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A dance step that you teach a friend",
@@ -1645,7 +1661,11 @@
       },
       {
        "f": "A glass of buttermilk poured for guests",
-       "b": "Shrinks. The more glasses, the less in each."
+       "b": "Shrinks. The more glasses, the less in each.",
+       "img": {
+        "src": "media/cards/festivals-around-me-L1-g2-1-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

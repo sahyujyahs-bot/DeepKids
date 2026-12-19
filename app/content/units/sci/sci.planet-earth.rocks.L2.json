@@ -422,7 +422,11 @@
       },
       {
        "f": "The woman who grazes goats on the hill",
-       "b": "Your goats eat the grass on the hill every day. Where will they eat if the hill becomes a pit?"
+       "b": "Your goats eat the grass on the hill every day. Where will they eat if the hill becomes a pit?",
+       "img": {
+        "src": "media/cards/rocks-L2-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A peahen who nests on the hill",
@@ -444,11 +448,19 @@
      "items": [
       {
        "f": "Plan 1: Dig the whole hill.",
-       "b": "This gives the most stone, the fastest. The hill is gone."
+       "b": "This gives the most stone, the fastest. The hill is gone.",
+       "img": {
+        "src": "media/cards/rocks-L2-g2-1-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Plan 2: Do not dig at all.",
-       "b": "The hill stays. The builder must bring stone from far away, which costs more."
+       "b": "The hill stays. The builder must bring stone from far away, which costs more.",
+       "img": {
+        "src": "media/cards/rocks-L2-g2-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Plan 3: Dig one side only, and plant trees there afterwards.",

@@ -394,7 +394,11 @@
       },
       {
        "f": "Your heart beats faster when you run.",
-       "b": "Checked. Count your pulse for 15 seconds before and after running on the spot, and see."
+       "b": "Checked. Count your pulse for 15 seconds before and after running on the spot, and see.",
+       "img": {
+        "src": "media/cards/questioning-evidence-L3-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Bulls charge at a red cloth because they hate red.",
@@ -434,7 +438,11 @@
       },
       {
        "f": "Plants grow towards light.",
-       "b": "Checked. Put a potted plant by a window for a week. The shoots lean towards the window."
+       "b": "Checked. Put a potted plant by a window for a week. The shoots lean towards the window.",
+       "img": {
+        "src": "media/cards/questioning-evidence-L3-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Swallowed chewing gum stays in your stomach for seven years.",
@@ -462,7 +470,11 @@
       },
       {
        "f": "Sound cannot travel through empty space.",
-       "b": "Checked. A bell ringing inside a jar goes quiet when the air is pumped out of the jar."
+       "b": "Checked. A bell ringing inside a jar goes quiet when the air is pumped out of the jar.",
+       "img": {
+        "src": "media/cards/questioning-evidence-L3-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

@@ -1967,7 +1967,11 @@
       },
       {
        "f": "A lift has flat buttons with no marks.",
-       "b": "Fix: raised numbers and Braille beside each button. Also helps: a person pressing the button in the dark, a person who cannot see, anyone carrying a lot."
+       "b": "Fix: raised numbers and Braille beside each button. Also helps: a person pressing the button in the dark, a person who cannot see, anyone carrying a lot.",
+       "img": {
+        "src": "media/cards/caring-for-others-L2-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A doorway is narrow, and a wheelchair cannot turn through it.",

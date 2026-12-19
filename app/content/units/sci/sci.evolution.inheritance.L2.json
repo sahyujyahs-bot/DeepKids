@@ -295,7 +295,11 @@
       },
       {
        "f": "Making rasam",
-       "b": "Learned it. Someone shows you, and you try it many times."
+       "b": "Learned it. Someone shows you, and you try it many times.",
+       "img": {
+        "src": "media/cards/inheritance-L2-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A newborn baby holding a finger tightly",
@@ -303,7 +307,11 @@
       },
       {
        "f": "A duckling swimming the day after she hatches",
-       "b": "Born with it. Ducklings can swim almost as soon as they hatch."
+       "b": "Born with it. Ducklings can swim almost as soon as they hatch.",
+       "img": {
+        "src": "media/cards/inheritance-L2-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A young zebra finch singing his song",

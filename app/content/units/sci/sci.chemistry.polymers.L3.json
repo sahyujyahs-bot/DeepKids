@@ -2141,23 +2141,43 @@
       },
       {
        "f": "A woollen sweater",
-       "b": "Made by living beings: wool is a protein that grows on sheep"
+       "b": "Made by living beings: wool is a protein that grows on sheep",
+       "img": {
+        "src": "media/cards/polymers-L3-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cotton towel",
-       "b": "Made by living beings: cotton is cellulose made by a plant"
+       "b": "Made by living beings: cotton is cellulose made by a plant",
+       "img": {
+        "src": "media/cards/polymers-L3-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A rubber band",
-       "b": "Made by living beings: most rubber bands are natural rubber from the rubber tree"
+       "b": "Made by living beings: most rubber bands are natural rubber from the rubber tree",
+       "img": {
+        "src": "media/cards/polymers-L3-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A sheet of paper",
-       "b": "Made by living beings: paper is cellulose from wood"
+       "b": "Made by living beings: paper is cellulose from wood",
+       "img": {
+        "src": "media/cards/polymers-L3-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bowl of rice",
-       "b": "Made by living beings: rice is mostly starch, a polymer the rice plant makes"
+       "b": "Made by living beings: rice is mostly starch, a polymer the rice plant makes",
+       "img": {
+        "src": "media/cards/polymers-L3-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Your hair",
@@ -2173,63 +2193,123 @@
       },
       {
        "f": "A jute bag",
-       "b": "Made by living beings: jute is a plant fibre, mostly cellulose"
+       "b": "Made by living beings: jute is a plant fibre, mostly cellulose",
+       "img": {
+        "src": "media/cards/polymers-L3-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A milk packet",
-       "b": "Made by people: polythene, a plastic"
+       "b": "Made by people: polythene, a plastic",
+       "img": {
+        "src": "media/cards/polymers-L3-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plastic bucket",
-       "b": "Made by people: usually polypropylene, a plastic"
+       "b": "Made by people: usually polypropylene, a plastic",
+       "img": {
+        "src": "media/cards/polymers-L3-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A water bottle",
-       "b": "Made by people: usually PET, a plastic"
+       "b": "Made by people: usually PET, a plastic",
+       "img": {
+        "src": "media/cards/polymers-L3-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A polyester shirt",
-       "b": "Made by people: polyester is a plastic fibre"
+       "b": "Made by people: polyester is a plastic fibre",
+       "img": {
+        "src": "media/cards/polymers-L3-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A nylon rope",
-       "b": "Made by people: nylon is a plastic fibre"
+       "b": "Made by people: nylon is a plastic fibre",
+       "img": {
+        "src": "media/cards/polymers-L3-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Thermocol packing",
-       "b": "Made by people: polystyrene foam, a plastic full of air"
+       "b": "Made by people: polystyrene foam, a plastic full of air",
+       "img": {
+        "src": "media/cards/polymers-L3-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Toothbrush bristles",
-       "b": "Made by people: usually nylon"
+       "b": "Made by people: usually nylon",
+       "img": {
+        "src": "media/cards/polymers-L3-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A PVC water pipe",
-       "b": "Made by people: PVC is a plastic"
+       "b": "Made by people: PVC is a plastic",
+       "img": {
+        "src": "media/cards/polymers-L3-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel spoon",
-       "b": "Not a polymer: steel is a metal, atoms packed in rows"
+       "b": "Not a polymer: steel is a metal, atoms packed in rows",
+       "img": {
+        "src": "media/cards/polymers-L3-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A spoon of salt",
-       "b": "Not a polymer: salt is made of small pieces packed in a pattern"
+       "b": "Not a polymer: salt is made of small pieces packed in a pattern",
+       "img": {
+        "src": "media/cards/polymers-L3-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A spoon of sugar",
-       "b": "Not a polymer: one sugar molecule is small"
+       "b": "Not a polymer: one sugar molecule is small",
+       "img": {
+        "src": "media/cards/polymers-L3-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A glass of water",
-       "b": "Not a polymer: a water molecule has only 3 atoms"
+       "b": "Not a polymer: a water molecule has only 3 atoms",
+       "img": {
+        "src": "media/cards/polymers-L3-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A glass tumbler",
-       "b": "Not a polymer: glass is melted sand, not long chain molecules like plastic or silk"
+       "b": "Not a polymer: glass is melted sand, not long chain molecules like plastic or silk",
+       "img": {
+        "src": "media/cards/polymers-L3-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A copper wire",
-       "b": "Not a polymer: copper is a metal"
+       "b": "Not a polymer: copper is a metal",
+       "img": {
+        "src": "media/cards/polymers-L3-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A gold earring",

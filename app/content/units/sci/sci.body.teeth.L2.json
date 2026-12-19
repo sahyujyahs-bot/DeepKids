@@ -431,19 +431,35 @@
      "items": [
       {
        "f": "Incisors",
-       "b": "Thin, flat front teeth. They bite and cut."
+       "b": "Thin, flat front teeth. They bite and cut.",
+       "img": {
+        "src": "media/cards/teeth-L2-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Canines",
-       "b": "Pointed corner teeth. They grip and tear."
+       "b": "Pointed corner teeth. They grip and tear.",
+       "img": {
+        "src": "media/cards/teeth-L2-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Premolars",
-       "b": "Teeth with two points, behind the canines. They crush. Children don't have them yet."
+       "b": "Teeth with two points, behind the canines. They crush. Children don't have them yet.",
+       "img": {
+        "src": "media/cards/teeth-L2-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Molars",
-       "b": "Wide, bumpy back teeth. They grind."
+       "b": "Wide, bumpy back teeth. They grind.",
+       "img": {
+        "src": "media/cards/teeth-L2-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -469,7 +485,11 @@
       },
       {
        "f": "Cutting a bite of a cucumber stick",
-       "b": "Incisors"
+       "b": "Incisors",
+       "img": {
+        "src": "media/cards/teeth-L2-g1-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tearing a piece off a chewy dosa",
@@ -477,23 +497,43 @@
       },
       {
        "f": "Gripping and pulling a strip of dried mango",
-       "b": "Canines"
+       "b": "Canines",
+       "img": {
+        "src": "media/cards/teeth-L2-g1-1-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tearing sugarcane fibres off a piece of sugarcane",
-       "b": "Canines"
+       "b": "Canines",
+       "img": {
+        "src": "media/cards/teeth-L2-g1-1-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A grown-up cracking a roasted peanut",
-       "b": "Premolars"
+       "b": "Premolars",
+       "img": {
+        "src": "media/cards/teeth-L2-g1-1-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A grown-up crushing a piece of chikki",
-       "b": "Premolars"
+       "b": "Premolars",
+       "img": {
+        "src": "media/cards/teeth-L2-g1-1-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Grinding a mouthful of rice and sambar",
-       "b": "Molars"
+       "b": "Molars",
+       "img": {
+        "src": "media/cards/teeth-L2-g1-1-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Grinding roasted chana into a paste",
@@ -501,7 +541,11 @@
       },
       {
        "f": "Chewing a mouthful of poha",
-       "b": "Molars"
+       "b": "Molars",
+       "img": {
+        "src": "media/cards/teeth-L2-g1-1-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Grinding a piece of idli into a soft paste",
@@ -589,27 +633,51 @@
      "items": [
       {
        "f": "Sipping a sweet, fizzy drink slowly all afternoon",
-       "b": "Acid time. The drink gives the bacteria sugar. The drink also has acid. Your teeth get both again and again for hours."
+       "b": "Acid time. The drink gives the bacteria sugar. The drink also has acid. Your teeth get both again and again for hours.",
+       "img": {
+        "src": "media/cards/teeth-L2-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Brushing teeth before bed with fluoride toothpaste",
-       "b": "Helper. It takes away plaque and makes enamel harder for acid to wear away."
+       "b": "Helper. It takes away plaque and makes enamel harder for acid to wear away.",
+       "img": {
+        "src": "media/cards/teeth-L2-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Drinking a glass of plain water after lunch",
-       "b": "Helper. Water rinses food away and has no sugar or acid."
+       "b": "Helper. Water rinses food away and has no sugar or acid.",
+       "img": {
+        "src": "media/cards/teeth-L2-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sucking a toffee slowly in class",
-       "b": "Acid time. A toffee keeps sugar on the teeth for a long time."
+       "b": "Acid time. A toffee keeps sugar on the teeth for a long time.",
+       "img": {
+        "src": "media/cards/teeth-L2-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Eating raw mango with salt and chilli",
-       "b": "Acid time. Raw mango is sour, so it has acid."
+       "b": "Acid time. Raw mango is sour, so it has acid.",
+       "img": {
+        "src": "media/cards/teeth-L2-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Eating a crunchy carrot stick",
-       "b": "Helper. It has little sugar, and chewing makes plenty of saliva."
+       "b": "Helper. It has little sugar, and chewing makes plenty of saliva.",
+       "img": {
+        "src": "media/cards/teeth-L2-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Going to the dentist for a check-up",
@@ -617,11 +685,19 @@
       },
       {
        "f": "Eating payasam at the end of a meal",
-       "b": "Acid time, but only one. Eating a sweet with a meal is better than eating it later on its own."
+       "b": "Acid time, but only one. Eating a sweet with a meal is better than eating it later on its own.",
+       "img": {
+        "src": "media/cards/teeth-L2-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Nibbling biscuits one by one all evening",
-       "b": "Acid time. Many small snacks give the bacteria many acid times."
+       "b": "Acid time. Many small snacks give the bacteria many acid times.",
+       "img": {
+        "src": "media/cards/teeth-L2-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Your mouth watering when you smell food",
@@ -629,11 +705,19 @@
       },
       {
        "f": "Brushing very hard with a hard brush",
-       "b": "Neither. It does not clean better, and it can hurt the gums. Brush gently."
+       "b": "Neither. It does not clean better, and it can hurt the gums. Brush gently.",
+       "img": {
+        "src": "media/cards/teeth-L2-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Squeezing lemon on your poha",
-       "b": "Acid time. Lemon juice is sour. Eaten with a meal, it is one short acid time."
+       "b": "Acid time. Lemon juice is sour. Eaten with a meal, it is one short acid time.",
+       "img": {
+        "src": "media/cards/teeth-L2-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Spitting out the toothpaste foam, and not rinsing with lots of water",
@@ -645,11 +729,19 @@
       },
       {
        "f": "Chewing a piece of sugarcane",
-       "b": "Acid time. Sugarcane juice is full of sugar. The bacteria eat the sugar and make acid."
+       "b": "Acid time. Sugarcane juice is full of sugar. The bacteria eat the sugar and make acid.",
+       "img": {
+        "src": "media/cards/teeth-L2-g2-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ending a meal with a few roasted peanuts",
-       "b": "Helper. Peanuts have little sugar, and chewing them makes plenty of saliva."
+       "b": "Helper. Peanuts have little sugar, and chewing them makes plenty of saliva.",
+       "img": {
+        "src": "media/cards/teeth-L2-g2-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

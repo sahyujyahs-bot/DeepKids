@@ -1620,11 +1620,19 @@
      "items": [
       {
        "f": "A vaccine for measles given to children",
-       "b": "In use today. This is widely used."
+       "b": "In use today. This is widely used.",
+       "img": {
+        "src": "media/cards/medicine-of-tomorrow-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Drops of polio vaccine given by mouth",
-       "b": "In use today. These are widely used in India."
+       "b": "In use today. These are widely used in India.",
+       "img": {
+        "src": "media/cards/medicine-of-tomorrow-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A skin graft from a person's own thigh onto a burn",
@@ -1656,7 +1664,11 @@
       },
       {
        "f": "A heart pacemaker",
-       "b": "In use today. It gives a small pulse to start each beat."
+       "b": "In use today. It gives a small pulse to start each beat.",
+       "img": {
+        "src": "media/cards/medicine-of-tomorrow-L4-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rotavac drops for babies against a virus that causes diarrhoea",
@@ -1664,7 +1676,11 @@
       },
       {
        "f": "A vaccine for hepatitis B made with yeast",
-       "b": "In use today. It uses one surface protein of the virus."
+       "b": "In use today. It uses one surface protein of the virus.",
+       "img": {
+        "src": "media/cards/medicine-of-tomorrow-L4-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cancer treatment that retrains a person's own immune cells with a new gene",
@@ -1708,7 +1724,11 @@
       },
       {
        "f": "One shot that protects against every cold",
-       "b": "Only an idea so far. More than a hundred different viruses cause colds."
+       "b": "Only an idea so far. More than a hundred different viruses cause colds.",
+       "img": {
+        "src": "media/cards/medicine-of-tomorrow-L4-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Replacing every body part so that a person lives for ever",

@@ -766,11 +766,19 @@
       },
       {
        "f": "Split moong dal",
-       "b": "Seed, but could not sprout. The coat is off and the seed is split, so the baby plant is usually lost."
+       "b": "Seed, but could not sprout. The coat is off and the seed is split, so the baby plant is usually lost.",
+       "img": {
+        "src": "media/cards/seeds-and-germination-L3-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rajma",
-       "b": "Seed, could sprout. Each bean holds a living baby plant."
+       "b": "Seed, could sprout. Each bean holds a living baby plant.",
+       "img": {
+        "src": "media/cards/seeds-and-germination-L3-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Raw peanut",
@@ -782,7 +790,11 @@
       },
       {
        "f": "Roasted peanut",
-       "b": "Seed, but could not sprout. Roasting cooked the baby plant."
+       "b": "Seed, but could not sprout. Roasting cooked the baby plant.",
+       "img": {
+        "src": "media/cards/seeds-and-germination-L3-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rice grain with the husk (paddy)",
@@ -794,47 +806,91 @@
       },
       {
        "f": "Polished white rice",
-       "b": "Seed, but could not sprout. Milling took off the husk and the baby plant."
+       "b": "Seed, but could not sprout. Milling took off the husk and the baby plant.",
+       "img": {
+        "src": "media/cards/seeds-and-germination-L3-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rai (mustard seeds)",
-       "b": "Seed, could sprout. Tiny, but the baby plant is alive."
+       "b": "Seed, could sprout. Tiny, but the baby plant is alive.",
+       "img": {
+        "src": "media/cards/seeds-and-germination-L3-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Jeera",
-       "b": "Seed, could sprout, but slowly. Jeera is a tiny dry fruit with a seed inside, and spices are dried and stored for a long time."
+       "b": "Seed, could sprout, but slowly. Jeera is a tiny dry fruit with a seed inside, and spices are dried and stored for a long time.",
+       "img": {
+        "src": "media/cards/seeds-and-germination-L3-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Black pepper",
-       "b": "Seed, but could not sprout. A dry fruit with a seed inside. Pepper is picked unripe and dried, so it usually cannot sprout."
+       "b": "Seed, but could not sprout. A dry fruit with a seed inside. Pepper is picked unripe and dried, so it usually cannot sprout.",
+       "img": {
+        "src": "media/cards/seeds-and-germination-L3-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Maize kernel",
-       "b": "Seed, could sprout. The small pale patch on one face is the baby plant."
+       "b": "Seed, could sprout. The small pale patch on one face is the baby plant.",
+       "img": {
+        "src": "media/cards/seeds-and-germination-L3-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Popcorn, already popped",
-       "b": "Seed, but could not sprout. The kernel burst open when it popped."
+       "b": "Seed, but could not sprout. The kernel burst open when it popped.",
+       "img": {
+        "src": "media/cards/seeds-and-germination-L3-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Potato",
-       "b": "Not a seed. A swollen underground stem. It can grow into a new plant, but it is not a seed."
+       "b": "Not a seed. A swollen underground stem. It can grow into a new plant, but it is not a seed.",
+       "img": {
+        "src": "media/cards/seeds-and-germination-L3-g2-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Onion",
-       "b": "Not a seed. A bulb, a short stem with fat leaves."
+       "b": "Not a seed. A bulb, a short stem with fat leaves.",
+       "img": {
+        "src": "media/cards/seeds-and-germination-L3-g2-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Garlic clove",
-       "b": "Not a seed. One part of a bulb. A clove can grow into a new plant, but a clove is not a seed."
+       "b": "Not a seed. One part of a bulb. A clove can grow into a new plant, but a clove is not a seed.",
+       "img": {
+        "src": "media/cards/seeds-and-germination-L3-g2-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sabudana",
-       "b": "Not a seed. Made from the starch of the tapioca root."
+       "b": "Not a seed. Made from the starch of the tapioca root.",
+       "img": {
+        "src": "media/cards/seeds-and-germination-L3-g2-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cashew nut",
-       "b": "Seed, but could not sprout. The cashews we buy have been heated to take off the shell."
+       "b": "Seed, but could not sprout. The cashews we buy have been heated to take off the shell.",
+       "img": {
+        "src": "media/cards/seeds-and-germination-L3-g2-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Coconut",
@@ -846,11 +902,19 @@
       },
       {
        "f": "Methi seeds",
-       "b": "Seed, could sprout."
+       "b": "Seed, could sprout.",
+       "img": {
+        "src": "media/cards/seeds-and-germination-L3-g2-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sugar",
-       "b": "Not a seed. Made from sugarcane juice."
+       "b": "Not a seed. Made from sugarcane juice.",
+       "img": {
+        "src": "media/cards/seeds-and-germination-L3-g2-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

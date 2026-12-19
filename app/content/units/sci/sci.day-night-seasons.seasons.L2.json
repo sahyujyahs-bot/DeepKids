@@ -519,7 +519,11 @@
       },
       {
        "f": "Wet clothes take two days to dry",
-       "b": "Monsoon"
+       "b": "Monsoon",
+       "img": {
+        "src": "media/cards/seasons-L2-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Kites fill the sky over Ahmedabad for Uttarayan",
@@ -559,7 +563,11 @@
       },
       {
        "f": "Green moss growing on the building wall",
-       "b": "Monsoon"
+       "b": "Monsoon",
+       "img": {
+        "src": "media/cards/seasons-L2-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pongal rice boiling over in a new pot in Tamil Nadu",
@@ -611,7 +619,11 @@
       },
       {
        "f": "Groundnut chikki and til laddoos for Makar Sankranti",
-       "b": "Winter"
+       "b": "Winter",
+       "img": {
+        "src": "media/cards/seasons-L2-g2-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

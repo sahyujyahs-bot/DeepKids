@@ -692,7 +692,11 @@
       },
       {
        "f": "Leech",
-       "b": "NO BACKBONE. A soft worm with a body in rings."
+       "b": "NO BACKBONE. A soft worm with a body in rings.",
+       "img": {
+        "src": "media/cards/invertebrates-L3-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sea urchin",

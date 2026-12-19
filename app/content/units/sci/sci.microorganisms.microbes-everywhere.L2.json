@@ -1063,11 +1063,19 @@
      "items": [
       {
        "f": "A spoon of curd",
-       "b": "Lots. Millions of curd bacteria in one spoon."
+       "b": "Lots. Millions of curd bacteria in one spoon.",
+       "img": {
+        "src": "media/cards/microbes-everywhere-L2-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A spoon of soil from a flower pot",
-       "b": "Lots. One teaspoon of rich soil can hold about as many bacteria as there are people in India."
+       "b": "Lots. One teaspoon of rich soil can hold about as many bacteria as there are people in India.",
+       "img": {
+        "src": "media/cards/microbes-everywhere-L2-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Your hands, after playing",
@@ -1083,11 +1091,19 @@
       },
       {
        "f": "Fresh idli batter, the next morning",
-       "b": "Lots. Microbes made the batter rise and turn sour."
+       "b": "Lots. Microbes made the batter rise and turn sour.",
+       "img": {
+        "src": "media/cards/microbes-everywhere-L2-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Your toothbrush",
-       "b": "Lots. Microbes from your mouth stay on the bristles."
+       "b": "Lots. Microbes from your mouth stay on the bristles.",
+       "img": {
+        "src": "media/cards/microbes-everywhere-L2-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The air in your room",
@@ -1095,19 +1111,35 @@
       },
       {
        "f": "A cloud high in the sky",
-       "b": "A few. Scientists have found living bacteria in clouds."
+       "b": "A few. Scientists have found living bacteria in clouds.",
+       "img": {
+        "src": "media/cards/microbes-everywhere-L2-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A hot spring",
-       "b": "Lots. Thick mats of microbes grow in hot springs, in water too hot to touch."
+       "b": "Lots. Thick mats of microbes grow in hot springs, in water too hot to touch.",
+       "img": {
+        "src": "media/cards/microbes-everywhere-L2-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Water that has just boiled",
-       "b": "Almost none. Boiling kills almost all microbes."
+       "b": "Almost none. Boiling kills almost all microbes.",
+       "img": {
+        "src": "media/cards/microbes-everywhere-L2-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Food inside a sealed new tin",
-       "b": "Almost none. The food was heated after the tin was sealed, and nothing can get in."
+       "b": "Almost none. The food was heated after the tin was sealed, and nothing can get in.",
+       "img": {
+        "src": "media/cards/microbes-everywhere-L2-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1217,19 +1249,35 @@
      "items": [
       {
        "f": "Curd bacteria: turn milk into curd",
-       "b": "Helper"
+       "b": "Helper",
+       "img": {
+        "src": "media/cards/microbes-everywhere-L2-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Batter microbes: make idli batter rise",
-       "b": "Helper"
+       "b": "Helper",
+       "img": {
+        "src": "media/cards/microbes-everywhere-L2-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Baker's yeast: makes bread dough puff up",
-       "b": "Helper"
+       "b": "Helper",
+       "img": {
+        "src": "media/cards/microbes-everywhere-L2-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Soil bacteria: break dead leaves into new soil",
-       "b": "Helper"
+       "b": "Helper",
+       "img": {
+        "src": "media/cards/microbes-everywhere-L2-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Gut bacteria: help you digest food",
@@ -1241,7 +1289,11 @@
       },
       {
        "f": "Sea microbes: make oxygen from sunlight",
-       "b": "Helper"
+       "b": "Helper",
+       "img": {
+        "src": "media/cards/microbes-everywhere-L2-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Most skin microbes: live quietly on your skin",
