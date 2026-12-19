@@ -1,0 +1,11 @@
+{
+  "sci.states.particles": [
+    { "id": "three-states", "title": "One crowd of particles: solid, liquid, gas", "why": "Heat the same particles and watch them go from shaking in place, to sliding, to flying apart." }
+  ],
+  "sci.states.solids-liquids-gases": [
+    { "id": "three-states", "title": "One crowd of particles: solid, liquid, gas", "why": "Heat the same particles and watch them go from shaking in place, to sliding, to flying apart." }
+  ],
+  "sci.states.gas-laws": [
+    { "id": "syringe-squeeze", "title": "Squeeze and heat a gas", "why": "Push the plunger or heat the gas and watch the particles hit the walls harder and more often." }
+  ]
+}
