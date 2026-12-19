@@ -202,6 +202,9 @@ CURATED = {}
 for _f in sorted(glob.glob(os.path.join(APP, 'content', 'curated', '[!_]*.json'))):
     for _id, _x in json.load(open(_f))['units'].items():
         for _k in ('videos', 'links'): CURATED.setdefault(_id, {}).setdefault(_k, []).extend(_x.get(_k, []))
+SIMS = {}   # topic id -> its 3D scenes that are built, from app/content/sims/map*.json (one file per group of scenes)
+for _f in sorted(glob.glob(os.path.join(APP, 'content', 'sims', 'map*.json'))):
+    for _t, _l in json.load(open(_f)).items(): SIMS.setdefault(_t, []).extend(_l)
 TICTAC = {}
 for _f in sorted(glob.glob(os.path.join(APP, 'content', 'tictaclearn', '*.json'))): TICTAC.update(json.load(open(_f))['units'])
 for f in sorted(glob.glob(os.path.join(APP, 'content', 'units', '*', '*.json'))):
@@ -215,6 +218,7 @@ for f in sorted(glob.glob(os.path.join(APP, 'content', 'units', '*', '*.json')))
     if os.path.exists(ph): u['photos'] = json.load(open(ph))
     md = f[:-5] + '.models.json'   # free 3D models to turn around (app/build/free_models.py)
     if os.path.exists(md): u['models'] = json.load(open(md))
+    if u['id'].rsplit('.L', 1)[0] in SIMS: u['sims'] = SIMS[u['id'].rsplit('.L', 1)[0]]   # our own 3D scenes (app/content/sims/map.json, app/src/js/12-sims-*.js)
     # jokes in one place: the unit's own, plus those written for the board chapters it covers, each tagged with its source
     for j in u.get('jokes', []): j.setdefault('src', 'unit')
     sub_ = SUB.get(u['id'], {}); chap_ = CUR.get('chapters', {})

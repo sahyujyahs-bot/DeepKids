@@ -7,7 +7,7 @@ ROOT=$(cd "$(dirname "$0")/../.." && pwd)
 python3 "$ROOT/app/build/build_app.py"
 SITE=$(mktemp -d)
 { printf '<meta charset="utf-8">'; cat "$ROOT/app/index.html"; } > "$SITE/app.html"
-ln -s "$ROOT/app/units" "$SITE/units"; ln -s "$ROOT/app/content/media" "$SITE/media"
+ln -s "$ROOT/app/units" "$SITE/units"; ln -s "$ROOT/app/content/media" "$SITE/media"; ln -s "$ROOT/web/public/vendor" "$SITE/vendor"
 (cd "$SITE" && python3 -m http.server 8777 >/dev/null 2>&1) & SERVER=$!
 trap 'kill $SERVER' EXIT
 sleep 1
@@ -26,6 +26,7 @@ node "$ROOT/app/tests/quizdone.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/shop.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/unitlinks.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/unitopen.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/sims.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/reminders.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/web.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/journey.js" http://127.0.0.1:8777/app.html
