@@ -102,12 +102,7 @@ const W = +process.env.W || 360;
       const seen = new Set();
       return [...document.getElementById("main").querySelectorAll("button,[data-act]")]
         .filter((e) => e.getBoundingClientRect().width && !e.disabled)
-        .map(
-          (e) =>
-            (e.dataset.act || e.tagName) +
-            "|" +
-            (e.innerText || e.getAttribute("aria-label") || "").trim().slice(0, 30),
-        )
+        .map((e) => (e.dataset.act || e.tagName) + "|" + (e.innerText || e.getAttribute("aria-label") || "").trim().slice(0, 30))
         .filter((k) => !seen.has(k) && seen.add(k))
         .slice(0, 60);
     });
@@ -115,11 +110,7 @@ const W = +process.env.W || 360;
       await go(sc);
       await p.evaluate((k) => {
         const e = [...document.getElementById("main").querySelectorAll("button,[data-act]")].find(
-          (e) =>
-            (e.dataset.act || e.tagName) +
-              "|" +
-              (e.innerText || e.getAttribute("aria-label") || "").trim().slice(0, 30) ===
-            k,
+          (e) => (e.dataset.act || e.tagName) + "|" + (e.innerText || e.getAttribute("aria-label") || "").trim().slice(0, 30) === k,
         );
         if (e && !(e.tagName === "A" && e.target === "_blank")) e.click();
       }, k);
