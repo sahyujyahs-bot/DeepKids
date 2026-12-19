@@ -12,7 +12,7 @@ for (const f of ["stage.html", "icon-512.png"]) fs.copyFileSync(path.join(__dirn
 const wait = (p, ms) => p.waitForTimeout(ms);
 // project id, what the child makes (the project's own title), what they learn
 const CUTS = [
-  ["handshadows", "Make animal shadows with your hand", "You learn: why a shadow has your hand's shape"],
+  ["handshadows", "Make shadows with your hand", "You learn: why shadows have the shape of your hand"],
   ["liquidtower", "Stack three liquids in a glass", "You learn: density, why oil floats on water"],
   ["reaction", "Build a reaction-time game with a light and a button", "You learn: how a circuit and code work together"],
   ["predict", "Find the rule for counting loops in a kolam", "You learn: a hidden rule in patterns"],
