@@ -227,6 +227,23 @@ const ID = "sci.food.healthy-food.L1";
   ok("broken JSON is rescued, not lost", /She said "hello" and smiled/.test(rough));
   ok("no lost my words message", !/lost my words/.test(rough));
 
+  // 4d. an empty answer is asked for again once, and words before the labels (or markdown labels) still count
+  await stub(["", "Second try worked, ok?"]);
+  await say("I don't know");
+  ok(
+    "an empty reply is asked for again",
+    (await state()).screen.includes("Second try worked") && (await p.evaluate(() => SENT.length)) === 2,
+  );
+  await stub(["Plain start of the reply, ok?\nSUM: something"]);
+  await say("hm");
+  ok("words before the labels are what he says", (await state()).screen.includes("Plain start of the reply"));
+  await stub(["**SAY:** Bold label here, ok?\n**WAIT:** yes"]);
+  await say("hm2");
+  ok(
+    "bold labels are read",
+    /Bold label here, ok\?/.test((await state()).screen) && !/\*\*/.test((await state()).screen),
+  );
+
   // 5. a failing AI and an empty reply say so kindly
   await stub([{ fail: "rate_limited" }]);
   await say("hello");
