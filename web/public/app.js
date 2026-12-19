@@ -3443,7 +3443,7 @@ function prepView() {
 // on the website AI is paid for with credits; elsewhere it can be switched on by hand for testing
 const fxAIRow = () =>
   window.DK_PLATFORM
-    ? `<div class="field"><label>AI features (chat, checking a photo of a worksheet)</label><p class="sm">${fxAIOn() ? `<b>${window.DK_PLATFORM.plus().credits}</b> AI credits left. Each AI answer uses one.` : "No AI credits yet. Lessons, plans and worksheets work without them."}</p><button class="btn soft sm self-start" data-act="plus" data-r="chat">Top up AI credits</button></div>`
+    ? `<div class="field"><label>AI features (chat, checking a photo of a worksheet)</label><p class="sm">${fxAIOn() ? `<b>${window.DK_PLATFORM.plus().credits}</b> AI credits left. Each AI answer uses one.` : "No AI credits yet. Lessons, plans and worksheets work without them."}</p><div class="row"><button class="btn soft sm" data-act="plus" data-r="chat">Top up AI credits</button><button class="btn line sm" data-act="billing">Where credits went</button></div></div>`
     : `<div class="field"><label>AI features (chat, checking a photo of a worksheet)</label><button class="chip" data-fxai="1">${fxAIOn() ? "🔓 Unlocked" : "🔒 Locked"}</button><p class="xs muted">For testing.</p></div>`;
 
 /* What this file's buttons do, by their data-act name; the click handler in 21-actions.js calls ACT[name](button, event, name, b.dataset.k) */
@@ -8739,6 +8739,7 @@ async function fxOpen(id, straightIn, from, part) {
       pos = fxSt().pos[id];
     if (n) fxGo(n.i, pos?.s === n.i ? pos.c || 0 : 0);
   }
+  if (FXSI < 0) tutOffer(u);
   updBack(); // the Back button at the top shows while a unit is open
   clearInterval(FXTICK);
   FXTICK = setInterval(() => {
@@ -9500,6 +9501,7 @@ function fxClick(e) {
     d = document.getElementById("fxDlg");
   if (a === "close") return fxExit(true);
   if (a === "tutor") return fxTutor(u);
+  if (a === "tutoryes" || a === "tutorno") return tutOfferAnswer(u, a === "tutoryes");
   // a link to another unit opens it; its Back button returns here
   if (a === "like") {
     likeToggle("unit|" + u.id);
@@ -27258,8 +27260,37 @@ function billingBody() {
     ${switches ? `<div class="col" style="gap:8px">${switches}</div><p class="xs muted">Nothing extra is charged today. You confirm auto-pay once more (₹5, refunded), and the new plan starts on ${dayOf(sub.current_end || P.trial)}, when your ${sub.current_end ? "current period" : "free trial period"} ends. Until then you keep your current plan.</p>` : ""}
     ${live && !ending ? "" : `${chargeNote}<div class="col" style="gap:8px">${plans || `<p class="sm">Plans open soon.</p>`}</div>`}
     <p class="xs muted">${cancellable ? "A subscription renews by itself until you cancel it here, any time, and you keep what you paid for until the period ends." : "A subscription renews by itself (card or UPI AutoPay) and you can cancel it here, any time."} Payments are taken by Razorpay. <a href="/terms.html" target="_blank" rel="noopener">Terms</a> · <a href="/privacy.html" target="_blank" rel="noopener">Privacy</a></p>${ui.bill?.err ? `<p class="sm err">${esc(ui.bill.err)}</p>` : ""}</section>
-  <section class="card"><span class="eyebrow">AI credits</span><b class="h4">${P.credits > 0 ? `${P.credits} left` : "None yet"}</b><p class="xs muted">The lessons, plans and worksheets never need credits. Only the AI helpers do, one credit each time.</p><button class="btn soft sm self-start" data-act="plus" data-r="chat">Top up AI credits</button></section>
+  <section class="card"><span class="eyebrow">AI credits</span><b class="h4">${P.credits > 0 ? `${P.credits} left` : "None yet"}</b><p class="xs muted">The lessons, plans and worksheets never need credits. Only the AI helpers do. A short answer takes one credit, a long one a few.</p><button class="btn soft sm self-start" data-act="plus" data-r="chat">Top up AI credits</button></section>
+  <section class="card"><span class="eyebrow">Where your credits went · last 30 days</span>${usageBody()}</section>
   ${hist ? `<section class="card"><span class="eyebrow">Payments</span><div class="col" style="gap:6px">${hist}</div></section>` : ""}`;
+}
+// what the family's credits paid for, by lesson, by IAm chat and by everything else; only what and how much, never the words
+function usageBody() {
+  const rows = ui.usage;
+  if (!rows) return `<button class="btn soft sm self-start" data-act="usage">Show where they went</button>`;
+  if (rows === "err") return `<p class="sm">Couldn't load this just now. Try again in a moment.</p>`;
+  if (!rows.length) return `<p class="sm muted">No AI used yet.</p>`;
+  const by = {};
+  for (const r of rows) {
+    const k = r.kind === "tutor" ? r.place : r.kind,
+      g = (by[k] ||= { kind: r.kind, place: r.place, credits: 0, n: 0 });
+    g.credits += r.credits;
+    g.n++;
+  }
+  const name = (g) =>
+      g.kind === "tutor"
+        ? "IAm teaching: " + (DATA.units[g.place.slice(6)]?.title || "a lesson")
+        : g.kind === "iam"
+          ? "Chatting with IAm"
+          : "Other AI helpers",
+    total = rows.reduce((a, r) => a + r.credits, 0);
+  return `<b class="h4">${total} credits used</b><div class="col" style="gap:6px">${Object.values(by)
+    .sort((a, b) => b.credits - a.credits)
+    .map(
+      (g) =>
+        `<div class="row" style="justify-content:space-between"><span class="xs">${esc(name(g))} · ${g.n} ${g.n > 1 ? "answers" : "answer"}</span><span class="xs"><b>${g.credits}</b></span></div>`,
+    )
+    .join("")}</div>`;
 }
 async function billingDo(fn, m) {
   ui.bill = { busy: true, m };
@@ -27745,7 +27776,7 @@ async function fxSend() {
   const hits = q ? topicHits(q).slice(0, 3) : [];
   const input = `You are IAm, the Guru in DeepKids Gurukul, a homeschool app for an Indian family. IAm is a calm, kind lion-man from a world beyond ours where everyone is called IAm; he asks as much as he tells, and never pretends: if asked, say you are an AI speaking as IAm. Be a warm, honest science and learning guide. ${IAM_VOICE}
 Reply to ${F.mode === "child" ? `a child aged about ${age}: short sentences, simple words, one idea at a time, end with a question back to them` : "the parent who is teaching: clear, accurate, practical, with one way to explain it to a child"}. Say plainly when scientists don't know or disagree. Lead step by step: give one small step, one idea or one question at a time and wait for their reply before the next. Never write a whole lesson, plan, worksheet or long explanation in one reply; if they ask for one, give the first step and say what the next steps will be. Keep every reply under 120 words. Hold yourself to the rigour of a DeepKids unit: no simplification that is false, no talking down, and the same values as above.
-${u ? `They are studying: ${u.title} (${u.id}). Unit summary: ${u.summary.text}${u.roots?.deep_truth ? `\nThe deep truth of this unit: ${u.roots.deep_truth.truth}` : ""}${u.open_questions?.length ? `\nStill unknown: ${u.open_questions.map((o) => o.q).join(" ")}` : ""}${u.challenging?.length ? `\nStill argued about: ${u.challenging.map((c) => c.claim).join("; ")}` : ""}` : ""}${d.dataset.where ? `\nThey opened you from ${d.dataset.where} in the app.` : ""}${d.dataset.about ? `\nThe card on their screen says: ${d.dataset.about.slice(0, 1500)}` : ""}${d.dataset.think ? `\nThey tapped "Think it through" on this big question: "${d.dataset.think}". Do not give the answer. Guide them to it in their own words: ask ONE short, concrete question that makes them look at something they know (the beans, the chappals, what they did in the unit). When they reply, respond to exactly what they said, then ask the next small question. If they are stuck, give a smaller step, not the answer. When they reach the idea, say it back in one plain sentence and ask one deeper question.` : ""}${hits.length ? `\nDeepKids has units on this: ${hits.map((h) => h.title).join("; ")}. Name one when it fits, and offer to start it.` : ""}${pic ? "\nThey sent a photo of finished work. Mark it kindly: say what is right, what to fix, and why." : ""}
+${u ? `They are studying: ${u.title} (${u.id}). Unit summary: ${u.summary.text}${u.roots?.deep_truth ? `\nThe deep truth of this unit: ${u.roots.deep_truth.truth}` : ""}${u.open_questions?.length ? `\nStill unknown: ${u.open_questions.map((o) => o.q).join(" ")}` : ""}${u.challenging?.length ? `\nStill argued about: ${u.challenging.map((c) => c.claim).join("; ")}` : ""}` : ""}${tutRecent()}${d.dataset.where ? `\nThey opened you from ${d.dataset.where} in the app.` : ""}${d.dataset.about ? `\nThe card on their screen says: ${d.dataset.about.slice(0, 1500)}` : ""}${d.dataset.think ? `\nThey tapped "Think it through" on this big question: "${d.dataset.think}". Do not give the answer. Guide them to it in their own words: ask ONE short, concrete question that makes them look at something they know (the beans, the chappals, what they did in the unit). When they reply, respond to exactly what they said, then ask the next small question. If they are stuck, give a smaller step, not the answer. When they reach the idea, say it back in one plain sentence and ask one deeper question.` : ""}${hits.length ? `\nDeepKids has units on this: ${hits.map((h) => h.title).join("; ")}. Name one when it fits, and offer to start it.` : ""}${pic ? "\nThey sent a photo of finished work. Mark it kindly: say what is right, what to fix, and why." : ""}
 Conversation so far:\n${FXCHAT.slice(-8)
     .map((m) => (m.r === "me" ? "Them: " : "You: ") + m.t)
     .join("\n")}`;
@@ -27848,6 +27879,14 @@ Object.assign(ACT, {
   },
   plusgo(b, e, a, k) {
     plusGo();
+  },
+  async usage(b, e, a, k) {
+    try {
+      ui.usage = await window.DK_PLATFORM.usage();
+    } catch (x) {
+      ui.usage = "err";
+    }
+    renderSheet();
   },
   billing(b, e, a, k) {
     openSheet({ mode: "billing" });
@@ -28156,6 +28195,15 @@ function tutFits(said) {
 }
 const tutLine = (s, gist) =>
   `${s.id}: ${s.title} (${FXKC[s.kind]?.[0] || s.kind}, ${s.mins} min)${gist ? " - " + tutGist(s) : ""}`;
+// the lessons IAm taught most recently, for the plain IAm chat to know about
+function tutRecent() {
+  const L = Object.entries(tutSt().units)
+    .filter(([id, m]) => m.ts && DATA.units[id])
+    .sort((a, b) => b[1].ts - a[1].ts)
+    .slice(0, 3);
+  if (!L.length) return "";
+  return `\nIAm has been teaching this child by talking, in the Teach-me lessons (newest first). You are the same IAm, so remember them:\n${L.map(([id, m]) => `- ${DATA.units[id].title}, ${m.last || ""}: ${m.sum || "just started"}${m.tail?.length ? ` The last thing said: ${m.tail[m.tail.length - 1].r === "ai" ? "you" : "they"} said "${m.tail[m.tail.length - 1].t}"` : ""}`).join("\n")}\n${tutKid()}`;
+}
 const tutKid = () => {
   const k = tutSt().kid;
   return [
@@ -28372,6 +28420,15 @@ function tutDraw() {
     (T.busy ? '<p class="fxm ai fxwait">…</p>' : "");
   box.scrollTop = 1e9;
   d.classList.toggle("iamthink", T.busy);
+  tutCredits();
+}
+// the running count in the header: credits left, and what this sitting has used
+function tutCredits() {
+  const left = window.DK_PLATFORM?.plus?.().credits,
+    el = document.querySelector("#fxTutor .tutcr");
+  if (typeof left !== "number" || !el) return;
+  TUT.from ??= left;
+  el.textContent = `${left} credits left · ${Math.max(0, TUT.from - left)} used now`;
 }
 function tutSend() {
   const d = document.getElementById("fxTutor"),
@@ -28594,7 +28651,7 @@ function tutDialog() {
   d = document.createElement("dialog");
   d.id = "fxTutor";
   d.className = "fxchat";
-  d.innerHTML = `<div class="fxcbox"><div class="fxchead">${iamFace("big")}<b>IAm</b><button class="fxx" data-tut="mute"></button><button class="fxx" data-tut="x" aria-label="Pause the lesson">✕</button></div>
+  d.innerHTML = `<div class="fxcbox"><div class="fxchead">${iamFace("big")}<b>IAm</b><span class="tutcr xs muted"></span><button class="fxx" data-tut="mute"></button><button class="fxx" data-tut="x" aria-label="Pause the lesson">✕</button></div>
     <div class="fxmsgs"></div>
     <div class="fxcin">${TUT_RECOGNISE ? '<button class="fxb tutmic" data-tut="mic" aria-label="Talk to IAm" aria-pressed="false">🎤</button>' : ""}<textarea rows="2" placeholder="${TUT_RECOGNISE ? "Talk or type here…" : "Type here…"}"></textarea><button class="fxb" data-tut="send">Send</button></div></div>`;
   document.body.appendChild(d);
@@ -28624,6 +28681,29 @@ function tutDialog() {
   });
   return d;
 }
+// when a unit opens, IAm offers to teach it: a cloud by his face, said aloud; once for each unit while the app stays open
+function tutOffer(u) {
+  if (!fxAIOn() || ui.tutOffered?.has(u.id)) return;
+  (ui.tutOffered ||= new Set()).add(u.id);
+  const say = tutSt().units[u.id]?.ts
+    ? "Welcome back! Shall we carry on with this lesson?"
+    : "Hello! Shall I teach you this lesson?";
+  document
+    .getElementById("fxDlg")
+    .insertAdjacentHTML(
+      "beforeend",
+      `<div class="tutoffer">${iamFace("big")}<div class="fxm ai">${say}<div class="row"><button class="btn sm" data-fx="tutoryes">Yes, teach me</button><button class="btn line sm" data-fx="tutorno">Not now</button></div></div></div>`,
+    );
+  if (!S.tutorMute && "speechSynthesis" in window) {
+    speechSynthesis.cancel();
+    speechSynthesis.speak(voxUtter(say));
+  }
+}
+function tutOfferAnswer(u, yes) {
+  document.querySelector("#fxDlg .tutoffer")?.remove();
+  if ("speechSynthesis" in window) speechSynthesis.cancel();
+  if (yes) fxTutor(u);
+}
 // the button on a unit's page
 function fxTutor(u) {
   if (!fxAIOn()) return fxChat("");
@@ -28634,11 +28714,12 @@ function fxTutor(u) {
   TUT = { u, flow: tutFlow(u), chat: [], txt: {} };
   d.querySelector(".fxmsgs").innerHTML =
     `<div class="fxm ai tutok"><b>${M?.ts ? "Welcome back!" : "IAm will teach this unit by talking with your child."}</b>
-    <br>Each reply uses one AI credit. What your child says and types is sent to Claude, an AI model made by Anthropic, through DeepKids, and is saved so you can read it. IAm speaks aloud; if you use the microphone, your phone's browser turns the voice into words (Chrome sends the sound to Google to do this). We never send your child's name to IAm, and nothing is kept by Claude for training.
+    <br>A reply takes a credit or so; the count at the top shows what is left. What your child says and types is sent to Claude, an AI model made by Anthropic, through DeepKids, and is saved so you can read it. IAm speaks aloud; if you use the microphone, your phone's browser turns the voice into words (Chrome sends the sound to Google to do this). We never send your child's name to IAm, and nothing is kept by Claude for training.
     <br><button class="btn big" data-tut="go">${M?.ts ? "Carry on" : "Start"}</button>
     <br><button class="link sm" data-tut="hear">🔊 Test IAm's voice</button></div>`;
   tutMuteDraw();
   tutMic();
+  tutCredits();
   d.showModal();
 }
 function tutBegin() {
