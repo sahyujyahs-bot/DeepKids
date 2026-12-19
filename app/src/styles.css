@@ -7472,33 +7472,71 @@ header.top #backTop {
 }
 .fxstages {
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
-  gap: 6px;
-  margin: 0 0 8px;
-  padding: 0;
+  gap: 4px;
+  margin: 0 0 20px;
+  padding: 2px 0 4px;
   list-style: none;
+  overflow-x: auto;
+  scrollbar-width: none;
 }
 .fxstages li {
   display: flex;
+  flex: none;
   align-items: center;
-  gap: 6px;
+  gap: 4px;
 }
 .fxstages li:not(:last-child)::after {
-  content: "\2192";
+  content: "\203A";
   color: var(--muted);
 }
 .fxstages b {
-  padding: 4px 12px;
+  padding: 2px 8px;
   border-radius: 999px;
-  background: color-mix(in srgb, var(--kc) 20%, var(--surface));
+  background: color-mix(in srgb, var(--kc) 18%, var(--surface));
   color: color-mix(in srgb, var(--kc) 75%, #000);
-  font: 700 var(--fs-3) var(--body);
+  font: 700 var(--fs-2) var(--body);
+  white-space: nowrap;
 }
 .fxstage {
-  margin: 14px 0 8px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 20px 0 8px;
   color: color-mix(in srgb, var(--kc) 75%, #000);
-  font: 700 var(--fs-4) var(--body);
+  font: 700 var(--fs-2) var(--body);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.fxstage::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--kc);
+}
+.fxlinked {
+  margin: 36px 0 12px;
+  padding: 14px;
+  border: 2px dashed var(--line);
+  border-radius: var(--r-card);
+  background: var(--sunk);
+}
+.fxlinked > h2 {
+  margin: 0 0 2px;
+  font: 700 var(--fs-5) var(--body);
+}
+.fxlinked > p {
+  margin: 0 0 12px;
+  color: var(--muted);
+  font-size: var(--fs-3);
+}
+.fxlinked h3 {
+  margin: 14px 0 6px;
+  color: var(--muted);
+  font: 700 var(--fs-2) var(--body);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
 }
 .fxparts {
   list-style: none;
