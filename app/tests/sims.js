@@ -96,7 +96,7 @@ const SHOTS = process.env.SHOTS; // a folder: also save a picture of each scene
       for (let i = 0; i < n; i++) {
         const before = await draw();
         await sl.nth(i).evaluate((e) => {
-          e.value = +e.min + (+e.max - +e.min) * 0.5;
+          e.value = (+e.value - +e.min) / (+e.max - +e.min) > 0.5 ? e.min : e.max; // the far end from where it is
           e.dispatchEvent(new Event("input", { bubbles: true }));
         });
         await p.waitForTimeout(250);
