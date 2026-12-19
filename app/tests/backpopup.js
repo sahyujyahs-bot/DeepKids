@@ -2,7 +2,8 @@
 const { chromium } = require("playwright");
 const URL = process.argv[2] || "http://127.0.0.1:8777/app.html";
 (async () => {
-  const b = await chromium.launch(), bad = [];
+  const b = await chromium.launch(),
+    bad = [];
   for (const w of [390, 820, 1400]) {
     const p = await (await b.newContext({ viewport: { width: w, height: 844 } })).newPage();
     const errs = [];
@@ -21,7 +22,13 @@ const URL = process.argv[2] || "http://127.0.0.1:8777/app.html";
       S.guide = { on: false };
       const w = (ms) => new Promise((r) => setTimeout(r, ms)),
         out = [],
-        extra = { paper: { p: rsAll()[0]?.id }, lens: { k: lensAll()[0]?.k, m: 0 }, refresh: { date: today }, uwprep: { d: 0 }, qgame: { u: Object.keys(DATA.units)[0], g: DATA.units[Object.keys(DATA.units)[0]].games?.[0]?.id } };
+        extra = {
+          paper: { p: rsAll()[0]?.id },
+          lens: { k: lensAll()[0]?.k, m: 0 },
+          refresh: { date: today },
+          uwprep: { d: 0 },
+          qgame: { u: Object.keys(DATA.units)[0], g: DATA.units[Object.keys(DATA.units)[0]].games?.[0]?.id },
+        };
       for (const mode of PAGE_MODES) {
         const errs = [];
         const h = (e) => errs.push(e.message);
@@ -39,7 +46,8 @@ const URL = process.argv[2] || "http://127.0.0.1:8777/app.html";
           goBack();
           await w(400);
           const closed = !ui.sheet || ui.sheet.mode !== mode;
-          if (popup || !page || !back || !closed) out.push(`${mode}: popup=${popup} page=${page} backShown=${back} backWorked=${closed}`);
+          if (popup || !page || !back || !closed)
+            out.push(`${mode}: popup=${popup} page=${page} backShown=${back} backWorked=${closed}`);
         } catch (e) {
           out.push(`${mode}: needs data (${String(e.message).slice(0, 50)})`);
         }

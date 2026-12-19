@@ -62,9 +62,7 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
       has = (h, ids) =>
         !!g(h) &&
         ids.every(
-          (x) =>
-            g(h).querySelector(`[data-u="${x}"]`) ||
-            document.querySelector(`#fxDlg .fxlinked [data-u="${x}"]`),
+          (x) => g(h).querySelector(`[data-u="${x}"]`) || document.querySelector(`#fxDlg .fxlinked [data-u="${x}"]`),
         );
     return {
       pre: has("Before this", L.pre),

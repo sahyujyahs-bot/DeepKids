@@ -109,7 +109,8 @@ const { chromium } = require("playwright");
     await p.evaluate("findTopic('fractions')");
     await p.waitForTimeout(500);
     // the web and IAm are only a closed "Not quite what you wanted?" when lessons were found
-    if (await p.$(".webans, details.moreopts[open]")) bad.push("a search that found lessons still opened the web or IAm");
+    if (await p.$(".webans, details.moreopts[open]"))
+      bad.push("a search that found lessons still opened the web or IAm");
     if (await p.evaluate("window.__web")) bad.push("the web was searched although a lesson matched");
     await p.close();
   }

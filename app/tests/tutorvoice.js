@@ -88,7 +88,8 @@ const ID = "sci.food.healthy-food.L1";
     };
   });
   const ok = (name, v) => out.push(`${v ? "ok  " : "FAIL"} ${name}`);
-  const reply = (say) => p.evaluate((say) => REPLIES.push({ say, move: { do: "stay" }, sum: "x", kid: {} }), say);
+  const reply = (say) =>
+    p.evaluate((say) => REPLIES.push({ say, wait: true, move: { do: "stay" }, sum: "x", kid: {} }), say);
   const lastAi = () => p.evaluate(() => [...document.querySelectorAll("#fxTutor .fxm.ai")].pop()?.textContent || "");
   const said = () => p.evaluate(() => SAID.slice());
   const fake = (o) => p.evaluate((o) => Object.assign(FAKE, o), o);
@@ -194,6 +195,37 @@ const ID = "sci.food.healthy-food.L1";
     tutStopTalk();
   });
   await p.waitForTimeout(600);
+  // 5b. with the microphone on he is listening while he talks: his own voice coming back doesn't stop him, the child's words do
+  const LONG = "This is a long thing to say. It has a second sentence in it too. And a third one at the end.";
+  await fake({ hear: "second sentence in it too", listens: 0 });
+  await p.evaluate(() => (TUT.hands = true));
+  await reply(LONG);
+  await p.fill("#fxTutor textarea", "go");
+  await p.evaluate(() => tutSend());
+  await p.waitForTimeout(1900);
+  ok("he is listening while he talks", (await p.evaluate(() => FAKE.listens)) >= 2);
+  ok("his own voice heard back does not stop him", (await lastAi()) === LONG);
+  await p.evaluate(() => {
+    TUT.hands = false;
+    tutStopTalk();
+  });
+  await p.waitForTimeout(500);
+  await fake({ hear: "actually why is the sky blue", listens: 0 });
+  await p.evaluate(() => (TUT.hands = true));
+  await reply(LONG);
+  await reply("Good question, the sky is blue because of the air.");
+  await p.evaluate(() => tutSend.call(null, (document.querySelector("#fxTutor textarea").value = "go")));
+  await p.waitForTimeout(900);
+  ok(
+    "the child talking over him cuts him off and is sent as their next line",
+    await p.evaluate(() => SENT[SENT.length - 1].includes("Child: actually why is the sky blue")),
+  );
+  await p.evaluate(() => {
+    TUT.hands = false;
+    tutStopTalk();
+  });
+  await p.waitForTimeout(500);
+
   // 6. nobody speaks: he gives up after a few quiet listens and says so
   await fake({ hear: "", listens: 0 });
   await p.click('#fxTutor [data-tut="mic"]');

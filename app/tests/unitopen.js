@@ -189,7 +189,8 @@ const W = +process.env.W || 360;
     }
   }
   check(
-    `every part of all ${ids.length} units fits a ${W}px screen` + (wideParts.length ? ` (${wideParts.length} do not)` : ""),
+    `every part of all ${ids.length} units fits a ${W}px screen` +
+      (wideParts.length ? ` (${wideParts.length} do not)` : ""),
     !wideParts.length,
   );
   wideParts.slice(0, 12).forEach((x) => t.push("     " + x));

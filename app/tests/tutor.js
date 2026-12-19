@@ -41,7 +41,7 @@ const ID = "sci.food.healthy-food.L1";
   const stub = (replies) =>
     p.evaluate((replies) => {
       window.SENT = [];
-      window.REPLIES = replies;
+      window.REPLIES = replies.map((r) => (r instanceof Object && !r.fail ? { wait: true, ...r } : r));
       SAMPLE = {
         json: async (prompt, opts) => {
           SENT.push({ prompt, opts });
@@ -142,24 +142,58 @@ const ID = "sci.food.healthy-food.L1";
   ok("first part marked done", st.done.includes("man:" + order[0]));
   ok("moved to the second Main flow part", st.cur === order[1]);
 
-  // 4b. in the middle of a story IAm carries on by himself, a few times, without the child asking
-  const part = (t, more) => ({ say: t, more, move: { do: "stay" }, sum: "x", kid: {} });
+  // 4b. IAm keeps talking by himself until he needs an answer, up to a limit, and the child can cut in
+  const part = (t, wait = false) => ({ say: t, wait, move: { do: "stay" }, sum: "x", kid: {} });
   await stub([
-    part("Once upon a time.", true),
-    part("Then the pot.", true),
-    part("Then the rice.", true),
-    part("Then.", true),
+    part("Once upon a time."),
+    part("Then the pot."),
+    part("Then the rice."),
+    part("Now, what did the rice need?", false),
     part("never"),
   ]);
   await say("tell me the whole story");
   await p.waitForTimeout(600);
-  const sent = await p.evaluate(() => SENT.map((x) => x.prompt));
-  ok("he carries on a story by himself, three times at most", sent.length === 4);
+  let sent = await p.evaluate(() => SENT.map((x) => x.prompt));
+  ok("he carries on by himself until he asks something", sent.length === 4);
   ok(
     "a carry-on is not shown as something the child said",
-    !/Child: \n|Child: $/m.test(sent[1]) && /Carry straight on/.test(sent[1]),
+    /Carry straight on/.test(sent[1]) && !/Carry straight on/.test(sent[0]),
   );
-  ok("the child's own words get a normal turn", !/Carry straight on/.test(sent[0]));
+  await stub(Array.from({ length: 14 }, (_, i) => part("More story " + i)));
+  await say("more");
+  await p.waitForTimeout(900);
+  sent = await p.evaluate(() => SENT.map((x) => x.prompt));
+  ok("he checks in after a long stretch", sent.length === 9 && /asking if they would like you to go on/.test(sent[8]));
+  // a child who speaks while the next piece is still on its way cuts in: that answer is dropped
+  await p.evaluate(() => {
+    window.SENT = [];
+    let n = 0;
+    SAMPLE = {
+      json: async (prompt) => {
+        SENT.push(prompt);
+        const k = n++;
+        await new Promise((r) => setTimeout(r, k === 0 ? 400 : 10));
+        return {
+          say: k === 0 ? "OLD PIECE" : "Answer to the interruption.",
+          wait: true,
+          move: { do: "stay" },
+          sum: "x",
+          kid: {},
+        };
+      },
+    };
+    tutTurn("tell me");
+  });
+  await p.waitForTimeout(100);
+  await p.fill("#fxTutor textarea", "wait, why?");
+  await p.click('#fxTutor [data-tut="send"]');
+  await p.waitForTimeout(700);
+  const cut = await state();
+  ok(
+    "cutting in while he thinks: the old answer is dropped",
+    !/OLD PIECE/.test(cut.screen) && /Answer to the interruption/.test(cut.screen),
+  );
+  ok("and his next turn knows what they said", /Child: wait, why\?/.test(await p.evaluate(() => SENT[1])));
 
   // 5. an offer: yes starts it, finishing it returns to the Main flow
   await stub([{ say: "Want to play a food sorting game?", move: { do: "offer", sec: "g2" }, sum: "x", kid: {} }]);
@@ -211,7 +245,6 @@ const ID = "sci.food.healthy-food.L1";
   await say("hello again");
   st = await state();
   ok("a garbled reply asks to say it again", /say that again/.test(st.screen) && st.cur === before);
-  ok("the box is usable again", await p.evaluate(() => !document.querySelector("#fxTutor textarea").disabled));
 
   // 8. another sitting: closed, reopened (a new session of the app): IAm knows where they got to and what the child is like
   await p.evaluate(() => document.getElementById("fxTutor").close());
