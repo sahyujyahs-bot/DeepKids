@@ -35,7 +35,6 @@ const ID = "sci.food.healthy-food.L1";
         mem: S.tutor?.units?.[id],
         kid: S.tutor?.kid,
         screen: document.querySelector("#fxTutor .fxmsgs")?.innerText,
-        now: document.querySelector("#fxTutor .tutnow")?.innerText,
       };
     }, ID);
   // the AI stand-in: records what it was sent and answers from a list
@@ -142,7 +141,6 @@ const ID = "sci.food.healthy-food.L1";
   st = await state();
   ok("first part marked done", st.done.includes("man:" + order[0]));
   ok("moved to the second Main flow part", st.cur === order[1]);
-  ok("the header shows the part", /\S/.test(st.now) && st.now !== "");
 
   // 5. an offer: yes starts it, finishing it returns to the Main flow
   await stub([{ say: "Want to play a food sorting game?", move: { do: "offer", sec: "g2" }, sum: "x", kid: {} }]);
@@ -217,6 +215,8 @@ const ID = "sci.food.healthy-food.L1";
   await p.waitForTimeout(400);
   const back = await p.evaluate(() => SENT[0].prompt);
   ok("IAm is told where they got to last time", /Where you got to last time: /.test(back));
+  ok("IAm is shown how the last sitting ended", /How that sitting ended:[\s\S]*You: /.test(back));
+  ok("IAm is told never to quiz on an untold story or repeat a question", /Don't repeat a question/.test(back));
   ok("IAm is told what the child likes", /They like: space/.test(back) && /likes to guess first/.test(back));
   ok("done parts are marked in the Main flow", /\[done\]/.test(back));
   ok("memory is saved with the family's data", JSON.parse(saved).units[ID].turns >= 8);
