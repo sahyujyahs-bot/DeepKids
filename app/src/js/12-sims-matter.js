@@ -454,7 +454,7 @@ SIMS["three-states"] = {
       state = now;
       simRelabel(name, now);
       S.say(
-        `${STATE_SAYS[now]} These are the same particles all the time: only the heat changes. This is a model, useful and always a little wrong: real particles are not hard balls and have no colour, and even a speck of dust holds far more of them than anyone could count. In a real gas the gaps are about ten times wider than drawn here.`,
+        `${STATE_SAYS[now]} These are the same particles all the time: only the heat changes. This is a model, useful and always a little wrong: real particles are not hard balls and have no colour, and even a speck of dust holds far more of them than anyone could count. In real air the gaps between particles are about ten times the width of a particle; here they are only about two.`,
       );
     };
     const mark = () => {

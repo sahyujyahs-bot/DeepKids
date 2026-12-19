@@ -95,24 +95,31 @@ function simStart(host, sim) {
       sun,
       ambient,
       calm: motionCalm(),
-      // a name floating in the scene, always facing the child: S.label("Earth", [x, y, z]) gives the sprite to move
+      // a name floating in the scene, always facing the child: S.label("Earth", [x, y, z]) gives the sprite to move;
+      // sprite.userData.set("new words") changes the words (long words shrink to fit)
       label(text, [x, y, z], size = 1.2) {
         const c = document.createElement("canvas"),
-          g = c.getContext("2d");
-        c.width = 256;
+          g = c.getContext("2d"),
+          map = new T.CanvasTexture(c),
+          sp = new T.Sprite(new T.SpriteMaterial({ map, depthTest: false, transparent: true }));
+        c.width = 512;
         c.height = 64;
-        g.font = "600 40px sans-serif";
-        g.textAlign = "center";
-        g.textBaseline = "middle";
-        g.lineWidth = 8;
-        g.strokeStyle = "rgba(5,8,20,.85)";
-        g.fillStyle = "#fff";
-        g.strokeText(text, 128, 34);
-        g.fillText(text, 128, 34);
-        const sp = new T.Sprite(
-          new T.SpriteMaterial({ map: new T.CanvasTexture(c), depthTest: false, transparent: true }),
-        );
-        sp.scale.set(size * 4, size, 1);
+        sp.userData.set = (t) => {
+          g.clearRect(0, 0, 512, 64);
+          g.font = "600 40px sans-serif";
+          const fs = Math.min(40, (40 * 490) / g.measureText(t).width);
+          g.font = `600 ${fs}px sans-serif`;
+          g.textAlign = "center";
+          g.textBaseline = "middle";
+          g.lineWidth = 8;
+          g.strokeStyle = "rgba(5,8,20,.85)";
+          g.fillStyle = "#fff";
+          g.strokeText(t, 256, 34);
+          g.fillText(t, 256, 34);
+          map.needsUpdate = true;
+        };
+        sp.userData.set(text);
+        sp.scale.set(size * 8, size, 1);
         sp.position.set(x, y, z);
         sp.renderOrder = 10;
         sp.layers.set(1); // names show in the main view only, not in a small second view
@@ -156,16 +163,18 @@ function simStart(host, sim) {
       buttons(list) {
         const row = document.createElement("div");
         row.className = "row";
-        for (const [label, fn] of list) {
+        const bts = list.map(([label, fn]) => {
           const bt = document.createElement("button");
           bt.className = "btn soft sm";
           bt.textContent = label;
           bt.addEventListener("click", () => fn(bt));
           row.append(bt);
-        }
+          return bt;
+        });
         ctl.append(row);
+        return bts;
       },
-      // an on/off switch: S.toggle("Show the Sun's light", true, (on) => …)
+      // an on/off switch (returns its button): S.toggle("Show the Sun's light", true, (on) => …)
       toggle(label, on, fn) {
         const bt = document.createElement("button");
         bt.className = "chip";
@@ -178,6 +187,7 @@ function simStart(host, sim) {
         });
         ctl.append(bt);
         fn(on);
+        return bt;
       },
     };
   sun.position.set(4, 8, 6);
