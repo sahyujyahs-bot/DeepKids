@@ -153,7 +153,7 @@
       d.addEventListener("cancel",e=>{e.preventDefault();d.close();d.remove();res(false)});
       document.body.appendChild(d);try{d.showModal()}catch(e){d.setAttribute("open","")}d.querySelector(".dk-ai-go").focus()})}
   function makeSample(){
-    async function call(input,opts={}){if(!await aiConsent(opts))throw err("cancelled","You chose not to use AI this time.");
+    async function call(input,opts={}){if(!opts.consented&&!await aiConsent(opts))throw err("cancelled","You chose not to use AI this time.");
       const run=document.createElement("div");run.className="dk-ai-run";run.textContent="✦ Using DeepKids AI…";document.body.appendChild(run);
       try{return await callAI(input,opts)}finally{run.remove()}}
     async function callAI(input,opts={}){const imgs=[];for(const b of (opts.images||[]).slice(0,8)){const s=await shrink(b,1568,.85);imgs.push({media_type:s.type&&s.type.startsWith("image/")?s.type:"image/jpeg",data:await toB64(s)})}

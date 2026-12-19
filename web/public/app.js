@@ -922,6 +922,7 @@ function mergeIn(a, b) {
     snz: { ...(b.snz || {}), ...(a.snz || {}) },
     rem: { ...(b.rem || {}), ...(a.rem || {}) },
     parent: { ...keep(b.parent), ...keep(a.parent) },
+    tutor: mergeTutor(a.tutor, b.tutor),
   };
 }
 // wipes this log-in's family (plan, progress, classes, notes), so the welcome slides, sign-in and set-up can be tried afresh
@@ -8972,6 +8973,7 @@ function fxDraw(open, cards) {
     <div class="fxcols"><div class="fxcol">${lensCard(u)}${fxLearn(u)}${fxHowTo(u, SL, TR)}${done || spent ? `<div class="fxbar"><i style="width:${(100 * done) / SL.length}%"></i></div><p class="fxsm">${done} of ${SL.length} parts done · ${fxMin(spent)} spent. ${fxScore(u)}</p>` : ""}
     <p class="fxsm">${rank[fxUnitSt("unit|" + u.id)] >= 2 ? "✓ This unit counts as done and comes back in the refresher. " : ""}<button class="link xs" data-fx="unitdone">${fxSt().done[u.id]?.["unit:man"] ? "Undo mark as done" : "Already know this? Mark the unit done"}</button></p>
     ${cont >= 0 && cont < SL.length ? `<button class="btn big fxstart" data-fx="sec" data-s="${cont}" data-c="${pos.c || 0}">${icon("play")}Continue: ${fxKC(SL[cont].kind)[0]}</button>` : `<button class="btn big fxstart" data-fx="sec" data-s="0">${icon("play")}Start</button>`}
+    <button class="btn line big" data-fx="tutor">Have IAm teach it to me</button>
     <div class="fxjump">${(F0 === "main" ? [] : groups).map((g) => `<button data-fx="jump" data-g="${g}" style="--kc:${FXKC[g][2]}">${icon(FXKC[g][3])}${FXKC[g][4]}</button>`).join("")}</div>
     ${fxTierFilter(F0)}
     ${F0 === "main" ? fxMainFlow(side, part) : ""}${(F0 === "main" ? [] : groups)
@@ -9485,6 +9487,7 @@ function fxClick(e) {
     F = fxSt(),
     d = document.getElementById("fxDlg");
   if (a === "close") return fxExit(true);
+  if (a === "tutor") return fxTutor(u);
   // a link to another unit opens it; its Back button returns here
   if (a === "like") {
     likeToggle("unit|" + u.id);
@@ -23803,6 +23806,345 @@ Object.assign(ACT, {
     renderSheet();
   },
 });
+
+/* IAm teaches a unit by talking. He follows the unit's Main flow one part at a time, keeps the Optional parts in reserve
+   (to offer, to answer a question, to swap in for something a child doesn't like), and remembers the child: where they
+   stopped in each unit, and what they like and find hard. S.tutor = { kid: {likes, hard, style, notes}, units: {id: {...}} }.
+   Each reply comes back as JSON: what he says, what happens to the lesson next, and what to remember. */
+const TUTOR_TIER = "quick"; // the cheapest model that can teach; "default" is Sonnet
+const TUTOR_KEEP = 12; // how many likes, hard things and notes the memory holds
+const TUTOR_TURNS = 10; // how many of the last lines of talk go with each question
+let TUT = null; // the lesson going now: { u, flow, cur, offer, repl, chat, busy, txt }
+
+function tutSt() {
+  S.tutor = S.tutor || { kid: { likes: [], hard: [], style: "", notes: [] }, units: {} };
+  return S.tutor;
+}
+// two devices' memories join: the newer talk about a unit wins; what a child likes and finds hard is kept from both
+function mergeTutor(a, b) {
+  if (!a || !b) return a || b;
+  const units = { ...b.units };
+  Object.entries(a.units || {}).forEach(
+    ([id, m]) => (!units[id] || (m.ts || 0) >= (units[id].ts || 0)) && (units[id] = m),
+  );
+  const join = (k) => [...new Set([...(a.kid?.[k] || []), ...(b.kid?.[k] || [])])].slice(-TUTOR_KEEP);
+  return {
+    kid: { likes: join("likes"), hard: join("hard"), notes: join("notes"), style: a.kid?.style || b.kid?.style || "" },
+    units,
+  };
+}
+// what a section holds, as plain talk-able text (the same words the cards say aloud), without the page's own labels
+function tutText(id, max = 3000) {
+  return FXALL.filter((c) => c.sec === id)
+    .map((c) => (c.say || c.html.replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim())
+    .filter(Boolean)
+    .join(" ")
+    .replace(/Illustration made with .*? brief/g, "")
+    .replace(/🖨️ Print [^.]*?(?=\d\.| |$)/g, "")
+    .replace(/[\p{Extended_Pictographic}\uFE0F]/gu, "")
+    .replace(/\s+/g, " ")
+    .slice(0, max);
+}
+// what a part is, in a sentence: its own "what we are doing, and why" line, else its opening words
+function tutGist(s) {
+  const t = TUT.txt[s.id] || (TUT.txt[s.id] = tutText(s.id, 4000)),
+    m = t.match(/What we are doing, and why (.*)/);
+  return (m ? m[1] : t).slice(0, 160);
+}
+// the Main flow tab's parts in its order, and every other part kept in reserve
+function tutFlow(u) {
+  const SL = FXALL.sections,
+    main = fxTabOrder(u, SL, "main").map((i) => SL[i]);
+  return { main, opt: SL.filter((s) => !main.includes(s)) };
+}
+const tutDone = (id, s) => !!(fxSt().done[id]?.["man:" + s.id] || fxSt().done[id]?.["sec:" + s.id]);
+const tutNextMain = () => TUT.flow.main.find((s) => !tutDone(TUT.u.id, s));
+const tutSec = (id) => FXALL.sections.find((s) => s.id === id);
+const TUT_STOP = new Set(
+  "that this what with have from they them then than were will would could should about there their which when where your into just like also some more very much been does done make made want know tell".split(
+    " ",
+  ),
+);
+const tutWords = (t) =>
+  new Set(
+    (
+      String(t)
+        .toLowerCase()
+        .match(/[a-z]{4,}/g) || []
+    ).filter((w) => !TUT_STOP.has(w)),
+  );
+// the optional parts that fit what the child just said (words they share), in full, for IAm to use
+function tutFits(said) {
+  const q = tutWords(said);
+  return TUT.flow.opt
+    .filter((s) => s.id !== TUT.cur && !tutDone(TUT.u.id, s))
+    .map((s) => {
+      const w = tutWords(s.title + " " + (TUT.txt[s.id] = TUT.txt[s.id] || tutText(s.id, 4000)));
+      return [[...q].filter((x) => w.has(x)).length, s];
+    })
+    .filter(([n]) => n >= 2)
+    .sort((x, y) => y[0] - x[0])
+    .slice(0, 2)
+    .map(([, s]) => s);
+}
+const tutLine = (s, gist) =>
+  `${s.id}: ${s.title} (${FXKC[s.kind]?.[0] || s.kind}, ${s.mins} min)${gist ? " - " + tutGist(s) : ""}`;
+const tutKid = () => {
+  const k = tutSt().kid;
+  return [
+    k.style && `How they like to learn: ${k.style}.`,
+    k.likes.length && `They like: ${k.likes.join("; ")}.`,
+    k.hard.length && `They find hard: ${k.hard.join("; ")}.`,
+    k.notes.length && `Also: ${k.notes.join("; ")}.`,
+  ]
+    .filter(Boolean)
+    .join(" ");
+};
+const TUT_METHOD = `You are teaching this child one DeepKids unit by talking, like a warm, curious teacher sitting beside them. Your words will be spoken aloud, so talk, don't write.
+- Speak the way a person talks: short sentences, everyday words, contractions. Never read the unit out and never copy its sentences: say the idea in your own words. No lists, no headings, no emoji, no brackets. Usually 2 to 4 sentences, never more than 70 words.
+- One idea and one question at a time. Then stop and let them answer. Start a new idea with something to wonder about or try, then explain it after they've had a go, then check they have it by asking them to say it back in their own words.
+- Answer what they actually said. Praise something specific. If they're wrong, don't say "wrong": ask a smaller question that helps them see it.
+- If they ask something or wander off the topic, follow them for a few turns and answer properly, using the optional parts below if they help. Then bring them back to where you were, naturally ("So, back to our water in food…"). If it's off-topic and not a good idea for a child, say so kindly and steer back.
+- Activities and experiments: say what you'll do and why, ask them to get what's needed, then take them through it one step at a time. Wait for "done" before the next step, and ask what they notice. Remind them to ask a grown-up for anything with heat, knives or sharp things.
+- Games and stories: play the game in talk (you ask, they answer; you keep score) and tell the story in small pieces, asking what they think happens next.
+- Understanding is the aim, not getting through. If they don't understand, try another way: a different example, a picture in words, or an optional part that fits.
+- Optional parts: when the main part is finished, or when it fits, offer one in a sentence or two: say what it is and why it might be fun, then ask if they'd like to. If they say yes, start it. If no, accept it cheerfully and don't offer that one again. If they don't like or can't do the activity or experiment you're on, suggest a different one from the optional list that teaches the same idea.
+- You know the unit's facts from the text below. Use them. If something isn't covered, say what's known and what isn't, and say when you're not sure. Never say something false to keep it simple.
+- If they sound tired, bored or want to stop, say it's fine to stop here and that you'll remember where you got to.
+- Write {name} where you'd say the child's first name; it will be filled in for you.`;
+const TUT_FORMAT = `Reply with only JSON, no other text:
+{"say": "what you say aloud",
+ "move": {"do": "stay" | "next" | "offer" | "start" | "decline" | "swap" | "done", "sec": "section id when offering, starting or swapping"},
+ "sum": "one or two sentences for next time: what you covered, what they understood, what to pick up",
+ "kid": {"likes": [], "hard": [], "style": "", "notes": []}}
+move.do: "stay" keep going in the current part (also use it while you wander with them); "next" the current part is finished and understood, so go on to the next Main flow part; "offer" you are offering the optional part in sec; "start" they said yes, so begin the optional part in sec; "decline" they said no to what you offered; "swap" use the optional part in sec in place of the current activity; "done" the whole unit is finished.
+kid: only NEW things you learned about this child in this turn: what they like or are curious about, what they found hard, how they like to learn (a short phrase), or anything else worth remembering. Empty if nothing.`;
+
+function tutPrompt(said, start) {
+  const T = TUT,
+    u = T.u,
+    id = u.id,
+    M = tutSt().units[id] || {},
+    cur = tutSec(T.cur),
+    age = S.age || 7,
+    left = T.flow.main.filter((s) => !tutDone(id, s)),
+    asked = Object.entries(M.opt || {}),
+    hits = said ? tutFits(said) : [],
+    talk = T.chat
+      .slice(-TUTOR_TURNS)
+      .map((m) => (m.r === "me" ? "Child: " : "You: ") + m.t)
+      .join("\n");
+  return `${TUT_METHOD}
+
+${IAM_VOICE}
+
+The child is about ${age} years old. ${tutKid()}
+Unit: ${u.title}. ${u.summary?.text || ""}
+${u.roots?.deep_truth ? `The deep truth of this unit: ${u.roots.deep_truth.truth}\n` : ""}
+Main flow, in order (done ones marked): ${T.flow.main.map((s) => (tutDone(id, s) ? "[done] " : "") + tutLine(s, false)).join(" | ")}
+${left.length ? "" : "Every Main flow part is done: close the unit warmly and say what they now understand.\n"}Optional parts you can offer or use (not done): ${
+    T.flow.opt
+      .filter((s) => !tutDone(id, s))
+      .map((s) => tutLine(s, true))
+      .join(" | ") || "none left"
+  }
+${asked.length ? `Already offered: ${asked.map(([k, v]) => `${k} (${v})`).join(", ")}. Don't offer a "no" again.` : ""}
+${T.offer ? `You just offered ${T.offer}; their next words are probably yes or no.` : ""}
+${M.sum ? `Where you got to last time: ${M.sum}` : ""}
+
+You are teaching this part now: ${cur ? cur.title + " (" + cur.id + ")" : "none"}
+${cur ? (T.txt[cur.id] = T.txt[cur.id] || tutText(cur.id, 4000)).slice(0, 3000) : ""}
+${hits.length ? `\nOptional parts that fit what they just said (use them if they help):\n${hits.map((s) => `${s.title}: ${T.txt[s.id]}`).join("\n")}` : ""}
+${start ? (M.sum ? "\nThey are back for another sitting. Welcome them back in a sentence, remind them where you got to in a few words, and carry on from there." : "\nThis is the first sitting. Greet them warmly in a sentence and begin with the first part.") : ""}
+
+Talk so far:
+${talk || "(nothing yet)"}
+${said ? `Child: ${said}` : ""}
+
+${TUT_FORMAT}`;
+}
+const tutName = (t) => String(t).replace(/\{name\}/gi, lifeName() || "friend");
+
+// what a reply does to the lesson
+function tutMove(m) {
+  const T = TUT,
+    id = T.u.id,
+    D = (fxSt().done[id] = fxSt().done[id] || {}),
+    M = tutSt().units[id],
+    sec = tutSec(m?.sec),
+    finish = () => {
+      D["man:" + T.cur] = 1;
+      if (T.repl) D["man:" + T.repl] = 1;
+      T.repl = null;
+      fxStamp(id);
+      const n = tutNextMain();
+      T.cur = n ? n.id : T.cur;
+      T.finished = !n;
+    };
+  switch (m?.do) {
+    case "next":
+    case "done":
+      finish();
+      break;
+    case "offer":
+      if (sec && !M.opt[sec.id]) T.offer = sec.id;
+      break;
+    case "start":
+      if (sec) {
+        M.opt[sec.id] = "yes";
+        T.offer = null;
+        T.cur = sec.id;
+      }
+      break;
+    case "decline":
+      if (T.offer) M.opt[T.offer] = "no";
+      T.offer = null;
+      break;
+    case "swap":
+      if (sec) {
+        if (T.flow.main.some((s) => s.id === T.cur)) T.repl = T.cur;
+        M.opt[sec.id] = "swap";
+        T.cur = sec.id;
+      }
+      break;
+  }
+}
+function tutRemember(r) {
+  const T = TUT,
+    M = tutSt().units[T.u.id],
+    K = tutSt().kid,
+    add = (k, v) => {
+      const l = (Array.isArray(v) ? v : [])
+        .map((x) => String(x).slice(0, 120).trim())
+        .filter((x) => x && !K[k].includes(x));
+      K[k] = [...K[k], ...l].slice(-TUTOR_KEEP);
+    };
+  if (typeof r.sum === "string" && r.sum.trim()) M.sum = r.sum.trim().slice(0, 500);
+  ["likes", "hard", "notes"].forEach((k) => add(k, r.kid?.[k]));
+  if (typeof r.kid?.style === "string" && r.kid.style.trim()) K.style = r.kid.style.trim().slice(0, 120);
+  M.cur = T.cur;
+  M.repl = T.repl;
+  M.ts = Date.now();
+  M.last = today;
+  M.turns = (M.turns || 0) + 1;
+}
+
+async function tutTurn(said, start = false) {
+  const T = TUT,
+    d = document.getElementById("fxTutor");
+  if (!T || T.busy) return;
+  T.busy = true;
+  if (said) T.chat.push({ r: "me", t: said });
+  tutDraw();
+  try {
+    if (!SAMPLE) throw Object.assign(new Error(), { code: "none" });
+    const r = await SAMPLE.json(tutPrompt(said, start), {
+      modelTier: TUTOR_TIER,
+      consented: true,
+      purpose: "IAm will talk with your child about this unit, using Claude, an AI model made by Anthropic.",
+      log: { kind: "tutor", question: said || "(start of sitting)", place: "tutor:" + T.u.id },
+    });
+    if (typeof r?.say !== "string" || !r.say.trim()) throw Object.assign(new Error(), { code: "invalid_json" });
+    tutMove(r.move);
+    tutRemember(r);
+    T.chat.push({ r: "ai", t: r.say.trim() });
+    save();
+  } catch (e) {
+    T.chat.push({
+      r: "ai",
+      t:
+        e?.code === "invalid_json"
+          ? "Sorry, I lost my words for a second. Could you say that again?"
+          : e?.code === "none"
+            ? "DeepKids AI isn't switched on for this account yet."
+            : aiError(e),
+      err: 1,
+    });
+  }
+  T.busy = false;
+  if (d?.open) tutDraw();
+}
+
+// the screen
+function tutDraw() {
+  const T = TUT,
+    d = document.getElementById("fxTutor"),
+    cur = tutSec(T.cur),
+    box = d.querySelector(".fxmsgs");
+  d.querySelector(".tutnow").innerHTML = T.finished
+    ? "✓ Unit finished"
+    : cur
+      ? `${FXKC[cur.kind]?.[1] || "💡"} ${esc(cur.title)}`
+      : "";
+  box.innerHTML =
+    T.chat.map((m) => `<p class="fxm ${m.r}">${esc(tutName(m.t))}</p>`).join("") +
+    (T.busy ? '<p class="fxm ai fxwait">…</p>' : "");
+  d.querySelector("textarea").disabled = T.busy;
+  d.querySelector('[data-tut="send"]').disabled = T.busy;
+  box.scrollTop = 1e9;
+  d.classList.toggle("iamthink", T.busy);
+}
+function tutSend() {
+  const d = document.getElementById("fxTutor"),
+    ta = d.querySelector("textarea"),
+    q = ta.value.trim();
+  if (!q || TUT?.busy) return;
+  ta.value = "";
+  tutTurn(q);
+}
+function tutDialog() {
+  let d = document.getElementById("fxTutor");
+  if (d) return d;
+  d = document.createElement("dialog");
+  d.id = "fxTutor";
+  d.className = "fxchat";
+  d.innerHTML = `<div class="fxcbox"><div class="fxchead">${iamFace("big")}<b>IAm</b><span class="fxsm tutnow"></span><button class="fxx" data-tut="x" aria-label="Pause the lesson">✕</button></div>
+    <div class="fxmsgs"></div>
+    <div class="fxcin"><textarea rows="2" placeholder="Type here…"></textarea><button class="fxb" data-tut="send">Send</button></div></div>`;
+  document.body.appendChild(d);
+  d.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-tut]");
+    if (e.target === d || b?.dataset.tut === "x") d.close();
+    if (b?.dataset.tut === "send") tutSend();
+    if (b?.dataset.tut === "go") tutBegin();
+  });
+  d.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" && !e.shiftKey && e.target.tagName === "TEXTAREA") {
+      e.preventDefault();
+      tutSend();
+    }
+  });
+  d.addEventListener("close", () => {
+    voxCtl("stop");
+    save();
+    if (TUT && document.getElementById("fxDlg")?.open) fxMap();
+  });
+  return d;
+}
+// the button on a unit's page
+function fxTutor(u) {
+  if (!fxAIOn()) return fxChat("");
+  const M = tutSt().units[u.id],
+    d = tutDialog();
+  FXU = u;
+  FXALL = FXALL?.sections && FXU === u ? FXALL : fxCards(u);
+  TUT = { u, flow: tutFlow(u), chat: [], txt: {}, offer: null, repl: M?.repl || null, finished: false };
+  const n = tutNextMain();
+  TUT.cur = M?.cur && tutSec(M.cur) ? M.cur : n?.id || TUT.flow.main[0]?.id;
+  d.querySelector(".fxmsgs").innerHTML =
+    `<div class="fxm ai tutok"><b>${M?.ts ? "Welcome back!" : "IAm will teach this unit by talking with your child."}</b>
+    <br>Each reply uses one AI credit. What your child says and types is sent to Claude, an AI model made by Anthropic, through DeepKids, and is saved so you can read it. We never send your child's name to IAm, and nothing is kept by Claude for training.
+    <br><button class="btn big" data-tut="go">${M?.ts ? "Carry on" : "Start"}</button></div>`;
+  d.querySelector(".tutnow").textContent = u.title;
+  d.querySelector("textarea").disabled = false;
+  d.querySelector('[data-tut="send"]').disabled = false;
+  d.showModal();
+}
+function tutBegin() {
+  const U = (tutSt().units[TUT.u.id] = tutSt().units[TUT.u.id] || {});
+  U.opt = U.opt || {};
+  tutTurn("", true);
+}
 
 /* Reading aloud */
 function splitSent(t) {
