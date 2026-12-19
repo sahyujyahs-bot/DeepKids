@@ -8,7 +8,7 @@ const { chromium } = require("playwright");
 const fs = require("fs"), path = require("path");
 const [SITE, OUT, VOICE] = process.argv.slice(2);
 const DUR = JSON.parse(fs.readFileSync(path.join(VOICE, "durations.json")));
-fs.copyFileSync(path.join(__dirname, "stage.html"), path.join(SITE, "stage.html"));
+for (const f of ["stage.html", "icon-512.png"]) fs.copyFileSync(path.join(__dirname, f), path.join(SITE, f));
 const wait = (p, ms) => p.waitForTimeout(ms);
 // project id, what the child makes (the project's own title), what they learn
 const CUTS = [
@@ -22,7 +22,7 @@ const CUTS = [
   const b = await chromium.launch();
   const c = await b.newContext({ viewport: { width: 1080, height: 1920 }, recordVideo: { dir: OUT, size: { width: 1080, height: 1920 } } });
   const p = await c.newPage(), t00 = Date.now();
-  await p.goto("http://127.0.0.1:8777/stage.html"); await wait(p, 800);
+  await p.goto("http://127.0.0.1:8777/stage.html"); await p.evaluate(() => document.fonts.ready); await wait(p, 800);
   const f = p.frames().find((x) => x.url().endsWith("app.html"));
   // sign in as a demo family, then hide the things that sit on top of the screen
   await f.waitForSelector("#lgPhone");
@@ -55,7 +55,7 @@ const CUTS = [
   // 1. how much there is
   await f.evaluate(() => scrollTo(0, 0));
   await tap('[data-tab="stream"]'); await wait(p, 500);
-  await cap("<em>23 streams.</em> 229 projects to build.<small>Science, maths, music, code, craft</small>");
+  await cap("<em>23 streams.</em><br>229 projects to build<small>Science, maths, music, code, craft</small>");
   const intro = say("intro");
   await wait(p, 600); await glide(1800, DUR.intro * 1000 - 1800); await intro;
 
