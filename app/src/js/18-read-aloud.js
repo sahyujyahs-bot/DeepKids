@@ -81,11 +81,13 @@ const VOX_MALE =
 const voxGender = (v) => (VOX_MALE.test(v.name) ? "m" : VOX_FEMALE.test(v.name) ? "f" : "");
 // a phone can have several voices with one name, so a voice is known by its address
 const voxKey = (v) => v.voiceURI || v.name;
-// the English voices on this phone, Indian English first
-const voxVoices = () =>
-  ("speechSynthesis" in window ? speechSynthesis.getVoices() : [])
-    .filter((v) => /^en/i.test(v.lang))
-    .sort((a, b) => /en[-_]IN/i.test(b.lang) - /en[-_]IN/i.test(a.lang) || a.name.localeCompare(b.name));
+// every voice on this phone: Indian English first, other English next, then the rest
+const voxRank = (v) => (/en[-_]IN/i.test(v.lang) ? 0 : /^en/i.test(v.lang) ? 1 : 2);
+const voxAllVoices = () =>
+  [...("speechSynthesis" in window ? speechSynthesis.getVoices() : [])].sort(
+    (a, b) => voxRank(a) - voxRank(b) || a.name.localeCompare(b.name),
+  );
+const voxVoices = () => voxAllVoices().filter((v) => /^en/i.test(v.lang));
 // the voice the family chose by name, else the first one that is a woman (or a man) as they asked; a voice of unknown sex counts as a woman's
 function pickVoice() {
   const V = voxVoices();
@@ -108,17 +110,24 @@ function voxNextVoice() {
   _vv = null;
   save();
 }
-// Woman or Man: the phone's voice is picked again by that
+// Woman or Man: the phone's voice is picked again by that; with no voice named as a man, Man deepens the pitch
 function voxSetGender(g) {
+  const deepen = g === "m" && !voxVoices().some((v) => voxGender(v) === "m");
   S.phoneGender = g;
+  S.voicePitch = deepen ? 0.6 : 1.05;
   delete S.phoneVoice;
   _vv = null;
-  if (g === "m" && !voxVoices().some((v) => voxGender(v) === "m"))
+  if (deepen)
     toast(
-      "This phone's voices don't say man or woman, so Man makes the voice deeper. Or pick one by ear in the list.",
+      "This phone's voices don't say man or woman, so Man makes the voice deeper. Pitch and the list can change it.",
       7000,
     );
   commit();
+}
+// the pitch or speed the family set with a slider
+function voxTune(what, value) {
+  S[what === "pitch" ? "voicePitch" : "voiceRate"] = value;
+  save();
 }
 // one voice picked by name from the phone's list ("" = let DeepKids choose)
 function voxChoose(name) {
@@ -127,7 +136,8 @@ function voxChoose(name) {
   _vv = null;
   commit();
 }
-const voxRate = () => S.voiceRate || 0.8;
+const voxRate = () => S.voiceRate || 0.8,
+  voxPitch = () => S.voicePitch || 1.05;
 // the sentences of a text, one by one: the phone's voice does better with short pieces
 const voxSentences = (text) =>
   (
@@ -148,7 +158,7 @@ function voxUtter(t) {
       u.voice = v;
     } catch (e) {}
   u.rate = voxRate();
-  u.pitch = S.phoneGender === "m" && voxGender(v || {}) !== "m" ? 0.6 : 1.05;
+  u.pitch = voxPitch();
   return u;
 }
 function speak(text) {

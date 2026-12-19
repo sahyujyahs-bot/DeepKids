@@ -232,6 +232,11 @@ addEventListener("change", yearStartChange);
 addEventListener("input", ptitleInput);
 document.addEventListener("change", (e) => {
   if (e.target.id === "mbFile") onMyBookFiles(e.target.files);
+  if (e.target.id === "tutPitch" || e.target.id === "tutRate") {
+    voxTune(e.target.id === "tutPitch" ? "pitch" : "rate", +e.target.value);
+    e.target.nextElementSibling.textContent = (+e.target.value).toFixed(2);
+    tutSample("phone");
+  }
   if (e.target.id === "tutVoice") {
     voxChoose(e.target.value);
     tutSample("phone");
