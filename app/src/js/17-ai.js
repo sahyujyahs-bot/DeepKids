@@ -128,12 +128,32 @@ function billingBody() {
   <section class="card"><span class="eyebrow">Where your credits went · last 30 days</span>${usageBody()}</section>
   ${hist ? `<section class="card"><span class="eyebrow">Payments</span><div class="col" style="gap:6px">${hist}</div></section>` : ""}`;
 }
+// the phone's voice: a woman's or a man's, or any English voice the phone has, by name
+function phoneVoiceChoice() {
+  const g = S.phoneGender || "f",
+    now = pickVoice()?.name;
+  return `<div class="row wrap">${[
+    ["f", "Woman"],
+    ["m", "Man"],
+  ]
+    .map(
+      ([id, name]) =>
+        `<button class="chip" data-act="tutgender" data-g="${id}" aria-pressed="${g === id}">${name}</button>`,
+    )
+    .join("")}</div>
+    <div class="field"><label for="tutVoice">Or pick this phone's voice by name</label><select class="inp" id="tutVoice"><option value="">Let DeepKids choose</option>${voxVoices()
+      .map(
+        (v) =>
+          `<option value="${esc(v.name)}" ${v.name === S.phoneVoice ? "selected" : ""}>${esc(v.name)} · ${esc(v.lang)}</option>`,
+      )
+      .join("")}</select></div>${now ? "" : `<p class="xs muted">This phone has no English voice yet.</p>`}`;
+}
 // IAm teaching a whole unit by talking has its own credits: the family picks the phone's voice or IAm's deep voice, hears each, sees what a unit costs, and tops up once for either
 function tutorCard(P) {
   const first = P.tutorPacks?.[0],
     rs = (v) => (first ? ` (about ₹${Math.round((TUT_UNIT_CREDITS[v] * first.inr) / first.credits)})` : ""),
     opt = (v, title, blurb) =>
-      `<div class="tutopt${!!S.tutorPhone === (v === "phone") ? " on" : ""}"><b>${title}</b><p class="xs muted">${blurb}</p><p class="sm">A whole unit takes about <b>${TUT_UNIT_CREDITS[v]} credits</b>${rs(v)}.</p>${v === "iam" ? `<div class="row wrap">${TUT_STYLES.map((x) => `<button class="chip" data-act="tutstyle" data-s="${x.id}" aria-pressed="${tutStyle() === x}">${x.name}</button>`).join("")}</div><p class="xs muted">Tap one to hear it and choose it.</p>` : ""}<div class="row"><button class="btn line sm" data-act="tutsample" data-v="${v}">▶ Hear it</button>${v === "phone" ? '<button class="btn line sm" data-act="tutnextvoice">Try another voice</button>' : ""}<button class="btn soft sm" data-act="tutchoose" data-v="${v}">${!!S.tutorPhone === (v === "phone") ? "Chosen ✓" : "Choose"}</button></div></div>`;
+      `<div class="tutopt${!!S.tutorPhone === (v === "phone") ? " on" : ""}"><b>${title}</b><p class="xs muted">${blurb}</p><p class="sm">A whole unit takes about <b>${TUT_UNIT_CREDITS[v]} credits</b>${rs(v)}.</p>${v === "phone" ? phoneVoiceChoice() : ""}${v === "iam" ? `<div class="row wrap">${TUT_STYLES.map((x) => `<button class="chip" data-act="tutstyle" data-s="${x.id}" aria-pressed="${tutStyle() === x}">${x.name}</button>`).join("")}</div><p class="xs muted">Tap one to hear it and choose it.</p>` : ""}<div class="row"><button class="btn line sm" data-act="tutsample" data-v="${v}">▶ Hear it</button>${v === "phone" ? '<button class="btn line sm" data-act="tutnextvoice">Try another voice</button>' : ""}<button class="btn soft sm" data-act="tutchoose" data-v="${v}">${!!S.tutorPhone === (v === "phone") ? "Chosen ✓" : "Choose"}</button></div></div>`;
   return `<section class="card"><span class="eyebrow">AI Tutor credits · IAm teaching a unit</span><b class="h4">${P.tutorCredits > 0 ? `${P.tutorCredits} left` : "None yet"}</b><p class="xs muted">When IAm teaches a whole unit by talking, he thinks, answers and speaks. This uses its own credits, apart from the ones above. Pick how he sounds:</p>
     ${opt("phone", "The phone's voice", "IAm thinks and answers, and your phone's own voice reads it out. Cheapest.")}
     ${opt("iam", "IAm's deep voice", "The same, in IAm's own deep, steady voice. It costs more because the voice is made as he speaks. Only the words he says are used, never your child's name.")}
@@ -779,6 +799,11 @@ Object.assign(ACT, {
     commit();
     renderSheet();
     tutSample("iam");
+  },
+  tutgender(b) {
+    voxSetGender(b.dataset.g);
+    renderSheet();
+    tutSample("phone");
   },
   tutnextvoice() {
     voxNextVoice();

@@ -232,6 +232,10 @@ addEventListener("change", yearStartChange);
 addEventListener("input", ptitleInput);
 document.addEventListener("change", (e) => {
   if (e.target.id === "mbFile") onMyBookFiles(e.target.files);
+  if (e.target.id === "tutVoice") {
+    voxChoose(e.target.value);
+    tutSample("phone");
+  }
 });
 document.addEventListener(
   "input",

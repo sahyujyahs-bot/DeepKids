@@ -434,6 +434,30 @@ const ID = "sci.food.healthy-food.L1";
     return [S.phoneVoice, pickVoice().name];
   });
   ok("Try another voice goes to the next one and keeps it", vox[0] === "C voice" && vox[1] === "C voice");
+  // Woman / Man picks a voice by its name; the list picks any voice by name
+  const sex = await p.evaluate(() => {
+    const V = [
+      { name: "Veena", lang: "en-IN" },
+      { name: "Rishi", lang: "en-IN" },
+      { name: "Plain", lang: "en-US" },
+    ];
+    speechSynthesis.getVoices = () => V;
+    delete S.phoneVoice;
+    delete S.phoneGender;
+    _vv = null;
+    const w = pickVoice().name;
+    ACT.tutgender({ dataset: { g: "m" } });
+    const m = pickVoice().name;
+    ACT.tutgender({ dataset: { g: "f" } });
+    const f = pickVoice().name;
+    voxChoose("Plain");
+    const named = pickVoice().name;
+    return [w, m, f, named, phoneVoiceChoice().includes('value="Rishi"')];
+  });
+  ok(
+    "Woman and Man pick the voice, and the list picks one by name",
+    sex[0] === "Veena" && sex[1] === "Rishi" && sex[2] === "Veena" && sex[3] === "Plain" && sex[4],
+  );
   // a lesson without AI Tutor credits sends the parent to the top-up instead of starting
   await p.evaluate((id) => {
     document.getElementById("fxTutor")?.close();
