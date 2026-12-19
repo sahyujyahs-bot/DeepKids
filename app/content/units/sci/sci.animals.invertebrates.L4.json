@@ -677,35 +677,67 @@
      "items": [
       {
        "f": "An earthworm in damp soil.",
-       "b": "Skin. Her thin, wet skin lets oxygen drift in."
+       "b": "Skin. Her thin, wet skin lets oxygen drift in.",
+       "img": {
+        "src": "media/cards/invertebrates-L4-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A flatworm in a pond.",
-       "b": "Skin. She is so thin that oxygen reaches every cell."
+       "b": "Skin. She is so thin that oxygen reaches every cell.",
+       "img": {
+        "src": "media/cards/invertebrates-L4-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A jellyfish drifting in the sea.",
-       "b": "Skin. Her body is almost all water, with only thin layers of living cells, so oxygen drifts in all over."
+       "b": "Skin. Her body is almost all water, with only thin layers of living cells, so oxygen drifts in all over.",
+       "img": {
+        "src": "media/cards/invertebrates-L4-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An ant on a wall.",
-       "b": "Air tubes. Air goes in through holes in her sides and along tubes to every part."
+       "b": "Air tubes. Air goes in through holes in her sides and along tubes to every part.",
+       "img": {
+        "src": "media/cards/invertebrates-L4-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A honeybee in a flower.",
-       "b": "Air tubes. She pumps her belly to push air along her tubes while she flies."
+       "b": "Air tubes. She pumps her belly to push air along her tubes while she flies.",
+       "img": {
+        "src": "media/cards/invertebrates-L4-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A caterpillar on a leaf.",
-       "b": "Air tubes. A row of holes down each side leads to branching tubes."
+       "b": "Air tubes. A row of holes down each side leads to branching tubes.",
+       "img": {
+        "src": "media/cards/invertebrates-L4-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A centipede under a stone.",
-       "b": "Air tubes. Each body ring has holes that lead into tubes."
+       "b": "Air tubes. Each body ring has holes that lead into tubes.",
+       "img": {
+        "src": "media/cards/invertebrates-L4-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A diving beetle under water.",
-       "b": "Air tubes. She carries a bubble of air under her wing covers, and her tubes open into it."
+       "b": "Air tubes. She carries a bubble of air under her wing covers, and her tubes open into it.",
+       "img": {
+        "src": "media/cards/invertebrates-L4-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mosquito larva hanging at the top of a pond.",
@@ -713,39 +745,75 @@
       },
       {
        "f": "A mud crab in a backwater.",
-       "b": "Gills. Feathery gills under her shell take oxygen from the water."
+       "b": "Gills. Feathery gills under her shell take oxygen from the water.",
+       "img": {
+        "src": "media/cards/invertebrates-L4-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A prawn in a creek.",
-       "b": "Gills. She beats a small flap near her mouth to pull water over her gills."
+       "b": "Gills. She beats a small flap near her mouth to pull water over her gills.",
+       "img": {
+        "src": "media/cards/invertebrates-L4-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mussel on a rock.",
-       "b": "Gills. She draws water through her body to breathe and to feed."
+       "b": "Gills. She draws water through her body to breathe and to feed.",
+       "img": {
+        "src": "media/cards/invertebrates-L4-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A young dragonfly in a pond.",
-       "b": "Gills. They are inside her tail end, and she squirts water in and out."
+       "b": "Gills. They are inside her tail end, and she squirts water in and out.",
+       "img": {
+        "src": "media/cards/invertebrates-L4-g2-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An octopus on a reef.",
-       "b": "Gills. She pumps water over them, and pushes it out through a tube."
+       "b": "Gills. She pumps water over them, and pushes it out through a tube.",
+       "img": {
+        "src": "media/cards/invertebrates-L4-g2-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A woodlouse under a pot.",
-       "b": "Gills. She has gill-like plates under her tail that must stay damp."
+       "b": "Gills. She has gill-like plates under her tail that must stay damp.",
+       "img": {
+        "src": "media/cards/invertebrates-L4-g2-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A house spider on a web.",
-       "b": "Book lungs. Thin plates inside her belly, like the pages of a book."
+       "b": "Book lungs. Thin plates inside her belly, like the pages of a book.",
+       "img": {
+        "src": "media/cards/invertebrates-L4-g2-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A scorpion in the desert.",
-       "b": "Book lungs. She has four pairs of them under her body."
+       "b": "Book lungs. She has four pairs of them under her body.",
+       "img": {
+        "src": "media/cards/invertebrates-L4-g2-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A garden snail on a wall.",
-       "b": "Lung. She has a pocket under her shell with a small opening, the breathing pore."
+       "b": "Lung. She has a pocket under her shell with a small opening, the breathing pore.",
+       "img": {
+        "src": "media/cards/invertebrates-L4-g2-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pond snail that swims up to the surface.",

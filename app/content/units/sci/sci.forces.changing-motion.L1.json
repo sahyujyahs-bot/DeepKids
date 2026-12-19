@@ -920,7 +920,11 @@
       },
       {
        "f": "A ball is lying still. Make it START.",
-       "b": "Push it any way you like: a tap starts it rolling."
+       "b": "Push it any way you like: a tap starts it rolling.",
+       "img": {
+        "src": "media/cards/changing-motion-L1-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A duck is flying down to the pond. She wants to SLOW DOWN.",
@@ -1025,11 +1029,19 @@
       },
       {
        "f": "CHEETAH",
-       "b": "Walk faster. Push harder with your feet."
+       "b": "Walk faster. Push harder with your feet.",
+       "img": {
+        "src": "media/cards/changing-motion-L1-g2-0-01.jpg",
+        "credit": "martin ingemansson, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "SNAIL",
-       "b": "Walk slower. Push less with your feet."
+       "b": "Walk slower. Push less with your feet.",
+       "img": {
+        "src": "media/cards/changing-motion-L1-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "STATUE",

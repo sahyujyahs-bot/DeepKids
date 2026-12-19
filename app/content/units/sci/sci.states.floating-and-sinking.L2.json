@@ -1034,19 +1034,35 @@
      "items": [
       {
        "f": "A wooden rolling pin",
-       "b": "Floats. Wood is lighter than the water that would fill the same space."
+       "b": "Floats. Wood is lighter than the water that would fill the same space.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g1-1-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A one-rupee coin",
-       "b": "Sinks. Steel is heavier than the water that would fill the same space."
+       "b": "Sinks. Steel is heavier than the water that would fill the same space.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g1-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A lemon",
-       "b": "Floats. It bobs back up when you push it down."
+       "b": "Floats. It bobs back up when you push it down.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g1-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A raw potato",
-       "b": "Sinks. Even a tiny piece of potato sinks."
+       "b": "Sinks. Even a tiny piece of potato sinks.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g1-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A whole coconut",
@@ -1058,47 +1074,91 @@
       },
       {
        "f": "An ice cube",
-       "b": "Floats. Most of the ice stays under the water."
+       "b": "Floats. Most of the ice stays under the water.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g1-1-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel spoon",
-       "b": "Sinks. Steel is heavier than the water that would fill the same space."
+       "b": "Sinks. Steel is heavier than the water that would fill the same space.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g1-1-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A metal key",
-       "b": "Sinks. Metal is heavier than the water that would fill the same space."
+       "b": "Sinks. Metal is heavier than the water that would fill the same space.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g1-1-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A glass marble",
-       "b": "Sinks. Glass is heavier than the water that would fill the same space."
+       "b": "Sinks. Glass is heavier than the water that would fill the same space.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g1-1-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An apple",
-       "b": "Floats. An apple has lots of air spaces inside."
+       "b": "Floats. An apple has lots of air spaces inside.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g1-1-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A piece of thermocol",
-       "b": "Floats very high. Thermocol is mostly air."
+       "b": "Floats very high. Thermocol is mostly air.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g1-1-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A whole orange",
-       "b": "Floats. Its peel is full of tiny air pockets."
+       "b": "Floats. Its peel is full of tiny air pockets.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g1-1-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A peeled orange",
-       "b": "Usually sinks. Without the peel, it has lost its air pockets."
+       "b": "Usually sinks. Without the peel, it has lost its air pockets.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g1-1-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A wooden matchstick",
-       "b": "Floats, just like a big piece of wood."
+       "b": "Floats, just like a big piece of wood.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g1-1-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A short piece of candle",
-       "b": "Floats. Candle wax is lighter than the water that would fill the same space."
+       "b": "Floats. Candle wax is lighter than the water that would fill the same space.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g1-1-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plastic bottle cap",
-       "b": "Floats. Most bottle caps are made of a plastic lighter than water."
+       "b": "Floats. Most bottle caps are made of a plastic lighter than water.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g1-1-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1185,51 +1245,99 @@
      "items": [
       {
        "f": "A wooden rolling pin!",
-       "b": "Float: stand up tall on tiptoe."
+       "b": "Float: stand up tall on tiptoe.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A coin!",
-       "b": "Sink: crouch down low and stay there."
+       "b": "Sink: crouch down low and stay there.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A coconut!",
-       "b": "Float: stand tall, even though coconuts are heavy."
+       "b": "Float: stand tall, even though coconuts are heavy.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel spoon!",
-       "b": "Sink: crouch down low."
+       "b": "Sink: crouch down low.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A lemon, pushed under!",
-       "b": "Start low, then spring up tall: a floater comes back up."
+       "b": "Start low, then spring up tall: a floater comes back up.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A tiny piece of potato!",
-       "b": "Sink: crouch low, just like a whole potato."
+       "b": "Sink: crouch low, just like a whole potato.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An ice cube!",
-       "b": "Float low: stand, but bend your knees. Most of the ice stays under water."
+       "b": "Float low: stand, but bend your knees. Most of the ice stays under water.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A piece of thermocol!",
-       "b": "Float high: stand on tiptoe with arms up."
+       "b": "Float high: stand on tiptoe with arms up.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A peeled orange!",
-       "b": "Sink slowly: crouch down very slowly."
+       "b": "Sink slowly: crouch down very slowly.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A whole orange!",
-       "b": "Float: stand tall. The peel holds air."
+       "b": "Float: stand tall. The peel holds air.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A key!",
-       "b": "Sink: crouch low."
+       "b": "Sink: crouch low.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A matchstick!",
-       "b": "Float: stand tall, just like the rolling pin."
+       "b": "Float: stand tall, just like the rolling pin.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

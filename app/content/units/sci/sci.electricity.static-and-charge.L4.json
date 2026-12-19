@@ -581,7 +581,11 @@
       },
       {
        "f": "Wool",
-       "b": "Rung 2 of 12. Near the top. It gives electrons to almost everything below it."
+       "b": "Rung 2 of 12. Near the top. It gives electrons to almost everything below it.",
+       "img": {
+        "src": "media/cards/static-and-charge-L4-g1-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Nylon",
@@ -597,15 +601,27 @@
       },
       {
        "f": "Cotton",
-       "b": "Rung 6 of 12. In the middle. It takes from wool and gives to polythene."
+       "b": "Rung 6 of 12. In the middle. It takes from wool and gives to polythene.",
+       "img": {
+        "src": "media/cards/static-and-charge-L4-g1-1-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Dry wood",
-       "b": "Rung 7 of 12. In the lower middle. Damp wood loses its charge quickly."
+       "b": "Rung 7 of 12. In the lower middle. Damp wood loses its charge quickly.",
+       "img": {
+        "src": "media/cards/static-and-charge-L4-g1-1-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rubber, such as a balloon",
-       "b": "Rung 8 of 12. Tables disagree about where rubber sits, so trust it only against far-away rungs."
+       "b": "Rung 8 of 12. Tables disagree about where rubber sits, so trust it only against far-away rungs.",
+       "img": {
+        "src": "media/cards/static-and-charge-L4-g1-1-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Polyester",
@@ -613,15 +629,27 @@
       },
       {
        "f": "Polystyrene, such as a clear plastic ruler",
-       "b": "Rung 10 of 12. Near the bottom. It takes electrons from most materials above it."
+       "b": "Rung 10 of 12. Near the bottom. It takes electrons from most materials above it.",
+       "img": {
+        "src": "media/cards/static-and-charge-L4-g1-1-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Polythene, such as a carry bag",
-       "b": "Rung 11 of 12. Near the bottom. It takes electrons from nearly everything above it."
+       "b": "Rung 11 of 12. Near the bottom. It takes electrons from nearly everything above it.",
+       "img": {
+        "src": "media/cards/static-and-charge-L4-g1-1-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "PVC, such as a water pipe",
-       "b": "Rung 12 of 12. The bottom. It takes electrons from nearly everything. Some tables put Teflon even lower."
+       "b": "Rung 12 of 12. The bottom. It takes electrons from nearly everything. Some tables put Teflon even lower.",
+       "img": {
+        "src": "media/cards/static-and-charge-L4-g1-1-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

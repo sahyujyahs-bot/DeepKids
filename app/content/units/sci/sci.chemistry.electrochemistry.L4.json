@@ -455,7 +455,11 @@
      "items": [
       {
        "f": "Two AAA cells make a TV remote work.",
-       "b": "Battery. A chemical change inside the cells pushes electrons through the remote."
+       "b": "Battery. A chemical change inside the cells pushes electrons through the remote.",
+       "img": {
+        "src": "media/cards/electrochemistry-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A zinc nail and a copper wire in a lemon make earphones crackle.",
@@ -503,11 +507,19 @@
       },
       {
        "f": "An iron gate turns orange-brown after the monsoon.",
-       "b": "Corrosion. The iron gives electrons to oxygen, with rainwater present, and rust forms."
+       "b": "Corrosion. The iron gives electrons to oxygen, with rainwater present, and rust forms.",
+       "img": {
+        "src": "media/cards/electrochemistry-L4-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An old copper pot grows a green crust.",
-       "b": "Corrosion. The copper slowly gives electrons to oxygen and joins with things in the air and water."
+       "b": "Corrosion. The copper slowly gives electrons to oxygen and joins with things in the air and water.",
+       "img": {
+        "src": "media/cards/electrochemistry-L4-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A silver anklet turns dark in a drawer.",

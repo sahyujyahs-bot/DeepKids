@@ -329,27 +329,51 @@
      "items": [
       {
        "f": "Sunny!",
-       "b": "Put on a cap. Wipe your forehead. Walk to the shade."
+       "b": "Put on a cap. Wipe your forehead. Walk to the shade.",
+       "img": {
+        "src": "media/cards/weather-L1-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rainy!",
-       "b": "Open an umbrella. Jump over a puddle."
+       "b": "Open an umbrella. Jump over a puddle.",
+       "img": {
+        "src": "media/cards/weather-L1-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Windy!",
-       "b": "Hold on to your cap. Lean into the wind."
+       "b": "Hold on to your cap. Lean into the wind.",
+       "img": {
+        "src": "media/cards/weather-L1-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cloudy!",
-       "b": "Look up at the grey sky. Look for your soft shadow."
+       "b": "Look up at the grey sky. Look for your soft shadow.",
+       "img": {
+        "src": "media/cards/weather-L1-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cold and still!",
-       "b": "Pull on a sweater. Rub your hands together."
+       "b": "Pull on a sweater. Rub your hands together.",
+       "img": {
+        "src": "media/cards/weather-L1-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cold and windy!",
-       "b": "Pull on a sweater. Then zip a jacket over the top."
+       "b": "Pull on a sweater. Then zip a jacket over the top.",
+       "img": {
+        "src": "media/cards/weather-L1-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

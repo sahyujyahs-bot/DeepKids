@@ -573,7 +573,11 @@
      "items": [
       {
        "f": "Toilet cleaner, which holds a strong acid",
-       "b": "0 to 1. A strong acid. Never touch it. Never mix it with bleach, because the mixture makes a poison gas."
+       "b": "0 to 1. A strong acid. Never touch it. Never mix it with bleach, because the mixture makes a poison gas.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L4-g1-1-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Stomach acid in an empty stomach",
@@ -581,31 +585,59 @@
       },
       {
        "f": "Lemon juice",
-       "b": "2 to 3. Citric acid. Lemon juice holds about 100,000 times as many hydrogen ions as pure water."
+       "b": "2 to 3. Citric acid. Lemon juice holds about 100,000 times as many hydrogen ions as pure water.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L4-g1-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Vinegar",
-       "b": "2 to 3. Acetic acid. Vinegar is a weak acid, so it is safe on food, but it stings in a cut."
+       "b": "2 to 3. Acetic acid. Vinegar is a weak acid, so it is safe on food, but it stings in a cut.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L4-g1-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A fizzy cold drink",
-       "b": "2 to 3. The fizz and the acids in the drink make it sour, and sugar hides the taste."
+       "b": "2 to 3. The fizz and the acids in the drink make it sour, and sugar hides the taste.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L4-g1-1-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Orange juice",
-       "b": "3 to 4. Citric acid and other fruit acids."
+       "b": "3 to 4. Citric acid and other fruit acids.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L4-g1-1-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tomato juice",
-       "b": "4 to 5. A mild acid, which is why tomatoes taste a little sour."
+       "b": "4 to 5. A mild acid, which is why tomatoes taste a little sour.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L4-g1-1-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Buttermilk",
-       "b": "4 to 5. Lactic acid, made by bacteria that turned milk into curd."
+       "b": "4 to 5. Lactic acid, made by bacteria that turned milk into curd.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L4-g1-1-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Black coffee",
-       "b": "4 to 5. Coffee holds several mild acids."
+       "b": "4 to 5. Coffee holds several mild acids.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L4-g1-1-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The surface of healthy skin",
@@ -613,11 +645,19 @@
       },
       {
        "f": "Rainwater in the open air",
-       "b": "5 to 6. Rain takes in carbon dioxide from the air, which makes it a little acidic."
+       "b": "5 to 6. Rain takes in carbon dioxide from the air, which makes it a little acidic.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L4-g1-1-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fresh milk",
-       "b": "6 to 7. Very close to neutral, and a little acidic."
+       "b": "6 to 7. Very close to neutral, and a little acidic.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L4-g1-1-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Saliva, the water in your mouth",
@@ -625,7 +665,11 @@
       },
       {
        "f": "Tap water",
-       "b": "7 to 8. Close to neutral, and a little basic in many places because it carries minerals from rock."
+       "b": "7 to 8. Close to neutral, and a little basic in many places because it carries minerals from rock.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L4-g1-1-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Blood in your body",
@@ -633,19 +677,35 @@
       },
       {
        "f": "Sea water",
-       "b": "8 to 9. A little basic, because the sea holds salts from rock."
+       "b": "8 to 9. A little basic, because the sea holds salts from rock.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L4-g1-1-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cooking soda stirred into water",
-       "b": "8 to 9. Sodium bicarbonate, a gentle base that is used as an antacid."
+       "b": "8 to 9. Sodium bicarbonate, a gentle base that is used as an antacid.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L4-g1-1-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Soapy water",
-       "b": "9 to 10. Soap is a base, which is why soap feels slippery."
+       "b": "9 to 10. Soap is a base, which is why soap feels slippery.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L4-g1-1-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Milk of magnesia, a medicine for heartburn",
-       "b": "10 to 11. A white liquid of magnesium hydroxide, a base that uses up stomach acid."
+       "b": "10 to 11. A white liquid of magnesium hydroxide, a base that uses up stomach acid.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L4-g1-1-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The clear water above slaked lime, or lime water",

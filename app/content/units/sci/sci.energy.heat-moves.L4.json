@@ -529,7 +529,11 @@
       },
       {
        "f": "Beach sand burns your feet at noon.",
-       "b": "More than one. The Sun's radiation warmed the sand, and then conduction passes the heat into your feet."
+       "b": "More than one. The Sun's radiation warmed the sand, and then conduction passes the heat into your feet.",
+       "img": {
+        "src": "media/cards/heat-moves-L4-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A tandoor roti sticks to the hot clay wall and cooks.",

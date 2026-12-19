@@ -433,27 +433,51 @@
      "items": [
       {
        "f": "Indian bullfrog",
-       "b": "1, 1, 1. One knock, wait, one knock, wait, one knock."
+       "b": "1, 1, 1. One knock, wait, one knock, wait, one knock.",
+       "img": {
+        "src": "media/cards/courtship-and-mates-L4-g1-0-00.jpg",
+        "credit": "Tejas M, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Field cricket",
-       "b": "3, 3. Three quick knocks, wait, three quick knocks."
+       "b": "3, 3. Three quick knocks, wait, three quick knocks.",
+       "img": {
+        "src": "media/cards/courtship-and-mates-L4-g1-0-01.jpg",
+        "credit": "Hopeland, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Koel",
-       "b": "2, 2, 2. Two quick knocks, wait, two quick knocks, wait, two quick knocks."
+       "b": "2, 2, 2. Two quick knocks, wait, two quick knocks, wait, two quick knocks.",
+       "img": {
+        "src": "media/cards/courtship-and-mates-L4-g1-0-02.jpg",
+        "credit": "haemanthus, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "House gecko",
-       "b": "5. Five quick knocks with no wait."
+       "b": "5. Five quick knocks with no wait.",
+       "img": {
+        "src": "media/cards/courtship-and-mates-L4-g1-0-03.jpg",
+        "credit": "Sunny Joseph, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Magpie robin",
-       "b": "1, 2, 3. One knock, wait, two quick knocks, wait, three quick knocks."
+       "b": "1, 2, 3. One knock, wait, two quick knocks, wait, three quick knocks.",
+       "img": {
+        "src": "media/cards/courtship-and-mates-L4-g1-0-04.jpg",
+        "credit": "Morten Ross, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Tailorbird",
-       "b": "4, 1. Four quick knocks, wait, one knock."
+       "b": "4, 1. Four quick knocks, wait, one knock.",
+       "img": {
+        "src": "media/cards/courtship-and-mates-L4-g1-0-05.jpg",
+        "credit": "Sunny Joseph, CC BY, via iNaturalist"
+       }
       }
      ]
     },

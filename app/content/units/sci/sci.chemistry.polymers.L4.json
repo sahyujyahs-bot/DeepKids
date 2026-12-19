@@ -365,15 +365,27 @@
      "items": [
       {
        "f": "A cotton thread in a sari.",
-       "b": "Natural polymer. The cotton plant joins glucose pieces into cellulose chains."
+       "b": "Natural polymer. The cotton plant joins glucose pieces into cellulose chains.",
+       "img": {
+        "src": "media/cards/polymers-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A silk thread from a cocoon.",
-       "b": "Natural polymer. The silkworm joins amino acids into protein chains."
+       "b": "Natural polymer. The silkworm joins amino acids into protein chains.",
+       "img": {
+        "src": "media/cards/polymers-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The wool of a sheep.",
-       "b": "Natural polymer. Wool is a protein called keratin."
+       "b": "Natural polymer. Wool is a protein called keratin.",
+       "img": {
+        "src": "media/cards/polymers-L4-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Your own hair.",
@@ -381,27 +393,51 @@
       },
       {
        "f": "A plastic carry bag.",
-       "b": "Made polymer. Polythene is thousands of ethylene pieces joined in chains."
+       "b": "Made polymer. Polythene is thousands of ethylene pieces joined in chains.",
+       "img": {
+        "src": "media/cards/polymers-L4-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A clear plastic water bottle.",
-       "b": "Made polymer. PET is built from two kinds of piece, joined in turn."
+       "b": "Made polymer. PET is built from two kinds of piece, joined in turn.",
+       "img": {
+        "src": "media/cards/polymers-L4-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A spoon of table salt.",
-       "b": "Not a polymer. Salt is a crystal of two kinds of atom packed together. It has no long chains of repeating pieces."
+       "b": "Not a polymer. Salt is a crystal of two kinds of atom packed together. It has no long chains of repeating pieces.",
+       "img": {
+        "src": "media/cards/polymers-L4-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A sugar crystal from the sugar bowl.",
-       "b": "Not a polymer. A sugar molecule is one small piece. Chains of glucose are starch."
+       "b": "Not a polymer. A sugar molecule is one small piece. Chains of glucose are starch.",
+       "img": {
+        "src": "media/cards/polymers-L4-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A heap of rice.",
-       "b": "Natural polymer. Rice is mostly starch, which is chains of glucose."
+       "b": "Natural polymer. Rice is mostly starch, which is chains of glucose.",
+       "img": {
+        "src": "media/cards/polymers-L4-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A page of a notebook.",
-       "b": "Natural polymer. Paper is a mat of cellulose fibres."
+       "b": "Natural polymer. Paper is a mat of cellulose fibres.",
+       "img": {
+        "src": "media/cards/polymers-L4-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The latex that drips from a rubber tree.",
@@ -417,19 +453,35 @@
       },
       {
        "f": "A glass of water.",
-       "b": "Not a polymer. Water molecules are tiny, each only three atoms."
+       "b": "Not a polymer. Water molecules are tiny, each only three atoms.",
+       "img": {
+        "src": "media/cards/polymers-L4-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel katori.",
-       "b": "Not a polymer. Steel is metal atoms packed together."
+       "b": "Not a polymer. Steel is metal atoms packed together.",
+       "img": {
+        "src": "media/cards/polymers-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A spider's web thread.",
-       "b": "Natural polymer. Spider silk is a protein."
+       "b": "Natural polymer. Spider silk is a protein.",
+       "img": {
+        "src": "media/cards/polymers-L4-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A block of thermocol packing foam.",
-       "b": "Made polymer. Thermocol is polystyrene, a plastic made of long chains, puffed up with air bubbles."
+       "b": "Made polymer. Thermocol is polystyrene, a plastic made of long chains, puffed up with air bubbles.",
+       "img": {
+        "src": "media/cards/polymers-L4-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Your fingernail.",
@@ -437,15 +489,27 @@
       },
       {
        "f": "A polyester shirt.",
-       "b": "Made polymer. Polyester is the same kind of plastic as a PET bottle, spun into thread."
+       "b": "Made polymer. Polyester is the same kind of plastic as a PET bottle, spun into thread.",
+       "img": {
+        "src": "media/cards/polymers-L4-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A spoonful of cooking oil.",
-       "b": "Not a polymer. An oil molecule is a small piece with three tails. It is not a long chain of repeating pieces."
+       "b": "Not a polymer. An oil molecule is a small piece with three tails. It is not a long chain of repeating pieces.",
+       "img": {
+        "src": "media/cards/polymers-L4-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The DNA inside your cells.",
-       "b": "Natural polymer. DNA is a long chain of four kinds of piece."
+       "b": "Natural polymer. DNA is a long chain of four kinds of piece.",
+       "img": {
+        "src": "media/cards/polymers-L4-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A coconut coir rope.",
@@ -453,11 +517,19 @@
       },
       {
        "f": "The coating on a non-stick pan.",
-       "b": "Made polymer. It is a plastic called PTFE, a chain of carbon atoms with fluorine atoms attached."
+       "b": "Made polymer. It is a plastic called PTFE, a chain of carbon atoms with fluorine atoms attached.",
+       "img": {
+        "src": "media/cards/polymers-L4-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A gold ring.",
-       "b": "Not a polymer. Gold is a metal, made of gold atoms packed together."
+       "b": "Not a polymer. Gold is a metal, made of gold atoms packed together.",
+       "img": {
+        "src": "media/cards/polymers-L4-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

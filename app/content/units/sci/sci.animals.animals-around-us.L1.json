@@ -411,7 +411,11 @@
       },
       {
        "f": "A dead beetle",
-       "b": "Ants and crows."
+       "b": "Ants and crows.",
+       "img": {
+        "src": "media/cards/animals-around-us-L1-g1-1-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plate of dosa",
@@ -547,7 +551,11 @@
       },
       {
        "f": "Pigeon",
-       "b": "Hide: on a low shelf near a window. Why: Pigeons rest on ledges and on air-conditioner boxes."
+       "b": "Hide: on a low shelf near a window. Why: Pigeons rest on ledges and on air-conditioner boxes.",
+       "img": {
+        "src": "media/cards/animals-around-us-L1-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mosquito",

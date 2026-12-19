@@ -734,7 +734,11 @@
       },
       {
        "f": "Pilot says: Nose down! (Lean forward a little.)",
-       "b": "Pitch down. The elevator goes down, the tail is pushed up and the nose dips."
+       "b": "Pitch down. The elevator goes down, the tail is pushed up and the nose dips.",
+       "img": {
+        "src": "media/cards/flight-L4-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pilot says: Roll left! (Tip your left arm down and your right arm up.)",
@@ -766,7 +770,11 @@
       },
       {
        "f": "Pilot says: Dive! (Crouch down and lean forward.)",
-       "b": "In a dive, the plane speeds up fast and the drag rises with the speed."
+       "b": "In a dive, the plane speeds up fast and the drag rises with the speed.",
+       "img": {
+        "src": "media/cards/flight-L4-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pilot says: Climb! (Rise up on tiptoes with arms tilted up.)",

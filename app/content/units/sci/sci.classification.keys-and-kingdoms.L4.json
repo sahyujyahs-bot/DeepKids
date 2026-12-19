@@ -1598,23 +1598,43 @@
      "items": [
       {
        "f": "House crow",
-       "b": "Kingdom: animal. Black and grey bird, bigger than a myna, flies, eats scraps, lives in towns."
+       "b": "Kingdom: animal. Black and grey bird, bigger than a myna, flies, eats scraps, lives in towns.",
+       "img": {
+        "src": "media/cards/keys-and-kingdoms-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Banyan tree",
-       "b": "Kingdom: plant. Makes her own food in her leaves from light. Stands in one place and has hanging roots."
+       "b": "Kingdom: plant. Makes her own food in her leaves from light. Stands in one place and has hanging roots.",
+       "img": {
+        "src": "media/cards/keys-and-kingdoms-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mango tree",
-       "b": "Kingdom: plant. Young leaves are coppery red. Makes fruit with one big stone. Stands in one place."
+       "b": "Kingdom: plant. Young leaves are coppery red. Makes fruit with one big stone. Stands in one place.",
+       "img": {
+        "src": "media/cards/keys-and-kingdoms-L4-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Button mushroom",
-       "b": "Kingdom: fungus. No leaves. Makes no food from light. Grows from fine threads in soil or compost."
+       "b": "Kingdom: fungus. No leaves. Makes no food from light. Grows from fine threads in soil or compost.",
+       "img": {
+        "src": "media/cards/keys-and-kingdoms-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Bread mould",
-       "b": "Kingdom: fungus. Fuzzy patches on old bread. Grows fine threads and soaks up food from the bread."
+       "b": "Kingdom: fungus. Fuzzy patches on old bread. Grows fine threads and soaks up food from the bread.",
+       "img": {
+        "src": "media/cards/keys-and-kingdoms-L4-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Yeast in bread dough",
@@ -1626,51 +1646,99 @@
       },
       {
        "f": "Cow",
-       "b": "Kingdom: animal. Four legs, chews grass, gives milk to her calf."
+       "b": "Kingdom: animal. Four legs, chews grass, gives milk to her calf.",
+       "img": {
+        "src": "media/cards/keys-and-kingdoms-L4-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Honey bee",
-       "b": "Kingdom: animal. Six legs, two pairs of wings. Collects nectar and pollen from flowers."
+       "b": "Kingdom: animal. Six legs, two pairs of wings. Collects nectar and pollen from flowers.",
+       "img": {
+        "src": "media/cards/keys-and-kingdoms-L4-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Earthworm",
-       "b": "Kingdom: animal. Long soft body made of rings, no legs, lives in damp soil."
+       "b": "Kingdom: animal. Long soft body made of rings, no legs, lives in damp soil.",
+       "img": {
+        "src": "media/cards/keys-and-kingdoms-L4-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sea anemone",
-       "b": "Kingdom: animal. Looks like a flower, but sticks to a rock in the sea and catches small prey with stinging arms."
+       "b": "Kingdom: animal. Looks like a flower, but sticks to a rock in the sea and catches small prey with stinging arms.",
+       "img": {
+        "src": "media/cards/keys-and-kingdoms-L4-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lotus",
-       "b": "Kingdom: plant. Round leaves float on water. Big flower with many petals. Makes her own food from light."
+       "b": "Kingdom: plant. Round leaves float on water. Big flower with many petals. Makes her own food from light.",
+       "img": {
+        "src": "media/cards/keys-and-kingdoms-L4-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rohu fish",
-       "b": "Kingdom: animal. Lives in rivers and ponds. Has scales and gills."
+       "b": "Kingdom: animal. Lives in rivers and ponds. Has scales and gills.",
+       "img": {
+        "src": "media/cards/keys-and-kingdoms-L4-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Frog",
-       "b": "Kingdom: animal. Starts life as a tadpole in water. The adult has four legs and moist skin."
+       "b": "Kingdom: animal. Starts life as a tadpole in water. The adult has four legs and moist skin.",
+       "img": {
+        "src": "media/cards/keys-and-kingdoms-L4-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rose-ringed parakeet",
-       "b": "Kingdom: animal. Green bird with a red curved beak. Often seen in towns."
+       "b": "Kingdom: animal. Green bird with a red curved beak. Often seen in towns.",
+       "img": {
+        "src": "media/cards/keys-and-kingdoms-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Neem tree",
-       "b": "Kingdom: plant. Many small leaflets on one stalk. Bitter leaves. Stands in one place."
+       "b": "Kingdom: plant. Many small leaflets on one stalk. Bitter leaves. Stands in one place.",
+       "img": {
+        "src": "media/cards/keys-and-kingdoms-L4-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tulsi plant",
-       "b": "Kingdom: plant. A small herb with a strong smell, often grown in a pot."
+       "b": "Kingdom: plant. A small herb with a strong smell, often grown in a pot.",
+       "img": {
+        "src": "media/cards/keys-and-kingdoms-L4-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Peepal tree",
-       "b": "Kingdom: plant. Heart-shaped leaves with a long tip that flutter in a breeze."
+       "b": "Kingdom: plant. Heart-shaped leaves with a long tip that flutter in a breeze.",
+       "img": {
+        "src": "media/cards/keys-and-kingdoms-L4-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Spider",
-       "b": "Kingdom: animal. Eight legs, spins silk. Not an insect."
+       "b": "Kingdom: animal. Eight legs, spins silk. Not an insect.",
+       "img": {
+        "src": "media/cards/keys-and-kingdoms-L4-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Seaweed (a tricky card)",

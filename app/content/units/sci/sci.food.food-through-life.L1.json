@@ -2003,99 +2003,195 @@
      "items": [
       {
        "f": "Mashed ripe banana",
-       "b": "All three mats. It is soft enough for a baby, a child and an elder with few teeth."
+       "b": "All three mats. It is soft enough for a baby, a child and an elder with few teeth.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Smooth ragi porridge",
-       "b": "All three mats. It is soft, and ragi has iron and calcium."
+       "b": "All three mats. It is soft, and ragi has iron and calcium.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Khichdi cooked very soft, with ghee",
-       "b": "All three mats. Rice and dal cooked soft need no teeth."
+       "b": "All three mats. Rice and dal cooked soft need no teeth.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Idli soaked in warm dal, then mashed",
-       "b": "All three mats. Soaking and mashing make it paste."
+       "b": "All three mats. Soaking and mashing make it paste.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Curd rice, mashed",
-       "b": "All three mats. It is soft and gentle on the tummy."
+       "b": "All three mats. It is soft and gentle on the tummy.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Thick kanji with dal stirred in",
-       "b": "All three mats. It is soft and has body-building food in it."
+       "b": "All three mats. It is soft and has body-building food in it.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mashed boiled potato",
-       "b": "All three mats. It is soft and easy to swallow."
+       "b": "All three mats. It is soft and easy to swallow.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Soft cooked pumpkin, mashed",
-       "b": "All three mats. Cooking makes it soft."
+       "b": "All three mats. Cooking makes it soft.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mashed boiled egg",
-       "b": "All three mats, for people who eat eggs. It is soft and full of body-building food."
+       "b": "All three mats, for people who eat eggs. It is soft and full of body-building food.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ripe papaya in soft pieces",
-       "b": "Child and elder. A baby gets this fruit mashed, not in pieces."
+       "b": "Child and elder. A baby gets this fruit mashed, not in pieces.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Raw carrot in thin sticks",
-       "b": "Child mat only. A baby has no teeth, and an elder with few teeth cannot crush a raw carrot."
+       "b": "Child mat only. A baby has no teeth, and an elder with few teeth cannot crush a raw carrot.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Raw apple, a big bite",
-       "b": "Child mat. An elder with strong teeth can have it too. Both answers are worth defending."
+       "b": "Child mat. An elder with strong teeth can have it too. Both answers are worth defending.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Crunchy murukku",
-       "b": "Child mat. Some elders with strong teeth enjoy it. Both answers are worth defending."
+       "b": "Child mat. Some elders with strong teeth enjoy it. Both answers are worth defending.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A crisp papad",
-       "b": "Child mat. An elder may soften it in dal, and then it goes on more mats."
+       "b": "Child mat. An elder may soften it in dal, and then it goes on more mats.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A dry chapati torn in pieces",
-       "b": "Child mat. Soaked in dal or curd, it can go on the other mats too."
+       "b": "Child mat. Soaked in dal or curd, it can go on the other mats too.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Chapati soaked in warm dal",
-       "b": "All three mats once it is mashed. Soaking makes it soft."
+       "b": "All three mats once it is mashed. Soaking makes it soft.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A stick of sugarcane to chew",
-       "b": "Child mat only. Sugarcane is hard and stringy, so a baby and an elder with few teeth cannot chew the stick."
+       "b": "Child mat only. Sugarcane is hard and stringy, so a baby and an elder with few teeth cannot chew the stick.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Honey stirred into porridge",
-       "b": "Child and elder mats. Never for a baby under one year, because honey can carry a germ a baby's gut cannot stop."
+       "b": "Child and elder mats. Never for a baby under one year, because honey can carry a germ a baby's gut cannot stop.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tender coconut water",
-       "b": "Child and elder mats. A young baby gets milk only."
+       "b": "Child and elder mats. A young baby gets milk only.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sattu drink, stirred in water",
-       "b": "Child and elder mats. It is full of body-building food. A baby of seven months does not start with this drink."
+       "b": "Child and elder mats. It is full of body-building food. A baby of seven months does not start with this drink.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Warm ragi malt, thin",
-       "b": "Child and elder mats. It is a good drink, but too thin to be a baby's first food."
+       "b": "Child and elder mats. It is a good drink, but too thin to be a baby's first food.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "ORS drink for loose motions",
-       "b": "All three mats. A sick person of any age needs sips of ORS. A baby gets ORS only as a doctor or health worker advises, and milk feeds go on."
+       "b": "All three mats. A sick person of any age needs sips of ORS. A baby gets ORS only as a doctor or health worker advises, and milk feeds go on.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Soft moong dal, cooked until it melts",
-       "b": "All three mats. It is soft and has body-building food."
+       "b": "All three mats. It is soft and has body-building food.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Boiled and mashed sweet potato",
-       "b": "All three mats. It is soft and sweet."
+       "b": "All three mats. It is soft and sweet.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

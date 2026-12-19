@@ -483,11 +483,19 @@
       },
       {
        "f": "I am the petrol in a scooter.",
-       "b": "Crude oil or natural gas. A refinery separates petrol from crude oil by boiling. Family: fuel."
+       "b": "Crude oil or natural gas. A refinery separates petrol from crude oil by boiling. Family: fuel.",
+       "img": {
+        "src": "media/cards/chemistry-in-industry-L4-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "I am the wax of a candle.",
-       "b": "Crude oil or natural gas. Candle wax has long chains of 20 to 40 carbon atoms. Family: fuel."
+       "b": "Crude oil or natural gas. Candle wax has long chains of 20 to 40 carbon atoms. Family: fuel.",
+       "img": {
+        "src": "media/cards/chemistry-in-industry-L4-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "I am the hydrogen that joins nitrogen to make ammonia.",
@@ -499,11 +507,19 @@
       },
       {
        "f": "I am the paracetamol in a fever tablet.",
-       "b": "Crude oil or natural gas. Paracetamol is made in a few reactions from phenol, which comes from crude oil. Family: medicine."
+       "b": "Crude oil or natural gas. Paracetamol is made in a few reactions from phenol, which comes from crude oil. Family: medicine.",
+       "img": {
+        "src": "media/cards/chemistry-in-industry-L4-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "I am the white pigment in wall paint.",
-       "b": "Rock or mineral. Titanium dioxide is made from a black sand mined on beaches in Kerala and Tamil Nadu. Family: paint."
+       "b": "Rock or mineral. Titanium dioxide is made from a black sand mined on beaches in Kerala and Tamil Nadu. Family: paint.",
+       "img": {
+        "src": "media/cards/chemistry-in-industry-L4-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "I am red ochre, the red of very old rock paintings.",
@@ -511,11 +527,19 @@
       },
       {
        "f": "I am the phosphorus in a fertiliser bag.",
-       "b": "Rock or mineral. Phosphate rock is mined, for example at Jhamarkotra in Rajasthan. Family: fertiliser."
+       "b": "Rock or mineral. Phosphate rock is mined, for example at Jhamarkotra in Rajasthan. Family: fertiliser.",
+       "img": {
+        "src": "media/cards/chemistry-in-industry-L4-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "I am potash, the potassium fertiliser.",
-       "b": "Rock or mineral. Potash is mined from the salts of ancient dried-up seas. Family: fertiliser."
+       "b": "Rock or mineral. Potash is mined from the salts of ancient dried-up seas. Family: fertiliser.",
+       "img": {
+        "src": "media/cards/chemistry-in-industry-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "I am the chalky part of an antacid tablet.",
@@ -523,7 +547,11 @@
       },
       {
        "f": "I am quinine, an old medicine for malaria.",
-       "b": "Living being. Quinine comes from the bark of the cinchona tree. Family: medicine."
+       "b": "Living being. Quinine comes from the bark of the cinchona tree. Family: medicine.",
+       "img": {
+        "src": "media/cards/chemistry-in-industry-L4-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "I am penicillin, which kills many bacteria.",
@@ -531,11 +559,19 @@
       },
       {
        "f": "I am artemisinin, a newer medicine for malaria.",
-       "b": "Living being. Tu Youyou's team drew it out of the sweet wormwood plant in 1972. Family: medicine."
+       "b": "Living being. Tu Youyou's team drew it out of the sweet wormwood plant in 1972. Family: medicine.",
+       "img": {
+        "src": "media/cards/chemistry-in-industry-L4-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "I am biogas, burning under a village stove.",
-       "b": "Living being. Microbes make biogas from dung and food waste. Family: fuel."
+       "b": "Living being. Microbes make biogas from dung and food waste. Family: fuel.",
+       "img": {
+        "src": "media/cards/chemistry-in-industry-L4-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "I am the ethanol mixed into petrol in India.",

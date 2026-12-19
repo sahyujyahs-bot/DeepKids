@@ -1942,7 +1942,11 @@
      "items": [
       {
        "f": "A skull found in Chad, named Toumaï",
-       "b": "About 7 million years ago"
+       "b": "About 7 million years ago",
+       "img": {
+        "src": "media/cards/human-origins-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Leg bones found in Kenya by Brigitte Senut and Martin Pickford",
@@ -1954,7 +1958,11 @@
       },
       {
        "f": "Footprints in damp volcanic ash at Laetoli, Tanzania",
-       "b": "About 3.7 million years ago"
+       "b": "About 3.7 million years ago",
+       "img": {
+        "src": "media/cards/human-origins-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lucy, a small adult who walked upright, from Ethiopia",
@@ -1974,7 +1982,11 @@
       },
       {
        "f": "The oldest handaxes, found in Kenya",
-       "b": "About 1.76 million years ago"
+       "b": "About 1.76 million years ago",
+       "img": {
+        "src": "media/cards/human-origins-L4-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Handaxes in the lowest layers at Attirampakkam, near Chennai",
@@ -1990,7 +2002,11 @@
       },
       {
        "f": "Fire hearths become common across many sites",
-       "b": "About 4 lakh years ago"
+       "b": "About 4 lakh years ago",
+       "img": {
+        "src": "media/cards/human-origins-L4-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The skulls of Jebel Irhoud in Morocco, the oldest placed in our species",
@@ -1998,7 +2014,11 @@
       },
       {
        "f": "Roasted root vegetables at Border Cave, South Africa",
-       "b": "About 1.7 lakh years ago"
+       "b": "About 1.7 lakh years ago",
+       "img": {
+        "src": "media/cards/human-origins-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Shell beads from Morocco, reported to be this old",
@@ -2010,7 +2030,11 @@
       },
       {
        "f": "Shell beads and engraved ochre at Blombos Cave",
-       "b": "About 75,000 years ago"
+       "b": "About 75,000 years ago",
+       "img": {
+        "src": "media/cards/human-origins-L4-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A painting of a wild pig on the island of Sulawesi",
@@ -2022,7 +2046,11 @@
       },
       {
        "f": "The painted caves of France",
-       "b": "About 36,000 years ago"
+       "b": "About 36,000 years ago",
+       "img": {
+        "src": "media/cards/human-origins-L4-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "People in the Americas",
@@ -2034,7 +2062,11 @@
       },
       {
        "f": "Voyagers in canoes reach New Zealand",
-       "b": "About 750 years ago, between 1250 CE and 1300 CE"
+       "b": "About 750 years ago, between 1250 CE and 1300 CE",
+       "img": {
+        "src": "media/cards/human-origins-L4-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

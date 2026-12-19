@@ -1355,7 +1355,11 @@
      "items": [
       {
        "f": "The Earth forms",
-       "b": "Roughly 450 crore years ago."
+       "b": "Roughly 450 crore years ago.",
+       "img": {
+        "src": "media/cards/story-of-life-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The oldest traces of life that most scientists accept: single cells",
@@ -1367,7 +1371,11 @@
       },
       {
        "f": "Large cells with compartments, such as mitochondria, appear",
-       "b": "At least roughly 160 crore years ago."
+       "b": "At least roughly 160 crore years ago.",
+       "img": {
+        "src": "media/cards/story-of-life-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The first clear animal fossils: soft, flat beings on the sea floor",
@@ -1383,7 +1391,11 @@
       },
       {
        "f": "Small many-legged animals come ashore",
-       "b": "About 42 crore years ago."
+       "b": "About 42 crore years ago.",
+       "img": {
+        "src": "media/cards/story-of-life-L4-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tiktaalik, a fish with a neck and wrist bones in her fin, lives in shallow water",
@@ -1391,11 +1403,19 @@
       },
       {
        "f": "The first seeds",
-       "b": "About 36 crore years ago."
+       "b": "About 36 crore years ago.",
+       "img": {
+        "src": "media/cards/story-of-life-L4-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The last trilobites die out",
-       "b": "About 25 crore years ago."
+       "b": "About 25 crore years ago.",
+       "img": {
+        "src": "media/cards/story-of-life-L4-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The first dinosaurs walk the Earth",
@@ -1403,11 +1423,19 @@
       },
       {
        "f": "The oldest clear flower fossils",
-       "b": "About 13 crore years ago."
+       "b": "About 13 crore years ago.",
+       "img": {
+        "src": "media/cards/story-of-life-L4-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The last dinosaurs other than birds die out",
-       "b": "About 6.6 crore years ago."
+       "b": "About 6.6 crore years ago.",
+       "img": {
+        "src": "media/cards/story-of-life-L4-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "In the line of monkeys and apes, the vitamin C instruction breaks",
@@ -1423,7 +1451,11 @@
       },
       {
        "f": "People begin to write, and written history starts",
-       "b": "About 5,000 years ago."
+       "b": "About 5,000 years ago.",
+       "img": {
+        "src": "media/cards/story-of-life-L4-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

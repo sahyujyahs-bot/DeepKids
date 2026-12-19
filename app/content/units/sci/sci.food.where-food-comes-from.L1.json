@@ -272,7 +272,11 @@
      "items": [
       {
        "f": "Rice",
-       "b": "Plant. Rice grains are the seeds of the rice plant."
+       "b": "Plant. Rice grains are the seeds of the rice plant.",
+       "img": {
+        "src": "media/cards/where-food-comes-from-L1-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Milk",
@@ -292,7 +296,11 @@
       },
       {
        "f": "Egg",
-       "b": "Animal. A hen lays the egg."
+       "b": "Animal. A hen lays the egg.",
+       "img": {
+        "src": "media/cards/where-food-comes-from-L1-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Coconut",
@@ -304,7 +312,11 @@
       },
       {
        "f": "Curd",
-       "b": "Animal. Curd is made from milk."
+       "b": "Animal. Curd is made from milk.",
+       "img": {
+        "src": "media/cards/where-food-comes-from-L1-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Palak",
@@ -316,7 +328,11 @@
       },
       {
        "f": "Ghee",
-       "b": "Animal. Ghee is made from the cream of milk."
+       "b": "Animal. Ghee is made from the cream of milk.",
+       "img": {
+        "src": "media/cards/where-food-comes-from-L1-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Carrot",
@@ -328,11 +344,19 @@
       },
       {
        "f": "Paneer",
-       "b": "Animal. Paneer is made from milk."
+       "b": "Animal. Paneer is made from milk.",
+       "img": {
+        "src": "media/cards/where-food-comes-from-L1-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mango",
-       "b": "Plant. A mango is the fruit of the mango tree."
+       "b": "Plant. A mango is the fruit of the mango tree.",
+       "img": {
+        "src": "media/cards/where-food-comes-from-L1-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fish",
@@ -344,19 +368,35 @@
       },
       {
        "f": "Peanuts",
-       "b": "Plant. Peanuts are seeds. Their pods grow under the soil."
+       "b": "Plant. Peanuts are seeds. Their pods grow under the soil.",
+       "img": {
+        "src": "media/cards/where-food-comes-from-L1-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Moong dal",
-       "b": "Plant. Moong are the seeds of the moong plant."
+       "b": "Plant. Moong are the seeds of the moong plant.",
+       "img": {
+        "src": "media/cards/where-food-comes-from-L1-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Jaggery",
-       "b": "Plant. Jaggery is made from sugarcane juice. Sugarcane is a stem."
+       "b": "Plant. Jaggery is made from sugarcane juice. Sugarcane is a stem.",
+       "img": {
+        "src": "media/cards/where-food-comes-from-L1-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tomato",
-       "b": "Plant. A tomato is the fruit of the tomato plant."
+       "b": "Plant. A tomato is the fruit of the tomato plant.",
+       "img": {
+        "src": "media/cards/where-food-comes-from-L1-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ragi",
@@ -368,27 +408,51 @@
       },
       {
        "f": "Buttermilk",
-       "b": "Animal. Buttermilk is made from curd, and curd from milk."
+       "b": "Animal. Buttermilk is made from curd, and curd from milk.",
+       "img": {
+        "src": "media/cards/where-food-comes-from-L1-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Honey",
-       "b": "Both. A flower made the nectar, and bees made it into honey."
+       "b": "Both. A flower made the nectar, and bees made it into honey.",
+       "img": {
+        "src": "media/cards/where-food-comes-from-L1-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Curd rice",
-       "b": "Both. The rice is from a plant, and the curd is from milk."
+       "b": "Both. The rice is from a plant, and the curd is from milk.",
+       "img": {
+        "src": "media/cards/where-food-comes-from-L1-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Payasam",
-       "b": "Both. Rice and jaggery are from plants, and the milk is from an animal."
+       "b": "Both. Rice and jaggery are from plants, and the milk is from an animal.",
+       "img": {
+        "src": "media/cards/where-food-comes-from-L1-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Salt",
-       "b": "Neither. Salt comes from sea water or from the ground. No plant or animal made salt."
+       "b": "Neither. Salt comes from sea water or from the ground. No plant or animal made salt.",
+       "img": {
+        "src": "media/cards/where-food-comes-from-L1-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Water",
-       "b": "Neither. No plant or animal makes water. It comes from rain, rivers and wells."
+       "b": "Neither. No plant or animal makes water. It comes from rain, rivers and wells.",
+       "img": {
+        "src": "media/cards/where-food-comes-from-L1-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mushroom",

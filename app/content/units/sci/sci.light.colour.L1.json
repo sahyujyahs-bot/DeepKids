@@ -875,43 +875,83 @@
      "items": [
       {
        "f": "Yellow + Blue",
-       "b": "Green"
+       "b": "Green",
+       "img": {
+        "src": "media/cards/colour-L1-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Red + Yellow",
-       "b": "Orange"
+       "b": "Orange",
+       "img": {
+        "src": "media/cards/colour-L1-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Red + Blue",
-       "b": "Purple"
+       "b": "Purple",
+       "img": {
+        "src": "media/cards/colour-L1-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Red + Yellow + Blue",
-       "b": "Dark brown"
+       "b": "Dark brown",
+       "img": {
+        "src": "media/cards/colour-L1-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Blue + Green",
-       "b": "Blue-green, like the sea"
+       "b": "Blue-green, like the sea",
+       "img": {
+        "src": "media/cards/colour-L1-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Red + Green",
-       "b": "Brown"
+       "b": "Brown",
+       "img": {
+        "src": "media/cards/colour-L1-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Orange + Blue",
-       "b": "Dull brown"
+       "b": "Dull brown",
+       "img": {
+        "src": "media/cards/colour-L1-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lots of yellow + a little blue",
-       "b": "Light green"
+       "b": "Light green",
+       "img": {
+        "src": "media/cards/colour-L1-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lots of blue + a little yellow",
-       "b": "Dark green"
+       "b": "Dark green",
+       "img": {
+        "src": "media/cards/colour-L1-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Green + lots of water",
-       "b": "Pale green"
+       "b": "Pale green",
+       "img": {
+        "src": "media/cards/colour-L1-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

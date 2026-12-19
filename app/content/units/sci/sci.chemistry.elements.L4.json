@@ -626,7 +626,11 @@
       },
       {
        "f": "Au",
-       "b": "Gold. A metal. The symbol comes from aurum, its Latin name."
+       "b": "Gold. A metal. The symbol comes from aurum, its Latin name.",
+       "img": {
+        "src": "media/cards/elements-L4-g2-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Hg",

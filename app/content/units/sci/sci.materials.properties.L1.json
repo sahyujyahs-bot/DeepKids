@@ -1091,15 +1091,27 @@
      "items": [
       {
        "f": "A steel tumbler",
-       "b": "Clues: hard, smooth, shiny, stiff."
+       "b": "Clues: hard, smooth, shiny, stiff.",
+       "img": {
+        "src": "media/cards/properties-L1-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pillow",
-       "b": "Clues: soft, smooth, dull, bendy."
+       "b": "Clues: soft, smooth, dull, bendy.",
+       "img": {
+        "src": "media/cards/properties-L1-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A coconut shell",
-       "b": "Clues: hard, rough, dull, stiff."
+       "b": "Clues: hard, rough, dull, stiff.",
+       "img": {
+        "src": "media/cards/properties-L1-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A banana leaf",
@@ -1111,35 +1123,67 @@
       },
       {
        "f": "A doormat",
-       "b": "Clues: rough, hard, dull, a little stiff."
+       "b": "Clues: rough, hard, dull, a little stiff.",
+       "img": {
+        "src": "media/cards/properties-L1-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mirror",
-       "b": "Clues: hard, very smooth, very shiny, stiff."
+       "b": "Clues: hard, very smooth, very shiny, stiff.",
+       "img": {
+        "src": "media/cards/properties-L1-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A rubber chappal",
-       "b": "Clues: bendy, a little soft, dull."
+       "b": "Clues: bendy, a little soft, dull.",
+       "img": {
+        "src": "media/cards/properties-L1-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A clay pot",
-       "b": "Clues: hard, a little rough, dull, stiff."
+       "b": "Clues: hard, a little rough, dull, stiff.",
+       "img": {
+        "src": "media/cards/properties-L1-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cotton towel",
-       "b": "Clues: soft, a little rough, bendy, dull."
+       "b": "Clues: soft, a little rough, bendy, dull.",
+       "img": {
+        "src": "media/cards/properties-L1-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A sheet of kitchen foil",
-       "b": "Clues: very bendy, smooth, shiny."
+       "b": "Clues: very bendy, smooth, shiny.",
+       "img": {
+        "src": "media/cards/properties-L1-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A wooden spoon",
-       "b": "Clues: hard, stiff, dull, a little rough."
+       "b": "Clues: hard, stiff, dull, a little rough.",
+       "img": {
+        "src": "media/cards/properties-L1-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Still water in a bucket",
-       "b": "Clues: soft, smooth, shiny when still."
+       "b": "Clues: soft, smooth, shiny when still.",
+       "img": {
+        "src": "media/cards/properties-L1-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

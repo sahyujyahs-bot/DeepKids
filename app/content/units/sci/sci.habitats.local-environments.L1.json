@@ -403,31 +403,59 @@
      "items": [
       {
        "f": "The hot floor in the sun",
-       "b": "Dry and bright: crawl fast!"
+       "b": "Dry and bright: crawl fast!",
+       "img": {
+        "src": "media/cards/local-environments-L1-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Under a flowerpot",
-       "b": "Damp and dark: slow down and rest."
+       "b": "Damp and dark: slow down and rest.",
+       "img": {
+        "src": "media/cards/local-environments-L1-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A dry newspaper on the balcony",
-       "b": "Dry and bright: crawl fast!"
+       "b": "Dry and bright: crawl fast!",
+       "img": {
+        "src": "media/cards/local-environments-L1-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Under a pile of wet leaves",
-       "b": "Damp and dark: slow down and rest."
+       "b": "Damp and dark: slow down and rest.",
+       "img": {
+        "src": "media/cards/local-environments-L1-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A sunny windowsill at noon",
-       "b": "Dry and bright: crawl fast!"
+       "b": "Dry and bright: crawl fast!",
+       "img": {
+        "src": "media/cards/local-environments-L1-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Under a stone in the park",
-       "b": "Damp and dark: slow down and rest."
+       "b": "Damp and dark: slow down and rest.",
+       "img": {
+        "src": "media/cards/local-environments-L1-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A dusty road",
-       "b": "Dry and bright: crawl fast!"
+       "b": "Dry and bright: crawl fast!",
+       "img": {
+        "src": "media/cards/local-environments-L1-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Someone touches you!",

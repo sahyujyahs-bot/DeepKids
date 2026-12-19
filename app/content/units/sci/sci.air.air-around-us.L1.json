@@ -291,27 +291,51 @@
      "items": [
       {
        "f": "A stone",
-       "b": "I can see it and feel it."
+       "b": "I can see it and feel it.",
+       "img": {
+        "src": "media/cards/air-around-us-L1-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Water in a steel tumbler",
-       "b": "I can see it and feel it."
+       "b": "I can see it and feel it.",
+       "img": {
+        "src": "media/cards/air-around-us-L1-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "My pillow",
-       "b": "I can see it and feel it."
+       "b": "I can see it and feel it.",
+       "img": {
+        "src": "media/cards/air-around-us-L1-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An idli",
-       "b": "I can see it and feel it."
+       "b": "I can see it and feel it.",
+       "img": {
+        "src": "media/cards/air-around-us-L1-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The air from a fan",
-       "b": "I can feel it, but I can't see it."
+       "b": "I can feel it, but I can't see it.",
+       "img": {
+        "src": "media/cards/air-around-us-L1-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A breeze on my face",
-       "b": "I can feel it, but I can't see it."
+       "b": "I can feel it, but I can't see it.",
+       "img": {
+        "src": "media/cards/air-around-us-L1-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "My breath on my hand",
@@ -323,7 +347,11 @@
       },
       {
        "f": "A rainbow",
-       "b": "I can see it, but I can't touch it."
+       "b": "I can see it, but I can't touch it.",
+       "img": {
+        "src": "media/cards/air-around-us-L1-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "My shadow",
@@ -339,7 +367,11 @@
       },
       {
        "f": "A star at night",
-       "b": "I can see it, but I can't touch it. It is very, very far away."
+       "b": "I can see it, but I can't touch it. It is very, very far away.",
+       "img": {
+        "src": "media/cards/air-around-us-L1-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

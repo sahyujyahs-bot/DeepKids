@@ -506,7 +506,11 @@
       },
       {
        "f": "I am water.",
-       "b": "All three. Air holds water vapour, the sea is mostly water, and soil holds water in its gaps."
+       "b": "All three. Air holds water vapour, the sea is mostly water, and soil holds water in its gaps.",
+       "img": {
+        "src": "media/cards/chemistry-of-earth-and-space-L4-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "I am carbon dioxide.",
@@ -522,7 +526,11 @@
       },
       {
        "f": "I am soot from a diesel engine, floating.",
-       "b": "Air. Soot and dust float in air and settle slowly on leaves, walls and lungs."
+       "b": "Air. Soot and dust float in air and settle slowly on leaves, walls and lungs.",
+       "img": {
+        "src": "media/cards/chemistry-of-earth-and-space-L4-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "I am sulfur dioxide, fresh from a coal chimney.",
@@ -546,7 +554,11 @@
       },
       {
        "f": "I am a microbe.",
-       "b": "All three. Microbes float in air, fill the sea and crowd the soil."
+       "b": "All three. Microbes float in air, fill the sea and crowd the soil.",
+       "img": {
+        "src": "media/cards/chemistry-of-earth-and-space-L4-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "I am sodium. Rain washed me out of rock long ago, and I have stayed for millions of years.",

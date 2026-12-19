@@ -253,15 +253,27 @@
       },
       {
        "f": "Thunder in a storm",
-       "b": "Far. Thunder is made high in the clouds. It is so loud you hear it from far away."
+       "b": "Far. Thunder is made high in the clouds. It is so loud you hear it from far away.",
+       "img": {
+        "src": "media/cards/hearing-L1-g1-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The fan above your bed",
-       "b": "Near. It is right above you."
+       "b": "Near. It is right above you.",
+       "img": {
+        "src": "media/cards/hearing-L1-g1-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An aeroplane in the sky",
-       "b": "Far. Aeroplanes fly very high, but they are very loud."
+       "b": "Far. Aeroplanes fly very high, but they are very loud.",
+       "img": {
+        "src": "media/cards/hearing-L1-g1-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Someone stirring a pot in the kitchen of the next flat",
@@ -269,7 +281,11 @@
       },
       {
        "f": "A train horn at night",
-       "b": "Far. Train horns are loud, so you hear them from far away."
+       "b": "Far. Train horns are loud, so you hear them from far away.",
+       "img": {
+        "src": "media/cards/hearing-L1-g1-1-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A friend whispering a secret",
@@ -285,7 +301,11 @@
       },
       {
        "f": "The doorbell of your own flat",
-       "b": "Middle. At your front door."
+       "b": "Middle. At your front door.",
+       "img": {
+        "src": "media/cards/hearing-L1-g1-1-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A drum band in a festival procession in the street",
@@ -297,11 +317,19 @@
       },
       {
        "f": "A ticking clock on your table",
-       "b": "Near. A tick is soft, so you hear it only close by."
+       "b": "Near. A tick is soft, so you hear it only close by.",
+       "img": {
+        "src": "media/cards/hearing-L1-g1-1-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pressure cooker whistle next door",
-       "b": "Middle. In the next flat."
+       "b": "Middle. In the next flat.",
+       "img": {
+        "src": "media/cards/hearing-L1-g1-1-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A ship's horn at the harbour, heard from a beach far away",

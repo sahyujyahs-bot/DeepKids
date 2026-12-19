@@ -459,7 +459,11 @@
      "items": [
       {
        "f": "Your heart squeezes about once every second.",
-       "b": "Automatic only. The pacemaker in your heart starts each beat by itself. You can change your pulse by other routes, but you cannot decide a single beat."
+       "b": "Automatic only. The pacemaker in your heart starts each beat by itself. You can change your pulse by other routes, but you cannot decide a single beat.",
+       "img": {
+        "src": "media/cards/organs-inside-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Breathing in and out.",
@@ -467,11 +471,19 @@
       },
       {
        "f": "Blinking your eyes.",
-       "b": "Automatic, but you can take over. You blink about 15 times a minute without thinking. You can also hold your eyes open or blink on purpose."
+       "b": "Automatic, but you can take over. You blink about 15 times a minute without thinking. You can also hold your eyes open or blink on purpose.",
+       "img": {
+        "src": "media/cards/organs-inside-L4-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Swallowing a spoonful of curd rice.",
-       "b": "Automatic, but you can take over. You decide to start. Then muscles in your throat carry on by themselves."
+       "b": "Automatic, but you can take over. You decide to start. Then muscles in your throat carry on by themselves.",
+       "img": {
+        "src": "media/cards/organs-inside-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Digesting your lunch.",
@@ -487,7 +499,11 @@
       },
       {
        "f": "Walking to the door.",
-       "b": "You decide. You choose to go, and your legs then run on a kind of autopilot. You can stop at any moment."
+       "b": "You decide. You choose to go, and your legs then run on a kind of autopilot. You can stop at any moment.",
+       "img": {
+        "src": "media/cards/organs-inside-L4-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Goosebumps on a cold morning.",
@@ -523,7 +539,11 @@
       },
       {
        "f": "Chewing a piece of roti.",
-       "b": "Automatic, but you can take over. You can chew on purpose, and you also chew without thinking about it."
+       "b": "Automatic, but you can take over. You can chew on purpose, and you also chew without thinking about it.",
+       "img": {
+        "src": "media/cards/organs-inside-L4-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Your tummy rumbling.",
@@ -531,11 +551,19 @@
       },
       {
        "f": "Pulling your hand off a hot tava.",
-       "b": "Automatic only. A reflex pulls your hand back before the pain message reaches your brain."
+       "b": "Automatic only. A reflex pulls your hand back before the pain message reaches your brain.",
+       "img": {
+        "src": "media/cards/organs-inside-L4-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Reading a story out loud.",
-       "b": "You decide. You choose the words. Your breathing quietly adjusts itself to the sentences."
+       "b": "You decide. You choose the words. Your breathing quietly adjusts itself to the sentences.",
+       "img": {
+        "src": "media/cards/organs-inside-L4-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "More blood flowing to your leg muscles when you run.",
@@ -543,7 +571,11 @@
       },
       {
        "f": "Your kidneys cleaning your blood.",
-       "b": "Automatic only. Your kidneys filter your blood all day and all night."
+       "b": "Automatic only. Your kidneys filter your blood all day and all night.",
+       "img": {
+        "src": "media/cards/organs-inside-L4-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Jumping when there is a sudden loud bang.",

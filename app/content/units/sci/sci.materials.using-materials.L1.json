@@ -363,27 +363,51 @@
      "items": [
       {
        "f": "Stir hot sambar",
-       "b": "Steel: it stays stiff in hot food."
+       "b": "Steel: it stays stiff in hot food.",
+       "img": {
+        "src": "media/cards/using-materials-L1-g2-1-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Keep a school bag dry in the rain",
-       "b": "Plastic: it is waterproof."
+       "b": "Plastic: it is waterproof.",
+       "img": {
+        "src": "media/cards/using-materials-L1-g2-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Wipe up spilt milk",
-       "b": "Cloth: it absorbs the milk."
+       "b": "Cloth: it absorbs the milk.",
+       "img": {
+        "src": "media/cards/using-materials-L1-g2-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Make a birthday card",
-       "b": "Paper: you can fold it and draw on it."
+       "b": "Paper: you can fold it and draw on it.",
+       "img": {
+        "src": "media/cards/using-materials-L1-g2-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cut vegetables",
-       "b": "Steel: a knife must be stiff and sharp."
+       "b": "Steel: a knife must be stiff and sharp.",
+       "img": {
+        "src": "media/cards/using-materials-L1-g2-1-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Carry water to the plants",
-       "b": "Plastic or steel: both keep water in."
+       "b": "Plastic or steel: both keep water in.",
+       "img": {
+        "src": "media/cards/using-materials-L1-g2-1-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Dry your hair after a bath",
@@ -391,7 +415,11 @@
       },
       {
        "f": "Write a list for the shop",
-       "b": "Paper: you can write on it."
+       "b": "Paper: you can write on it.",
+       "img": {
+        "src": "media/cards/using-materials-L1-g2-1-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cover a scooter seat in the rain",
@@ -403,11 +431,19 @@
       },
       {
        "f": "Wrap a gift",
-       "b": "Paper: it folds well and you can draw on it."
+       "b": "Paper: it folds well and you can draw on it.",
+       "img": {
+        "src": "media/cards/using-materials-L1-g2-1-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Make a pot that goes on the stove",
-       "b": "Steel: it does not melt or burn on the flame."
+       "b": "Steel: it does not melt or burn on the flame.",
+       "img": {
+        "src": "media/cards/using-materials-L1-g2-1-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

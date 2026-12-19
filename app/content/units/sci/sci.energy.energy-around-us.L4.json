@@ -432,7 +432,11 @@
      "items": [
       {
        "f": "Ceiling fan. 60 watts. Runs for 10 hours.",
-       "b": "60 watts times 10 hours is 600 watt-hours. That is 6 squares. Points: 4."
+       "b": "60 watts times 10 hours is 600 watt-hours. That is 6 squares. Points: 4.",
+       "img": {
+        "src": "media/cards/energy-around-us-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "LED room light. 9 watts. Runs for 10 hours.",
@@ -440,11 +444,19 @@
       },
       {
        "f": "Phone charger. 10 watts. Runs for 3 hours.",
-       "b": "10 watts times 3 hours is 30 watt-hours. That is less than one square, so it counts as 1 square. Points: 2."
+       "b": "10 watts times 3 hours is 30 watt-hours. That is less than one square, so it counts as 1 square. Points: 2.",
+       "img": {
+        "src": "media/cards/energy-around-us-L4-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "LED television. 100 watts. Runs for 3 hours.",
-       "b": "100 watts times 3 hours is 300 watt-hours. That is 3 squares. Points: 2."
+       "b": "100 watts times 3 hours is 300 watt-hours. That is 3 squares. Points: 2.",
+       "img": {
+        "src": "media/cards/energy-around-us-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fridge. 120 watts. Runs for half of 10 hours, which is 5 hours.",
@@ -464,7 +476,11 @@
       },
       {
        "f": "Laptop. 50 watts. Runs for 4 hours.",
-       "b": "50 watts times 4 hours is 200 watt-hours. That is 2 squares. Points: 2."
+       "b": "50 watts times 4 hours is 200 watt-hours. That is 2 squares. Points: 2.",
+       "img": {
+        "src": "media/cards/energy-around-us-L4-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lift. 1,200 watts. Runs for 20 minutes in all, which is one third of an hour.",

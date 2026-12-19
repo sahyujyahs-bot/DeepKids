@@ -295,35 +295,67 @@
      "items": [
       {
        "f": "A toy car",
-       "b": "Seems to: move. Missing: eat, breathe, grow, sense, waste, young. Never alive."
+       "b": "Seems to: move. Missing: eat, breathe, grow, sense, waste, young. Never alive.",
+       "img": {
+        "src": "media/cards/signs-of-life-L2-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cloud",
-       "b": "Seems to: grow and move. Missing: eat, breathe, sense, young. Never alive."
+       "b": "Seems to: grow and move. Missing: eat, breathe, sense, young. Never alive.",
+       "img": {
+        "src": "media/cards/signs-of-life-L2-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A phone that answers when you talk",
-       "b": "Seems to: sense sound and touch. Missing: eat, breathe, grow, young. Never alive."
+       "b": "Seems to: sense sound and touch. Missing: eat, breathe, grow, young. Never alive.",
+       "img": {
+        "src": "media/cards/signs-of-life-L2-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A robot that cleans the floor",
-       "b": "Seems to: move and sense walls. Missing: eat food, breathe, grow, young. Never alive."
+       "b": "Seems to: move and sense walls. Missing: eat food, breathe, grow, young. Never alive.",
+       "img": {
+        "src": "media/cards/signs-of-life-L2-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A ceiling fan",
-       "b": "Seems to: move. Missing: the other six signs. Never alive."
+       "b": "Seems to: move. Missing: the other six signs. Never alive.",
+       "img": {
+        "src": "media/cards/signs-of-life-L2-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A dry moong seed",
-       "b": "Seems to do nothing. But with water, the seed sprouts and grows. Alive, resting."
+       "b": "Seems to do nothing. But with water, the seed sprouts and grows. Alive, resting.",
+       "img": {
+        "src": "media/cards/signs-of-life-L2-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An old potato in the cupboard",
-       "b": "Grows shoots towards light, breathes, can have young. Alive."
+       "b": "Grows shoots towards light, breathes, can have young. Alive.",
+       "img": {
+        "src": "media/cards/signs-of-life-L2-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A spoon of curd",
-       "b": "Full of tiny living bacteria that eat, grow and make more of themselves in milk. Alive inside."
+       "b": "Full of tiny living bacteria that eat, grow and make more of themselves in milk. Alive inside.",
+       "img": {
+        "src": "media/cards/signs-of-life-L2-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A sleeping cat",
@@ -335,11 +367,19 @@
       },
       {
        "f": "A whole coconut with the husk on",
-       "b": "Seems to do nothing. Planted in soil, a coconut can grow into a palm. Alive."
+       "b": "Seems to do nothing. Planted in soil, a coconut can grow into a palm. Alive.",
+       "img": {
+        "src": "media/cards/signs-of-life-L2-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cotton shirt",
-       "b": "Made from the cotton plant. Cannot eat, grow or breathe now. Once alive."
+       "b": "Made from the cotton plant. Cannot eat, grow or breathe now. Once alive.",
+       "img": {
+        "src": "media/cards/signs-of-life-L2-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A fresh mushroom from the shop",

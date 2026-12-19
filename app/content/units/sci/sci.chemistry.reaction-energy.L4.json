@@ -1589,7 +1589,11 @@
       },
       {
        "f": "An iron gate rusting in the rain.",
-       "b": "Gives out heat, but far too slowly to feel. Rusting is exothermic."
+       "b": "Gives out heat, but far too slowly to feel. Rusting is exothermic.",
+       "img": {
+        "src": "media/cards/reaction-energy-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A hand-warmer pouch after the wrapper is torn.",
@@ -1601,19 +1605,35 @@
       },
       {
        "f": "A candle burning.",
-       "b": "Gives out heat, and light too. Burning is exothermic, and much more heat than light comes out."
+       "b": "Gives out heat, and light too. Burning is exothermic, and much more heat than light comes out.",
+       "img": {
+        "src": "media/cards/reaction-energy-L4-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Wet cement setting in a big dam.",
-       "b": "Gives out heat. Engineers must carry the heat away, or the concrete can crack."
+       "b": "Gives out heat. Engineers must carry the heat away, or the concrete can crack.",
+       "img": {
+        "src": "media/cards/reaction-energy-L4-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A compost heap of peels and leaves.",
-       "b": "Gives out heat. Microbes feeding on the scraps make heat, and the middle can get hot."
+       "b": "Gives out heat. Microbes feeding on the scraps make heat, and the middle can get hot.",
+       "img": {
+        "src": "media/cards/reaction-energy-L4-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Water freezing in an ice tray.",
-       "b": "Gives out heat. A liquid giving out heat as it turns solid is an exothermic change."
+       "b": "Gives out heat. A liquid giving out heat as it turns solid is an exothermic change.",
+       "img": {
+        "src": "media/cards/reaction-energy-L4-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A click-disc hand-warmer after the click.",
@@ -1629,7 +1649,11 @@
       },
       {
        "f": "Baking soda dissolving in water.",
-       "b": "Takes in heat. The water cools a little as the powder dissolves."
+       "b": "Takes in heat. The water cools a little as the powder dissolves.",
+       "img": {
+        "src": "media/cards/reaction-energy-L4-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Baking soda stirred into vinegar.",
@@ -1637,7 +1661,11 @@
       },
       {
        "f": "Glucose powder dissolving in water.",
-       "b": "Takes in heat. The water should cool by a few degrees."
+       "b": "Takes in heat. The water should cool by a few degrees.",
+       "img": {
+        "src": "media/cards/reaction-energy-L4-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An ice cube melting in a glass of juice.",
@@ -1649,7 +1677,11 @@
       },
       {
        "f": "Table salt dissolving in water.",
-       "b": "Takes in a little heat. The water cools very slightly, too little to use."
+       "b": "Takes in a little heat. The water cools very slightly, too little to use.",
+       "img": {
+        "src": "media/cards/reaction-energy-L4-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fruit salt fizzing in a glass of water.",
@@ -1665,19 +1697,35 @@
       },
       {
        "f": "Sugar dissolving in a cup of tea.",
-       "b": "Little or no change you can feel. Sugar changes the temperature of water only slightly."
+       "b": "Little or no change you can feel. Sugar changes the temperature of water only slightly.",
+       "img": {
+        "src": "media/cards/reaction-energy-L4-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A glow stick bent so its liquids mix.",
-       "b": "Little heat. The energy comes out mostly as light, and the stick stays at room temperature."
+       "b": "Little heat. The energy comes out mostly as light, and the stick stays at room temperature.",
+       "img": {
+        "src": "media/cards/reaction-energy-L4-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A firefly's light.",
-       "b": "Little heat. The energy comes out mostly as light, with almost no heat."
+       "b": "Little heat. The energy comes out mostly as light, with almost no heat.",
+       "img": {
+        "src": "media/cards/reaction-energy-L4-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A torch cell lighting a bulb.",
-       "b": "Little heat in the cell itself. The reaction is arranged to make an electric current."
+       "b": "Little heat in the cell itself. The reaction is arranged to make an electric current.",
+       "img": {
+        "src": "media/cards/reaction-energy-L4-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

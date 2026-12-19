@@ -452,7 +452,11 @@
      "items": [
       {
        "f": "Iron, oxygen and water become rust.",
-       "b": "JOIN. Three substances become one."
+       "b": "JOIN. Three substances become one.",
+       "img": {
+        "src": "media/cards/kinds-of-reactions-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Quicklime and water become slaked lime, and the mixture gets very hot.",
@@ -480,11 +484,19 @@
       },
       {
        "f": "Hydrogen peroxide becomes water and oxygen.",
-       "b": "SPLIT. One substance becomes two."
+       "b": "SPLIT. One substance becomes two.",
+       "img": {
+        "src": "media/cards/kinds-of-reactions-L4-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Electricity turns water into hydrogen and oxygen.",
-       "b": "SPLIT. One substance becomes two gases."
+       "b": "SPLIT. One substance becomes two gases.",
+       "img": {
+        "src": "media/cards/kinds-of-reactions-L4-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "In a kiln, seashells become quicklime and carbon dioxide.",

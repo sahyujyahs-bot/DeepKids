@@ -275,11 +275,19 @@
      "items": [
       {
        "f": "The Earth is round, like a ball.",
-       "b": "True. People in ancient Greece and India worked this out long ago. Today, photos from space show it."
+       "b": "True. People in ancient Greece and India worked this out long ago. Today, photos from space show it.",
+       "img": {
+        "src": "media/cards/stories-of-discovery-L1-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Sun goes round the Earth.",
-       "b": "False. The Earth goes round the Sun. Aryabhata in India also wrote that the Earth spins."
+       "b": "False. The Earth goes round the Sun. Aryabhata in India also wrote that the Earth spins.",
+       "img": {
+        "src": "media/cards/stories-of-discovery-L1-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Sun is a star.",
@@ -299,7 +307,11 @@
       },
       {
        "f": "Clouds are made of water.",
-       "b": "True. Clouds are made of tiny drops of water, or tiny bits of ice."
+       "b": "True. Clouds are made of tiny drops of water, or tiny bits of ice.",
+       "img": {
+        "src": "media/cards/stories-of-discovery-L1-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Air weighs nothing at all.",
@@ -323,7 +335,11 @@
       },
       {
        "f": "The Earth spins round once every day.",
-       "b": "True. One spin makes one day and one night."
+       "b": "True. One spin makes one day and one night.",
+       "img": {
+        "src": "media/cards/stories-of-discovery-L1-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Himalayas are still growing taller.",
@@ -339,7 +355,11 @@
       },
       {
        "f": "Soap turns yellow haldi red.",
-       "b": "True. You can test this one yourself."
+       "b": "True. You can test this one yourself.",
+       "img": {
+        "src": "media/cards/stories-of-discovery-L1-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

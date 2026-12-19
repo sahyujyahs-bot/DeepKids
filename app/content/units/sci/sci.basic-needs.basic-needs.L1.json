@@ -316,23 +316,43 @@
      "items": [
       {
        "f": "Air",
-       "b": "We breathe air in every few seconds."
+       "b": "We breathe air in every few seconds.",
+       "img": {
+        "src": "media/cards/basic-needs-L1-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Water",
-       "b": "We drink water every day."
+       "b": "We drink water every day.",
+       "img": {
+        "src": "media/cards/basic-needs-L1-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Food",
-       "b": "Food gives us energy to move, grow and stay warm."
+       "b": "Food gives us energy to move, grow and stay warm.",
+       "img": {
+        "src": "media/cards/basic-needs-L1-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Clothes",
-       "b": "Clothes keep our skin safe from sun, cold and insects."
+       "b": "Clothes keep our skin safe from sun, cold and insects.",
+       "img": {
+        "src": "media/cards/basic-needs-L1-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A home",
-       "b": "A home keeps us safe from rain, sun, cold and wind."
+       "b": "A home keeps us safe from rain, sun, cold and wind.",
+       "img": {
+        "src": "media/cards/basic-needs-L1-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -350,11 +370,19 @@
       },
       {
        "f": "A steel tumbler of water",
-       "b": "Water. You drink it."
+       "b": "Water. You drink it.",
+       "img": {
+        "src": "media/cards/basic-needs-L1-g1-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A clay matka",
-       "b": "Water. It keeps drinking water cool and covered."
+       "b": "Water. It keeps drinking water cool and covered.",
+       "img": {
+        "src": "media/cards/basic-needs-L1-g1-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plate of idli and sambar",
@@ -374,7 +402,11 @@
       },
       {
        "f": "A raincoat",
-       "b": "Clothes. It keeps the rain off your body."
+       "b": "Clothes. It keeps the rain off your body.",
+       "img": {
+        "src": "media/cards/basic-needs-L1-g1-1-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A woollen shawl",
@@ -382,11 +414,19 @@
       },
       {
        "f": "A roof",
-       "b": "A home. It keeps off the rain and the hot sun."
+       "b": "A home. It keeps off the rain and the hot sun.",
+       "img": {
+        "src": "media/cards/basic-needs-L1-g1-1-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pigeon's nest on a ledge",
-       "b": "A home. It is the pigeon's shelter."
+       "b": "A home. It is the pigeon's shelter.",
+       "img": {
+        "src": "media/cards/basic-needs-L1-g1-1-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -457,27 +497,51 @@
      "items": [
       {
        "f": "Rain!",
-       "b": "Get under a roof. Crawl under the table."
+       "b": "Get under a roof. Crawl under the table.",
+       "img": {
+        "src": "media/cards/basic-needs-L1-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Wind!",
-       "b": "Get behind a wall. Crouch behind the sofa, on the side away from the fan."
+       "b": "Get behind a wall. Crouch behind the sofa, on the side away from the fan.",
+       "img": {
+        "src": "media/cards/basic-needs-L1-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Hot sun!",
-       "b": "Get into the shade. Put a cap or a towel on your head."
+       "b": "Get into the shade. Put a cap or a towel on your head.",
+       "img": {
+        "src": "media/cards/basic-needs-L1-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cold night!",
-       "b": "Wrap up in a shawl or a bedsheet."
+       "b": "Wrap up in a shawl or a bedsheet.",
+       "img": {
+        "src": "media/cards/basic-needs-L1-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mosquitoes!",
-       "b": "Pull your sleeves down to your wrists."
+       "b": "Pull your sleeves down to your wrists.",
+       "img": {
+        "src": "media/cards/basic-needs-L1-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Thirsty!",
-       "b": "Pretend to drink a tumbler of water."
+       "b": "Pretend to drink a tumbler of water.",
+       "img": {
+        "src": "media/cards/basic-needs-L1-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

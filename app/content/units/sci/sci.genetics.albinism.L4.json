@@ -1023,7 +1023,11 @@
       },
       {
        "f": "A white laboratory mouse with red eyes.",
-       "b": "Clue: Laboratory mice like this come from pet mice that were chosen for their colour over a hundred years ago. Answer: Cause 1."
+       "b": "Clue: Laboratory mice like this come from pet mice that were chosen for their colour over a hundred years ago. Answer: Cause 1.",
+       "img": {
+        "src": "media/cards/albinism-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Snowflake, a white gorilla who lived at Barcelona Zoo.",
@@ -1035,7 +1039,11 @@
       },
       {
        "f": "A bird with white feathers and pink eyes.",
-       "b": "Clue: Her feathers wear out sooner than a dark bird's feathers, because melanin makes feathers tougher. Answer: Cause 1."
+       "b": "Clue: Her feathers wear out sooner than a dark bird's feathers, because melanin makes feathers tougher. Answer: Cause 1.",
+       "img": {
+        "src": "media/cards/albinism-L4-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A calf with one white patch on her forehead and dark eyes.",
@@ -1055,7 +1063,11 @@
       },
       {
        "f": "A cattle egret walking behind a buffalo.",
-       "b": "Clue: Every cattle egret is white, and their eyes, beak and legs have colour. Answer: Cause 3."
+       "b": "Clue: Every cattle egret is white, and their eyes, beak and legs have colour. Answer: Cause 3.",
+       "img": {
+        "src": "media/cards/albinism-L4-g1-0-09.jpg",
+        "credit": "Dan Vickers, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A polar bear on ice, with a black nose.",
@@ -1063,7 +1075,11 @@
       },
       {
        "f": "A swan on a lake, with dark eyes.",
-       "b": "Clue: All the swans of this kind are white, and their eyes are dark. Answer: Cause 3."
+       "b": "Clue: All the swans of this kind are white, and their eyes are dark. Answer: Cause 3.",
+       "img": {
+        "src": "media/cards/albinism-L4-g1-0-11.jpg",
+        "credit": "Radu Teodoreanu, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A black-headed ibis at an Indian lake, white with a black head and neck.",
@@ -1119,23 +1135,43 @@
       },
       {
        "f": "A white onion beside a red onion.",
-       "b": "Clue: The red onion has a red pigment called anthocyanin. The white onion makes little of it. Answer: Cause 6."
+       "b": "Clue: The red onion has a red pigment called anthocyanin. The white onion makes little of it. Answer: Cause 6.",
+       "img": {
+        "src": "media/cards/albinism-L4-g1-0-25.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A heap of salt on a dark plate.",
-       "b": "Clue: One grain of salt is clear. A heap is white because light bounces off thousands of tiny faces. Answer: Cause 7."
+       "b": "Clue: One grain of salt is clear. A heap is white because light bounces off thousands of tiny faces. Answer: Cause 7.",
+       "img": {
+        "src": "media/cards/albinism-L4-g1-0-26.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A heap of fresh snow.",
-       "b": "Clue: Each tiny ice crystal is clear. Light bounces off many crystals and comes back mixed. Answer: Cause 7."
+       "b": "Clue: Each tiny ice crystal is clear. Light bounces off many crystals and comes back mixed. Answer: Cause 7.",
+       "img": {
+        "src": "media/cards/albinism-L4-g1-0-27.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A glass of milk.",
-       "b": "Clue: Tiny drops of fat and protein float in water and scatter light in every direction. Answer: Cause 7."
+       "b": "Clue: Tiny drops of fat and protein float in water and scatter light in every direction. Answer: Cause 7.",
+       "img": {
+        "src": "media/cards/albinism-L4-g1-0-28.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A white jasmine petal.",
-       "b": "Clue: Press it hard between two clear sheets and it turns see-through, because the air between its cells is pushed out. Answer: Cause 7."
+       "b": "Clue: Press it hard between two clear sheets and it turns see-through, because the air between its cells is pushed out. Answer: Cause 7.",
+       "img": {
+        "src": "media/cards/albinism-L4-g1-0-29.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

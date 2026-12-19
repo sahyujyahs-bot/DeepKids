@@ -406,7 +406,11 @@
       },
       {
        "f": "Two peas from one pod",
-       "b": "Alike: both green and round. Different: their size."
+       "b": "Alike: both green and round. Different: their size.",
+       "img": {
+        "src": "media/cards/inheritance-L1-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cat and her kitten",
@@ -442,7 +446,11 @@
       },
       {
        "f": "A crow and a pigeon",
-       "b": "Alike: both birds, with wings and feathers. Different: their colour and their call."
+       "b": "Alike: both birds, with wings and feathers. Different: their colour and their call.",
+       "img": {
+        "src": "media/cards/inheritance-L1-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You and your brother, sister or cousin",
@@ -450,7 +458,11 @@
       },
       {
        "f": "Two street dogs",
-       "b": "Alike: four legs, a tail, a wet nose. Different: their colour and their bark."
+       "b": "Alike: four legs, a tail, a wet nose. Different: their colour and their bark.",
+       "img": {
+        "src": "media/cards/inheritance-L1-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mint plant and her cut stem growing roots",
@@ -462,11 +474,19 @@
       },
       {
        "f": "Your two hands",
-       "b": "Alike: five fingers each. Different: one is left and one is right, and their lines differ."
+       "b": "Alike: five fingers each. Different: one is left and one is right, and their lines differ.",
+       "img": {
+        "src": "media/cards/inheritance-L1-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A hen and her chick",
-       "b": "Alike: both birds, with a beak and two legs. Different: the chick has soft fluff."
+       "b": "Alike: both birds, with a beak and two legs. Different: the chick has soft fluff.",
+       "img": {
+        "src": "media/cards/inheritance-L1-g2-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You and your Ammamma, Paati, Nani or Dadi",
@@ -474,7 +494,11 @@
       },
       {
        "f": "Two bananas from one bunch",
-       "b": "Alike: the same colour and taste. Different: their size and their curve."
+       "b": "Alike: the same colour and taste. Different: their size and their curve.",
+       "img": {
+        "src": "media/cards/inheritance-L1-g2-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An elephant mother and her calf",

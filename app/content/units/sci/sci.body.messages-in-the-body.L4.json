@@ -436,7 +436,11 @@
      "items": [
       {
        "f": "Your hand jerks back from a hot tawa.",
-       "b": "Nerve. Within seconds. This is a reflex through the spinal cord."
+       "b": "Nerve. Within seconds. This is a reflex through the spinal cord.",
+       "img": {
+        "src": "media/cards/messages-in-the-body-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A child grows 6 centimetres taller in one year.",
@@ -452,7 +456,11 @@
       },
       {
        "f": "You feel a mosquito land on your arm.",
-       "b": "Nerve. Within seconds. Sensors in the skin send a signal to the brain."
+       "b": "Nerve. Within seconds. Sensors in the skin send a signal to the brain.",
+       "img": {
+        "src": "media/cards/messages-in-the-body-L4-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You drink a lot of water. An hour later your pee is pale.",
@@ -476,11 +484,19 @@
       },
       {
        "f": "A tadpole turns into a frog.",
-       "b": "Hormone. Minutes or longer. Thyroid hormone tells the tadpole's body to change, over some weeks."
+       "b": "Hormone. Minutes or longer. Thyroid hormone tells the tadpole's body to change, over some weeks.",
+       "img": {
+        "src": "media/cards/messages-in-the-body-L4-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You kick a football.",
-       "b": "Nerve. Within seconds. The brain sends signals down the spinal cord to the leg muscles."
+       "b": "Nerve. Within seconds. The brain sends signals down the spinal cord to the leg muscles.",
+       "img": {
+        "src": "media/cards/messages-in-the-body-L4-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A girl of twelve grows quickly and her body changes shape.",

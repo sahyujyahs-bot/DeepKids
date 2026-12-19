@@ -269,11 +269,19 @@
       },
       {
        "f": "Stand up if you like mangoes.",
-       "b": "Count who stands. People like different things."
+       "b": "Count who stands. People like different things.",
+       "img": {
+        "src": "media/cards/me-and-others-L1-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Stand up if you need to drink water.",
-       "b": "Everyone stands: every person needs water."
+       "b": "Everyone stands: every person needs water.",
+       "img": {
+        "src": "media/cards/me-and-others-L1-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Stand up if you have curly hair.",
@@ -285,7 +293,11 @@
       },
       {
        "f": "Stand up if you like karela.",
-       "b": "Count who stands. Tastes are different."
+       "b": "Count who stands. Tastes are different.",
+       "img": {
+        "src": "media/cards/me-and-others-L1-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Stand up if you have a heart beating inside you.",
@@ -309,7 +321,11 @@
       },
       {
        "f": "Stand up if you like the rain.",
-       "b": "Count who stands. People like different things."
+       "b": "Count who stands. People like different things.",
+       "img": {
+        "src": "media/cards/me-and-others-L1-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Stand up if you laugh when something is funny.",
@@ -434,7 +450,11 @@
       },
       {
        "f": "A little child drops their ice cream.",
-       "b": "You could share yours, or give a hug."
+       "b": "You could share yours, or give a hug.",
+       "img": {
+        "src": "media/cards/me-and-others-L1-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A grandparent or a neighbour is carrying a heavy bag of vegetables.",
@@ -462,7 +482,11 @@
       },
       {
        "f": "Your friend cannot find their pencil.",
-       "b": "You could lend them one of yours."
+       "b": "You could lend them one of yours.",
+       "img": {
+        "src": "media/cards/me-and-others-L1-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A child in a wheelchair wants to join your game.",

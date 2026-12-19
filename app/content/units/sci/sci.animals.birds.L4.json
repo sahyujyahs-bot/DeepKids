@@ -611,23 +611,43 @@
      "items": [
       {
        "f": "Has feathers",
-       "b": "Both. Sinosauropteryx, found in China in 1996, had short feathers and could not fly."
+       "b": "Both. Sinosauropteryx, found in China in 1996, had short feathers and could not fly.",
+       "img": {
+        "src": "media/cards/birds-L4-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lays eggs with hard shells",
-       "b": "Both. Fossil nests of theropod eggs have been found in Mongolia and China."
+       "b": "Both. Fossil nests of theropod eggs have been found in Mongolia and China.",
+       "img": {
+        "src": "media/cards/birds-L4-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sits on the eggs in a nest",
-       "b": "Both. Fossils of Citipati were found sitting on nests with the arms spread over the eggs."
+       "b": "Both. Fossils of Citipati were found sitting on nests with the arms spread over the eggs.",
+       "img": {
+        "src": "media/cards/birds-L4-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Has a wishbone",
-       "b": "Both. Velociraptor and Tyrannosaurus had wishbones."
+       "b": "Both. Velociraptor and Tyrannosaurus had wishbones.",
+       "img": {
+        "src": "media/cards/birds-L4-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Has hollow bones",
-       "b": "Both. Theropod bones were hollow, as a hen's leg bones are."
+       "b": "Both. Theropod bones were hollow, as a hen's leg bones are.",
+       "img": {
+        "src": "media/cards/birds-L4-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Walks on two legs, on the toes",
@@ -635,11 +655,19 @@
       },
       {
        "f": "Has three main toes pointing forward",
-       "b": "Both. Theropod footprints in rock look like very large bird footprints."
+       "b": "Both. Theropod footprints in rock look like very large bird footprints.",
+       "img": {
+        "src": "media/cards/birds-L4-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Has scaly skin on the feet",
-       "b": "Both. Skin prints of dinosaurs show scales, and a hen's feet are scaly."
+       "b": "Both. Skin prints of dinosaurs show scales, and a hen's feet are scaly.",
+       "img": {
+        "src": "media/cards/birds-L4-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Has teeth in the jaws",
@@ -663,11 +691,19 @@
       },
       {
        "f": "Swallows small stones that help to grind food",
-       "b": "Both. Polished stones have been found inside the fossils of some small feathered dinosaurs."
+       "b": "Both. Polished stones have been found inside the fossils of some small feathered dinosaurs.",
+       "img": {
+        "src": "media/cards/birds-L4-g2-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Can weigh more than an elephant",
-       "b": "Only the old dinosaurs. The heaviest bird alive, the ostrich, weighs about as much as two grown people."
+       "b": "Only the old dinosaurs. The heaviest bird alive, the ostrich, weighs about as much as two grown people.",
+       "img": {
+        "src": "media/cards/birds-L4-g2-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Is alive today",

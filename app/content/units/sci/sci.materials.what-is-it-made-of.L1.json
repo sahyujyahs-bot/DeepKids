@@ -305,23 +305,43 @@
      "items": [
       {
        "f": "A steel tumbler",
-       "b": "Metal"
+       "b": "Metal",
+       "img": {
+        "src": "media/cards/what-is-it-made-of-L1-g1-1-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A wooden belan for rolling chapatis",
-       "b": "Wood"
+       "b": "Wood",
+       "img": {
+        "src": "media/cards/what-is-it-made-of-L1-g1-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A lunch box, light and blue",
-       "b": "Plastic"
+       "b": "Plastic",
+       "img": {
+        "src": "media/cards/what-is-it-made-of-L1-g1-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A window pane",
-       "b": "Glass"
+       "b": "Glass",
+       "img": {
+        "src": "media/cards/what-is-it-made-of-L1-g1-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cotton towel",
-       "b": "Fabric"
+       "b": "Fabric",
+       "img": {
+        "src": "media/cards/what-is-it-made-of-L1-g1-1-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A newspaper",
@@ -329,19 +349,35 @@
       },
       {
        "f": "A key",
-       "b": "Metal"
+       "b": "Metal",
+       "img": {
+        "src": "media/cards/what-is-it-made-of-L1-g1-1-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A chopping board with brown lines",
-       "b": "Wood"
+       "b": "Wood",
+       "img": {
+        "src": "media/cards/what-is-it-made-of-L1-g1-1-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A toothbrush handle",
-       "b": "Plastic"
+       "b": "Plastic",
+       "img": {
+        "src": "media/cards/what-is-it-made-of-L1-g1-1-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mirror",
-       "b": "Glass"
+       "b": "Glass",
+       "img": {
+        "src": "media/cards/what-is-it-made-of-L1-g1-1-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A saree",
@@ -349,55 +385,107 @@
       },
       {
        "f": "A notebook",
-       "b": "Paper"
+       "b": "Paper",
+       "img": {
+        "src": "media/cards/what-is-it-made-of-L1-g1-1-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A one-rupee coin",
-       "b": "Metal"
+       "b": "Metal",
+       "img": {
+        "src": "media/cards/what-is-it-made-of-L1-g1-1-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cricket bat",
-       "b": "Wood"
+       "b": "Wood",
+       "img": {
+        "src": "media/cards/what-is-it-made-of-L1-g1-1-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A milk packet",
-       "b": "Plastic"
+       "b": "Plastic",
+       "img": {
+        "src": "media/cards/what-is-it-made-of-L1-g1-1-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pickle jar you can see through",
-       "b": "Glass"
+       "b": "Glass",
+       "img": {
+        "src": "media/cards/what-is-it-made-of-L1-g1-1-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A school uniform shirt",
-       "b": "Fabric"
+       "b": "Fabric",
+       "img": {
+        "src": "media/cards/what-is-it-made-of-L1-g1-1-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A train ticket",
-       "b": "Paper"
+       "b": "Paper",
+       "img": {
+        "src": "media/cards/what-is-it-made-of-L1-g1-1-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pressure cooker",
-       "b": "Metal (with a plastic handle and a rubber ring)"
+       "b": "Metal (with a plastic handle and a rubber ring)",
+       "img": {
+        "src": "media/cards/what-is-it-made-of-L1-g1-1-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A wooden spinning top, a pambaram",
-       "b": "Wood, with a metal tip"
+       "b": "Wood, with a metal tip",
+       "img": {
+        "src": "media/cards/what-is-it-made-of-L1-g1-1-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plastic chair",
-       "b": "Plastic"
+       "b": "Plastic",
+       "img": {
+        "src": "media/cards/what-is-it-made-of-L1-g1-1-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A glass bangle",
-       "b": "Glass"
+       "b": "Glass",
+       "img": {
+        "src": "media/cards/what-is-it-made-of-L1-g1-1-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cloth shopping bag",
-       "b": "Fabric"
+       "b": "Fabric",
+       "img": {
+        "src": "media/cards/what-is-it-made-of-L1-g1-1-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A kite",
-       "b": "Paper, with thin sticks of bamboo"
+       "b": "Paper, with thin sticks of bamboo",
+       "img": {
+        "src": "media/cards/what-is-it-made-of-L1-g1-1-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
