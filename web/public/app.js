@@ -24034,6 +24034,8 @@ async function tutTurn(said, start = false) {
     d = document.getElementById("fxTutor");
   if (!T || T.busy) return;
   T.busy = true;
+  let spoken = -1;
+  tutStopTalk();
   if (said) T.chat.push({ r: "me", t: said });
   tutDraw();
   try {
@@ -24048,6 +24050,7 @@ async function tutTurn(said, start = false) {
     tutMove(r.move);
     tutRemember(r);
     T.chat.push({ r: "ai", t: r.say.trim() });
+    spoken = T.chat.length - 1;
     save();
   } catch (e) {
     T.chat.push({
@@ -24063,6 +24066,8 @@ async function tutTurn(said, start = false) {
   }
   T.busy = false;
   if (d?.open) tutDraw();
+  if (spoken >= 0 && d?.open) tutSay(spoken);
+  else if (d?.open) tutAfterTalk();
 }
 
 // the screen
@@ -24077,7 +24082,7 @@ function tutDraw() {
       ? `${FXKC[cur.kind]?.[1] || "💡"} ${esc(cur.title)}`
       : "";
   box.innerHTML =
-    T.chat.map((m) => `<p class="fxm ${m.r}">${esc(tutName(m.t))}</p>`).join("") +
+    T.chat.map((m, i) => `<p class="fxm ${m.r}" data-i="${i}">${esc(tutShown(m, i))}</p>`).join("") +
     (T.busy ? '<p class="fxm ai fxwait">…</p>' : "");
   d.querySelector("textarea").disabled = T.busy;
   d.querySelector('[data-tut="send"]').disabled = T.busy;
@@ -24092,22 +24097,192 @@ function tutSend() {
   ta.value = "";
   tutTurn(q);
 }
+
+/* Voice. IAm says each reply aloud in the phone's voice and the words show as he says them, so a child who can't read
+   fast can listen and one who can reads along. The microphone lets a child answer by talking; with it on, he listens
+   when he has finished and they go back and forth hands-free. (A better voice can replace tutSpeakPart later.) */
+const TUT_WPS = 2.6; // words a second at normal speed, to time the words when the phone gives no word marks
+const TUT_SILENT = 3; // quiet listens in a row before the microphone is switched off
+const TUT_RECOGNISE = window.SpeechRecognition || window.webkitSpeechRecognition;
+// the words of a line to show now: all of them, or those said so far
+function tutShown(m, i, sy = TUT?.say) {
+  const t = m.r === "ai" ? tutName(m.t) : m.t;
+  return sy && sy.i === i ? t.split(/\s+/).slice(0, sy.shown).join(" ") || "…" : t;
+}
+// the line being spoken grows on the screen without redrawing the rest
+function tutGrow(sy = TUT?.say) {
+  const p = document.querySelector(`#fxTutor .fxm[data-i="${sy?.i}"]`);
+  if (!p) return;
+  p.textContent = tutShown(TUT.chat[sy.i], sy.i, sy);
+  p.parentElement.scrollTop = 1e9;
+}
+// stop speaking and listening; a line that was half said shows in full
+function tutStopTalk() {
+  const T = TUT;
+  if (!T) return;
+  const sy = T.say;
+  T.say = null;
+  clearInterval(sy?.tick);
+  clearTimeout(sy?.wait);
+  if ("speechSynthesis" in window) speechSynthesis.cancel();
+  tutStopListen();
+  if (sy) {
+    sy.shown = 1e9;
+    tutGrow(sy);
+  }
+}
+function tutSay(i) {
+  const T = TUT,
+    line = tutName(T.chat[i].t),
+    parts = voxSentences(line);
+  if (T.chat[i].err || S.tutorMute || !("speechSynthesis" in window) || !parts.length) return tutAfterTalk();
+  speechSynthesis.cancel();
+  const sy = (T.say = { i, shown: 0, parts, at: 0, base: 0 });
+  // if the phone never starts speaking (sound blocked, no voice), show the words anyway
+  sy.wait = setTimeout(() => sy.shown || tutGiveUp(sy), 2000);
+  tutSpeakPart(sy);
+}
+function tutGiveUp(sy) {
+  if (TUT?.say !== sy) return;
+  tutStopTalk();
+  tutAfterTalk();
+}
+function tutSpeakPart(sy) {
+  const T = TUT,
+    part = sy.parts[sy.at],
+    n = part.split(/\s+/).length,
+    u = voxUtter(part);
+  let marks = false;
+  u.onstart = () => {
+    clearTimeout(sy.wait);
+    const t0 = Date.now();
+    sy.shown = Math.max(sy.shown, sy.base + 1);
+    tutGrow();
+    // no word marks from this phone: show the words at the pace of speech, never ahead of the end of the sentence
+    clearInterval(sy.tick);
+    sy.tick = setInterval(() => {
+      if (marks || T.say !== sy) return;
+      const k = Math.min(n - 1, Math.floor(((Date.now() - t0) / 1000) * TUT_WPS * voxRate()));
+      sy.shown = Math.max(sy.shown, sy.base + k + 1);
+      tutGrow();
+    }, 120);
+  };
+  u.onboundary = (e) => {
+    if (T.say !== sy) return;
+    marks = true;
+    sy.shown = Math.max(sy.shown, sy.base + (part.slice(0, e.charIndex).match(/\S+/g) || []).length + 1);
+    tutGrow();
+  };
+  const next = () => {
+    if (T.say !== sy) return;
+    clearInterval(sy.tick);
+    sy.shown = sy.base += n;
+    tutGrow();
+    if (++sy.at < sy.parts.length) return setTimeout(() => T.say === sy && tutSpeakPart(sy), S.voiceGap ?? 300);
+    T.say = null;
+    tutAfterTalk();
+  };
+  u.onend = next;
+  u.onerror = (e) => (e.error === "canceled" || e.error === "interrupted" ? 0 : tutGiveUp(sy));
+  speechSynthesis.speak(u);
+}
+// he has finished a line: with the microphone on, it is the child's turn
+function tutAfterTalk() {
+  const T = TUT;
+  if (T?.hands && !T.busy && !T.say) tutListen();
+}
+function tutListen() {
+  const T = TUT,
+    d = document.getElementById("fxTutor"),
+    ta = d.querySelector("textarea");
+  if (!TUT_RECOGNISE || !d.open || T.busy || T.rec) return;
+  const r = new TUT_RECOGNISE();
+  r.lang = "en-IN";
+  r.interimResults = true;
+  r.continuous = false;
+  T.rec = r;
+  let heard = "";
+  r.onresult = (e) => {
+    heard = [...e.results].map((x) => x[0].transcript).join(" ");
+    ta.value = heard;
+  };
+  r.onend = () => {
+    if (T.rec !== r) return;
+    T.rec = null;
+    T.quiet = heard.trim() ? 0 : (T.quiet || 0) + 1;
+    if (heard.trim()) return tutSend();
+    if (T.hands && T.quiet < TUT_SILENT) return setTimeout(tutListen, 300);
+    if (T.hands) toast("I'll wait. Tap the microphone when you want to talk.", 4000);
+    T.hands = false;
+    tutMic();
+  };
+  r.onerror = () => {};
+  try {
+    r.start();
+  } catch (e) {
+    T.rec = null;
+  }
+  tutMic();
+}
+function tutStopListen() {
+  const r = TUT?.rec;
+  if (!r) return;
+  TUT.rec = null;
+  try {
+    r.abort();
+  } catch (e) {}
+  tutMic();
+}
+// the microphone button: lit while it is on; a tap while IAm is talking stops him so the child can speak
+function tutMic() {
+  const b = document.querySelector('#fxTutor [data-tut="mic"]');
+  if (!b) return;
+  b.setAttribute("aria-pressed", !!TUT?.hands);
+  b.classList.toggle("on", !!TUT?.rec);
+}
+function tutMicTap() {
+  const T = TUT;
+  T.hands = !T.hands;
+  T.quiet = 0;
+  if (!T.hands) tutStopTalk();
+  else if (T.say) {
+    tutStopTalk();
+    T.hands = true;
+    tutListen();
+  } else tutListen();
+  tutMic();
+}
+function tutMuteTap() {
+  S.tutorMute = !S.tutorMute;
+  if (S.tutorMute && TUT.say) tutStopTalk();
+  save();
+  tutMuteDraw();
+}
+function tutMuteDraw() {
+  const b = document.querySelector('#fxTutor [data-tut="mute"]');
+  b.setAttribute("aria-pressed", !!S.tutorMute);
+  b.textContent = S.tutorMute ? "🔇" : "🔊";
+  b.setAttribute("aria-label", S.tutorMute ? "Turn IAm's voice on" : "Turn IAm's voice off");
+}
 function tutDialog() {
   let d = document.getElementById("fxTutor");
   if (d) return d;
   d = document.createElement("dialog");
   d.id = "fxTutor";
   d.className = "fxchat";
-  d.innerHTML = `<div class="fxcbox"><div class="fxchead">${iamFace("big")}<b>IAm</b><span class="fxsm tutnow"></span><button class="fxx" data-tut="x" aria-label="Pause the lesson">✕</button></div>
+  d.innerHTML = `<div class="fxcbox"><div class="fxchead">${iamFace("big")}<b>IAm</b><span class="fxsm tutnow"></span><button class="fxx" data-tut="mute"></button><button class="fxx" data-tut="x" aria-label="Pause the lesson">✕</button></div>
     <div class="fxmsgs"></div>
-    <div class="fxcin"><textarea rows="2" placeholder="Type here…"></textarea><button class="fxb" data-tut="send">Send</button></div></div>`;
+    <div class="fxcin">${TUT_RECOGNISE ? '<button class="fxb tutmic" data-tut="mic" aria-label="Talk to IAm" aria-pressed="false">🎤</button>' : ""}<textarea rows="2" placeholder="${TUT_RECOGNISE ? "Talk or type here…" : "Type here…"}"></textarea><button class="fxb" data-tut="send">Send</button></div></div>`;
   document.body.appendChild(d);
   d.addEventListener("click", (e) => {
     const b = e.target.closest("[data-tut]");
     if (e.target === d || b?.dataset.tut === "x") d.close();
     if (b?.dataset.tut === "send") tutSend();
     if (b?.dataset.tut === "go") tutBegin();
+    if (b?.dataset.tut === "mic") tutMicTap();
+    if (b?.dataset.tut === "mute") tutMuteTap();
   });
+  d.addEventListener("input", () => TUT?.say && tutStopTalk());
   d.addEventListener("keydown", (e) => {
     if (e.key === "Enter" && !e.shiftKey && e.target.tagName === "TEXTAREA") {
       e.preventDefault();
@@ -24115,6 +24290,9 @@ function tutDialog() {
     }
   });
   d.addEventListener("close", () => {
+    if (TUT) TUT.hands = false;
+    tutStopTalk();
+    tutMic();
     voxCtl("stop");
     save();
     if (TUT && document.getElementById("fxDlg")?.open) fxMap();
@@ -24133,11 +24311,13 @@ function fxTutor(u) {
   TUT.cur = M?.cur && tutSec(M.cur) ? M.cur : n?.id || TUT.flow.main[0]?.id;
   d.querySelector(".fxmsgs").innerHTML =
     `<div class="fxm ai tutok"><b>${M?.ts ? "Welcome back!" : "IAm will teach this unit by talking with your child."}</b>
-    <br>Each reply uses one AI credit. What your child says and types is sent to Claude, an AI model made by Anthropic, through DeepKids, and is saved so you can read it. We never send your child's name to IAm, and nothing is kept by Claude for training.
+    <br>Each reply uses one AI credit. What your child says and types is sent to Claude, an AI model made by Anthropic, through DeepKids, and is saved so you can read it. IAm speaks aloud; if you use the microphone, your phone's browser turns the voice into words (Chrome sends the sound to Google to do this). We never send your child's name to IAm, and nothing is kept by Claude for training.
     <br><button class="btn big" data-tut="go">${M?.ts ? "Carry on" : "Start"}</button></div>`;
   d.querySelector(".tutnow").textContent = u.title;
   d.querySelector("textarea").disabled = false;
   d.querySelector('[data-tut="send"]').disabled = false;
+  tutMuteDraw();
+  tutMic();
   d.showModal();
 }
 function tutBegin() {
@@ -24238,18 +24418,36 @@ function pickVoice() {
   );
 }
 const voxRate = () => S.voiceRate || 0.8;
+// the sentences of a text, one by one: the phone's voice does better with short pieces
+const voxSentences = (text) =>
+  (
+    String(text)
+      .replace(/\s+/g, " ")
+      .replace(/ ?([·•]) ?/g, ". ")
+      .match(/[^.!?।:;]+[.!?।:;]*/g) || []
+  )
+    .map((x) => x.trim())
+    .filter((x) => x.length > 1);
+// one piece to say, in the voice and speed the family has chosen
+function voxUtter(t) {
+  const u = new SpeechSynthesisUtterance(t),
+    v = _vv || (_vv = pickVoice());
+  u.lang = v?.lang || "en-IN";
+  if (v)
+    try {
+      u.voice = v;
+    } catch (e) {}
+  u.rate = voxRate();
+  u.pitch = 1.05;
+  return u;
+}
 function speak(text) {
   if (!("speechSynthesis" in window)) {
     toast("Read-aloud isn't available on this phone's browser.");
     return;
   }
   speechSynthesis.cancel();
-  const parts =
-    String(text)
-      .replace(/\s+/g, " ")
-      .replace(/ ?([·•]) ?/g, ". ")
-      .match(/[^.!?।:;]+[.!?।:;]*/g) || [];
-  voxQ = parts.map((x) => x.trim()).filter((x) => x.length > 1);
+  voxQ = voxSentences(text);
   voxDone = [];
   voxOn = !!voxQ.length;
   voxPaused = false;
@@ -24266,15 +24464,7 @@ function voxNext() {
   }
   voxCur = t;
   voxDone.push(t);
-  const u = new SpeechSynthesisUtterance(t),
-    v = _vv || (_vv = pickVoice());
-  u.lang = v?.lang || "en-IN";
-  if (v)
-    try {
-      u.voice = v;
-    } catch (e) {}
-  u.rate = voxRate();
-  u.pitch = 1.05;
+  const u = voxUtter(t);
   u.onend = () => {
     if (voxCur === t) setTimeout(voxNext, S.voiceGap ?? 450);
   };

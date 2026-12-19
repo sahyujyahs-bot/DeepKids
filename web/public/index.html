@@ -4963,6 +4963,16 @@ dialog .fxfab {
 .tutok {
   max-width: 100%;
 }
+.tutmic[aria-pressed="true"] {
+  background: var(--peri);
+  color: #fff;
+}
+.tutmic.on {
+  outline: 3px solid var(--peri);
+}
+body:has(#fxTutor[open]) #fxFab {
+  display: none;
+}
 .fxcin {
   display: flex;
   gap: 8px;
@@ -9701,9 +9711,9 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   </div>
 </dialog>
 
-<script>window.DK_BUILD="7af42ca1ed205fec7a";window.DK_APPV="7af42ca1ed";window.DK_DATAV="205fc96540";window.DK_ITEMPARTS=4</script>
-<script src="/config.js?v=7af42ca1ed205fec7a"></script>
+<script>window.DK_BUILD="c84cce3cab205fec7a";window.DK_APPV="c84cce3cab";window.DK_DATAV="205fc96540";window.DK_ITEMPARTS=4</script>
+<script src="/config.js?v=c84cce3cab205fec7a"></script>
 <script src="/vendor/supabase-2.118.0.js"></script>
-<script src="/platform.js?v=7af42ca1ed205fec7a"></script>
+<script src="/platform.js?v=c84cce3cab205fec7a"></script>
 </body>
 </html>
