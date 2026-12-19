@@ -1,0 +1,30 @@
+{
+  "sci.energy.heat-moves": [
+    {
+      "id": "heat-moves",
+      "title": "Three ways heat travels",
+      "why": "Heat a rod, a tank of water and a hand beside a fire, and see conduction, convection and radiation work."
+    }
+  ],
+  "sci.energy.stored-energy": [
+    {
+      "id": "roller-coaster",
+      "title": "Roller coaster energy",
+      "why": "Pull the cart up, let go, and watch stored energy turn into moving energy, and some into heat."
+    }
+  ],
+  "sci.water.water-cycle": [
+    {
+      "id": "water-cycle",
+      "title": "The water cycle by the sea and the hill",
+      "why": "Turn the Sun up and down and watch water rise from the sea, make a cloud, fall as rain and run back down the river."
+    }
+  ],
+  "sci.weather.monsoon-and-oceans": [
+    {
+      "id": "monsoon",
+      "title": "The monsoon through the year",
+      "why": "Slide through the year and watch the land heat, the wind turn round, and the rain spread across India."
+    }
+  ]
+}
