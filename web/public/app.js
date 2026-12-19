@@ -28203,10 +28203,12 @@ function tutReply(text) {
       if (m) return { say: m[1].replace(/\\n/g, " ").replace(/\\"/g, '"'), wait: /"wait"\s*:\s*true/.test(t) };
     }
   }
+  let pre = ""; // words before the first label (or all of it, with no labels): what he says if there is no SAY label
   for (const line of t.split("\n")) {
-    const m = line.match(/^\s*(SAY|DONE|WAIT|SUM|LIKES|HARD|STYLE|NOTES)\s*:\s*(.*)$/i);
+    const m = line.match(/^\s*\W{0,3}(SAY|DONE|WAIT|SUM|LIKES|HARD|STYLE|NOTES)\W{0,3}\s*:\s*(.*)$/i);
     if (m) tag[(at = m[1].toLowerCase())] = m[2];
     else if (at) tag[at] += "\n" + line;
+    else pre += line + "\n";
   }
   const list = (x) =>
       String(x || "")
@@ -28215,7 +28217,7 @@ function tutReply(text) {
         .filter(Boolean),
     done = String(tag.done || "").match(/[\w.-]+/g) || [];
   return {
-    say: (at ? tag.say || "" : t).trim(),
+    say: (tag.say?.trim() || pre.trim()).replace(/^\*+|\*+$/g, "").trim(),
     done,
     wait: /^y/i.test(tag.wait || ""),
     sum: tag.sum,
@@ -28318,19 +28320,23 @@ async function tutTurn(said, start = false, carry = false) {
   try {
     if (!SAMPLE) throw Object.assign(new Error(), { code: "none" });
     const [context, input] = tutPrompt(said, start, carry);
-    const raw = await SAMPLE(input, {
-      context,
-      modelTier: TUTOR_TIER,
-      consented: true,
-      purpose: "IAm will talk with your child about this unit, using Claude, an AI model made by Anthropic.",
-      log: {
-        kind: "tutor",
-        question: said || (carry ? "(carried on)" : "(start of sitting)"),
-        place: "tutor:" + T.u.id,
-      },
-    });
-    if (turn !== T.turn) return;
-    const r = tutReply(raw?.text);
+    // the AI now and then answers with nothing; ask once more before giving up
+    let r;
+    for (let tries = 0; tries < 2 && !r?.say.trim(); tries++) {
+      const raw = await SAMPLE(input, {
+        context,
+        modelTier: TUTOR_TIER,
+        consented: true,
+        purpose: "IAm will talk with your child about this unit, using Claude, an AI model made by Anthropic.",
+        log: {
+          kind: "tutor",
+          question: said || (carry ? "(carried on)" : "(start of sitting)"),
+          place: "tutor:" + T.u.id,
+        },
+      });
+      if (turn !== T.turn) return;
+      r = tutReply(raw?.text);
+    }
     if (!r.say.trim()) throw Object.assign(new Error(), { code: "invalid_json" });
     tutMark(r.done);
     tutRemember(r);
