@@ -7470,6 +7470,36 @@ header.top #backTop {
   font: 500 var(--fs-3) var(--body);
   color: var(--muted);
 }
+.fxstages {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 8px;
+  padding: 0;
+  list-style: none;
+}
+.fxstages li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.fxstages li:not(:last-child)::after {
+  content: "\2192";
+  color: var(--muted);
+}
+.fxstages b {
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--kc) 20%, var(--surface));
+  color: color-mix(in srgb, var(--kc) 75%, #000);
+  font: 700 var(--fs-3) var(--body);
+}
+.fxstage {
+  margin: 14px 0 8px;
+  color: color-mix(in srgb, var(--kc) 75%, #000);
+  font: 700 var(--fs-4) var(--body);
+}
 .fxparts {
   list-style: none;
   margin: 0;

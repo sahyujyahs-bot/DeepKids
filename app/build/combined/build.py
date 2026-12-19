@@ -129,16 +129,18 @@ def unit_parts(u):
     # A unit whose plan names `required` (and `recommended`) parts uses those lists instead: its guided activity carries the core ideas.
     need = {q['how'] for q in u.get('quiz', []) if q.get('how')}
     pl = u['plan']
+    # the questions for the day are Recommended in every unit; the flashcards are Optional in every unit
+    tier_of = lambda p, t: 'opt' if p[2] == 'terms' else 'rec' if p[2] == 'ask_kids' and t == 'opt' else t
     if 'required' in pl:
         need |= set(pl['required'])
         for p in out:
-            p.append('req' if p[0] in need else 'rec' if p[0] in pl.get('recommended', []) else 'opt')
+            p.append(tier_of(p, 'req' if p[0] in need else 'rec' if p[0] in pl.get('recommended', []) else 'opt'))
         return out
     for kind in ('experiments', 'activities'):
         first = next((p[0] for p in out if p[2] == kind), None)
         if first: need.add(first)
     for p in out:
-        p.append('opt' if p[0] == 'explanations_more' else 'req' if p[0] in need or p[2] in ('intro', 'explanations', 'quiz') else 'rec' if p[2] in ('roots', 'big_questions', 'terms', 'how_we_found_out') else 'opt')
+        p.append(tier_of(p, 'opt' if p[0] == 'explanations_more' else 'req' if p[0] in need or p[2] in ('intro', 'explanations', 'quiz') else 'rec' if p[2] in ('roots', 'big_questions', 'how_we_found_out') else 'opt'))
     return out
 # the unit's games for the Library: quick ones (12 cards or fewer, or nothing to print) carry their rules and the
 # words to write on paper slips, so they can be played without printing
