@@ -28238,6 +28238,21 @@ STYLE: a short phrase about how they like to learn.
 NOTES: anything else worth remembering, separated by semicolons.
 LIKES, HARD, STYLE and NOTES: only NEW things you learned about this child in this turn. Leave the lines out if there is nothing.`;
 // a reply's labelled lines, read into what the lesson needs; if the labels are missing the whole text is what he says
+// the part of a half-written reply that IAm says: after SAY: and before the next label
+function tutSaying(text) {
+  const t = String(text || "").replace(/^\s+/, "");
+  if (/^[`{]/.test(t)) return "";
+  const lines = [];
+  let started = false;
+  for (const line of t.split("\n")) {
+    const m = line.match(/^\s*\W{0,3}(SAY|DONE|WAIT|SUM|LIKES|HARD|STYLE|NOTES)\W{0,3}\s*:\s*(.*)$/i);
+    if (m && m[1].toUpperCase() !== "SAY" && started) break;
+    if (m && m[1].toUpperCase() !== "SAY") continue;
+    started = true;
+    lines.push(m ? m[2] : line);
+  }
+  return lines.join("\n").replace(/^\*+/, "").trim();
+}
 function tutReply(text) {
   const t = String(text || "").trim(),
     tag = {};
@@ -28360,6 +28375,7 @@ async function tutTurn(said, start = false, carry = false) {
   const turn = (T.turn = (T.turn || 0) + 1);
   T.busy = true;
   T.more = false;
+  T.live = null;
   let spoken = -1;
   tutStopTalk();
   if (said) T.chat.push({ r: "me", t: said });
@@ -28372,6 +28388,7 @@ async function tutTurn(said, start = false, carry = false) {
     for (let tries = 0; tries < 2 && !r?.say.trim(); tries++) {
       const raw = await SAMPLE(input, {
         context,
+        onText: ({ text }) => turn === T.turn && tutLive(text),
         modelTier: TUTOR_TIER,
         consented: true,
         purpose: "IAm will talk with your child about this unit, using Claude, an AI model made by Anthropic.",
@@ -28388,11 +28405,15 @@ async function tutTurn(said, start = false, carry = false) {
     tutMark(r.done);
     tutRemember(r);
     T.more = r.wait !== true && !/\?["”']?\s*$/.test(r.say) && !tutAllDone();
-    T.chat.push({ r: "ai", t: r.say.trim() });
+    // a reply that was streamed is already on screen and being said: finish it; otherwise show it now
+    if (T.live) T.chat[T.live.i].t = r.say.trim();
+    else T.chat.push({ r: "ai", t: r.say.trim() });
     spoken = T.chat.length - 1;
     save();
   } catch (e) {
     if (turn !== T.turn) return;
+    if (T.live) tutStopTalk();
+    T.live = null;
     T.chat.push({
       r: "ai",
       t:
@@ -28406,8 +28427,61 @@ async function tutTurn(said, start = false, carry = false) {
   }
   T.busy = false;
   if (d?.open) tutDraw();
-  if (spoken >= 0 && d?.open) tutSay(spoken);
+  if (T.live) tutLiveEnd();
+  else if (spoken >= 0 && d?.open) tutSay(spoken);
   else if (d?.open) tutAfterTalk();
+}
+// A reply is written word by word. The words show at once, and each whole sentence goes to the voice as soon as it is
+// there, so IAm starts talking while the rest is still being written.
+function tutLive(text) {
+  const T = TUT,
+    say = tutSaying(text);
+  if (!say) return;
+  if (!T.live) {
+    T.chat.push({ r: "ai", t: say });
+    T.live = { i: T.chat.length - 1 };
+    if (!S.tutorMute && "speechSynthesis" in window)
+      T.live.sy = T.say = { i: T.live.i, shown: 0, parts: [], at: 0, base: 0, open: true, idle: true };
+    tutDraw();
+  }
+  T.chat[T.live.i].t = say;
+  const sy = T.live.sy;
+  if (sy && T.say === sy) {
+    // only sentences that are finished are spoken; the last half sentence waits for its end
+    const whole = tutName(say).match(/^[\s\S]*[.!?।:;]["”')\]]*(?=\s)/);
+    tutFeed(sy, whole ? whole[0] : "");
+  }
+  const p = document.querySelector(`#fxTutor .fxm[data-i="${T.live.i}"]`);
+  if (p) p.textContent = tutShown(T.chat[T.live.i], T.live.i);
+  document.querySelector("#fxTutor .fxmsgs").scrollTop = 1e9;
+}
+// give the voice the sentences it does not have yet; if it was waiting for more, it carries on
+function tutFeed(sy, text) {
+  const parts = voxSentences(text);
+  if (parts.length <= sy.parts.length) return;
+  sy.parts.push(...parts.slice(sy.parts.length));
+  if (!sy.idle) return;
+  sy.idle = false;
+  // a phone's voice can be slow to start; if it never does, show the words anyway and say why
+  if (!sy.at) sy.wait = setTimeout(() => sy.shown || tutGiveUp(sy, "it did not start"), TUT_START);
+  tutSpeakPart(sy);
+}
+// the reply is complete: the voice gets what is left, and when it has said it all he listens or carries on
+function tutLiveEnd() {
+  const T = TUT,
+    sy = T.live.sy,
+    i = T.live.i;
+  T.live = null;
+  if (!sy || T.say !== sy) return tutAfterTalk();
+  sy.open = false;
+  tutFeed(sy, tutName(T.chat[i].t));
+  if (sy.idle) {
+    T.say = null;
+    clearTimeout(sy.wait);
+    sy.shown = 1e9;
+    tutGrow(sy);
+    tutAfterTalk();
+  }
 }
 
 // the screen
@@ -28417,7 +28491,7 @@ function tutDraw() {
     box = d.querySelector(".fxmsgs");
   box.innerHTML =
     T.chat.map((m, i) => `<p class="fxm ${m.r}" data-i="${i}">${esc(tutShown(m, i))}</p>`).join("") +
-    (T.busy ? '<p class="fxm ai fxwait">…</p>' : "");
+    (T.busy && !T.live ? '<p class="fxm ai fxwait">…</p>' : "");
   box.scrollTop = 1e9;
   d.classList.toggle("iamthink", T.busy);
   tutCredits();
@@ -28530,6 +28604,7 @@ function tutSpeakPart(sy) {
     sy.shown = sy.base += n;
     tutGrow();
     if (++sy.at < sy.parts.length) return setTimeout(() => T.say === sy && tutSpeakPart(sy), S.voiceGap ?? 300);
+    if (sy.open) return (sy.idle = true); // the rest of the reply is still being written
     T.say = null;
     tutAfterTalk();
   };
