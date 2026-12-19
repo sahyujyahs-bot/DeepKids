@@ -178,11 +178,11 @@ const ID = "sci.food.healthy-food.L1";
     "a carry-on is not shown as something the child said",
     /Carry straight on/.test(sent[1]) && !/Carry straight on/.test(sent[0]),
   );
-  await stub(Array.from({ length: 14 }, (_, i) => part("More story " + i)));
+  await stub([...Array.from({ length: 12 }, (_, i) => part("More story " + i)), part("Shall we go on?", true)]);
   await say("more");
-  await p.waitForTimeout(900);
+  await p.waitForTimeout(1400);
   sent = await p.evaluate(() => SENT.map((x) => x.prompt));
-  ok("he checks in after a long stretch", sent.length === 9 && /asking if they would like you to go on/.test(sent[8]));
+  ok("there is no limit: he carries on until he needs an answer", sent.length === 13);
   await p.evaluate(() => {
     window.SENT = [];
     let n = 0;

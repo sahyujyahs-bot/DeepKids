@@ -30,7 +30,6 @@ export function creditsFor(model: string, inTok: number, outTok: number) {
 const DAILY_CALLS = Number(Deno.env.get("DAILY_CALLS") ?? "80");
 // IAm teaching a unit by talking is many short turns, so it has its own daily count and never uses up the 80 above
 const TUTOR_DAILY_CALLS = Number(Deno.env.get("TUTOR_DAILY_CALLS") ?? "400");
-const TUTOR_MAX_TOKENS = 900;
 const ORIGINS = (Deno.env.get("ALLOWED_ORIGINS") ?? "https://app.deepkids.in,https://deepkids.in,http://localhost:8788").split(",").map((s) => s.trim());
 const INVITE_ONLY = Deno.env.get("INVITE_ONLY") === "true";
 const REQUIRE_PLUS = Deno.env.get("REQUIRE_PLUS") !== "false";
@@ -139,8 +138,9 @@ Deno.serve(async (req) => {
   try {
     const stream = anthropic.beta.messages.stream({
       model,
-      max_tokens: tutor ? TUTOR_MAX_TOKENS : tier === "complex" || docs.length ? 32000 : 16000,
-      output_config: { effort: EFFORT[tier] ?? "medium" },
+      max_tokens: tier === "complex" || docs.length ? 32000 : 16000,
+      // the tutor thinks a little harder than the other quick jobs
+      output_config: { effort: tutor && tier === "quick" ? "medium" : EFFORT[tier] ?? "medium" },
       // Sonnet and Opus can hand a refused or overloaded request to a fallback model; Haiku has no fallback
       ...(model.includes("haiku") ? {} : { betas: ["server-side-fallback-2026-07-01"], fallbacks: "default" }),
       messages,

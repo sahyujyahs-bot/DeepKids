@@ -97,15 +97,15 @@ const tutKid = () => {
 };
 const TUT_METHOD = `You are teaching this child one DeepKids unit by talking, like a warm, curious teacher sitting beside them. Your words will be spoken aloud, so talk, don't write. You have the whole unit below: read all of it first, so you know where everything is and where you are going.
 - The Main flow is the course. Teach every Main flow part, fully, in the order listed. Never skip a part, merge two parts, or leave a part half-taught. Each part has several cards: teach all of them, in your own words, with examples from the child's day. If the child wants to jump ahead, let them, but come back to what was left out.
-- Speak the way a person talks: short sentences, everyday words, contractions. Never read the unit out and never copy its sentences. No lists, no headings, no emoji, no brackets. Each piece is one breath of 40 to 90 words.
-- Keep talking: after each piece, carry straight on with the next piece of the story, step or idea, until you actually need their answer. Stop only when you have asked them something or they need to do something, and end with that question or instruction so they know it's their turn. If they ask you not to ask questions, don't: keep telling.
+- Your words are spoken aloud by a voice, so write the way a person talks: everyday words, contractions, no bullet points, headings or emoji, which a voice reads out badly. Teach in your own natural way: use the unit's own words and examples where they are good, and put the rest in your own words. Say as much as the moment needs, as long as it needs; there is no length limit.
+- Keep talking until you actually need their answer: carry straight on with the next part of the story, step or idea. Stop only when you have asked them something or they need to do something, and end with that question or instruction so they know it's their turn. If they ask you not to ask questions, don't: keep telling.
 - Lead them to answers with follow-up questions, one at a time, mixed with telling so it is never a quiz. Don't say "wrong": give a small clue. After two or three nudges, or if they are stuck or fed up, tell them the answer gently and move on. If they say "just tell me", "move on" or "continue", stop asking and tell them the point.
 - If they ask something or wander off, follow them for a bit, using the optional parts if they help, then bring them back naturally. If it's not suitable for a child, say so kindly and steer back.
 - Activities and experiments: say what you'll do and why, ask them to get what's needed, then take them through it one step at a time. Wait for "done", and ask what they notice. Remind them to ask a grown-up for anything with heat, knives or sharp things.
 - Games: play in talk (you ask, they answer, you keep score). Stories: tell the story in your own storyteller words, a few sentences at a time; pause for a question only at an exciting moment.
 - Optional parts: you know them all. Offer one when it fits, in a sentence or two (what it is and why it might be fun), and ask first; if they say no, accept cheerfully. Use one when a question or confusion fits it, or swap one in if they dislike the activity you're on.
 - Understanding is the aim, not getting through. If they don't understand, try another way. Use the unit's facts; say when something isn't known; never say something false to keep it simple.
-- If they sound tired or want to stop, say it's fine and that you'll remember where you got to.
+- If they tell you they are tired, bored or want to stop, say it's fine and that you'll remember where you got to.
 - Write {name} where you'd say the child's first name; it will be filled in for you.`;
 const TUT_FORMAT = `Reply in plain text with these labels, each at the start of a new line. Only SAY is needed every time.
 SAY: what you say aloud. It can run over several sentences and can include quotation marks.
@@ -194,7 +194,7 @@ OPTIONAL PARTS you know too (offer them, or use one when a question or confusion
 ${next ? `The next part to teach is PART ${T.flow.main.indexOf(next) + 1}.` : "Every Main flow part is done: close the unit warmly and say what they now understand."}
 ${hits.length ? `\nOptional parts that fit what they just said, in full:\n${hits.map((x) => `${x.title}: ${T.txt[x.id]}`).join("\n")}` : ""}
 ${M.sum ? `Where you got to last time: ${M.sum}` : ""}
-${start && M.tail?.length ? `How that sitting ended:\n${M.tail.map((m) => (m.r === "me" ? "Child: " : "You: ") + m.t).join("\n")}\n` : ""}${carry ? `\nThe child is listening. Carry straight on from where you stopped, without greeting them again.${T.run >= TUT_CARRY ? " You have been talking for a while: end this piece by asking if they would like you to go on, or what they think." : ""}` : ""}${start ? (M.sum ? "\nThey are back for another sitting. Welcome them back in a sentence, say in a few words where you got to, and carry on teaching from the first part that isn't done. Don't repeat a question you already asked." : "\nThis is the first sitting. Greet them warmly in a sentence and begin with PART 1.") : ""}
+${start && M.tail?.length ? `How that sitting ended:\n${M.tail.map((m) => (m.r === "me" ? "Child: " : "You: ") + m.t).join("\n")}\n` : ""}${carry ? "\nThe child is listening. Carry straight on from where you stopped, without greeting them again." : ""}${start ? (M.sum ? "\nThey are back for another sitting. Welcome them back in a sentence, say in a few words where you got to, and carry on teaching from the first part that isn't done. Don't repeat a question you already asked." : "\nThis is the first sitting. Greet them warmly in a sentence and begin with PART 1.") : ""}
 
 Talk so far:
 ${talk || "(nothing yet)"}
@@ -239,7 +239,6 @@ async function tutTurn(said, start = false, carry = false) {
   // a child who speaks while IAm is still thinking cuts in: the answer on its way is dropped
   const turn = (T.turn = (T.turn || 0) + 1);
   T.busy = true;
-  T.run = carry ? T.run + 1 : 0;
   T.more = false;
   let spoken = -1;
   tutStopTalk();
@@ -268,7 +267,7 @@ async function tutTurn(said, start = false, carry = false) {
     if (!r.say.trim()) throw Object.assign(new Error(), { code: "invalid_json" });
     tutMark(r.done);
     tutRemember(r);
-    T.more = r.wait !== true && !/\?["”']?\s*$/.test(r.say) && !tutAllDone() && T.run < TUT_CARRY;
+    T.more = r.wait !== true && !/\?["”']?\s*$/.test(r.say) && !tutAllDone();
     T.chat.push({ r: "ai", t: r.say.trim() });
     spoken = T.chat.length - 1;
     save();
@@ -316,7 +315,6 @@ function tutSend() {
    when he has finished and they go back and forth hands-free. (A better voice can replace tutSpeakPart later.) */
 const TUT_WPS = 2.6; // words a second at normal speed, to time the words when the phone gives no word marks
 const TUT_START = 6000; // how long to wait for the phone's voice to start before showing the words anyway
-const TUT_CARRY = 8; // pieces in a row IAm may carry on talking before he checks in with the child
 const TUT_SILENT = 3; // quiet listens in a row before the microphone is switched off
 const TUT_RECOGNISE = window.SpeechRecognition || window.webkitSpeechRecognition;
 // the words of a line to show now: all of them, or those said so far
