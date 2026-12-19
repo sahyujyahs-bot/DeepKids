@@ -195,31 +195,20 @@ const ID = "sci.food.healthy-food.L1";
     tutStopTalk();
   });
   await p.waitForTimeout(600);
-  // 5b. with the microphone on he is listening while he talks: his own voice coming back doesn't stop him, the child's words do
+  // 5b. while he talks the microphone is off, so his own voice is never taken for the child's: nothing is typed or sent by itself
   const LONG = "This is a long thing to say. It has a second sentence in it too. And a third one at the end.";
   await fake({ hear: "second sentence in it too", listens: 0 });
   await p.evaluate(() => (TUT.hands = true));
   await reply(LONG);
-  await p.fill("#fxTutor textarea", "go");
-  await p.evaluate(() => tutSend());
-  await p.waitForTimeout(1900);
-  ok("he is listening while he talks", (await p.evaluate(() => FAKE.listens)) >= 2);
-  ok("his own voice heard back does not stop him", (await lastAi()) === LONG);
   await p.evaluate(() => {
-    TUT.hands = false;
-    tutStopTalk();
+    window.SENT.length = 0;
+    document.querySelector("#fxTutor textarea").value = "go";
+    tutSend();
   });
-  await p.waitForTimeout(500);
-  await fake({ hear: "actually why is the sky blue", listens: 0 });
-  await p.evaluate(() => (TUT.hands = true));
-  await reply(LONG);
-  await reply("Good question, the sky is blue because of the air.");
-  await p.evaluate(() => tutSend.call(null, (document.querySelector("#fxTutor textarea").value = "go")));
-  await p.waitForTimeout(900);
-  ok(
-    "the child talking over him cuts him off and is sent as their next line",
-    await p.evaluate(() => SENT[SENT.length - 1].includes("Child: actually why is the sky blue")),
-  );
+  await p.waitForTimeout(1300);
+  ok("the microphone is off while he talks", (await p.evaluate(() => FAKE.listens)) === 0);
+  ok("he is not cut off by his own voice", (await lastAi()).length > 0 && (await p.evaluate(() => SENT.length)) === 1);
+  await p.waitForTimeout(800);
   await p.evaluate(() => {
     TUT.hands = false;
     tutStopTalk();
