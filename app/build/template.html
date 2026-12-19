@@ -46078,12 +46078,32 @@ function billingBody() {
   <section class="card"><span class="eyebrow">Where your credits went · last 30 days</span>${usageBody()}</section>
   ${hist ? `<section class="card"><span class="eyebrow">Payments</span><div class="col" style="gap:6px">${hist}</div></section>` : ""}`;
 }
+// the phone's voice: a woman's or a man's, or any English voice the phone has, by name
+function phoneVoiceChoice() {
+  const g = S.phoneGender || "f",
+    now = pickVoice()?.name;
+  return `<div class="row wrap">${[
+    ["f", "Woman"],
+    ["m", "Man"],
+  ]
+    .map(
+      ([id, name]) =>
+        `<button class="chip" data-act="tutgender" data-g="${id}" aria-pressed="${g === id}">${name}</button>`,
+    )
+    .join("")}</div>
+    <div class="field"><label for="tutVoice">Or pick this phone's voice by name</label><select class="inp" id="tutVoice"><option value="">Let DeepKids choose</option>${voxVoices()
+      .map(
+        (v) =>
+          `<option value="${esc(v.name)}" ${v.name === S.phoneVoice ? "selected" : ""}>${esc(v.name)} · ${esc(v.lang)}</option>`,
+      )
+      .join("")}</select></div>${now ? "" : `<p class="xs muted">This phone has no English voice yet.</p>`}`;
+}
 // IAm teaching a whole unit by talking has its own credits: the family picks the phone's voice or IAm's deep voice, hears each, sees what a unit costs, and tops up once for either
 function tutorCard(P) {
   const first = P.tutorPacks?.[0],
     rs = (v) => (first ? ` (about ₹${Math.round((TUT_UNIT_CREDITS[v] * first.inr) / first.credits)})` : ""),
     opt = (v, title, blurb) =>
-      `<div class="tutopt${!!S.tutorPhone === (v === "phone") ? " on" : ""}"><b>${title}</b><p class="xs muted">${blurb}</p><p class="sm">A whole unit takes about <b>${TUT_UNIT_CREDITS[v]} credits</b>${rs(v)}.</p>${v === "iam" ? `<div class="row wrap">${TUT_STYLES.map((x) => `<button class="chip" data-act="tutstyle" data-s="${x.id}" aria-pressed="${tutStyle() === x}">${x.name}</button>`).join("")}</div><p class="xs muted">Tap one to hear it and choose it.</p>` : ""}<div class="row"><button class="btn line sm" data-act="tutsample" data-v="${v}">▶ Hear it</button>${v === "phone" ? '<button class="btn line sm" data-act="tutnextvoice">Try another voice</button>' : ""}<button class="btn soft sm" data-act="tutchoose" data-v="${v}">${!!S.tutorPhone === (v === "phone") ? "Chosen ✓" : "Choose"}</button></div></div>`;
+      `<div class="tutopt${!!S.tutorPhone === (v === "phone") ? " on" : ""}"><b>${title}</b><p class="xs muted">${blurb}</p><p class="sm">A whole unit takes about <b>${TUT_UNIT_CREDITS[v]} credits</b>${rs(v)}.</p>${v === "phone" ? phoneVoiceChoice() : ""}${v === "iam" ? `<div class="row wrap">${TUT_STYLES.map((x) => `<button class="chip" data-act="tutstyle" data-s="${x.id}" aria-pressed="${tutStyle() === x}">${x.name}</button>`).join("")}</div><p class="xs muted">Tap one to hear it and choose it.</p>` : ""}<div class="row"><button class="btn line sm" data-act="tutsample" data-v="${v}">▶ Hear it</button>${v === "phone" ? '<button class="btn line sm" data-act="tutnextvoice">Try another voice</button>' : ""}<button class="btn soft sm" data-act="tutchoose" data-v="${v}">${!!S.tutorPhone === (v === "phone") ? "Chosen ✓" : "Choose"}</button></div></div>`;
   return `<section class="card"><span class="eyebrow">AI Tutor credits · IAm teaching a unit</span><b class="h4">${P.tutorCredits > 0 ? `${P.tutorCredits} left` : "None yet"}</b><p class="xs muted">When IAm teaches a whole unit by talking, he thinks, answers and speaks. This uses its own credits, apart from the ones above. Pick how he sounds:</p>
     ${opt("phone", "The phone's voice", "IAm thinks and answers, and your phone's own voice reads it out. Cheapest.")}
     ${opt("iam", "IAm's deep voice", "The same, in IAm's own deep, steady voice. It costs more because the voice is made as he speaks. Only the words he says are used, never your child's name.")}
@@ -46729,6 +46749,11 @@ Object.assign(ACT, {
     commit();
     renderSheet();
     tutSample("iam");
+  },
+  tutgender(b) {
+    voxSetGender(b.dataset.g);
+    renderSheet();
+    tutSample("phone");
   },
   tutnextvoice() {
     voxNextVoice();
@@ -47873,35 +47898,55 @@ let voxQ = [],
   voxPaused = false,
   voxCur = "",
   _vv = null;
-function pickVoice() {
-  if (!("speechSynthesis" in window)) return null;
-  const V = speechSynthesis.getVoices();
-  if (!V.length) return null;
-  const chosen = V.find((v) => v.name === S.phoneVoice);
-  if (chosen) return chosen;
-  const fem = /female|woman|veena|heera|neerja|kajal|aditi|swara|lekha|priya|isha|google/i,
-    male = /\bmale\b|rishi|ravi|prabhat|hemant|madhur|kumar/i,
-    en = V.filter((v) => /en[-_]IN/i.test(v.lang));
-  return (
-    en.find((v) => fem.test(v.name) && !male.test(v.name)) ||
-    en.find((v) => !male.test(v.name)) ||
-    en[0] ||
-    V.find((v) => /^en/i.test(v.lang) && /female|samantha|zira|susan|karen|moira|tessa/i.test(v.name)) ||
-    V.find((v) => /^en/i.test(v.lang)) ||
-    null
-  );
-}
-// the phone's voice is the phone's own, and it does not say which are men: so the next English voice is tried, with a sample
-function voxNextVoice() {
-  const V = ("speechSynthesis" in window ? speechSynthesis.getVoices() : [])
+// the phone's voices do not say if they are a woman or a man, so it is read from the name (Rishi, Veena, "Male"…); "" = unknown
+const VOX_MALE =
+    /\bmale\b|rishi|ravi|prabhat|hemant|madhur|kumar|daniel|alex|fred|oliver|aaron|arthur|david|george|james|mark|ryan|thomas|gordon|guy/i,
+  VOX_FEMALE =
+    /female|woman|veena|heera|neerja|kajal|aditi|swara|lekha|priya|isha|samantha|zira|susan|karen|moira|tessa|fiona|kate|serena|hazel|sonia|libby|natasha|victoria/i;
+const voxGender = (v) => (VOX_MALE.test(v.name) ? "m" : VOX_FEMALE.test(v.name) ? "f" : "");
+// the English voices on this phone, Indian English first
+const voxVoices = () =>
+  ("speechSynthesis" in window ? speechSynthesis.getVoices() : [])
     .filter((v) => /^en/i.test(v.lang))
     .sort((a, b) => /en[-_]IN/i.test(b.lang) - /en[-_]IN/i.test(a.lang) || a.name.localeCompare(b.name));
+// the voice the family chose by name, else the first one that is a woman (or a man) as they asked; a voice of unknown sex counts as a woman's
+function pickVoice() {
+  const V = voxVoices();
+  const chosen = ("speechSynthesis" in window ? speechSynthesis.getVoices() : []).find((v) => v.name === S.phoneVoice);
+  if (chosen) return chosen;
+  const g = S.phoneGender || "f",
+    pick = (L) => L.find((v) => voxGender(v) === g) || (g === "f" ? L.find((v) => !voxGender(v)) : null);
+  return pick(V.filter((v) => /en[-_]IN/i.test(v.lang))) || pick(V) || V[0] || null;
+}
+// "Try another voice": the next one of the same sex, with a sample
+function voxNextVoice() {
+  const g = S.phoneGender || "f",
+    V = voxVoices().filter((v) => !voxGender(v) || voxGender(v) === g);
   if (!V.length)
     return toast("This phone has no other English voice. Its settings (Text-to-speech) can add one.", 6000);
   const at = V.findIndex((v) => v.name === (_vv || (_vv = pickVoice()))?.name);
   S.phoneVoice = V[(at + 1) % V.length].name;
   _vv = null;
   save();
+}
+// Woman or Man: the phone's voice is picked again by that
+function voxSetGender(g) {
+  S.phoneGender = g;
+  delete S.phoneVoice;
+  _vv = null;
+  if (g === "m" && !voxVoices().some((v) => voxGender(v) === "m"))
+    toast(
+      "This phone shows no man's voice by name. Try another voice, or add one in its settings (Text-to-speech).",
+      7000,
+    );
+  commit();
+}
+// one voice picked by name from the phone's list ("" = let DeepKids choose)
+function voxChoose(name) {
+  if (name) S.phoneVoice = name;
+  else delete S.phoneVoice;
+  _vv = null;
+  commit();
 }
 const voxRate = () => S.voiceRate || 0.8;
 // the sentences of a text, one by one: the phone's voice does better with short pieces
@@ -49654,6 +49699,10 @@ addEventListener("change", yearStartChange);
 addEventListener("input", ptitleInput);
 document.addEventListener("change", (e) => {
   if (e.target.id === "mbFile") onMyBookFiles(e.target.files);
+  if (e.target.id === "tutVoice") {
+    voxChoose(e.target.value);
+    tutSample("phone");
+  }
 });
 document.addEventListener(
   "input",
