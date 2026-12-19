@@ -1,0 +1,8 @@
+{
+  "sci.what-is-life.cells": [
+    { "id": "cell-viewer", "title": "Turn a cell and meet its parts", "why": "Turn an animal cell or a plant cell cut open, and tap each part to see its name and job." }
+  ],
+  "sci.plants.photosynthesis": [
+    { "id": "leaf-kitchen", "title": "A leaf making sugar", "why": "Change the light and the water, and watch how much sugar a leaf makes; switch to night to see the leaf still use oxygen." }
+  ]
+}
