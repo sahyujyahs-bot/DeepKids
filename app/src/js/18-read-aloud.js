@@ -77,6 +77,8 @@ function pickVoice() {
   if (!("speechSynthesis" in window)) return null;
   const V = speechSynthesis.getVoices();
   if (!V.length) return null;
+  const chosen = V.find((v) => v.name === S.phoneVoice);
+  if (chosen) return chosen;
   const fem = /female|woman|veena|heera|neerja|kajal|aditi|swara|lekha|priya|isha|google/i,
     male = /\bmale\b|rishi|ravi|prabhat|hemant|madhur|kumar/i,
     en = V.filter((v) => /en[-_]IN/i.test(v.lang));
@@ -88,6 +90,18 @@ function pickVoice() {
     V.find((v) => /^en/i.test(v.lang)) ||
     null
   );
+}
+// the phone's voice is the phone's own, and it does not say which are men: so the next English voice is tried, with a sample
+function voxNextVoice() {
+  const V = ("speechSynthesis" in window ? speechSynthesis.getVoices() : [])
+    .filter((v) => /^en/i.test(v.lang))
+    .sort((a, b) => /en[-_]IN/i.test(b.lang) - /en[-_]IN/i.test(a.lang) || a.name.localeCompare(b.name));
+  if (!V.length)
+    return toast("This phone has no other English voice. Its settings (Text-to-speech) can add one.", 6000);
+  const at = V.findIndex((v) => v.name === (_vv || (_vv = pickVoice()))?.name);
+  S.phoneVoice = V[(at + 1) % V.length].name;
+  _vv = null;
+  save();
 }
 const voxRate = () => S.voiceRate || 0.8;
 // the sentences of a text, one by one: the phone's voice does better with short pieces

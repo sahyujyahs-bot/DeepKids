@@ -2,10 +2,10 @@
 // speech model to say it, charges the family's AI Tutor wallet for the seconds spoken, and returns the sound (a WAV). The child's name is never in the
 // text (the app takes it out first).
 // Secret (Supabase dashboard -> Edge Functions -> Secrets): GEMINI_API_KEY. Optional: SPEAK_MODEL, SPEAK_VOICE, SPEAK_DAILY,
-// VOICE_USD_PER_M (Google's price for a million seconds-of-sound tokens, 9 now, 18 from 2027-01-01), USD_INR, INR_PER_CREDIT
+// VOICE_USD_PER_M (Google's Lite price for a million seconds-of-sound tokens: 6 until 2026-12-31, 12 after; the higher one is used so a credit never costs more than it pays), USD_INR, INR_PER_CREDIT
 import { createClient } from "npm:@supabase/supabase-js@2.118.0";
 
-const MODEL = Deno.env.get("SPEAK_MODEL") ?? "gemini-3.8-flash-tts";
+const MODEL = Deno.env.get("SPEAK_MODEL") ?? "gemini-3.8-flash-lite-tts";
 // IAm is a man: the deeper, firmer voices of Google's set
 const VOICES = ["Charon", "Orus", "Alnilam", "Algenib", "Gacrux", "Rasalgethi", "Sadaltager", "Fenrir", "Puck", "Iapetus", "Umbriel", "Enceladus", "Schedar", "Achird", "Zubenelgenubi", "Sadachbia"];
 const VOICE = Deno.env.get("SPEAK_VOICE") ?? "Charon";
@@ -13,7 +13,7 @@ const DAILY = Number(Deno.env.get("SPEAK_DAILY") ?? "1500");
 // one credit pays for this many seconds of sound: Google charges 25 tokens a second
 const USD_INR = Number(Deno.env.get("USD_INR") ?? "90");
 const INR_PER_CREDIT = Number(Deno.env.get("INR_PER_CREDIT") ?? "2");
-const USD_PER_M = Number(Deno.env.get("VOICE_USD_PER_M") ?? "9");
+const USD_PER_M = Number(Deno.env.get("VOICE_USD_PER_M") ?? "12");
 const SECS_PER_CREDIT = INR_PER_CREDIT / (25 * USD_PER_M / 1e6 * USD_INR);
 const ORIGINS = (Deno.env.get("ALLOWED_ORIGINS") ?? "https://app.deepkids.in,https://deepkids.in,http://localhost:8788").split(",").map((s) => s.trim());
 const admin = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);

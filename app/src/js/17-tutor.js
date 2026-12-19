@@ -504,7 +504,7 @@ function tutSpeakPart(sy) {
         URL.revokeObjectURL(a.src);
         a.src = URL.createObjectURL(blob);
         tutDeepen(a);
-        a.onplaying = () => !gone() && begin(((a.duration || n / TUT_WPS) / TUT_DEEP) * 1000);
+        a.onplaying = () => !gone() && begin(((a.duration || n / TUT_WPS) / tutStyle().rate) * 1000);
         a.onended = () => !gone() && next();
         a.onerror = () => !gone() && tutPhoneVoice(sy);
         a.play().catch(() => !gone() && tutPhoneVoice(sy));
@@ -546,10 +546,19 @@ function tutSpeakPart(sy) {
 const TUT_SILENCE =
   "data:audio/wav;base64," + btoa("RIFF$\0\0\0WAVEfmt \x10\0\0\0\1\0\1\0@\x1f\0\0@\x1f\0\0\1\0\x08\0data\0\0\0\0");
 // AI Tutor credits for one whole unit (about 50 replies): the phone's voice is only Claude's thinking; IAm's deep voice adds Google's
-const TUT_UNIT_CREDITS = { phone: 3, iam: 18 };
+const TUT_UNIT_CREDITS = { phone: 3, iam: 23 };
 // the lessons run on their own credits, apart from the AI credits for doubts and notes
 const fxTutorOn = () => (window.DK_PLATFORM ? window.DK_PLATFORM.plus().tutorCredits > 0 : S.aiPlan === "on");
-const TUT_DEEP = 0.8; // IAm plays a fifth lower and slower than Google makes him: deeper, like a guru
+// IAm plays lower and slower than Google makes him: deeper, like a guru. The family picks how: rate = pitch and speed together,
+// bass and treble in decibels, echo = how loud the hall is
+const TUT_STYLES = [
+  { id: "hall", name: "Deep, in a hall", rate: 0.8, bass: 4, treble: 0, echo: 0.25 },
+  { id: "plain", name: "Deep", rate: 0.8, bass: 0, treble: 0, echo: 0 },
+  { id: "warm", name: "Deep and warm", rate: 0.8, bass: 6, treble: -3, echo: 0 },
+  { id: "deeper", name: "Deeper and slower", rate: 0.75, bass: 0, treble: 0, echo: 0 },
+  { id: "light", name: "A touch lighter", rate: 0.85, bass: 3, treble: 0, echo: 0 },
+];
+const tutStyle = () => TUT_STYLES.find((x) => x.id === S.tutorStyle) || TUT_STYLES[0];
 const tutGoogle = () => !!window.DK_PLATFORM?.speak && !S.tutorPhone && !TUT?.nog;
 // one sound player for the whole lesson, started by a tap so the phone lets it play later without one
 function tutAudio() {
@@ -558,11 +567,43 @@ function tutAudio() {
 // the sound plays slower with its pitch lowered, not just slower
 function tutDeepen(a) {
   a.preservesPitch = a.mozPreservesPitch = a.webkitPreservesPitch = false;
-  a.playbackRate = TUT_DEEP;
+  a.playbackRate = tutStyle().rate;
+  const fx = a.dkHall;
+  if (fx) {
+    fx.low.gain.value = tutStyle().bass;
+    fx.high.gain.value = tutStyle().treble;
+    fx.back.gain.value = tutStyle().echo;
+  }
+}
+// the weight in his low notes, the softness of his high ones and the hall around him, set by tutDeepen from the chosen style
+function tutHall(a) {
+  if (a.dkHall || !window.AudioContext) return;
+  try {
+    const c = new AudioContext(),
+      low = c.createBiquadFilter(),
+      high = c.createBiquadFilter(),
+      echo = c.createDelay(),
+      back = c.createGain(),
+      src = c.createMediaElementSource(a);
+    low.type = "lowshelf";
+    low.frequency.value = 120;
+    high.type = "highshelf";
+    high.frequency.value = 4000;
+    echo.delayTime.value = 0.06;
+    src.connect(low);
+    low.connect(high);
+    high.connect(c.destination);
+    high.connect(echo);
+    echo.connect(back);
+    back.connect(c.destination);
+    c.resume();
+    a.dkHall = { low, high, back };
+  } catch (e) {}
 }
 function tutUnlock() {
   if (!window.DK_PLATFORM?.speak || S.tutorMute) return;
   const a = tutAudio();
+  tutHall(a);
   a.src = TUT_SILENCE;
   a.play().catch(() => {});
 }
@@ -589,7 +630,7 @@ function tutSample(which) {
   TUT_CLIP?.pause();
   if ("speechSynthesis" in window) speechSynthesis.cancel();
   if (which === "iam") {
-    TUT_CLIP = new Audio("media/ui/iam-voice.mp3");
+    TUT_CLIP = new Audio(`media/ui/iam-voice-${tutStyle().id}.mp3`);
     TUT_CLIP.play().catch(() => toast("The sample didn't play. Check the volume.", 5000));
     return;
   }

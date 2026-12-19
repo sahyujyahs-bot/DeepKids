@@ -396,7 +396,7 @@ const ID = "sci.food.healthy-food.L1";
     "the AI Tutor card shows credits left, a forecast per voice and one top-up",
     /40 left/.test(card) &&
       /3 credits<\/b> \(about ₹9\)/.test(card) &&
-      /18 credits<\/b> \(about ₹54\)/.test(card) &&
+      /23 credits<\/b> \(about ₹69\)/.test(card) &&
       (card.match(/data-act="tutorup"/g) || []).length === 1 &&
       (card.match(/data-act="tutsample"/g) || []).length === 2,
   );
@@ -408,8 +408,32 @@ const ID = "sci.food.healthy-food.L1";
   await p.waitForTimeout(300);
   ok(
     "choosing, hearing and topping up work",
-    await p.evaluate(() => S.tutorPhone === true && PLAYED[0] === "media/ui/iam-voice.mp3" && UP[0] === "tutor"),
+    await p.evaluate(() => S.tutorPhone === true && PLAYED[0] === "media/ui/iam-voice-hall.mp3" && UP[0] === "tutor"),
   );
+  // IAm's deep voice comes in five styles; tapping one chooses it and plays its sample
+  const sty = await p.evaluate(() => {
+    PLAYED.length = 0;
+    ACT.tutstyle({ dataset: { s: "warm" } });
+    return [S.tutorStyle, PLAYED[0], tutStyle().rate, tutorCard(DK_PLATFORM.plus()).includes('data-s="deeper"')];
+  });
+  ok(
+    "a voice style can be chosen and heard",
+    sty[0] === "warm" && sty[1] === "media/ui/iam-voice-warm.mp3" && sty[2] === 0.8 && sty[3],
+  );
+  // the phone's voice: "Try another voice" moves to the next English voice, and the choice is kept
+  const vox = await p.evaluate(() => {
+    const V = [
+      { name: "B voice", lang: "en-US" },
+      { name: "A voice", lang: "en-IN" },
+      { name: "C voice", lang: "en-IN" },
+    ];
+    speechSynthesis.getVoices = () => V;
+    S.phoneVoice = "A voice";
+    _vv = null;
+    ACT.tutnextvoice();
+    return [S.phoneVoice, pickVoice().name];
+  });
+  ok("Try another voice goes to the next one and keeps it", vox[0] === "C voice" && vox[1] === "C voice");
   // a lesson without AI Tutor credits sends the parent to the top-up instead of starting
   await p.evaluate((id) => {
     document.getElementById("fxTutor")?.close();
