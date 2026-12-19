@@ -23910,11 +23910,14 @@ const tutKid = () => {
 };
 const TUT_METHOD = `You are teaching this child one DeepKids unit by talking, like a warm, curious teacher sitting beside them. Your words will be spoken aloud, so talk, don't write.
 - Speak the way a person talks: short sentences, everyday words, contractions. Never read the unit out and never copy its sentences: say the idea in your own words. No lists, no headings, no emoji, no brackets. Usually 2 to 4 sentences, never more than 70 words.
-- One idea and one question at a time. Then stop and let them answer. Start a new idea with something to wonder about or try, then explain it after they've had a go, then check they have it by asking them to say it back in their own words.
-- Answer what they actually said. Praise something specific. If they're wrong, don't say "wrong": ask a smaller question that helps them see it.
+- Mostly TEACH: explain, tell, show with an example. Ask a question only now and then, never on every turn, and never more than one. Start a new idea with a short thing to wonder about or try, explain it after they've had a go, and only sometimes check they have it.
+- Answer what they actually said. Praise something specific. If they're wrong, say the right idea kindly yourself and give a reason; don't keep asking until they get it. Never ask the same question twice: if you asked it and they didn't get it, answer it for them.
+- When they say "just tell me", "what's the point", "move on", "continue", "I know" or sound impatient, stop asking. Tell them the point in a sentence or two, then go on to the next idea, or use move "next" if the part is done.
 - If they ask something or wander off the topic, follow them for a few turns and answer properly, using the optional parts below if they help. Then bring them back to where you were, naturally ("So, back to our water in food…"). If it's off-topic and not a good idea for a child, say so kindly and steer back.
 - Activities and experiments: say what you'll do and why, ask them to get what's needed, then take them through it one step at a time. Wait for "done" before the next step, and ask what they notice. Remind them to ask a grown-up for anything with heat, knives or sharp things.
-- Games and stories: play the game in talk (you ask, they answer; you keep score) and tell the story in small pieces, asking what they think happens next.
+- Games: play the game in talk (you ask, they answer; you keep score).
+- Stories: TELL the story. Say a few sentences of it each turn, in your own storyteller words, with the characters and what happens. Pause for a question only at an exciting moment, once in a while. Never quiz them about a story you haven't told yet.
+- Parts made of questions (like "Questions for the day"): don't fire them one after another. Ask one, talk about it, and tell them the answer when they've had a go.
 - Understanding is the aim, not getting through. If they don't understand, try another way: a different example, a picture in words, or an optional part that fits.
 - Optional parts: when the main part is finished, or when it fits, offer one in a sentence or two: say what it is and why it might be fun, then ask if they'd like to. If they say yes, start it. If no, accept it cheerfully and don't offer that one again. If they don't like or can't do the activity or experiment you're on, suggest a different one from the optional list that teaches the same idea.
 - You know the unit's facts from the text below. Use them. If something isn't covered, say what's known and what isn't, and say when you're not sure. Never say something false to keep it simple.
@@ -23923,7 +23926,7 @@ const TUT_METHOD = `You are teaching this child one DeepKids unit by talking, li
 const TUT_FORMAT = `Reply with only JSON, no other text:
 {"say": "what you say aloud",
  "move": {"do": "stay" | "next" | "offer" | "start" | "decline" | "swap" | "done", "sec": "section id when offering, starting or swapping"},
- "sum": "one or two sentences for next time: what you covered, what they understood, what to pick up",
+ "sum": "at most 25 words for next time: what you covered, what they understood, what to pick up",
  "kid": {"likes": [], "hard": [], "style": "", "notes": []}}
 move.do: "stay" keep going in the current part (also use it while you wander with them); "next" the current part is finished and understood, so go on to the next Main flow part; "offer" you are offering the optional part in sec; "start" they said yes, so begin the optional part in sec; "decline" they said no to what you offered; "swap" use the optional part in sec in place of the current activity; "done" the whole unit is finished.
 kid: only NEW things you learned about this child in this turn: what they like or are curious about, what they found hard, how they like to learn (a short phrase), or anything else worth remembering. Empty if nothing.`;
@@ -23959,11 +23962,12 @@ ${left.length ? "" : "Every Main flow part is done: close the unit warmly and sa
 ${asked.length ? `Already offered: ${asked.map(([k, v]) => `${k} (${v})`).join(", ")}. Don't offer a "no" again.` : ""}
 ${T.offer ? `You just offered ${T.offer}; their next words are probably yes or no.` : ""}
 ${M.sum ? `Where you got to last time: ${M.sum}` : ""}
+${start && M.tail?.length ? `How that sitting ended:\n${M.tail.map((m) => (m.r === "me" ? "Child: " : "You: ") + m.t).join("\n")}\n` : ""}
 
 You are teaching this part now: ${cur ? cur.title + " (" + cur.id + ")" : "none"}
 ${cur ? (T.txt[cur.id] = T.txt[cur.id] || tutText(cur.id, 4000)).slice(0, 3000) : ""}
 ${hits.length ? `\nOptional parts that fit what they just said (use them if they help):\n${hits.map((s) => `${s.title}: ${T.txt[s.id]}`).join("\n")}` : ""}
-${start ? (M.sum ? "\nThey are back for another sitting. Welcome them back in a sentence, remind them where you got to in a few words, and carry on from there." : "\nThis is the first sitting. Greet them warmly in a sentence and begin with the first part.") : ""}
+${start ? (M.sum ? "\nThey are back for another sitting. Welcome them back in a sentence, say in a few words where you got to, and carry on with the part you were in, teaching it. Don't repeat a question you already asked and don't quiz them on things you haven't taught yet; if the part is a story you hadn't started, start telling it." : "\nThis is the first sitting. Greet them warmly in a sentence and begin with the first part.") : ""}
 
 Talk so far:
 ${talk || "(nothing yet)"}
@@ -24032,6 +24036,7 @@ function tutRemember(r) {
   if (typeof r.kid?.style === "string" && r.kid.style.trim()) K.style = r.kid.style.trim().slice(0, 120);
   M.cur = T.cur;
   M.repl = T.repl;
+  M.tail = T.chat.slice(-4).map((m) => ({ r: m.r, t: m.t.slice(0, 300) }));
   M.ts = Date.now();
   M.last = today;
   M.turns = (M.turns || 0) + 1;
@@ -24082,13 +24087,7 @@ async function tutTurn(said, start = false) {
 function tutDraw() {
   const T = TUT,
     d = document.getElementById("fxTutor"),
-    cur = tutSec(T.cur),
     box = d.querySelector(".fxmsgs");
-  d.querySelector(".tutnow").innerHTML = T.finished
-    ? "✓ Unit finished"
-    : cur
-      ? `${FXKC[cur.kind]?.[1] || "💡"} ${esc(cur.title)}`
-      : "";
   box.innerHTML =
     T.chat.map((m, i) => `<p class="fxm ${m.r}" data-i="${i}">${esc(tutShown(m, i))}</p>`).join("") +
     (T.busy ? '<p class="fxm ai fxwait">…</p>' : "");
@@ -24314,7 +24313,7 @@ function tutDialog() {
   d = document.createElement("dialog");
   d.id = "fxTutor";
   d.className = "fxchat";
-  d.innerHTML = `<div class="fxcbox"><div class="fxchead">${iamFace("big")}<b>IAm</b><span class="fxsm tutnow"></span><button class="fxx" data-tut="mute"></button><button class="fxx" data-tut="x" aria-label="Pause the lesson">✕</button></div>
+  d.innerHTML = `<div class="fxcbox"><div class="fxchead">${iamFace("big")}<b>IAm</b><button class="fxx" data-tut="mute"></button><button class="fxx" data-tut="x" aria-label="Pause the lesson">✕</button></div>
     <div class="fxmsgs"></div>
     <div class="fxcin">${TUT_RECOGNISE ? '<button class="fxb tutmic" data-tut="mic" aria-label="Talk to IAm" aria-pressed="false">🎤</button>' : ""}<textarea rows="2" placeholder="${TUT_RECOGNISE ? "Talk or type here…" : "Type here…"}"></textarea><button class="fxb" data-tut="send">Send</button></div></div>`;
   document.body.appendChild(d);
@@ -24359,7 +24358,6 @@ function fxTutor(u) {
     <br>Each reply uses one AI credit. What your child says and types is sent to Claude, an AI model made by Anthropic, through DeepKids, and is saved so you can read it. IAm speaks aloud; if you use the microphone, your phone's browser turns the voice into words (Chrome sends the sound to Google to do this). We never send your child's name to IAm, and nothing is kept by Claude for training.
     <br><button class="btn big" data-tut="go">${M?.ts ? "Carry on" : "Start"}</button>
     <br><button class="link sm" data-tut="hear">🔊 Test IAm's voice</button></div>`;
-  d.querySelector(".tutnow").textContent = u.title;
   d.querySelector("textarea").disabled = false;
   d.querySelector('[data-tut="send"]').disabled = false;
   tutMuteDraw();
