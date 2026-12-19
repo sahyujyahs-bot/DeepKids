@@ -1,0 +1,16 @@
+{
+  "sci.light.reflection": [
+    {
+      "id": "bounce-the-beam",
+      "title": "Bounce the beam",
+      "why": "Turn a torch at a mirror and see that the beam leaves at the same angle it arrived, and what two mirrors do."
+    }
+  ],
+  "sci.light.refraction": [
+    {
+      "id": "rule-of-the-bend",
+      "title": "The rule of the bend",
+      "why": "Change the angle and the material and watch light bend on entering, or get stuck inside."
+    }
+  ]
+}
