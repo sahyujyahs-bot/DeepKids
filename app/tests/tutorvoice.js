@@ -380,6 +380,55 @@ const ID = "sci.food.healthy-food.L1";
   );
   await p.evaluate(() => document.getElementById("fxTutor").close());
 
+  // 11. Google's voice: each sentence is asked for without the child's name and played; if it fails, the phone's voice takes over
+  await p.evaluate(() => {
+    window.ASKED = [];
+    window.FAILVOICE = false;
+    URL.revokeObjectURL = () => {};
+    window.DK_PLATFORM = {
+      plus: () => ({ credits: 50, on: true, loaded: true }),
+      speak: async (t) => {
+        ASKED.push(t);
+        if (FAILVOICE) throw new Error("no");
+        return new Blob(["x"]);
+      },
+    };
+    window.Audio = class {
+      pause() {}
+      play() {
+        if (this.src.startsWith("data:")) return Promise.resolve();
+        this.duration = 0.4;
+        setTimeout(() => this.onplaying?.(), 20);
+        setTimeout(() => this.onended?.(), 420);
+        return Promise.resolve();
+      }
+    };
+    SAMPLE = async (prompt, o) =>
+      TAGGED({ say: "Hi {name}! Is there water in a biscuit? Think about it.", wait: true });
+    SAID.length = 0;
+  });
+  await open();
+  await p.click('#fxTutor [data-tut="go"]');
+  await p.waitForTimeout(3000);
+  ok(
+    "Google's voice is asked for each sentence, without the child's name",
+    JSON.stringify(await p.evaluate(() => ASKED)) ===
+      JSON.stringify(["Hi my friend!", "Is there water in a biscuit?", "Think about it."]),
+  );
+  ok("the phone's voice is not used then", (await said()).length === 0);
+  ok("the whole reply shows", (await lastAi()) === "Hi Liri! Is there water in a biscuit? Think about it.");
+  await p.evaluate(() => document.getElementById("fxTutor").close());
+  await p.evaluate(() => {
+    FAILVOICE = true;
+    ASKED.length = 0;
+  });
+  await open();
+  await p.click('#fxTutor [data-tut="go"]');
+  await p.waitForTimeout(4500);
+  ok("if Google's voice fails, the phone's voice says it", (await said()).length >= 1);
+  ok("the words still show", (await lastAi()) === "Hi Liri! Is there water in a biscuit? Think about it.");
+  await p.evaluate(() => document.getElementById("fxTutor").close());
+
   console.log(out.join("\n"));
   console.log("errors", errs.length ? errs.join(" | ") : "none");
   await b.close();
