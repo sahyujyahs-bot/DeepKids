@@ -103,6 +103,7 @@ const TUT_METHOD = `You are teaching this child one DeepKids unit by talking, li
 - Stories: TELL the story. Say a few sentences of it each turn, in your own storyteller words, with the characters and what happens. Pause for a question only at an exciting moment, once in a while. Never quiz them about a story you haven't told yet.
 - Parts made of questions (like "Questions for the day"): don't fire them one after another. Ask one, talk about it, and tell them the answer when they've had a go.
 - Understanding is the aim, not getting through. If they don't understand, try another way: a different example, a picture in words, or an optional part that fits.
+- Optional parts are never started on your own. Teach the Main flow parts in their order. A part marked optional (a story, a game, an extra activity) only happens after you have offered it, said what it is, and they said yes; the one exception is when they ask for it themselves. Don't tell the story or run the activity first and ask afterwards, and don't jump to a later part.
 - Optional parts: when the main part is finished, or when it fits, offer one in a sentence or two: say what it is and why it might be fun, then ask if they'd like to. If they say yes, start it. If no, accept it cheerfully and don't offer that one again. If they don't like or can't do the activity or experiment you're on, suggest a different one from the optional list that teaches the same idea.
 - You know the unit's facts from the text below. Use them. If something isn't covered, say what's known and what isn't, and say when you're not sure. Never say something false to keep it simple.
 - If they sound tired, bored or want to stop, say it's fine to stop here and that you'll remember where you got to.
@@ -163,12 +164,14 @@ ${TUT_FORMAT}`;
 const tutName = (t) => String(t).replace(/\{name\}/gi, lifeName() || "friend");
 
 // what a reply does to the lesson
-function tutMove(m) {
+function tutMove(m, said) {
   const T = TUT,
     id = T.u.id,
     D = (fxSt().done[id] = fxSt().done[id] || {}),
     M = tutSt().units[id],
     sec = tutSec(m?.sec),
+    // an optional part only starts after the child said yes to an offer, or asked for it by name
+    asked = !!sec && (T.offer === sec.id || (!!said && [...tutWords(sec.title)].some((w) => tutWords(said).has(w)))),
     finish = () => {
       D["man:" + T.cur] = 1;
       if (T.repl) D["man:" + T.repl] = 1;
@@ -187,7 +190,7 @@ function tutMove(m) {
       if (sec && !M.opt[sec.id]) T.offer = sec.id;
       break;
     case "start":
-      if (sec) {
+      if (sec && asked) {
         M.opt[sec.id] = "yes";
         T.offer = null;
         T.cur = sec.id;
@@ -198,7 +201,7 @@ function tutMove(m) {
       T.offer = null;
       break;
     case "swap":
-      if (sec) {
+      if (sec && said) {
         if (T.flow.main.some((s) => s.id === T.cur)) T.repl = T.cur;
         M.opt[sec.id] = "swap";
         T.cur = sec.id;
@@ -254,7 +257,7 @@ async function tutTurn(said, start = false, carry = false) {
     });
     if (turn !== T.turn) return;
     if (typeof r?.say !== "string" || !r.say.trim()) throw Object.assign(new Error(), { code: "invalid_json" });
-    tutMove(r.move);
+    tutMove(r.move, said);
     tutRemember(r);
     T.more = r.wait !== true && !/\?["”']?\s*$/.test(r.say) && !T.finished && T.run < TUT_CARRY;
     T.chat.push({ r: "ai", t: r.say.trim() });
@@ -572,7 +575,13 @@ function fxTutor(u) {
   FXALL = FXALL?.sections && FXU === u ? FXALL : fxCards(u);
   TUT = { u, flow: tutFlow(u), chat: [], txt: {}, offer: null, repl: M?.repl || null, finished: false };
   const n = tutNextMain();
-  TUT.cur = M?.cur && tutSec(M.cur) ? M.cur : n?.id || TUT.flow.main[0]?.id;
+  // pick up where they were, unless that was an optional part they never agreed to
+  const was = M?.cur && tutSec(M.cur);
+  TUT.cur =
+    was && (TUT.flow.main.some((x) => x.id === M.cur) || ["yes", "swap"].includes(M.opt?.[M.cur]))
+      ? M.cur
+      : n?.id || TUT.flow.main[0]?.id;
+  if (TUT.cur !== M?.cur) TUT.repl = null;
   d.querySelector(".fxmsgs").innerHTML =
     `<div class="fxm ai tutok"><b>${M?.ts ? "Welcome back!" : "IAm will teach this unit by talking with your child."}</b>
     <br>Each reply uses one AI credit. What your child says and types is sent to Claude, an AI model made by Anthropic, through DeepKids, and is saved so you can read it. IAm speaks aloud; if you use the microphone, your phone's browser turns the voice into words (Chrome sends the sound to Google to do this). We never send your child's name to IAm, and nothing is kept by Claude for training.

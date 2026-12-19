@@ -195,6 +195,12 @@ const ID = "sci.food.healthy-food.L1";
   );
   ok("and his next turn knows what they said", /Child: wait, why\?/.test(await p.evaluate(() => SENT[1])));
 
+  // 4c. an optional part never starts on its own: without an offer and a yes the lesson stays on the Main flow part
+  const kept = (await state()).cur;
+  await stub([{ say: "Let me tell you a story.", move: { do: "start", sec: "a3" }, sum: "x", kid: {} }]);
+  await say("hmm ok");
+  ok("an unasked optional part does not take over", (await state()).cur === kept);
+
   // 5. an offer: yes starts it, finishing it returns to the Main flow
   await stub([{ say: "Want to play a food sorting game?", move: { do: "offer", sec: "g2" }, sum: "x", kid: {} }]);
   await say("ok I get it");
