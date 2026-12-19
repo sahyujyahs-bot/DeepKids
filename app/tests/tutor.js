@@ -461,6 +461,10 @@ const ID = "sci.food.healthy-food.L1";
     _vv = null;
     ACT.tutgender({ dataset: { g: "m" } });
     const deep = voxUtter("hi").pitch;
+    voxTune("pitch", 0.8);
+    voxTune("rate", 0.9);
+    const tuned = voxUtter("hi");
+    voxTune("pitch", 0.6);
     voxChoose("en-in-x-end");
     const kept = pickVoice().voiceURI;
     ACT.tutgender({ dataset: { g: "f" } });
@@ -471,6 +475,8 @@ const ID = "sci.food.healthy-food.L1";
       named,
       phoneVoiceChoice().includes('value="en-in-x-end"') &&
         deep < 1 &&
+        tuned.pitch.toFixed(2) === "0.80" &&
+        tuned.rate.toFixed(2) === "0.90" &&
         kept === "en-in-x-end" &&
         voxUtter("hi").pitch > 1,
     ];

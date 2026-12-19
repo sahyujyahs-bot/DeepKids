@@ -141,12 +141,21 @@ function phoneVoiceChoice() {
         `<button class="chip" data-act="tutgender" data-g="${id}" aria-pressed="${g === id}">${name}</button>`,
     )
     .join("")}</div>
-    <div class="field"><label for="tutVoice">Or pick this phone's voice by name</label><select class="inp" id="tutVoice"><option value="">Let DeepKids choose</option>${voxVoices()
+    <div class="field"><label for="tutVoice">Or pick any voice on this phone</label><select class="inp" id="tutVoice"><option value="">Let DeepKids choose</option>${voxAllVoices()
       .map(
         (v) =>
           `<option value="${esc(voxKey(v))}" ${voxKey(v) === S.phoneVoice ? "selected" : ""}>${esc(v.name)} · ${esc(voxKey(v) === v.name ? v.lang : voxKey(v))}</option>`,
       )
-      .join("")}</select></div>${now ? "" : `<p class="xs muted">This phone has no English voice yet.</p>`}`;
+      .join("")}</select></div>
+    ${[
+      ["Pitch", "tutPitch", 0.5, 1.5, voxPitch()],
+      ["Speed", "tutRate", 0.5, 1.3, voxRate()],
+    ]
+      .map(
+        ([name, id, lo, hi, now]) =>
+          `<label class="morow"><span>${name}</span><input type="range" id="${id}" min="${lo}" max="${hi}" step="0.05" value="${now}"><b>${now.toFixed(2)}</b></label>`,
+      )
+      .join("")}${now ? "" : `<p class="xs muted">This phone has no English voice yet.</p>`}`;
 }
 // IAm teaching a whole unit by talking has its own credits: the family picks the phone's voice or IAm's deep voice, hears each, sees what a unit costs, and tops up once for either
 function tutorCard(P) {
