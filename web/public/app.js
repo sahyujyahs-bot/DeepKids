@@ -23842,17 +23842,21 @@ function mergeTutor(a, b) {
   };
 }
 // what a section holds, as plain talk-able text (the same words the cards say aloud), without the page's own labels
-function tutText(id, max = 3000) {
-  return FXALL.filter((c) => c.sec === id)
-    .map((c) => (c.say || c.html.replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim())
-    .filter(Boolean)
-    .join(" ")
-    .replace(/Illustration made with .*? brief/g, "")
-    .replace(/🖨️ Print [^.]*?(?=\d\.| |$)/g, "")
-    .replace(/[\p{Extended_Pictographic}\uFE0F]/gu, "")
-    .replace(/\s+/g, " ")
-    .slice(0, max);
-}
+// each card of a section is one idea; IAm teaches them one at a time
+const tutCards = (id) =>
+  FXALL.filter((c) => c.sec === id)
+    .map((c) =>
+      (c.say || c.html.replace(/<[^>]+>/g, " "))
+        .replace(/\s+/g, " ")
+        .trim()
+        .replace(/Illustration made with .*? brief/g, "")
+        .replace(/🖨️ Print [^.]*?(?=\d\.| |$)/g, "")
+        .replace(/[\p{Extended_Pictographic}\uFE0F]/gu, "")
+        .replace(/\s+/g, " ")
+        .trim(),
+    )
+    .filter(Boolean);
+const tutText = (id, max = 3000) => tutCards(id).join(" ").slice(0, max);
 // what a part is, in a sentence: its own "what we are doing, and why" line, else its opening words
 function tutGist(s) {
   const t = TUT.txt[s.id] || (TUT.txt[s.id] = tutText(s.id, 4000)),
@@ -23920,6 +23924,7 @@ const TUT_METHOD = `You are teaching this child one DeepKids unit by talking, li
 - Stories: TELL the story. Say a few sentences of it each turn, in your own storyteller words, with the characters and what happens. Pause for a question only at an exciting moment, once in a while. Never quiz them about a story you haven't told yet.
 - Parts made of questions (like "Questions for the day"): don't fire them one after another. Ask one, talk about it, and tell them the answer when they've had a go.
 - Understanding is the aim, not getting through. If they don't understand, try another way: a different example, a picture in words, or an optional part that fits.
+- Teach each idea properly before the next: say it in your own words, give an example from the child's own day, and make sure they've understood it, with a follow-up if they haven't. An idea is not done after one sentence. Only then go on to the next idea.
 - Optional parts are never started on your own. Teach the Main flow parts in their order. A part marked optional (a story, a game, an extra activity) only happens after you have offered it, said what it is, and they said yes; the one exception is when they ask for it themselves. Don't tell the story or run the activity first and ask afterwards, and don't jump to a later part.
 - Optional parts: when the main part is finished, or when it fits, offer one in a sentence or two: say what it is and why it might be fun, then ask if they'd like to. If they say yes, start it. If no, accept it cheerfully and don't offer that one again. If they don't like or can't do the activity or experiment you're on, suggest a different one from the optional list that teaches the same idea.
 - You know the unit's facts from the text below. Use them. If something isn't covered, say what's known and what isn't, and say when you're not sure. Never say something false to keep it simple.
@@ -23931,9 +23936,24 @@ const TUT_FORMAT = `Reply with only JSON, no other text:
  "wait": true only when you have asked them something or want them to do something and must hear back before going on. Leave it out when you are simply carrying on talking: you will be asked for the next piece straight away.
  "sum": "at most 25 words for next time: what you covered, what they understood, what to pick up",
  "kid": {"likes": [], "hard": [], "style": "", "notes": []}}
-move.do: "stay" keep going in the current part (also use it while you wander with them); "next" the current part is finished and understood, so go on to the next Main flow part; "offer" you are offering the optional part in sec; "start" they said yes, so begin the optional part in sec; "decline" they said no to what you offered; "swap" use the optional part in sec in place of the current activity; "done" the whole unit is finished.
+move.do: "stay" keep going in the current part (also use it while you wander with them); "next" the idea you are on is explained and understood, so go on to the next idea (after the last idea of a part, to the next Main flow part); "offer" you are offering the optional part in sec; "start" they said yes, so begin the optional part in sec; "decline" they said no to what you offered; "swap" use the optional part in sec in place of the current activity; "done" the whole unit is finished.
 kid: only NEW things you learned about this child in this turn: what they like or are curious about, what they found hard, how they like to learn (a short phrase), or anything else worth remembering. Empty if nothing.`;
 
+// the part, as the idea being taught now (in full) and the ones still to come
+function tutIdeas(id) {
+  const cs = tutCards(id),
+    k = Math.min(TUT.pt, cs.length - 1);
+  return cs.length
+    ? `This part has ${cs.length} idea${cs.length > 1 ? "s" : ""}. You are on idea ${k + 1}: ${cs[k].slice(0, 1800)}${
+        cs[k + 1]
+          ? `\nStill to come, one at a time after it: ${cs
+              .slice(k + 1)
+              .map((c) => c.slice(0, 70))
+              .join(" | ")}`
+          : ""
+      }`
+    : "";
+}
 function tutPrompt(said, start, carry) {
   const T = TUT,
     u = T.u,
@@ -23968,7 +23988,7 @@ ${M.sum ? `Where you got to last time: ${M.sum}` : ""}
 ${start && M.tail?.length ? `How that sitting ended:\n${M.tail.map((m) => (m.r === "me" ? "Child: " : "You: ") + m.t).join("\n")}\n` : ""}
 
 You are teaching this part now: ${cur ? cur.title + " (" + cur.id + ")" : "none"}
-${cur ? (T.txt[cur.id] = T.txt[cur.id] || tutText(cur.id, 4000)).slice(0, 3000) : ""}
+${cur ? tutIdeas(cur.id) : ""}
 ${hits.length ? `\nOptional parts that fit what they just said (use them if they help):\n${hits.map((s) => `${s.title}: ${T.txt[s.id]}`).join("\n")}` : ""}
 ${carry ? `\nThe child is listening. Carry straight on from where you stopped, without greeting them again.${T.run >= TUT_CARRY ? " You have been talking for a while: end this piece by asking if they would like you to go on, or what they think." : ""}` : ""}${start ? (M.sum ? "\nThey are back for another sitting. Welcome them back in a sentence, say in a few words where you got to, and carry on with the part you were in, teaching it. Don't repeat a question you already asked and don't quiz them on things you haven't taught yet; if the part is a story you hadn't started, start telling it." : "\nThis is the first sitting. Greet them warmly in a sentence and begin with the first part.") : ""}
 
@@ -23990,6 +24010,7 @@ function tutMove(m, said) {
     // an optional part only starts after the child said yes to an offer, or asked for it by name
     asked = !!sec && (T.offer === sec.id || (!!said && [...tutWords(sec.title)].some((w) => tutWords(said).has(w)))),
     finish = () => {
+      T.pt = 0;
       D["man:" + T.cur] = 1;
       if (T.repl) D["man:" + T.repl] = 1;
       T.repl = null;
@@ -24000,6 +24021,13 @@ function tutMove(m, said) {
     };
   switch (m?.do) {
     case "next":
+      // more ideas in this part: one idea is done, and the part stays open
+      if (T.pt + 1 < tutCards(T.cur).length) {
+        T.pt++;
+        break;
+      }
+      finish();
+      break;
     case "done":
       finish();
       break;
@@ -24011,6 +24039,7 @@ function tutMove(m, said) {
         M.opt[sec.id] = "yes";
         T.offer = null;
         T.cur = sec.id;
+        T.pt = 0;
       }
       break;
     case "decline":
@@ -24022,6 +24051,7 @@ function tutMove(m, said) {
         if (T.flow.main.some((s) => s.id === T.cur)) T.repl = T.cur;
         M.opt[sec.id] = "swap";
         T.cur = sec.id;
+        T.pt = 0;
       }
       break;
   }
@@ -24040,6 +24070,7 @@ function tutRemember(r) {
   ["likes", "hard", "notes"].forEach((k) => add(k, r.kid?.[k]));
   if (typeof r.kid?.style === "string" && r.kid.style.trim()) K.style = r.kid.style.trim().slice(0, 120);
   M.cur = T.cur;
+  M.pt = T.pt;
   M.repl = T.repl;
   M.tail = T.chat.slice(-4).map((m) => ({ r: m.r, t: m.t.slice(0, 300) }));
   M.ts = Date.now();
@@ -24377,6 +24408,7 @@ function fxTutor(u) {
     was && (TUT.flow.main.some((x) => x.id === M.cur) || ["yes", "swap"].includes(M.opt?.[M.cur]))
       ? M.cur
       : n?.id || TUT.flow.main[0]?.id;
+  TUT.pt = TUT.cur === M?.cur ? M.pt || 0 : 0;
   if (TUT.cur !== M?.cur) TUT.repl = null;
   d.querySelector(".fxmsgs").innerHTML =
     `<div class="fxm ai tutok"><b>${M?.ts ? "Welcome back!" : "IAm will teach this unit by talking with your child."}</b>
