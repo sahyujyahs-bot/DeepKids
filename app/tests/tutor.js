@@ -59,7 +59,7 @@ const ID = "sci.food.healthy-food.L1";
         };
       };
       SAMPLE = async (prompt, opts) => {
-        SENT.push({ prompt, opts });
+        SENT.push({ prompt: (opts?.context || "") + "\n" + prompt, opts });
         const r = REPLIES.shift();
         if (r instanceof Object && r.fail) throw Object.assign(new Error(r.fail), { code: r.fail });
         return TAGGED(r);
@@ -139,6 +139,12 @@ const ID = "sci.food.healthy-food.L1";
   await say("can we play the water keeper game");
   const side = await p.evaluate(() => SENT[0].prompt);
   ok("what they said is in the talk", /Child: can we play the water keeper/.test(side));
+  const ctxNow = await p.evaluate(() => SENT[0].opts.context);
+  ok(
+    "the unit goes as a separate part, the same on every turn, so the server can keep it",
+    ctxNow === first.opts.context && /PART 1 - /.test(ctxNow),
+  );
+  ok("what the child says is not in that kept part", !/water keeper/.test(ctxNow) && !/Child:/.test(ctxNow));
 
   // 4. the parts IAm says he has finished are marked done, whatever they are, and the app knows
   await stub([wait("You've got it.", { done: [order[0], order[1], "nonsense"], sum: "done two" })]);
@@ -180,8 +186,8 @@ const ID = "sci.food.healthy-food.L1";
   await p.evaluate(() => {
     window.SENT = [];
     let n = 0;
-    SAMPLE = async (prompt) => {
-      SENT.push(prompt);
+    SAMPLE = async (prompt, o) => {
+      SENT.push((o?.context || "") + "\n" + prompt);
       const k = n++;
       await new Promise((r) => setTimeout(r, k === 0 ? 400 : 10));
       return TAGGED({

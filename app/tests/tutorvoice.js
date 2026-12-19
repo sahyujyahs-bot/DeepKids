@@ -99,8 +99,8 @@ const ID = "sci.food.healthy-food.L1";
           .join("\n"),
       };
     };
-    SAMPLE = async (prompt) => {
-      SENT.push(prompt);
+    SAMPLE = async (prompt, o) => {
+      SENT.push((o?.context || "") + "\n" + prompt);
       return TAGGED(REPLIES.shift());
     };
   });

@@ -86,7 +86,7 @@ Deno.serve(async (req) => {
     if (!inv) return reply(req, 403, { code: "not_granted", message: "DeepKids is invite-only for now." });
   }
 
-  let body: { input?: string | Turn[]; images?: Img[]; docs?: Img[]; tier?: string; log?: { kind?: string; question?: string; place?: string } };
+  let body: { input?: string | Turn[]; context?: string; images?: Img[]; docs?: Img[]; tier?: string; log?: { kind?: string; question?: string; place?: string } };
   try { body = await req.json(); } catch { return reply(req, 400, { code: "bad_request", message: "Bad JSON" }); }
   const tutor = body.log?.kind === "tutor";
 
@@ -101,7 +101,9 @@ Deno.serve(async (req) => {
   const docs = (body.docs ?? []).slice(0, 2).filter((d) => d.media_type === "application/pdf" && typeof d.data === "string" && d.data.length <= MAX_DOC_B64);
   const turns: Turn[] = typeof body.input === "string" ? [{ role: "user", content: body.input }] : (body.input ?? []);
   if (!turns.length || turns[turns.length - 1].role !== "user") return reply(req, 400, { code: "bad_request", message: "Nothing to answer" });
-  const total = turns.reduce((a, t) => a + String(t.content).length, 0);
+  // text that is the same on every call of a conversation (the tutor's unit) goes first and is kept, so it is read once
+  const context = typeof body.context === "string" ? body.context.slice(0, 60000) : "";
+  const total = turns.reduce((a, t) => a + String(t.content).length, context.length);
   if (total > 60000) return reply(req, 413, { code: "too_large", message: "Message too long" });
 
   const messages = turns.map((t, i) => {
@@ -116,6 +118,11 @@ Deno.serve(async (req) => {
       ],
     };
   });
+  if (context) {
+    const last = messages[messages.length - 1] as unknown as { content: unknown };
+    const rest = typeof last.content === "string" ? [{ type: "text", text: last.content }] : (last.content as unknown[]);
+    last.content = [{ type: "text", text: context, cache_control: { type: "ephemeral" } }, ...rest];
+  }
   // the tutor may use the quick or default model only, never the costliest
   const tier = tutor && body.tier === "complex" ? "default" : body.tier ?? "default",
     model = MODELS[tier] ?? MODELS.default;
@@ -139,7 +146,9 @@ Deno.serve(async (req) => {
       messages,
     });
     const msg = await stream.finalMessage();
-    const inTok = msg.usage?.input_tokens ?? 0, outTok = msg.usage?.output_tokens ?? 0;
+    // text read from the keep costs a tenth, and text put into it a quarter more, than ordinary input
+    const u = msg.usage as unknown as { input_tokens?: number; output_tokens?: number; cache_read_input_tokens?: number; cache_creation_input_tokens?: number } | undefined;
+    const inTok = Math.round((u?.input_tokens ?? 0) + (u?.cache_creation_input_tokens ?? 0) * 1.25 + (u?.cache_read_input_tokens ?? 0) * 0.1), outTok = u?.output_tokens ?? 0;
     await admin.from("ai_usage").upsert({
       user_id: user.id, day,
       calls: (use?.calls ?? 0) + (tutor ? 0 : 1),

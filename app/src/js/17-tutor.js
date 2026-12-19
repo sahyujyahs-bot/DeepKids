@@ -171,25 +171,25 @@ function tutPrompt(said, start, carry) {
         }`;
       })
       .join("\n\n");
-  return `${TUT_METHOD}
+  // the first part is the same on every turn of a lesson, so the server keeps it and reads it only once
+  const context = `${TUT_METHOD}
 
 ${IAM_VOICE}
 
-The child is about ${age} years old. ${tutKid()}
 Unit: ${u.title}. ${u.summary?.text || ""}
 ${u.roots?.deep_truth ? `The deep truth of this unit: ${u.roots.deep_truth.truth}\n` : ""}
 THE MAIN FLOW, in the order you teach it, with each part's cards in full:
 
 ${main}
 
-${next ? `The next part to teach is PART ${T.flow.main.indexOf(next) + 1}.` : "Every Main flow part is done: close the unit warmly and say what they now understand."}
-
 OPTIONAL PARTS you know too (offer them, or use one when a question or confusion fits it): ${
     T.flow.opt
       .filter((x) => !tutDone(id, x))
       .map((x) => tutLine(x, true))
       .join(" | ") || "none left"
-  }
+  }`;
+  const input = `The child is about ${age} years old. ${tutKid()}
+${next ? `The next part to teach is PART ${T.flow.main.indexOf(next) + 1}.` : "Every Main flow part is done: close the unit warmly and say what they now understand."}
 ${hits.length ? `\nOptional parts that fit what they just said, in full:\n${hits.map((x) => `${x.title}: ${T.txt[x.id]}`).join("\n")}` : ""}
 ${M.sum ? `Where you got to last time: ${M.sum}` : ""}
 ${start && M.tail?.length ? `How that sitting ended:\n${M.tail.map((m) => (m.r === "me" ? "Child: " : "You: ") + m.t).join("\n")}\n` : ""}${carry ? `\nThe child is listening. Carry straight on from where you stopped, without greeting them again.${T.run >= TUT_CARRY ? " You have been talking for a while: end this piece by asking if they would like you to go on, or what they think." : ""}` : ""}${start ? (M.sum ? "\nThey are back for another sitting. Welcome them back in a sentence, say in a few words where you got to, and carry on teaching from the first part that isn't done. Don't repeat a question you already asked." : "\nThis is the first sitting. Greet them warmly in a sentence and begin with PART 1.") : ""}
@@ -199,6 +199,7 @@ ${talk || "(nothing yet)"}
 ${said ? `Child: ${said}` : ""}
 
 ${TUT_FORMAT}`;
+  return [context, input];
 }
 const tutName = (t) => String(t).replace(/\{name\}/gi, lifeName() || "friend");
 
@@ -244,7 +245,9 @@ async function tutTurn(said, start = false, carry = false) {
   tutDraw();
   try {
     if (!SAMPLE) throw Object.assign(new Error(), { code: "none" });
-    const raw = await SAMPLE(tutPrompt(said, start, carry), {
+    const [context, input] = tutPrompt(said, start, carry);
+    const raw = await SAMPLE(input, {
+      context,
       modelTier: TUTOR_TIER,
       consented: true,
       purpose: "IAm will talk with your child about this unit, using Claude, an AI model made by Anthropic.",
