@@ -1861,18 +1861,18 @@ function fxUnitLinks(u) {
     sec = (h, ids, tag) => {
       const D = [...new Set(ids)].filter((id) => !seen.has(id));
       D.forEach((id) => seen.add(id));
-      return D.length
-        ? `<section class="fxgroup"><h2>${h}</h2><div class="col">${D.map((id) => row(id, tag)).join("")}</div></section>`
-        : "";
+      return D.length ? `<h3>${h}</h3><div class="col">${D.map((id) => row(id, tag)).join("")}</div>` : "";
     };
-  return (
+  const inner =
     sec("Before this", [...(L.pre || []), ...same.filter((id) => lv(id) < lv(u.id))], "Builds on") +
     sec("Going further", [...(L.deep || []), ...same.filter((id) => lv(id) > lv(u.id))], "Goes deeper") +
     sec("Connects to", [...(L.wide || []), ...near], "Connected") +
     (make.length
-      ? `<section class="fxgroup"><h2>In Streams</h2><div class="col">${make.map((B) => `<button class="menurow" data-fx="make" data-id="${esc(B.id)}"><span><b>${esc(B.name)}</b><br><span class="xs muted">${strmOf(B).name} in the Stream · Level ${B.level} · ${B.steps.length} steps</span></span></button>`).join("")}</div></section>`
-      : "")
-  );
+      ? `<h3>In Streams</h3><div class="col">${make.map((B) => `<button class="menurow" data-fx="make" data-id="${esc(B.id)}"><span><b>${esc(B.name)}</b><br><span class="xs muted">${strmOf(B).name} in the Stream · Level ${B.level} · ${B.steps.length} steps</span></span></button>`).join("")}</div>`
+      : "");
+  return inner
+    ? `<section class="fxlinked"><h2>More units linked to this one</h2><p>These are separate units, not parts of this one.</p>${inner}</section>`
+    : "";
 }
 // the same unit in an earlier class: what this one builds on
 function fxEarlier(u) {
@@ -2103,6 +2103,14 @@ const unitPic = (id) => DATA.units?.[id]?.pic || subjPic(id.split(".")[0]);
 const fxCoverPic = (u) =>
   fxImg(u.img?.summary ? u : { ...u, img: { summary: unitPic(u.id) } }, "summary", u.summary.art, "fxhero");
 // a subject's own picture, for anything without a picture of its own
+// a unit picture that fails to load (a pack not ready yet) shows its subject's picture instead
+function unitPicFallback(e) {
+  const img = e.target,
+    id = img.closest?.("[data-u]")?.dataset.u;
+  if (img.tagName !== "IMG" || !id || img.dataset.fell) return;
+  img.dataset.fell = 1;
+  img.src = subjPic(id.split(".")[0]);
+}
 const subjPic = (s) => `media/ui/subj-${["sci", "math", "eng", "hin", "wml", "wart"].includes(s) ? s : "dks"}.jpg`;
 // a lesson's picture: its unit's, or the first unit it links to, or its subject's
 const lessonPic = (u) => {
