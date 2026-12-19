@@ -83,6 +83,7 @@ function simStart(host, sim) {
     orbit = new T.OrbitControls(camera, cv),
     frames = [],
     insets = [],
+    labels = [],
     sun = new T.DirectionalLight(0xffffff, 2),
     ambient = new T.AmbientLight(0xffffff, 1.1),
     clock = new T.Clock(),
@@ -105,10 +106,13 @@ function simStart(host, sim) {
         c.width = 512;
         c.height = 64;
         sp.userData.set = (t) => {
+          if (sp.userData.text === t) return;
+          sp.userData.text = t;
           g.clearRect(0, 0, 512, 64);
           g.font = "600 40px sans-serif";
-          const fs = Math.min(40, (40 * 490) / g.measureText(t).width);
+          const fs = Math.min(40, (40 * 240) / g.measureText(t).width);
           g.font = `600 ${fs}px sans-serif`;
+          sp.userData.tw = (g.measureText(t).width / 512) * sp.scale.x; // how wide the words are in the scene, to keep them in view
           g.textAlign = "center";
           g.textBaseline = "middle";
           g.lineWidth = 8;
@@ -118,8 +122,9 @@ function simStart(host, sim) {
           g.fillText(t, 256, 34);
           map.needsUpdate = true;
         };
-        sp.userData.set(text);
         sp.scale.set(size * 8, size, 1);
+        sp.userData.set(text);
+        labels.push(sp);
         sp.position.set(x, y, z);
         sp.renderOrder = 10;
         sp.layers.set(1); // names show in the main view only, not in a small second view
@@ -131,8 +136,10 @@ function simStart(host, sim) {
         const tag = document.createElement("span");
         tag.className = "simtag";
         tag.textContent = label;
+        // a view in the right half has its name lined up with its right edge, so a long name is not cut off
+        const right = x + size / 2 > 0.5;
         Object.assign(tag.style, {
-          left: `${x * 100}%`,
+          [right ? "right" : "left"]: `${(right ? 1 - x - size : x) * 100}%`,
           bottom: `${(y + (size * 4) / 3) * 100}%`,
         });
         host.querySelector(".sim3d").append(tag);
@@ -205,6 +212,25 @@ function simStart(host, sim) {
       camera.updateProjectionMatrix();
     }
   };
+  // a name near the edge of the picture is moved in just enough to be read whole (put back after drawing)
+  const keepLabelsInView = () => {
+    camera.updateMatrixWorld();
+    const tan = Math.tan((camera.fov * Math.PI) / 360),
+      v = new T.Vector3();
+    return labels.map((sp) => {
+      const home = sp.position.clone(),
+        depth = -home.clone().applyMatrix4(camera.matrixWorldInverse).z,
+        hw = sp.userData.tw / 2 / (depth * tan * camera.aspect),
+        hh = (sp.scale.y * 0.4) / (depth * tan);
+      if (depth > 0 && hw < 0.9 && hh < 0.9) {
+        v.copy(home).project(camera);
+        v.x = Math.max(-0.97 + hw, Math.min(0.97 - hw, v.x));
+        v.y = Math.max(-0.97 + hh, Math.min(0.97 - hh, v.y));
+        sp.position.copy(v.unproject(camera));
+      }
+      return home;
+    });
+  };
   sim.run(S);
   let raf = 0,
     live = true;
@@ -219,7 +245,9 @@ function simStart(host, sim) {
     gl.setScissorTest(false);
     gl.setViewport(0, 0, cv.clientWidth, cv.clientHeight);
     gl.setClearColor(0x000000, 0);
+    const kept = keepLabelsInView();
     gl.render(scene, camera);
+    labels.forEach((sp, i) => sp.position.copy(kept[i]));
     gl.setScissorTest(true);
     for (const { cam, x, y, size } of insets) {
       const w = size * cv.clientWidth,
