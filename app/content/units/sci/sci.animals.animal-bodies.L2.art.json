@@ -183,6 +183,14 @@
   "src": "media/img/sci.animals.animal-bodies.L2/setup.p1.1.webp",
   "drawn": true
  },
+ "story.0": {
+  "src": "media/img/sci.animals.animal-bodies.L2/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.4": {
+  "src": "media/img/sci.animals.animal-bodies.L2/story.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "summary": {
   "src": "media/img/sci.animals.animal-bodies.L2/summary.webp",
   "credit": "avocat, CC BY, via iNaturalist"
