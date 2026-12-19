@@ -28,6 +28,9 @@ export function creditsFor(model: string, inTok: number, outTok: number) {
   return Math.max(1, Math.ceil(((inTok * i + outTok * o) / 1e6 * USD_INR) / INR_PER_CREDIT));
 }
 const DAILY_CALLS = Number(Deno.env.get("DAILY_CALLS") ?? "80");
+// IAm teaching a unit by talking is many short turns, so it has its own daily count and never uses up the 80 above
+const TUTOR_DAILY_CALLS = Number(Deno.env.get("TUTOR_DAILY_CALLS") ?? "400");
+const TUTOR_MAX_TOKENS = 900;
 const ORIGINS = (Deno.env.get("ALLOWED_ORIGINS") ?? "https://app.deepkids.in,https://deepkids.in,http://localhost:8788").split(",").map((s) => s.trim());
 const INVITE_ONLY = Deno.env.get("INVITE_ONLY") === "true";
 const REQUIRE_PLUS = Deno.env.get("REQUIRE_PLUS") !== "false";
@@ -83,13 +86,17 @@ Deno.serve(async (req) => {
     if (!inv) return reply(req, 403, { code: "not_granted", message: "DeepKids is invite-only for now." });
   }
 
-  // Daily limit per family
-  const day = new Date().toISOString().slice(0, 10);
-  const { data: use } = await admin.from("ai_usage").select("calls,in_tokens,out_tokens").eq("user_id", user.id).eq("day", day).maybeSingle();
-  if ((use?.calls ?? 0) >= DAILY_CALLS) return reply(req, 429, { code: "rate_limited", message: "That's a lot for one day. Try again tomorrow." });
-
   let body: { input?: string | Turn[]; images?: Img[]; docs?: Img[]; tier?: string; log?: { kind?: string; question?: string; place?: string } };
   try { body = await req.json(); } catch { return reply(req, 400, { code: "bad_request", message: "Bad JSON" }); }
+  const tutor = body.log?.kind === "tutor";
+
+  // Daily limit per family: the tutor's turns are counted from its own saved talks (place "tutor:<unit>"), apart from the rest
+  const day = new Date().toISOString().slice(0, 10);
+  const { data: use } = await admin.from("ai_usage").select("calls,in_tokens,out_tokens").eq("user_id", user.id).eq("day", day).maybeSingle();
+  if (tutor) {
+    const { count } = await admin.from("iam_chats").select("id", { count: "exact", head: true }).eq("user_id", user.id).like("place", "tutor:%").gte("created_at", day + "T00:00:00Z");
+    if ((count ?? 0) >= TUTOR_DAILY_CALLS) return reply(req, 429, { code: "rate_limited", message: "That's a lot of learning for one day. IAm will be back tomorrow." });
+  } else if ((use?.calls ?? 0) >= DAILY_CALLS) return reply(req, 429, { code: "rate_limited", message: "That's a lot for one day. Try again tomorrow." });
   const imgs = (body.images ?? []).slice(0, 8).filter((i) => /^image\/(jpeg|png|webp|gif)$/.test(i.media_type) && typeof i.data === "string");
   const docs = (body.docs ?? []).slice(0, 2).filter((d) => d.media_type === "application/pdf" && typeof d.data === "string" && d.data.length <= MAX_DOC_B64);
   const turns: Turn[] = typeof body.input === "string" ? [{ role: "user", content: body.input }] : (body.input ?? []);
@@ -109,7 +116,8 @@ Deno.serve(async (req) => {
       ],
     };
   });
-  const tier = body.tier ?? "default",
+  // the tutor may use the quick or default model only, never the costliest
+  const tier = tutor && body.tier === "complex" ? "default" : body.tier ?? "default",
     model = MODELS[tier] ?? MODELS.default;
 
   // one credit per call, taken now and given back if Claude could not answer
@@ -124,7 +132,7 @@ Deno.serve(async (req) => {
   try {
     const stream = anthropic.beta.messages.stream({
       model,
-      max_tokens: tier === "complex" || docs.length ? 32000 : 16000,
+      max_tokens: tutor ? TUTOR_MAX_TOKENS : tier === "complex" || docs.length ? 32000 : 16000,
       output_config: { effort: EFFORT[tier] ?? "medium" },
       // Sonnet and Opus can hand a refused or overloaded request to a fallback model; Haiku has no fallback
       ...(model.includes("haiku") ? {} : { betas: ["server-side-fallback-2026-07-01"], fallbacks: "default" }),
@@ -134,7 +142,7 @@ Deno.serve(async (req) => {
     const inTok = msg.usage?.input_tokens ?? 0, outTok = msg.usage?.output_tokens ?? 0;
     await admin.from("ai_usage").upsert({
       user_id: user.id, day,
-      calls: (use?.calls ?? 0) + 1,
+      calls: (use?.calls ?? 0) + (tutor ? 0 : 1),
       in_tokens: (use?.in_tokens ?? 0) + inTok,
       out_tokens: (use?.out_tokens ?? 0) + outTok,
     });
@@ -146,7 +154,7 @@ Deno.serve(async (req) => {
     if (msg.stop_reason === "refusal") return reply(req, 422, { code: "refused", message: "Claude couldn't help with that one. Try wording it differently." });
     const text = msg.content.filter((b) => b.type === "text").map((b) => (b as { text: string }).text).join("\n").trim();
     // IAm conversations are kept for the family (and as totals for DeepKids); a failure to save never stops the answer
-    if (body.log?.kind === "iam" && body.log.question && text)
+    if ((body.log?.kind === "iam" || tutor) && body.log?.question && text)
       await admin.from("iam_chats").insert({ user_id: user.id, place: String(body.log.place ?? "").slice(0, 200), question: String(body.log.question).slice(0, 2000), answer: text.slice(0, 8000) }).then(() => {}, () => {});
     return reply(req, 200, { text, json: extractJson(text), truncated: msg.stop_reason === "max_tokens", model: msg.model, credits });
   } catch (e) {
