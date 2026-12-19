@@ -24140,7 +24140,7 @@ function tutGrow(sy = TUT?.say) {
   p.parentElement.scrollTop = 1e9;
 }
 // stop speaking and listening; a line that was half said shows in full
-function tutStopTalk(keepMic) {
+function tutStopTalk() {
   const T = TUT;
   if (!T) return;
   const sy = T.say;
@@ -24149,7 +24149,7 @@ function tutStopTalk(keepMic) {
   clearTimeout(sy?.wait);
   clearTimeout(sy?.dog);
   if ("speechSynthesis" in window) speechSynthesis.cancel();
-  if (!keepMic) tutStopListen();
+  tutStopListen();
   if (sy) {
     sy.shown = 1e9;
     tutGrow(sy);
@@ -24189,8 +24189,6 @@ function tutSpeakPart(sy) {
     const t0 = Date.now();
     sy.shown = Math.max(sy.shown, sy.base + 1);
     tutGrow();
-    // with the microphone on, keep an ear open: the child can cut in while he talks
-    if (T.hands && !T.rec) tutListen();
     // no word marks from this phone: show the words at the pace of speech, never ahead of the end of the sentence
     clearInterval(sy.tick);
     sy.tick = setInterval(() => {
@@ -24253,45 +24251,26 @@ function tutAfterTalk() {
   if (T.hands) tutListen();
   if (T.more) tutTurn("", false, true);
 }
-// is this just the phone's microphone hearing IAm's own voice? (nearly all its words are ones he is saying)
-function tutEcho(heard, i) {
-  const w = (t) =>
-      String(t)
-        .toLowerCase()
-        .match(/[a-z']+/g) || [],
-    mine = new Set(w(tutName(TUT.chat[i].t))),
-    h = w(heard);
-  return h.length < 2 || h.filter((x) => !mine.has(x)).length / h.length < 0.4;
-}
 function tutListen() {
   const T = TUT,
     d = document.getElementById("fxTutor"),
     ta = d.querySelector("textarea");
-  if (!TUT_RECOGNISE || !d.open || T.rec) return;
+  if (!TUT_RECOGNISE || !d.open || T.rec || T.say) return;
   const r = new TUT_RECOGNISE();
   r.lang = "en-IN";
   r.interimResults = true;
   r.continuous = false;
   T.rec = r;
-  let heard = "",
-    echo = false;
+  let heard = "";
   r.onresult = (e) => {
     heard = [...e.results].map((x) => x[0].transcript).join(" ");
-    // while he is talking, only the child's own words cut in; his voice coming back through the microphone doesn't
-    if (T.say && tutEcho(heard, T.say.i)) {
-      echo = true;
-      return;
-    }
-    if (T.say) tutStopTalk(true);
-    echo = false;
     ta.value = heard;
   };
   r.onend = () => {
     if (T.rec !== r) return;
     T.rec = null;
-    if (echo) heard = "";
-    // still talking or thinking: keep an ear open, and don't count it as a quiet listen
-    if (!heard.trim() && (T.say || T.busy || echo)) return T.hands && setTimeout(tutListen, 300);
+    // he is thinking: keep an ear open, and don't count it as a quiet listen
+    if (!heard.trim() && T.busy) return T.hands && setTimeout(tutListen, 300);
     T.quiet = heard.trim() ? 0 : (T.quiet || 0) + 1;
     if (heard.trim()) return tutSend();
     if (T.hands && T.quiet < TUT_SILENT) return setTimeout(tutListen, 300);
