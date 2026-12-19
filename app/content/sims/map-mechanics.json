@@ -1,0 +1,26 @@
+{
+  "sci.motion.swings-and-pendulums": [
+    {
+      "id": "pendulum-lab",
+      "title": "Pendulum lab",
+      "why": "Change the string, the weight, the start angle and the planet, and see which of them changes the time of a swing."
+    }
+  ],
+  "sci.forces.simple-machines": [
+    {
+      "id": "lever-balance",
+      "title": "Balance the see-saw",
+      "why": "Slide the fulcrum and the seats and find that a longer arm needs less push."
+    },
+    {
+      "id": "gears-turn",
+      "title": "Gears: turn one, the other turns back",
+      "why": "Turn one gear and watch the other turn the opposite way, slower or faster by the number of teeth."
+    },
+    {
+      "id": "lever-families",
+      "title": "Three families of levers",
+      "why": "Move the fulcrum, the load and the hand, and see which family the lever is in and how hard you must push."
+    }
+  ]
+}
