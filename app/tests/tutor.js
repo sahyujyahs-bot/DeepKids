@@ -300,20 +300,24 @@ const ID = "sci.food.healthy-food.L1";
   await p.waitForTimeout(900);
   ok(
     "IAm offers the lesson in a cloud, and welcomes the child back",
-    await p.evaluate(() => /Welcome back/.test(document.querySelector("#fxDlg .tutoffer .fxm")?.innerText || "")),
+    await p.evaluate(() => /Welcome back/.test(document.querySelector(".tutoffer .fxm")?.innerText || "")),
+  );
+  ok(
+    "only the lion already on screen asks: no second one",
+    await p.evaluate(() => !document.querySelector(".tutoffer .iam") && !!document.getElementById("fxFab")),
   );
   await p.click('#fxDlg [data-fx="tutorno"]');
-  ok("Not now takes the cloud away", !(await p.$("#fxDlg .tutoffer")));
+  ok("Not now takes the cloud away", !(await p.$(".tutoffer")));
   await p.evaluate((id) => fxOpen(id), ID);
   await p.waitForTimeout(700);
-  ok("he does not ask again for the same unit", !(await p.$("#fxDlg .tutoffer")));
+  ok("he does not ask again for the same unit", !(await p.$(".tutoffer")));
   await p.evaluate((id) => (ui.tutOffered = new Set()) && fxOpen(id), ID);
   await p.waitForTimeout(900);
   await p.click('#fxDlg [data-fx="tutoryes"]');
   await p.waitForTimeout(300);
   ok(
     "Yes opens the lesson",
-    await p.evaluate(() => document.getElementById("fxTutor").open && !document.querySelector("#fxDlg .tutoffer")),
+    await p.evaluate(() => document.getElementById("fxTutor").open && !document.querySelector(".tutoffer")),
   );
   // the running count of credits in the lesson
   await p.evaluate(() => {

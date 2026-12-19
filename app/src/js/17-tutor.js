@@ -549,7 +549,7 @@ function tutUnlock() {
 const tutNameless = (t) =>
   S.child ? t.replace(new RegExp(`\\b${S.child.replace(/\W/g, "\\$&")}\\b`, "gi"), "my friend") : t;
 function tutClip(sy, i) {
-  return (sy.clips[i] ||= window.DK_PLATFORM.speak(tutNameless(sy.parts[i]), S.tutorVoice, S.tutorPlain));
+  return (sy.clips[i] ||= window.DK_PLATFORM.speak(tutNameless(sy.parts[i]), S.tutorVoice));
 }
 // ask for this sentence's sound and the next one's
 function tutPrefetch(sy) {
@@ -565,7 +565,7 @@ function tutPhoneVoice(sy) {
 }
 // a button on the first card, so a parent can hear that this phone speaks before starting
 function tutHear() {
-  if (tutGoogle()) return tutHearVoices();
+  if (tutGoogle()) return tutHearGoogle();
   if (!("speechSynthesis" in window))
     return toast("This phone's browser can't speak. IAm's words will show to read.", 5000);
   if (speechSynthesis.speaking) speechSynthesis.cancel();
@@ -582,27 +582,15 @@ function tutHear() {
   };
   speechSynthesis.speak(u);
 }
-// the test button plays IAm's voice choices one after the other, named, so the family can say which they like
-const TUT_VOICES = ["Orus", "Alnilam", "Algenib", "Charon"];
-async function tutHearVoices() {
+// the test button, with IAm's own voice
+async function tutHearGoogle() {
   tutUnlock();
   const a = tutAudio();
   try {
-    for (const [i, v] of TUT_VOICES.entries()) {
-      toast(`Voice ${i + 1}: ${v}`, 6000);
-      const blob = await window.DK_PLATFORM.speak(
-        "Namaste, I am IAm. Is there water hiding inside a biscuit? Think about it, and tell me what you guess.",
-        v,
-        S.tutorPlain,
-      );
-      URL.revokeObjectURL(a.src);
-      a.src = URL.createObjectURL(blob);
-      await new Promise((done, fail) => {
-        a.onended = done;
-        a.onerror = fail;
-        a.play().catch(fail);
-      });
-    }
+    const blob = await window.DK_PLATFORM.speak("Hello, I am IAm. Can you hear me?", S.tutorVoice);
+    URL.revokeObjectURL(a.src);
+    a.src = URL.createObjectURL(blob);
+    await a.play();
   } catch (e) {
     TUT.nog = true;
     toast("IAm's new voice isn't answering. The phone's voice will be used.", 6000);
@@ -726,26 +714,31 @@ function tutDialog() {
   });
   return d;
 }
-// when a unit opens, IAm offers to teach it: a cloud by his face, said aloud; once for each unit while the app stays open
+// when a unit opens, the lion already on screen offers to teach it: a cloud by him, said aloud; once for each unit while the app stays open
 function tutOffer(u) {
-  if (!fxAIOn() || ui.tutOffered?.has(u.id)) return;
+  const fab = document.getElementById("fxFab");
+  if (!fab || !fxAIOn() || ui.tutOffered?.has(u.id)) return;
   (ui.tutOffered ||= new Set()).add(u.id);
   const say = tutSt().units[u.id]?.ts
-    ? "Welcome back! Shall we carry on with this lesson?"
-    : "Hello! Shall I teach you this lesson?";
-  document
-    .getElementById("fxDlg")
-    .insertAdjacentHTML(
-      "beforeend",
-      `<div class="tutoffer">${iamFace("big")}<div class="fxm ai">${say}<div class="row"><button class="btn sm" data-fx="tutoryes">Yes, teach me</button><button class="btn line sm" data-fx="tutorno">Not now</button></div></div></div>`,
-    );
+      ? "Welcome back! Shall we carry on with this lesson?"
+      : "Hello! Shall I teach you this lesson?",
+    r = fab.getBoundingClientRect(),
+    w = Math.min(300, innerWidth - 24),
+    cloud = document.createElement("div");
+  cloud.className = "tutoffer";
+  cloud.style.setProperty("--x", Math.min(Math.max(12, r.left + r.width / 2 - w / 2), innerWidth - w - 12) + "px");
+  cloud.style.setProperty("--y", (r.top > 160 ? r.top - 8 : r.bottom + 8) + "px");
+  cloud.style.setProperty("--w", w + "px");
+  cloud.classList.toggle("below", r.top <= 160);
+  cloud.innerHTML = `<div class="fxm ai">${say}<div class="row"><button class="btn sm" data-fx="tutoryes">Yes, teach me</button><button class="btn line sm" data-fx="tutorno">Not now</button></div></div>`;
+  fab.parentElement.appendChild(cloud);
   if (!S.tutorMute && "speechSynthesis" in window) {
     speechSynthesis.cancel();
     speechSynthesis.speak(voxUtter(say));
   }
 }
 function tutOfferAnswer(u, yes) {
-  document.querySelector("#fxDlg .tutoffer")?.remove();
+  document.querySelector(".tutoffer")?.remove();
   if ("speechSynthesis" in window) speechSynthesis.cancel();
   if (yes) fxTutor(u);
 }

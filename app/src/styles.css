@@ -4917,16 +4917,18 @@ dialog .fxfab {
   font-size: var(--fs-3);
 }
 .tutoffer {
-  position: absolute;
-  left: 12px;
-  right: 12px;
-  bottom: calc(14px + env(safe-area-inset-bottom, 0));
-  z-index: 5;
-  display: flex;
-  align-items: flex-end;
-  gap: 8px;
+  position: fixed;
+  left: var(--x);
+  top: var(--y);
+  width: var(--w);
+  z-index: 56;
+  transform: translateY(-100%);
+}
+.tutoffer.below {
+  transform: none;
 }
 .tutoffer .fxm {
+  max-width: 100%;
   box-shadow: var(--shadow);
 }
 .fxchead .tutcr {
