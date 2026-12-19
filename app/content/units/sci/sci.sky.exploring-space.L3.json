@@ -474,7 +474,11 @@
       },
       {
        "f": "Name India's first satellite.",
-       "b": "Aryabhata"
+       "b": "Aryabhata",
+       "img": {
+        "src": "media/cards/exploring-space-L3-g1-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Who was the first Indian in space?",
@@ -607,15 +611,27 @@
      "items": [
       {
        "f": "There is no gravity on the space station.",
-       "b": "MYTH: gravity there is about nine tenths as strong as on the ground"
+       "b": "MYTH: gravity there is about nine tenths as strong as on the ground",
+       "img": {
+        "src": "media/cards/exploring-space-L3-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A rocket must carry its own oxygen.",
-       "b": "REAL"
+       "b": "REAL",
+       "img": {
+        "src": "media/cards/exploring-space-L3-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Space begins about 100 km above the ground.",
-       "b": "REAL"
+       "b": "REAL",
+       "img": {
+        "src": "media/cards/exploring-space-L3-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A telescope's main job is to make things look bigger.",
@@ -639,7 +655,11 @@
       },
       {
        "f": "India's Chandrayaan-3 landed near the Moon's south pole.",
-       "b": "REAL"
+       "b": "REAL",
+       "img": {
+        "src": "media/cards/exploring-space-L3-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You can hear a rocket roaring in space.",
@@ -647,7 +667,11 @@
       },
       {
        "f": "Mangalyaan reached Mars on India's first try.",
-       "b": "REAL"
+       "b": "REAL",
+       "img": {
+        "src": "media/cards/exploring-space-L3-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rocket parts were once carried on bicycles at Thumba.",
@@ -655,7 +679,11 @@
       },
       {
        "f": "A bigger telescope can see fainter stars.",
-       "b": "REAL"
+       "b": "REAL",
+       "img": {
+        "src": "media/cards/exploring-space-L3-g2-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Kalpana Chawla was born in Karnal, in Haryana.",

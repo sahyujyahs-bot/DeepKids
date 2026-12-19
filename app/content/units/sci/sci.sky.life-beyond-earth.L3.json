@@ -437,7 +437,11 @@
       },
       {
        "f": "A steel pot of curd at room temperature.",
-       "b": "YES. Curd bacteria live and grow here, in the liquid part of the curd."
+       "b": "YES. Curd bacteria live and grow here, in the liquid part of the curd.",
+       "img": {
+        "src": "media/cards/life-beyond-earth-L3-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The inside of your mouth.",
@@ -611,7 +615,11 @@
       },
       {
        "f": "Microbes beside deep-sea vents, growing above 100 degrees",
-       "b": "HOT"
+       "b": "HOT",
+       "img": {
+        "src": "media/cards/life-beyond-earth-L3-g2-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The orange and yellow microbe mats round a hot spring",
@@ -619,7 +627,11 @@
       },
       {
        "f": "Bacteria in Lake Vida, Antarctica",
-       "b": "COLD and SALTY. Stand between the two corners."
+       "b": "COLD and SALTY. Stand between the two corners.",
+       "img": {
+        "src": "media/cards/life-beyond-earth-L3-g2-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Algae living in the brine channels of sea ice",
@@ -643,7 +655,11 @@
       },
       {
        "f": "Microbes in the dry Atacama Desert in Chile",
-       "b": "DRY"
+       "b": "DRY",
+       "img": {
+        "src": "media/cards/life-beyond-earth-L3-g2-1-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Emperor penguins in Antarctica",

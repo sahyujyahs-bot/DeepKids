@@ -119,6 +119,10 @@
   "src": "media/img/sci.plants.inside-plants.L5/setup.e2.2.webp",
   "drawn": true
  },
+ "story.5": {
+  "src": "media/img/sci.plants.inside-plants.L5/story.5.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.plants.inside-plants.L5/summary.webp",
   "drawn": true
@@ -153,6 +157,10 @@
  },
  "term.15": {
   "src": "media/img/sci.plants.inside-plants.L5/term.15.webp",
+  "drawn": true
+ },
+ "term.16": {
+  "src": "media/img/sci.plants.inside-plants.L5/term.16.webp",
   "drawn": true
  },
  "term.17": {

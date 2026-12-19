@@ -393,11 +393,19 @@
       },
       {
        "f": "Make a shadow with a sharp, crisp edge.",
-       "b": "Hint: hold your hand close to the wall."
+       "b": "Hint: hold your hand close to the wall.",
+       "img": {
+        "src": "media/cards/shadows-L2-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Make a shadow with a soft, fuzzy edge.",
-       "b": "Hint: hold your hand close to the torch."
+       "b": "Hint: hold your hand close to the torch.",
+       "img": {
+        "src": "media/cards/shadows-L2-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Make a shadow that points to the door.",
@@ -409,7 +417,11 @@
       },
       {
        "f": "Make a round shadow with a steel plate.",
-       "b": "Hint: hold the plate so its flat face looks at the torch."
+       "b": "Hint: hold the plate so its flat face looks at the torch.",
+       "img": {
+        "src": "media/cards/shadows-L2-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Make a thin line shadow with the same steel plate.",
@@ -417,7 +429,11 @@
       },
       {
        "f": "Make two shadows of one spoon.",
-       "b": "Hint: ask a grown-up to switch on a second light."
+       "b": "Hint: ask a grown-up to switch on a second light.",
+       "img": {
+        "src": "media/cards/shadows-L2-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Make your hand's shadow reach the top of the wall.",
@@ -516,11 +532,19 @@
      "items": [
       {
        "f": "Giant!",
-       "b": "Step close to the torch. Your shadow grows big."
+       "b": "Step close to the torch. Your shadow grows big.",
+       "img": {
+        "src": "media/cards/shadows-L2-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tiny!",
-       "b": "Step close to the wall. Your shadow shrinks."
+       "b": "Step close to the wall. Your shadow shrinks.",
+       "img": {
+        "src": "media/cards/shadows-L2-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Gone!",
@@ -528,11 +552,19 @@
       },
       {
        "f": "Sharp!",
-       "b": "Stand close to the wall. The edge of your shadow gets crisp."
+       "b": "Stand close to the wall. The edge of your shadow gets crisp.",
+       "img": {
+        "src": "media/cards/shadows-L2-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fuzzy!",
-       "b": "Stand close to the torch. The edge of your shadow goes soft."
+       "b": "Stand close to the torch. The edge of your shadow goes soft.",
+       "img": {
+        "src": "media/cards/shadows-L2-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Thin!",

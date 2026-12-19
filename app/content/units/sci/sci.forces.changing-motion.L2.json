@@ -949,7 +949,11 @@
       },
       {
        "f": "You squeeze half a lemon over your rasam.",
-       "b": "Shape. Your squeeze squashes the lemon and pushes out the juice."
+       "b": "Shape. Your squeeze squashes the lemon and pushes out the juice.",
+       "img": {
+        "src": "media/cards/changing-motion-L2-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cyclist squeezes the brakes before the signal.",
@@ -957,7 +961,11 @@
       },
       {
        "f": "An auto-rickshaw turns left at the corner.",
-       "b": "Direction. The turned front wheel pushes on the road, and the road pushes the auto round."
+       "b": "Direction. The turned front wheel pushes on the road, and the road pushes the auto round.",
+       "img": {
+        "src": "media/cards/changing-motion-L2-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A football rolls onto a rug and slows down.",

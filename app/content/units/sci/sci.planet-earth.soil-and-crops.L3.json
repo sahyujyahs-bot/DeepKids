@@ -635,51 +635,99 @@
      "items": [
       {
        "f": "A pebble",
-       "b": "Sinks at once"
+       "b": "Sinks at once",
+       "img": {
+        "src": "media/cards/soil-and-crops-L3-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pinch of sand",
-       "b": "Sinks at once"
+       "b": "Sinks at once",
+       "img": {
+        "src": "media/cards/soil-and-crops-L3-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pinch of atta",
-       "b": "Settles slowly, and the water goes cloudy"
+       "b": "Settles slowly, and the water goes cloudy",
+       "img": {
+        "src": "media/cards/soil-and-crops-L3-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A dry leaf",
-       "b": "Floats"
+       "b": "Floats",
+       "img": {
+        "src": "media/cards/soil-and-crops-L3-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pinch of clay from a potter",
-       "b": "Settles very slowly"
+       "b": "Settles very slowly",
+       "img": {
+        "src": "media/cards/soil-and-crops-L3-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A dry twig",
-       "b": "Floats"
+       "b": "Floats",
+       "img": {
+        "src": "media/cards/soil-and-crops-L3-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel spoon",
-       "b": "Sinks at once"
+       "b": "Sinks at once",
+       "img": {
+        "src": "media/cards/soil-and-crops-L3-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pinch of rice flour",
-       "b": "Settles slowly, and the water goes cloudy"
+       "b": "Settles slowly, and the water goes cloudy",
+       "img": {
+        "src": "media/cards/soil-and-crops-L3-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bit of dried cocopeat from a nursery",
-       "b": "Floats"
+       "b": "Floats",
+       "img": {
+        "src": "media/cards/soil-and-crops-L3-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pinch of chalk powder",
-       "b": "Settles slowly"
+       "b": "Settles slowly",
+       "img": {
+        "src": "media/cards/soil-and-crops-L3-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A small dead root from a pot",
-       "b": "Floats"
+       "b": "Floats",
+       "img": {
+        "src": "media/cards/soil-and-crops-L3-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A grain of uncooked rice",
-       "b": "Sinks at once"
+       "b": "Sinks at once",
+       "img": {
+        "src": "media/cards/soil-and-crops-L3-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

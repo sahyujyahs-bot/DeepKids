@@ -592,19 +592,35 @@
      "items": [
       {
        "f": "Your heartbeat",
-       "b": "About 1 second"
+       "b": "About 1 second",
+       "img": {
+        "src": "media/cards/history-of-astronomy-L3-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Your breath",
-       "b": "About 4 seconds"
+       "b": "About 4 seconds",
+       "img": {
+        "src": "media/cards/history-of-astronomy-L3-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "One nazhigai, the ghati bowl sinking",
-       "b": "24 minutes"
+       "b": "24 minutes",
+       "img": {
+        "src": "media/cards/history-of-astronomy-L3-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Day and night, one turn of the Earth",
-       "b": "24 hours"
+       "b": "24 hours",
+       "img": {
+        "src": "media/cards/history-of-astronomy-L3-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon coming back to the same star group, a nakshatra",
@@ -616,15 +632,27 @@
       },
       {
        "f": "Full Moon to full Moon",
-       "b": "About 29 and a half days"
+       "b": "About 29 and a half days",
+       "img": {
+        "src": "media/cards/history-of-astronomy-L3-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Sun's year and the seasons",
-       "b": "About 365 days"
+       "b": "About 365 days",
+       "img": {
+        "src": "media/cards/history-of-astronomy-L3-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Venus back in the morning sky",
-       "b": "About 584 days"
+       "b": "About 584 days",
+       "img": {
+        "src": "media/cards/history-of-astronomy-L3-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Indian calendars adding an extra month",
@@ -632,11 +660,19 @@
       },
       {
        "f": "A similar eclipse coming back",
-       "b": "About 18 years"
+       "b": "About 18 years",
+       "img": {
+        "src": "media/cards/history-of-astronomy-L3-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Halley's Comet coming back",
-       "b": "About 76 years"
+       "b": "About 76 years",
+       "img": {
+        "src": "media/cards/history-of-astronomy-L3-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

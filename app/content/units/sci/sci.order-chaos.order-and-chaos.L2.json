@@ -903,11 +903,19 @@
      "items": [
       {
        "f": "A paper ball dropped over a circle",
-       "b": "Same again. It lands near the same spot every time."
+       "b": "Same again. It lands near the same spot every time.",
+       "img": {
+        "src": "media/cards/order-and-chaos-L2-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A dry leaf falling from a tree",
-       "b": "Never twice. The air pushes it somewhere new."
+       "b": "Never twice. The air pushes it somewhere new.",
+       "img": {
+        "src": "media/cards/order-and-chaos-L2-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A kolam drawn around nine dots",
@@ -919,23 +927,43 @@
       },
       {
        "f": "A raindrop splashing on a step",
-       "b": "Never twice. Each splash breaks into different dots."
+       "b": "Never twice. Each splash breaks into different dots.",
+       "img": {
+        "src": "media/cards/order-and-chaos-L2-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pencils lined up from short to long",
-       "b": "Same again. The rule tells you where each pencil goes."
+       "b": "Same again. The rule tells you where each pencil goes.",
+       "img": {
+        "src": "media/cards/order-and-chaos-L2-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rajma beans tipped out of a tumbler",
-       "b": "Never twice. They land in a new heap each time."
+       "b": "Never twice. They land in a new heap each time.",
+       "img": {
+        "src": "media/cards/order-and-chaos-L2-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Sun rising in the east",
-       "b": "Same again. It rises in the east every morning."
+       "b": "Same again. It rises in the east every morning.",
+       "img": {
+        "src": "media/cards/order-and-chaos-L2-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The shape of a cloud",
-       "b": "Never twice. Clouds keep changing shape."
+       "b": "Never twice. Clouds keep changing shape.",
+       "img": {
+        "src": "media/cards/order-and-chaos-L2-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A clap pattern: clap, clap, stamp",
@@ -943,7 +971,11 @@
       },
       {
        "f": "Smoke curling up from an agarbatti",
-       "b": "Never twice. The smoke swirls a new way each moment."
+       "b": "Never twice. The smoke swirls a new way each moment.",
+       "img": {
+        "src": "media/cards/order-and-chaos-L2-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Steel tumblers stacked one inside another",
@@ -951,11 +983,19 @@
       },
       {
        "f": "Milk splashing as it is poured",
-       "b": "Never twice. Every splash is different."
+       "b": "Never twice. Every splash is different.",
+       "img": {
+        "src": "media/cards/order-and-chaos-L2-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A saree border: red, blue, red, blue",
-       "b": "Same again. The pattern repeats."
+       "b": "Same again. The pattern repeats.",
+       "img": {
+        "src": "media/cards/order-and-chaos-L2-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A feather drifting down",
@@ -963,11 +1003,19 @@
       },
       {
        "f": "A clock ticking every second",
-       "b": "Same again. It ticks at the same beat."
+       "b": "Same again. It ticks at the same beat.",
+       "img": {
+        "src": "media/cards/order-and-chaos-L2-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Waves on the beach at Marina in Chennai",
-       "b": "Never twice. No two waves are exactly the same."
+       "b": "Never twice. No two waves are exactly the same.",
+       "img": {
+        "src": "media/cards/order-and-chaos-L2-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

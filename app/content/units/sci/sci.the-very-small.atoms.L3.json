@@ -627,11 +627,19 @@
       },
       {
        "f": "🏔️ Mount Everest",
-       "b": "4. Nearly 9 kilometres high"
+       "b": "4. Nearly 9 kilometres high",
+       "img": {
+        "src": "media/cards/atoms-L3-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "🏏 A cricket pitch",
-       "b": "5. About 20 metres long"
+       "b": "5. About 20 metres long",
+       "img": {
+        "src": "media/cards/atoms-L3-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "🐘 An Indian elephant",
@@ -647,7 +655,11 @@
       },
       {
        "f": "🏏 A cricket bat",
-       "b": "8. Just under 1 metre long"
+       "b": "8. Just under 1 metre long",
+       "img": {
+        "src": "media/cards/atoms-L3-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "🍌 A banana",
@@ -659,7 +671,11 @@
       },
       {
        "f": "🪙 A one-rupee coin",
-       "b": "10. 2 centimetres across"
+       "b": "10. 2 centimetres across",
+       "img": {
+        "src": "media/cards/atoms-L3-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "🐜 An ant",
@@ -671,43 +687,83 @@
       },
       {
        "f": "🌱 A mustard seed",
-       "b": "12. About 1 millimetre across"
+       "b": "12. About 1 millimetre across",
+       "img": {
+        "src": "media/cards/atoms-L3-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "🧂 A grain of salt",
-       "b": "13. About one third of a millimetre"
+       "b": "13. About one third of a millimetre",
+       "img": {
+        "src": "media/cards/atoms-L3-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "💇 The width of a hair",
-       "b": "14. About one tenth of a millimetre"
+       "b": "14. About one tenth of a millimetre",
+       "img": {
+        "src": "media/cards/atoms-L3-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "🩸 A red blood cell",
-       "b": "15. A little less than one hundredth of a millimetre"
+       "b": "15. A little less than one hundredth of a millimetre",
+       "img": {
+        "src": "media/cards/atoms-L3-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "🧫 A bacterium",
-       "b": "16. About 2 thousandths of a millimetre"
+       "b": "16. About 2 thousandths of a millimetre",
+       "img": {
+        "src": "media/cards/atoms-L3-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "🦠 A virus",
-       "b": "17. About one ten-thousandth of a millimetre"
+       "b": "17. About one ten-thousandth of a millimetre",
+       "img": {
+        "src": "media/cards/atoms-L3-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "💧 A water molecule",
-       "b": "18. About 3 ten-millionths of a millimetre"
+       "b": "18. About 3 ten-millionths of a millimetre",
+       "img": {
+        "src": "media/cards/atoms-L3-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "⚛️ A hydrogen atom",
-       "b": "19. About one ten-millionth of a millimetre"
+       "b": "19. About one ten-millionth of a millimetre",
+       "img": {
+        "src": "media/cards/atoms-L3-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "🔵 The nucleus of a carbon atom",
-       "b": "20. Tens of thousands of times smaller than its atom"
+       "b": "20. Tens of thousands of times smaller than its atom",
+       "img": {
+        "src": "media/cards/atoms-L3-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "➕ A proton",
-       "b": "21. Smaller still, about a third of a carbon nucleus"
+       "b": "21. Smaller still, about a third of a carbon nucleus",
+       "img": {
+        "src": "media/cards/atoms-L3-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "⚡ An electron",

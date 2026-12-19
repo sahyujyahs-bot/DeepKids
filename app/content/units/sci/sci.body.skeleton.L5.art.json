@@ -95,6 +95,10 @@
   "src": "media/img/sci.body.skeleton.L5/setup.e1.0.webp",
   "drawn": true
  },
+ "story.0": {
+  "src": "media/img/sci.body.skeleton.L5/story.0.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.body.skeleton.L5/summary.webp",
   "credit": "Sklmsta · CC0 · Wikimedia Commons"
@@ -121,6 +125,10 @@
  },
  "term.13": {
   "src": "media/img/sci.body.skeleton.L5/term.13.webp",
+  "drawn": true
+ },
+ "term.14": {
+  "src": "media/img/sci.body.skeleton.L5/term.14.webp",
   "drawn": true
  },
  "term.15": {

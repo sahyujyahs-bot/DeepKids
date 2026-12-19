@@ -859,51 +859,99 @@
      "items": [
       {
        "f": "A kite string tangle",
-       "b": "Trap card. Birds get caught. Snip it and wind it up."
+       "b": "Trap card. Birds get caught. Snip it and wind it up.",
+       "img": {
+        "src": "media/cards/caring-L2-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A rubber band",
-       "b": "Trap card. A small loop can close round a bird's foot. Snip it."
+       "b": "Trap card. A small loop can close round a bird's foot. Snip it.",
+       "img": {
+        "src": "media/cards/caring-L2-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mask with ear loops",
-       "b": "Trap card. Snip the loops before you throw it away."
+       "b": "Trap card. Snip the loops before you throw it away.",
+       "img": {
+        "src": "media/cards/caring-L2-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plastic bag with peels inside",
-       "b": "Swallow card. Cows eat it for the food smell. Empty peels into wet waste."
+       "b": "Swallow card. Cows eat it for the food smell. Empty peels into wet waste.",
+       "img": {
+        "src": "media/cards/caring-L2-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A floating plastic bag",
-       "b": "Swallow card. A turtle may think the bag is a jellyfish."
+       "b": "Swallow card. A turtle may think the bag is a jellyfish.",
+       "img": {
+        "src": "media/cards/caring-L2-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bottle cap",
-       "b": "Swallow card. Sea birds may swallow small bright plastic bits."
+       "b": "Swallow card. Sea birds may swallow small bright plastic bits.",
+       "img": {
+        "src": "media/cards/caring-L2-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A broken glass bottle",
-       "b": "Cut card. A dog or a cow can cut a paw or a foot."
+       "b": "Cut card. A dog or a cow can cut a paw or a foot.",
+       "img": {
+        "src": "media/cards/caring-L2-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A soggy newspaper",
-       "b": "Safer card. Wet paper tears and rots away soon. Still, put it in the bin."
+       "b": "Safer card. Wet paper tears and rots away soon. Still, put it in the bin.",
+       "img": {
+        "src": "media/cards/caring-L2-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A banana peel",
-       "b": "Safer card. Peels rot into soil. They belong in the wet waste or compost."
+       "b": "Safer card. Peels rot into soil. They belong in the wet waste or compost.",
+       "img": {
+        "src": "media/cards/caring-L2-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An old fishing net",
-       "b": "Trap card. Turtles and fish get caught in lost nets."
+       "b": "Trap card. Turtles and fish get caught in lost nets.",
+       "img": {
+        "src": "media/cards/caring-L2-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A chips packet",
-       "b": "Swallow card. Animals lick it for the salt and oil, and may swallow it."
+       "b": "Swallow card. Animals lick it for the salt and oil, and may swallow it.",
+       "img": {
+        "src": "media/cards/caring-L2-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cotton thread",
-       "b": "Safer card. Cotton breaks more easily and rots away. Still, pick it up."
+       "b": "Safer card. Cotton breaks more easily and rots away. Still, pick it up.",
+       "img": {
+        "src": "media/cards/caring-L2-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1037,11 +1085,19 @@
       },
       {
        "f": "A cloth bag for shopping",
-       "b": "Take 1 litter token off the lake."
+       "b": "Take 1 litter token off the lake.",
+       "img": {
+        "src": "media/cards/caring-L2-g2-2-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A drain full of plastic",
-       "b": "Move the raincloud 2 steps along the rain track."
+       "b": "Move the raincloud 2 steps along the rain track.",
+       "img": {
+        "src": "media/cards/caring-L2-g2-2-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A school clean-up day",
@@ -1049,11 +1105,19 @@
       },
       {
        "f": "Kites flown with nylon string",
-       "b": "Move the raincloud 1 step along the rain track."
+       "b": "Move the raincloud 1 step along the rain track.",
+       "img": {
+        "src": "media/cards/caring-L2-g2-2-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Bins with lids by the lake",
-       "b": "Take 1 litter token off the lake."
+       "b": "Take 1 litter token off the lake.",
+       "img": {
+        "src": "media/cards/caring-L2-g2-2-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Waste thrown in the lake",
@@ -1061,7 +1125,11 @@
       },
       {
        "f": "Cotton string for kites",
-       "b": "Take 1 litter token off the lake."
+       "b": "Take 1 litter token off the lake.",
+       "img": {
+        "src": "media/cards/caring-L2-g2-2-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

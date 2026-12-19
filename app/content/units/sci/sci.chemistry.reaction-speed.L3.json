@@ -1402,31 +1402,59 @@
      "items": [
       {
        "f": "A cracker bangs",
-       "b": "Less than a second"
+       "b": "Less than a second",
+       "img": {
+        "src": "media/cards/reaction-speed-L3-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A match head flares",
-       "b": "About a second"
+       "b": "About a second",
+       "img": {
+        "src": "media/cards/reaction-speed-L3-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Baking soda fizzes in lemon juice",
-       "b": "A few seconds"
+       "b": "A few seconds",
+       "img": {
+        "src": "media/cards/reaction-speed-L3-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A papad roasts on a flame",
-       "b": "About 10 seconds"
+       "b": "About 10 seconds",
+       "img": {
+        "src": "media/cards/reaction-speed-L3-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A sparkler burns from end to end",
-       "b": "Under a minute"
+       "b": "Under a minute",
+       "img": {
+        "src": "media/cards/reaction-speed-L3-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Raw potato makes hydrogen peroxide foam",
-       "b": "About a minute"
+       "b": "About a minute",
+       "img": {
+        "src": "media/cards/reaction-speed-L3-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A dosa browns on the tava",
-       "b": "About 2 minutes"
+       "b": "About 2 minutes",
+       "img": {
+        "src": "media/cards/reaction-speed-L3-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Eggshell powder stops fizzing in vinegar",
@@ -1434,7 +1462,11 @@
       },
       {
        "f": "Idli batter rises",
-       "b": "8 to 12 hours"
+       "b": "8 to 12 hours",
+       "img": {
+        "src": "media/cards/reaction-speed-L3-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A big eggshell piece goes soft in vinegar",
@@ -1446,11 +1478,19 @@
       },
       {
        "f": "A banana skin gets brown spots",
-       "b": "4 to 5 days"
+       "b": "4 to 5 days",
+       "img": {
+        "src": "media/cards/reaction-speed-L3-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An iron balcony grill rusts",
-       "b": "Months"
+       "b": "Months",
+       "img": {
+        "src": "media/cards/reaction-speed-L3-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A silver anklet turns dark",
@@ -1458,7 +1498,11 @@
       },
       {
        "f": "A copper pot goes dull and dark",
-       "b": "Months"
+       "b": "Months",
+       "img": {
+        "src": "media/cards/reaction-speed-L3-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bronze statue turns green",

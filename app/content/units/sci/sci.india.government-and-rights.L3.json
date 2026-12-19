@@ -690,11 +690,19 @@
      "items": [
       {
        "f": "You buy a packet of biscuits.",
-       "b": "Pay 1 tax coin into the pot."
+       "b": "Pay 1 tax coin into the pot.",
+       "img": {
+        "src": "media/cards/government-and-rights-L3-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You buy a bottle of cooking oil.",
-       "b": "Pay 1 tax coin into the pot."
+       "b": "Pay 1 tax coin into the pot.",
+       "img": {
+        "src": "media/cards/government-and-rights-L3-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You eat a plate of poha at a restaurant.",
@@ -702,27 +710,51 @@
       },
       {
        "f": "You buy a new phone.",
-       "b": "Pay 3 tax coins into the pot."
+       "b": "Pay 3 tax coins into the pot.",
+       "img": {
+        "src": "media/cards/government-and-rights-L3-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You buy fresh vegetables at the market.",
-       "b": "Pay nothing. Fresh vegetables carry no GST."
+       "b": "Pay nothing. Fresh vegetables carry no GST.",
+       "img": {
+        "src": "media/cards/government-and-rights-L3-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You buy soap and toothpaste.",
-       "b": "Pay 1 tax coin into the pot."
+       "b": "Pay 1 tax coin into the pot.",
+       "img": {
+        "src": "media/cards/government-and-rights-L3-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You buy a cycle.",
-       "b": "Pay 2 tax coins into the pot."
+       "b": "Pay 2 tax coins into the pot.",
+       "img": {
+        "src": "media/cards/government-and-rights-L3-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You buy a school bag.",
-       "b": "Pay 1 tax coin into the pot."
+       "b": "Pay 1 tax coin into the pot.",
+       "img": {
+        "src": "media/cards/government-and-rights-L3-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You buy a TV.",
-       "b": "Pay 3 tax coins into the pot."
+       "b": "Pay 3 tax coins into the pot.",
+       "img": {
+        "src": "media/cards/government-and-rights-L3-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You buy loose rice, weighed out at the shop.",
@@ -730,7 +762,11 @@
       },
       {
        "f": "SPEND: Fix the road outside.",
-       "b": "Costs 6 coins from the pot."
+       "b": "Costs 6 coins from the pot.",
+       "img": {
+        "src": "media/cards/government-and-rights-L3-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "SPEND: Lunch for the school for a week.",
@@ -738,7 +774,11 @@
       },
       {
        "f": "SPEND: New street lights.",
-       "b": "Costs 4 coins from the pot."
+       "b": "Costs 4 coins from the pot.",
+       "img": {
+        "src": "media/cards/government-and-rights-L3-g2-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "SPEND: A nurse for the health centre.",
@@ -746,11 +786,19 @@
       },
       {
        "f": "SPEND: Clean the lake.",
-       "b": "Costs 5 coins from the pot."
+       "b": "Costs 5 coins from the pot.",
+       "img": {
+        "src": "media/cards/government-and-rights-L3-g2-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "SPEND: Books for every child.",
-       "b": "Costs 4 coins from the pot."
+       "b": "Costs 4 coins from the pot.",
+       "img": {
+        "src": "media/cards/government-and-rights-L3-g2-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

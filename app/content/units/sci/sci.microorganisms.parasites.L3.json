@@ -566,19 +566,35 @@
       },
       {
        "f": "A flea and a cat",
-       "b": "PARASITE. The flea lives in the cat's fur and drinks blood."
+       "b": "PARASITE. The flea lives in the cat's fur and drinks blood.",
+       "img": {
+        "src": "media/cards/parasites-L3-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A honeybee and a hibiscus flower",
-       "b": "NOT A PARASITE. The bee drinks nectar and carries pollen, so both gain."
+       "b": "NOT A PARASITE. The bee drinks nectar and carries pollen, so both gain.",
+       "img": {
+        "src": "media/cards/parasites-L3-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A tick and a cow",
-       "b": "PARASITE. The tick holds on to the cow's skin and drinks blood."
+       "b": "PARASITE. The tick holds on to the cow's skin and drinks blood.",
+       "img": {
+        "src": "media/cards/parasites-L3-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A tiger and a deer she hunts",
-       "b": "PREDATOR. The tiger kills and eats the deer."
+       "b": "PREDATOR. The tiger kills and eats the deer.",
+       "img": {
+        "src": "media/cards/parasites-L3-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A roundworm and a person",
@@ -594,7 +610,11 @@
       },
       {
        "f": "Dodder and a roadside plant they wrap round",
-       "b": "PARASITE. Dodder pushes suckers into the plant's stem and takes food from the stem."
+       "b": "PARASITE. Dodder pushes suckers into the plant's stem and takes food from the stem.",
+       "img": {
+        "src": "media/cards/parasites-L3-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A koel chick and the crows who feed them",
@@ -606,7 +626,11 @@
       },
       {
        "f": "An egret and the buffalo she rides on",
-       "b": "NOT A PARASITE. The egret eats insects the buffalo stirs up and takes no food from the buffalo."
+       "b": "NOT A PARASITE. The egret eats insects the buffalo stirs up and takes no food from the buffalo.",
+       "img": {
+        "src": "media/cards/parasites-L3-g2-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The malaria parasite and a person",
@@ -618,7 +642,11 @@
       },
       {
        "f": "A cat and a mouse she catches",
-       "b": "PREDATOR. The cat kills and eats the mouse."
+       "b": "PREDATOR. The cat kills and eats the mouse.",
+       "img": {
+        "src": "media/cards/parasites-L3-g2-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

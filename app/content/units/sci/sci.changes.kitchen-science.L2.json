@@ -313,11 +313,19 @@
      "items": [
       {
        "f": "Butter melts on hot dosa",
-       "b": "Goes back. Melted butter sets again when it is cold."
+       "b": "Goes back. Melted butter sets again when it is cold.",
+       "img": {
+        "src": "media/cards/kitchen-science-L2-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Chocolate melts in a hot hand",
-       "b": "Goes back. Put it in the fridge and it sets again."
+       "b": "Goes back. Put it in the fridge and it sets again.",
+       "img": {
+        "src": "media/cards/kitchen-science-L2-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Coconut oil turns white and solid on a cold morning",
@@ -325,7 +333,11 @@
       },
       {
        "f": "Ghee sets grainy in winter",
-       "b": "Goes back. Warm the jar and the ghee is runny again."
+       "b": "Goes back. Warm the jar and the ghee is runny again.",
+       "img": {
+        "src": "media/cards/kitchen-science-L2-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Steam from the cooker turns into drops on the lid",
@@ -333,35 +345,67 @@
       },
       {
        "f": "Water turns to ice in the freezer",
-       "b": "Goes back. The ice melts into water again."
+       "b": "Goes back. The ice melts into water again.",
+       "img": {
+        "src": "media/cards/kitchen-science-L2-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ice cream melts in a bowl",
-       "b": "Goes back, but not perfectly. It freezes again, but turns hard and icy."
+       "b": "Goes back, but not perfectly. It freezes again, but turns hard and icy.",
+       "img": {
+        "src": "media/cards/kitchen-science-L2-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rice is boiled soft",
-       "b": "Stays changed. The grains have absorbed water, and cold will not make them raw again."
+       "b": "Stays changed. The grains have absorbed water, and cold will not make them raw again.",
+       "img": {
+        "src": "media/cards/kitchen-science-L2-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Milk sets into curd",
-       "b": "Stays changed. Bacteria made the milk sour and thick."
+       "b": "Stays changed. Bacteria made the milk sour and thick.",
+       "img": {
+        "src": "media/cards/kitchen-science-L2-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Dosa batter cooks into a dosa",
-       "b": "Stays changed. A dosa cannot turn back into batter."
+       "b": "Stays changed. A dosa cannot turn back into batter.",
+       "img": {
+        "src": "media/cards/kitchen-science-L2-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Chapati dough cooks on a tawa",
-       "b": "Stays changed. A chapati cannot become dough again."
+       "b": "Stays changed. A chapati cannot become dough again.",
+       "img": {
+        "src": "media/cards/kitchen-science-L2-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Maize kernels pop into popcorn",
-       "b": "Stays changed. The water inside turned to steam and burst each kernel open."
+       "b": "Stays changed. The water inside turned to steam and burst each kernel open.",
+       "img": {
+        "src": "media/cards/kitchen-science-L2-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Butter is heated until it becomes ghee",
-       "b": "Stays changed. The water boiled away as steam, so it cannot be butter again."
+       "b": "Stays changed. The water boiled away as steam, so it cannot be butter again.",
+       "img": {
+        "src": "media/cards/kitchen-science-L2-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Onion is fried until it turns brown",
@@ -369,7 +413,11 @@
       },
       {
        "f": "Idli batter rises overnight",
-       "b": "Stays changed. Tiny living beings in the batter made gas bubbles."
+       "b": "Stays changed. Tiny living beings in the batter made gas bubbles.",
+       "img": {
+        "src": "media/cards/kitchen-science-L2-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lemon juice is stirred into hot milk to make paneer",

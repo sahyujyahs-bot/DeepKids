@@ -1060,7 +1060,11 @@
      "items": [
       {
        "f": "Someone pokes a key into a socket.",
-       "b": "Danger. Freeze and shout: Never poke anything into a socket."
+       "b": "Danger. Freeze and shout: Never poke anything into a socket.",
+       "img": {
+        "src": "media/cards/electrical-safety-L2-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Someone dries their hands on a towel, then switches on the light.",
@@ -1072,11 +1076,19 @@
       },
       {
        "f": "Someone changes the cells in the TV remote.",
-       "b": "Safe. Keep moving. Cells are weak and safe to hold."
+       "b": "Safe. Keep moving. Cells are weak and safe to hold.",
+       "img": {
+        "src": "media/cards/electrical-safety-L2-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Water is spilled next to the extension board.",
-       "b": "Danger. Freeze and shout: Move away. Call a grown-up."
+       "b": "Danger. Freeze and shout: Move away. Call a grown-up.",
+       "img": {
+        "src": "media/cards/electrical-safety-L2-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A grown-up holds the plug by its plastic body to unplug the mixer.",
@@ -1088,7 +1100,11 @@
       },
       {
        "f": "Crows sit on the wire outside.",
-       "b": "Safe for the crows. Keep moving. They touch only one wire."
+       "b": "Safe for the crows. Keep moving. They touch only one wire.",
+       "img": {
+        "src": "media/cards/electrical-safety-L2-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A wire is lying in a puddle after the rain.",

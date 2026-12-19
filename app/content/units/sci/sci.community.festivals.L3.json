@@ -628,11 +628,19 @@
      "items": [
       {
        "f": "Pongal",
-       "b": "Sun: 14 or 15 January every year"
+       "b": "Sun: 14 or 15 January every year",
+       "img": {
+        "src": "media/cards/festivals-L3-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Makara Sankranti",
-       "b": "Sun: 14 or 15 January every year"
+       "b": "Sun: 14 or 15 January every year",
+       "img": {
+        "src": "media/cards/festivals-L3-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Vishu",
@@ -640,11 +648,19 @@
       },
       {
        "f": "Christmas",
-       "b": "Sun: always 25 December"
+       "b": "Sun: always 25 December",
+       "img": {
+        "src": "media/cards/festivals-L3-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Independence Day",
-       "b": "Sun: always 15 August"
+       "b": "Sun: always 15 August",
+       "img": {
+        "src": "media/cards/festivals-L3-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Republic Day",
@@ -656,15 +672,27 @@
       },
       {
        "f": "Diwali",
-       "b": "Moon: a new moon night in October or November"
+       "b": "Moon: a new moon night in October or November",
+       "img": {
+        "src": "media/cards/festivals-L3-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Eid-ul-Fitr",
-       "b": "Moon: about 11 days earlier each year"
+       "b": "Moon: about 11 days earlier each year",
+       "img": {
+        "src": "media/cards/festivals-L3-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Holi",
-       "b": "Moon: a full moon day in February or March"
+       "b": "Moon: a full moon day in February or March",
+       "img": {
+        "src": "media/cards/festivals-L3-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Buddha Purnima",

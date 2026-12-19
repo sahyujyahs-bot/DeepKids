@@ -385,39 +385,75 @@
      "items": [
       {
        "f": "A rubber ball on a stone floor",
-       "b": "Bounce. The floor is hard and the rubber ball is elastic, so the ball squashes and springs back."
+       "b": "Bounce. The floor is hard and the rubber ball is elastic, so the ball squashes and springs back.",
+       "img": {
+        "src": "media/cards/physics-of-sport-L3-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A rubber ball on a pillow",
-       "b": "Thud. The pillow squashes instead of the ball, and springs back too slowly to push the ball up."
+       "b": "Thud. The pillow squashes instead of the ball, and springs back too slowly to push the ball up.",
+       "img": {
+        "src": "media/cards/physics-of-sport-L3-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A tennis ball on a cement road",
-       "b": "Bounce. The cement does not give way, so the ball squashes and springs back."
+       "b": "Bounce. The cement does not give way, so the ball squashes and springs back.",
+       "img": {
+        "src": "media/cards/physics-of-sport-L3-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A tennis ball on a sofa cushion",
-       "b": "Thud. The cushion squashes instead of the ball."
+       "b": "Thud. The cushion squashes instead of the ball.",
+       "img": {
+        "src": "media/cards/physics-of-sport-L3-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A ball of atta dough on the floor",
-       "b": "Thud. Dough does not spring back, so it stays squashed."
+       "b": "Thud. Dough does not spring back, so it stays squashed.",
+       "img": {
+        "src": "media/cards/physics-of-sport-L3-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plastic ball on a steel plate",
-       "b": "Bounce. The steel plate is hard, and the plastic ball springs back."
+       "b": "Bounce. The steel plate is hard, and the plastic ball springs back.",
+       "img": {
+        "src": "media/cards/physics-of-sport-L3-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cricket ball on a hard, dry pitch",
-       "b": "Bounce. A hard, dry pitch does not give way, so the ball squashes and springs back."
+       "b": "Bounce. A hard, dry pitch does not give way, so the ball squashes and springs back.",
+       "img": {
+        "src": "media/cards/physics-of-sport-L3-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cricket ball on wet mud",
-       "b": "Thud. Wet mud gives way and stays squashed, so it takes the bounce away."
+       "b": "Thud. Wet mud gives way and stays squashed, so it takes the bounce away.",
+       "img": {
+        "src": "media/cards/physics-of-sport-L3-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A ball on soft beach sand",
-       "b": "Thud. Soft sand slides away and does not spring back."
+       "b": "Thud. Soft sand slides away and does not spring back.",
+       "img": {
+        "src": "media/cards/physics-of-sport-L3-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A ball on wet, hard sand near the waves",
@@ -425,35 +461,67 @@
       },
       {
        "f": "A rubber band ball on the floor",
-       "b": "Bounce. A rubber band ball is elastic, and the floor is hard."
+       "b": "Bounce. A rubber band ball is elastic, and the floor is hard.",
+       "img": {
+        "src": "media/cards/physics-of-sport-L3-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A rolled-up pair of socks on the floor",
-       "b": "Thud. Rolled socks do not spring back."
+       "b": "Thud. Rolled socks do not spring back.",
+       "img": {
+        "src": "media/cards/physics-of-sport-L3-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A ball on a folded quilt",
-       "b": "Thud. A quilt is soft, so it squashes instead of the ball."
+       "b": "Thud. A quilt is soft, so it squashes instead of the ball.",
+       "img": {
+        "src": "media/cards/physics-of-sport-L3-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A ball on a trampoline",
-       "b": "Bounce. The trampoline is elastic and springs back fast."
+       "b": "Bounce. The trampoline is elastic and springs back fast.",
+       "img": {
+        "src": "media/cards/physics-of-sport-L3-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A ball on a doormat",
-       "b": "A lower bounce. A doormat gives way a little, so the bounce is lower than on a hard floor."
+       "b": "A lower bounce. A doormat gives way a little, so the bounce is lower than on a hard floor.",
+       "img": {
+        "src": "media/cards/physics-of-sport-L3-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A balloon on the floor",
-       "b": "A very low, slow bounce. A balloon is elastic, but it is so light that the air slows it down quickly."
+       "b": "A very low, slow bounce. A balloon is elastic, but it is so light that the air slows it down quickly.",
+       "img": {
+        "src": "media/cards/physics-of-sport-L3-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A ball of wet clay on the floor",
-       "b": "Thud. Wet clay squashes and stays squashed."
+       "b": "Thud. Wet clay squashes and stays squashed.",
+       "img": {
+        "src": "media/cards/physics-of-sport-L3-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A rubber ball on a thick carpet",
-       "b": "A lower bounce. A thick carpet gives way a little, so the bounce is lower than on a hard floor."
+       "b": "A lower bounce. A thick carpet gives way a little, so the bounce is lower than on a hard floor.",
+       "img": {
+        "src": "media/cards/physics-of-sport-L3-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "TEST IT: a ball on your bed. Guess first, then drop it.",
@@ -595,7 +663,11 @@
       },
       {
        "f": "Lagori: throwing the ball at the stones",
-       "b": "Hand pushes the ball, the ball pushes the stones"
+       "b": "Hand pushes the ball, the ball pushes the stones",
+       "img": {
+        "src": "media/cards/physics-of-sport-L3-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tug of war",

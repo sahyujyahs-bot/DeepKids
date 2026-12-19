@@ -944,7 +944,11 @@
      "items": [
       {
        "f": "A coin of pure gold",
-       "b": "One element: gold."
+       "b": "One element: gold.",
+       "img": {
+        "src": "media/cards/elements-L2-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Kitchen foil",
@@ -956,51 +960,99 @@
       },
       {
        "f": "A diamond",
-       "b": "One element: carbon."
+       "b": "One element: carbon.",
+       "img": {
+        "src": "media/cards/elements-L2-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Copper wire inside a cable",
-       "b": "One element: copper."
+       "b": "One element: copper.",
+       "img": {
+        "src": "media/cards/elements-L2-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A coin of pure silver",
-       "b": "One element: silver."
+       "b": "One element: silver.",
+       "img": {
+        "src": "media/cards/elements-L2-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Yellow sulfur powder",
-       "b": "One element: sulfur."
+       "b": "One element: sulfur.",
+       "img": {
+        "src": "media/cards/elements-L2-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The helium in a floating balloon",
-       "b": "One element: helium."
+       "b": "One element: helium.",
+       "img": {
+        "src": "media/cards/elements-L2-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A glass of water",
-       "b": "Two elements: hydrogen and oxygen."
+       "b": "Two elements: hydrogen and oxygen.",
+       "img": {
+        "src": "media/cards/elements-L2-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A spoon of salt",
-       "b": "Two elements: sodium and chlorine."
+       "b": "Two elements: sodium and chlorine.",
+       "img": {
+        "src": "media/cards/elements-L2-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A spoon of sugar",
-       "b": "Three elements: carbon, hydrogen and oxygen."
+       "b": "Three elements: carbon, hydrogen and oxygen.",
+       "img": {
+        "src": "media/cards/elements-L2-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel tumbler",
-       "b": "Many elements: iron, carbon, chromium and nickel."
+       "b": "Many elements: iron, carbon, chromium and nickel.",
+       "img": {
+        "src": "media/cards/elements-L2-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A brass lamp",
-       "b": "Two elements mixed: copper and zinc."
+       "b": "Two elements mixed: copper and zinc.",
+       "img": {
+        "src": "media/cards/elements-L2-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Black tarnish on silver",
-       "b": "Two elements: silver and sulfur."
+       "b": "Two elements: silver and sulfur.",
+       "img": {
+        "src": "media/cards/elements-L2-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Orange rust on a nail",
-       "b": "Elements joined: iron, oxygen and hydrogen."
+       "b": "Elements joined: iron, oxygen and hydrogen.",
+       "img": {
+        "src": "media/cards/elements-L2-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A banana",

@@ -412,35 +412,67 @@
      "items": [
       {
        "f": "Water",
-       "b": "2 H and 1 O. 3 points."
+       "b": "2 H and 1 O. 3 points.",
+       "img": {
+        "src": "media/cards/bonds-L3-g1-1-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Hydrogen gas",
-       "b": "2 H. 2 points."
+       "b": "2 H. 2 points.",
+       "img": {
+        "src": "media/cards/bonds-L3-g1-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Oxygen gas",
-       "b": "2 O, holding each other with both hands. 2 points."
+       "b": "2 O, holding each other with both hands. 2 points.",
+       "img": {
+        "src": "media/cards/bonds-L3-g1-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Carbon dioxide",
-       "b": "1 C and 2 O. Carbon holds each O with two hands. 3 points."
+       "b": "1 C and 2 O. Carbon holds each O with two hands. 3 points.",
+       "img": {
+        "src": "media/cards/bonds-L3-g1-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Methane, the gas in biogas",
-       "b": "1 C and 4 H. 5 points."
+       "b": "1 C and 4 H. 5 points.",
+       "img": {
+        "src": "media/cards/bonds-L3-g1-1-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ammonia",
-       "b": "1 N and 3 H. 4 points."
+       "b": "1 N and 3 H. 4 points.",
+       "img": {
+        "src": "media/cards/bonds-L3-g1-1-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Nitrogen gas",
-       "b": "2 N, holding each other with all three hands. 2 points."
+       "b": "2 N, holding each other with all three hands. 2 points.",
+       "img": {
+        "src": "media/cards/bonds-L3-g1-1-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Hydrogen peroxide",
-       "b": "2 H and 2 O, in a chain H, O, O, H. 4 points."
+       "b": "2 H and 2 O, in a chain H, O, O, H. 4 points.",
+       "img": {
+        "src": "media/cards/bonds-L3-g1-1-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -561,15 +593,27 @@
       },
       {
        "f": "Sugar dissolves in tea",
-       "b": "Same stuff. Sugar molecules spread among water molecules."
+       "b": "Same stuff. Sugar molecules spread among water molecules.",
+       "img": {
+        "src": "media/cards/bonds-L3-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ghee melts in a hot pan",
-       "b": "Same stuff. It turns solid again when cool."
+       "b": "Same stuff. It turns solid again when cool.",
+       "img": {
+        "src": "media/cards/bonds-L3-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Steam turns to drops on a lid",
-       "b": "Same stuff. Water molecules come close again."
+       "b": "Same stuff. Water molecules come close again.",
+       "img": {
+        "src": "media/cards/bonds-L3-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A candle's wax melts and drips",
@@ -581,19 +625,35 @@
       },
       {
        "f": "Wet clothes dry on the line",
-       "b": "Same stuff. Water molecules leave into the air."
+       "b": "Same stuff. Water molecules leave into the air.",
+       "img": {
+        "src": "media/cards/bonds-L3-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Butter goes soft in the sun",
-       "b": "Same stuff. Its molecules move more freely."
+       "b": "Same stuff. Its molecules move more freely.",
+       "img": {
+        "src": "media/cards/bonds-L3-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sugar turns brown on a hot spoon",
-       "b": "New stuff. Sugar breaks down and makes caramel."
+       "b": "New stuff. Sugar breaks down and makes caramel.",
+       "img": {
+        "src": "media/cards/bonds-L3-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An agarbatti burns to ash",
-       "b": "New stuff. Its atoms bond with oxygen and make smoke, gases and ash."
+       "b": "New stuff. Its atoms bond with oxygen and make smoke, gases and ash.",
+       "img": {
+        "src": "media/cards/bonds-L3-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An iron gate goes rusty",
@@ -605,11 +665,19 @@
       },
       {
        "f": "Milk sets into curd overnight",
-       "b": "New stuff. Bacteria change milk sugar into a new acid, and milk proteins clump."
+       "b": "New stuff. Bacteria change milk sugar into a new acid, and milk proteins clump.",
+       "img": {
+        "src": "media/cards/bonds-L3-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Dosa batter turns golden on the tava",
-       "b": "New stuff. Molecules in the batter break and join in new ways."
+       "b": "New stuff. Molecules in the batter break and join in new ways.",
+       "img": {
+        "src": "media/cards/bonds-L3-g2-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A gas stove burns with a blue flame",
@@ -621,11 +689,19 @@
       },
       {
        "f": "A battery splits water into bubbles",
-       "b": "New stuff. The battery makes hydrogen gas and oxygen gas from the water."
+       "b": "New stuff. The battery makes hydrogen gas and oxygen gas from the water.",
+       "img": {
+        "src": "media/cards/bonds-L3-g2-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A green banana turns yellow and sweet",
-       "b": "New stuff. The banana changes starch into sugar."
+       "b": "New stuff. The banana changes starch into sugar.",
+       "img": {
+        "src": "media/cards/bonds-L3-g2-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

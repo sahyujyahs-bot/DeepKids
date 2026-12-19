@@ -131,6 +131,10 @@
   "src": "media/img/sci.chemistry.equilibrium.L5/term.1.webp",
   "drawn": true
  },
+ "term.10": {
+  "src": "media/img/sci.chemistry.equilibrium.L5/term.10.webp",
+  "drawn": true
+ },
  "term.11": {
   "src": "media/img/sci.chemistry.equilibrium.L5/term.11.webp",
   "drawn": true
@@ -142,6 +146,10 @@
  "term.13": {
   "src": "media/img/sci.chemistry.equilibrium.L5/term.13.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.14": {
+  "src": "media/img/sci.chemistry.equilibrium.L5/term.14.webp",
+  "drawn": true
  },
  "term.15": {
   "src": "media/img/sci.chemistry.equilibrium.L5/term.15.webp",
@@ -209,6 +217,10 @@
  },
  "term.6": {
   "src": "media/img/sci.chemistry.equilibrium.L5/term.6.webp",
+  "drawn": true
+ },
+ "term.7": {
+  "src": "media/img/sci.chemistry.equilibrium.L5/term.7.webp",
   "drawn": true
  },
  "term.8": {

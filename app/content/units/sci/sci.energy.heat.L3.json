@@ -411,23 +411,43 @@
      "items": [
       {
        "f": "A freezer",
-       "b": "minus 18 °C"
+       "b": "minus 18 °C",
+       "img": {
+        "src": "media/cards/heat-L3-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An ice cube",
-       "b": "0 °C"
+       "b": "0 °C",
+       "img": {
+        "src": "media/cards/heat-L3-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Inside a fridge",
-       "b": "4 °C"
+       "b": "4 °C",
+       "img": {
+        "src": "media/cards/heat-L3-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ooty on a winter morning",
-       "b": "about 5 °C"
+       "b": "about 5 °C",
+       "img": {
+        "src": "media/cards/heat-L3-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A tumbler of water with ice in it",
-       "b": "about 2 °C"
+       "b": "about 2 °C",
+       "img": {
+        "src": "media/cards/heat-L3-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A room in Chennai in May",
@@ -459,35 +479,67 @@
       },
       {
        "f": "A warm bath",
-       "b": "about 40 °C"
+       "b": "about 40 °C",
+       "img": {
+        "src": "media/cards/heat-L3-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Hot filter coffee",
-       "b": "about 65 °C"
+       "b": "about 65 °C",
+       "img": {
+        "src": "media/cards/heat-L3-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Boiling water at sea level",
-       "b": "100 °C"
+       "b": "100 °C",
+       "img": {
+        "src": "media/cards/heat-L3-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Water boiling in a pressure cooker",
-       "b": "about 120 °C"
+       "b": "about 120 °C",
+       "img": {
+        "src": "media/cards/heat-L3-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An oven baking a cake",
-       "b": "about 180 °C"
+       "b": "about 180 °C",
+       "img": {
+        "src": "media/cards/heat-L3-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A dosa tawa ready for batter",
-       "b": "about 200 °C"
+       "b": "about 200 °C",
+       "img": {
+        "src": "media/cards/heat-L3-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A candle flame",
-       "b": "about 1,000 °C or more"
+       "b": "about 1,000 °C or more",
+       "img": {
+        "src": "media/cards/heat-L3-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Melted iron in a factory",
-       "b": "about 1,500 °C"
+       "b": "about 1,500 °C",
+       "img": {
+        "src": "media/cards/heat-L3-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The surface of the Sun",
@@ -507,15 +559,27 @@
       },
       {
        "f": "A Rajasthan desert afternoon in May",
-       "b": "about 45 °C"
+       "b": "about 45 °C",
+       "img": {
+        "src": "media/cards/heat-L3-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The sea at Kovalam beach",
-       "b": "about 28 °C"
+       "b": "about 28 °C",
+       "img": {
+        "src": "media/cards/heat-L3-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Curd just out of the fridge",
-       "b": "about 6 °C"
+       "b": "about 6 °C",
+       "img": {
+        "src": "media/cards/heat-L3-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

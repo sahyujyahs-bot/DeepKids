@@ -403,23 +403,43 @@
      "items": [
       {
        "f": "A warm wash or bath",
-       "b": "Helps. A wash is calm, and the body cools down after it, which helps sleep."
+       "b": "Helps. A wash is calm, and the body cools down after it, which helps sleep.",
+       "img": {
+        "src": "media/cards/sleep-L2-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Brushing teeth",
-       "b": "Helps. It is a calm step that tells your body bedtime is near."
+       "b": "Helps. It is a calm step that tells your body bedtime is near.",
+       "img": {
+        "src": "media/cards/sleep-L2-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Putting on night clothes",
-       "b": "Helps. Soft, loose clothes are comfortable to sleep in."
+       "b": "Helps. Soft, loose clothes are comfortable to sleep in.",
+       "img": {
+        "src": "media/cards/sleep-L2-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Reading a story with a dim lamp",
-       "b": "Helps. Dim light and a calm story get you ready to sleep."
+       "b": "Helps. Dim light and a calm story get you ready to sleep.",
+       "img": {
+        "src": "media/cards/sleep-L2-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lights off and curtains closed",
-       "b": "Helps. A dark room tells your body it is night."
+       "b": "Helps. A dark room tells your body it is night.",
+       "img": {
+        "src": "media/cards/sleep-L2-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Going to bed at the same time every night",
@@ -427,7 +447,11 @@
       },
       {
        "f": "A slow, quiet song",
-       "b": "Helps. Quiet, slow sounds calm the body."
+       "b": "Helps. Quiet, slow sounds calm the body.",
+       "img": {
+        "src": "media/cards/sleep-L2-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Telling someone about your day",
@@ -435,7 +459,11 @@
       },
       {
        "f": "Watching a phone in bed",
-       "b": "Keeps you awake. Bright light and exciting shows push sleep later."
+       "b": "Keeps you awake. Bright light and exciting shows push sleep later.",
+       "img": {
+        "src": "media/cards/sleep-L2-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Racing round the house",
@@ -443,19 +471,35 @@
       },
       {
        "f": "A big plate of sweets at bedtime",
-       "b": "Keeps you awake. A big meal just before bed can make sleep hard, and sugar on teeth at night is bad for them."
+       "b": "Keeps you awake. A big meal just before bed can make sleep hard, and sugar on teeth at night is bad for them.",
+       "img": {
+        "src": "media/cards/sleep-L2-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Bright tube light on in the bedroom",
-       "b": "Keeps you awake. Bright light tells your body it is still day."
+       "b": "Keeps you awake. Bright light tells your body it is still day.",
+       "img": {
+        "src": "media/cards/sleep-L2-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Loud TV in the next room",
-       "b": "Keeps you awake. Noise can stop you falling asleep and wake you up."
+       "b": "Keeps you awake. Noise can stop you falling asleep and wake you up.",
+       "img": {
+        "src": "media/cards/sleep-L2-g2-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A different bedtime every night",
-       "b": "Keeps you awake. Your body clock cannot learn when to make you sleepy."
+       "b": "Keeps you awake. Your body clock cannot learn when to make you sleepy.",
+       "img": {
+        "src": "media/cards/sleep-L2-g2-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

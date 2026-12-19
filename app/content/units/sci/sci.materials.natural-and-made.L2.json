@@ -1132,35 +1132,67 @@
      "items": [
       {
        "f": "A mango",
-       "b": "Natural: stand up"
+       "b": "Natural: stand up",
+       "img": {
+        "src": "media/cards/natural-and-made-L2-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A glass window",
-       "b": "Made: sit down"
+       "b": "Made: sit down",
+       "img": {
+        "src": "media/cards/natural-and-made-L2-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pebble",
-       "b": "Natural: stand up"
+       "b": "Natural: stand up",
+       "img": {
+        "src": "media/cards/natural-and-made-L2-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plastic comb",
-       "b": "Made: sit down"
+       "b": "Made: sit down",
+       "img": {
+        "src": "media/cards/natural-and-made-L2-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sand on a beach",
-       "b": "Natural: stand up"
+       "b": "Natural: stand up",
+       "img": {
+        "src": "media/cards/natural-and-made-L2-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A newspaper",
-       "b": "Made: sit down"
+       "b": "Made: sit down",
+       "img": {
+        "src": "media/cards/natural-and-made-L2-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A coconut shell",
-       "b": "Natural: stand up"
+       "b": "Natural: stand up",
+       "img": {
+        "src": "media/cards/natural-and-made-L2-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A brick",
-       "b": "Made: sit down"
+       "b": "Made: sit down",
+       "img": {
+        "src": "media/cards/natural-and-made-L2-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bamboo pole",
@@ -1172,7 +1204,11 @@
       },
       {
        "f": "A steel plate",
-       "b": "Made: sit down"
+       "b": "Made: sit down",
+       "img": {
+        "src": "media/cards/natural-and-made-L2-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sheep's wool",
@@ -1184,23 +1220,43 @@
       },
       {
        "f": "A plastic bucket",
-       "b": "Made: sit down"
+       "b": "Made: sit down",
+       "img": {
+        "src": "media/cards/natural-and-made-L2-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bird's nest",
-       "b": "Tricky: stop and talk"
+       "b": "Tricky: stop and talk",
+       "img": {
+        "src": "media/cards/natural-and-made-L2-g2-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cotton shirt",
-       "b": "Tricky: stop and talk"
+       "b": "Tricky: stop and talk",
+       "img": {
+        "src": "media/cards/natural-and-made-L2-g2-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A wasp's paper nest",
-       "b": "Tricky: stop and talk"
+       "b": "Tricky: stop and talk",
+       "img": {
+        "src": "media/cards/natural-and-made-L2-g2-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A wooden chair",
-       "b": "Tricky: stop and talk"
+       "b": "Tricky: stop and talk",
+       "img": {
+        "src": "media/cards/natural-and-made-L2-g2-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

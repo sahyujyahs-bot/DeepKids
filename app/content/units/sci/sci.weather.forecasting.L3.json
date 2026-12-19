@@ -489,7 +489,11 @@
       },
       {
        "f": "Thunder far away, getting louder.",
-       "b": "Thunderstorm soon"
+       "b": "Thunderstorm soon",
+       "img": {
+        "src": "media/cards/forecasting-L3-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The satellite film shows a big swirl of cloud over the Bay of Bengal, moving towards the coast.",

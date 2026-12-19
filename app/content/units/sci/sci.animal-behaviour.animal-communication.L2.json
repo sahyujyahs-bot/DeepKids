@@ -843,7 +843,11 @@
      "items": [
       {
        "f": "A low, rough growl, with lips pulled back",
-       "b": "A dog: 'Stay away from my food.'"
+       "b": "A dog: 'Stay away from my food.'",
+       "img": {
+        "src": "media/cards/animal-communication-L2-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "High barks with gaps, and a play bow",
@@ -859,27 +863,51 @@
       },
       {
        "f": "A sharp hiss, back arched, fur puffed up",
-       "b": "A cat: 'Stay away from me!'"
+       "b": "A cat: 'Stay away from me!'",
+       "img": {
+        "src": "media/cards/animal-communication-L2-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Walking towards someone with the tail straight up",
-       "b": "A cat: 'Hello, I am friendly.'"
+       "b": "A cat: 'Hello, I am friendly.'",
+       "img": {
+        "src": "media/cards/animal-communication-L2-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A slow blink from across the room",
-       "b": "A cat: 'I feel safe with you.'"
+       "b": "A cat: 'I feel safe with you.'",
+       "img": {
+        "src": "media/cards/animal-communication-L2-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "'Ku-oo! Ku-oo!', higher each time, from a tree",
-       "b": "A male koel: 'I am here.'"
+       "b": "A male koel: 'I am here.'",
+       "img": {
+        "src": "media/cards/animal-communication-L2-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A sharp, bubbling 'kik-kik-kik-kik'",
-       "b": "A female koel, with her own call."
+       "b": "A female koel, with her own call.",
+       "img": {
+        "src": "media/cards/animal-communication-L2-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Loud caws, and more crows flying in",
-       "b": "Crows: 'Danger! A cat or an owl is here!'"
+       "b": "Crows: 'Danger! A cat or an owl is here!'",
+       "img": {
+        "src": "media/cards/animal-communication-L2-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A fast 'chip-chip-chip' and a flicking tail on a tree",
@@ -895,7 +923,11 @@
       },
       {
        "f": "A soft 'cluck-cluck', and chicks running",
-       "b": "A mother hen: 'Come here, there is food.'"
+       "b": "A mother hen: 'Come here, there is food.'",
+       "img": {
+        "src": "media/cards/animal-communication-L2-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A loud cry, with a red face and fists",
@@ -903,7 +935,11 @@
       },
       {
        "f": "Fast drumming on a dead branch",
-       "b": "A woodpecker: 'This is my place.'"
+       "b": "A woodpecker: 'This is my place.'",
+       "img": {
+        "src": "media/cards/animal-communication-L2-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

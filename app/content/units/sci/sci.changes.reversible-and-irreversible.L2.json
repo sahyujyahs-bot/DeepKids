@@ -1059,19 +1059,35 @@
      "items": [
       {
        "f": "A ball of dough squashed flat",
-       "b": "Can go back. Roll it into a ball again."
+       "b": "Can go back. Roll it into a ball again.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L2-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Dough cooked into a roti",
-       "b": "Cannot go back. Heat made a new material."
+       "b": "Cannot go back. Heat made a new material.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L2-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Water frozen into ice cubes",
-       "b": "Can go back. The ice melts into water."
+       "b": "Can go back. The ice melts into water.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L2-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Dosa batter cooked into a dosa",
-       "b": "Cannot go back. Heat changed the batter for good."
+       "b": "Cannot go back. Heat changed the batter for good.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L2-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plastic ruler bent a little",
@@ -1079,23 +1095,43 @@
       },
       {
        "f": "A toothpick snapped in two",
-       "b": "Cannot go back. The pieces cannot join again."
+       "b": "Cannot go back. The pieces cannot join again.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L2-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A sponge squeezed in your fist",
-       "b": "Can go back. It springs back."
+       "b": "Can go back. It springs back.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L2-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A papad roasted until it is crisp",
-       "b": "Cannot go back. It will never be a soft raw papad again."
+       "b": "Cannot go back. It will never be a soft raw papad again.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L2-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ghee that went hard in the fridge",
-       "b": "Can go back. It melts when warmed."
+       "b": "Can go back. It melts when warmed.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L2-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A raw egg boiled until it is hard",
-       "b": "Cannot go back. Heat changed the egg for good."
+       "b": "Cannot go back. Heat changed the egg for good.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L2-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A wet towel twisted to squeeze out water",
@@ -1103,23 +1139,43 @@
       },
       {
        "f": "Maize kernels popped into popcorn",
-       "b": "Cannot go back. Popcorn cannot become a kernel again."
+       "b": "Cannot go back. Popcorn cannot become a kernel again.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L2-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A rubber band stretched and let go",
-       "b": "Can go back. It springs back to its length."
+       "b": "Can go back. It springs back to its length.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L2-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A clay pot fired in a hot kiln",
-       "b": "Cannot go back. Fired clay never becomes soft clay again."
+       "b": "Cannot go back. Fired clay never becomes soft clay again.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L2-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A shirt ironed flat",
-       "b": "Can go back. It creases again when you wear it."
+       "b": "Can go back. It creases again when you wear it.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L2-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A matchstick burnt",
-       "b": "Cannot go back. The wood has turned to ash and smoke."
+       "b": "Cannot go back. The wood has turned to ash and smoke.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L2-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

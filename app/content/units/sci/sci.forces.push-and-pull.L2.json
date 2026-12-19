@@ -878,11 +878,19 @@
      "items": [
       {
        "f": "A mango falls from the tree.",
-       "b": "The Earth"
+       "b": "The Earth",
+       "img": {
+        "src": "media/cards/push-and-pull-L2-g1-2-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A kite flies up high at Uttarayan.",
-       "b": "The wind"
+       "b": "The wind",
+       "img": {
+        "src": "media/cards/push-and-pull-L2-g1-2-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel pin jumps across the table to a magnet.",
@@ -894,7 +902,11 @@
       },
       {
        "f": "A paper boat rushes along a rain gutter.",
-       "b": "Running water"
+       "b": "Running water",
+       "img": {
+        "src": "media/cards/push-and-pull-L2-g1-2-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A grain of rice moves slowly across the floor.",
@@ -902,7 +914,11 @@
       },
       {
        "f": "A soap bubble floats away from your lips.",
-       "b": "Your breath"
+       "b": "Your breath",
+       "img": {
+        "src": "media/cards/push-and-pull-L2-g1-2-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A rubber band is stretched back with a paper ball in it. Then it is let go, and the ball flies.",
@@ -922,7 +938,11 @@
       },
       {
        "f": "A clothes clip snaps shut on a towel.",
-       "b": "A spring"
+       "b": "A spring",
+       "img": {
+        "src": "media/cards/push-and-pull-L2-g1-2-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -1027,7 +1047,11 @@
       },
       {
        "f": "A rubber band pulls your arm back.",
-       "b": "Small force. Pull one arm back a little."
+       "b": "Small force. Pull one arm back a little.",
+       "img": {
+        "src": "media/cards/push-and-pull-L2-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A crowd pushes you on a busy train platform.",
@@ -1035,7 +1059,11 @@
       },
       {
        "f": "You hold a heavy bag of rice.",
-       "b": "Big force. Bend one arm down low."
+       "b": "Big force. Bend one arm down low.",
+       "img": {
+        "src": "media/cards/push-and-pull-L2-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Still! No new force.",

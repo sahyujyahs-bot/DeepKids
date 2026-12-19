@@ -687,7 +687,11 @@
       },
       {
        "f": "Besan, kept dry in a closed tin.",
-       "b": "KEEP. Dry flour has no water for microbes. It stays good while it stays dry."
+       "b": "KEEP. Dry flour has no water for microbes. It stays good while it stays dry.",
+       "img": {
+        "src": "media/cards/food-safety-L3-g2-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

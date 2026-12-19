@@ -383,7 +383,11 @@
       },
       {
        "f": "Pugmark on the dusty path: 11 cm wide",
-       "b": "Kaveri"
+       "b": "Kaveri",
+       "img": {
+        "src": "media/cards/national-identity-L3-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pugmark near the waterhole, in soft mud: 13 cm wide",
@@ -391,15 +395,27 @@
       },
       {
        "f": "Pugmark on the dry road: 10 cm wide",
-       "b": "Tunga"
+       "b": "Tunga",
+       "img": {
+        "src": "media/cards/national-identity-L3-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pugmark on the sandy riverbank: 12 cm wide",
-       "b": "Bhadra"
+       "b": "Bhadra",
+       "img": {
+        "src": "media/cards/national-identity-L3-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pugmark on hard dry ground: 9 cm wide",
-       "b": "Bhadra"
+       "b": "Bhadra",
+       "img": {
+        "src": "media/cards/national-identity-L3-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pugmark in deep mud after rain: 15 cm wide",
@@ -407,7 +423,11 @@
       },
       {
        "f": "Pugmark on the dusty path: 12 cm wide",
-       "b": "Sharavathi"
+       "b": "Sharavathi",
+       "img": {
+        "src": "media/cards/national-identity-L3-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -538,11 +558,19 @@
      "items": [
       {
        "f": "The flag is flown with saffron on top.",
-       "b": "Right"
+       "b": "Right",
+       "img": {
+        "src": "media/cards/national-identity-L3-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The flag is flown with green on top.",
-       "b": "Wrong: it is upside down"
+       "b": "Wrong: it is upside down",
+       "img": {
+        "src": "media/cards/national-identity-L3-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A torn, faded flag is flown on the school roof.",

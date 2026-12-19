@@ -810,67 +810,131 @@
      "items": [
       {
        "f": "A glass tumbler",
-       "b": "See-through, keeps water out"
+       "b": "See-through, keeps water out",
+       "img": {
+        "src": "media/cards/properties-L2-g1-1-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A clear polythene bag",
-       "b": "See-through, keeps water out"
+       "b": "See-through, keeps water out",
+       "img": {
+        "src": "media/cards/properties-L2-g1-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A clear plastic water bottle",
-       "b": "See-through, keeps water out"
+       "b": "See-through, keeps water out",
+       "img": {
+        "src": "media/cards/properties-L2-g1-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Spectacles",
-       "b": "See-through, keeps water out"
+       "b": "See-through, keeps water out",
+       "img": {
+        "src": "media/cards/properties-L2-g1-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel tea strainer",
-       "b": "See-through, lets water through. Its holes let both through."
+       "b": "See-through, lets water through. Its holes let both through.",
+       "img": {
+        "src": "media/cards/properties-L2-g1-1-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mosquito net",
-       "b": "See-through, lets water through. Its holes let both through."
+       "b": "See-through, lets water through. Its holes let both through.",
+       "img": {
+        "src": "media/cards/properties-L2-g1-1-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An atta sieve",
-       "b": "See-through, lets water through. Its holes let both through."
+       "b": "See-through, lets water through. Its holes let both through.",
+       "img": {
+        "src": "media/cards/properties-L2-g1-1-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An onion net bag",
-       "b": "See-through, lets water through. Its holes let both through."
+       "b": "See-through, lets water through. Its holes let both through.",
+       "img": {
+        "src": "media/cards/properties-L2-g1-1-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel plate",
-       "b": "Not see-through, keeps water out"
+       "b": "Not see-through, keeps water out",
+       "img": {
+        "src": "media/cards/properties-L2-g1-1-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Kitchen foil",
-       "b": "Not see-through, keeps water out"
+       "b": "Not see-through, keeps water out",
+       "img": {
+        "src": "media/cards/properties-L2-g1-1-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A black umbrella",
-       "b": "Not see-through, keeps water out"
+       "b": "Not see-through, keeps water out",
+       "img": {
+        "src": "media/cards/properties-L2-g1-1-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A rubber chappal",
-       "b": "Not see-through, keeps water out"
+       "b": "Not see-through, keeps water out",
+       "img": {
+        "src": "media/cards/properties-L2-g1-1-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Newspaper",
-       "b": "Not see-through, lets water through"
+       "b": "Not see-through, lets water through",
+       "img": {
+        "src": "media/cards/properties-L2-g1-1-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cotton towel",
-       "b": "Not see-through, lets water through"
+       "b": "Not see-through, lets water through",
+       "img": {
+        "src": "media/cards/properties-L2-g1-1-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A kitchen sponge",
-       "b": "Not see-through, lets water through"
+       "b": "Not see-through, lets water through",
+       "img": {
+        "src": "media/cards/properties-L2-g1-1-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A clay pot (matka)",
-       "b": "Not see-through, lets water through, very slowly. That is how a matka keeps water cool."
+       "b": "Not see-through, lets water through, very slowly. That is how a matka keeps water cool.",
+       "img": {
+        "src": "media/cards/properties-L2-g1-1-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

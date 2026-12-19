@@ -702,15 +702,27 @@
       },
       {
        "f": "A flat sheet of paper and a coin",
-       "b": "HEAVY FIRST. The coin lands first. The air pushes up on the wide, flat paper and slows it."
+       "b": "HEAVY FIRST. The coin lands first. The air pushes up on the wide, flat paper and slows it.",
+       "img": {
+        "src": "media/cards/falling-L3-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A crumpled paper ball and a coin",
-       "b": "TOGETHER. Nearly. The crumpled ball is compact, so the air hardly slows it. The coin may win by a hair."
+       "b": "TOGETHER. Nearly. The crumpled ball is compact, so the air hardly slows it. The coin may win by a hair.",
+       "img": {
+        "src": "media/cards/falling-L3-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A feather and a hammer, on the Moon",
-       "b": "TOGETHER. The Moon has no air, so nothing slows the feather. This really happened in 1971."
+       "b": "TOGETHER. The Moon has no air, so nothing slows the feather. This really happened in 1971.",
+       "img": {
+        "src": "media/cards/falling-L3-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A feather and a bowling ball, in a giant chamber with all the air pumped out",

@@ -757,63 +757,123 @@
      "items": [
       {
        "f": "Rice, potato curry, papad",
-       "b": "Missing: grow (red) and glow (green). Either colour scores. Add dal or curd, and a green poriyal or salad. Potato is mostly starch, like rice."
+       "b": "Missing: grow (red) and glow (green). Either colour scores. Add dal or curd, and a green poriyal or salad. Potato is mostly starch, like rice.",
+       "img": {
+        "src": "media/cards/balanced-diet-L3-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Chapati, dal, a glass of water",
-       "b": "Missing: glow (green). Add a poriyal or a salad."
+       "b": "Missing: glow (green). Add a poriyal or a salad.",
+       "img": {
+        "src": "media/cards/balanced-diet-L3-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Idli, coconut chutney",
-       "b": "Missing: grow (red) and glow (green). Either colour scores. Add sambar with vegetables."
+       "b": "Missing: grow (red) and glow (green). Either colour scores. Add sambar with vegetables.",
+       "img": {
+        "src": "media/cards/balanced-diet-L3-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Poha, a cup of tea",
-       "b": "Missing: grow (red) and glow (green). Either colour scores. Add peanuts, peas or a fruit."
+       "b": "Missing: grow (red) and glow (green). Either colour scores. Add peanuts, peas or a fruit.",
+       "img": {
+        "src": "media/cards/balanced-diet-L3-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rice, fish curry, a glass of water",
-       "b": "Missing: glow (green). Add a vegetable dish."
+       "b": "Missing: glow (green). Add a vegetable dish.",
+       "img": {
+        "src": "media/cards/balanced-diet-L3-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Aloo paratha, pickle",
-       "b": "Missing: grow (red) and glow (green). Either colour scores. Add curd and a salad."
+       "b": "Missing: grow (red) and glow (green). Either colour scores. Add curd and a salad.",
+       "img": {
+        "src": "media/cards/balanced-diet-L3-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Bhakri, pitla, onion",
-       "b": "Only a little missing: glow (green). Pitla is made from besan, a pulse, so it gives protein. Add a green leaf."
+       "b": "Only a little missing: glow (green). Pitla is made from besan, a pulse, so it gives protein. Add a green leaf.",
+       "img": {
+        "src": "media/cards/balanced-diet-L3-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Curd rice, a glass of water",
-       "b": "Missing: glow (green). Add cucumber or a fruit."
+       "b": "Missing: glow (green). Add cucumber or a fruit.",
+       "img": {
+        "src": "media/cards/balanced-diet-L3-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rajma, rice",
-       "b": "Missing: glow (green). Add a vegetable or a salad."
+       "b": "Missing: glow (green). Add a vegetable or a salad.",
+       "img": {
+        "src": "media/cards/balanced-diet-L3-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Bread, jam, a glass of milk",
-       "b": "Missing: glow (green). Add a fruit or a vegetable."
+       "b": "Missing: glow (green). Add a fruit or a vegetable.",
+       "img": {
+        "src": "media/cards/balanced-diet-L3-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Instant noodles",
-       "b": "Missing: grow (red) and glow (green). Either colour scores. Add an egg or peanuts, and vegetables."
+       "b": "Missing: grow (red) and glow (green). Either colour scores. Add an egg or peanuts, and vegetables.",
+       "img": {
+        "src": "media/cards/balanced-diet-L3-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Egg bhurji, chapati",
-       "b": "Missing: glow (green). Add a salad or a vegetable."
+       "b": "Missing: glow (green). Add a salad or a vegetable.",
+       "img": {
+        "src": "media/cards/balanced-diet-L3-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Upma, banana",
-       "b": "Missing: grow (red). Add peanuts or curd."
+       "b": "Missing: grow (red). Add peanuts or curd.",
+       "img": {
+        "src": "media/cards/balanced-diet-L3-g2-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ven pongal, ghee",
-       "b": "Missing: glow (green). Cook vegetables into the pongal, or add a salad."
+       "b": "Missing: glow (green). Cook vegetables into the pongal, or add a salad.",
+       "img": {
+        "src": "media/cards/balanced-diet-L3-g2-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Puri, chole, lassi",
-       "b": "Missing: glow (green). Add a salad or a vegetable."
+       "b": "Missing: glow (green). Add a salad or a vegetable.",
+       "img": {
+        "src": "media/cards/balanced-diet-L3-g2-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ragi dosa, sambar with drumstick and pumpkin, buttermilk",

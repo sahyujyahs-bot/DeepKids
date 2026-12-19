@@ -541,7 +541,11 @@
      "items": [
       {
        "f": "A veena string being plucked",
-       "b": "MIDDLE. Heard by: child, grandparent, elephant, pigeon, dog, cat, mouse. Not heard by: moth."
+       "b": "MIDDLE. Heard by: child, grandparent, elephant, pigeon, dog, cat, mouse. Not heard by: moth.",
+       "img": {
+        "src": "media/cards/hearing-L3-g1-1-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mosquito whining near your ear",
@@ -553,11 +557,19 @@
       },
       {
        "f": "A pressure cooker whistling",
-       "b": "MIDDLE. Heard by: child, grandparent, elephant, pigeon, dog, cat, mouse. Not heard by: moth."
+       "b": "MIDDLE. Heard by: child, grandparent, elephant, pigeon, dog, cat, mouse. Not heard by: moth.",
+       "img": {
+        "src": "media/cards/hearing-L3-g1-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A temple bell",
-       "b": "MIDDLE. Heard by: child, grandparent, elephant, pigeon, dog, cat, mouse. Not heard by: moth."
+       "b": "MIDDLE. Heard by: child, grandparent, elephant, pigeon, dog, cat, mouse. Not heard by: moth.",
+       "img": {
+        "src": "media/cards/hearing-L3-g1-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A tone of 17,000 hertz",
@@ -565,11 +577,19 @@
       },
       {
        "f": "The lowest part of an elephant's rumble",
-       "b": "VERY LOW. Heard by: elephant, pigeon. Not heard by: child, grandparent, dog, cat, mouse, moth."
+       "b": "VERY LOW. Heard by: elephant, pigeon. Not heard by: child, grandparent, dog, cat, mouse, moth.",
+       "img": {
+        "src": "media/cards/hearing-L3-g1-1-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The lowest rumble of a far-away storm",
-       "b": "VERY LOW. Heard by: elephant, pigeon. Not heard by: child, grandparent, dog, cat, mouse, moth."
+       "b": "VERY LOW. Heard by: elephant, pigeon. Not heard by: child, grandparent, dog, cat, mouse, moth.",
+       "img": {
+        "src": "media/cards/hearing-L3-g1-1-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A dog whistle",
@@ -577,11 +597,19 @@
       },
       {
        "f": "A bat hunting a moth",
-       "b": "HIGH. Heard by: dog, cat, mouse, moth. Not heard by: child, grandparent, elephant, pigeon."
+       "b": "HIGH. Heard by: dog, cat, mouse, moth. Not heard by: child, grandparent, elephant, pigeon.",
+       "img": {
+        "src": "media/cards/hearing-L3-g1-1-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A baby mouse calling for their mother",
-       "b": "VERY HIGH. Heard by: cat, mouse. Not heard by: child, grandparent, elephant, pigeon, dog, moth."
+       "b": "VERY HIGH. Heard by: cat, mouse. Not heard by: child, grandparent, elephant, pigeon, dog, moth.",
+       "img": {
+        "src": "media/cards/hearing-L3-g1-1-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

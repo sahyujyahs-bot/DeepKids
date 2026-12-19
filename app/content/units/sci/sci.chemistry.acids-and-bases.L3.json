@@ -393,23 +393,43 @@
       },
       {
        "f": "Vinegar",
-       "b": "Sour (acid). Cabbage water turns pink."
+       "b": "Sour (acid). Cabbage water turns pink.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tamarind water",
-       "b": "Sour (acid). Cabbage water turns pink."
+       "b": "Sour (acid). Cabbage water turns pink.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Curd",
-       "b": "Sour (acid). Cabbage water turns pink-purple."
+       "b": "Sour (acid). Cabbage water turns pink-purple.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Buttermilk",
-       "b": "Sour (acid), a weak one. Cabbage water turns pink-purple."
+       "b": "Sour (acid), a weak one. Cabbage water turns pink-purple.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tomato juice",
-       "b": "Sour (acid). Cabbage water turns pinkish."
+       "b": "Sour (acid). Cabbage water turns pinkish.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Amla juice",
@@ -429,43 +449,83 @@
       },
       {
        "f": "Detergent powder in water",
-       "b": "Soapy (base). Cabbage water turns green."
+       "b": "Soapy (base). Cabbage water turns green.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cooking soda in water",
-       "b": "Soapy (base), a weak one. Cabbage water turns blue."
+       "b": "Soapy (base), a weak one. Cabbage water turns blue.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Washing soda in water",
-       "b": "Soapy (base). Cabbage water turns green."
+       "b": "Soapy (base). Cabbage water turns green.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Chuna (lime paste)",
-       "b": "Soapy (base), a strong one. Grown-ups only: it burns."
+       "b": "Soapy (base), a strong one. Grown-ups only: it burns.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Toilet cleaner",
-       "b": "Sour (acid): many are a strong acid. Grown-ups only: it burns."
+       "b": "Sour (acid): many are a strong acid. Grown-ups only: it burns.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Plain water",
-       "b": "Neutral. Cabbage water stays purple."
+       "b": "Neutral. Cabbage water stays purple.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sugar water",
-       "b": "Neutral. Cabbage water stays purple."
+       "b": "Neutral. Cabbage water stays purple.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Salt water",
-       "b": "Neutral. Salty is not sour. Cabbage water stays purple."
+       "b": "Neutral. Salty is not sour. Cabbage water stays purple.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Milk",
-       "b": "Neutral. Milk is almost neutral, only a tiny bit acidic. Cabbage water stays purple or lilac."
+       "b": "Neutral. Milk is almost neutral, only a tiny bit acidic. Cabbage water stays purple or lilac.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rainwater",
-       "b": "Sour (acid), but only just. Rainwater takes in carbon dioxide from the air. Cabbage water turns pale pink-purple."
+       "b": "Sour (acid), but only just. Rainwater takes in carbon dioxide from the air. Cabbage water turns pale pink-purple.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

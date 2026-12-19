@@ -666,15 +666,27 @@
       },
       {
        "f": "Sun-dried vadam in a dry tin",
-       "b": "KEEP. It has almost no water."
+       "b": "KEEP. It has almost no water.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L3-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cut tomato on the kitchen counter",
-       "b": "ROT. It is wet and soft, with food, water and warmth."
+       "b": "ROT. It is wet and soft, with food, water and warmth.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L3-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lemon pickle in salt and oil",
-       "b": "KEEP. The salt holds the water, so decomposers cannot use it."
+       "b": "KEEP. The salt holds the water, so decomposers cannot use it.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L3-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bowl of cooked rice left out on a hot day",
@@ -682,15 +694,27 @@
       },
       {
        "f": "Dried red chillies",
-       "b": "KEEP. They are dry, so they have almost no water."
+       "b": "KEEP. They are dry, so they have almost no water.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L3-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A ripe papaya slice in a closed box",
-       "b": "ROT. It is wet, sweet and soft, and the box keeps it warm and damp."
+       "b": "ROT. It is wet, sweet and soft, and the box keeps it warm and damp.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L3-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Uncooked rice in a dry steel dabba",
-       "b": "KEEP. It is dry, so decomposers have no water."
+       "b": "KEEP. It is dry, so decomposers have no water.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L3-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Leftover sambar rice in a closed tiffin, left on the counter in summer",
@@ -702,7 +726,11 @@
       },
       {
        "f": "Fresh fish left out in the sun",
-       "b": "ROT. It has food and water, and the sun makes it warm."
+       "b": "ROT. It has food and water, and the sun makes it warm.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L3-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Salted, dried fish: karuvadu in Tamil Nadu, shutki in Bengal",

@@ -11,6 +11,18 @@
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/expl.11.webp",
   "drawn": true
  },
+ "expl.14": {
+  "src": "media/img/sci.weather.monsoon-and-oceans.L5/expl.14.webp",
+  "drawn": true
+ },
+ "expl.18": {
+  "src": "media/img/sci.weather.monsoon-and-oceans.L5/expl.18.webp",
+  "drawn": true
+ },
+ "expl.19": {
+  "src": "media/img/sci.weather.monsoon-and-oceans.L5/expl.19.webp",
+  "drawn": true
+ },
  "expl.2": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/expl.2.webp",
   "drawn": true
@@ -69,6 +81,58 @@
  },
  "setup.e1.2": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/setup.e1.2.webp",
+  "drawn": true
+ },
+ "term.10": {
+  "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.10.webp",
+  "drawn": true
+ },
+ "term.13": {
+  "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.13.webp",
+  "drawn": true
+ },
+ "term.14": {
+  "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.14.webp",
+  "drawn": true
+ },
+ "term.17": {
+  "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.17.webp",
+  "drawn": true
+ },
+ "term.18": {
+  "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.18.webp",
+  "drawn": true
+ },
+ "term.19": {
+  "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.19.webp",
+  "drawn": true
+ },
+ "term.20": {
+  "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.20.webp",
+  "drawn": true
+ },
+ "term.26": {
+  "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.26.webp",
+  "drawn": true
+ },
+ "term.27": {
+  "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.27.webp",
+  "drawn": true
+ },
+ "term.3": {
+  "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.3.webp",
+  "drawn": true
+ },
+ "term.30": {
+  "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.30.webp",
+  "drawn": true
+ },
+ "term.31": {
+  "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.31.webp",
+  "drawn": true
+ },
+ "term.33": {
+  "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.33.webp",
   "drawn": true
  }
 }

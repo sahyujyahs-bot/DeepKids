@@ -2325,19 +2325,35 @@
      "items": [
       {
        "f": "Peeling a banana",
-       "b": "I CAN DO IT ALONE. Peeling a banana has no sharp, hot or heavy part."
+       "b": "I CAN DO IT ALONE. Peeling a banana has no sharp, hot or heavy part.",
+       "img": {
+        "src": "media/cards/safe-at-home-L2-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Carrying an empty steel plate with two hands",
-       "b": "I CAN DO IT ALONE. An empty plate is light and has no edge that cuts."
+       "b": "I CAN DO IT ALONE. An empty plate is light and has no edge that cuts.",
+       "img": {
+        "src": "media/cards/safe-at-home-L2-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Drinking cool water from a steel tumbler",
-       "b": "I CAN DO IT ALONE. Cool water cannot burn, and a tumbler is light."
+       "b": "I CAN DO IT ALONE. Cool water cannot burn, and a tumbler is light.",
+       "img": {
+        "src": "media/cards/safe-at-home-L2-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Washing your hands at the tap",
-       "b": "I CAN DO IT ALONE. Clean running water is safe and keeps germs away."
+       "b": "I CAN DO IT ALONE. Clean running water is safe and keeps germs away.",
+       "img": {
+        "src": "media/cards/safe-at-home-L2-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Carrying a one-litre bottle of water close to your chest",
@@ -2345,35 +2361,67 @@
       },
       {
        "f": "Putting toys away on a low shelf",
-       "b": "I CAN DO IT ALONE. Low shelves are the right place for things you use."
+       "b": "I CAN DO IT ALONE. Low shelves are the right place for things you use.",
+       "img": {
+        "src": "media/cards/safe-at-home-L2-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Taking a tomato out of the fridge",
-       "b": "I CAN DO IT ALONE. A tomato is soft, cold and light."
+       "b": "I CAN DO IT ALONE. A tomato is soft, cold and light.",
+       "img": {
+        "src": "media/cards/safe-at-home-L2-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cutting a banana with a plastic knife",
-       "b": "WITH A GROWN-UP BESIDE ME. Soft food and a plastic knife are the safest start, with a grown-up close."
+       "b": "WITH A GROWN-UP BESIDE ME. Soft food and a plastic knife are the safest start, with a grown-up close.",
+       "img": {
+        "src": "media/cards/safe-at-home-L2-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cutting paper with round-tip school scissors",
-       "b": "WITH A GROWN-UP BESIDE ME. Scissors have two blades. A grown-up watches the fingers and the edge."
+       "b": "WITH A GROWN-UP BESIDE ME. Scissors have two blades. A grown-up watches the fingers and the edge.",
+       "img": {
+        "src": "media/cards/safe-at-home-L2-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Peeling a potato with a peeler",
-       "b": "WITH A GROWN-UP BESIDE ME. The blade is small but real. A grown-up steadies the potato."
+       "b": "WITH A GROWN-UP BESIDE ME. The blade is small but real. A grown-up steadies the potato.",
+       "img": {
+        "src": "media/cards/safe-at-home-L2-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Stirring cold curd with a wooden spoon",
-       "b": "WITH A GROWN-UP BESIDE ME. A wooden spoon is blunt. The bowl can slide, so a grown-up holds it."
+       "b": "WITH A GROWN-UP BESIDE ME. A wooden spoon is blunt. The bowl can slide, so a grown-up holds it.",
+       "img": {
+        "src": "media/cards/safe-at-home-L2-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Washing a steel bowl in the sink",
-       "b": "WITH A GROWN-UP BESIDE ME. A knife can hide in soapy water, so a grown-up checks the sink first."
+       "b": "WITH A GROWN-UP BESIDE ME. A knife can hide in soapy water, so a grown-up checks the sink first.",
+       "img": {
+        "src": "media/cards/safe-at-home-L2-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Putting a plaster on a tiny scratch",
-       "b": "WITH A GROWN-UP BESIDE ME. A grown-up checks the scratch is clean and small."
+       "b": "WITH A GROWN-UP BESIDE ME. A grown-up checks the scratch is clean and small.",
+       "img": {
+        "src": "media/cards/safe-at-home-L2-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Starting to cool a burn under a running tap",
@@ -2381,7 +2429,11 @@
       },
       {
        "f": "Carrying a full school bag on both shoulders",
-       "b": "WITH A GROWN-UP BESIDE ME. Close to the back is good. A grown-up checks it is not too heavy."
+       "b": "WITH A GROWN-UP BESIDE ME. Close to the back is good. A grown-up checks it is not too heavy.",
+       "img": {
+        "src": "media/cards/safe-at-home-L2-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pressing a clean cloth on a small cut",
@@ -2393,27 +2445,51 @@
       },
       {
        "f": "Carrying a cup of hot tea",
-       "b": "A GROWN-UP'S JOB. A spill is a scald. A child's skin is thinner and burns sooner."
+       "b": "A GROWN-UP'S JOB. A spill is a scald. A child's skin is thinner and burns sooner.",
+       "img": {
+        "src": "media/cards/safe-at-home-L2-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Switching on the gas stove",
-       "b": "A GROWN-UP'S JOB. A flame needs fuel, air and heat. A grown-up controls all three."
+       "b": "A GROWN-UP'S JOB. A flame needs fuel, air and heat. A grown-up controls all three.",
+       "img": {
+        "src": "media/cards/safe-at-home-L2-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Plugging in a mixer with wet hands",
-       "b": "A GROWN-UP'S JOB. Wet hands carry electricity more easily. A grown-up does the plugging."
+       "b": "A GROWN-UP'S JOB. Wet hands carry electricity more easily. A grown-up does the plugging.",
+       "img": {
+        "src": "media/cards/safe-at-home-L2-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Frying in hot oil",
-       "b": "A GROWN-UP'S JOB. Hot oil is much hotter than boiling water, and it splashes."
+       "b": "A GROWN-UP'S JOB. Hot oil is much hotter than boiling water, and it splashes.",
+       "img": {
+        "src": "media/cards/safe-at-home-L2-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sharpening a knife on a stone",
-       "b": "A GROWN-UP'S JOB. A freshly sharpened edge is thinner than a hair. This is for grown-ups only."
+       "b": "A GROWN-UP'S JOB. A freshly sharpened edge is thinner than a hair. This is for grown-ups only.",
+       "img": {
+        "src": "media/cards/safe-at-home-L2-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lifting a full bucket of water",
-       "b": "A GROWN-UP'S JOB. A full bucket weighs about fifteen kilograms. That is too much for a child."
+       "b": "A GROWN-UP'S JOB. A full bucket weighs about fifteen kilograms. That is too much for a child.",
+       "img": {
+        "src": "media/cards/safe-at-home-L2-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Getting a glass jar down from a high shelf",
