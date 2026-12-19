@@ -1,0 +1,23 @@
+{
+  "sci.body.skeleton": [
+    {
+      "id": "skeleton-joints",
+      "title": "Bones, joints and muscles that pull",
+      "why": "Tap the main bones, move a hinge joint and a ball-and-socket joint with sliders, and watch the biceps and triceps take turns pulling."
+    }
+  ],
+  "sci.light.how-we-see": [
+    {
+      "id": "eye-focus",
+      "title": "Inside the eye: how it focuses",
+      "why": "Move a candle near and far in a cut-open eye, watch the lens change shape, and see the upside-down picture on the retina, with short sight and glasses."
+    }
+  ],
+  "sci.sound.hearing": [
+    {
+      "id": "ear-sound",
+      "title": "Inside the ear: how we hear",
+      "why": "Follow a sound through a cut-open ear, change its pitch to see which part of the snail-shaped cochlea shakes, and see why loud noise harms hair cells for good."
+    }
+  ]
+}
