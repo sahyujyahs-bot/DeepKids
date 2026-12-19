@@ -84,13 +84,25 @@ FLOWK = ("games", "experiments", "activities", "projects", "challenges")
 PLAB = {"explanations_more": "More core ideas", "intro": "Before we begin", "story": "The story", "terms": "Flashcards", "explanations": "The core ideas", "how_we_found_out": "How we found out",
         "challenging": "Is this true?", "big_questions": "Big questions", "roots": "Roots", "videos": "Watch", "quiz": "Quiz", "open_questions": "Nobody knows yet",
         "jokes": "Jokes", "maths": "Maths", "applications": "Where people use it", "photos": "Real pictures", "spotted": "Spot it around you", "did_you_know": "Did you know?",
-        "ask_kids": "Ask during the day", "song": "Song", "links": "Try these and go see", "buy": "What to buy or find"}
+        "ask_kids": "Questions for the day", "song": "Song", "links": "Try these and go see", "buy": "What to buy or find"}
 
 
 CHECK_T = ("mcq", "truefalse", "fill")   # the item types the app checks and records
 
 
 SONG_UNITS = {uid for f in glob.glob(os.path.join(APP, 'content', 'songs', '*.json')) for uid in json.load(open(f)).get('units', [])}
+# the Main flow's order in every unit (mirrors FXMAIN in the app): do, think, learn, do, learn, play, think, test. Today and the
+# Plan take a unit's parts in this order, so the parts come first that the unit's Main flow shows: the Required and Recommended
+# ones, the story, and an Optional experiment, activity and game when the unit has no other of that kind
+FXMAIN = ("intro", "activities", "ask_kids", "story", "explanations", "experiments", "how_we_found_out", "games", "roots", "big_questions", "quiz")
+def main_first(u, out):
+    pick = [p for p in out if p[10] != 'opt' or p[2] == 'story']
+    for k in ('activities', 'experiments', 'games'):
+        if not any(p[2] == k for p in pick) and any(p[2] == k for p in out): pick.append(next(p for p in out if p[2] == k))
+    ids = u['plan'].get('main_order')
+    if ids: pick = [p for i in ids for p in out if p[0] == i]
+    else: pick.sort(key=lambda p: FXMAIN.index(p[2]) if p[2] in FXMAIN else FXMAIN.index('games') + .5)
+    return pick + [p for p in out if p not in pick]
 def unit_parts(u):
     """The unit's parts in the order the app's feed shows them (mirrors fxCards/fxSecMeta in the app), each as
     [id, title, kind, minutes, questions the app checks, days it runs, key prefix of those questions, links, schedule, materials, tier]."""
@@ -130,18 +142,18 @@ def unit_parts(u):
     need = {q['how'] for q in u.get('quiz', []) if q.get('how')}
     pl = u['plan']
     # the questions for the day are Recommended in every unit; the flashcards are Optional in every unit
-    tier_of = lambda p, t: 'opt' if p[2] == 'terms' else 'rec' if p[2] == 'ask_kids' and t == 'opt' else t
+    tier_of = lambda p, t: 'opt' if p[2] == 'terms' else 'rec' if p[2] == 'ask_kids' and t == 'opt' and 'main_order' not in pl else t
     if 'required' in pl:
         need |= set(pl['required'])
         for p in out:
             p.append(tier_of(p, 'req' if p[0] in need else 'rec' if p[0] in pl.get('recommended', []) else 'opt'))
-        return out
+        return main_first(u, out)
     for kind in ('experiments', 'activities'):
         first = next((p[0] for p in out if p[2] == kind), None)
         if first: need.add(first)
     for p in out:
         p.append(tier_of(p, 'opt' if p[0] == 'explanations_more' else 'req' if p[0] in need or p[2] in ('intro', 'explanations', 'quiz') else 'rec' if p[2] in ('roots', 'big_questions', 'how_we_found_out') else 'opt'))
-    return out
+    return main_first(u, out)
 # the unit's games for the Library: quick ones (12 cards or fewer, or nothing to print) carry their rules and the
 # words to write on paper slips, so they can be played without printing
 def unit_games(u):
