@@ -27270,7 +27270,7 @@ function tutorCard(P) {
   const first = P.tutorPacks?.[0],
     rs = (v) => (first ? ` (about ₹${Math.round((TUT_UNIT_CREDITS[v] * first.inr) / first.credits)})` : ""),
     opt = (v, title, blurb) =>
-      `<div class="tutopt${!!S.tutorPhone === (v === "phone") ? " on" : ""}"><b>${title}</b><p class="xs muted">${blurb}</p><p class="sm">A whole unit takes about <b>${TUT_UNIT_CREDITS[v]} credits</b>${rs(v)}.</p><div class="row"><button class="btn line sm" data-act="tutsample" data-v="${v}">▶ Hear it</button><button class="btn soft sm" data-act="tutchoose" data-v="${v}">${!!S.tutorPhone === (v === "phone") ? "Chosen ✓" : "Choose"}</button></div></div>`;
+      `<div class="tutopt${!!S.tutorPhone === (v === "phone") ? " on" : ""}"><b>${title}</b><p class="xs muted">${blurb}</p><p class="sm">A whole unit takes about <b>${TUT_UNIT_CREDITS[v]} credits</b>${rs(v)}.</p>${v === "iam" ? `<div class="row wrap">${TUT_STYLES.map((x) => `<button class="chip" data-act="tutstyle" data-s="${x.id}" aria-pressed="${tutStyle() === x}">${x.name}</button>`).join("")}</div><p class="xs muted">Tap one to hear it and choose it.</p>` : ""}<div class="row"><button class="btn line sm" data-act="tutsample" data-v="${v}">▶ Hear it</button>${v === "phone" ? '<button class="btn line sm" data-act="tutnextvoice">Try another voice</button>' : ""}<button class="btn soft sm" data-act="tutchoose" data-v="${v}">${!!S.tutorPhone === (v === "phone") ? "Chosen ✓" : "Choose"}</button></div></div>`;
   return `<section class="card"><span class="eyebrow">AI Tutor credits · IAm teaching a unit</span><b class="h4">${P.tutorCredits > 0 ? `${P.tutorCredits} left` : "None yet"}</b><p class="xs muted">When IAm teaches a whole unit by talking, he thinks, answers and speaks. This uses its own credits, apart from the ones above. Pick how he sounds:</p>
     ${opt("phone", "The phone's voice", "IAm thinks and answers, and your phone's own voice reads it out. Cheapest.")}
     ${opt("iam", "IAm's deep voice", "The same, in IAm's own deep, steady voice. It costs more because the voice is made as he speaks. Only the words he says are used, never your child's name.")}
@@ -27910,6 +27910,16 @@ Object.assign(ACT, {
   },
   tutsample(b) {
     tutSample(b.dataset.v);
+  },
+  tutstyle(b) {
+    S.tutorStyle = b.dataset.s;
+    commit();
+    renderSheet();
+    tutSample("iam");
+  },
+  tutnextvoice() {
+    voxNextVoice();
+    tutSample("phone");
   },
   tutchoose(b) {
     S.tutorPhone = b.dataset.v === "phone";
@@ -28643,7 +28653,7 @@ function tutSpeakPart(sy) {
         URL.revokeObjectURL(a.src);
         a.src = URL.createObjectURL(blob);
         tutDeepen(a);
-        a.onplaying = () => !gone() && begin(((a.duration || n / TUT_WPS) / TUT_DEEP) * 1000);
+        a.onplaying = () => !gone() && begin(((a.duration || n / TUT_WPS) / tutStyle().rate) * 1000);
         a.onended = () => !gone() && next();
         a.onerror = () => !gone() && tutPhoneVoice(sy);
         a.play().catch(() => !gone() && tutPhoneVoice(sy));
@@ -28685,10 +28695,19 @@ function tutSpeakPart(sy) {
 const TUT_SILENCE =
   "data:audio/wav;base64," + btoa("RIFF$\0\0\0WAVEfmt \x10\0\0\0\1\0\1\0@\x1f\0\0@\x1f\0\0\1\0\x08\0data\0\0\0\0");
 // AI Tutor credits for one whole unit (about 50 replies): the phone's voice is only Claude's thinking; IAm's deep voice adds Google's
-const TUT_UNIT_CREDITS = { phone: 3, iam: 18 };
+const TUT_UNIT_CREDITS = { phone: 3, iam: 23 };
 // the lessons run on their own credits, apart from the AI credits for doubts and notes
 const fxTutorOn = () => (window.DK_PLATFORM ? window.DK_PLATFORM.plus().tutorCredits > 0 : S.aiPlan === "on");
-const TUT_DEEP = 0.8; // IAm plays a fifth lower and slower than Google makes him: deeper, like a guru
+// IAm plays lower and slower than Google makes him: deeper, like a guru. The family picks how: rate = pitch and speed together,
+// bass and treble in decibels, echo = how loud the hall is
+const TUT_STYLES = [
+  { id: "hall", name: "Deep, in a hall", rate: 0.8, bass: 4, treble: 0, echo: 0.25 },
+  { id: "plain", name: "Deep", rate: 0.8, bass: 0, treble: 0, echo: 0 },
+  { id: "warm", name: "Deep and warm", rate: 0.8, bass: 6, treble: -3, echo: 0 },
+  { id: "deeper", name: "Deeper and slower", rate: 0.75, bass: 0, treble: 0, echo: 0 },
+  { id: "light", name: "A touch lighter", rate: 0.85, bass: 3, treble: 0, echo: 0 },
+];
+const tutStyle = () => TUT_STYLES.find((x) => x.id === S.tutorStyle) || TUT_STYLES[0];
 const tutGoogle = () => !!window.DK_PLATFORM?.speak && !S.tutorPhone && !TUT?.nog;
 // one sound player for the whole lesson, started by a tap so the phone lets it play later without one
 function tutAudio() {
@@ -28697,11 +28716,43 @@ function tutAudio() {
 // the sound plays slower with its pitch lowered, not just slower
 function tutDeepen(a) {
   a.preservesPitch = a.mozPreservesPitch = a.webkitPreservesPitch = false;
-  a.playbackRate = TUT_DEEP;
+  a.playbackRate = tutStyle().rate;
+  const fx = a.dkHall;
+  if (fx) {
+    fx.low.gain.value = tutStyle().bass;
+    fx.high.gain.value = tutStyle().treble;
+    fx.back.gain.value = tutStyle().echo;
+  }
+}
+// the weight in his low notes, the softness of his high ones and the hall around him, set by tutDeepen from the chosen style
+function tutHall(a) {
+  if (a.dkHall || !window.AudioContext) return;
+  try {
+    const c = new AudioContext(),
+      low = c.createBiquadFilter(),
+      high = c.createBiquadFilter(),
+      echo = c.createDelay(),
+      back = c.createGain(),
+      src = c.createMediaElementSource(a);
+    low.type = "lowshelf";
+    low.frequency.value = 120;
+    high.type = "highshelf";
+    high.frequency.value = 4000;
+    echo.delayTime.value = 0.06;
+    src.connect(low);
+    low.connect(high);
+    high.connect(c.destination);
+    high.connect(echo);
+    echo.connect(back);
+    back.connect(c.destination);
+    c.resume();
+    a.dkHall = { low, high, back };
+  } catch (e) {}
 }
 function tutUnlock() {
   if (!window.DK_PLATFORM?.speak || S.tutorMute) return;
   const a = tutAudio();
+  tutHall(a);
   a.src = TUT_SILENCE;
   a.play().catch(() => {});
 }
@@ -28728,7 +28779,7 @@ function tutSample(which) {
   TUT_CLIP?.pause();
   if ("speechSynthesis" in window) speechSynthesis.cancel();
   if (which === "iam") {
-    TUT_CLIP = new Audio("media/ui/iam-voice.mp3");
+    TUT_CLIP = new Audio(`media/ui/iam-voice-${tutStyle().id}.mp3`);
     TUT_CLIP.play().catch(() => toast("The sample didn't play. Check the volume.", 5000));
     return;
   }
@@ -29013,6 +29064,8 @@ function pickVoice() {
   if (!("speechSynthesis" in window)) return null;
   const V = speechSynthesis.getVoices();
   if (!V.length) return null;
+  const chosen = V.find((v) => v.name === S.phoneVoice);
+  if (chosen) return chosen;
   const fem = /female|woman|veena|heera|neerja|kajal|aditi|swara|lekha|priya|isha|google/i,
     male = /\bmale\b|rishi|ravi|prabhat|hemant|madhur|kumar/i,
     en = V.filter((v) => /en[-_]IN/i.test(v.lang));
@@ -29024,6 +29077,18 @@ function pickVoice() {
     V.find((v) => /^en/i.test(v.lang)) ||
     null
   );
+}
+// the phone's voice is the phone's own, and it does not say which are men: so the next English voice is tried, with a sample
+function voxNextVoice() {
+  const V = ("speechSynthesis" in window ? speechSynthesis.getVoices() : [])
+    .filter((v) => /^en/i.test(v.lang))
+    .sort((a, b) => /en[-_]IN/i.test(b.lang) - /en[-_]IN/i.test(a.lang) || a.name.localeCompare(b.name));
+  if (!V.length)
+    return toast("This phone has no other English voice. Its settings (Text-to-speech) can add one.", 6000);
+  const at = V.findIndex((v) => v.name === (_vv || (_vv = pickVoice()))?.name);
+  S.phoneVoice = V[(at + 1) % V.length].name;
+  _vv = null;
+  save();
 }
 const voxRate = () => S.voiceRate || 0.8;
 // the sentences of a text, one by one: the phone's voice does better with short pieces
