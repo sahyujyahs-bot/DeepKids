@@ -124,14 +124,14 @@ const ID = "sci.food.healthy-food.L1";
       kid: {},
     },
   ]);
-  await say("can we play the wet damp dry food sorting game");
+  await say("can we play the water keeper bean counting game");
   const side = await p.evaluate(() => SENT[0].prompt);
   ok(
     "an optional part that fits is given in full",
     /Optional parts that fit what they just said/.test(side) &&
-      /Wet, Damp or Dry/.test(side.split("Optional parts that fit")[1] || ""),
+      /Water Keeper/.test(side.split("Optional parts that fit")[1] || ""),
   );
-  ok("what they said is in the talk", /Child: can we play the wet damp dry/.test(side));
+  ok("what they said is in the talk", /Child: can we play the water keeper/.test(side));
 
   // 4. finishing a part: it is marked done and IAm moves to the next one
   await stub([
@@ -144,26 +144,26 @@ const ID = "sci.food.healthy-food.L1";
   ok("the header shows the part", /\S/.test(st.now) && st.now !== "");
 
   // 5. an offer: yes starts it, finishing it returns to the Main flow
-  await stub([{ say: "Want to play a food sorting game?", move: { do: "offer", sec: "g1" }, sum: "x", kid: {} }]);
+  await stub([{ say: "Want to play a food sorting game?", move: { do: "offer", sec: "g2" }, sum: "x", kid: {} }]);
   await say("ok I get it");
-  ok("offer is pending", (await state()).offer === "g1");
-  await stub([{ say: "Brilliant, here we go.", move: { do: "start", sec: "g1" }, sum: "x", kid: {} }]);
+  ok("offer is pending", (await state()).offer === "g2");
+  await stub([{ say: "Brilliant, here we go.", move: { do: "start", sec: "g2" }, sum: "x", kid: {} }]);
   await say("yes");
   st = await state();
-  ok("optional part started", st.cur === "g1" && st.mem.opt.g1 === "yes" && !st.offer);
+  ok("optional part started", st.cur === "g2" && st.mem.opt.g2 === "yes" && !st.offer);
   await stub([{ say: "That was fun. Back to the core ideas.", move: { do: "next" }, sum: "x", kid: {} }]);
   await say("done");
   st = await state();
-  ok("optional part done, back on the Main flow", st.done.includes("man:g1") && st.cur === order[1]);
-  await stub([{ say: "Want a story?", move: { do: "offer", sec: "story" }, sum: "x", kid: {} }]);
+  ok("optional part done, back on the Main flow", st.done.includes("man:g2") && st.cur === order[1]);
+  await stub([{ say: "Want a story?", move: { do: "offer", sec: "a3" }, sum: "x", kid: {} }]);
   await say("hmm");
   await stub([{ say: "No problem.", move: { do: "decline" }, sum: "x", kid: {} }]);
   await say("no");
   st = await state();
-  ok("a no is remembered and not offered again", st.mem.opt.story === "no" && !st.offer);
+  ok("a no is remembered and not offered again", st.mem.opt.a3 === "no" && !st.offer);
   await stub([{ say: "ok", move: { do: "stay" }, sum: "x", kid: {} }]);
   await say("what next");
-  ok("IAm is told what was already declined", /story \(no\)/.test(await p.evaluate(() => SENT[0].prompt)));
+  ok("IAm is told what was already declined", /a3 \(no\)/.test(await p.evaluate(() => SENT[0].prompt)));
 
   // 6. a child who doesn't want the activity: swap in an optional one, and finishing it counts for both
   const act = order.find((id) => /^a\d|^e\d/.test(id));
