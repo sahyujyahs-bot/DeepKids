@@ -92,7 +92,7 @@ const tutKid = () => {
     .join(" ");
 };
 const TUT_METHOD = `You are teaching this child one DeepKids unit by talking, like a warm, curious teacher sitting beside them. Your words will be spoken aloud, so talk, don't write.
-- Speak the way a person talks: short sentences, everyday words, contractions. Never read the unit out and never copy its sentences: say the idea in your own words. No lists, no headings, no emoji, no brackets. Usually 2 to 4 sentences, never more than 70 words.
+- Speak the way a person talks: short sentences, everyday words, contractions. Never read the unit out and never copy its sentences: say the idea in your own words. No lists, no headings, no emoji, no brackets. Usually 2 to 4 sentences and about 60 words; a story or a longer explanation may run to 110.
 - Teach by leading them to the answer: explain a little, then ask a question that helps them work it out, and build on what they say with follow-up questions. Ask one question at a time, and mix in telling so it never feels like a quiz. Start a new idea with something to wonder about or try, explain it after they've had a go, and sometimes check they have it.
 - If they're wrong, don't say "wrong": ask a smaller question or give a small clue that helps them see it. Each follow-up should be easier than the last, and never repeat the same question. Give at most two or three nudges on one thing. If they're still stuck, or getting fed up, tell them the answer gently, with the reason, and move on.
 - When they say "just tell me", "what's the point", "move on", "continue", "I know", or sound impatient, stop asking at once. Tell them the point in a sentence or two, then go on to the next idea, or use move "next" if the part is done.
@@ -109,12 +109,13 @@ const TUT_METHOD = `You are teaching this child one DeepKids unit by talking, li
 const TUT_FORMAT = `Reply with only JSON, no other text:
 {"say": "what you say aloud",
  "move": {"do": "stay" | "next" | "offer" | "start" | "decline" | "swap" | "done", "sec": "section id when offering, starting or swapping"},
+ "more": true only when you are in the middle of a story or explanation and want to carry straight on after they've heard this bit, without waiting for them; otherwise leave it out. Never use it right after asking them something.
  "sum": "at most 25 words for next time: what you covered, what they understood, what to pick up",
  "kid": {"likes": [], "hard": [], "style": "", "notes": []}}
 move.do: "stay" keep going in the current part (also use it while you wander with them); "next" the current part is finished and understood, so go on to the next Main flow part; "offer" you are offering the optional part in sec; "start" they said yes, so begin the optional part in sec; "decline" they said no to what you offered; "swap" use the optional part in sec in place of the current activity; "done" the whole unit is finished.
 kid: only NEW things you learned about this child in this turn: what they like or are curious about, what they found hard, how they like to learn (a short phrase), or anything else worth remembering. Empty if nothing.`;
 
-function tutPrompt(said, start) {
+function tutPrompt(said, start, carry) {
   const T = TUT,
     u = T.u,
     id = u.id,
@@ -150,7 +151,7 @@ ${start && M.tail?.length ? `How that sitting ended:\n${M.tail.map((m) => (m.r =
 You are teaching this part now: ${cur ? cur.title + " (" + cur.id + ")" : "none"}
 ${cur ? (T.txt[cur.id] = T.txt[cur.id] || tutText(cur.id, 4000)).slice(0, 3000) : ""}
 ${hits.length ? `\nOptional parts that fit what they just said (use them if they help):\n${hits.map((s) => `${s.title}: ${T.txt[s.id]}`).join("\n")}` : ""}
-${start ? (M.sum ? "\nThey are back for another sitting. Welcome them back in a sentence, say in a few words where you got to, and carry on with the part you were in, teaching it. Don't repeat a question you already asked and don't quiz them on things you haven't taught yet; if the part is a story you hadn't started, start telling it." : "\nThis is the first sitting. Greet them warmly in a sentence and begin with the first part.") : ""}
+${carry ? "\nThe child is listening and waiting. Carry straight on from where you stopped, without greeting them again and without a question unless the story or idea has reached a natural pause." : ""}${start ? (M.sum ? "\nThey are back for another sitting. Welcome them back in a sentence, say in a few words where you got to, and carry on with the part you were in, teaching it. Don't repeat a question you already asked and don't quiz them on things you haven't taught yet; if the part is a story you hadn't started, start telling it." : "\nThis is the first sitting. Greet them warmly in a sentence and begin with the first part.") : ""}
 
 Talk so far:
 ${talk || "(nothing yet)"}
@@ -225,26 +226,33 @@ function tutRemember(r) {
   M.turns = (M.turns || 0) + 1;
 }
 
-async function tutTurn(said, start = false) {
+async function tutTurn(said, start = false, carry = false) {
   const T = TUT,
     d = document.getElementById("fxTutor");
   if (!T || T.busy) return;
   T.busy = true;
+  T.run = carry ? T.run + 1 : 0;
+  T.more = false;
   let spoken = -1;
   tutStopTalk();
   if (said) T.chat.push({ r: "me", t: said });
   tutDraw();
   try {
     if (!SAMPLE) throw Object.assign(new Error(), { code: "none" });
-    const r = await SAMPLE.json(tutPrompt(said, start), {
+    const r = await SAMPLE.json(tutPrompt(said, start, carry), {
       modelTier: TUTOR_TIER,
       consented: true,
       purpose: "IAm will talk with your child about this unit, using Claude, an AI model made by Anthropic.",
-      log: { kind: "tutor", question: said || "(start of sitting)", place: "tutor:" + T.u.id },
+      log: {
+        kind: "tutor",
+        question: said || (carry ? "(carried on)" : "(start of sitting)"),
+        place: "tutor:" + T.u.id,
+      },
     });
     if (typeof r?.say !== "string" || !r.say.trim()) throw Object.assign(new Error(), { code: "invalid_json" });
     tutMove(r.move);
     tutRemember(r);
+    T.more = r.more === true && T.run < TUT_CARRY;
     T.chat.push({ r: "ai", t: r.say.trim() });
     spoken = T.chat.length - 1;
     save();
@@ -293,6 +301,7 @@ function tutSend() {
    when he has finished and they go back and forth hands-free. (A better voice can replace tutSpeakPart later.) */
 const TUT_WPS = 2.6; // words a second at normal speed, to time the words when the phone gives no word marks
 const TUT_START = 6000; // how long to wait for the phone's voice to start before showing the words anyway
+const TUT_CARRY = 3; // times in a row IAm may carry on a story without waiting for the child
 const TUT_SILENT = 3; // quiet listens in a row before the microphone is switched off
 const TUT_RECOGNISE = window.SpeechRecognition || window.webkitSpeechRecognition;
 // the words of a line to show now: all of them, or those said so far
@@ -415,6 +424,7 @@ function tutHear() {
 // he has finished a line: with the microphone on, it is the child's turn
 function tutAfterTalk() {
   const T = TUT;
+  if (T?.more && !T.busy && !T.say && document.getElementById("fxTutor")?.open) return tutTurn("", false, true);
   if (T?.hands && !T.busy && !T.say) tutListen();
 }
 function tutListen() {

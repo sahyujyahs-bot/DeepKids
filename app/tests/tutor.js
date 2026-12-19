@@ -142,6 +142,25 @@ const ID = "sci.food.healthy-food.L1";
   ok("first part marked done", st.done.includes("man:" + order[0]));
   ok("moved to the second Main flow part", st.cur === order[1]);
 
+  // 4b. in the middle of a story IAm carries on by himself, a few times, without the child asking
+  const part = (t, more) => ({ say: t, more, move: { do: "stay" }, sum: "x", kid: {} });
+  await stub([
+    part("Once upon a time.", true),
+    part("Then the pot.", true),
+    part("Then the rice.", true),
+    part("Then.", true),
+    part("never"),
+  ]);
+  await say("tell me the whole story");
+  await p.waitForTimeout(600);
+  const sent = await p.evaluate(() => SENT.map((x) => x.prompt));
+  ok("he carries on a story by himself, three times at most", sent.length === 4);
+  ok(
+    "a carry-on is not shown as something the child said",
+    !/Child: \n|Child: $/m.test(sent[1]) && /Carry straight on/.test(sent[1]),
+  );
+  ok("the child's own words get a normal turn", !/Carry straight on/.test(sent[0]));
+
   // 5. an offer: yes starts it, finishing it returns to the Main flow
   await stub([{ say: "Want to play a food sorting game?", move: { do: "offer", sec: "g2" }, sum: "x", kid: {} }]);
   await say("ok I get it");
