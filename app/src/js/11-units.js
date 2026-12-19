@@ -1242,23 +1242,68 @@ const fxTierFilter = (f) =>
   ]
     .map(([v, n]) => `<button aria-pressed="${f === v}" data-fx="tierf" data-v="${v}">${n}</button>`)
     .join("")}</div>`;
-// the parts of a unit's Main flow (Required and Recommended: the way in, the core ideas, what to do, then Roots and the quiz)
-// or Optional tab (everything else), in the order they are taught there (indexes into the unit's parts); a unit can name its own flow
+// the Main flow runs in one order in every unit: do, think, learn, do, learn, play, think, test. Each kind of part belongs to a stage.
+const FXMAIN = [
+  "intro",
+  "activities",
+  "ask_kids",
+  "story",
+  "explanations",
+  "experiments",
+  "how_we_found_out",
+  "games",
+  "roots",
+  "big_questions",
+  "quiz",
+];
+const FXSTAGE = {
+  activities: "Do",
+  experiments: "Do",
+  worksheets: "Do",
+  projects: "Do",
+  challenges: "Do",
+  ask_kids: "Think",
+  story: "Think",
+  roots: "Think",
+  big_questions: "Think",
+  explanations: "Learn",
+  how_we_found_out: "Learn",
+  games: "Play",
+  quiz: "Test",
+};
+const FXSTAGEKC = { Do: "activities", Think: "think", Learn: "idea", Play: "games", Test: "quiz" };
+// the parts of a unit's Main flow (Required and Recommended, plus the story, and an Optional experiment, activity and game when
+// the unit has no other of that kind) or Optional tab (everything else), in the order they are taught there (indexes into the
+// unit's parts); a unit can name its own flow
 const fxTabOrder = (u, SL, f) => {
   if (f === "all") return [];
-  const last = (s) => ["roots", "quiz"].indexOf(s.id),
-    rank = (s) => (last(s) < 0 ? fxRank(s) : 1e3 + last(s)),
+  const at = (k) => {
+      const i = FXMAIN.indexOf(k);
+      return i < 0 ? FXMAIN.indexOf("games") + 0.5 : i;
+    },
+    inMain = (s) => fxTierOf(u.id, s.id) !== "opt" || s.kind === "story",
+    pick = SL.map((s, i) => i).filter((i) => inMain(SL[i])),
     main = u.plan.main_order
       ? u.plan.main_order.map((id) => SL.findIndex((s) => s.id === id)).filter((i) => i >= 0)
-      : SL.map((s, i) => i)
-          .filter((i) => fxTierOf(u.id, SL[i].id) !== "opt")
-          .sort((a, b) => rank(SL[a]) - rank(SL[b]));
+      : ["activities", "experiments", "games"]
+          .map((k) => SL.findIndex((s, i) => s.kind === k && !pick.includes(i) && !pick.some((j) => SL[j].kind === k)))
+          .filter((i) => i >= 0)
+          .concat(pick)
+          .sort((a, b) => at(SL[a].kind) - at(SL[b].kind) || a - b);
   return f === "main"
     ? main
     : SL.map((s, i) => i)
         .filter((i) => !main.includes(i))
         .sort((a, b) => fxRank(SL[a]) - fxRank(SL[b]));
 };
+// the Main flow as runs of parts that share a stage (Do, Think, Learn, Play, Test), so the list and the strip above it show the same steps
+const fxStageRuns = (SL, parts) =>
+  parts.reduce((runs, s) => {
+    const st = FXSTAGE[s.kind] || "";
+    if (runs.length && runs.at(-1).st === st) runs.at(-1).parts.push(s);
+    else runs.push({ st, parts: [s] });
+    return runs;
+  }, []);
 function fxHowTo(u, SL, TR) {
   if (fxSt().way) return `<p class="fxsm"><button class="link xs" data-fx="way">How to use this unit</button></p>`;
   const line = (t, what) => {
@@ -1275,6 +1320,20 @@ function ytPlay(b) {
 // a video card: the player when we have the video, a YouTube search when we only know what to look for
 function fxVidCard(v, eyebrow) {
   return `<div class="fxtxt"><span class="fxeb">${eyebrow}</span><h2>${esc(v.title)}</h2>${v.youtube ? `<div class="fxvid" data-yt="${esc(v.youtube)}" style="background-image:url('https://i.ytimg.com/vi/${esc(v.youtube)}/hqdefault.jpg')"><button class="fxb" data-fx="play">▶ Play here</button></div><a class="fxsm" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=${esc(v.youtube)}">Open on YouTube</a>` : `<a class="fxb" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=${encodeURIComponent(v.title + " " + v.channel)}">Find it on YouTube</a>`}<p class="fxsm">${esc(v.why)}</p></div>`;
+}
+// the Main flow: the strip of stages, then each stage's parts under its name
+function fxMainFlow(parts, part) {
+  const runs = fxStageRuns(null, parts),
+    kc = (st) => FXKC[FXSTAGEKC[st]][2];
+  return `<section class="fxgroup"><h2>Main flow<span>${parts.length} parts</span></h2><ol class="fxstages" aria-label="The order of the Main flow">${runs
+    .filter((r) => r.st)
+    .map((r) => `<li style="--kc:${kc(r.st)}"><b>${r.st}</b></li>`)
+    .join("")}</ol>${runs
+    .map(
+      (r) =>
+        `${r.st ? `<h3 class="fxstage" style="--kc:${kc(r.st)}">${r.st}</h3>` : ""}<ol class="fxparts">${r.parts.map(part).join("")}</ol>`,
+    )
+    .join("")}</section>`;
 }
 function fxDraw(open, cards) {
   const u = FXU,
@@ -1321,11 +1380,7 @@ function fxDraw(open, cards) {
     ${cont >= 0 && cont < SL.length ? `<button class="btn big fxstart" data-fx="sec" data-s="${cont}" data-c="${pos.c || 0}">${icon("play")}Continue: ${fxKC(SL[cont].kind)[0]}</button>` : `<button class="btn big fxstart" data-fx="sec" data-s="0">${icon("play")}Start</button>`}
     <div class="fxjump">${(F0 === "main" ? [] : groups).map((g) => `<button data-fx="jump" data-g="${g}" style="--kc:${FXKC[g][2]}">${icon(FXKC[g][3])}${FXKC[g][4]}</button>`).join("")}</div>
     ${fxTierFilter(F0)}
-    ${F0 === "main" ? `<section class="fxgroup"><h2>Main flow<span>${side.length} parts</span></h2><ol class="fxparts">${side.map(part).join("")}</ol></section>` : ""}${(F0 ===
-    "main"
-      ? []
-      : groups
-    )
+    ${F0 === "main" ? fxMainFlow(side, part) : ""}${(F0 === "main" ? [] : groups)
       .map((g) => {
         const L = SL.filter((s) => fxGroup(s.kind) === g && shown(s)).sort((a, b) => fxRank(a) - fxRank(b)),
           n = L.filter((s) => fxSecState(u, s) === "done").length;
