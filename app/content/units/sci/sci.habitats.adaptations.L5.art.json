@@ -51,6 +51,10 @@
   "src": "media/img/sci.habitats.adaptations.L5/flow.a3.webp",
   "drawn": true
  },
+ "flow.a4": {
+  "src": "media/img/sci.habitats.adaptations.L5/flow.a4.webp",
+  "drawn": true
+ },
  "flow.a5": {
   "src": "media/img/sci.habitats.adaptations.L5/flow.a5.webp",
   "drawn": true
@@ -290,6 +294,10 @@
  "term.16": {
   "src": "media/img/sci.habitats.adaptations.L5/term.16.webp",
   "credit": "Tejas M, CC BY, via iNaturalist"
+ },
+ "term.2": {
+  "src": "media/img/sci.habitats.adaptations.L5/term.2.webp",
+  "drawn": true
  },
  "term.3": {
   "src": "media/img/sci.habitats.adaptations.L5/term.3.webp",

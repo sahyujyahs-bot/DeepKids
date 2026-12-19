@@ -95,6 +95,10 @@
   "src": "media/img/sci.energy.heat.L5/term.1.webp",
   "drawn": true
  },
+ "term.11": {
+  "src": "media/img/sci.energy.heat.L5/term.11.webp",
+  "drawn": true
+ },
  "term.12": {
   "src": "media/img/sci.energy.heat.L5/term.12.webp",
   "drawn": true
@@ -103,12 +107,20 @@
   "src": "media/img/sci.energy.heat.L5/term.13.webp",
   "drawn": true
  },
+ "term.14": {
+  "src": "media/img/sci.energy.heat.L5/term.14.webp",
+  "drawn": true
+ },
  "term.15": {
   "src": "media/img/sci.energy.heat.L5/term.15.webp",
   "drawn": true
  },
  "term.16": {
   "src": "media/img/sci.energy.heat.L5/term.16.webp",
+  "drawn": true
+ },
+ "term.17": {
+  "src": "media/img/sci.energy.heat.L5/term.17.webp",
   "drawn": true
  },
  "term.18": {
@@ -135,6 +147,22 @@
   "src": "media/img/sci.energy.heat.L5/term.22.webp",
   "drawn": true
  },
+ "term.23": {
+  "src": "media/img/sci.energy.heat.L5/term.23.webp",
+  "drawn": true
+ },
+ "term.24": {
+  "src": "media/img/sci.energy.heat.L5/term.24.webp",
+  "drawn": true
+ },
+ "term.25": {
+  "src": "media/img/sci.energy.heat.L5/term.25.webp",
+  "drawn": true
+ },
+ "term.26": {
+  "src": "media/img/sci.energy.heat.L5/term.26.webp",
+  "drawn": true
+ },
  "term.27": {
   "src": "media/img/sci.energy.heat.L5/term.27.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
@@ -159,6 +187,18 @@
   "src": "media/img/sci.energy.heat.L5/term.31.webp",
   "drawn": true
  },
+ "term.32": {
+  "src": "media/img/sci.energy.heat.L5/term.32.webp",
+  "drawn": true
+ },
+ "term.33": {
+  "src": "media/img/sci.energy.heat.L5/term.33.webp",
+  "drawn": true
+ },
+ "term.34": {
+  "src": "media/img/sci.energy.heat.L5/term.34.webp",
+  "drawn": true
+ },
  "term.35": {
   "src": "media/img/sci.energy.heat.L5/term.35.webp",
   "drawn": true
@@ -173,6 +213,10 @@
  },
  "term.38": {
   "src": "media/img/sci.energy.heat.L5/term.38.webp",
+  "drawn": true
+ },
+ "term.39": {
+  "src": "media/img/sci.energy.heat.L5/term.39.webp",
   "drawn": true
  },
  "term.4": {
@@ -193,6 +237,14 @@
  },
  "term.6": {
   "src": "media/img/sci.energy.heat.L5/term.6.webp",
+  "drawn": true
+ },
+ "term.7": {
+  "src": "media/img/sci.energy.heat.L5/term.7.webp",
+  "drawn": true
+ },
+ "term.8": {
+  "src": "media/img/sci.energy.heat.L5/term.8.webp",
   "drawn": true
  }
 }

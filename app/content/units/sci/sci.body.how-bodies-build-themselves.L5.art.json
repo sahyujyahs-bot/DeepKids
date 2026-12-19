@@ -71,6 +71,10 @@
   "src": "media/img/sci.body.how-bodies-build-themselves.L5/flow.a2.webp",
   "drawn": true
  },
+ "flow.a5": {
+  "src": "media/img/sci.body.how-bodies-build-themselves.L5/flow.a5.webp",
+  "drawn": true
+ },
  "flow.a6": {
   "src": "media/img/sci.body.how-bodies-build-themselves.L5/flow.a6.webp",
   "drawn": true
@@ -99,12 +103,72 @@
   "src": "media/img/sci.body.how-bodies-build-themselves.L5/roots.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "story.0": {
+  "src": "media/img/sci.body.how-bodies-build-themselves.L5/story.0.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.body.how-bodies-build-themselves.L5/summary.webp",
   "credit": "Robert M. Hunt · CC BY 3.0 · Wikimedia Commons"
  },
+ "term.0": {
+  "src": "media/img/sci.body.how-bodies-build-themselves.L5/term.0.webp",
+  "drawn": true
+ },
+ "term.1": {
+  "src": "media/img/sci.body.how-bodies-build-themselves.L5/term.1.webp",
+  "drawn": true
+ },
+ "term.10": {
+  "src": "media/img/sci.body.how-bodies-build-themselves.L5/term.10.webp",
+  "drawn": true
+ },
+ "term.11": {
+  "src": "media/img/sci.body.how-bodies-build-themselves.L5/term.11.webp",
+  "drawn": true
+ },
  "term.12": {
   "src": "media/img/sci.body.how-bodies-build-themselves.L5/term.12.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.13": {
+  "src": "media/img/sci.body.how-bodies-build-themselves.L5/term.13.webp",
+  "drawn": true
+ },
+ "term.15": {
+  "src": "media/img/sci.body.how-bodies-build-themselves.L5/term.15.webp",
+  "drawn": true
+ },
+ "term.16": {
+  "src": "media/img/sci.body.how-bodies-build-themselves.L5/term.16.webp",
+  "drawn": true
+ },
+ "term.2": {
+  "src": "media/img/sci.body.how-bodies-build-themselves.L5/term.2.webp",
+  "drawn": true
+ },
+ "term.3": {
+  "src": "media/img/sci.body.how-bodies-build-themselves.L5/term.3.webp",
+  "drawn": true
+ },
+ "term.4": {
+  "src": "media/img/sci.body.how-bodies-build-themselves.L5/term.4.webp",
+  "drawn": true
+ },
+ "term.5": {
+  "src": "media/img/sci.body.how-bodies-build-themselves.L5/term.5.webp",
+  "drawn": true
+ },
+ "term.6": {
+  "src": "media/img/sci.body.how-bodies-build-themselves.L5/term.6.webp",
+  "drawn": true
+ },
+ "term.7": {
+  "src": "media/img/sci.body.how-bodies-build-themselves.L5/term.7.webp",
+  "drawn": true
+ },
+ "term.8": {
+  "src": "media/img/sci.body.how-bodies-build-themselves.L5/term.8.webp",
+  "drawn": true
  }
 }

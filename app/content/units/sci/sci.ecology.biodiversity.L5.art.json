@@ -55,6 +55,10 @@
   "src": "media/img/sci.ecology.biodiversity.L5/flow.a4.webp",
   "drawn": true
  },
+ "flow.a5": {
+  "src": "media/img/sci.ecology.biodiversity.L5/flow.a5.webp",
+  "drawn": true
+ },
  "flow.c1": {
   "src": "media/img/sci.ecology.biodiversity.L5/flow.c1.webp",
   "drawn": true
@@ -263,6 +267,14 @@
   "src": "media/img/sci.ecology.biodiversity.L5/term.10.webp",
   "drawn": true
  },
+ "term.12": {
+  "src": "media/img/sci.ecology.biodiversity.L5/term.12.webp",
+  "drawn": true
+ },
+ "term.13": {
+  "src": "media/img/sci.ecology.biodiversity.L5/term.13.webp",
+  "drawn": true
+ },
  "term.15": {
   "src": "media/img/sci.ecology.biodiversity.L5/term.15.webp",
   "drawn": true
@@ -275,6 +287,10 @@
   "src": "media/img/sci.ecology.biodiversity.L5/term.17.webp",
   "credit": "Illustration made with OpenArt (GPT Image 2.5) from a DeepKids brief"
  },
+ "term.18": {
+  "src": "media/img/sci.ecology.biodiversity.L5/term.18.webp",
+  "drawn": true
+ },
  "term.2": {
   "src": "media/img/sci.ecology.biodiversity.L5/term.2.webp",
   "credit": "Ramesh Shenai, CC BY, via iNaturalist"
@@ -286,5 +302,9 @@
  "term.6": {
   "src": "media/img/sci.ecology.biodiversity.L5/term.6.webp",
   "credit": "Pål A. Olsvik, CC BY, via iNaturalist"
+ },
+ "term.7": {
+  "src": "media/img/sci.ecology.biodiversity.L5/term.7.webp",
+  "drawn": true
  }
 }

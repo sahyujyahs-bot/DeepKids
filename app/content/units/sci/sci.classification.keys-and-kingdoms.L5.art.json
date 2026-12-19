@@ -11,6 +11,10 @@
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/expl.10.webp",
   "drawn": true
  },
+ "expl.11": {
+  "src": "media/img/sci.classification.keys-and-kingdoms.L5/expl.11.webp",
+  "drawn": true
+ },
  "expl.12": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/expl.12.webp",
   "drawn": true
@@ -35,6 +39,10 @@
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/expl.5.webp",
   "drawn": true
  },
+ "expl.6": {
+  "src": "media/img/sci.classification.keys-and-kingdoms.L5/expl.6.webp",
+  "drawn": true
+ },
  "expl.7": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/expl.7.webp",
   "drawn": true
@@ -49,6 +57,10 @@
  },
  "flow.a4": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/flow.a4.webp",
+  "drawn": true
+ },
+ "flow.a5": {
+  "src": "media/img/sci.classification.keys-and-kingdoms.L5/flow.a5.webp",
   "drawn": true
  },
  "flow.c1": {
@@ -87,6 +99,10 @@
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/setup.e2.2.webp",
   "drawn": true
  },
+ "story.5": {
+  "src": "media/img/sci.classification.keys-and-kingdoms.L5/story.5.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/summary.webp",
   "credit": "Carl Linnaeus · Public domain · Wikimedia Commons"
@@ -119,6 +135,10 @@
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/term.14.webp",
   "drawn": true
  },
+ "term.15": {
+  "src": "media/img/sci.classification.keys-and-kingdoms.L5/term.15.webp",
+  "drawn": true
+ },
  "term.16": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/term.16.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
@@ -126,6 +146,14 @@
  "term.17": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/term.17.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.18": {
+  "src": "media/img/sci.classification.keys-and-kingdoms.L5/term.18.webp",
+  "drawn": true
+ },
+ "term.19": {
+  "src": "media/img/sci.classification.keys-and-kingdoms.L5/term.19.webp",
+  "drawn": true
  },
  "term.2": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/term.2.webp",

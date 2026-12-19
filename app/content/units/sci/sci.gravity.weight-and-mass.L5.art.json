@@ -95,6 +95,10 @@
   "src": "media/img/sci.gravity.weight-and-mass.L5/intro.webp",
   "drawn": true
  },
+ "roots.0": {
+  "src": "media/img/sci.gravity.weight-and-mass.L5/roots.0.webp",
+  "drawn": true
+ },
  "setup.a1.0": {
   "src": "media/img/sci.gravity.weight-and-mass.L5/setup.a1.0.webp",
   "drawn": true
@@ -285,6 +289,10 @@
  },
  "term.7": {
   "src": "media/img/sci.gravity.weight-and-mass.L5/term.7.webp",
+  "drawn": true
+ },
+ "term.8": {
+  "src": "media/img/sci.gravity.weight-and-mass.L5/term.8.webp",
   "drawn": true
  },
  "term.9": {

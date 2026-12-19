@@ -71,12 +71,20 @@
   "src": "media/img/sci.animals.invertebrates.L5/flow.a3.webp",
   "drawn": true
  },
+ "flow.a4": {
+  "src": "media/img/sci.animals.invertebrates.L5/flow.a4.webp",
+  "drawn": true
+ },
  "flow.a5": {
   "src": "media/img/sci.animals.invertebrates.L5/flow.a5.webp",
   "drawn": true
  },
  "flow.e2": {
   "src": "media/img/sci.animals.invertebrates.L5/flow.e2.webp",
+  "drawn": true
+ },
+ "flow.e3": {
+  "src": "media/img/sci.animals.invertebrates.L5/flow.e3.webp",
   "drawn": true
  },
  "flow.p1": {
@@ -119,6 +127,18 @@
   "src": "media/img/sci.animals.invertebrates.L5/term.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "term.1": {
+  "src": "media/img/sci.animals.invertebrates.L5/term.1.webp",
+  "drawn": true
+ },
+ "term.10": {
+  "src": "media/img/sci.animals.invertebrates.L5/term.10.webp",
+  "drawn": true
+ },
+ "term.11": {
+  "src": "media/img/sci.animals.invertebrates.L5/term.11.webp",
+  "drawn": true
+ },
  "term.12": {
   "src": "media/img/sci.animals.invertebrates.L5/term.12.webp",
   "credit": "Falk Viczian Solarboot-Projekte gGmbH, CC BY, via iNaturalist"
@@ -135,12 +155,28 @@
   "src": "media/img/sci.animals.invertebrates.L5/term.15.webp",
   "drawn": true
  },
+ "term.16": {
+  "src": "media/img/sci.animals.invertebrates.L5/term.16.webp",
+  "drawn": true
+ },
+ "term.17": {
+  "src": "media/img/sci.animals.invertebrates.L5/term.17.webp",
+  "drawn": true
+ },
  "term.18": {
   "src": "media/img/sci.animals.invertebrates.L5/term.18.webp",
   "drawn": true
  },
  "term.19": {
   "src": "media/img/sci.animals.invertebrates.L5/term.19.webp",
+  "drawn": true
+ },
+ "term.2": {
+  "src": "media/img/sci.animals.invertebrates.L5/term.2.webp",
+  "drawn": true
+ },
+ "term.3": {
+  "src": "media/img/sci.animals.invertebrates.L5/term.3.webp",
   "drawn": true
  },
  "term.4": {
@@ -151,12 +187,20 @@
   "src": "media/img/sci.animals.invertebrates.L5/term.5.webp",
   "drawn": true
  },
+ "term.6": {
+  "src": "media/img/sci.animals.invertebrates.L5/term.6.webp",
+  "drawn": true
+ },
  "term.7": {
   "src": "media/img/sci.animals.invertebrates.L5/term.7.webp",
   "drawn": true
  },
  "term.8": {
   "src": "media/img/sci.animals.invertebrates.L5/term.8.webp",
+  "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.animals.invertebrates.L5/term.9.webp",
   "drawn": true
  }
 }

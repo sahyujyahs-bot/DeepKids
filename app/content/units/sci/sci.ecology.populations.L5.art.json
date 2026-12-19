@@ -67,8 +67,20 @@
   "src": "media/img/sci.ecology.populations.L5/flow.a2.webp",
   "drawn": true
  },
+ "flow.a3": {
+  "src": "media/img/sci.ecology.populations.L5/flow.a3.webp",
+  "drawn": true
+ },
+ "flow.a4": {
+  "src": "media/img/sci.ecology.populations.L5/flow.a4.webp",
+  "drawn": true
+ },
  "flow.a5": {
   "src": "media/img/sci.ecology.populations.L5/flow.a5.webp",
+  "drawn": true
+ },
+ "flow.a6": {
+  "src": "media/img/sci.ecology.populations.L5/flow.a6.webp",
   "drawn": true
  },
  "flow.c2": {
@@ -143,6 +155,10 @@
   "src": "media/img/sci.ecology.populations.L5/term.17.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "term.18": {
+  "src": "media/img/sci.ecology.populations.L5/term.18.webp",
+  "drawn": true
+ },
  "term.19": {
   "src": "media/img/sci.ecology.populations.L5/term.19.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
@@ -161,6 +177,10 @@
  },
  "term.5": {
   "src": "media/img/sci.ecology.populations.L5/term.5.webp",
+  "drawn": true
+ },
+ "term.6": {
+  "src": "media/img/sci.ecology.populations.L5/term.6.webp",
   "drawn": true
  },
  "term.7": {

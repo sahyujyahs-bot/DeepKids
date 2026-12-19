@@ -157,7 +157,6 @@ p {
 }
 .col {
   display: grid;
-  grid-template-columns: minmax(0, 1fr);
   gap: 12px;
 }
 .ico {
@@ -336,7 +335,6 @@ nav.nav {
 }
 nav.nav button {
   flex: 1;
-  min-width: 0; /* on a very narrow screen a tab gives up its label's end, never pushes the bar off the screen */
   border: 0;
   background: 0 0;
   color: var(--muted);
@@ -351,11 +349,6 @@ nav.nav button {
 nav.nav button .ico {
   width: 23px;
   height: 23px;
-}
-nav.nav button span {
-  max-width: 100%;
-  overflow: hidden;
-  text-overflow: ellipsis;
 }
 nav.nav button[aria-current="page"] {
   background: var(--sun);
@@ -2667,7 +2660,7 @@ dialog.mini::backdrop {
 /* Library card lists (resources, worth buying, watch): cards side by side where there is room, with space between */
 .grid2 {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
   gap: 14px;
 }
 .grid2:has(.rescard) {
@@ -2867,9 +2860,6 @@ dialog #voxbar {
   font: 600 var(--fs-2) var(--display);
   padding: 0 6px;
   white-space: nowrap;
-  min-width: 0; /* on a narrow screen the label gives way, never the buttons */
-  overflow: hidden;
-  text-overflow: ellipsis;
 }
 #voxbar button {
   width: 36px;
@@ -3725,6 +3715,9 @@ button.card:active,
 }
 .sgbody > .sec > .sech:first-child {
   display: none;
+}
+.segmain {
+  margin-top: 6px;
 }
 /* the home shelf: a card for each thing, with its picture */
 .shelfgrid {
@@ -4613,6 +4606,8 @@ html:has(.fxdlg[open]) {
 }
 .fxslide {
   flex: none;
+}
+.fxslide {
   min-width: 0;
   overflow-wrap: anywhere;
   background: var(--surface);
@@ -5249,94 +5244,6 @@ dialog .fxfab {
   box-shadow: var(--lift);
   min-width: 0;
 }
-/* chemistry pictures: atoms with shells, electrons moving or shared, and equations */
-.fxatoms {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  justify-content: center;
-  align-items: center;
-}
-.fxat {
-  display: grid;
-  justify-items: center;
-  gap: 2px;
-  min-width: 0;
-  text-align: center;
-}
-.fxat svg {
-  width: min(150px, 40vw);
-  height: auto;
-}
-.fxmol svg {
-  width: min(320px, 80vw);
-}
-.fxtr .fxat svg {
-  width: min(92px, 24vw);
-}
-.fxtr .fxmove {
-  max-width: 56px;
-}
-.fxpic {
-  gap: 4px;
-}
-.fxpic .fxat svg {
-  width: min(72px, 18vw);
-}
-.fxpic .fxmol svg {
-  width: min(96px, 24vw);
-}
-.fxpic .fxat p,
-.fxtr .fxat p {
-  font-size: var(--fs-1);
-}
-.fxat p {
-  margin: 0;
-}
-.fxring {
-  fill: none;
-  stroke: var(--line);
-  stroke-width: 1.5;
-}
-.fxnuc {
-  fill: var(--sun);
-}
-.fxnt {
-  font: 700 var(--fs-2) var(--body);
-  fill: var(--ink);
-}
-.fxmt {
-  font: 700 var(--fs-4) var(--body);
-  fill: var(--ink);
-}
-.fxe {
-  fill: var(--sky);
-}
-.fxev {
-  fill: var(--tang);
-}
-.fxem {
-  stroke: var(--ink);
-  stroke-width: 2;
-}
-.fxop {
-  font: 700 var(--fs-6) var(--body);
-  color: var(--muted);
-}
-.fxmove {
-  font: 700 var(--fs-1) / 1.3 var(--body);
-  color: var(--muted);
-  max-width: 90px;
-  text-align: center;
-}
-.fxeq {
-  padding: 6px 0;
-}
-.fxeqf {
-  margin: 0;
-  font: 700 var(--fs-5) / 1.5 var(--body);
-  color: var(--ink);
-}
 .fxaudio {
   width: 100%;
 }
@@ -5504,15 +5411,10 @@ strong {
 .card {
   padding: 18px;
   display: grid;
-  grid-template-columns: minmax(
-    0,
-    1fr
-  ); /* a card never grows wider than the screen: long words wrap, pictures shrink */
   gap: 12px;
 }
 .sec {
   display: grid;
-  grid-template-columns: minmax(0, 1fr);
   gap: 12px;
   margin-top: 30px;
 }
@@ -6086,9 +5988,6 @@ header.top .wrap {
   color: var(--ink);
   cursor: pointer;
   margin-right: auto;
-  min-width: 0; /* on a very narrow screen the logo is clipped, so the header buttons stay on screen */
-  overflow: hidden;
-  text-overflow: ellipsis;
 }
 #fxlogo span {
   color: var(--margin);
@@ -6259,7 +6158,7 @@ header.top #backTop {
 }
 .rsgrid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(250px, 100%), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
   gap: 14px;
 }
 .rscard {
@@ -6922,141 +6821,8 @@ header.top #backTop {
   border-left: 6px solid var(--sun);
   background: color-mix(in srgb, var(--sun) 14%, var(--surface));
 }
-/* Journeys: a session is a run of cards; sliders and moving pictures come from js/12-motion.js */
-.jnyb {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 8px;
-  margin-bottom: 12px;
-}
-.jnyb h3 {
-  font: 400 var(--fs-5) var(--poster);
-}
-.jnyb p {
-  margin: 0;
-}
-.jnysteps {
-  display: grid;
-  gap: 10px;
-  font: 500 var(--fs-4) / 1.45 var(--body);
-  margin: 0;
-  padding-left: 22px;
-}
-.jnysafe {
-  padding: 8px 10px;
-  border-radius: var(--r-card);
-  background: color-mix(in srgb, var(--tang) 12%, var(--surface));
-}
-.jnyin {
-  width: 100%;
-  min-height: var(--tap);
-  padding: 8px 10px;
-  border: 1px solid var(--line);
-  border-radius: var(--r-card);
-  font: 500 var(--fs-4) var(--body);
-  color: var(--ink);
-  background: var(--surface);
-}
-.jnyopts {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 8px;
-}
-.jnyopt {
-  /* a choice is a whole sentence, so it wraps (the one button that may) */
-  white-space: normal;
-  justify-content: flex-start;
-  text-align: left;
-  padding: 12px 18px;
-}
-.jnyopt[aria-pressed="true"] {
-  border-color: var(--peri);
-  background: color-mix(in srgb, var(--peri) 14%, var(--surface));
-}
-.jnyans {
-  padding: 10px 12px;
-  border-radius: var(--r-card);
-}
-.jnyans.right {
-  background: color-mix(in srgb, var(--good) 14%, var(--surface));
-}
-.jnyans.wrong {
-  background: color-mix(in srgb, var(--sun) 18%, var(--surface));
-}
-.jnysee {
-  padding: 8px 10px;
-  border-radius: var(--r-card);
-  background: var(--sunk);
-}
-.jnysee summary {
-  font-weight: 700;
-}
-.jnyworked {
-  display: grid;
-  gap: 6px;
-  margin: 0;
-  padding-left: 20px;
-}
-.jnybar {
-  height: 10px;
-  margin: 10px 0 4px;
-  border-radius: 5px;
-  background: var(--line);
-  overflow: hidden;
-}
-.jnybar i {
-  display: block;
-  height: 100%;
-  background: var(--aqua);
-}
-.jnyrow:disabled {
-  opacity: 0.55;
-}
-.mosim {
-  display: grid;
-  gap: 6px;
-}
-.mosim .cdsvg {
-  width: 100%;
-  background: var(--sunk);
-  border-radius: var(--r-card);
-}
-.morow {
-  display: grid;
-  grid-template-columns: 1fr minmax(0, 1.4fr) auto;
-  align-items: center;
-  gap: 8px;
-  font: 600 var(--fs-3) var(--body);
-}
-.morow input[type="range"] {
-  width: 100%;
-}
-.morow b {
-  min-width: 3ch;
-}
-.mosay {
-  font: 600 var(--fs-3) / 1.4 var(--body);
-  color: var(--muted);
-}
-.mospin,
-.mopulse {
-  transform-box: fill-box;
-  transform-origin: center;
-  animation: mospin var(--dur, 4s) linear infinite;
-}
-.mopulse {
-  animation-name: mopulse;
-  animation-timing-function: ease-in-out;
-}
-@keyframes mospin {
-  to {
-    transform: rotate(var(--deg, 360deg));
-  }
-}
-@keyframes mopulse {
-  50% {
-    transform: scale(1.15);
-  }
+.lensmo {
+  margin-top: 12px;
 }
 .fxlearn {
   margin: 16px 0;
@@ -7078,7 +6844,7 @@ header.top #backTop {
 .fxlearn li::marker {
   color: var(--margin);
 }
-/* Required, Recommended, Optional, and a card a quiz question tests: the same colours wherever a part is named */
+/* Required, Recommended, Optional: the same three colours wherever a part is named */
 .fxtier {
   display: inline-block;
   padding: 1px 8px;
@@ -7097,16 +6863,6 @@ header.top #backTop {
   background: color-mix(in srgb, var(--sun) 25%, #fff);
   border-color: var(--sun);
   color: var(--ink);
-}
-.fxtier[data-t="opt"] {
-  background: var(--aqua);
-  border-color: var(--aqua);
-  color: #fff;
-}
-.fxtier[data-t="quiz"] {
-  background: var(--sky);
-  border-color: var(--sky);
-  color: #fff;
 }
 .fxway {
   margin: 16px 0;
@@ -7356,9 +7112,8 @@ header.top #backTop {
   padding: calc(env(safe-area-inset-top, 0) + 12px) 16px 0;
 }
 .fxcover .fximg.fxhero {
-  /* the picture sets its own height, so it fills the frame whole */
-  aspect-ratio: auto;
-  max-height: none;
+  aspect-ratio: 4/3;
+  max-height: 38dvh;
   border-radius: var(--r-card);
   box-shadow: var(--shadow);
 }
@@ -7448,23 +7203,9 @@ header.top #backTop {
   margin: 0 auto;
   padding: 18px 16px 0;
 }
-/* The one rule for how a unit is laid out: every stack of blocks in it is a single column exactly as wide as its
-   parent. Without it a grid column grows to its widest picture or line, and the unit runs off the screen. A new
-   stack in a unit goes in this list. */
-.fxcol,
-.fxparts,
-.fxstack,
-.fxtxt,
-.fxlistv,
-.fxcount,
-.fxstrips,
-.fxsec,
-.fxlens,
-.fxwhat {
-  grid-template-columns: minmax(0, 1fr);
-}
 .fxcol {
   display: grid;
+  grid-template-columns: minmax(0, 1fr); /* a long word wraps; it never makes the column wider than the screen */
   gap: 12px;
   min-width: 0;
   max-width: 760px;
@@ -7475,12 +7216,6 @@ header.top #backTop {
 }
 .fxstart {
   width: 100%;
-}
-.fxnext {
-  display: grid;
-  gap: 6px;
-  min-width: 0;
-  text-align: center;
 }
 /* the kinds of part as a row of round pills; it stays at the top while the list scrolls */
 .fxjump {
@@ -7549,6 +7284,7 @@ header.top #backTop {
   margin: 0;
   padding: 0;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 12px;
 }
 .fxpart {
@@ -7836,6 +7572,9 @@ header.top #backTop {
   .fxcover {
     padding: 0;
   }
+  .fxcover .fximg.fxhero {
+    max-height: none;
+  }
   .fxcover .fximg.broken {
     aspect-ratio: 4/3;
     height: auto;
@@ -7971,7 +7710,6 @@ header.top #backTop {
 /* a page's tabs stay on one line at every width: when they do not all fit they scroll sideways, and the fading right edge
    shows there are more */
 .segmain {
-  margin-top: 6px;
   padding-right: 44px;
   mask-image: linear-gradient(to right, transparent, #000 14px, #000 calc(100% - 44px), transparent);
 }
@@ -8953,6 +8691,10 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   min-width: 0;
 }
 
+.uwtools {
+  align-items: center;
+  margin-top: 12px;
+}
 .uwopen {
   display: grid;
   width: 100%;
@@ -9295,11 +9037,11 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 /* the streams to choose from, one card each: its picture on the left, its name and what it is on the right */
 .strmlist {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(340px, 100%), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
   gap: 12px;
 }
 .strmcard.strmrow {
-  grid-template-columns: 84px minmax(0, 1fr);
+  grid-template-columns: 84px 1fr;
   column-gap: 14px;
   align-items: center;
 }
@@ -9310,7 +9052,6 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 }
 .strmcard {
   display: grid;
-  grid-template-columns: minmax(0, 1fr);
   gap: 6px;
   text-align: left;
   padding: 16px;
@@ -9486,7 +9227,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 .bkgrid {
   display: grid;
   gap: 12px;
-  grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
 }
 .bkcard {
   display: flex;
@@ -9609,7 +9350,6 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 }
 
 .lensmo {
-  margin-top: 12px;
   scroll-margin-top: 72px; /* clear of the header when a moment is scrolled to */
 }
 </style>
@@ -9665,9 +9405,9 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   </div>
 </dialog>
 
-<script>window.DK_BUILD="25461b6cadea34f9f6";window.DK_APPV="25461b6cad";window.DK_DATAV="ea342e4abb";window.DK_ITEMPARTS=4</script>
-<script src="/config.js?v=25461b6cadea34f9f6"></script>
+<script>window.DK_BUILD="86fbb3e451d1b5f9f6";window.DK_APPV="86fbb3e451";window.DK_DATAV="d1b5bbd5aa";window.DK_ITEMPARTS=4</script>
+<script src="/config.js?v=86fbb3e451d1b5f9f6"></script>
 <script src="/vendor/supabase-2.118.0.js"></script>
-<script src="/platform.js?v=25461b6cadea34f9f6"></script>
+<script src="/platform.js?v=86fbb3e451d1b5f9f6"></script>
 </body>
 </html>

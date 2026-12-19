@@ -55,6 +55,14 @@
   "src": "media/img/sci.ecology.food-chains.L5/flow.a2.webp",
   "drawn": true
  },
+ "flow.a4": {
+  "src": "media/img/sci.ecology.food-chains.L5/flow.a4.webp",
+  "drawn": true
+ },
+ "flow.a5": {
+  "src": "media/img/sci.ecology.food-chains.L5/flow.a5.webp",
+  "drawn": true
+ },
  "flow.c1": {
   "src": "media/img/sci.ecology.food-chains.L5/flow.c1.webp",
   "drawn": true
@@ -231,6 +239,10 @@
   "src": "media/img/sci.ecology.food-chains.L5/spot.6.webp",
   "credit": "photofarmer, CC BY 2.0, via Flickr"
  },
+ "story.4": {
+  "src": "media/img/sci.ecology.food-chains.L5/story.4.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.ecology.food-chains.L5/summary.webp",
   "credit": "docentjoyce and California Sea Grant, CC BY 2.0, via Flickr"
@@ -259,6 +271,14 @@
   "src": "media/img/sci.ecology.food-chains.L5/term.13.webp",
   "drawn": true
  },
+ "term.14": {
+  "src": "media/img/sci.ecology.food-chains.L5/term.14.webp",
+  "drawn": true
+ },
+ "term.15": {
+  "src": "media/img/sci.ecology.food-chains.L5/term.15.webp",
+  "drawn": true
+ },
  "term.16": {
   "src": "media/img/sci.ecology.food-chains.L5/term.16.webp",
   "drawn": true
@@ -266,6 +286,14 @@
  "term.17": {
   "src": "media/img/sci.ecology.food-chains.L5/term.17.webp",
   "credit": "Kumaravel, CC BY 2.0, via Flickr"
+ },
+ "term.18": {
+  "src": "media/img/sci.ecology.food-chains.L5/term.18.webp",
+  "drawn": true
+ },
+ "term.2": {
+  "src": "media/img/sci.ecology.food-chains.L5/term.2.webp",
+  "drawn": true
  },
  "term.3": {
   "src": "media/img/sci.ecology.food-chains.L5/term.3.webp",

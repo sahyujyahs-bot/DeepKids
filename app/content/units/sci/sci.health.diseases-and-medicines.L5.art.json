@@ -75,6 +75,14 @@
   "src": "media/img/sci.health.diseases-and-medicines.L5/expl.9.webp",
   "drawn": true
  },
+ "flow.a2": {
+  "src": "media/img/sci.health.diseases-and-medicines.L5/flow.a2.webp",
+  "drawn": true
+ },
+ "flow.a3": {
+  "src": "media/img/sci.health.diseases-and-medicines.L5/flow.a3.webp",
+  "drawn": true
+ },
  "flow.a4": {
   "src": "media/img/sci.health.diseases-and-medicines.L5/flow.a4.webp",
   "drawn": true
@@ -283,6 +291,14 @@
   "src": "media/img/sci.health.diseases-and-medicines.L5/term.13.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "term.14": {
+  "src": "media/img/sci.health.diseases-and-medicines.L5/term.14.webp",
+  "drawn": true
+ },
+ "term.15": {
+  "src": "media/img/sci.health.diseases-and-medicines.L5/term.15.webp",
+  "drawn": true
+ },
  "term.16": {
   "src": "media/img/sci.health.diseases-and-medicines.L5/term.16.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
@@ -307,6 +323,10 @@
   "src": "media/img/sci.health.diseases-and-medicines.L5/term.22.webp",
   "drawn": true
  },
+ "term.23": {
+  "src": "media/img/sci.health.diseases-and-medicines.L5/term.23.webp",
+  "drawn": true
+ },
  "term.3": {
   "src": "media/img/sci.health.diseases-and-medicines.L5/term.3.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
@@ -318,6 +338,10 @@
  "term.6": {
   "src": "media/img/sci.health.diseases-and-medicines.L5/term.6.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.7": {
+  "src": "media/img/sci.health.diseases-and-medicines.L5/term.7.webp",
+  "drawn": true
  },
  "term.8": {
   "src": "media/img/sci.health.diseases-and-medicines.L5/term.8.webp",

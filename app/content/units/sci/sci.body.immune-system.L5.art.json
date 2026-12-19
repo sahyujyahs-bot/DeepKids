@@ -15,6 +15,10 @@
   "src": "media/img/sci.body.immune-system.L5/expl.11.webp",
   "drawn": true
  },
+ "expl.12": {
+  "src": "media/img/sci.body.immune-system.L5/expl.12.webp",
+  "drawn": true
+ },
  "expl.13": {
   "src": "media/img/sci.body.immune-system.L5/expl.13.webp",
   "drawn": true
@@ -103,6 +107,10 @@
   "src": "media/img/sci.body.immune-system.L5/roots.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "story.3": {
+  "src": "media/img/sci.body.immune-system.L5/story.3.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.body.immune-system.L5/summary.webp",
   "credit": "Volker Brinkmann · CC BY 2.5 · Wikimedia Commons"
@@ -125,6 +133,10 @@
  },
  "term.12": {
   "src": "media/img/sci.body.immune-system.L5/term.12.webp",
+  "drawn": true
+ },
+ "term.13": {
+  "src": "media/img/sci.body.immune-system.L5/term.13.webp",
   "drawn": true
  },
  "term.14": {
@@ -179,8 +191,16 @@
   "src": "media/img/sci.body.immune-system.L5/term.5.webp",
   "drawn": true
  },
+ "term.6": {
+  "src": "media/img/sci.body.immune-system.L5/term.6.webp",
+  "drawn": true
+ },
  "term.7": {
   "src": "media/img/sci.body.immune-system.L5/term.7.webp",
+  "drawn": true
+ },
+ "term.8": {
+  "src": "media/img/sci.body.immune-system.L5/term.8.webp",
   "drawn": true
  },
  "term.9": {

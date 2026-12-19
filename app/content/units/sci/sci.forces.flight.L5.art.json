@@ -123,6 +123,14 @@
   "src": "media/img/sci.forces.flight.L5/term.13.webp",
   "drawn": true
  },
+ "term.14": {
+  "src": "media/img/sci.forces.flight.L5/term.14.webp",
+  "drawn": true
+ },
+ "term.15": {
+  "src": "media/img/sci.forces.flight.L5/term.15.webp",
+  "drawn": true
+ },
  "term.17": {
   "src": "media/img/sci.forces.flight.L5/term.17.webp",
   "drawn": true
@@ -143,6 +151,10 @@
   "src": "media/img/sci.forces.flight.L5/term.20.webp",
   "drawn": true
  },
+ "term.21": {
+  "src": "media/img/sci.forces.flight.L5/term.21.webp",
+  "drawn": true
+ },
  "term.22": {
   "src": "media/img/sci.forces.flight.L5/term.22.webp",
   "drawn": true
@@ -151,8 +163,16 @@
   "src": "media/img/sci.forces.flight.L5/term.23.webp",
   "drawn": true
  },
+ "term.24": {
+  "src": "media/img/sci.forces.flight.L5/term.24.webp",
+  "drawn": true
+ },
  "term.25": {
   "src": "media/img/sci.forces.flight.L5/term.25.webp",
+  "drawn": true
+ },
+ "term.26": {
+  "src": "media/img/sci.forces.flight.L5/term.26.webp",
   "drawn": true
  },
  "term.27": {
@@ -163,8 +183,16 @@
   "src": "media/img/sci.forces.flight.L5/term.28.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "term.29": {
+  "src": "media/img/sci.forces.flight.L5/term.29.webp",
+  "drawn": true
+ },
  "term.3": {
   "src": "media/img/sci.forces.flight.L5/term.3.webp",
+  "drawn": true
+ },
+ "term.30": {
+  "src": "media/img/sci.forces.flight.L5/term.30.webp",
   "drawn": true
  },
  "term.31": {
@@ -179,8 +207,16 @@
   "src": "media/img/sci.forces.flight.L5/term.34.webp",
   "drawn": true
  },
+ "term.35": {
+  "src": "media/img/sci.forces.flight.L5/term.35.webp",
+  "drawn": true
+ },
  "term.37": {
   "src": "media/img/sci.forces.flight.L5/term.37.webp",
+  "drawn": true
+ },
+ "term.39": {
+  "src": "media/img/sci.forces.flight.L5/term.39.webp",
   "drawn": true
  },
  "term.4": {
@@ -201,6 +237,10 @@
  },
  "term.8": {
   "src": "media/img/sci.forces.flight.L5/term.8.webp",
+  "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.forces.flight.L5/term.9.webp",
   "drawn": true
  }
 }

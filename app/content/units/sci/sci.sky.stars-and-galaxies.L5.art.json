@@ -143,6 +143,14 @@
   "src": "media/img/sci.sky.stars-and-galaxies.L5/setup.e2.3.webp",
   "drawn": true
  },
+ "story.2": {
+  "src": "media/img/sci.sky.stars-and-galaxies.L5/story.2.webp",
+  "drawn": true
+ },
+ "story.3": {
+  "src": "media/img/sci.sky.stars-and-galaxies.L5/story.3.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.sky.stars-and-galaxies.L5/summary.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
@@ -157,6 +165,10 @@
  },
  "term.10": {
   "src": "media/img/sci.sky.stars-and-galaxies.L5/term.10.webp",
+  "drawn": true
+ },
+ "term.11": {
+  "src": "media/img/sci.sky.stars-and-galaxies.L5/term.11.webp",
   "drawn": true
  },
  "term.12": {
@@ -207,6 +219,10 @@
   "src": "media/img/sci.sky.stars-and-galaxies.L5/term.25.webp",
   "credit": "NASA and the Hubble Heritage Team STScI/AURA Acknowledgment: D. Garnett University of Arizona, public domain"
  },
+ "term.26": {
+  "src": "media/img/sci.sky.stars-and-galaxies.L5/term.26.webp",
+  "drawn": true
+ },
  "term.27": {
   "src": "media/img/sci.sky.stars-and-galaxies.L5/term.27.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
@@ -219,12 +235,28 @@
   "src": "media/img/sci.sky.stars-and-galaxies.L5/term.3.webp",
   "drawn": true
  },
+ "term.30": {
+  "src": "media/img/sci.sky.stars-and-galaxies.L5/term.30.webp",
+  "drawn": true
+ },
  "term.31": {
   "src": "media/img/sci.sky.stars-and-galaxies.L5/term.31.webp",
   "credit": "NASA, public domain"
  },
+ "term.32": {
+  "src": "media/img/sci.sky.stars-and-galaxies.L5/term.32.webp",
+  "drawn": true
+ },
  "term.33": {
   "src": "media/img/sci.sky.stars-and-galaxies.L5/term.33.webp",
+  "drawn": true
+ },
+ "term.36": {
+  "src": "media/img/sci.sky.stars-and-galaxies.L5/term.36.webp",
+  "drawn": true
+ },
+ "term.37": {
+  "src": "media/img/sci.sky.stars-and-galaxies.L5/term.37.webp",
   "drawn": true
  },
  "term.38": {
@@ -239,6 +271,14 @@
   "src": "media/img/sci.sky.stars-and-galaxies.L5/term.4.webp",
   "drawn": true
  },
+ "term.40": {
+  "src": "media/img/sci.sky.stars-and-galaxies.L5/term.40.webp",
+  "drawn": true
+ },
+ "term.41": {
+  "src": "media/img/sci.sky.stars-and-galaxies.L5/term.41.webp",
+  "drawn": true
+ },
  "term.42": {
   "src": "media/img/sci.sky.stars-and-galaxies.L5/term.42.webp",
   "drawn": true
@@ -251,6 +291,10 @@
   "src": "media/img/sci.sky.stars-and-galaxies.L5/term.45.webp",
   "drawn": true
  },
+ "term.46": {
+  "src": "media/img/sci.sky.stars-and-galaxies.L5/term.46.webp",
+  "drawn": true
+ },
  "term.48": {
   "src": "media/img/sci.sky.stars-and-galaxies.L5/term.48.webp",
   "drawn": true
@@ -261,6 +305,14 @@
  },
  "term.5": {
   "src": "media/img/sci.sky.stars-and-galaxies.L5/term.5.webp",
+  "drawn": true
+ },
+ "term.50": {
+  "src": "media/img/sci.sky.stars-and-galaxies.L5/term.50.webp",
+  "drawn": true
+ },
+ "term.6": {
+  "src": "media/img/sci.sky.stars-and-galaxies.L5/term.6.webp",
   "drawn": true
  },
  "term.7": {

@@ -83,6 +83,10 @@
   "src": "media/img/sci.electricity.microcontrollers.L5/term.0.webp",
   "drawn": true
  },
+ "term.1": {
+  "src": "media/img/sci.electricity.microcontrollers.L5/term.1.webp",
+  "drawn": true
+ },
  "term.10": {
   "src": "media/img/sci.electricity.microcontrollers.L5/term.10.webp",
   "drawn": true
@@ -93,6 +97,10 @@
  },
  "term.12": {
   "src": "media/img/sci.electricity.microcontrollers.L5/term.12.webp",
+  "drawn": true
+ },
+ "term.13": {
+  "src": "media/img/sci.electricity.microcontrollers.L5/term.13.webp",
   "drawn": true
  },
  "term.14": {
@@ -111,8 +119,24 @@
   "src": "media/img/sci.electricity.microcontrollers.L5/term.17.webp",
   "drawn": true
  },
+ "term.18": {
+  "src": "media/img/sci.electricity.microcontrollers.L5/term.18.webp",
+  "drawn": true
+ },
+ "term.19": {
+  "src": "media/img/sci.electricity.microcontrollers.L5/term.19.webp",
+  "drawn": true
+ },
  "term.2": {
   "src": "media/img/sci.electricity.microcontrollers.L5/term.2.webp",
+  "drawn": true
+ },
+ "term.20": {
+  "src": "media/img/sci.electricity.microcontrollers.L5/term.20.webp",
+  "drawn": true
+ },
+ "term.21": {
+  "src": "media/img/sci.electricity.microcontrollers.L5/term.21.webp",
   "drawn": true
  },
  "term.22": {
@@ -121,6 +145,10 @@
  },
  "term.25": {
   "src": "media/img/sci.electricity.microcontrollers.L5/term.25.webp",
+  "drawn": true
+ },
+ "term.26": {
+  "src": "media/img/sci.electricity.microcontrollers.L5/term.26.webp",
   "drawn": true
  },
  "term.27": {
@@ -137,6 +165,10 @@
  },
  "term.3": {
   "src": "media/img/sci.electricity.microcontrollers.L5/term.3.webp",
+  "drawn": true
+ },
+ "term.30": {
+  "src": "media/img/sci.electricity.microcontrollers.L5/term.30.webp",
   "drawn": true
  },
  "term.4": {
@@ -157,6 +189,10 @@
  },
  "term.8": {
   "src": "media/img/sci.electricity.microcontrollers.L5/term.8.webp",
+  "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.electricity.microcontrollers.L5/term.9.webp",
   "drawn": true
  }
 }
