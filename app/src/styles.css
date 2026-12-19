@@ -7043,9 +7043,6 @@ header.top #backTop {
   background: var(--surface);
   box-shadow: var(--shadow);
 }
-.fxlearn h2 {
-  font: 400 var(--fs-6) var(--poster);
-}
 .fxlearn ul {
   margin: 8px 0 0;
   padding-left: 22px;
@@ -7093,8 +7090,27 @@ header.top #backTop {
   background: var(--surface);
   box-shadow: var(--shadow);
 }
-.fxway h2 {
+.fxfold summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 32px;
+  cursor: pointer;
+  list-style: none;
   font: 400 var(--fs-6) var(--poster);
+}
+.fxfold summary::-webkit-details-marker {
+  display: none;
+}
+.fxfold summary::after {
+  content: "+";
+  flex: none;
+  color: var(--muted);
+  font: 700 var(--fs-6) var(--body);
+}
+.fxfold[open] summary::after {
+  content: "\2212";
 }
 .fxway ul {
   margin: 8px 0;
