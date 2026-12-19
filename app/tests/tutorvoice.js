@@ -394,6 +394,9 @@ const ID = "sci.food.healthy-food.L1";
       },
     };
     window.Audio = class {
+      constructor() {
+        window.LASTAUDIO = this;
+      }
       pause() {}
       play() {
         if (this.src.startsWith("data:")) return Promise.resolve();
@@ -416,11 +419,16 @@ const ID = "sci.food.healthy-food.L1";
       JSON.stringify(["Hi my friend!", "Is there water in a biscuit?", "Think about it."]),
   );
   ok("the phone's voice is not used then", (await said()).length === 0);
+  ok(
+    "his voice is played lower and slower, not just slower",
+    await p.evaluate(() => LASTAUDIO.playbackRate === 0.8 && LASTAUDIO.preservesPitch === false),
+  );
   ok("the whole reply shows", (await lastAi()) === "Hi Liri! Is there water in a biscuit? Think about it.");
   await p.evaluate(() => document.getElementById("fxTutor").close());
   await p.evaluate(() => {
     FAILVOICE = true;
     ASKED.length = 0;
+    S.tutorPhone = false;
   });
   await open();
   await p.click('#fxTutor [data-tut="go"]');
@@ -428,6 +436,26 @@ const ID = "sci.food.healthy-food.L1";
   ok("if Google's voice fails, the phone's voice says it", (await said()).length >= 1);
   ok("the words still show", (await lastAi()) === "Hi Liri! Is there water in a biscuit? Think about it.");
   await p.evaluate(() => document.getElementById("fxTutor").close());
+
+  // no credits: the phone's voice takes over at once and says why
+  await p.evaluate(() => {
+    DK_PLATFORM.speak = async () => {
+      throw Object.assign(new Error(), { code: "needs_plan" });
+    };
+  });
+  await open();
+  await p.evaluate(() => (SAID.length = 0));
+  await p.click('#fxTutor [data-tut="go"]');
+  await p.waitForTimeout(3500);
+  ok(
+    "with no credits the phone's voice is used for the rest of the lesson",
+    (await said()).length >= 1 && (await p.evaluate(() => TUT.nog === true)),
+  );
+  await p.evaluate(() => {
+    document.getElementById("fxTutor").close();
+    S.tutorPhone = true;
+  });
+  ok("the parent can choose the phone's free voice", await p.evaluate(() => !tutGoogle()));
 
   console.log(out.join("\n"));
   console.log("errors", errs.length ? errs.join(" | ") : "none");

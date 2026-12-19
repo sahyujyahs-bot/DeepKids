@@ -353,12 +353,16 @@ const ID = "sci.food.healthy-food.L1";
       { kind: "tutor", place: "tutor:" + "sci.food.healthy-food.L1", credits: 3 },
       { kind: "tutor", place: "tutor:" + "sci.food.healthy-food.L1", credits: 2 },
       { kind: "iam", place: "", credits: 4 },
+      { kind: "voice", place: "speak", credits: 1.5 },
     ];
   });
   const use = await p.evaluate(() => usageBody());
   ok(
     "credits are listed by lesson and by chat",
-    /9 credits used/.test(use) && /Chatting with IAm/.test(use) && /2 answers/.test(use),
+    /10.5 credits used/.test(use) &&
+      /Chatting with IAm/.test(use) &&
+      /2 answers/.test(use) &&
+      /IAm's deep voice/.test(use),
   );
 
   console.log(out.join("\n"));

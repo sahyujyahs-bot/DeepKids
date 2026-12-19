@@ -320,3 +320,28 @@ alter table public.ai_ledger enable row level security;
 create policy "own ledger is readable" on public.ai_ledger for select using (auth.uid() = user_id);
 revoke all on public.ai_ledger from anon;
 revoke insert, update, delete on public.ai_ledger from authenticated;
+
+-- 13. IAm's voice is paid for in credits by the second it speaks (a credit covers many seconds; the rest is kept here)
+create table if not exists public.voice_owed (
+  user_id uuid primary key references auth.users(id) on delete cascade,
+  secs real not null default 0
+);
+alter table public.voice_owed enable row level security;
+revoke all on public.voice_owed from anon, authenticated;
+alter table public.ai_ledger alter column credits type numeric(10,2);
+create or replace function public.charge_voice(p_user uuid, p_secs real, p_per real)
+returns integer language plpgsql security definer set search_path to 'public' as $$
+declare owed real; due int; left_ int;
+begin
+  insert into public.voice_owed (user_id, secs) values (p_user, p_secs)
+  on conflict (user_id) do update set secs = public.voice_owed.secs + p_secs returning secs into owed;
+  due := floor(owed / p_per);
+  if due > 0 then
+    update public.voice_owed set secs = secs - due * p_per where user_id = p_user;
+    update public.ai_credits set credits = greatest(credits - due, 0), updated_at = now() where user_id = p_user returning credits into left_;
+  else
+    select credits into left_ from public.ai_credits where user_id = p_user;
+  end if;
+  return coalesce(left_, 0);
+end $$;
+revoke all on function public.charge_voice(uuid, real, real) from public, anon, authenticated;

@@ -137,7 +137,7 @@ function usageBody() {
   for (const r of rows) {
     const k = r.kind === "tutor" ? r.place : r.kind,
       g = (by[k] ||= { kind: r.kind, place: r.place, credits: 0, n: 0 });
-    g.credits += r.credits;
+    g.credits += Number(r.credits);
     g.n++;
   }
   const name = (g) =>
@@ -145,13 +145,16 @@ function usageBody() {
         ? "IAm teaching: " + (DATA.units[g.place.slice(6)]?.title || "a lesson")
         : g.kind === "iam"
           ? "Chatting with IAm"
-          : "Other AI helpers",
-    total = rows.reduce((a, r) => a + r.credits, 0);
+          : g.kind === "voice"
+            ? "IAm's deep voice"
+            : "Other AI helpers",
+    one = (n) => Math.round(n * 10) / 10,
+    total = one(rows.reduce((a, r) => a + Number(r.credits), 0));
   return `<b class="h4">${total} credits used</b><div class="col" style="gap:6px">${Object.values(by)
     .sort((a, b) => b.credits - a.credits)
     .map(
       (g) =>
-        `<div class="row" style="justify-content:space-between"><span class="xs">${esc(name(g))} · ${g.n} ${g.n > 1 ? "answers" : "answer"}</span><span class="xs"><b>${g.credits}</b></span></div>`,
+        `<div class="row" style="justify-content:space-between"><span class="xs">${esc(name(g))} · ${g.n} ${g.kind === "voice" ? "sentences" : g.n > 1 ? "answers" : "answer"}</span><span class="xs"><b>${one(g.credits)}</b></span></div>`,
     )
     .join("")}</div>`;
 }
