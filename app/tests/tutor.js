@@ -452,7 +452,28 @@ const ID = "sci.food.healthy-food.L1";
     const f = pickVoice().name;
     voxChoose("Plain");
     const named = pickVoice().name;
-    return [w, m, f, named, phoneVoiceChoice().includes('value="Rishi"')];
+    // a phone whose voices have no sex in their names: Man lowers the pitch, and same-named voices stay apart
+    speechSynthesis.getVoices = () => [
+      { name: "English India", lang: "en-IN", voiceURI: "en-in-x-ena" },
+      { name: "English India", lang: "en-IN", voiceURI: "en-in-x-end" },
+    ];
+    delete S.phoneVoice;
+    _vv = null;
+    ACT.tutgender({ dataset: { g: "m" } });
+    const deep = voxUtter("hi").pitch;
+    voxChoose("en-in-x-end");
+    const kept = pickVoice().voiceURI;
+    ACT.tutgender({ dataset: { g: "f" } });
+    return [
+      w,
+      m,
+      f,
+      named,
+      phoneVoiceChoice().includes('value="en-in-x-end"') &&
+        deep < 1 &&
+        kept === "en-in-x-end" &&
+        voxUtter("hi").pitch > 1,
+    ];
   });
   ok(
     "Woman and Man pick the voice, and the list picks one by name",
