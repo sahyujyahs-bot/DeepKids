@@ -87,7 +87,7 @@ const ID = "sci.food.healthy-food.L1";
       return {
         text: [
           r.say !== undefined && "SAY: " + r.say,
-          "MOVE: " + (r.move?.do || "stay") + (r.move?.sec ? " " + r.move.sec : ""),
+          r.done?.length && "DONE: " + r.done.join(" "),
           r.wait && "WAIT: yes",
           "SUM: " + (r.sum || ""),
           "LIKES: " + (k.likes || []).join("; "),

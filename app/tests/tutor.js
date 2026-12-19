@@ -1,5 +1,5 @@
 // IAm teaching a unit by talking, with a stand-in for the AI that sends back scripted replies. It checks the plumbing:
-// the button, what IAm is told, how each reply moves the lesson, what is remembered, and picking up in a later sitting.
+// the button, what IAm is told, how he marks parts done, what is remembered, and picking up in a later sitting.
 // (How well IAm teaches needs the real AI and a child.)   node app/tests/tutor.js http://127.0.0.1:8765/app.html
 const { chromium } = require("playwright");
 const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
@@ -28,9 +28,6 @@ const ID = "sci.food.healthy-food.L1";
     p.evaluate((id) => {
       const D = fxSt().done[id] || {};
       return {
-        cur: TUT?.cur,
-        offer: TUT?.offer,
-        repl: TUT?.repl,
         done: Object.keys(D).filter((k) => k.startsWith("man:")),
         mem: S.tutor?.units?.[id],
         kid: S.tutor?.kid,
@@ -49,7 +46,7 @@ const ID = "sci.food.healthy-food.L1";
         return {
           text: [
             r.say !== undefined && "SAY: " + r.say,
-            "MOVE: " + (r.move?.do || "stay") + (r.move?.sec ? " " + r.move.sec : ""),
+            r.done?.length && "DONE: " + r.done.join(" "),
             r.wait && "WAIT: yes",
             "SUM: " + (r.sum || ""),
             "LIKES: " + (k.likes || []).join("; "),
@@ -86,15 +83,14 @@ const ID = "sci.food.healthy-food.L1";
   );
   await p.evaluate(() => document.getElementById("fxChat").close());
 
-  // 2. AI on: a first sitting asks the parent once, then IAm starts
+  // 2. AI on: a first sitting asks the parent once, then IAm starts with the whole unit in front of him
   await p.evaluate(() => (S.aiPlan = "on"));
+  const wait = (say, extra = {}) => ({ say, wait: true, move: { do: "stay" }, sum: "x", kid: {}, ...extra });
   await stub([
-    {
-      say: "Hi {name}! Here's a puzzle. Is there water hiding inside a biscuit?",
-      move: { do: "stay" },
+    wait("Hi {name}! Here's a puzzle. Is there water hiding inside a biscuit?", {
       sum: "Started with the cucumber and biscuit puzzle.",
       kid: { likes: ["space"], hard: [], style: "likes to guess first", notes: [] },
-    },
+    }),
   ]);
   await p.click('#fxDlg [data-fx="tutor"]');
   await p.waitForTimeout(300);
@@ -107,20 +103,10 @@ const ID = "sci.food.healthy-food.L1";
   ok("first reply shows, with the child's name filled in", /Hi Liri!/.test(st.screen));
   ok("the name never goes to the AI", !/Liri/.test(first.prompt));
   ok(
-    "asked for the cheap model, no second consent box",
-    first.opts.modelTier === "quick" && first.opts.consented === true,
+    "same model as the IAm chat, no second consent box",
+    first.opts.modelTier === "default" && first.opts.consented === true,
   );
   ok("logged as the tutor", first.opts.log.kind === "tutor" && first.opts.log.place === "tutor:" + ID);
-  ok(
-    "IAm is told the Main flow in order and the optional parts",
-    /Main flow, in order/.test(first.prompt) &&
-      /Optional parts you can offer/.test(first.prompt) &&
-      /g1: Wet, Damp or Dry/.test(first.prompt),
-  );
-  ok(
-    "every optional part is described, the first one too",
-    /a1: The Feely Bag[^|]*\) - In this activity/.test(first.prompt),
-  );
   const order = await p.evaluate(() => TUT.flow.main.map((s) => s.id));
   ok(
     "the Main flow is the unit page's Main flow tab",
@@ -129,43 +115,53 @@ const ID = "sci.food.healthy-food.L1";
         await p.evaluate(() => fxTabOrder(TUT.u, FXALL.sections, "main").map((i) => FXALL.sections[i].id)),
       ),
   );
-  ok("starts on the first Main flow part", st.cur === order[0]);
+  const at = order.map((id) => first.prompt.indexOf("PART " + (order.indexOf(id) + 1) + " - " + id + ":"));
+  ok(
+    "every Main flow part is in the prompt, in order",
+    at.every((n, i) => n > 0 && (i === 0 || n > at[i - 1])),
+  );
+  ok(
+    "each part's own text is in full, not just its name",
+    await p.evaluate((pr) => TUT.flow.main.every((s) => pr.includes(tutText(s.id, 5000).slice(0, 80))), first.prompt),
+  );
+  ok(
+    "the optional parts are listed with what each is",
+    /OPTIONAL PARTS/.test(first.prompt) && /a1: The Feely Bag[^|]*\) - In this activity/.test(first.prompt),
+  );
+  ok(
+    "IAm is told to teach every part in order",
+    /Teach every Main flow part, fully, in the order listed/.test(first.prompt),
+  );
   ok("remembers what the child likes", st.kid.likes.includes("space") && st.kid.style === "likes to guess first");
 
   // 3. a side question that an optional part answers: IAm is handed that part's text
-  await stub([
-    {
-      say: "Good question. Let's try sorting foods.",
-      move: { do: "stay" },
-      sum: "Wandered into sorting foods.",
-      kid: {},
-    },
-  ]);
-  await say("can we play the water keeper bean counting game");
+  await stub([wait("Great question.")]);
+  await say("can we play the water keeper game");
   const side = await p.evaluate(() => SENT[0].prompt);
-  ok(
-    "an optional part that fits is given in full",
-    /Optional parts that fit what they just said/.test(side) &&
-      /Water Keeper/.test(side.split("Optional parts that fit")[1] || ""),
-  );
   ok("what they said is in the talk", /Child: can we play the water keeper/.test(side));
 
-  // 4. finishing a part: it is marked done and IAm moves to the next one
-  await stub([
-    { say: "You've got it. Next, the core ideas.", move: { do: "next" }, sum: "Finished the first part.", kid: {} },
-  ]);
+  // 4. the parts IAm says he has finished are marked done, whatever they are, and the app knows
+  await stub([wait("You've got it.", { done: [order[0], order[1], "nonsense"], sum: "done two" })]);
   await say("so water is inside food");
   st = await state();
-  ok("first part marked done", st.done.includes("man:" + order[0]));
-  ok("moved to the second Main flow part", st.cur === order[1]);
+  ok(
+    "parts he says are done are marked done",
+    st.done.includes("man:" + order[0]) && st.done.includes("man:" + order[1]),
+  );
+  ok("an id that is not in the unit is ignored", !st.done.includes("man:nonsense"));
+  await stub([wait("ok")]);
+  await say("what now");
+  const p2 = await p.evaluate(() => SENT[0].prompt);
+  ok("done parts are marked and their text is not sent again", /\[DONE\]/.test(p2));
+  ok("IAm is pointed at the next part to teach", new RegExp("The next part to teach is PART 3").test(p2));
 
   // 4b. IAm keeps talking by himself until he needs an answer, up to a limit, and the child can cut in
-  const part = (t, wait = false) => ({ say: t, wait, move: { do: "stay" }, sum: "x", kid: {} });
+  const part = (t, w = false) => wait(t, { wait: w });
   await stub([
     part("Once upon a time."),
     part("Then the pot."),
     part("Then the rice."),
-    part("Now, what did the rice need?", false),
+    part("Now, what did the rice need?"),
     part("never"),
   ]);
   await say("tell me the whole story");
@@ -181,7 +177,6 @@ const ID = "sci.food.healthy-food.L1";
   await p.waitForTimeout(900);
   sent = await p.evaluate(() => SENT.map((x) => x.prompt));
   ok("he checks in after a long stretch", sent.length === 9 && /asking if they would like you to go on/.test(sent[8]));
-  // a child who speaks while the next piece is still on its way cuts in: that answer is dropped
   await p.evaluate(() => {
     window.SENT = [];
     let n = 0;
@@ -210,82 +205,23 @@ const ID = "sci.food.healthy-food.L1";
   );
   ok("and his next turn knows what they said", /Child: wait, why\?/.test(await p.evaluate(() => SENT[1])));
 
-  // 4b2. replies with quotation marks (stories), plain text with no labels, and broken JSON are all still heard
+  // 4c. replies with quotation marks (stories), plain text with no labels, and broken JSON are all still heard
   await stub([
-    'SAY: Paati said, "come here, Kavya!" and Kavya ran.\nMOVE: stay\nWAIT: yes\nSUM: story started',
+    'SAY: Paati said, "come here, Kavya!" and Kavya ran.\nWAIT: yes\nSUM: story started',
     "Just plain words with no labels at all, ok?",
-    '{"say": "She said "hello" and smiled", "wait": true, "move": {"do": "stay"}, "sum": "x"}',
+    '{"say": "She said "hello" and smiled", "wait": true, "sum": "x"}',
   ]);
   await say("tell it");
   await say("and then");
   await say("and then?");
   await p.waitForTimeout(300);
-  const rough = (await state()).screen;
+  const rough = (await state()).screen.split("tell it").pop();
   ok("a story with quotation marks is shown whole", /Paati said, "come here, Kavya!" and Kavya ran\./.test(rough));
   ok("a reply with no labels is still said", /Just plain words with no labels at all, ok\?/.test(rough));
   ok("broken JSON is rescued, not lost", /She said "hello" and smiled/.test(rough));
-  ok("no lost my words message", !/lost my words/.test(rough.split("tell it").pop()));
+  ok("no lost my words message", !/lost my words/.test(rough));
 
-  // 4c. an optional part never starts on its own: without an offer and a yes the lesson stays on the Main flow part
-  const kept = (await state()).cur;
-  await stub([{ say: "Let me tell you a story.", move: { do: "start", sec: "a3" }, sum: "x", kid: {} }]);
-  await say("hmm ok");
-  ok("an unasked optional part does not take over", (await state()).cur === kept);
-
-  // 5. an offer: yes starts it, finishing it returns to the Main flow
-  await stub([{ say: "Want to play a food sorting game?", move: { do: "offer", sec: "g2" }, sum: "x", kid: {} }]);
-  await say("ok I get it");
-  ok("offer is pending", (await state()).offer === "g2");
-  await stub([{ say: "Brilliant, here we go.", move: { do: "start", sec: "g2" }, sum: "x", kid: {} }]);
-  await say("yes");
-  st = await state();
-  ok("optional part started", st.cur === "g2" && st.mem.opt.g2 === "yes" && !st.offer);
-  // a part with several ideas is taught one idea at a time: "next" moves to the next idea, and only the last closes the part
-  const ideas = await p.evaluate(() => tutCards("g2").length);
-  await stub([{ say: "First idea done.", move: { do: "next" }, sum: "x", kid: {} }]);
-  await say("done");
-  st = await state();
-  ok(
-    "one idea done does not close a part that has more",
-    ideas < 2 || (st.cur === "g2" && !st.done.includes("man:g2") && (await p.evaluate(() => TUT.pt)) === 1),
-  );
-  for (let i = 0; i < ideas; i++) {
-    await stub([{ say: "That was fun. Back to the core ideas.", move: { do: "next" }, sum: "x", kid: {} }]);
-    await say("done");
-    if (i === 0 && ideas > 1)
-      ok("IAm is shown the idea he is on", /You are on idea 2:/.test(await p.evaluate(() => SENT[0].prompt)));
-  }
-  st = await state();
-  ok("optional part done, back on the Main flow", st.done.includes("man:g2") && st.cur === order[1]);
-  await stub([{ say: "Want a story?", move: { do: "offer", sec: "a3" }, sum: "x", kid: {} }]);
-  await say("hmm");
-  await stub([{ say: "No problem.", move: { do: "decline" }, sum: "x", kid: {} }]);
-  await say("no");
-  st = await state();
-  ok("a no is remembered and not offered again", st.mem.opt.a3 === "no" && !st.offer);
-  await stub([{ say: "ok", move: { do: "stay" }, sum: "x", kid: {} }]);
-  await say("what next");
-  ok("IAm is told what was already declined", /a3 \(no\)/.test(await p.evaluate(() => SENT[0].prompt)));
-
-  // 6. a child who doesn't want the activity: swap in an optional one, and finishing it counts for both
-  const act = order.find((id) => /^a\d|^e\d/.test(id));
-  await p.evaluate((a) => (TUT.cur = a), act);
-  await stub([{ say: "Let's do this one instead.", move: { do: "swap", sec: "a1" }, sum: "x", kid: {} }]);
-  await say("I don't want to cut things");
-  st = await state();
-  ok("swapped for an optional activity", st.cur === "a1" && st.repl === act);
-  for (let i = 0; i < (await p.evaluate(() => tutCards("a1").length)); i++) {
-    await stub([{ say: "Well done.", move: { do: "next" }, sum: "x", kid: {} }]);
-    await say("finished");
-  }
-  st = await state();
-  ok(
-    "the swapped-in activity counts for the one it replaced",
-    st.done.includes("man:a1") && st.done.includes("man:" + act),
-  );
-
-  // 7. a failing AI and a garbled reply say so kindly and don't move the lesson
-  const before = (await state()).cur;
+  // 5. a failing AI and an empty reply say so kindly
   await stub([{ fail: "rate_limited" }]);
   await say("hello");
   st = await state();
@@ -293,21 +229,20 @@ const ID = "sci.food.healthy-food.L1";
     "a failed call shows an error line",
     /tomorrow|busy|try again|lot/i.test(st.screen.split("\n").slice(-1)[0] + st.screen),
   );
-  await stub([{ oops: 1 }]);
+  await stub([""]);
   await say("hello again");
-  st = await state();
-  ok("a garbled reply asks to say it again", /say that again/.test(st.screen) && st.cur === before);
+  ok("an empty reply asks to say it again", /say that again/.test((await state()).screen));
 
-  // 8. another sitting: closed, reopened (a new session of the app): IAm knows where they got to and what the child is like
+  // 6. another sitting: closed, reopened (a new session of the app): IAm knows where they got to and what the child is like
   await p.evaluate(() => document.getElementById("fxTutor").close());
   const saved = await p.evaluate(() => JSON.stringify(S.tutor));
-  await p.evaluate((id) => {
+  await p.evaluate(() => {
     TUT = null;
     FXALL = [];
-  }, ID);
+  });
   await p.evaluate((id) => fxOpen(id), ID);
   await p.waitForTimeout(700);
-  await stub([{ say: "Welcome back {name}.", move: { do: "stay" }, sum: "Back again.", kid: {} }]);
+  await stub([wait("Welcome back {name}.", { sum: "Back again." })]);
   await p.click('#fxDlg [data-fx="tutor"]');
   await p.waitForTimeout(300);
   ok(
@@ -320,9 +255,8 @@ const ID = "sci.food.healthy-food.L1";
   const back = await p.evaluate(() => SENT[0].prompt);
   ok("IAm is told where they got to last time", /Where you got to last time: /.test(back));
   ok("IAm is shown how the last sitting ended", /How that sitting ended:[\s\S]*You: /.test(back));
-  ok("IAm is told never to quiz on an untold story or repeat a question", /Don't repeat a question/.test(back));
   ok("IAm is told what the child likes", /They like: space/.test(back) && /likes to guess first/.test(back));
-  ok("done parts are marked in the Main flow", /\[done\]/.test(back));
+  ok("parts done last time are still marked", /\[DONE\]/.test(back));
   ok("memory is saved with the family's data", JSON.parse(saved).units[ID].turns >= 8);
   ok(
     "two devices' memories merge",
@@ -331,7 +265,7 @@ const ID = "sci.food.healthy-food.L1";
         { kid: { likes: ["a"], hard: [], notes: [], style: "" }, units: { x: { ts: 2, sum: "new" } } },
         { kid: { likes: ["b"], hard: [], notes: [], style: "" }, units: { x: { ts: 1, sum: "old" }, y: { ts: 1 } } },
       );
-      return m.units.x.sum === "new" && !!m.units.y && m.kid.likes.length === 2;
+      return m.units.x.sum === "new" && !!m.units.y && m.kid.likes.includes("a") && m.kid.likes.includes("b");
     }),
   );
 
