@@ -3815,7 +3815,6 @@
     "sci.the-very-small.inside-the-atom.L5",
     "sci.the-very-small.molecules.L5",
     "sci.the-very-small.antimatter.L5",
-    "sci.the-very-small.antimatter-guided.L5",
     "sci.the-very-small.nucleus.L5",
     "sci.the-very-small.light-as-particles.L5",
     "sci.the-very-small.waves-of-matter.L5",
@@ -29349,44 +29348,6 @@
    "topic_level": "sci.the-very-small.L5",
    "subtopic": "antimatter",
    "name": "Antimatter",
-   "level": 5,
-   "classes": [
-    5
-   ],
-   "covers": "Every particle has an opposite twin; when they meet, both vanish in a flash of energy; why is there more matter than antimatter? (unknown).",
-   "chapters": [],
-   "verify": [],
-   "prerequisites": [
-    "sci.the-very-small.inside-the-atom.L5"
-   ],
-   "go_deep": [],
-   "go_wide": [
-    "sci.the-very-small.atoms.L5",
-    "sci.the-very-small.quantum.L5",
-    "sci.the-very-small.inside-the-atom.L5",
-    "sci.the-very-small.molecules.L5",
-    "sci.the-very-small.nucleus.L5",
-    "sci.the-very-small.light-as-particles.L5",
-    "sci.the-very-small.waves-of-matter.L5",
-    "sci.the-very-small.particle-zoo.L5",
-    "sci.the-very-small.unfinished-theories.L5"
-   ],
-   "maths": [],
-   "notebook": [
-    "phy:16"
-   ],
-   "source": "notes",
-   "chapter_refs": []
-  },
-  {
-   "id": "sci.the-very-small.antimatter-guided.L5",
-   "subject": "sci",
-   "topic": "the-very-small",
-   "topic_name": "The very small",
-   "strand": "The Deep End",
-   "topic_level": "sci.the-very-small.L5",
-   "subtopic": "antimatter-guided",
-   "name": "Antimatter, step by step",
    "level": 5,
    "classes": [
     5

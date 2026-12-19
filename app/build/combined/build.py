@@ -99,9 +99,7 @@ def main_first(u, out):
     pick = [p for p in out if p[10] != 'opt' or p[2] == 'story']
     for k in ('activities', 'experiments', 'games'):
         if not any(p[2] == k for p in pick) and any(p[2] == k for p in out): pick.append(next(p for p in out if p[2] == k))
-    ids = u['plan'].get('main_order')
-    if ids: pick = [p for i in ids for p in out if p[0] == i]
-    else: pick.sort(key=lambda p: FXMAIN.index(p[2]) if p[2] in FXMAIN else FXMAIN.index('games') + .5)
+    pick.sort(key=lambda p: FXMAIN.index(p[2]) if p[2] in FXMAIN else FXMAIN.index('games') + .5)
     return pick + [p for p in out if p not in pick]
 def unit_parts(u):
     """The unit's parts in the order the app's feed shows them (mirrors fxCards/fxSecMeta in the app), each as
@@ -137,22 +135,13 @@ def unit_parts(u):
         out.append([o, PLAB[o], 'explanations' if o == 'explanations_more' else o, m, req, 1, pre, links, [], []])
     # how much of a unit to do (the app shows it as Required, Recommended or Optional): Required is the way in, the core ideas,
     # the quiz, the first experiment and first activity, and any part a quiz question needs; Recommended is Roots, big
-    # questions, flashcards and how we found out; everything else is Optional. A unit is done when both are done.
-    # A unit whose plan names `required` (and `recommended`) parts uses those lists instead: its guided activity carries the core ideas.
+    # questions, the questions for the day and how we found out; everything else, flashcards too, is Optional. A unit is done when both are done.
     need = {q['how'] for q in u.get('quiz', []) if q.get('how')}
-    pl = u['plan']
-    # the questions for the day are Recommended in every unit; the flashcards are Optional in every unit
-    tier_of = lambda p, t: 'opt' if p[2] == 'terms' else 'rec' if p[2] == 'ask_kids' and t == 'opt' and 'main_order' not in pl else t
-    if 'required' in pl:
-        need |= set(pl['required'])
-        for p in out:
-            p.append(tier_of(p, 'req' if p[0] in need else 'rec' if p[0] in pl.get('recommended', []) else 'opt'))
-        return main_first(u, out)
     for kind in ('experiments', 'activities'):
         first = next((p[0] for p in out if p[2] == kind), None)
         if first: need.add(first)
     for p in out:
-        p.append(tier_of(p, 'opt' if p[0] == 'explanations_more' else 'req' if p[0] in need or p[2] in ('intro', 'explanations', 'quiz') else 'rec' if p[2] in ('roots', 'big_questions', 'how_we_found_out') else 'opt'))
+        p.append(('opt' if p[0] == 'explanations_more' else 'req' if p[0] in need or p[2] in ('intro', 'explanations', 'quiz') else 'rec' if p[2] in ('roots', 'big_questions', 'how_we_found_out', 'ask_kids') else 'opt'))
     return main_first(u, out)
 # the unit's games for the Library: quick ones (12 cards or fewer, or nothing to print) carry their rules and the
 # words to write on paper slips, so they can be played without printing
