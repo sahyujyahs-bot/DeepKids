@@ -365,19 +365,6 @@ function particleBox(S, o) {
 }
 // S.label gives a name that cannot change and cuts off long words; this writes new words on it (for a reading that
 // moves), in smaller letters when they would not fit
-function simRelabel(sprite, text) {
-  if (sprite.text === text) return;
-  sprite.text = text;
-  const map = sprite.material.map,
-    g = map.image.getContext("2d");
-  g.clearRect(0, 0, 256, 64);
-  g.font = "600 40px sans-serif";
-  g.font = `600 ${Math.min(40, Math.floor((40 * 240) / g.measureText(text).width))}px sans-serif`;
-  g.strokeText(text, 128, 34);
-  g.fillText(text, 128, 34);
-  map.needsUpdate = true;
-}
-
 /* states.particles and states.solids-liquids-gases: one crowd of particles, heated from solid to liquid to gas. What is
    seen is worked out from the forces; the names on screen are read off the crowd (how many particles have neighbours
    touching), not set by the slider. In this small crowd the crystal melts near kT 0.35 and the liquid is nearly all gas
@@ -452,7 +439,7 @@ SIMS["three-states"] = {
                 : "Liquid and gas";
       if (now === state) return;
       state = now;
-      simRelabel(name, now);
+      name.userData.set(now);
       S.say(
         `${STATE_SAYS[now]} These are the same particles all the time: only the heat changes. This is a model, useful and always a little wrong: real particles are not hard balls and have no colour, and even a speck of dust holds far more of them than anyone could count. In real air the gaps between particles are about ten times the width of a particle; here they are only about two.`,
       );
@@ -587,11 +574,10 @@ SIMS["syringe-squeeze"] = {
       gasT += (box.temperature() - gasT) * Math.min(1, dt * 4);
       if ((since += dt) < 0.3) return;
       since = 0;
-      simRelabel(
-        reading,
+      reading.userData.set(
         `Push on the walls: ${numbers ? Math.round(times * 10) * 10 + " kPa" : "×" + times.toFixed(1)}`,
       );
-      simRelabel(warm, gasT > (kelvin / START_K) * 1.12 ? "gas hotter than the walls" : "");
+      warm.userData.set(gasT > (kelvin / START_K) * 1.12 ? "gas hotter than the walls" : "");
     });
   },
 };
