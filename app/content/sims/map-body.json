@@ -1,0 +1,11 @@
+{
+  "sci.body.heart-blood-breath": [
+    { "id": "heart-pump", "title": "The heart: a pump with four rooms", "why": "Watch blood go from the body to the heart's right side, to the lungs, back to the left side and out again; change how fast the heart beats, and cut the heart open to see the valves." }
+  ],
+  "sci.body.how-we-breathe": [
+    { "id": "chest-bellows", "title": "How the chest fills the lungs", "why": "Pull the diaphragm down and watch the chest grow and air get pushed into the lungs; a bottle and a balloon beside it show the same thing." }
+  ],
+  "sci.body.digestion": [
+    { "id": "food-journey", "title": "The journey of one mouthful", "why": "Slide a bite of food from the mouth to the end of the food tube, see what each part does and how long it takes, and unroll the tube to its true length of about 8 metres." }
+  ]
+}
