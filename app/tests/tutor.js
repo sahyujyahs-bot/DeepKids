@@ -209,8 +209,21 @@ const ID = "sci.food.healthy-food.L1";
   await say("yes");
   st = await state();
   ok("optional part started", st.cur === "g2" && st.mem.opt.g2 === "yes" && !st.offer);
-  await stub([{ say: "That was fun. Back to the core ideas.", move: { do: "next" }, sum: "x", kid: {} }]);
+  // a part with several ideas is taught one idea at a time: "next" moves to the next idea, and only the last closes the part
+  const ideas = await p.evaluate(() => tutCards("g2").length);
+  await stub([{ say: "First idea done.", move: { do: "next" }, sum: "x", kid: {} }]);
   await say("done");
+  st = await state();
+  ok(
+    "one idea done does not close a part that has more",
+    ideas < 2 || (st.cur === "g2" && !st.done.includes("man:g2") && (await p.evaluate(() => TUT.pt)) === 1),
+  );
+  for (let i = 0; i < ideas; i++) {
+    await stub([{ say: "That was fun. Back to the core ideas.", move: { do: "next" }, sum: "x", kid: {} }]);
+    await say("done");
+    if (i === 0 && ideas > 1)
+      ok("IAm is shown the idea he is on", /You are on idea 2:/.test(await p.evaluate(() => SENT[0].prompt)));
+  }
   st = await state();
   ok("optional part done, back on the Main flow", st.done.includes("man:g2") && st.cur === order[1]);
   await stub([{ say: "Want a story?", move: { do: "offer", sec: "a3" }, sum: "x", kid: {} }]);
@@ -230,8 +243,10 @@ const ID = "sci.food.healthy-food.L1";
   await say("I don't want to cut things");
   st = await state();
   ok("swapped for an optional activity", st.cur === "a1" && st.repl === act);
-  await stub([{ say: "Well done.", move: { do: "next" }, sum: "x", kid: {} }]);
-  await say("finished");
+  for (let i = 0; i < (await p.evaluate(() => tutCards("a1").length)); i++) {
+    await stub([{ say: "Well done.", move: { do: "next" }, sum: "x", kid: {} }]);
+    await say("finished");
+  }
   st = await state();
   ok(
     "the swapped-in activity counts for the one it replaced",
