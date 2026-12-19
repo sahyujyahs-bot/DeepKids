@@ -23,6 +23,13 @@ html,body{width:1080px;height:1920px;overflow:clip;background:var(--night);font-
 #pg{position:absolute;left:150px;top:400px;width:780px;height:1320px;transition:transform .6s cubic-bezier(.2,.9,.25,1.05)}
 #pg.out{transform:translateX(-1250px) rotate(-14deg)}
 #pg.pre{transform:translateX(1250px) rotate(12deg);transition:none}
+#pg.out-flip{transform:perspective(2200px) rotateY(90deg) scale(.9);transition-duration:.45s}
+#pg.pre-flip{transform:perspective(2200px) rotateY(-90deg) scale(.9);transition:none}
+#pg.out-drop{transform:translateY(1700px) rotate(6deg);transition-duration:.5s;transition-timing-function:cubic-bezier(.6,0,.9,.4)}
+#pg.pre-drop{transform:translateY(-1700px) rotate(-6deg);transition:none}
+#pg.out-zoom{transform:scale(.55);opacity:0;transition-duration:.4s}
+#pg.pre-zoom{transform:scale(1.5);opacity:0;transition:none}
+#pg{transition-property:transform,opacity}
 #phone{position:absolute;inset:0;border-radius:70px;background:#fff;border:14px solid var(--paper);box-shadow:0 40px 90px #000a;overflow:hidden;animation:bob 3.6s ease-in-out infinite alternate}
 @keyframes bob{to{transform:translateY(-12px)}}
 #app{width:376px;height:646px;border:0;display:block;transform-origin:0 0;transform:scale(2)}
@@ -50,7 +57,26 @@ html,body{width:1080px;height:1920px;overflow:clip;background:var(--night);font-
 #wipe.go i:nth-child(2){animation-delay:.07s} #wipe.go i:nth-child(3){animation-delay:.14s}
 @keyframes sweep{0%{left:-150%}100%{left:150%}}
 
-#end{position:absolute;inset:0;background:var(--night);opacity:0;pointer-events:none;transition:opacity .5s}
+#iris{position:absolute;left:-210px;top:210px;width:1500px;height:1500px;border-radius:50%;background:radial-gradient(circle,var(--red) 0,var(--red) 60%,var(--sun) 61%,var(--sun) 100%);transform:scale(0);opacity:0;pointer-events:none}
+#iris.go{animation:iris .85s cubic-bezier(.6,0,.3,1) both}
+@keyframes iris{0%{transform:scale(0);opacity:1}45%{transform:scale(1.25);opacity:1}100%{transform:scale(1.25);opacity:0}}
+#fx{position:absolute;inset:0;pointer-events:none;z-index:50}
+.fl{position:absolute;bottom:-80px;opacity:0;animation:flt linear infinite}
+@keyframes flt{0%{transform:translateY(0) rotate(0);opacity:0}10%{opacity:.5}90%{opacity:.5}100%{transform:translateY(-2100px) rotate(360deg);opacity:0}}
+#cap em{display:inline-block}
+#cap .w.pulse{animation:pulse2 .6s cubic-bezier(.2,1.6,.4,1)}
+@keyframes pulse2{0%{transform:scale(1)}40%{transform:scale(1.35)}100%{transform:scale(1)}}
+#end .rays{position:absolute;left:-460px;top:-30px;width:2000px;height:2000px;border-radius:50%;opacity:0;
+ background:repeating-conic-gradient(from 0deg,#e8a31733 0 7deg,#e8a31700 7deg 18deg);
+ -webkit-mask-image:radial-gradient(circle,#000 0,#000 25%,transparent 60%);mask-image:radial-gradient(circle,#000 0,#000 25%,transparent 60%)}
+#end.on .rays{animation:raysin 1.5s .3s ease-out forwards,spin 40s linear infinite}
+@keyframes raysin{to{opacity:1}} @keyframes spin{to{rotate:360deg}}
+#end .cta b{position:relative;overflow:hidden}
+#end .cta b::after{content:"";position:absolute;top:0;bottom:0;width:120px;left:-200px;background:linear-gradient(100deg,#fff0,#fff8,#fff0);transform:skewX(-18deg)}
+#end.on .cta b::after{animation:shine 2.2s 3.2s ease-in-out infinite}
+@keyframes shine{0%{left:-200px}60%,100%{left:100%}}
+#end{z-index:5}
+#end{position:absolute;inset:0;overflow:hidden;background:var(--night);opacity:0;pointer-events:none;transition:opacity .5s}
 #end.on{opacity:1}
 #end .glow{position:absolute;left:70px;top:420px;width:940px;height:940px;border-radius:50%;opacity:0;transform:scale(.4);
  background:radial-gradient(circle,#e8a317aa,#e8a31733 45%,#e8a31700 68%)}
@@ -84,8 +110,10 @@ html,body{width:1080px;height:1920px;overflow:clip;background:var(--night);font-
 <div id="pg" class="pre"><div id="phone"><iframe id="app" src="app.html"></iframe></div></div>
 <div id="stks"></div>
 <div id="tap"></div>
-<div id="wipe"><i></i><i></i><i></i></div>
+<div id="wipe"><i></i><i></i><i></i><div id="iris"></div></div>
+<canvas id="fx" width="1080" height="1920"></canvas>
 <div id="end">
+ <div class="rays"></div>
  <div class="glow"></div>
  <div class="mark"></div>
  <div class="tag">A homeschool app for children aged 6 to 10</div>
@@ -108,6 +136,21 @@ function sticker(html,x,y,rot,cls,delay){const d=document.createElement("div");d
 function meter(level){return `Level ${level}<span class="meter">${[1,2,3,4,5].map(k=>`<i class="${k<=level?"on":""}" style="height:${12+k*9}px;--k:${k}"></i>`).join("")}</span>`}
 function clearStickers(){document.querySelectorAll("#stks .stk").forEach(s=>{s.classList.add("gone");setTimeout(()=>s.remove(),300)})}
 function pgState(c){document.getElementById("pg").className=c}
-function slideIn(){const p=document.getElementById("pg");p.className="pre";void p.offsetWidth;p.className="";document.getElementById("app").classList.remove("kb");void p.offsetWidth;document.getElementById("app").classList.add("kb")}
+function iris(){const w=document.getElementById("iris");w.classList.remove("go");void w.offsetWidth;w.classList.add("go")}
+for(let i=0;i<14;i++){const e=document.createElement("div");e.className="fl";const z=18+Math.random()*30,c=["#d7372b","#e8a317","#fcfcf8","#5b4bb7","#0f6e6b"][i%5];e.style.cssText=`left:${Math.random()*1040}px;width:${z}px;height:${z}px;background:${c};border-radius:${i%3?"50%":"6px"};animation-duration:${14+Math.random()*12}s;animation-delay:-${Math.random()*20}s`;document.querySelector("#o1").parentNode.append(e)}
+// confetti and sparkles, in the DeepKids colours
+const FXC=["#d7372b","#e8a317","#fcfcf8","#5b4bb7","#0f6e6b","#3c8a3f"];let FX=[],fxOn=false;
+function fxLoop(){const c=document.getElementById("fx").getContext("2d");c.clearRect(0,0,1080,1920);const now=performance.now();FX=FX.filter(p=>now-p.t0<p.life);
+ FX.forEach(p=>{const a=(now-p.t0)/1000,k=1-(now-p.t0)/p.life;p.vy+=p.g;p.vx*=p.drag;p.vy*=p.drag;p.x+=p.vx;p.y+=p.vy;p.r+=p.vr;c.save();c.globalAlpha=Math.min(1,k*2.2);c.translate(p.x,p.y);c.rotate(p.r);c.fillStyle=p.c;
+  if(p.star){c.beginPath();for(let i=0;i<8;i++){const rr=i%2?p.s*.28:p.s;c.lineTo(Math.cos(i*Math.PI/4)*rr,Math.sin(i*Math.PI/4)*rr)}c.closePath();c.fill()}
+  else if(p.circ){c.beginPath();c.arc(0,0,p.s/2,0,7);c.fill()}else c.fillRect(-p.s/2,-p.s/4,p.s,p.s/2*Math.abs(Math.cos(a*9+p.r)));c.restore()});
+ if(FX.length)requestAnimationFrame(fxLoop);else fxOn=false}
+function confetti(x,y,n,angle,spread,power){n=n||90;angle=angle==null?-Math.PI/2:angle;spread=spread==null?Math.PI*2:spread;power=power||22;const now=performance.now();
+ for(let i=0;i<n;i++){const a=angle+(Math.random()-.5)*spread,v=power*(.35+Math.random()*.75);FX.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,g:.55,drag:.985,r:Math.random()*6,vr:(Math.random()-.5)*.35,s:16+Math.random()*20,c:FXC[i%FXC.length],t0:now,life:2300+Math.random()*1200,circ:i%7==0})}
+ if(!fxOn){fxOn=true;requestAnimationFrame(fxLoop)}}
+function sparkle(x,y,n){n=n||14;const now=performance.now();for(let i=0;i<n;i++){const a=Math.random()*7,v=3+Math.random()*9;FX.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,g:.05,drag:.95,r:Math.random(),vr:.08,s:14+Math.random()*22,c:i%2?"#e8a317":"#fcfcf8",t0:now,life:900+Math.random()*500,star:true})}
+ if(!fxOn){fxOn=true;requestAnimationFrame(fxLoop)}}
+function pulseCaption(){document.querySelectorAll("#cap .cnt").forEach(e=>{e.classList.remove("pulse");void e.offsetWidth;e.classList.add("pulse")})}
+function slideIn(k){const p=document.getElementById("pg");p.className="pre"+(k?"-"+k:"");void p.offsetWidth;p.className="";document.getElementById("app").classList.remove("kb");void p.offsetWidth;document.getElementById("app").classList.add("kb")}
 function showEnd(){document.getElementById("end").classList.add("on");const P=["iam","iam-read","iam-reach","iam-read","iam-lift","iam-read"];let k=0;setInterval(()=>{document.getElementById("iam").src="assets/"+P[++k%P.length]+".webp"},1400)}
 </script>

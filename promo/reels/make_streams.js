@@ -44,6 +44,7 @@ const CUTS = [
     const r = await (await f.$(sel)).boundingBox(), fr = await (await p.$("#app")).boundingBox();
     await p.evaluate(([x, y]) => tapAt(x, y), [fr.x + (r.x + r.width / 2) * 2, fr.y + (r.y + r.height / 2) * 2]);
     sfx.push(["click", now()]); await wait(p, 250); await f.click(sel);
+    return [fr.x + (r.x + r.width / 2) * 2, fr.y + (r.y + r.height / 2) * 2];
   };
   const glide = (y, ms) => f.evaluate(([y, ms]) => new Promise((ok) => {
     const a = scrollY, t0 = performance.now(), ease = (t) => (t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2);
@@ -52,13 +53,17 @@ const CUTS = [
   const cardTop = (text, gap = 20) => f.evaluate(([t, g]) => { const e = [...document.querySelectorAll(".eyebrow")].find((x) => x.textContent === t); return e ? e.getBoundingClientRect().top + scrollY - g : 0; }, [text, gap]);
   // a spoken line starts now; the scene then lasts as long as the line, plus a breath
   const say = (key, pad = 300) => { marks[key] = now(); return wait(p, DUR[key] * 1000 + pad); };
-  // a new scene: the colour bars sweep across, the phone leaves, `fn` changes what it shows, the phone comes back
-  const change = async (html, fn) => {
+  // a new scene: the phone leaves (colour bars, a circle, a flip or a drop), `fn` changes what it shows, the phone comes back
+  const LEAVE = { wipe: "out", flip: "out-flip", drop: "out-drop", iris: "out-zoom" }, ARRIVE = { wipe: "", flip: "flip", drop: "drop", iris: "zoom" };
+  const change = async (html, fn, kind = "wipe") => {
     sfx.push(["swoosh", now()]);
-    await p.evaluate(() => { wipe(); clearStickers(); pgState("out"); }); await wait(p, 360);
+    await p.evaluate(([k, o]) => { if (k === "wipe") wipe(); if (k === "iris") iris(); clearStickers(); pgState(o); }, [kind, LEAVE[kind]]);
+    await wait(p, kind === "drop" ? 520 : kind === "flip" ? 460 : 380);
     await fn(); await cap(html);
-    await p.evaluate(() => slideIn()); await wait(p, 380);
+    await p.evaluate((k) => slideIn(k), ARRIVE[kind]); await wait(p, 380);
   };
+  // a celebration: sparkles or confetti (run in the page after `after` ms), with its sound
+  const party = (js, after, sound) => { sfx.push([sound, now() + after / 1000]); return p.evaluate(([js, after]) => { setTimeout(() => new Function(js)(), after); }, [js, after]); };
   const pop = (html, x, y, rot, cls, delay) => { sfx.push(["flip", now() + delay / 1000]); return p.evaluate(([h, x, y, r, c, d]) => sticker(typeof h === "object" ? meter(h.meter) : h, x, y, r, c, d), [html, x, y, rot, cls, delay]); };
 
   start = (Date.now() - t00) / 1000;
@@ -67,36 +72,41 @@ const CUTS = [
   await p.evaluate(() => { slideIn(); }); await cap("DeepKids does <em>a lot</em>"); await wait(p, 600);
   await say("feat1", 250);
   for (const [key, label, tab] of [["feat2", "Daily <em>plans</em>", "Plan"], ["feat3", "<em>Progress</em>", "Progress"], ["feat4", "A <em>library</em>", "Library"], ["feat5", "And <em>Streams</em>", "Streams"]]) {
-    await cap(label); await click(`button[data-tab]:has-text("${tab}")`); await wait(p, 200);
+    await cap(label); const [tx, ty] = await click(`button[data-tab]:has-text("${tab}")`); await wait(p, 200);
+    if (key === "feat5") await party(`sparkle(${tx}, ${ty - 20}, 26)`, 0, "pop");
     await say(key, key === "feat5" ? 350 : 150);
   }
 
   // 2. how much there is in Streams
   await cap(`<span class="cnt" data-to="23">0</span> streams<br><span class="cnt" data-to="229">0</span> projects to build<small>Streams is one of many things DeepKids offers</small>`);
   const intro = say("intro");
-  await wait(p, 900); await glide(1800, DUR.intro * 1000 - 1900); await intro;
+  await wait(p, 600); const g = glide(1800, DUR.intro * 1000 - 1700);
+  await wait(p, 1300); await party("confetti(540, 340, 110, -Math.PI / 2, 2.4, 24); pulseCaption()", 0, "chime");
+  await g; await intro;
 
   // 3. five projects: what the child makes, and what they learn. Each is one still card, no scrolling.
-  for (const [id, subject, name, learn] of CUTS) {
+  for (const [n, [id, subject, name, learn]] of CUTS.entries()) {
     const level = await f.evaluate((id) => strmItems().find((x) => x.id === id).level, id);
     await change(`<em>${name}</em><small>${learn}</small>`, async () => {
       await f.evaluate((id) => { strmGo(id); }, id); await wait(p, 300);
       await f.evaluate((y) => scrollTo(0, y), await cardTop("This is what you will do"));
-    });
+    }, ["wipe", "flip", "iris", "drop", "flip"][n]);
     await pop(subject, 70, 392, -4, "paper", 150); await pop({ meter: level }, 560, 392, 3, "paper", 450);
+    await party("sparkle(740, 425, 18)", 1000, "pop");
     await say(id);
   }
 
   // 4. five levels in one stream
   await change("Every stream has <em>5 levels</em><small>Level 1: a drum that makes rice jump</small>", async () => {
     await f.evaluate(() => { ui.strmOpen = null; ui.strm = "sound"; ui.strmLvl = 1; render(); scrollTo(0, 0); }); await wait(p, 300);
-  });
+  }, "iris");
   await pop({ meter: 1 }, 560, 392, 3, "paper", 200);
   await say("levels1");
   for (const [lv, text, key] of [[3, "a jal tarang with glasses", "levels3"], [5, "a pan flute that plays a tune", "levels5"]]) {
     await cap(`Every stream has <em>5 levels</em><small>Level ${lv}: ${text}</small>`);
     await p.evaluate(() => clearStickers()); await click(`[data-act="strmlvl"][data-l="${lv}"]`);
     await pop({ meter: lv }, 560, 392, 3, "paper", 300);
+    await party(lv === 5 ? "confetti(740, 425, 120, -Math.PI / 2, 2.2, 26)" : "sparkle(740, 425, 18)", 700, lv === 5 ? "chime" : "pop");
     await say(key);
   }
 
@@ -104,8 +114,9 @@ const CUTS = [
   await change("Every project ends with<br>a question to <em>go further</em>", async () => {
     await f.evaluate(() => { strmGo("liquidtower"); }); await wait(p, 300);
     await f.evaluate((y) => scrollTo(0, y), await f.evaluate(() => document.querySelector(".card.r-you.tint").getBoundingClientRect().top + scrollY - 40));
-  });
+  }, "drop");
   await pop("?", 880, 392, 8, "sun", 300);
+  await party("sparkle(920, 430, 22)", 900, "pop");
   await say("further");
   await cap("And links to the <em>lessons</em><br>that explain why it works");
   const lessons = say("lessons"); await wait(p, 300);
@@ -115,6 +126,9 @@ const CUTS = [
   sfx.push(["swoosh", now()]);
   await p.evaluate(() => { wipe(); clearStickers(); caption(""); }); await wait(p, 420);
   await p.evaluate(() => showEnd());
+  await party("confetti(70, 1650, 100, -1.15, 0.7, 40); confetti(1010, 1650, 100, -Math.PI + 1.15, 0.7, 40)", 900, "chime");
+  await party("confetti(540, 760, 150, -Math.PI / 2, Math.PI * 2, 28)", 2700, "pop");
+  await party("sparkle(300, 700, 20); sparkle(780, 760, 20); sparkle(540, 560, 20)", 4600, "pop");
   await wait(p, 300); await say("end", 1500);
   await c.close(); await b.close();
   fs.writeFileSync(path.join(OUT, "streams.start"), String(start));
