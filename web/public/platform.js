@@ -158,7 +158,7 @@
       try{return await callAI(input,opts)}finally{run.remove()}}
     async function callAI(input,opts={}){const imgs=[];for(const b of (opts.images||[]).slice(0,8)){const s=await shrink(b,1568,.85);imgs.push({media_type:s.type&&s.type.startsWith("image/")?s.type:"image/jpeg",data:await toB64(s)})}
       const docs=[];for(const b of (opts.docs||[]).slice(0,2))docs.push({media_type:"application/pdf",data:await toB64(b)});
-      const body={input,images:imgs,docs,tier:opts.modelTier||"default",log:opts.log};
+      const body={input,context:opts.context,images:imgs,docs,tier:opts.modelTier||"default",log:opts.log};
       let r;try{r=await fetch(C.functionsUrl||(C.supabaseUrl+"/functions/v1/claude"),{method:"POST",headers:{"content-type":"application/json",authorization:"Bearer "+await token(),apikey:C.supabaseAnonKey||""},body:JSON.stringify(body),signal:opts.signal})}catch(e){throw err("unavailable","Couldn't reach DeepKids just now.")}
       let j=null;try{j=await r.json()}catch(e){}
       if(r.status===402){plus.credits=0;window.dispatchEvent(new Event("dk-needs-credits"))}
