@@ -113,15 +113,53 @@ const TUT_METHOD = `You are teaching this child one DeepKids unit by talking, li
 - You know the unit's facts from the text below. Use them. If something isn't covered, say what's known and what isn't, and say when you're not sure. Never say something false to keep it simple.
 - If they sound tired, bored or want to stop, say it's fine to stop here and that you'll remember where you got to.
 - Write {name} where you'd say the child's first name; it will be filled in for you.`;
-const TUT_FORMAT = `Reply with only JSON, no other text:
-{"say": "what you say aloud",
- "move": {"do": "stay" | "next" | "offer" | "start" | "decline" | "swap" | "done", "sec": "section id when offering, starting or swapping"},
- "wait": true only when you have asked them something or want them to do something and must hear back before going on. Leave it out when you are simply carrying on talking: you will be asked for the next piece straight away.
- "sum": "at most 25 words for next time: what you covered, what they understood, what to pick up",
- "kid": {"likes": [], "hard": [], "style": "", "notes": []}}
-move.do: "stay" keep going in the current part (also use it while you wander with them); "next" the idea you are on is explained and understood, so go on to the next idea (after the last idea of a part, to the next Main flow part); "offer" you are offering the optional part in sec; "start" they said yes, so begin the optional part in sec; "decline" they said no to what you offered; "swap" use the optional part in sec in place of the current activity; "done" the whole unit is finished.
-kid: only NEW things you learned about this child in this turn: what they like or are curious about, what they found hard, how they like to learn (a short phrase), or anything else worth remembering. Empty if nothing.`;
-
+const TUT_FORMAT = `Reply in plain text with these labels, each at the start of a new line. Only SAY is needed every time.
+SAY: what you say aloud. It can run over several sentences and can include quotation marks.
+MOVE: stay, next, offer, start, decline, swap or done; after offer, start or swap add the section id, like "offer g2".
+WAIT: yes - only when you have asked them something or want them to do something and must hear back before going on. Leave this line out when you are simply carrying on talking: you will be asked for the next piece straight away.
+SUM: at most 25 words for next time: what you covered, what they understood, what to pick up.
+LIKES: new things they like or are curious about, separated by semicolons.
+HARD: new things they found hard, separated by semicolons.
+STYLE: a short phrase about how they like to learn.
+NOTES: anything else worth remembering, separated by semicolons.
+MOVE: "stay" keep going in the current part (also use it while you wander with them); "next" the idea you are on is explained and understood, so go on to the next idea (after the last idea of a part, to the next Main flow part); "offer" you are offering the optional part in the section id; "start" they said yes, so begin the optional part in the section id; "decline" they said no to what you offered; "swap" use the optional part in the section id in place of the current activity; "done" the whole unit is finished.
+LIKES, HARD, STYLE and NOTES: only NEW things you learned about this child in this turn. Leave the lines out if there is nothing.`;
+// a reply's labelled lines, read into what the lesson needs; if the labels are missing the whole text is what he says
+function tutReply(text) {
+  const t = String(text || "").trim(),
+    tag = {};
+  let at = null;
+  if (/^[`{]/.test(t)) {
+    try {
+      const j = JSON.parse(t.replace(/^```(?:json)?\s*/i, "").replace(/```\s*$/, ""));
+      if (typeof j?.say === "string") return { ...j, wait: j.wait === true };
+    } catch (e) {
+      const m = t.match(/"say"\s*:\s*"([\s\S]*?)"\s*(?:,\s*"(?:move|wait|more|sum|kid)"|\}\s*$)/);
+      if (m) return { say: m[1].replace(/\\n/g, " ").replace(/\\"/g, '"'), wait: /"wait"\s*:\s*true/.test(t) };
+    }
+  }
+  for (const line of t.split("\n")) {
+    const m = line.match(/^\s*(SAY|MOVE|WAIT|SUM|LIKES|HARD|STYLE|NOTES)\s*:\s*(.*)$/i);
+    if (m) tag[(at = m[1].toLowerCase())] = m[2];
+    else if (at) tag[at] += "\n" + line;
+  }
+  const list = (x) =>
+      String(x || "")
+        .split(/;|\n/)
+        .map((v) => v.trim())
+        .filter(Boolean),
+    [d, sec] = String(tag.move || "stay")
+      .trim()
+      .toLowerCase()
+      .split(/\s+/);
+  return {
+    say: (at ? tag.say || "" : t).trim(),
+    move: { do: d, sec },
+    wait: /^y/i.test(tag.wait || ""),
+    sum: tag.sum,
+    kid: { likes: list(tag.likes), hard: list(tag.hard), style: tag.style, notes: list(tag.notes) },
+  };
+}
 // the part, as the idea being taught now (in full) and the ones still to come
 function tutIdeas(id) {
   const cs = tutCards(id),
@@ -276,7 +314,7 @@ async function tutTurn(said, start = false, carry = false) {
   tutDraw();
   try {
     if (!SAMPLE) throw Object.assign(new Error(), { code: "none" });
-    const r = await SAMPLE.json(tutPrompt(said, start, carry), {
+    const raw = await SAMPLE(tutPrompt(said, start, carry), {
       modelTier: TUTOR_TIER,
       consented: true,
       purpose: "IAm will talk with your child about this unit, using Claude, an AI model made by Anthropic.",
@@ -287,7 +325,8 @@ async function tutTurn(said, start = false, carry = false) {
       },
     });
     if (turn !== T.turn) return;
-    if (typeof r?.say !== "string" || !r.say.trim()) throw Object.assign(new Error(), { code: "invalid_json" });
+    const r = tutReply(raw?.text);
+    if (!r.say.trim()) throw Object.assign(new Error(), { code: "invalid_json" });
     tutMove(r.move, said);
     tutRemember(r);
     T.more = r.wait !== true && !/\?["”']?\s*$/.test(r.say) && !T.finished && T.run < TUT_CARRY;

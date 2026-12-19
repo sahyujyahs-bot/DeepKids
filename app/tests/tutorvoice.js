@@ -80,11 +80,28 @@ const ID = "sci.food.healthy-food.L1";
     render();
     window.SENT = [];
     window.REPLIES = [];
-    SAMPLE = {
-      json: async (prompt) => {
-        SENT.push(prompt);
-        return REPLIES.shift();
-      },
+    window.TAGGED = (r) => {
+      if (typeof r === "string") return { text: r };
+      if (!r) return { text: "" };
+      const k = r.kid || {};
+      return {
+        text: [
+          r.say !== undefined && "SAY: " + r.say,
+          "MOVE: " + (r.move?.do || "stay") + (r.move?.sec ? " " + r.move.sec : ""),
+          r.wait && "WAIT: yes",
+          "SUM: " + (r.sum || ""),
+          "LIKES: " + (k.likes || []).join("; "),
+          "HARD: " + (k.hard || []).join("; "),
+          "STYLE: " + (k.style || ""),
+          "NOTES: " + (k.notes || []).join("; "),
+        ]
+          .filter(Boolean)
+          .join("\n"),
+      };
+    };
+    SAMPLE = async (prompt) => {
+      SENT.push(prompt);
+      return TAGGED(REPLIES.shift());
     };
   });
   const ok = (name, v) => out.push(`${v ? "ok  " : "FAIL"} ${name}`);

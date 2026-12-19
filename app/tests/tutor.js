@@ -42,13 +42,30 @@ const ID = "sci.food.healthy-food.L1";
     p.evaluate((replies) => {
       window.SENT = [];
       window.REPLIES = replies.map((r) => (r instanceof Object && !r.fail ? { wait: true, ...r } : r));
-      SAMPLE = {
-        json: async (prompt, opts) => {
-          SENT.push({ prompt, opts });
-          const r = REPLIES.shift();
-          if (r instanceof Object && r.fail) throw Object.assign(new Error(r.fail), { code: r.fail });
-          return r;
-        },
+      window.TAGGED = (r) => {
+        if (typeof r === "string") return { text: r };
+        if (!r) return { text: "" };
+        const k = r.kid || {};
+        return {
+          text: [
+            r.say !== undefined && "SAY: " + r.say,
+            "MOVE: " + (r.move?.do || "stay") + (r.move?.sec ? " " + r.move.sec : ""),
+            r.wait && "WAIT: yes",
+            "SUM: " + (r.sum || ""),
+            "LIKES: " + (k.likes || []).join("; "),
+            "HARD: " + (k.hard || []).join("; "),
+            "STYLE: " + (k.style || ""),
+            "NOTES: " + (k.notes || []).join("; "),
+          ]
+            .filter(Boolean)
+            .join("\n"),
+        };
+      };
+      SAMPLE = async (prompt, opts) => {
+        SENT.push({ prompt, opts });
+        const r = REPLIES.shift();
+        if (r instanceof Object && r.fail) throw Object.assign(new Error(r.fail), { code: r.fail });
+        return TAGGED(r);
       };
     }, replies);
   const say = async (text) => {
@@ -168,19 +185,17 @@ const ID = "sci.food.healthy-food.L1";
   await p.evaluate(() => {
     window.SENT = [];
     let n = 0;
-    SAMPLE = {
-      json: async (prompt) => {
-        SENT.push(prompt);
-        const k = n++;
-        await new Promise((r) => setTimeout(r, k === 0 ? 400 : 10));
-        return {
-          say: k === 0 ? "OLD PIECE" : "Answer to the interruption.",
-          wait: true,
-          move: { do: "stay" },
-          sum: "x",
-          kid: {},
-        };
-      },
+    SAMPLE = async (prompt) => {
+      SENT.push(prompt);
+      const k = n++;
+      await new Promise((r) => setTimeout(r, k === 0 ? 400 : 10));
+      return TAGGED({
+        say: k === 0 ? "OLD PIECE" : "Answer to the interruption.",
+        wait: true,
+        move: { do: "stay" },
+        sum: "x",
+        kid: {},
+      });
     };
     tutTurn("tell me");
   });
@@ -194,6 +209,22 @@ const ID = "sci.food.healthy-food.L1";
     !/OLD PIECE/.test(cut.screen) && /Answer to the interruption/.test(cut.screen),
   );
   ok("and his next turn knows what they said", /Child: wait, why\?/.test(await p.evaluate(() => SENT[1])));
+
+  // 4b2. replies with quotation marks (stories), plain text with no labels, and broken JSON are all still heard
+  await stub([
+    'SAY: Paati said, "come here, Kavya!" and Kavya ran.\nMOVE: stay\nWAIT: yes\nSUM: story started',
+    "Just plain words with no labels at all, ok?",
+    '{"say": "She said "hello" and smiled", "wait": true, "move": {"do": "stay"}, "sum": "x"}',
+  ]);
+  await say("tell it");
+  await say("and then");
+  await say("and then?");
+  await p.waitForTimeout(300);
+  const rough = (await state()).screen;
+  ok("a story with quotation marks is shown whole", /Paati said, "come here, Kavya!" and Kavya ran\./.test(rough));
+  ok("a reply with no labels is still said", /Just plain words with no labels at all, ok\?/.test(rough));
+  ok("broken JSON is rescued, not lost", /She said "hello" and smiled/.test(rough));
+  ok("no lost my words message", !/lost my words/.test(rough.split("tell it").pop()));
 
   // 4c. an optional part never starts on its own: without an offer and a yes the lesson stays on the Main flow part
   const kept = (await state()).cur;
