@@ -4952,16 +4952,18 @@ dialog .fxfab {
   font-size: var(--fs-3);
 }
 .tutoffer {
-  position: absolute;
-  left: 12px;
-  right: 12px;
-  bottom: calc(14px + env(safe-area-inset-bottom, 0));
-  z-index: 5;
-  display: flex;
-  align-items: flex-end;
-  gap: 8px;
+  position: fixed;
+  left: var(--x);
+  top: var(--y);
+  width: var(--w);
+  z-index: 56;
+  transform: translateY(-100%);
+}
+.tutoffer.below {
+  transform: none;
 }
 .tutoffer .fxm {
+  max-width: 100%;
   box-shadow: var(--shadow);
 }
 .fxchead .tutcr {
@@ -9805,9 +9807,9 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   </div>
 </dialog>
 
-<script>window.DK_BUILD="41bb0b4206205f2830";window.DK_APPV="41bb0b4206";window.DK_DATAV="205fc96540";window.DK_ITEMPARTS=4</script>
-<script src="/config.js?v=41bb0b4206205f2830"></script>
+<script>window.DK_BUILD="33226ed01e205f55e4";window.DK_APPV="33226ed01e";window.DK_DATAV="205fc96540";window.DK_ITEMPARTS=4</script>
+<script src="/config.js?v=33226ed01e205f55e4"></script>
 <script src="/vendor/supabase-2.118.0.js"></script>
-<script src="/platform.js?v=41bb0b4206205f2830"></script>
+<script src="/platform.js?v=33226ed01e205f55e4"></script>
 </body>
 </html>
