@@ -1058,6 +1058,7 @@ Object.assign(ACT, {
       S.prep[id] = today;
       sfx("tick");
     }
+    prepTodoSync([id]);
     commit();
   },
   delev(b, e, a, k) {

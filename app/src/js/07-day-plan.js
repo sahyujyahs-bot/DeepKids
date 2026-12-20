@@ -220,11 +220,52 @@ function prepFor(u, n, tot) {
   } else L = (DATA.prepgen.prep[u.subj] || []).map((p) => [p[0], p[1], p[2], ncertWhere(u, p[3])]);
   return L.map((p, i) => ({ id: `p|${u.k}|${n}|${i}`, kind: p[0], lead: p[1], task: p[2], where: p[3] }));
 }
-/* Things planned apart from lessons, as sessions the prep lists read like a unit's: a stream build that was started (or, for
-   Unschooling, the one on the board), the project coming up, and a lens moment's unit. Only today and tomorrow. */
+/* Things planned apart from lessons, as sessions the prep lists read like a unit's: stream builds that were started (or, for
+   Unschooling, the one on the board), the project coming up, a lens moment's unit or journey session, and the buy-and-collect
+   to-dos. Only today and tomorrow. */
 const sideLead = (L) => L.map((p) => ({ ...p, lead: 1 }));
+const BUYTODO = /^(buy|order|get|pick up|collect)\s+(.+)/i;
+// a to-do like "Buy glue" is a thing to buy; ticking it in any list ticks the to-do too
+const todoPrepId = (t) => `p|todo|${t.id}|0`;
+const buyTodos = (date) => todosOn(date).filter((t) => !t.done && BUYTODO.test(t.title));
+function prepTodoSync(ids) {
+  (S.todos || []).forEach((t) => {
+    if (ids.includes(todoPrepId(t)) && t.done !== !!S.prep[todoPrepId(t)]) {
+      t.done = !!S.prep[todoPrepId(t)];
+      t.doneOn = t.done ? today : null;
+    }
+  });
+}
+// journeys with a session finished in the last three days are going; the next session's "You need" goes on the list
+const jnyGoing = () =>
+  (DATA.journeys || []).filter(
+    (J) =>
+      jnyNext(J) &&
+      Object.values(jnySt(J).done).some((d) => d <= today && Math.round((parse(today) - parse(d)) / 864e5) <= 3),
+  );
+const jnyPrep = (J) =>
+  jnyNext(J).blocks.flatMap((b, i) =>
+    b.need
+      ? [
+          {
+            id: `p|jny:${J.id}:${jnyNext(J).id}|1|${i}`,
+            kind: "act",
+            lead: 1,
+            task: "Gather: " + b.need,
+            where: `For “${jnyNext(J).title}”`,
+          },
+        ]
+      : [],
+  );
+// every project going or queued, or the next one
+const projectsNow = () => {
+  const L = workItems(true).filter((x) => x.ty === "proj"),
+    q = new Set(wqList("proj").map((x) => x.ref)),
+    P = L.filter((x) => x.state === "going" || q.has(x.ref));
+  return P.length ? P : [nextProject()].filter(Boolean);
+};
 function sideSessions(date) {
-  if (date < today || date > tomorrow()) return [];
+  if (date < today || date > addDays(today, 366)) return [];
   const o = Math.round((parse(date) - parse(today)) / 864e5),
     out = [],
     add = (key, title, guide, prep) => {
@@ -236,31 +277,43 @@ function sideSessions(date) {
           tot: 1,
           u: { k: "side|" + key, board: "side", subj: "sci", title, guide, prep },
         });
-    },
-    make = (B) =>
-      add(
-        "make:" + B.id,
-        B.name,
-        B.idea || B.about,
-        B.need
-          ? [{ id: `p|make:${B.id}|1|0`, kind: "act", lead: 1, task: "Gather: " + B.need, where: `For “${B.name}”` }]
-          : [],
-      );
-  const mk = S.unschool ? uwMakeId(dayNo + o) : null;
+    };
+  // Unschooling plans its board a week ahead: each day's thing to make and lens moment
+  const mk = S.unschool && o < 7 ? uwMakeId(dayNo + o) : null,
+    [L, m] = S.unschool && o < 7 ? uwLensPick(dayNo + o) : [],
+    lu = m && unitBy("unit|" + lensUnit(m)),
+    LJ = L && jnyOf(L.k);
+  // what is already going (started builds, projects, lens journeys) is needed from today and tomorrow on
+  const going = o < 2;
   strmItems()
     .filter(
-      (B) => B.id === mk || (!triedOut("make:" + B.id) && (justBegan("make:" + B.id) || trackSt()["make:" + B.id])),
+      (B) =>
+        B.id === mk || (going && !triedOut("make:" + B.id) && (justBegan("make:" + B.id) || trackSt()["make:" + B.id])),
     )
-    .forEach(make);
-  const pj = nextProject();
-  if (pj?.ref?.startsWith("fx:")) {
-    const [id, pid] = pj.ref.slice(3).split("|"),
-      part = (DATA.units[id]?.parts || []).find((p) => p[0] === pid);
-    if (part) add(pj.ref, pj.title, "", sideLead(fxPartPrep(pj.u, part)));
-  }
-  const [L, m] = S.unschool ? uwLensPick(dayNo + o) : [],
-    lu = m && unitBy("unit|" + lensUnit(m));
-  if (lu) add("lens:" + L.k + ":" + m.unit, m.t, m.see, sideLead(fxPrep(lu, 1)));
+    .forEach((B) => add("make:" + B.id, B.name, B.idea || B.about, strmPrep(B)));
+  if (going)
+    projectsNow().forEach((pj) => {
+      if (!pj.ref?.startsWith("fx:")) return;
+      const [id, pid] = pj.ref.slice(3).split("|"),
+        part = (DATA.units[id]?.parts || []).find((p) => p[0] === pid);
+      if (part) add(pj.ref, pj.title, "", sideLead(fxPartPrep(pj.u, part)));
+    });
+  [...new Set([...(LJ && jnyNext(LJ) ? [LJ] : []), ...(going ? jnyGoing() : [])])].forEach((J) =>
+    add("jny:" + J.id, J.name, jnyNext(J).question, jnyPrep(J)),
+  );
+  if (lu && !(LJ && jnyNext(LJ))) add("lens:" + L.k + ":" + m.unit, m.t, m.see, sideLead(fxPrep(lu, 1)));
+  add(
+    "todos",
+    "Your to-dos",
+    "Things you noted down to buy or collect.",
+    buyTodos(date).map((t) => ({
+      id: todoPrepId(t),
+      kind: "buy",
+      lead: 1,
+      task: "Get: " + t.title.match(BUYTODO)[2],
+      where: "From your to-dos",
+    })),
+  );
   return out;
 }
 let _sess = null;

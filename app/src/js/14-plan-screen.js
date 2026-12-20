@@ -1595,8 +1595,7 @@ function shopItems(r) {
     G = new Map();
   [
     ...(S.unschool ? planSessions() : S.subjects.flatMap((s) => schedule(s, days + 1))),
-    ...sideSessions(today),
-    ...sideSessions(tomorrow()),
+    ...Array.from({ length: days + 1 }, (_, i) => sideSessions(addDays(today, i))).flat(),
   ].forEach((x) => {
     if (x.date < from || x.date > to) return;
     prepFor(x.u, x.n, x.tot).forEach((p) => {
@@ -2057,6 +2056,7 @@ Object.assign(ACT, {
     const ids = b.dataset.ids.split("~"),
       got = b.getAttribute("aria-pressed") === "true";
     S.prep = { ...S.prep, ...Object.fromEntries(ids.map((id) => [id, got ? 0 : today])) };
+    prepTodoSync(ids);
     sfx(got ? "tap" : "tick");
     commit();
   },
@@ -2167,6 +2167,7 @@ Object.assign(ACT, {
     if (x) {
       x.done = !x.done;
       x.doneOn = x.done ? today : null;
+      S.prep[todoPrepId(x)] = x.done ? today : 0;
       sfx(x.done ? "tick" : "flip");
       commit();
     }
