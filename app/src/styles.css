@@ -9746,3 +9746,11 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 .tutopt.on {
   border-color: var(--peri);
 }
+.tutpic {
+  overflow-x: auto;
+}
+.tutpic img,
+.tutpic svg {
+  max-width: 100%;
+  height: auto;
+}

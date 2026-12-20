@@ -45,6 +45,7 @@ const ID = "sci.food.healthy-food.L1";
         const k = r.kid || {};
         return {
           text: [
+            r.show !== undefined && "SHOW: " + r.show,
             r.say !== undefined && "SAY: " + r.say,
             r.done?.length && "DONE: " + r.done.join(" "),
             r.wait && "WAIT: yes",
@@ -318,6 +319,33 @@ const ID = "sci.food.healthy-food.L1";
   ok(
     "Yes opens the lesson",
     await p.evaluate(() => document.getElementById("fxTutor").open && !document.querySelector(".tutoffer")),
+  );
+  // IAm can put a picture, drawing, table or equation from the unit on the child's screen as he talks
+  const pic = await p.evaluate(() => {
+    const n = FXALL.findIndex((c) => tutIsPic(c)),
+      marked = tutCards(FXALL[n].sec).join(" ").includes(`[picture ${n}:`);
+    REPLIES.length = 0;
+    REPLIES.push(
+      { say: "Look at the picture here.", show: String(n), wait: true },
+      { say: "Nothing to show now.", show: String(n), wait: true },
+    );
+    return [n, marked];
+  });
+  ok("a card that shows something is marked with its number for IAm", pic[0] >= 0 && pic[1]);
+  await say("show me");
+  await p.waitForTimeout(300);
+  ok(
+    "a picture IAm points at appears under his words",
+    await p.evaluate(
+      (n) => TUT.chat.at(-1).show.includes(n) && document.querySelectorAll("#fxTutor .tutpic").length === 1,
+      pic[0],
+    ),
+  );
+  await say("again");
+  await p.waitForTimeout(300);
+  ok(
+    "the same picture is not shown twice, and a picture card keeps no buttons",
+    await p.evaluate((n) => TUT.chat.at(-1).show.length === 0 && !/<button/.test(tutPicHtml(n)), pic[0]),
   );
   // the running count of credits in the lesson
   await p.evaluate(() => {

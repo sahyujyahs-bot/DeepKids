@@ -26,19 +26,33 @@ function mergeTutor(a, b) {
 }
 // what a section holds, as plain talk-able text (the same words the cards say aloud), without the page's own labels
 // each card of a section is one idea; IAm teaches them one at a time
+// a card that shows something (a picture, a drawing, a table, an equation) is marked with its number, so IAm can point at it
+const tutIsPic = (c) => /<(img|svg|table|figure)\b/.test(c.html);
 const tutCards = (id) =>
-  FXALL.filter((c) => c.sec === id)
-    .map((c) =>
-      (c.say || c.html.replace(/<[^>]+>/g, " "))
+  FXALL.map((c, i) => [c, i])
+    .filter(([c]) => c.sec === id)
+    .map(([c, i]) => {
+      const words = (c.say || c.html.replace(/<[^>]+>/g, " "))
         .replace(/\s+/g, " ")
         .trim()
         .replace(/Illustration made with .*? brief/g, "")
         .replace(/🖨️ Print [^.]*?(?=\d\.| |$)/g, "")
         .replace(/[\p{Extended_Pictographic}\uFE0F]/gu, "")
         .replace(/\s+/g, " ")
-        .trim(),
-    )
+        .trim();
+      return tutIsPic(c)
+        ? `${words} [picture ${i}: ${c.html.match(/(?:alt|aria-label)="([^"]{3,120})"/)?.[1] || "a picture"}]`.trim()
+        : words;
+    })
     .filter(Boolean);
+// the numbers after SHOW: that name real picture cards not shown yet in this lesson, at most two; and the card as it is drawn in the chat
+const tutShowIds = (str, now) =>
+  [...new Set(String(str || "").match(/\d+/g) || [])]
+    .map(Number)
+    .filter((n) => FXALL[n] && tutIsPic(FXALL[n]) && !TUT.chat.some((m, k) => k !== now && m.show?.includes(n)))
+    .slice(0, 2);
+const tutPicHtml = (n) => FXALL[n].html.replace(/<button[\s\S]*?<\/button>/g, "");
+const tutShowing = (text) => String(text).match(/^\s*\W{0,3}SHOW\W{0,3}\s*:\s*(.*)$/im)?.[1];
 const tutText = (id, max = 3000) => tutCards(id).join(" ").slice(0, max);
 // what a part is, in a sentence: its own "what we are doing, and why" line, else its opening words
 function tutGist(s) {
@@ -115,8 +129,10 @@ const TUT_METHOD = `You are teaching this child one DeepKids unit by talking, li
 - Optional parts: you know them all. Offer one when it fits, in a sentence or two (what it is and why it might be fun), and ask first; if they say no, accept cheerfully. Use one when a question or confusion fits it, or swap one in if they dislike the activity you're on.
 - Understanding is the aim, not getting through. If they don't understand, try another way. Use the unit's facts; say when something isn't known; never say something false to keep it simple.
 - If they tell you they are tired, bored or want to stop, say it's fine and that you'll remember where you got to.
+- Some cards are marked [picture N: what it shows]: a picture, drawing, table or equation. When one would help the child right now, put the line SHOW: N before your SAY line and it appears on their screen as you talk. Refer to it in your words ("look at the picture"). At most two at a time, never one twice, and never read out the marker or its number.
 - Write {name} where you'd say the child's first name; it will be filled in for you.`;
 const TUT_FORMAT = `Reply in plain text with these labels, each at the start of a new line. Only SAY is needed every time.
+SHOW: the number of a [picture N] card to put on the child's screen. Put it first, before SAY. Leave this line out when nothing needs showing.
 SAY: what you say aloud. It can run over several sentences and can include quotation marks.
 DONE: the ids of any parts (Main flow or Optional) you have now taught completely and the child has understood, separated by spaces. Leave this line out otherwise.
 WAIT: yes - only when you have asked them something or want them to do something and must hear back before going on. Leave this line out when you are simply carrying on talking: you will be asked for the next piece straight away.
@@ -134,7 +150,7 @@ function tutSaying(text) {
   const lines = [];
   let started = false;
   for (const line of t.split("\n")) {
-    const m = line.match(/^\s*\W{0,3}(SAY|DONE|WAIT|SUM|LIKES|HARD|STYLE|NOTES)\W{0,3}\s*:\s*(.*)$/i);
+    const m = line.match(/^\s*\W{0,3}(SAY|SHOW|DONE|WAIT|SUM|LIKES|HARD|STYLE|NOTES)\W{0,3}\s*:\s*(.*)$/i);
     if (m && m[1].toUpperCase() !== "SAY" && started) break;
     if (m && m[1].toUpperCase() !== "SAY") continue;
     started = true;
@@ -157,7 +173,7 @@ function tutReply(text) {
   }
   let pre = ""; // words before the first label (or all of it, with no labels): what he says if there is no SAY label
   for (const line of t.split("\n")) {
-    const m = line.match(/^\s*\W{0,3}(SAY|DONE|WAIT|SUM|LIKES|HARD|STYLE|NOTES)\W{0,3}\s*:\s*(.*)$/i);
+    const m = line.match(/^\s*\W{0,3}(SAY|SHOW|DONE|WAIT|SUM|LIKES|HARD|STYLE|NOTES)\W{0,3}\s*:\s*(.*)$/i);
     if (m) tag[(at = m[1].toLowerCase())] = m[2];
     else if (at) tag[at] += "\n" + line;
     else pre += line + "\n";
@@ -171,6 +187,7 @@ function tutReply(text) {
   return {
     say: (tag.say?.trim() || pre.trim()).replace(/^\*+|\*+$/g, "").trim(),
     done,
+    show: tag.show,
     wait: /^y/i.test(tag.wait || ""),
     sum: tag.sum,
     kid: { likes: list(tag.likes), hard: list(tag.hard), style: tag.style, notes: list(tag.notes) },
@@ -298,6 +315,7 @@ async function tutTurn(said, start = false, carry = false) {
     if (T.live) T.chat[T.live.i].t = r.say.trim();
     else T.chat.push({ r: "ai", t: r.say.trim() });
     spoken = T.chat.length - 1;
+    T.chat[spoken].show = tutShowIds(r.show, spoken);
     save();
   } catch (e) {
     if (turn !== T.turn) return;
@@ -329,13 +347,18 @@ function tutLive(text) {
     say = tutSaying(text);
   if (!say) return;
   if (!T.live) {
-    T.chat.push({ r: "ai", t: say });
+    T.chat.push({ r: "ai", t: say, show: [] });
     T.live = { i: T.chat.length - 1 };
     if (!S.tutorMute && "speechSynthesis" in window)
       T.live.sy = T.say = { i: T.live.i, shown: 0, parts: [], at: 0, base: 0, clips: {}, open: true, idle: true };
     tutDraw();
   }
   T.chat[T.live.i].t = say;
+  const show = tutShowIds(tutShowing(text), T.live.i);
+  if (show.join() !== T.chat[T.live.i].show.join()) {
+    T.chat[T.live.i].show = show;
+    tutDraw();
+  }
   const sy = T.live.sy;
   if (sy && T.say === sy) {
     // only sentences that are finished are spoken; the last half sentence waits for its end
@@ -381,8 +404,12 @@ function tutDraw() {
     d = document.getElementById("fxTutor"),
     box = d.querySelector(".fxmsgs");
   box.innerHTML =
-    T.chat.map((m, i) => `<p class="fxm ${m.r}" data-i="${i}">${esc(tutShown(m, i))}</p>`).join("") +
-    (T.busy && !T.live ? '<p class="fxm ai fxwait">…</p>' : "");
+    T.chat
+      .map(
+        (m, i) =>
+          `<p class="fxm ${m.r}" data-i="${i}">${esc(tutShown(m, i))}</p>${(m.show || []).map((n) => `<div class="fxm ai tutpic">${tutPicHtml(n)}</div>`).join("")}`,
+      )
+      .join("") + (T.busy && !T.live ? '<p class="fxm ai fxwait">…</p>' : "");
   box.scrollTop = 1e9;
   d.classList.toggle("iamthink", T.busy);
   tutCredits();
