@@ -71,6 +71,8 @@ function onMyBookFiles(files) {
   }
   ui.mbTitle = "";
   render();
+  // the form is below the button that was tapped: bring it, and the button that starts the reading, into view
+  document.querySelector('[data-act="mbmake"]')?.scrollIntoView({ block: "center" });
 }
 // the AI writes the lesson list first, then each lesson in the lesson-pack format
 async function myBooksMake() {

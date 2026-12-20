@@ -89,9 +89,11 @@ const voxSentences = (text) =>
   )
     .map((x) => x.trim())
     .filter((x) => x.length > 1);
+// the name IAm is said as the two words it is: "I am", not "yam"
+const voxSay = (t) => String(t).replace(/\bIAm\b/g, "I am");
 // one piece to say: the voice is the one chosen in the phone's own settings; the speed and pitch are the family's
 function voxUtter(t) {
-  const u = new SpeechSynthesisUtterance(t);
+  const u = new SpeechSynthesisUtterance(voxSay(t));
   u.lang = "en-IN";
   u.rate = voxRate();
   u.pitch = voxPitch();
