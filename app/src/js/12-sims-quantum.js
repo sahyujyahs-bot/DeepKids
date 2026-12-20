@@ -228,7 +228,7 @@ SIMS["two-gap-test"] = {
       const both = st.open[0] && st.open[1],
         none = !st.open[0] && !st.open[1];
       S.say(
-        none
+        (none
           ? "Both gaps are shut, so nothing reaches the screen. Open a gap."
           : st.kind === "balls"
             ? `Marbles go straight through ${gapsOpenWords(st.open)}. They land in ${both ? "two heaps, one behind each gap" : "one heap behind the open gap"}. No stripes.`
@@ -240,7 +240,8 @@ SIMS["two-gap-test"] = {
                 ? "A detector now notes which gap each electron used, and the stripes are gone! A machine is enough: nobody needs to be looking. Why this happens is still argued."
                 : both
                   ? "Each electron lands as one dot, like a marble. But the dots build stripes, like ripples! Nobody has seen what happens on the way, and scientists still argue about it."
-                  : "With one gap open, the electrons make one wide band and no stripes. Open both gaps again.",
+                  : "With one gap open, the electrons make one wide band and no stripes. Open both gaps again.") +
+          " Sizes are not to scale.",
       );
     };
     const st = gapBench(S, "Source", say),

@@ -238,7 +238,7 @@ SIMS["ph-ladder"] = {
     });
     slider = S.slider("pH", [0, 14, 3, 1], "", (v) => ((ph = v), show()));
     S.buttons([
-      ["Add water", () => slider.set(ph < 7 ? Math.min(7, ph + 1) : Math.max(7, ph - 1))],
+      ["Water ×10", () => slider.set(ph < 7 ? Math.min(7, ph + 1) : Math.max(7, ph - 1))],
       ["Acid ↔ base", () => slider.set(14 - ph)],
     ]);
     // the ladder rungs light up the one the glass sits on

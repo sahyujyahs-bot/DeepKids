@@ -328,8 +328,8 @@ SIMS["reflex-arc"] = {
     const TIMES = {
       arrive: 0.02,
       brain: 0.035,
-      reflexOut: [0.025, 0.045],
-      pull: 0.05,
+      reflexOut: [0.045, 0.07],
+      pull: 0.075,
       think: 0.2,
       chosenOut: [0.2, 0.25],
     };
