@@ -95,9 +95,12 @@ const PNG = Buffer.from(
   out.push("read button on screen after choosing a file: " + seen);
   // a phone's file picker often gives a PDF with no type: it is still a PDF, and a file we cannot use is said so
   const pick = await p.evaluate(() => {
-    onMyBookFiles([new File(["%PDF-1.4"], "notes.pdf", { type: "" })]);
-    const pdf = (ui.mbFiles || []).map((f) => f.name);
-    onMyBookFiles([new File(["x"], "notes.docx", { type: "" })]);
+    const pick = (...f) => onMyBookFiles({ files: f, value: "x" });
+    pick(new File(["%PDF-1.4"], "notes.pdf", { type: "" }));
+    const pdf = (ui.mbFiles || []).map((f) => f.name + ":" + f.type);
+    pick(new File(["x"], "page.JPG", { type: "" }));
+    pdf.push(...ui.mbFiles.map((f) => f.name + ":" + f.type));
+    pick(new File(["x"], "notes.docx", { type: "" }));
     return [pdf.join(), (ui.mbFiles || []).length, document.querySelector(".toast")?.innerText || ""];
   });
   out.push("pdf without a type: " + JSON.stringify(pick));
