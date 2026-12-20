@@ -187,6 +187,14 @@
   "src": "media/img/sci.chemistry.elements.L2/term.1.webp",
   "drawn": true
  },
+ "term.10": {
+  "src": "media/img/sci.chemistry.elements.L2/term.10.webp",
+  "drawn": true
+ },
+ "term.11": {
+  "src": "media/img/sci.chemistry.elements.L2/term.11.webp",
+  "drawn": true
+ },
  "term.2": {
   "src": "media/img/sci.chemistry.elements.L2/term.2.webp",
   "drawn": true
@@ -209,6 +217,14 @@
  },
  "term.7": {
   "src": "media/img/sci.chemistry.elements.L2/term.7.webp",
+  "drawn": true
+ },
+ "term.8": {
+  "src": "media/img/sci.chemistry.elements.L2/term.8.webp",
+  "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.chemistry.elements.L2/term.9.webp",
   "drawn": true
  }
 }

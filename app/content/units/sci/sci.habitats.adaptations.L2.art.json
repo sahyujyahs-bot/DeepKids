@@ -47,6 +47,10 @@
   "src": "media/img/sci.habitats.adaptations.L2/flow.a4.webp",
   "credit": "Ashwin Viswanathan, CC BY, via iNaturalist"
  },
+ "flow.c1": {
+  "src": "media/img/sci.habitats.adaptations.L2/flow.c1.webp",
+  "drawn": true
+ },
  "flow.e1": {
   "src": "media/img/sci.habitats.adaptations.L2/flow.e1.webp",
   "drawn": true
@@ -206,6 +210,10 @@
  "term.5": {
   "src": "media/img/sci.habitats.adaptations.L2/term.5.webp",
   "credit": "Tarun Meena, CC BY, via iNaturalist"
+ },
+ "term.6": {
+  "src": "media/img/sci.habitats.adaptations.L2/term.6.webp",
+  "drawn": true
  },
  "term.7": {
   "src": "media/img/sci.habitats.adaptations.L2/term.7.webp",

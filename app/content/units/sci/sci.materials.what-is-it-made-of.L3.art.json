@@ -115,6 +115,10 @@
   "src": "media/img/sci.materials.what-is-it-made-of.L3/intro.webp",
   "drawn": true
  },
+ "roots.0": {
+  "src": "media/img/sci.materials.what-is-it-made-of.L3/roots.0.webp",
+  "drawn": true
+ },
  "setup.a1.0": {
   "src": "media/img/sci.materials.what-is-it-made-of.L3/setup.a1.0.webp",
   "drawn": true
@@ -303,6 +307,14 @@
   "src": "media/img/sci.materials.what-is-it-made-of.L3/setup.p1.3.webp",
   "drawn": true
  },
+ "story.0": {
+  "src": "media/img/sci.materials.what-is-it-made-of.L3/story.0.webp",
+  "drawn": true
+ },
+ "story.5": {
+  "src": "media/img/sci.materials.what-is-it-made-of.L3/story.5.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.materials.what-is-it-made-of.L3/summary.webp",
   "drawn": true
@@ -363,8 +375,16 @@
   "src": "media/img/sci.materials.what-is-it-made-of.L3/term.20.webp",
   "drawn": true
  },
+ "term.21": {
+  "src": "media/img/sci.materials.what-is-it-made-of.L3/term.21.webp",
+  "drawn": true
+ },
  "term.22": {
   "src": "media/img/sci.materials.what-is-it-made-of.L3/term.22.webp",
+  "drawn": true
+ },
+ "term.23": {
+  "src": "media/img/sci.materials.what-is-it-made-of.L3/term.23.webp",
   "drawn": true
  },
  "term.3": {

@@ -219,6 +219,26 @@
   "src": "media/img/sci.what-is-life.signs-of-life.L4/summary.webp",
   "drawn": true
  },
+ "term.0": {
+  "src": "media/img/sci.what-is-life.signs-of-life.L4/term.0.webp",
+  "drawn": true
+ },
+ "term.10": {
+  "src": "media/img/sci.what-is-life.signs-of-life.L4/term.10.webp",
+  "drawn": true
+ },
+ "term.11": {
+  "src": "media/img/sci.what-is-life.signs-of-life.L4/term.11.webp",
+  "drawn": true
+ },
+ "term.12": {
+  "src": "media/img/sci.what-is-life.signs-of-life.L4/term.12.webp",
+  "drawn": true
+ },
+ "term.13": {
+  "src": "media/img/sci.what-is-life.signs-of-life.L4/term.13.webp",
+  "drawn": true
+ },
  "term.14": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/term.14.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
@@ -226,6 +246,14 @@
  "term.15": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/term.15.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.16": {
+  "src": "media/img/sci.what-is-life.signs-of-life.L4/term.16.webp",
+  "drawn": true
+ },
+ "term.2": {
+  "src": "media/img/sci.what-is-life.signs-of-life.L4/term.2.webp",
+  "drawn": true
  },
  "term.3": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/term.3.webp",
@@ -235,6 +263,10 @@
   "src": "media/img/sci.what-is-life.signs-of-life.L4/term.4.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "term.5": {
+  "src": "media/img/sci.what-is-life.signs-of-life.L4/term.5.webp",
+  "drawn": true
+ },
  "term.6": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/term.6.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
@@ -242,5 +274,13 @@
  "term.7": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/term.7.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.8": {
+  "src": "media/img/sci.what-is-life.signs-of-life.L4/term.8.webp",
+  "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.what-is-life.signs-of-life.L4/term.9.webp",
+  "drawn": true
  }
 }

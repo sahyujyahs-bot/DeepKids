@@ -55,6 +55,10 @@
   "src": "media/img/sci.planet-earth.soil-and-crops.L3/flow.a5.webp",
   "drawn": true
  },
+ "flow.a6": {
+  "src": "media/img/sci.planet-earth.soil-and-crops.L3/flow.a6.webp",
+  "drawn": true
+ },
  "flow.c1": {
   "src": "media/img/sci.planet-earth.soil-and-crops.L3/flow.c1.webp",
   "drawn": true
@@ -225,6 +229,10 @@
  },
  "term.13": {
   "src": "media/img/sci.planet-earth.soil-and-crops.L3/term.13.webp",
+  "drawn": true
+ },
+ "term.14": {
+  "src": "media/img/sci.planet-earth.soil-and-crops.L3/term.14.webp",
   "drawn": true
  },
  "term.2": {

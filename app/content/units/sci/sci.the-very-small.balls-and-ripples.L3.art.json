@@ -3,6 +3,10 @@
   "src": "media/img/sci.the-very-small.balls-and-ripples.L3/expl.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "expl.1": {
+  "src": "media/img/sci.the-very-small.balls-and-ripples.L3/expl.1.webp",
+  "drawn": true
+ },
  "expl.10": {
   "src": "media/img/sci.the-very-small.balls-and-ripples.L3/expl.10.webp",
   "drawn": true
@@ -71,6 +75,10 @@
   "src": "media/img/sci.the-very-small.balls-and-ripples.L3/intro.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "roots.0": {
+  "src": "media/img/sci.the-very-small.balls-and-ripples.L3/roots.0.webp",
+  "drawn": true
+ },
  "setup.e1.0": {
   "src": "media/img/sci.the-very-small.balls-and-ripples.L3/setup.e1.0.webp",
   "drawn": true
@@ -95,6 +103,18 @@
   "src": "media/img/sci.the-very-small.balls-and-ripples.L3/term.10.webp",
   "drawn": true
  },
+ "term.11": {
+  "src": "media/img/sci.the-very-small.balls-and-ripples.L3/term.11.webp",
+  "drawn": true
+ },
+ "term.12": {
+  "src": "media/img/sci.the-very-small.balls-and-ripples.L3/term.12.webp",
+  "drawn": true
+ },
+ "term.13": {
+  "src": "media/img/sci.the-very-small.balls-and-ripples.L3/term.13.webp",
+  "drawn": true
+ },
  "term.14": {
   "src": "media/img/sci.the-very-small.balls-and-ripples.L3/term.14.webp",
   "drawn": true
@@ -105,6 +125,10 @@
  },
  "term.16": {
   "src": "media/img/sci.the-very-small.balls-and-ripples.L3/term.16.webp",
+  "drawn": true
+ },
+ "term.17": {
+  "src": "media/img/sci.the-very-small.balls-and-ripples.L3/term.17.webp",
   "drawn": true
  },
  "term.18": {
@@ -123,13 +147,29 @@
   "src": "media/img/sci.the-very-small.balls-and-ripples.L3/term.20.webp",
   "drawn": true
  },
+ "term.21": {
+  "src": "media/img/sci.the-very-small.balls-and-ripples.L3/term.21.webp",
+  "drawn": true
+ },
  "term.22": {
   "src": "media/img/sci.the-very-small.balls-and-ripples.L3/term.22.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "term.23": {
+  "src": "media/img/sci.the-very-small.balls-and-ripples.L3/term.23.webp",
+  "drawn": true
+ },
+ "term.24": {
+  "src": "media/img/sci.the-very-small.balls-and-ripples.L3/term.24.webp",
+  "drawn": true
+ },
  "term.26": {
   "src": "media/img/sci.the-very-small.balls-and-ripples.L3/term.26.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.27": {
+  "src": "media/img/sci.the-very-small.balls-and-ripples.L3/term.27.webp",
+  "drawn": true
  },
  "term.28": {
   "src": "media/img/sci.the-very-small.balls-and-ripples.L3/term.28.webp",
@@ -151,8 +191,16 @@
   "src": "media/img/sci.the-very-small.balls-and-ripples.L3/term.6.webp",
   "drawn": true
  },
+ "term.7": {
+  "src": "media/img/sci.the-very-small.balls-and-ripples.L3/term.7.webp",
+  "drawn": true
+ },
  "term.8": {
   "src": "media/img/sci.the-very-small.balls-and-ripples.L3/term.8.webp",
+  "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.the-very-small.balls-and-ripples.L3/term.9.webp",
   "drawn": true
  }
 }

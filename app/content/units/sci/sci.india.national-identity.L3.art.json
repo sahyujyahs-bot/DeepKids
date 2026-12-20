@@ -47,6 +47,10 @@
   "src": "media/img/sci.india.national-identity.L3/flow.a4.webp",
   "drawn": true
  },
+ "flow.a5": {
+  "src": "media/img/sci.india.national-identity.L3/flow.a5.webp",
+  "drawn": true
+ },
  "flow.c1": {
   "src": "media/img/sci.india.national-identity.L3/flow.c1.webp",
   "drawn": true
@@ -145,6 +149,10 @@
  },
  "setup.p1.1": {
   "src": "media/img/sci.india.national-identity.L3/setup.p1.1.webp",
+  "drawn": true
+ },
+ "story.4": {
+  "src": "media/img/sci.india.national-identity.L3/story.4.webp",
   "drawn": true
  },
  "summary": {

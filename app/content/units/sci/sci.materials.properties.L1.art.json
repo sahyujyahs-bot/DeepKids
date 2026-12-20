@@ -47,6 +47,10 @@
   "src": "media/img/sci.materials.properties.L1/flow.g2.webp",
   "drawn": true
  },
+ "flow.old1": {
+  "src": "media/img/sci.materials.properties.L1/flow.old1.webp",
+  "drawn": true
+ },
  "flow.p1": {
   "src": "media/img/sci.materials.properties.L1/flow.p1.webp",
   "drawn": true

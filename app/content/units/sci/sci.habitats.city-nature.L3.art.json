@@ -43,6 +43,10 @@
   "src": "media/img/sci.habitats.city-nature.L3/expl.2.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "expl.21": {
+  "src": "media/img/sci.habitats.city-nature.L3/expl.21.webp",
+  "drawn": true
+ },
  "expl.3": {
   "src": "media/img/sci.habitats.city-nature.L3/expl.3.webp",
   "drawn": true
@@ -67,6 +71,38 @@
   "src": "media/img/sci.habitats.city-nature.L3/expl.8.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "flow.a1": {
+  "src": "media/img/sci.habitats.city-nature.L3/flow.a1.webp",
+  "drawn": true
+ },
+ "flow.a2": {
+  "src": "media/img/sci.habitats.city-nature.L3/flow.a2.webp",
+  "drawn": true
+ },
+ "flow.a4": {
+  "src": "media/img/sci.habitats.city-nature.L3/flow.a4.webp",
+  "drawn": true
+ },
+ "flow.a5": {
+  "src": "media/img/sci.habitats.city-nature.L3/flow.a5.webp",
+  "drawn": true
+ },
+ "flow.ch1": {
+  "src": "media/img/sci.habitats.city-nature.L3/flow.ch1.webp",
+  "drawn": true
+ },
+ "flow.e1": {
+  "src": "media/img/sci.habitats.city-nature.L3/flow.e1.webp",
+  "drawn": true
+ },
+ "flow.e2": {
+  "src": "media/img/sci.habitats.city-nature.L3/flow.e2.webp",
+  "drawn": true
+ },
+ "flow.p1": {
+  "src": "media/img/sci.habitats.city-nature.L3/flow.p1.webp",
+  "drawn": true
+ },
  "intro": {
   "src": "media/img/sci.habitats.city-nature.L3/intro.webp",
   "credit": "avocat, CC BY, via iNaturalist"
@@ -78,6 +114,10 @@
  "summary": {
   "src": "media/img/sci.habitats.city-nature.L3/summary.webp",
   "credit": "Ian Kirk from Broadstone, Dorset, UK · CC BY 2.0 · Wikimedia Commons"
+ },
+ "term.1": {
+  "src": "media/img/sci.habitats.city-nature.L3/term.1.webp",
+  "drawn": true
  },
  "term.10": {
   "src": "media/img/sci.habitats.city-nature.L3/term.10.webp",
@@ -123,8 +163,24 @@
   "src": "media/img/sci.habitats.city-nature.L3/term.20.webp",
   "drawn": true
  },
+ "term.21": {
+  "src": "media/img/sci.habitats.city-nature.L3/term.21.webp",
+  "drawn": true
+ },
+ "term.22": {
+  "src": "media/img/sci.habitats.city-nature.L3/term.22.webp",
+  "drawn": true
+ },
+ "term.23": {
+  "src": "media/img/sci.habitats.city-nature.L3/term.23.webp",
+  "drawn": true
+ },
  "term.25": {
   "src": "media/img/sci.habitats.city-nature.L3/term.25.webp",
+  "drawn": true
+ },
+ "term.26": {
+  "src": "media/img/sci.habitats.city-nature.L3/term.26.webp",
   "drawn": true
  },
  "term.27": {
@@ -161,6 +217,10 @@
  },
  "term.37": {
   "src": "media/img/sci.habitats.city-nature.L3/term.37.webp",
+  "drawn": true
+ },
+ "term.38": {
+  "src": "media/img/sci.habitats.city-nature.L3/term.38.webp",
   "drawn": true
  },
  "term.39": {

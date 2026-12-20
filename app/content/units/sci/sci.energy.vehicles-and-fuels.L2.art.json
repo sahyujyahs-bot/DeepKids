@@ -55,12 +55,44 @@
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/expl.5.webp",
   "drawn": true
  },
+ "expl.6": {
+  "src": "media/img/sci.energy.vehicles-and-fuels.L2/expl.6.webp",
+  "drawn": true
+ },
  "expl.8": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/expl.8.webp",
   "drawn": true
  },
+ "flow.a2": {
+  "src": "media/img/sci.energy.vehicles-and-fuels.L2/flow.a2.webp",
+  "drawn": true
+ },
+ "flow.a3": {
+  "src": "media/img/sci.energy.vehicles-and-fuels.L2/flow.a3.webp",
+  "drawn": true
+ },
+ "flow.a4": {
+  "src": "media/img/sci.energy.vehicles-and-fuels.L2/flow.a4.webp",
+  "drawn": true
+ },
+ "flow.ch1": {
+  "src": "media/img/sci.energy.vehicles-and-fuels.L2/flow.ch1.webp",
+  "drawn": true
+ },
+ "flow.ch2": {
+  "src": "media/img/sci.energy.vehicles-and-fuels.L2/flow.ch2.webp",
+  "drawn": true
+ },
  "flow.e1": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/flow.e1.webp",
+  "drawn": true
+ },
+ "flow.e2": {
+  "src": "media/img/sci.energy.vehicles-and-fuels.L2/flow.e2.webp",
+  "drawn": true
+ },
+ "flow.p1": {
+  "src": "media/img/sci.energy.vehicles-and-fuels.L2/flow.p1.webp",
   "drawn": true
  },
  "intro": {
@@ -297,6 +329,10 @@
  },
  "term.51": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.51.webp",
+  "drawn": true
+ },
+ "term.52": {
+  "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.52.webp",
   "drawn": true
  },
  "term.53": {

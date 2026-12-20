@@ -19,12 +19,20 @@
   "src": "media/img/sci.materials.properties.L2/expl.4.webp",
   "drawn": true
  },
+ "flow.a1": {
+  "src": "media/img/sci.materials.properties.L2/flow.a1.webp",
+  "drawn": true
+ },
  "flow.a2": {
   "src": "media/img/sci.materials.properties.L2/flow.a2.webp",
   "drawn": true
  },
  "flow.a3": {
   "src": "media/img/sci.materials.properties.L2/flow.a3.webp",
+  "drawn": true
+ },
+ "flow.c1": {
+  "src": "media/img/sci.materials.properties.L2/flow.c1.webp",
   "drawn": true
  },
  "flow.e1": {

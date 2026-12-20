@@ -19,6 +19,10 @@
   "src": "media/img/sci.sky.sun-moon-stars.L2/expl.12.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "expl.13": {
+  "src": "media/img/sci.sky.sun-moon-stars.L2/expl.13.webp",
+  "drawn": true
+ },
  "expl.2": {
   "src": "media/img/sci.sky.sun-moon-stars.L2/expl.2.webp",
   "drawn": true
@@ -35,8 +39,48 @@
   "src": "media/img/sci.sky.sun-moon-stars.L2/expl.5.webp",
   "drawn": true
  },
+ "expl.6": {
+  "src": "media/img/sci.sky.sun-moon-stars.L2/expl.6.webp",
+  "drawn": true
+ },
  "expl.7": {
   "src": "media/img/sci.sky.sun-moon-stars.L2/expl.7.webp",
+  "drawn": true
+ },
+ "expl.8": {
+  "src": "media/img/sci.sky.sun-moon-stars.L2/expl.8.webp",
+  "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.sky.sun-moon-stars.L2/expl.9.webp",
+  "drawn": true
+ },
+ "flow.a1": {
+  "src": "media/img/sci.sky.sun-moon-stars.L2/flow.a1.webp",
+  "drawn": true
+ },
+ "flow.a2": {
+  "src": "media/img/sci.sky.sun-moon-stars.L2/flow.a2.webp",
+  "drawn": true
+ },
+ "flow.a3": {
+  "src": "media/img/sci.sky.sun-moon-stars.L2/flow.a3.webp",
+  "drawn": true
+ },
+ "flow.ch1": {
+  "src": "media/img/sci.sky.sun-moon-stars.L2/flow.ch1.webp",
+  "drawn": true
+ },
+ "flow.e1": {
+  "src": "media/img/sci.sky.sun-moon-stars.L2/flow.e1.webp",
+  "drawn": true
+ },
+ "flow.e2": {
+  "src": "media/img/sci.sky.sun-moon-stars.L2/flow.e2.webp",
+  "drawn": true
+ },
+ "flow.p1": {
+  "src": "media/img/sci.sky.sun-moon-stars.L2/flow.p1.webp",
   "drawn": true
  },
  "intro": {
@@ -158,6 +202,10 @@
  "term.28": {
   "src": "media/img/sci.sky.sun-moon-stars.L2/term.28.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.29": {
+  "src": "media/img/sci.sky.sun-moon-stars.L2/term.29.webp",
+  "drawn": true
  },
  "term.3": {
   "src": "media/img/sci.sky.sun-moon-stars.L2/term.3.webp",

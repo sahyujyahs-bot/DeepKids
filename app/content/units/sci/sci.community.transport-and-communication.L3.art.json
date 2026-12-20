@@ -27,6 +27,10 @@
   "src": "media/img/sci.community.transport-and-communication.L3/expl.14.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "expl.17": {
+  "src": "media/img/sci.community.transport-and-communication.L3/expl.17.webp",
+  "drawn": true
+ },
  "expl.2": {
   "src": "media/img/sci.community.transport-and-communication.L3/expl.2.webp",
   "drawn": true
@@ -281,6 +285,10 @@
  },
  "term.16": {
   "src": "media/img/sci.community.transport-and-communication.L3/term.16.webp",
+  "drawn": true
+ },
+ "term.17": {
+  "src": "media/img/sci.community.transport-and-communication.L3/term.17.webp",
   "drawn": true
  },
  "term.18": {
