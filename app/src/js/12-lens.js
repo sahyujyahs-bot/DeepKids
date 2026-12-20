@@ -41,7 +41,7 @@ function lensList(inStreams) {
 // the family's moments that are neither tried nor turned down
 const lensLeft = () => lensMine().flatMap((L) => L.moments.filter((m) => !triedOut(lensKey(L, m))).map((m) => [L, m]));
 // on Today: one moment from the family's lenses, a different one each day; it opens the lens at that moment
-function uwLens(day = dayNo) {
+const uwLensPick = (day = dayNo) => {
   const at = ([L, m]) => lensKey(L, m),
     key = uwStay(
       "lens",
@@ -55,8 +55,11 @@ function uwLens(day = dayNo) {
         return one ? at(one) : null;
       },
       (k) => lensLeft().some((x) => at(x) === k),
-    ),
-    [L, m] = lensLeft().find((x) => at(x) === key) || [];
+    );
+  return lensLeft().find((x) => at(x) === key) || [];
+};
+function uwLens(day = dayNo) {
+  const [L, m] = uwLensPick(day);
   const J = L && jnyOf(L.k),
     nx = J && jnyNext(J);
   if (nx)

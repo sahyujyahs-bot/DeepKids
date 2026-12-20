@@ -262,22 +262,23 @@ function uwMakePool() {
     ].find((T) => T.length) || []
   );
 }
-// one thing to make from Streams, a different one each day; one that was shown and not made can come back
+// the one thing to make from Streams for a day, a different one each day; one that was shown and not made can come back
+const uwMakeId = (day = dayNo) =>
+  uwStay(
+    "make",
+    day,
+    () => {
+      const began = strmItems().find((B) => justBegan("make:" + B.id) && !triedOut("make:" + B.id));
+      if (began) return began.id;
+      const pool = uwMakePool(),
+        liked = pool.filter((x) => likeOn("make:" + x.id)),
+        from = liked.length ? liked : pool;
+      return from[uwSeed(day) % Math.max(1, from.length)]?.id;
+    },
+    (x) => !triedOut("make:" + x) && strmItems().some((B) => B.id === x),
+  );
 function uwMake(day = dayNo) {
-  const id = uwStay(
-      "make",
-      day,
-      () => {
-        const began = strmItems().find((B) => justBegan("make:" + B.id) && !triedOut("make:" + B.id));
-        if (began) return began.id;
-        const pool = uwMakePool(),
-          liked = pool.filter((x) => likeOn("make:" + x.id)),
-          from = liked.length ? liked : pool;
-        return from[uwSeed(day) % Math.max(1, from.length)]?.id;
-      },
-      (x) => !triedOut("make:" + x) && strmItems().some((B) => B.id === x),
-    ),
-    B = strmItems().find((x) => x.id === id);
+  const B = strmItems().find((x) => x.id === uwMakeId(day));
   return B
     ? uwTried(
         "k-project",
