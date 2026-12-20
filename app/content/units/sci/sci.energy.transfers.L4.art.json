@@ -59,6 +59,10 @@
   "src": "media/img/sci.energy.transfers.L4/flow.a3.webp",
   "drawn": true
  },
+ "flow.a4": {
+  "src": "media/img/sci.energy.transfers.L4/flow.a4.webp",
+  "drawn": true
+ },
  "flow.c1": {
   "src": "media/img/sci.energy.transfers.L4/flow.c1.webp",
   "drawn": true
@@ -137,6 +141,10 @@
  },
  "term.2": {
   "src": "media/img/sci.energy.transfers.L4/term.2.webp",
+  "drawn": true
+ },
+ "term.3": {
+  "src": "media/img/sci.energy.transfers.L4/term.3.webp",
   "drawn": true
  },
  "term.4": {

@@ -71,6 +71,10 @@
   "src": "media/img/sci.states.floating-and-sinking.L4/intro.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "roots.0": {
+  "src": "media/img/sci.states.floating-and-sinking.L4/roots.0.webp",
+  "drawn": true
+ },
  "setup.a1.0": {
   "src": "media/img/sci.states.floating-and-sinking.L4/setup.a1.0.webp",
   "drawn": true
@@ -187,9 +191,33 @@
   "src": "media/img/sci.states.floating-and-sinking.L4/term.1.webp",
   "drawn": true
  },
+ "term.10": {
+  "src": "media/img/sci.states.floating-and-sinking.L4/term.10.webp",
+  "drawn": true
+ },
  "term.11": {
   "src": "media/img/sci.states.floating-and-sinking.L4/term.11.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.12": {
+  "src": "media/img/sci.states.floating-and-sinking.L4/term.12.webp",
+  "drawn": true
+ },
+ "term.13": {
+  "src": "media/img/sci.states.floating-and-sinking.L4/term.13.webp",
+  "drawn": true
+ },
+ "term.14": {
+  "src": "media/img/sci.states.floating-and-sinking.L4/term.14.webp",
+  "drawn": true
+ },
+ "term.15": {
+  "src": "media/img/sci.states.floating-and-sinking.L4/term.15.webp",
+  "drawn": true
+ },
+ "term.3": {
+  "src": "media/img/sci.states.floating-and-sinking.L4/term.3.webp",
+  "drawn": true
  },
  "term.4": {
   "src": "media/img/sci.states.floating-and-sinking.L4/term.4.webp",
@@ -198,5 +226,9 @@
  "term.5": {
   "src": "media/img/sci.states.floating-and-sinking.L4/term.5.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.7": {
+  "src": "media/img/sci.states.floating-and-sinking.L4/term.7.webp",
+  "drawn": true
  }
 }

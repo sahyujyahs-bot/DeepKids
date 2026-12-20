@@ -75,6 +75,10 @@
   "src": "media/img/sci.forces.how-toys-work.L4/flow.a1.webp",
   "drawn": true
  },
+ "flow.a2": {
+  "src": "media/img/sci.forces.how-toys-work.L4/flow.a2.webp",
+  "drawn": true
+ },
  "flow.a3": {
   "src": "media/img/sci.forces.how-toys-work.L4/flow.a3.webp",
   "drawn": true
@@ -149,6 +153,10 @@
  },
  "term.14": {
   "src": "media/img/sci.forces.how-toys-work.L4/term.14.webp",
+  "drawn": true
+ },
+ "term.15": {
+  "src": "media/img/sci.forces.how-toys-work.L4/term.15.webp",
   "drawn": true
  },
  "term.16": {

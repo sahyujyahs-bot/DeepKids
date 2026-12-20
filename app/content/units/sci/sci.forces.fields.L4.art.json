@@ -87,6 +87,10 @@
   "src": "media/img/sci.forces.fields.L4/flow.a3.webp",
   "drawn": true
  },
+ "flow.c1": {
+  "src": "media/img/sci.forces.fields.L4/flow.c1.webp",
+  "drawn": true
+ },
  "flow.e1": {
   "src": "media/img/sci.forces.fields.L4/flow.e1.webp",
   "drawn": true
@@ -175,6 +179,10 @@
   "src": "media/img/sci.forces.fields.L4/term.21.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "term.22": {
+  "src": "media/img/sci.forces.fields.L4/term.22.webp",
+  "drawn": true
+ },
  "term.23": {
   "src": "media/img/sci.forces.fields.L4/term.23.webp",
   "drawn": true
@@ -189,6 +197,10 @@
  },
  "term.26": {
   "src": "media/img/sci.forces.fields.L4/term.26.webp",
+  "drawn": true
+ },
+ "term.27": {
+  "src": "media/img/sci.forces.fields.L4/term.27.webp",
   "drawn": true
  },
  "term.28": {
@@ -237,6 +249,10 @@
  },
  "term.38": {
   "src": "media/img/sci.forces.fields.L4/term.38.webp",
+  "drawn": true
+ },
+ "term.39": {
+  "src": "media/img/sci.forces.fields.L4/term.39.webp",
   "drawn": true
  },
  "term.4": {

@@ -99,6 +99,10 @@
   "src": "media/img/sci.magnets.electromagnets.L4/flow.a4.webp",
   "drawn": true
  },
+ "flow.ch1": {
+  "src": "media/img/sci.magnets.electromagnets.L4/flow.ch1.webp",
+  "drawn": true
+ },
  "flow.e1": {
   "src": "media/img/sci.magnets.electromagnets.L4/flow.e1.webp",
   "drawn": true
@@ -145,6 +149,10 @@
  },
  "setup.e2.2": {
   "src": "media/img/sci.magnets.electromagnets.L4/setup.e2.2.webp",
+  "drawn": true
+ },
+ "story.2": {
+  "src": "media/img/sci.magnets.electromagnets.L4/story.2.webp",
   "drawn": true
  },
  "story.3": {

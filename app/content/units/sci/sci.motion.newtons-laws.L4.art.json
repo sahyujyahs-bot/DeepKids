@@ -207,9 +207,21 @@
   "src": "media/img/sci.motion.newtons-laws.L4/term.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "term.1": {
+  "src": "media/img/sci.motion.newtons-laws.L4/term.1.webp",
+  "drawn": true
+ },
  "term.10": {
   "src": "media/img/sci.motion.newtons-laws.L4/term.10.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.11": {
+  "src": "media/img/sci.motion.newtons-laws.L4/term.11.webp",
+  "drawn": true
+ },
+ "term.12": {
+  "src": "media/img/sci.motion.newtons-laws.L4/term.12.webp",
+  "drawn": true
  },
  "term.13": {
   "src": "media/img/sci.motion.newtons-laws.L4/term.13.webp",
@@ -219,8 +231,20 @@
   "src": "media/img/sci.motion.newtons-laws.L4/term.14.webp",
   "drawn": true
  },
+ "term.15": {
+  "src": "media/img/sci.motion.newtons-laws.L4/term.15.webp",
+  "drawn": true
+ },
  "term.16": {
   "src": "media/img/sci.motion.newtons-laws.L4/term.16.webp",
+  "drawn": true
+ },
+ "term.2": {
+  "src": "media/img/sci.motion.newtons-laws.L4/term.2.webp",
+  "drawn": true
+ },
+ "term.3": {
+  "src": "media/img/sci.motion.newtons-laws.L4/term.3.webp",
   "drawn": true
  },
  "term.4": {
@@ -230,5 +254,21 @@
  "term.5": {
   "src": "media/img/sci.motion.newtons-laws.L4/term.5.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.6": {
+  "src": "media/img/sci.motion.newtons-laws.L4/term.6.webp",
+  "drawn": true
+ },
+ "term.7": {
+  "src": "media/img/sci.motion.newtons-laws.L4/term.7.webp",
+  "drawn": true
+ },
+ "term.8": {
+  "src": "media/img/sci.motion.newtons-laws.L4/term.8.webp",
+  "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.motion.newtons-laws.L4/term.9.webp",
+  "drawn": true
  }
 }

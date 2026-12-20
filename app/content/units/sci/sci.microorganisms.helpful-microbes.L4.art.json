@@ -75,6 +75,10 @@
   "src": "media/img/sci.microorganisms.helpful-microbes.L4/intro.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "roots.0": {
+  "src": "media/img/sci.microorganisms.helpful-microbes.L4/roots.0.webp",
+  "drawn": true
+ },
  "setup.a1.0": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L4/setup.a1.0.webp",
   "drawn": true
@@ -187,6 +191,14 @@
   "src": "media/img/sci.microorganisms.helpful-microbes.L4/setup.p1.3.webp",
   "drawn": true
  },
+ "story.2": {
+  "src": "media/img/sci.microorganisms.helpful-microbes.L4/story.2.webp",
+  "drawn": true
+ },
+ "story.4": {
+  "src": "media/img/sci.microorganisms.helpful-microbes.L4/story.4.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L4/summary.webp",
   "credit": "Masur · Public domain · Wikimedia Commons"
@@ -245,6 +257,10 @@
  },
  "term.8": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L4/term.8.webp",
+  "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.microorganisms.helpful-microbes.L4/term.9.webp",
   "drawn": true
  }
 }

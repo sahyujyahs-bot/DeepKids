@@ -211,6 +211,18 @@
   "src": "media/img/sci.sky.stargazing.L4/term.0.webp",
   "credit": "DESI Collaboration/DOE/KPNO/NOIRLab/NSF/AURA/L. Tyas, CC BY 4.0, via Wikimedia Commons"
  },
+ "term.1": {
+  "src": "media/img/sci.sky.stargazing.L4/term.1.webp",
+  "drawn": true
+ },
+ "term.10": {
+  "src": "media/img/sci.sky.stargazing.L4/term.10.webp",
+  "drawn": true
+ },
+ "term.11": {
+  "src": "media/img/sci.sky.stargazing.L4/term.11.webp",
+  "drawn": true
+ },
  "term.12": {
   "src": "media/img/sci.sky.stargazing.L4/term.12.webp",
   "drawn": true
@@ -223,6 +235,10 @@
   "src": "media/img/sci.sky.stargazing.L4/term.14.webp",
   "credit": "NASA, public domain"
  },
+ "term.15": {
+  "src": "media/img/sci.sky.stargazing.L4/term.15.webp",
+  "drawn": true
+ },
  "term.2": {
   "src": "media/img/sci.sky.stargazing.L4/term.2.webp",
   "drawn": true
@@ -234,6 +250,10 @@
  "term.4": {
   "src": "media/img/sci.sky.stargazing.L4/term.4.webp",
   "credit": "Zexsen Xie, CC BY 2.0, via Wikimedia Commons"
+ },
+ "term.5": {
+  "src": "media/img/sci.sky.stargazing.L4/term.5.webp",
+  "drawn": true
  },
  "term.6": {
   "src": "media/img/sci.sky.stargazing.L4/term.6.webp",

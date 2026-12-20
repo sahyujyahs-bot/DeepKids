@@ -47,6 +47,10 @@
   "src": "media/img/sci.genetics.dna-and-rna.L4/expl.21.webp",
   "drawn": true
  },
+ "expl.22": {
+  "src": "media/img/sci.genetics.dna-and-rna.L4/expl.22.webp",
+  "drawn": true
+ },
  "expl.3": {
   "src": "media/img/sci.genetics.dna-and-rna.L4/expl.3.webp",
   "drawn": true
@@ -89,6 +93,10 @@
  },
  "flow.a4": {
   "src": "media/img/sci.genetics.dna-and-rna.L4/flow.a4.webp",
+  "drawn": true
+ },
+ "flow.e1": {
+  "src": "media/img/sci.genetics.dna-and-rna.L4/flow.e1.webp",
   "drawn": true
  },
  "flow.e2": {

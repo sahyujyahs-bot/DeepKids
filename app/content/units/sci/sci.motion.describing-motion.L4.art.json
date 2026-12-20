@@ -67,6 +67,10 @@
   "src": "media/img/sci.motion.describing-motion.L4/expl.7.webp",
   "drawn": true
  },
+ "expl.8": {
+  "src": "media/img/sci.motion.describing-motion.L4/expl.8.webp",
+  "drawn": true
+ },
  "expl.9": {
   "src": "media/img/sci.motion.describing-motion.L4/expl.9.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
@@ -79,12 +83,24 @@
   "src": "media/img/sci.motion.describing-motion.L4/flow.a2.webp",
   "drawn": true
  },
+ "flow.a3": {
+  "src": "media/img/sci.motion.describing-motion.L4/flow.a3.webp",
+  "drawn": true
+ },
+ "flow.a4": {
+  "src": "media/img/sci.motion.describing-motion.L4/flow.a4.webp",
+  "drawn": true
+ },
  "flow.ch1": {
   "src": "media/img/sci.motion.describing-motion.L4/flow.ch1.webp",
   "drawn": true
  },
  "flow.e1": {
   "src": "media/img/sci.motion.describing-motion.L4/flow.e1.webp",
+  "drawn": true
+ },
+ "flow.e2": {
+  "src": "media/img/sci.motion.describing-motion.L4/flow.e2.webp",
   "drawn": true
  },
  "flow.p1": {
@@ -117,6 +133,10 @@
  },
  "story.2": {
   "src": "media/img/sci.motion.describing-motion.L4/story.2.webp",
+  "drawn": true
+ },
+ "story.3": {
+  "src": "media/img/sci.motion.describing-motion.L4/story.3.webp",
   "drawn": true
  },
  "summary": {
@@ -165,6 +185,10 @@
  },
  "term.19": {
   "src": "media/img/sci.motion.describing-motion.L4/term.19.webp",
+  "drawn": true
+ },
+ "term.2": {
+  "src": "media/img/sci.motion.describing-motion.L4/term.2.webp",
   "drawn": true
  },
  "term.20": {
@@ -237,6 +261,10 @@
  },
  "term.8": {
   "src": "media/img/sci.motion.describing-motion.L4/term.8.webp",
+  "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.motion.describing-motion.L4/term.9.webp",
   "drawn": true
  }
 }

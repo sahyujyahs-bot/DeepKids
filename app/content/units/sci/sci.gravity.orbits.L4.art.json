@@ -207,6 +207,10 @@
   "src": "media/img/sci.gravity.orbits.L4/term.3.webp",
   "drawn": true
  },
+ "term.30": {
+  "src": "media/img/sci.gravity.orbits.L4/term.30.webp",
+  "drawn": true
+ },
  "term.33": {
   "src": "media/img/sci.gravity.orbits.L4/term.33.webp",
   "drawn": true
@@ -221,6 +225,10 @@
  },
  "term.4": {
   "src": "media/img/sci.gravity.orbits.L4/term.4.webp",
+  "drawn": true
+ },
+ "term.5": {
+  "src": "media/img/sci.gravity.orbits.L4/term.5.webp",
   "drawn": true
  },
  "term.6": {

@@ -79,12 +79,20 @@
   "src": "media/img/sci.frontiers.medicine-of-tomorrow.L4/flow.a3.webp",
   "drawn": true
  },
+ "flow.ch1": {
+  "src": "media/img/sci.frontiers.medicine-of-tomorrow.L4/flow.ch1.webp",
+  "drawn": true
+ },
  "flow.e1": {
   "src": "media/img/sci.frontiers.medicine-of-tomorrow.L4/flow.e1.webp",
   "drawn": true
  },
  "flow.e2": {
   "src": "media/img/sci.frontiers.medicine-of-tomorrow.L4/flow.e2.webp",
+  "drawn": true
+ },
+ "flow.p1": {
+  "src": "media/img/sci.frontiers.medicine-of-tomorrow.L4/flow.p1.webp",
   "drawn": true
  },
  "intro": {
@@ -181,6 +189,10 @@
  },
  "term.25": {
   "src": "media/img/sci.frontiers.medicine-of-tomorrow.L4/term.25.webp",
+  "drawn": true
+ },
+ "term.26": {
+  "src": "media/img/sci.frontiers.medicine-of-tomorrow.L4/term.26.webp",
   "drawn": true
  },
  "term.27": {
@@ -290,6 +302,10 @@
  "term.51": {
   "src": "media/img/sci.frontiers.medicine-of-tomorrow.L4/term.51.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.52": {
+  "src": "media/img/sci.frontiers.medicine-of-tomorrow.L4/term.52.webp",
+  "drawn": true
  },
  "term.53": {
   "src": "media/img/sci.frontiers.medicine-of-tomorrow.L4/term.53.webp",
