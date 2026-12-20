@@ -228,7 +228,11 @@ function simStart(host, sim) {
         // the box the words fill, in screen units (the screen is 2 wide); one too big for the picture shrinks to fit
         const W = (sp.userData.tw ?? sp.scale.x) * 1.15, // a little room for the outline round the words
           H = (sp.userData.th ?? sp.scale.y * 0.8) * 1.15,
-          shrink = Math.min(1, 1.9 / (W / (depth * tan * camera.aspect)), 1.9 / (H / (depth * tan))),
+          shrink = Math.min(
+            sp.userData.hud ? 0.75 : 1,
+            1.9 / (W / (depth * tan * camera.aspect)),
+            1.9 / (H / (depth * tan)),
+          ),
           w = (W * shrink) / (depth * tan * camera.aspect),
           h = (H * shrink) / (depth * tan),
           { x: cx, y: cy } = sp.center;
@@ -236,6 +240,7 @@ function simStart(host, sim) {
         v.copy(home).project(camera);
         v.x = Math.max(-0.95 + cx * w, Math.min(0.95 - (1 - cx) * w, v.x));
         v.y = Math.max(-0.95 + cy * h, Math.min(0.95 - (1 - cy) * h, v.y));
+        if (sp.userData.hud) (v.x = -0.95 + cx * w), (v.y = 0.95 - (1 - cy) * h); // a readout panel sits in the top-left corner
         sp.position.copy(v.unproject(camera));
       }
       return { home, size };

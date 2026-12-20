@@ -87,6 +87,7 @@ const mechText = (S, [x, y, z], unit, rows, panel) => {
   sp.renderOrder = 10;
   sp.layers.set(1);
   S.scene.add(sp);
+  sp.userData.hud = panel;
   S.keepIn(sp);
   let shown = null;
   return {
@@ -100,7 +101,7 @@ const mechText = (S, [x, y, z], unit, rows, panel) => {
       g.textBaseline = "middle";
       g.lineJoin = "round";
       if (panel && lines.length) {
-        g.fillStyle = "rgba(8,14,32,.82)";
+        g.fillStyle = "rgba(8,14,32,.7)";
         g.beginPath();
         g.roundRect(2, 2, Math.max(...lines.map((t) => g.measureText(t).width)) + 34, lines.length * 46 + 10, 18);
         g.fill();

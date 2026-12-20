@@ -653,7 +653,7 @@ SIMS["cyclone-track"] = {
     };
     const words = () => {
       if (story)
-        return "Odisha 1999: a super cyclone, and about 10,000 people died. 2013: Phailin, also very strong, and fewer than 50 died. Close to ten lakh people moved to safety in time.";
+        return "Odisha 1999: a super cyclone, and about 10,000 people died. 2013: Phailin, also very strong, and fewer than 50 died. More than ten lakh people moved to safety in time.";
       const stage =
         warm < 26.5 && day < 4
           ? "The sea is too cool, under about 26.5 °C. The storm cannot get enough energy to grow."
