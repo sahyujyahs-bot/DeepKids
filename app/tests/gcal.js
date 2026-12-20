@@ -52,8 +52,21 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
   const card = () => p.evaluate(() => calendarCard());
   let c = await card();
   ok("not linked: a Connect button and no 'coming soon'", /Connect Google Calendar/.test(c) && !/coming soon/.test(c));
-  await p.evaluate(() => gcSync(true));
+  await p.evaluate(() => ACT.gcsync({}));
   ok("Connect goes to Google", await p.evaluate(() => CALLS.join() === "link"));
+  // coming back from Google, the app syncs and does not go to Google again
+  await p.evaluate(() => {
+    CALLS.length = 0;
+    return gcSync(true);
+  });
+  ok(
+    "coming back syncs, no second trip to Google",
+    await p.evaluate(() => CALLS.join() === "sync" && S.cal.on === true),
+  );
+  await p.evaluate(() => {
+    S.cal = { on: false };
+    CALLS.length = 0;
+  });
   await p.evaluate(() => {
     S.cal = { on: true };
     return gcSync(true);

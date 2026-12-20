@@ -1663,10 +1663,6 @@ async function gcSync(manual) {
     if (manual) render();
     return;
   }
-  if (web && manual && !S.cal?.on)
-    return window.DK_PLATFORM.gcalLink
-      ? window.DK_PLATFORM.gcalLink()
-      : toast("Sign in with Google first, then link your calendar.");
   ui.gcBusy = true;
   if (manual) render();
   try {
@@ -2016,7 +2012,11 @@ const fxAIRow = () =>
 /* What this file's buttons do, by their data-act name; the click handler in 21-actions.js calls ACT[name](button, event, name, b.dataset.k) */
 Object.assign(ACT, {
   gcsync(b, e, a, k) {
-    gcSync(true);
+    // on the website, the first tap goes to Google to ask; coming back, the app syncs by itself (22-startup.js)
+    if (window.DK_PLATFORM?.name !== "web" || S.cal?.on) return gcSync(true);
+    window.DK_PLATFORM.gcalLink
+      ? window.DK_PLATFORM.gcalLink()
+      : toast("Sign in with Google first, then link your calendar.");
   },
   gcoff(b, e, a, k) {
     window.DK_PLATFORM?.gcal?.({ action: "unlink" }).catch(() => {});
