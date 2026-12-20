@@ -1857,6 +1857,7 @@ dialog.mini::backdrop {
   position: absolute;
   inset: 0;
   border-radius: inherit;
+  border: 3px solid color-mix(in srgb, var(--c, var(--sun)) 60%, transparent);
   pointer-events: none;
   animation: ripple 1.6s ease-out infinite;
 }
@@ -1880,14 +1881,17 @@ dialog.mini::backdrop {
     transform: none;
   }
 }
+/* only transform and opacity move, so the browser's graphics chip does it and the page is not repainted each frame */
 @keyframes ripple {
   0%,
   8% {
-    box-shadow: 0 0 0 0 color-mix(in srgb, var(--c, var(--sun)) 60%, transparent);
+    transform: scale(1);
+    opacity: 1;
   }
   70%,
   100% {
-    box-shadow: 0 0 0 18px transparent;
+    transform: scale(1.06, 1.3);
+    opacity: 0;
   }
 }
 @keyframes breathe {
@@ -4933,7 +4937,14 @@ dialog .fxfab {
 }
 .fxchead .tutcr {
   flex: 1;
-  text-align: right;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  line-height: 1.35;
+  white-space: nowrap;
+}
+.fxchead .tutcr b {
+  color: var(--ink);
 }
 .fxchead .fxx {
   background: var(--sunk);

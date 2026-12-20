@@ -16,7 +16,7 @@ function lensCard(u) {
   for (const L of lensMine()) {
     const m = L.moments.find((x) => u.id.startsWith(x.unit + ".L"));
     if (m)
-      return `<div class="fxlens"><span class="eyebrow">You know this from ${esc(L.name.toLowerCase())}</span><b>${esc(m.see)}</b><p class="sm"><b>Try first:</b> ${esc(m.try)}</p></div>`;
+      return `<div class="fxlens"><span class="eyebrow">You know this from ${esc(L.name.toLowerCase())}</span><b>${esc(m.see)}</b>${m.try ? `<p class="sm"><b>Try first:</b> ${esc(m.try)}</p>` : ""}</div>`;
   }
   return "";
 }
@@ -87,7 +87,7 @@ function lensView() {
       const id = lensUnit(m),
         k = lensKey(L, m);
       return `<details class="card lensmo" ${L.moments.indexOf(m) === +ui.sheet.m ? "open" : ""}><summary><b>${triedDone(k) ? "✓ " : ""}${esc(m.t)}</b><span class="sm">${esc(m.see)}</span></summary>
-       <p class="sm"><span class="eyebrow">Why</span>${esc(m.why)}</p><p class="sm"><span class="eyebrow">Try</span>${esc(m.try)}</p>${triedRow(k, m.t)}
+       ${m.why ? `<p class="sm"><span class="eyebrow">Why</span>${esc(m.why)}</p>` : ""}${m.try ? `<p class="sm"><span class="eyebrow">Try</span>${esc(m.try)}</p>` : ""}${triedRow(k, m.t)}
        ${id ? `<button class="menurow" data-act="fxopen" data-u="${esc(id)}"><span><b>${esc(DATA.units[id].title)}</b><br><span class="xs muted">The unit that explains it · ${esc(SUBJ[id.split(".")[0]] || "")} · Class ${id.slice(-1)}</span></span></button>` : ""}</details>`;
     },
   ).join("")}`;

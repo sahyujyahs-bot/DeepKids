@@ -6,7 +6,7 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
 const ID = "sci.food.healthy-food.L1";
 (async () => {
   const b = await chromium.launch(),
-    p = await (await b.newContext({ viewport: { width: 400, height: 860 } })).newPage(),
+    p = await (await b.newContext({ viewport: { width: 320, height: 700 } })).newPage(),
     errs = [],
     out = [];
   p.on("pageerror", (e) => errs.push(e.message));
@@ -330,7 +330,7 @@ const ID = "sci.food.healthy-food.L1";
   });
   ok(
     "the lesson shows credits left and used",
-    (await p.evaluate(() => document.querySelector("#fxTutor .tutcr").innerText)) === "97 credits left · 3 used now",
+    (await p.evaluate(() => document.querySelector("#fxTutor .tutcr").innerText)) === "97 credits left\n3 used now",
   );
   // the plain IAm chat knows about the lessons
   const recent = await p.evaluate((id) => {
@@ -437,6 +437,22 @@ const ID = "sci.food.healthy-food.L1";
     "pitch and speed are set in the app, the voice in the phone's settings",
     tune[0] === "0.80" && tune[1] === "0.90" && !tune[2] && tune[3],
   );
+  // IAm's opening message and the credits line fit a narrow phone: nothing runs off the side, the count is two whole lines
+  const narrow = await p.evaluate(async (id) => {
+    document.getElementById("fxTutor")?.close();
+    DK_PLATFORM.plus = () => ({ loaded: true, credits: 5, tutorCredits: 100, tutorPacks: [], prices: [], history: [] });
+    DK_PLATFORM.speak = async () => new Blob();
+    S.tutorPhone = true;
+    fxTutor(DATA.units[id]);
+    const m = document.querySelector("#fxTutor .fxmsgs"),
+      cr = document.querySelector("#fxTutor .tutcr");
+    return [
+      m.scrollWidth <= m.clientWidth,
+      cr.querySelectorAll("b,span").length === 2,
+      cr.getBoundingClientRect().height < 60,
+    ];
+  }, ID);
+  ok("the opening message and the credits line fit a narrow screen", narrow.every(Boolean));
   // a lesson without AI Tutor credits sends the parent to the top-up instead of starting
   await p.evaluate((id) => {
     document.getElementById("fxTutor")?.close();

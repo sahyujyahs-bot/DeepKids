@@ -393,7 +393,7 @@ function tutCredits() {
     el = document.querySelector("#fxTutor .tutcr");
   if (typeof left !== "number" || !el) return;
   TUT.from ??= left;
-  el.textContent = `${left} credits left · ${Math.max(0, TUT.from - left)} used now`;
+  el.innerHTML = `<b>${left} credits left</b><span>${Math.max(0, TUT.from - left)} used now</span>`;
 }
 function tutSend() {
   const d = document.getElementById("fxTutor"),
@@ -610,7 +610,7 @@ function tutUnlock() {
 const tutNameless = (t) =>
   S.child ? t.replace(new RegExp(`\\b${S.child.replace(/\W/g, "\\$&")}\\b`, "gi"), "my friend") : t;
 function tutClip(sy, i) {
-  return (sy.clips[i] ||= window.DK_PLATFORM.speak(tutNameless(sy.parts[i]), S.tutorVoice));
+  return (sy.clips[i] ||= window.DK_PLATFORM.speak(voxSay(tutNameless(sy.parts[i])), S.tutorVoice));
 }
 // ask for this sentence's sound and the next one's
 function tutPrefetch(sy) {
@@ -636,7 +636,7 @@ function tutSample(which) {
   }
   if (!("speechSynthesis" in window))
     return toast("This phone's browser can't speak. IAm's words will show to read.", 5000);
-  const u = voxUtter("Hello, I'm IAm. Can you hear me? Today we will learn something wonderful together."),
+  const u = voxUtter("Hello, my name is IAm. Can you hear me? Today we will learn something wonderful together."),
     quiet = setTimeout(
       () => toast("Nothing yet. Check the media volume, and that this phone has a text-to-speech voice.", 7000),
       4000,
@@ -798,15 +798,20 @@ function tutOfferAnswer(u, yes) {
 }
 // the parent chooses IAm's deep voice (paid in credits) or the phone's own (free)
 const tutVoiceSay = () =>
+  S.tutorPhone
+    ? `Voice: the phone's own, about ${TUT_UNIT_CREDITS.phone} credits for a whole lesson.`
+    : `Voice: IAm's deep voice, about ${TUT_UNIT_CREDITS.iam} credits for a whole lesson.`;
+const tutVoiceSwap = () => (S.tutorPhone ? "Use IAm's deep voice" : "Use the phone's voice");
+// the voice line and its short switch button, when IAm's deep voice is on offer
+const tutVoiceHtml = () =>
   window.DK_PLATFORM?.speak
-    ? S.tutorPhone
-      ? `Voice: the phone's own, about ${TUT_UNIT_CREDITS.phone} credits for a whole lesson. Tap for IAm's deep voice.`
-      : `Voice: IAm's deep voice, about ${TUT_UNIT_CREDITS.iam} credits for a whole lesson. Tap to use the phone's cheaper voice.`
+    ? `<br><span class="xs muted">${tutVoiceSay()}</span><br><button class="link sm" data-tut="phone">${tutVoiceSwap()}</button>`
     : "";
 function tutVoiceTap(b) {
   S.tutorPhone = !S.tutorPhone;
   save();
-  b.textContent = tutVoiceSay();
+  b.textContent = tutVoiceSwap();
+  b.previousElementSibling.previousElementSibling.textContent = tutVoiceSay();
 }
 // the button on a unit's page
 function fxTutor(u) {
@@ -825,7 +830,7 @@ function fxTutor(u) {
     <br>A reply takes a credit or so; the count at the top shows what is left. What your child says and types is sent to Claude, an AI model made by Anthropic, through DeepKids, and is saved so you can read it. IAm speaks aloud in a voice made by Google: the words he says (never your child's name) are sent to Google to be spoken. If you use the microphone, your phone's browser turns the voice into words (Chrome sends the sound to Google to do this). We never send your child's name to IAm, and nothing is kept by Claude for training.
     <br><button class="btn big" data-tut="go">${M?.ts ? "Carry on" : "Start"}</button>
     <br><button class="link sm" data-tut="hear">🔊 Test IAm's voice</button>
-    <br><button class="link sm" data-tut="phone">${tutVoiceSay()}</button></div>`;
+    ${tutVoiceHtml()}</div>`;
   tutMuteDraw();
   tutMic();
   tutCredits();

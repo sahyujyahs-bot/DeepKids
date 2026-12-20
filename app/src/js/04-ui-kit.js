@@ -286,13 +286,16 @@ function tabMenuClose(e) {
   });
 }
 function segIntoView() {
+  // measure every strip first, then move them: moving one before measuring the next would redo the page layout each time
+  const moves = [];
   document.querySelectorAll(".seg").forEach((s) => {
     const on = s.querySelector('[aria-pressed="true"]');
     if (!on || s.scrollWidth <= s.clientWidth) return;
     const a = s.getBoundingClientRect(),
       b = on.getBoundingClientRect();
-    s.scrollLeft += b.left - a.left - (a.width - b.width) / 2;
+    moves.push([s, b.left - a.left - (a.width - b.width) / 2]);
   });
+  moves.forEach(([s, dx]) => (s.scrollLeft += dx));
 }
 // when the last of the day's DeepKids items is ticked, cheer once for the day
 function dayCheer() {

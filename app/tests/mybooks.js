@@ -81,6 +81,18 @@ const PNG = Buffer.from(
     ui.lt = "mine";
     render();
   });
+  // after choosing a file, the button that reads it is on screen, not under the bottom bar
+  await p.setInputFiles("#mbFile", {
+    name: "notes.pdf",
+    mimeType: "application/pdf",
+    buffer: Buffer.from("%PDF-1.4\n%%EOF"),
+  });
+  await p.waitForTimeout(300);
+  const seen = await p.evaluate(() => {
+    const r = document.querySelector('[data-act="mbmake"]').getBoundingClientRect();
+    return r.top > 0 && r.bottom < innerHeight - 90;
+  });
+  out.push("read button on screen after choosing a file: " + seen);
   // a phone's file picker often gives a PDF with no type: it is still a PDF, and a file we cannot use is said so
   const pick = await p.evaluate(() => {
     onMyBookFiles([new File(["%PDF-1.4"], "notes.pdf", { type: "" })]);
