@@ -55,8 +55,20 @@
   "src": "media/img/sci.seeds-and-life-cycles.seed-dispersal.L5/expl.9.webp",
   "drawn": true
  },
+ "flow.a1": {
+  "src": "media/img/sci.seeds-and-life-cycles.seed-dispersal.L5/flow.a1.webp",
+  "drawn": true
+ },
  "flow.a2": {
   "src": "media/img/sci.seeds-and-life-cycles.seed-dispersal.L5/flow.a2.webp",
+  "drawn": true
+ },
+ "flow.a3": {
+  "src": "media/img/sci.seeds-and-life-cycles.seed-dispersal.L5/flow.a3.webp",
+  "drawn": true
+ },
+ "flow.a5": {
+  "src": "media/img/sci.seeds-and-life-cycles.seed-dispersal.L5/flow.a5.webp",
   "drawn": true
  },
  "flow.c1": {
@@ -111,6 +123,18 @@
   "src": "media/img/sci.seeds-and-life-cycles.seed-dispersal.L5/setup.e3.2.webp",
   "drawn": true
  },
+ "story.0": {
+  "src": "media/img/sci.seeds-and-life-cycles.seed-dispersal.L5/story.0.webp",
+  "drawn": true
+ },
+ "story.3": {
+  "src": "media/img/sci.seeds-and-life-cycles.seed-dispersal.L5/story.3.webp",
+  "drawn": true
+ },
+ "story.4": {
+  "src": "media/img/sci.seeds-and-life-cycles.seed-dispersal.L5/story.4.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.seeds-and-life-cycles.seed-dispersal.L5/summary.webp",
   "credit": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen · Public domain · Wikimedia Commons"
@@ -154,6 +178,10 @@
  "term.18": {
   "src": "media/img/sci.seeds-and-life-cycles.seed-dispersal.L5/term.18.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.19": {
+  "src": "media/img/sci.seeds-and-life-cycles.seed-dispersal.L5/term.19.webp",
+  "drawn": true
  },
  "term.2": {
   "src": "media/img/sci.seeds-and-life-cycles.seed-dispersal.L5/term.2.webp",

@@ -99,6 +99,10 @@
   "src": "media/img/sci.how-we-know.fair-tests.L5/flow.a3.webp",
   "drawn": true
  },
+ "flow.ch1": {
+  "src": "media/img/sci.how-we-know.fair-tests.L5/flow.ch1.webp",
+  "drawn": true
+ },
  "flow.e1": {
   "src": "media/img/sci.how-we-know.fair-tests.L5/flow.e1.webp",
   "drawn": true
@@ -141,6 +145,10 @@
  },
  "setup.e2.3": {
   "src": "media/img/sci.how-we-know.fair-tests.L5/setup.e2.3.webp",
+  "drawn": true
+ },
+ "story.3": {
+  "src": "media/img/sci.how-we-know.fair-tests.L5/story.3.webp",
   "drawn": true
  },
  "story.4": {

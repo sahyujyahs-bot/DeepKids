@@ -67,16 +67,32 @@
   "src": "media/img/sci.animals.animal-life-cycles.L5/flow.a3.webp",
   "drawn": true
  },
+ "flow.a4": {
+  "src": "media/img/sci.animals.animal-life-cycles.L5/flow.a4.webp",
+  "drawn": true
+ },
  "flow.a5": {
   "src": "media/img/sci.animals.animal-life-cycles.L5/flow.a5.webp",
+  "drawn": true
+ },
+ "flow.c1": {
+  "src": "media/img/sci.animals.animal-life-cycles.L5/flow.c1.webp",
   "drawn": true
  },
  "flow.c2": {
   "src": "media/img/sci.animals.animal-life-cycles.L5/flow.c2.webp",
   "drawn": true
  },
+ "flow.e1": {
+  "src": "media/img/sci.animals.animal-life-cycles.L5/flow.e1.webp",
+  "drawn": true
+ },
  "flow.e2": {
   "src": "media/img/sci.animals.animal-life-cycles.L5/flow.e2.webp",
+  "drawn": true
+ },
+ "flow.p1": {
+  "src": "media/img/sci.animals.animal-life-cycles.L5/flow.p1.webp",
   "drawn": true
  },
  "intro": {
@@ -93,6 +109,14 @@
  },
  "setup.e2.0": {
   "src": "media/img/sci.animals.animal-life-cycles.L5/setup.e2.0.webp",
+  "drawn": true
+ },
+ "story.5": {
+  "src": "media/img/sci.animals.animal-life-cycles.L5/story.5.webp",
+  "drawn": true
+ },
+ "story.7": {
+  "src": "media/img/sci.animals.animal-life-cycles.L5/story.7.webp",
   "drawn": true
  },
  "summary": {

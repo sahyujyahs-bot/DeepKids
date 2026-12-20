@@ -107,6 +107,10 @@
   "src": "media/img/sci.sound.music.L5/flow.a3.webp",
   "drawn": true
  },
+ "flow.a4": {
+  "src": "media/img/sci.sound.music.L5/flow.a4.webp",
+  "drawn": true
+ },
  "flow.ch1": {
   "src": "media/img/sci.sound.music.L5/flow.ch1.webp",
   "drawn": true
@@ -155,6 +159,14 @@
   "src": "media/img/sci.sound.music.L5/term.1.webp",
   "drawn": true
  },
+ "term.11": {
+  "src": "media/img/sci.sound.music.L5/term.11.webp",
+  "drawn": true
+ },
+ "term.15": {
+  "src": "media/img/sci.sound.music.L5/term.15.webp",
+  "drawn": true
+ },
  "term.16": {
   "src": "media/img/sci.sound.music.L5/term.16.webp",
   "drawn": true
@@ -179,6 +191,10 @@
   "src": "media/img/sci.sound.music.L5/term.21.webp",
   "drawn": true
  },
+ "term.22": {
+  "src": "media/img/sci.sound.music.L5/term.22.webp",
+  "drawn": true
+ },
  "term.23": {
   "src": "media/img/sci.sound.music.L5/term.23.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
@@ -189,6 +205,14 @@
  },
  "term.25": {
   "src": "media/img/sci.sound.music.L5/term.25.webp",
+  "drawn": true
+ },
+ "term.28": {
+  "src": "media/img/sci.sound.music.L5/term.28.webp",
+  "drawn": true
+ },
+ "term.3": {
+  "src": "media/img/sci.sound.music.L5/term.3.webp",
   "drawn": true
  },
  "term.32": {

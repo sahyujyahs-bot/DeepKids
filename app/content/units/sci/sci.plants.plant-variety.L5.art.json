@@ -31,9 +31,21 @@
   "src": "media/img/sci.plants.plant-variety.L5/flow.a2.webp",
   "drawn": true
  },
+ "flow.a3": {
+  "src": "media/img/sci.plants.plant-variety.L5/flow.a3.webp",
+  "drawn": true
+ },
+ "flow.a4": {
+  "src": "media/img/sci.plants.plant-variety.L5/flow.a4.webp",
+  "drawn": true
+ },
  "flow.a5": {
   "src": "media/img/sci.plants.plant-variety.L5/flow.a5.webp",
   "credit": "Ken-ichi Ueda, CC BY, via iNaturalist"
+ },
+ "flow.a6": {
+  "src": "media/img/sci.plants.plant-variety.L5/flow.a6.webp",
+  "drawn": true
  },
  "flow.a7": {
   "src": "media/img/sci.plants.plant-variety.L5/flow.a7.webp",
@@ -213,6 +225,10 @@
  },
  "story.3": {
   "src": "media/img/sci.plants.plant-variety.L5/story.3.webp",
+  "drawn": true
+ },
+ "story.5": {
+  "src": "media/img/sci.plants.plant-variety.L5/story.5.webp",
   "drawn": true
  },
  "story.6": {

@@ -19,6 +19,10 @@
   "src": "media/img/sci.the-very-small.quantum.L5/expl.12.webp",
   "drawn": true
  },
+ "expl.13": {
+  "src": "media/img/sci.the-very-small.quantum.L5/expl.13.webp",
+  "drawn": true
+ },
  "expl.14": {
   "src": "media/img/sci.the-very-small.quantum.L5/expl.14.webp",
   "drawn": true
@@ -85,6 +89,10 @@
  },
  "flow.a4": {
   "src": "media/img/sci.the-very-small.quantum.L5/flow.a4.webp",
+  "drawn": true
+ },
+ "flow.ch1": {
+  "src": "media/img/sci.the-very-small.quantum.L5/flow.ch1.webp",
   "drawn": true
  },
  "flow.e1": {

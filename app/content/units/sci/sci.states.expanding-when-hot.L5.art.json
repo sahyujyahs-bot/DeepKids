@@ -67,6 +67,10 @@
   "src": "media/img/sci.states.expanding-when-hot.L5/expl.8.webp",
   "drawn": true
  },
+ "flow.a1": {
+  "src": "media/img/sci.states.expanding-when-hot.L5/flow.a1.webp",
+  "drawn": true
+ },
  "flow.a2": {
   "src": "media/img/sci.states.expanding-when-hot.L5/flow.a2.webp",
   "drawn": true
@@ -77,6 +81,10 @@
  },
  "flow.e1": {
   "src": "media/img/sci.states.expanding-when-hot.L5/flow.e1.webp",
+  "drawn": true
+ },
+ "flow.e2": {
+  "src": "media/img/sci.states.expanding-when-hot.L5/flow.e2.webp",
   "drawn": true
  },
  "flow.p1": {
@@ -157,6 +165,10 @@
  },
  "term.2": {
   "src": "media/img/sci.states.expanding-when-hot.L5/term.2.webp",
+  "drawn": true
+ },
+ "term.20": {
+  "src": "media/img/sci.states.expanding-when-hot.L5/term.20.webp",
   "drawn": true
  },
  "term.21": {

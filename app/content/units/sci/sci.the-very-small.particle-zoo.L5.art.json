@@ -71,6 +71,10 @@
   "src": "media/img/sci.the-very-small.particle-zoo.L5/flow.a1.webp",
   "drawn": true
  },
+ "flow.a2": {
+  "src": "media/img/sci.the-very-small.particle-zoo.L5/flow.a2.webp",
+  "drawn": true
+ },
  "flow.ch1": {
   "src": "media/img/sci.the-very-small.particle-zoo.L5/flow.ch1.webp",
   "drawn": true
@@ -165,6 +169,10 @@
  },
  "term.2": {
   "src": "media/img/sci.the-very-small.particle-zoo.L5/term.2.webp",
+  "drawn": true
+ },
+ "term.20": {
+  "src": "media/img/sci.the-very-small.particle-zoo.L5/term.20.webp",
   "drawn": true
  },
  "term.21": {

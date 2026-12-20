@@ -47,6 +47,10 @@
   "src": "media/img/sci.classification.sorting-living-things.L4/expl.9.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "flow.a1": {
+  "src": "media/img/sci.classification.sorting-living-things.L4/flow.a1.webp",
+  "drawn": true
+ },
  "flow.a2": {
   "src": "media/img/sci.classification.sorting-living-things.L4/flow.a2.webp",
   "drawn": true
@@ -55,8 +59,36 @@
   "src": "media/img/sci.classification.sorting-living-things.L4/flow.a3.webp",
   "drawn": true
  },
+ "flow.a4": {
+  "src": "media/img/sci.classification.sorting-living-things.L4/flow.a4.webp",
+  "drawn": true
+ },
+ "flow.a5": {
+  "src": "media/img/sci.classification.sorting-living-things.L4/flow.a5.webp",
+  "drawn": true
+ },
+ "flow.c1": {
+  "src": "media/img/sci.classification.sorting-living-things.L4/flow.c1.webp",
+  "drawn": true
+ },
+ "flow.c2": {
+  "src": "media/img/sci.classification.sorting-living-things.L4/flow.c2.webp",
+  "drawn": true
+ },
+ "flow.e1": {
+  "src": "media/img/sci.classification.sorting-living-things.L4/flow.e1.webp",
+  "drawn": true
+ },
+ "flow.e2": {
+  "src": "media/img/sci.classification.sorting-living-things.L4/flow.e2.webp",
+  "drawn": true
+ },
  "flow.e3": {
   "src": "media/img/sci.classification.sorting-living-things.L4/flow.e3.webp",
+  "drawn": true
+ },
+ "flow.p1": {
+  "src": "media/img/sci.classification.sorting-living-things.L4/flow.p1.webp",
   "drawn": true
  },
  "intro": {
@@ -215,6 +247,18 @@
   "src": "media/img/sci.classification.sorting-living-things.L4/setup.p1.2.webp",
   "drawn": true
  },
+ "story.2": {
+  "src": "media/img/sci.classification.sorting-living-things.L4/story.2.webp",
+  "drawn": true
+ },
+ "story.3": {
+  "src": "media/img/sci.classification.sorting-living-things.L4/story.3.webp",
+  "drawn": true
+ },
+ "story.5": {
+  "src": "media/img/sci.classification.sorting-living-things.L4/story.5.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.classification.sorting-living-things.L4/summary.webp",
   "drawn": true
@@ -222,6 +266,10 @@
  "term.0": {
   "src": "media/img/sci.classification.sorting-living-things.L4/term.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.1": {
+  "src": "media/img/sci.classification.sorting-living-things.L4/term.1.webp",
+  "drawn": true
  },
  "term.10": {
   "src": "media/img/sci.classification.sorting-living-things.L4/term.10.webp",
@@ -242,6 +290,10 @@
  "term.14": {
   "src": "media/img/sci.classification.sorting-living-things.L4/term.14.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.15": {
+  "src": "media/img/sci.classification.sorting-living-things.L4/term.15.webp",
+  "drawn": true
  },
  "term.16": {
   "src": "media/img/sci.classification.sorting-living-things.L4/term.16.webp",

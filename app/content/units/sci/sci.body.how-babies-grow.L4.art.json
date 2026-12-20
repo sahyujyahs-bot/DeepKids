@@ -43,12 +43,28 @@
   "src": "media/img/sci.body.how-babies-grow.L4/expl.9.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "flow.a1": {
+  "src": "media/img/sci.body.how-babies-grow.L4/flow.a1.webp",
+  "drawn": true
+ },
+ "flow.a2": {
+  "src": "media/img/sci.body.how-babies-grow.L4/flow.a2.webp",
+  "drawn": true
+ },
  "flow.a3": {
   "src": "media/img/sci.body.how-babies-grow.L4/flow.a3.webp",
   "drawn": true
  },
  "flow.c1": {
   "src": "media/img/sci.body.how-babies-grow.L4/flow.c1.webp",
+  "drawn": true
+ },
+ "flow.e2": {
+  "src": "media/img/sci.body.how-babies-grow.L4/flow.e2.webp",
+  "drawn": true
+ },
+ "flow.p1": {
+  "src": "media/img/sci.body.how-babies-grow.L4/flow.p1.webp",
   "drawn": true
  },
  "intro": {
@@ -213,6 +229,10 @@
  },
  "term.5": {
   "src": "media/img/sci.body.how-babies-grow.L4/term.5.webp",
+  "drawn": true
+ },
+ "term.6": {
+  "src": "media/img/sci.body.how-babies-grow.L4/term.6.webp",
   "drawn": true
  },
  "term.8": {

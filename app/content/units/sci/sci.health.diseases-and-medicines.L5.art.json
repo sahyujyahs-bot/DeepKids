@@ -75,6 +75,10 @@
   "src": "media/img/sci.health.diseases-and-medicines.L5/expl.9.webp",
   "drawn": true
  },
+ "flow.a1": {
+  "src": "media/img/sci.health.diseases-and-medicines.L5/flow.a1.webp",
+  "drawn": true
+ },
  "flow.a2": {
   "src": "media/img/sci.health.diseases-and-medicines.L5/flow.a2.webp",
   "drawn": true
@@ -105,6 +109,10 @@
  },
  "flow.e2": {
   "src": "media/img/sci.health.diseases-and-medicines.L5/flow.e2.webp",
+  "drawn": true
+ },
+ "flow.e3": {
+  "src": "media/img/sci.health.diseases-and-medicines.L5/flow.e3.webp",
   "drawn": true
  },
  "flow.p1": {

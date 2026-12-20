@@ -39,6 +39,10 @@
   "src": "media/img/sci.body.messages-in-the-body.L4/flow.a1.webp",
   "drawn": true
  },
+ "flow.a2": {
+  "src": "media/img/sci.body.messages-in-the-body.L4/flow.a2.webp",
+  "drawn": true
+ },
  "flow.a3": {
   "src": "media/img/sci.body.messages-in-the-body.L4/flow.a3.webp",
   "drawn": true
@@ -218,6 +222,10 @@
  "term.12": {
   "src": "media/img/sci.body.messages-in-the-body.L4/term.12.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.13": {
+  "src": "media/img/sci.body.messages-in-the-body.L4/term.13.webp",
+  "drawn": true
  },
  "term.2": {
   "src": "media/img/sci.body.messages-in-the-body.L4/term.2.webp",

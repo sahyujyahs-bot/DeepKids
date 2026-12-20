@@ -75,6 +75,10 @@
   "src": "media/img/sci.energy.heat-moves.L5/expl.9.webp",
   "drawn": true
  },
+ "flow.a1": {
+  "src": "media/img/sci.energy.heat-moves.L5/flow.a1.webp",
+  "drawn": true
+ },
  "flow.a2": {
   "src": "media/img/sci.energy.heat-moves.L5/flow.a2.webp",
   "drawn": true
@@ -89,6 +93,10 @@
  },
  "flow.e2": {
   "src": "media/img/sci.energy.heat-moves.L5/flow.e2.webp",
+  "drawn": true
+ },
+ "flow.p1": {
+  "src": "media/img/sci.energy.heat-moves.L5/flow.p1.webp",
   "drawn": true
  },
  "intro": {
@@ -198,6 +206,10 @@
  "term.26": {
   "src": "media/img/sci.energy.heat-moves.L5/term.26.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.27": {
+  "src": "media/img/sci.energy.heat-moves.L5/term.27.webp",
+  "drawn": true
  },
  "term.28": {
   "src": "media/img/sci.energy.heat-moves.L5/term.28.webp",

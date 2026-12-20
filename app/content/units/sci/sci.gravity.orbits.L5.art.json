@@ -63,6 +63,10 @@
   "src": "media/img/sci.gravity.orbits.L5/flow.c1.webp",
   "drawn": true
  },
+ "flow.e1": {
+  "src": "media/img/sci.gravity.orbits.L5/flow.e1.webp",
+  "drawn": true
+ },
  "flow.e2": {
   "src": "media/img/sci.gravity.orbits.L5/flow.e2.webp",
   "drawn": true
@@ -93,6 +97,10 @@
  },
  "setup.e2.0": {
   "src": "media/img/sci.gravity.orbits.L5/setup.e2.0.webp",
+  "drawn": true
+ },
+ "story.5": {
+  "src": "media/img/sci.gravity.orbits.L5/story.5.webp",
   "drawn": true
  },
  "summary": {
@@ -153,6 +161,10 @@
  },
  "term.8": {
   "src": "media/img/sci.gravity.orbits.L5/term.8.webp",
+  "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.gravity.orbits.L5/term.9.webp",
   "drawn": true
  }
 }

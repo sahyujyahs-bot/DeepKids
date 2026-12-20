@@ -123,6 +123,10 @@
   "src": "media/img/sci.sky.moons-asteroids-comets.L5/setup.e1.3.webp",
   "drawn": true
  },
+ "story.0": {
+  "src": "media/img/sci.sky.moons-asteroids-comets.L5/story.0.webp",
+  "drawn": true
+ },
  "story.3": {
   "src": "media/img/sci.sky.moons-asteroids-comets.L5/story.3.webp",
   "drawn": true
@@ -287,6 +291,10 @@
   "src": "media/img/sci.sky.moons-asteroids-comets.L5/term.43.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "term.44": {
+  "src": "media/img/sci.sky.moons-asteroids-comets.L5/term.44.webp",
+  "drawn": true
+ },
  "term.45": {
   "src": "media/img/sci.sky.moons-asteroids-comets.L5/term.45.webp",
   "drawn": true
@@ -301,6 +309,10 @@
  },
  "term.48": {
   "src": "media/img/sci.sky.moons-asteroids-comets.L5/term.48.webp",
+  "drawn": true
+ },
+ "term.49": {
+  "src": "media/img/sci.sky.moons-asteroids-comets.L5/term.49.webp",
   "drawn": true
  },
  "term.5": {
@@ -325,6 +337,10 @@
  },
  "term.54": {
   "src": "media/img/sci.sky.moons-asteroids-comets.L5/term.54.webp",
+  "drawn": true
+ },
+ "term.56": {
+  "src": "media/img/sci.sky.moons-asteroids-comets.L5/term.56.webp",
   "drawn": true
  },
  "term.57": {

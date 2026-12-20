@@ -135,6 +135,14 @@
   "src": "media/img/sci.sky.other-worlds.L5/setup.e2.1.webp",
   "drawn": true
  },
+ "story.2": {
+  "src": "media/img/sci.sky.other-worlds.L5/story.2.webp",
+  "drawn": true
+ },
+ "story.3": {
+  "src": "media/img/sci.sky.other-worlds.L5/story.3.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.sky.other-worlds.L5/summary.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
@@ -271,6 +279,10 @@
   "src": "media/img/sci.sky.other-worlds.L5/term.38.webp",
   "drawn": true
  },
+ "term.39": {
+  "src": "media/img/sci.sky.other-worlds.L5/term.39.webp",
+  "drawn": true
+ },
  "term.4": {
   "src": "media/img/sci.sky.other-worlds.L5/term.4.webp",
   "drawn": true
@@ -357,6 +369,14 @@
  },
  "term.61": {
   "src": "media/img/sci.sky.other-worlds.L5/term.61.webp",
+  "drawn": true
+ },
+ "term.62": {
+  "src": "media/img/sci.sky.other-worlds.L5/term.62.webp",
+  "drawn": true
+ },
+ "term.63": {
+  "src": "media/img/sci.sky.other-worlds.L5/term.63.webp",
   "drawn": true
  },
  "term.7": {

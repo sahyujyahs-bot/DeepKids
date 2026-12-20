@@ -7,6 +7,14 @@
   "src": "media/img/sci.weather.ice-ages.L5/expl.1.webp",
   "drawn": true
  },
+ "expl.12": {
+  "src": "media/img/sci.weather.ice-ages.L5/expl.12.webp",
+  "drawn": true
+ },
+ "expl.13": {
+  "src": "media/img/sci.weather.ice-ages.L5/expl.13.webp",
+  "drawn": true
+ },
  "expl.14": {
   "src": "media/img/sci.weather.ice-ages.L5/expl.14.webp",
   "drawn": true
@@ -79,6 +87,10 @@
   "src": "media/img/sci.weather.ice-ages.L5/setup.e1.2.webp",
   "drawn": true
  },
+ "summary": {
+  "src": "media/img/sci.weather.ice-ages.L5/summary.webp",
+  "drawn": true
+ },
  "term.0": {
   "src": "media/img/sci.weather.ice-ages.L5/term.0.webp",
   "drawn": true
@@ -131,6 +143,10 @@
   "src": "media/img/sci.weather.ice-ages.L5/term.20.webp",
   "drawn": true
  },
+ "term.21": {
+  "src": "media/img/sci.weather.ice-ages.L5/term.21.webp",
+  "drawn": true
+ },
  "term.22": {
   "src": "media/img/sci.weather.ice-ages.L5/term.22.webp",
   "drawn": true
@@ -139,12 +155,24 @@
   "src": "media/img/sci.weather.ice-ages.L5/term.23.webp",
   "drawn": true
  },
+ "term.24": {
+  "src": "media/img/sci.weather.ice-ages.L5/term.24.webp",
+  "drawn": true
+ },
  "term.25": {
   "src": "media/img/sci.weather.ice-ages.L5/term.25.webp",
   "drawn": true
  },
  "term.26": {
   "src": "media/img/sci.weather.ice-ages.L5/term.26.webp",
+  "drawn": true
+ },
+ "term.27": {
+  "src": "media/img/sci.weather.ice-ages.L5/term.27.webp",
+  "drawn": true
+ },
+ "term.28": {
+  "src": "media/img/sci.weather.ice-ages.L5/term.28.webp",
   "drawn": true
  },
  "term.29": {

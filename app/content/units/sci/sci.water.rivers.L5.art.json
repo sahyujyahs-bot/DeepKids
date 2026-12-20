@@ -43,6 +43,10 @@
   "src": "media/img/sci.water.rivers.L5/expl.19.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "expl.2": {
+  "src": "media/img/sci.water.rivers.L5/expl.2.webp",
+  "drawn": true
+ },
  "expl.20": {
   "src": "media/img/sci.water.rivers.L5/expl.20.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
@@ -215,6 +219,10 @@
   "src": "media/img/sci.water.rivers.L5/term.31.webp",
   "drawn": true
  },
+ "term.32": {
+  "src": "media/img/sci.water.rivers.L5/term.32.webp",
+  "drawn": true
+ },
  "term.33": {
   "src": "media/img/sci.water.rivers.L5/term.33.webp",
   "drawn": true
@@ -279,6 +287,10 @@
   "src": "media/img/sci.water.rivers.L5/term.47.webp",
   "drawn": true
  },
+ "term.48": {
+  "src": "media/img/sci.water.rivers.L5/term.48.webp",
+  "drawn": true
+ },
  "term.49": {
   "src": "media/img/sci.water.rivers.L5/term.49.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
@@ -313,6 +325,10 @@
  },
  "term.7": {
   "src": "media/img/sci.water.rivers.L5/term.7.webp",
+  "drawn": true
+ },
+ "term.8": {
+  "src": "media/img/sci.water.rivers.L5/term.8.webp",
   "drawn": true
  },
  "term.9": {

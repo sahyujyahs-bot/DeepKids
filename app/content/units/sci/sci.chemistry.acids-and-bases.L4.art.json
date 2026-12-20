@@ -15,6 +15,10 @@
   "src": "media/img/sci.chemistry.acids-and-bases.L4/expl.11.webp",
   "drawn": true
  },
+ "expl.2": {
+  "src": "media/img/sci.chemistry.acids-and-bases.L4/expl.2.webp",
+  "drawn": true
+ },
  "expl.3": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/expl.3.webp",
   "drawn": true
@@ -199,6 +203,34 @@
   "src": "media/img/sci.chemistry.acids-and-bases.L4/term.11.webp",
   "drawn": true
  },
+ "term.13": {
+  "src": "media/img/sci.chemistry.acids-and-bases.L4/term.13.webp",
+  "drawn": true
+ },
+ "term.14": {
+  "src": "media/img/sci.chemistry.acids-and-bases.L4/term.14.webp",
+  "drawn": true
+ },
+ "term.15": {
+  "src": "media/img/sci.chemistry.acids-and-bases.L4/term.15.webp",
+  "drawn": true
+ },
+ "term.16": {
+  "src": "media/img/sci.chemistry.acids-and-bases.L4/term.16.webp",
+  "drawn": true
+ },
+ "term.17": {
+  "src": "media/img/sci.chemistry.acids-and-bases.L4/term.17.webp",
+  "drawn": true
+ },
+ "term.18": {
+  "src": "media/img/sci.chemistry.acids-and-bases.L4/term.18.webp",
+  "drawn": true
+ },
+ "term.19": {
+  "src": "media/img/sci.chemistry.acids-and-bases.L4/term.19.webp",
+  "drawn": true
+ },
  "term.2": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/term.2.webp",
   "drawn": true
@@ -213,6 +245,18 @@
  },
  "term.5": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/term.5.webp",
+  "drawn": true
+ },
+ "term.6": {
+  "src": "media/img/sci.chemistry.acids-and-bases.L4/term.6.webp",
+  "drawn": true
+ },
+ "term.7": {
+  "src": "media/img/sci.chemistry.acids-and-bases.L4/term.7.webp",
+  "drawn": true
+ },
+ "term.8": {
+  "src": "media/img/sci.chemistry.acids-and-bases.L4/term.8.webp",
   "drawn": true
  }
 }

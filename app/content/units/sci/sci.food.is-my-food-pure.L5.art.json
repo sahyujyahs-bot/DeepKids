@@ -99,12 +99,20 @@
   "src": "media/img/sci.food.is-my-food-pure.L5/flow.a3.webp",
   "drawn": true
  },
+ "flow.a4": {
+  "src": "media/img/sci.food.is-my-food-pure.L5/flow.a4.webp",
+  "drawn": true
+ },
  "flow.a5": {
   "src": "media/img/sci.food.is-my-food-pure.L5/flow.a5.webp",
   "drawn": true
  },
  "flow.a6": {
   "src": "media/img/sci.food.is-my-food-pure.L5/flow.a6.webp",
+  "drawn": true
+ },
+ "flow.a7": {
+  "src": "media/img/sci.food.is-my-food-pure.L5/flow.a7.webp",
   "drawn": true
  },
  "flow.ch1": {
@@ -121,6 +129,10 @@
  },
  "flow.e2": {
   "src": "media/img/sci.food.is-my-food-pure.L5/flow.e2.webp",
+  "drawn": true
+ },
+ "flow.p1": {
+  "src": "media/img/sci.food.is-my-food-pure.L5/flow.p1.webp",
   "drawn": true
  },
  "flow.p2": {
@@ -337,6 +349,10 @@
  },
  "term.47": {
   "src": "media/img/sci.food.is-my-food-pure.L5/term.47.webp",
+  "drawn": true
+ },
+ "term.48": {
+  "src": "media/img/sci.food.is-my-food-pure.L5/term.48.webp",
   "drawn": true
  },
  "term.49": {

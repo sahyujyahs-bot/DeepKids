@@ -147,6 +147,10 @@
   "src": "media/img/sci.body.how-bodies-build-themselves.L5/term.13.webp",
   "drawn": true
  },
+ "term.14": {
+  "src": "media/img/sci.body.how-bodies-build-themselves.L5/term.14.webp",
+  "drawn": true
+ },
  "term.15": {
   "src": "media/img/sci.body.how-bodies-build-themselves.L5/term.15.webp",
   "drawn": true
@@ -181,6 +185,10 @@
  },
  "term.8": {
   "src": "media/img/sci.body.how-bodies-build-themselves.L5/term.8.webp",
+  "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.body.how-bodies-build-themselves.L5/term.9.webp",
   "drawn": true
  }
 }

@@ -1,4 +1,8 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.electricity.conductors-and-insulators.L4/expl.0.webp",
+  "drawn": true
+ },
  "expl.1": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/expl.1.webp",
   "drawn": true
@@ -15,9 +19,17 @@
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/expl.4.webp",
   "drawn": true
  },
+ "expl.5": {
+  "src": "media/img/sci.electricity.conductors-and-insulators.L4/expl.5.webp",
+  "drawn": true
+ },
  "expl.6": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/expl.6.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.7": {
+  "src": "media/img/sci.electricity.conductors-and-insulators.L4/expl.7.webp",
+  "drawn": true
  },
  "flow.a1": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/flow.a1.webp",
@@ -85,6 +97,14 @@
  },
  "term.11": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/term.11.webp",
+  "drawn": true
+ },
+ "term.12": {
+  "src": "media/img/sci.electricity.conductors-and-insulators.L4/term.12.webp",
+  "drawn": true
+ },
+ "term.13": {
+  "src": "media/img/sci.electricity.conductors-and-insulators.L4/term.13.webp",
   "drawn": true
  },
  "term.2": {

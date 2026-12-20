@@ -75,6 +75,10 @@
   "src": "media/img/sci.day-night-seasons.time-zones.L5/flow.a3.webp",
   "drawn": true
  },
+ "flow.a4": {
+  "src": "media/img/sci.day-night-seasons.time-zones.L5/flow.a4.webp",
+  "drawn": true
+ },
  "flow.ch2": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/flow.ch2.webp",
   "drawn": true
@@ -141,6 +145,10 @@
  },
  "term.15": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.15.webp",
+  "drawn": true
+ },
+ "term.16": {
+  "src": "media/img/sci.day-night-seasons.time-zones.L5/term.16.webp",
   "drawn": true
  },
  "term.17": {
@@ -217,6 +225,10 @@
  },
  "term.34": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.34.webp",
+  "drawn": true
+ },
+ "term.35": {
+  "src": "media/img/sci.day-night-seasons.time-zones.L5/term.35.webp",
   "drawn": true
  },
  "term.37": {

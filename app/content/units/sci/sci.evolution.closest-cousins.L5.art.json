@@ -67,12 +67,24 @@
   "src": "media/img/sci.evolution.closest-cousins.L5/flow.a4.webp",
   "drawn": true
  },
+ "flow.a5": {
+  "src": "media/img/sci.evolution.closest-cousins.L5/flow.a5.webp",
+  "drawn": true
+ },
+ "flow.a6": {
+  "src": "media/img/sci.evolution.closest-cousins.L5/flow.a6.webp",
+  "drawn": true
+ },
  "flow.c1": {
   "src": "media/img/sci.evolution.closest-cousins.L5/flow.c1.webp",
   "drawn": true
  },
  "flow.e1": {
   "src": "media/img/sci.evolution.closest-cousins.L5/flow.e1.webp",
+  "drawn": true
+ },
+ "flow.e2": {
+  "src": "media/img/sci.evolution.closest-cousins.L5/flow.e2.webp",
   "drawn": true
  },
  "intro": {
@@ -158,6 +170,10 @@
  "term.7": {
   "src": "media/img/sci.evolution.closest-cousins.L5/term.7.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.8": {
+  "src": "media/img/sci.evolution.closest-cousins.L5/term.8.webp",
+  "drawn": true
  },
  "term.9": {
   "src": "media/img/sci.evolution.closest-cousins.L5/term.9.webp",

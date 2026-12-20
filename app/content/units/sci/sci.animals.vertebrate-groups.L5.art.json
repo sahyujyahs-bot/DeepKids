@@ -59,8 +59,28 @@
   "src": "media/img/sci.animals.vertebrate-groups.L5/flow.a2.webp",
   "drawn": true
  },
+ "flow.a3": {
+  "src": "media/img/sci.animals.vertebrate-groups.L5/flow.a3.webp",
+  "drawn": true
+ },
+ "flow.a4": {
+  "src": "media/img/sci.animals.vertebrate-groups.L5/flow.a4.webp",
+  "drawn": true
+ },
+ "flow.a5": {
+  "src": "media/img/sci.animals.vertebrate-groups.L5/flow.a5.webp",
+  "drawn": true
+ },
  "flow.c1": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/flow.c1.webp",
+  "drawn": true
+ },
+ "flow.e1": {
+  "src": "media/img/sci.animals.vertebrate-groups.L5/flow.e1.webp",
+  "drawn": true
+ },
+ "flow.e2": {
+  "src": "media/img/sci.animals.vertebrate-groups.L5/flow.e2.webp",
   "drawn": true
  },
  "flow.p1": {
@@ -89,6 +109,10 @@
  },
  "setup.e2.0": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/setup.e2.0.webp",
+  "drawn": true
+ },
+ "story.2": {
+  "src": "media/img/sci.animals.vertebrate-groups.L5/story.2.webp",
   "drawn": true
  },
  "summary": {

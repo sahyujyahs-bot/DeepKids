@@ -63,6 +63,10 @@
   "src": "media/img/sci.weather.forecasting.L5/flow.ch1.webp",
   "drawn": true
  },
+ "flow.e1": {
+  "src": "media/img/sci.weather.forecasting.L5/flow.e1.webp",
+  "drawn": true
+ },
  "flow.p1": {
   "src": "media/img/sci.weather.forecasting.L5/flow.p1.webp",
   "drawn": true
@@ -165,6 +169,10 @@
  },
  "term.26": {
   "src": "media/img/sci.weather.forecasting.L5/term.26.webp",
+  "drawn": true
+ },
+ "term.27": {
+  "src": "media/img/sci.weather.forecasting.L5/term.27.webp",
   "drawn": true
  },
  "term.28": {

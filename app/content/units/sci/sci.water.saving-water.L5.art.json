@@ -27,6 +27,10 @@
   "src": "media/img/sci.water.saving-water.L5/expl.15.webp",
   "drawn": true
  },
+ "expl.16": {
+  "src": "media/img/sci.water.saving-water.L5/expl.16.webp",
+  "drawn": true
+ },
  "expl.17": {
   "src": "media/img/sci.water.saving-water.L5/expl.17.webp",
   "drawn": true
@@ -361,6 +365,10 @@
  },
  "term.55": {
   "src": "media/img/sci.water.saving-water.L5/term.55.webp",
+  "drawn": true
+ },
+ "term.56": {
+  "src": "media/img/sci.water.saving-water.L5/term.56.webp",
   "drawn": true
  },
  "term.57": {

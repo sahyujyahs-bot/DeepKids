@@ -95,6 +95,10 @@
   "src": "media/img/sci.mind.brain-and-nerves.L5/flow.e1.webp",
   "drawn": true
  },
+ "flow.p1": {
+  "src": "media/img/sci.mind.brain-and-nerves.L5/flow.p1.webp",
+  "drawn": true
+ },
  "intro": {
   "src": "media/img/sci.mind.brain-and-nerves.L5/intro.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
@@ -191,8 +195,16 @@
   "src": "media/img/sci.mind.brain-and-nerves.L5/term.24.webp",
   "drawn": true
  },
+ "term.25": {
+  "src": "media/img/sci.mind.brain-and-nerves.L5/term.25.webp",
+  "drawn": true
+ },
  "term.26": {
   "src": "media/img/sci.mind.brain-and-nerves.L5/term.26.webp",
+  "drawn": true
+ },
+ "term.27": {
+  "src": "media/img/sci.mind.brain-and-nerves.L5/term.27.webp",
   "drawn": true
  },
  "term.29": {

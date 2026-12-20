@@ -92,13 +92,9 @@ def curve(ps, n=24):
             o.append(tuple(.5 * ((2 * b[k]) + (-a[k] + c[k]) * t + (2 * a[k] - 5 * b[k] + 4 * c[k] - d[k]) * t * t + (-a[k] + 3 * b[k] - 3 * c[k] + d[k]) * t ** 3) for k in (0, 1)))
     return o + [ps[-1]]
 
-def india_map(title, **kw):
-    m = Map(20, 70, 760, 520, 82.5, 21.5, 14.5)
-    return m
-
 CITY = dict(Chennai=(80.27, 13.08), Mumbai=(72.88, 19.07), Delhi=(77.2, 28.6), Kolkata=(88.36, 22.57), Guwahati=(91.74, 26.14),
             Jaipur=(75.8, 26.9), Jaisalmer=(70.9, 26.9), Kochi=(76.27, 9.93), Kanyakumari=(77.54, 8.08), Ujjain=(75.78, 23.18))
-TITLE = lambda s: T(400, 44, s, 't')
+def TITLE(s): return T(400, 44, s, 't')
 
 # ===================== six divisions of India =====================
 MOUNT, PLAIN, DESERT, PLATEAU, COASTC, ISLE = '#b9a3d6', '#bfe08a', '#f7d774', '#e7a15e', '#4cb5a8', '#e8593b'
@@ -107,12 +103,8 @@ HIMA = [(60, 40), (60, 36), (73, 32.5), (75.5, 32.2), (77, 30.5), (79, 29.3), (8
 THAR = [(69, 30.5), (69, 22), (71.5, 22.2), (72.2, 24), (73.6, 24.6), (74.6, 26.5), (75, 28.2), (74.4, 29.8), (73, 30.5)]
 def coast_strip(m, w_west, w_east):
     """coastal plains: thick lines along the peninsular coast, clipped to India (west coast narrow, east coast wide)"""
-    main = max(IND, key=len)
-    west = [(x, y) for x, y in main if y < 22.8 and x < 76.5 and y > 8.0 and not (y > 21.5 and x > 73.6)]
-    ring = main
-    seg_w, seg_e, cur, wl = [], [], [], None
-    # walk the main ring, keep coastal runs south of 22.5N (west of 78E => west coast; east of 77.6 => east coast)
-    runs = []
+    ring = max(IND, key=len)
+    runs, cur = [], []
     for x, y in ring:
         coastal = (y < 22.0 and not (x > 87.0 and y > 21.0)) and (x < 73.3 and y > 20.0 or y < 20.0 and (x < 76.5 or x > 77.6) or y < 22.0 and x > 77.6) and not (x > 86.5 and y > 21.4)
         if coastal: cur.append((x, y))
@@ -138,7 +130,6 @@ def six_regions(m, names=True):
         if r is not mainland and m.visible(r) and max(p[1] for p in r) < 14 and (min(p[0] for p in r) > 90 or max(p[0] for p in r) < 75):
             b += f'<path d="{m.path(r)}" fill="{ISLE}" stroke="{ISLE}" stroke-width="4" stroke-linejoin="round"/>'
     return b
-def six_key(rows): return ''.join(swatch(40, 140 + 36 * i, c, t) for i, (c, t) in enumerate(rows))
 
 m = Map(20, 70, 760, 520, 82.5, 21.5, 14.5)
 U = 'sci.planet-earth.landforms.L4'
@@ -172,7 +163,7 @@ for lon, lat, rx, ry in [(93.3, 11.0, 42, 100), (72.9, 10.6, 40, 62)]:
     cx, cy = m.P(lon, lat)
     b += f'<ellipse cx="{cx:.0f}" cy="{cy:.0f}" rx="{rx}" ry="{ry}" fill="none" stroke="{RED}" stroke-width="3.5" stroke-dasharray="9 7"/>'
 b += m.label(93.3, 11.0, 'Andaman and', 60, -6, 's', 'start') + m.label(93.3, 11.0, 'Nicobar Islands', 60, 20, 's', 'start') + m.label(72.9, 10.6, 'Lakshadweep', 0, -76)
-b += m.label(86.5, 15.5, 'Bay of Bengal') + m.label(66.8, 17, 'Arabian Sea', 0, 0, 's', 'start')
+b += m.label(86.5, 15.5, 'Bay of Bengal') + m.label(66.8, 21, 'Arabian Sea', 0, 0, 's', 'start')
 prof = (f'<g transform="translate(535 78)"><rect x="-8" y="-8" width="240" height="152" rx="10" fill="#fff6e0" stroke="{INK}" stroke-width="3"/>'
         f'<rect x="0" y="34" width="224" height="90" fill="{OCEAN}"/><path d="M0,124 L0,96 L28,70 L46,92 L70,30 L84,60 L105,44 L130,86 L150,58 L170,94 L224,98 L224,124 Z" fill="#8a7f6a" stroke="{INK}" stroke-width="3" stroke-linejoin="round"/>'
         f'<path d="M70,30 L62,44 L78,44Z M105,44 L98,54 L112,54Z M150,58 L144,68 L156,68Z" fill="{GREEN}"/>'
@@ -258,7 +249,7 @@ put('sci.order-chaos.order-and-chaos.L4', 'expl.6', bay + cyc + TITLE('A cyclone
 put('sci.order-chaos.order-and-chaos.L4', 'term.13', bay + mc.close(mc.line(track, INK, 5, '2 10') + mc.arrow([track[-2], track[-1]], INK, 5) + spiral(cx, cy, 1.1) + mc.label(92.5, 16.0, 'Bay of Bengal', 0, 0)) + TITLE('A cyclone and its dotted path'))
 
 # ===================== India with things on it =====================
-def small(uid, key, title, extra, states=None, fills=None, neigh=True):
+def small(uid, key, title, extra, fills=None, neigh=True):
     mm = Map(20, 70, 760, 520, 82.5, 21.5, 14.5)
     b = mm.open() + (mm.land() if neigh else mm.shape(IND, LAND)) + mm.states(fills, True)
     put(uid, key, b + mm.close(extra(mm)) + TITLE(title))
@@ -320,13 +311,13 @@ for (c, ps, e), col in zip(cables, cols):
     ends[e] = ps[-1]
 for e, p in ends.items():
     x, y = mcb.P(*p); cb += f'<rect x="{x-6:.0f}" y="{y-6:.0f}" width="12" height="12" fill="#fff" stroke="{INK}" stroke-width="3"/>'
-lab = {'Fujairah': (0, -14, 'middle'), 'Djibouti': (-4, 28, 'start'), 'Singapore': (0, 30, 'middle'), 'Port Blair': (0, -16, 'middle'), 'Lakshadweep': (-12, 4, 'end'), 'Maldives': (-12, 8, 'end'), 'Colombo': (14, 26, 'start')}
+lab = {'Fujairah': (0, -14, 'middle'), 'Djibouti': (-4, -14, 'start'), 'Singapore': (0, 30, 'middle'), 'Port Blair': (0, -16, 'middle'), 'Lakshadweep': (-12, -14, 'end'), 'Maldives': (-12, 8, 'end'), 'Colombo': (16, 24, 'start')}
 for e, (dx, dy, a) in lab.items(): cb += mcb.label(*ends[e], e, dx, dy, 's', a)
 cb += ''.join(mcb.pin(*CITY[n], INK, 7) for n in ('Mumbai', 'Chennai', 'Kochi')) + mcb.pin(78.1, 8.7, INK, 7)
-cb += mcb.label(*CITY['Mumbai'], 'Mumbai', -14, -12, 's', 'end') + mcb.label(*CITY['Chennai'], 'Chennai', 16, -8, 's', 'start') + mcb.label(*CITY['Kochi'], 'Kochi', -12, -8, 's', 'end') + mcb.label(78.1, 8.7, 'Thoothukudi', 14, 6, 's', 'start')
-cut = (f'<g transform="translate(150 470)"><circle r="68" fill="#2f3646" stroke="{INK}" stroke-width="4"/><circle r="52" fill="#9aa3b0" stroke="{INK}" stroke-width="3"/><circle r="36" fill="#d98c4a" stroke="{INK}" stroke-width="3"/>'
+cb += mcb.label(*CITY['Mumbai'], 'Mumbai', -14, -12, 's', 'end') + mcb.label(*CITY['Chennai'], 'Chennai', -16, -10, 's', 'end') + mcb.label(*CITY['Kochi'], 'Kochi', -12, 20, 's', 'end') + mcb.label(78.1, 8.7, 'Thoothukudi', 16, -4, 's', 'start')
+cut = (f'<g transform="translate(150 490)"><circle r="68" fill="#2f3646" stroke="{INK}" stroke-width="4"/><circle r="52" fill="#9aa3b0" stroke="{INK}" stroke-width="3"/><circle r="36" fill="#d98c4a" stroke="{INK}" stroke-width="3"/>'
        f'<circle r="20" fill="#fff6e0" stroke="{INK}" stroke-width="3"/><circle r="4" fill="{RED}"/><circle cx="9" cy="6" r="3" fill="{RED}"/><circle cx="-8" cy="7" r="3" fill="{RED}"/></g>'
-       + T(150, 566, 'plastic, steel, copper, fibres', 's') + T(150, 384, 'A cable cut across', 's'))
+       + T(40, 584, 'Layers: plastic, steel, copper, fibres', 's', 'start') + T(150, 404, 'A cable cut across', 's'))
 put('sci.light.light-carries-messages.L4', 'expl.14', cb + mcb.close() + cut + TITLE('Cables on the sea floor, from India'))
 
 # ===================== birds of winter =====================
@@ -344,11 +335,11 @@ put('sci.animals.birds.L4', 'expl.6', bb + mb2.close() + TITLE('Four winter trav
 # ===================== Africa: three oldest hints =====================
 ma = Map(20, 70, 760, 520, 18, 3, 7.4)
 ab = ma.open() + ma.land(None) + ma.close()
-sites = [(17.5, 16.2, 'Chad', 'Toumaï skull', 'about 7 million years', -30, -16, 'end'), (35.8, 0.8, 'Kenya', 'Leg bones', 'about 6 million years', 30, 36, 'start'), (40.5, 10.5, 'Ethiopia', 'Ardi, a skeleton', 'about 4.4 million years', 18, -8, 'start')]
+sites = [(17.5, 16.2, 'Chad', 'Toumaï skull', '7 million years', -30, -16, 'end'), (35.8, 0.8, 'Kenya', 'Leg bones', '6 million years', 30, 36, 'start'), (40.5, 10.5, 'Ethiopia', 'Ardi, a skeleton', '4.4 million years', 18, -8, 'start')]
 ex = ''
 for lo, la, c, t1, t2, dx, dy, a in sites:
     ex += ma.pin(lo, la, RED, 10) + ma.label(lo, la, c, dx, dy - 28, 't', a) + ma.label(lo, la, t1, dx, dy - 4, 's', a) + ma.label(lo, la, t2, dx, dy + 20, 's', a)
-put('sci.evolution.human-origins.L4', 'expl.2', ma.open() + ma.land(None) + ma.close(ex) + TITLE('Our oldest known relatives: all in Africa'))
+put('sci.evolution.human-origins.L4', 'expl.2', ma.open() + ma.land(None) + ma.close(ex) + TITLE('Our oldest known relatives: all in Africa') + T(400, 580, 'Ages: how long ago these bones lived', 's'))
 
 # ===================== world: 17 countries with the most kinds of life =====================
 MEGA = ['AUS', 'BRA', 'CHN', 'COL', 'COD', 'ECU', 'IND', 'IDN', 'MDG', 'MYS', 'MEX', 'PNG', 'PER', 'PHL', 'ZAF', 'USA', 'VEN']
@@ -362,25 +353,26 @@ wb += mw.close(f'<path d="M{ix:.0f},{iy-20:.0f} L{ix+70:.0f},{iy-80:.0f}" stroke
 put('sci.ecology.biodiversity.L4', 'expl.4', wb + TITLE('17 countries hold most kinds of life') + swatch(40, 540, '#5fae4a', 'Most kinds of life') + swatch(290, 540, '#e8593b', 'India') + swatch(450, 540, NEIGH, 'Other countries'))
 
 # ===================== globes =====================
-g = L.Globe(400, 330, 225, 22, 78)
-lat_rows = [('Kanyakumari', 77.54, 8.08), ('Chennai', 80.27, 13.08), ('Mumbai', 72.88, 19.07), ('Delhi', 77.2, 28.6)]
-lay = g.lat(0, col='#ffffff', w=3) + ''.join(g.lat(la, col=c, w=3.5) for (n, lo, la), c in zip(lat_rows, (PURPLE, ORG, BLUE, RED)))
-lay += ''.join(L.mark(g, lo, la, c, 7) for (n, lo, la), c in zip(lat_rows, (PURPLE, ORG, BLUE, RED)))
-lab_ = ''.join(L.label(g, lo, la, f'{n} {la:.0f}°N' if la != 8.08 else 'Kanyakumari 8°N', dx, dy) for (n, lo, la), dx, dy in zip(lat_rows, (4, 30, -64, -64), (24, 22, 24, -12)))
+g = L.Globe(290, 335, 232, 24, 78)
+lat_rows = [('Delhi', 77.2, 28.6, RED), ('Mumbai', 72.88, 19.07, BLUE), ('Chennai', 80.27, 13.08, ORG), ('Kanyakumari', 77.54, 8.08, PURPLE)]
+lay = g.lat(0, col='#ffffff', w=3) + ''.join(g.lat(la, col=c, w=4) for n, lo, la, c in lat_rows) + ''.join(L.mark(g, lo, la, c, 7) for n, lo, la, c in lat_rows)
+lab_ = ''
+for (n, lo, la, c), yy in zip(lat_rows, (150, 250, 350, 450)):
+    px, py = g.at(lo, la); lab_ += line([(px + 6, py), (560, yy - 6)], c, 3) + f'<rect x="560" y="{yy-24}" width="14" height="30" fill="{c}" stroke="{INK}" stroke-width="2.5"/>' + T(584, yy - 4, n, 's', 'start') + T(584, yy + 20, f'{la:.0f}° N', 's', 'start')
 put('sci.sky.stargazing.L4', 'term.3', g.full(lay) + lab_ + TITLE('Lines of latitude through four cities'))
 g = L.Globe(400, 330, 225, 15, 40)
 lay = g.lat(0, col=RED, w=5) + g.lon(0, col=BLUE, w=5) + L.mark(g, 80.27, 13.08, INK, 8) + g.lon(75.78, col=INK, w=2.5, dash='6 8') + L.mark(g, 75.78, 23.18, INK, 6)
 put('sci.motion.describing-motion.L4', 'expl.2', g.full(lay) + L.label(g, 0, 0, 'Equator 0°', 70, -10) + L.label(g, 0, 45, 'Greenwich 0°', 6, -12) + L.label(g, 80.27, 13.08, 'Chennai', 8, 28) + L.label(g, 80.27, 13.08, '13° N, 80° E', 8, 52) + L.label(g, 75.78, 23.18, 'Ujjain', -44, -12) + TITLE('Where is Chennai?'))
 g = L.Globe(400, 330, 225, 10, 125)
-a_pts = [(176, 1), (150, 12), (122, 19), (100, 21), (84, 19)]
+a_pts = [(176, 1), (150, 12), (122, 19), (100, 22), (89, 20.5)]
 ps_ = [g.at(*p) for p in a_pts]
 cv = g.curve(curve(a_pts, 12), RED if False else INK, 5)
-x2, y2 = g.at(84, 19); x1, y1 = g.at(96, 20.5)
+x2, y2 = g.at(89, 20.5); x1, y1 = g.at(100, 22)
 ang_ = math.atan2(y2 - y1, x2 - x1)
 head = f'<polygon points="{pts([(x2, y2), (x2 - 22 * math.cos(ang_ - .45), y2 - 22 * math.sin(ang_ - .45)), (x2 - 22 * math.cos(ang_ + .45), y2 - 22 * math.sin(ang_ + .45))])}" fill="{INK}"/>'
 fx, fy = g.at(79, 21.5)
 field = f'<g transform="translate({fx:.0f} {fy:.0f})"><rect x="-28" y="-14" width="56" height="36" rx="4" fill="#5fae4a" stroke="{INK}" stroke-width="3"/>' + ''.join(f'<line x1="-24" y1="{y}" x2="24" y2="{y}" stroke="#2e7d32" stroke-width="3"/>' for y in (-6, 3, 12)) + '</g>'
-put('sci.weather.monsoon-and-oceans.L5', 'summary', g.full(g.shade(150, 200, -9, 9, RED, .75)) + g.curve(curve(a_pts, 12), INK, 5) + head + field + L.label(g, 176, 1, 'warm Pacific', 0, -44) + L.label(g, 79, 21.5, 'India', 0, 52) + TITLE('A warm patch, far away, and India\'s fields'))
+put('sci.weather.monsoon-and-oceans.L5', 'summary', g.full(g.shade(150, 200, -9, 9, RED, .75)) + g.curve(curve(a_pts, 12), INK, 5) + field + head + L.label(g, 176, 1, 'warm Pacific', 0, -44) + L.label(g, 79, 21.5, 'India', 0, 52) + TITLE('A warm patch, far away, and India\'s fields'))
 
 # ===================== Indian Ocean see-saw =====================
 mi2 = Map(20, 70, 760, 520, 72, 3, 9.8)
@@ -393,12 +385,17 @@ put('sci.weather.monsoon-and-oceans.L5', 'expl.12', ib + blob(55, -2, 70, 55, RE
     + mi2.label(55, 10, 'near Africa', 0, 0) + mi2.label(97, 5.5, 'near Sumatra', 0, 0) + mi2.label(74, 22, 'Arabian Sea', 0, 0) + mi2.label(86, 15, 'Bay of Bengal', 0, 0)) + TITLE('The Indian Ocean see-saw'))
 
 # ===================== two kinds of El Nino =====================
-def pacific(x, y, patch, title, w_arrow, note):
+def pacific(x, y, patch, title, w_arrow, note, nx=0):
     f = L.Flat(x, y, 740, 220, 60, 290, -32, 40, shift=True)
     ps = [f.P(*p) for p in patch]; px = sum(p[0] for p in ps) / len(ps); py = sum(p[1] for p in ps) / len(ps)
     d = ''.join(f'<ellipse cx="{px:.0f}" cy="{py:.0f}" rx="{r}" ry="{r*.4:.0f}" fill="{RED}" fill-opacity=".45"/>' for r in (68, 46, 26))
     x0, y0 = f.P(81, 20)
     arr = arrow([(px - 60, py - 30), ((px + x0) / 2, py - 120), (x0 + 24, y0)], INK, w_arrow)
-    return f.base() + f.end(d + arr) + T(x + 370, y - 10, title, 't') + T(px, py + 56, note, 's')
-put('sci.weather.monsoon-and-oceans.L5', 'expl.13', pacific(30, 76, [(-95, -3), (-80, 3)], 'Eastern: warm water near Peru', 4, 'warmest water here') + pacific(30, 340, [(-160, 0), (-150, 3)], 'Central: warm water mid-ocean', 11, 'warmest water here')
+    return f.base() + f.end(d + arr) + T(x + 370, y - 10, title, 't') + T(px + nx, py + 56, note, 's') + T(x0 + 24, y0 + 40, 'India', 't')
+put('sci.weather.monsoon-and-oceans.L5', 'expl.13', pacific(30, 76, [(-95, -3), (-80, 3)], 'Eastern: warm water near Peru', 4, 'warmest water here', -60) + pacific(30, 340, [(-160, 0), (-150, 3)], 'Central: warm water mid-ocean', 11, 'warmest water here')
     + T(400, 580, 'Thin arrow: India\'s monsoon was normal (1997). Thick arrow: it failed (2002).', 's'))
+
+if __name__ == '__main__':
+    os.makedirs(sys.argv[1], exist_ok=True)
+    for k, v in out.items(): open(os.path.join(sys.argv[1], k + '.svg'), 'w').write(v)
+    print(len(out), 'drawings')

@@ -67,6 +67,10 @@
   "src": "media/img/sci.classification.keys-and-kingdoms.L4/expl.7.webp",
   "drawn": true
  },
+ "expl.8": {
+  "src": "media/img/sci.classification.keys-and-kingdoms.L4/expl.8.webp",
+  "drawn": true
+ },
  "expl.9": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L4/expl.9.webp",
   "drawn": true
@@ -81,6 +85,10 @@
  },
  "flow.ch1": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L4/flow.ch1.webp",
+  "drawn": true
+ },
+ "flow.e1": {
+  "src": "media/img/sci.classification.keys-and-kingdoms.L4/flow.e1.webp",
   "drawn": true
  },
  "flow.e2": {
@@ -121,6 +129,10 @@
  },
  "setup.e2.2": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L4/setup.e2.2.webp",
+  "drawn": true
+ },
+ "story.3": {
+  "src": "media/img/sci.classification.keys-and-kingdoms.L4/story.3.webp",
   "drawn": true
  },
  "summary": {
@@ -185,6 +197,10 @@
  },
  "term.21": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L4/term.21.webp",
+  "drawn": true
+ },
+ "term.22": {
+  "src": "media/img/sci.classification.keys-and-kingdoms.L4/term.22.webp",
   "drawn": true
  },
  "term.23": {

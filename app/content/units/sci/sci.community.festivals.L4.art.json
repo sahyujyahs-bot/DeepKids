@@ -15,6 +15,10 @@
   "src": "media/img/sci.community.festivals.L4/expl.11.webp",
   "drawn": true
  },
+ "expl.12": {
+  "src": "media/img/sci.community.festivals.L4/expl.12.webp",
+  "drawn": true
+ },
  "expl.13": {
   "src": "media/img/sci.community.festivals.L4/expl.13.webp",
   "drawn": true
@@ -91,6 +95,10 @@
   "src": "media/img/sci.community.festivals.L4/flow.a3.webp",
   "drawn": true
  },
+ "flow.ch1": {
+  "src": "media/img/sci.community.festivals.L4/flow.ch1.webp",
+  "drawn": true
+ },
  "flow.e1": {
   "src": "media/img/sci.community.festivals.L4/flow.e1.webp",
   "drawn": true
@@ -149,6 +157,10 @@
  },
  "term.15": {
   "src": "media/img/sci.community.festivals.L4/term.15.webp",
+  "drawn": true
+ },
+ "term.16": {
+  "src": "media/img/sci.community.festivals.L4/term.16.webp",
   "drawn": true
  },
  "term.17": {

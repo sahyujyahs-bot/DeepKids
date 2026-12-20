@@ -111,8 +111,16 @@
   "src": "media/img/sci.body.gut-and-bladder-health.L4/flow.a6.webp",
   "drawn": true
  },
+ "flow.ch1": {
+  "src": "media/img/sci.body.gut-and-bladder-health.L4/flow.ch1.webp",
+  "drawn": true
+ },
  "flow.e1": {
   "src": "media/img/sci.body.gut-and-bladder-health.L4/flow.e1.webp",
+  "drawn": true
+ },
+ "flow.e2": {
+  "src": "media/img/sci.body.gut-and-bladder-health.L4/flow.e2.webp",
   "drawn": true
  },
  "flow.p1": {
@@ -181,6 +189,10 @@
  },
  "term.16": {
   "src": "media/img/sci.body.gut-and-bladder-health.L4/term.16.webp",
+  "drawn": true
+ },
+ "term.17": {
+  "src": "media/img/sci.body.gut-and-bladder-health.L4/term.17.webp",
   "drawn": true
  },
  "term.18": {

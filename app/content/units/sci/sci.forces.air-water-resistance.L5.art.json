@@ -51,6 +51,10 @@
   "src": "media/img/sci.forces.air-water-resistance.L5/flow.a1.webp",
   "drawn": true
  },
+ "flow.a2": {
+  "src": "media/img/sci.forces.air-water-resistance.L5/flow.a2.webp",
+  "drawn": true
+ },
  "flow.a3": {
   "src": "media/img/sci.forces.air-water-resistance.L5/flow.a3.webp",
   "drawn": true
@@ -61,6 +65,10 @@
  },
  "flow.a5": {
   "src": "media/img/sci.forces.air-water-resistance.L5/flow.a5.webp",
+  "drawn": true
+ },
+ "flow.a6": {
+  "src": "media/img/sci.forces.air-water-resistance.L5/flow.a6.webp",
   "drawn": true
  },
  "flow.c1": {

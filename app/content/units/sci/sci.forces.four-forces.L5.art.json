@@ -115,6 +115,10 @@
   "src": "media/img/sci.forces.four-forces.L5/setup.e1.2.webp",
   "drawn": true
  },
+ "summary": {
+  "src": "media/img/sci.forces.four-forces.L5/summary.webp",
+  "drawn": true
+ },
  "term.0": {
   "src": "media/img/sci.forces.four-forces.L5/term.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
@@ -145,6 +149,10 @@
  },
  "term.15": {
   "src": "media/img/sci.forces.four-forces.L5/term.15.webp",
+  "drawn": true
+ },
+ "term.16": {
+  "src": "media/img/sci.forces.four-forces.L5/term.16.webp",
   "drawn": true
  },
  "term.17": {

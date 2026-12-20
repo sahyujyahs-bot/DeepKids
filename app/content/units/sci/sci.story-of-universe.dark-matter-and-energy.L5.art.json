@@ -83,6 +83,14 @@
   "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/flow.a2.webp",
   "drawn": true
  },
+ "flow.a3": {
+  "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/flow.a3.webp",
+  "drawn": true
+ },
+ "flow.e1": {
+  "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/flow.e1.webp",
+  "drawn": true
+ },
  "flow.e2": {
   "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/flow.e2.webp",
   "drawn": true
@@ -133,6 +141,10 @@
  },
  "term.11": {
   "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/term.11.webp",
+  "drawn": true
+ },
+ "term.12": {
+  "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/term.12.webp",
   "drawn": true
  },
  "term.13": {
@@ -245,6 +257,10 @@
  },
  "term.41": {
   "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/term.41.webp",
+  "drawn": true
+ },
+ "term.5": {
+  "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/term.5.webp",
   "drawn": true
  },
  "term.6": {
