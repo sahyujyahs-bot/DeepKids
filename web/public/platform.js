@@ -255,11 +255,11 @@
     await razorpay();
     /* the app's sheet is a modal dialog that would sit above Razorpay's window; close it (the app restores its state) */
     document.querySelectorAll("dialog[open]").forEach(d=>d.close());
-    return new Promise(res=>{let done=false;const fin=v=>{if(!done){done=true;res(v)}};
+    return new Promise((res,rej)=>{let done=false;const fin=v=>{if(!done){done=true;res(v)}};const unconfirmed=()=>{if(!done){done=true;rej(Object.assign(new Error("paid_unconfirmed"),{code:"paid_unconfirmed"}))}};
       const rzp=new window.Razorpay({key:ord.key_id,subscription_id:ord.subscription_id,name:"DeepKids",description:ord.what,
         prefill:{email:ord.email,name:ord.name},theme:{color:"#8E8DD8"},
         modal:{ondismiss:()=>fin(false)},
-        handler:async r=>{try{await fn("plus",{action:"subscribe_verify",...r});await plusStatus();fin(!!plus.subscription&&plus.subscription.status!=="created")}catch(e){fin(false)}}});
+        handler:async r=>{try{await fn("plus",{action:"subscribe_verify",...r});await plusStatus();fin(!!plus.subscription&&plus.subscription.status!=="created")}catch(e){unconfirmed()}}});
       rzp.open()})}
   /* from one plan to another (monthly to yearly): the new one starts the day the current period ends, and is paid for like a new subscription */
   const switchPlan=months=>subscribe(months,"switch");
@@ -270,11 +270,11 @@
     const item=await pick(tutor?plus.tutorPacks:plus.packs,tutor?"Top up AI Tutor credits":"Top up AI credits",tutor?tutorPackName:packName);if(!item)return false;
     await razorpay();const ord=await fn("plus",{action:"order",credits:item.credits,kind});
     document.querySelectorAll("dialog[open]").forEach(d=>d.close());
-    return new Promise(res=>{let done=false;const fin=v=>{if(!done){done=true;res(v)}};
+    return new Promise((res,rej)=>{let done=false;const fin=v=>{if(!done){done=true;res(v)}};const unconfirmed=()=>{if(!done){done=true;rej(Object.assign(new Error("paid_unconfirmed"),{code:"paid_unconfirmed"}))}};
       const rzp=new window.Razorpay({key:ord.key_id,order_id:ord.order_id,amount:ord.amount,currency:ord.currency,name:"DeepKids",description:"DeepKids · "+ord.what,
         prefill:{email:ord.email,name:ord.name},theme:{color:"#8E8DD8"},
         modal:{ondismiss:()=>fin(false)},
-        handler:async r=>{try{const v=await fn("plus",{action:"verify",...r});plus.credits=v.credits??plus.credits;plus.tutorCredits=v.tutor_credits??plus.tutorCredits;await plusStatus();if((plusOn()||plus.tutorCredits>0)&&!caps.sample&&AI)caps.sample=makeSample();fin(have())}catch(e){fin(false)}}});
+        handler:async r=>{try{const v=await fn("plus",{action:"verify",...r});plus.credits=v.credits??plus.credits;plus.tutorCredits=v.tutor_credits??plus.tutorCredits;await plusStatus();if((plusOn()||plus.tutorCredits>0)&&!caps.sample&&AI)caps.sample=makeSample();fin(have())}catch(e){unconfirmed()}}});
       rzp.open()})}
   /* after the free week: the app waits here until a subscription is on; what the family did is kept */
   function paywall(){return new Promise(res=>{
