@@ -1,0 +1,59 @@
+{
+  "sci.forces.friction": [
+    {
+      "id": "friction-rig",
+      "title": "Friction on a slope",
+      "why": "Pull a block, tilt the board and change the surface to see when friction lets go."
+    }
+  ],
+  "sci.forces.stretching-springs": [
+    {
+      "id": "spring-coins",
+      "title": "Coin by coin: stretching a spring",
+      "why": "Add coins to a steel spring and a rubber band and read how far each stretches."
+    }
+  ],
+  "sci.states.floating-and-sinking": [
+    {
+      "id": "float-or-sink",
+      "title": "Float, sink or hang",
+      "why": "Drop wood, clay, steel and an orange in water, add coins and salt, and see what the water pushes back with."
+    },
+    {
+      "id": "water-pushes-up",
+      "title": "Why water pushes up",
+      "why": "Deeper water presses harder, so the push on the bottom of a cube beats the push on its top."
+    }
+  ],
+  "sci.forces.air-water-resistance": [
+    {
+      "id": "float-or-sink",
+      "title": "Float, sink or hang",
+      "why": "The push of water up on a thing is the weight of the water it pushes aside."
+    },
+    {
+      "id": "parachute-drop",
+      "title": "Parachute drop",
+      "why": "Change the canopy, the load and the planet, and watch the air push grow until it matches the weight."
+    },
+    {
+      "id": "water-pushes-up",
+      "title": "Why water pushes up",
+      "why": "Move a cube deeper and see that water presses harder lower down, so it pushes up more than down."
+    }
+  ],
+  "sci.gravity.falling": [
+    {
+      "id": "drop-race",
+      "title": "Drop race: heavy and light",
+      "why": "Drop two things together, in air and in a vacuum, and see which lands first and why."
+    }
+  ],
+  "sci.gravity.weight-and-mass": [
+    {
+      "id": "weigh-on-worlds",
+      "title": "Weigh a sack on other worlds",
+      "why": "Hang the same sack on a spring scale and a balance on nine worlds: weight changes, mass does not."
+    }
+  ]
+}
