@@ -1465,11 +1465,11 @@ SIMS["paper-plane-lab"] = {
       cfg[key] = v;
       if (started) fly();
     };
-    S.slider("Clip: nose (0) to tail (10)", [0, 10, 2, 1], "", set("clip"));
+    S.slider("Clip place (0–10)", [0, 10, 2, 1], "", set("clip"));
     S.slider("Back edges bent up", [0, 15, 8, 1], "°", set("flap"));
     S.slider("Throw", [3, 8, 4.5, 0.5], " m/s", set("throw"));
     S.buttons([["Throw again", fly]]);
-    S.toggle("Heavy plane (more clips at the balance point)", false, set("heavy"));
+    S.toggle("Heavy plane (more clips)", false, set("heavy"));
     S.toggle("Show the forces", false, (on) => (forces = on));
     started = true;
     fly();
