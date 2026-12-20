@@ -89,8 +89,11 @@ const voxSentences = (text) =>
   )
     .map((x) => x.trim())
     .filter((x) => x.length > 1);
-// the name IAm is said as the two words it is: "I am", not "yam"
-const voxSay = (t) => String(t).replace(/\bIAm\b/g, "I am");
+// the name IAm is said as two clear words, "Eye Am", not run together as "yam"; "I am IAm" gets a beat between them
+const voxSay = (t) =>
+  String(t)
+    .replace(/\bI am IAm\b/g, "I am, Eye Am")
+    .replace(/\bIAm\b/g, "Eye Am");
 // one piece to say: the voice is the one chosen in the phone's own settings; the speed and pitch are the family's
 function voxUtter(t) {
   const u = new SpeechSynthesisUtterance(voxSay(t));

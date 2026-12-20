@@ -406,6 +406,32 @@ function buildDayPlan(date) {
           .join(" · ") + (open.length > 2 ? ` +${open.length - 2}` : ""),
       done: isT && open.every((e) => e.checks.includes(today)),
     });
+  // the home shelf and the family's notes go with the lessons they match: a book is read a few pages each night, a game is
+  // played at the weekend, anything else fits into the day; a game, a kit and a note are ticked once and then are done
+  const weekend = [0, 6].includes(parse(date).getDay()),
+    night = toMins(d.eveAt) + 30,
+    ticked = (id) => Object.keys(S.tl).some((k) => k.endsWith("|" + id) && k.slice(0, 10) < date),
+    put = (id, dur, x, at) =>
+      !items.some((z) => z.id === id) &&
+      items.push({ id, at: at ?? place(dur), dur, who: "both", done: !!S.tl[date + "|" + id], ...x }),
+    once = (id, dur, x) => ticked(id) || put(id, dur, x),
+    shelfAdd = (u) =>
+      shelfFor(u)
+        .slice(0, 2)
+        .forEach((it) => {
+          const id = "shelf-" + it.id + "-" + u.k,
+            from = "From your home shelf · goes with " + u.title;
+          if (it.cat === "book")
+            put(
+              id,
+              15,
+              { kind: "shelf", title: "Read a few pages: " + it.name, sub: "Tonight, before bed · " + from },
+              night,
+            );
+          else if (it.cat === "game")
+            weekend && once(id, 30, { kind: "shelf", title: "Play: " + it.name, sub: "Weekend game · " + from });
+          else once(id, 15, { kind: "shelf", title: (SHELFDO[it.cat] || "Use") + ": " + it.name, sub: from });
+        });
   lessons.forEach((l, i) => {
     if (l.done && l.at != null) {
       items.push({
@@ -469,25 +495,13 @@ function buildDayPlan(date) {
             : ""),
       done: !!l.done,
     });
-    // a book, game or kit from the home shelf, and the family's own notes, that go with this lesson: on its days
-    // until each is ticked once
+    // the family's own notes that go with this lesson: on its days until each is ticked once
     if (!l.done) {
-      const add = (id, dur, x) =>
-        Object.keys(S.tl).some((k) => k.endsWith("|" + id) && k.slice(0, 10) < date) ||
-        items.push({ id, at: place(dur), dur, who: "both", done: !!S.tl[date + "|" + id], ...x });
-      shelfFor(l.u)
-        .slice(0, 2)
-        .forEach((it) =>
-          add("shelf-" + it.id + "-" + l.u.k, 15, {
-            kind: "shelf",
-            title: (SHELFDO[it.cat] || "Use") + ": " + it.name,
-            sub: "From your home shelf · goes with " + l.u.title,
-          }),
-        );
+      shelfAdd(l.u);
       myNotesFor(l.u)
         .slice(0, 2)
         .forEach((m) =>
-          add("note-" + m.k + "-" + l.u.k, 20, {
+          once("note-" + m.k + "-" + l.u.k, 20, {
             kind: "mynote",
             mk: m.k,
             title: "From your notes: " + m.title,
@@ -496,6 +510,11 @@ function buildDayPlan(date) {
         );
     }
   });
+  // games from the shelf wait for the weekend, and then also go with what was learnt in the last week
+  if (weekend)
+    S.log
+      .filter((l) => l.kind !== "free" && l.date < date && l.date >= addDays(date, -7))
+      .forEach((l) => unitBy(l.key) && shelfAdd(unitBy(l.key)));
   if (!lessons.length) {
     const rf = rfPlan(date);
     if (rf)
