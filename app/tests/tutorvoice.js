@@ -56,7 +56,9 @@ const ID = "sci.food.healthy-food.L1";
       start() {
         FAKE.listens++;
         this.t = setTimeout(() => {
+          // what the child says is heard once, then there is quiet
           if (FAKE.hear) this.onresult?.({ results: [Object.assign([{ transcript: FAKE.hear }], { isFinal: true })] });
+          FAKE.hear = "";
           this.onend?.();
         }, 50);
       }
@@ -251,13 +253,20 @@ const ID = "sci.food.healthy-food.L1";
   // 5. the microphone: tap, say something, and it is sent as their line; with the microphone on they go back and forth
   await p.evaluate(() => (SAID.length = 0));
   await reply("Yes! It drips because water is inside. What else do you think is wet inside?");
+  await p.evaluate(() => (SENT.length = 0));
   await p.click('#fxTutor [data-tut="mic"]');
-  await p.waitForTimeout(500);
+  await p.waitForTimeout(1200);
   ok(
-    "what the child says is sent as their line",
-    await p.evaluate(() => SENT[SENT.length - 1].includes("Child: water is inside the cucumber")),
+    "a pause to think does not send half a thought",
+    (await p.evaluate(() => SENT.length)) === 0 &&
+      (await p.evaluate(() => document.querySelector("#fxTutor textarea").value)).includes("water is inside"),
   );
-  await p.waitForTimeout(2800);
+  await p.waitForTimeout(2200);
+  ok(
+    "what the child says is sent as their line after a quiet moment",
+    await p.evaluate(() => SENT.length > 0 && SENT[SENT.length - 1].includes("Child: water is inside the cucumber")),
+  );
+  await p.waitForTimeout(2000);
   const L = await p.evaluate(() => FAKE.listens);
   ok("when IAm finishes, he listens again by himself", L >= 2);
   // stop the back and forth, and let any answer in flight land

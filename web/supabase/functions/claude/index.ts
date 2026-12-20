@@ -46,6 +46,7 @@ function cors(req: Request) {
     "access-control-allow-origin": ORIGINS.includes(o) ? o : ORIGINS[0],
     "access-control-allow-headers": "authorization, apikey, content-type",
     "access-control-allow-methods": "POST, OPTIONS",
+    "access-control-max-age": "86400", // the browser remembers the permission check for a day, so each turn skips it
     "vary": "origin",
   };
 }
@@ -94,10 +95,14 @@ Deno.serve(async (req) => {
 
   // Daily limit per family: the tutor's turns are counted from its own saved talks (place "tutor:<unit>"), apart from the rest
   const day = new Date().toISOString().slice(0, 10);
-  const { data: use } = await admin.from("ai_usage").select("calls,in_tokens,out_tokens").eq("user_id", user.id).eq("day", day).maybeSingle();
+  // the checks do not depend on each other, so they are asked together
+  const wallet = tutor ? admin.from("tutor_credits").select("credits").eq("user_id", user.id).maybeSingle() : null;
+  const [{ data: use }, counted] = await Promise.all([
+    admin.from("ai_usage").select("calls,in_tokens,out_tokens").eq("user_id", user.id).eq("day", day).maybeSingle(),
+    tutor ? admin.from("iam_chats").select("id", { count: "exact", head: true }).eq("user_id", user.id).like("place", "tutor:%").gte("created_at", day + "T00:00:00Z") : null,
+  ]);
   if (tutor) {
-    const { count } = await admin.from("iam_chats").select("id", { count: "exact", head: true }).eq("user_id", user.id).like("place", "tutor:%").gte("created_at", day + "T00:00:00Z");
-    if ((count ?? 0) >= TUTOR_DAILY_CALLS) return reply(req, 429, { code: "rate_limited", message: "That's a lot of learning for one day. IAm will be back tomorrow." });
+    if ((counted?.count ?? 0) >= TUTOR_DAILY_CALLS) return reply(req, 429, { code: "rate_limited", message: "That's a lot of learning for one day. IAm will be back tomorrow." });
   } else if ((use?.calls ?? 0) >= DAILY_CALLS) return reply(req, 429, { code: "rate_limited", message: "That's a lot for one day. Try again tomorrow." });
   const imgs = (body.images ?? []).slice(0, 8).filter((i) => /^image\/(jpeg|png|webp|gif)$/.test(i.media_type) && typeof i.data === "string");
   const docs = (body.docs ?? []).slice(0, 2).filter((d) => d.media_type === "application/pdf" && typeof d.data === "string" && d.data.length <= MAX_DOC_B64);
@@ -133,7 +138,7 @@ Deno.serve(async (req) => {
   // instead, by what each reply really costs after it is written, so they only need the wallet not to be empty.
   let credits: number | null = null;
   if (tutor) {
-    const { data: tc } = await admin.from("tutor_credits").select("credits").eq("user_id", user.id).maybeSingle();
+    const { data: tc } = await wallet!;
     if (REQUIRE_PLUS && (!tc || tc.credits <= 0)) return reply(req, 402, { code: "needs_plan", message: "AI Tutor needs credits. Top up to use it." });
   } else if (REQUIRE_PLUS) {
     const { data: left } = await admin.rpc("use_ai_credit", { p_user: user.id });

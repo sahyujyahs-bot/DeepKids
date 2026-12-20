@@ -358,6 +358,16 @@ const ID = "sci.food.healthy-food.L1";
     "IAm is told to say when science has no deeper definition, and that charge is not a push or pull",
     await p.evaluate(() => TUT_METHOD.includes("no deeper definition") && TUT_METHOD.includes("not a push or a pull")),
   );
+  ok(
+    "a free photo is not described by the drawing brief; a drawing is",
+    await p.evaluate(
+      () =>
+        /real photograph/.test(
+          tutPicNote({ html: '<div class="fximg  free"><img alt="a girl and an octopus"></div>' }),
+        ) &&
+        tutPicNote({ html: '<div class="fximg "><img alt="a girl and an octopus"></div>' }) === "a girl and an octopus",
+    ),
+  );
   // the pictures sit on their own board: arrows go back and forth, and the chat can be scrolled without being pulled back down
   const board = await p.evaluate(() => {
     const keep = TUT.chat.slice(),

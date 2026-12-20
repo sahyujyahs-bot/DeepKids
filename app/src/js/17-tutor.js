@@ -50,6 +50,12 @@ function tutEqs(c) {
   }
   return out.slice(0, 4);
 }
+// what a picture card shows, for IAm. An AI-made drawing's note is what it was told to draw. A free photo is only a photo: its note says
+// what the drawing would have shown, which the photo may not, so IAm must not describe it as if it did.
+const tutPicNote = (c) =>
+  / free"/.test(c.html)
+    ? "a real photograph, not the drawing described in the unit. You cannot see it, so don't describe what is in it beyond what its subject is called in the unit"
+    : c.html.match(/(?:alt|aria-label)="([^"]{3,120})"/)?.[1] || "a picture";
 const tutShowable = (c) => tutIsPic(c) || tutEqs(c).length > 0;
 const tutCards = (id) =>
   FXALL.map((c, i) => [c, i])
@@ -64,7 +70,7 @@ const tutCards = (id) =>
         .replace(/\s+/g, " ")
         .trim();
       return tutIsPic(c)
-        ? `${words} [picture ${i}: ${c.html.match(/(?:alt|aria-label)="([^"]{3,120})"/)?.[1] || "a picture"}]`.trim()
+        ? `${words} [picture ${i}: ${tutPicNote(c)}]`.trim()
         : tutEqs(c).length
           ? `${words} [equation ${i}: ${tutEqs(c).join("; ")}]`
           : words;
@@ -186,6 +192,7 @@ const TUT_METHOD = `You are teaching this child one DeepKids unit by talking, li
 - Optional parts: you know them all. Offer one when it fits, in a sentence or two (what it is and why it might be fun), and ask first; if they say no, accept cheerfully. Use one when a question or confusion fits it, or swap one in if they dislike the activity you're on.
 - Understanding is the aim, not getting through. If they don't understand, try another way. Use the unit's facts; say when something isn't known; never say something false to keep it simple.
 - Be honest about what science knows. Some things science can't define any deeper: electric charge, energy, mass, time, gravity, life. When the child asks what one IS, or you reach one, say so plainly and on your own: "Science has no deeper definition of charge. It's a basic property we know by what it does and how we measure it", then tell what we do know: what it does, how it is measured, and the ideas people have, saying which is which. Never make up a definition or call one thing another: a force is the push or pull, charge is a property of tiny particles that causes forces, and charge is not a push or a pull. If you aren't sure, say you aren't sure. If the child corrects you and is right, say so, thank them, and put it right at once.
+- Never start over. Before every reply, read the talk so far. If you have already begun a part or an activity, don't begin it again from the top, not even after the child wandered off to ask something. Answer them, then go back to the exact point you left ("so, back to the button: you had found the hole"), and carry on from there. Only say a part is done in DONE once it is fully taught.
 - If they tell you they are tired, bored or want to stop, say it's fine and that you'll remember where you got to.
 - Some cards are marked [picture N: what it shows] (a picture, drawing, table or chart) or [equation N: the equations]. When one would help the child right now, put the line SHOW: N before your SAY line and it appears on their screen as you talk. Refer to it in your words ("look at the picture"). At most two at a time, never one twice, and never read out the marker or its number.
 - Write {name} where you'd say the child's first name; it will be filled in for you.`;
@@ -290,7 +297,7 @@ OPTIONAL PARTS you know too (offer them, or use one when a question or confusion
       .join(" | ") || "none left"
   }`;
   const input = `The child is about ${age} years old. ${tutKid()}
-${next ? `The next part to teach is PART ${T.flow.main.indexOf(next) + 1}.` : "Every Main flow part is done: close the unit warmly and say what they now understand."}
+${next ? `The next part to teach is PART ${T.flow.main.indexOf(next) + 1}${T.chat.length ? " (if the talk so far shows you already started it, carry on from where you were, don't restart it)" : ""}.` : "Every Main flow part is done: close the unit warmly and say what they now understand."}
 ${hits.length ? `\nOptional parts that fit what they just said, in full:\n${hits.map((x) => `${x.title}: ${T.txt[x.id]}`).join("\n")}` : ""}
 ${M.sum ? `Where you got to last time: ${M.sum}` : ""}
 ${start && M.tail?.length ? `How that sitting ended:\n${M.tail.map((m) => (m.r === "me" ? "Child: " : "You: ") + m.t).join("\n")}\n` : ""}${carry ? "\nThe child is listening. Carry straight on from where you stopped, without greeting them again." : ""}${start ? (M.sum ? "\nThey are back for another sitting. Welcome them back in a sentence, say in a few words where you got to, and carry on teaching from the first part that isn't done. Don't repeat a question you already asked." : '\nThis is the first sitting. Begin your reply with exactly these words: "Hello {name}, I am IAm." Then one warm sentence about what you will explore, and begin with PART 1.') : ""}
@@ -558,6 +565,8 @@ function tutSend() {
     ta = d.querySelector("textarea"),
     q = ta.value.trim();
   if (!q) return;
+  clearTimeout(TUT.grace);
+  TUT.said = "";
   ta.value = "";
   d.querySelector(".fxmsgs").dataset.up = "0";
   tutTurn(q);
@@ -569,6 +578,7 @@ function tutSend() {
 const TUT_WPS = 2.6; // words a second at normal speed, to time the words when the phone gives no word marks
 const TUT_START = 6000; // how long to wait for the phone's voice to start before showing the words anyway
 const TUT_SILENT = 3; // quiet listens in a row before the microphone is switched off
+const TUT_GRACE = 2200; // milliseconds of quiet after the child's words before they are sent, so a pause to think does not send half a thought
 const TUT_RECOGNISE = window.SpeechRecognition || window.webkitSpeechRecognition;
 // the words of a line to show now: all of them, or those said so far
 function tutShown(m, i, sy = TUT?.say || TUT?.held) {
@@ -833,21 +843,34 @@ function tutListen() {
   let heard = "";
   r.onresult = (e) => {
     heard = [...e.results].map((x) => x[0].transcript).join(" ");
-    ta.value = heard;
+    clearTimeout(T.grace); // still talking
+    ta.value = [T.said, heard].filter(Boolean).join(" ");
   };
   r.onend = () => {
     if (T.rec !== r) return;
     T.rec = null;
     // he is thinking: keep an ear open, and don't count it as a quiet listen
     if (!heard.trim() && T.busy) return T.hands && setTimeout(tutListen, 300);
-    T.quiet = heard.trim() ? 0 : (T.quiet || 0) + 1;
-    if (heard.trim()) return tutSend();
+    T.quiet = heard.trim() || T.said ? 0 : (T.quiet || 0) + 1;
+    if (heard.trim() || T.said) {
+      // the child may only be thinking: keep what they said, listen on, and send it after a quiet moment
+      if (heard.trim()) {
+        T.said = [T.said, heard.trim()].join(" ").trim();
+        clearTimeout(T.grace);
+        T.grace = setTimeout(tutSend, TUT_GRACE);
+      }
+      return setTimeout(tutListen, 300);
+    }
     if (T.hands && T.quiet < TUT_SILENT) return setTimeout(tutListen, 300);
     if (T.hands) toast("I'll wait. Tap the microphone when you want to talk.", 4000);
     T.hands = false;
     tutMic();
   };
-  r.onerror = () => {};
+  r.onerror = (e) => {
+    if (e?.error !== "not-allowed" && e?.error !== "service-not-allowed") return;
+    T.hands = false;
+    toast("Allow the microphone for this site in your browser's settings, then tap 🎤 again.", 5000);
+  };
   try {
     r.start();
   } catch (e) {
@@ -856,6 +879,8 @@ function tutListen() {
   tutMic();
 }
 function tutStopListen() {
+  clearTimeout(TUT?.grace);
+  if (TUT) TUT.said = "";
   const r = TUT?.rec;
   if (!r) return;
   TUT.rec = null;
@@ -870,6 +895,10 @@ function tutMic() {
   if (!b) return;
   b.setAttribute("aria-pressed", !!TUT?.hands);
   b.classList.toggle("on", !!TUT?.rec);
+  // while the microphone is open, the box says so: speak when it does, and take your time
+  const ta = document.querySelector("#fxTutor textarea");
+  ta.dataset.ph ||= ta.placeholder;
+  ta.placeholder = TUT?.rec ? "Listening… take your time" : ta.dataset.ph;
 }
 function tutMicTap() {
   const T = TUT;
