@@ -381,6 +381,7 @@ function render() {
   // Plan settings are a draft: leaving that page without Update plan puts the plan back as it was
   if (ui.pkeep && !(isPage() && ui.sheet.mode === "profile" && ui.prof === "plan")) planRevert();
   _planMemo = {};
+  _unitIdx = null;
   try {
     drawAll();
   } finally {
