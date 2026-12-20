@@ -1,0 +1,72 @@
+{
+  "sci.air.air-around-us": [
+    {
+      "id": "air-squash-water",
+      "title": "Squash air, squash water",
+      "why": "Push a plunger on a box of air and a box of water, and see why only air squashes."
+    }
+  ],
+  "sci.air.fresh-air-in-the-house": [
+    {
+      "id": "which-way-air-goes",
+      "title": "Which way does the air go?",
+      "why": "Switch on a heater and open or shut the gaps to see warm air rise out and cool air come in."
+    }
+  ],
+  "sci.animal-behaviour.migration": [
+    {
+      "id": "globe-travellers",
+      "title": "Four long journeys",
+      "why": "Pick a bird, slide through the year and watch it fly between its northern home and its winter place, over India."
+    }
+  ],
+  "sci.sound.vibration": [
+    {
+      "id": "slow-string",
+      "title": "A plucked string in slow motion",
+      "why": "Pluck a string in slow motion, see its rest position, swing and fading, and change what sets its pitch."
+    }
+  ],
+  "sci.sound.music": [
+    {
+      "id": "one-string-notes",
+      "title": "One string, many notes",
+      "why": "Slide a bridge along a string: half the string gives the upper Sa and two-thirds gives Pa."
+    }
+  ],
+  "sci.sound.noise-and-ears": [
+    {
+      "id": "quiet-street",
+      "title": "Three ways to a quieter street",
+      "why": "Move a noisy speaker away, swap it for a quieter one or put a wall in the way, and read the decibels."
+    }
+  ],
+  "sci.animal-behaviour.animal-communication": [
+    {
+      "id": "bat-echo",
+      "title": "A bat finds a moth with an echo",
+      "why": "Send a bat's click and watch the echo come back from a moth and a rock, later when they are farther away."
+    }
+  ],
+  "sci.light.light-fingerprints": [
+    {
+      "id": "spectroscope-bench",
+      "title": "A spectroscope: the fingerprint of light",
+      "why": "Look at a bulb, a sodium lamp, hydrogen, neon and sunlight through a spectroscope and see each one's pattern."
+    }
+  ],
+  "sci.light.invisible-light": [
+    {
+      "id": "one-wave-many-names",
+      "title": "One wave, many names",
+      "why": "Slide from long radio waves to short X-rays and see that all light is the same kind of wave."
+    }
+  ],
+  "sci.light.transparent-opaque": [
+    {
+      "id": "layers-and-light",
+      "title": "Layers and light",
+      "why": "Add sheets one at a time and watch the light that gets through fall by the same share each time."
+    }
+  ]
+}
