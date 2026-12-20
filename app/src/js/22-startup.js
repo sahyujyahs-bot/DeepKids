@@ -397,7 +397,10 @@ const filePickerOpen = () => Date.now() - (ui.picking || 0) < 120000;
 document.addEventListener(
   "click",
   (e) => {
-    if (e.target.type === "file") ui.picking = Date.now();
+    if (e.target.type === "file") {
+      ui.picking = Date.now();
+      sessionStorage.setItem("dk-picking", ui.picking); // survives if the phone closes the page while the picker is open
+    }
   },
   true,
 );
@@ -1020,6 +1023,7 @@ document.addEventListener("visibilitychange", tutVisible);
 // To finish: units show all parts and the core path separately
 boot().then(() => {
   signInReturn();
+  pickerLost();
   newUnitsFromLink();
   loadReady();
   playEnter();
