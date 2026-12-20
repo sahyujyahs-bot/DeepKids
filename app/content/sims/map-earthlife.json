@@ -1,0 +1,72 @@
+{
+  "sci.planet-earth.landforms": [
+    {
+      "id": "himalaya-rising",
+      "title": "India meets Asia: the Himalaya rises",
+      "why": "Slide through 70 million years and watch the sea floor between India and Asia fold up into mountains."
+    }
+  ],
+  "sci.planet-earth.soil-and-crops": [
+    {
+      "id": "soil-jar",
+      "title": "The soil jar: shake and wait",
+      "why": "Shake soil in water and watch sand, silt and clay settle into layers, each at a different speed."
+    }
+  ],
+  "sci.weather.climate-change": [
+    {
+      "id": "heat-in-heat-out",
+      "title": "Heat in, heat out",
+      "why": "Change the amount of heat-catching gas and watch the ground settle where heat out equals heat in."
+    }
+  ],
+  "sci.weather.ice-ages": [
+    {
+      "id": "three-slow-wobbles",
+      "title": "Three slow wobbles",
+      "why": "Change the Earth's tilt, the swing of the axis and the stretch of the path, and see how strong the far-north summer Sun becomes."
+    }
+  ],
+  "sci.ecology.how-ecosystems-change": [
+    {
+      "id": "rock-to-forest",
+      "title": "Bare ground fills with life",
+      "why": "Slide through the years and watch lichens, mosses, grasses, shrubs and trees arrive, on bare rock or where the soil was left."
+    }
+  ],
+  "sci.evolution.family-tree-of-life": [
+    {
+      "id": "spin-a-tree",
+      "title": "Spin a family tree",
+      "why": "Swing the forks of a family tree and tap two living beings to find where their lines meet."
+    }
+  ],
+  "sci.evolution.story-of-life": [
+    {
+      "id": "time-rope",
+      "title": "The time rope",
+      "why": "Slide along a rope that stands for the Earth's whole history and see how late animals, forests and flowers appear."
+    }
+  ],
+  "sci.evolution.natural-selection": [
+    {
+      "id": "be-the-bird",
+      "title": "Be the bird",
+      "why": "Hunt pale and dark moths on clean or sooty bark, let the survivors breed, and watch the group change."
+    }
+  ],
+  "sci.evolution.population-change": [
+    {
+      "id": "lucky-tumbler",
+      "title": "The lucky tumbler: change by chance",
+      "why": "Run four islands of beans where nobody chooses, and see chance change small groups fast and big groups slowly."
+    }
+  ],
+  "sci.evolution.fossils-and-extinction": [
+    {
+      "id": "dig-the-layers",
+      "title": "Dig down through the layers",
+      "why": "Dig through a cliff layer by layer and see why a deeper fossil is usually older, and when that rule fails."
+    }
+  ]
+}
