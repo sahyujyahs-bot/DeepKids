@@ -1,0 +1,72 @@
+{
+  "sci.chemistry.equilibrium": [
+    {
+      "id": "push-the-balance",
+      "title": "Push the balance",
+      "why": "Heat, squeeze or add to a gas that joins and splits both ways, and watch where the balance settles again."
+    }
+  ],
+  "sci.chemistry.polymers": [
+    {
+      "id": "tangled-chains",
+      "title": "Tangled chains and ties",
+      "why": "Pull on a block of long chain molecules with and without ties between them, and see why slime holds together."
+    }
+  ],
+  "sci.life-chemistry.energy-currency": [
+    {
+      "id": "proton-dam",
+      "title": "The dam of protons",
+      "why": "Change the food and oxygen and watch the pumps crowd protons on one side, and ATP synthase turn as they flow back."
+    }
+  ],
+  "sci.light.lasers": [
+    {
+      "id": "inside-a-laser",
+      "title": "Inside a laser",
+      "why": "Pump atoms between two mirrors and see why light grows only when more atoms are up than down. Never look into a real laser."
+    }
+  ],
+  "sci.the-very-small.waves-of-matter": [
+    {
+      "id": "tunnel-wall",
+      "title": "Through the wall",
+      "why": "Send an electron's wave at a wall too high to climb, and count how often the electron is found on the far side."
+    }
+  ],
+  "sci.states.liquids-up-close": [
+    {
+      "id": "three-jets",
+      "title": "Three jets from a tank",
+      "why": "Change the depth and the width of a tank with three holes and see that depth alone decides how hard water pushes."
+    }
+  ],
+  "sci.states.plasma": [
+    {
+      "id": "charge-spiral",
+      "title": "A charge in a magnetic field",
+      "why": "Change the field and the speed and watch a charged particle spiral along a field line, as the charges that light the aurora do."
+    }
+  ],
+  "sci.the-very-small.light-as-particles": [
+    {
+      "id": "knock-out-plate",
+      "title": "Light knocks electrons out",
+      "why": "Slide the colour and the brightness of a lamp and find that only packets of light that are big enough free electrons from a metal."
+    }
+  ],
+  "sci.the-very-small.antimatter": [
+    {
+      "id": "curved-track",
+      "title": "The track that curved the wrong way",
+      "why": "Send an electron and a positron through a magnet and a lead plate and see how one photograph showed antimatter."
+    }
+  ],
+  "sci.chemistry.counting-atoms": [
+    {
+      "id": "balance-atoms",
+      "title": "Balance the equation",
+      "why": "Change how many molecules take part in burning cooking gas until every atom before is also there after."
+    }
+  ]
+}
