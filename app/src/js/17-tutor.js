@@ -218,7 +218,7 @@ OPTIONAL PARTS you know too (offer them, or use one when a question or confusion
 ${next ? `The next part to teach is PART ${T.flow.main.indexOf(next) + 1}.` : "Every Main flow part is done: close the unit warmly and say what they now understand."}
 ${hits.length ? `\nOptional parts that fit what they just said, in full:\n${hits.map((x) => `${x.title}: ${T.txt[x.id]}`).join("\n")}` : ""}
 ${M.sum ? `Where you got to last time: ${M.sum}` : ""}
-${start && M.tail?.length ? `How that sitting ended:\n${M.tail.map((m) => (m.r === "me" ? "Child: " : "You: ") + m.t).join("\n")}\n` : ""}${carry ? "\nThe child is listening. Carry straight on from where you stopped, without greeting them again." : ""}${start ? (M.sum ? "\nThey are back for another sitting. Welcome them back in a sentence, say in a few words where you got to, and carry on teaching from the first part that isn't done. Don't repeat a question you already asked." : "\nThis is the first sitting. Greet them warmly in a sentence and begin with PART 1.") : ""}
+${start && M.tail?.length ? `How that sitting ended:\n${M.tail.map((m) => (m.r === "me" ? "Child: " : "You: ") + m.t).join("\n")}\n` : ""}${carry ? "\nThe child is listening. Carry straight on from where you stopped, without greeting them again." : ""}${start ? (M.sum ? "\nThey are back for another sitting. Welcome them back in a sentence, say in a few words where you got to, and carry on teaching from the first part that isn't done. Don't repeat a question you already asked." : '\nThis is the first sitting. Begin your reply with exactly these words: "Hello {name}, I am IAm." Then one warm sentence about what you will explore, and begin with PART 1.') : ""}
 
 Talk so far:
 ${talk || "(nothing yet)"}
@@ -541,7 +541,7 @@ function tutSpeakPart(sy) {
   };
   speechSynthesis.speak(u);
 }
-/* IAm's own voice is Google's, made on the server (the speak function). The words are sent without the child's name, one
+/* IAm's own voice is Google's, made on the server (the speak function). The words are sent one
    sentence at a time, and the next sentence is asked for while this one plays. If it fails, the phone's voice takes over. */
 const TUT_SILENCE =
   "data:audio/wav;base64," + btoa("RIFF$\0\0\0WAVEfmt \x10\0\0\0\1\0\1\0@\x1f\0\0@\x1f\0\0\1\0\x08\0data\0\0\0\0");
@@ -607,10 +607,8 @@ function tutUnlock() {
   a.src = TUT_SILENCE;
   a.play().catch(() => {});
 }
-const tutNameless = (t) =>
-  S.child ? t.replace(new RegExp(`\\b${S.child.replace(/\W/g, "\\$&")}\\b`, "gi"), "my friend") : t;
 function tutClip(sy, i) {
-  return (sy.clips[i] ||= window.DK_PLATFORM.speak(voxSay(tutNameless(sy.parts[i])), S.tutorVoice));
+  return (sy.clips[i] ||= window.DK_PLATFORM.speak(voxSay(sy.parts[i]), S.tutorVoice));
 }
 // ask for this sentence's sound and the next one's
 function tutPrefetch(sy) {
@@ -636,7 +634,9 @@ function tutSample(which) {
   }
   if (!("speechSynthesis" in window))
     return toast("This phone's browser can't speak. IAm's words will show to read.", 5000);
-  const u = voxUtter("Hello, my name is IAm. Can you hear me? Today we will learn something wonderful together."),
+  const u = voxUtter(
+      `Hello ${lifeName() || "there"}, I am IAm. Can you hear me? Today we will learn something wonderful together.`,
+    ),
     quiet = setTimeout(
       () => toast("Nothing yet. Check the media volume, and that this phone has a text-to-speech voice.", 7000),
       4000,
@@ -827,7 +827,7 @@ function fxTutor(u) {
   TUT = { u, flow: tutFlow(u), chat: [], txt: {} };
   d.querySelector(".fxmsgs").innerHTML =
     `<div class="fxm ai tutok"><b>${M?.ts ? "Welcome back!" : "IAm will teach this unit by talking with your child."}</b>
-    <br>A reply takes a credit or so; the count at the top shows what is left. What your child says and types is sent to Claude, an AI model made by Anthropic, through DeepKids, and is saved so you can read it. IAm speaks aloud in a voice made by Google: the words he says (never your child's name) are sent to Google to be spoken. If you use the microphone, your phone's browser turns the voice into words (Chrome sends the sound to Google to do this). We never send your child's name to IAm, and nothing is kept by Claude for training.
+    <br>A reply takes a credit or so; the count at the top shows what is left. What your child says and types is sent to Claude, an AI model made by Anthropic, through DeepKids, and is saved so you can read it. IAm speaks aloud in a voice made by Google: the words he says, including your child's first name when he greets them, are sent to Google to be spoken. If you use the microphone, your phone's browser turns the voice into words (Chrome sends the sound to Google to do this). We don't tell Claude your child's name: it is filled in on your phone. Nothing is kept by Claude for training.
     <br><button class="btn big" data-tut="go">${M?.ts ? "Carry on" : "Start"}</button>
     <br><button class="link sm" data-tut="hear">🔊 Test IAm's voice</button>
     ${tutVoiceHtml()}</div>`;

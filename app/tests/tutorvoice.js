@@ -267,7 +267,10 @@ const ID = "sci.food.healthy-food.L1";
   await p.evaluate(() => (SAID.length = 0));
   await p.click('#fxTutor [data-tut="hear"]');
   await p.waitForTimeout(200);
-  ok("the Test voice button speaks a sample", (await said()).some((t) => t.startsWith("Hello, my name is I am. Can you hear me?")));
+  ok(
+    "the Test voice button speaks a sample",
+    (await said()).some((t) => t.startsWith("Hello Liri, I am, Eye Am. Can you hear me?")),
+  );
   await p.evaluate(() => document.getElementById("fxTutor").close());
   await p.waitForTimeout(100);
 
@@ -380,7 +383,7 @@ const ID = "sci.food.healthy-food.L1";
   );
   await p.evaluate(() => document.getElementById("fxTutor").close());
 
-  // 11. Google's voice: each sentence is asked for without the child's name and played; if it fails, the phone's voice takes over
+  // 11. Google's voice: each sentence is asked for, with the child's name, and played; if it fails, the phone's voice takes over
   await p.evaluate(() => {
     window.ASKED = [];
     window.FAILVOICE = false;
@@ -414,9 +417,9 @@ const ID = "sci.food.healthy-food.L1";
   await p.click('#fxTutor [data-tut="go"]');
   await p.waitForTimeout(3000);
   ok(
-    "Google's voice is asked for each sentence, without the child's name",
+    "Google's voice is asked for each sentence, with the child's name",
     JSON.stringify(await p.evaluate(() => ASKED)) ===
-      JSON.stringify(["Hi my friend!", "Is there water in a biscuit?", "Think about it."]),
+      JSON.stringify(["Hi Liri!", "Is there water in a biscuit?", "Think about it."]),
   );
   ok("the phone's voice is not used then", (await said()).length === 0);
   ok(
