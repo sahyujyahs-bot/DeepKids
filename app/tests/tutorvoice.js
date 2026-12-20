@@ -172,16 +172,69 @@ const ID = "sci.food.healthy-food.L1";
   ok("without word marks the words still arrive over time", early.length > 0 && early.length < full.length);
   ok("and end whole", full === "Let us look at a cucumber together and see what is inside it today.");
 
-  // 3. typing while he talks stops him and shows what he had left
+  // 3. typing while he talks pauses him: only what was said shows, and Play lets him go on from there
+  const LONG = "This is a long thing to say. It has a second sentence in it too. And a third one at the end.";
   await fake({ marks: true });
-  await reply("This is a long thing to say. It has a second sentence in it too. And a third one at the end.");
+  await reply(LONG);
   await p.fill("#fxTutor textarea", "ok");
   await p.click('#fxTutor [data-tut="send"]');
   await p.waitForTimeout(700);
   const c0 = await p.evaluate(() => CANCELS);
   await p.type("#fxTutor textarea", "w");
   ok("typing stops IAm mid-sentence", (await p.evaluate(() => CANCELS)) > c0);
-  ok("and the line shows in full", (await lastAi()).endsWith("a third one at the end."));
+  ok("and his line shows only what was said", !(await lastAi()).endsWith("a third one at the end."));
+  const pauseBtn = () => p.evaluate(() => document.querySelector('#fxTutor [data-tut="pause"]').textContent);
+  ok("the pause button now says Play", (await pauseBtn()) === "▶");
+  await p.fill("#fxTutor textarea", "");
+  await p.click('#fxTutor [data-tut="pause"]');
+  await p.waitForTimeout(2800);
+  ok(
+    "Play: he says the rest, and the button says Pause again",
+    (await lastAi()).endsWith("a third one at the end.") && (await pauseBtn()) === "⏸",
+  );
+
+  // 3b. pause, then ask something: he answers, and is told what he had not yet said
+  await reply(LONG);
+  await p.fill("#fxTutor textarea", "go");
+  await p.click('#fxTutor [data-tut="send"]');
+  await p.waitForTimeout(700);
+  await p.click('#fxTutor [data-tut="pause"]');
+  await p.evaluate(() => (SAID.length = 0));
+  await p.waitForTimeout(500);
+  ok("paused: nothing more is said", (await said()).length === 0);
+  await reply("A cucumber is mostly water.");
+  await p.fill("#fxTutor textarea", "what is a cucumber");
+  await p.click('#fxTutor [data-tut="send"]');
+  await p.waitForTimeout(300);
+  ok(
+    "the question gets an answer, with what was left unsaid given to him to take up again",
+    await p.evaluate(
+      () =>
+        /cut off/.test(SENT[SENT.length - 1]) && /not yet said: "[^"]*third one at the end/.test(SENT[SENT.length - 1]),
+    ),
+  );
+  await p.waitForTimeout(1500);
+
+  // 3c. leaving the app pauses him, coming back lets him go on
+  await reply(LONG);
+  await p.fill("#fxTutor textarea", "again");
+  await p.click('#fxTutor [data-tut="send"]');
+  await p.waitForTimeout(600);
+  await p.evaluate(() => {
+    Object.defineProperty(document, "hidden", { get: () => true, configurable: true });
+    document.dispatchEvent(new Event("visibilitychange"));
+  });
+  const away = await p.evaluate(() => [TUT.paused, !!TUT.held]);
+  await p.waitForTimeout(400);
+  const stillAway = await lastAi();
+  await p.evaluate(() => {
+    Object.defineProperty(document, "hidden", { get: () => false, configurable: true });
+    document.dispatchEvent(new Event("visibilitychange"));
+  });
+  await p.waitForTimeout(2800);
+  ok("leaving the screen pauses him", away[0] === "auto" && away[1]);
+  ok("nothing is typed while away", !stillAway.endsWith("a third one at the end."));
+  ok("coming back lets him carry on to the end", (await lastAi()).endsWith("a third one at the end."));
 
   // 4. mute: nothing is spoken and the words are all there at once
   await p.click('#fxTutor [data-tut="mute"]');
@@ -214,10 +267,10 @@ const ID = "sci.food.healthy-food.L1";
   });
   await p.waitForTimeout(600);
   // 5b. while he talks the microphone is off, so his own voice is never taken for the child's: nothing is typed or sent by itself
-  const LONG = "This is a long thing to say. It has a second sentence in it too. And a third one at the end.";
+  const LONG3 = "This is a long thing to say. It has a second sentence in it too. And a third one at the end.";
   await fake({ hear: "second sentence in it too", listens: 0 });
   await p.evaluate(() => (TUT.hands = true));
-  await reply(LONG);
+  await reply(LONG3);
   await p.evaluate(() => {
     window.SENT.length = 0;
     document.querySelector("#fxTutor textarea").value = "go";
