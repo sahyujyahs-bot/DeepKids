@@ -54462,6 +54462,7 @@ const PROF = {
   parent: ["Parent", () => `${pname() || "You"} · wake-up and prep times, languages at home`],
   plan: ["Plan settings", () => `${trackName()} · subjects, timetable and pace`],
   app: ["App settings", () => "Walkthrough, sounds, calendar link, your data"],
+  voice: ["Voice", () => "How IAm sounds, reading aloud, AI Tutor credits"],
   sub: ["Subscription", () => "Your plan and AI credits"],
 };
 // the interests: the ones added (tap × to remove), then ours to add with a tap, and a box for any other
@@ -54498,7 +54499,7 @@ function profPlan() {
 }
 // one row of the Profile menu: the hub on a phone, the left menu on a wide screen
 const profRow = ([p, [name, sub]], now) =>
-  `<button class="menurow" data-act="profile" data-p="${p}" ${now === p ? 'aria-current="true"' : ""}>${p === "child" ? kidBlob("", "happy", 'width="40" height="40"') : p === "parent" ? youBlob("", "happy", 'width="40" height="40"') : icon(p === "sub" ? "spark" : "grid")}<span><b>${name}</b><br><span class="xs muted">${esc(sub())}</span></span>${icon("next")}</button>`;
+  `<button class="menurow" data-act="profile" data-p="${p}" ${now === p ? 'aria-current="true"' : ""}>${p === "child" ? kidBlob("", "happy", 'width="40" height="40"') : p === "parent" ? youBlob("", "happy", 'width="40" height="40"') : icon(p === "sub" ? "spark" : p === "voice" ? "sound" : "grid")}<span><b>${name}</b><br><span class="xs muted">${esc(sub())}</span></span>${icon("next")}</button>`;
 // a guest sees the sign-in first; once signed in, the log-in sits under Subscription
 const profMenu = (now) =>
   `${window.DK_PLATFORM?.guest ? accountCard() : ""}${Object.entries(PROF)
@@ -54510,7 +54511,14 @@ function profileView() {
     k = PROF[ui.prof] ? ui.prof : wide ? "child" : "";
   setSheetTitle(k ? PROF[k][0] : "Profile");
   if (!k) return `<div class="profnav">${profMenu("")}</div>`;
-  const body = { child: profChild, parent: parentView, plan: profPlan, app: appSetBody, sub: subBody }[k]();
+  const body = {
+    child: profChild,
+    parent: parentView,
+    plan: profPlan,
+    app: appSetBody,
+    voice: voiceBody,
+    sub: subBody,
+  }[k]();
   // a wide screen keeps the menu on the left and opens each part on the right
   if (wide)
     return `<div class="profsplit"><nav class="profnav" aria-label="Profile">${profMenu(k)}</nav><div class="profmain">${body}</div></div>`;
@@ -57762,16 +57770,23 @@ function phoneVoiceTune() {
     .join("")}
     <p class="xs muted">To change the voice itself, a man's or a woman's, open your phone's Settings, search "text-to-speech", and pick a voice for English (India) under the engine's gear icon.</p>`;
 }
-// IAm teaching a whole unit by talking has its own credits: the family picks the phone's voice or IAm's deep voice, hears each, sees what a unit costs, and tops up once for either
+// IAm teaching a whole unit by talking has its own credits; here is what is left, how he sounds now, and the one top-up
 function tutorCard(P) {
-  const first = P.tutorPacks?.[0],
+  return `<section class="card"><span class="eyebrow">AI Tutor credits · IAm teaching a unit</span><b class="h4">${P.tutorCredits > 0 ? `${P.tutorCredits} left` : "None yet"}</b><p class="xs muted">When IAm teaches a whole unit by talking, he thinks, answers and speaks. This uses its own credits, apart from the ones above.</p>
+    <p class="sm">His voice now: <b>${S.tutorPhone ? "the phone's voice" : "IAm's deep voice"}</b></p>
+    <div class="row wrap"><button class="btn accent" data-act="tutorup" ${ui.bill?.busy ? "disabled" : ""}>Top up AI Tutor credits</button><button class="btn line" data-act="profile" data-p="voice">Change voice</button></div></section>`;
+}
+// Profile → Voice: how IAm sounds when he teaches, hear each, see what a unit costs, and read-aloud
+function voiceBody() {
+  const P = window.DK_PLATFORM?.plus?.() || {},
+    first = P.tutorPacks?.[0],
     rs = (v) => (first ? ` (about ₹${Math.round((TUT_UNIT_CREDITS[v] * first.inr) / first.credits)})` : ""),
     opt = (v, title, blurb) =>
-      `<div class="tutopt${!!S.tutorPhone === (v === "phone") ? " on" : ""}"><b>${title}</b><p class="xs muted">${blurb}</p><p class="sm">A whole unit takes about <b>${TUT_UNIT_CREDITS[v]} credits</b>${rs(v)}.</p>${v === "phone" ? phoneVoiceTune() : ""}${v === "iam" ? `<div class="row wrap">${TUT_STYLES.map((x) => `<button class="chip" data-act="tutstyle" data-s="${x.id}" aria-pressed="${tutStyle() === x}">${x.name}</button>`).join("")}</div><p class="xs muted">Tap one to hear it and choose it.</p>` : ""}<div class="row"><button class="btn line sm" data-act="tutsample" data-v="${v}">▶ Hear it</button><button class="btn soft sm" data-act="tutchoose" data-v="${v}">${!!S.tutorPhone === (v === "phone") ? "Chosen ✓" : "Choose"}</button></div></div>`;
-  return `<section class="card"><span class="eyebrow">AI Tutor credits · IAm teaching a unit</span><b class="h4">${P.tutorCredits > 0 ? `${P.tutorCredits} left` : "None yet"}</b><p class="xs muted">When IAm teaches a whole unit by talking, he thinks, answers and speaks. This uses its own credits, apart from the ones above. Pick how he sounds:</p>
+      `<section class="card tutopt${!!S.tutorPhone === (v === "phone") ? " on" : ""}"><b class="h5">${title}</b><p class="xs muted">${blurb}</p><p class="sm">A whole unit takes about <b>${TUT_UNIT_CREDITS[v]} credits</b>${rs(v)}.</p>${v === "phone" ? phoneVoiceTune() : ""}${v === "iam" ? `<div class="row wrap">${TUT_STYLES.map((x) => `<button class="chip" data-act="tutstyle" data-s="${x.id}" aria-pressed="${tutStyle() === x}">${x.name}</button>`).join("")}</div><p class="xs muted">Tap one to hear it and choose it.</p>` : ""}<div class="row wrap"><button class="btn line sm" data-act="tutsample" data-v="${v}">▶ Hear it</button><button class="btn soft sm" data-act="tutchoose" data-v="${v}">${!!S.tutorPhone === (v === "phone") ? "Chosen ✓" : "Choose"}</button></div></section>`;
+  return `<div class="setstack">${window.DK_PLATFORM ? `<section class="card"><span class="eyebrow">AI Tutor credits</span><b class="h4">${P.tutorCredits > 0 ? `${P.tutorCredits} left` : "None yet"}</b><p class="xs muted">IAm teaching a whole unit by talking uses these. Pick how he sounds below.</p><button class="btn accent self-start" data-act="tutorup" ${ui.bill?.busy ? "disabled" : ""}>Top up AI Tutor credits</button></section>` : ""}
     ${opt("phone", "The phone's voice", "IAm thinks and answers, and your phone's own voice reads it out. Cheapest.")}
     ${opt("iam", "IAm's deep voice", "The same, in IAm's own deep, steady voice. It costs more because the voice is made as he speaks. Only the words he says are sent to make the voice, with your child's first name when he greets them.")}
-    <button class="btn accent self-start" data-act="tutorup" ${ui.bill?.busy ? "disabled" : ""}>Top up AI Tutor credits</button></section>`;
+    <section class="card"><label class="zrow"><input type="checkbox" data-act="autoread" ${S.autoRead ? "checked" : ""}><span><b class="sm">Read each lesson step aloud</b><br><span class="xs muted">Or tap 🔊 on any screen to hear it</span></span></label></section></div>`;
 }
 // what the family's credits paid for, by lesson, by IAm chat and by everything else; only what and how much, never the words
 function usageBody() {
@@ -60574,16 +60589,16 @@ const setGrp = (id, t, sub, body, open) =>
   `<details class="card sgrp" ${open || ui.sopen === id ? "open" : ""}><summary><b>${t}</b><span class="xs muted">${sub}</span></summary><div class="sgbody">${body}</div></details>`;
 // Profile → App settings: the switches, then the calendar link, what was asked, and the family's data
 function appSetBody() {
-  return `<div class="card"><label class="zrow"><input type="checkbox" data-act="guidetoggle" ${S.guide?.on === false ? "" : "checked"}><span>Show tips on each screen</span></label><p class="xs muted">Turning it on again shows every screen's tips once more. The ? at the top shows the tips for the screen you're on at any time.</p><label class="zrow"><input type="checkbox" data-act="sndtoggle" ${soundOn ? "checked" : ""}><span><b class="sm">Sounds</b><br><span class="xs muted">Little chimes when things are done</span></span></label><label class="zrow"><input type="checkbox" data-act="autoread" ${S.autoRead ? "checked" : ""}><span><b class="sm">Read each lesson step aloud</b><br><span class="xs muted">Or tap 🔊 on any screen to hear it</span></span></label><label class="zrow"><input type="checkbox" data-act="stilltoggle" ${S.still ? "" : "checked"}><span>Moving cards, buttons and bars</span></label><p class="xs muted">Turn off for a calm, still app. Phones set to reduce motion are always still.</p></div>
+  return `<div class="setstack"><div class="card"><label class="zrow"><input type="checkbox" data-act="guidetoggle" ${S.guide?.on === false ? "" : "checked"}><span>Show tips on each screen</span></label><p class="xs muted">Turning it on again shows every screen's tips once more. The ? at the top shows the tips for the screen you're on at any time.</p><label class="zrow"><input type="checkbox" data-act="sndtoggle" ${soundOn ? "checked" : ""}><span><b class="sm">Sounds</b><br><span class="xs muted">Little chimes when things are done</span></span></label><label class="zrow"><input type="checkbox" data-act="stilltoggle" ${S.still ? "" : "checked"}><span>Moving cards, buttons and bars</span></label><p class="xs muted">Turn off for a calm, still app. Phones set to reduce motion are always still.</p></div>
   ${setGrp("cal", "Calendar link", S.cal?.on ? "Google Calendar linked" : "Not linked", calendarCard())}
   ${setGrp("iam", "What you asked IAm", "Kept privately for you; delete any time", iamLogCard())}
   ${setGrp("data", "Your data", "Save a copy, or bring one in from another device", dataBox())}
-<p class="xs muted">${syncMode === "account" ? `Everything is saved privately to your DeepKids account${lastSaved ? " · last saved " + new Date(lastSaved).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }) : ""}. It follows you to any device where you're signed in.` : store ? "Couldn't reach your account just now. Saved on this device; it will retry." : "Saved in this browser only."}</p>`;
+<p class="xs muted">${syncMode === "account" ? `Everything is saved privately to your DeepKids account${lastSaved ? " · last saved " + new Date(lastSaved).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }) : ""}. It follows you to any device where you're signed in.` : store ? "Couldn't reach your account just now. Saved on this device; it will retry." : "Saved in this browser only."}</p></div>`;
 }
 // Profile → Subscription: the membership, AI credits and the log-in
 function subBody() {
-  return `${billingBody()}${window.DK_PLATFORM?.guest ? "" : accountCard()}
-  ${setGrp("ai", "AI features", fxAIOn() ? "Unlocked" : "Locked", fxAIRow())}`;
+  return `<div class="setstack">${billingBody()}${window.DK_PLATFORM?.guest ? "" : accountCard()}
+  ${setGrp("ai", "AI features", fxAIOn() ? "Unlocked" : "Locked", fxAIRow())}</div>`;
 }
 // the last thing on the Profile: wipe this family and start again
 function delGrp() {
