@@ -550,11 +550,19 @@
       },
       {
        "f": "The milk has gone off.",
-       "b": "I THINK. It may be true, but you would need to smell it or check how long it sat out. 'Gone off' is a guess made from what you saw."
+       "b": "I THINK. It may be true, but you would need to smell it or check how long it sat out. 'Gone off' is a guess made from what you saw.",
+       "img": {
+        "src": "media/cards/asking-questions-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A crow is sitting on the balcony railing.",
-       "b": "I SAW. You can see where the crow is."
+       "b": "I SAW. You can see where the crow is.",
+       "img": {
+        "src": "media/cards/asking-questions-L4-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The crow is waiting for food.",
@@ -574,11 +582,19 @@
       },
       {
        "f": "The Sun goes round the Earth.",
-       "b": "I THINK. It is a story that fits what we see. Careful tests show that the Earth is turning, and that is why the Sun seems to move."
+       "b": "I THINK. It is a story that fits what we see. Careful tests show that the Earth is turning, and that is why the Sun seems to move.",
+       "img": {
+        "src": "media/cards/asking-questions-L4-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "There are 14 ants on the sugar crumb.",
-       "b": "I SAW. You can count them, and someone else can count too."
+       "b": "I SAW. You can count them, and someone else can count too.",
+       "img": {
+        "src": "media/cards/asking-questions-L4-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The ants smelled the sugar from far away.",
@@ -590,7 +606,11 @@
       },
       {
        "f": "The plant wants the sunlight.",
-       "b": "I THINK. The lean is what we saw. 'Wants' is a guess about why. Plants do bend towards light, and a test with a lamp can show it."
+       "b": "I THINK. The lean is what we saw. 'Wants' is a guess about why. Plants do bend towards light, and a test with a lamp can show it.",
+       "img": {
+        "src": "media/cards/asking-questions-L4-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "My friend did not answer my message.",
@@ -602,7 +622,11 @@
       },
       {
        "f": "The tap drips 30 times in one minute.",
-       "b": "I SAW. You counted drips and watched the clock."
+       "b": "I SAW. You counted drips and watched the clock.",
+       "img": {
+        "src": "media/cards/asking-questions-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The washer inside the tap is worn.",
@@ -614,11 +638,19 @@
       },
       {
        "f": "The bottle is leaking.",
-       "b": "I THINK. It is a story about where the drops came from. A test with coloured water could check it."
+       "b": "I THINK. It is a story about where the drops came from. A test with coloured water could check it.",
+       "img": {
+        "src": "media/cards/asking-questions-L4-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The moong sprouts are 2 centimetres long.",
-       "b": "I SAW. You measured them with a ruler."
+       "b": "I SAW. You measured them with a ruler.",
+       "img": {
+        "src": "media/cards/asking-questions-L4-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The moong sprouts grew because I sang to them.",

@@ -574,99 +574,195 @@
      "items": [
       {
        "f": "The Moon is 1 day old.",
-       "b": "It looks like a very thin growing crescent, hard to see. Seen from India, it is lit on the right. It sets less than an hour after sunset, so look in the western or southern sky in the evening."
+       "b": "It looks like a very thin growing crescent, hard to see. Seen from India, it is lit on the right. It sets less than an hour after sunset, so look in the western or southern sky in the evening.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon is 2 days old.",
-       "b": "It looks like a thin growing crescent. Seen from India, it is lit on the right. It sets about 1 and a half hours after sunset, so look in the western or southern sky in the evening."
+       "b": "It looks like a thin growing crescent. Seen from India, it is lit on the right. It sets about 1 and a half hours after sunset, so look in the western or southern sky in the evening.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon is 3 days old.",
-       "b": "It looks like a growing crescent. Seen from India, it is lit on the right. It sets about 2 and a half hours after sunset, so look in the western or southern sky in the evening."
+       "b": "It looks like a growing crescent. Seen from India, it is lit on the right. It sets about 2 and a half hours after sunset, so look in the western or southern sky in the evening.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon is 4 days old.",
-       "b": "It looks like a growing crescent, a little thicker. Seen from India, it is lit on the right. It sets about 3 and a half hours after sunset, so look in the western or southern sky in the evening."
+       "b": "It looks like a growing crescent, a little thicker. Seen from India, it is lit on the right. It sets about 3 and a half hours after sunset, so look in the western or southern sky in the evening.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon is 5 days old.",
-       "b": "It looks like a thick growing crescent. Seen from India, it is lit on the right. It sets about 4 hours after sunset, so look in the western or southern sky in the evening."
+       "b": "It looks like a thick growing crescent. Seen from India, it is lit on the right. It sets about 4 hours after sunset, so look in the western or southern sky in the evening.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon is 6 days old.",
-       "b": "It looks like a thick crescent, nearly a half Moon. Seen from India, it is lit on the right. It sets about 5 hours after sunset, so look in the western or southern sky in the evening."
+       "b": "It looks like a thick crescent, nearly a half Moon. Seen from India, it is lit on the right. It sets about 5 hours after sunset, so look in the western or southern sky in the evening.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon is 7 days old.",
-       "b": "It looks like a half Moon, called the first quarter. Seen from India, it is lit on the right. It sets about 5 and a half hours after sunset, so look in the western or southern sky in the evening."
+       "b": "It looks like a half Moon, called the first quarter. Seen from India, it is lit on the right. It sets about 5 and a half hours after sunset, so look in the western or southern sky in the evening.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon is 8 days old.",
-       "b": "It is a little more than half lit, just past the half Moon and starting to look round. Seen from India, it is lit on the right. It sets about 6 and a half hours after sunset, so look in the western or southern sky in the evening."
+       "b": "It is a little more than half lit, just past the half Moon and starting to look round. Seen from India, it is lit on the right. It sets about 6 and a half hours after sunset, so look in the western or southern sky in the evening.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon is 9 days old.",
-       "b": "It looks like a growing gibbous Moon, more than half lit. Seen from India, it is lit on the right. It sets about 7 and a half hours after sunset, so look in the western or southern sky in the evening."
+       "b": "It looks like a growing gibbous Moon, more than half lit. Seen from India, it is lit on the right. It sets about 7 and a half hours after sunset, so look in the western or southern sky in the evening.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon is 10 days old.",
-       "b": "It looks like a growing gibbous Moon. Seen from India, it is lit on the right. It sets about 8 hours after sunset, so look in the western or southern sky in the evening."
+       "b": "It looks like a growing gibbous Moon. Seen from India, it is lit on the right. It sets about 8 hours after sunset, so look in the western or southern sky in the evening.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon is 11 days old.",
-       "b": "It looks like a fat growing gibbous Moon. Seen from India, it is lit on the right. It sets about 9 hours after sunset, so look in the western or southern sky in the evening."
+       "b": "It looks like a fat growing gibbous Moon. Seen from India, it is lit on the right. It sets about 9 hours after sunset, so look in the western or southern sky in the evening.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon is 12 days old.",
-       "b": "It looks like a nearly round growing gibbous Moon. Seen from India, it is lit on the right. It sets about 10 hours after sunset, so look in the western or southern sky in the evening."
+       "b": "It looks like a nearly round growing gibbous Moon. Seen from India, it is lit on the right. It sets about 10 hours after sunset, so look in the western or southern sky in the evening.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon is 13 days old.",
-       "b": "It looks like a nearly full Moon, with a thin dark sliver on the left. Seen from India, it is lit on the right. It sets about 10 and a half hours after sunset, so look in the western or southern sky in the evening."
+       "b": "It looks like a nearly full Moon, with a thin dark sliver on the left. Seen from India, it is lit on the right. It sets about 10 and a half hours after sunset, so look in the western or southern sky in the evening.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon is 14 days old.",
-       "b": "It looks like an almost full Moon. Seen from India, it is lit on the right. It sets about 11 and a half hours after sunset, so look in the western or southern sky in the evening."
+       "b": "It looks like an almost full Moon. Seen from India, it is lit on the right. It sets about 11 and a half hours after sunset, so look in the western or southern sky in the evening.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon is 15 days old.",
-       "b": "It is a full Moon, lit all over. It rises about when the Sun sets and sets about when the Sun rises, so it is up all night. It is the worst night for seeing craters."
+       "b": "It is a full Moon, lit all over. It rises about when the Sun sets and sets about when the Sun rises, so it is up all night. It is the worst night for seeing craters.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon is 16 days old.",
-       "b": "It looks like a full Moon just starting to shrink. Seen from India, it is lit on the left. It rises less than an hour after sunset, so look in the eastern sky late at night or in the morning."
+       "b": "It looks like a full Moon just starting to shrink. Seen from India, it is lit on the left. It rises less than an hour after sunset, so look in the eastern sky late at night or in the morning.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon is 17 days old.",
-       "b": "It looks like a shrinking gibbous Moon, nearly full. Seen from India, it is lit on the left. It rises about 1 and a half hours after sunset, so look in the eastern sky late at night or in the morning."
+       "b": "It looks like a shrinking gibbous Moon, nearly full. Seen from India, it is lit on the left. It rises about 1 and a half hours after sunset, so look in the eastern sky late at night or in the morning.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon is 18 days old.",
-       "b": "It looks like a shrinking gibbous Moon. Seen from India, it is lit on the left. It rises about 2 and a half hours after sunset, so look in the eastern sky late at night or in the morning."
+       "b": "It looks like a shrinking gibbous Moon. Seen from India, it is lit on the left. It rises about 2 and a half hours after sunset, so look in the eastern sky late at night or in the morning.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon is 20 days old.",
-       "b": "It looks like a shrinking gibbous Moon, almost a half. Seen from India, it is lit on the left. It rises about 4 hours after sunset, so look in the eastern sky late at night or in the morning."
+       "b": "It looks like a shrinking gibbous Moon, almost a half. Seen from India, it is lit on the left. It rises about 4 hours after sunset, so look in the eastern sky late at night or in the morning.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon is 22 days old.",
-       "b": "It looks like a half Moon, called the last quarter. Seen from India, it is lit on the left. It rises about 5 and a half hours after sunset, so look in the eastern sky late at night or in the morning."
+       "b": "It looks like a half Moon, called the last quarter. Seen from India, it is lit on the left. It rises about 5 and a half hours after sunset, so look in the eastern sky late at night or in the morning.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon is 24 days old.",
-       "b": "It looks like a shrinking crescent. Seen from India, it is lit on the left. It rises about 7 and a half hours after sunset, so look in the eastern sky late at night or in the morning."
+       "b": "It looks like a shrinking crescent. Seen from India, it is lit on the left. It rises about 7 and a half hours after sunset, so look in the eastern sky late at night or in the morning.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon is 26 days old.",
-       "b": "It looks like a thin shrinking crescent. Seen from India, it is lit on the left. It rises about 9 hours after sunset, so look in the eastern sky late at night or in the morning."
+       "b": "It looks like a thin shrinking crescent. Seen from India, it is lit on the left. It rises about 9 hours after sunset, so look in the eastern sky late at night or in the morning.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon is 27 days old.",
-       "b": "It looks like a very thin shrinking crescent. Seen from India, it is lit on the left. It rises about 10 hours after sunset, so look in the eastern sky late at night or in the morning."
+       "b": "It looks like a very thin shrinking crescent. Seen from India, it is lit on the left. It rises about 10 hours after sunset, so look in the eastern sky late at night or in the morning.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon is 28 days old.",
-       "b": "It looks like a hairline of crescent, almost new. Seen from India, it is lit on the left. It rises about 10 and a half hours after sunset, so look in the eastern sky late at night or in the morning."
+       "b": "It looks like a hairline of crescent, almost new. Seen from India, it is lit on the left. It rises about 10 and a half hours after sunset, so look in the eastern sky late at night or in the morning.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

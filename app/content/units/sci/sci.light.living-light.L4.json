@@ -781,11 +781,19 @@
      "items": [
       {
        "f": "A candle flame in a dark room.",
-       "b": "Hot. The flame is very hot, and the heat makes the glow."
+       "b": "Hot. The flame is very hot, and the heat makes the glow.",
+       "img": {
+        "src": "media/cards/living-light-L4-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A firefly flashing over a dark field.",
-       "b": "Made by chemistry. Living light needs no light shining on it."
+       "b": "Made by chemistry. Living light needs no light shining on it.",
+       "img": {
+        "src": "media/cards/living-light-L4-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A yellow highlighter line seen under a UV torch.",
@@ -797,7 +805,11 @@
       },
       {
        "f": "The Moon on a clear night.",
-       "b": "Only bounced. The Moon sends back sunlight and makes no light."
+       "b": "Only bounced. The Moon sends back sunlight and makes no light.",
+       "img": {
+        "src": "media/cards/living-light-L4-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A glow stick, bent so that it starts to shine.",
@@ -809,7 +821,11 @@
       },
       {
        "f": "A filament bulb in an old lamp.",
-       "b": "Hot. A thin wire is heated until it glows."
+       "b": "Hot. A thin wire is heated until it glows.",
+       "img": {
+        "src": "media/cards/living-light-L4-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The blue sparkle of a wave breaking at night, when the water holds sea sparkle.",
@@ -821,7 +837,11 @@
       },
       {
        "f": "A scorpion lit by a UV torch.",
-       "b": "Sent back at once. Their hard outer skin sends out blue-green light under UV. It stops when the torch is off."
+       "b": "Sent back at once. Their hard outer skin sends out blue-green light under UV. It stops when the torch is off.",
+       "img": {
+        "src": "media/cards/living-light-L4-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The glowing hands of a clock that sat in a bright room all day, now in a dark room.",
@@ -833,7 +853,11 @@
       },
       {
        "f": "A sparkler at Diwali.",
-       "b": "Hot. The burning chemicals glow because they are extremely hot."
+       "b": "Hot. The burning chemicals glow because they are extremely hot.",
+       "img": {
+        "src": "media/cards/living-light-L4-g2-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A reflective strip on a road sign lit by a car's headlights.",
@@ -853,7 +877,11 @@
       },
       {
        "f": "A red-hot iron rod in a blacksmith's fire.",
-       "b": "Hot. Very hot iron glows red."
+       "b": "Hot. Very hot iron glows red.",
+       "img": {
+        "src": "media/cards/living-light-L4-g2-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cat's eyes shining green in a torch beam.",
@@ -877,11 +905,19 @@
       },
       {
        "f": "A tubelight in a classroom.",
-       "b": "Sent back at once. Inside the tube, UV light makes a white powder glow. That is why it is called a fluorescent tube."
+       "b": "Sent back at once. Inside the tube, UV light makes a white powder glow. That is why it is called a fluorescent tube.",
+       "img": {
+        "src": "media/cards/living-light-L4-g2-0-24.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Sun at noon.",
-       "b": "Hot. The Sun's surface is extremely hot, and the heat makes the light."
+       "b": "Hot. The Sun's surface is extremely hot, and the heat makes the light.",
+       "img": {
+        "src": "media/cards/living-light-L4-g2-0-25.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

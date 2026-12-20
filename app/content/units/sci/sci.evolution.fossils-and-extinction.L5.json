@@ -510,7 +510,11 @@
       },
       {
        "f": "Many reef builders and many armoured fishes ended.",
-       "b": "Late Devonian. The warm shallow seas lost the most species."
+       "b": "Late Devonian. The warm shallow seas lost the most species.",
+       "img": {
+        "src": "media/cards/fossils-and-extinction-L5-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "This one happened about 252 million years ago. It is the worst of all.",
@@ -522,7 +526,11 @@
       },
       {
        "f": "The trilobites ended for ever.",
-       "b": "End of the Permian. Trilobites had lived in the sea for about 270 million years."
+       "b": "End of the Permian. Trilobites had lived in the sea for about 270 million years.",
+       "img": {
+        "src": "media/cards/fossils-and-extinction-L5-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Afterwards, a pig-sized plant-eater named Lystrosaurus was the most common land animal with a backbone. Their fossils lie in the Damodar valley.",
@@ -554,7 +562,11 @@
       },
       {
        "f": "The ammonites and the big dinosaurs ended.",
-       "b": "End of the Cretaceous. Birds, who are small dinosaurs, lived on."
+       "b": "End of the Cretaceous. Birds, who are small dinosaurs, lived on.",
+       "img": {
+        "src": "media/cards/fossils-and-extinction-L5-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A crater lies buried in Mexico, and lava of the same age covers much of Maharashtra.",

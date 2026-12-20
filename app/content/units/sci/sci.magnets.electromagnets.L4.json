@@ -1412,11 +1412,19 @@
       },
       {
        "f": "Lodestone. A natural dark rock that attracts iron.",
-       "b": "Permanent magnet. Nature made it magnetic."
+       "b": "Permanent magnet. Nature made it magnetic.",
+       "img": {
+        "src": "media/cards/electromagnets-L4-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A needle stroked 40 times with a magnet.",
-       "b": "Permanent magnet. Hard steel keeps its magnetism."
+       "b": "Permanent magnet. Hard steel keeps its magnetism.",
+       "img": {
+        "src": "media/cards/electromagnets-L4-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A magnetic fishing toy. A rod with a small magnet at its tip.",
@@ -1432,11 +1440,19 @@
       },
       {
        "f": "The dark stripe on an old bank card.",
-       "b": "Permanent magnet. Tiny magnetised patches hold the record."
+       "b": "Permanent magnet. Tiny magnetised patches hold the record.",
+       "img": {
+        "src": "media/cards/electromagnets-L4-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The big disc on a scrap-yard crane.",
-       "b": "Electromagnet. It lifts iron when the current is on and drops it when the current is off."
+       "b": "Electromagnet. It lifts iron when the current is on and drops it when the current is off.",
+       "img": {
+        "src": "media/cards/electromagnets-L4-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An electric doorbell. The hammer taps a gong when you press the button.",
@@ -1448,7 +1464,11 @@
       },
       {
        "f": "A ceiling fan's motor. Coils inside the fan.",
-       "b": "Electromagnet. The coils get current and make the fan turn."
+       "b": "Electromagnet. The coils get current and make the fan turn.",
+       "img": {
+        "src": "media/cards/electromagnets-L4-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mixer-grinder motor. The coils inside spin the blades.",
@@ -1456,11 +1476,19 @@
       },
       {
        "f": "A hospital MRI scanner.",
-       "b": "Electromagnet. A very strong magnet made by a current in a coil."
+       "b": "Electromagnet. A very strong magnet made by a current in a coil.",
+       "img": {
+        "src": "media/cards/electromagnets-L4-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A maglev train floating above its track.",
-       "b": "Electromagnet. Magnets made by currents lift the train."
+       "b": "Electromagnet. Magnets made by currents lift the train.",
+       "img": {
+        "src": "media/cards/electromagnets-L4-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An induction cooktop. A flat coil under the glass.",
@@ -1496,23 +1524,43 @@
       },
       {
        "f": "A wooden spoon.",
-       "b": "Not a magnet. Wood has no tiny magnets to line up."
+       "b": "Not a magnet. Wood has no tiny magnets to line up.",
+       "img": {
+        "src": "media/cards/electromagnets-L4-g1-0-25.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plastic ruler.",
-       "b": "Not a magnet. Plastic is not magnetic."
+       "b": "Not a magnet. Plastic is not magnetic.",
+       "img": {
+        "src": "media/cards/electromagnets-L4-g1-0-26.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An aluminium pot.",
-       "b": "Not a magnet. Aluminium is not attracted by a magnet."
+       "b": "Not a magnet. Aluminium is not attracted by a magnet.",
+       "img": {
+        "src": "media/cards/electromagnets-L4-g1-0-27.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A copper wire with no current in it.",
-       "b": "Not a magnet. Copper is not magnetic, and there is no current."
+       "b": "Not a magnet. Copper is not magnetic, and there is no current.",
+       "img": {
+        "src": "media/cards/electromagnets-L4-g1-0-28.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An iron nail that has not been magnetised.",
-       "b": "Not a magnet. It is made of iron, which a magnet can turn into a magnet, but it is not one yet."
+       "b": "Not a magnet. It is made of iron, which a magnet can turn into a magnet, but it is not one yet.",
+       "img": {
+        "src": "media/cards/electromagnets-L4-g1-0-29.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

@@ -1062,31 +1062,59 @@
      "items": [
       {
        "f": "0 heads",
-       "b": "1 way out of 64"
+       "b": "1 way out of 64",
+       "img": {
+        "src": "media/cards/laws-of-energy-L5-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "1 head",
-       "b": "6 ways out of 64"
+       "b": "6 ways out of 64",
+       "img": {
+        "src": "media/cards/laws-of-energy-L5-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "2 heads",
-       "b": "15 ways out of 64"
+       "b": "15 ways out of 64",
+       "img": {
+        "src": "media/cards/laws-of-energy-L5-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "3 heads",
-       "b": "20 ways out of 64"
+       "b": "20 ways out of 64",
+       "img": {
+        "src": "media/cards/laws-of-energy-L5-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "4 heads",
-       "b": "15 ways out of 64"
+       "b": "15 ways out of 64",
+       "img": {
+        "src": "media/cards/laws-of-energy-L5-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "5 heads",
-       "b": "6 ways out of 64"
+       "b": "6 ways out of 64",
+       "img": {
+        "src": "media/cards/laws-of-energy-L5-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "6 heads",
-       "b": "1 way out of 64"
+       "b": "1 way out of 64",
+       "img": {
+        "src": "media/cards/laws-of-energy-L5-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

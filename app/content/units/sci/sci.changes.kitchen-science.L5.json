@@ -1293,35 +1293,67 @@
      "items": [
       {
        "f": "Papad and vathal dried in the Sun.",
-       "b": "A: The water is taken away. Dry food leaves no water for microbes."
+       "b": "A: The water is taken away. Dry food leaves no water for microbes.",
+       "img": {
+        "src": "media/cards/kitchen-science-L5-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Karuvadu, dried fish.",
-       "b": "A: The water is taken away, with the help of salt."
+       "b": "A: The water is taken away, with the help of salt.",
+       "img": {
+        "src": "media/cards/kitchen-science-L5-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A jar of fruit jam.",
-       "b": "A: Sugar holds the water so tightly that microbes cannot use it."
+       "b": "A: Sugar holds the water so tightly that microbes cannot use it.",
+       "img": {
+        "src": "media/cards/kitchen-science-L5-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A jar of honey on a shelf.",
-       "b": "A: Very little free water is left for microbes to use."
+       "b": "A: Very little free water is left for microbes to use.",
+       "img": {
+        "src": "media/cards/kitchen-science-L5-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Raisins, which are dried grapes.",
-       "b": "A: The water is taken away by drying."
+       "b": "A: The water is taken away by drying.",
+       "img": {
+        "src": "media/cards/kitchen-science-L5-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Dried red chillies on a rooftop.",
-       "b": "A: The water is taken away by the Sun."
+       "b": "A: The water is taken away by the Sun.",
+       "img": {
+        "src": "media/cards/kitchen-science-L5-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Dal kept dry in a closed tin.",
-       "b": "A: Dry grains give microbes no water."
+       "b": "A: Dry grains give microbes no water.",
+       "img": {
+        "src": "media/cards/kitchen-science-L5-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A block of jaggery.",
-       "b": "A: Jaggery is mostly sugar with very little water."
+       "b": "A: Jaggery is mostly sugar with very little water.",
+       "img": {
+        "src": "media/cards/kitchen-science-L5-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tamarind packed with salt.",
@@ -1329,11 +1361,19 @@
       },
       {
        "f": "Pickled onions in vinegar.",
-       "b": "B: The food is made sour, and most harmful bacteria cannot grow in sour food."
+       "b": "B: The food is made sour, and most harmful bacteria cannot grow in sour food.",
+       "img": {
+        "src": "media/cards/kitchen-science-L5-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Green chillies pickled in vinegar.",
-       "b": "B: Sourness stops most harmful microbes."
+       "b": "B: Sourness stops most harmful microbes.",
+       "img": {
+        "src": "media/cards/kitchen-science-L5-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "★ A mango pickle (avakaya) with salt, spices and oil.",
@@ -1341,7 +1381,11 @@
       },
       {
        "f": "★ A lime pickle in a jar.",
-       "b": "A or B. Either answer counts. Salt takes water out, and the lime is very sour."
+       "b": "A or B. Either answer counts. Salt takes water out, and the lime is very sour.",
+       "img": {
+        "src": "media/cards/kitchen-science-L5-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "★ Soibum, bamboo shoots fermented for months in Manipur.",
@@ -1357,15 +1401,27 @@
       },
       {
        "f": "Idli batter left to rise overnight.",
-       "b": "C: Yeasts and bacteria move in and make acid and gas. Even so, the batter is best kept only a few days."
+       "b": "C: Yeasts and bacteria move in and make acid and gas. Even so, the batter is best kept only a few days.",
+       "img": {
+        "src": "media/cards/kitchen-science-L5-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A packet of milk in the fridge.",
-       "b": "D: The cold slows microbes."
+       "b": "D: The cold slows microbes.",
+       "img": {
+        "src": "media/cards/kitchen-science-L5-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Frozen peas in a freezer.",
-       "b": "D: The freezing cold stops growth."
+       "b": "D: The freezing cold stops growth.",
+       "img": {
+        "src": "media/cards/kitchen-science-L5-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pouch of milk that the dairy heated to 72 degrees Celsius for 15 seconds.",
@@ -1373,19 +1429,35 @@
       },
       {
        "f": "A tin of sardines.",
-       "b": "D: The tin is sealed and heated so that microbes are killed and no new ones can get in."
+       "b": "D: The tin is sealed and heated so that microbes are killed and no new ones can get in.",
+       "img": {
+        "src": "media/cards/kitchen-science-L5-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fish packed in ice at the harbour.",
-       "b": "D: The cold slows the microbes."
+       "b": "D: The cold slows the microbes.",
+       "img": {
+        "src": "media/cards/kitchen-science-L5-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Leftover sambar in the fridge.",
-       "b": "D: The cold slows microbes, so the sambar keeps for a few days."
+       "b": "D: The cold slows microbes, so the sambar keeps for a few days.",
+       "img": {
+        "src": "media/cards/kitchen-science-L5-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A boiled egg kept in a fridge.",
-       "b": "D: The cold slows microbes in the cooked egg."
+       "b": "D: The cold slows microbes in the cooked egg.",
+       "img": {
+        "src": "media/cards/kitchen-science-L5-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

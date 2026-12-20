@@ -1074,43 +1074,83 @@
      "items": [
       {
        "f": "Mango. Sweet-lover scores 4. Tangy-lover scores 1.",
-       "b": "Starts in the sweet-lover's hand."
+       "b": "Starts in the sweet-lover's hand.",
+       "img": {
+        "src": "media/cards/zero-sum-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Banana. Sweet-lover scores 3. Tangy-lover scores 1.",
-       "b": "Starts in the tangy-lover's hand."
+       "b": "Starts in the tangy-lover's hand.",
+       "img": {
+        "src": "media/cards/zero-sum-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sapota. Sweet-lover scores 4. Tangy-lover scores 2.",
-       "b": "Starts in the tangy-lover's hand."
+       "b": "Starts in the tangy-lover's hand.",
+       "img": {
+        "src": "media/cards/zero-sum-L4-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Jackfruit. Sweet-lover scores 3. Tangy-lover scores 1.",
-       "b": "Starts in the tangy-lover's hand."
+       "b": "Starts in the tangy-lover's hand.",
+       "img": {
+        "src": "media/cards/zero-sum-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Custard apple. Sweet-lover scores 4. Tangy-lover scores 1.",
-       "b": "Starts in the tangy-lover's hand."
+       "b": "Starts in the tangy-lover's hand.",
+       "img": {
+        "src": "media/cards/zero-sum-L4-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lemon. Sweet-lover scores 1. Tangy-lover scores 4.",
-       "b": "Starts in the sweet-lover's hand."
+       "b": "Starts in the sweet-lover's hand.",
+       "img": {
+        "src": "media/cards/zero-sum-L4-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tamarind. Sweet-lover scores 1. Tangy-lover scores 4.",
-       "b": "Starts in the sweet-lover's hand."
+       "b": "Starts in the sweet-lover's hand.",
+       "img": {
+        "src": "media/cards/zero-sum-L4-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Raw mango. Sweet-lover scores 2. Tangy-lover scores 4.",
-       "b": "Starts in the sweet-lover's hand."
+       "b": "Starts in the sweet-lover's hand.",
+       "img": {
+        "src": "media/cards/zero-sum-L4-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Amla. Sweet-lover scores 1. Tangy-lover scores 3.",
-       "b": "Starts in the sweet-lover's hand."
+       "b": "Starts in the sweet-lover's hand.",
+       "img": {
+        "src": "media/cards/zero-sum-L4-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pineapple. Sweet-lover scores 2. Tangy-lover scores 3.",
-       "b": "Starts in the tangy-lover's hand."
+       "b": "Starts in the tangy-lover's hand.",
+       "img": {
+        "src": "media/cards/zero-sum-L4-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Role card: the sweet-lover. You score each fruit by the first number.",

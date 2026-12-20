@@ -537,7 +537,11 @@
       },
       {
        "f": "Grasshopper. I eat grass in the open sun.",
-       "b": "Pioneer. Grasshoppers follow the grass as soon as it grows."
+       "b": "Pioneer. Grasshoppers follow the grass as soon as it grows.",
+       "img": {
+        "src": "media/cards/how-ecosystems-change-L5-g1-0-06.jpg",
+        "credit": "Haneesh K M, CC0, via iNaturalist"
+       }
       },
       {
        "f": "Ants. We nest in open ground and carry seeds about.",

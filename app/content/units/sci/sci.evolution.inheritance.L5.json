@@ -492,7 +492,11 @@
      "items": [
       {
        "f": "Your blood group (A, B, AB or O)",
-       "b": "Genes. Identical twins always match. No food, weather or practice changes it."
+       "b": "Genes. Identical twins always match. No food, weather or practice changes it.",
+       "img": {
+        "src": "media/cards/inheritance-L5-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The language you speak at home",
@@ -500,7 +504,11 @@
       },
       {
        "f": "How tall you grow",
-       "b": "Both. Tall parents tend to have tall children. But children who do not get enough food grow less tall than their genes allow."
+       "b": "Both. Tall parents tend to have tall children. But children who do not get enough food grow less tall than their genes allow.",
+       "img": {
+        "src": "media/cards/inheritance-L5-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The dark ears, face and paws of a Siamese cat",
@@ -520,7 +528,11 @@
       },
       {
        "f": "Sickle cell disease",
-       "b": "Genes. A person has it if they inherit the changed haemoglobin gene from both parents."
+       "b": "Genes. A person has it if they inherit the changed haemoglobin gene from both parents.",
+       "img": {
+        "src": "media/cards/inheritance-L5-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A scar on your knee",
@@ -532,7 +544,11 @@
       },
       {
        "f": "Being short-sighted",
-       "b": "Both. It runs in families. Children who spend more time outdoors are less likely to become short-sighted."
+       "b": "Both. It runs in families. Children who spend more time outdoors are less likely to become short-sighted.",
+       "img": {
+        "src": "media/cards/inheritance-L5-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "How well you swim",
@@ -544,7 +560,11 @@
       },
       {
        "f": "The pink colour of a flamingo",
-       "b": "Both. A flamingo's body can store pigment from the food they eat. Without that food the feathers turn pale."
+       "b": "Both. A flamingo's body can store pigment from the food they eat. Without that food the feathers turn pale.",
+       "img": {
+        "src": "media/cards/inheritance-L5-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Skin that is darker after a summer in the sun",
@@ -552,11 +572,19 @@
       },
       {
        "f": "Red-green colour blindness",
-       "b": "Genes. It comes from a changed gene on the X chromosome. It is far more common in boys."
+       "b": "Genes. It comes from a changed gene on the X chromosome. It is far more common in boys.",
+       "img": {
+        "src": "media/cards/inheritance-L5-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Holes in your teeth",
-       "b": "Both, mostly surroundings. Sugar and brushing matter most. The hardness of enamel is partly inherited."
+       "b": "Both, mostly surroundings. Sugar and brushing matter most. The hardness of enamel is partly inherited.",
+       "img": {
+        "src": "media/cards/inheritance-L5-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Your accent when you speak English",

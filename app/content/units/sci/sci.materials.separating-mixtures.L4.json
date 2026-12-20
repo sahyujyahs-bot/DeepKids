@@ -3063,19 +3063,35 @@
       },
       {
        "f": "Salt dissolved in water. Get the salt back.",
-       "b": "Evaporation. Salt cannot turn into vapour at these temperatures, so it stays when the water goes."
+       "b": "Evaporation. Salt cannot turn into vapour at these temperatures, so it stays when the water goes.",
+       "img": {
+        "src": "media/cards/separating-mixtures-L4-g1-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mud mixed in water. Take the mud out.",
-       "b": "Filtering. A cloth or paper holds the mud back. Settling and pouring off also works, but the finest mud stays in the water."
+       "b": "Filtering. A cloth or paper holds the mud back. Settling and pouring off also works, but the finest mud stays in the water.",
+       "img": {
+        "src": "media/cards/separating-mixtures-L4-g1-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Small stones in dal. Take the stones out.",
-       "b": "Picking. Stones and dal are close in size, so a sieve does not work well. Tossing the dal in a winnowing tray can also work, since stones are heavier."
+       "b": "Picking. Stones and dal are close in size, so a sieve does not work well. Tossing the dal in a winnowing tray can also work, since stones are heavier.",
+       "img": {
+        "src": "media/cards/separating-mixtures-L4-g1-1-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Bran flakes in atta. Take out the bran.",
-       "b": "Sieving. The flour is finer than the holes and the bran flakes are bigger."
+       "b": "Sieving. The flour is finer than the holes and the bran flakes are bigger.",
+       "img": {
+        "src": "media/cards/separating-mixtures-L4-g1-1-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The colours in one black ink. Part the colours.",
@@ -3087,11 +3103,19 @@
       },
       {
        "f": "Iron filings in sugar. Take out the iron.",
-       "b": "Magnet. Iron is attracted and sugar is not. Do not dissolve the sugar first, because the dry methods come first."
+       "b": "Magnet. Iron is attracted and sugar is not. Do not dissolve the sugar first, because the dry methods come first.",
+       "img": {
+        "src": "media/cards/separating-mixtures-L4-g1-1-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tea leaves in tea. Take out the leaves.",
-       "b": "Filtering. A strainer holds the leaves back and lets the tea pass."
+       "b": "Filtering. A strainer holds the leaves back and lets the tea pass.",
+       "img": {
+        "src": "media/cards/separating-mixtures-L4-g1-1-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Chana in a bowl of rice. Take out the chana.",
@@ -3115,7 +3139,11 @@
       },
       {
        "f": "Pulp in orange juice. Make the juice clear.",
-       "b": "Filtering. A strainer or cloth holds the pulp back."
+       "b": "Filtering. A strainer or cloth holds the pulp back.",
+       "img": {
+        "src": "media/cards/separating-mixtures-L4-g1-1-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Needles dropped into a box of cotton. Take them out.",
@@ -3123,7 +3151,11 @@
       },
       {
        "f": "Sugar dissolved in water. Get the sugar back.",
-       "b": "Evaporation. Let the water leave slowly and the sugar is left."
+       "b": "Evaporation. Let the water leave slowly and the sugar is left.",
+       "img": {
+        "src": "media/cards/separating-mixtures-L4-g1-1-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The colours in a green food dye. Part them.",
@@ -3139,7 +3171,11 @@
       },
       {
        "f": "Curd lumps in whey. Take out the lumps.",
-       "b": "Filtering. A muslin cloth holds the lumps back and lets the whey through."
+       "b": "Filtering. A muslin cloth holds the lumps back and lets the whey through.",
+       "img": {
+        "src": "media/cards/separating-mixtures-L4-g1-1-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mud in a pond after rain. Make the water clear without a filter.",

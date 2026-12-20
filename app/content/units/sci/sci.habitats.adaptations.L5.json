@@ -484,7 +484,11 @@
      "items": [
       {
        "f": "A tiger's two eyes both face forward.",
-       "b": "Catch. Both eyes see the same deer, so the tiger can judge exactly how far to leap."
+       "b": "Catch. Both eyes see the same deer, so the tiger can judge exactly how far to leap.",
+       "img": {
+        "src": "media/cards/adaptations-L5-g1-0-00.jpg",
+        "credit": "Morten Ross, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A spotted deer's eyes sit on the sides of her head.",
@@ -508,11 +512,19 @@
       },
       {
        "f": "A deodar's branches slope downwards and bend.",
-       "b": "Place. Snow slides off before its weight can snap the branch."
+       "b": "Place. Snow slides off before its weight can snap the branch.",
+       "img": {
+        "src": "media/cards/adaptations-L5-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A dhole hunts together with her whole pack.",
-       "b": "Catch. Together the pack can tire out a sambar deer who is far bigger than one dhole."
+       "b": "Catch. Together the pack can tire out a sambar deer who is far bigger than one dhole.",
+       "img": {
+        "src": "media/cards/adaptations-L5-g1-0-07.jpg",
+        "credit": "Morten Ross, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "An Indian pangolin rolls into a ball of hard scales.",
@@ -520,7 +532,11 @@
       },
       {
        "f": "A lotus stem is full of air tubes.",
-       "b": "Place. The air keeps the leaf afloat and carries oxygen down to roots in airless mud."
+       "b": "Place. The air keeps the leaf afloat and carries oxygen down to roots in airless mud.",
+       "img": {
+        "src": "media/cards/adaptations-L5-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A Russell's viper has hollow fangs that inject venom.",
@@ -532,7 +548,11 @@
       },
       {
        "f": "A snow leopard has wide, furry paws.",
-       "b": "Place. Wide paws spread her weight on soft snow, and the fur keeps the pads warm."
+       "b": "Place. Wide paws spread her weight on soft snow, and the fur keeps the pads warm.",
+       "img": {
+        "src": "media/cards/adaptations-L5-g1-0-12.jpg",
+        "credit": "Biray Pinar, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A crab spider sitting on a yellow flower is yellow too.",
@@ -560,7 +580,11 @@
       },
       {
        "f": "A blackbuck leaps and swerves as she runs.",
-       "b": "Escape. A sharp turn at the last moment makes a faster hunter overshoot."
+       "b": "Escape. A sharp turn at the last moment makes a faster hunter overshoot.",
+       "img": {
+        "src": "media/cards/adaptations-L5-g1-0-19.jpg",
+        "credit": "Biray Pinar, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A female danaid eggfly butterfly looks like the bitter plain tiger.",

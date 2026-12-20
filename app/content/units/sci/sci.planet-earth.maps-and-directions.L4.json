@@ -811,7 +811,11 @@
       },
       {
        "f": "You want to find your latitude and longitude.",
-       "b": "A map with a grid of latitude and longitude lines, or a phone map app."
+       "b": "A map with a grid of latitude and longitude lines, or a phone map app.",
+       "img": {
+        "src": "media/cards/maps-and-directions-L4-g2-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You want to know the exact shape of the Earth.",

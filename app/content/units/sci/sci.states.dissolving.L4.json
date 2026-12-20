@@ -656,99 +656,195 @@
      "items": [
       {
        "f": "Salt",
-       "b": "Water. Salt is made of charged particles that water can grip."
+       "b": "Water. Salt is made of charged particles that water can grip.",
+       "img": {
+        "src": "media/cards/dissolving-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sugar",
-       "b": "Water. Sugar has many spots that water can hold on to."
+       "b": "Water. Sugar has many spots that water can hold on to.",
+       "img": {
+        "src": "media/cards/dissolving-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Coconut oil",
-       "b": "Oil. It mixes with other oils and fats, and floats on water."
+       "b": "Oil. It mixes with other oils and fats, and floats on water.",
+       "img": {
+        "src": "media/cards/dissolving-L4-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ghee",
-       "b": "Oil. It is a fat, so it mixes with oil and floats on water."
+       "b": "Oil. It is a fat, so it mixes with oil and floats on water.",
+       "img": {
+        "src": "media/cards/dissolving-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The yellow colour of turmeric",
-       "b": "Oil. It dissolves in oil far better than in water."
+       "b": "Oil. It dissolves in oil far better than in water.",
+       "img": {
+        "src": "media/cards/dissolving-L4-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The heat of red chilli",
-       "b": "Oil. The hot chemical dissolves in fat, which is why curd helps more than water."
+       "b": "Oil. The hot chemical dissolves in fat, which is why curd helps more than water.",
+       "img": {
+        "src": "media/cards/dissolving-L4-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Food colour for cakes",
-       "b": "Water. In oil it stays in tiny beads."
+       "b": "Water. In oil it stays in tiny beads.",
+       "img": {
+        "src": "media/cards/dissolving-L4-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The red colour of beetroot",
-       "b": "Water. It dissolves well in water and washes out of cloth."
+       "b": "Water. It dissolves well in water and washes out of cloth.",
+       "img": {
+        "src": "media/cards/dissolving-L4-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The orange colour of carrot",
-       "b": "Oil. This colour is carotene, which dissolves in fat."
+       "b": "Oil. This colour is carotene, which dissolves in fat.",
+       "img": {
+        "src": "media/cards/dissolving-L4-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Camphor",
-       "b": "Oil. It dissolves in coconut oil, and hardly dissolves in water."
+       "b": "Oil. It dissolves in coconut oil, and hardly dissolves in water.",
+       "img": {
+        "src": "media/cards/dissolving-L4-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Candle wax",
-       "b": "Oil. Warm oil can dissolve it, but water cannot."
+       "b": "Oil. Warm oil can dissolve it, but water cannot.",
+       "img": {
+        "src": "media/cards/dissolving-L4-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Honey",
-       "b": "Water. It is mostly sugar, and it mixes into water when you stir."
+       "b": "Water. It is mostly sugar, and it mixes into water when you stir.",
+       "img": {
+        "src": "media/cards/dissolving-L4-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Baking soda",
-       "b": "Water. It dissolves, though not as much as sugar."
+       "b": "Water. It dissolves, though not as much as sugar.",
+       "img": {
+        "src": "media/cards/dissolving-L4-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Instant coffee",
-       "b": "Water. The water turns brown and clear."
+       "b": "Water. The water turns brown and clear.",
+       "img": {
+        "src": "media/cards/dissolving-L4-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Vinegar",
-       "b": "Water. It mixes into water completely."
+       "b": "Water. It mixes into water completely.",
+       "img": {
+        "src": "media/cards/dissolving-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Butter",
-       "b": "Oil. It is a fat, so it dissolves in other fats and not in water."
+       "b": "Oil. It is a fat, so it dissolves in other fats and not in water.",
+       "img": {
+        "src": "media/cards/dissolving-L4-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sand",
-       "b": "Neither. It sinks in both."
+       "b": "Neither. It sinks in both.",
+       "img": {
+        "src": "media/cards/dissolving-L4-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Chalk",
-       "b": "Neither. A very tiny amount dissolves in water, but you cannot see it."
+       "b": "Neither. A very tiny amount dissolves in water, but you cannot see it.",
+       "img": {
+        "src": "media/cards/dissolving-L4-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An iron nail",
-       "b": "Neither. It stays whole in water and in oil."
+       "b": "Neither. It stays whole in water and in oil.",
+       "img": {
+        "src": "media/cards/dissolving-L4-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rice grains",
-       "b": "Neither. They sink in both."
+       "b": "Neither. They sink in both.",
+       "img": {
+        "src": "media/cards/dissolving-L4-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plastic bead",
-       "b": "Neither. It sinks or floats in both and does not dissolve."
+       "b": "Neither. It sinks or floats in both and does not dissolve.",
+       "img": {
+        "src": "media/cards/dissolving-L4-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Soap",
-       "b": "Both. Its head dissolves in water and its tail grips oil."
+       "b": "Both. Its head dissolves in water and its tail grips oil.",
+       "img": {
+        "src": "media/cards/dissolving-L4-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Hand sanitiser (alcohol)",
-       "b": "Both. It mixes with water and also dissolves many oily things."
+       "b": "Both. It mixes with water and also dissolves many oily things.",
+       "img": {
+        "src": "media/cards/dissolving-L4-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mud",
-       "b": "Neither. Mud does not dissolve. It makes the water cloudy, and then it settles to the bottom."
+       "b": "Neither. Mud does not dissolve. It makes the water cloudy, and then it settles to the bottom.",
+       "img": {
+        "src": "media/cards/dissolving-L4-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

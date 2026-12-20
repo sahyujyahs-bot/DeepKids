@@ -1408,7 +1408,11 @@
       },
       {
        "f": "Radio waves bend easily round hills and buildings.",
-       "b": "Wave. Waves bend round obstacles, and long waves bend most."
+       "b": "Wave. Waves bend round obstacles, and long waves bend most.",
+       "img": {
+        "src": "media/cards/light-wave-or-packet-L4-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A very small lamp's shadow has a faint fringe of light creeping into it.",

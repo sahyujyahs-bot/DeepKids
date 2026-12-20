@@ -1327,7 +1327,11 @@
      "items": [
       {
        "f": "Helium, used in party balloons",
-       "b": "About minus 272, and only when squeezed hard. In the open it stays liquid down to the coldest temperature there is."
+       "b": "About minus 272, and only when squeezed hard. In the open it stays liquid down to the coldest temperature there is.",
+       "img": {
+        "src": "media/cards/melting-and-solidifying-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Oxygen, the part of air we breathe in",
@@ -1339,23 +1343,43 @@
       },
       {
        "f": "The alcohol in hand sanitiser",
-       "b": "Minus 114"
+       "b": "Minus 114",
+       "img": {
+        "src": "media/cards/melting-and-solidifying-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mercury, the silver liquid in old thermometers",
-       "b": "Minus 39"
+       "b": "Minus 39",
+       "img": {
+        "src": "media/cards/melting-and-solidifying-L4-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sea water, as ice",
-       "b": "About minus 2. The salt lowers it."
+       "b": "About minus 2. The salt lowers it.",
+       "img": {
+        "src": "media/cards/melting-and-solidifying-L4-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ice, made from plain water",
-       "b": "0"
+       "b": "0",
+       "img": {
+        "src": "media/cards/melting-and-solidifying-L4-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Coconut oil",
-       "b": "About 24"
+       "b": "About 24",
+       "img": {
+        "src": "media/cards/melting-and-solidifying-L4-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Gallium, a metal",
@@ -1363,15 +1387,27 @@
       },
       {
        "f": "Ghee",
-       "b": "From about 28 to about 40. Ghee is a mixture, so it melts bit by bit. Any place between coconut oil and candle wax is right."
+       "b": "From about 28 to about 40. Ghee is a mixture, so it melts bit by bit. Any place between coconut oil and candle wax is right.",
+       "img": {
+        "src": "media/cards/melting-and-solidifying-L4-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Candle wax",
-       "b": "About 60"
+       "b": "About 60",
+       "img": {
+        "src": "media/cards/melting-and-solidifying-L4-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sulphur, a yellow solid",
-       "b": "115"
+       "b": "115",
+       "img": {
+        "src": "media/cards/melting-and-solidifying-L4-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tin, used to join wires",
@@ -1379,23 +1415,43 @@
       },
       {
        "f": "Lead, the metal in car batteries",
-       "b": "327"
+       "b": "327",
+       "img": {
+        "src": "media/cards/melting-and-solidifying-L4-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Zinc, the coating on iron buckets",
-       "b": "420"
+       "b": "420",
+       "img": {
+        "src": "media/cards/melting-and-solidifying-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Aluminium, as in foil",
-       "b": "660"
+       "b": "660",
+       "img": {
+        "src": "media/cards/melting-and-solidifying-L4-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Window glass",
-       "b": "No exact melting point. It softens from about 600 to 1,000. Any place between zinc and gold is right. Say why it has no single place."
+       "b": "No exact melting point. It softens from about 600 to 1,000. Any place between zinc and gold is right. Say why it has no single place.",
+       "img": {
+        "src": "media/cards/melting-and-solidifying-L4-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Table salt, heated alone",
-       "b": "801"
+       "b": "801",
+       "img": {
+        "src": "media/cards/melting-and-solidifying-L4-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Silver",
@@ -1403,23 +1459,43 @@
       },
       {
        "f": "Gold",
-       "b": "1,064"
+       "b": "1,064",
+       "img": {
+        "src": "media/cards/melting-and-solidifying-L4-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Copper",
-       "b": "1,085"
+       "b": "1,085",
+       "img": {
+        "src": "media/cards/melting-and-solidifying-L4-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Iron",
-       "b": "1,538"
+       "b": "1,538",
+       "img": {
+        "src": "media/cards/melting-and-solidifying-L4-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sand (quartz)",
-       "b": "About 1,700"
+       "b": "About 1,700",
+       "img": {
+        "src": "media/cards/melting-and-solidifying-L4-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tungsten, the wire in old light bulbs",
-       "b": "3,422, the highest of any metal"
+       "b": "3,422, the highest of any metal",
+       "img": {
+        "src": "media/cards/melting-and-solidifying-L4-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

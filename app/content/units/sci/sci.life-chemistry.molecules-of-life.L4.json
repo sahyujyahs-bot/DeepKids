@@ -1325,91 +1325,179 @@
      "items": [
       {
        "f": "cooked rice",
-       "b": "Starch. Rice is mostly starch, a chain of glucose units."
+       "b": "Starch. Rice is mostly starch, a chain of glucose units.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "atta (wheat flour)",
-       "b": "Starch. Wheat is a seed packed with starch, with some protein."
+       "b": "Starch. Wheat is a seed packed with starch, with some protein.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a boiled potato",
-       "b": "Starch. A potato is an underground store of starch."
+       "b": "Starch. A potato is an underground store of starch.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L4-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "sago pearls (javvarisi)",
-       "b": "Starch. Sago is pure starch from tapioca roots."
+       "b": "Starch. Sago is pure starch from tapioca roots.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a raw green banana",
-       "b": "Starch. A green banana is full of starch, which turns to sugar as the banana ripens."
+       "b": "Starch. A green banana is full of starch, which turns to sugar as the banana ripens.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L4-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "ragi flour",
-       "b": "Starch. Ragi is a seed with starch as its largest share."
+       "b": "Starch. Ragi is a seed with starch as its largest share.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L4-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "toor dal",
-       "b": "Starch. Surprise: dal has more starch than protein, though it has much more protein than rice."
+       "b": "Starch. Surprise: dal has more starch than protein, though it has much more protein than rice.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L4-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "besan (chickpea flour)",
-       "b": "Starch. Chana is a pulse with more starch than protein."
+       "b": "Starch. Chana is a pulse with more starch than protein.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L4-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "ghee",
-       "b": "Fat. Ghee is almost all fat."
+       "b": "Fat. Ghee is almost all fat.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L4-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "coconut oil",
-       "b": "Fat. Oil is a liquid fat."
+       "b": "Fat. Oil is a liquid fat.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L4-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "groundnuts",
-       "b": "Fat. The groundnut is a seed that stores oil, with protein second and little starch."
+       "b": "Fat. The groundnut is a seed that stores oil, with protein second and little starch.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L4-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "sesame seeds",
-       "b": "Fat. Sesame seeds hold more oil than anything else."
+       "b": "Fat. Sesame seeds hold more oil than anything else.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L4-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "cashew nuts",
-       "b": "Fat. Cashews hold more fat than starch or protein."
+       "b": "Fat. Cashews hold more fat than starch or protein.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L4-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "fresh coconut",
-       "b": "Fat. Coconut kernel holds more fat than starch or protein."
+       "b": "Fat. Coconut kernel holds more fat than starch or protein.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L4-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "butter",
-       "b": "Fat. Butter is mostly fat with a little water."
+       "b": "Fat. Butter is mostly fat with a little water.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "soya chunks",
-       "b": "Protein. Dried soya chunks hold more protein than anything else."
+       "b": "Protein. Dried soya chunks hold more protein than anything else.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L4-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "egg white",
-       "b": "Protein. Egg white is water with protein and almost nothing else."
+       "b": "Protein. Egg white is water with protein and almost nothing else.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L4-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "whole soya beans",
-       "b": "Protein. Soya beans are a pulse with a very high protein share."
+       "b": "Protein. Soya beans are a pulse with a very high protein share.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L4-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "tofu",
-       "b": "Protein. Tofu is soya protein set in water."
+       "b": "Protein. Tofu is soya protein set in water.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L4-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "boiled egg (a close call)",
-       "b": "Close call: protein and fat are nearly level. Either answer scores if you give a good reason."
+       "b": "Close call: protein and fat are nearly level. Either answer scores if you give a good reason.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L4-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "cow's milk (a close call)",
-       "b": "Close call: milk is mostly water, with milk sugar, fat and protein in small and similar shares. Any of the three scores with a good reason."
+       "b": "Close call: milk is mostly water, with milk sugar, fat and protein in small and similar shares. Any of the three scores with a good reason.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L4-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "whole milk powder (a close call)",
-       "b": "Close call: milk powder holds milk sugar, protein and fat in similar large shares. Any of the three scores with a good reason."
+       "b": "Close call: milk powder holds milk sugar, protein and fat in similar large shares. Any of the three scores with a good reason.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L4-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

@@ -591,27 +591,51 @@
      "items": [
       {
        "f": "BRIGHT SUN. Every tree takes 3 sugar tokens.",
-       "b": "Strong light makes photosynthesis fast, so the leaves make a lot of sugar."
+       "b": "Strong light makes photosynthesis fast, so the leaves make a lot of sugar.",
+       "img": {
+        "src": "media/cards/what-plants-need-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "BRIGHT SUN. Every tree takes 3 sugar tokens.",
-       "b": "Strong light makes photosynthesis fast, so the leaves make a lot of sugar."
+       "b": "Strong light makes photosynthesis fast, so the leaves make a lot of sugar.",
+       "img": {
+        "src": "media/cards/what-plants-need-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "BRIGHT SUN. Every tree takes 3 sugar tokens.",
-       "b": "Strong light makes photosynthesis fast, so the leaves make a lot of sugar."
+       "b": "Strong light makes photosynthesis fast, so the leaves make a lot of sugar.",
+       "img": {
+        "src": "media/cards/what-plants-need-L4-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "CLOUDY. Every tree takes 1 sugar token.",
-       "b": "Dim light means slow photosynthesis, so only a little sugar is made."
+       "b": "Dim light means slow photosynthesis, so only a little sugar is made.",
+       "img": {
+        "src": "media/cards/what-plants-need-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "CLOUDY. Every tree takes 1 sugar token.",
-       "b": "Dim light means slow photosynthesis, so only a little sugar is made."
+       "b": "Dim light means slow photosynthesis, so only a little sugar is made.",
+       "img": {
+        "src": "media/cards/what-plants-need-L4-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "GOOD RAIN. Every tree takes 2 sugar tokens.",
-       "b": "Water is no longer short, and there is enough light, so the leaves make a fair amount of sugar."
+       "b": "Water is no longer short, and there is enough light, so the leaves make a fair amount of sugar.",
+       "img": {
+        "src": "media/cards/what-plants-need-L4-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "HOT DRY SPELL. Every tree takes 2 sugar tokens. The fungus pays 1 mineral token of their choice to the pile.",

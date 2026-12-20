@@ -527,7 +527,11 @@
      "items": [
       {
        "f": "Only humans make tools.",
-       "b": "OTHERS DO IT TOO. Chimpanzees strip twigs to fish for termites and fray stems into brushes. Jane Goodall saw the first case at Gombe in 1960."
+       "b": "OTHERS DO IT TOO. Chimpanzees strip twigs to fish for termites and fray stems into brushes. Jane Goodall saw the first case at Gombe in 1960.",
+       "img": {
+        "src": "media/cards/closest-cousins-L5-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Only humans have traditions that differ from one group to the next.",
@@ -579,7 +583,11 @@
       },
       {
        "f": "Only humans cook their food.",
-       "b": "NOT SEEN IN OTHER APES SO FAR. No wild ape makes fire, keeps a fire going or cooks."
+       "b": "NOT SEEN IN OTHER APES SO FAR. No wild ape makes fire, keeps a fire going or cooks.",
+       "img": {
+        "src": "media/cards/closest-cousins-L5-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Only humans build on each other's inventions, until no one person could have invented the result.",

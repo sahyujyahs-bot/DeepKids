@@ -1015,7 +1015,11 @@
       },
       {
        "f": "A navigation satellite's clock, counting both effects together.",
-       "b": "Runs fast. The height effect of 45 beats the speed effect of 7, so the net gain is about 38 millionths of a second a day."
+       "b": "Runs fast. The height effect of 45 beats the speed effect of 7, so the net gain is about 38 millionths of a second a day.",
+       "img": {
+        "src": "media/cards/relativity-L4-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The clock at the top of the Tokyo Skytree, compared with the clock at its foot.",

@@ -633,15 +633,27 @@
      "items": [
       {
        "f": "I saw her duck.",
-       "b": "Reading 1: I saw her pet duck. Reading 2: I saw her bend down quickly."
+       "b": "Reading 1: I saw her pet duck. Reading 2: I saw her bend down quickly.",
+       "img": {
+        "src": "media/cards/perception-L4-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "She hit the boy with the umbrella.",
-       "b": "Reading 1: She used an umbrella to hit him. Reading 2: She hit the boy who was holding the umbrella."
+       "b": "Reading 1: She used an umbrella to hit him. Reading 2: She hit the boy who was holding the umbrella.",
+       "img": {
+        "src": "media/cards/perception-L4-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Meena saw the girl with the binoculars.",
-       "b": "Reading 1: Meena used binoculars to see the girl. Reading 2: The girl was the one holding the binoculars."
+       "b": "Reading 1: Meena used binoculars to see the girl. Reading 2: The girl was the one holding the binoculars.",
+       "img": {
+        "src": "media/cards/perception-L4-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Let's eat Paati!",
@@ -649,7 +661,11 @@
       },
       {
        "f": "The chicken is ready to eat.",
-       "b": "Reading 1: The cooked chicken is ready to be eaten. Reading 2: The live chicken is hungry and ready to have her own food."
+       "b": "Reading 1: The cooked chicken is ready to be eaten. Reading 2: The live chicken is hungry and ready to have her own food.",
+       "img": {
+        "src": "media/cards/perception-L4-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Visiting relatives can be tiring.",
@@ -657,7 +673,11 @@
       },
       {
        "f": "Flying planes can be dangerous.",
-       "b": "Reading 1: Flying a plane can be dangerous. Reading 2: Planes that are flying can be dangerous."
+       "b": "Reading 1: Flying a plane can be dangerous. Reading 2: Planes that are flying can be dangerous.",
+       "img": {
+        "src": "media/cards/perception-L4-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The old man the boat.",
@@ -673,11 +693,19 @@
       },
       {
        "f": "We walked to the bank.",
-       "b": "Reading 1: the edge of a river. Reading 2: a place that keeps money."
+       "b": "Reading 1: the edge of a river. Reading 2: a place that keeps money.",
+       "img": {
+        "src": "media/cards/perception-L4-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "I cannot find the glasses.",
-       "b": "Reading 1: spectacles. Reading 2: drinking glasses."
+       "b": "Reading 1: spectacles. Reading 2: drinking glasses.",
+       "img": {
+        "src": "media/cards/perception-L4-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

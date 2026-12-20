@@ -611,11 +611,19 @@
      "items": [
       {
        "f": "Leaves rustling gently",
-       "b": "About 20 decibels. Very faint, close to the quietest sound a young person can hear. Safe all day."
+       "b": "About 20 decibels. Very faint, close to the quietest sound a young person can hear. Safe all day.",
+       "img": {
+        "src": "media/cards/hearing-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A wall clock ticking in a quiet room",
-       "b": "About 30 decibels. Safe all day."
+       "b": "About 30 decibels. Safe all day.",
+       "img": {
+        "src": "media/cards/hearing-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A whisper",
@@ -623,19 +631,35 @@
       },
       {
        "f": "A quiet bedroom at night",
-       "b": "About 35 decibels. Safe all day."
+       "b": "About 35 decibels. Safe all day.",
+       "img": {
+        "src": "media/cards/hearing-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A refrigerator humming",
-       "b": "About 40 decibels. Safe all day."
+       "b": "About 40 decibels. Safe all day.",
+       "img": {
+        "src": "media/cards/hearing-L4-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mosquito buzzing near your ear",
-       "b": "About 40 decibels. Safe all day, though it is annoying."
+       "b": "About 40 decibels. Safe all day, though it is annoying.",
+       "img": {
+        "src": "media/cards/hearing-L4-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Birds singing in a garden",
-       "b": "About 45 decibels. Safe all day."
+       "b": "About 45 decibels. Safe all day.",
+       "img": {
+        "src": "media/cards/hearing-L4-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "People talking quietly",
@@ -643,7 +667,11 @@
       },
       {
        "f": "A tap running into a steel bucket",
-       "b": "About 55 decibels. Safe all day."
+       "b": "About 55 decibels. Safe all day.",
+       "img": {
+        "src": "media/cards/hearing-L4-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A normal conversation",
@@ -663,47 +691,91 @@
       },
       {
        "f": "A busy city street",
-       "b": "About 80 decibels. Safe for many hours, but it is wise to take quiet breaks."
+       "b": "About 80 decibels. Safe for many hours, but it is wise to take quiet breaks.",
+       "img": {
+        "src": "media/cards/hearing-L4-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mixer-grinder running",
-       "b": "About 85 decibels. The safe time is about 8 hours. Louder than this and the safe time shrinks."
+       "b": "About 85 decibels. The safe time is about 8 hours. Louder than this and the safe time shrinks.",
+       "img": {
+        "src": "media/cards/hearing-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A hair dryer on full",
-       "b": "About 90 decibels. The safe time is about 2 and a half hours."
+       "b": "About 90 decibels. The safe time is about 2 and a half hours.",
+       "img": {
+        "src": "media/cards/hearing-L4-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A motorbike passing close by",
-       "b": "About 95 decibels. The safe time is about 45 minutes."
+       "b": "About 95 decibels. The safe time is about 45 minutes.",
+       "img": {
+        "src": "media/cards/hearing-L4-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A roaring crowd in a cricket stadium",
-       "b": "About 100 decibels. The safe time is about 15 minutes."
+       "b": "About 100 decibels. The safe time is about 15 minutes.",
+       "img": {
+        "src": "media/cards/hearing-L4-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Headphones turned up full",
-       "b": "About 105 decibels. The safe time is about 5 minutes. Turn them down."
+       "b": "About 105 decibels. The safe time is about 5 minutes. Turn them down.",
+       "img": {
+        "src": "media/cards/hearing-L4-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A loudspeaker at a wedding, standing near it",
-       "b": "About 110 decibels. The safe time is about 1 and a half minutes."
+       "b": "About 110 decibels. The safe time is about 1 and a half minutes.",
+       "img": {
+        "src": "media/cards/hearing-L4-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Thunder very close overhead",
-       "b": "About 115 decibels. A short peal, but loud enough to hurt."
+       "b": "About 115 decibels. A short peal, but loud enough to hurt.",
+       "img": {
+        "src": "media/cards/hearing-L4-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An ambulance siren close by",
-       "b": "About 120 decibels. Harm in seconds. Move away."
+       "b": "About 120 decibels. Harm in seconds. Move away.",
+       "img": {
+        "src": "media/cards/hearing-L4-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A jet plane taking off nearby",
-       "b": "About 130 decibels. Can hurt at once."
+       "b": "About 130 decibels. Can hurt at once.",
+       "img": {
+        "src": "media/cards/hearing-L4-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A firecracker going off close by",
-       "b": "About 140 decibels. Can hurt at once and cause lasting damage."
+       "b": "About 140 decibels. Can hurt at once and cause lasting damage.",
+       "img": {
+        "src": "media/cards/hearing-L4-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

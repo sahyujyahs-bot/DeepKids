@@ -453,7 +453,11 @@
      "items": [
       {
        "f": "Cactus: spines where other plants have flat leaves",
-       "b": "Problem: losing water in hot, dry air. A spine has very little surface, so little water escapes. Spines also keep thirsty animals away."
+       "b": "Problem: losing water in hot, dry air. A spine has very little surface, so little water escapes. Spines also keep thirsty animals away.",
+       "img": {
+        "src": "media/cards/natural-selection-L5-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cactus: a thick green stem with a waxy skin",
@@ -461,11 +465,19 @@
       },
       {
        "f": "Camel: a hump of fat",
-       "b": "Problem: weeks with little food in the desert. The hump is a food store. It holds fat, not water."
+       "b": "Problem: weeks with little food in the desert. The hump is a food store. It holds fat, not water.",
+       "img": {
+        "src": "media/cards/natural-selection-L5-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Camel: wide, flat feet",
-       "b": "Problem: sinking into soft sand. A wide foot spreads the camel's weight over more sand."
+       "b": "Problem: sinking into soft sand. A wide foot spreads the camel's weight over more sand.",
+       "img": {
+        "src": "media/cards/natural-selection-L5-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Khejri tree of the Thar: roots that go many metres down",
@@ -473,19 +485,35 @@
       },
       {
        "f": "Lotus: big flat leaves that float",
-       "b": "Problem: getting sunlight when you grow in a pond. Floating leaves lie on top of the water, in full light."
+       "b": "Problem: getting sunlight when you grow in a pond. Floating leaves lie on top of the water, in full light.",
+       "img": {
+        "src": "media/cards/natural-selection-L5-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lotus: stalks full of air channels",
-       "b": "Problem: no air in pond mud. The channels carry air down to the roots."
+       "b": "Problem: no air in pond mud. The channels carry air down to the roots.",
+       "img": {
+        "src": "media/cards/natural-selection-L5-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fish: gills",
-       "b": "Problem: breathing under water. Gills take in the oxygen that is dissolved in water."
+       "b": "Problem: breathing under water. Gills take in the oxygen that is dissolved in water.",
+       "img": {
+        "src": "media/cards/natural-selection-L5-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Duck: webbed feet",
-       "b": "Problem: pushing against water. A webbed foot is a wide paddle."
+       "b": "Problem: pushing against water. A webbed foot is a wide paddle.",
+       "img": {
+        "src": "media/cards/natural-selection-L5-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mangrove tree of the Sundarbans: roots that stick up out of the mud",
@@ -493,7 +521,11 @@
       },
       {
        "f": "Deodar: a cone shape with sloping branches",
-       "b": "Problem: heavy snow that breaks branches. Snow slides off the slope."
+       "b": "Problem: heavy snow that breaks branches. Snow slides off the slope.",
+       "img": {
+        "src": "media/cards/natural-selection-L5-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fir: thin needles with a waxy coat",
@@ -513,19 +545,35 @@
       },
       {
        "f": "Tiger: eyes at the front of the head",
-       "b": "Problem: judging the distance to prey. Two eyes facing the same way let a predator judge distance well."
+       "b": "Problem: judging the distance to prey. Two eyes facing the same way let a predator judge distance well.",
+       "img": {
+        "src": "media/cards/natural-selection-L5-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tiger: stripes",
-       "b": "Problem: getting close without being seen. Stripes break up the tiger's outline in tall grass and shade."
+       "b": "Problem: getting close without being seen. Stripes break up the tiger's outline in tall grass and shade.",
+       "img": {
+        "src": "media/cards/natural-selection-L5-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cobra: venom",
-       "b": "Problem: prey that fights back or runs. Venom stops prey quickly."
+       "b": "Problem: prey that fights back or runs. Venom stops prey quickly.",
+       "img": {
+        "src": "media/cards/natural-selection-L5-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Spider: a sticky web",
-       "b": "Problem: catching insects who fly. The web traps them, so the spider need not chase."
+       "b": "Problem: catching insects who fly. The web traps them, so the spider need not chase.",
+       "img": {
+        "src": "media/cards/natural-selection-L5-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Chital deer: eyes at the sides of the head",
@@ -537,7 +585,11 @@
       },
       {
        "f": "Indian star tortoise: a hard shell",
-       "b": "Problem: teeth and claws. The tortoise pulls head and legs inside the shell."
+       "b": "Problem: teeth and claws. The tortoise pulls head and legs inside the shell.",
+       "img": {
+        "src": "media/cards/natural-selection-L5-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Common mormon butterfly: many females look like the bad-tasting common rose",

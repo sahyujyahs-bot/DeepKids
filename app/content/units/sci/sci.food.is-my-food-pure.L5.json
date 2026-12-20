@@ -1253,7 +1253,11 @@
      "items": [
       {
        "f": "Sugar. The seller secretly mixed in chalk powder.",
-       "b": "Catches it: the glass of water. Sugar dissolves and the chalk stays as a white cloud and then a white layer. Also: a laboratory, but a home test is enough."
+       "b": "Catches it: the glass of water. Sugar dissolves and the chalk stays as a white cloud and then a white layer. Also: a laboratory, but a home test is enough.",
+       "img": {
+        "src": "media/cards/is-my-food-pure-L5-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tea leaves. The seller secretly dried food colour onto old leaves.",
@@ -1277,7 +1281,11 @@
       },
       {
        "f": "Coffee powder. The seller secretly mixed in chicory.",
-       "b": "Catches it: the glass of water. Coffee floats for a while, and chicory sinks quickly and leaves brown trails."
+       "b": "Catches it: the glass of water. Coffee floats for a while, and chicory sinks quickly and leaves brown trails.",
+       "img": {
+        "src": "media/cards/is-my-food-pure-L5-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Milk. The seller secretly added half as much water.",
@@ -1293,7 +1301,11 @@
       },
       {
        "f": "Paneer. The seller secretly mixed in starch.",
-       "b": "Catches it: the iodine drop. Starch turns blue-black. The iodine is used by a grown-up and the paneer is never eaten after the test."
+       "b": "Catches it: the iodine drop. Starch turns blue-black. The iodine is used by a grown-up and the paneer is never eaten after the test.",
+       "img": {
+        "src": "media/cards/is-my-food-pure-L5-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Toor dal. The seller secretly mixed in kesari dal.",
@@ -1309,7 +1321,11 @@
       },
       {
        "f": "Honey. The seller secretly mixed in sugar syrup.",
-       "b": "No home test is sure. The drop-in-water test checks only thickness, and a thick syrup passes. In 2020 most failing samples had passed the usual tests. Only a laboratory can tell."
+       "b": "No home test is sure. The drop-in-water test checks only thickness, and a thick syrup passes. In 2020 most failing samples had passed the usual tests. Only a laboratory can tell.",
+       "img": {
+        "src": "media/cards/is-my-food-pure-L5-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Milk powder. The seller secretly added melamine to fool a protein test.",
@@ -1321,15 +1337,27 @@
       },
       {
        "f": "Turmeric. The seller added nothing at all.",
-       "b": "Clean card. Any test says 'nothing found by this test'. Say those words. 'Pure' loses points, because the test cannot know what was never added or what it cannot see."
+       "b": "Clean card. Any test says 'nothing found by this test'. Say those words. 'Pure' loses points, because the test cannot know what was never added or what it cannot see.",
+       "img": {
+        "src": "media/cards/is-my-food-pure-L5-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sugar. The seller added nothing at all.",
-       "b": "Clean card. Any test says 'nothing found by this test'. Say those words. 'Pure' loses points."
+       "b": "Clean card. Any test says 'nothing found by this test'. Say those words. 'Pure' loses points.",
+       "img": {
+        "src": "media/cards/is-my-food-pure-L5-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Milk. The seller added nothing at all.",
-       "b": "Clean card. Any test says 'nothing found by this test'. Say those words. 'Pure' loses points. Milk is still a mixture of water, fat, protein and sugar."
+       "b": "Clean card. Any test says 'nothing found by this test'. Say those words. 'Pure' loses points. Milk is still a mixture of water, fat, protein and sugar.",
+       "img": {
+        "src": "media/cards/is-my-food-pure-L5-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

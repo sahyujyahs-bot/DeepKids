@@ -588,31 +588,59 @@
      "items": [
       {
        "f": "BRIGHT SUNNY DAY. Each plant adds 2 oxygen.",
-       "b": "Strong light makes photosynthesis fast. Plants and algae make a lot of oxygen."
+       "b": "Strong light makes photosynthesis fast. Plants and algae make a lot of oxygen.",
+       "img": {
+        "src": "media/cards/photosynthesis-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "BRIGHT SUNNY DAY. Each plant adds 2 oxygen.",
-       "b": "Strong light makes photosynthesis fast. Plants and algae make a lot of oxygen."
+       "b": "Strong light makes photosynthesis fast. Plants and algae make a lot of oxygen.",
+       "img": {
+        "src": "media/cards/photosynthesis-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "BRIGHT SUNNY DAY. Each plant adds 2 oxygen.",
-       "b": "Strong light makes photosynthesis fast. Plants and algae make a lot of oxygen."
+       "b": "Strong light makes photosynthesis fast. Plants and algae make a lot of oxygen.",
+       "img": {
+        "src": "media/cards/photosynthesis-L4-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "BRIGHT SUNNY DAY. Each plant adds 2 oxygen.",
-       "b": "Strong light makes photosynthesis fast. Plants and algae make a lot of oxygen."
+       "b": "Strong light makes photosynthesis fast. Plants and algae make a lot of oxygen.",
+       "img": {
+        "src": "media/cards/photosynthesis-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "CLOUDY DAY. Each plant adds only 1 oxygen.",
-       "b": "Dim light slows photosynthesis. The plants make less oxygen than on a sunny day."
+       "b": "Dim light slows photosynthesis. The plants make less oxygen than on a sunny day.",
+       "img": {
+        "src": "media/cards/photosynthesis-L4-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "CLOUDY DAY. Each plant adds only 1 oxygen.",
-       "b": "Dim light slows photosynthesis. The plants make less oxygen than on a sunny day."
+       "b": "Dim light slows photosynthesis. The plants make less oxygen than on a sunny day.",
+       "img": {
+        "src": "media/cards/photosynthesis-L4-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "CLOUDY DAY. Each plant adds only 1 oxygen.",
-       "b": "Dim light slows photosynthesis. The plants make less oxygen than on a sunny day."
+       "b": "Dim light slows photosynthesis. The plants make less oxygen than on a sunny day.",
+       "img": {
+        "src": "media/cards/photosynthesis-L4-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "DARK RAINY DAY. The whole pond adds just 1 oxygen, however many plants it has.",
@@ -810,7 +838,11 @@
       },
       {
        "f": "A fish in a pond at midnight.",
-       "b": "Respiration only. The fish uses oxygen from the water through her gills."
+       "b": "Respiration only. The fish uses oxygen from the water through her gills.",
+       "img": {
+        "src": "media/cards/photosynthesis-L4-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Green algae in a pond at two in the afternoon, in strong sun.",
@@ -818,7 +850,11 @@
       },
       {
        "f": "A mushroom growing on an old log.",
-       "b": "Respiration only. Mushrooms are fungi. They have no chlorophyll and feed on the log."
+       "b": "Respiration only. Mushrooms are fungi. They have no chlorophyll and feed on the log.",
+       "img": {
+        "src": "media/cards/photosynthesis-L4-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Moong seeds sprouting in a dark box, pale yellow.",
@@ -830,7 +866,11 @@
       },
       {
        "f": "A cyanobacterium floating in sunny sea water.",
-       "b": "Both. Cyanobacteria are tiny living things with chlorophyll. They do photosynthesis and respiration."
+       "b": "Both. Cyanobacteria are tiny living things with chlorophyll. They do photosynthesis and respiration.",
+       "img": {
+        "src": "media/cards/photosynthesis-L4-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A baby sleeping at night.",
@@ -842,15 +882,27 @@
       },
       {
        "f": "A potato in a dark sack.",
-       "b": "Respiration only, and very slow. The potato slowly spends their stored starch."
+       "b": "Respiration only, and very slow. The potato slowly spends their stored starch.",
+       "img": {
+        "src": "media/cards/photosynthesis-L4-g2-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bacterium in a heap of rotting leaves.",
-       "b": "Respiration only. The bacterium uses oxygen to break the leaves down for energy."
+       "b": "Respiration only. The bacterium uses oxygen to break the leaves down for energy.",
+       "img": {
+        "src": "media/cards/photosynthesis-L4-g2-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A dry chana seed in a packet.",
-       "b": "Almost nothing. A dry seed respires so slowly that they are nearly asleep. They wake up when they get water."
+       "b": "Almost nothing. A dry seed respires so slowly that they are nearly asleep. They wake up when they get water.",
+       "img": {
+        "src": "media/cards/photosynthesis-L4-g2-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A leaf under a thick cloud at the end of a rainy afternoon, at the compensation point.",
@@ -858,7 +910,11 @@
       },
       {
        "f": "A leaf of red amaranth in the sun.",
-       "b": "Both. A red leaf still has chlorophyll. Other colours hide the green."
+       "b": "Both. A red leaf still has chlorophyll. Other colours hide the green.",
+       "img": {
+        "src": "media/cards/photosynthesis-L4-g2-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A coral polyp in a sunny sea, with algae living inside her.",
@@ -866,7 +922,11 @@
       },
       {
        "f": "A marigold petal in the sun.",
-       "b": "Mostly respiration. A petal has little chlorophyll, so it makes very little sugar."
+       "b": "Mostly respiration. A petal has little chlorophyll, so it makes very little sugar.",
+       "img": {
+        "src": "media/cards/photosynthesis-L4-g2-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A chloroplast in a leaf cell in bright light.",
@@ -874,7 +934,11 @@
       },
       {
        "f": "A mitochondrion in one of your muscle cells.",
-       "b": "Respiration. The mitochondrion is where sugar is broken down with oxygen to release energy."
+       "b": "Respiration. The mitochondrion is where sugar is broken down with oxygen to release energy.",
+       "img": {
+        "src": "media/cards/photosynthesis-L4-g2-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A water plant and a fish in the same jar, with a black cloth over the jar.",

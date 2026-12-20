@@ -1523,11 +1523,19 @@
       },
       {
        "f": "SENSOR: A push button on a post",
-       "b": "Pair E, the sensor half."
+       "b": "Pair E, the sensor half.",
+       "img": {
+        "src": "media/cards/microcontrollers-L5-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "SENSOR: An invisible light beam across the doorway",
-       "b": "Pair F, the sensor half."
+       "b": "Pair F, the sensor half.",
+       "img": {
+        "src": "media/cards/microcontrollers-L5-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "SENSOR: A load cell under the floor",
@@ -1539,11 +1547,19 @@
       },
       {
        "f": "SENSOR: A heat sensor inside the fridge",
-       "b": "Pair I, the sensor half."
+       "b": "Pair I, the sensor half.",
+       "img": {
+        "src": "media/cards/microcontrollers-L5-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "SENSOR: A tiny microphone",
-       "b": "Pair J, the sensor half."
+       "b": "Pair J, the sensor half.",
+       "img": {
+        "src": "media/cards/microcontrollers-L5-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "SENSOR: A tilt sensor",

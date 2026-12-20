@@ -626,7 +626,11 @@
       },
       {
        "f": "Elephant. She eats grass, leaves, bark and fruit.",
-       "b": "Herbivore. An elephant eats about 150 kilograms of plants a day."
+       "b": "Herbivore. An elephant eats about 150 kilograms of plants a day.",
+       "img": {
+        "src": "media/cards/food-chains-L5-g2-0-01.jpg",
+        "credit": "Morten Ross, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Grasshopper. She eats the leaves of grasses and crops.",
@@ -634,15 +638,27 @@
       },
       {
        "f": "Rose-ringed parakeet. She eats fruit, seeds and grain.",
-       "b": "Herbivore. Fruit, seeds and grain are all parts of plants."
+       "b": "Herbivore. Fruit, seeds and grain are all parts of plants.",
+       "img": {
+        "src": "media/cards/food-chains-L5-g2-0-03.jpg",
+        "credit": "Sunny Joseph, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Tiger. She eats deer and wild pigs.",
-       "b": "Carnivore. She eats only other animals."
+       "b": "Carnivore. She eats only other animals.",
+       "img": {
+        "src": "media/cards/food-chains-L5-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Frog. She eats flies, mosquitoes and grasshoppers.",
-       "b": "Carnivore. Insects are animals, so an insect-eater is a carnivore."
+       "b": "Carnivore. Insects are animals, so an insect-eater is a carnivore.",
+       "img": {
+        "src": "media/cards/food-chains-L5-g2-0-05.jpg",
+        "credit": "Viral joshi, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "House cat. She eats mice, small birds and lizards.",
@@ -650,11 +666,19 @@
       },
       {
        "f": "Rat snake. He eats rats, frogs and lizards.",
-       "b": "Carnivore. He swallows his prey whole."
+       "b": "Carnivore. He swallows his prey whole.",
+       "img": {
+        "src": "media/cards/food-chains-L5-g2-0-07.jpg",
+        "credit": "Surabhi Srivastava, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Barn owl. She eats rats and mice.",
-       "b": "Carnivore. She hunts at night by listening."
+       "b": "Carnivore. She hunts at night by listening.",
+       "img": {
+        "src": "media/cards/food-chains-L5-g2-0-08.jpg",
+        "credit": "Chandu Bandi, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Human. We eat rice, dal, vegetables, fruit, milk, eggs, fish and meat.",
@@ -698,7 +722,11 @@
       },
       {
        "f": "Earthworm. She eats dead leaves in the soil.",
-       "b": "Decomposer box. She breaks dead leaves into small pieces, and fungi and bacteria finish the work."
+       "b": "Decomposer box. She breaks dead leaves into small pieces, and fungi and bacteria finish the work.",
+       "img": {
+        "src": "media/cards/food-chains-L5-g2-0-19.jpg",
+        "credit": "renjus box, CC BY, via iNaturalist"
+       }
       }
      ]
     },

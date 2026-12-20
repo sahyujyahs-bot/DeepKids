@@ -1818,7 +1818,11 @@
       },
       {
        "f": "An oval fruit covered in hooked spines",
-       "b": "Fur, feathers or cloth. The spines tangle in wool or hair, as with a cocklebur."
+       "b": "Fur, feathers or cloth. The spines tangle in wool or hair, as with a cocklebur.",
+       "img": {
+        "src": "media/cards/seed-dispersal-L4-g1-1-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A seed with a small oily lump on one end",

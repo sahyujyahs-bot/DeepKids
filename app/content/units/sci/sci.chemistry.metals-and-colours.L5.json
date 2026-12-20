@@ -1437,19 +1437,35 @@
      "items": [
       {
        "f": "The red of a ruby.",
-       "b": "Chromium, held strongly among six oxygen atoms in corundum."
+       "b": "Chromium, held strongly among six oxygen atoms in corundum.",
+       "img": {
+        "src": "media/cards/metals-and-colours-L5-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The green of an emerald.",
-       "b": "Chromium again, held more loosely in beryl. Same metal as the ruby."
+       "b": "Chromium again, held more loosely in beryl. Same metal as the ruby.",
+       "img": {
+        "src": "media/cards/metals-and-colours-L5-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The red of your blood.",
-       "b": "Iron, at the middle of a flat ring held by four nitrogen atoms."
+       "b": "Iron, at the middle of a flat ring held by four nitrogen atoms.",
+       "img": {
+        "src": "media/cards/metals-and-colours-L5-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The green of a mango leaf.",
-       "b": "Magnesium, at the middle of the same kind of ring."
+       "b": "Magnesium, at the middle of the same kind of ring.",
+       "img": {
+        "src": "media/cards/metals-and-colours-L5-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The blue of an octopus's blood when she is carrying oxygen.",
@@ -1461,7 +1477,11 @@
       },
       {
        "f": "The orange brown of rust on a gate.",
-       "b": "Iron, joined to oxygen and water."
+       "b": "Iron, joined to oxygen and water.",
+       "img": {
+        "src": "media/cards/metals-and-colours-L5-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The deep blue of copper sulphate crystals, seen in a photograph.",
@@ -1473,19 +1493,35 @@
       },
       {
        "f": "The blue of a sapphire.",
-       "b": "Iron and titanium together, in the same corundum that makes a ruby."
+       "b": "Iron and titanium together, in the same corundum that makes a ruby.",
+       "img": {
+        "src": "media/cards/metals-and-colours-L5-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The yellow of turmeric.",
-       "b": "No metal. A carbon based substance does this one."
+       "b": "No metal. A carbon based substance does this one.",
+       "img": {
+        "src": "media/cards/metals-and-colours-L5-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The deep red of beetroot.",
-       "b": "No metal. Another carbon based substance."
+       "b": "No metal. Another carbon based substance.",
+       "img": {
+        "src": "media/cards/metals-and-colours-L5-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The blue of old jeans.",
-       "b": "No metal. Indigo is a carbon based dye."
+       "b": "No metal. Indigo is a carbon based dye.",
+       "img": {
+        "src": "media/cards/metals-and-colours-L5-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The black of cloth dyed with kadukai and iron water.",

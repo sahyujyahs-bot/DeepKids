@@ -610,11 +610,19 @@
      "items": [
       {
        "f": "Dolphin, shark, cow",
-       "b": "Odd one out: shark. Dolphin and cow breathe air with lungs and feed their young on milk. The dolphin's flipper holds arm and finger bones. The shark is a fish with gills."
+       "b": "Odd one out: shark. Dolphin and cow breathe air with lungs and feed their young on milk. The dolphin's flipper holds arm and finger bones. The shark is a fish with gills.",
+       "img": {
+        "src": "media/cards/body-plans-L5-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Bat, sparrow, mouse",
-       "b": "Odd one out: sparrow. Bat and mouse have fur and feed their young on milk. A bat's wing is skin stretched over four long fingers. A sparrow's wing is feathers on a short, stiff hand."
+       "b": "Odd one out: sparrow. Bat and mouse have fur and feed their young on milk. A bat's wing is skin stretched over four long fingers. A sparrow's wing is feathers on a short, stiff hand.",
+       "img": {
+        "src": "media/cards/body-plans-L5-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Termite, ant, cockroach",
@@ -630,15 +638,27 @@
       },
       {
        "f": "Caecilian, earthworm, frog",
-       "b": "Odd one out: earthworm. A caecilian is an amphibian with no legs who lives in soil, for example in the Western Ghats. They have a skull, teeth and a backbone. An earthworm has none of these."
+       "b": "Odd one out: earthworm. A caecilian is an amphibian with no legs who lives in soil, for example in the Western Ghats. They have a skull, teeth and a backbone. An earthworm has none of these.",
+       "img": {
+        "src": "media/cards/body-plans-L5-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Spider, ant, scorpion",
-       "b": "Odd one out: ant. Spider and scorpion each have eight legs and no feelers. An ant has six legs and two feelers. All three are arthropods, but the spider and scorpion are closer."
+       "b": "Odd one out: ant. Spider and scorpion each have eight legs and no feelers. An ant has six legs and two feelers. All three are arthropods, but the spider and scorpion are closer.",
+       "img": {
+        "src": "media/cards/body-plans-L5-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Octopus, garden snail, jellyfish",
-       "b": "Odd one out: jellyfish. Octopus and snail are molluscs. Both have three cell layers and a tube gut. A jellyfish has two cell layers and a sac gut with one opening."
+       "b": "Odd one out: jellyfish. Octopus and snail are molluscs. Both have three cell layers and a tube gut. A jellyfish has two cell layers and a sac gut with one opening.",
+       "img": {
+        "src": "media/cards/body-plans-L5-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Swift, swallow, hummingbird",

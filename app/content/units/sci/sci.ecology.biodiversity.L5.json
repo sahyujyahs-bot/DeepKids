@@ -540,19 +540,35 @@
       },
       {
        "f": "An otter. Lives in squares A, F.",
-       "b": "Lives in 2 squares. She is lost only if both squares are cleared."
+       "b": "Lives in 2 squares. She is lost only if both squares are cleared.",
+       "img": {
+        "src": "media/cards/biodiversity-L5-g1-1-04.jpg",
+        "credit": "Laura Liedtke, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A brown frog. Lives in squares D, H.",
-       "b": "Lives in 2 squares. She is lost only if both squares are cleared."
+       "b": "Lives in 2 squares. She is lost only if both squares are cleared.",
+       "img": {
+        "src": "media/cards/biodiversity-L5-g1-1-05.jpg",
+        "credit": "Subash Jeyan, CC0, via iNaturalist"
+       }
       },
       {
        "f": "A rare orchid. Lives in square D.",
-       "b": "Lives in one square only. If square D is cleared, she is gone for ever."
+       "b": "Lives in one square only. If square D is cleared, she is gone for ever.",
+       "img": {
+        "src": "media/cards/biodiversity-L5-g1-1-06.jpg",
+        "credit": "Kishore, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A tree lizard. Lives in square D.",
-       "b": "Lives in one square only. If square D is cleared, she is gone for ever."
+       "b": "Lives in one square only. If square D is cleared, she is gone for ever.",
+       "img": {
+        "src": "media/cards/biodiversity-L5-g1-1-07.jpg",
+        "credit": "Devika M B, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A tiny blue frog. Lives in square D.",
@@ -560,15 +576,27 @@
       },
       {
        "f": "A macaque. Lives in square I.",
-       "b": "Lives in one square only. If square I is cleared, she is gone for ever."
+       "b": "Lives in one square only. If square I is cleared, she is gone for ever.",
+       "img": {
+        "src": "media/cards/biodiversity-L5-g1-1-09.jpg",
+        "credit": "Ahirbudhnyan M, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A hornbill. Lives in square F.",
-       "b": "Lives in one square only. If square F is cleared, she is gone for ever."
+       "b": "Lives in one square only. If square F is cleared, she is gone for ever.",
+       "img": {
+        "src": "media/cards/biodiversity-L5-g1-1-10.jpg",
+        "credit": "Meghaa, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A flying squirrel. Lives in square B.",
-       "b": "Lives in one square only. If square B is cleared, she is gone for ever."
+       "b": "Lives in one square only. If square B is cleared, she is gone for ever.",
+       "img": {
+        "src": "media/cards/biodiversity-L5-g1-1-11.jpg",
+        "credit": "kalyanvarma, CC BY, via iNaturalist"
+       }
       }
      ]
     }

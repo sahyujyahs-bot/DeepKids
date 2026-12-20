@@ -628,7 +628,11 @@
       },
       {
        "f": "The smell of tadka reaches the bedroom.",
-       "b": "Gas. Tokens: Far apart, Fly about. Moving air carries the smell too."
+       "b": "Gas. Tokens: Far apart, Fly about. Moving air carries the smell too.",
+       "img": {
+        "src": "media/cards/particles-L4-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ghee is runny in a hot pan and firm when it comes out of the fridge.",
@@ -656,15 +660,27 @@
       },
       {
        "f": "A balloon left in the sun gets tight.",
-       "b": "Gas. The hotter air particles fly faster and hit the skin harder. Tokens: Fly about, Hit the walls."
+       "b": "Gas. The hotter air particles fly faster and hit the skin harder. Tokens: Fly about, Hit the walls.",
+       "img": {
+        "src": "media/cards/particles-L4-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Honey flows slowly from a jar.",
-       "b": "Liquid. Tokens: Close together, Slide past each other."
+       "b": "Liquid. Tokens: Close together, Slide past each other.",
+       "img": {
+        "src": "media/cards/particles-L4-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bicycle tyre feels hard.",
-       "b": "Gas. Many air particles are squeezed in, and they hit the inside wall very often. Tokens: Fly about, Hit the walls."
+       "b": "Gas. Many air particles are squeezed in, and they hit the inside wall very often. Tokens: Fly about, Hit the walls.",
+       "img": {
+        "src": "media/cards/particles-L4-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The handle of a steel spoon gets warm when the bowl is in hot tea.",
@@ -676,7 +692,11 @@
       },
       {
        "f": "A pump pushes air into a football.",
-       "b": "Gas. More particles fit into the same space, so they hit the wall more often. Tokens: Hit the walls, Empty space between."
+       "b": "Gas. More particles fit into the same space, so they hit the wall more often. Tokens: Hit the walls, Empty space between.",
+       "img": {
+        "src": "media/cards/particles-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A drop of red colour spreads through a still glass of water over many hours.",
@@ -688,7 +708,11 @@
       },
       {
        "f": "Candle wax drips and then sets hard.",
-       "b": "Changing. The wax particles slow down as they cool and become held in place. Tokens: Slide past each other, Held in place."
+       "b": "Changing. The wax particles slow down as they cool and become held in place. Tokens: Slide past each other, Held in place.",
+       "img": {
+        "src": "media/cards/particles-L4-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Wet clothes on the line are dry by evening.",
@@ -696,7 +720,11 @@
       },
       {
        "f": "A steel ladle stays hard in boiling water.",
-       "b": "Solid. The steel particles are held in place even when they jiggle faster. Tokens: Jiggle on the spot, Held in place."
+       "b": "Solid. The steel particles are held in place even when they jiggle faster. Tokens: Jiggle on the spot, Held in place.",
+       "img": {
+        "src": "media/cards/particles-L4-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The steam inside a closed cooker pushes on the lid.",
@@ -704,7 +732,11 @@
       },
       {
        "f": "A salt crystal has flat shiny faces.",
-       "b": "Solid. The particles are stacked in neat rows. Tokens: Close together, Held in place."
+       "b": "Solid. The particles are stacked in neat rows. Tokens: Close together, Held in place.",
+       "img": {
+        "src": "media/cards/particles-L4-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Juice from a packet is poured into a glass.",

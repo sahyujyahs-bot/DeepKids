@@ -693,7 +693,11 @@
       },
       {
        "f": "Turn a key in a lock.",
-       "b": "Pivot joint, near the elbow. One forearm bone rolls over the other to turn the palm."
+       "b": "Pivot joint, near the elbow. One forearm bone rolls over the other to turn the palm.",
+       "img": {
+        "src": "media/cards/skeleton-L5-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Bend your arm to scratch your shoulder.",
@@ -749,15 +753,27 @@
       },
       {
        "f": "Bite into a guava.",
-       "b": "The jaw joint. It works as a hinge, and it can also slide forward and sideways."
+       "b": "The jaw joint. It works as a hinge, and it can also slide forward and sideways.",
+       "img": {
+        "src": "media/cards/skeleton-L5-g2-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tap the top of your head.",
-       "b": "No movement. The skull bones meet at fixed joints called sutures."
+       "b": "No movement. The skull bones meet at fixed joints called sutures.",
+       "img": {
+        "src": "media/cards/skeleton-L5-g2-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Twist the lid off a jar.",
-       "b": "Pivot joint near the elbow, helped by the shoulder. The forearm bones roll to turn the hand."
+       "b": "Pivot joint near the elbow, helped by the shoulder. The forearm bones roll to turn the hand.",
+       "img": {
+        "src": "media/cards/skeleton-L5-g2-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

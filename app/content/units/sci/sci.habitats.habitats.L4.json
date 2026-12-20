@@ -1789,35 +1789,67 @@
      "items": [
       {
        "f": "Sunny rock top in the Deccan",
-       "b": "Heat, light and water here: hot, bright, dry."
+       "b": "Heat, light and water here: hot, bright, dry.",
+       "img": {
+        "src": "media/cards/habitats-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Under an upturned flowerpot",
-       "b": "Heat, light and water here: cool, dark, damp."
+       "b": "Heat, light and water here: cool, dark, damp.",
+       "img": {
+        "src": "media/cards/habitats-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pond edge in Madurai in the rainy season",
-       "b": "Heat, light and water here: warm, bright, wet."
+       "b": "Heat, light and water here: warm, bright, wet.",
+       "img": {
+        "src": "media/cards/habitats-L4-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rainforest floor in the Western Ghats",
-       "b": "Heat, light and water here: warm, dim, wet."
+       "b": "Heat, light and water here: warm, dim, wet.",
+       "img": {
+        "src": "media/cards/habitats-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cold desert of Ladakh",
-       "b": "Heat, light and water here: cold, bright, dry."
+       "b": "Heat, light and water here: cold, bright, dry.",
+       "img": {
+        "src": "media/cards/habitats-L4-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Inside a closed kitchen cupboard",
-       "b": "Heat, light and water here: warm, dark, dry."
+       "b": "Heat, light and water here: warm, dark, dry.",
+       "img": {
+        "src": "media/cards/habitats-L4-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Shaded side of a compound wall",
-       "b": "Heat, light and water here: cool, dim, damp."
+       "b": "Heat, light and water here: cool, dim, damp.",
+       "img": {
+        "src": "media/cards/habitats-L4-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Himalayan meadow in snow-melt time",
-       "b": "Heat, light and water here: cold, bright, damp."
+       "b": "Heat, light and water here: cold, bright, damp.",
+       "img": {
+        "src": "media/cards/habitats-L4-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The deep sea, one kilometre down",
@@ -1825,7 +1857,11 @@
       },
       {
        "f": "A burrow in the Thar desert",
-       "b": "Heat, light and water here: cool, dark, dry."
+       "b": "Heat, light and water here: cool, dark, dry.",
+       "img": {
+        "src": "media/cards/habitats-L4-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1843,23 +1879,43 @@
       },
       {
        "f": "Moss. Needs cool, dim, damp.",
-       "b": "Fits: Shaded side of a compound wall."
+       "b": "Fits: Shaded side of a compound wall.",
+       "img": {
+        "src": "media/cards/habitats-L4-g1-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Earthworm. Needs cool, dark, damp.",
-       "b": "Fits: Under an upturned flowerpot."
+       "b": "Fits: Under an upturned flowerpot.",
+       "img": {
+        "src": "media/cards/habitats-L4-g1-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Frog. Needs warm, bright or dim, wet.",
-       "b": "Fits: Pond edge in Madurai or Rainforest floor in the Western Ghats."
+       "b": "Fits: Pond edge in Madurai or Rainforest floor in the Western Ghats.",
+       "img": {
+        "src": "media/cards/habitats-L4-g1-1-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lotus plant. Needs warm, bright, wet.",
-       "b": "Fits: Pond edge in Madurai."
+       "b": "Fits: Pond edge in Madurai.",
+       "img": {
+        "src": "media/cards/habitats-L4-g1-1-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fern of the rainforest. Needs warm, dim, wet.",
-       "b": "Fits: Rainforest floor in the Western Ghats."
+       "b": "Fits: Rainforest floor in the Western Ghats.",
+       "img": {
+        "src": "media/cards/habitats-L4-g1-1-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Kiang, the wild ass of Ladakh. Needs cold, bright, dry.",
@@ -1867,11 +1923,19 @@
       },
       {
        "f": "Khejri tree. Needs hot, bright, dry.",
-       "b": "Fits: Sunny rock top."
+       "b": "Fits: Sunny rock top.",
+       "img": {
+        "src": "media/cards/habitats-L4-g1-1-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "House spider. Needs warm, dark, dry.",
-       "b": "Fits: Inside a closed kitchen cupboard or A burrow in the Thar desert (cool is also fine for her)."
+       "b": "Fits: Inside a closed kitchen cupboard or A burrow in the Thar desert (cool is also fine for her).",
+       "img": {
+        "src": "media/cards/habitats-L4-g1-1-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Snow leopard. Needs cold, bright, dry or damp.",
@@ -1879,31 +1943,59 @@
       },
       {
        "f": "Anglerfish. Needs cold, dark, wet.",
-       "b": "Fits: The deep sea, one kilometre down."
+       "b": "Fits: The deep sea, one kilometre down.",
+       "img": {
+        "src": "media/cards/habitats-L4-g1-1-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pond snail. Needs warm, bright or dim, wet.",
-       "b": "Fits: Pond edge in Madurai or Rainforest floor in the Western Ghats."
+       "b": "Fits: Pond edge in Madurai or Rainforest floor in the Western Ghats.",
+       "img": {
+        "src": "media/cards/habitats-L4-g1-1-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Woodlouse. Needs cool, dim or dark, damp.",
-       "b": "Fits: Shaded side of a compound wall or Under an upturned flowerpot."
+       "b": "Fits: Shaded side of a compound wall or Under an upturned flowerpot.",
+       "img": {
+        "src": "media/cards/habitats-L4-g1-1-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mosquito larvae. Need warm, bright, wet standing water.",
-       "b": "Fits: Pond edge in Madurai."
+       "b": "Fits: Pond edge in Madurai.",
+       "img": {
+        "src": "media/cards/habitats-L4-g1-1-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mushroom. Needs cool, dim or dark, damp.",
-       "b": "Fits: Shaded side of a compound wall or Under an upturned flowerpot."
+       "b": "Fits: Shaded side of a compound wall or Under an upturned flowerpot.",
+       "img": {
+        "src": "media/cards/habitats-L4-g1-1-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Leech of the forest. Needs warm, dim, wet.",
-       "b": "Fits: Rainforest floor in the Western Ghats."
+       "b": "Fits: Rainforest floor in the Western Ghats.",
+       "img": {
+        "src": "media/cards/habitats-L4-g1-1-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Alpine flower. Needs cold, bright, damp.",
-       "b": "Fits: Himalayan meadow in snow-melt time."
+       "b": "Fits: Himalayan meadow in snow-melt time.",
+       "img": {
+        "src": "media/cards/habitats-L4-g1-1-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Deep-sea fish with her own light. Needs cold, dark, wet.",
@@ -1911,7 +2003,11 @@
       },
       {
        "f": "House gecko. Needs warm, dark or dim, dry.",
-       "b": "Fits: Inside a closed kitchen cupboard or A burrow in the Thar desert (cool is also fine for her)."
+       "b": "Fits: Inside a closed kitchen cupboard or A burrow in the Thar desert (cool is also fine for her).",
+       "img": {
+        "src": "media/cards/habitats-L4-g1-1-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

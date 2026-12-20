@@ -1088,19 +1088,35 @@
      "items": [
       {
        "f": "Crust",
-       "b": "1. Yes. Mines and boreholes have gone down into it. | 2. Yes, S waves pass through it. | 3. No, it is solid. | 4. No, it is only about 30 to 50 kilometres thick under the land. | 5. No, it is mostly rock. | 6. No, it is a thin skin. | 7. No, but diamonds are carried up through it. | 8. No, it is solid rock. | 9. Yes, we stand on it. | 10. No, it is the coolest layer."
+       "b": "1. Yes. Mines and boreholes have gone down into it. | 2. Yes, S waves pass through it. | 3. No, it is solid. | 4. No, it is only about 30 to 50 kilometres thick under the land. | 5. No, it is mostly rock. | 6. No, it is a thin skin. | 7. No, but diamonds are carried up through it. | 8. No, it is solid rock. | 9. Yes, we stand on it. | 10. No, it is the coolest layer.",
+       "img": {
+        "src": "media/cards/structure-of-earth-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mantle",
-       "b": "1. No. No mine or borehole has reached it. | 2. Yes, S waves pass through it, so it is solid. | 3. No, it is solid, though it flows very slowly. | 4. Yes, it is about 2,900 kilometres thick. | 5. No, it is hot rock. | 6. Yes, it makes up most of the planet. | 7. Yes, diamonds form in the deep mantle. | 8. No, the mantle is solid rock. | 9. No, it lies below the crust. | 10. No, it is cooler than the core."
+       "b": "1. No. No mine or borehole has reached it. | 2. Yes, S waves pass through it, so it is solid. | 3. No, it is solid, though it flows very slowly. | 4. Yes, it is about 2,900 kilometres thick. | 5. No, it is hot rock. | 6. Yes, it makes up most of the planet. | 7. Yes, diamonds form in the deep mantle. | 8. No, the mantle is solid rock. | 9. No, it lies below the crust. | 10. No, it is cooler than the core.",
+       "img": {
+        "src": "media/cards/structure-of-earth-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Outer core",
-       "b": "1. No. It is far too deep. | 2. No. S waves stop at it. | 3. Yes, it is liquid metal. | 4. Yes, it is about 2,200 kilometres thick. | 5. Yes, it is mostly iron. | 6. No, it is much smaller than the mantle. | 7. No, diamonds form in the mantle. | 8. Yes, its moving liquid iron makes the magnetic field. | 9. No, it is deep inside. | 10. No, the inner core is hotter."
+       "b": "1. No. It is far too deep. | 2. No. S waves stop at it. | 3. Yes, it is liquid metal. | 4. Yes, it is about 2,200 kilometres thick. | 5. Yes, it is mostly iron. | 6. No, it is much smaller than the mantle. | 7. No, diamonds form in the mantle. | 8. Yes, its moving liquid iron makes the magnetic field. | 9. No, it is deep inside. | 10. No, the inner core is hotter.",
+       "img": {
+        "src": "media/cards/structure-of-earth-L4-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Inner core",
-       "b": "1. No. It is at the very centre. | 2. Yes, it is solid, and a solid can carry S waves. | 3. No, it is solid, held tight by the pressure. | 4. No, it is about 1,220 kilometres from centre to edge. | 5. Yes, it is mostly iron. | 6. No, it is a small ball. | 7. No, diamonds form in the mantle. | 8. No, its metal is solid. The liquid around it makes the field. | 9. No, it is at the very centre. | 10. Yes, it is the hottest part of the Earth."
+       "b": "1. No. It is at the very centre. | 2. Yes, it is solid, and a solid can carry S waves. | 3. No, it is solid, held tight by the pressure. | 4. No, it is about 1,220 kilometres from centre to edge. | 5. Yes, it is mostly iron. | 6. No, it is a small ball. | 7. No, diamonds form in the mantle. | 8. No, its metal is solid. The liquid around it makes the field. | 9. No, it is at the very centre. | 10. Yes, it is the hottest part of the Earth.",
+       "img": {
+        "src": "media/cards/structure-of-earth-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

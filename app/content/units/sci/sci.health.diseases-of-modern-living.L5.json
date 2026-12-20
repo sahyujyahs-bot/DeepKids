@@ -1924,11 +1924,19 @@
       },
       {
        "f": "Eating more salt than the kidneys easily clear.",
-       "b": "High blood pressure. More sodium keeps more water in the blood, so the pressure in the arteries tends to rise."
+       "b": "High blood pressure. More sodium keeps more water in the blood, so the pressure in the arteries tends to rise.",
+       "img": {
+        "src": "media/cards/diseases-of-modern-living-L5-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Strong tea with every meal.",
-       "b": "Anaemia from low iron. Tea holds a substance, tannin, that grips iron so that less is taken in."
+       "b": "Anaemia from low iron. Tea holds a substance, tannin, that grips iron so that less is taken in.",
+       "img": {
+        "src": "media/cards/diseases-of-modern-living-L5-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Hookworms living in the gut.",
@@ -1944,11 +1952,19 @@
       },
       {
        "f": "Sour, wet food cooked in an iron kadai.",
-       "b": "Anaemia from low iron. The food picks up some iron from the pan. This is a helper."
+       "b": "Anaemia from low iron. The food picks up some iron from the pan. This is a helper.",
+       "img": {
+        "src": "media/cards/diseases-of-modern-living-L5-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fruit, vegetables and dals on every plate.",
-       "b": "High blood pressure. A diet rich in these has lowered blood pressure within weeks. This is a helper."
+       "b": "High blood pressure. A diet rich in these has lowered blood pressure within weeks. This is a helper.",
+       "img": {
+        "src": "media/cards/diseases-of-modern-living-L5-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A salt in which a quarter of the sodium is replaced by potassium.",
@@ -1960,7 +1976,11 @@
       },
       {
        "f": "Screens late in the evening.",
-       "b": "Type 2 diabetes, through sleep. Evening screens delay sleep, and a tired body feels hungrier and carries more sugar in the blood."
+       "b": "Type 2 diabetes, through sleep. Evening screens delay sleep, and a tired body feels hungrier and carries more sugar in the blood.",
+       "img": {
+        "src": "media/cards/diseases-of-modern-living-L5-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Women and girls eating last at home.",
@@ -1968,7 +1988,11 @@
       },
       {
        "f": "Soaking and sprouting grains and dals.",
-       "b": "Anaemia from low iron. Soaking and sprouting break down phytate, which grips iron. This is a helper."
+       "b": "Anaemia from low iron. Soaking and sprouting break down phytate, which grips iron. This is a helper.",
+       "img": {
+        "src": "media/cards/diseases-of-modern-living-L5-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Salty pickles, papad and packet snacks many times a day.",
@@ -1980,7 +2004,11 @@
       },
       {
        "f": "Dirtier air in a city.",
-       "b": "High blood pressure. A study in Delhi and Chennai linked dirtier air with higher blood pressure."
+       "b": "High blood pressure. A study in Delhi and Chennai linked dirtier air with higher blood pressure.",
+       "img": {
+        "src": "media/cards/diseases-of-modern-living-L5-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A diet with no milk, no eggs and no meat, and no vitamin B12 added.",
@@ -1992,7 +2020,11 @@
       },
       {
        "f": "Cooking with a little less salt each week.",
-       "b": "High blood pressure. Taste adjusts within a month or two, and the old food starts to taste too salty. This is a helper."
+       "b": "High blood pressure. Taste adjusts within a month or two, and the old food starts to taste too salty. This is a helper.",
+       "img": {
+        "src": "media/cards/diseases-of-modern-living-L5-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A family that eats the same plate together at the same time.",
@@ -2004,7 +2036,11 @@
       },
       {
        "f": "Polished white rice as the main grain.",
-       "b": "Debated. Scientists still disagree about how big a part polished rice plays, so put it in the tricky pile."
+       "b": "Debated. Scientists still disagree about how big a part polished rice plays, so put it in the tricky pile.",
+       "img": {
+        "src": "media/cards/diseases-of-modern-living-L5-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A check-up with a finger prick or a blood pressure cuff.",

@@ -506,11 +506,19 @@
      "items": [
       {
        "f": "A steel nail.",
-       "b": "STICK. Steel is mostly iron, so a still magnet clings to it."
+       "b": "STICK. Steel is mostly iron, so a still magnet clings to it.",
+       "img": {
+        "src": "media/cards/magnetic-materials-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cast iron dosa tawa.",
-       "b": "STICK. Cast iron is iron with some carbon, so a magnet clings to it."
+       "b": "STICK. Cast iron is iron with some carbon, so a magnet clings to it.",
+       "img": {
+        "src": "media/cards/magnetic-materials-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The base of a pan made for an induction stove.",
@@ -518,87 +526,171 @@
       },
       {
        "f": "A steel almirah door.",
-       "b": "STICK. The door is steel, so a magnet holds on to it."
+       "b": "STICK. The door is steel, so a magnet holds on to it.",
+       "img": {
+        "src": "media/cards/magnetic-materials-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A rusty iron bolt.",
-       "b": "STICK. The core of the bolt is still iron, even under the rust."
+       "b": "STICK. The core of the bolt is still iron, even under the rust.",
+       "img": {
+        "src": "media/cards/magnetic-materials-L4-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel safety pin.",
-       "b": "STICK. Steel is attracted by a magnet."
+       "b": "STICK. Steel is attracted by a magnet.",
+       "img": {
+        "src": "media/cards/magnetic-materials-L4-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bicycle chain.",
-       "b": "STICK. The chain is made of steel."
+       "b": "STICK. The chain is made of steel.",
+       "img": {
+        "src": "media/cards/magnetic-materials-L4-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel tin from a kitchen shelf.",
-       "b": "STICK. A steel tin is steel with a thin coat of tin on it, and the steel is what the magnet feels."
+       "b": "STICK. A steel tin is steel with a thin coat of tin on it, and the steel is what the magnet feels.",
+       "img": {
+        "src": "media/cards/magnetic-materials-L4-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The body of an aluminium pressure cooker.",
-       "b": "SLOW. A still magnet ignores aluminium, but a fast-moving magnet makes swirls of electricity in it and feels a drag."
+       "b": "SLOW. A still magnet ignores aluminium, but a fast-moving magnet makes swirls of electricity in it and feels a drag.",
+       "img": {
+        "src": "media/cards/magnetic-materials-L4-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An empty aluminium cold-drink can.",
-       "b": "SLOW. The can ignores a still magnet, but rolls after a fast-moving one."
+       "b": "SLOW. The can ignores a still magnet, but rolls after a fast-moving one.",
+       "img": {
+        "src": "media/cards/magnetic-materials-L4-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A thick copper water pot.",
-       "b": "SLOW. Copper carries electricity very well, so a moving magnet is dragged strongly."
+       "b": "SLOW. Copper carries electricity very well, so a moving magnet is dragged strongly.",
+       "img": {
+        "src": "media/cards/magnetic-materials-L4-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A copper pipe.",
-       "b": "SLOW. A magnet dropped down a thick copper pipe falls slowly."
+       "b": "SLOW. A magnet dropped down a thick copper pipe falls slowly.",
+       "img": {
+        "src": "media/cards/magnetic-materials-L4-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A thick brass temple bell.",
-       "b": "SLOW. Brass is mostly copper, so it also drags a moving magnet, though less than copper does."
+       "b": "SLOW. Brass is mostly copper, so it also drags a moving magnet, though less than copper does.",
+       "img": {
+        "src": "media/cards/magnetic-materials-L4-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A thick aluminium tiffin box.",
-       "b": "SLOW. Aluminium carries electricity well, so a moving magnet is slowed above it."
+       "b": "SLOW. Aluminium carries electricity well, so a moving magnet is slowed above it.",
+       "img": {
+        "src": "media/cards/magnetic-materials-L4-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A thick aluminium takeaway tray.",
-       "b": "SLOW. A moving magnet is slowed above it, though a still one does nothing."
+       "b": "SLOW. A moving magnet is slowed above it, though a still one does nothing.",
+       "img": {
+        "src": "media/cards/magnetic-materials-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A brass lamp stand with thick walls.",
-       "b": "SLOW. Brass carries electricity well enough to drag a fast magnet."
+       "b": "SLOW. Brass carries electricity well enough to drag a fast magnet.",
+       "img": {
+        "src": "media/cards/magnetic-materials-L4-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A wooden spoon.",
-       "b": "SKIP. Wood does not carry electricity and has no lined-up tiny magnets, so neither a still nor a moving magnet does anything."
+       "b": "SKIP. Wood does not carry electricity and has no lined-up tiny magnets, so neither a still nor a moving magnet does anything.",
+       "img": {
+        "src": "media/cards/magnetic-materials-L4-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plastic water bottle.",
-       "b": "SKIP. Plastic is an insulator, so there are no swirls, and it is not a magnetic material."
+       "b": "SKIP. Plastic is an insulator, so there are no swirls, and it is not a magnetic material.",
+       "img": {
+        "src": "media/cards/magnetic-materials-L4-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A glass tumbler.",
-       "b": "SKIP. Glass does not carry electricity and is not a magnetic material."
+       "b": "SKIP. Glass does not carry electricity and is not a magnetic material.",
+       "img": {
+        "src": "media/cards/magnetic-materials-L4-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A clay pot.",
-       "b": "SKIP. Clay is not a conductor and not a magnetic material."
+       "b": "SKIP. Clay is not a conductor and not a magnetic material.",
+       "img": {
+        "src": "media/cards/magnetic-materials-L4-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A rubber band.",
-       "b": "SKIP. Rubber is an insulator, so a moving magnet does not push it."
+       "b": "SKIP. Rubber is an insulator, so a moving magnet does not push it.",
+       "img": {
+        "src": "media/cards/magnetic-materials-L4-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A paper cup.",
-       "b": "SKIP. Paper is an insulator, and it is not a magnetic material."
+       "b": "SKIP. Paper is an insulator, and it is not a magnetic material.",
+       "img": {
+        "src": "media/cards/magnetic-materials-L4-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cotton shirt.",
-       "b": "SKIP. Cotton does not carry electricity and is not a magnetic material."
+       "b": "SKIP. Cotton does not carry electricity and is not a magnetic material.",
+       "img": {
+        "src": "media/cards/magnetic-materials-L4-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cup of tea.",
-       "b": "SKIP. Tea is mostly water. A fast magnet moves it so little that you cannot see it."
+       "b": "SKIP. Tea is mostly water. A fast magnet moves it so little that you cannot see it.",
+       "img": {
+        "src": "media/cards/magnetic-materials-L4-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
