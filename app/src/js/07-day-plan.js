@@ -1745,6 +1745,43 @@ async function gcSync(manual) {
     if (manual) render();
   }
 }
+// "Add to Google Calendar" on a class, outing or reminder, once the calendar is linked on the website; a weekly one repeats there too
+const gcAddBtn = (e) =>
+  window.DK_PLATFORM?.name !== "web" || !S.cal?.on || !e.start
+    ? ""
+    : e.gcal
+      ? `<span class="xs muted">✓ In Google Calendar</span>`
+      : `<button class="link sm" data-act="evgcal" data-id="${e.id}" ${ui.gcBusy ? "disabled" : ""}>Add to Google Calendar</button>`;
+async function gcAdd(e) {
+  if (!e || ui.gcBusy) return;
+  const first =
+    e.rep === "weekly"
+      ? [0, 1, 2, 3, 4, 5, 6].map((i) => addDays(today, i)).find((d) => (e.days || []).includes(parse(d).getDay()))
+      : e.date;
+  ui.gcBusy = true;
+  render();
+  try {
+    await window.DK_PLATFORM.gcal({
+      action: "add",
+      title: e.title.replace(/^⏰ /, ""),
+      date: first || today,
+      start: e.start,
+      end: e.end || clock24(toMins(e.start) + 60),
+      days: e.rep === "weekly" ? e.days : [],
+      tz: Intl.DateTimeFormat().resolvedOptions().timeZone,
+    });
+    e.gcal = true;
+    sfx("ok");
+    toast("Added to Google Calendar");
+    commit();
+  } catch (x) {
+    if (x?.code === "needs_reauth") S.cal = { on: false, err: "needs_reauth" };
+    toast(x?.code === "needs_reauth" ? "Connect Google Calendar again to allow adding" : "Couldn't add it. Try again.");
+  } finally {
+    ui.gcBusy = false;
+    render();
+  }
+}
 const GCERR = {
   nomcp: "Live calendars work when DeepKids is open in claude.ai.",
   server_not_connected: "Add Google Calendar in claude.ai Settings → Connectors, then tap Connect again.",

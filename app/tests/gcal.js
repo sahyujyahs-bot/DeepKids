@@ -91,6 +91,56 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
     "access taken away: back to Connect with a message",
     /Connect Google Calendar/.test(c) && /connecting again/.test(c),
   );
+  // a plan with a time gets the Add button; once added it says so, and a weekly one repeats
+  await p.evaluate(() => {
+    window.GONE = false;
+    S.cal = { on: true };
+    window.ADDED = [];
+    DK_PLATFORM.gcal = async (q) => (ADDED.push(q), CALLS.push(q.action), { ok: true });
+    S.events = [
+      {
+        id: "w1",
+        title: "Swimming",
+        kind: "class",
+        who: "kid",
+        start: "16:00",
+        end: null,
+        rep: "weekly",
+        days: [1, 3],
+        date: null,
+        from: today,
+      },
+      {
+        id: "n1",
+        title: "Nothing timed",
+        kind: "other",
+        who: "you",
+        start: null,
+        end: null,
+        rep: "once",
+        date: today,
+        days: [],
+        from: today,
+      },
+    ];
+  });
+  ok(
+    "Add button only on a plan with a time",
+    await p.evaluate(() => evRow(S.events[0]).includes("evgcal") && !evRow(S.events[1]).includes("evgcal")),
+  );
+  await p.evaluate(() => ACT.evgcal({ dataset: { id: "w1" } }));
+  const added = await p.evaluate(() => ADDED[0]);
+  ok(
+    "weekly plan goes with its days, an hour long, on its first day",
+    added.days.join() === "1,3" &&
+      added.end === "17:00" &&
+      [1, 3].includes(new Date(added.date + "T00:00").getDay()) &&
+      added.date >= new Date().toISOString().slice(0, 10),
+  );
+  ok(
+    "once added it says so",
+    await p.evaluate(() => evRow(S.events[0]).includes("In Google Calendar") && !evRow(S.events[0]).includes("evgcal")),
+  );
   await p.evaluate(() => ACT.gcoff({}));
   ok("unlinking tells the server", await p.evaluate(() => CALLS.includes("unlink")));
   ok("errors none", errs.length === 0);
