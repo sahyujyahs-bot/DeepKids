@@ -1,0 +1,31 @@
+{
+  "sci.microorganisms.viruses": [
+    {
+      "id": "virus-up-close",
+      "title": "A virus up close",
+      "why": "Turn a flu virus, a cold virus and a phage, look inside, and tap each part to learn its job."
+    },
+    {
+      "id": "virus-takeover",
+      "title": "How a virus is copied inside a cell",
+      "why": "Step through how a virus sticks, enters and is copied by the cell's own tools, and see why a cell with the wrong locks stays safe."
+    },
+    {
+      "id": "virus-change",
+      "title": "Why viruses change",
+      "why": "Watch copies of a virus make small slips, and see why the body's defences can be slow to notice a new spike shape."
+    }
+  ],
+  "sci.weather.natural-events": [
+    {
+      "id": "cyclone-track",
+      "title": "A cyclone crossing the Bay of Bengal",
+      "why": "Slide a cyclone's path to the Odisha coast, warm or cool the sea, and see the warning colours that help people get to shelters."
+    },
+    {
+      "id": "storm-surge",
+      "title": "Storm surge at the coast",
+      "why": "Raise the sea, add mangroves and walk to the cyclone shelter to see how warning and preparation protect a village."
+    }
+  ]
+}
