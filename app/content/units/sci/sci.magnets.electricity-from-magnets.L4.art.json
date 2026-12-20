@@ -95,6 +95,10 @@
   "src": "media/img/sci.magnets.electricity-from-magnets.L4/flow.a4.webp",
   "drawn": true
  },
+ "flow.ch1": {
+  "src": "media/img/sci.magnets.electricity-from-magnets.L4/flow.ch1.webp",
+  "drawn": true
+ },
  "flow.ch2": {
   "src": "media/img/sci.magnets.electricity-from-magnets.L4/flow.ch2.webp",
   "drawn": true
@@ -105,6 +109,10 @@
  },
  "flow.e2": {
   "src": "media/img/sci.magnets.electricity-from-magnets.L4/flow.e2.webp",
+  "drawn": true
+ },
+ "flow.p1": {
+  "src": "media/img/sci.magnets.electricity-from-magnets.L4/flow.p1.webp",
   "drawn": true
  },
  "intro": {

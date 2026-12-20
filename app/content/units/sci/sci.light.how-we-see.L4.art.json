@@ -7,6 +7,10 @@
   "src": "media/img/sci.light.how-we-see.L4/expl.1.webp",
   "drawn": true
  },
+ "expl.10": {
+  "src": "media/img/sci.light.how-we-see.L4/expl.10.webp",
+  "drawn": true
+ },
  "expl.11": {
   "src": "media/img/sci.light.how-we-see.L4/expl.11.webp",
   "drawn": true
@@ -43,6 +47,10 @@
   "src": "media/img/sci.light.how-we-see.L4/expl.6.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "expl.7": {
+  "src": "media/img/sci.light.how-we-see.L4/expl.7.webp",
+  "drawn": true
+ },
  "expl.8": {
   "src": "media/img/sci.light.how-we-see.L4/expl.8.webp",
   "drawn": true
@@ -51,12 +59,40 @@
   "src": "media/img/sci.light.how-we-see.L4/expl.9.webp",
   "drawn": true
  },
+ "flow.a1": {
+  "src": "media/img/sci.light.how-we-see.L4/flow.a1.webp",
+  "drawn": true
+ },
+ "flow.a2": {
+  "src": "media/img/sci.light.how-we-see.L4/flow.a2.webp",
+  "drawn": true
+ },
+ "flow.a3": {
+  "src": "media/img/sci.light.how-we-see.L4/flow.a3.webp",
+  "drawn": true
+ },
+ "flow.a4": {
+  "src": "media/img/sci.light.how-we-see.L4/flow.a4.webp",
+  "drawn": true
+ },
+ "flow.c1": {
+  "src": "media/img/sci.light.how-we-see.L4/flow.c1.webp",
+  "drawn": true
+ },
  "flow.e1": {
   "src": "media/img/sci.light.how-we-see.L4/flow.e1.webp",
   "drawn": true
  },
+ "flow.e2": {
+  "src": "media/img/sci.light.how-we-see.L4/flow.e2.webp",
+  "drawn": true
+ },
  "flow.e3": {
   "src": "media/img/sci.light.how-we-see.L4/flow.e3.webp",
+  "drawn": true
+ },
+ "flow.p1": {
+  "src": "media/img/sci.light.how-we-see.L4/flow.p1.webp",
   "drawn": true
  },
  "intro": {

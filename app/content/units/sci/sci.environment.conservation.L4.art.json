@@ -59,6 +59,10 @@
   "src": "media/img/sci.environment.conservation.L4/flow.a3.webp",
   "drawn": true
  },
+ "flow.a4": {
+  "src": "media/img/sci.environment.conservation.L4/flow.a4.webp",
+  "drawn": true
+ },
  "flow.a5": {
   "src": "media/img/sci.environment.conservation.L4/flow.a5.webp",
   "drawn": true
@@ -378,5 +382,9 @@
  "term.8": {
   "src": "media/img/sci.environment.conservation.L4/term.8.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.9": {
+  "src": "media/img/sci.environment.conservation.L4/term.9.webp",
+  "drawn": true
  }
 }

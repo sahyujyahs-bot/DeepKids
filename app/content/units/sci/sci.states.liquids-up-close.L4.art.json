@@ -215,13 +215,25 @@
   "src": "media/img/sci.states.liquids-up-close.L4/summary.webp",
   "credit": "José Manuel Suárez from Spain · CC BY 2.0 · Wikimedia Commons"
  },
+ "term.0": {
+  "src": "media/img/sci.states.liquids-up-close.L4/term.0.webp",
+  "drawn": true
+ },
  "term.1": {
   "src": "media/img/sci.states.liquids-up-close.L4/term.1.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "term.10": {
+  "src": "media/img/sci.states.liquids-up-close.L4/term.10.webp",
+  "drawn": true
+ },
  "term.11": {
   "src": "media/img/sci.states.liquids-up-close.L4/term.11.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.12": {
+  "src": "media/img/sci.states.liquids-up-close.L4/term.12.webp",
+  "drawn": true
  },
  "term.13": {
   "src": "media/img/sci.states.liquids-up-close.L4/term.13.webp",
@@ -241,6 +253,18 @@
  },
  "term.5": {
   "src": "media/img/sci.states.liquids-up-close.L4/term.5.webp",
+  "drawn": true
+ },
+ "term.6": {
+  "src": "media/img/sci.states.liquids-up-close.L4/term.6.webp",
+  "drawn": true
+ },
+ "term.7": {
+  "src": "media/img/sci.states.liquids-up-close.L4/term.7.webp",
+  "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.states.liquids-up-close.L4/term.9.webp",
   "drawn": true
  }
 }

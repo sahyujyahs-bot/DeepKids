@@ -111,6 +111,10 @@
   "src": "media/img/sci.states.solids-liquids-gases.L4/flow.e1.webp",
   "drawn": true
  },
+ "flow.e2": {
+  "src": "media/img/sci.states.solids-liquids-gases.L4/flow.e2.webp",
+  "drawn": true
+ },
  "flow.p1": {
   "src": "media/img/sci.states.solids-liquids-gases.L4/flow.p1.webp",
   "drawn": true

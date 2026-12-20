@@ -87,8 +87,16 @@
   "src": "media/img/sci.light.invisible-light.L4/flow.a1.webp",
   "drawn": true
  },
+ "flow.a2": {
+  "src": "media/img/sci.light.invisible-light.L4/flow.a2.webp",
+  "drawn": true
+ },
  "flow.a3": {
   "src": "media/img/sci.light.invisible-light.L4/flow.a3.webp",
+  "drawn": true
+ },
+ "flow.ch1": {
+  "src": "media/img/sci.light.invisible-light.L4/flow.ch1.webp",
   "drawn": true
  },
  "flow.e1": {
@@ -125,6 +133,10 @@
  },
  "setup.e2.3": {
   "src": "media/img/sci.light.invisible-light.L4/setup.e2.3.webp",
+  "drawn": true
+ },
+ "story.2": {
+  "src": "media/img/sci.light.invisible-light.L4/story.2.webp",
   "drawn": true
  },
  "story.4": {
@@ -293,6 +305,10 @@
  },
  "term.44": {
   "src": "media/img/sci.light.invisible-light.L4/term.44.webp",
+  "drawn": true
+ },
+ "term.45": {
+  "src": "media/img/sci.light.invisible-light.L4/term.45.webp",
   "drawn": true
  },
  "term.5": {

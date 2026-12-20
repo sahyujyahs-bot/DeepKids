@@ -95,6 +95,10 @@
   "src": "media/img/sci.sky.other-worlds.L4/flow.a3.webp",
   "drawn": true
  },
+ "flow.ch1": {
+  "src": "media/img/sci.sky.other-worlds.L4/flow.ch1.webp",
+  "drawn": true
+ },
  "flow.e1": {
   "src": "media/img/sci.sky.other-worlds.L4/flow.e1.webp",
   "drawn": true
@@ -225,6 +229,10 @@
  },
  "term.25": {
   "src": "media/img/sci.sky.other-worlds.L4/term.25.webp",
+  "drawn": true
+ },
+ "term.26": {
+  "src": "media/img/sci.sky.other-worlds.L4/term.26.webp",
   "drawn": true
  },
  "term.27": {

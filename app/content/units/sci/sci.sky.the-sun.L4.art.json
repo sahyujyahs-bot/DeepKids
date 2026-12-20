@@ -87,6 +87,10 @@
   "src": "media/img/sci.sky.the-sun.L4/intro.webp",
   "credit": "NASA, public domain"
  },
+ "roots.0": {
+  "src": "media/img/sci.sky.the-sun.L4/roots.0.webp",
+  "drawn": true
+ },
  "setup.a1.0": {
   "src": "media/img/sci.sky.the-sun.L4/setup.a1.0.webp",
   "drawn": true
@@ -191,12 +195,28 @@
   "src": "media/img/sci.sky.the-sun.L4/setup.p1.1.webp",
   "drawn": true
  },
+ "story.3": {
+  "src": "media/img/sci.sky.the-sun.L4/story.3.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.sky.the-sun.L4/summary.webp",
   "credit": "NASA Goddard Space Flight Center from Greenbelt, MD, USA · Public domain · Wikimedia Commons"
  },
+ "term.0": {
+  "src": "media/img/sci.sky.the-sun.L4/term.0.webp",
+  "drawn": true
+ },
+ "term.1": {
+  "src": "media/img/sci.sky.the-sun.L4/term.1.webp",
+  "drawn": true
+ },
  "term.10": {
   "src": "media/img/sci.sky.the-sun.L4/term.10.webp",
+  "drawn": true
+ },
+ "term.11": {
+  "src": "media/img/sci.sky.the-sun.L4/term.11.webp",
   "drawn": true
  },
  "term.12": {
@@ -207,17 +227,57 @@
   "src": "media/img/sci.sky.the-sun.L4/term.13.webp",
   "credit": "NASA, public domain"
  },
+ "term.14": {
+  "src": "media/img/sci.sky.the-sun.L4/term.14.webp",
+  "drawn": true
+ },
  "term.15": {
   "src": "media/img/sci.sky.the-sun.L4/term.15.webp",
+  "drawn": true
+ },
+ "term.16": {
+  "src": "media/img/sci.sky.the-sun.L4/term.16.webp",
+  "drawn": true
+ },
+ "term.17": {
+  "src": "media/img/sci.sky.the-sun.L4/term.17.webp",
+  "drawn": true
+ },
+ "term.18": {
+  "src": "media/img/sci.sky.the-sun.L4/term.18.webp",
   "drawn": true
  },
  "term.19": {
   "src": "media/img/sci.sky.the-sun.L4/term.19.webp",
   "credit": "NASA, public domain"
  },
+ "term.2": {
+  "src": "media/img/sci.sky.the-sun.L4/term.2.webp",
+  "drawn": true
+ },
+ "term.3": {
+  "src": "media/img/sci.sky.the-sun.L4/term.3.webp",
+  "drawn": true
+ },
+ "term.4": {
+  "src": "media/img/sci.sky.the-sun.L4/term.4.webp",
+  "drawn": true
+ },
+ "term.5": {
+  "src": "media/img/sci.sky.the-sun.L4/term.5.webp",
+  "drawn": true
+ },
+ "term.6": {
+  "src": "media/img/sci.sky.the-sun.L4/term.6.webp",
+  "drawn": true
+ },
  "term.7": {
   "src": "media/img/sci.sky.the-sun.L4/term.7.webp",
   "credit": "NASA/Carla Thomas, public domain"
+ },
+ "term.8": {
+  "src": "media/img/sci.sky.the-sun.L4/term.8.webp",
+  "drawn": true
  },
  "term.9": {
   "src": "media/img/sci.sky.the-sun.L4/term.9.webp",

@@ -95,6 +95,10 @@
   "src": "media/img/sci.light.lasers.L4/flow.ch1.webp",
   "drawn": true
  },
+ "flow.e1": {
+  "src": "media/img/sci.light.lasers.L4/flow.e1.webp",
+  "drawn": true
+ },
  "flow.e2": {
   "src": "media/img/sci.light.lasers.L4/flow.e2.webp",
   "drawn": true
@@ -127,6 +131,10 @@
   "src": "media/img/sci.light.lasers.L4/setup.e2.2.webp",
   "drawn": true
  },
+ "story.2": {
+  "src": "media/img/sci.light.lasers.L4/story.2.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.light.lasers.L4/summary.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
@@ -141,6 +149,10 @@
  },
  "term.10": {
   "src": "media/img/sci.light.lasers.L4/term.10.webp",
+  "drawn": true
+ },
+ "term.11": {
+  "src": "media/img/sci.light.lasers.L4/term.11.webp",
   "drawn": true
  },
  "term.12": {
@@ -229,6 +241,10 @@
  },
  "term.31": {
   "src": "media/img/sci.light.lasers.L4/term.31.webp",
+  "drawn": true
+ },
+ "term.32": {
+  "src": "media/img/sci.light.lasers.L4/term.32.webp",
   "drawn": true
  },
  "term.33": {

@@ -79,6 +79,10 @@
   "src": "media/img/sci.how-we-know.measuring-things.L4/flow.a1.webp",
   "drawn": true
  },
+ "flow.a2": {
+  "src": "media/img/sci.how-we-know.measuring-things.L4/flow.a2.webp",
+  "drawn": true
+ },
  "flow.a3": {
   "src": "media/img/sci.how-we-know.measuring-things.L4/flow.a3.webp",
   "drawn": true
@@ -93,6 +97,10 @@
  },
  "flow.a6": {
   "src": "media/img/sci.how-we-know.measuring-things.L4/flow.a6.webp",
+  "drawn": true
+ },
+ "flow.a7": {
+  "src": "media/img/sci.how-we-know.measuring-things.L4/flow.a7.webp",
   "drawn": true
  },
  "flow.a8": {

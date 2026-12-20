@@ -291,6 +291,10 @@
   "src": "media/img/sci.light.light-carries-messages.L4/term.40.webp",
   "drawn": true
  },
+ "term.41": {
+  "src": "media/img/sci.light.light-carries-messages.L4/term.41.webp",
+  "drawn": true
+ },
  "term.43": {
   "src": "media/img/sci.light.light-carries-messages.L4/term.43.webp",
   "drawn": true
@@ -321,6 +325,10 @@
  },
  "term.8": {
   "src": "media/img/sci.light.light-carries-messages.L4/term.8.webp",
+  "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.light.light-carries-messages.L4/term.9.webp",
   "drawn": true
  }
 }
