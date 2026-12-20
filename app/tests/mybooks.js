@@ -81,6 +81,12 @@ const PNG = Buffer.from(
     ui.lt = "mine";
     render();
   });
+  // on a phone the picker takes the page away, and the page draws again as it comes back, before the choice is reported
+  const [chooser] = await Promise.all([p.waitForEvent("filechooser"), p.click("label:has(#mbFile)")]);
+  await p.evaluate(() => document.dispatchEvent(new Event("visibilitychange")));
+  await chooser.setFiles({ name: "back.pdf", mimeType: "application/pdf", buffer: Buffer.from("%PDF-1.4\n%%EOF") });
+  await p.waitForTimeout(300);
+  out.push("file kept when the page is drawn as the picker closes: " + (await p.evaluate(() => ui.mbFiles?.[0]?.name)));
   // after choosing a file, the button that reads it is on screen, not under the bottom bar
   await p.setInputFiles("#mbFile", {
     name: "notes.pdf",

@@ -389,10 +389,19 @@ setInterval(() => {
     toast(greetWord() + (pname() ? ", " + pname() : "") + "! Time to get up");
   }
   const busy = document.activeElement && /INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName);
-  if (!busy && !(ui.sheet && sheet.open) && (rollDay() || tab === "today")) render();
+  if (!busy && !filePickerOpen() && !(ui.sheet && sheet.open) && (rollDay() || tab === "today")) render();
 }, 20000);
+// a phone's file picker takes the page away; the file box must still be on the page when the choice comes back
+const filePickerOpen = () => Date.now() - (ui.picking || 0) < 120000;
+document.addEventListener(
+  "click",
+  (e) => {
+    if (e.target.type === "file") ui.picking = Date.now();
+  },
+  true,
+);
 document.addEventListener("visibilitychange", () => {
-  if (document.visibilityState === "visible" && !(ui.sheet && sheet.open)) {
+  if (document.visibilityState === "visible" && !(ui.sheet && sheet.open) && !filePickerOpen()) {
     rollDay();
     render();
   }
