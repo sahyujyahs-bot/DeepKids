@@ -442,14 +442,14 @@ const ID = "sci.food.healthy-food.L1";
       pause() {}
     };
     S.tutorPhone = false;
-    return tutorCard(window.DK_PLATFORM.plus());
+    return tutorCard(window.DK_PLATFORM.plus()) + voiceBody();
   });
   ok(
     "the AI Tutor card shows credits left, a forecast per voice and one top-up",
     /40 left/.test(card) &&
       /3 credits<\/b> \(about ₹9\)/.test(card) &&
       /23 credits<\/b> \(about ₹69\)/.test(card) &&
-      (card.match(/data-act="tutorup"/g) || []).length === 1 &&
+      (card.match(/data-act="tutorup"/g) || []).length === 2 &&
       (card.match(/data-act="tutsample"/g) || []).length === 2,
   );
   await p.evaluate(() => {
@@ -466,7 +466,7 @@ const ID = "sci.food.healthy-food.L1";
   const sty = await p.evaluate(() => {
     PLAYED.length = 0;
     ACT.tutstyle({ dataset: { s: "warm" } });
-    return [S.tutorStyle, PLAYED[0], tutStyle().rate, tutorCard(DK_PLATFORM.plus()).includes('data-s="deeper"')];
+    return [S.tutorStyle, PLAYED[0], tutStyle().rate, voiceBody().includes('data-s="deeper"')];
   });
   ok(
     "a voice style can be chosen and heard",

@@ -390,6 +390,7 @@ const PROF = {
   parent: ["Parent", () => `${pname() || "You"} · wake-up and prep times, languages at home`],
   plan: ["Plan settings", () => `${trackName()} · subjects, timetable and pace`],
   app: ["App settings", () => "Walkthrough, sounds, calendar link, your data"],
+  voice: ["Voice", () => "How IAm sounds, reading aloud, AI Tutor credits"],
   sub: ["Subscription", () => "Your plan and AI credits"],
 };
 // the interests: the ones added (tap × to remove), then ours to add with a tap, and a box for any other
@@ -426,7 +427,7 @@ function profPlan() {
 }
 // one row of the Profile menu: the hub on a phone, the left menu on a wide screen
 const profRow = ([p, [name, sub]], now) =>
-  `<button class="menurow" data-act="profile" data-p="${p}" ${now === p ? 'aria-current="true"' : ""}>${p === "child" ? kidBlob("", "happy", 'width="40" height="40"') : p === "parent" ? youBlob("", "happy", 'width="40" height="40"') : icon(p === "sub" ? "spark" : "grid")}<span><b>${name}</b><br><span class="xs muted">${esc(sub())}</span></span>${icon("next")}</button>`;
+  `<button class="menurow" data-act="profile" data-p="${p}" ${now === p ? 'aria-current="true"' : ""}>${p === "child" ? kidBlob("", "happy", 'width="40" height="40"') : p === "parent" ? youBlob("", "happy", 'width="40" height="40"') : icon(p === "sub" ? "spark" : p === "voice" ? "sound" : "grid")}<span><b>${name}</b><br><span class="xs muted">${esc(sub())}</span></span>${icon("next")}</button>`;
 // a guest sees the sign-in first; once signed in, the log-in sits under Subscription
 const profMenu = (now) =>
   `${window.DK_PLATFORM?.guest ? accountCard() : ""}${Object.entries(PROF)
@@ -438,7 +439,14 @@ function profileView() {
     k = PROF[ui.prof] ? ui.prof : wide ? "child" : "";
   setSheetTitle(k ? PROF[k][0] : "Profile");
   if (!k) return `<div class="profnav">${profMenu("")}</div>`;
-  const body = { child: profChild, parent: parentView, plan: profPlan, app: appSetBody, sub: subBody }[k]();
+  const body = {
+    child: profChild,
+    parent: parentView,
+    plan: profPlan,
+    app: appSetBody,
+    voice: voiceBody,
+    sub: subBody,
+  }[k]();
   // a wide screen keeps the menu on the left and opens each part on the right
   if (wide)
     return `<div class="profsplit"><nav class="profnav" aria-label="Profile">${profMenu(k)}</nav><div class="profmain">${body}</div></div>`;
