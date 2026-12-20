@@ -1,0 +1,71 @@
+{
+  "sci.animals.insects": [
+    {
+      "id": "tripod-walk",
+      "title": "How an ant walks on six legs",
+      "why": "Watch three legs step while three hold, and lift one leg to see why."
+    }
+  ],
+  "sci.animals.invertebrates": [
+    {
+      "id": "why-small",
+      "title": "Why small animals can breathe through skin",
+      "why": "Make a body bigger and see the cells in the middle run short of oxygen."
+    }
+  ],
+  "sci.animals.animal-life-cycles": [
+    {
+      "id": "frog-cycle",
+      "title": "From frogspawn to frog",
+      "why": "Slide through the weeks and watch gills become lungs and the tail shrink away."
+    },
+    {
+      "id": "butterfly-cycle",
+      "title": "A Common Lime butterfly grows up",
+      "why": "Slide through the days from egg to caterpillar, chrysalis and butterfly, and peek inside."
+    }
+  ],
+  "sci.habitats.water-habitats": [
+    {
+      "id": "frog-cycle",
+      "title": "From frogspawn to frog",
+      "why": "A tadpole breathes with gills, then a frog breathes with lungs: the same animal, changing."
+    },
+    {
+      "id": "water-air",
+      "title": "Air hidden in water",
+      "why": "Warm the water and watch the dissolved air bubble out and a fish come up to gulp."
+    }
+  ],
+  "sci.patterns-symmetry.fractals-and-spirals": [
+    {
+      "id": "shell-grower",
+      "title": "How a snail's shell grows",
+      "why": "Change how fast the shell widens each turn and see why the shape stays the same."
+    },
+    {
+      "id": "sunflower-packing",
+      "title": "Packing seeds in a sunflower",
+      "why": "Change the turn between seeds and see why 137.5 degrees fills the head with no gaps."
+    },
+    {
+      "id": "fractal-tree",
+      "title": "A tree from one rule",
+      "why": "Repeat one branching rule and watch a whole tree appear; change the angle and size."
+    }
+  ],
+  "sci.animals.body-plans": [
+    {
+      "id": "shell-grower",
+      "title": "How a snail's shell grows",
+      "why": "Change how fast the shell widens each turn and see why the shape stays the same."
+    }
+  ],
+  "sci.patterns-symmetry.symmetry-in-nature": [
+    {
+      "id": "two-mirrors",
+      "title": "Two mirrors and many copies",
+      "why": "Close two mirrors like a book and count the copies of a flag: 360 divided by the angle."
+    }
+  ]
+}
