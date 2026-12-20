@@ -72,6 +72,7 @@ shutil.copy(os.path.join(WEB, 'src/about.html'), os.path.join(PUB, 'about.html')
 shutil.copy(os.path.join(WEB, 'src/faq.html'), os.path.join(PUB, 'faq.html'))  # the questions parents ask, answered in plain text
 shutil.copy(os.path.join(WEB, 'src/404.html'), os.path.join(PUB, '404.html'))  # a real 'not found' page: without one the host answers every unknown address with the app's home page
 shutil.copy(os.path.join(WEB, 'src/llms.txt'), os.path.join(PUB, 'llms.txt'))  # a plain summary of the site for AI tools
+shutil.copy(os.path.join(WEB, 'src/consent.js'), os.path.join(PUB, 'consent.js'))  # the cookie choice, loaded before the Google tag
 shutil.copy(os.path.join(WEB, 'src/privacy.html'), os.path.join(PUB, 'privacy.html'))  # linked from Google sign-in's consent screen
 shutil.copy(os.path.join(WEB, 'src/terms.html'), os.path.join(PUB, 'terms.html'))  # the rules for using the app, linked beside the privacy page
 # lesson media (explainer videos) are served as files next to the app
@@ -139,7 +140,7 @@ index = f'''<!doctype html>
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="DeepKids Gurukul">
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-GYJLZ0FVJE"></script>
+<script src="/consent.js"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag("js",new Date());gtag("config","G-GYJLZ0FVJE",{{allow_google_signals:false,allow_ad_personalization_signals:false}})</script>
 {head}
 <style>html,body{{margin:0;background:var(--bg,#FFF6EC)}}#dkLoading{{position:fixed;inset:0;height:100dvh;z-index:100000;display:grid;place-items:center;font:600 18px system-ui,sans-serif;color:#1F2440;background:#FCFCF8}}#dkLoading .dkwait{{text-align:center;width:max-content;max-width:90vw}}#dkLoading .dkwait i{{display:block;box-sizing:border-box;width:56px;height:56px;margin:0 auto 18px;padding:0;border-radius:50%;background:radial-gradient(circle at 35% 35%,#FFD27A,#E5503A);animation:dkpulse 1.2s ease-in-out infinite}}#dkLoading .dkwait p{{margin:0;padding:0;font:600 18px/1.4 system-ui,sans-serif;color:#1F2440;animation:dkfade 1.2s ease-in-out infinite alternate}}@keyframes dkpulse{{0%,100%{{transform:scale(.82);opacity:.7}}50%{{transform:scale(1.08);opacity:1}}}}@keyframes dkfade{{from{{opacity:.55}}to{{opacity:1}}}}@media(prefers-reduced-motion:reduce){{#dkLoading .dkwait i,#dkLoading .dkwait p{{animation:none}}}}</style>

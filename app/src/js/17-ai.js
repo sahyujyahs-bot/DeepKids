@@ -185,17 +185,27 @@ function usageBody() {
     )
     .join("")}</div>`;
 }
-async function billingDo(fn, m) {
+const PAID_THANKS = "Payment received. Thank you!";
+// what a parent is told when a payment did not finish: if the money was taken but we could not confirm it yet, never say "nothing was charged"
+const payFailMsg = (e) =>
+  e?.code === "paid_unconfirmed"
+    ? "Your payment went through, but we could not confirm it yet. Wait a minute and open the app again. If it still does not show, email sahyujyahs@gmail.com."
+    : "That didn't go through. Nothing was charged.";
+async function billingDo(fn, m, thanks) {
   ui.bill = { busy: true, m };
   renderSheet();
-  let ok = false;
+  let ok = false,
+    err;
   try {
     ok = await fn();
   } catch (e) {
-    ok = false;
+    err = e;
   }
-  ui.bill = ok ? null : { err: "That didn't go through. Nothing was charged." };
-  if (ok) sfx("win");
+  ui.bill = ok ? null : { err: payFailMsg(err) };
+  if (ok) {
+    sfx("win");
+    if (thanks) toast(thanks);
+  }
   render();
   if (ui.sheet) renderSheet();
 }
@@ -290,15 +300,18 @@ async function plusGo() {
     return;
   }
   if (P?.upgrade) {
-    let ok = false;
+    let ok = false,
+      err;
     try {
       ok = await P.upgrade({ kind: "ai" });
-    } catch (e) {}
+    } catch (e) {
+      err = e;
+    }
     if (ok) {
       await afterUpgrade();
       return;
     }
-    toast("Payment didn't go through. Nothing was charged.");
+    toast(payFailMsg(err));
     return;
   }
   S.plusWait = S.plusWait || Date.now();
@@ -799,13 +812,13 @@ Object.assign(ACT, {
     renderSheet();
   },
   tutorup() {
-    billingDo(() => window.DK_PLATFORM.upgrade({ kind: "tutor" }));
+    billingDo(() => window.DK_PLATFORM.upgrade({ kind: "tutor" }), null, PAID_THANKS);
   },
   subscribe(b, e, a, k) {
-    billingDo(() => window.DK_PLATFORM.subscribe(+b.dataset.m), +b.dataset.m);
+    billingDo(() => window.DK_PLATFORM.subscribe(+b.dataset.m), +b.dataset.m, PAID_THANKS);
   },
   switchplan(b, e, a, k) {
-    billingDo(() => window.DK_PLATFORM.switchPlan(+b.dataset.m), +b.dataset.m);
+    billingDo(() => window.DK_PLATFORM.switchPlan(+b.dataset.m), +b.dataset.m, PAID_THANKS);
   },
   cancelsub(b, e, a, k) {
     const st = window.DK_PLATFORM.plus?.()?.subscription?.status;
