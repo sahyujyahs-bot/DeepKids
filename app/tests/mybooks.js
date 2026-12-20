@@ -77,6 +77,16 @@ const PNG = Buffer.from(
           : lesson(calls === 2 ? "Seeds" : "Roots"),
       limits: async () => ({ images: true }),
     };
+    // the AI's first answer is sometimes unreadable: the app asks once more
+    const real = SAMPLE.json;
+    let unreadable = true;
+    SAMPLE.json = async (...a) => {
+      if (unreadable) {
+        unreadable = false;
+        throw new Error("unreadable");
+      }
+      return real(...a);
+    };
     tab = "library";
     ui.lt = "mine";
     render();
