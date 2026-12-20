@@ -368,3 +368,12 @@ begin
 end $$;
 revoke all on function public.add_tutor_credits(uuid, integer) from public, anon, authenticated;
 revoke all on function public.charge_tutor(uuid, real) from public, anon, authenticated;
+
+-- 14. Google Calendar link: the long-lasting key Google gives a family that links its calendar (read only). Only the gcal function reads it.
+create table if not exists public.gcal_links (
+  user_id uuid primary key references auth.users on delete cascade,
+  refresh_token text not null,
+  updated_at timestamptz not null default now()
+);
+alter table public.gcal_links enable row level security;
+revoke all on public.gcal_links from anon, authenticated;

@@ -139,8 +139,9 @@ document.addEventListener(
   },
   true,
 );
-setTimeout(() => {
-  if (S?.cal?.on) gcSync(false);
+setTimeout(async () => {
+  if (await window.DK_PLATFORM?.gcalReturned?.()) gcSync(true);
+  else if (S?.cal?.on) gcSync(false);
 }, 5000);
 setInterval(() => {
   if (S?.cal?.on && !document.hidden && Date.now() - (S.cal.at || 0) > 15 * 6e4) gcSync(false);
