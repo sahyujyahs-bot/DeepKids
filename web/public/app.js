@@ -3202,6 +3202,8 @@ function gcMap(o) {
     allDay,
   };
 }
+// the next 60 days, as Google wants them
+const gcSpan = () => [new Date(parse(today)).toISOString(), new Date(parse(addDays(today, 60))).toISOString()];
 async function gcInput(cal) {
   let props = {};
   try {
@@ -3220,8 +3222,7 @@ async function gcInput(cal) {
   if (cid && cal) inp[cid] = cal;
   const a = pick(/^time_?min$/i) || pick(/^(start|from|after)|min_?time|start_?time/i) || "timeMin",
     b = pick(/^time_?max$/i) || pick(/^(end|to|until|before)|max_?time|end_?time/i) || "timeMax";
-  inp[a] = new Date(parse(today)).toISOString();
-  inp[b] = new Date(parse(addDays(today, 60))).toISOString();
+  [inp[a], inp[b]] = gcSpan();
   const mx = pick(/max|limit|page_?size/i);
   if (mx) inp[mx] = 250;
   const se = pick(/single|expand/i);
@@ -3232,15 +3233,42 @@ async function gcInput(cal) {
 }
 async function gcSync(manual) {
   if (!ACC) return;
-  const m = await mcpH();
-  if (!m) {
+  // on the website the gcal function reads the calendar with the key kept when the family allowed it; in claude.ai the connector does
+  const web = window.DK_PLATFORM?.name === "web",
+    m = web ? null : await mcpH();
+  if (!web && !m) {
     S.cal = { ...(S.cal || {}), err: "nomcp" };
     if (manual) render();
     return;
   }
+  if (web && manual && !S.cal?.on)
+    return window.DK_PLATFORM.gcalLink
+      ? window.DK_PLATFORM.gcalLink()
+      : toast("Sign in with Google first, then link your calendar.");
   ui.gcBusy = true;
   if (manual) render();
   try {
+    if (web) {
+      const [timeMin, timeMax] = gcSpan(),
+        r = await window.DK_PLATFORM.gcal({ action: "sync", cals: S.cal?.cals, timeMin, timeMax }),
+        seen = new Set(),
+        all = r.events
+          .map(gcMap)
+          .filter((e) => e && !seen.has(e.id) && seen.add(e.id))
+          .sort((a, b) => (a.date < b.date ? -1 : 1))
+          .slice(0, 400);
+      S.cal = { ...(S.cal || {}), list: r.list, cals: r.cals, on: true, ev: all, at: Date.now(), err: "" };
+      if (manual) {
+        sfx("ok");
+        toast(
+          all.length
+            ? `${all.length} events from Google Calendar`
+            : "Connected. Nothing on your calendar in the next 60 days.",
+        );
+      }
+      commit();
+      return;
+    }
     if (!S.cal?.list) {
       try {
         const r = await m.callTool(GOOGLE_CAL, "list_calendars", {});
@@ -3287,7 +3315,12 @@ async function gcSync(manual) {
     }
     commit();
   } catch (e) {
-    S.cal = { ...(S.cal || {}), err: e?.code || "upstream_error" };
+    // a family that took the access away in Google goes back to the Connect button
+    S.cal = {
+      ...(S.cal || {}),
+      on: web && e?.code === "needs_reauth" ? false : S.cal?.on,
+      err: e?.code || "upstream_error",
+    };
     if (manual) render();
   } finally {
     ui.gcBusy = false;
@@ -3299,7 +3332,7 @@ const GCERR = {
   server_not_connected: "Add Google Calendar in claude.ai Settings → Connectors, then tap Connect again.",
   selection_required:
     "Pick which Google Calendar account to use in the prompt claude.ai shows, then tap Connect again.",
-  needs_reauth: "Google Calendar needs signing in again: claude.ai Settings → Connectors → Google Calendar.",
+  needs_reauth: "Google Calendar needs connecting again. Tap Connect Google Calendar.",
   not_in_manifest: "DeepKids needs your OK to read your calendar. Tap Connect and choose Allow.",
   approval_required: "DeepKids needs your OK to read your calendar. Tap Connect and choose Allow.",
   consent_required: "DeepKids needs your OK to read your calendar. Tap Connect and choose Allow.",
@@ -3379,9 +3412,6 @@ function parseICS(txt) {
   return out.slice(0, 80);
 }
 function calendarCard() {
-  // on the website, Google Calendar waits for Google sign-in scopes; the artifact links it through claude.ai connectors
-  if (window.DK_PLATFORM?.name === "web")
-    return `<section class="card"><div class="row" style="flex-wrap:nowrap;gap:12px">${blob("var(--sky)", 14, "happy", "", 'width="46" height="46"')}<div><h3 class="fs5">Your calendars</h3><p class="xs muted">Live Google Calendar linking is coming soon. For now, bring in a calendar file: you choose what to keep.</p></div></div><p class="xs muted">Google Calendar on a computer: Settings → Import & export → Export, then unzip. Apple Calendar on a Mac: File → Export.</p><label class="btn soft sm" style="cursor:pointer;justify-self:start">${icon("plus")}Choose an .ics file<input type="file" id="icsFile" accept=".ics,text/calendar" hidden></label></section>`;
   const C = S.cal || {},
     busy = ui.gcBusy,
     err = C.err
@@ -3396,7 +3426,7 @@ function calendarCard() {
     ${err}<div class="row"><button class="btn soft sm" data-act="gcsync" ${busy ? "disabled" : ""}>${busy ? "Refreshing…" : "Refresh now"}</button><button class="link sm" data-act="gcoff">Unlink</button></div>${ics}</section>`;
   }
   return `<section class="card"><div class="row" style="flex-wrap:nowrap;gap:12px">${blob("var(--sky)", 14, "happy", "", 'width="46" height="46"')}<div><h3 class="fs5">Link your calendar</h3><p class="xs muted">Classes, tuitions, outings and busy times flow in by themselves and stay up to date. DeepKids only reads your calendar; it never changes it.</p></div></div>
-    <button class="btn accent sm self-start" data-act="gcsync" ${busy ? "disabled" : ""}>${busy ? "Connecting…" : "Connect Google Calendar"}</button>${err}<p class="xs muted">First time: claude.ai asks you to add Google Calendar under Settings → Connectors and to allow DeepKids to read it.</p>${ics}</section>`;
+    <button class="btn accent sm self-start" data-act="gcsync" ${busy ? "disabled" : ""}>${busy ? "Connecting…" : "Connect Google Calendar"}</button>${err}<p class="xs muted">${window.DK_PLATFORM?.name === "web" ? "Google asks once to let DeepKids read your calendar. After that it stays linked." : "First time: claude.ai asks you to add Google Calendar under Settings → Connectors and to allow DeepKids to read it."}</p>${ics}</section>`;
 }
 const PREP_KW = [
   "magnifying glass",
@@ -3567,6 +3597,7 @@ Object.assign(ACT, {
     gcSync(true);
   },
   gcoff(b, e, a, k) {
+    window.DK_PLATFORM?.gcal?.({ action: "unlink" }).catch(() => {});
     S.cal = { on: false };
     sfx("flip");
     toast("Calendar unlinked");
@@ -61380,8 +61411,9 @@ document.addEventListener(
   },
   true,
 );
-setTimeout(() => {
-  if (S?.cal?.on) gcSync(false);
+setTimeout(async () => {
+  if (await window.DK_PLATFORM?.gcalReturned?.()) gcSync(true);
+  else if (S?.cal?.on) gcSync(false);
 }, 5000);
 setInterval(() => {
   if (S?.cal?.on && !document.hidden && Date.now() - (S.cal.at || 0) > 15 * 6e4) gcSync(false);
