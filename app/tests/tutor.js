@@ -335,7 +335,7 @@ const ID = "sci.food.healthy-food.L1";
   await say("show me");
   await p.waitForTimeout(300);
   ok(
-    "a picture IAm points at appears under his words",
+    "a picture IAm points at appears on the board above the chat",
     await p.evaluate(
       (n) => TUT.chat.at(-1).show.includes(n) && document.querySelectorAll("#fxTutor .tutpic").length === 1,
       pic[0],
@@ -353,6 +353,47 @@ const ID = "sci.food.healthy-food.L1";
       const h = tutPicHtml(n);
       return /<img|<svg|<table|<figure/.test(h) && !/fxtxt|<h2|<p>/.test(h);
     }, pic[0]),
+  );
+  ok(
+    "IAm is told to say when science has no deeper definition, and that charge is not a push or pull",
+    await p.evaluate(() => TUT_METHOD.includes("no deeper definition") && TUT_METHOD.includes("not a push or a pull")),
+  );
+  // the pictures sit on their own board: arrows go back and forth, and the chat can be scrolled without being pulled back down
+  const board = await p.evaluate(() => {
+    const keep = TUT.chat.slice(),
+      two = FXALL.map((c, i) => i)
+        .filter((i) => tutShowable(FXALL[i]))
+        .slice(0, 2);
+    TUT.live = null;
+    TUT.chat.push({ r: "ai", t: "Two pictures.", show: two });
+    for (let i = 0; i < 30; i++) TUT.chat.push({ r: "ai", t: "A line of words ".repeat(8), show: [] });
+    tutDraw();
+    const bd = document.querySelector("#fxTutor .tutboard"),
+      first = bd.innerHTML,
+      out = { shown: !bd.hidden, inChat: !!document.querySelector("#fxTutor .fxmsgs .tutpic") };
+    TUT.at = 0;
+    tutBoardDraw();
+    out.back = bd.innerHTML !== first && /1 of /.test(bd.innerText);
+    const box = document.querySelector("#fxTutor .fxmsgs"),
+      bottom = () => box.scrollHeight - box.scrollTop - box.clientHeight < 5;
+    out.atBottom = bottom();
+    box.scrollTop = 0;
+    box.dispatchEvent(new Event("scroll"));
+    TUT.chat.push({ r: "ai", t: "More words", show: [] });
+    tutDraw();
+    out.stays = box.scrollTop === 0;
+    box.scrollTop = 1e9;
+    box.dispatchEvent(new Event("scroll"));
+    TUT.chat.push({ r: "ai", t: "Even more", show: [] });
+    tutDraw();
+    out.follows = bottom();
+    TUT.chat = keep;
+    tutDraw();
+    return out;
+  });
+  ok(
+    "pictures on a board with arrows; scrolling up is not pulled back down; at the bottom it follows",
+    board.shown && !board.inChat && board.back && board.atBottom && board.stays && board.follows,
   );
   // equations written in a card's words are found, marked for IAm, and shown large
   const eq = await p.evaluate(() => {
