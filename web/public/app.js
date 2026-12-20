@@ -13748,7 +13748,16 @@ const MB_TYPES = {
 };
 const mbTyped = (f) =>
   f.type ? f : new File([f], f.name, { type: MB_TYPES[f.name.split(".").pop().toLowerCase()] || "" });
+// the phone may close the page while its file picker is open: say so, since the chosen file is then gone
+function pickerLost() {
+  const at = +sessionStorage.getItem("dk-picking");
+  sessionStorage.removeItem("dk-picking");
+  if (at && Date.now() - at < 300000)
+    toast("The phone closed DeepKids while you were choosing the file. Close other apps and try once more.", 9000);
+}
 function onMyBookFiles(input) {
+  if (!input.files.length) return;
+  sessionStorage.removeItem("dk-picking");
   const files = [...input.files].map(mbTyped);
   input.value = ""; // choosing the same file again must still count as a change
   ui.mbFiles = files.filter((f) => isPdf(f) || f.type.startsWith("image/"));
@@ -13759,6 +13768,7 @@ function onMyBookFiles(input) {
     toast(`${big.name} is over 10 MB. Add one chapter at a time, or compress it first.`, 6000);
   }
   ui.mbTitle = "";
+  if (ui.mbFiles.length) toast(`Added ${ui.mbFiles.map((f) => f.name).join(", ")}`);
   render();
   // the form is below the button that was tapped: bring it, and the button that starts the reading, into view
   document.querySelector('[data-act="mbmake"]')?.scrollIntoView({ block: "center" });
@@ -61768,7 +61778,10 @@ const filePickerOpen = () => Date.now() - (ui.picking || 0) < 120000;
 document.addEventListener(
   "click",
   (e) => {
-    if (e.target.type === "file") ui.picking = Date.now();
+    if (e.target.type === "file") {
+      ui.picking = Date.now();
+      sessionStorage.setItem("dk-picking", ui.picking); // survives if the phone closes the page while the picker is open
+    }
   },
   true,
 );
@@ -62391,6 +62404,7 @@ document.addEventListener("visibilitychange", tutVisible);
 // To finish: units show all parts and the core path separately
 boot().then(() => {
   signInReturn();
+  pickerLost();
   newUnitsFromLink();
   loadReady();
   playEnter();
