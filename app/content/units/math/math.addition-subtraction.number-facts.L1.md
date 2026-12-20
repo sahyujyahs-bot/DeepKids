@@ -3,7 +3,7 @@
 
 **Summary.** Ten beans are on the table, and a cup hides some of them. You can see 7. Can you know how many are hiding without lifting the cup? You will spill beans, hide beans and look in a mirror to find every pair of numbers that makes 10, and the doubles from 1 and 1 up to 5 and 5. You will also find out why people everywhere practise making ten, and not eight or twelve.
 
-**Intro.** *There are 10 beans. You can see 7. How many are hiding under the cup?* 3 beans are hiding. 7 and 3 make 10. You did not need to lift the cup, because you know the whole is 10 and you can see one part. Two numbers that join to make 10 are called a bond of 10. In this unit you will find all of them yourself, with beans. You will also meet the doubles, such as 4 and 4.
+**Intro.** *There are 10 beans. You can see 7. How many are hiding under the cup?* 3 beans are hiding. 7 and 3 make 10. You did not need to lift the cup, because you know the whole is 10 and you can see one part. Two numbers that join to make 10 are called a bond of 10. In this lesson you will find all of them yourself, with beans. You will also meet the doubles, such as 4 and 4.
 
 ## Learning outcomes
 0. I can find all the pairs of numbers that make 10.
@@ -249,7 +249,7 @@ Ammu picked up her coconut shell. There was a lot of water to scoop.
   *Parent does:* 1. Take one practice turn each. 2. Roll, say the double, and cover it. 3. For a 6, show how to work it out: double 5 is 10, and two more is 12.  
   *Parent says:* I rolled 6. Double 5 is 10, and one more on each side makes 12. Now you roll.  
   *Child mode:* Roll the dice. Say the double. Cover that number with a bean.
-  - Note: Double 6 is past the doubles of this unit. It is in the game because a dice has a 6. Let your child use beans for it.
+  - Note: Double 6 is past the doubles of this lesson. It is in the game because a dice has a 6. Let your child use beans for it.
   - Check: In Double It you roll a 3. Which number do you cover? → **6**
 - **s3 (4 min)**  
   *Parent does:* 1. Play until someone covers all 6 numbers. 2. Say 'check' once or twice, so that players show a double on their fingers. 3. Near the end, ask which dice number a player is hoping for.  
@@ -602,7 +602,7 @@ Ammu picked up her coconut shell. There was a lot of water to scoop.
 - A strip of tablets. Many strips hold 10 tablets in two rows of five, like a ten-frame. The empty holes show how many have been taken.
 - A cricket scoreboard. A score such as 86-4 means 4 wickets have fallen. So 6 are left.
 - An idli stand. Each plate holds the same number of idlis, so two plates make a double.
-- A boat race in Kerala. The paddlers sit in two rows, with the same number on each side.
+- A boat race. The paddlers sit in two rows, with the same number on each side.
 - Everyone does maths: chicks. In a test in 2009, chicks three or four days old walked to the screen hiding more balls, even after some balls were moved from one screen to the other.
 - Everyone does maths: honeybees. In a test in 2019, trained honeybees learned that blue meant 'choose one more' and yellow meant 'choose one fewer'.
 - A butterfly on a lantana bush. The pattern on the left wings is repeated on the right wings. Many bodies, yours too, are built as doubles.
@@ -622,15 +622,15 @@ Ammu picked up her coconut shell. There was a lot of water to scoop.
 - If you had only 8 fingers, which number do you think children would practise making?
 
 ## Jokes
-- Why did 5 and 5 hug? *Because together they are a perfect ten!*
+- 10 and 0 make ten. Who did all the work? *Ten. Zero only came for the photo!*
 - Why is 10 never lonely? *It has so many friends: 9 and 1, 8 and 2, 7 and 3!*
 - What did the mirror say to the bean? *I am seeing double!*
-- Why did 0 go along with 10? *It had nothing to add.*
+- Child: I did double my homework today! Amma: How much is that? *Child: Zero and zero.*
 - What has ten fingers but cannot pick up a bean? *A pair of gloves!*
-- Why did the dice go to school? *To learn its doubles!*
-- What did one hand say to the other? *High five! Together we are ten.*
-- What did 9 say to 1? *Stay with me and we will be a ten!*
-- Why did the twins love maths? *They were a double!*
+- 6 needs 4 friends to make ten. Why did she stand on her head? *Upside down she is 9, and needs only 1!*
+- Teacher: Show me two fives that make ten. The child holds up his feet. Teacher: Those are feet! *Child: Count the toes!*
+- Appa gave me 3 laddus, then 7. He gave my brother 7, then 3. Who got more? *Nobody. But we still fought about it!*
+- Ten beans filled the ten-frame. Where did bean number eleven sit? *On somebody's lap, like in a full auto!*
 
 ## Connected maths
 - In a cricket match, 7 of a team's 10 wickets have fallen. How many wickets are left? **3 wickets.**. A team has 10 wickets. 7 and 3 make 10. So 3 wickets are left. (queues `math.addition-subtraction.word-problems.L1`)
@@ -646,8 +646,8 @@ Two Parts, One Whole (math.addition-subtraction.L1): Topic-level song
 - [Number Frames, by The Math Learning Center](https://apps.mathlearningcenter.org/number-frames/) · interactive: A free ten-frame on the screen. Put some counters on it and read the bond of 10 from the empty spaces.
 - [NRICH, from the University of Cambridge](https://nrich.maths.org/) · interactive: Free maths games and puzzles for young children. Search for 'number bonds'. For the parent to pick from.
 - [StoryWeaver, by Pratham Books](https://storyweaver.org.in/) · interactive: Free picture books in many Indian languages. Search for 'addition' to find number stories to read together.
-- [Ramanujan Museum and Math Education Centre]() · place · Royapuram, Chennai: A small museum about the mathematician Srinivasa Ramanujan, with hands-on maths activities for children. Call ahead to check the timings.
-- [Ramanujan Math Park]() · place · Kuppam, Andhra Pradesh: An outdoor maths park on the Agastya Foundation campus. Visits are usually by appointment.
+- Ramanujan Museum and Math Education Centre · place · Royapuram, Chennai: A small museum about the mathematician Srinivasa Ramanujan, with hands-on maths activities for children. Call ahead to check the timings.
+- Ramanujan Math Park · place · Kuppam, Andhra Pradesh: An outdoor maths park on the Agastya Foundation campus. Visits are usually by appointment.
 
 ## Things to buy
 - [A pair of dice](https://www.amazon.in/s?k=dice+set+for+board+games) (game): Used in the game Double It. Any dice from a ludo or snakes and ladders set will do. Used in g2. 

@@ -3,7 +3,7 @@
 
 **Summary.** 5 idlis and 3 more idlis. 5 girls and 3 boys. 5 red bangles and 3 green bangles. Are these three sums, or one? You will act out small stories with beans, draw them and write a sum for each. You will find out how to tell whether a story is adding or taking away, and why one word such as 'more' can fool you. Then you will turn it round. You will take a sum and make up your own story for it.
 
-**Intro.** *3 crows sit on the wire. 2 more are flying in. How many crows will there be?* There will be 5 crows. Start at 3 and count on two: 4, 5. That was a story sum. A story sum is a small story with numbers in it and a question at the end. You do not need to remember a rule to work it out. You can act the story with beans, or draw it, and then write its sum: 3 + 2 = 5. In this unit you will do that with many stories, and then make up your own.
+**Intro.** *3 crows sit on the wire. 2 more are flying in. How many crows will there be?* There will be 5 crows. Start at 3 and count on two: 4, 5. That was a story sum. A story sum is a small story with numbers in it and a question at the end. You do not need to remember a rule to work it out. You can act the story with beans, or draw it, and then write its sum: 3 + 2 = 5. In this lesson you will do that with many stories, and then make up your own.
 
 ## Learning outcomes
 0. I can act out a story sum with beans, with my fingers or with a drawing.
@@ -670,7 +670,7 @@ Thenmozhi looked at the steps, and the wall, and the hill. "Five big, three smal
    **Answer:** ['10', 'ten']. *Why:* 10 autos. Driving off is taking away. From 12, hop back 11, 10.
 
 ## Applications
-- A cook asks how many people will eat and adds up the idlis each one wants. That is the kitchen job in this unit.
+- A cook asks how many people will eat and adds up the idlis each one wants. That is the kitchen job in this lesson.
 - A bus conductor keeps a story going all day. Some people get on and some get off, and she knows how many seats are free.
 - A shopkeeper tells herself a small story for every sale: the price, the money given and the change to give back.
 - A tailor counts the buttons a shirt needs and the buttons in the box, to see how many more to buy.
@@ -704,8 +704,8 @@ Thenmozhi looked at the steps, and the wall, and the hill. "Five big, three smal
 - What happened today that we could write as a sum?
 
 ## Jokes
-- Why was the story sum sad? *It had too many problems!*
-- Why was 6 afraid of 7? *Because 7 ate 9!*
+- Amma bought 6 bananas. The monkey on the wall is 4 years old. How many bananas are left? *None. Forget his age and watch his hands!*
+- Teacher: Act out the story. 6 laddus on a plate, 2 get eaten. Why is your plate empty? *Child: I acted it out three times!*
 - 5 crows sat on a wall. One decided to fly away. How many were left? *5. She only decided. She did not go!*
 - I had 3 dosas. Appa asked for 1. How many do I have? *3. He only asked!*
 - What did the plus sign say to the minus sign? *You make me cross!*
@@ -730,8 +730,8 @@ Put Together, Take Away (math.addition-subtraction.L1): Topic-level song
 - [Number Line, by The Math Learning Center](https://apps.mathlearningcenter.org/number-line/) · interactive: A free number line on the screen. Draw hops forward for stories where more come and hops back for stories where some go.
 - [StoryWeaver, by Pratham Books](https://storyweaver.org.in/) · interactive: Free picture books in many Indian languages. Read any story together and stop to ask 'how many now?'
 - [NRICH, from the University of Cambridge](https://nrich.maths.org/) · interactive: Free maths puzzles and games for young children. For the parent to pick from.
-- [Ramanujan Museum and Math Education Centre]() · place · Royapuram, Chennai: A small museum about the mathematician Srinivasa Ramanujan, with hands-on maths activities for children. Call ahead to check the timings.
-- [Visvesvaraya Industrial and Technological Museum]() · place · Bengaluru: A science museum with hands-on galleries. Count things as you go and tell them as story sums: wheels, levers, steps.
+- Ramanujan Museum and Math Education Centre · place · Royapuram, Chennai: A small museum about the mathematician Srinivasa Ramanujan, with hands-on maths activities for children. Call ahead to check the timings.
+- Visvesvaraya Industrial and Technological Museum · place · Bengaluru: A science museum with hands-on galleries. Count things as you go and tell them as story sums: wheels, levers, steps.
 
 ## Things to buy
 - [A dice](https://www.amazon.in/s?k=dice+set+for+board+games) (game): For the game Story Dice. Any dice from a ludo or snakes and ladders set will do. Used in g1. 
@@ -756,7 +756,7 @@ Put Together, Take Away (math.addition-subtraction.L1): Topic-level song
 ## Sources
 - MATHS.md, the four threads. The human-chosen side: Roots (a sum keeps how many and leaves out the rest), the cards 'Many stories, one sum', 'Say the answer with its name, and check it' and 'One word can fool you', activities a1 and a2, the story Eight What? Maths in life: a3 (how many idlis for the next meal), a4 (Seven Stones), p1 (My Story Sum Book). Everyone does maths: the card 'A robin keeps track of worms', activity a5, spotted. The universe and everyday life: the card 'Story sums at home and in the sky' (Galileo and Jupiter's moons), activity a6 (story sums from the window).
 - curriculum/math.json, math.addition-subtraction.word-problems.L1: story sums with objects and pictures (NCERT Class 1 chapter 6, Vegetable Farm, and Cambridge Stage 1 Thinking and Working Mathematically).
-- The unit before this one, math.addition-subtraction.meaning.L1 (putting together and taking away), which this unit builds on and does not repeat.
+- The unit before this one, math.addition-subtraction.meaning.L1 (putting together and taking away), which this lesson builds on and does not repeat.
 - Hunt, S., Low, J. and Burns, K. C. (2008). Adaptive numerical competency in a food-hoarding songbird. Proceedings of the Royal Society B 275, 2373-2379. (Experiment 5: 10 wild New Zealand robins at Karori Wildlife Sanctuary, Wellington. With 2 mealworms shown and 1 found, search time was over four times that for 1 shown and 1 found. With 8 shown and 4 found there was no clear difference.)
 - Carraher, T. N., Carraher, D. W. and Schliemann, A. D. (1985). Mathematics in the streets and in schools. British Journal of Developmental Psychology 3, 21-29. (Five working youngsters in Recife; better performance in real sales than on school-type problems.)
 - Carpenter, T. P., Ansell, E., Franke, M. L., Fennema, E. and Weisbeck, L. (1993). Models of problem solving: a study of kindergarten children's problem-solving processes. Journal for Research in Mathematics Education 24. (70 kindergarten children, nine problems; the figure of 32 children using valid strategies on all nine is from an Education Week report of the study, 1995.)
