@@ -18,13 +18,13 @@ SIMS["germ-doubling"] = {
         d.visible = false;
         return d;
       }),
-      count = S.label("1 germ", [0, 2.4, 0], 0.7);
-    S.label("An example: real germs differ", [0, 1.6, 0], 0.45);
+      count = S.label("1 germ", [0, 1.2, 3.4], 0.7);
+    S.label("An example: real germs differ", [0, 0.6, 4.2], 0.4);
     scene.add(plate, ...dots);
-    camera.position.set(0, 5.2, 5.2);
+    camera.position.set(0, 7.5, 7.5);
     orbit.target.set(0, 0, 0);
-    orbit.minDistance = 4;
-    orbit.maxDistance = 10;
+    orbit.minDistance = 6;
+    orbit.maxDistance = 14;
     let hours = 0,
       place = "warm";
     const draw = () => {
