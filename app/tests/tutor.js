@@ -420,70 +420,22 @@ const ID = "sci.food.healthy-food.L1";
     "a voice style can be chosen and heard",
     sty[0] === "warm" && sty[1] === "media/ui/iam-voice-warm.mp3" && sty[2] === 0.8 && sty[3],
   );
-  // the phone's voice: "Try another voice" moves to the next English voice, and the choice is kept
-  const vox = await p.evaluate(() => {
-    const V = [
-      { name: "B voice", lang: "en-US" },
-      { name: "A voice", lang: "en-IN" },
-      { name: "C voice", lang: "en-IN" },
-    ];
-    speechSynthesis.getVoices = () => V;
-    S.phoneVoice = "A voice";
-    _vv = null;
-    ACT.tutnextvoice();
-    return [S.phoneVoice, pickVoice().name];
-  });
-  ok("Try another voice goes to the next one and keeps it", vox[0] === "C voice" && vox[1] === "C voice");
-  // Woman / Man picks a voice by its name; the list picks any voice by name
-  const sex = await p.evaluate(() => {
-    const V = [
-      { name: "Veena", lang: "en-IN" },
-      { name: "Rishi", lang: "en-IN" },
-      { name: "Plain", lang: "en-US" },
-    ];
-    speechSynthesis.getVoices = () => V;
-    delete S.phoneVoice;
-    delete S.phoneGender;
-    _vv = null;
-    const w = pickVoice().name;
-    ACT.tutgender({ dataset: { g: "m" } });
-    const m = pickVoice().name;
-    ACT.tutgender({ dataset: { g: "f" } });
-    const f = pickVoice().name;
-    voxChoose("Plain");
-    const named = pickVoice().name;
-    // a phone whose voices have no sex in their names: Man lowers the pitch, and same-named voices stay apart
-    speechSynthesis.getVoices = () => [
-      { name: "English India", lang: "en-IN", voiceURI: "en-in-x-ena" },
-      { name: "English India", lang: "en-IN", voiceURI: "en-in-x-end" },
-    ];
-    delete S.phoneVoice;
-    _vv = null;
-    ACT.tutgender({ dataset: { g: "m" } });
-    const deep = voxUtter("hi").pitch;
+  // the phone's voice: the family sets pitch and speed; which voice speaks is the phone's own setting
+  const tune = await p.evaluate(() => {
     voxTune("pitch", 0.8);
     voxTune("rate", 0.9);
-    const tuned = voxUtter("hi");
-    voxTune("pitch", 0.6);
-    voxChoose("en-in-x-end");
-    const kept = pickVoice().voiceURI;
-    ACT.tutgender({ dataset: { g: "f" } });
+    const u = voxUtter("hi"),
+      card = phoneVoiceTune();
     return [
-      w,
-      m,
-      f,
-      named,
-      phoneVoiceChoice().includes('value="en-in-x-end"') &&
-        deep < 1 &&
-        tuned.pitch.toFixed(2) === "0.80" &&
-        tuned.rate.toFixed(2) === "0.90" &&
-        kept === "en-in-x-end" &&
-        voxUtter("hi").pitch > 1,
+      u.pitch.toFixed(2),
+      u.rate.toFixed(2),
+      u.voice,
+      card.includes('id="tutPitch"') && card.includes("text-to-speech"),
     ];
   });
   ok(
-    "Woman and Man pick the voice, and the list picks one by name",
-    sex[0] === "Veena" && sex[1] === "Rishi" && sex[2] === "Veena" && sex[3] === "Plain" && sex[4],
+    "pitch and speed are set in the app, the voice in the phone's settings",
+    tune[0] === "0.80" && tune[1] === "0.90" && !tune[2] && tune[3],
   );
   // a lesson without AI Tutor credits sends the parent to the top-up instead of starting
   await p.evaluate((id) => {
