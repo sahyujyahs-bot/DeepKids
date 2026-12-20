@@ -67,6 +67,26 @@
   "src": "media/img/sci.animals.insects.L3/expl.9.webp",
   "drawn": true
  },
+ "flow.a1": {
+  "src": "media/img/sci.animals.insects.L3/flow.a1.webp",
+  "drawn": true
+ },
+ "flow.a4": {
+  "src": "media/img/sci.animals.insects.L3/flow.a4.webp",
+  "drawn": true
+ },
+ "flow.a5": {
+  "src": "media/img/sci.animals.insects.L3/flow.a5.webp",
+  "drawn": true
+ },
+ "flow.c1": {
+  "src": "media/img/sci.animals.insects.L3/flow.c1.webp",
+  "drawn": true
+ },
+ "flow.e1": {
+  "src": "media/img/sci.animals.insects.L3/flow.e1.webp",
+  "drawn": true
+ },
  "intro": {
   "src": "media/img/sci.animals.insects.L3/intro.webp",
   "credit": "Devin, CC BY, via iNaturalist"

@@ -1858,11 +1858,19 @@
       },
       {
        "f": "Cut thick steel plate for car bodies.",
-       "b": "Good choice: the carbon dioxide laser, the main cutting laser. The neodymium laser is also used for industrial cutting and welding. Both are worth defending."
+       "b": "Good choice: the carbon dioxide laser, the main cutting laser. The neodymium laser is also used for industrial cutting and welding. Both are worth defending.",
+       "img": {
+        "src": "media/cards/lasers-L5-g1-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Send the internet's pulses down a glass fibre.",
-       "b": "Good choice: the diode laser, small and run straight from electricity, which makes the pulses for glass fibres."
+       "b": "Good choice: the diode laser, small and run straight from electricity, which makes the pulses for glass fibres.",
+       "img": {
+        "src": "media/cards/lasers-L5-g1-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mark the date on a medicine strip without ink.",
@@ -1878,7 +1886,11 @@
       },
       {
        "f": "Print the finest wiring of a computer chip.",
-       "b": "Good choice: the excimer laser's ultraviolet light, which projects the chip's pattern onto silicon, lines thinner than a wavelength of visible light."
+       "b": "Good choice: the excimer laser's ultraviolet light, which projects the chip's pattern onto silicon, lines thinner than a wavelength of visible light.",
+       "img": {
+        "src": "media/cards/lasers-L5-g1-1-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Measure the distance to a distant hilltop by timing a pulse. Some people say this saves lives and others say it makes war easier.",

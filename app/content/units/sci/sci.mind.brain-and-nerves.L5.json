@@ -1826,7 +1826,11 @@
       },
       {
        "f": "The thin, folded outer layer of the cerebrum.",
-       "b": "cortex"
+       "b": "cortex",
+       "img": {
+        "src": "media/cards/brain-and-nerves-L5-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "It carries signals between the brain stem and the body. A hand can pull away on its signal.",
@@ -1834,11 +1838,19 @@
       },
       {
        "f": "The hard case of bone around the brain.",
-       "b": "skull"
+       "b": "skull",
+       "img": {
+        "src": "media/cards/brain-and-nerves-L5-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The clear liquid in which the brain floats.",
-       "b": "cerebrospinal fluid"
+       "b": "cerebrospinal fluid",
+       "img": {
+        "src": "media/cards/brain-and-nerves-L5-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The thin tubes that bring the oxygen that makes a living brain pink.",

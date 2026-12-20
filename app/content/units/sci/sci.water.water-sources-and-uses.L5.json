@@ -548,15 +548,27 @@
      "items": [
       {
        "f": "The Bay of Bengal",
-       "b": "SALTY. This is sea water, with about 33 grams of salt in a litre. Big rivers make the bay a little less salty than the open ocean."
+       "b": "SALTY. This is sea water, with about 33 grams of salt in a litre. Big rivers make the bay a little less salty than the open ocean.",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L5-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Arabian Sea",
-       "b": "SALTY. About 36 grams of salt in a litre. Few rivers flow in and a lot of water evaporates, so this sea is a little saltier than the Bay of Bengal."
+       "b": "SALTY. About 36 grams of salt in a litre. Few rivers flow in and a lot of water evaporates, so this sea is a little saltier than the Bay of Bengal.",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L5-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Wular Lake, Kashmir",
-       "b": "FRESH. The Jhelum river flows in at one side and out at the other, and carries the salts onward."
+       "b": "FRESH. The Jhelum river flows in at one side and out at the other, and carries the salts onward.",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L5-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sambhar Lake, Rajasthan",
@@ -564,27 +576,51 @@
       },
       {
        "f": "Chilika, Odisha",
-       "b": "IN BETWEEN. Chilika is a lagoon. Rivers bring fresh water in and the tide brings sea water in, so the water is brackish."
+       "b": "IN BETWEEN. Chilika is a lagoon. Rivers bring fresh water in and the tide brings sea water in, so the water is brackish.",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L5-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Loktak Lake, Manipur",
-       "b": "FRESH. Rivers flow in and out. Mats of plants called phumdis float on this lake."
+       "b": "FRESH. Rivers flow in and out. Mats of plants called phumdis float on this lake.",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L5-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Vembanad backwaters, Kerala",
-       "b": "IN BETWEEN. The backwaters join the sea, so they are brackish. A barrier at Thanneermukkom keeps one part fresher for rice fields."
+       "b": "IN BETWEEN. The backwaters join the sea, so they are brackish. A barrier at Thanneermukkom keeps one part fresher for rice fields.",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L5-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lonar Lake, Maharashtra",
-       "b": "SALTY. The lake fills a crater made by a meteorite. It has no outlet, so the salts have built up."
+       "b": "SALTY. The lake fills a crater made by a meteorite. It has no outlet, so the salts have built up.",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L5-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Gangotri glacier, Uttarakhand",
-       "b": "FRESH. A glacier is made from snow, and snow forms from water vapour. The salt stayed in the sea."
+       "b": "FRESH. A glacier is made from snow, and snow forms from water vapour. The salt stayed in the sea.",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L5-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An iceberg near Antarctica",
-       "b": "FRESH. An iceberg is a piece broken off a glacier or an ice sheet. It is made from old snow."
+       "b": "FRESH. An iceberg is a piece broken off a glacier or an ice sheet. It is made from old snow.",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L5-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sea ice that froze from sea water this winter",
@@ -592,11 +628,19 @@
       },
       {
        "f": "Rain falling on Kochi",
-       "b": "FRESH. Only water evaporates from the sea. The salt stays behind."
+       "b": "FRESH. Only water evaporates from the sea. The salt stays behind.",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L5-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A village well near Thanjavur",
-       "b": "FRESH. This is groundwater: rain and river water that soaked into the soil of the Kaveri delta."
+       "b": "FRESH. This is groundwater: rain and river water that soaked into the soil of the Kaveri delta.",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L5-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A borewell beside the beach near Chennai, pumped hard for years",
@@ -604,27 +648,51 @@
       },
       {
        "f": "A creek among the mangroves of the Sundarbans",
-       "b": "IN BETWEEN. River water and the sea's tide mix here twice a day."
+       "b": "IN BETWEEN. River water and the sea's tide mix here twice a day.",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L5-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Dead Sea, between Jordan and Israel",
-       "b": "SALTY. About 340 grams of salt in a litre, nearly ten times as salty as the ocean. No river flows out."
+       "b": "SALTY. About 340 grams of salt in a litre, nearly ten times as salty as the ocean. No river flows out.",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L5-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lake Baikal, Russia",
-       "b": "FRESH. It is the deepest lake in the world. It holds about a fifth of the fresh water in all the world's lakes and rivers."
+       "b": "FRESH. It is the deepest lake in the world. It holds about a fifth of the fresh water in all the world's lakes and rivers.",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L5-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Caspian Sea",
-       "b": "IN BETWEEN. It is called a sea, but it is a lake with no outlet. It is less than half as salty as the ocean."
+       "b": "IN BETWEEN. It is called a sea, but it is a lake with no outlet. It is less than half as salty as the ocean.",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L5-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Your tears",
-       "b": "IN BETWEEN. Tears, like blood, hold about 9 grams of salt in a litre. That is about a quarter as salty as the sea."
+       "b": "IN BETWEEN. Tears, like blood, hold about 9 grams of salt in a litre. That is about a quarter as salty as the sea.",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L5-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Periyar river, Kerala",
-       "b": "FRESH. River water is rain that has run off the land. It holds only a small part of a gram of salts in a litre."
+       "b": "FRESH. River water is rain that has run off the land. It holds only a small part of a gram of salts in a litre.",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L5-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Rann of Kutch, Gujarat, in summer",
@@ -636,7 +704,11 @@
       },
       {
        "f": "Snow on Kanchenjunga, Sikkim",
-       "b": "FRESH. Snow forms in clouds from water vapour. No salt comes up with the vapour."
+       "b": "FRESH. Snow forms in clouds from water vapour. No salt comes up with the vapour.",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L5-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Red Sea",
@@ -819,7 +891,11 @@
       },
       {
        "f": "Name the three forms of water.",
-       "b": "Solid ice, liquid water and water vapour, which is a gas."
+       "b": "Solid ice, liquid water and water vapour, which is a gas.",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L5-g2-1-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "What is brackish water, and where is it found?",

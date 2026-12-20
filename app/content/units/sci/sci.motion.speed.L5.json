@@ -1850,15 +1850,27 @@
      "items": [
       {
        "f": "A continent drifting: 5 centimetres per year",
-       "b": "about 0.000000002 metres per second, which is two billionths of a metre each second. The slowest card."
+       "b": "about 0.000000002 metres per second, which is two billionths of a metre each second. The slowest card.",
+       "img": {
+        "src": "media/cards/speed-L5-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A fast-growing bamboo shoot: 90 centimetres per day",
-       "b": "about 0.0000104 metres per second."
+       "b": "about 0.0000104 metres per second.",
+       "img": {
+        "src": "media/cards/speed-L5-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A garden snail: 1 millimetre per second",
-       "b": "about 0.001 metres per second."
+       "b": "about 0.001 metres per second.",
+       "img": {
+        "src": "media/cards/speed-L5-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A child walking: 1.5 metres per second",
@@ -1870,7 +1882,11 @@
       },
       {
        "f": "A cyclist: 18 kilometres per hour",
-       "b": "about 5.0 metres per second."
+       "b": "about 5.0 metres per second.",
+       "img": {
+        "src": "media/cards/speed-L5-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An autorickshaw in slow traffic: 20 kilometres per hour",
@@ -1878,7 +1894,11 @@
       },
       {
        "f": "A city bus: 30 kilometres per hour",
-       "b": "about 8.3 metres per second."
+       "b": "about 8.3 metres per second.",
+       "img": {
+        "src": "media/cards/speed-L5-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A fast sprinter: 44 kilometres per hour",
@@ -1894,11 +1914,19 @@
       },
       {
        "f": "A blackbuck: 80 kilometres per hour",
-       "b": "about 22.2 metres per second."
+       "b": "about 22.2 metres per second.",
+       "img": {
+        "src": "media/cards/speed-L5-g1-0-11.jpg",
+        "credit": "Biray Pinar, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A cheetah's sprint: 100 kilometres per hour",
-       "b": "about 27.8 metres per second."
+       "b": "about 27.8 metres per second.",
+       "img": {
+        "src": "media/cards/speed-L5-g1-0-12.jpg",
+        "credit": "martin ingemansson, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A common swift in level flight: 111 kilometres per hour",
@@ -1918,15 +1946,27 @@
       },
       {
        "f": "A mantis shrimp's strike: 23 metres per second",
-       "b": "about 23.0 metres per second."
+       "b": "about 23.0 metres per second.",
+       "img": {
+        "src": "media/cards/speed-L5-g1-0-17.jpg",
+        "credit": "Kai Squires, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A passenger jet: 900 kilometres per hour",
-       "b": "about 250 metres per second."
+       "b": "about 250 metres per second.",
+       "img": {
+        "src": "media/cards/speed-L5-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sound in air: 340 metres per second",
-       "b": "about 340 metres per second."
+       "b": "about 340 metres per second.",
+       "img": {
+        "src": "media/cards/speed-L5-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A satellite in low orbit: 28,000 kilometres per hour",
@@ -1942,7 +1982,11 @@
       },
       {
        "f": "Light in empty space: 299,792 kilometres per second",
-       "b": "about 300 million metres per second. The fastest card."
+       "b": "about 300 million metres per second. The fastest card.",
+       "img": {
+        "src": "media/cards/speed-L5-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

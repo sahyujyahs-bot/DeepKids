@@ -1233,11 +1233,19 @@
      "items": [
       {
        "f": "The air gets warmer → Sea ice melts",
-       "b": "Loop: Melting ice. Type: amplifying. The change comes back round and grows."
+       "b": "Loop: Melting ice. Type: amplifying. The change comes back round and grows.",
+       "img": {
+        "src": "media/cards/climate-science-L5-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sea ice melts → Dark sea water shows",
-       "b": "Loop: Melting ice. Type: amplifying. The change comes back round and grows."
+       "b": "Loop: Melting ice. Type: amplifying. The change comes back round and grows.",
+       "img": {
+        "src": "media/cards/climate-science-L5-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Dark sea water shows → More sunlight is taken in",
@@ -1261,7 +1269,11 @@
       },
       {
        "f": "The ground warms → Frozen ground thaws",
-       "b": "Loop: Frozen ground. Type: amplifying. The change comes back round and grows."
+       "b": "Loop: Frozen ground. Type: amplifying. The change comes back round and grows.",
+       "img": {
+        "src": "media/cards/climate-science-L5-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Frozen ground thaws → Microbes give out carbon dioxide and methane",
@@ -1313,7 +1325,11 @@
       },
       {
        "f": "You get hot → You sweat",
-       "b": "Loop: Sweating. Type: damping. The change comes back round and shrinks."
+       "b": "Loop: Sweating. Type: damping. The change comes back round and shrinks.",
+       "img": {
+        "src": "media/cards/climate-science-L5-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You sweat → The sweat dries and takes heat from your skin",
@@ -1329,11 +1345,19 @@
       },
       {
        "f": "The motor switches on → The inside cools",
-       "b": "Loop: Fridge. Type: damping. The change comes back round and shrinks."
+       "b": "Loop: Fridge. Type: damping. The change comes back round and shrinks.",
+       "img": {
+        "src": "media/cards/climate-science-L5-g1-0-24.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The inside cools → The change gets smaller",
-       "b": "Loop: Fridge. Type: damping. The change comes back round and shrinks."
+       "b": "Loop: Fridge. Type: damping. The change comes back round and shrinks.",
+       "img": {
+        "src": "media/cards/climate-science-L5-g1-0-25.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

@@ -598,11 +598,19 @@
       },
       {
        "f": "A glass pickle bottle sold to the kabadiwala.",
-       "b": "MADE INTO SOMETHING NEW. Glass can be crushed, melted and remade again and again. It may have been many bottles by now."
+       "b": "MADE INTO SOMETHING NEW. Glass can be crushed, melted and remade again and again. It may have been many bottles by now.",
+       "img": {
+        "src": "media/cards/compost-and-disposal-L5-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A glass bottle thrown into a lake.",
-       "b": "STILL THERE. Nobody eats glass, and water does not dissolve it. It may be broken, but it is still glass."
+       "b": "STILL THERE. Nobody eats glass, and water does not dissolve it. It may be broken, but it is still glass.",
+       "img": {
+        "src": "media/cards/compost-and-disposal-L5-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A thin plastic carry bag blown into a field.",
@@ -610,15 +618,27 @@
       },
       {
        "f": "A newspaper sold for recycling.",
-       "b": "MADE INTO SOMETHING NEW. The paper became a box or an egg tray. After five to seven rounds its fibres were too short, and they rotted."
+       "b": "MADE INTO SOMETHING NEW. The paper became a box or an egg tray. After five to seven rounds its fibres were too short, and they rotted.",
+       "img": {
+        "src": "media/cards/compost-and-disposal-L5-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An aluminium drink can sold as scrap.",
-       "b": "MADE INTO SOMETHING NEW. Aluminium can be melted and remade without end. Remelting takes about one twentieth of the energy of making new metal."
+       "b": "MADE INTO SOMETHING NEW. Aluminium can be melted and remade without end. Remelting takes about one twentieth of the energy of making new metal.",
+       "img": {
+        "src": "media/cards/compost-and-disposal-L5-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cotton shirt buried in damp soil.",
-       "b": "ROTTED AWAY. Cotton is made by a plant, so fungi and bacteria can eat it. It was gone within a few years."
+       "b": "ROTTED AWAY. Cotton is made by a plant, so fungi and bacteria can eat it. It was gone within a few years.",
+       "img": {
+        "src": "media/cards/compost-and-disposal-L5-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A polyester shirt buried in the same damp soil.",
@@ -638,11 +658,19 @@
       },
       {
        "f": "A coconut shell left under a tree.",
-       "b": "ROTTED AWAY. A coconut shell is hard and rots slowly, over some years. But a plant made it, so decomposers can eat it."
+       "b": "ROTTED AWAY. A coconut shell is hard and rots slowly, over some years. But a plant made it, so decomposers can eat it.",
+       "img": {
+        "src": "media/cards/compost-and-disposal-L5-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A thermocol plate thrown into the sea.",
-       "b": "IN SMALL PIECES. Waves broke the plate into tiny beads. Fish and birds may have swallowed some. Each bead is still plastic."
+       "b": "IN SMALL PIECES. Waves broke the plate into tiny beads. Fish and birds may have swallowed some. Each bead is still plastic.",
+       "img": {
+        "src": "media/cards/compost-and-disposal-L5-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bucket of leftover rice tipped into a small pond.",

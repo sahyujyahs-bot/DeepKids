@@ -1036,7 +1036,11 @@
       },
       {
        "f": "The driver sits inside the moving ambulance",
-       "b": "Same. The driver moves with the siren, so the waves arrive at the same rate."
+       "b": "Same. The driver moves with the siren, so the waves arrive at the same rate.",
+       "img": {
+        "src": "media/cards/doppler-and-shock-L5-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A parked ambulance with its siren on, beside you",

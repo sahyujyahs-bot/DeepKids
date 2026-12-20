@@ -813,23 +813,43 @@
       },
       {
        "f": "A moong plant",
-       "b": "About 3 months. An annual."
+       "b": "About 3 months. An annual.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L5-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mustard plant",
-       "b": "About 4 months. An annual."
+       "b": "About 4 months. An annual.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L5-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A paddy plant",
-       "b": "About 5 months. An annual."
+       "b": "About 5 months. An annual.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L5-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "One stem of a banana plant",
-       "b": "About 1 year. The stem flowers once and dies. The clump is a perennial and sends up new stems."
+       "b": "About 1 year. The stem flowers once and dies. The clump is a perennial and sends up new stems.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L5-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A carrot left in cool ground to flower",
-       "b": "2 years. A biennial."
+       "b": "2 years. A biennial.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L5-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A neelakurinji shrub of the Palani and Munnar hills",
@@ -841,19 +861,35 @@
       },
       {
        "f": "A clump of muli bamboo in Mizoram",
-       "b": "About 48 years. A perennial that flowers once and dies."
+       "b": "About 48 years. A perennial that flowers once and dies.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L5-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A talipot palm of Kerala",
-       "b": "Many decades, often put at 30 to 80 years. A perennial that flowers once and dies."
+       "b": "Many decades, often put at 30 to 80 years. A perennial that flowers once and dies.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L5-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A coconut palm",
-       "b": "About 80 years. A perennial that flowers every month once grown."
+       "b": "About 80 years. A perennial that flowers every month once grown.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L5-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mango tree",
-       "b": "About 100 years, and sometimes much more. A perennial."
+       "b": "About 100 years, and sometimes much more. A perennial.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L5-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Great Banyan in the botanic garden at Howrah",
@@ -861,19 +897,35 @@
       },
       {
        "f": "Thimmamma Marrimanu, a banyan in Andhra Pradesh",
-       "b": "Said to be more than 550 years so far. A perennial."
+       "b": "Said to be more than 550 years so far. A perennial.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L5-g2-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An old baobab tree in Africa",
-       "b": "More than 2,000 years, measured by carbon dating. A perennial."
+       "b": "More than 2,000 years, measured by carbon dating. A perennial.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L5-g2-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The sacred peepal at Anuradhapura in Sri Lanka",
-       "b": "More than 2,200 years so far. The old chronicles of Sri Lanka record the planting."
+       "b": "More than 2,200 years so far. The old chronicles of Sri Lanka record the planting.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L5-g2-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A giant sequoia in California",
-       "b": "More than 3,000 years, counted in rings. A perennial and a conifer."
+       "b": "More than 3,000 years, counted in rings. A perennial and a conifer.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L5-g2-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bristlecone pine in California",

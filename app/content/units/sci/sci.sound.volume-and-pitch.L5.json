@@ -549,7 +549,11 @@
      "items": [
       {
        "f": "Pluck a veena string harder.",
-       "b": "VOLUME UP. A bigger pull gives a bigger amplitude. The pitch stays the same."
+       "b": "VOLUME UP. A bigger pull gives a bigger amplitude. The pitch stays the same.",
+       "img": {
+        "src": "media/cards/volume-and-pitch-L5-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Stand the pencils of a humming string on an empty wooden box.",
@@ -565,11 +569,19 @@
       },
       {
        "f": "Hit a drum harder with the same stick.",
-       "b": "VOLUME UP. The skin moves further. The pitch stays the same."
+       "b": "VOLUME UP. The skin moves further. The pitch stays the same.",
+       "img": {
+        "src": "media/cards/volume-and-pitch-L5-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Turn up the knob on an amplifier.",
-       "b": "VOLUME UP. The amplifier adds energy from the mains."
+       "b": "VOLUME UP. The amplifier adds energy from the mains.",
+       "img": {
+        "src": "media/cards/volume-and-pitch-L5-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Wrap a ringing phone in four layers of towel.",
@@ -577,15 +589,27 @@
       },
       {
        "f": "Walk ten steps away from a radio.",
-       "b": "VOLUME DOWN. The sound spreads over more space."
+       "b": "VOLUME DOWN. The sound spreads over more space.",
+       "img": {
+        "src": "media/cards/volume-and-pitch-L5-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Shut the door between you and the mixie.",
-       "b": "VOLUME DOWN. The door blocks most of the sound."
+       "b": "VOLUME DOWN. The door blocks most of the sound.",
+       "img": {
+        "src": "media/cards/volume-and-pitch-L5-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pluck a string more gently.",
-       "b": "VOLUME DOWN. A smaller pull gives a smaller amplitude."
+       "b": "VOLUME DOWN. A smaller pull gives a smaller amplitude.",
+       "img": {
+        "src": "media/cards/volume-and-pitch-L5-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Put a ticking clock inside a closed steel dabba.",
@@ -593,11 +617,19 @@
       },
       {
        "f": "Blow a whistle with less air.",
-       "b": "VOLUME DOWN. The air inside vibrates less strongly."
+       "b": "VOLUME DOWN. The air inside vibrates less strongly.",
+       "img": {
+        "src": "media/cards/volume-and-pitch-L5-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Turn a peg to make a string tighter.",
-       "b": "PITCH UP. A tighter string is pulled back harder and vibrates faster."
+       "b": "PITCH UP. A tighter string is pulled back harder and vibrates faster.",
+       "img": {
+        "src": "media/cards/volume-and-pitch-L5-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Press a string on a fret, so that the vibrating part is shorter.",
@@ -621,7 +653,11 @@
       },
       {
        "f": "Turn a peg to make a string looser.",
-       "b": "PITCH DOWN. A looser string is pulled back less hard."
+       "b": "PITCH DOWN. A looser string is pulled back less hard.",
+       "img": {
+        "src": "media/cards/volume-and-pitch-L5-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Wind copper wire round a string to make it heavier.",
@@ -764,7 +800,11 @@
      "items": [
       {
        "f": "An elephant's low rumble",
-       "b": "About 15 Hz. This is infrasound, too low for humans to hear."
+       "b": "About 15 Hz. This is infrasound, too low for humans to hear.",
+       "img": {
+        "src": "media/cards/volume-and-pitch-L5-g2-0-00.jpg",
+        "credit": "dhfischer, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "The lowest sound a young person can hear",
@@ -772,15 +812,27 @@
       },
       {
        "f": "A cat's purr",
-       "b": "About 25 Hz. You can feel each push with your hand."
+       "b": "About 25 Hz. You can feel each push with your hand.",
+       "img": {
+        "src": "media/cards/volume-and-pitch-L5-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A hummingbird's beating wings",
-       "b": "About 50 Hz. The wings beat about 50 times a second."
+       "b": "About 50 Hz. The wings beat about 50 times a second.",
+       "img": {
+        "src": "media/cards/volume-and-pitch-L5-g2-0-03.jpg",
+        "credit": "Robert Blackmore, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "The lowest string of a guitar",
-       "b": "82 Hz."
+       "b": "82 Hz.",
+       "img": {
+        "src": "media/cards/volume-and-pitch-L5-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The hum of an old tube light in India",
@@ -796,15 +848,27 @@
       },
       {
        "f": "The note called middle C on a keyboard",
-       "b": "262 Hz."
+       "b": "262 Hz.",
+       "img": {
+        "src": "media/cards/volume-and-pitch-L5-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The note A that orchestras tune to",
-       "b": "440 Hz."
+       "b": "440 Hz.",
+       "img": {
+        "src": "media/cards/volume-and-pitch-L5-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mosquito's whine",
-       "b": "About 500 Hz. Her wings beat about 500 times a second."
+       "b": "About 500 Hz. Her wings beat about 500 times a second.",
+       "img": {
+        "src": "media/cards/volume-and-pitch-L5-g2-0-10.jpg",
+        "credit": "ginko14, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A very high note sung by a soprano singer",
@@ -812,7 +876,11 @@
       },
       {
        "f": "A field cricket's chirp",
-       "b": "About 5,000 Hz."
+       "b": "About 5,000 Hz.",
+       "img": {
+        "src": "media/cards/volume-and-pitch-L5-g2-0-12.jpg",
+        "credit": "Harald Schnöde (Schnde), CC0, via iNaturalist"
+       }
       },
       {
        "f": "The highest sound a young person can hear",
@@ -820,19 +888,35 @@
       },
       {
        "f": "The highest sound a dog can hear",
-       "b": "About 45,000 Hz."
+       "b": "About 45,000 Hz.",
+       "img": {
+        "src": "media/cards/volume-and-pitch-L5-g2-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The highest sound a cat can hear",
-       "b": "About 64,000 Hz."
+       "b": "About 64,000 Hz.",
+       "img": {
+        "src": "media/cards/volume-and-pitch-L5-g2-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The highest sound many bats can hear",
-       "b": "About 110,000 Hz."
+       "b": "About 110,000 Hz.",
+       "img": {
+        "src": "media/cards/volume-and-pitch-L5-g2-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The highest sound a dolphin can hear",
-       "b": "About 150,000 Hz."
+       "b": "About 150,000 Hz.",
+       "img": {
+        "src": "media/cards/volume-and-pitch-L5-g2-0-17.jpg",
+        "credit": "Sydney Dragon, CC BY, via iNaturalist"
+       }
       }
      ]
     }

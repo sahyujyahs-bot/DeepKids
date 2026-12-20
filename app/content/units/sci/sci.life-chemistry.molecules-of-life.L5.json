@@ -1048,7 +1048,11 @@
      "items": [
       {
        "f": "Starch in a potato",
-       "b": "Carbohydrate. A chain of glucose that a plant stores as fuel."
+       "b": "Carbohydrate. A chain of glucose that a plant stores as fuel.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L5-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Glycogen in your liver and muscles",
@@ -1056,39 +1060,75 @@
       },
       {
        "f": "Cellulose in a cotton shirt",
-       "b": "Carbohydrate. A straight, strong chain of glucose that makes plant fibre."
+       "b": "Carbohydrate. A straight, strong chain of glucose that makes plant fibre.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L5-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sucrose in sugarcane juice",
-       "b": "Carbohydrate. One glucose joined to one fructose. It tastes sweet."
+       "b": "Carbohydrate. One glucose joined to one fructose. It tastes sweet.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L5-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lactose in milk",
-       "b": "Carbohydrate. One glucose joined to one galactose."
+       "b": "Carbohydrate. One glucose joined to one galactose.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L5-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Glucose in your blood",
-       "b": "Carbohydrate. A single sugar that cells use for energy."
+       "b": "Carbohydrate. A single sugar that cells use for energy.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L5-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ghee",
-       "b": "Lipid. A fat that stores energy and does not mix with water."
+       "b": "Lipid. A fat that stores energy and does not mix with water.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L5-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Coconut oil",
-       "b": "Lipid. A liquid fat that stores energy."
+       "b": "Lipid. A liquid fat that stores energy.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L5-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The wax on a lotus leaf",
-       "b": "Lipid. A wax that sheds water, so raindrops roll off."
+       "b": "Lipid. A wax that sheds water, so raindrops roll off.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L5-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Beeswax in a honeycomb",
-       "b": "Lipid. A wax that worker bees make and build into comb."
+       "b": "Lipid. A wax that worker bees make and build into comb.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L5-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The thin skin around a cell",
-       "b": "Lipid. Phospholipids with water-loving heads and water-avoiding tails."
+       "b": "Lipid. Phospholipids with water-loving heads and water-avoiding tails.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L5-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cholesterol in a cell's skin",
@@ -1096,7 +1136,11 @@
       },
       {
        "f": "Haemoglobin in red blood cells",
-       "b": "Protein. Carries oxygen from the lungs to the rest of the body."
+       "b": "Protein. Carries oxygen from the lungs to the rest of the body.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L5-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Collagen in skin and bone",
@@ -1108,7 +1152,11 @@
       },
       {
        "f": "An antibody",
-       "b": "Protein. Grips one particular germ and marks the germ for removal."
+       "b": "Protein. Grips one particular germ and marks the germ for removal.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L5-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Actin and myosin in a muscle",
@@ -1116,15 +1164,27 @@
       },
       {
        "f": "The thread of a silkworm's cocoon",
-       "b": "Protein. Silk is a chain of amino acids spun into a thread."
+       "b": "Protein. Silk is a chain of amino acids spun into a thread.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L5-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "DNA in a cell",
-       "b": "Nucleic acid. DNA stores the instructions for making proteins."
+       "b": "Nucleic acid. DNA stores the instructions for making proteins.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L5-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An RNA copy of a gene",
-       "b": "Nucleic acid. The copy carries the instruction out to a ribosome."
+       "b": "Nucleic acid. The copy carries the instruction out to a ribosome.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L5-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "ATP, the cell's small change",
@@ -1136,7 +1196,11 @@
       },
       {
        "f": "A whole ribosome",
-       "b": "Joined. A ribosome is made of RNA and proteins working together."
+       "b": "Joined. A ribosome is made of RNA and proteins working together.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L5-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The sugar chain on a red blood cell that makes a blood group",

@@ -1206,7 +1206,11 @@
       },
       {
        "f": "Works eight arms, each partly by itself.",
-       "b": "Brain. An octopus has most of her neurons in her arms, and each arm works partly by itself."
+       "b": "Brain. An octopus has most of her neurons in her arms, and each arm works partly by itself.",
+       "img": {
+        "src": "media/cards/brains-and-computers-L5-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

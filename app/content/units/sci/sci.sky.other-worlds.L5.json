@@ -1933,7 +1933,11 @@
       },
       {
        "f": "The Earth warms a little.",
-       "b": "Earth story, step 1."
+       "b": "Earth story, step 1.",
+       "img": {
+        "src": "media/cards/other-worlds-L5-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "More rain falls, and rain eats rock faster when it is hot and wet.",

@@ -519,15 +519,27 @@
       },
       {
        "f": "The days one red blood cell lives",
-       "b": "About 120 days, which is four months."
+       "b": "About 120 days, which is four months.",
+       "img": {
+        "src": "media/cards/cells-L5-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The bones in a grown-up's body",
-       "b": "206."
+       "b": "206.",
+       "img": {
+        "src": "media/cards/cells-L5-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The kinds of bacteria found in human mouths",
-       "b": "About 700 kinds. One mouth holds a few hundred of them."
+       "b": "About 700 kinds. One mouth holds a few hundred of them.",
+       "img": {
+        "src": "media/cards/cells-L5-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The grains of rice in a 1 kilogram bag",
@@ -551,7 +563,11 @@
       },
       {
        "f": "The nerve cells in one human brain",
-       "b": "About 86 billion, which is 8,600 crore. Suzana Herculano-Houzel's team counted them in 2009."
+       "b": "About 86 billion, which is 8,600 crore. Suzana Herculano-Houzel's team counted them in 2009.",
+       "img": {
+        "src": "media/cards/cells-L5-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The new cells a grown-up's body makes in one day",
@@ -559,7 +575,11 @@
       },
       {
        "f": "The trees on Earth",
-       "b": "About 3 trillion, which is 3 lakh crore."
+       "b": "About 3 trillion, which is 3 lakh crore.",
+       "img": {
+        "src": "media/cards/cells-L5-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The cells of your own in a ten-year-old's body",
@@ -567,11 +587,19 @@
       },
       {
        "f": "The bacteria living on and in one grown-up",
-       "b": "About 38 trillion, which is 38 lakh crore."
+       "b": "About 38 trillion, which is 38 lakh crore.",
+       "img": {
+        "src": "media/cards/cells-L5-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The atoms in one human cell",
-       "b": "About 100 trillion. One cell has more atoms than your body has cells."
+       "b": "About 100 trillion. One cell has more atoms than your body has cells.",
+       "img": {
+        "src": "media/cards/cells-L5-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The ants on Earth",
@@ -681,15 +709,27 @@
      "items": [
       {
        "f": "A red blood cell in your finger",
-       "b": "My own living cell. She has no nucleus, but she is alive and carries oxygen."
+       "b": "My own living cell. She has no nucleus, but she is alive and carries oxygen.",
+       "img": {
+        "src": "media/cards/cells-L5-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bacterium in the coat on your teeth",
-       "b": "A living guest. She is a single cell with her own instructions."
+       "b": "A living guest. She is a single cell with her own instructions.",
+       "img": {
+        "src": "media/cards/cells-L5-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The hard white enamel of a tooth",
-       "b": "Not alive. Cells built it before the tooth came through, and it has no cells in it."
+       "b": "Not alive. Cells built it before the tooth came through, and it has no cells in it.",
+       "img": {
+        "src": "media/cards/cells-L5-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A hair, above the skin",
@@ -697,11 +737,19 @@
       },
       {
        "f": "A nerve cell in your brain",
-       "b": "My own living cell. Most of them are as old as you are."
+       "b": "My own living cell. Most of them are as old as you are.",
+       "img": {
+        "src": "media/cards/cells-L5-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A yeast cell on your scalp",
-       "b": "A living guest. Yeasts are single-celled fungi, and they live on everyone's skin."
+       "b": "A living guest. Yeasts are single-celled fungi, and they live on everyone's skin.",
+       "img": {
+        "src": "media/cards/cells-L5-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bacterium in your large intestine, breaking down fibre",
@@ -709,11 +757,19 @@
       },
       {
        "f": "The white tip of a fingernail",
-       "b": "Not alive. That is why cutting it does not hurt."
+       "b": "Not alive. That is why cutting it does not hurt.",
+       "img": {
+        "src": "media/cards/cells-L5-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A white blood cell chasing a bacterium",
-       "b": "My own living cell. She senses, follows and swallows."
+       "b": "My own living cell. She senses, follows and swallows.",
+       "img": {
+        "src": "media/cards/cells-L5-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mite in a hair root on a grown-up's face",
@@ -721,7 +777,11 @@
       },
       {
        "f": "The water in your blood",
-       "b": "Not alive. More than half of your body is water, and your cells live in it."
+       "b": "Not alive. More than half of your body is water, and your cells live in it.",
+       "img": {
+        "src": "media/cards/cells-L5-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A flake of skin falling off your arm",
@@ -729,11 +789,19 @@
       },
       {
        "f": "A piece of bone",
-       "b": "Argue it. Bone is hard mineral, which is not alive, with living bone cells sitting inside it."
+       "b": "Argue it. Bone is hard mineral, which is not alive, with living bone cells sitting inside it.",
+       "img": {
+        "src": "media/cards/cells-L5-g2-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mitochondrion inside a muscle cell",
-       "b": "Argue it. It is part of your cell. But its ancestors were free bacteria, and it still has its own instructions."
+       "b": "Argue it. It is part of your cell. But its ancestors were free bacteria, and it still has its own instructions.",
+       "img": {
+        "src": "media/cards/cells-L5-g2-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A baby's cell still living in the mother's blood years later",
@@ -745,7 +813,11 @@
       },
       {
        "f": "A curd bacterium you swallowed at lunch",
-       "b": "Argue it. She is a living guest, but she may only be passing through."
+       "b": "Argue it. She is a living guest, but she may only be passing through.",
+       "img": {
+        "src": "media/cards/cells-L5-g2-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A virus resting inside one of your gut bacteria",

@@ -1323,75 +1323,147 @@
      "items": [
       {
        "f": "Rice",
-       "b": "Food crop. Kharif season. Likes plenty of water and heat. It suits rainy deltas with clayey soil."
+       "b": "Food crop. Kharif season. Likes plenty of water and heat. It suits rainy deltas with clayey soil.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L5-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Wheat",
-       "b": "Food crop. Rabi season. Likes a cool growing season, and bright sun as the grain ripens."
+       "b": "Food crop. Rabi season. Likes a cool growing season, and bright sun as the grain ripens.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L5-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cotton",
-       "b": "Cash crop. Kharif season. Does best in black soil and needs a long season with no frost."
+       "b": "Cash crop. Kharif season. Does best in black soil and needs a long season with no frost.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L5-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Jowar",
-       "b": "Food crop, a millet. Kharif season. Grows well in many dry places."
+       "b": "Food crop, a millet. Kharif season. Grows well in many dry places.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L5-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Bajra",
-       "b": "Food crop, a millet. Kharif season. Manages with little rain on thin sandy or red soils."
+       "b": "Food crop, a millet. Kharif season. Manages with little rain on thin sandy or red soils.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L5-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Groundnut",
-       "b": "Cash crop, and also eaten. Kharif season. Does best in sandy loam, where a pod comes out clean."
+       "b": "Cash crop, and also eaten. Kharif season. Does best in sandy loam, where a pod comes out clean.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L5-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mustard",
-       "b": "Cash crop, an oilseed. Rabi season. Likes cool, dry weather and uses the moisture the monsoon left in the soil."
+       "b": "Cash crop, an oilseed. Rabi season. Likes cool, dry weather and uses the moisture the monsoon left in the soil.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L5-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Chana",
-       "b": "Food crop, a pulse. Rabi season. Likes cool, dry weather, and grows on moisture the monsoon left behind."
+       "b": "Food crop, a pulse. Rabi season. Likes cool, dry weather, and grows on moisture the monsoon left behind.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L5-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Peas",
-       "b": "Food crop, a pulse. Rabi season. Likes cool, dry weather."
+       "b": "Food crop, a pulse. Rabi season. Likes cool, dry weather.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L5-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Watermelon",
-       "b": "Horticulture crop, a fruit. Zaid season. Grows quickly in the hot dry weeks and needs irrigation."
+       "b": "Horticulture crop, a fruit. Zaid season. Grows quickly in the hot dry weeks and needs irrigation.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L5-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cucumber",
-       "b": "Horticulture crop, a vegetable. Zaid season. Grows quickly in the hot dry weeks and needs irrigation."
+       "b": "Horticulture crop, a vegetable. Zaid season. Grows quickly in the hot dry weeks and needs irrigation.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L5-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Jute",
-       "b": "Cash crop. Likes heat and wet weather in the river country of West Bengal and Assam."
+       "b": "Cash crop. Likes heat and wet weather in the river country of West Bengal and Assam.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L5-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tea",
-       "b": "Plantation crop. Likes heavy rain all year, on a slope that drains. The same bush is plucked every week or two for many years."
+       "b": "Plantation crop. Likes heavy rain all year, on a slope that drains. The same bush is plucked every week or two for many years.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L5-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Coffee",
-       "b": "Plantation crop. Grows under the shade of taller trees in places such as Kodagu and Wayanad."
+       "b": "Plantation crop. Grows under the shade of taller trees in places such as Kodagu and Wayanad.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L5-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Coconut",
-       "b": "A plantation crop on a big estate, and a food crop in a backyard. Both answers are worth defending."
+       "b": "A plantation crop on a big estate, and a food crop in a backyard. Both answers are worth defending.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L5-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mango",
-       "b": "Horticulture crop, a fruit tree. For the place question, name any state where you have seen mangoes."
+       "b": "Horticulture crop, a fruit tree. For the place question, name any state where you have seen mangoes.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L5-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Apple",
-       "b": "Horticulture crop. Needs cold winters, so orchards are in Kashmir and Himachal Pradesh."
+       "b": "Horticulture crop. Needs cold winters, so orchards are in Kashmir and Himachal Pradesh.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L5-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Marigold",
-       "b": "Horticulture crop, a flower. Many farmers plant it around tomato, because it draws some insects away from the tomato."
+       "b": "Horticulture crop, a flower. Many farmers plant it around tomato, because it draws some insects away from the tomato.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L5-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ragi",
@@ -1399,7 +1471,11 @@
       },
       {
        "f": "Pepper",
-       "b": "Horticulture crop, a spice. Khasi and Jaintia farmers in Meghalaya water it with bamboo drip pipes."
+       "b": "Horticulture crop, a spice. Khasi and Jaintia farmers in Meghalaya water it with bamboo drip pipes.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L5-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

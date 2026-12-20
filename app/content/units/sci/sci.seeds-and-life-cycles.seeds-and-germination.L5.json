@@ -696,7 +696,11 @@
       },
       {
        "f": "Roasted chana are put on a wet cloth.",
-       "b": "GONE. Roasting destroyed the embryo."
+       "b": "GONE. Roasting destroyed the embryo.",
+       "img": {
+        "src": "media/cards/seeds-and-germination-L5-g2-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tamarind seeds with an unbroken hard coat are soaked in water for two days.",

@@ -723,7 +723,11 @@
       },
       {
        "f": "A teak door is made of this.",
-       "b": "Xylem. Wood is old xylem."
+       "b": "Xylem. Wood is old xylem.",
+       "img": {
+        "src": "media/cards/inside-plants-L5-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "In a tree, this lies in the inner bark.",
@@ -747,7 +751,11 @@
       },
       {
        "f": "Growth rings are made of this.",
-       "b": "Xylem. Each ring is one season's new wood."
+       "b": "Xylem. Each ring is one season's new wood.",
+       "img": {
+        "src": "media/cards/inside-plants-L5-g2-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A complete ring cut in the bark of a mango tree cuts this.",

@@ -1145,99 +1145,195 @@
      "items": [
       {
        "f": "1 peg at 8 centimetres",
-       "b": "Turning effect: 1 × 8 = 8"
+       "b": "Turning effect: 1 × 8 = 8",
+       "img": {
+        "src": "media/cards/spinning-L5-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "2 pegs at 4 centimetres",
-       "b": "Turning effect: 2 × 4 = 8"
+       "b": "Turning effect: 2 × 4 = 8",
+       "img": {
+        "src": "media/cards/spinning-L5-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "4 pegs at 2 centimetres",
-       "b": "Turning effect: 4 × 2 = 8"
+       "b": "Turning effect: 4 × 2 = 8",
+       "img": {
+        "src": "media/cards/spinning-L5-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "1 peg at 12 centimetres",
-       "b": "Turning effect: 1 × 12 = 12"
+       "b": "Turning effect: 1 × 12 = 12",
+       "img": {
+        "src": "media/cards/spinning-L5-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "2 pegs at 6 centimetres",
-       "b": "Turning effect: 2 × 6 = 12"
+       "b": "Turning effect: 2 × 6 = 12",
+       "img": {
+        "src": "media/cards/spinning-L5-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "3 pegs at 4 centimetres",
-       "b": "Turning effect: 3 × 4 = 12"
+       "b": "Turning effect: 3 × 4 = 12",
+       "img": {
+        "src": "media/cards/spinning-L5-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "1 peg at 16 centimetres",
-       "b": "Turning effect: 1 × 16 = 16"
+       "b": "Turning effect: 1 × 16 = 16",
+       "img": {
+        "src": "media/cards/spinning-L5-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "2 pegs at 8 centimetres",
-       "b": "Turning effect: 2 × 8 = 16"
+       "b": "Turning effect: 2 × 8 = 16",
+       "img": {
+        "src": "media/cards/spinning-L5-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "4 pegs at 4 centimetres",
-       "b": "Turning effect: 4 × 4 = 16"
+       "b": "Turning effect: 4 × 4 = 16",
+       "img": {
+        "src": "media/cards/spinning-L5-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "1 peg at 18 centimetres",
-       "b": "Turning effect: 1 × 18 = 18"
+       "b": "Turning effect: 1 × 18 = 18",
+       "img": {
+        "src": "media/cards/spinning-L5-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "2 pegs at 9 centimetres",
-       "b": "Turning effect: 2 × 9 = 18"
+       "b": "Turning effect: 2 × 9 = 18",
+       "img": {
+        "src": "media/cards/spinning-L5-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "3 pegs at 6 centimetres",
-       "b": "Turning effect: 3 × 6 = 18"
+       "b": "Turning effect: 3 × 6 = 18",
+       "img": {
+        "src": "media/cards/spinning-L5-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "2 pegs at 10 centimetres",
-       "b": "Turning effect: 2 × 10 = 20"
+       "b": "Turning effect: 2 × 10 = 20",
+       "img": {
+        "src": "media/cards/spinning-L5-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "4 pegs at 5 centimetres",
-       "b": "Turning effect: 4 × 5 = 20"
+       "b": "Turning effect: 4 × 5 = 20",
+       "img": {
+        "src": "media/cards/spinning-L5-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "5 pegs at 4 centimetres",
-       "b": "Turning effect: 5 × 4 = 20"
+       "b": "Turning effect: 5 × 4 = 20",
+       "img": {
+        "src": "media/cards/spinning-L5-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "2 pegs at 12 centimetres",
-       "b": "Turning effect: 2 × 12 = 24"
+       "b": "Turning effect: 2 × 12 = 24",
+       "img": {
+        "src": "media/cards/spinning-L5-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "3 pegs at 8 centimetres",
-       "b": "Turning effect: 3 × 8 = 24"
+       "b": "Turning effect: 3 × 8 = 24",
+       "img": {
+        "src": "media/cards/spinning-L5-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "4 pegs at 6 centimetres",
-       "b": "Turning effect: 4 × 6 = 24"
+       "b": "Turning effect: 4 × 6 = 24",
+       "img": {
+        "src": "media/cards/spinning-L5-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "3 pegs at 10 centimetres",
-       "b": "Turning effect: 3 × 10 = 30"
+       "b": "Turning effect: 3 × 10 = 30",
+       "img": {
+        "src": "media/cards/spinning-L5-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "5 pegs at 6 centimetres",
-       "b": "Turning effect: 5 × 6 = 30"
+       "b": "Turning effect: 5 × 6 = 30",
+       "img": {
+        "src": "media/cards/spinning-L5-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "6 pegs at 5 centimetres",
-       "b": "Turning effect: 6 × 5 = 30"
+       "b": "Turning effect: 6 × 5 = 30",
+       "img": {
+        "src": "media/cards/spinning-L5-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "3 pegs at 12 centimetres",
-       "b": "Turning effect: 3 × 12 = 36"
+       "b": "Turning effect: 3 × 12 = 36",
+       "img": {
+        "src": "media/cards/spinning-L5-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "4 pegs at 9 centimetres",
-       "b": "Turning effect: 4 × 9 = 36"
+       "b": "Turning effect: 4 × 9 = 36",
+       "img": {
+        "src": "media/cards/spinning-L5-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "6 pegs at 6 centimetres",
-       "b": "Turning effect: 6 × 6 = 36"
+       "b": "Turning effect: 6 × 6 = 36",
+       "img": {
+        "src": "media/cards/spinning-L5-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1247,35 +1343,67 @@
      "items": [
       {
        "f": "Load: 8 pegs at 1 centimetre",
-       "b": "Turning effect: 8 × 1 = 8"
+       "b": "Turning effect: 8 × 1 = 8",
+       "img": {
+        "src": "media/cards/spinning-L5-g1-1-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Load: 6 pegs at 2 centimetres",
-       "b": "Turning effect: 6 × 2 = 12"
+       "b": "Turning effect: 6 × 2 = 12",
+       "img": {
+        "src": "media/cards/spinning-L5-g1-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Load: 8 pegs at 2 centimetres",
-       "b": "Turning effect: 8 × 2 = 16"
+       "b": "Turning effect: 8 × 2 = 16",
+       "img": {
+        "src": "media/cards/spinning-L5-g1-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Load: 6 pegs at 3 centimetres",
-       "b": "Turning effect: 6 × 3 = 18"
+       "b": "Turning effect: 6 × 3 = 18",
+       "img": {
+        "src": "media/cards/spinning-L5-g1-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Load: 10 pegs at 2 centimetres",
-       "b": "Turning effect: 10 × 2 = 20"
+       "b": "Turning effect: 10 × 2 = 20",
+       "img": {
+        "src": "media/cards/spinning-L5-g1-1-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Load: 8 pegs at 3 centimetres",
-       "b": "Turning effect: 8 × 3 = 24"
+       "b": "Turning effect: 8 × 3 = 24",
+       "img": {
+        "src": "media/cards/spinning-L5-g1-1-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Load: 10 pegs at 3 centimetres",
-       "b": "Turning effect: 10 × 3 = 30"
+       "b": "Turning effect: 10 × 3 = 30",
+       "img": {
+        "src": "media/cards/spinning-L5-g1-1-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Load: 9 pegs at 4 centimetres",
-       "b": "Turning effect: 9 × 4 = 36"
+       "b": "Turning effect: 9 × 4 = 36",
+       "img": {
+        "src": "media/cards/spinning-L5-g1-1-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

@@ -95,8 +95,32 @@
   "src": "media/img/sci.space-time.space.L4/intro.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "setup.e1.0": {
+  "src": "media/img/sci.space-time.space.L4/setup.e1.0.webp",
+  "drawn": true
+ },
+ "setup.e1.1": {
+  "src": "media/img/sci.space-time.space.L4/setup.e1.1.webp",
+  "drawn": true
+ },
+ "setup.e1.2": {
+  "src": "media/img/sci.space-time.space.L4/setup.e1.2.webp",
+  "drawn": true
+ },
+ "setup.e1.3": {
+  "src": "media/img/sci.space-time.space.L4/setup.e1.3.webp",
+  "drawn": true
+ },
  "setup.e2.0": {
   "src": "media/img/sci.space-time.space.L4/setup.e2.0.webp",
+  "drawn": true
+ },
+ "setup.e2.1": {
+  "src": "media/img/sci.space-time.space.L4/setup.e2.1.webp",
+  "drawn": true
+ },
+ "setup.e2.2": {
+  "src": "media/img/sci.space-time.space.L4/setup.e2.2.webp",
   "drawn": true
  },
  "summary": {

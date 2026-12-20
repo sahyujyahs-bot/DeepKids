@@ -1916,7 +1916,11 @@
       },
       {
        "f": "It is the night of Diwali.",
-       "b": "Place 1. Diwali falls on Amavasya."
+       "b": "Place 1. Diwali falls on Amavasya.",
+       "img": {
+        "src": "media/cards/moon-phases-L5-g1-1-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "It is the evening of Karthigai Deepam, or of Buddha Purnima.",

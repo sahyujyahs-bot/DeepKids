@@ -1105,7 +1105,11 @@
       },
       {
        "f": "Antarctica gets its great ice sheet.",
-       "b": "About 34 million years ago"
+       "b": "About 34 million years ago",
+       "img": {
+        "src": "media/cards/ice-ages-L5-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Big ice sheets begin to grow in the north.",
@@ -1153,7 +1157,11 @@
       },
       {
        "f": "The wet Sahara turns back into desert.",
-       "b": "About 5,000 years ago"
+       "b": "About 5,000 years ago",
+       "img": {
+        "src": "media/cards/ice-ages-L5-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A long dry spell begins, and the Meghalayan Age is named after it.",
@@ -1161,7 +1169,11 @@
       },
       {
        "f": "Hipparchus finds that the stars' positions have drifted.",
-       "b": "About 2,150 years ago"
+       "b": "About 2,150 years ago",
+       "img": {
+        "src": "media/cards/ice-ages-L5-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Milutin Milankovitch publishes his full work on the sunlight and the ice.",
