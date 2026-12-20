@@ -10778,6 +10778,7 @@ function writeNow() {
   return p;
 }
 function save() {
+  _unitIdx = null;
   if (!ACC) return;
   lsSet(LSK(), JSON.stringify(S));
   if (!store) return;
@@ -10785,6 +10786,7 @@ function save() {
   saveTimer = setTimeout(writeNow, 600);
 }
 async function saveNow() {
+  _unitIdx = null;
   if (!ACC) return false;
   lsSet(LSK(), JSON.stringify(S));
   if (!store) return false;
@@ -11124,28 +11126,18 @@ const everyUnit = () =>
       return [...c.board, ...c.gen, ...c.ex];
     }),
   );
-// unitBy is called many times on every screen, so its lookup table is built once for each set-up (track, boards, subjects,
-// levels and mode); a unit in the family's own list wins over the same key in the full list
-let _unitIdx = null,
-  _unitSig = "";
+// unitBy is called many times on every screen, so its lookup table is built once and dropped when the screen is drawn
+// again or the family is saved (the set-up: track, boards, subjects, levels and mode); a unit in the family's own list
+// wins over the same key in the full list
+let _unitIdx = null;
 function unitBy(k) {
-  const sig = [
-    S.board,
-    (S.boards || []).join(),
-    S.subjects.join(),
-    JSON.stringify(S.levels),
-    S.plus ? 1 : 0,
-    S.mode || "",
-    allUnits().length,
-  ].join("|");
-  if (!_unitIdx || sig !== _unitSig) {
+  if (!_unitIdx) {
     _unitIdx = new Map(allUnits().map((u) => [u.k, u]));
     const own = new Set();
     everyUnit().forEach((u) => {
       if (!own.has(u.k)) _unitIdx.set(u.k, u);
       own.add(u.k);
     });
-    _unitSig = sig;
   }
   return _unitIdx.get(k);
 }
@@ -62503,6 +62495,7 @@ function render() {
   // Plan settings are a draft: leaving that page without Update plan puts the plan back as it was
   if (ui.pkeep && !(isPage() && ui.sheet.mode === "profile" && ui.prof === "plan")) planRevert();
   _planMemo = {};
+  _unitIdx = null;
   try {
     drawAll();
   } finally {
