@@ -2445,25 +2445,26 @@ function fxRefs() {
     .filter((x) => x.n && DATA.units?.[x.id]);
 }
 const FXGAP = [3, 10, 30, 60];
-function fxPrep(u, n) {
-  const D = fxDayPlan(u),
-    day = D[Math.min(n, D.length) - 1] || [],
-    out = [];
-  day.forEach((p) =>
-    (p[9] || []).forEach(([it, q, url], i) => {
-      if (!it) return;
-      out.push({
-        id: `p|${u.k}|${p[0]}|${i}`,
-        kind: url ? "buy" : "act",
-        lead: url ? 2 : i === 0 && (p[5] || 1) > 1 ? 1 : 0,
-        task: (url ? "Get: " : "Gather: ") + it + (q && !/\(.*\)/.test(it) ? ` (${q})` : ""), // the amount goes in brackets unless the item already says it
-        where: url ? "Shop link in the lesson" : `For “${p[1]}”`,
-        url,
-      });
-    }),
+// what a part needs: things to gather, or to buy where the part gives a shop link
+const fxPartPrep = (u, p) =>
+  (p[9] || []).flatMap(([it, q, url], i) =>
+    it
+      ? [
+          {
+            id: `p|${u.k}|${p[0]}|${i}`,
+            kind: url ? "buy" : "act",
+            lead: url ? 2 : i === 0 && (p[5] || 1) > 1 ? 1 : 0,
+            task: (url ? "Get: " : "Gather: ") + it + (q && !/\(.*\)/.test(it) ? ` (${q})` : ""), // the amount goes in brackets unless the item already says it
+            where: url ? "Shop link in the lesson" : `For “${p[1]}”`,
+            url,
+          },
+        ]
+      : [],
   );
-  return out;
-}
+const fxPrep = (u, n) => {
+  const D = fxDayPlan(u);
+  return (D[Math.min(n, D.length) - 1] || []).flatMap((p) => fxPartPrep(u, p));
+};
 /* Practise again: every finished unit and chapter, plus every question answered wrongly anywhere */
 function fxPractiseAll() {
   const U = fxRefs(),

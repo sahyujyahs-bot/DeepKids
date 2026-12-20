@@ -1593,7 +1593,11 @@ function shopItems(r) {
     from = r === "tomorrow" ? addDays(today, 1) : r === "next" ? addDays(today, 8) : today,
     to = addDays(today, days),
     G = new Map();
-  (S.unschool ? planSessions() : S.subjects.flatMap((s) => schedule(s, days + 1))).forEach((x) => {
+  [
+    ...(S.unschool ? planSessions() : S.subjects.flatMap((s) => schedule(s, days + 1))),
+    ...sideSessions(today),
+    ...sideSessions(tomorrow()),
+  ].forEach((x) => {
     if (x.date < from || x.date > to) return;
     prepFor(x.u, x.n, x.tot).forEach((p) => {
       if (LEARNK.has(p.kind) || p.kind === "print") return;

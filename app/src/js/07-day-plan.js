@@ -209,6 +209,7 @@ const eventsOn = (date) =>
 const ncertWhere = (u, w) =>
   u.board === "ncert" ? w : w.replace(/ or the NCERT PDF \(ncert\.nic\.in\/textbook\.php\)/, "");
 function prepFor(u, n, tot) {
+  if (u.board === "side") return u.prep;
   if (u.board === "unit") return fxPrep(u, n);
   if (u.c?.p) return packPrep(u, n);
   const kinds = new Set(daySteps(u, n, tot).map((s) => s.kind));
@@ -218,6 +219,49 @@ function prepFor(u, n, tot) {
     if (n === 1) L = [["guide", 1, "Read this chapter's parent guide (3 min)", "Here, at the top of this list"], ...L];
   } else L = (DATA.prepgen.prep[u.subj] || []).map((p) => [p[0], p[1], p[2], ncertWhere(u, p[3])]);
   return L.map((p, i) => ({ id: `p|${u.k}|${n}|${i}`, kind: p[0], lead: p[1], task: p[2], where: p[3] }));
+}
+/* Things planned apart from lessons, as sessions the prep lists read like a unit's: a stream build that was started (or, for
+   Unschooling, the one on the board), the project coming up, and a lens moment's unit. Only today and tomorrow. */
+const sideLead = (L) => L.map((p) => ({ ...p, lead: 1 }));
+function sideSessions(date) {
+  if (date < today || date > tomorrow()) return [];
+  const o = Math.round((parse(date) - parse(today)) / 864e5),
+    out = [],
+    add = (key, title, guide, prep) => {
+      if (prep.length)
+        out.push({
+          date,
+          subj: "sci",
+          n: 1,
+          tot: 1,
+          u: { k: "side|" + key, board: "side", subj: "sci", title, guide, prep },
+        });
+    },
+    make = (B) =>
+      add(
+        "make:" + B.id,
+        B.name,
+        B.idea || B.about,
+        B.need
+          ? [{ id: `p|make:${B.id}|1|0`, kind: "act", lead: 1, task: "Gather: " + B.need, where: `For “${B.name}”` }]
+          : [],
+      );
+  const mk = S.unschool ? uwMakeId(dayNo + o) : null;
+  strmItems()
+    .filter(
+      (B) => B.id === mk || (!triedOut("make:" + B.id) && (justBegan("make:" + B.id) || trackSt()["make:" + B.id])),
+    )
+    .forEach(make);
+  const pj = nextProject();
+  if (pj?.ref?.startsWith("fx:")) {
+    const [id, pid] = pj.ref.slice(3).split("|"),
+      part = (DATA.units[id]?.parts || []).find((p) => p[0] === pid);
+    if (part) add(pj.ref, pj.title, "", sideLead(fxPartPrep(pj.u, part)));
+  }
+  const [L, m] = S.unschool ? uwLensPick(dayNo + o) : [],
+    lu = m && unitBy("unit|" + lensUnit(m));
+  if (lu) add("lens:" + L.k + ":" + m.unit, m.t, m.see, sideLead(fxPrep(lu, 1)));
+  return out;
 }
 let _sess = null;
 function upcoming() {
@@ -230,8 +274,9 @@ function upcoming() {
 }
 const LEARNK = new Set(["guide", "read", "learn"]);
 function prepBlock(date, when) {
-  const items = [];
-  upcoming().forEach((x) => {
+  const items = [],
+    seen = new Set();
+  [...upcoming(), ...sideSessions(date), ...sideSessions(addDays(date, 1))].forEach((x) => {
     if (x.date < date) return;
     prepFor(x.u, x.n, x.tot).forEach((p) => {
       const due = addDays(x.date, -p.lead);
@@ -242,7 +287,10 @@ function prepBlock(date, when) {
           (p.lead >= 2 && due === date) ||
           (date === today && due < date && (!S.prep[p.id] || S.prep[p.id] === today));
       else ok = p.lead === 1 && due === date;
-      if (ok && !LEARNK.has(p.kind)) items.push({ ...p, x, early: p.lead >= 2 && x.date !== date });
+      if (ok && !LEARNK.has(p.kind) && !seen.has(p.id)) {
+        seen.add(p.id);
+        items.push({ ...p, x, early: p.lead >= 2 && x.date !== date });
+      }
     });
   });
   return items;

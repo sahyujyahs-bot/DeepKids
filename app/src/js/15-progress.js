@@ -1714,16 +1714,23 @@ function jPart(p) {
 }
 // the units planned for a day, whatever the track: a family's lessons, or for Unschooling the day's picks and what is going
 function prepLessons(d) {
+  const side = sideSessions(d);
   if (!S.unschool)
-    return lessonsOn(d)
-      .filter((l) => !l.done)
-      .map((l) => ({ u: l.u, s: l.s, n: l.n || 1, tot: l.tot }));
+    return [
+      ...lessonsOn(d)
+        .filter((l) => !l.done)
+        .map((l) => ({ u: l.u, s: l.s, n: l.n || 1, tot: l.tot })),
+      ...side.map((x) => ({ u: x.u, s: x.subj, n: 1, tot: 1 })),
+    ];
   const o = Math.round((parse(d) - parse(today)) / 864e5),
     ids = [...new Set([...(o === 0 ? uwGoingIds().slice(0, 2) : []), ...uwDay(dayNo + o).map((p) => p.id)])];
-  return ids.flatMap((id) => {
-    const u = unitBy("unit|" + id);
-    return u ? [{ u, s: id.split(".")[0], n: 1, tot: 1 }] : [];
-  });
+  return [
+    ...ids.flatMap((id) => {
+      const u = unitBy("unit|" + id);
+      return u ? [{ u, s: id.split(".")[0], n: 1, tot: 1 }] : [];
+    }),
+    ...side.map((x) => ({ u: x.u, s: x.subj, n: 1, tot: 1 })),
+  ];
 }
 // what to read, gather and buy for the lessons planned today and tomorrow
 function learnItems() {
@@ -1765,6 +1772,7 @@ function learnView() {
         L.map((l) => {
           const guide =
               l.u.c?.x?.guide ||
+              l.u.guide ||
               (l.u.board === "unit"
                 ? DATA.units?.[l.u.k.slice(5)]?.summary?.text
                 : l.u.board !== "gen"
@@ -1780,7 +1788,7 @@ function learnView() {
           )}${group(
             "To buy",
             mine.filter((p) => p.kind === "buy"),
-          )}<button class="btn soft sm self-start" data-act="chapter" data-k="${l.u.k}">Open the topic</button></section>`;
+          )}${l.u.board === "side" ? "" : `<button class="btn soft sm self-start" data-act="chapter" data-k="${l.u.k}">Open the topic</button>`}</section>`;
         }).join("") || `<p class="note">No lessons planned.</p>`
       }</section>`;
     };
