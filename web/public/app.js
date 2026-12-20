@@ -14798,7 +14798,7 @@ const MIGRANTS = [
     months: [10, 11, 3, 4.5],
     north: "lakes in Mongolia and Tibet",
     south: "wetlands in India",
-    fact: "They cross the Himalaya, flying higher than 6,000 m, where the air is thin and cold.",
+    fact: "They cross the Himalaya, among the highest-flying birds in the world, where the air is thin and cold.",
   },
   {
     name: "Amur falcon",
