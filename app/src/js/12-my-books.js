@@ -18,6 +18,19 @@ function mbSaved() {
   _ubk = null;
   commit();
 }
+// while a book is being turned into lessons: what is being written, and what comes after it
+function mbProgress(b) {
+  const P = ui.mbPlan;
+  if (P?.id !== b.id) return "";
+  return `<p class="sm note">Writing now: <b>${esc(P.titles[P.at])}</b>. Each lesson takes about a minute. The ones that are ready open above. You can leave this page: it keeps going.</p>${
+    P.titles.length > P.at + 1
+      ? `<p class="xs muted">Next: ${P.titles
+          .slice(P.at + 1)
+          .map(esc)
+          .join(" · ")}</p>`
+      : ""
+  }`;
+}
 function myBooksTab() {
   const B = S.mine?.books || [],
     f = ui.mbFiles || [],
@@ -54,6 +67,7 @@ function myBooksTab() {
             }</div>`,
         )
         .join("")}
+      ${mbProgress(b)}
       <button class="link xs self-start" data-act="mbdel" data-id="${esc(b.id)}">Remove this</button></section>`,
       ).join("")
     : `<p class="note">Nothing here yet. Add notes you've written, a study guide or a workbook chapter.</p>`;
@@ -98,9 +112,11 @@ function onMyBookFiles(input) {
   // the form is below the button that was tapped: bring it, and the button that starts the reading, into view
   document.querySelector('[data-act="mbmake"]')?.scrollIntoView({ block: "center" });
 }
-// the AI's answer is sometimes not readable: ask once more before giving up (but never again after a plan or consent refusal)
+// the AI's answer is sometimes not readable (code invalid_json): ask once more before giving up. Any other refusal
+// (plan, consent, credits) is final.
+const mbSoft = (e) => !e?.code || e.code === "invalid_json" || e.code === "unavailable" || e.code === "refused";
 const mbAsk = (prompt, opts) =>
-  SAMPLE.json(prompt, opts).catch((e) => (e?.code ? Promise.reject(e) : SAMPLE.json(prompt, opts)));
+  SAMPLE.json(prompt, opts).catch((e) => (mbSoft(e) ? SAMPLE.json(prompt, opts) : Promise.reject(e)));
 // the AI writes the lesson list first, then each lesson in the lesson-pack format
 async function myBooksMake() {
   const f = ui.mbFiles || [];
@@ -139,9 +155,10 @@ Return JSON only: {"lessons":[{"title":"short, plain","pages":"which pages or pa
     if (!L.length) throw new Error("no lessons");
     for (let i = 0; i < L.length; i++) {
       ui.mbBusy = `Writing lesson ${i + 1} of ${L.length}…`;
+      ui.mbPlan = { id: book.id, titles: L.map((x) => x.title), at: i };
       render();
       const p = await mbAsk(mbPackPrompt(L[i], who, title), opts).catch((e) => {
-        if (e?.code) throw e; // a plan or consent problem stops everything; an unreadable lesson is skipped
+        if (!mbSoft(e)) throw e; // a plan or consent problem stops everything; an unreadable lesson is skipped
         return null;
       });
       const pack = mbPack(p, L[i]);
@@ -182,9 +199,10 @@ Return JSON only: {"lessons":[{"title":"short, plain","pages":"which pages or pa
           ? "Reading books uses AI, which is part of DeepKids Plus."
           : e?.code === "cancelled"
             ? "You chose not to use AI this time."
-            : "DeepKids couldn't read this one. Try a clearer PDF, or fewer pages at a time.";
+            : `DeepKids couldn't read this one. Try a clearer PDF, or fewer pages at a time. (${e?.code || e?.message || "no answer"})`;
   }
   ui.mbBusy = "";
+  ui.mbPlan = null;
   mbSaved();
   render();
 }

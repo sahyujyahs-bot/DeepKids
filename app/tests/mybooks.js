@@ -83,7 +83,7 @@ const PNG = Buffer.from(
     SAMPLE.json = async (...a) => {
       if (unreadable) {
         unreadable = false;
-        throw new Error("unreadable");
+        throw Object.assign(new Error("No JSON in the answer"), { code: "invalid_json" });
       }
       return real(...a);
     };
