@@ -23601,6 +23601,9 @@ function onMyBookFiles(input) {
   // the form is below the button that was tapped: bring it, and the button that starts the reading, into view
   document.querySelector('[data-act="mbmake"]')?.scrollIntoView({ block: "center" });
 }
+// the AI's answer is sometimes not readable: ask once more before giving up (but never again after a plan or consent refusal)
+const mbAsk = (prompt, opts) =>
+  SAMPLE.json(prompt, opts).catch((e) => (e?.code ? Promise.reject(e) : SAMPLE.json(prompt, opts)));
 // the AI writes the lesson list first, then each lesson in the lesson-pack format
 async function myBooksMake() {
   const f = ui.mbFiles || [];
@@ -23626,7 +23629,7 @@ async function myBooksMake() {
   ui.mbBusy = "Reading the book…";
   render();
   try {
-    const out = await SAMPLE.json(
+    const out = await mbAsk(
       `The attached file is a family's own notes or study material for ${who}. List the lessons it holds: one per subtopic, at most ${MB_MAX_LESSONS}, in its order. Only use what it teaches.
 For each, "with" lists the keys of the lessons below that it belongs with (the same topic), or [] if none fit. Only tag ones that truly fit.
 Lessons planned for this child (key = label):
@@ -23640,7 +23643,10 @@ Return JSON only: {"lessons":[{"title":"short, plain","pages":"which pages or pa
     for (let i = 0; i < L.length; i++) {
       ui.mbBusy = `Writing lesson ${i + 1} of ${L.length}…`;
       render();
-      const p = await SAMPLE.json(mbPackPrompt(L[i], who, title), opts);
+      const p = await mbAsk(mbPackPrompt(L[i], who, title), opts).catch((e) => {
+        if (e?.code) throw e; // a plan or consent problem stops everything; an unreadable lesson is skipped
+        return null;
+      });
       const pack = mbPack(p, L[i]);
       if (!pack) continue;
       book.lessons.push({
@@ -23671,12 +23677,15 @@ Return JSON only: {"lessons":[{"title":"short, plain","pages":"which pages or pa
     toast(`${book.lessons.length} lessons made from ${title}. Add them to the plan, or open one to start.`, 6000);
     ui.mbFiles = [];
   } catch (e) {
-    book.err =
-      e?.code === "needs_plan" || e?.code === "not_granted"
-        ? "Reading books uses AI, which is part of DeepKids Plus."
-        : e?.code === "cancelled"
-          ? "You chose not to use AI this time."
-          : "DeepKids couldn't read this one. Try a clearer PDF, or fewer pages at a time.";
+    if (book.lessons.length)
+      toast(`Made ${book.lessons.length} lessons from ${title}. The rest could not be read.`, 6000);
+    else
+      book.err =
+        e?.code === "needs_plan" || e?.code === "not_granted"
+          ? "Reading books uses AI, which is part of DeepKids Plus."
+          : e?.code === "cancelled"
+            ? "You chose not to use AI this time."
+            : "DeepKids couldn't read this one. Try a clearer PDF, or fewer pages at a time.";
   }
   ui.mbBusy = "";
   mbSaved();
