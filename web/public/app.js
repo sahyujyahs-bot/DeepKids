@@ -14154,6 +14154,9 @@ function simStart(host, sim) {
         scene.add(sp);
         return sp;
       },
+      // a text sprite of your own that must stay inside the picture: S.keepIn(sprite), with sprite.userData.tw and .th as
+      // the width and height the words fill in the scene (the sprite's own size if they are not set)
+      keepIn: (sp) => (labels.push(sp), sp),
       // a second small view: S.inset(camera, "From Earth", [x, y, size]) with x and y from the bottom left, as fractions
       inset(cam, label, [x, y, size]) {
         const tag = document.createElement("span");
@@ -14242,16 +14245,23 @@ function simStart(host, sim) {
       v = new T.Vector3();
     return labels.map((sp) => {
       const home = sp.position.clone(),
-        depth = -home.clone().applyMatrix4(camera.matrixWorldInverse).z,
-        hw = sp.userData.tw / 2 / (depth * tan * camera.aspect),
-        hh = (sp.scale.y * 0.4) / (depth * tan);
-      if (depth > 0 && hw < 0.9 && hh < 0.9) {
+        size = sp.scale.clone(),
+        depth = -home.clone().applyMatrix4(camera.matrixWorldInverse).z;
+      if (depth > 0 && sp.visible) {
+        // the box the words fill, in screen units (the screen is 2 wide); one too big for the picture shrinks to fit
+        const W = (sp.userData.tw ?? sp.scale.x) * 1.15, // a little room for the outline round the words
+          H = (sp.userData.th ?? sp.scale.y * 0.8) * 1.15,
+          shrink = Math.min(1, 1.9 / (W / (depth * tan * camera.aspect)), 1.9 / (H / (depth * tan))),
+          w = (W * shrink) / (depth * tan * camera.aspect),
+          h = (H * shrink) / (depth * tan),
+          { x: cx, y: cy } = sp.center;
+        sp.scale.multiplyScalar(shrink);
         v.copy(home).project(camera);
-        v.x = Math.max(-0.97 + hw, Math.min(0.97 - hw, v.x));
-        v.y = Math.max(-0.97 + hh, Math.min(0.97 - hh, v.y));
+        v.x = Math.max(-0.95 + cx * w, Math.min(0.95 - (1 - cx) * w, v.x));
+        v.y = Math.max(-0.95 + cy * h, Math.min(0.95 - (1 - cy) * h, v.y));
         sp.position.copy(v.unproject(camera));
       }
-      return home;
+      return { home, size };
     });
   };
   sim.run(S);
@@ -14270,7 +14280,7 @@ function simStart(host, sim) {
     gl.setClearColor(0x000000, 0);
     const kept = keepLabelsInView();
     gl.render(scene, camera);
-    labels.forEach((sp, i) => sp.position.copy(kept[i]));
+    labels.forEach((sp, i) => (sp.position.copy(kept[i].home), sp.scale.copy(kept[i].size)));
     gl.setScissorTest(true);
     for (const { cam, x, y, size } of insets) {
       const w = size * cv.clientWidth,
@@ -17800,6 +17810,2577 @@ SIMS["ear-sound"] = {
   },
 };
 
+/* 3D scenes about what happens inside cells: the rooms of a cell, a protein's journey, cell division, DNA and enzymes
+   (list: app/content/3d_sims/batch08.md and batch10.md). Engine and the way a scene is written: 12-sim-engine.js. The
+   turn-and-tap viewer and the small drawing helpers (labelledViewer, lifeMat, lifeMesh, lifeMito, lifeDna) are in
+   12-sims-life.js; bodyTube, bodyAlong and bodyRandom are in 12-sims-body.js; atomStick is in 12-sims-atoms.js.
+   A cell is "she", and DNA, RNA and enzymes are never "it" in the words a child reads. */
+
+const cellsClamp = (x) => Math.max(0, Math.min(1, x));
+// how far through a stage that lasts from a to b the time t is (0 to 1), with a soft start and stop
+const cellsSpan = (t, a, b) => {
+  const u = cellsClamp((t - a) / (b - a));
+  return u * u * (3 - 2 * u);
+};
+// A walk through time: a slider from 0 to 100 and a "Next step" button that plays the next step to its end (in one jump
+// for a child who asked for less motion). stops: the times at which the steps begin. draw(t) redraws the picture.
+function cellsWalk(S, stops, draw) {
+  let t = 0,
+    goal = null,
+    own = false;
+  const sl = S.slider("Time", [0, 100, 0, 1], "", (v) => {
+      t = v;
+      if (!own) goal = null;
+      draw(v);
+    }),
+    go = (v) => {
+      own = true;
+      sl.set(v);
+      own = false;
+    };
+  S.buttons([
+    [
+      "Next step ▶",
+      () => {
+        const k = cellsStep(stops, t);
+        goal = t >= 99.5 ? 0 : k + 2 < stops.length ? stops[k + 2] - 1 : 100; // the end of the step after this one
+        if (S.calm || goal < t) {
+          go(goal);
+          goal = null;
+        }
+      },
+    ],
+  ]);
+  S.frame((dt) => {
+    if (goal === null) return;
+    const v = Math.min(goal, t + dt * 12);
+    go(v);
+    if (v >= goal) goal = null;
+  });
+  return { redraw: () => draw(t) };
+}
+// which step a time belongs to
+const cellsStep = (stops, t) => stops.reduce((k, s, i) => (t >= s ? i : k), 0);
+
+// An animal cell cut in half, with her rooms: used by the two scenes below. Gives the groups to name, the places a
+// protein passes, crowd(v) (how many small things are shown, 0 to 100) and move(t) (the small things drifting).
+function cellsBuild(S) {
+  const { T, scene } = S,
+    rnd = bodyRandom(23),
+    R = 2.6,
+    NUC = new T.Vector3(-0.7, 0.3, -1.0),
+    GOLGI = new T.Vector3(1.3, -0.75, -0.5),
+    HUB = new T.Vector3(0.3, -0.2, -0.7),
+    LYSO = new T.Vector3(-0.2, -1.7, -0.5),
+    GATE = new T.Vector3(1.9, -1.75, -0.3),
+    group = (...l) => {
+      const g = new T.Group();
+      g.add(...l);
+      scene.add(g);
+      return g;
+    },
+    // a free spot in the jelly: inside the half ball, clear of the nucleus, the rough ER and the Golgi body
+    spot = () => {
+      for (;;) {
+        const p = new T.Vector3(rnd() * 2 - 1, rnd() * 2 - 1, -0.1 - rnd() * 0.8).multiplyScalar(R - 0.3);
+        if (p.length() < R - 0.4 && p.distanceTo(NUC) > (p.x > NUC.x ? 1.8 : 1.2) && p.distanceTo(GOLGI) > 0.8)
+          return p;
+      }
+    };
+  S.ambient.intensity = 1.6;
+  S.sun.intensity = 1.6;
+
+  const skinMat = lifeMat(T, 0xf2a7c3, 0.25, { side: T.DoubleSide }),
+    shell = new T.Mesh(new T.SphereGeometry(R, 48, 32, Math.PI, Math.PI), skinMat),
+    rim = new T.Mesh(new T.TorusGeometry(R, 0.06, 8, 64), lifeMat(T, 0xe0708f)),
+    membrane = group(shell, rim);
+  shell.userData.nopick = true;
+
+  // the nucleus: a see-through ball with the DNA thread inside and little doors (pores) in her skin
+  const poreMat = lifeMat(T, 0x25235e),
+    doorWay = new T.Vector3(0.31, 0, 0.95),
+    pores = [doorWay.clone()];
+  while (pores.length < 14) {
+    const d = new T.Vector3(rnd() * 2 - 1, rnd() * 2 - 1, rnd() * 0.9 + 0.1).normalize();
+    if (pores.every((q) => q.distanceTo(d) > 0.4)) pores.push(d);
+  }
+  const nucleus = group(
+    new T.Mesh(new T.SphereGeometry(0.95, 32, 20), lifeMat(T, 0x6f6bd6, 0.55, { emissive: 0x000000 })),
+    lifeDna(T, 0.5),
+    ...pores.map((d) =>
+      lifeMesh(T, new T.SphereGeometry(0.08, 10, 8), poreMat, d.clone().multiplyScalar(0.93).toArray()),
+    ),
+  );
+  nucleus.position.copy(NUC);
+
+  // rough ER: folded sheets wrapped round one side of the nucleus, dotted with ribosomes
+  const erMat = lifeMat(T, 0x35b5a4, 0.9, { side: T.DoubleSide, emissive: 0x000000 }),
+    sheets = [1.15, 1.35, 1.55].map(
+      (r) =>
+        new T.Mesh(new T.SphereGeometry(r, 24, 10, 0.75 * Math.PI, 0.5 * Math.PI, 0.3 * Math.PI, 0.4 * Math.PI), erMat),
+    ),
+    dotGeo = new T.SphereGeometry(0.04, 6, 4),
+    erDots = new T.InstancedMesh(dotGeo, lifeMat(T, 0x7a3b12), 150),
+    dummy = new T.Object3D();
+  for (let i = 0; i < 150; i++) {
+    const phi = (0.75 + rnd() * 0.5) * Math.PI,
+      th = (0.3 + rnd() * 0.4) * Math.PI,
+      r = [1.15, 1.35, 1.55][i % 3] + 0.03;
+    dummy.position.set(-r * Math.cos(phi) * Math.sin(th), r * Math.cos(th), r * Math.sin(phi) * Math.sin(th));
+    dummy.updateMatrix();
+    erDots.setMatrixAt(i, dummy.matrix);
+  }
+  const er = group(...sheets, erDots);
+  er.position.copy(NUC);
+
+  // Golgi body: a stack of flat curved bags
+  const golgiMat = lifeMat(T, 0xf2b84b, 1, { emissive: 0x000000 }),
+    golgi = group(
+      ...[0, 1, 2, 3, 4].map((k) => {
+        const w = 0.62 - k * 0.05,
+          bag = bodyTube(
+            T,
+            [
+              [-w, 0.13, 0],
+              [0, 0, 0],
+              [w, 0.13, 0],
+            ],
+            0.065,
+            golgiMat,
+          );
+        bag.position.y = 0.34 - k * 0.17;
+        bag.scale.z = 4.5;
+        return bag;
+      }),
+    );
+  golgi.position.copy(GOLGI);
+
+  const mitos = group(
+      ...Array.from({ length: 22 }, () => lifeMito(T, spot().toArray(), [rnd() * 3, rnd() * 3, rnd() * 3], 0.95)),
+    ),
+    lysoMat = lifeMat(T, 0x9ccc3c, 1, { emissive: 0x000000 }),
+    lysoGeo = new T.SphereGeometry(0.17, 16, 12),
+    lysos = group(
+      ...Array.from({ length: 10 }, (_, i) => lifeMesh(T, lysoGeo, lysoMat, (i ? spot() : LYSO).toArray())),
+    );
+
+  // tracks from near the middle out to the membrane, and little bags riding along them
+  const trackMat = lifeMat(T, 0xdfe8ff, 1, { emissive: 0x000000 }),
+    ends = [GATE.clone()];
+  while (ends.length < 12) {
+    const d = new T.Vector3(rnd() * 2 - 1, rnd() * 2 - 1, -rnd() * 0.9).normalize().multiplyScalar(R - 0.05);
+    if (ends.every((q) => q.distanceTo(d) > 1.1)) ends.push(d);
+  }
+  const tracks = group(...ends.map((e) => atomStick(T, HUB, e, 0.022, trackMat))),
+    bagMat = lifeMat(T, 0x9fe3ff, 0.85, { emissive: 0x000000 }),
+    bagGeo = new T.SphereGeometry(0.1, 12, 10),
+    bags = group(...Array.from({ length: 26 }, () => new T.Mesh(bagGeo, bagMat))),
+    bagPhase = bags.children.map(() => rnd()),
+    ribosomes = new T.InstancedMesh(dotGeo, lifeMat(T, 0xb5651d, 1, { emissive: 0x000000 }), 700);
+  for (let i = 0; i < 700; i++) {
+    dummy.position.copy(spot());
+    dummy.updateMatrix();
+    ribosomes.setMatrixAt(i, dummy.matrix);
+  }
+  scene.add(ribosomes);
+  const mitoHome = mitos.children.map((m) => m.position.clone());
+  return {
+    NUC,
+    GOLGI,
+    LYSO,
+    GATE,
+    door: NUC.clone().addScaledVector(doorWay, 0.95),
+    erEdge: NUC.clone().add(new T.Vector3(1.1, 0, 1.1)),
+    rooms: { membrane, nucleus, er, golgi, mitos, lysos, tracks, bags, ribosomes },
+    crowd(v) {
+      const show = (g, lo, hi) => g.children.forEach((o, i) => (o.visible = i < lo + ((hi - lo) * v) / 100));
+      show(mitos, 5, 22);
+      show(lysos, 3, 10);
+      show(bags, 6, 26);
+      ribosomes.count = Math.round(60 + 6.4 * v);
+    },
+    // little bags ride outwards along the tracks, and the mitochondria drift (a real cell never holds still)
+    move(t) {
+      bags.children.forEach((b, i) => {
+        const u = (bagPhase[i] + t * 0.05) % 1;
+        b.position.lerpVectors(HUB, ends[i % ends.length], 0.12 + 0.85 * u);
+      });
+      mitos.children.forEach((m, i) =>
+        m.position.set(
+          mitoHome[i].x + Math.sin(t * 0.7 + i) * 0.05,
+          mitoHome[i].y + Math.cos(t * 0.6 + i * 2) * 0.05,
+          mitoHome[i].z,
+        ),
+      );
+    },
+  };
+}
+
+SIMS["cell-rooms"] = {
+  title: "Inside a cell: the rooms",
+  run(S) {
+    const cell = cellsBuild(S),
+      r = cell.rooms;
+    S.camera.position.set(0.6, 1.6, 8.2);
+    S.orbit.target.set(0, 0, -0.4);
+    S.orbit.minDistance = 4;
+    S.orbit.maxDistance = 14;
+    let crowd = 25;
+    const viewer = labelledViewer(
+      S,
+      [
+        {
+          id: "nuc",
+          name: "Nucleus",
+          job: "A room with a double skin that holds the DNA (the pale thread). Copies of single genes go out through the little doors, called pores. She is more a library than a boss: signals from the rest of the cell say which genes to copy.",
+          objs: [r.nucleus],
+          at: [-1.5, 1.55, -1],
+        },
+        {
+          id: "er",
+          name: "Rough ER",
+          job: "A maze of flat folded bags. The dots on them are ribosomes. A protein built there is fed inside the bag, where the chain is folded and checked.",
+          objs: [r.er],
+          at: [0.9, 1.5, -0.4],
+        },
+        {
+          id: "golgi",
+          name: "Golgi body",
+          tag: "Golgi",
+          job: "A stack of flat bags. Here each protein gets a label, like a postal address, and is sent on: to the membrane, to a lysosome, or out of the cell.",
+          objs: [r.golgi],
+          at: [1.75, -0.05, -0.3],
+        },
+        {
+          id: "mito",
+          name: "Mitochondria",
+          job: "Rooms with two skins, where the cell uses oxygen to get energy out of food. They do other work too, and long ago their ancestors were free-living bacteria.",
+          objs: [r.mitos],
+          at: [-1.7, -0.75, -0.3],
+        },
+        {
+          id: "lyso",
+          name: "Lysosomes",
+          job: "Small bags of strong juice that break down worn-out parts and swallowed germs, so the building blocks can be used again.",
+          objs: [r.lysos],
+          at: [-0.2, -2.1, -0.4],
+        },
+        {
+          id: "ribo",
+          name: "Ribosomes",
+          job: "The brown dots. Each one builds proteins by reading a copy of a gene. Some float free and some sit on the rough ER. A real cell has lakhs of them.",
+          objs: [r.ribosomes],
+          at: [-0.2, 2.2, -0.3],
+        },
+        {
+          id: "tracks",
+          name: "Tracks and bags",
+          tag: "Tracks",
+          job: "Thin tracks made of protein. Tiny walking proteins pull little bags (the blue bubbles) along them, a little like a person pulling a cart along a rope.",
+          objs: [r.tracks, r.bags],
+          at: [1.7, -1.8, 0],
+        },
+        {
+          id: "skin",
+          name: "Cell membrane",
+          tag: "Membrane",
+          job: "The thin skin round the whole cell. She lets some things in and out and keeps the rest where they are. Each room inside has a skin like this too.",
+          objs: [r.membrane],
+          at: [2.0, 2.0, -0.6],
+        },
+      ],
+      () =>
+        (crowd < 60
+          ? "An animal cell cut in half. Tap a room, or pick one below. This tidy picture has far too few parts: slide Crowding up."
+          : "Nearer the truth: a real cell is packed, and everything in her moves and bumps all the time. People call a cell a city of rooms, but no city is alive: she senses, repairs herself and changes.") +
+        " The parts are drawn bigger and fewer than they are.",
+    );
+    S.slider("Crowding", [0, 100, 25, 5], "%", (v) => {
+      crowd = v;
+      cell.crowd(v);
+      viewer.refresh();
+    });
+    cell.move(0);
+    S.frame((dt, t) => S.calm || cell.move(t));
+  },
+};
+
+SIMS["protein-route"] = {
+  title: "A protein's journey through the cell",
+  run(S) {
+    const { T, scene } = S,
+      cell = cellsBuild(S),
+      STOPS = [0, 14, 30, 50, 64, 80],
+      gene = cell.NUC.clone().add(new T.Vector3(0.1, -0.1, 0.55)),
+      inER = cell.NUC.clone().add(new T.Vector3(0.85, 0, 0.85)),
+      golgiIn = cell.GOLGI.clone().add(new T.Vector3(0, 0.5, 0.3)),
+      golgiOut = cell.GOLGI.clone().add(new T.Vector3(0, -0.55, 0.3)),
+      outside = cell.GATE.clone().multiplyScalar(1.22),
+      at = new T.Vector3(),
+      glow = (color) => lifeMat(T, color, 1, { emissive: color, emissiveIntensity: 0.5 }),
+      mrna = bodyTube(
+        T,
+        [
+          [-0.3, 0, 0],
+          [-0.15, 0.09, 0],
+          [0, -0.09, 0],
+          [0.15, 0.09, 0],
+          [0.3, 0, 0],
+        ],
+        0.045,
+        glow(0xff8c42),
+      ),
+      chain = Array.from({ length: 6 }, () => new T.Mesh(new T.SphereGeometry(0.09, 12, 8), glow(0xffe066))),
+      blob = new T.Mesh(new T.SphereGeometry(0.19, 16, 12), glow(0xffe066)),
+      bag = new T.Mesh(new T.SphereGeometry(0.33, 20, 14), lifeMat(T, 0x9fe3ff, 0.4)),
+      tag = new T.Mesh(new T.ConeGeometry(0.09, 0.2, 8), glow(0x52e08a)),
+      name = S.label("", [0, 0, 0], 0.5);
+    let toLyso = false;
+    cell.crowd(20);
+    cell.move(0);
+    cell.rooms.ribosomes.visible = false;
+    scene.add(mrna, ...chain, blob, bag, tag);
+    S.label("Nucleus", [-1.5, 1.55, -1], 0.42);
+    S.label("Rough ER", [0.9, 1.5, -0.4], 0.42);
+    S.label("Golgi", [2.1, -0.3, -0.3], 0.42);
+    S.label("Lysosome", [-1.0, -2.0, -0.4], 0.42);
+    S.label("Outside", [2.6, -2.5, -0.3], 0.42);
+    S.camera.position.set(0.6, 1.2, 8);
+    S.orbit.target.set(0, -0.2, -0.4);
+    S.orbit.minDistance = 4;
+    S.orbit.maxDistance = 14;
+
+    const SAY = [
+        "This cell sits in a gland beside your mouth. In her nucleus, one gene is copied into messenger RNA (orange). The DNA stays in the nucleus.",
+        "The RNA copy leaves through a pore, a little door in the skin of the nucleus, and travels to a ribosome on the rough ER.",
+        "The ribosome reads the copy and joins building blocks into a chain. The chain is fed into the rough ER and folds into a shape.",
+        "A little bag pinches off the rough ER and carries the folded protein to the Golgi body.",
+        "In the Golgi body the protein gets a label, like a postal address. The label says where to go.",
+      ],
+      draw = (t) => {
+        const k = cellsStep(STOPS, t),
+          made = cellsSpan(t, 2, 14),
+          grown = cellsSpan(t, 30, 42),
+          fold = cellsSpan(t, 42, 50),
+          post = cellsSpan(t, 80, 93),
+          land = cellsSpan(t, 93, 100),
+          end = toLyso ? cell.LYSO : cell.GATE;
+        // the RNA copy: made beside the DNA, out through the pore, to the ribosome; read there, then no longer shown
+        bodyAlong(at, [gene, cell.door, cell.erEdge], cellsSpan(t, 14, 30));
+        mrna.position.copy(at);
+        mrna.scale.setScalar(Math.max(0.01, 1.3 * made));
+        mrna.visible = t >= 2 && t < 50;
+        // the chain grows bead by bead into the rough ER, then folds up into one lump
+        chain.forEach((b, i) => {
+          b.visible = k === 2 && grown * 6 > i && fold < 1;
+          b.position.lerpVectors(cell.erEdge, inER, ((i + 1) / 6) * grown).lerp(inER, fold);
+          b.position.y += Math.sin(i * 2) * 0.1 * (1 - fold);
+        });
+        // the folded protein, in a bag: to the Golgi body, through it, and on to where the label says
+        if (t < 64) at.lerpVectors(inER, golgiIn, cellsSpan(t, 50, 64));
+        else if (t < 80) at.lerpVectors(golgiIn, golgiOut, cellsSpan(t, 64, 80));
+        else at.lerpVectors(golgiOut, end, post).lerp(toLyso ? end : outside, land);
+        blob.position.copy(at);
+        blob.visible = t >= 42;
+        bag.position.copy(at);
+        bag.visible = t >= 50 && (t < 64 || t >= 79) && land < 0.2;
+        tag.position.copy(at).add(new T.Vector3(0.2, 0.24, 0));
+        tag.visible = t >= 72 && land < 0.6;
+        tag.material.color.set(toLyso ? 0xff6ad5 : 0x52e08a);
+        tag.material.emissive.copy(tag.material.color);
+        name.position.copy(k === 2 ? inER : k < 2 ? mrna.position : at).add(new T.Vector3(0, 0.55, 0.2));
+        name.userData.set(
+          k < 2
+            ? "RNA copy"
+            : k === 2
+              ? fold > 0.5
+                ? "Folded protein"
+                : "Chain growing"
+              : k === 3
+                ? "In a bag"
+                : k === 4
+                  ? t < 72
+                    ? "In the Golgi"
+                    : "Label added"
+                  : land < 0.5
+                    ? "On a track"
+                    : toLyso
+                      ? "At work here"
+                      : "Out of the cell",
+        );
+        name.visible = t >= 2;
+        S.say(
+          (k < 5
+            ? SAY[k] +
+              (k !== 2
+                ? ""
+                : toLyso
+                  ? " This protein is an enzyme who digests worn-out parts."
+                  : " This protein is amylase, an enzyme who cuts starch.")
+            : toLyso
+              ? "The label says lysosome. A bag carries the protein along a track to a lysosome, where enzymes like this one break down worn-out parts."
+              : "The label says out. A bag carries the protein along a track to the membrane, the bag joins the membrane, and amylase is let out into your saliva.") +
+            (k === 0 || k === 5
+              ? " A real cell makes thousands of kinds of protein at once, and everything is drawn far bigger than true."
+              : ""),
+        );
+      };
+    const walk = cellsWalk(S, STOPS, draw),
+      picks = lifeButtons(S, [
+        ["Label: out", () => choose(false)],
+        ["Label: lysosome", () => choose(true)],
+      ]);
+    function choose(lyso) {
+      toLyso = lyso;
+      picks[0].textContent = (lyso ? "" : "● ") + "Label: out";
+      picks[1].textContent = (lyso ? "● " : "") + "Label: lysosome";
+      walk.redraw();
+    }
+    choose(false);
+    S.frame((dt, t) => S.calm || cell.move(t));
+  },
+};
+
+SIMS["mitosis-walk"] = {
+  title: "One cell becomes two",
+  run(S) {
+    const { T, scene } = S,
+      STOPS = [0, 8, 26, 44, 60, 78],
+      NAMES = ["Before", "Copying", "Winding up", "Lining up", "Pulling apart", "Two cells"],
+      // four chromosomes: where each lies loose in the nucleus, where each lines up, how long, and a colour to follow
+      CHROMS = [
+        { home: [-0.4, 0.38, 0], row: 0.95, len: 0.75, color: 0xff6b6b },
+        { home: [0.4, 0.3, 0.1], row: 0.32, len: 0.75, color: 0x5b9bff },
+        { home: [-0.3, -0.4, 0.1], row: -0.32, len: 0.5, color: 0xffb347 },
+        { home: [0.35, -0.42, -0.1], row: -0.95, len: 0.5, color: 0x4fd1c5 },
+      ],
+      skin = lifeMat(T, 0xf2a7c3, 0.22, { depthWrite: false }),
+      halves = [-1, 1].map(() => new T.Mesh(new T.SphereGeometry(1, 40, 28), skin)),
+      wallMat = lifeMat(T, 0x7bbf6a, 0.2, { depthWrite: false }),
+      box = new T.Mesh(new T.BoxGeometry(5, 3.2, 2.2), wallMat),
+      edges = new T.LineSegments(new T.EdgesGeometry(box.geometry), new T.LineBasicMaterial({ color: 0x9fe08a })),
+      plate = new T.Mesh(new T.BoxGeometry(0.14, 3.2, 2.2), lifeMat(T, 0x9fe08a, 0.9)),
+      nucMat = lifeMat(T, 0x6f6bd6, 0.35, { depthWrite: false }),
+      newMat = lifeMat(T, 0x6f6bd6, 0.35, { depthWrite: false }),
+      nuc = new T.Mesh(new T.SphereGeometry(1.05, 32, 20), nucMat),
+      newNucs = [-1, 1].map(() => new T.Mesh(new T.SphereGeometry(0.9, 28, 18), newMat)),
+      // each chromosome is a thread, and after copying a thread and her twin
+      threads = CHROMS.flatMap((c, k) =>
+        [-1, 1].map((side) => {
+          const m = new T.Mesh(
+            new T.BufferGeometry(),
+            lifeMat(T, c.color, 1, { emissive: c.color, emissiveIntensity: 0.25 }),
+          );
+          m.userData = { c, k, side };
+          return m;
+        }),
+      ),
+      spindleGeo = new T.BufferGeometry(),
+      spindle = new T.LineSegments(spindleGeo, new T.LineBasicMaterial({ color: 0xffffff, transparent: true })),
+      stage = S.label("", [0, 2.45, 0], 0.62),
+      nucName = S.label("Nucleus", [0, 1.3, 0], 0.42),
+      threadName = S.label("Spindle fibres", [0, -2.0, 0], 0.42),
+      wallName = S.label("New wall", [0, -1.9, 0], 0.42),
+      mid = new T.Vector3(),
+      rest = new T.Vector3();
+    let plant = false;
+    spindleGeo.setAttribute("position", new T.BufferAttribute(new Float32Array(8 * 6), 3));
+    box.add(edges);
+    scene.add(...halves, box, plate, nuc, ...newNucs, ...threads, spindle);
+    S.ambient.intensity = 1.5;
+    S.camera.position.set(0, 0.6, 7.7);
+    S.orbit.target.set(0, 0.1, 0);
+    S.orbit.minDistance = 4;
+    S.orbit.maxDistance = 14;
+
+    const draw = (t) => {
+      const k = cellsStep(STOPS, t),
+        copy = cellsSpan(t, 8, 24),
+        loosen = cellsSpan(t, 80, 94),
+        wind = cellsSpan(t, 26, 42) * (1 - loosen),
+        line = cellsSpan(t, 44, 56),
+        pull = cellsSpan(t, 60, 76),
+        born = cellsSpan(t, 78, 90),
+        split = cellsSpan(t, 84, 100),
+        apart = 1.3 * pull + 0.35 * split, // how far each set has gone from the middle
+        pole = 1.7 + 0.3 * pull,
+        seg = spindleGeo.attributes.position;
+      threads.forEach((m, n) => {
+        const { c, side } = m.userData,
+          pts = [];
+        mid.set(c.home[0] * (1 - line), c.home[1] + (c.row - c.home[1]) * line, c.home[2] * (1 - line));
+        mid.y *= 1 - 0.35 * pull;
+        mid.lerp(rest.set(c.home[0] * 0.8, c.home[1] * 0.8, c.home[2]), loosen); // loose again in the new nucleus
+        mid.x += side * (0.09 * copy * (1 - wind) + apart);
+        for (let j = 0; j <= 8; j++) {
+          const u = j / 8 - 0.5,
+            loose = [Math.sin(u * 9 + m.userData.k * 2) * 0.28, u * 0.9, Math.cos(u * 7 + m.userData.k) * 0.22],
+            tight = [side * u * 0.3 - side * Math.abs(u) * 0.5 * pull, u * c.len, 0];
+          pts.push(
+            new T.Vector3(
+              mid.x + loose[0] + (tight[0] - loose[0]) * wind,
+              mid.y + loose[1] + (tight[1] - loose[1]) * wind,
+              mid.z + loose[2] + (tight[2] - loose[2]) * wind + side * 0.04 * (1 - wind),
+            ),
+          );
+        }
+        m.geometry.dispose();
+        m.geometry = new T.TubeGeometry(new T.CatmullRomCurve3(pts), 16, 0.035 + 0.06 * wind, 6);
+        m.visible = side < 0 || copy > 0.05; // the twin appears as the DNA is copied
+        seg.setXYZ(n * 2, side * pole, 0, 0);
+        seg.setXYZ(n * 2 + 1, mid.x, mid.y, mid.z);
+      });
+      seg.needsUpdate = true;
+      spindle.material.opacity = line * (1 - born);
+      spindle.visible = threadName.visible = spindle.material.opacity > 0.05;
+      nucMat.opacity = 0.35 * (1 - cellsSpan(t, 30, 42));
+      nuc.visible = nucName.visible = nucMat.opacity > 0.03;
+      newMat.opacity = 0.35 * born;
+      newNucs.forEach((m, i) => {
+        m.visible = born > 0.05;
+        m.position.x = (i ? 1 : -1) * apart;
+      });
+      // an animal cell stretches and pinches in two; a plant cell keeps her box and builds a wall across the middle
+      halves.forEach((h, i) => {
+        h.visible = !plant;
+        h.position.x = (i ? 1 : -1) * (0.3 * pull + 1.45 * split);
+        h.scale.setScalar(2.1 - 0.42 * split);
+      });
+      box.visible = plant;
+      plate.visible = wallName.visible = plant && split > 0.02;
+      plate.scale.set(1, Math.max(0.01, split), Math.max(0.01, split));
+      stage.userData.set(`${k + 1}. ${NAMES[k]}`);
+      S.say(
+        [
+          "A cell before she divides. Her DNA lies loose in the nucleus, like thin thread. Only 4 chromosomes are drawn, each in a colour of her own. You have 46 in most of your cells.",
+          "First she copies all her DNA. Each thread now has a twin, joined to her. There are still 4 chromosomes, each one doubled.",
+          "Each chromosome winds up tight, and the joined twins look like an X. The wall of the nucleus breaks down.",
+          "The chromosomes line up across the middle of the cell. Thin threads called spindle fibres reach them from both ends.",
+          "The spindle fibres pull each X apart. One twin goes to each end, so each end gets one full set of 4.",
+          (plant
+            ? "Two new nuclei form. A plant cell has a stiff wall and cannot pinch, so she builds a new wall from the middle outwards, called a cell plate."
+            : "Two new nuclei form. The animal cell pinches in the middle, like a balloon squeezed by a thread.") +
+            " One cell has become two daughter cells, each with the full set. A real cell is far more crowded than this drawing, and these steps take her about an hour.",
+        ][k],
+      );
+    };
+    const walk = cellsWalk(S, STOPS, draw),
+      kinds = lifeButtons(S, [
+        ["Animal cell", () => show(false)],
+        ["Plant cell", () => show(true)],
+      ]);
+    function show(p) {
+      plant = p;
+      kinds[0].textContent = (p ? "" : "● ") + "Animal cell";
+      kinds[1].textContent = (p ? "● " : "") + "Plant cell";
+      walk.redraw();
+    }
+    show(false);
+  },
+};
+
+// The four bases of DNA: who each pairs with, a colour for the drawing, how much of the rung each takes (A and G are the
+// bigger ones) and the full name.
+const DNA_BASE = {
+  A: { pair: "T", color: 0x37b24d, len: 0.6, name: "adenine" },
+  T: { pair: "A", color: 0xe8564f, len: 0.4, name: "thymine" },
+  G: { pair: "C", color: 0xf2b01e, len: 0.6, name: "guanine" },
+  C: { pair: "G", color: 0x3f8cff, len: 0.4, name: "cytosine" },
+};
+const DNA_HALF = 0.75; // half the width of the ladder
+const DNA_NOTE = " This is a drawing of the idea: real DNA is made of atoms, with no colours and no letters on them.";
+// the letters drawn on the bases, each made once for a scene
+function dnaLetters(T) {
+  const made = {};
+  return (ch) => {
+    if (!made[ch]) {
+      const c = document.createElement("canvas"),
+        g = c.getContext("2d");
+      c.width = c.height = 64;
+      g.font = "700 50px sans-serif";
+      g.textAlign = "center";
+      g.textBaseline = "middle";
+      g.lineWidth = 7;
+      g.strokeStyle = "rgba(5,8,20,.9)";
+      g.fillStyle = "#fff";
+      g.strokeText(ch, 32, 35);
+      g.fillText(ch, 32, 35);
+      made[ch] = new T.SpriteMaterial({ map: new T.CanvasTexture(c), depthTest: false, transparent: true });
+    }
+    return made[ch];
+  };
+}
+// one base: a bar with a letter, reaching from the rail (at the group's own place) towards the middle of the ladder.
+// side is -1 for the left rail and 1 for the right one.
+function dnaBase(T, letters, ch, side, color = DNA_BASE[ch]?.color) {
+  const len = (DNA_BASE[ch]?.len || 0.4) * 2 * DNA_HALF,
+    g = new T.Group(),
+    bar = new T.Mesh(new T.BoxGeometry(len - 0.03, 0.26, 0.26), lifeMat(T, color, 1, { emissive: 0x000000 })),
+    sp = new T.Sprite(letters(ch));
+  bar.position.x = sp.position.x = (-side * len) / 2;
+  sp.scale.setScalar(0.36);
+  sp.renderOrder = 8;
+  g.add(bar, sp);
+  g.userData.bar = bar;
+  return g;
+}
+// a rail of the ladder drawn again through new points
+function dnaRail(T, mesh, pts) {
+  mesh.geometry.dispose();
+  mesh.geometry = new T.TubeGeometry(new T.CatmullRomCurve3(pts), pts.length * 3, 0.1, 8);
+}
+
+SIMS["dna-ladder"] = {
+  title: "Build the DNA ladder and twist it",
+  run(S) {
+    const { T, scene } = S,
+      LEFT = "GATTACAGCTAG",
+      N = LEFT.length,
+      letters = dnaLetters(T),
+      railMat = lifeMat(T, 0xaab8d8),
+      rails = [-1, 1].map(() => new T.Mesh(new T.BufferGeometry(), railMat)),
+      yOf = (i) => (i - (N - 1) / 2) * 0.44,
+      rungs = [...LEFT].map((ch, i) => {
+        const g = new T.Group(),
+          l = dnaBase(T, letters, ch, -1),
+          r = dnaBase(T, letters, DNA_BASE[ch].pair, 1);
+        l.position.x = -DNA_HALF;
+        r.position.x = DNA_HALF;
+        g.add(l, r);
+        g.position.y = yOf(i);
+        g.userData.right = r;
+        return g;
+      }),
+      ghost = dnaBase(T, letters, "?", 1, 0xffffff),
+      railName = S.label("Rail", [0, 0, 0], 0.42),
+      pairName = S.label("Base pair", [0, 0, 0], 0.42);
+    let built = 7,
+      twist = 0,
+      names = false,
+      last = "";
+    ghost.userData.bar.material.transparent = true;
+    ghost.userData.bar.material.opacity = 0.35;
+    scene.add(...rails, ...rungs, ghost);
+    S.ambient.intensity = 1.5;
+    S.camera.position.set(0, 0.4, 7.4);
+    S.orbit.target.set(0, 0, 0);
+    S.orbit.minDistance = 4;
+    S.orbit.maxDistance = 14;
+
+    const look = () => {
+      const turn = (twist / 100) * ((36 * Math.PI) / 180); // real DNA turns about 36 degrees from one rung to the next
+      rungs.forEach((g, i) => {
+        g.rotation.y = i * turn;
+        g.userData.right.visible = i < built;
+      });
+      ghost.visible = built < N;
+      if (built < N) {
+        ghost.position.set(DNA_HALF * Math.cos(built * turn), yOf(built), -DNA_HALF * Math.sin(built * turn));
+        ghost.rotation.y = built * turn;
+      }
+      rails.forEach((m, k) => {
+        const pts = [];
+        for (let i = -0.5; i <= N - 0.5; i += 0.5) {
+          const a = i * turn,
+            s = k ? 1 : -1;
+          pts.push(new T.Vector3(s * DNA_HALF * Math.cos(a), yOf(i), -s * DNA_HALF * Math.sin(a)));
+        }
+        dnaRail(T, m, pts);
+      });
+      railName.position.set(-DNA_HALF - 0.75, yOf(N - 1) + 0.1, 0);
+      pairName.position.set(DNA_HALF + 1.05, yOf(0), 0);
+      const want = LEFT[built],
+        todo =
+          built < N
+            ? `Rung ${built + 1} of ${N}: which base pairs with ${want}? Pick below.`
+            : "The ladder is whole. Each side spells out the other: A with T, G with C.",
+        shape =
+          twist < 15
+            ? " Slide Twist up to see the true shape."
+            : " This twisted shape is called a double helix. Slide Twist to 0 to lay the ladder flat.";
+      S.say(
+        (last ? last + " " : "") +
+          todo +
+          shape +
+          (names
+            ? " The rails are chains of sugar and phosphate. The rungs are pairs of bases, small flat groups of atoms: A is adenine, T is thymine, G is guanine, C is cytosine. There is one full turn for about every 10 rungs. A and G are the bigger bases, so a big one always meets a small one and every rung is the same width. Real DNA is about 2 nanometres wide (a hair is about 40,000 times wider), and has one wide and one narrow groove, left out here."
+            : DNA_NOTE),
+      );
+    };
+    lifeButtons(
+      S,
+      [..."ATGC"].map((ch) => [
+        ch,
+        () => {
+          const want = LEFT[built];
+          if (built >= N) last = "";
+          else if (DNA_BASE[want].pair === ch) {
+            built++;
+            last = `Yes: ${want} pairs with ${ch}.`;
+          } else {
+            const big = DNA_BASE[want].len > 0.5,
+              bigToo = DNA_BASE[ch].len > 0.5;
+            last = `${ch} does not fit ${want}: ${
+              big && bigToo
+                ? "both are big bases, too wide for the rung."
+                : !big && !bigToo
+                  ? "both are small bases, too short to meet."
+                  : "the size is right, but their edges do not match."
+            }`;
+          }
+          look();
+        },
+      ]),
+    );
+    S.slider("Twist", [0, 100, 100, 5], "%", (v) => {
+      twist = v;
+      look();
+    });
+    S.toggle("Names and sizes", false, (on) => {
+      names = on;
+      railName.userData.set(on ? "Sugar-phosphate rail" : "Rail");
+      look();
+    });
+  },
+};
+
+SIMS["dna-copy"] = {
+  title: "Unzip and copy: how DNA is copied",
+  run(S) {
+    const { T, scene } = S,
+      LEFT = "ATGCCGTAGC",
+      N = LEFT.length,
+      GAP = 1.3, // how far each old strand moves aside
+      STOPS = [0, 6, 50, 94],
+      letters = dnaLetters(T),
+      oldMat = lifeMat(T, 0x8fa3c8, 1, { emissive: 0x4466cc, emissiveIntensity: 0 }),
+      newMat = lifeMat(T, 0xfff0b0),
+      yOf = (i) => ((N - 1) / 2 - i) * 0.5,
+      rail = (mat) => new T.Mesh(new T.BufferGeometry(), mat),
+      oldRails = [rail(oldMat), rail(oldMat)],
+      newRails = [rail(newMat), rail(newMat)],
+      // on each rung: the old left base and her old partner, and the two new partners that come in
+      rungs = [...LEFT].map((ch, i) => {
+        const pair = DNA_BASE[ch].pair,
+          bases = {
+            oldL: dnaBase(T, letters, ch, -1),
+            oldR: dnaBase(T, letters, pair, 1),
+            newL: dnaBase(T, letters, pair, 1),
+            newR: dnaBase(T, letters, ch, -1),
+          };
+        Object.values(bases).forEach((b) => {
+          b.position.y = yOf(i);
+          b.userData.bar.material.transparent = true;
+          scene.add(b);
+        });
+        return bases;
+      }),
+      names = [
+        S.label("Old", [-GAP - DNA_HALF - 0.3, yOf(N - 1) - 0.55, 0], 0.42),
+        S.label("New", [-GAP + DNA_HALF + 0.1, yOf(N - 1) - 0.55, 0], 0.42),
+        S.label("New", [GAP - DNA_HALF - 0.1, yOf(N - 1) - 0.55, 0], 0.42),
+        S.label("Old", [GAP + DNA_HALF + 0.3, yOf(N - 1) - 0.55, 0], 0.42),
+      ];
+    let mark = false,
+      walk;
+    scene.add(...oldRails, ...newRails);
+    S.ambient.intensity = 1.5;
+    S.camera.position.set(0, 0, 8.4);
+    S.orbit.target.set(0, -0.1, 0);
+    S.orbit.minDistance = 4;
+    S.orbit.maxDistance = 14;
+
+    const draw = (t) => {
+      const front = (t / 100) * (N + 2.6) - 0.3, // how far down the ladder the unzipping has got
+        open = (i) => cellsSpan(front - i, 0, 1),
+        made = (i) => cellsSpan(front - i, 1.4, 2.4),
+        k = cellsStep(STOPS, t);
+      rungs.forEach((b, i) => {
+        const o = open(i),
+          m = made(i);
+        b.oldL.position.x = -DNA_HALF - o * GAP;
+        b.oldR.position.x = DNA_HALF + o * GAP;
+        // each new base drifts in from the front and settles against the partner
+        b.newL.position.set(DNA_HALF - GAP, yOf(i), 1.6 * (1 - m));
+        b.newR.position.set(-DNA_HALF + GAP, yOf(i), 1.6 * (1 - m));
+        for (const nb of [b.newL, b.newR]) {
+          nb.visible = m > 0.02;
+          nb.userData.bar.material.opacity = m * (mark ? 0.45 : 1);
+        }
+      });
+      oldRails.forEach((m, s) => {
+        const pts = [];
+        for (let i = -0.5; i <= N - 0.5; i += 0.5)
+          pts.push(new T.Vector3((s ? 1 : -1) * (DNA_HALF + open(i) * GAP), yOf(i), 0));
+        dnaRail(T, m, pts);
+      });
+      newRails.forEach((m, s) => {
+        const pts = [];
+        for (let i = -0.5; i <= N - 0.5; i += 0.5)
+          if (made(i + 0.3) > 0.6) pts.push(new T.Vector3((s ? 1 : -1) * (GAP - DNA_HALF), yOf(i), 0));
+        m.visible = pts.length > 1;
+        if (m.visible) dnaRail(T, m, pts);
+      });
+      names.forEach((n) => (n.visible = t >= 94));
+      S.say(
+        [
+          "One DNA ladder, drawn untwisted so that you can read the letters. A pairs only with T, and G only with C, so each side spells out the other.",
+          "The ladder unzips down the middle. On each half, new bases settle against their partners: a T where there is an A, a C where there is a G.",
+          "Each half rebuilds the half that is missing. New rails (pale gold) join the new bases into a strand.",
+          "Two ladders, each the same as the first. Each has one old strand and one new one. In a real cell a team of enzymes does the unzipping and the building, starting in thousands of places at once. That is left out here.",
+        ][k] + (mark && k ? " The glowing blue strands are the old ones." : ""),
+      );
+    };
+    walk = cellsWalk(S, STOPS, draw);
+    S.toggle("Glow the old strands", false, (on) => {
+      mark = on;
+      oldMat.emissiveIntensity = on ? 0.9 : 0;
+      walk?.redraw();
+    });
+  },
+};
+
+// starch drawn as a chain of six-sided beads, one for each glucose unit, joined by short links
+function enzGlucose(T, n, mat, linkMat) {
+  const g = new T.Group(),
+    geo = new T.CylinderGeometry(0.23, 0.23, 0.14, 6);
+  for (let i = 0; i < n; i++) {
+    const b = lifeMesh(T, geo, mat, [i * 0.5, 0, 0]);
+    b.rotation.x = Math.PI / 2;
+    g.add(b);
+    if (i) g.add(lifeMesh(T, new T.BoxGeometry(0.16, 0.07, 0.07), linkMat, [i * 0.5 - 0.25, 0, 0]));
+  }
+  return g;
+}
+
+SIMS["enzyme-fit"] = {
+  title: "The enzyme and the molecule that fits",
+  run(S) {
+    const { T, scene } = S,
+      rnd = bodyRandom(5),
+      STOPS = [0, 30, 48, 62],
+      bodyMat = lifeMat(T, 0x5a4bd1, 1, { emissive: 0x000000 }),
+      lipMat = lifeMat(T, 0xb3a6ff, 1, { emissive: 0x000000 }),
+      lump = (mat, n, [cx, cy, cz], [sx, sy, sz], r) => {
+        const g = new T.Group();
+        for (let i = 0; i < n; i++)
+          g.add(
+            lifeMesh(T, new T.SphereGeometry(r * (0.85 + rnd() * 0.3), 16, 12), mat, [
+              (rnd() * 2 - 1) * sx,
+              (rnd() * 2 - 1) * sy,
+              (rnd() * 2 - 1) * sz,
+            ]),
+          );
+        g.position.set(cx, cy, cz);
+        return g;
+      },
+      // amylase: a lumpy folded ball with a groove across the front (the pocket) between an upper and a lower lip
+      back = lump(bodyMat, 30, [0, 0, -0.75], [1.35, 1.2, 0.35], 0.55),
+      lips = [1, -1].map((s) => lump(lipMat, 12, [0, s * 1.12, 0], [1.3, 0.22, 0.3], 0.36)),
+      calcium = lifeMesh(
+        T,
+        new T.SphereGeometry(0.2, 16, 12),
+        lifeMat(T, 0x52e08a, 1, { emissive: 0x1c8a4a }),
+        [-1.0, 1.5, 0.25],
+      ),
+      sugar = lifeMat(T, 0xfff1c9),
+      link = lifeMat(T, 0xc9a45c),
+      long = enzGlucose(T, 6, sugar, link),
+      pairBit = enzGlucose(T, 2, sugar, link),
+      bond = new T.Mesh(new T.BoxGeometry(0.16, 0.07, 0.07), link),
+      protein = new T.Group(),
+      fat = new T.Group(),
+      pocketName = S.label("Pocket", [2.15, -0.45, 0.5], 0.42),
+      molName = S.label("", [0, 0, 0], 0.45),
+      pairName = S.label("Maltose (a pair)", [0, 0, 0], 0.42),
+      calciumName = S.label("Calcium", [-1.9, 1.85, 0.3], 0.42),
+      MOLS = {
+        starch: { name: "Starch chain", from: "rice" },
+        protein: { name: "Protein chain", from: "dal" },
+        fat: { name: "Fat", from: "ghee" },
+      };
+    [0xff8fa3, 0x8fd3ff, 0xffd166, 0xb39ddb, 0x8fd3ff, 0xff8fa3, 0xffd166, 0xb39ddb, 0x8fd3ff].forEach((c, i) =>
+      protein.add(
+        lifeMesh(T, new T.SphereGeometry(0.19, 14, 10), lifeMat(T, c), [(i - 4) * 0.33, i % 2 ? 0.16 : -0.16, 0]),
+      ),
+    );
+    const fatMat = lifeMat(T, 0xffe08a);
+    fat.add(lifeMesh(T, new T.CapsuleGeometry(0.13, 0.75, 6, 10), fatMat, [-0.95, 0, 0]));
+    [0.42, 0, -0.42].forEach((y) => {
+      const tail = lifeMesh(T, new T.CapsuleGeometry(0.1, 1.5, 6, 10), fatMat, [0, y, 0]);
+      tail.rotation.z = Math.PI / 2;
+      fat.add(tail);
+    });
+    scene.add(back, ...lips, calcium, long, pairBit, bond, protein, fat);
+    S.ambient.intensity = 1.5;
+    S.camera.position.set(0.6, 1.2, 7.6);
+    S.orbit.target.set(0, 0.1, 0);
+    S.orbit.minDistance = 4;
+    S.orbit.maxDistance = 14;
+
+    let kind = "starch",
+      helper = false,
+      shake = 0,
+      now = 0;
+    const far = new T.Vector3(0.5, 2.05, 1.2),
+      bump = new T.Vector3(0.2, 0.1, 1.25),
+      away = new T.Vector3(2.2, -1.9, 1.8),
+      seat = new T.Vector3(0, 0, 0.32),
+      at = new T.Vector3(),
+      draw = (t) => {
+        now = t;
+        const k = cellsStep(STOPS, t),
+          starch = kind === "starch",
+          come = cellsSpan(t, 0, 30),
+          close = starch ? cellsSpan(t, 30, 46) * (1 - cellsSpan(t, 64, 76)) : 0,
+          cut = starch ? cellsSpan(t, 48, 58) : 0,
+          leave = cellsSpan(t, starch ? 68 : 52, 100),
+          wob = Math.sin(shake * 9) * 0.05;
+        // the lips close round the right molecule (the glove taking the shape of the hand)
+        lips.forEach((l, i) => {
+          const s = i ? -1 : 1;
+          l.position.y = s * (1.12 - 0.26 * close);
+          l.rotation.x = s * 0.35 * close;
+          l.position.z = 0.12 * close;
+        });
+        long.visible = pairBit.visible = starch;
+        bond.visible = starch && cut < 0.5;
+        protein.visible = kind === "protein";
+        fat.visible = kind === "fat";
+        pairName.visible = starch && cut > 0.5;
+        if (starch) {
+          // the chain settles into the pocket; after the cut the pair drifts one way and the rest of the chain the other
+          at.lerpVectors(far, seat, come);
+          long.position.set(at.x - 2.25 - 2.2 * leave, at.y + wob + 1.6 * leave, at.z + 1.2 * leave);
+          pairBit.position.set(at.x + 0.75 + 1.4 * leave, at.y - wob + 1.9 * leave, at.z + 1.2 * leave);
+          bond.position.set(at.x + 0.5, at.y, at.z);
+          bond.scale.x = 1 - cut;
+          // squeezed in the closed pocket, the chain is bent a little at the link that will break
+          long.rotation.z = 0.1 * close * (1 - cut);
+          pairBit.rotation.z = -0.25 * close * (1 - cut);
+          molName.position.set(long.position.x + 1.2, long.position.y + 0.75, long.position.z);
+          pairName.position.set(pairBit.position.x + 0.3, pairBit.position.y + 0.6, pairBit.position.z);
+        } else {
+          // the wrong shape bumps against the pocket, does not settle, and drifts away
+          const mol = kind === "protein" ? protein : fat;
+          at.lerpVectors(far, bump, come).lerp(away, leave);
+          mol.position.set(at.x, at.y + wob * (k ? 2 : 1), at.z);
+          // lying across the groove, never down in it
+          mol.rotation.z = 0.75 * come + 0.2 * Math.sin(shake * 5) * (k ? 1 : 0.3) + 0.6 * leave;
+          molName.position.set(at.x, at.y + 0.85, at.z);
+        }
+        molName.userData.set(MOLS[kind].name);
+        pocketName.visible = close < 0.5;
+        const m = MOLS[kind],
+          rest = helper
+            ? " The green ball is a calcium atom that amylase holds: without calcium the fold is not steady. Many enzymes need a helper like this."
+            : "";
+        S.say(
+          (starch
+            ? [
+                `Molecules in your mouth bump about by chance. Here a starch chain from ${m.from} meets amylase, an enzyme in your saliva. Each bead is one sugar unit. The picture is much simplified: amylase is a chain of about 500 building blocks folded into a lumpy shape.`,
+                "The chain fits the pocket, and the pocket closes round the chain, like a glove taking the shape of a hand. A stiff lock and key is the older, simpler picture.",
+                "The closing bends and strains one link of the chain, and the link breaks.",
+                "The pocket opens and a pair of sugar units, called maltose, drifts away. Amylase is not used up: the same enzyme is ready to cut again, thousands of times. Real amylase also leaves some pieces longer than a pair.",
+              ][k]
+            : k === 0
+              ? `Now a ${kind === "fat" ? "fat molecule" : "protein chain"} from ${m.from} bumps into amylase.`
+              : `The shape does not fit the pocket, so the pocket does not close and nothing is cut. ${kind === "fat" ? "Fats are cut by other enzymes, called lipases." : "Proteins are cut by other enzymes, called proteases."} Each enzyme does one job because of shape.`) +
+            rest,
+        );
+      };
+    const walk = cellsWalk(S, STOPS, draw),
+      picks = lifeButtons(
+        S,
+        Object.keys(MOLS).map((id) => [MOLS[id].name, () => choose(id)]),
+      );
+    function choose(id) {
+      kind = id;
+      picks.forEach(
+        (b, i) => (b.textContent = (Object.keys(MOLS)[i] === id ? "● " : "") + Object.values(MOLS)[i].name),
+      );
+      walk.redraw();
+    }
+    choose("starch");
+    S.toggle("Helper atom", false, (on) => {
+      helper = on;
+      calcium.visible = calciumName.visible = on;
+      walk.redraw();
+    });
+    S.label("Amylase", [0, -2.3, 0], 0.5);
+    // molecules never hold still: a small tremble (not for a child who asked for less motion)
+    S.frame((dt) => {
+      if (S.calm) return;
+      shake += dt;
+      draw(now);
+    });
+  },
+};
+
+SIMS["enzyme-heat"] = {
+  title: "Resting or ruined: an enzyme in cold, heat and acid",
+  run(S) {
+    const { T, scene } = S,
+      N = 72,
+      POCKET = new T.Vector3(0, 0.45, 0.9).normalize(),
+      folded = [],
+      loose = [],
+      stray = [],
+      beads = new T.InstancedMesh(new T.SphereGeometry(0.21, 12, 8), lifeMat(T, 0xffffff), N),
+      dummy = new T.Object3D(),
+      tint = new T.Color();
+    // the chain folded into a lumpy ball with a dent (the pocket), the same chain shaken loose, and which way each bead
+    // strays as the fold begins to give
+    for (let j = 0; j < N; j++) {
+      const u = (j + 0.5) / N,
+        polar = Math.acos(1 - 2 * u),
+        az = 5 * 2 * Math.PI * u,
+        dir = new T.Vector3(Math.cos(polar), Math.sin(polar) * Math.cos(az), Math.sin(polar) * Math.sin(az)),
+        dent = dir.dot(POCKET) > 0.8;
+      folded.push(dir.clone().multiplyScalar((dent ? 0.7 : 1.38) * (1 + 0.1 * Math.sin(j * 2.3))));
+      loose.push(
+        new T.Vector3(
+          (u - 0.5) * 5.6,
+          0.9 * Math.sin(u * 11) + 0.35 * Math.sin(u * 29) - 0.2,
+          0.7 * Math.cos(u * 8) + 0.3 * Math.sin(u * 23),
+        ),
+      );
+      stray.push(new T.Vector3(Math.sin(j * 5.1), Math.sin(j * 3.7 + 1), Math.sin(j * 7.3 + 2)));
+      beads.setColorAt(j, tint.set(dent ? 0xffd166 : 0x7c6cf0));
+    }
+    const sugar = lifeMat(T, 0xfff1c9),
+      link = lifeMat(T, 0xc9a45c),
+      starch = enzGlucose(T, 4, sugar, link),
+      pairs = Array.from({ length: 6 }, () => enzGlucose(T, 2, sugar, link)),
+      // a bar for how fast the starch is being cut, and a thermometer
+      barFrame = lifeMesh(T, new T.BoxGeometry(0.42, 3.2, 0.2), lifeMat(T, 0xffffff, 0.15), [-3.5, 0, 0]),
+      barFill = new T.Mesh(new T.BoxGeometry(0.38, 3.2, 0.22), lifeMat(T, 0x52e08a, 1, { emissive: 0x1c6b3a })),
+      tube = lifeMesh(T, new T.CylinderGeometry(0.1, 0.1, 3.2, 12), lifeMat(T, 0xffffff, 0.25), [3.5, 0.2, 0]),
+      bulb = lifeMesh(T, new T.SphereGeometry(0.24, 16, 12), lifeMat(T, 0xff5544), [3.5, -1.6, 0]),
+      mercury = new T.Mesh(new T.CylinderGeometry(0.07, 0.07, 3.2, 12), bulb.material),
+      tempName = S.label("", [3.4, 2.15, 0], 0.42),
+      state = S.label("", [0, 2.8, 0], 0.6),
+      pocketName = S.label("Pocket", [-2.1, -0.5, 0.8], 0.42);
+    scene.add(beads, starch, ...pairs, barFrame, barFill, tube, bulb, mercury);
+    S.label("Speed", [-3.5, -2.0, 0], 0.42);
+    S.ambient.intensity = 1.5;
+    S.camera.position.set(0, 0.8, 8.8);
+    S.orbit.target.set(0, 0.25, 0);
+    S.orbit.minDistance = 5;
+    S.orbit.maxDistance = 16;
+
+    // Each enzyme: the temperature where the work is fastest, how far above it the work falls to nothing, where the fold
+    // begins to shake loose, and where the shape is lost for good. Below the best temperature the work doubles for about
+    // every 10 degrees of warming, as molecules move and meet faster.
+    const KINDS = {
+      saliva: { best: 37, fall: 23, shaky: [43, 60], ruin: 60 },
+      spring: { best: 72, fall: 45, shaky: [96, 150], ruin: 200 },
+    };
+    let temp = 37,
+      acid = 0,
+      hot = false,
+      ruined = "", // "heat" or "acid" once the shape is lost
+      numbers = false,
+      speed = 1,
+      shaky = 0,
+      clock = 0;
+    const place = () => {
+        const jig = S.calm ? 0 : 0.012 + 0.0011 * temp;
+        for (let j = 0; j < N; j++) {
+          if (ruined) dummy.position.copy(loose[j]);
+          else
+            dummy.position
+              .copy(folded[j])
+              .multiplyScalar(1 + 0.35 * shaky)
+              .addScaledVector(stray[j], 0.5 * shaky);
+          dummy.position.x += Math.sin(clock * 13 + j * 1.7) * jig;
+          dummy.position.y += Math.cos(clock * 11 + j * 2.9) * jig;
+          dummy.updateMatrix();
+          beads.setMatrixAt(j, dummy.matrix);
+        }
+        beads.instanceMatrix.needsUpdate = true;
+        // pairs of sugar units leave the pocket to the left and right, more of them the faster the work goes
+        const shown = Math.ceil(speed * 6 - 0.05);
+        pairs.forEach((p, i) => {
+          const u = (i / 6 + (S.calm ? 0.45 : clock * 0.25 * speed)) % 1;
+          p.visible = i < shown;
+          p.position.set((i % 2 ? -1 : 1) * (0.9 + 1.3 * u) - 0.25, 0.95 + 0.5 * u + 0.3 * (i % 3), 1.3);
+        });
+      },
+      look = () => {
+        const kd = KINDS[hot ? "spring" : "saliva"],
+          ph = 7 - acid * 0.5;
+        if (temp >= kd.ruin) ruined = "heat";
+        else if (acid >= 7 && !ruined) ruined = "acid";
+        const heatShake = cellsSpan(temp, ...kd.shaky),
+          warmth =
+            temp <= kd.best ? Math.pow(2, (temp - kd.best) / 10) : 1 - cellsSpan(temp, kd.best, kd.best + kd.fall);
+        shaky = ruined ? 1 : Math.max(heatShake, cellsSpan(acid, 3, 7));
+        speed = ruined ? 0 : warmth * Math.exp(-(((ph - 7) / 1.3) ** 2));
+        barFill.scale.y = Math.max(speed, 0.01);
+        barFill.position.set(-3.5, -1.6 + 1.6 * Math.max(speed, 0.01), 0);
+        mercury.scale.y = Math.max(temp / 100, 0.01);
+        mercury.position.set(3.5, -1.4 + 1.6 * Math.max(temp / 100, 0.01), 0);
+        bulb.material.color.setHSL(0.62 - 0.62 * (temp / 100), 0.85, 0.55);
+        tempName.userData.set(`${temp} °C`);
+        pocketName.visible = shaky < 0.3;
+        // with the pocket whole, a starch chain sits in it; with the pocket gone, the chain floats by uncut
+        starch.position.set(...(ruined ? [-0.75, 1.75, 1.3] : [-0.75, 0.7, 1.3]));
+        const cold = temp < kd.best - 10 && acid < 3,
+          pct = Math.round(speed * 100),
+          tail = numbers ? ` (pH ${ph.toFixed(1)}; water is 7, stomach acid about 2)` : "";
+        state.userData.set(ruined ? "Ruined" : shaky > 0.05 ? "Losing shape" : cold ? "Resting" : "Working");
+        S.say(
+          (ruined
+            ? `Ruined. ${ruined === "heat" ? "The heat" : "The strong acid"} has shaken the folded chain loose, and the pocket is gone. Every atom is still there: only the shape is lost. ${ruined === "heat" ? "Cooling" : "Taking the acid away"} does not bring the shape back. Press Fresh enzyme to try again.`
+            : acid >= 3
+              ? `Acid changes the shape too. The fold is loosening, and the work is at ${pct}% of the best speed.${hot ? "" : " In the strong acid of your stomach, amylase stops. Pepsin, a stomach enzyme who works only in strong acid, cuts proteins there."}`
+              : heatShake > 0.05
+                ? `Too hot. The fold is starting to shake loose, and the work is down to ${pct}% of the best speed. A little hotter and the shape is lost for good.`
+                : cold
+                  ? `Cold${hot ? " for this enzyme" : ""}. Molecules move slowly and meet less often, so the work is at ${pct}% of the best speed. The enzyme is resting, not broken: warm up and the work comes back.${hot ? "" : " This is one reason food keeps in a fridge."}`
+                  : `${hot ? "This enzyme from a hot-spring bacterium" : "Amylase from your saliva"} is cutting starch at ${pct}% of the best speed. ${hot ? "This enzyme works best near 70 °C and stays folded even near boiling. Such bacteria live in hot springs, as at Manikaran in Himachal Pradesh." : "This enzyme works best at about the warmth inside your body, 37 °C."} The yellow beads line the pocket. A real enzyme is a far longer chain, folded more tightly.`) +
+            tail,
+        );
+        place();
+      };
+    S.slider("Temperature", [0, 100, 37, 1], " °C", (v) => {
+      temp = v;
+      look();
+    });
+    S.slider("Acid", [0, 10, 0, 1], "", (v) => {
+      acid = v;
+      look();
+    });
+    S.buttons([
+      [
+        "Fresh enzyme",
+        () => {
+          ruined = "";
+          look();
+        },
+      ],
+    ]);
+    S.toggle("Hot-spring enzyme", false, (on) => {
+      hot = on;
+      ruined = "";
+      look();
+    });
+    S.toggle("pH numbers", false, (on) => {
+      numbers = on;
+      look();
+    });
+    S.frame((dt) => {
+      if (S.calm) return;
+      clock += dt;
+      place();
+    });
+  },
+};
+
+/* 3D scenes about colour, light as a wave, magnets in materials, magnets and electricity, and the Earth as a magnet
+   (list: app/content/3d_sims/batch06.md). Engine and the way a scene is written: 12-sim-engine.js.
+   Pieces borrowed from other scene files: the ray maths and beams (12-sims-light.js), waveClock and waveColour
+   (12-sims-waves.js), the field helpers mag* (12-sims-magnets.js), earthSkin and onEarth (12-sims-seasons.js). */
+
+// a colour given as [red, green, blue] from 0 to 1, as it looks on a screen
+const colourSrgb = (T, [r, g, b]) => new T.Color().setRGB(r, g, b, T.SRGBColorSpace);
+// the name of a colour mix, from which of the three lights it holds (bits: red 4, green 2, blue 1)
+const COLOUR_LIGHT_NAMES = [
+  "nearly black",
+  "blue",
+  "green",
+  "blue-green (cyan)",
+  "red",
+  "pink-purple (magenta)",
+  "yellow",
+  "white",
+];
+const colourLightName = ([r, g, b]) => {
+  const m = Math.max(r, g, b);
+  return COLOUR_LIGHT_NAMES[m < 0.18 ? 0 : (r / m > 0.55 ? 4 : 0) | (g / m > 0.55 ? 2 : 0) | (b / m > 0.55 ? 1 : 0)];
+};
+// the name of a paint colour, from its hue and how light it is
+const colourPaintName = ([r, g, b]) => {
+  const hi = Math.max(r, g, b),
+    lo = Math.min(r, g, b),
+    l = (hi + lo) / 2,
+    d = hi - lo;
+  if (hi < 0.2) return "nearly black";
+  const dark = l < 0.3 ? "dark " : l > 0.75 ? "light " : "";
+  if (d < 0.12) return l > 0.8 ? "white" : l < 0.3 ? "nearly black" : "grey";
+  let h = hi === r ? ((g - b) / d + 6) % 6 : hi === g ? (b - r) / d + 2 : (r - g) / d + 4;
+  h *= 60;
+  const name =
+    h < 15 || h >= 345
+      ? "red"
+      : h < 40
+        ? "orange"
+        : h < 70
+          ? "yellow"
+          : h < 165
+            ? "green"
+            : h < 200
+              ? "blue-green"
+              : h < 255
+                ? "blue"
+                : h < 290
+                  ? "purple"
+                  : "pink-purple";
+  return (name === "orange" && l < 0.4 ? "brown" : dark + name).trim();
+};
+// the words that name an on-screen button as the one now chosen
+const colourPick = (buttons, k) =>
+  buttons.forEach((b, i) => (b.textContent = (i === k ? "● " : "") + b.textContent.replace(/^● /, "")));
+
+const TORCHES = [
+  { name: "Red", rgb: [1, 0, 0], hex: 0xff3a30, aim: [-0.85, -0.5] },
+  { name: "Green", rgb: [0, 1, 0], hex: 0x30e060, aim: [0.85, -0.5] },
+  { name: "Blue", rgb: [0, 0, 1], hex: 0x3a6dff, aim: [0, 0.95] },
+];
+const WALLS = [
+  ["White", [0.95, 0.95, 0.95]],
+  ["Red paper", [0.85, 0.08, 0.08]],
+  ["Green paper", [0.08, 0.7, 0.12]],
+  ["Blue paper", [0.08, 0.12, 0.85]],
+];
+SIMS["colour-torches"] = {
+  title: "Torches on a wall",
+  run(S) {
+    const { T, scene, camera } = S;
+    S.gl.shadowMap.enabled = true;
+    S.sun.visible = false;
+    S.ambient.intensity = 0.07;
+    camera.position.set(0, 3.6, 9.8);
+    S.orbit.target.set(0, 1.9, 0);
+    Object.assign(S.orbit, {
+      minDistance: 6,
+      maxDistance: 16,
+      minAzimuthAngle: -0.8,
+      maxAzimuthAngle: 0.8,
+      maxPolarAngle: 1.75,
+    });
+    const wallMat = new T.MeshStandardMaterial({ roughness: 1 }),
+      wall = new T.Mesh(new T.PlaneGeometry(10.5, 5.4), wallMat),
+      floor = new T.Mesh(new T.PlaneGeometry(10.5, 9), new T.MeshStandardMaterial({ color: 0x1d1f2b, roughness: 1 }));
+    wall.position.set(0, 2.8, 0);
+    wall.receiveShadow = true;
+    floor.rotation.x = -Math.PI / 2;
+    floor.position.set(0, 0, 4.5);
+    scene.add(wall, floor);
+    // the pencil, standing in front of the wall
+    const pencil = new T.Group(),
+      wood = new T.MeshStandardMaterial({ color: 0xf1e7cf, roughness: 0.8 }),
+      shaft = new T.Mesh(new T.CylinderGeometry(0.12, 0.12, 2.6, 16), wood),
+      tip = new T.Mesh(new T.ConeGeometry(0.12, 0.4, 16), wood);
+    shaft.position.y = 1.3;
+    tip.position.y = 2.8;
+    shaft.castShadow = tip.castShadow = true;
+    pencil.add(shaft, tip);
+    scene.add(pencil);
+    // three torches and the light each one throws (a spot light of that colour; lights add up on the wall)
+    const lights = TORCHES.map((t, i) => {
+      const x = [-2.4, 2.4, 0][i],
+        lamp = new T.SpotLight(new T.Color(...t.rgb), 3, 0, 0.45, 0.5, 0),
+        body = new T.Group(),
+        tube = new T.Mesh(new T.CylinderGeometry(0.2, 0.26, 1, 16), new T.MeshStandardMaterial({ color: 0x9aa3b8 })),
+        glow = new T.Mesh(new T.CircleGeometry(0.2, 16), new T.MeshBasicMaterial({ color: t.hex }));
+      lamp.position.set(x, 1.1, 4.8);
+      lamp.castShadow = true;
+      lamp.shadow.mapSize.set(1024, 1024);
+      lamp.shadow.camera.near = 1;
+      lamp.shadow.camera.far = 16;
+      lamp.shadow.bias = -0.0004;
+      lamp.shadow.radius = 3;
+      scene.add(lamp, lamp.target);
+      tube.rotation.x = Math.PI / 2;
+      glow.position.z = -0.52;
+      glow.rotation.y = Math.PI;
+      body.add(tube, glow);
+      body.position.set(x, 1.1, 5.3);
+      body.rotation.y = 0;
+      scene.add(body);
+      S.label(t.name, [x, 0.5, 5.3], 0.5);
+      return lamp;
+    });
+    // what the eye's three kinds of colour sensor get from the lit spot
+    const panel = new T.Group(),
+      bars = TORCHES.map((t, i) => {
+        const b = new T.Mesh(new T.BoxGeometry(0.4, 1, 0.1), new T.MeshBasicMaterial({ color: t.hex }));
+        b.position.x = (i - 1) * 0.6;
+        return b;
+      }),
+      back = new T.Mesh(new T.PlaneGeometry(2.3, 2.1), new T.MeshBasicMaterial({ color: 0x0a0d18 }));
+    back.position.z = 0.02;
+    panel.add(back, ...bars);
+    panel.position.set(3.7, 1.5, 0.06);
+    panel.add(S.label("Eye sensors", [0, 0.9, 0.2], 0.5));
+    panel.add(S.label("R  G  B", [0, -0.9, 0.2], 0.5));
+    scene.add(panel);
+    let spread = 1.3,
+      wallK = 0;
+    const lit = [true, true, false],
+      aim = () => {
+        lights.forEach((l, i) =>
+          l.target.position.set(TORCHES[i].aim[0] * spread, 2.5 + TORCHES[i].aim[1] * spread, 0),
+        );
+      },
+      tell = () => {
+        const albedo = WALLS[wallK][1],
+          on = TORCHES.filter((t, i) => lit[i]),
+          seen = [0, 1, 2].map((c) =>
+            Math.min(
+              1,
+              on.reduce((s, t) => s + t.rgb[c] * albedo[c] * 0.95, 0),
+            ),
+          );
+        bars.forEach((b, i) => {
+          b.scale.y = Math.max(0.04, seen[i] * 1.2);
+          b.position.y = -0.6 + b.scale.y / 2;
+        });
+        const names = on.map((t) => t.name.toLowerCase()),
+          one = on.length === 1,
+          first = !on.length
+            ? "All the torches are off, so the wall is dark: no light, no colour."
+            : `Where ${names.join(" and ")} light ${one ? "falls" : "meet"} on the ${WALLS[wallK][0].toLowerCase()}, the wall looks ${colourLightName(seen)}.`,
+          has = (n) => names.includes(n),
+          why =
+            wallK && on.length
+              ? "Coloured paper sends back only its own colour of light, so other colours look dark on it."
+              : on.length === 3
+                ? "Red, green and blue lights added together make white."
+                : has("red") && has("green")
+                  ? "There is no yellow light here, only red and green. Your eye's red and green sensors both fire, and your brain says yellow."
+                  : on.length === 2
+                    ? "Lights add up, so two lights together make a new colour that is brighter than each."
+                    : on.length
+                      ? "One torch, one colour."
+                      : "Switch a torch on.",
+          shadows =
+            on.length > 1 ? " Each shadow of the pencil is lit by the other torches, so it takes their colour." : "";
+        S.say(
+          `${first} ${why}${shadows} Light adds up, but paint takes colours away, so paints mix differently. A screen can only imitate real light.`,
+        );
+      },
+      walls = S.buttons(
+        WALLS.map(([name], k) => [
+          name,
+          () => {
+            wallK = k;
+            wallMat.color.setRGB(...WALLS[k][1], T.SRGBColorSpace);
+            colourPick(walls, k);
+            tell();
+          },
+        ]),
+      );
+    TORCHES.forEach((t, i) =>
+      S.toggle(`${t.name} torch`, lit[i], (on) => {
+        lit[i] = on;
+        lights[i].visible = on;
+        tell();
+      }),
+    );
+    S.slider("Spread the torches", [0, 2.4, 1.3, 0.1], "", (v) => {
+      spread = v;
+      aim();
+    });
+    S.slider("Move the pencil back", [0.6, 4.2, 2.2, 0.1], "", (v) => pencil.position.set(0, 0, v));
+    walls[0].click();
+  },
+};
+
+// paints: how much of each colour of light a paint sends back (1 = all of it, 0 = none); a mix sends back what every
+// paint in it sends back, and a thicker or longer-mixed layer soaks up more
+const PAINT_SETS = [
+  {
+    pots: [
+      ["Red", [0.9, 0.1, 0.2]],
+      ["Yellow", [0.98, 0.85, 0.1]],
+      ["Blue", [0.2, 0.3, 0.9]],
+    ],
+    start: [0, 2, 2],
+    note: "Each paint soaks colours out of white light and sends back the rest. These three make many colours, but not all.",
+  },
+  {
+    pots: [
+      ["Cyan", [0.08, 0.72, 0.92]],
+      ["Magenta", [0.85, 0.1, 0.55]],
+      ["Yellow", [0.98, 0.9, 0.08]],
+    ],
+    start: [2, 0, 2],
+    note: "Printers use these three. Cyan soaks up red light, magenta soaks up green, yellow soaks up blue: each is the opposite of one light colour.",
+  },
+];
+const paintMix = (set, drops, thick) => {
+  const total = drops.reduce((a, b) => a + b, 0),
+    kinds = drops.filter((d) => d).length,
+    dim = 0.97 * 0.85 ** Math.max(0, kinds - 1);
+  return [0, 1, 2].map((c) =>
+    total ? dim * set.pots.reduce((m, [, rgb], i) => m * rgb[c] ** ((thick * drops[i]) / total), 1) : 0.97,
+  );
+};
+SIMS["colour-paint"] = {
+  title: "Paint pots",
+  run(S) {
+    const { T, scene, camera } = S;
+    camera.position.set(0, 6.4, 7.6);
+    S.orbit.target.set(0, 0.6, -0.4);
+    Object.assign(S.orbit, { minDistance: 6, maxDistance: 16, maxPolarAngle: 1.45 });
+    S.sun.position.set(3, 9, 5);
+    const table = new T.Mesh(
+        new T.BoxGeometry(11, 0.3, 7),
+        new T.MeshStandardMaterial({ color: 0x3b2f2a, roughness: 0.9 }),
+      ),
+      dish = new T.Mesh(
+        new T.CylinderGeometry(1.7, 1.5, 0.3, 40),
+        new T.MeshStandardMaterial({ color: 0xf2f2f2, roughness: 0.4 }),
+      ),
+      liquid = new T.Mesh(new T.CircleGeometry(1.45, 40), new T.MeshBasicMaterial({ color: 0xffffff })),
+      spoon = new T.Group(),
+      handle = new T.Mesh(new T.BoxGeometry(1.5, 0.07, 0.1), new T.MeshStandardMaterial({ color: 0xc8a165 })),
+      bowl = new T.Mesh(new T.CircleGeometry(0.22, 16), new T.MeshStandardMaterial({ color: 0xc8a165 }));
+    table.position.y = -0.15;
+    dish.position.set(0, 0.15, 0.9);
+    liquid.rotation.x = -Math.PI / 2;
+    liquid.position.set(0, 0.31, 0.9);
+    handle.position.x = 0.7;
+    bowl.rotation.x = -Math.PI / 2;
+    bowl.position.x = -0.1;
+    spoon.add(handle, bowl);
+    spoon.position.set(0, 0.45, 0.9);
+    spoon.visible = false;
+    scene.add(table, dish, liquid, spoon);
+    // the three pots at the back
+    const pots = [-2.8, 0, 2.8].map((x) => {
+        const pot = new T.Mesh(
+            new T.CylinderGeometry(0.7, 0.58, 1, 24),
+            new T.MeshStandardMaterial({ roughness: 0.5 }),
+          ),
+          lip = new T.Mesh(new T.TorusGeometry(0.7, 0.07, 8, 24), new T.MeshStandardMaterial({ color: 0xe9e9ef }));
+        pot.position.set(x, 0.5, -2.2);
+        lip.rotation.x = Math.PI / 2;
+        lip.position.set(x, 1, -2.2);
+        scene.add(pot, lip);
+        return { pot, label: S.label("", [x, 1.9, -2.2], 0.7) };
+      }),
+      // the way light goes: white light in, some colours soaked up, the rest sent to the eye
+      path = new T.Group(),
+      into = new T.ArrowHelper(
+        new T.Vector3(1, -0.65, 0).normalize(),
+        new T.Vector3(-3.7, 3.2, 0.9),
+        4.4,
+        0xffffff,
+        0.45,
+        0.3,
+      ),
+      back = [0xff4a4a, 0x40e070, 0x5a8bff].map((c, i) => {
+        const a = new T.ArrowHelper(
+          new T.Vector3(0.75, 0.55, 0),
+          new T.Vector3(0.6, 0.6, 0.9 + (i - 1) * 0.5),
+          3,
+          c,
+          0.35,
+          0.25,
+        );
+        path.add(a);
+        return a;
+      }),
+      eye = new T.Mesh(new T.SphereGeometry(0.4, 20, 14), new T.MeshStandardMaterial({ color: 0xffffff }));
+    eye.position.set(3, 2.7, 0.9);
+    path.add(into, eye, S.label("white light", [-2.9, 3.9, 0.9], 0.55), S.label("eye", [3, 3.4, 0.9], 0.55));
+    path.add(S.label("colours sent back", [2.2, 0.9, 1.4], 0.5));
+    scene.add(path);
+    // a falling drop
+    const drops = [];
+    let set = 0,
+      thick = 1,
+      stir = 0,
+      showPath = false;
+    const n = [0, 0, 0],
+      paint = () => {
+        const rgb = paintMix(PAINT_SETS[set], n, thick);
+        liquid.material.color.setRGB(...rgb, T.SRGBColorSpace);
+        liquid.scale.setScalar(0.35 + 0.65 * Math.min(1, n.reduce((a, b) => a + b, 0) / 6));
+        back.forEach((a, i) => {
+          const len = 0.2 + 3.4 * rgb[i];
+          a.setLength(len, Math.min(0.35, len * 0.6), 0.25);
+        });
+        return rgb;
+      },
+      tell = () => {
+        const rgb = paint(),
+          used = PAINT_SETS[set].pots.filter((p, i) => n[i]).map(([name]) => name),
+          soaked = ["red", "green", "blue"].filter((c, i) => rgb[i] < 0.35),
+          kept = ["red", "green", "blue"].filter((c, i) => rgb[i] >= 0.35),
+          mixed = used.length > 1,
+          first = !used.length
+            ? "The dish is clean. Tap a pot to add a drop."
+            : used.length === 3
+              ? `All three together make ${colourPaintName(rgb)}, a dark muddy colour.`
+              : mixed
+                ? `${used.join(" and ")} make ${colourPaintName(rgb)}, darker than the paints you began with.`
+                : `${used[0]} paint on its own looks ${colourPaintName(rgb)}.`,
+          second = showPath
+            ? `White light holds every colour. This paint soaks up ${soaked.join(" and ") || "only a little light"} and sends back ${kept.join(" and ") || "almost nothing"}.`
+            : PAINT_SETS[set].note;
+        S.say(`${first} ${second} Paint does not make light: it only soaks some up.`);
+      };
+    S.frame((dt) => {
+      for (let k = drops.length - 1; k >= 0; k--) {
+        const d = drops[k];
+        d.t += dt / 0.45;
+        d.mesh.position.set(d.x * (1 - d.t), 1.6 - 1.2 * d.t * d.t - 0.1, -2.2 + 3.1 * d.t);
+        if (d.t >= 1) {
+          scene.remove(d.mesh);
+          drops.splice(k, 1);
+          n[d.i]++;
+          tell();
+        }
+      }
+      if (stir > 0) {
+        stir -= dt;
+        spoon.rotation.y += dt * 5;
+        spoon.visible = stir > 0;
+      }
+    });
+    const tabs = S.buttons(
+        PAINT_SETS.map((s, k) => [
+          k ? "Printer inks" : "School paints",
+          () => {
+            set = k;
+            n.splice(0, 3, ...PAINT_SETS[k].start);
+            colourPick(tabs, k);
+            pots.forEach((p, i) => {
+              const [name, rgb] = PAINT_SETS[k].pots[i];
+              p.pot.material.color.setRGB(...rgb, T.SRGBColorSpace);
+              p.label.userData.set(name);
+              adds[i].textContent = `+ ${name}`;
+            });
+            tell();
+          },
+        ]),
+      ),
+      adds = S.buttons(
+        [0, 1, 2].map((i) => [
+          "+",
+          () => {
+            const [, rgb] = PAINT_SETS[set].pots[i];
+            if (S.calm) return n[i]++, tell();
+            const mesh = new T.Mesh(
+              new T.SphereGeometry(0.16, 12, 10),
+              new T.MeshBasicMaterial({ color: colourSrgb(T, rgb) }),
+            );
+            scene.add(mesh);
+            drops.push({ mesh, i, t: 0, x: [-2.8, 0, 2.8][i] });
+          },
+        ]),
+      );
+    S.buttons([
+      [
+        "Clean dish",
+        () => {
+          n.fill(0);
+          tell();
+        },
+      ],
+      [
+        "Try to unmix",
+        () => {
+          stir = S.calm ? 0 : 1.6;
+          tell();
+          S.say(
+            "I stirred the other way. It is still the same colour. Mixed paint cannot be unmixed: you need fresh paint.",
+          );
+        },
+      ],
+    ]);
+    S.toggle("What the paint does to light", false, (on) => {
+      showPath = on;
+      path.visible = on;
+      tell();
+    });
+    S.slider("How thick the paint is", [0.5, 2, 1, 0.1], "", (v) => {
+      thick = v;
+      tell();
+    });
+    tabs[0].click();
+  },
+};
+
+// how much glass or water bends light of wavelength nm (Cauchy's rule: n = A + B / nm²): shorter waves bend more
+const colourBend = (water, nm) => (water ? 1.3245 + 2800 / (nm * nm) : 1.5 + 4000 / (nm * nm));
+const COLOUR_WAVES = Array.from({ length: 25 }, (_, k) => 400 + k * 12.5); // violet to red, in nanometres
+SIMS["colour-prism"] = {
+  title: "Sunlight and a prism",
+  run(S) {
+    const { T, scene } = S,
+      C = [-1.4, 1.9],
+      SIDE = 2.8,
+      SCREEN = 4.3,
+      R = SIDE / Math.sqrt(3);
+    rayBench(S, [0, 0]);
+    // the prism: a glass triangle, turned by the child
+    const corner = (a) => [R * Math.cos(a), R * Math.sin(a)],
+      shape = new T.Shape(),
+      angles = [90, 210, 330].map((a) => (a * Math.PI) / 180);
+    angles.forEach((a, i) => (i ? shape.lineTo(...corner(a)) : shape.moveTo(...corner(a))));
+    shape.closePath();
+    const body = new T.Mesh(
+        new T.ExtrudeGeometry(shape, { depth: 0.5, bevelEnabled: false }),
+        new T.MeshStandardMaterial({ color: 0x9fd4ff, transparent: true, opacity: 0.4, roughness: 0.1 }),
+      ),
+      edge = new T.LineSegments(new T.EdgesGeometry(body.geometry), new T.LineBasicMaterial({ color: 0xdff2ff })),
+      prism = new T.Group(),
+      screen = new T.Mesh(new T.BoxGeometry(0.15, 6.4, 0.3), new T.MeshStandardMaterial({ color: 0xdfe4f2 })),
+      white = rayBeam(S, 0xffffff, { width: 0.08 }),
+      beams = COLOUR_WAVES.map((nm) => rayBeam(S, colourSrgb(T, waveColour(nm)), { width: 0.05 })),
+      spots = COLOUR_WAVES.map((nm) => {
+        const m = new T.Mesh(
+          new T.BoxGeometry(0.1, 0.16, 0.34),
+          new T.MeshBasicMaterial({ color: colourSrgb(T, waveColour(nm)) }),
+        );
+        m.position.x = SCREEN - 0.02;
+        scene.add(m);
+        return m;
+      });
+    body.material.depthWrite = false;
+    body.position.z = -0.25;
+    edge.position.z = -0.25;
+    prism.add(body, edge);
+    prism.position.set(C[0], C[1], 0);
+    screen.position.set(SCREEN + 0.12, 0, -0.1);
+    scene.add(prism, screen);
+    const start = [-5, 1.95],
+      violet = S.label("violet", [SCREEN - 0.9, 0, 0.3], 0.55),
+      red = S.label("red", [SCREEN - 0.9, 0, 0.3], 0.55);
+    S.label("white sunlight", [-3.9, 2.7, 0.3], 0.55);
+    let turn = 0,
+      spread = 3,
+      water = false;
+    const draw = () => {
+      const a = (turn * Math.PI) / 180,
+        tri = angles.map((t) => corner(t + a).map((c, k) => c + C[k])),
+        edges = tri.map((p, i) => [p, tri[(i + 1) % 3]]),
+        first = (p, d) =>
+          edges.reduce((best, [u, v], k) => {
+            const h = rayHit(p, d, u, v);
+            return h && (!best || h.t < best.t) ? { ...h, k, u, v } : best;
+          }, null),
+        outward = ({ u, v }) => {
+          const l = Math.hypot(v[0] - u[0], v[1] - u[1]);
+          return [(v[1] - u[1]) / l, -(v[0] - u[0]) / l];
+        },
+        mid = colourBend(water, 550);
+      prism.rotation.z = a;
+      let any = false,
+        bend = false;
+      const ends = [];
+      COLOUR_WAVES.forEach((nm, i) => {
+        const n = mid + spread * (colourBend(water, nm) - mid),
+          d0 = [1, 0],
+          h1 = first(start, d0);
+        let pts = [start],
+          out = null;
+        if (h1) {
+          const p1 = [start[0] + h1.t, start[1]],
+            d1 = rayRefract(d0, outward(h1), 1, n);
+          pts.push(p1);
+          const h2 = first([p1[0] + d1[0] * 1e-4, p1[1] + d1[1] * 1e-4], d1);
+          if (h2) {
+            const p2 = [p1[0] + d1[0] * (h2.t + 1e-4), p1[1] + d1[1] * (h2.t + 1e-4)],
+              no = outward(h2),
+              d2 = rayRefract(d1, [-no[0], -no[1]], n, 1);
+            pts.push(p2);
+            if (d2) {
+              const t = d2[0] > 0.05 ? (SCREEN - p2[0]) / d2[0] : 3;
+              out = [p2[0] + d2[0] * t, p2[1] + d2[1] * t];
+              pts.push(out);
+              ends.push([nm, out]);
+            } else bend = true;
+          }
+        } else pts.push([SCREEN, start[1]]);
+        beams[i].set(pts, 0.9);
+        spots[i].visible = !!out && out[0] >= SCREEN - 0.05 && Math.abs(out[1]) < 3.3;
+        if (spots[i].visible) (spots[i].position.y = out[1]), (any = true);
+        if (!h1) spots[i].visible = false;
+      });
+      const h0 = first(start, [1, 0]);
+      white.set([start, h0 ? [start[0] + h0.t, start[1]] : [SCREEN, start[1]]], 1);
+      const [lo, hi] = [ends[0], ends[ends.length - 1]];
+      violet.visible = red.visible = !!lo && any;
+      if (lo && any)
+        (violet.position.y = lo[1][1] + (lo[1][1] > hi[1][1] ? 0.5 : -0.5)),
+          (red.position.y = hi[1][1] + (lo[1][1] > hi[1][1] ? -0.5 : 0.5));
+      return { any, bend, bigger: lo && hi ? Math.abs(lo[1][1] - hi[1][1]) : 0 };
+    };
+    const tell = () => {
+      const state = draw();
+      S.say(
+        state.any
+          ? `Sunlight is all the colours mixed. The ${water ? "water" : "glass"} bends each colour by a different amount: violet is bent most and red least, so the colours spread out. ${spread === 1 ? "This spread is as in real " + (water ? "water." : "glass.") : "The spread is turned up " + spread + " times, so you can see it; real " + (water ? "water" : "glass") + " spreads less."} A rainbow is made in raindrops: see the raindrop picture.`
+          : "At this angle the light cannot get out of the prism's second side. It bounces back inside, as it does in a diamond. Turn the prism back.",
+      );
+    };
+    S.slider("Turn the prism", [-45, 15, -18, 1], "°", (v) => ((turn = v), tell()));
+    S.slider("How much it spreads the colours", [1, 6, 3, 0.5], "×", (v) => ((spread = v), tell()));
+    S.toggle("Water instead of glass", false, (on) => ((water = on), tell()));
+  },
+};
+
+// a ray of sunlight (going right, at height b above the middle of a round raindrop of radius 1) that goes in, bounces
+// `bounces` times off the back inside, and comes out: the corners of its path and the direction it leaves in
+const dropRay = (b, n, bounces) => {
+  let p = [-Math.sqrt(1 - b * b), b],
+    d = rayRefract([1, 0], p, 1, n);
+  const pts = [[-3.2, b], p];
+  for (let k = 0; k <= bounces; k++) {
+    const t = -2 * rayDot(p, d);
+    p = [p[0] + d[0] * t, p[1] + d[1] * t];
+    pts.push(p);
+    if (k < bounces) d = rayReflect(d, p);
+  }
+  d = rayRefract(d, [-p[0], -p[1]], n, 1);
+  return d && { pts, d };
+};
+// the angle (in degrees) between that leaving direction and the way straight away from the Sun, and the same ray with the
+// path drawn so that the light goes down to the viewer. The rainbow ray of a colour is the one where this angle stops growing
+// (one bounce) or stops shrinking (two bounces): rays near it pile up and make the bright colour.
+const dropAngle = (r) => (Math.atan2(Math.abs(r.d[1]), -r.d[0]) * 180) / Math.PI;
+const dropRainbow = (nm, bounces) => {
+  const n = colourBend(true, nm);
+  let best = null;
+  for (let b = 0.3; b < 0.999; b += 0.001) {
+    const r = dropRay(b, n, bounces);
+    if (!r) continue;
+    const a = dropAngle(r);
+    if (!best || (bounces === 1 ? a > best.a : a < best.a)) best = { a, r };
+  }
+  const flip = best.r.d[1] > 0 ? -1 : 1; // draw it mirrored so the light always leaves going down
+  return { a: best.a, pts: best.r.pts.map(([x, y]) => [x, y * flip]), d: [best.r.d[0], best.r.d[1] * flip] };
+};
+const RAIN_WAVES = [400, 430, 470, 510, 560, 600, 650, 700];
+const rainColourName = (nm) =>
+  nm < 430 ? "violet" : nm < 480 ? "blue" : nm < 540 ? "green" : nm < 585 ? "yellow" : nm < 625 ? "orange" : "red";
+SIMS["colour-rainbow"] = {
+  title: "A rainbow in a raindrop",
+  run(S) {
+    const { T, scene } = S,
+      DC = [1.6, 1.3],
+      RD = 1.7,
+      rays = [1, 2].map((k) => RAIN_WAVES.map((nm) => dropRainbow(nm, k)));
+    rayBench(S, [0, 0]);
+    const world = ([x, y]) => [DC[0] + RD * x, DC[1] + RD * y],
+      drop = new T.Mesh(
+        new T.CircleGeometry(RD, 48),
+        new T.MeshStandardMaterial({ color: 0x7fc4ff, transparent: true, opacity: 0.35, roughness: 0.1 }),
+      ),
+      rim = new T.Mesh(new T.RingGeometry(RD - 0.04, RD, 48), new T.MeshBasicMaterial({ color: 0xcfeaff })),
+      beams = RAIN_WAVES.map((nm) => rayBeam(S, colourSrgb(T, waveColour(nm)), { width: 0.045 })),
+      sunBeam = rayBeam(S, 0xffffff, { width: 0.08 }),
+      line = rayBeam(S, 0x9fb2d8, { width: 0.03 }),
+      arc = rayBeam(S, 0xf2c14e, { width: 0.05 }),
+      eye = new T.Group(),
+      swatch = new T.Mesh(new T.CircleGeometry(0.42, 24), new T.MeshBasicMaterial({ color: 0x777777 })),
+      angleName = S.label("", [0, 0, 0.3], 0.55),
+      seeName = S.label("you see", [0, 0, 0.3], 0.55);
+    drop.position.set(DC[0], DC[1], -0.1);
+    rim.position.set(DC[0], DC[1], -0.05);
+    drop.material.depthWrite = false;
+    const white = new T.Mesh(new T.CircleGeometry(0.4, 24), new T.MeshBasicMaterial({ color: 0xffffff })),
+      pupil = new T.Mesh(new T.CircleGeometry(0.17, 16), new T.MeshBasicMaterial({ color: 0x151a2c }));
+    white.scale.x = 1.3;
+    pupil.position.set(-0.12, 0, 0.02);
+    eye.add(white, pupil);
+    eye.position.z = 0.15;
+    scene.add(drop, rim, eye, swatch);
+    const sun = new T.Mesh(new T.CircleGeometry(0.5, 24), new T.MeshBasicMaterial({ color: 0xffc83d }));
+    sun.position.set(-4.7, DC[1] + RD * 0.86, 0.1);
+    const sunName = S.label("Sun", [-4.7, DC[1] + RD * 0.86 + 0.9, 0.3], 0.55);
+    scene.add(sun);
+    S.label("raindrop", [DC[0], DC[1] + RD + 0.6, 0.3], 0.6);
+    let bounces = 1,
+      look = 41.9,
+      numbers = false;
+    const tell = () => {
+      const set = rays[bounces - 1],
+        low = Math.min(set[0].a, set[7].a),
+        high = Math.max(set[0].a, set[7].a),
+        al = (look * Math.PI) / 180,
+        dir = [-Math.cos(al), -Math.sin(al)],
+        // which colour leaves at this angle: between two of the rays we drew
+        f = set.findIndex(
+          (r, i) => i < 7 && look >= Math.min(r.a, set[i + 1].a) && look <= Math.max(r.a, set[i + 1].a),
+        ),
+        near = set.reduce((m, r, i) => (Math.abs(r.a - look) < Math.abs(set[m].a - look) ? i : m), 0),
+        nm =
+          f < 0
+            ? 0
+            : RAIN_WAVES[f] + ((RAIN_WAVES[f + 1] - RAIN_WAVES[f]) * (look - set[f].a)) / (set[f + 1].a - set[f].a),
+        inside = bounces === 1 ? look < low : look > high,
+        exit = world(set[near].pts[set[near].pts.length - 1]),
+        eyeAt = [exit[0] + dir[0] * 4.6, exit[1] + dir[1] * 4.6];
+      sunBeam.set(set[3].pts.slice(0, 2).map(world), 1);
+      sun.position.y = world(set[3].pts[0])[1];
+      sunName.position.y = sun.position.y + 0.9;
+      beams.forEach((bm, i) => {
+        const r = set[i],
+          pts = r.pts.map(world),
+          end = pts[pts.length - 1];
+        bm.set([...pts, [end[0] + r.d[0] * 7, end[1] + r.d[1] * 7]], f >= 0 && (i === f || i === f + 1) ? 1 : 0.45);
+      });
+      eye.position.set(eyeAt[0], eyeAt[1], 0.15);
+      eye.rotation.z = Math.atan2(dir[1], dir[0]) + Math.PI;
+      swatch.position.set(eyeAt[0] + 1.05, eyeAt[1] + 0.15, 0.2);
+      swatch.material.color.setRGB(
+        ...(f >= 0 ? waveColour(nm) : inside ? [0.85, 0.88, 0.95] : [0.08, 0.1, 0.16]),
+        T.SRGBColorSpace,
+      );
+      seeName.position.set(eyeAt[0] + 1.05, eyeAt[1] - 0.6, 0.3);
+      seeName.userData.set(f >= 0 ? rainColourName(nm) : inside ? "pale light" : "nothing");
+      // the line straight away from the Sun, and the angle between it and where the viewer looks
+      line.segs(rayDash(DC, [DC[0] - 6.2, DC[1]]), 0.8);
+      const a = rayArc(DC, [-1, 0], dir, 2.3, 1);
+      arc.set(a.pts, 1);
+      angleName.position.set(a.name[0] - 0.2, a.name[1] - 0.3, 0.3);
+      angleName.userData.set(numbers ? `${look}°` : "");
+      S.say(
+        `${f >= 0 ? `Looking at a raindrop this high in the sky, you see ${rainColourName(nm)} light from it.` : inside ? "From a raindrop here you see only pale light, all the colours mixed." : "From a raindrop here no coloured light comes to you."} ${bounces === 1 ? "Sunlight goes in, bounces once off the back and comes out. Each colour bends a little differently, so red leaves a little higher in the sky than violet." : "With two bounces the colours come out the other way round: violet is higher than red. This makes the fainter second rainbow."} A rainbow is not a thing in one place: each person sees light from different drops, so yours moves with you. The eye is drawn close; really it is very far from the drop.`,
+      );
+    };
+    const lookAt = S.slider("Where you look in the sky", [36, 58, 41.9, 0.1], "°", (v) => ((look = v), tell()));
+    const modes = S.buttons(
+      [1, 2].map((k) => [
+        k === 1 ? "One bounce" : "Two bounces",
+        () => {
+          bounces = k;
+          colourPick(modes, k - 1);
+          lookAt.set(k === 1 ? 41.9 : 51.5);
+        },
+      ]),
+    );
+    S.toggle("Show the angle", false, (on) => ((numbers = on), tell()));
+    modes[0].click();
+  },
+};
+
+// kinds of wave: the length each is drawn with (all drawn about the same size so that they fit), and what they are
+const LIGHT_KINDS = [
+  ["Radio", 5.6, "Radio waves are metres long (a radio station's can be about 3 metres)."],
+  ["Microwave", 4.2, "These waves are a few centimetres long. A microwave oven uses waves about 12 centimetres long."],
+  ["Red light", 2.8, "Red light has waves about 0.0007 millimetres long."],
+  ["Violet light", 1.8, "Violet light has shorter waves, about 0.0004 millimetres long."],
+  ["X-ray", 1.0, "X-ray waves are far shorter still: about a ten-billionth of a metre."],
+];
+const LIGHT_WHO = [
+  "James Clerk Maxwell worked out in the 1860s that fields can ripple through space at the speed of light, and said light is such a ripple.",
+  "Heinrich Hertz made radio waves in his laboratory in the 1880s, and showed they bounce and bend like light.",
+  "Jagadish Chandra Bose, in Kolkata around 1895, made very short radio waves and showed they act like light too.",
+];
+SIMS["light-wave-fields"] = {
+  title: "Light is a wave of fields",
+  run(S) {
+    const { T, scene, camera } = S,
+      N = 84,
+      LEN = 11,
+      SPEED = 3,
+      clock = waveClock(S, 0.2),
+      shake = [{ from: -1e9, to: null }],
+      shaft = [new Float32Array(N * 6), new Float32Array(N * 6)],
+      heads = [magArrowheads(T, N, 0.24, 0xffb23d), magArrowheads(T, N, 0.24, 0x59b6ff)],
+      lines = shaft.map((pos, k) => {
+        const g = new T.BufferGeometry();
+        g.setAttribute("position", new T.BufferAttribute(pos, 3));
+        const l = new T.LineSegments(g, new T.LineBasicMaterial({ color: k ? 0x59b6ff : 0xffb23d }));
+        l.frustumCulled = false;
+        return l;
+      }),
+      axis = new T.Mesh(new T.CylinderGeometry(0.025, 0.025, LEN, 6), new T.MeshBasicMaterial({ color: 0x8a93b8 })),
+      charge = new T.Mesh(new T.SphereGeometry(0.28, 20, 14), new T.MeshStandardMaterial({ color: 0xff5a5a }));
+    camera.position.set(4.2, 3.4, 11.2);
+    S.orbit.target.set(5.2, 0, 0);
+    Object.assign(S.orbit, { minDistance: 6, maxDistance: 20 });
+    axis.rotation.z = Math.PI / 2;
+    axis.position.x = LEN / 2;
+    charge.position.x = -0.2;
+    scene.add(axis, charge, ...heads.map((h) => h.mesh), ...lines);
+    S.label("electric field", [3.4, 2.2, 0], 0.7);
+    S.label("magnetic field", [7, -1.6, 2], 0.7);
+    S.label("wave goes →", [8.5, 2.3, 0], 0.65);
+    S.label("shaken charge", [0.2, -1.2, 0], 0.65);
+    let wavelength = 2.8,
+      mixed = false,
+      who = 0;
+    const on = (te) => shake.some((s) => te >= s.from && (s.to === null || te <= s.to)),
+      // the angle the shaking runs at, wandering along the wave: unpolarised light is shaken every which way
+      tilt = (u) => (mixed ? 3 * Math.sin(0.9 * u) + 2 * Math.sin(2.3 * u + 1) : 0),
+      draw = () => {
+        const t = clock.t,
+          w = (2 * Math.PI) / wavelength;
+        for (let i = 0; i < N; i++) {
+          const x = 0.2 + (i / (N - 1)) * (LEN - 0.2),
+            te = t - x / SPEED,
+            amp = on(te) ? Math.sin(w * (x - SPEED * t)) : 0,
+            psi = tilt(x - SPEED * t),
+            e = [0, Math.cos(psi) * amp * 1.5, Math.sin(psi) * amp * 1.5],
+            b = [0, -Math.sin(psi) * amp * 1.5, Math.cos(psi) * amp * 1.5];
+          [e, b].forEach((f, k) => {
+            shaft[k].set([x, 0, 0, x, f[1], f[2]], i * 6);
+            const l = Math.hypot(f[1], f[2]);
+            heads[k].put(i, l < 0.12 ? [x, -300, 0] : [x, f[1], f[2]], l < 0.12 ? [0, 1, 0] : [0, f[1] / l, f[2] / l]);
+          });
+        }
+        shaft.forEach((_, k) => (lines[k].geometry.attributes.position.needsUpdate = true));
+        heads.forEach((h) => h.done());
+        const jig = on(t) ? 0.45 * Math.sin(w * -SPEED * t) : 0;
+        charge.position.y = jig;
+      },
+      kind = () => LIGHT_KINDS.reduce((m, k) => (Math.abs(k[1] - wavelength) < Math.abs(m[1] - wavelength) ? k : m)),
+      tell = (extra) => {
+        const k = kind();
+        S.say(
+          extra ||
+            `${Math.abs(k[1] - wavelength) < 0.45 ? k[2] : "This wave is between two of the kinds on the buttons."} Waves of every kind go at the same speed, the speed of light. The arrows show how strong the electric and magnetic fields are at each spot; nothing flies along them. They need no air at all. We cannot say what a field is made of. All the waves are drawn about the same size, not to scale.`,
+        );
+      };
+    S.frame(draw);
+    const slider = S.slider("How long each wave is", [0.8, 6, wavelength, 0.1], "", (x) => {
+      wavelength = x;
+      tell();
+    });
+    S.buttons([
+      ...LIGHT_KINDS.map(([name, len]) => [name, () => slider.set(len)]),
+      [
+        clock.button[0],
+        (bt) => {
+          clock.button[1](bt);
+          draw();
+        },
+      ],
+    ]);
+    S.toggle("Shake the charge", true, (yes) => {
+      const open = shake[shake.length - 1];
+      if (yes && open.to !== null) shake.push({ from: clock.t, to: null });
+      if (!yes && open.to === null) open.to = clock.t;
+    });
+    S.toggle("Shaken every which way (unpolarised)", false, (yes) => {
+      mixed = yes;
+      draw();
+    });
+    S.buttons([["Who found this out?", () => tell(LIGHT_WHO[who++ % LIGHT_WHO.length])]]);
+    draw();
+  },
+};
+
+// inside a nail: patches (domains) of many atoms, each patch drawn as one arrow; the red head is the patch's north end.
+// A patch turns into line with the magnet's field once the field is stronger than the patch's own hold (hold × hc).
+const DOMAIN_COLS = 6;
+const DOMAIN_ROWS = 4;
+const CURIE = 770; // °C: above this iron stops being magnetic
+const DOMAIN_MATERIALS = [
+  { name: "Soft iron", slab: 0x8c93a3, hc: 0.12, relax: 0.9, domains: true },
+  { name: "Hard steel", slab: 0x5f7188, hc: 0.5, relax: 0, domains: true },
+  {
+    name: "Aluminium",
+    slab: 0xcfd4dc,
+    why: "Aluminium has no patches that can line up. A magnet pulls it only extremely faintly, far too little to feel.",
+  },
+  {
+    name: "Wood",
+    slab: 0x9a6b3f,
+    why: "Wood has no patches that can line up. A strong magnet pushes it away only very, very faintly, far too little to feel.",
+  },
+];
+const domainRnd = (i, k = 0) => {
+  const x = Math.sin(i * 12.9898 + k * 78.233) * 43758.5453;
+  return x - Math.floor(x);
+};
+const domainWrap = (a) => Math.atan2(Math.sin(a), Math.cos(a));
+SIMS["magnet-domains"] = {
+  title: "The patches inside a nail",
+  run(S) {
+    const { T, scene, camera } = S,
+      COUNT = DOMAIN_COLS * DOMAIN_ROWS,
+      CX = 1.5;
+    camera.position.set(-0.9, 8.2, 6.6);
+    S.orbit.target.set(-0.9, 0, 0);
+    Object.assign(S.orbit, { minDistance: 6, maxDistance: 14, maxPolarAngle: 1.4 });
+    S.ambient.intensity = 1.4;
+    const slab = new T.Mesh(new T.BoxGeometry(5.5, 0.3, 4.3), new T.MeshStandardMaterial({ roughness: 0.7 })),
+      base = new T.Color(),
+      hotColour = new T.Color(1, 0.35, 0.05),
+      tiles = new T.Group(),
+      arrows = [],
+      phi = [],
+      home = [],
+      hold = [];
+    slab.position.set(CX, 0, 0);
+    scene.add(slab, tiles);
+    for (let i = 0; i < COUNT; i++) {
+      const x = CX + ((i % DOMAIN_COLS) - (DOMAIN_COLS - 1) / 2) * 0.88,
+        z = (Math.floor(i / DOMAIN_COLS) - (DOMAIN_ROWS - 1) / 2) * 0.88,
+        tile = new T.Mesh(
+          new T.PlaneGeometry(0.84, 0.84),
+          new T.MeshStandardMaterial({
+            color: (i + Math.floor(i / DOMAIN_COLS)) % 2 ? 0x2a3350 : 0x35406a,
+            roughness: 1,
+          }),
+        ),
+        arrow = new T.Group(),
+        shaft = new T.Mesh(new T.CylinderGeometry(0.05, 0.05, 0.5, 8), new T.MeshStandardMaterial({ color: 0xe8ecf5 })),
+        head = new T.Mesh(new T.ConeGeometry(0.14, 0.34, 12), new T.MeshStandardMaterial({ color: 0xff4b3e }));
+      tile.rotation.x = -Math.PI / 2;
+      tile.position.set(x, 0.16, z);
+      shaft.rotation.z = Math.PI / 2;
+      head.rotation.z = -Math.PI / 2;
+      head.position.x = 0.42;
+      shaft.position.x = 0.0;
+      arrow.add(shaft, head);
+      arrow.position.set(x, 0.32, z);
+      tiles.add(tile, arrow);
+      arrows.push(arrow);
+      home.push(domainRnd(i) * 2 * Math.PI);
+      phi.push(home[i]);
+      hold.push(0.3 + 1.4 * domainRnd(i, 5));
+    }
+    // the magnet, whole or cut in two; the end that points north-seeking is the red N end, facing the nail
+    const bar = (len) => {
+        const g = new T.Group(),
+          half = (x, colour) => {
+            const m = new T.Mesh(
+              new T.BoxGeometry(len / 2, 0.5, 0.7),
+              new T.MeshStandardMaterial({ color: colour, roughness: 0.5 }),
+            );
+            m.position.x = x;
+            g.add(m);
+          };
+        half(len / 4, 0xd8413a);
+        half(-len / 4, 0x2f6fd0);
+        g.add(S.label("N", [len / 4, 0.7, 0], 0.9), S.label("S", [-len / 4, 0.7, 0], 0.9));
+        g.position.y = 0.45;
+        return g;
+      },
+      whole = bar(2.4),
+      pieces = [bar(1.1), bar(1.1)],
+      title = S.label("", [CX, 0.6, -2.8], 0.6),
+      meter = new T.Mesh(new T.BoxGeometry(1, 0.2, 0.3), new T.MeshBasicMaterial({ color: 0xffd23d })),
+      meterBack = new T.Mesh(new T.BoxGeometry(4, 0.1, 0.4), new T.MeshBasicMaterial({ color: 0x2a3350 }));
+    meterBack.position.set(CX, 0.2, 2.75);
+    scene.add(whole, ...pieces, meterBack, meter);
+    S.label("how magnetic", [CX, 0.4, 3.3], 0.55);
+    let mat = 0,
+      field = 0.12,
+      temp = 20,
+      cut = false,
+      net = 0;
+    const m = () => DOMAIN_MATERIALS[mat],
+      settle = (dt, t) => {
+        const mm = m();
+        for (let i = 0; i < COUNT; i++) {
+          if (!mm.domains) continue;
+          if (temp > CURIE) {
+            phi[i] = home[i] = domainRnd(i, S.calm ? Math.round(temp) : Math.floor(t * 5)) * 2 * Math.PI;
+            continue;
+          }
+          const pulled = field >= hold[i] * mm.hc && field > 0.01,
+            goal = pulled ? 0 : home[i],
+            rate = pulled ? 6 : mm.relax;
+          if (pulled || mm.relax) phi[i] += domainWrap(goal - phi[i]) * Math.min(1, dt * rate);
+          if (!pulled && !mm.relax) home[i] = phi[i];
+        }
+        const sx = phi.reduce((a, p) => a + Math.cos(p), 0) / COUNT,
+          sy = phi.reduce((a, p) => a + Math.sin(p), 0) / COUNT;
+        net = mm.domains ? Math.hypot(sx, sy) : 0;
+      },
+      show = (t) => {
+        const mm = m(),
+          wob = S.calm || temp > CURIE ? 0 : (temp / CURIE) * 0.5;
+        arrows.forEach((a, i) => {
+          a.visible = !!mm.domains;
+          a.rotation.y = -(phi[i] + wob * Math.sin(t * 9 + i * 1.7));
+        });
+        base.setHex(mm.slab);
+        slab.material.color.copy(base).lerp(hotColour, Math.min(1, temp / 1000));
+        meter.scale.x = Math.max(0.02, net * 3.8);
+        meter.position.set(CX - 1.9 + meter.scale.x / 2, 0.3, 2.75);
+        const x = -3.4 + 1.6 * field;
+        whole.visible = !cut;
+        whole.position.x = x;
+        pieces.forEach((p, k) => ((p.visible = cut), (p.position.x = x + (k ? 0.95 : -0.95))));
+      },
+      tell = () => {
+        const mm = m(),
+          pct = Math.round(net * 100),
+          state = !mm.domains
+            ? mm.why
+            : temp > CURIE
+              ? `This is hotter than about ${CURIE} °C, where iron stops being magnetic. The heat shakes the patches into a jumble, and they stay jumbled when it cools.`
+              : net < 0.15
+                ? `The patches point every which way, so their pulls cancel. This ${mm.name.toLowerCase()} is not a magnet.`
+                : net < 0.92
+                  ? `The patches are ${pct}% lined up with the magnet. The nail has become a magnet itself.`
+                  : "All the patches line up. Pushing harder cannot make it any more magnetic.",
+          keeps =
+            !mm.domains || temp > CURIE
+              ? ""
+              : mm.hc > 0.3
+                ? " Hard steel keeps its lining-up for years."
+                : " Soft iron forgets when the magnet goes away.";
+        S.say(
+          `${state}${keeps} ${cut ? "Cut a magnet in two and you get two magnets, each with its own N and S end." : "Each arrow is a whole patch of many atoms, not one atom. The red head is the patch's north end."}`,
+        );
+      },
+      again = () => {
+        for (let k = 0; k < (S.calm ? 12 : 0); k++) settle(1, 0);
+        show(0);
+        tell();
+      };
+    let last = "";
+    S.frame((dt, t) => {
+      settle(dt, t);
+      show(t);
+      const key = `${Math.round(net * 20)}${temp > CURIE}`;
+      if (key !== last) {
+        last = key;
+        tell();
+      }
+    });
+    const mats = S.buttons(
+      DOMAIN_MATERIALS.map((d, k) => [
+        d.name,
+        () => {
+          mat = k;
+          colourPick(mats, k);
+          title.userData.set(`Inside ${d.name.toLowerCase()}, cut open`);
+          again();
+        },
+      ]),
+    );
+    S.slider("Bring the magnet close", [0, 1, field, 0.01], "", (v) => ((field = v), again()));
+    S.slider("Heat it", [20, 900, temp, 10], " °C", (v) => ((temp = v), again()));
+    S.buttons([
+      [
+        "Hammer it",
+        () => {
+          for (let i = 0; i < COUNT; i++) if (Math.random() < 0.6) phi[i] = home[i] = Math.random() * 2 * Math.PI;
+          again();
+        },
+      ],
+    ]);
+    S.toggle("Cut the magnet in two", false, (on) => ((cut = on), again()));
+    mats[0].click();
+  },
+};
+
+// a bar magnet and a coil on one line (the x axis). The flux through the coil is worked out from the two poles of the
+// magnet, each softened a little because the magnet has width: flux = g(x of N pole) − g(x of S pole) with
+// g(X) = −X / √(X² + c²), X measured from the middle of the coil. Faraday: the push on the current is −turns × (change of flux).
+const COIL_RADIUS = 1;
+const COIL_HALF = 0.7; // half the coil's length
+const MAGNET_LEN = 1.8;
+const COIL_SOFT = COIL_RADIUS * COIL_RADIUS + 0.09;
+const coilFluxChange = (rel) => {
+  const slope = (X) => -COIL_SOFT / Math.pow(X * X + COIL_SOFT, 1.5);
+  return slope(rel + MAGNET_LEN / 2) - slope(rel - MAGNET_LEN / 2);
+};
+SIMS["magnet-coil"] = {
+  title: "A magnet and a coil",
+  run(S) {
+    const { T, scene, camera } = S,
+      up = new T.Vector3(0, 1, 0);
+    camera.position.set(0, 2.9, 7.3);
+    S.orbit.target.set(0, 1.45, -1);
+    Object.assign(S.orbit, { minDistance: 6, maxDistance: 18, maxPolarAngle: 1.5 });
+    S.ambient.intensity = 1.3;
+    const floor = new T.Mesh(new T.PlaneGeometry(18, 9), new T.MeshStandardMaterial({ color: 0x1b2238, roughness: 1 })),
+      magnet = new T.Group(),
+      half = (x, colour) => {
+        const b = new T.Mesh(
+          new T.BoxGeometry(MAGNET_LEN / 2, 0.55, 0.55),
+          new T.MeshStandardMaterial({ color: colour, roughness: 0.5 }),
+        );
+        b.position.x = x;
+        magnet.add(b);
+      },
+      coil = new T.Group(),
+      copper = new T.MeshStandardMaterial({ color: 0xd9822b, metalness: 0.5, roughness: 0.4 }),
+      wires = [0, 1].map(() => {
+        const w = new T.Mesh(new T.CylinderGeometry(0.035, 0.035, 1, 6), copper);
+        scene.add(w);
+        return w;
+      });
+    floor.rotation.x = -Math.PI / 2;
+    floor.position.set(0, -0.6, -0.5);
+    half(MAGNET_LEN / 4, 0xd8413a);
+    half(-MAGNET_LEN / 4, 0x2f6fd0);
+    magnet.add(S.label("N", [MAGNET_LEN / 4, 0.8, 0], 0.8), S.label("S", [-MAGNET_LEN / 4, 0.8, 0], 0.8));
+    coil.add(S.label("coil", [0, -1.4, 0.3], 0.6));
+    scene.add(floor, magnet, coil);
+    // the lines that draw the magnet's field, traced once and carried with the magnet
+    const own = magPoles([
+        [MAGNET_LEN / 2, 0, 0, 1],
+        [-MAGNET_LEN / 2, 0, 0, -1],
+      ]),
+      out = (x, y, z) =>
+        Math.abs(x) > 3.6 || Math.abs(z) > 2.6 || (Math.abs(x) < MAGNET_LEN / 2 && Math.hypot(y, z) < 0.3),
+      sheet = [0.55, 0.95, 1.5].map((z) => magTrace(own, [0, 0, z], 0.1, out)).flatMap((l) => [l, magMirror(l)]),
+      flat = magDraw(T, sheet, 0xdfe8ff, 0.025, 1.4),
+      fieldLines = flat.children[0].material;
+    fieldLines.transparent = true;
+    for (const a of [0, 60, 120]) {
+      const g = flat.clone();
+      g.rotation.x = (a * Math.PI) / 180;
+      magnet.add(g);
+    }
+    // the meter and the lamp, on one box at the back
+    const box = new T.Mesh(new T.BoxGeometry(3.6, 1.7, 0.8), new T.MeshStandardMaterial({ color: 0x3a4263 })),
+      dial = new T.Mesh(new T.CircleGeometry(0.62, 32), new T.MeshBasicMaterial({ color: 0xf4f1e6 })),
+      needle = new T.Group(),
+      stick = new T.Mesh(new T.BoxGeometry(0.05, 0.55, 0.02), new T.MeshBasicMaterial({ color: 0xc0392b })),
+      bulb = new T.Mesh(
+        new T.SphereGeometry(0.4, 20, 14),
+        new T.MeshStandardMaterial({ color: 0x555555, emissive: 0xffd23d, emissiveIntensity: 0 }),
+      ),
+      cap = new T.Mesh(new T.CylinderGeometry(0.2, 0.25, 0.3, 14), new T.MeshStandardMaterial({ color: 0x8a93a8 }));
+    box.position.set(-0.9, 2.5, -2.6);
+    dial.position.set(-1.75, 2.6, -2.19);
+    stick.position.y = 0.27;
+    needle.add(stick);
+    needle.position.set(-1.75, 2.37, -2.17);
+    bulb.position.set(0, 3.95, -2.6);
+    cap.position.set(0, 3.45, -2.6);
+    scene.add(box, dial, needle, bulb, cap);
+    for (const k of [-0.85, 0, 0.85]) {
+      const tick = new T.Mesh(new T.BoxGeometry(0.03, 0.12, 0.01), new T.MeshBasicMaterial({ color: 0x222222 }));
+      tick.position.set(-1.75 + k * 0.55, 3.03 - Math.abs(k) * 0.13, -2.19);
+      tick.rotation.z = -k * 0.9;
+      scene.add(tick);
+    }
+    S.label("meter", [-1.75, 3.55, -2.1], 0.5);
+    S.label("lamp", [0, 4.65, -2.6], 0.5);
+    const graph = waveCurve(T, 90, 0xffd23d, 0.07),
+      graphBack = new T.Mesh(new T.PlaneGeometry(3.2, 1.5), new T.MeshBasicMaterial({ color: 0x0a0d18 })),
+      graphName = S.label("meter over time", [3.2, 3.6, -2.5], 0.5),
+      history = new Array(90).fill(0);
+    graphBack.position.set(3.2, 2.7, -2.55);
+    graph.position.set(3.2, 2.7, -2.5);
+    scene.add(graphBack, graph);
+    let rel = -1.4,
+      turns = 6,
+      strength = 1,
+      coilMoves = false,
+      anim = null,
+      driven = false,
+      velocity = 0,
+      reading = 0,
+      lastSay = "",
+      since = 0;
+    const dragSpot = [0, 0, 0],
+      place = () => {
+        const xm = coilMoves ? 0 : rel,
+          xc = coilMoves ? -rel : 0;
+        magnet.position.x = xm;
+        coil.position.x = xc;
+        dragSpot[0] = coilMoves ? xc : xm;
+        [-COIL_HALF, COIL_HALF].forEach((dx, k) => {
+          const a = new T.Vector3(xc + dx, 0, -COIL_RADIUS),
+            b = new T.Vector3(dx > 0 ? -0.2 : -1.6, 1.7, -2.2),
+            d = b.clone().sub(a);
+          wires[k].position.copy(a).add(b).multiplyScalar(0.5);
+          wires[k].scale.y = d.length();
+          wires[k].quaternion.setFromUnitVectors(up, d.normalize());
+        });
+      },
+      winding = () => {
+        coil.children.filter((c) => c.userData.wire).forEach((c) => (coil.remove(c), c.geometry.dispose()));
+        const per = 18,
+          pts = [];
+        for (let k = 0; k <= turns * per; k++) {
+          const a = (k / per) * 2 * Math.PI;
+          pts.push(
+            new T.Vector3(
+              -COIL_HALF + (2 * COIL_HALF * k) / (turns * per),
+              COIL_RADIUS * Math.sin(a),
+              -COIL_RADIUS * Math.cos(a),
+            ),
+          );
+        }
+        const wire = new T.Mesh(new T.TubeGeometry(new T.CatmullRomCurve3(pts), turns * per * 2, 0.06, 6), copper);
+        wire.userData.wire = true;
+        coil.add(wire);
+      },
+      says = (text) => {
+        if (text !== lastSay) S.say((lastSay = text));
+      },
+      tell = () => {
+        const moving = Math.abs(velocity) > 0.12,
+          nearer = rel * velocity < 0,
+          who = coilMoves ? "coil" : "magnet";
+        says(
+          !moving
+            ? `Nothing is moving, so the meter stays at zero, even with the magnet inside the coil. Push the ${who} in and out, or press a button. A still magnet makes no current, however strong it is.`
+            : nearer
+              ? `The ${who} is moving towards the middle: the field through the coil is changing, so the meter swings and the lamp may glow. Faster, more turns or a stronger magnet make a bigger swing.`
+              : `Now they are moving apart: the meter swings the other way. It makes no difference whether the magnet or the coil moves. The thin lines only draw the field.`,
+        );
+      };
+    S.frame((dt, t) => {
+      const before = rel;
+      if (anim) {
+        anim.t0 ??= t;
+        const k = Math.min(1, (t - anim.t0) / anim.dur);
+        driven = true;
+        slider.set(anim.from + (anim.to - anim.from) * k);
+        driven = false;
+        if (k >= 1) anim = null;
+      }
+      velocity += ((rel - before) / Math.max(dt, 1e-3) - velocity) * Math.min(1, dt * 14);
+      if (Math.abs(rel - before) < 1e-6 && !anim) velocity *= 0.5;
+      const emf = -turns * strength * coilFluxChange(rel) * velocity * 0.07;
+      reading = Math.max(-1, Math.min(1, emf));
+      needle.rotation.z = -reading * 0.95;
+      bulb.material.emissiveIntensity = Math.max(0, Math.min(1.6, (Math.abs(emf) - 0.1) * 2.2));
+      since += dt;
+      if (since > 0.04) {
+        since = 0;
+        history.push(reading);
+        history.shift();
+        graph.userData.put(-1.5, 1.5, (x, u) => history[Math.round(u * 89)] * 0.6);
+      }
+      tell();
+    });
+    const slider = S.slider("Push through the coil", [-3.6, 3.6, rel, 0.05], "", (v) => {
+      if (!driven) anim = null;
+      rel = v;
+      place();
+    });
+    magDrag(S, dragSpot, 1.4, (x) => slider.set(Math.max(-3.6, Math.min(3.6, coilMoves ? -x : x))));
+    const run = (from, to, speed) => {
+      driven = true;
+      slider.set(from);
+      driven = false;
+      anim = { from, to, dur: Math.abs(to - from) / speed, t0: null };
+    };
+    S.buttons([
+      ["Push in slowly", () => run(-3.4, 0, 1.4)],
+      ["Push in fast", () => run(-3.4, 0, 5.5)],
+      ["Pull out", () => run(rel, -3.5, 2.5)],
+      ["Hold still", () => (anim = null)],
+    ]);
+    S.toggle("Move the coil instead of the magnet", false, (on) => {
+      coilMoves = on;
+      place();
+    });
+    S.slider("Turns of wire", [2, 20, turns, 2], "", (v) => ((turns = v), winding()));
+    S.slider("Strength of the magnet", [1, 3, strength, 0.5], "×", (v) => {
+      strength = v;
+      fieldLines.opacity = 0.2 + 0.4 * v;
+    });
+    S.toggle("Show a graph of the meter", false, (on) => {
+      graph.visible = graphBack.visible = graphName.visible = on;
+    });
+    place();
+    if (!S.calm) run(-3.2, 0, 1.3);
+  },
+};
+
+// the Earth as a magnet: a simple model, a bar magnet at the middle tilted about 9° from the spin axis. Its field at a
+// spot p (in Earth radii from the middle) is [3(m·p̂)p̂ − m] / |p|³, where m points from the Arctic pole of the model
+// towards the Antarctic one (so the field comes out of the ground in the south and goes back in in the north).
+const EARTH_POLE = [80.8, -72.8]; // where the model's axis comes out in the Arctic (latitude, longitude)
+const EARTH_PLACES = [
+  ["Chennai", 13.1, 80.3],
+  ["Delhi", 28.6, 77.2],
+  ["the Equator", 0, 80],
+  ["the Arctic", 80, -75],
+  ["Antarctica", -75, 110],
+];
+const earthFieldOf = (m) => (x, y, z) => {
+  const r = Math.hypot(x, y, z),
+    d = (3 * (m[0] * x + m[1] * y + m[2] * z)) / (r * r);
+  return [(d * x - m[0]) / r ** 3, (d * y - m[1]) / r ** 3, (d * z - m[2]) / r ** 3];
+};
+SIMS["earth-compass"] = {
+  title: "The Earth is a magnet",
+  run(S) {
+    const { T, scene, camera } = S,
+      R = 2.3,
+      DEG_TO_RAD = Math.PI / 180,
+      pole = onEarth(T, EARTH_POLE[0], EARTH_POLE[1], 1),
+      m = [-pole.x, -pole.y, -pole.z],
+      // the field at a spot in the scene (in the scene the Earth has radius R)
+      field = (x, y, z) => earthFieldOf(m)(x / R, y / R, z / R),
+      globe = new T.Mesh(
+        new T.SphereGeometry(R, 64, 40),
+        new T.MeshStandardMaterial({ map: earthSkin(T), roughness: 0.9 }),
+      ),
+      loops = new T.Group();
+    camera.position.copy(onEarth(T, 20, 62, 7.8));
+    Object.assign(S.orbit, { minDistance: 5, maxDistance: 16 });
+    S.sun.position.set(6, 5, 9);
+    scene.add(globe, loops);
+    // field loops: round the axis of the model, at a few distances out
+    const across = new T.Vector3(0, 0, 1).cross(pole).normalize(),
+      around = pole.clone().cross(across),
+      out = (x, y, z) => Math.hypot(x, y, z) < R * 1.005 || Math.hypot(x, y, z) > R * 9,
+      lines = [];
+    for (const far of [1.4, 1.9, 2.6])
+      for (let k = 0; k < 6; k++) {
+        const a = (k * Math.PI) / 3,
+          at = across
+            .clone()
+            .multiplyScalar(Math.cos(a))
+            .add(around.clone().multiplyScalar(Math.sin(a)))
+            .multiplyScalar(far * R);
+        lines.push(magTrace(field, at.toArray(), 0.13, out, 800));
+      }
+    loops.add(magDraw(T, lines, 0xcfe0ff, 0.018, 2.2));
+    // the probe: a ground disc, a needle that can turn every way (it follows the field, down as well as along)
+    const spot = [0, 0, 0],
+      needle = magNeedles(T, [spot], 1.5),
+      ground = new T.Mesh(
+        new T.CircleGeometry(0.75, 32),
+        new T.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.35, side: T.DoubleSide }),
+      ),
+      north = new T.Mesh(new T.ConeGeometry(0.1, 0.3, 10), new T.MeshBasicMaterial({ color: 0xffffff })),
+      name = S.label("", [0, 0, 0], 0.42),
+      geoPole = new T.Group(),
+      magPole = new T.Group();
+    scene.add(needle.group, ground, north);
+    geoPole.add(
+      new T.Mesh(new T.ConeGeometry(0.12, 0.4, 10), new T.MeshBasicMaterial({ color: 0xffffff })),
+      S.label("true north", [1, 0.2, 0], 0.5),
+    );
+    geoPole.position.set(0, R + 0.2, 0);
+    magPole.add(
+      new T.Mesh(new T.SphereGeometry(0.14, 12, 10), new T.MeshBasicMaterial({ color: 0xff7a3d })),
+      S.label("magnetic S pole", [-1.1, 0.4, 0], 0.5),
+    );
+    magPole.position.copy(pole).multiplyScalar(R + 0.2);
+    scene.add(geoPole, magPole);
+    let lat = 13.1,
+      lon = 80.3,
+      where = "Chennai",
+      jumping = false,
+      showNorth = false,
+      showNumbers = false;
+    const normal = new T.Vector3(),
+      toward = (la, lo) => onEarth(T, la, lo, 1),
+      update = () => {
+        const n = toward(lat, lon),
+          up = n.clone(),
+          east = toward(lat, lon + 0.5)
+            .sub(toward(lat, lon - 0.5))
+            .normalize(),
+          nor = toward(lat + 0.5, lon)
+            .sub(toward(lat - 0.5, lon))
+            .normalize(),
+          b = field(...n.clone().multiplyScalar(R).toArray()),
+          h = Math.hypot(b[0] * nor.x + b[1] * nor.y + b[2] * nor.z, b[0] * east.x + b[1] * east.y + b[2] * east.z),
+          dip = (Math.atan2(-(b[0] * up.x + b[1] * up.y + b[2] * up.z), h) * 180) / Math.PI,
+          bn = b[0] * nor.x + b[1] * nor.y + b[2] * nor.z,
+          be = b[0] * east.x + b[1] * east.y + b[2] * east.z,
+          dec = (Math.atan2(be, bn) * 180) / Math.PI,
+          size = Math.hypot(...b);
+        normal.copy(n);
+        spot.splice(
+          0,
+          3,
+          ...n
+            .clone()
+            .multiplyScalar(R + 0.6)
+            .toArray(),
+        );
+        needle.aim(field);
+        ground.position.copy(n).multiplyScalar(R + 0.03);
+        ground.quaternion.setFromUnitVectors(new T.Vector3(0, 0, 1), n);
+        north.position
+          .copy(n)
+          .multiplyScalar(R + 0.05)
+          .addScaledVector(new T.Vector3(0, 1, 0).sub(n.clone().multiplyScalar(n.y)).normalize(), 0.55);
+        north.quaternion.setFromUnitVectors(
+          new T.Vector3(0, 1, 0),
+          new T.Vector3(0, 1, 0).sub(n.clone().multiplyScalar(n.y)).normalize(),
+        );
+        north.visible = showNorth;
+        name.position.copy(n).multiplyScalar(R + 1.7);
+        name.userData.set(where || "here");
+        geoPole.visible = magPole.visible = showNorth;
+        const flat = Math.abs(dip) < 4,
+          steep = Math.abs(dip) > 80,
+          words = flat
+            ? "lies almost flat"
+            : steep
+              ? `stands almost straight ${dip > 0 ? "down into" : "up out of"} the ground`
+              : `tilts ${Math.round(Math.abs(dip))}° ${dip > 0 ? "down into" : "up out of"} the ground`;
+        S.say(
+          `At ${where || "this spot"} the free needle ${words}, ${steep ? "and a flat compass would hardly know which way to point." : "and a flat compass turns to point near north."} The field turns the needle but does not pull it away. ${showNorth ? "The Arctic magnetic pole is not at true north (about 9° away in this simple model). It pulls the north-seeking end of a needle, so by a magnet's own rules it is a magnetic south pole. " : ""}${showNumbers ? `Model numbers: strength about ${Math.round(size * 31)} µT, dip ${Math.round(dip)}°, compass ${Math.abs(Math.round(dec))}° ${dec >= 0 ? "east" : "west"} of true north (real places differ by a few degrees). ` : ""}The loops are a drawing: the real field is bumpy, and about 100 times weaker than a fridge magnet's.`,
+        );
+      },
+      latS = S.slider(
+        "Go north or south",
+        [-89, 89, lat, 1],
+        "°",
+        (v) => ((lat = v), (where = jumping ? where : ""), update()),
+      ),
+      lonS = S.slider(
+        "Go east or west",
+        [-180, 180, lon, 1],
+        "°",
+        (v) => ((lon = v), (where = jumping ? where : ""), update()),
+      ),
+      goTo = (la, lo, w) => {
+        jumping = true;
+        camera.position.copy(toward(Math.max(-55, Math.min(55, la)), lo).multiplyScalar(camera.position.length()));
+        where = w;
+        latS.set(la);
+        lonS.set(lo);
+        jumping = false;
+      };
+    S.buttons(EARTH_PLACES.map(([w, la, lo]) => [w.replace("the ", ""), () => goTo(la, lo, w)]));
+    S.toggle("Show the field loops", true, (on) => (loops.visible = on));
+    S.toggle("Show true north and the magnetic pole", false, (on) => ((showNorth = on), update()));
+    S.toggle("Show the numbers", false, (on) => ((showNumbers = on), update()));
+    // drag the probe over the globe (a touch near it takes hold; the view turns when the touch is anywhere else)
+    const cv = S.gl.domElement,
+      ray = new T.Raycaster(),
+      ball = new T.Sphere(new T.Vector3(), R),
+      hit = new T.Vector3();
+    let held = false;
+    const touch = (e) => {
+      const r = cv.getBoundingClientRect();
+      ray.setFromCamera(
+        new T.Vector2(((e.clientX - r.left) / r.width) * 2 - 1, 1 - ((e.clientY - r.top) / r.height) * 2),
+        camera,
+      );
+      return ray.ray.intersectSphere(ball, hit);
+    };
+    cv.addEventListener(
+      "pointerdown",
+      (e) => {
+        if (!touch(e) || hit.clone().normalize().dot(normal) < Math.cos(26 * DEG_TO_RAD)) return;
+        held = true;
+        S.orbit.enabled = false;
+        cv.setPointerCapture(e.pointerId);
+      },
+      true,
+    );
+    cv.addEventListener("pointermove", (e) => {
+      if (!held || !touch(e)) return;
+      const p = hit.clone().normalize();
+      latS.set(Math.max(-89, Math.min(89, 90 - (Math.acos(p.y) * 180) / Math.PI)));
+      lonS.set((((Math.atan2(p.z, -p.x) * 180) / Math.PI + 360) % 360) - 180);
+    });
+    const drop = () => {
+      held = false;
+      S.orbit.enabled = true;
+    };
+    cv.addEventListener("pointerup", drop);
+    cv.addEventListener("pointercancel", drop);
+    where = "Chennai";
+    update();
+  },
+};
+
 /* 3D scenes about the Earth and the solar system: the planets going round, day and night, the layers inside the Earth,
    and the plates (list: app/content/3d_sims/MASTER.md, batches 2 and 8). Engine: 12-sim-engine.js. The Earth's skin
    (earthSkin) and where a place sits on it (onEarth) come from 12-sims-seasons.js. */
@@ -18793,6 +21374,1719 @@ SIMS["plate-boundaries"] = {
       }
       sparkPos.needsUpdate = true;
     });
+  },
+};
+
+/* 3D scenes about living places and plants: food webs, energy pyramids, rats and snakes, seeds on the wind, water in a
+   stem, plants that sense, a touch-me-not and a plant's life cycle (batch 3, ecology; batch 8, plants and seeds).
+   Engine and the way a scene is written: 12-sim-engine.js. Shared here: ecoCreature (a small animal, plant or fungus made
+   of simple shapes), ecoArrow (a thick arrow), ecoBoard (a graph drawn on a board standing in the scene). */
+
+// a small living thing made of simple shapes, standing on y = 0, facing +x and about one unit big
+// kinds: grass, grasshopper, rat, frog, crow, bird, snake, kite, vulture, fungi, caterpillar, tree
+function ecoCreature(T, kind) {
+  const g = new T.Group(),
+    ball = () => new T.SphereGeometry(1, 14, 10),
+    add = (geo, color, at, sc, rot) => {
+      const m = lifeMesh(T, geo, lifeMat(T, color, 1, { side: T.DoubleSide }), at, sc);
+      if (rot) m.rotation.set(...rot);
+      g.add(m);
+      return m;
+    },
+    eyes = (x, y, z, r) => [z, -z].forEach((s) => add(ball(), 0x111111, [x, y, s], [r, r, r]));
+  if (kind === "grass") {
+    for (let i = 0; i < 10; i++) {
+      const a = i * 2.4,
+        r = 0.04 + 0.13 * (((i * 7) % 5) / 5),
+        h = 0.5 + 0.07 * ((i * 5) % 6);
+      add(
+        new T.ConeGeometry(0.05, h, 6),
+        i % 2 ? 0x5cae45 : 0x3f8f3a,
+        [Math.cos(a) * r, h / 2, Math.sin(a) * r],
+        [1, 1, 1],
+        [Math.sin(a) * 0.25, 0, -Math.cos(a) * 0.25],
+      );
+    }
+  } else if (kind === "grasshopper") {
+    add(ball(), 0x7cc043, [0, 0.2, 0], [0.34, 0.09, 0.09]);
+    add(ball(), 0x7cc043, [0.34, 0.24, 0], [0.1, 0.1, 0.09]);
+    eyes(0.4, 0.28, 0.06, 0.025);
+    add(new T.BoxGeometry(0.4, 0.04, 0.03), 0x5a9a2e, [-0.15, 0.28, 0.1], [1, 1, 1], [0, 0, -0.9]);
+    add(new T.BoxGeometry(0.4, 0.04, 0.03), 0x5a9a2e, [-0.15, 0.28, -0.1], [1, 1, 1], [0, 0, -0.9]);
+    add(new T.BoxGeometry(0.34, 0.012, 0.012), 0x2f5a1a, [0.5, 0.36, 0.03], [1, 1, 1], [0, 0, 0.5]);
+  } else if (kind === "rat") {
+    add(ball(), 0x8b6a4a, [0, 0.2, 0], [0.34, 0.2, 0.2]);
+    add(ball(), 0x8b6a4a, [0.36, 0.2, 0], [0.16, 0.12, 0.12]);
+    add(ball(), 0xd8a08a, [0.5, 0.2, 0], [0.04, 0.04, 0.04]);
+    add(ball(), 0xd8a08a, [0.3, 0.33, 0.1], [0.07, 0.07, 0.03]);
+    add(ball(), 0xd8a08a, [0.3, 0.33, -0.1], [0.07, 0.07, 0.03]);
+    eyes(0.45, 0.25, 0.07, 0.025);
+    g.add(
+      plantTube(
+        T,
+        [
+          [-0.3, 0.18, 0],
+          [-0.6, 0.12, 0.1],
+          [-0.85, 0.05, -0.05],
+        ],
+        0.02,
+        lifeMat(T, 0xd8a08a),
+        8,
+      ),
+    );
+  } else if (kind === "frog") {
+    add(ball(), 0x4fae55, [0, 0.18, 0], [0.3, 0.17, 0.24]);
+    add(ball(), 0x4fae55, [0.22, 0.3, 0.09], [0.07, 0.07, 0.07]);
+    add(ball(), 0x4fae55, [0.22, 0.3, -0.09], [0.07, 0.07, 0.07]);
+    eyes(0.27, 0.34, 0.09, 0.03);
+    add(ball(), 0x3e8f44, [-0.2, 0.1, 0.26], [0.22, 0.08, 0.08]);
+    add(ball(), 0x3e8f44, [-0.2, 0.1, -0.26], [0.22, 0.08, 0.08]);
+    add(ball(), 0xdff0c0, [0.08, 0.1, 0], [0.2, 0.08, 0.2]);
+  } else if (kind === "crow" || kind === "bird") {
+    const c = kind === "crow" ? 0x2a2d35 : 0x8a6f4e,
+      s = kind === "crow" ? 1 : 0.75;
+    add(ball(), c, [0, 0.5 * s, 0], [0.34 * s, 0.2 * s, 0.18 * s], [0, 0, 0.3]);
+    add(ball(), c, [0.34 * s, 0.68 * s, 0], [0.13 * s, 0.13 * s, 0.13 * s]);
+    add(new T.ConeGeometry(0.05 * s, 0.2 * s, 8), 0x555a66, [0.54 * s, 0.67 * s, 0], [1, 1, 1], [0, 0, -Math.PI / 2]);
+    eyes(0.42 * s, 0.72 * s, 0.07 * s, 0.025);
+    add(new T.BoxGeometry(0.4 * s, 0.03, 0.14 * s), c, [-0.42 * s, 0.4 * s, 0], [1, 1, 1], [0, 0, 0.3]);
+    [0.07, -0.07].forEach((z) => add(new T.CylinderGeometry(0.012, 0.012, 0.3 * s, 6), 0x444444, [0, 0.15 * s, z * s]));
+  } else if (kind === "snake") {
+    const pts = [];
+    for (let i = 0; i <= 14; i++) pts.push([0.55 - i * 0.085, 0.06, Math.sin(i * 0.9) * 0.16]);
+    g.add(plantTube(T, pts, 0.055, lifeMat(T, 0xa7b04a), 28));
+    add(ball(), 0xa7b04a, [0.6, 0.07, 0], [0.1, 0.06, 0.07]);
+    eyes(0.66, 0.1, 0.045, 0.02);
+  } else if (kind === "kite") {
+    add(ball(), 0xa0522d, [0, 0.55, 0], [0.34, 0.14, 0.14]);
+    add(ball(), 0xf4efe6, [0.34, 0.6, 0], [0.12, 0.11, 0.11]);
+    add(new T.ConeGeometry(0.04, 0.12, 8), 0xe0b030, [0.48, 0.58, 0], [1, 1, 1], [0, 0, -Math.PI / 2]);
+    add(ball(), 0x8c4524, [0, 0.58, 0.42], [0.2, 0.025, 0.46], [0.2, 0, 0]);
+    add(ball(), 0x8c4524, [0, 0.58, -0.42], [0.2, 0.025, 0.46], [-0.2, 0, 0]);
+    add(new T.BoxGeometry(0.35, 0.02, 0.2), 0x8c4524, [-0.45, 0.52, 0]);
+  } else if (kind === "vulture") {
+    add(ball(), 0x4a3b2c, [0, 0.42, 0], [0.32, 0.26, 0.22], [0, 0, 0.5]);
+    add(new T.CylinderGeometry(0.05, 0.07, 0.35, 8), 0xe8d8c8, [0.28, 0.72, 0], [1, 1, 1], [0, 0, -0.5]);
+    add(ball(), 0xd9a0a0, [0.4, 0.88, 0], [0.1, 0.1, 0.09]);
+    add(new T.ConeGeometry(0.04, 0.14, 8), 0x888070, [0.52, 0.86, 0], [1, 1, 1], [0, 0, -Math.PI / 2 - 0.4]);
+    eyes(0.45, 0.9, 0.07, 0.02);
+    add(ball(), 0x362a1e, [-0.05, 0.42, 0.2], [0.36, 0.2, 0.05], [0, 0, 0.5]);
+    add(ball(), 0x362a1e, [-0.05, 0.42, -0.2], [0.36, 0.2, 0.05], [0, 0, 0.5]);
+  } else if (kind === "fungi") {
+    [
+      [0, 0, 0.5],
+      [0.32, 0.18, 0.33],
+      [-0.28, -0.2, 0.28],
+    ].forEach(([x, z, h]) => {
+      add(new T.CylinderGeometry(0.05 * (h / 0.4), 0.07 * (h / 0.4), h, 8), 0xf1e7d0, [x, h / 2, z]);
+      add(new T.SphereGeometry(0.2 * (h / 0.4), 14, 8, 0, Math.PI * 2, 0, Math.PI / 2), 0xc0583a, [x, h, z]);
+    });
+  } else if (kind === "caterpillar") {
+    for (let i = 0; i < 6; i++)
+      add(ball(), i === 5 ? 0x4c8a2a : 0x8cc84a, [0.4 - i * 0.16, 0.1 + 0.02 * (i % 2), 0], [0.1, 0.1, 0.1]);
+  } else if (kind === "tree") {
+    add(new T.CylinderGeometry(0.1, 0.16, 0.8, 8), 0x6b4a2b, [0, 0.4, 0]);
+    [
+      [0, 1.1, 0, 0.5],
+      [0.3, 0.9, 0.1, 0.35],
+      [-0.28, 0.95, -0.1, 0.35],
+    ].forEach(([x, y, z, r]) => add(ball(), 0x3f8f3a, [x, y, z], [r, r, r]));
+  }
+  return g;
+}
+
+// a thick arrow from point a to point b, so it shows from far; arrow.userData.aim(a, b, trimStart, trimEnd) points it
+function ecoArrow(T, color, r = 0.05) {
+  const g = new T.Group(),
+    mat = lifeMat(T, color, 1, { emissive: color, emissiveIntensity: 0.35 }),
+    shaft = new T.Mesh(new T.CylinderGeometry(r, r, 1, 8), mat),
+    head = new T.Mesh(new T.ConeGeometry(r * 3, r * 7, 12), mat),
+    up = new T.Vector3(0, 1, 0);
+  g.add(shaft, head);
+  g.userData.aim = (a, b, trimA, trimB) => {
+    const d = b.clone().sub(a).normalize(),
+      s = a.clone().addScaledVector(d, trimA),
+      e = b.clone().addScaledVector(d, -trimB),
+      hl = r * 7,
+      len = Math.max(s.distanceTo(e) - hl, 0.01);
+    shaft.quaternion.setFromUnitVectors(up, d);
+    head.quaternion.copy(shaft.quaternion);
+    shaft.scale.y = len;
+    shaft.position.copy(s).addScaledVector(d, len / 2);
+    head.position.copy(s).addScaledVector(d, len + hl / 2);
+  };
+  return g;
+}
+
+// a flat board standing in the scene with a drawing on it: board.ctx is its 2D canvas, board.draw() sends it to the screen
+function ecoBoard(T, [w, h], [px, py]) {
+  const cv = document.createElement("canvas"),
+    map = new T.CanvasTexture(cv),
+    mesh = new T.Mesh(new T.PlaneGeometry(w, h), new T.MeshBasicMaterial({ map, side: T.DoubleSide }));
+  cv.width = px;
+  cv.height = py;
+  return { mesh, ctx: cv.getContext("2d"), draw: () => (map.needsUpdate = true), w: px, h: py };
+}
+
+// the Indian grassland web: who eats whom (food: the ones they get energy from; dead: the ones they eat after they have died)
+const ECO_WEB = {
+  grass: { name: "Grass", many: "Grass", kind: "grass", at: [-4.5, 0.2], food: [] },
+  grasshopper: { name: "Grasshopper", many: "Grasshoppers", kind: "grasshopper", at: [-2.4, -2.3], food: ["grass"] },
+  rat: { name: "Field rat", many: "Field rats", kind: "rat", at: [-2.9, 2.7], food: ["grass"] },
+  crow: { name: "Crow", many: "Crows", kind: "crow", at: [0.6, 0.1], food: ["grass", "grasshopper"] },
+  frog: { name: "Frog", many: "Frogs", kind: "frog", at: [1.5, -2.6], food: ["grasshopper"] },
+  snake: { name: "Rat snake", many: "Rat snakes", kind: "snake", at: [2.8, 1.3], food: ["frog", "rat"] },
+  kite: { name: "Kite", many: "Kites", kind: "kite", at: [4.6, -1], food: ["rat", "snake", "frog"] },
+  vulture: {
+    name: "Vulture",
+    many: "Vultures",
+    kind: "vulture",
+    at: [4.6, 3.1],
+    food: [],
+    dead: ["rat", "frog", "snake", "kite", "crow"],
+  },
+  fungi: {
+    name: "Fungi, worms",
+    many: "Fungi and worms",
+    kind: "fungi",
+    at: [0.5, 3.7],
+    food: [],
+    dead: ["grass", "grasshopper", "rat", "frog", "crow", "snake", "kite", "vulture"],
+  },
+};
+// how many of each might there be, if some are taken away? 1 is "as now". A rough guess for a children's picture, not a forecast.
+function ecoWebSolve(removed, time = 1) {
+  const names = Object.keys(ECO_WEB),
+    avg = (l) => l.reduce((a, b) => a + b, 0) / l.length;
+  let m = Object.fromEntries(names.map((n) => [n, removed.has(n) ? 0 : 1]));
+  for (let k = 0; k < 10; k++) {
+    const next = {};
+    for (const n of names) {
+      if (removed.has(n)) {
+        next[n] = 0;
+        continue;
+      }
+      const sp = ECO_WEB[n],
+        foods = n === "vulture" ? sp.dead : sp.food,
+        eaters = names.filter((e) => ECO_WEB[e].food.includes(n)),
+        got = foods.map((f) => m[f]),
+        food =
+          n === "grass"
+            ? removed.has("fungi")
+              ? 0.6
+              : 1
+            : n === "fungi"
+              ? 1
+              : avg(got) * 0.5 + Math.max(...got) * 0.5,
+        hunt = eaters.length ? avg(eaters.map((e) => m[e])) : 1;
+      let v = food * (hunt < 1 ? 1 + (1 - hunt) * 0.7 : 1 / Math.pow(hunt, 0.7));
+      if (food < 0.08) v = 0;
+      next[n] = Math.min(1.6, 0.5 * m[n] + 0.5 * v);
+    }
+    m = next;
+  }
+  // effects take time to grow: at first little has changed
+  return Object.fromEntries(names.map((n) => [n, removed.has(n) ? 0 : 1 + (m[n] - 1) * time]));
+}
+
+SIMS["food-web"] = {
+  title: "Build and break a food web",
+  run(S) {
+    const { T, scene, camera } = S,
+      names = Object.keys(ECO_WEB),
+      removed = new Set(),
+      at = (n) => new T.Vector3(ECO_WEB[n].at[0], 0.45, ECO_WEB[n].at[1]),
+      nodes = {},
+      edges = [],
+      field = new T.Mesh(new T.CylinderGeometry(7, 7, 0.1, 48), lifeMat(T, 0x2f5a35));
+    S.ambient.intensity = 1.3;
+    field.position.y = -0.06;
+    field.scale.z = 0.7;
+    scene.add(field);
+    S.orbit.target.set(0, 0, 0.6);
+    camera.position.set(0, 9, 6.8);
+    S.orbit.minDistance = 6;
+    S.orbit.maxDistance = 16;
+    S.label("Arrows point to the eater", [0, 0.2, -4.3], 1.1);
+    for (const n of names) {
+      const sp = ECO_WEB[n],
+        g = new T.Group(),
+        body = ecoCreature(T, sp.kind),
+        ring = new T.Mesh(
+          new T.RingGeometry(0.9, 1.05, 32),
+          new T.MeshBasicMaterial({ color: 0xffffff, side: T.DoubleSide, transparent: true, opacity: 0.9 }),
+        );
+      body.scale.setScalar(1.5);
+      ring.rotation.x = -Math.PI / 2;
+      ring.position.y = 0.03;
+      g.add(body, ring);
+      g.position.set(sp.at[0], 0, sp.at[1]);
+      scene.add(g);
+      nodes[n] = { g, body, ring, label: S.label(sp.name, [sp.at[0], 1.6, sp.at[1]], 0.62) };
+    }
+    // one arrow for each "eats" link, and (switched on separately) one from each who dies to who uses the leftovers
+    for (const n of names) {
+      for (const f of ECO_WEB[n].food) edges.push({ a: f, b: n, dead: false, color: 0xffd23f });
+      for (const f of ECO_WEB[n].dead || []) edges.push({ a: f, b: n, dead: true, color: 0xc58bff });
+    }
+    for (const e of edges) {
+      e.arrow = ecoArrow(T, e.color, e.dead ? 0.03 : 0.055);
+      e.arrow.userData.aim(at(e.a), at(e.b), 0.85, 0.95);
+      scene.add(e.arrow);
+    }
+    const dotGeo = new T.BufferGeometry(),
+      dotPos = new Float32Array(edges.length * 3),
+      dots = new T.Points(dotGeo, new T.PointsMaterial({ color: 0xffffff, size: 0.28, depthTest: false }));
+    dotGeo.setAttribute("position", new T.BufferAttribute(dotPos, 3));
+    dots.frustumCulled = false;
+    dots.renderOrder = 4;
+    scene.add(dots);
+    let leftovers = false,
+      time = 1,
+      m = {};
+    const word = (n) => ECO_WEB[n].many,
+      list = (l) => (l.length > 1 ? `${l.slice(0, -1).map(word).join(", ")} and ${word(l[l.length - 1])}` : word(l[0])),
+      refresh = () => {
+        m = ecoWebSolve(removed, time);
+        const gone = [],
+          starved = [],
+          less = [],
+          more = [];
+        for (const n of names) {
+          const v = m[n],
+            nd = nodes[n],
+            state = removed.has(n) ? "gone" : v < 0.05 ? "starved" : v < 0.8 ? "less" : v > 1.15 ? "more" : "same";
+          nd.body.visible = state !== "gone" && state !== "starved";
+          nd.body.scale.setScalar(1.5 * (state === "less" ? 0.7 : state === "more" ? 1.3 : 1));
+          nd.ring.material.color.setHex(
+            { gone: 0xe5484d, starved: 0xe5484d, less: 0xf5a524, more: 0x46c46b, same: 0xffffff }[state],
+          );
+          nd.ring.visible = state !== "same";
+          nd.label.userData.set(
+            ECO_WEB[n].name +
+              { gone: ": taken away", starved: ": no food left", less: ": less food", more: ": more", same: "" }[state],
+          );
+          if (state === "gone") gone.push(n);
+          else if (state === "starved") starved.push(n);
+          else if (state === "less") less.push(n);
+          else if (state === "more") more.push(n);
+        }
+        for (const e of edges)
+          e.arrow.visible =
+            (!e.dead || leftovers) && m[e.a] > 0.05 && m[e.b] > 0.05 && !removed.has(e.a) && !removed.has(e.b);
+        if (!removed.size)
+          return S.say(
+            "A food web is many food chains joined. Each arrow points to the eater: the energy goes that way. Take someone away and see who is affected.",
+          );
+        const parts = [`Without ${list(gone)}:`];
+        if (starved.length) parts.push(`${list(starved)} find no food left.`);
+        if (less.length) parts.push(`${list(less)} may have less food and become fewer.`);
+        if (more.length) parts.push(`${list(more)} may become more, because fewer eat them.`);
+        if (!starved.length && !less.length && !more.length) parts.push("not much changes: others eat the same food.");
+        parts.push("Real webs are bigger, so changes are usually smaller. This one is simplified.");
+        S.say(parts.join(" "));
+      },
+      rows = [
+        ["grass", "grasshopper", "rat"],
+        ["crow", "frog", "snake"],
+        ["kite", "vulture", "fungi"],
+      ],
+      short = { grasshopper: "Hopper", rat: "Field rat", snake: "Snake", fungi: "Fungi" },
+      buttonName = (n) => short[n] || ECO_WEB[n].name;
+    const btn = {};
+    for (const row of rows)
+      lifeButtons(
+        S,
+        row.map((n) => [
+          buttonName(n),
+          (b) => {
+            removed.has(n) ? removed.delete(n) : removed.add(n);
+            b.textContent = (removed.has(n) ? "✕ " : "") + buttonName(n);
+            refresh();
+          },
+        ]),
+      ).forEach((b, i) => (btn[row[i]] = b));
+    S.buttons([
+      [
+        "Put everyone back",
+        () => {
+          removed.clear();
+          names.forEach((n) => (btn[n].textContent = buttonName(n)));
+          refresh();
+        },
+      ],
+    ]);
+    S.slider("Time passes", [0, 1, 1, 0.05], "", (v) => ((time = v), refresh()));
+    S.toggle("Show leftovers (purple)", false, (on) => {
+      leftovers = on;
+      refresh();
+      if (on)
+        S.say(
+          "Purple arrows: when anyone dies, fungi and worms (decomposers) and vultures use the leftovers. They give goodness back to the soil, so grass can grow.",
+        );
+    });
+    S.frame((dt, t) => {
+      let i = 0;
+      for (const e of edges) {
+        const k = S.calm ? 0.5 : (t * 0.3 + i * 0.137) % 1;
+        if (e.arrow.visible) {
+          const a = at(e.a),
+            b = at(e.b),
+            p = a.clone().lerp(b, 0.15 + 0.7 * k);
+          dotPos.set([p.x, p.y, p.z], i * 3);
+        } else dotPos.set([0, -50, 0], i * 3);
+        i++;
+      }
+      dotGeo.attributes.position.needsUpdate = true;
+    });
+    refresh();
+  },
+};
+
+// the energy pyramid: four levels, three ways to count them (numbers, mass, energy). Numbers and mass are examples for a
+// drawing, not measurements. Levels: name, picture, how many, how heavy.
+const ECO_PYRAMIDS = {
+  grass: {
+    title: "Grassland",
+    levels: [
+      { name: "Grass", kind: "grass", num: 100000, mass: 2000 },
+      { name: "Grasshoppers", kind: "grasshopper", num: 5000, mass: 20 },
+      { name: "Frogs", kind: "frog", num: 100, mass: 2 },
+      { name: "Snakes", kind: "snake", num: 2, mass: 1 },
+    ],
+  },
+  tree: {
+    title: "A big mango tree",
+    levels: [
+      { name: "One big tree", kind: "tree", num: 1, mass: 20000 },
+      { name: "Insects", kind: "caterpillar", num: 20000, mass: 20 },
+      { name: "Small birds", kind: "bird", num: 50, mass: 2 },
+      { name: "Hawk", kind: "kite", num: 1, mass: 0.2 },
+    ],
+  },
+};
+const ecoNum = (v) => (v >= 1000 ? Math.round(v).toLocaleString("en-IN") : `${+v.toPrecision(2)}`);
+
+SIMS["energy-pyramid"] = {
+  title: "One hundred grains: the energy pyramid",
+  run(S) {
+    const { T, scene, camera } = S,
+      PX = -1.4, // where the pyramid stands
+      GX = 2.9, // where the grains are shown
+      slabs = [],
+      icons = {},
+      grain = new T.SphereGeometry(0.06, 8, 6),
+      grainMat = lifeMat(T, 0xf2c14e, 1, { emissive: 0xf2c14e, emissiveIntensity: 0.4 }),
+      dummy = new T.Object3D(),
+      heatN = 40,
+      heatPos = new Float32Array(4 * heatN * 3),
+      heatGeo = new T.BufferGeometry(),
+      heat = new T.Points(heatGeo, new T.PointsMaterial({ color: 0xff7a2f, size: 0.2, depthTest: false })),
+      tints = [0x4c9a3a, 0x7cc043, 0x4fae55, 0xa7b04a];
+    let chain = "grass",
+      measure = "energy",
+      share = 0.1;
+    S.ambient.intensity = 1.3;
+    S.orbit.target.set(-0.35, 1.2, 0);
+    camera.position.set(-0.35, 3.4, 9.6);
+    S.orbit.minDistance = 6;
+    S.orbit.maxDistance = 16;
+    heatGeo.setAttribute("position", new T.BufferAttribute(heatPos, 3));
+    heat.frustumCulled = false;
+    heat.renderOrder = 5;
+    scene.add(heat);
+    const ground = new T.Mesh(new T.BoxGeometry(11, 0.1, 5), lifeMat(T, 0x2f4a3a));
+    ground.position.set(-0.35, -0.5, 0);
+    scene.add(ground);
+    for (let i = 0; i < 4; i++) {
+      const slab = new T.Mesh(new T.BoxGeometry(1, 0.9, 0.6), lifeMat(T, tints[i], 0.9)),
+        grid = new T.InstancedMesh(grain, grainMat, 100);
+      slab.position.set(PX, i * 0.95, 0);
+      grid.frustumCulled = false;
+      scene.add(slab, grid);
+      slabs.push({ slab, grid, label: S.label("", [PX, i * 0.95, 0.9], 0.85) });
+    }
+    for (const [key, c] of Object.entries(ECO_PYRAMIDS)) {
+      icons[key] = c.levels.map((l, i) => {
+        const o = ecoCreature(T, l.kind);
+        o.scale.setScalar(1.2);
+        o.rotation.y = -0.5;
+        o.position.set(-4.5, i * 0.95 - 0.45, 0.4);
+        o.visible = key === chain;
+        scene.add(o);
+        return o;
+      });
+    }
+    const values = () => {
+        const lv = ECO_PYRAMIDS[chain].levels;
+        return lv.map((l, i) =>
+          measure === "numbers" ? l.num : measure === "mass" ? l.mass : 100 * Math.pow(share, i),
+        );
+      },
+      refresh = () => {
+        const lv = ECO_PYRAMIDS[chain].levels,
+          v = values(),
+          top = Math.max(...v);
+        lv.forEach((l, i) => {
+          const w = 0.5 + 3.4 * Math.pow(v[i] / top, 0.25),
+            s = slabs[i],
+            e = 100 * Math.pow(share, i),
+            n = Math.ceil(e - 1e-9);
+          s.slab.scale.set(w, 1, w * 0.6);
+          s.label.userData.set(
+            `${l.name} ${measure === "numbers" ? ecoNum(l.num) : measure === "mass" ? `${ecoNum(l.mass)} kg` : ecoNum(e)}`,
+          );
+          icons.grass[i].visible = chain === "grass";
+          icons.tree[i].visible = chain === "tree";
+          s.grid.visible = measure === "energy";
+          s.grid.count = n;
+          for (let k = 0; k < n; k++) {
+            const f = k === n - 1 ? e - (n - 1) : 1;
+            dummy.position.set(GX + ((k % 20) - 9.5) * 0.14, i * 0.95 - 0.3 + Math.floor(k / 20) * 0.14, 0);
+            dummy.scale.setScalar(Math.max(f, 0.25));
+            dummy.updateMatrix();
+            s.grid.setMatrixAt(k, dummy.matrix);
+          }
+          s.grid.instanceMatrix.needsUpdate = true;
+        });
+        heat.visible = measure === "energy";
+        const e = [0, 1, 2, 3].map((i) => ecoNum(100 * Math.pow(share, i)));
+        if (measure === "energy")
+          S.say(
+            `The bottom level holds 100 grains of energy. The next level gets only ${e[1]}, then ${e[2]}, then ${e[3]}. Orange dots: most of the rest is lost as heat, waste, or bodies nobody eats. Widths are squashed so small levels still show.`,
+          );
+        else if (measure === "mass")
+          S.say(
+            "Mass is how heavy: example numbers. Here it also points up. In the open sea it can be upside-down, because tiny algae grow back so fast. Energy is never upside-down.",
+          );
+        else
+          S.say(
+            chain === "tree"
+              ? "Numbers: one tree feeds thousands of insects, so this pyramid is fat in the middle. A numbers pyramid can be upside-down. Example numbers, not measured."
+              : "Numbers: many grass plants, few snakes. Example numbers, not measured. Widths are squashed so small levels still show.",
+          );
+      },
+      mark = (list, on) =>
+        list.forEach((b, i) => (b.textContent = (i === on ? "✓ " : "") + b.textContent.replace("✓ ", ""))),
+      chainBtns = lifeButtons(S, [
+        ["Grassland", () => ((chain = "grass"), mark(chainBtns, 0), refresh())],
+        ["Mango tree", () => ((chain = "tree"), mark(chainBtns, 1), refresh())],
+      ]),
+      measureBtns = lifeButtons(S, [
+        ["Numbers", () => ((measure = "numbers"), mark(measureBtns, 0), refresh())],
+        ["Mass", () => ((measure = "mass"), mark(measureBtns, 1), refresh())],
+        ["Energy", () => ((measure = "energy"), mark(measureBtns, 2), refresh())],
+      ]);
+    mark(chainBtns, 0);
+    mark(measureBtns, 2);
+    S.label("Grains of energy", [GX, 3.7, 0], 0.7);
+    S.slider("Passed on", [5, 30, 10, 1], "%", (v) => ((share = v / 100), refresh()));
+    S.frame((dt, t) => {
+      const e = [0, 1, 2, 3].map((i) => 100 * Math.pow(share, i));
+      for (let i = 0; i < 4; i++) {
+        // the heat rising from a level: more dots for more energy, up to a few
+        const lost = Math.min(heatN, Math.round(heatN * Math.min(1, Math.sqrt(e[i] / 100) * 1.2)));
+        for (let k = 0; k < heatN; k++) {
+          const u = (k / heatN + (S.calm ? 0 : t * 0.25)) % 1,
+            at = (i * heatN + k) * 3,
+            w = slabs[i].slab.scale.x / 2;
+          if (k < lost)
+            heatPos.set([PX + (((k * 0.37) % 1) - 0.5) * (w * 2 + 0.6), i * 0.95 + 0.45 + u * 0.6, 0.5], at);
+          else heatPos.set([0, -50, 0], at);
+        }
+      }
+      heatGeo.attributes.position.needsUpdate = true;
+    });
+    refresh();
+  },
+};
+
+// rats and snakes: more rats feed more snakes, a little later; then fewer rats, then fewer snakes. A simple rule with a delay built in.
+const ECO_RS = { rats0: 300, snakes0: 8, ratsMax: 2000, snakesMax: 100, K: 2000, eff: 0.0267, die: 0.12, months: 60 };
+
+SIMS["rats-and-snakes"] = {
+  title: "Rats and snakes",
+  run(S) {
+    const { T, scene, camera } = S,
+      R = ECO_RS,
+      board = ecoBoard(T, [9, 4.5], [1024, 512]),
+      field = new T.Mesh(new T.PlaneGeometry(9, 4), new T.MeshStandardMaterial({ color: 0xb59a4a, roughness: 1 })),
+      rats = new T.InstancedMesh(new T.SphereGeometry(1, 8, 6), lifeMat(T, 0x7a5a3a), 200),
+      snakes = new T.InstancedMesh(new T.BoxGeometry(0.7, 0.07, 0.07), lifeMat(T, 0x6f8f2a), 100),
+      dummy = new T.Object3D(),
+      walk = (n) =>
+        Array.from({ length: n }, (_, i) => ({
+          x: (Math.sin(i * 12.9) * 0.5 + 0.5) * 8.4 - 4.2,
+          z: (Math.sin(i * 7.7 + 1) * 0.5 + 0.5) * 3.6 - 1.8,
+          a: i * 2.3,
+        })),
+      ratWalk = walk(200),
+      snakeWalk = walk(100),
+      hist = [];
+    let st,
+      pars = { breed: 0.8, hunt: 0.018 },
+      peaks;
+    const reset = () => {
+        st = { t: 0, r: R.rats0, s: R.snakes0, next: 0 };
+        hist.length = 0;
+        peaks = { r: { v: 0, t: 0, done: false }, s: { v: 0, t: 0, done: false } };
+        hist.push([0, st.r, st.s]);
+      },
+      step = (dt) => {
+        const { breed, hunt } = pars,
+          dr = breed * st.r * (1 - st.r / R.K) - hunt * st.r * st.s,
+          ds = R.eff * hunt * st.r * st.s - R.die * st.s;
+        st.r = Math.max(st.r + dr * dt, 0.5);
+        st.s = Math.max(st.s + ds * dt, 0.05);
+        st.t += dt;
+        if (st.t >= st.next) {
+          hist.push([st.t, st.r, st.s]);
+          st.next += 0.25;
+          for (const [k, v] of [
+            ["r", st.r],
+            ["s", st.s],
+          ]) {
+            const p = peaks[k];
+            if (p.done) continue;
+            if (v > p.v) Object.assign(p, { v, t: st.t });
+            else if (v < p.v * 0.85 && p.v > (k === "r" ? 400 : 12)) p.done = true;
+          }
+        }
+      },
+      kick = { rats: 0, snakes: 0 };
+    // calm: no waiting for the waves: the whole run is drawn at once, with a kick at month 30 if the child pressed a button
+    const buildAll = () => {
+        reset();
+        let done = false;
+        while (st.t < R.months) {
+          if (!done && st.t >= 30) {
+            st.r += kick.rats;
+            st.s *= kick.snakes ? 0.5 : 1;
+            done = true;
+          }
+          step(0.02);
+        }
+      },
+      draw = () => {
+        const g = board.ctx,
+          W = board.w,
+          H = board.h,
+          x0 = 40,
+          x1 = W - 30,
+          y0 = 90,
+          y1 = H - 110,
+          t1 = Math.max(R.months, st.t),
+          t0 = t1 - R.months,
+          X = (t) => x0 + ((t - t0) / R.months) * (x1 - x0),
+          line = (i, max, color) => {
+            g.strokeStyle = color;
+            g.lineWidth = 8;
+            g.beginPath();
+            hist.forEach((h, k) => {
+              const x = X(h[0]),
+                y = y1 - Math.min(h[i] / max, 1) * (y1 - y0);
+              k ? g.lineTo(x, y) : g.moveTo(x, y);
+            });
+            g.stroke();
+          };
+        g.fillStyle = "#101a33";
+        g.fillRect(0, 0, W, H);
+        g.strokeStyle = "#5c6b94";
+        g.lineWidth = 3;
+        g.strokeRect(x0, y0, x1 - x0, y1 - y0);
+        g.font = "700 46px sans-serif";
+        g.fillStyle = "#cfd8f5";
+        g.textAlign = "center";
+        g.fillText("Months", (x0 + x1) / 2, H - 14);
+        for (let m = Math.ceil(t0 / 10) * 10; m <= t1; m += 10) g.fillText(String(m), X(m), y1 + 46);
+        line(1, R.ratsMax, "#e8b06a");
+        line(2, R.snakesMax, "#7fd35b");
+        g.textAlign = "left";
+        g.fillStyle = "#e8b06a";
+        g.fillText("Rats (to 2000)", x0 + 6, y0 - 22);
+        g.fillStyle = "#7fd35b";
+        g.fillText("Snakes (to 100)", x0 + 480, y0 - 22);
+        board.draw();
+      },
+      say = () => {
+        const pr = peaks.r,
+          ps = peaks.s;
+        S.say(
+          (pr.done && ps.done && ps.t > pr.t
+            ? `Rats peaked near month ${Math.round(pr.t)}. Snakes peaked near month ${Math.round(ps.t)}: ${Math.round(ps.t - pr.t)} months later. `
+            : "Rats rise first. Then there is more food for snakes, so snakes rise a little later. ") +
+            "Each rat you see is 10 rats. Real fields are messier: weather, owls, mongooses and food all matter, and scientists still argue about what makes some waves.",
+        );
+      },
+      place = () => {
+        const nr = Math.min(200, Math.round(st.r / 10)),
+          ns = Math.min(100, Math.round(st.s));
+        rats.count = nr;
+        snakes.count = ns;
+        for (const [mesh, list, n, sc] of [
+          [rats, ratWalk, nr, [0.2, 0.12, 0.12]],
+          [snakes, snakeWalk, ns, [1, 1, 1]],
+        ])
+          for (let i = 0; i < n; i++) {
+            const w = list[i];
+            dummy.position.set(w.x, mesh === rats ? 0.1 : 0.05, w.z);
+            dummy.rotation.set(0, -w.a, 0);
+            dummy.scale.set(...sc);
+            dummy.updateMatrix();
+            mesh.setMatrixAt(i, dummy.matrix);
+          }
+        rats.instanceMatrix.needsUpdate = snakes.instanceMatrix.needsUpdate = true;
+      },
+      wander = (list, n, dt, speed) => {
+        for (let i = 0; i < n; i++) {
+          const w = list[i];
+          w.a += Math.sin(i * 3.1 + w.x * 2) * dt * 2;
+          w.x += Math.cos(w.a) * speed * dt;
+          w.z += Math.sin(w.a) * speed * dt;
+          if (Math.abs(w.x) > 4.2) (w.a = Math.PI - w.a), (w.x = Math.sign(w.x) * 4.2);
+          if (Math.abs(w.z) > 1.8) (w.a = -w.a), (w.z = Math.sign(w.z) * 1.8);
+        }
+      };
+    rats.frustumCulled = snakes.frustumCulled = false;
+    field.rotation.x = -Math.PI / 2;
+    field.position.set(0, 0, 1.6);
+    board.mesh.position.set(0, 3.2, -2.1);
+    scene.add(field, board.mesh, rats, snakes);
+    S.ambient.intensity = 1.5;
+    S.orbit.target.set(0, 1.7, 0.7);
+    camera.position.set(0, 4.8, 9.6);
+    S.orbit.minDistance = 6;
+    S.orbit.maxDistance = 15;
+    S.orbit.minAzimuthAngle = -0.9;
+    S.orbit.maxAzimuthAngle = 0.9;
+    S.orbit.maxPolarAngle = 1.45;
+    S.label("Field of grain", [3.3, 0.5, 3.1], 0.8);
+    S.label("1 rat drawn = 10 rats", [-2.6, 0.5, 3.1], 1);
+    reset();
+    const redo = () => {
+      if (S.calm) buildAll();
+      draw();
+      place();
+      say();
+    };
+    S.slider(
+      "Rats breed (1 slow, 10 fast)",
+      [1, 10, 8, 1],
+      "",
+      (v) => ((pars.breed = 0.2 + v * 0.075), S.calm && redo()),
+    );
+    S.slider(
+      "Snakes hunt (1 poor, 10 skilled)",
+      [1, 10, 5, 1],
+      "",
+      (v) => ((pars.hunt = 0.004 + v * 0.0028), S.calm && redo()),
+    );
+    S.buttons([
+      [
+        "More rats come",
+        () => {
+          kick.rats = 300;
+          if (S.calm) return redo();
+          st.r += 300;
+          peaks.r = { v: 0, t: st.t, done: false };
+        },
+      ],
+      [
+        "Half the snakes go",
+        () => {
+          kick.snakes = 1;
+          if (S.calm) return redo();
+          st.s *= 0.5;
+          peaks.s = { v: 0, t: st.t, done: false };
+        },
+      ],
+    ]);
+    S.frame((dt) => {
+      if (S.calm) return;
+      const k = Math.min(dt, 0.05) * 1.5;
+      for (let i = 0; i < Math.ceil(k / 0.02); i++) step(k / Math.ceil(k / 0.02));
+      if (hist.length > 400) hist.splice(0, hist.length - 400);
+      wander(ratWalk, 200, dt, 0.5);
+      wander(snakeWalk, 100, dt, 0.25);
+      draw();
+      place();
+      if (Math.round(st.t * 4) % 8 === 0) say();
+    });
+    redo();
+  },
+};
+
+// seeds that fly: how fast each falls (m/s) decides how long the wind has to carry it
+const ECO_SEEDS = [
+  { name: "Mango stone", kind: "ball", fall: 9, spin: 0, color: "#c9885a" },
+  { name: "Drumstick", kind: "drum", fall: 2, spin: 5, color: "#e8d9a0" },
+  { name: "Sal", kind: "sal", fall: 1.2, spin: 12, color: "#e0a458" },
+  { name: "Madar", kind: "madar", fall: 0.6, spin: 0, color: "#ffffff" },
+];
+// one seed, drawn about twice its real size so it can be seen; it spins around the y axis
+function ecoSeed(T, kind) {
+  const g = new T.Group(),
+    add = (geo, color, at, rot, op = 1) => {
+      const m = lifeMesh(T, geo, lifeMat(T, color, op, { side: T.DoubleSide }), at);
+      if (rot) m.rotation.set(...rot);
+      g.add(m);
+    };
+  if (kind === "ball") add(new T.SphereGeometry(0.55, 14, 10), 0x6b4423, [0, 0, 0]);
+  else if (kind === "drum") {
+    add(new T.SphereGeometry(0.3, 12, 8), 0x8a6b3a, [0, 0, 0]);
+    for (let i = 0; i < 3; i++) {
+      const a = (i * 2 * Math.PI) / 3;
+      add(new T.BoxGeometry(0.75, 0.5, 0.03), 0xe8d9a0, [Math.cos(a) * 0.4, 0, Math.sin(a) * 0.4], [0, -a, 0]);
+    }
+  } else if (kind === "sal") {
+    add(new T.SphereGeometry(0.25, 12, 8), 0x8a6b3a, [0, -0.1, 0]);
+    for (let i = 0; i < 5; i++)
+      add(new T.BoxGeometry(1.3, 0.025, 0.2), 0xe0a458, [0, 0.15, 0], [0, (i * 2 * Math.PI) / 5, 0.18]);
+  } else {
+    add(new T.SphereGeometry(0.2, 10, 8), 0x3b2a1a, [0, -0.5, 0]);
+    add(new T.ConeGeometry(0.9, 1.2, 18, 1, true), 0xffffff, [0, 0.1, 0], [Math.PI, 0, 0], 0.6);
+  }
+  return g;
+}
+
+SIMS["wind-seeds"] = {
+  title: "Seeds on the wind",
+  run(S) {
+    const { T, scene, camera } = S,
+      SPEEDUP = 2,
+      seeds = ECO_SEEDS.map((d, i) => {
+        const body = ecoSeed(T, d.kind),
+          trail = new T.Line(
+            new T.BufferGeometry().setAttribute("position", new T.BufferAttribute(new Float32Array(900 * 3), 3)),
+            new T.LineBasicMaterial({ color: new T.Color(d.color) }),
+          );
+        body.scale.setScalar(2.2);
+        trail.frustumCulled = false;
+        scene.add(body, trail);
+        return {
+          ...d,
+          body,
+          trail,
+          label: S.label(d.name, [0, 0, 0], 3.2),
+          x: 0,
+          y: 0,
+          vx: 0,
+          vy: 0,
+          n: 0,
+          t: 0,
+          off: i * 1.6,
+        };
+      }),
+      tree = new T.Group(),
+      trunk = new T.Mesh(new T.CylinderGeometry(0.3, 0.5, 1, 10), lifeMat(T, 0x6b4a2b)),
+      crown = new T.Mesh(new T.SphereGeometry(1, 14, 10), lifeMat(T, 0x3f8f3a)),
+      ground = new T.Mesh(new T.BoxGeometry(60, 1, 6), lifeMat(T, 0x4d7a3a)),
+      windArrow = ecoArrow(T, 0x9fd8ff, 0.18);
+    let height = 4,
+      wind = 2,
+      time = 0,
+      showNumbers = false;
+    tree.add(trunk, crown);
+    ground.position.set(14, -0.5, 0);
+    scene.add(tree, ground, windArrow);
+    S.ambient.intensity = 1.4;
+    S.orbit.target.set(14, 5, 0);
+    camera.position.set(14, 6, 31);
+    S.orbit.minDistance = 16;
+    S.orbit.maxDistance = 45;
+    S.orbit.minAzimuthAngle = -0.5;
+    S.orbit.maxAzimuthAngle = 0.5;
+    S.orbit.maxPolarAngle = 1.6;
+    for (const m of [10, 20, 30]) {
+      const tick = new T.Mesh(new T.BoxGeometry(0.15, 1.2, 0.15), lifeMat(T, 0xffffff));
+      tick.position.set(m, 0.2, 3.1);
+      scene.add(tick);
+      S.label(`${m} m`, [m, -2.2, 3.1], 2.4);
+    }
+    const windLabel = S.label("", [8, 15, 0], 2.6),
+      drop = () => {
+        time = 0;
+        trunk.scale.set(1, height, 1);
+        trunk.position.set(-1.6, height / 2, 0);
+        crown.scale.set(3.2, 2.2, 3.2);
+        crown.position.set(1.2, height + 0.4, 0);
+        for (const s of seeds) Object.assign(s, { x: s.off, y: height, vx: 0, vy: 0, n: 0, t: 0, landed: false });
+        windArrow.userData.aim(new T.Vector3(1, 13, 0), new T.Vector3(1 + 2.4 * wind + 0.4, 13, 0), 0, 0);
+        windLabel.userData.set(`Wind ${+wind.toFixed(1)} m/s →`);
+        S.say("All four seeds are let go together. Which stays in the air longest, and so is carried farthest?");
+      },
+      move = (s, dt) => {
+        const tauV = Math.max(0.12, s.fall / 9.8),
+          gust = wind * (1 + 0.3 * Math.sin(time * 0.9));
+        s.vy += ((-s.fall - s.vy) / tauV) * dt;
+        s.vx += ((gust - s.vx) / (tauV * 1.3)) * dt;
+        s.x += s.vx * dt;
+        s.y += s.vy * dt;
+        s.t += dt;
+        if (s.y <= 0.4) {
+          s.y = 0.4;
+          s.landed = true;
+        }
+        if (s.n < 899) {
+          const p = s.trail.geometry.attributes.position;
+          p.setXYZ(s.n++, s.x, s.y, 0);
+          p.needsUpdate = true;
+          s.trail.geometry.setDrawRange(0, s.n);
+        }
+      },
+      show = () => {
+        for (const [i, s] of seeds.entries()) {
+          s.body.position.set(s.x, s.y, 0);
+          s.body.rotation.y = s.landed ? s.body.rotation.y : time * s.spin;
+          s.body.rotation.z = s.kind === "madar" && !s.landed ? Math.sin(time * 3) * 0.25 : 0;
+          s.label.position.set(s.x + 2.5, s.y + 3 + i * 2.4, 0);
+        }
+        if (seeds.every((s) => s.landed)) {
+          const order = [...seeds].sort((a, b) => b.x - a.x);
+          S.say(
+            "Landed: " +
+              order
+                .map((s) => `${s.name} ${Math.round(s.x - s.off)} m${showNumbers ? ` in ${Math.round(s.t)} s` : ""}`)
+                .join(", ") +
+              ". Seeds that fall slowly stay up longer, so the wind carries them farther. Seeds are drawn much bigger than real, and the air is simplified.",
+          );
+        }
+      };
+    S.slider("Tree height", [2, 6, 4, 0.5], " m", (v) => ((height = v), drop(), S.calm && finish()));
+    S.slider("Wind", [0, 3, 2, 0.25], " m/s", (v) => ((wind = v), drop(), S.calm && finish()));
+    S.buttons([["Drop again", () => (drop(), S.calm && finish())]]);
+    S.toggle("Show fall times", false, (on) => ((showNumbers = on), show()));
+    function finish() {
+      while (!seeds.every((s) => s.landed) && time < 300) {
+        time += 0.05;
+        for (const s of seeds) if (!s.landed) move(s, 0.05);
+      }
+      show();
+    }
+    S.frame((dt) => {
+      if (S.calm) return;
+      const k = Math.min(dt, 0.05) * SPEEDUP,
+        n = Math.ceil(k / 0.03);
+      for (let i = 0; i < n; i++) {
+        time += k / n;
+        for (const s of seeds) if (!s.landed) move(s, k / n);
+      }
+      show();
+    });
+    S.calm ? finish() : show();
+  },
+};
+
+SIMS["sun-shade-fan"] = {
+  title: "Sun, shade and fan: why water climbs",
+  run(S) {
+    const { T, scene, camera } = S,
+      H = 3.6, // stem length
+      sides = [-2.2, 2.2],
+      branches = [],
+      sphere = new T.SphereGeometry(1, 12, 8),
+      stemMat = lifeMat(T, 0x7bbf5a, 0.4, { depthWrite: false }),
+      dyeMat = lifeMat(T, 0xe03a4a, 0.95),
+      glassMat = lifeMat(T, 0xcfe8ff, 0.18, { depthWrite: false }),
+      beadN = 14,
+      beadGeo = new T.BufferGeometry(),
+      beadPos = new Float32Array(2 * beadN * 3),
+      beads = new T.Points(beadGeo, new T.PointsMaterial({ color: 0xffffff, size: 0.2, depthTest: false })),
+      vapN = 40,
+      vapGeo = new T.BufferGeometry(),
+      vapPos = new Float32Array(vapN * 3),
+      vapour = new T.Points(
+        vapGeo,
+        new T.PointsMaterial({ color: 0xe8f4ff, size: 0.2, transparent: true, opacity: 0.8 }),
+      ),
+      windN = 36,
+      windGeo = new T.BufferGeometry(),
+      windPos = new Float32Array(windN * 3),
+      windDots = new T.Points(
+        windGeo,
+        new T.PointsMaterial({ color: 0x9fd8ff, size: 0.14, transparent: true, opacity: 0.8 }),
+      ),
+      sunBall = new T.Mesh(new T.SphereGeometry(0.6, 20, 12), new T.MeshBasicMaterial({ color: 0xffc83d })),
+      fan = new T.Group(),
+      mistN = 30,
+      mistGeo = new T.BufferGeometry(),
+      mistPos = new Float32Array(mistN * 3),
+      mist = new T.Points(
+        mistGeo,
+        new T.PointsMaterial({ color: 0x9fc4e8, size: 0.35, transparent: true, opacity: 0.45 }),
+      );
+    let sun = 0.5,
+      breeze = 0.2,
+      damp = 0.3,
+      chain = false,
+      spin = 0;
+    S.ambient.intensity = 1.4;
+    S.orbit.target.set(1.4, 2.7, 0);
+    camera.position.set(1.4, 3.8, 10);
+    S.orbit.minDistance = 6;
+    S.orbit.maxDistance = 16;
+    for (const [i, x] of sides.entries()) {
+      const g = new T.Group(),
+        leafy = i === 0,
+        glass = new T.Mesh(new T.CylinderGeometry(0.9, 0.8, 1.6, 20, 1, true), glassMat),
+        water = new T.Mesh(
+          new T.CylinderGeometry(0.85, 0.78, 1.5, 20),
+          lifeMat(T, 0xd84a4a, 0.6, { emissive: 0x801818, emissiveIntensity: 0.7 }),
+        ),
+        stem = new T.Mesh(new T.CylinderGeometry(0.09, 0.11, H, 10), stemMat),
+        dye = new T.Mesh(new T.CylinderGeometry(0.06, 0.07, 1, 8), dyeMat),
+        leaves = [];
+      glass.position.y = 0.8;
+      water.position.y = 0.75;
+      stem.position.y = H / 2 + 0.2;
+      dye.visible = false;
+      g.add(glass, water, stem, dye);
+      // eight leaves up the stem on the leafy branch; the bare one has only little stubs where they were
+      for (let k = 0; k < 8; k++) {
+        const y = 1.2 + (k * (H - 1.3)) / 7,
+          side = k % 2 ? 1 : -1,
+          leaf = new T.Mesh(sphere, lifeMat(T, 0x3f9a3a, 1, { emissive: 0xd84a4a, emissiveIntensity: 0 }));
+        if (leafy) {
+          leaf.scale.set(0.55, 0.05, 0.25);
+          leaf.position.set(side * 0.5, y, 0);
+          leaf.rotation.z = side * 0.35;
+          g.add(leaf);
+          leaves.push({ mesh: leaf, y: (y - 0.2) / H });
+        } else {
+          const stub = new T.Mesh(sphere, lifeMat(T, 0x7bbf5a));
+          stub.scale.set(0.12, 0.03, 0.03);
+          stub.position.set(side * 0.1, y, 0);
+          g.add(stub);
+        }
+      }
+      g.position.x = x;
+      scene.add(g);
+      branches.push({ g, water, dye, leaves, front: 0, level: 1, leafy, rate: 0 });
+      S.label(leafy ? "Leafy branch" : "Bare branch", [x, -0.7, 0.5], 0.7);
+    }
+    S.label("Red water", [-0.1, 0.6, 1.2], 0.55);
+    // the Sun and the fan
+    sunBall.position.set(-1.5, 6.4, -1);
+    fan.position.set(5.4, 3, 0);
+    fan.add(lifeMesh(T, sphere, lifeMat(T, 0x555a66), [0, 0, 0], [0.2, 0.2, 0.2]));
+    for (let i = 0; i < 3; i++) {
+      const blade = lifeMesh(T, sphere, lifeMat(T, 0xb8c0d0), [0, 0.6, 0], [0.06, 0.55, 0.25]);
+      const arm = new T.Group();
+      arm.add(blade);
+      arm.rotation.x = (i * 2 * Math.PI) / 3;
+      fan.add(arm);
+    }
+    fan.add(lifeMesh(T, new T.CylinderGeometry(0.06, 0.06, 2.6, 8), lifeMat(T, 0x555a66), [0.1, -1.4, 0]));
+    scene.add(sunBall, fan);
+    S.label("Sun", [-1.5, 7.3, -1], 0.8);
+    S.label("Fan", [5.4, 4.6, 0], 0.8);
+    for (const [geo, arr] of [
+      [beadGeo, beadPos],
+      [vapGeo, vapPos],
+      [windGeo, windPos],
+      [mistGeo, mistPos],
+    ]) {
+      geo.setAttribute("position", new T.BufferAttribute(arr, 3));
+    }
+    for (const o of [beads, vapour, windDots, mist]) {
+      o.frustumCulled = false;
+      o.renderOrder = 5;
+      scene.add(o);
+    }
+    for (let k = 0; k < mistN; k++)
+      mistPos.set([-4 + ((k * 0.618) % 1) * 11, 0.8 + ((k * 0.37) % 1) * 5.5, -1.5 - ((k * 0.13) % 1) * 2], k * 3);
+    mistGeo.attributes.position.needsUpdate = true;
+    const base = () => (0.1 + 0.6 * sun + 0.5 * breeze) * (1 - 0.8 * damp),
+      advance = (dt) => {
+        const r = base();
+        branches.forEach((b) => {
+          b.rate = b.leafy ? r : r * 0.1;
+          b.front = Math.min(1, b.front + b.rate * 0.25 * dt);
+          b.level = Math.max(0.2, b.level - b.rate * 0.012 * dt);
+        });
+      },
+      sync = () => {
+        for (const b of branches) {
+          b.dye.visible = b.front > 0.01;
+          b.dye.scale.y = Math.max(b.front * H, 0.01);
+          b.dye.position.y = 0.2 + (b.front * H) / 2;
+          b.water.scale.y = b.level;
+          b.water.position.y = 0.05 + (1.5 * b.level) / 2;
+          for (const lf of b.leaves) lf.mesh.material.emissiveIntensity = b.front >= lf.y ? 0.45 : 0;
+        }
+        sunBall.scale.setScalar(0.5 + sun * 1.1);
+        mist.material.opacity = 0.15 + 0.6 * damp;
+        stemMat.opacity = chain ? 0.12 : 0.4;
+        beads.visible = chain;
+        const r = base();
+        S.say(
+          (r < 0.14
+            ? "Dim, still, damp air: only a little vapour leaves, so the red water climbs slowly."
+            : r > 0.55
+              ? "Bright, windy or dry air: a lot of vapour leaves the leaves, so the red water climbs fast."
+              : "Leaves let water out as vapour. That pulls red water up the stem behind it.") +
+            (chain ? " Water pieces hold hands in a chain, so the pull passes all the way down." : "") +
+            " The leafy branch drinks far more than the bare one. Sped up; the numbers are made up.",
+        );
+      },
+      reset = () => {
+        branches.forEach((b) => Object.assign(b, { front: 0, level: 1 }));
+        if (S.calm) advance(40);
+        sync();
+        if (S.calm) particles(0);
+      };
+    const particles = (t) => {
+      const r = base();
+      branches.forEach((b, bi) => {
+        for (let k = 0; k < beadN; k++) {
+          const u = (k / beadN + t * b.rate * 0.35) % 1;
+          beadPos.set([sides[bi] + Math.sin(k) * 0.02, 0.3 + u * H, 0.12], (bi * beadN + k) * 3);
+        }
+      });
+      beadGeo.attributes.position.needsUpdate = true;
+      for (let k = 0; k < vapN; k++) {
+        const u = (k / vapN + t * 0.3) % 1,
+          leafy = k < vapN * 0.9,
+          shown = leafy ? k < Math.round(vapN * 0.9 * Math.min(1, r / 0.8)) : k < vapN * 0.9 + Math.min(4, r * 6);
+        vapPos.set(
+          shown
+            ? [
+                (leafy ? -2.2 : 2.2) + Math.sin(k * 7) * 0.9 + u * 0.4,
+                (leafy ? 1.3 : 2.4) + ((k * 0.37) % 1) * 2.4 + u * 1.1,
+                0.3,
+              ]
+            : [0, -50, 0],
+          k * 3,
+        );
+      }
+      vapGeo.attributes.position.needsUpdate = true;
+      for (let k = 0; k < windN; k++) {
+        const u = (k / windN + t * (0.15 + breeze * 0.5)) % 1;
+        windPos.set(k < breeze * windN ? [4.6 - u * 9.5, 1.2 + ((k * 0.37) % 1) * 3.2, 0.5] : [0, -50, 0], k * 3);
+      }
+      windGeo.attributes.position.needsUpdate = true;
+    };
+    S.frame((dt, t) => {
+      if (S.calm) return;
+      advance(dt);
+      sync();
+      spin += dt * (breeze * 14);
+      fan.rotation.x = spin;
+      particles(t);
+    });
+    S.slider("Sunlight", [0, 1, 0.5, 0.05], "", (v) => ((sun = v), reset()));
+    S.slider("Wind from the fan", [0, 1, 0.2, 0.05], "", (v) => ((breeze = v), reset()));
+    S.slider("Damp air", [0, 1, 0.3, 0.05], "", (v) => ((damp = v), reset()));
+    S.buttons([["Start the dye again", reset]]);
+    S.toggle("Look inside the stems", false, (on) => ((chain = on), sync()));
+    particles(0);
+  },
+};
+
+// how well each colour of light turns a shoot: the tip's light sensors use blue light most, and red hardly at all
+const ECO_LIGHTS = [
+  ["White light", 0xfff2c0, 1],
+  ["Blue light", 0x4a7bff, 1],
+  ["Red light", 0xff4a4a, 0.1],
+];
+
+SIMS["shoot-to-light"] = {
+  title: "Why a shoot turns to the window",
+  run(S) {
+    const { T, scene, camera } = S,
+      N = 28,
+      SEG = 0.12,
+      ZONE = [4, 22], // the part of the shoot that can bend: below the tip
+      kappa = new Array(N).fill(0),
+      base = [0, 0.95, 0],
+      stemMat = lifeMat(T, 0xa8d46f),
+      stem = new T.Mesh(new T.BufferGeometry(), stemMat),
+      tip = new T.Group(),
+      cap = new T.Mesh(new T.ConeGeometry(0.28, 0.45, 10), lifeMat(T, 0x8a5a3a)),
+      lamp = new T.Mesh(new T.SphereGeometry(0.45, 20, 12), new T.MeshBasicMaterial({ color: 0xfff2c0 })),
+      rays = [0, 1, 2].map(() => ecoArrow(T, 0xfff2c0, 0.04)),
+      dotN = 70,
+      dotGeo = new T.BufferGeometry(),
+      dotPos = new Float32Array(dotN * 3),
+      dots = new T.Points(dotGeo, new T.PointsMaterial({ color: 0xff8a3d, size: 0.26, depthTest: false }));
+    let alpha = 55,
+      light = 0,
+      covered = false,
+      showDots = true,
+      said = "",
+      shape = null;
+    S.ambient.intensity = 1.3;
+    S.orbit.target.set(0, 2.4, 0);
+    camera.position.set(0, 3.4, 10);
+    S.orbit.minDistance = 6;
+    S.orbit.maxDistance = 15;
+    S.orbit.minAzimuthAngle = -0.8;
+    S.orbit.maxAzimuthAngle = 0.8;
+    const cup = new T.Mesh(
+        new T.CylinderGeometry(0.75, 0.6, 0.95, 20, 1, true),
+        lifeMat(T, 0xe8eef8, 0.35, { side: T.DoubleSide, depthWrite: false }),
+      ),
+      soil = new T.Mesh(new T.CylinderGeometry(0.72, 0.72, 0.1, 20), lifeMat(T, 0x6b4426));
+    cup.position.y = 0.48;
+    soil.position.y = 0.92;
+    tip.add(lifeMesh(T, new T.SphereGeometry(1, 12, 8), lifeMat(T, 0xd9e86a), [0, 0.05, 0], [0.13, 0.17, 0.13]));
+    cap.position.y = 0.3;
+    tip.add(cap);
+    dotGeo.setAttribute("position", new T.BufferAttribute(dotPos, 3));
+    dots.frustumCulled = false;
+    dots.renderOrder = 5;
+    scene.add(cup, soil, stem, tip, lamp, dots, ...rays);
+    const lampName = S.label("Light", [0, 0, 0], 0.8),
+      tipName = S.label("Growing tip", [0, 0, 0], 0.7),
+      theta = (i) => kappa.slice(0, i).reduce((a, b) => a + b, 0),
+      points = () => {
+        const p = [[...base]];
+        let a = 0;
+        for (let i = 0; i < N; i++) {
+          a += kappa[i];
+          const q = p[i];
+          p.push([q[0] + Math.sin(a) * SEG, q[1] + Math.cos(a) * SEG, 0]);
+        }
+        return p;
+      },
+      sensing = () => (covered ? 0 : ECO_LIGHTS[light][2] * Math.sin((alpha * Math.PI) / 180 - theta(N))),
+      step = (dt) => {
+        const s = sensing();
+        for (let i = ZONE[0]; i < ZONE[1]; i++) kappa[i] += (0.6 * s * dt) / (ZONE[1] - ZONE[0]);
+      },
+      pose = (t) => {
+        const p = points(),
+          a = theta(N),
+          rad = (alpha * Math.PI) / 180,
+          lampAt = [5.2 * Math.sin(rad), 1.4 + 5.2 * Math.cos(rad), 0],
+          raw = Math.sin(rad - a),
+          strength = Math.min(1, Math.abs(covered ? 0 : ECO_LIGHTS[light][2] * raw) * 1.4),
+          share = 0.5 + 0.42 * strength,
+          shady = raw >= 0 ? -1 : 1;
+        const sig = kappa.reduce((x, k, i) => x + k * (i + 1), 0);
+        if (sig !== shape) {
+          shape = sig;
+          stem.geometry.dispose();
+          stem.geometry = new T.TubeGeometry(new T.CatmullRomCurve3(p.map((q) => new T.Vector3(...q))), 40, 0.085, 8);
+        }
+        tip.position.set(...p[N]);
+        tip.rotation.z = -a;
+        cap.visible = covered;
+        tipName.position.set(p[N][0] + 1.3 * (a > 0 ? -1 : 1), p[N][1] + 0.5, 0);
+        lamp.position.set(...lampAt);
+        lamp.material.color.setHex(ECO_LIGHTS[light][1]);
+        lampName.position.set(lampAt[0], lampAt[1] + 0.9, 0);
+        rays.forEach((r, i) => {
+          r.userData.aim(
+            new T.Vector3(lampAt[0] + (i - 1) * 0.5, lampAt[1] + (i - 1) * 0.3, 0),
+            new T.Vector3(p[N][0] * 0.6 + (i - 1) * 0.2, p[N][1] - 0.2 + (i - 1) * 0.5, 0),
+            0.6,
+            0.6,
+          );
+          r.children.forEach(
+            (c) => (c.material.color.setHex(ECO_LIGHTS[light][1]), c.material.emissive.setHex(ECO_LIGHTS[light][1])),
+          );
+        });
+        dots.visible = showDots;
+        for (let k = 0; k < dotN; k++) {
+          const s = 0.12 + 0.72 * ((k * 0.618) % 1),
+            f = s * N,
+            i = Math.min(Math.floor(f), N - 1),
+            q = p[i],
+            r = p[i + 1],
+            u = f - i,
+            th = theta(i + 1),
+            side = k / dotN < share ? shady : -shady,
+            off = 0.14 + 0.03 * Math.sin(t * 2 + k);
+          dotPos.set(
+            [
+              q[0] + (r[0] - q[0]) * u + Math.cos(th) * off * side,
+              q[1] + (r[1] - q[1]) * u - Math.sin(th) * off * side,
+              0.05 + 0.05 * Math.sin(k),
+            ],
+            k * 3,
+          );
+        }
+        dotGeo.attributes.position.needsUpdate = true;
+        const key = covered ? "cover" : ECO_LIGHTS[light][2] < 0.5 ? "red" : strength > 0.12 ? "bend" : "done",
+          line = {
+            cover:
+              "The tip is covered, so the shoot does not bend. The tip is what senses the light; the bending happens lower down.",
+            red: "Red light hardly turns the shoot. The tip's light sensors use blue light most.",
+            bend: "The orange dots (growth signal) gather on the shady side. That side grows faster, so the shoot bends towards the light.",
+            done: "The tip now faces the light, so both sides grow the same. The shoot stops bending.",
+          }[key];
+        if (key !== said) {
+          said = key;
+          S.say(`${line} The shoot cannot see. This is sped up about a thousand times; a real bend takes hours.`);
+        }
+      },
+      settle = () => {
+        for (let i = 0; i < 900; i++) step(0.02);
+        pose(0);
+      },
+      mark = (list, on) =>
+        list.forEach((b, i) => (b.textContent = (i === on ? "✓ " : "") + b.textContent.replace("✓ ", ""))),
+      lightBtns = lifeButtons(
+        S,
+        ECO_LIGHTS.map(([name], i) => [name, () => ((light = i), mark(lightBtns, i), S.calm && settle(), pose(0))]),
+      );
+    mark(lightBtns, 0);
+    S.slider("Light angle", [-80, 80, 55, 5], "°", (v) => ((alpha = v), S.calm && settle(), pose(0)));
+    S.toggle("Cover the tip", false, (on) => ((covered = on), S.calm && settle(), pose(0)));
+    S.buttons([
+      [
+        "Turn the cup around",
+        () => {
+          for (let i = 0; i < N; i++) kappa[i] = -kappa[i];
+          S.calm && settle();
+          pose(0);
+        },
+      ],
+    ]);
+    S.toggle("Show growth-signal dots", true, (on) => ((showDots = on), pose(0)));
+    S.frame((dt, t) => {
+      if (!S.calm) step(dt);
+      pose(t);
+    });
+    S.calm ? settle() : pose(0);
+  },
+};
+
+const ECO_FOLD = 1.35; // how far a leaflet folds up at most (radians)
+const ECO_DROOP = 0.9; // how far the whole leaf drops at most
+// where a fold is, a moment after a touch: opens fast, stays folded, then slowly opens again (0 to 1)
+const ecoFold = (tl, now, hold) => {
+  const u = now - tl.arrive;
+  const f = u < 0 ? 0 : u < 0.35 ? u / 0.35 : u < hold ? 1 : u < hold + 6 ? 1 - (u - hold) / 6 : 0;
+  return Math.max(f * tl.amt, now < tl.floorUntil ? tl.floor : 0);
+};
+
+SIMS["touch-me-not"] = {
+  title: "Touch-me-not folds",
+  run(S) {
+    const { T, scene, camera } = S,
+      PIN = [0.7, 0.25, -0.25, -0.7], // the four branches of the leaf: their angles
+      PAIRS = 9,
+      LEN_PET = 2.5, // the stalk, drawn length
+      SPEED = 2.4, // how fast the signal travels in the drawing
+      leaf = new T.Group(),
+      hand = new T.Group(),
+      leafMat = lifeMat(T, 0x3f9a3a, 1, { side: T.DoubleSide }),
+      stalkMat = lifeMat(T, 0x7a9a4a),
+      leaflets = [],
+      newTl = () => ({ arrive: -100, amt: 0, floor: 0, floorUntil: 0 }),
+      droop = newTl(),
+      joint = new T.Group(),
+      cellsUp = [],
+      cellsDown = [],
+      hinge = new T.Group(),
+      signal = new T.Mesh(new T.SphereGeometry(0.2, 12, 8), new T.MeshBasicMaterial({ color: 0xffe14d })),
+      dropN = 16,
+      dropGeo = new T.BufferGeometry(),
+      dropPos = new Float32Array(dropN * 3),
+      drops = new T.Points(dropGeo, new T.PointsMaterial({ color: 0x8fd8ff, size: 0.14, depthTest: false }));
+    let now = 0,
+      strength = 0.7,
+      habit = 1,
+      slow = false,
+      inside = false,
+      demoDone = false;
+    const hold = S.calm ? 1e9 : 3.5;
+    S.ambient.intensity = 1.35;
+    S.orbit.target.set(0.3, 1.2, 0);
+    camera.position.set(0.3, 2.4, 9.5);
+    S.orbit.minDistance = 5;
+    S.orbit.maxDistance = 14;
+    S.orbit.minAzimuthAngle = -0.8;
+    S.orbit.maxAzimuthAngle = 0.8;
+    // the plant: a stem, a stalk that bends at its base joint, and four branches with leaflets in pairs
+    const stem = lifeMesh(T, new T.CylinderGeometry(0.13, 0.17, 2.4, 10), lifeMat(T, 0x6a8a3a), [-2.6, -1.0, 0]),
+      pot = lifeMesh(T, new T.CylinderGeometry(0.9, 0.7, 0.8, 16), lifeMat(T, 0xb5683a), [-2.6, -2.4, 0]);
+    leaf.position.set(-2.6, 0.2, 0);
+    leaf.add(
+      plantTube(
+        T,
+        [
+          [0, 0, 0],
+          [0.5, 0.9, 0],
+          [1.3, 1.5, 0],
+          [1.9, 1.6, 0],
+        ],
+        0.07,
+        stalkMat,
+        16,
+      ),
+    );
+    hand.position.set(1.9, 1.6, 0);
+    leaf.add(hand);
+    PIN.forEach((phi, p) => {
+      const pin = new T.Group();
+      pin.rotation.z = phi;
+      pin.add(
+        plantTube(
+          T,
+          [
+            [0, 0, 0],
+            [1.0, 0, 0],
+            [1.75, 0, 0],
+          ],
+          0.03,
+          stalkMat,
+          6,
+        ),
+      );
+      for (let k = 0; k < PAIRS; k++) {
+        const ls = 0.15 + k * 0.17,
+          size = 0.44 - k * 0.018;
+        for (const side of [1, -1]) {
+          const fold = new T.Group(),
+            blade = lifeMesh(
+              T,
+              new T.SphereGeometry(1, 10, 6),
+              leafMat,
+              [0, (side * size) / 2, 0],
+              [0.065, size / 2, 0.015],
+            );
+          fold.position.set(ls, 0, 0);
+          fold.add(blade);
+          pin.add(fold);
+          leaflets.push({ fold, side, p, ls, tl: newTl() });
+        }
+      }
+      hand.add(pin);
+    });
+    // a fingertip above the tip of the leaf: bigger for a harder touch
+    const finger = lifeMesh(T, new T.SphereGeometry(1, 14, 10), lifeMat(T, 0xe0a070), [0.8, 3.5, 0.1]);
+    scene.add(leaf, stem, pot, finger);
+    // the close-up of one joint: cells on the top and the bottom; when the bottom cells let their water go, the joint bends down
+    joint.position.set(0.3, 2, 0);
+    joint.scale.setScalar(1.35);
+    joint.add(lifeMesh(T, new T.CylinderGeometry(0.17, 0.17, 1.9, 12), stalkMat, [-1.4, 0, 0], [1, 1, 1]));
+    joint.children[0].rotation.z = Math.PI / 2;
+    hinge.position.set(0.5, 0, 0);
+    const right = lifeMesh(T, new T.CylinderGeometry(0.17, 0.17, 2, 12), stalkMat, [1, 0, 0]);
+    right.rotation.z = Math.PI / 2;
+    hinge.add(right);
+    for (let i = 0; i < 4; i++) {
+      const x = -0.3 + i * 0.27;
+      const up = lifeMesh(T, new T.SphereGeometry(0.17, 10, 8), lifeMat(T, 0x5bbf4a), [x, 0.2, 0.0]),
+        down = lifeMesh(T, new T.SphereGeometry(0.17, 10, 8), lifeMat(T, 0x58b7e0), [x, -0.2, 0.0]);
+      joint.add(up, down);
+      cellsUp.push(up);
+      cellsDown.push(down);
+    }
+    joint.add(hinge, signal);
+    dropGeo.setAttribute("position", new T.BufferAttribute(dropPos, 3));
+    drops.frustumCulled = false;
+    drops.renderOrder = 5;
+    joint.add(drops);
+    scene.add(joint);
+    const names = [
+        S.label("Touch-me-not (lajvanti)", [0.5, 4.6, 0], 0.7),
+        S.label("Joint", [1, 3.1, 0], 0.7),
+        S.label("Top cells stay full", [0.4, 2.8, 0], 0.55),
+        S.label("Bottom cells lose water", [0.4, 0.8, 0], 0.55),
+        S.label("Signal", [-1.3, 2.7, 0], 0.6),
+      ],
+      pose = () => {
+        const f = ecoFold(droop, now, hold);
+        for (const l of leaflets) l.fold.rotation.x = l.side * ecoFold(l.tl, now, hold) * ECO_FOLD;
+        leaf.rotation.z = -f * ECO_DROOP;
+        // the close-up follows the leaf's base joint
+        hinge.rotation.z = -f * 0.8;
+        cellsDown.forEach((c) => (c.scale.set(1, 1 - 0.55 * f, 1), (c.position.y = -0.2 + 0.07 * f)));
+        const u = now - droop.start;
+        signal.visible = inside && u >= 0 && u < droop.arrive - droop.start + 0.3;
+        signal.position.set(
+          -2.3 + 1.9 * Math.min(1, Math.max(0, u / Math.max(droop.arrive - droop.start, 0.01))),
+          0,
+          0,
+        );
+        for (let k = 0; k < dropN; k++) {
+          const w = (k / dropN + now * 0.5) % 1;
+          dropPos.set(f > 0.05 && f < 0.98 ? [-0.3 + (k % 4) * 0.27, -0.35 - w * 0.8, 0] : [0, -50, 0], k * 3);
+        }
+        dropGeo.attributes.position.needsUpdate = true;
+        joint.visible = inside;
+        leaf.visible = stem.visible = pot.visible = finger.visible = !inside;
+        names.forEach((n, i) => (n.visible = inside ? i > 0 : i === 0));
+      },
+      touchAt = (where) => {
+        if (strength < 0.15)
+          return S.say(
+            "That touch is too gentle: nothing happens. A touch has to be strong enough to start the signal.",
+          );
+        const amt = Math.min(1, Math.max(0.4, (strength - 0.15) / 0.5)) * habit,
+          ls0 = where === "tip" ? 0.15 + (PAIRS - 1) * 0.17 : 0;
+        const arm = (tl, arrive) => {
+          Object.assign(tl, { floor: ecoFold(tl, now, hold), floorUntil: arrive + 0.35, arrive, amt });
+          if (S.calm) tl.arrive = now - 1;
+        };
+        for (const l of leaflets) {
+          const dist = where === "tip" ? (l.p === 0 ? Math.abs(l.ls - ls0) : ls0 + l.ls) : LEN_PET + l.ls;
+          arm(l.tl, now + dist / SPEED);
+        }
+        const dd = where === "tip" ? ls0 + LEN_PET : 0;
+        arm(droop, now + dd / SPEED);
+        droop.start = now;
+        habit *= 0.55;
+        const gentle = habit < 0.35;
+        S.say(
+          (where === "tip"
+            ? "A touch at the tip starts a tiny electric signal. It runs down the stalk, and the leaflets fold one after another."
+            : "A touch near the stem starts the signal there. The whole leaf drops first, and the leaflets fold as the signal reaches them.") +
+            (gentle
+              ? " After many touches she folds less, as if getting used to it."
+              : " Water leaves cells in the joints, and they bend.") +
+            " Does she feel it? Nobody knows; no one has shown that plants feel pain.",
+        );
+        if (S.calm) pose();
+      },
+      reopen = () => {
+        for (const tl of [droop, ...leaflets.map((l) => l.tl)]) Object.assign(tl, newTl());
+        habit = 1;
+        demoDone = false;
+        S.say("The leaf is open again. Touch it: where the signal starts decides what folds first.");
+        pose();
+      };
+    droop.start = -100;
+    S.slider(
+      "How hard to touch",
+      [0, 1, 0.7, 0.05],
+      "",
+      (v) => ((strength = v), finger.scale.set(0.12 + 0.4 * v, 0.2 + 0.7 * v, 0.12 + 0.4 * v)),
+    );
+    S.buttons([
+      ["Touch a tip", () => touchAt("tip")],
+      ["Touch near the stem", () => touchAt("base")],
+    ]);
+    S.buttons([["Let her open again", reopen]]);
+    S.toggle("Slow motion", false, (on) => (slow = on));
+    S.toggle("Look inside a joint", false, (on) => {
+      inside = on;
+      S.orbit.target.set(...(on ? [1, 1.9, 0] : [0.3, 1.2, 0]));
+      camera.position.set(...(on ? [1, 2.3, 6.5] : [0.3, 2.4, 9.5]));
+      pose();
+    });
+    S.frame((dt) => {
+      if (S.calm) return;
+      const d = dt * (slow ? 0.2 : 1);
+      now += d;
+      habit = Math.min(1, habit + d * 0.04);
+      if (!demoDone && now > 1.2) {
+        demoDone = true; // the first moment: one touch, to show what happens
+        touchAt("tip");
+      }
+      pose();
+    });
+    S.say("Touch the leaf. A touch starts a tiny signal, and the leaflets fold. Try touching again and again.");
+    pose();
+  },
+};
+
+// the seven stages of a flowering plant's life, with the days at which a moong plant reaches each (a teaching frame: real days vary)
+const ECO_STAGES = [
+  {
+    name: "Germination",
+    from: 0,
+    say: "The moong seed drinks water and swells. A root grows down first, then a shoot pushes up.",
+  },
+  {
+    name: "Growth",
+    from: 5,
+    say: "The plant makes roots, a stem and new leaves. The leaves make food from light, air and water.",
+  },
+  { name: "Flowering", from: 32, say: "Yellow flowers open near the top. Flowers are the parts that make seeds." },
+  {
+    name: "Pollination",
+    from: 38,
+    say: "Pollen is carried to the female part of a flower. Bees visit and carry it; moong flowers can also do it by themselves.",
+  },
+  {
+    name: "Fertilisation",
+    from: 44,
+    say: "Inside a flower, a tiny male cell from the pollen joins an egg cell. It is too small to see here. The petals drop.",
+  },
+  {
+    name: "Fruit, seeds",
+    from: 47,
+    say: "A pod grows where each flower was, with seeds inside. A ripe pod turns dark.",
+  },
+  {
+    name: "Dispersal",
+    from: 62,
+    say: "The dry pods split and the seeds fall. A seed that finds soil and water can start a new plant.",
+  },
+];
+const ecoStep = (a, b, x) => Math.min(1, Math.max(0, (x - a) / (b - a)));
+
+SIMS["seed-to-seed"] = {
+  title: "A moong plant: seed to seed",
+  run(S) {
+    const { T, scene, camera } = S,
+      ball = new T.SphereGeometry(1, 12, 8),
+      stemUnit = new T.CylinderGeometry(1, 1, 1, 8).translate(0, 0.5, 0),
+      rootUnit = new T.CylinderGeometry(1, 1, 1, 6).translate(0, -0.5, 0),
+      green = lifeMat(T, 0x4f9a3a, 1, { side: T.DoubleSide }),
+      stem = new T.Mesh(stemUnit, lifeMat(T, 0x6aa84a)),
+      root = new T.Mesh(rootUnit, lifeMat(T, PLANT_ROOT)),
+      side = [0, 1, 2, 3].map((i) => {
+        const r = new T.Mesh(rootUnit, lifeMat(T, PLANT_ROOT));
+        r.position.set(0, -0.9 - i * 0.28, 0);
+        r.rotation.z = (i % 2 ? -1 : 1) * 1.15;
+        r.rotation.y = i * 0.7;
+        return r;
+      }),
+      seed = lifeMesh(T, ball, lifeMat(T, 0x8fb04a), [0, -0.55, 0], [0.26, 0.17, 0.17]),
+      cotyl = [1, -1].map((s) => lifeMesh(T, ball, lifeMat(T, 0x7cb342, 1), [s * 0.14, 0.2, 0], [0.16, 0.04, 0.09])),
+      leaves = [0, 1, 2, 3, 4, 5].map((i) => {
+        const g = new T.Group(),
+          dir = i % 2 ? 1 : -1;
+        g.add(
+          plantTube(
+            T,
+            [
+              [0, 0, 0],
+              [dir * 0.2, 0.08, 0],
+              [dir * 0.38, 0.1, 0],
+            ],
+            0.015,
+            lifeMat(T, 0x6aa84a),
+            6,
+          ),
+        );
+        for (const [x, y, z, sx, sy] of [
+          [0.55, 0.12, 0, 0.2, 0.15],
+          [0.42, 0.1, 0.2, 0.15, 0.12],
+          [0.42, 0.1, -0.2, 0.15, 0.12],
+        ])
+          g.add(lifeMesh(T, ball, green, [dir * x, y, z], [sx, 0.02, sy]));
+        g.userData = { dir, born: 8 + i * 4 };
+        scene.add(g);
+        return g;
+      }),
+      flowers = [0, 1, 2, 3, 4].map(() => lifeMesh(T, ball, lifeMat(T, 0xf2d33b), [0, 0, 0], [0.1, 0.07, 0.07])),
+      pods = [0, 1, 2, 3, 4].map((i) => {
+        const pod = new T.Mesh(rootUnit, lifeMat(T, 0x6aa84f));
+        pod.userData.dir = i % 2 ? 1 : -1;
+        return pod;
+      }),
+      seeds = Array.from({ length: 10 }, (_, i) =>
+        lifeMesh(T, ball, lifeMat(T, 0x7fae3a), [0, 0, 0], [0.06, 0.05, 0.05]),
+      ),
+      bee = new T.Group(),
+      soil = new T.Mesh(new T.BoxGeometry(4.4, 2.4, 1.8), lifeMat(T, 0x9a6a3a, 0.5, { depthWrite: false })),
+      title = S.label("", [-0.6, 5.2, 0], 0.8),
+      stageNames = ECO_STAGES.map((s, i) => S.label(`${i + 1} ${s.name}`, [-3, 3.9 - i * 0.62, 0], 0.5));
+    let day = 22,
+      play = false;
+    soil.position.set(0, -1.2, 0);
+    bee.add(lifeMesh(T, ball, lifeMat(T, 0xf2c230), [0, 0, 0], [0.09, 0.06, 0.06]));
+    bee.add(lifeMesh(T, ball, lifeMat(T, 0x222222), [-0.03, 0, 0], [0.03, 0.065, 0.065]));
+    bee.add(lifeMesh(T, ball, lifeMat(T, 0xffffff, 0.6), [0, 0.07, 0.05], [0.06, 0.01, 0.05]));
+    stem.scale.set(0.07, 0, 0.07);
+    stem.position.set(0, -0.5, 0);
+    root.position.set(0, -0.55, 0);
+    scene.add(soil, stem, root, seed, bee, ...side, ...cotyl, ...flowers, ...pods, ...seeds);
+    S.ambient.intensity = 1.35;
+    S.orbit.target.set(-1, 1.4, 0);
+    camera.position.set(-1, 2.2, 8.6);
+    S.orbit.minDistance = 6;
+    S.orbit.maxDistance = 15;
+    S.orbit.minAzimuthAngle = -0.8;
+    S.orbit.maxAzimuthAngle = 0.8;
+    const stageOf = (d) => ECO_STAGES.reduce((a, s, i) => (d >= s.from ? i : a), 0),
+      topOf = (d) => (d < 2 ? 0 : d < 5 ? (d - 2) * 0.4 : 1.2 + 2.6 * ecoStep(5, 32, d)),
+      flowerAt = (i, top) => [(i % 2 ? 1 : -1) * 0.14, -0.5 + top - 0.1 - i * 0.14, 0.02 * i],
+      setDay = (d) => {
+        day = d;
+        const top = topOf(d),
+          dry = ecoStep(56, 66, d);
+        stem.scale.set(0.07, top, 0.07);
+        stem.visible = top > 0.01;
+        stem.material.color.setHex(new T.Color(0x6aa84a).lerp(new T.Color(0xa08a4a), dry).getHex());
+        root.scale.set(0.055, 0.05 + 1.6 * ecoStep(0.5, 22, d), 0.055);
+        root.visible = d >= 0.5;
+        side.forEach((r, i) => {
+          r.scale.set(0.035, 0.9 * ecoStep(7 + i * 2, 24 + i * 2, d), 0.035);
+          r.visible = r.scale.y > 0.02;
+        });
+        seed.scale.set(0.26 + 0.07 * ecoStep(0, 1, d) - 0.12 * ecoStep(8, 22, d), 0.17, 0.17);
+        seed.visible = d < 24;
+        cotyl.forEach((c, i) => {
+          c.visible = d >= 5 && d < 26;
+          c.scale.set(0.16 * (1 - ecoStep(16, 26, d)), 0.04, 0.09);
+          c.position.set((i ? -1 : 1) * 0.14, -0.5 + Math.min(top, 0.9) + 0.05, 0);
+        });
+        leaves.forEach((g, i) => {
+          const k = ecoStep(g.userData.born, g.userData.born + 5, d) * (1 - 0.5 * ecoStep(64, 70, d)),
+            y = -0.5 + 0.9 + i * 0.4;
+          g.visible = k > 0.01 && y < -0.5 + top + 0.2;
+          g.position.set(0, y, 0);
+          g.scale.setScalar(Math.max(k * 1.7, 0.01));
+          g.rotation.y = i * 1.4;
+        });
+        green.color.setHex(dry > 0 ? new T.Color(0x4f9a3a).lerp(new T.Color(0xb8a03a), dry).getHex() : 0x4f9a3a);
+        flowers.forEach((f, i) => {
+          const k = ecoStep(32 + i * 0.8, 36 + i * 0.8, d) * (1 - ecoStep(44, 48, d));
+          f.visible = k > 0.02;
+          f.position.set(...flowerAt(i, top));
+          f.scale.set(0.16 * k, 0.1 * k, 0.1 * k);
+        });
+        pods.forEach((p, i) => {
+          const len = 0.95 * ecoStep(46 + i * 0.5, 62, d),
+            at = flowerAt(i, top),
+            split = ecoStep(64, 68, d);
+          p.visible = len > 0.03 && d < 70.5;
+          p.position.set(...at);
+          p.rotation.z = p.userData.dir * (0.25 + 0.5 * split);
+          p.scale.set(0.07 + 0.03 * split, len, 0.07 - 0.03 * split);
+          p.material.color.setHex(new T.Color(0x6aa84f).lerp(new T.Color(0x3c2c20), ecoStep(54, 62, d)).getHex());
+        });
+        seeds.forEach((s, i) => {
+          const fall = ecoStep(64 + (i % 5) * 0.4, 70, d),
+            at = flowerAt(i % 5, top),
+            x = at[0] + (i % 2 ? 1 : -1) * (0.3 + (i % 5) * 0.28) * fall,
+            y = at[1] - 0.3 + (0.12 - (at[1] - 0.3)) * fall;
+          s.visible = d >= 64;
+          s.position.set(x, y, 0.1 * ((i % 3) - 1));
+        });
+        bee.visible = d >= 38 && d <= 44;
+        const st = stageOf(d);
+        title.userData.set(`Day ${Math.round(d)}: stage ${st + 1} of 7`);
+        title.position.x = -0.6;
+        stageNames.forEach((l, i) => l.userData.set(`${i === st ? "▶ " : ""}${i + 1} ${ECO_STAGES[i].name}`));
+        S.say(
+          `${ECO_STAGES[st].say} Seven stages are a way to learn; real plants are messier, and days change with weather.`,
+        );
+      },
+      slider = S.slider("Day", [0, 70, 22, 1], "", setDay),
+      go = S.buttons([
+        [
+          S.calm ? "Next week" : "Play",
+          (b) => {
+            if (S.calm) return slider.set(day >= 70 ? 0 : Math.min(70, day + 7));
+            play = !play;
+            if (play && day >= 70) slider.set(0);
+            b.textContent = play ? "Pause" : "Play";
+          },
+        ],
+        ["Start at day 0", () => ((play = false), (go[0].textContent = S.calm ? "Next week" : "Play"), slider.set(0))],
+      ]);
+    S.frame((dt, t) => {
+      if (S.calm) return;
+      if (play) {
+        slider.set(Math.min(70, day + dt * 4));
+        if (day >= 70) {
+          play = false;
+          go[0].textContent = "Play";
+        }
+      }
+      const top = topOf(day);
+      bee.position.set(0.5 * Math.cos(t * 2), -0.5 + top - 0.1 + 0.1 * Math.sin(t * 3), 0.4 * Math.sin(t * 2));
+    });
+    bee.position.set(0.3, -0.5 + topOf(day), 0.2);
   },
 };
 
@@ -20172,6 +24466,2205 @@ SIMS["balloon-and-hair"] = {
       if (dirty) draw();
       dirty = false;
     });
+  },
+};
+
+/* 3D scenes about forces, floating and falling (list: app/content/3d_sims/MASTER.md, batches 4, 5 and 9). Engine and
+   the way a scene is written: 12-sim-engine.js. The helpers `frc*` below are shared by the scenes in this file; the
+   text panels and colours come from 12-sims-mechanics.js (`mechText`, `mechMat`). Sizes in the pictures are drawn for
+   the screen, and each scene says so. */
+// a plain arrow made of a bar and a cone (a thin line would be too faint on a phone): set(x, y, z, direction x, y, length)
+const frcArrow = (S, color, parent = S.scene) => {
+  const { T } = S,
+    mat = new T.MeshBasicMaterial({ color }),
+    shaft = new T.Mesh(new T.CylinderGeometry(0.07, 0.07, 1, 8).translate(0, 0.5, 0), mat),
+    head = new T.Mesh(new T.ConeGeometry(0.22, 0.45, 12), mat),
+    g = new T.Group();
+  g.add(shaft, head);
+  g.visible = false;
+  parent.add(g);
+  return {
+    g,
+    set(x, y, z, dx, dy, len) {
+      g.visible = len > 0.1;
+      if (!g.visible) return;
+      g.position.set(x, y, z);
+      g.rotation.z = Math.atan2(dy, dx) - Math.PI / 2;
+      shaft.scale.y = Math.max(len - 0.4, 0.01);
+      head.position.y = Math.max(len - 0.22, 0.22);
+    },
+  };
+};
+// a small graph on a panel in the scene: frcPlot(S, [x, y, z], units per pixel, { xmax, ymax, xl, yl }).draw(lines, dots)
+// where a line is { pts: [[x, y], …], color } and a dot is [x, y, color]; a third argument [xmax, ymax] changes the scale
+const frcPlot = (S, [x, y, z], unit, { xmax, ymax, xl, yl }) => {
+  const { T } = S,
+    W = 512,
+    H = 340,
+    cv = document.createElement("canvas"),
+    g = cv.getContext("2d"),
+    sp = new T.Sprite(new T.SpriteMaterial({ map: new T.CanvasTexture(cv), depthTest: false, transparent: true })),
+    px = (v, top) => 62 + (v / top) * (W - 90),
+    py = (v, top) => H - 62 - (v / top) * (H - 100);
+  cv.width = W;
+  cv.height = H;
+  sp.scale.set(W * unit, H * unit, 1);
+  sp.center.set(0, 1);
+  sp.position.set(x, y, z);
+  sp.renderOrder = 10;
+  sp.layers.set(1);
+  S.scene.add(sp);
+  return {
+    sp,
+    draw(lines, dots = [], [xm, ym] = [xmax, ymax]) {
+      g.clearRect(0, 0, W, H);
+      g.fillStyle = "rgba(8,14,32,.85)";
+      g.beginPath();
+      g.roundRect(2, 2, W - 4, H - 4, 18);
+      g.fill();
+      g.strokeStyle = "#8aa0d0";
+      g.lineWidth = 3;
+      g.beginPath();
+      g.moveTo(px(0, xm), py(ym, ym));
+      g.lineTo(px(0, xm), py(0, ym));
+      g.lineTo(px(xm, xm), py(0, ym));
+      g.stroke();
+      g.fillStyle = "#fff";
+      g.font = "600 24px sans-serif";
+      g.textAlign = "right";
+      g.fillText(+ym.toFixed(1), px(0, xm) - 8, py(ym, ym) + 20);
+      g.textAlign = "center";
+      g.fillText(+xm.toFixed(1), px(xm, xm), py(0, ym) + 28);
+      g.font = "600 30px sans-serif";
+      g.fillText(xl, W / 2 + 20, H - 14);
+      g.textAlign = "left";
+      g.fillText(yl, 14, 36);
+      g.lineWidth = 5;
+      for (const { pts, color, dash } of lines) {
+        g.strokeStyle = color;
+        g.setLineDash(dash ? [14, 10] : []);
+        g.beginPath();
+        pts.forEach(([a, b], i) => g[i ? "lineTo" : "moveTo"](px(Math.min(a, xm), xm), py(Math.min(b, ym), ym)));
+        g.stroke();
+      }
+      g.setLineDash([]);
+      for (const [a, b, color] of dots) {
+        g.fillStyle = color;
+        g.beginPath();
+        g.arc(px(Math.min(a, xm), xm), py(Math.min(b, ym), ym), 9, 0, 7);
+        g.fill();
+      }
+      sp.material.map.needsUpdate = true;
+    },
+  };
+};
+
+SIMS["friction-rig"] = {
+  title: "Friction on a slope",
+  run(S) {
+    const { T, scene, camera } = S,
+      // [name, how hard it grips before it slips, how hard it grips once sliding, board colour]; rough numbers for dry things
+      SURFACES = [
+        ["Ice", 0.1, 0.05, 0xbfe6f5],
+        ["Plastic", 0.3, 0.22, 0xd9534f],
+        ["Wood", 0.5, 0.35, 0xa8743f],
+        ["Rubber", 0.9, 0.7, 0x3a3a3f],
+      ],
+      LEN = 8.4,
+      BLOCK_KG = 2,
+      BRICK_KG = 1,
+      pivot = new T.Group(),
+      board = new T.Mesh(new T.BoxGeometry(LEN, 0.3, 2.6), mechMat(T, 0xa8743f)),
+      block = new T.Mesh(new T.BoxGeometry(1, 1, 1), mechMat(T, 0x4a7fd0)),
+      bricks = [...Array(4)].map(() => new T.Mesh(new T.BoxGeometry(1.1, 0.4, 0.9), mechMat(T, 0xb5472f))),
+      pull = frcArrow(S, 0x2fb457, pivot),
+      grip = frcArrow(S, 0xe0453a, pivot),
+      weightArrow = frcArrow(S, 0x4aa3ff),
+      pullName = S.label("Pull", [0, 0, 0.6], 0.7),
+      gripName = S.label("Friction", [0, 0, 0.6], 0.7),
+      surfaceName = S.label("Wood on wood", [0, -3.6, 0.6], 0.8),
+      panel = mechText(S, [-6.3, 4.6, 0], 0.017, 4, true),
+      plot = frcPlot(S, [-6.3, 4.6, 0], 0.014, { xmax: 6, ymax: 40, xl: "time (s)", yl: "friction (N)" });
+    let surface = 2,
+      tilt = 12,
+      bricksOn = 0,
+      force = 4,
+      narrow = false,
+      numbers = false,
+      showPlot = false,
+      s = 3,
+      v = 0,
+      grips = [],
+      clock = 0,
+      lastSay = "";
+    pivot.position.set(-4.2, -2.6, 0);
+    board.position.set(LEN / 2, -0.15, 0);
+    pivot.add(board, block, ...bricks);
+    scene.add(pivot);
+    camera.position.set(0, 1.2, 11.8);
+    S.orbit.target.set(0, 0.6, 0);
+    S.orbit.minDistance = 8;
+    S.orbit.maxDistance = 18;
+    S.orbit.minAzimuthAngle = -0.9;
+    S.orbit.maxAzimuthAngle = 0.9;
+    S.orbit.maxPolarAngle = Math.PI / 2 + 0.2;
+    const mass = () => BLOCK_KG + bricksOn * BRICK_KG,
+      height = () => (narrow ? 1.7 : 1),
+      layout = () => {
+        block.scale.set(narrow ? 0.9 : 1.7, height(), 1.7);
+        block.position.set(s, height() / 2, 0);
+        bricks.forEach((b, i) => {
+          b.visible = i < bricksOn;
+          b.position.set(s, height() + 0.2 + i * 0.4, 0);
+        });
+      },
+      // one small step of the sums. Along the board, up the slope is positive. While stuck, friction matches whatever
+      // else is pushing, up to its limit; once the limit is passed the block slides and friction drops to the sliding value
+      step = (dt) => {
+        const m = mass(),
+          th = (tilt * Math.PI) / 180,
+          press = m * MECH_G * Math.cos(th),
+          along = force - m * MECH_G * Math.sin(th),
+          [, mus, muk] = SURFACES[surface];
+        let fr;
+        if (v === 0 && Math.abs(along) <= mus * press) fr = -along;
+        else {
+          const dir = v !== 0 ? Math.sign(v) : Math.sign(along);
+          fr = -dir * muk * press;
+          const before = v;
+          v += ((along + fr) / m) * dt;
+          if (before * v < 0) v = 0;
+        }
+        s += v * dt;
+        if (s < 1.1 || s > LEN - 1.1) {
+          s = Math.min(LEN - 1.1, Math.max(1.1, s));
+          v = 0;
+        }
+        return { fr, along, press, limit: mus * press, sliding: v !== 0 };
+      },
+      draw = (r) => {
+        const th = (tilt * Math.PI) / 180;
+        pivot.rotation.z = th;
+        layout();
+        board.material.color.setHex(SURFACES[surface][3]);
+        const y0 = height() / 2,
+          right = s + (narrow ? 0.45 : 0.85);
+        pull.set(right, y0, 1.1, 1, 0, Math.min(5, force * 0.25));
+        // friction arrow starts at the block's base and points against the way it would go or is going
+        grip.set(s, 0.05, 1.1, Math.sign(r.fr) || 1, 0, Math.min(5, Math.abs(r.fr) * 0.25));
+        // a spot on the board (along it, up from it) in the picture
+        const spot = (x, y) => [
+          pivot.position.x + x * Math.cos(th) - y * Math.sin(th),
+          pivot.position.y + x * Math.sin(th) + y * Math.cos(th),
+        ];
+        weightArrow.set(...spot(s, y0), 1.1, 0, -1, numbers ? Math.min(4.5, mass() * MECH_G * 0.05) : 0);
+        pullName.position.set(...spot(right + 0.9, y0 + 0.7), 0.6);
+        pullName.visible = force > 0.8;
+        gripName.position.set(...spot(s - Math.sign(r.fr) * 0.7, -0.9), 0.6);
+        gripName.visible = Math.abs(r.fr) > 0.8;
+        const rows = [`Pull ${force.toFixed(1)} N`, `Friction ${Math.abs(r.fr).toFixed(1)} N`];
+        if (numbers) rows.push(`Grip limit ${r.limit.toFixed(1)} N`, `Pressing on board ${r.press.toFixed(1)} N`);
+        panel.set(showPlot ? [] : rows);
+        if (showPlot)
+          plot.draw(
+            [
+              { pts: grips.map(([t, f]) => [t, f]), color: "#ff6b5e" },
+              {
+                pts: [
+                  [0, r.limit],
+                  [6, r.limit],
+                ],
+                color: "#ffd75e",
+                dash: true,
+              },
+            ],
+            [],
+          );
+        plot.sp.visible = showPlot;
+        const near = !r.sliding && Math.abs(r.along) > 0.85 * r.limit,
+          words = r.sliding
+            ? "It is sliding! Friction is smaller now than just before it slipped: moving is easier than starting."
+            : near
+              ? "Nearly slipping! Friction is almost at its limit. A little more and it goes."
+              : "It stays still. Friction pushes back exactly as hard as everything else pushes, up to its limit.";
+        const say = `${words} Wide or narrow face: almost the same grip for hard, dry things. (Rough numbers; real ones change with dust and wet.)`;
+        if (say !== lastSay) S.say((lastSay = say));
+      };
+    S.slider("Pull (newtons)", [0, 40, force, 0.1], " N", (x) => (force = x));
+    S.slider("Tilt the board", [0, 40, tilt, 1], "°", (x) => (tilt = x));
+    S.slider("Bricks on top", [0, 4, 0, 1], "", (x) => (bricksOn = x));
+    S.buttons(
+      SURFACES.map(([name], i) => [
+        name,
+        () => {
+          surface = i;
+          surfaceName.userData.set(`${name} on ${name.toLowerCase()}`);
+        },
+      ]),
+    );
+    S.buttons([
+      [
+        "Block back",
+        () => {
+          s = 3;
+          v = 0;
+          grips = [];
+        },
+      ],
+    ]);
+    S.toggle("Narrow face down", false, (on) => (narrow = on));
+    S.toggle("Numbers", false, (on) => (numbers = on));
+    S.toggle("Graph", false, (on) => (showPlot = on));
+    S.frame((dt) => {
+      let r;
+      for (let i = 0; i < 4; i++) r = step(Math.min(dt, 0.05) / 4);
+      clock += dt;
+      if (clock > 0.05) {
+        clock = 0;
+        grips.push([(grips.length ? grips[grips.length - 1][0] : 0) + 0.05, Math.abs(r.fr)]);
+        if (grips.length > 120) grips = grips.slice(1).map(([t, f]) => [t - 0.05, f]);
+      }
+      draw(r);
+    });
+  },
+};
+
+// how far each thing stretches (cm) under `n` coins (about 5 g each). A steel spring: the same stretch per coin until its
+// limit at 8 coins, then more per coin. A rubber band: the first coin stretches it a lot, later ones less (a rough curve).
+const SPRING_LIMIT = 8;
+const springStretch = (band, n, perm) =>
+  band ? 3 * Math.log(1 + n / 0.4) : 0.8 * n + Math.max(perm, Math.max(0, n - SPRING_LIMIT));
+
+SIMS["spring-coins"] = {
+  title: "Coin by coin: stretching a spring",
+  run(S) {
+    const { T, scene, camera } = S,
+      CM = 0.36, // one centimetre of stretch, in picture units
+      TOP = 5.6,
+      REST = 2.6,
+      MAXN = 14,
+      steel = mechMat(T, 0xb8c2cc, 0.35),
+      band = mechMat(T, 0xd8453a, 0.6),
+      coinMat = mechMat(T, 0xd8b04a, 0.35),
+      springHolder = new T.Group(),
+      pan = new T.Group(),
+      coins = [...Array(MAXN)].map(() => new T.Mesh(new T.CylinderGeometry(0.5, 0.5, 0.12, 20), coinMat)),
+      strands = [-0.12, 0.12].map((z) => new T.Mesh(new T.CylinderGeometry(0.14, 0.14, 1, 10), band)),
+      pointer = new T.Mesh(new T.BoxGeometry(1, 0.05, 0.05), mechMat(T, 0xe0453a)),
+      panel = mechText(S, [0.6, 1.4, 0], 0.016, 2, true),
+      plot = frcPlot(S, [0.5, 6.4, 0], 0.011, { xmax: MAXN, ymax: 20, xl: "coins", yl: "stretch (cm)" }),
+      curve = (b) => [...Array(MAXN + 1)].map((_, n) => [n, springStretch(b, n, 0)]);
+    let useBand = false,
+      n = 4,
+      perm = 0,
+      shown = 0,
+      speed = 0,
+      showPlot = false,
+      spring = null,
+      lastSay = "";
+    const bar = new T.Mesh(new T.BoxGeometry(4.4, 0.4, 1), mechMat(T, 0x6b4a2b)),
+      rod = new T.Mesh(new T.BoxGeometry(0.08, 1, 0.08), steel),
+      tray = new T.Mesh(new T.CylinderGeometry(1.2, 1.2, 0.12, 28), steel);
+    bar.position.set(-3.2, TOP + 0.2, 0);
+    tray.position.y = -1.4;
+    pan.add(tray, ...coins);
+    scene.add(bar, springHolder, pan, rod, pointer, ...strands);
+    // the ruler: a mark for every centimetre, a longer one every five, from where the spring ends when empty
+    const rulerX = -1.4,
+      ruler = new T.Group();
+    ruler.add(
+      new T.Mesh(new T.BoxGeometry(0.9, 18 * CM + 0.3, 0.05), mechMat(T, 0xf0e2a8)).translateY(TOP - REST - 9 * CM),
+    );
+    ruler.children[0].translateX(0.1);
+    for (let cm = 0; cm <= 17; cm++) {
+      const tick = new T.Mesh(new T.BoxGeometry(cm % 5 ? 0.3 : 0.55, 0.03, 0.06), mechMat(T, 0x333333));
+      tick.position.set(-0.17 - (cm % 5 ? 0 : 0.12), TOP - REST - cm * CM, 0.04);
+      ruler.add(tick);
+    }
+    ruler.position.x = rulerX;
+    scene.add(ruler);
+    for (const cm of [5, 10, 15]) S.label(`${cm}`, [rulerX + 0.55, TOP - REST - cm * CM, 0.1], 0.6);
+    S.label("0 cm", [rulerX + 0.6, TOP - REST + 0.4, 0.1], 0.6);
+    const kindName = S.label("Steel spring", [-3.2, TOP + 0.9, 0], 0.9);
+    camera.position.set(0, 0.2, 15.8);
+    S.orbit.target.set(0, 0.2, 0);
+    S.orbit.minDistance = 8;
+    S.orbit.maxDistance = 20;
+    S.orbit.minAzimuthAngle = -0.9;
+    S.orbit.maxAzimuthAngle = 0.9;
+    const SX = -3.2,
+      build = (len) => {
+        // a spring as a tube wound fourteen times round a line down from the bar to its lower end `len` long
+        if (spring) {
+          springHolder.remove(spring);
+          spring.geometry.dispose();
+        }
+        if (useBand) return;
+        const pts = [];
+        for (let i = 0; i <= 14 * 12; i++) {
+          const a = (i / 12) * 2 * Math.PI;
+          pts.push(new T.Vector3(SX + 0.45 * Math.cos(a), TOP - 0.2 - (i / 168) * (len - 0.4), 0.45 * Math.sin(a)));
+        }
+        spring = new T.Mesh(new T.TubeGeometry(new T.CatmullRomCurve3(pts), 336, 0.07, 6), steel);
+        springHolder.add(spring);
+      },
+      look = () => {
+        const len = REST + shown * CM,
+          end = TOP - len;
+        build(len);
+        strands.forEach((m, i) => {
+          m.visible = useBand;
+          m.scale.set(Math.sqrt(REST / len), len, Math.sqrt(REST / len));
+          m.position.set(SX + (i ? 0.25 : -0.25), TOP - len / 2, 0);
+        });
+        rod.scale.y = 0.6;
+        rod.position.set(SX, end - 0.3, 0);
+        pan.position.set(SX, end - 0.6, 0);
+        coins.forEach((c, i) => {
+          c.visible = i < n;
+          c.position.set(i % 2 ? 0.45 : -0.45, -1.28 + Math.floor(i / 2) * 0.13, 0);
+        });
+        pointer.scale.x = 1.9;
+        pointer.position.set((SX + rulerX) / 2 - 0.1, end, 0.05);
+        const stretch = shown;
+        panel.set([`Coins ${n}`, `Stretch ${Math.max(0, stretch).toFixed(1)} cm`]);
+      },
+      explain = () => {
+        const sp = springStretch(useBand, n, perm);
+        let words;
+        if (useBand)
+          words =
+            "A rubber band does not keep to the even rule: the first coin stretches it a lot, the next ones less and less.";
+        else if (n > SPRING_LIMIT)
+          words = "Past its limit! Each coin now stretches the spring more, and it will not spring back all the way.";
+        else if (perm > 0)
+          words =
+            "It is longer than at the start, even with these coins. It was pulled past its limit and is bent for good.";
+        else
+          words = `${n} coin${n === 1 ? "" : "s"} stretch it ${sp.toFixed(1)} cm. Each coin adds the same stretch: double the coins, double the stretch.`;
+        const say = `${words} (Coins about 5 g each. The numbers are rough.)`;
+        if (say !== lastSay) S.say((lastSay = say));
+      },
+      change = () => {
+        if (!useBand && n > SPRING_LIMIT) perm = Math.max(perm, 0.6 * (n - SPRING_LIMIT));
+        speed = 0;
+        if (S.calm) shown = springStretch(useBand, n, perm);
+        explain();
+        kindName.userData.set(useBand ? "Rubber band" : "Steel spring");
+        plot.sp.visible = showPlot;
+        if (showPlot)
+          plot.draw(
+            [{ pts: curve(useBand), color: useBand ? "#ff7a6b" : "#9fd0ff" }],
+            [[n, springStretch(useBand, n, perm), "#ffd75e"]],
+          );
+      };
+    S.slider("Coins on the pan", [0, MAXN, n, 1], "", (x) => {
+      n = x;
+      change();
+    });
+    S.buttons([
+      [
+        "Steel spring",
+        () => {
+          useBand = false;
+          change();
+        },
+      ],
+      [
+        "Rubber band",
+        () => {
+          useBand = true;
+          change();
+        },
+      ],
+      [
+        "New spring",
+        () => {
+          perm = 0;
+          change();
+        },
+      ],
+    ]);
+    S.toggle("Graph", false, (on) => {
+      showPlot = on;
+      change();
+    });
+    shown = springStretch(useBand, n, perm) - 3;
+    S.frame((dt) => {
+      // the lower end bounces and settles like a real weight on a spring
+      const goal = springStretch(useBand, n, perm);
+      if (S.calm) shown = goal;
+      else {
+        speed += (-120 * (shown - goal) - 5 * speed) * Math.min(dt, 0.03);
+        shown += speed * Math.min(dt, 0.03);
+      }
+      look();
+    });
+  },
+};
+
+// things to drop in the water: a name and its ways of being shaped. mass in grams; hull = the space it takes up (cm³)
+// when all of it is under water, hollow shapes counted with the air inside
+const FLOAT_THINGS = {
+  Wood: [{ label: "Wood block", kind: "box", mass: 54, hull: 90, color: 0xc79a5b }],
+  Clay: [
+    { label: "Clay lump", kind: "cyl", mass: 108, hull: 60, color: 0xc77b4a },
+    { label: "Clay boat", kind: "bowl", mass: 108, hull: 260, color: 0xc77b4a },
+  ],
+  Steel: [
+    { label: "Steel lump", kind: "cyl", mass: 234, hull: 30, color: 0xaab4be },
+    { label: "Steel katori", kind: "bowl", mass: 234, hull: 420, color: 0xaab4be },
+  ],
+  Orange: [
+    { label: "Orange", kind: "ball", mass: 180, hull: 200, color: 0xf28c1c },
+    { label: "Peeled orange", kind: "ball", mass: 140, hull: 133, color: 0xf7c56a },
+  ],
+};
+const FLOAT_ROOM = 18 * 10; // the tank's floor, in cm²: water that is pushed aside makes the level rise by volume ÷ this
+// its size in cm: how tall, and how much of it is under water when its lowest point is `d` cm below the water
+const floatSize = ({ kind, hull }) => {
+  const r = kind === "ball" ? Math.cbrt((3 * hull) / (4 * Math.PI)) : Math.cbrt(hull / (1.2 * Math.PI));
+  return { r, h: kind === "box" ? Math.cbrt(hull) : kind === "ball" ? 2 * r : kind === "cyl" ? 1.2 * r : hull / 64 };
+};
+const floatUnder = ({ kind, hull }, { r, h }, d) => {
+  const dd = Math.min(h, Math.max(0, d));
+  if (kind === "ball") return (Math.PI * dd * dd * (3 * r - dd)) / 3;
+  return (hull / h) * dd; // a box, a lump or a bowl has the same area all the way up
+};
+
+SIMS["float-or-sink"] = {
+  title: "Float, sink or hang",
+  run(S) {
+    const { T, scene, camera } = S,
+      SC = 0.5, // one centimetre is half a picture unit
+      WATER0 = 9, // the water is 9 cm deep before anything goes in
+      thing = new T.Group(),
+      body = new T.Group(),
+      coinMat = mechMat(T, 0xd8b04a, 0.35),
+      coins = [...Array(40)].map(() => new T.Mesh(new T.CylinderGeometry(0.6, 0.6, 0.12, 20), coinMat)),
+      plate = new T.Mesh(new T.CylinderGeometry(0.95, 0.95, 0.05, 20), mechMat(T, 0x888e99)),
+      water = new T.Mesh(
+        new T.BoxGeometry(9, 1, 5),
+        new T.MeshStandardMaterial({ color: 0x3d8fd6, transparent: true, opacity: 0.32, depthWrite: false }),
+      ),
+      glass = new T.LineSegments(
+        new T.EdgesGeometry(new T.BoxGeometry(9, 7, 5)),
+        new T.LineBasicMaterial({ color: 0xa8c8f0 }),
+      ),
+      weightBar = new T.Mesh(new T.BoxGeometry(1.2, 1, 0.8), mechMat(T, 0x9aa3b2)),
+      pushBar = new T.Mesh(new T.BoxGeometry(1.2, 1, 0.8), mechMat(T, 0x2f8fe0)),
+      name = S.label("Clay boat", [0, 8, 0.5], 0.9),
+      panel = mechText(S, [-4.7, 9.4, 0], 0.02, 4, true);
+    let pick = "Clay",
+      shape = 1,
+      coinCount = 6,
+      salt = 0,
+      numbers = false,
+      bottom = 11,
+      speed = 0,
+      level = WATER0,
+      lastSay = "",
+      variant = FLOAT_THINGS.Clay[1],
+      dims = floatSize(variant);
+    glass.position.y = 3.5;
+    water.position.set(0, 0, 0);
+    for (const [bar, x] of [
+      [weightBar, 6.2],
+      [pushBar, 9.3],
+    ]) {
+      bar.position.x = x;
+      const back = new T.Mesh(new T.BoxGeometry(1.5, 6.6, 0.6), mechMat(T, 0x1b2a4a));
+      back.position.set(x, 3.3, -0.3);
+      scene.add(bar, back);
+    }
+    S.label("Its weight", [6.2, -0.8, 0.5], 0.9);
+    S.label("Push up", [9.3, -0.8, 0.5], 0.9);
+    const floor = new T.Mesh(new T.BoxGeometry(9.6, 0.3, 5.4), mechMat(T, 0x55627a));
+    floor.position.y = -0.15;
+    thing.add(body, plate, ...coins);
+    scene.add(floor, glass, water, thing);
+    camera.position.set(3.1, 13, 14.2);
+    S.orbit.target.set(3.1, 2.6, 0);
+    S.orbit.minDistance = 9;
+    S.orbit.maxDistance = 24;
+    S.orbit.minAzimuthAngle = -0.9;
+    S.orbit.maxAzimuthAngle = 0.9;
+    const rhoW = () => 1 + (0.2 * salt) / 100,
+      total = () => variant.mass + 5 * coinCount,
+      under = () => floatUnder(variant, dims, level - bottom),
+      // the things drawn for the picked shape, with its coins
+      rebuild = () => {
+        variant = FLOAT_THINGS[pick][Math.min(shape, FLOAT_THINGS[pick].length - 1)];
+        dims = floatSize(variant);
+        for (const m of [...body.children]) {
+          body.remove(m);
+          m.geometry.dispose();
+        }
+        const { r, h } = dims,
+          mat = mechMat(T, variant.color, 0.7),
+          add = (g, x, y, z) => {
+            const m = new T.Mesh(g, mat);
+            m.position.set(x * SC, y * SC, z * SC);
+            body.add(m);
+          };
+        if (variant.kind === "box") add(new T.BoxGeometry(h * SC, h * SC, h * SC), 0, h / 2, 0);
+        else if (variant.kind === "cyl") add(new T.CylinderGeometry(r * SC, r * SC, h * SC, 28), 0, h / 2, 0);
+        else if (variant.kind === "ball") add(new T.SphereGeometry(r * SC, 28, 18), 0, r, 0);
+        else {
+          add(new T.BoxGeometry(8 * SC, 0.3 * SC, 8 * SC), 0, 0.15, 0);
+          for (const s of [-1, 1]) {
+            add(new T.BoxGeometry(8 * SC, h * SC, 0.3 * SC), 0, h / 2, s * 3.85);
+            add(new T.BoxGeometry(0.3 * SC, h * SC, 8 * SC), s * 3.85, h / 2, 0);
+          }
+        }
+        const inBowl = variant.kind === "bowl",
+          base = inBowl ? 0.3 : h + 0.1,
+          perLayer = inBowl ? 6 : 2;
+        plate.visible = !inBowl;
+        plate.position.y = base * SC - 0.01;
+        coins.forEach((c, i) => {
+          const layer = Math.floor(i / perLayer),
+            k = i % perLayer;
+          c.position.set(
+            (inBowl ? (k % 3) - 1 : k - 0.5) * (inBowl ? 2.7 : 2.4) * SC * 0.5 + (inBowl ? 0 : 0),
+            (base + 0.12 + layer * 0.25) * SC,
+            inBowl ? (Math.floor(k / 3) - 0.5) * 2.8 * SC * 0.5 : 0,
+          );
+          c.scale.set(1, 1, 1);
+        });
+        name.userData.set(variant.label);
+      },
+      drop = () => {
+        bottom = 11;
+        speed = 0;
+      },
+      // one small step of the water pushing back: the push up is the weight of the water pushed aside
+      step = (dt) => {
+        const m = total(),
+          push = rhoW() * under(),
+          a = ((push - m) / m) * 250 - 6 * speed;
+        speed += a * dt;
+        bottom = Math.max(0, bottom + speed * dt);
+        if (bottom === 0 && speed < 0) speed = 0;
+        level = WATER0 + under() / FLOAT_ROOM;
+      },
+      show = () => {
+        const m = total(),
+          push = rhoW() * under(),
+          ratio = m / (rhoW() * variant.hull),
+          top = bottom + dims.h + (coinCount && variant.kind !== "bowl" ? 1 + Math.ceil(coinCount / 2) * 0.25 : 0);
+        thing.position.y = bottom * SC;
+        water.scale.y = level * SC;
+        water.position.y = (level * SC) / 2;
+        water.material.color.setHex(salt > 50 ? 0x3478b8 : 0x3d8fd6);
+        coins.forEach((c, i) => (c.visible = i < coinCount));
+        plate.visible = coinCount > 0 && variant.kind !== "bowl";
+        weightBar.scale.y = Math.max(0.01, m / 80);
+        weightBar.position.y = weightBar.scale.y / 2;
+        pushBar.scale.y = Math.max(0.01, push / 80);
+        pushBar.position.y = pushBar.scale.y / 2;
+        name.position.set(0, Math.min(11, top * SC + 1.2), 0.5);
+        const dens = m / variant.hull;
+        panel.set(
+          numbers
+            ? [
+                `Mass ${Math.round(m)} g`,
+                `Space ${variant.hull} cm³`,
+                `Thing: ${dens.toFixed(2)} g per cm³`,
+                `Water: ${rhoW().toFixed(2)} g per cm³`,
+              ]
+            : [],
+        );
+        const first =
+          ratio > 1.015
+            ? variant.kind === "bowl"
+              ? "It sinks! It is too heavy now and sinks with the water that came in."
+              : "It sinks. Even with all of it under water, the water it pushes aside is lighter than it is."
+            : ratio > 0.985
+              ? bottom < 0.3
+                ? "It lies on the bottom, only just heavier than the water. A little more salt and it lifts."
+                : "It hangs in the middle! For its size it is exactly as heavy as the water."
+              : "It floats. It sinks in only until the water it pushes aside weighs as much as it does.";
+        const second =
+          salt > 0
+            ? "Salty water is denser: it weighs more for its size, so it pushes up harder."
+            : variant.kind === "bowl"
+              ? ratio > 1
+                ? "A hollow shape floats only while its load stays light enough."
+                : "The hollow holds air. The thing and the air together are lighter than the water they push aside."
+              : pick === "Orange"
+                ? shape
+                  ? "Without its peel, there is no air left in it."
+                  : "The peel holds lots of tiny air pockets."
+                : "It is about how heavy it is for its size, not just how heavy.";
+        const say = `${first} ${second} (A simple picture: nothing tips over.)`;
+        if (say !== lastSay) S.say((lastSay = say));
+      },
+      change = () => {
+        if (S.calm) {
+          for (let i = 0; i < 4000; i++) step(1 / 120);
+        }
+        show();
+      };
+    S.buttons(Object.keys(FLOAT_THINGS).map((k) => [k, () => ((pick = k), (shape = 0), start())]));
+    const [shapeBtn] = S.buttons([
+        ["Shape", () => ((shape = shape ? 0 : 1), start())],
+        ["Drop again", () => start()],
+      ]),
+      start = () => {
+        rebuild();
+        shapeBtn.style.display = FLOAT_THINGS[pick].length > 1 ? "" : "none";
+        shapeBtn.textContent = pick === "Orange" ? (shape ? "Peeled" : "With peel") : shape ? "Hollow" : "Lump";
+        drop();
+        change();
+      };
+    S.slider("Coins in or on it", [0, 40, coinCount, 1], "", (x) => {
+      coinCount = x;
+      change();
+    });
+    S.slider("Salt in the water", [0, 100, salt, 1], "%", (x) => {
+      salt = x;
+      change();
+    });
+    S.toggle("Numbers", false, (on) => {
+      numbers = on;
+      show();
+    });
+    start();
+    S.frame((dt) => {
+      if (S.calm) return;
+      for (let i = 0; i < 4; i++) step(Math.min(dt, 0.04) / 4);
+      show();
+    });
+  },
+};
+
+// a fall from rest through `h` metres where gravity pulls at g and the air slows by k × speed² (k = 0 in a vacuum):
+// land = time of landing; at(t) = how far it has dropped (m) and its speed (m/s) after t seconds
+const frcFlight = (g, k, h) => {
+  const dt = 1 / 240,
+    ds = [0],
+    vs = [0];
+  let d = 0,
+    v = 0;
+  while (d < h && ds.length < 7000) {
+    v += (g - k * v * v) * dt;
+    d += v * dt;
+    ds.push(d);
+    vs.push(v);
+  }
+  const n = ds.length - 1,
+    land = (n - (ds[n] - h) / (vs[n] * dt)) * dt;
+  return {
+    land,
+    at(t) {
+      if (t >= land) return { d: h, v: 0 };
+      const i = Math.min(n, t / dt),
+        j = Math.floor(i),
+        f = i - j,
+        nx = Math.min(n, j + 1);
+      return { d: Math.min(h, ds[j] + (ds[nx] - ds[j]) * f), v: vs[j] + (vs[nx] - vs[j]) * f };
+    },
+  };
+};
+// a time slider with "Drop" (plays the fall from the start) and "Slow motion"; onTime(t) runs whenever the time changes.
+// Playing stops at endAt(). A child who asked for less motion gets the end of the fall at once instead.
+const frcClock = (S, start, endAt, onTime) => {
+  let playing = false,
+    slow = false,
+    t = start;
+  const bar = S.slider("Time since let go", [0, 12, start, 0.01], " s", (v) => {
+    t = v;
+    onTime(v);
+  });
+  S.buttons([
+    [
+      "▶ Drop",
+      () => {
+        playing = !S.calm;
+        bar.set(S.calm ? endAt() : 0);
+      },
+    ],
+  ]);
+  S.toggle("Slow motion", false, (on) => (slow = on));
+  S.frame((dt) => {
+    if (!playing) return;
+    const end = endAt();
+    t = Math.min(end, t + dt * (slow ? 0.25 : 1));
+    if (t >= end) playing = false;
+    bar.set(t);
+  });
+  return {
+    play() {
+      playing = !S.calm;
+      bar.set(0);
+    },
+  };
+};
+
+// things to drop: how heavy (kg), how much of its face meets the air (m²), how blunt it is. Rough, everyday numbers.
+const DROP_THINGS = {
+  Stone: { m: 0.2, area: 0.0015, cd: 0.5 },
+  Bottle: { m: 0.5, area: 0.0045, cd: 0.8 },
+  Spoon: { m: 0.04, area: 0.0009, cd: 1 },
+  "Paper ball": { m: 0.005, area: 0.0025, cd: 0.9 },
+  "Flat paper": { m: 0.005, area: 0.06, cd: 1.2 },
+  Feather: { m: 0.0003, area: 0.002, cd: 1.2 },
+};
+const dropShape = (T, name) => {
+  const g = new T.Group(),
+    add = (geo, mat, x = 0, y = 0, sx = 1, sy = 1, sz = 1) => {
+      const m = new T.Mesh(geo, mat);
+      m.position.set(x, y, 0);
+      m.scale.set(sx, sy, sz);
+      g.add(m);
+    },
+    flat = (c) => new T.MeshStandardMaterial({ color: c, roughness: 0.8, flatShading: true });
+  if (name === "Stone") add(new T.SphereGeometry(0.34, 6, 5), flat(0x8a8f98));
+  else if (name === "Bottle") {
+    add(new T.CylinderGeometry(0.26, 0.26, 0.8, 16), flat(0x5aa6e8));
+    add(new T.CylinderGeometry(0.11, 0.11, 0.18, 12), flat(0xe8e8f0), 0, 0.49);
+  } else if (name === "Spoon") {
+    add(new T.CylinderGeometry(0.04, 0.05, 0.7, 8), mechMat(T, 0xc9d0d8, 0.3), 0, -0.1);
+    add(new T.SphereGeometry(0.2, 14, 10), mechMat(T, 0xc9d0d8, 0.3), 0, 0.35, 0.8, 1.2, 0.35);
+  } else if (name === "Paper ball") add(new T.SphereGeometry(0.3, 5, 4), flat(0xf1f0ea));
+  else if (name === "Flat paper") add(new T.BoxGeometry(1.15, 0.03, 0.85), flat(0xfbfbf4));
+  else add(new T.SphereGeometry(0.4, 12, 8), flat(0xe28fb0), 0, 0, 0.18, 1, 0.4);
+  return g;
+};
+
+SIMS["drop-race"] = {
+  title: "Drop race: heavy and light",
+  run(S) {
+    const { T, scene, camera } = S,
+      names = Object.keys(DROP_THINGS),
+      TOP = 7,
+      X = [-1.9, 1.9],
+      EARTH = 9.81,
+      wall = new T.Mesh(new T.BoxGeometry(8.4, TOP + 1.2, 0.3), mechMat(T, 0x3d4a66)),
+      ground = new T.Mesh(new T.BoxGeometry(8.4, 0.3, 3), mechMat(T, 0x5b6a4a)),
+      group = [0, 1].map(() => new T.Group()),
+      flashes = [0xffd75e, 0x7fe0ff].map(
+        (color) => new T.Points(new T.BufferGeometry(), new T.PointsMaterial({ color, size: 0.2 })),
+      ),
+      names3d = [0, 1].map((i) => S.label("", [X[i], -0.8, 0.6], 0.9)),
+      heights = [0.25, 0.5, 0.75, 1].map((f) => S.label("", [-3.75, TOP * f + 0.3, 0.3], 0.6)),
+      panel = mechText(S, [-6.4, 11.3, 0], 0.017, 5, true),
+      specks = new T.Points(new T.BufferGeometry(), new T.PointsMaterial({ color: 0xbfd4ff, size: 0.08 }));
+    let pick = [0, 5],
+      air = true,
+      height = 5,
+      numbers = false,
+      fl = [],
+      now = 0.7,
+      lastSay = "";
+    wall.position.set(0, (TOP + 1.2) / 2 - 0.15, -1.3);
+    ground.position.set(0, -0.15, 0);
+    // a still cloud of dots for the air, so a room full of air looks different from a vacuum
+    const seed = [...Array(300)].map((_, i) => [
+      ((i * 7919) % 97) / 97,
+      ((i * 104729) % 89) / 89,
+      ((i * 1299709) % 83) / 83,
+    ]);
+    specks.geometry.setAttribute(
+      "position",
+      new T.Float32BufferAttribute(
+        seed.flatMap(([a, b, c]) => [(a - 0.5) * 8, b * 8.2, (c - 0.5) * 2.4]),
+        3,
+      ),
+    );
+    for (const f of flashes)
+      f.geometry.setAttribute("position", new T.Float32BufferAttribute(new Float32Array(3 * 80), 3));
+    scene.add(wall, ground, specks, ...group, ...flashes);
+    scene.background = new T.Color(0x1d3b66);
+    camera.position.set(0, 5.2, 16.8);
+    S.orbit.target.set(0, 4.9, 0);
+    S.orbit.minDistance = 9;
+    S.orbit.maxDistance = 22;
+    S.orbit.minAzimuthAngle = -0.8;
+    S.orbit.maxAzimuthAngle = 0.8;
+    const flights = () =>
+        pick.map((p) => {
+          const { m, area, cd } = DROP_THINGS[names[p]];
+          return frcFlight(EARTH, air ? (0.5 * 1.2 * cd * area) / m : 0, height);
+        }),
+      end = () => Math.max(...fl.map((f) => f.land)) + 0.3,
+      show = (t) => {
+        now = t;
+        const rows = [`Time ${t.toFixed(2)} s`];
+        pick.forEach((p, i) => {
+          const st = fl[i].at(t),
+            landed = t >= fl[i].land;
+          group[i].position.set(X[i], 0.4 + TOP * (1 - st.d / height) + (landed ? 0 : 0), 0);
+          rows.push(
+            numbers
+              ? `${names[p]} ${landed ? "landed" : st.v.toFixed(1) + " m/s"}`
+              : landed
+                ? `${names[p]} landed at ${fl[i].land.toFixed(2)} s`
+                : `${names[p]} is falling`,
+          );
+          const arr = flashes[i].geometry.attributes.position;
+          let k = 0;
+          for (let j = 0; j * 0.2 <= Math.min(t, fl[i].land) && k < 80; j++, k++) {
+            const q = fl[i].at(j * 0.2);
+            arr.setXYZ(k, X[i], 0.4 + TOP * (1 - q.d / height), 0.1);
+          }
+          flashes[i].geometry.setDrawRange(0, k);
+          arr.needsUpdate = true;
+        });
+        panel.set(rows);
+      },
+      explain = () => {
+        const [a, b] = pick.map((p) => names[p]),
+          [ta, tb] = fl.map((f) => f.land);
+        let words;
+        if (!air)
+          words = `Vacuum: all the air is taken out, but gravity still pulls. Now ${a} and ${b} land together, whatever they weigh or look like.`;
+        else if (Math.abs(ta - tb) < 0.06) words = `${a} and ${b} land together, even if one is much heavier.`;
+        else
+          words = `${ta < tb ? a : b} lands first. The air pushes up on the other one more as it falls, so it speeds up less.`;
+        const say = `${words} ${air ? "Try the vacuum! (A simple air model; things are drawn bigger than real.)" : "(Things are drawn bigger than real.)"}`;
+        if (say !== lastSay) S.say((lastSay = say));
+      },
+      change = () => {
+        fl = flights();
+        scene.background.setHex(air ? 0x1d3b66 : 0x04060c);
+        specks.visible = air;
+        names3d.forEach((l, i) => l.userData.set(names[pick[i]]));
+        heights.forEach((l, i) => l.userData.set(`${+(height * [0.25, 0.5, 0.75, 1][i]).toFixed(1)} m`));
+        group.forEach((g, i) => {
+          g.clear();
+          g.add(dropShape(T, names[pick[i]]));
+        });
+        explain();
+        show(Math.min(now, 12));
+      };
+    S.slider("Height of the tower", [2, 10, height, 0.5], " m", (x) => {
+      height = x;
+      if (fl.length) change();
+    });
+    fl = flights();
+    const clock = frcClock(S, now, end, (t) => show(t)),
+      cyc = S.buttons([
+        [`Left: ${names[pick[0]]}`, () => ((pick[0] = (pick[0] + 1) % names.length), refresh())],
+        [`Right: ${names[pick[1]]}`, () => ((pick[1] = (pick[1] + 1) % names.length), refresh())],
+      ]),
+      refresh = () => {
+        cyc.forEach((b, i) => (b.textContent = `${i ? "Right" : "Left"}: ${names[pick[i]]}`));
+        change();
+        clock.play();
+      };
+    S.toggle("Air in the room", true, (on) => {
+      air = on;
+      if (fl.length) {
+        change();
+        clock.play();
+      }
+    });
+    S.toggle("Numbers", false, (on) => {
+      numbers = on;
+      show(now);
+    });
+    change();
+    if (!S.calm) clock.play();
+  },
+};
+
+// worlds to weigh a sack on: [name, pull in newtons on each kilogram, ground colour, sky colour, no ground to stand on]
+// (for the four big gas worlds the pull is at the top of the clouds)
+const WEIGH_WORLDS = [
+  ["Moon", 1.62, 0x8c8c90, 0x05060a, false],
+  ["Mercury", 3.7, 0x7a6f66, 0x05060a, false],
+  ["Mars", 3.71, 0xb5603a, 0x6e4636, false],
+  ["Uranus", 8.69, 0x7fd1d8, 0x5fb8c4, true],
+  ["Venus", 8.87, 0x9c7a3c, 0x8a6a30, false],
+  ["Earth", 9.81, 0x4f7a3b, 0x2d5f9a, false],
+  ["Saturn", 10.4, 0xcdb97a, 0xb59c5c, true],
+  ["Neptune", 11.15, 0x3c64d4, 0x2a46a0, true],
+  ["Jupiter", 24.8, 0xc99a68, 0xa87848, true],
+];
+
+SIMS["weigh-on-worlds"] = {
+  title: "Weigh a sack on other worlds",
+  run(S) {
+    const { T, scene, camera } = S,
+      sackMat = mechMat(T, 0xc9a26b, 0.9),
+      metal = mechMat(T, 0x9aa3ad, 0.4),
+      wood = mechMat(T, 0x6b4a2b),
+      // a sack of rice: a fat ball with a tied top, as big as its cube root of the mass
+      sack = () => {
+        const g = new T.Group(),
+          body = new T.Mesh(new T.SphereGeometry(0.6, 20, 14), sackMat),
+          knot = new T.Mesh(new T.ConeGeometry(0.2, 0.4, 10), sackMat);
+        body.scale.y = 0.85;
+        knot.position.y = 0.6;
+        g.add(body, knot);
+        return g;
+      },
+      hung = sack(),
+      onPan = sack(),
+      weights = [...Array(10)].map(() => new T.Mesh(new T.CylinderGeometry(0.4, 0.4, 0.28, 18), metal)),
+      ground = new T.Mesh(new T.BoxGeometry(17, 0.5, 4), mechMat(T, 0x4f7a3b)),
+      rod = new T.Mesh(new T.BoxGeometry(0.1, 1, 0.1), metal),
+      pointer = new T.Mesh(new T.BoxGeometry(0.75, 0.1, 0.1), mechMat(T, 0xe0453a)),
+      spring = new T.Mesh(new T.BoxGeometry(1, 0.05, 0.05), mechMat(T, 0x444444)),
+      leftPan = new T.Mesh(new T.CylinderGeometry(0.95, 0.95, 0.1, 24), metal),
+      rightPan = new T.Mesh(new T.CylinderGeometry(0.95, 0.95, 0.1, 24), metal),
+      readSpring = mechText(S, [-6.3, 8.2, 0], 0.016, 3, true),
+      readBalance = mechText(S, [0.9, 8.2, 0], 0.016, 3, true),
+      worldName = S.label("Earth", [0, -4.7, 0.5], 1);
+    let world = 5,
+      kg = 5;
+    // the spring scale: a hanging case, a dial down its front, and a hook that is pulled down by the weight
+    const sg = new T.Group(),
+      SX = -3.6,
+      BX = 3.4,
+      casing = new T.Mesh(new T.BoxGeometry(1.1, 3.6, 0.5), mechMat(T, 0xe8e2d0)),
+      beam = new T.Mesh(new T.BoxGeometry(2.4, 0.3, 0.8), wood),
+      stand = new T.Mesh(new T.BoxGeometry(0.3, 4.6, 0.3), wood),
+      base = new T.Mesh(new T.BoxGeometry(2.6, 0.3, 1.2), wood),
+      arm = new T.Mesh(new T.BoxGeometry(5.4, 0.16, 0.3), metal);
+    beam.position.set(SX, 5.65, 0);
+    casing.position.set(SX, 3.7, 0);
+    spring.position.set(SX, 5.2, 0.27);
+    spring.scale.x = 0.2;
+    stand.position.set(BX, -0.5, 0);
+    base.position.set(BX, -2.9, 0);
+    arm.position.set(BX, 1.8, 0);
+    for (let i = 0; i <= 8; i++) {
+      const tick = new T.Mesh(new T.BoxGeometry(i % 4 ? 0.3 : 0.5, 0.04, 0.05), mechMat(T, 0x333333));
+      tick.position.set(SX - 0.3, 5.3 - i * 0.375, 0.28);
+      sg.add(tick);
+    }
+    pointer.position.set(SX - 0.2, 5.3, 0.3);
+    ground.position.y = -3.35;
+    for (const [pan, x] of [
+      [leftPan, BX - 2.4],
+      [rightPan, BX + 2.4],
+    ])
+      pan.position.set(x, 0.4, 0);
+    for (const x of [BX - 2.4, BX + 2.4]) {
+      const string = new T.Mesh(new T.BoxGeometry(0.04, 1.4, 0.04), metal);
+      string.position.set(x, 1.1, 0);
+      scene.add(string);
+    }
+    sg.position.y = -0.5;
+    sg.add(beam, casing, spring, pointer, rod, hung);
+    scene.add(sg, stand, base, arm, onPan, leftPan, rightPan, ground);
+    const tray = new T.Group();
+    tray.position.set(BX + 2.4, 0.5, 0);
+    for (const w of weights) tray.add(w);
+    scene.add(tray);
+    camera.position.set(0, 1.6, 17);
+    S.orbit.target.set(0, 1.4, 0);
+    S.orbit.minDistance = 9;
+    S.orbit.maxDistance = 22;
+    S.orbit.minAzimuthAngle = -0.8;
+    S.orbit.maxAzimuthAngle = 0.8;
+    scene.background = new T.Color(0x2d5f9a);
+    const draw = () => {
+      const [name, g, groundColor, sky, gas] = WEIGH_WORLDS[world],
+        pull = g * kg,
+        size = Math.cbrt(kg / 5),
+        stretch = 0.3 + (g / 25) * 2.2;
+      scene.background.setHex(sky);
+      ground.visible = !gas;
+      ground.material.color.setHex(groundColor);
+      pointer.position.y = 5.3 - (g / 25) * 3 - 0.1;
+      rod.scale.y = stretch;
+      rod.position.set(SX, 1.9 - stretch / 2, 0);
+      hung.scale.setScalar(size);
+      hung.position.set(SX, 1.9 - stretch - 0.5 * size, 0);
+      onPan.scale.setScalar(size);
+      onPan.position.set(BX - 2.4, 0.45 + 0.5 * size, 0);
+      weights.forEach((w, i) => {
+        w.visible = i < kg;
+        w.position.set(0, 0.2 + i * 0.28, 0);
+      });
+      worldName.userData.set(name);
+      readSpring.set(["Spring scale", `Pull on it: ${+pull.toFixed(1)} N`, `${g} N for each kg`]);
+      readBalance.set(["Balance", `Mass: ${kg} kg`, "same on every world"]);
+      const third = gas
+          ? `You could not stand on ${name}: there is no ground. This is the pull at the cloud tops.`
+          : name === "Earth"
+            ? "In shops, people say weight and mean mass. Scientists keep them apart."
+            : `That is ${(g / 9.81).toFixed(2)} times its weight on Earth.`,
+        say = `The sack has a mass of ${kg} kg, here and everywhere. Its weight on ${name} is ${+pull.toFixed(1)} N, the pull on it. The spring scale feels the pull and changes; the balance compares masses and does not. ${third} (Not to scale.)`;
+      S.say(say);
+    };
+    S.slider("Mass of the sack", [1, 10, kg, 1], " kg", (x) => {
+      kg = x;
+      draw();
+    });
+    S.buttons(
+      WEIGH_WORLDS.map(([name], i) => [
+        name,
+        () => {
+          world = i;
+          draw();
+        },
+      ]),
+    );
+    draw();
+  },
+};
+
+// worlds to drop a parachute on: [name, how hard it pulls (m/s² of speeding up), how thick the air is (kg per m³), sky, ground]
+const CHUTE_WORLDS = [
+  ["Earth", 9.81, 1.2, 0x2d5f9a, 0x4f7a3b],
+  ["Mars", 3.71, 0.02, 0x7a4a3a, 0xb5603a],
+  ["Moon", 1.62, 0, 0x05060a, 0x8c8c90],
+];
+SIMS["parachute-drop"] = {
+  title: "Parachute drop",
+  run(S) {
+    const { T, scene, camera } = S,
+      TOP = 6.6, // the picture's height for the 8 m fall
+      FALL = 8,
+      X = -4,
+      stripes = document.createElement("canvas"),
+      silk = new T.CanvasTexture(stripes),
+      canopyMat = new T.MeshStandardMaterial({ map: silk, side: T.DoubleSide, roughness: 0.8 }),
+      lines = new T.LineSegments(new T.BufferGeometry(), new T.LineBasicMaterial({ color: 0xf5f5f5 })),
+      bag = new T.Mesh(new T.BoxGeometry(0.55, 0.55, 0.55), mechMat(T, 0xd8453a)),
+      group = new T.Group(),
+      ground = new T.Mesh(new T.BoxGeometry(18, 0.4, 4), mechMat(T, 0x4f7a3b)),
+      weightArrow = frcArrow(S, 0x4aa3ff),
+      pushArrow = frcArrow(S, 0xff6b5e),
+      weightName = S.label("Weight", [X + 1.3, 0, 0.5], 0.8),
+      pushName = S.label("Air push", [X + 1.4, 0, 0.5], 0.8),
+      plot = frcPlot(S, [0.4, 11.4, 0], 0.012, { xmax: 10, ymax: 12, xl: "time (s)", yl: "speed (m/s)" }),
+      panel = mechText(S, [0.4, 6.1, 0], 0.016, 3, true);
+    stripes.width = 256;
+    stripes.height = 4;
+    const sg = stripes.getContext("2d");
+    for (let i = 0; i < 8; i++) {
+      sg.fillStyle = i % 2 ? "#f4f0e6" : "#e8782a";
+      sg.fillRect(i * 32, 0, 32, 4);
+    }
+    silk.needsUpdate = true;
+    let canopy = null,
+      width = 60,
+      loadG = 100,
+      vent = false,
+      world = 0,
+      fl = null,
+      now = 1.2,
+      k = 0,
+      lastSay = "";
+    group.position.x = X;
+    ground.position.y = -0.2;
+    scene.add(ground, group, lines, weightArrow.g, pushArrow.g);
+    camera.position.set(0, 4.8, 17);
+    S.orbit.target.set(0, 4.8, 0);
+    S.orbit.minDistance = 10;
+    S.orbit.maxDistance = 24;
+    S.orbit.minAzimuthAngle = -0.8;
+    S.orbit.maxAzimuthAngle = 0.8;
+    const R = () => width * 0.02, // the picture's canopy is drawn four times as wide as the real one
+      mass = () => loadG / 1000,
+      build = () => {
+        if (canopy) {
+          group.remove(canopy);
+          canopy.geometry.dispose();
+        }
+        const cut = vent ? 0.16 : 0;
+        canopy = new T.Mesh(new T.SphereGeometry(1, 28, 10, 0, 2 * Math.PI, cut, Math.PI / 2 - cut), canopyMat);
+        canopy.scale.set(R(), R() * 0.55, R());
+        canopy.position.y = 1.5;
+        group.add(canopy);
+        const pts = [];
+        for (let i = 0; i < 6; i++) {
+          const a = (i / 6) * 2 * Math.PI;
+          pts.push(X + R() * Math.cos(a), 1.5, R() * Math.sin(a), X, 0.25, 0);
+        }
+        lines.geometry.setAttribute("position", new T.Float32BufferAttribute(pts, 3));
+      },
+      show = (t) => {
+        now = t;
+        const st = fl.at(t),
+          y = 0.4 + 0.3 + TOP * (1 - st.d / FALL),
+          [name, g] = CHUTE_WORLDS[world],
+          push = mass() * k * st.v * st.v,
+          weight = mass() * g,
+          sp = Math.min(t, fl.land);
+        group.position.y = y;
+        lines.position.y = y;
+        weightArrow.set(X + 0.9, y - 0.05, 0.3, 0, -1, Math.min(3.4, weight * 2.2));
+        pushArrow.set(X + R() + 0.3, y + 1.5, 0.3, 0, 1, Math.min(3.4, push * 2.2));
+        weightName.position.set(X + 1.8, y - 0.9, 0.5);
+        weightName.visible = weightArrow.g.visible;
+        pushName.position.set(X + R() + 1.2, y + 2.4, 0.5);
+        pushName.visible = pushArrow.g.visible;
+        const vt = k > 0 ? Math.sqrt(g / k) : 0,
+          pts = [];
+        for (let u = 0; u < fl.land - 0.02; u += fl.land / 60) pts.push([u, fl.at(u).v]);
+        plot.draw(
+          [
+            { pts, color: "#7fd1ff" },
+            ...(vt
+              ? [
+                  {
+                    pts: [
+                      [0, vt],
+                      [10, vt],
+                    ],
+                    color: "#ffd75e",
+                    dash: true,
+                  },
+                ]
+              : []),
+          ],
+          [[sp, st.v, "#ff6b5e"]],
+          [Math.ceil(fl.land + 0.5), Math.max(1, Math.ceil(Math.max(vt * 1.1, fl.at(fl.land - 0.01).v * 1.1)))],
+        );
+        panel.set([
+          `Time ${t.toFixed(1)} s`,
+          `Speed ${st.v.toFixed(1)} m/s`,
+          t >= fl.land ? `Landed at ${fl.land.toFixed(1)} s` : name,
+        ]);
+      },
+      explain = () => {
+        const [name, g] = CHUTE_WORLDS[world],
+          vt = k > 0 ? Math.sqrt(g / k) : 0,
+          steady = vt > 0 && fl.at(fl.land - 0.01).v > 0.95 * vt;
+        let words;
+        if (k === 0)
+          words =
+            "No air on the Moon, so nothing pushes up on the canopy. The parachute does nothing: it falls like a stone.";
+        else if (!steady && world !== 0)
+          words = `${name} has very thin air, so a parachute hardly helps. The speed keeps growing until the landing.`;
+        else
+          words = `The faster it falls, the harder the air pushes up. At about ${vt.toFixed(1)} m/s the push equals the weight, so it stops speeding up.`;
+        const say = `${words} Try a wider canopy, a lighter load or a hole. (Real canopies swing and flutter; this one falls straight. Drawn bigger than real.)`;
+        if (say !== lastSay) S.say((lastSay = say));
+      },
+      change = () => {
+        const [, g, rho, sky, groundColor] = CHUTE_WORLDS[world],
+          A = Math.PI * (width / 200) ** 2 + 0.004;
+        k = (0.5 * rho * (vent ? 1.25 : 1.4) * A) / mass();
+        fl = frcFlight(g, k, FALL);
+        scene.background = new T.Color(sky);
+        ground.material.color.setHex(groundColor);
+        build();
+        explain();
+        show(Math.min(now, 12));
+      };
+    S.slider("Canopy width", [10, 100, width, 5], " cm", (x) => {
+      width = x;
+      if (fl) change();
+    });
+    S.slider("Load", [50, 300, loadG, 10], " g", (x) => {
+      loadG = x;
+      if (fl) change();
+    });
+    let clock = null;
+    S.toggle("Hole at the top", false, (on) => {
+      vent = on;
+      if (fl) change();
+    });
+    S.buttons(
+      CHUTE_WORLDS.map(([name], i) => [
+        name,
+        () => {
+          world = i;
+          change();
+          clock.play();
+        },
+      ]),
+    );
+    group.add(bag);
+    bag.position.y = 0.25;
+    change();
+    clock = frcClock(S, now, () => fl.land + 0.5, show);
+    if (!S.calm) clock.play();
+  },
+};
+
+SIMS["water-pushes-up"] = {
+  title: "Why water pushes up",
+  run(S) {
+    const { T, scene, camera } = S,
+      SC = 0.5, // one centimetre is half a picture unit
+      SIDE = 6, // the cube is 6 cm across
+      DEEP = 18, // the water is 18 cm deep
+      PER_CM = 0.2, // an arrow is this long for each centimetre of water above its face
+      water = new T.Mesh(
+        new T.BoxGeometry(9, DEEP * SC, 5),
+        new T.MeshStandardMaterial({ color: 0x3d8fd6, transparent: true, opacity: 0.3, depthWrite: false }),
+      ),
+      glass = new T.LineSegments(
+        new T.EdgesGeometry(new T.BoxGeometry(9, 10, 5)),
+        new T.LineBasicMaterial({ color: 0xa8c8f0 }),
+      ),
+      cube = new T.Mesh(new T.BoxGeometry(SIDE * SC, SIDE * SC, SIDE * SC), mechMat(T, 0xd8b04a, 0.5)),
+      arrows = {
+        top: [-0.8, 0.8].map(() => frcArrow(S, 0xff9a3c)),
+        bottom: [-0.8, 0.8].map(() => frcArrow(S, 0xff9a3c)),
+        left: [0, 1, 2].map(() => frcArrow(S, 0xff9a3c)),
+        right: [0, 1, 2].map(() => frcArrow(S, 0xff9a3c)),
+      },
+      panel = mechText(S, [4.9, 9.4, 0], 0.016, 3, true);
+    let depth = 3,
+      sides = true,
+      numbers = false,
+      lastSay = "";
+    water.position.y = (DEEP * SC) / 2;
+    glass.position.y = 5;
+    scene.add(water, glass, cube);
+    camera.position.set(2.2, 7.5, 17.5);
+    S.orbit.target.set(2.2, 4.6, 0);
+    S.orbit.minDistance = 9;
+    S.orbit.maxDistance = 24;
+    S.orbit.minAzimuthAngle = -0.8;
+    S.orbit.maxAzimuthAngle = 0.8;
+    const floor = new T.Mesh(new T.BoxGeometry(9.6, 0.3, 5.4), mechMat(T, 0x55627a));
+    floor.position.y = -0.15;
+    scene.add(floor);
+    const draw = () => {
+      const topDepth = depth, // cm of water above the cube's top
+        botDepth = depth + SIDE,
+        half = (SIDE * SC) / 2,
+        cy = (DEEP - depth - SIDE / 2) * SC,
+        area = (SIDE / 100) ** 2,
+        push = (cm) => 1000 * MECH_G * (cm / 100) * area; // newtons from `cm` of water above the face
+      cube.position.y = cy;
+      arrows.top.forEach((a, i) => a.set(i ? 0.7 : -0.7, cy + half + topDepth * PER_CM, 0, 0, -1, topDepth * PER_CM));
+      arrows.bottom.forEach((a, i) => a.set(i ? 0.7 : -0.7, cy - half - botDepth * PER_CM, 0, 0, 1, botDepth * PER_CM));
+      [arrows.left, arrows.right].forEach((list, side) =>
+        list.forEach((a, i) => {
+          const cm = topDepth + 1 + i * 2,
+            len = sides ? cm * PER_CM : 0;
+          a.set((side ? 1 : -1) * (half + len), cy + half - (1 + i * 2) * SC, 0, side ? -1 : 1, 0, len);
+        }),
+      );
+      const down = push(topDepth),
+        up = push(botDepth);
+      panel.set(
+        numbers
+          ? [`Down on top ${down.toFixed(1)} N`, `Up below ${up.toFixed(1)} N`, `Net up ${(up - down).toFixed(1)} N`]
+          : [],
+      );
+      const say = `Water pushes on every face of the cube, harder where it is deeper (orange arrows). The push up below beats the push down on top, by ${(up - down).toFixed(1)} N at any depth: the weight of the water the cube pushes aside. (The cube is held still and idealised.)`;
+      if (say !== lastSay) S.say((lastSay = say));
+    };
+    S.slider("Depth of the cube", [0, 5, depth, 0.5], " cm", (x) => {
+      depth = x;
+      draw();
+    });
+    S.toggle("Pushes on the sides", true, (on) => {
+      sides = on;
+      draw();
+    });
+    S.toggle("Numbers", false, (on) => {
+      numbers = on;
+      draw();
+    });
+  },
+};
+
+/* 3D scenes about viruses and about cyclones (list: app/content/3d_sims/MASTER.md, batches 7 and 10). Engine and the way a scene is written: 12-sim-engine.js
+   Viruses are never "it" in the words on screen: "they", "who", or their name. */
+const germRamp = (p, a, b) => Math.max(0, Math.min(1, (p - a) / (b - a)));
+const germMix = (a, b, k) => a + (b - a) * k;
+// the 12 corners of an icosahedron (a virus coat has its spikes there), and n evenly spread points on a ball
+const GERM_DIRS = (() => {
+  const phi = (1 + Math.sqrt(5)) / 2,
+    list = [];
+  for (const a of [1, -1]) for (const b of [1, -1]) list.push([0, a, b * phi], [a, b * phi, 0], [b * phi, 0, a]);
+  return list.map((v) => v.map((c) => c / Math.hypot(...v)));
+})();
+// the three corners of a face in the order that makes it face outwards
+const germOutward = (a, b, c) => {
+  const [u, w] = [b.map((x, i) => x - a[i]), c.map((x, i) => x - a[i])],
+    n = [u[1] * w[2] - u[2] * w[1], u[2] * w[0] - u[0] * w[2], u[0] * w[1] - u[1] * w[0]],
+    out = n[0] * (a[0] + b[0] + c[0]) + n[1] * (a[1] + b[1] + c[1]) + n[2] * (a[2] + b[2] + c[2]);
+  return out > 0 ? [...a, ...b, ...c] : [...a, ...c, ...b];
+};
+// a ball of 20 flat triangles (the library has no icosahedron): every triple of corners that are neighbours is a face
+const germIco = (T, r) => {
+  const near = (a, b) => Math.hypot(...a.map((c, i) => c - b[i])) < 1.2 * (4 / Math.sqrt(10 + 2 * Math.sqrt(5))),
+    v = [];
+  for (let a = 0; a < 12; a++)
+    for (let b = a + 1; b < 12; b++)
+      for (let c = b + 1; c < 12; c++)
+        if (near(GERM_DIRS[a], GERM_DIRS[b]) && near(GERM_DIRS[b], GERM_DIRS[c]) && near(GERM_DIRS[a], GERM_DIRS[c]))
+          v.push(...germOutward(GERM_DIRS[a], GERM_DIRS[b], GERM_DIRS[c]));
+  const geo = new T.BufferGeometry().setAttribute(
+    "position",
+    new T.Float32BufferAttribute(
+      v.map((c) => c * r),
+      3,
+    ),
+  );
+  geo.computeVertexNormals();
+  return geo;
+};
+const germBallPoints = (n) =>
+  Array.from({ length: n }, (_, i) => {
+    const y = 1 - ((i + 0.5) * 2) / n,
+      r = Math.sqrt(1 - y * y),
+      a = i * 2.39996;
+    return [Math.cos(a) * r, y, Math.sin(a) * r];
+  });
+// spikes of four shapes (0 cone, 1 ball on a stick, 2 flat top, 3 long and thin) standing on a ball of radius r
+const germSpikes = (T, kind, r, mat, dirs = GERM_DIRS) => {
+  const stick = (h) => new T.CylinderGeometry(0.04 * r, 0.04 * r, h * r, 6),
+    shapes = [
+      [[new T.ConeGeometry(0.16 * r, 0.5 * r, 8), 0.25]],
+      [
+        [stick(0.35), 0.175],
+        [new T.SphereGeometry(0.15 * r, 10, 8), 0.45],
+      ],
+      [
+        [stick(0.35), 0.175],
+        [new T.CylinderGeometry(0.2 * r, 0.2 * r, 0.07 * r, 10), 0.4],
+      ],
+      [[new T.ConeGeometry(0.07 * r, 0.85 * r, 8), 0.42]],
+    ][kind],
+    g = new T.Group(),
+    up = new T.Vector3(0, 1, 0);
+  for (const d of dirs) {
+    const s = new T.Group();
+    for (const [geo, y] of shapes) s.add(lifeMesh(T, geo, mat, [0, y * r, 0]));
+    s.quaternion.setFromUnitVectors(up, new T.Vector3(...d));
+    s.position.set(d[0] * r, d[1] * r, d[2] * r);
+    g.add(s);
+  }
+  return g;
+};
+// a whole virus ball: a coat of 20 flat triangles, 12 spikes and a coil of instructions inside
+const germVirion = (T, r, kind, coatColor = 0x4fa3d9) => {
+  const g = new T.Group(),
+    coat = lifeMat(T, coatColor, 0.55, { flatShading: true }),
+    spike = lifeMat(T, 0xe05a7a);
+  g.add(lifeMesh(T, germIco(T, r), coat, [0, 0, 0]), germSpikes(T, kind, r, spike), lifeDna(T, r * 0.45));
+  return { g, coat, spike };
+};
+
+// ---- 1. A virus up close: turn it, see inside, tap the parts
+SIMS["virus-up-close"] = {
+  title: "A virus up close",
+  run(S) {
+    const { T, scene, camera, orbit } = S,
+      coatM = lifeMat(T, 0x4fa3d9, 1, { flatShading: true }),
+      wrapM = lifeMat(T, 0xf0b050, 0.45),
+      spikeM = lifeMat(T, 0xe05a7a),
+      dnaM = lifeMat(T, 0xfff3b0, 1, { emissive: 0x887733 }),
+      tailM = lifeMat(T, 0x8a7fd4);
+    camera.position.set(0, 0.6, 7.4);
+    orbit.minDistance = 4;
+    orbit.maxDistance = 11;
+    orbit.autoRotate = !S.calm;
+    orbit.autoRotateSpeed = 1.2;
+    S.gl.domElement.addEventListener("pointerdown", () => (orbit.autoRotate = false));
+    S.sun.position.set(3, 5, 6);
+    // flu: instructions in eight pieces, a ball of protein, a fat wrapping and spikes
+    const fluRna = new T.Group();
+    germBallPoints(8).forEach((d) => {
+      const c = lifeDna(T, 0.2);
+      c.material = dnaM;
+      c.position.set(d[0] * 0.6, d[1] * 0.6, d[2] * 0.6);
+      fluRna.add(c);
+    });
+    const fluCoat = lifeMesh(T, new T.SphereGeometry(1.2, 32, 20), coatM, [0, 0, 0]),
+      fluWrap = lifeMesh(T, new T.SphereGeometry(1.5, 32, 20), wrapM, [0, 0, 0]),
+      fluSpikes = germSpikes(T, 0, 1.5, spikeM, germBallPoints(34)),
+      // a cold virus: a bare ball of 20 flat triangles
+      coldCoat = lifeMesh(T, germIco(T, 1.3), coatM, [0, 0, 0]),
+      coldRna = lifeDna(T, 0.65),
+      // a phage: a head, a tail and legs
+      head = lifeMesh(T, germIco(T, 0.85), coatM, [0, 1.0, 0], [1, 1.25, 1]),
+      headDna = lifeDna(T, 0.45),
+      tail = lifeMesh(T, new T.CylinderGeometry(0.13, 0.13, 1.7, 12), tailM, [0, -0.45, 0]),
+      legs = new T.Group();
+    fluRna.children.forEach((c) => (c.material = dnaM));
+    coldRna.material = dnaM;
+    headDna.material = dnaM;
+    headDna.position.set(0, 1.0, 0);
+    for (let i = 0; i < 6; i++) {
+      const a = (i / 6) * Math.PI * 2,
+        leg = lifeMesh(T, new T.CylinderGeometry(0.04, 0.04, 1.1, 6), tailM, [
+          Math.cos(a) * 0.5,
+          -1.45,
+          Math.sin(a) * 0.5,
+        ]);
+      leg.rotation.set(Math.sin(a) * 0.9, 0, -Math.cos(a) * 0.9);
+      legs.add(leg);
+    }
+    scene.add(fluCoat, fluWrap, fluSpikes, fluRna, coldCoat, coldRna, head, headDna, tail, legs);
+    const idleText = {
+      flu: "A flu virus. Turn it, tap a part. Real viruses come in many shapes. Drawn huge: about 20 fit along one bacterium.",
+      cold: "A cold virus: a bare ball of protein made of 20 flat triangles. Drawn huge: about 30 nanometres across.",
+      phage: "A phage is a virus who infects bacteria, not people. Tap a part. Drawn huge.",
+    };
+    let type = "flu";
+    const parts = [
+      {
+        id: "fspikes",
+        name: "Spikes",
+        job: "Proteins that stick out. They fit locks on the cells of the nose and throat.",
+        objs: [fluSpikes],
+        at: [1.7, 1.9, 0],
+        rank: 0,
+      },
+      {
+        id: "fwrap",
+        name: "Fat wrapping",
+        job: "Some viruses wear a wrapping of fat. Soap pulls fat apart, which is one reason soap helps.",
+        objs: [fluWrap],
+        at: [-1.9, 1.5, 0],
+        rank: 2,
+      },
+      {
+        id: "fcoat",
+        name: "Protein coat",
+        job: "A coat of protein that guards the instructions inside.",
+        objs: [fluCoat],
+        at: [-1.9, -0.5, 0],
+        rank: 1,
+      },
+      {
+        id: "frna",
+        name: "Instructions (RNA)",
+        tag: "RNA instructions",
+        job: "Instructions that tell a cell how to build more virus parts. Flu keeps its RNA in eight pieces. A virus has almost nothing else.",
+        objs: [fluRna],
+        at: [0, -2.1, 0],
+        rank: 9,
+      },
+      {
+        id: "ccoat",
+        name: "Protein coat",
+        job: "A ball of 20 flat triangles of protein. A cold virus has no fat wrapping.",
+        objs: [coldCoat],
+        at: [-1.8, 1.5, 0],
+        rank: 1,
+      },
+      {
+        id: "crna",
+        name: "Instructions (RNA)",
+        tag: "RNA instructions",
+        job: "A single strand of RNA with instructions for building more cold virus.",
+        objs: [coldRna],
+        at: [0, -2.0, 0],
+        rank: 9,
+      },
+      {
+        id: "phead",
+        name: "Head (coat)",
+        job: "A coat of protein with 20 flat faces, stretched into a head.",
+        objs: [head],
+        at: [-1.6, 1.9, 0],
+        rank: 1,
+      },
+      {
+        id: "pdna",
+        name: "Instructions (DNA)",
+        tag: "DNA instructions",
+        job: "A phage keeps their instructions in DNA, inside the head.",
+        objs: [headDna],
+        at: [1.7, 1.3, 0],
+        rank: 9,
+      },
+      {
+        id: "ptail",
+        name: "Tail",
+        job: "The tail pushes the instructions into a bacterium after the phage lands on one.",
+        objs: [tail],
+        at: [1.4, -0.3, 0],
+        rank: 0,
+      },
+      {
+        id: "plegs",
+        name: "Legs",
+        job: "The legs hold on to the bacterium's skin.",
+        objs: [legs],
+        at: [-1.4, -1.9, 0],
+        rank: 0,
+      },
+    ];
+    const ids = {
+      flu: ["fspikes", "fwrap", "fcoat", "frna"],
+      cold: ["ccoat", "crna"],
+      phage: ["phead", "pdna", "ptail", "plegs"],
+    };
+    let lv = null,
+      inside = 0.4;
+    S.buttons(
+      [
+        ["Flu virus", "flu"],
+        ["Cold virus", "cold"],
+        ["Phage", "phage"],
+      ].map(([label, key]) => [
+        label,
+        () => {
+          type = key;
+          lv.only(ids[key]);
+          lv.refresh();
+        },
+      ]),
+    );
+    lv = labelledViewer(S, parts, () => idleText[type]);
+    S.slider("See inside", [0, 1, inside, 0.05], "", (v) => {
+      inside = v;
+      if (!lv) return;
+      lv.solid(coatM, 1 - 0.88 * v);
+      lv.solid(wrapM, 0.45 * (1 - v) + 0.05);
+      for (const p of parts) if (/rna|dna/.test(p.id)) p.rank = v > 0.5 ? 0 : 9;
+    });
+    lv.only(ids.flu);
+  },
+};
+
+// ---- 2. The takeover: how a virus gets into a cell and is copied (and why a cell that does not fit stays safe)
+SIMS["virus-takeover"] = {
+  title: "How a virus is copied inside a cell",
+  run(S) {
+    const { T, scene, camera, orbit } = S,
+      S0 = [3.2, 0.45, 0], // where the virus sticks to the cell's skin
+      path = [[4.8, 1.8, 0], S0, [1.9, 0.3, 0], [1.1, 0.2, 0]],
+      newIn = [
+        [0.3, 0.9, 0.2],
+        [0.9, -0.7, 0.5],
+        [-0.3, -0.3, 0.6],
+        [1.0, 0.9, -0.5],
+      ],
+      newOut = [
+        [3.5, 1.1, 0.3],
+        [4.0, -0.2, -0.2],
+        [4.4, 0.8, 0.4],
+        [3.7, -1.2, 0.3],
+      ],
+      skinM = lifeMat(T, 0x9ad7a0, 0.28, { side: T.DoubleSide, depthWrite: false }),
+      dimM = lifeMat(T, 0xc9a96b),
+      glowM = lifeMat(T, 0xffe066, 1, { emissive: 0xffc933 }),
+      rnaM = lifeMat(T, 0xfff3b0, 1, { emissive: 0x887733 }),
+      keyM = lifeMat(T, 0xb7791f),
+      rand = (() => {
+        let a = 7;
+        return () => ((a = (a * 16807) % 2147483647) - 1) / 2147483646;
+      })();
+    let fit = true,
+      target = 0,
+      p = 0;
+    camera.position.set(1.4, 1.6, 9.2);
+    orbit.target.set(1.2, 0, 0);
+    orbit.minDistance = 6;
+    orbit.maxDistance = 13;
+    S.sun.position.set(3, 6, 8);
+    scene.add(new T.Mesh(new T.SphereGeometry(2.6, 40, 24), skinM));
+    // the cell's own tools (ribosomes): little beads, the nearest ones light up as they read
+    const ribo = Array.from({ length: 26 }, () => {
+      const d = [rand() - 0.5, rand() - 0.5, rand() - 0.5],
+        k = (Math.cbrt(rand()) * 2.2) / Math.hypot(...d),
+        m = lifeMesh(T, new T.SphereGeometry(0.1, 10, 8), dimM, [d[0] * k, d[1] * k, d[2] * k]);
+      scene.add(m);
+      return m;
+    });
+    // receptors (the locks) on the skin where the virus lands: rings with a socket when they fit, flat pegs when not
+    const out = new T.Vector3(...S0).normalize(),
+      recs = [
+        [0, 0],
+        [0.35, 0.3],
+        [-0.35, 0.3],
+        [0.3, -0.3],
+        [-0.4, -0.3],
+      ].map(([oy, oz]) => {
+        const dir = out
+            .clone()
+            .add(new T.Vector3(0, oy * 0.45, oz * 0.45))
+            .normalize(),
+          g = new T.Group(),
+          ring = lifeMesh(T, new T.TorusGeometry(0.17, 0.05, 8, 14), keyM, [0, 0, 0]),
+          socket = lifeMesh(T, new T.ConeGeometry(0.13, 0.22, 10, 1, true), keyM, [0, -0.05, 0]),
+          peg = lifeMesh(T, new T.BoxGeometry(0.3, 0.16, 0.3), keyM, [0, 0.05, 0]);
+        ring.rotation.x = Math.PI / 2;
+        socket.rotation.x = Math.PI;
+        socket.material = keyM.clone();
+        socket.material.side = T.DoubleSide;
+        g.add(ring, socket, peg);
+        g.quaternion.setFromUnitVectors(new T.Vector3(0, 1, 0), dir);
+        g.position.copy(dir).multiplyScalar(2.6);
+        g.scale.setScalar(1.6);
+        scene.add(g);
+        return { ring, socket, peg };
+      });
+    // the virus who arrives: coat, spikes and instructions; later the coat fades and the instructions are let out
+    const v = germVirion(T, 0.6, 0),
+      strand = lifeDna(T, 0.5),
+      parts = Array.from({ length: 5 }, (_, i) => {
+        const c = lifeDna(T, 0.32),
+          b = lifeMesh(T, germIco(T, 0.26), v.coat, [0, 0, 0]);
+        c.material = rnaM;
+        c.position.set(-1.4 + i * 0.5, -1.2 + (i % 2) * 0.5, (i % 2) * 0.6 - 0.3);
+        b.position.set(-1.3 + i * 0.5, 1.0 - (i % 2) * 0.5, (i % 2) * -0.6 + 0.3);
+        scene.add(c, b);
+        return { c, b };
+      }),
+      babies = newIn.map(() => {
+        const b = germVirion(T, 0.42, 0);
+        scene.add(b.g);
+        return b.g;
+      });
+    strand.material = rnaM;
+    v.coat.transparent = true;
+    v.spike.transparent = true;
+    scene.add(v.g, strand);
+    S.label("Cell", [-1.5, 2.1, 0], 0.5);
+    const labRec = S.label("Receptors", [3.0, -1.2, 0], 0.5),
+      labVir = S.label("Virus", [4.7, 2.3, 0], 0.5),
+      labRibo = S.label("Cell's tools", [-0.6, -1.5, 0], 0.45);
+    const lerpPath = (a, b, k) => a.map((x, i) => germMix(x, b[i], k));
+    const apply = (t) => {
+      const wob = S.calm ? 0 : Math.sin(t * 1.7) * 0.05;
+      // where the virus is
+      let at;
+      if (fit) {
+        at =
+          p < 1
+            ? lerpPath(path[0], path[1], p)
+            : p < 2
+              ? lerpPath(path[1], path[2], p - 1)
+              : lerpPath(path[2], path[3], Math.min(1, p - 2));
+      } else {
+        at = p < 1 ? lerpPath(path[0], path[1], p) : lerpPath(path[1], [4.6, 2.3, 0], germRamp(p, 1, 2));
+      }
+      v.g.position.set(at[0], at[1] + wob, at[2]);
+      v.g.rotation.y = p * 1.3;
+      const open = fit ? germRamp(p, 2.5, 3.3) : 0;
+      v.coat.opacity = 0.55 * (1 - open);
+      v.spike.opacity = 1 - open;
+      v.g.visible = open < 1;
+      strand.visible = fit && p >= 2.5;
+      strand.position.set(path[3][0], path[3][1], path[3][2]);
+      strand.scale.setScalar(1 + 0.6 * germRamp(p, 2.8, 3.6));
+      v.g.children[2].visible = open < 0.5;
+      // the cell's tools read the strand; new parts are built and then click together
+      ribo.forEach((m, i) => {
+        m.material = fit && p >= 3.6 && p < 6 && i % 2 === 0 ? glowM : dimM;
+      });
+      const build = germRamp(p, 3.7, 4.5) * (1 - germRamp(p, 4.8, 5.3)),
+        made = germRamp(p, 4.8, 5.3),
+        leave = germRamp(p, 5.4, 6);
+      for (const { c, b } of parts) {
+        c.visible = b.visible = fit && build > 0;
+        c.scale.setScalar(Math.max(0.01, build));
+        b.scale.setScalar(Math.max(0.01, build));
+      }
+      babies.forEach((g, i) => {
+        g.visible = fit && made > 0;
+        g.scale.setScalar(Math.max(0.01, made));
+        const a = lerpPath(newIn[i], newOut[i], leave);
+        g.position.set(a[0], a[1], a[2]);
+      });
+      // the receptors: sockets fit the key; flat pegs do not
+      for (const r of recs) {
+        r.ring.visible = true;
+        r.socket.visible = fit;
+        r.peg.visible = !fit;
+      }
+      // names
+      labVir.visible = p < 2.5 || !fit;
+      labVir.position.set(at[0], at[1] + 0.75, at[2]);
+      labRec.visible = p < 2;
+      labRibo.visible = fit && p >= 3.6;
+      labVir.userData.set("Virus");
+      if (fit && p >= 5.3) {
+        labVir.visible = true;
+        labVir.userData.set("New viruses");
+        labVir.position.set(germMix(1.4, 3.9, leave), 1.9, 0);
+      }
+    };
+    const words = () => {
+      const s = Math.round(target);
+      if (!fit && s >= 1)
+        return "The spikes do not fit these receptors. The virus bumps and drifts away. Nothing is copied here. Many viruses fit only some cells.";
+      return [
+        "A virus drifts near a cell. Viruses cannot make copies alone: they need a cell's tools. Not to scale: the cell is really about 200 times wider.",
+        "Stick: the spikes (keys) fit the receptors (locks) on the cell's skin.",
+        "Enter: the cell takes the virus in.",
+        "Uncoat: the coat opens and the instructions come out.",
+        "Read: the cell's own tools read the instructions, as they read the cell's own. They build coat parts and copies of the instructions.",
+        "Assemble: the new parts click together into new viruses. No builder guides them.",
+        "Leave: some push out through the skin, others leave when the cell bursts. One cell makes hundreds, drawn here as 4.",
+      ][s];
+    };
+    S.slider("Step", [0, 6, 0, 1], "", (x) => {
+      target = x;
+      if (S.calm) p = x;
+      S.say(words());
+      apply(0);
+    });
+    S.toggle("Cell has matching locks", true, (on) => {
+      fit = on;
+      S.say(words());
+      apply(0);
+    });
+    S.frame((dt, t) => {
+      if (!S.calm) p += (target - p) * Math.min(1, dt * 3);
+      apply(t);
+    });
+  },
+};
+
+// ---- 3. Copying slips: why viruses change from one round of copies to the next
+// each row is one round; a number is the spike shape (0 is the one the body's defences already know); -1 is a copy that failed
+const GERM_ROUNDS = [[0], [0, 1], [0, 0, 1, 2], [0, -1, 0, 0, 1, 1, 2, 3]];
+SIMS["virus-change"] = {
+  title: "Why viruses change",
+  run(S) {
+    const { T, scene, camera, orbit } = S,
+      W = 8.6,
+      spot = (g, i) => [((i + 0.5) / GERM_ROUNDS[g].length - 0.5) * W, 2.3 - g * 1.65, 0],
+      rows = GERM_ROUNDS.map((row, g) => ({
+        nodes: row.map((kind, i) => {
+          const at = spot(g, i),
+            grp = new T.Group(),
+            ball = lifeMesh(
+              T,
+              germIco(T, 0.38),
+              lifeMat(T, kind < 0 ? 0x888888 : 0x4fa3d9, kind < 0 ? 0.25 : 1, { flatShading: true }),
+              [0, 0, 0],
+            );
+          grp.add(ball);
+          if (kind >= 0) {
+            grp.add(germSpikes(T, kind, 0.38, lifeMat(T, [0xe05a7a, 0xf0b050, 0x7a5cd6, 0x2fa8a0][kind])));
+            const ring = lifeMesh(
+              T,
+              new T.TorusGeometry(0.62, 0.04, 8, 28),
+              new T.MeshBasicMaterial({ color: 0x2fbf71 }),
+              [0, 0, 0],
+            );
+            ring.visible = kind === 0;
+            ring.userData.known = true;
+            grp.add(ring);
+          }
+          grp.position.set(...at);
+          scene.add(grp);
+          return grp;
+        }),
+        lines:
+          row.length > 1
+            ? new T.LineSegments(new T.BufferGeometry(), new T.LineBasicMaterial({ color: 0x8aa0d0 }))
+            : null,
+      }));
+    camera.position.set(0, 0.4, 8.8);
+    orbit.target.set(0, 0.2, 0);
+    orbit.minDistance = 6;
+    orbit.maxDistance = 14;
+    orbit.minAzimuthAngle = -0.7;
+    orbit.maxAzimuthAngle = 0.7;
+    S.sun.position.set(2, 4, 8);
+    rows.forEach((row, g) => {
+      if (!row.lines) return;
+      const pts = [];
+      row.nodes.forEach((n, i) => {
+        const a = spot(g - 1, i >> 1),
+          b = spot(g, i);
+        pts.push(a[0], a[1] - 0.4, 0, b[0], b[1] + 0.4, 0);
+      });
+      row.lines.geometry.setAttribute("position", new T.Float32BufferAttribute(pts, 3));
+      scene.add(row.lines);
+    });
+    S.label("First virus", [0, 2.95, 0], 0.5);
+    let round = 2,
+      known = true;
+    const words = [
+      "One virus with a cone-shaped spike. The body's defences know this shape: a green ring marks the viruses they know.",
+      "Inside a cell, each virus is copied. Copying makes small slips. One copy now has a ball on its spike.",
+      "More copies, more slips. The defences know the cone, so they are slower to notice the new shapes.",
+      "Faded copies were spoiled by a slip and fail. Copies the defences know less well can spread. Nothing is planned. This is why flu vaccines are made new each year.",
+    ];
+    const show = () => {
+      rows.forEach((row, g) => {
+        const on = g <= round;
+        row.nodes.forEach((n) => {
+          n.visible = on;
+          n.children.forEach(
+            (c) => c.userData.known && (c.visible = known && GERM_ROUNDS[g][row.nodes.indexOf(n)] === 0),
+          );
+        });
+        if (row.lines) row.lines.visible = on;
+      });
+      S.say(words[round]);
+    };
+    S.slider("Rounds of copying", [0, 3, 2, 1], "", (v) => {
+      round = v;
+      show();
+    });
+    S.toggle("Show who the body knows", true, (on) => {
+      known = on;
+      show();
+    });
+    S.frame((dt, t) => {
+      if (S.calm) return;
+      rows.forEach((row) => row.nodes.forEach((n, i) => (n.rotation.y = Math.sin(t * 0.8 + i) * 0.5)));
+    });
+  },
+};
+
+// ---- 4. A cyclone from above, on a simplified map of the Bay of Bengal and India's east coast
+// (x runs east, z runs south; the coast, the pins and the track are drawn simply and are not exact)
+const CYCLONE_COAST = [
+  [-8, -4.6],
+  [1.6, -4.6],
+  [1.0, -3.4],
+  [0.2, -2.4],
+  [-0.8, -1.2],
+  [-1.8, 0.2],
+  [-2.6, 1.6],
+  [-3.2, 3.2],
+  [-8, 3.6],
+];
+const CYCLONE_TRACK = [
+  [5.4, 2.6],
+  [3.9, 1.4],
+  [2.6, 0.1],
+  [1.4, -1.1],
+  [0.3, -2.3],
+  [-1.0, -3.3],
+];
+const cycloneWarning = (day, strong) => {
+  if (day >= 4) return "After: neighbours help one another.";
+  if (!strong) return "Green: only a weak storm, so people keep watching.";
+  if (day < 2) return "Yellow: be aware.";
+  if (day < 3) return "Orange: be prepared. Fishing boats come ashore.";
+  return "Red: act now. Families, with animals where possible, go to cyclone shelters in daylight.";
+};
+SIMS["cyclone-track"] = {
+  title: "A cyclone crossing the Bay of Bengal",
+  run(S) {
+    const { T, scene, camera, orbit } = S,
+      sea = lifeMesh(T, new T.PlaneGeometry(22, 16), lifeMat(T, 0x2b5fa8), [0, 0, 0.5]),
+      shape = new T.Shape(CYCLONE_COAST.map(([x, z]) => new T.Vector2(x, -z))),
+      land = lifeMesh(
+        T,
+        new T.ExtrudeGeometry(shape, { depth: 0.04, bevelEnabled: false }),
+        lifeMat(T, 0x8fbf6a),
+        [0, 0.02, 0],
+      ),
+      curve = new T.CatmullRomCurve3(CYCLONE_TRACK.map(([x, z]) => new T.Vector3(x, 0.05, z))),
+      stormAt = (day) => curve.getPoint(Math.min(1, day / 5)),
+      N = 1700,
+      pos = new T.BufferAttribute(new Float32Array(N * 3), 3),
+      cloud = new T.Points(
+        new T.BufferGeometry().setAttribute("position", pos),
+        new T.PointsMaterial({ color: 0xffffff, size: 0.11, transparent: true, opacity: 0.85 }),
+      ),
+      spin = new T.Group(),
+      dotsHere = lifeMat(T, 0xffffff),
+      dotsLater = lifeMat(T, 0x7f93ad),
+      dots = Array.from({ length: 11 }, (_, i) => {
+        const d = lifeMesh(T, new T.SphereGeometry(0.07, 8, 6), dotsLater, [0, 0.06, 0]);
+        d.position.copy(stormAt(i / 2));
+        d.position.y = 0.08;
+        scene.add(d);
+        return d;
+      });
+    sea.rotation.x = land.rotation.x = -Math.PI / 2;
+    spin.add(cloud);
+    scene.add(sea, land, spin);
+    // cyclone shelters: strong buildings on pillars, on the coast of Odisha
+    for (const [x, z] of [
+      [-0.1, -2.0],
+      [-0.6, -2.6],
+    ]) {
+      const s = new T.Group();
+      s.add(
+        lifeMesh(T, new T.BoxGeometry(0.34, 0.16, 0.34), lifeMat(T, 0xf2efe6), [0, 0.22, 0]),
+        lifeMesh(T, new T.CylinderGeometry(0.04, 0.04, 0.2, 6), lifeMat(T, 0xf2efe6), [-0.1, 0.1, 0.1]),
+        lifeMesh(T, new T.CylinderGeometry(0.04, 0.04, 0.2, 6), lifeMat(T, 0xf2efe6), [0.1, 0.1, -0.1]),
+      );
+      s.position.set(x, 0.02, z);
+      scene.add(s);
+    }
+    camera.position.set(0.8, 13, 7.6);
+    orbit.target.set(0.8, 0, -0.3);
+    orbit.minDistance = 8;
+    orbit.maxDistance = 18;
+    orbit.maxPolarAngle = 1.2;
+    S.sun.position.set(2, 10, 3);
+    const labEye = S.label("Eye: calm", [0, 0.5, 0], 0.75),
+      labWarn = S.label("Green", [3.6, 0.2, -4.0], 0.85);
+    S.label("India", [-4.4, 0.2, -1.3], 0.9);
+    S.label("Bay of Bengal", [4.2, 0.2, 3.6], 0.8);
+    S.label("Odisha", [-1.9, 0.2, -3.5], 0.75);
+    S.label("Shelters", [-1.9, 0.2, -1.5], 0.65);
+    let day = 2,
+      warm = 29,
+      story = false,
+      strength = 0,
+      eye = 0,
+      radius = 1,
+      dirty = true;
+    const strengthOf = (d) => {
+      const cap = warm < 26.5 ? 0.25 : 0.5 + (0.5 * (warm - 26.5)) / 5.5,
+        atSea = cap * (0.35 + 0.65 * Math.min(d / 3, 1));
+      return d <= 4 ? atSea : atSea * Math.exp(-(d - 4) * 1.2);
+    };
+    const build = () => {
+      const a = pos.array;
+      for (let i = 0; i < N; i++) {
+        const arm = i % 3,
+          r = eye + Math.pow((i * 0.754877) % 1, 1.6) * (radius - eye),
+          th = (arm * 2 * Math.PI) / 3 + 3.4 * Math.log(1 + (2 * r) / radius) + (((i * 0.31) % 1) - 0.5) * 0.45,
+          h = 0.05 + 0.5 * strength * (1 - r / radius) * (r < eye + 0.5 ? 1.2 : 0.5);
+        a[i * 3] = Math.cos(th) * r;
+        a[i * 3 + 1] = h;
+        a[i * 3 + 2] = -Math.sin(th) * r;
+      }
+      pos.needsUpdate = true;
+    };
+    const words = () => {
+      if (story)
+        return "Odisha 1999: a super cyclone, and about 10,000 people died. 2013: Phailin, also very strong, and fewer than 50 died. Close to ten lakh people moved to safety in time.";
+      const stage =
+        warm < 26.5 && day < 4
+          ? "The sea is too cool, under about 26.5 °C. The storm cannot get enough energy to grow."
+          : day < 1
+            ? "A storm grows over warm sea water, which gives it energy. This path is made up to learn, not a forecast."
+            : day < 4
+              ? eye > 0
+                ? "Wind spirals in, anticlockwise, round a calm eye. Wind, rain and a storm surge are coming."
+                : "The storm is still weak, so no calm eye yet."
+              : "It crosses the coast. Away from warm water it weakens, but rain can go on.";
+      return `${stage} ${cycloneWarning(day, strength > 0.4)}`;
+    };
+    const update = () => {
+      strength = strengthOf(day);
+      radius = 0.9 + 1.8 * strength;
+      eye = strength > 0.5 ? 0.15 + (0.25 * (strength - 0.5)) / 0.5 : 0;
+      const c = stormAt(day);
+      spin.position.set(c.x, 0.05, c.z);
+      labEye.position.set(c.x + radius * 0.6 + 0.9, 0.9, c.z + radius * 0.9);
+      labEye.visible = eye > 0;
+      labWarn.userData.set(cycloneWarning(day, strength > 0.4).split(":")[0]);
+      dots.forEach((d, i) => (d.material = i / 2 <= day ? dotsHere : dotsLater));
+      dirty = true;
+      S.say(words());
+    };
+    S.slider("Days", [0, 5, 2, 0.1], "", (v) => {
+      day = v;
+      update();
+    });
+    S.slider("Sea warmth", [24, 32, 29, 0.5], " °C", (v) => {
+      warm = v;
+      sea.material.color.setHex(0x2b5fa8).lerp(new T.Color(0x24a5a0), (v - 24) / 8);
+      update();
+    });
+    S.toggle("Odisha 1999 and 2013", false, (on) => {
+      story = on;
+      S.say(words());
+    });
+    S.frame((dt) => {
+      if (dirty) {
+        build();
+        dirty = false;
+      }
+      if (!S.calm) spin.rotation.y += dt * (0.5 + strength * 1.4);
+    });
+  },
+};
+
+// ---- 5. Storm surge at a coast: the sea piled up by a cyclone, mangroves, and walking to the shelter
+// the land rises gently from the beach (x = 0); heights are drawn much taller than the width, to fit
+const surgeLand = (x) => 0.3 + 0.25 * x;
+SIMS["storm-surge"] = {
+  title: "Storm surge at the coast",
+  run(S) {
+    const { T, scene, camera, orbit } = S,
+      LAND = 11,
+      ground = new T.Shape([
+        new T.Vector2(-9, -2),
+        new T.Vector2(-6, -1.6),
+        new T.Vector2(0, surgeLand(0)),
+        new T.Vector2(LAND, surgeLand(LAND)),
+        new T.Vector2(LAND, -2),
+      ]),
+      waterM = lifeMat(T, 0x2f7fc4, 0.55, { side: T.DoubleSide, depthWrite: false }),
+      wood = lifeMat(T, 0x6a4a2a),
+      leaf = lifeMat(T, 0x2f8a4a),
+      shelterY = surgeLand(10) + 3,
+      folk = Array.from({ length: 6 }, (_, i) => {
+        const g = new T.Group();
+        g.add(
+          lifeMesh(
+            T,
+            new T.CapsuleGeometry(0.1, 0.22, 4, 8),
+            lifeMat(T, [0xd9534f, 0xf0ad4e, 0x5b8def][i % 3]),
+            [0, 0.22, 0],
+          ),
+          lifeMesh(T, new T.SphereGeometry(0.09, 10, 8), lifeMat(T, 0xe8b88a), [0, 0.5, 0]),
+        );
+        g.scale.setScalar(1.6);
+        scene.add(g);
+        return { g, home: 3.1 + i * 0.7, z: ((i % 3) - 1) * 0.8, shelter: 9.6 + (i % 3) * 0.55 };
+      });
+    let H = 3,
+      walk = false,
+      groves = false,
+      water = null,
+      reach = 0,
+      shown = 0;
+    camera.position.set(2.4, 7, 18.5);
+    orbit.target.set(2.4, 2.2, 0);
+    orbit.minDistance = 10;
+    orbit.maxDistance = 24;
+    orbit.maxPolarAngle = 1.6;
+    S.sun.position.set(4, 9, 8);
+    scene.add(
+      lifeMesh(T, new T.ExtrudeGeometry(ground, { depth: 4, bevelEnabled: false }), lifeMat(T, 0xc8b583), [0, 0, -2]),
+    );
+    // a village of small houses, and the cyclone shelter on pillars
+    for (const x of [3.0, 4.4, 5.8, 7.2]) {
+      const y = surgeLand(x);
+      scene.add(
+        lifeMesh(T, new T.BoxGeometry(0.9, 0.8, 1.0), lifeMat(T, 0xe9d8b8), [x, y + 0.4, 1.4]),
+        lifeMesh(T, new T.ConeGeometry(0.75, 0.45, 4), lifeMat(T, 0xb5503c), [x, y + 1.02, 1.4]),
+      );
+    }
+    const y0 = surgeLand(10);
+    scene.add(
+      lifeMesh(T, new T.BoxGeometry(2.0, 0.9, 1.5), lifeMat(T, 0xf2efe6), [10.4, shelterY + 0.65, 0]),
+      lifeMesh(T, new T.BoxGeometry(2.3, 0.15, 1.8), lifeMat(T, 0x2f8a4a), [10.4, shelterY + 1.17, 0]),
+    );
+    scene.add(lifeMesh(T, new T.BoxGeometry(2.6, 0.4, 2), lifeMat(T, 0xf2efe6), [10.4, shelterY, 0]));
+    for (const dx of [-1, 1])
+      for (const dz of [-0.8, 0.8])
+        scene.add(
+          lifeMesh(T, new T.CylinderGeometry(0.1, 0.1, 3.2, 8), lifeMat(T, 0xf2efe6), [10.4 + dx * 1.1, y0 + 1.6, dz]),
+        );
+    // mangroves: trees on a tangle of roots, standing in the salty mud at the shore
+    const trees = new T.Group();
+    for (let i = 0; i < 12; i++) {
+      const x = 0.5 + (i % 4) * 0.45,
+        z = -1.6 + Math.floor(i / 4) * 1.4 + (i % 2) * 0.3;
+      trees.add(
+        lifeMesh(T, new T.CylinderGeometry(0.05, 0.08, 0.6, 6), wood, [x, surgeLand(x) + 0.3, z]),
+        lifeMesh(T, new T.SphereGeometry(0.34, 10, 8), leaf, [x, surgeLand(x) + 0.8, z]),
+      );
+    }
+    scene.add(trees);
+    S.label("Sea", [-6.0, 0.6, 2.2], 0.8);
+    S.label("Village", [5.0, 4.0, 1.4], 0.8);
+    S.label("Cyclone shelter", [9.4, 7.8, 0], 0.7);
+    const labMan = S.label("Mangroves", [1.2, 3.0, 1.2], 0.7),
+      labSurge = S.label("Surge", [-3.5, 5, 0], 0.8);
+    // the water: the sea raised by the surge, spilling inland as far as the land is lower than the water;
+    // mangroves slow it, so inland it is lower (they cannot stop a very high one)
+    const buildWater = () => {
+      const level = (x) => (groves ? H - 0.3 * H * Math.min(x / 2, 1) : H),
+        top = [new T.Vector2(-9, -2), new T.Vector2(-9, H), new T.Vector2(0, H)];
+      reach = 0;
+      for (let x = 0.25; x <= LAND; x += 0.25) {
+        if (level(x) <= surgeLand(x)) break;
+        top.push(new T.Vector2(x, level(x)));
+        reach = x;
+      }
+      const bottom = [];
+      for (let x = reach; x >= 0; x -= 0.25) bottom.push(new T.Vector2(x, surgeLand(x)));
+      bottom.push(new T.Vector2(0, surgeLand(0)), new T.Vector2(-6, -1.6));
+      if (water) scene.remove(water), water.geometry.dispose();
+      water = lifeMesh(
+        T,
+        new T.ExtrudeGeometry(new T.Shape([...top, ...bottom]), { depth: 4.1, bevelEnabled: false }),
+        waterM,
+        [0, 0, -2.05],
+      );
+      scene.add(water);
+    };
+    const words = () => {
+      const flooded = reach > 3;
+      if (walk)
+        return "A warning came, so families walked to the cyclone shelter before the surge. The shelter stands on pillars above the water. After 1999, Odisha built hundreds, and in 2013 fewer than 50 people died.";
+      return flooded
+        ? `${groves ? "Mangroves slow the surge, so it is lower inland. " : ""}The sea rises ${+H.toFixed(1)} m and floods the village. Without a warning, people are still at home. Heights are drawn taller than they really are.`
+        : "The surge stays near the shore. Slide the sea higher and see when it reaches the village. Heights are drawn taller than they really are.";
+    };
+    const refresh = () => {
+      buildWater();
+      trees.visible = groves;
+      labMan.visible = groves;
+      labSurge.userData.set(`Surge ${+H.toFixed(1)} m`);
+      labSurge.position.set(-3.5, H + 0.8, 0);
+      S.say(words());
+    };
+    S.slider("Surge height", [0, 5, H, 0.25], " m", (v) => {
+      H = v;
+      refresh();
+    });
+    S.toggle("Mangroves", false, (on) => {
+      groves = on;
+      refresh();
+    });
+    S.toggle("Warning heard: walk to the shelter", false, (on) => {
+      walk = on;
+      shown = on ? shown : 0;
+      S.say(words());
+    });
+    S.frame((dt) => {
+      shown = S.calm ? (walk ? 1 : 0) : shown + (Math.max(-1, Math.min(1, ((walk ? 1 : 0) - shown) * 1e3)) * dt) / 3;
+      shown = Math.max(0, Math.min(1, shown));
+      for (const f of folk) {
+        const x = germMix(f.home, f.shelter, shown),
+          y = germMix(surgeLand(f.home), shelterY + 0.2, germRamp(shown, 0.7, 1));
+        f.g.position.set(x, shown > 0.7 ? y : surgeLand(x), germMix(f.z, 0.85, shown));
+      }
+    });
+  },
+};
+
+/* 3D scene about how a few germs become many (list: app/content/3d_sims/MASTER.md, batch 7). Engine: 12-sim-engine.js
+   Germs are living beings: "they" and "who" on screen, and nobody is blamed for being ill. */
+const GERM_DOUBLE_HOURS = { warm: 1, cool: 4, fridge: 16 };
+SIMS["germ-doubling"] = {
+  title: "One germ becomes many",
+  run(S) {
+    const { T, scene, camera, orbit } = S,
+      MAXDOTS = 128,
+      plate = lifeMesh(T, new T.CylinderGeometry(3, 2.6, 0.25, 40), lifeMat(T, 0xf2efe6), [0, -0.15, 0]),
+      dots = Array.from({ length: MAXDOTS }, (_, i) => {
+        const a = i * 2.39996,
+          r = 2.5 * Math.sqrt((i + 0.5) / MAXDOTS),
+          d = lifeMesh(T, new T.SphereGeometry(0.17, 12, 10), lifeMat(T, 0x7cbf4f), [
+            Math.cos(a) * r,
+            0.1,
+            Math.sin(a) * r,
+          ]);
+        d.visible = false;
+        return d;
+      }),
+      count = S.label("1 germ", [0, 1.2, 3.4], 0.7);
+    S.label("An example: real germs differ", [0, 0.6, 4.2], 0.4);
+    scene.add(plate, ...dots);
+    camera.position.set(0, 7.5, 7.5);
+    orbit.target.set(0, 0, 0);
+    orbit.minDistance = 6;
+    orbit.maxDistance = 14;
+    let hours = 0,
+      place = "warm";
+    const draw = () => {
+      const n = Math.pow(2, hours / GERM_DOUBLE_HOURS[place]),
+        shown = Math.min(MAXDOTS, Math.floor(n));
+      dots.forEach((d, i) => (d.visible = i < shown));
+      const big = n >= MAXDOTS;
+      count.userData.set(
+        big ? `${Math.floor(n).toLocaleString("en-IN")} germs` : `${shown} germ${shown > 1 ? "s" : ""}`,
+      );
+      S.say(
+        `After ${hours} hour${hours === 1 ? "" : "s"} ${place === "warm" ? "in a warm kitchen" : place === "cool" ? "in a cool room" : "in a fridge"}: ${Math.floor(n).toLocaleString("en-IN")} germ${n >= 2 ? "s" : ""}. ` +
+          (big
+            ? `The plate shows only ${MAXDOTS} dots, but there are many more. Each germ splits into two, then each of those splits again.`
+            : "Each germ splits into two, and then each of those splits into two again."),
+      );
+    };
+    S.slider("Hours", [0, 12, 0, 1], " h", (v) => ((hours = v), draw()));
+    S.buttons([
+      ["Warm", () => ((place = "warm"), draw())],
+      ["Cool", () => ((place = "cool"), draw())],
+      ["Fridge", () => ((place = "fridge"), draw())],
+    ]);
   },
 };
 
@@ -24071,6 +30564,7 @@ const mechText = (S, [x, y, z], unit, rows, panel) => {
   sp.renderOrder = 10;
   sp.layers.set(1);
   S.scene.add(sp);
+  S.keepIn(sp);
   let shown = null;
   return {
     sp,
@@ -24088,6 +30582,10 @@ const mechText = (S, [x, y, z], unit, rows, panel) => {
         g.roundRect(2, 2, Math.max(...lines.map((t) => g.measureText(t).width)) + 34, lines.length * 46 + 10, 18);
         g.fill();
       }
+      const across = Math.max(0, ...lines.map((t) => g.measureText(t).width)) + (panel ? 34 : 16),
+        down = lines.length * 46 + (panel ? 10 : 14);
+      sp.userData.tw = (Math.min(across, 512) / 512) * sp.scale.x;
+      sp.userData.th = (down / h) * sp.scale.y;
       lines.forEach((t, i) => {
         g.textAlign = panel ? "left" : "center";
         const tx = panel ? 18 : 256,
@@ -24912,6 +31410,2278 @@ SIMS["lever-families"] = {
     });
     ready = true;
     layout();
+  },
+};
+
+/* 3D scenes about motion and flight (list: app/content/3d_sims/batch04.md and batch07.md): friction, the hanging bag
+   cart, collisions, carrom, a spinning top, the spin stool, a wing in the air and a paper plane. Engine and the way a
+   scene is written: 12-sim-engine.js. Every scene steps its sums in fixed steps of MECH_STEP (12-sims-mechanics.js).
+   The small pieces at the top (a fat arrow, a trail, a rod, the clock) are plain functions, so later scenes can use
+   them again. */
+
+// a fat arrow that can be seen on a phone: motArrow(S, colour) gives { g, set(x, y, z, dx, dy, dz) }, where d is the
+// arrow itself (its length is the length of d); a very short arrow is hidden
+const motArrow = (S, color, thick = 0.07) => {
+  const T = S.T,
+    g = new T.Group(),
+    mat = new T.MeshBasicMaterial({ color }),
+    shaft = new T.Mesh(new T.CylinderGeometry(thick, thick, 1, 10), mat),
+    head = new T.Mesh(new T.ConeGeometry(thick * 2.6, thick * 5, 14), mat),
+    up = new T.Vector3(0, 1, 0),
+    d = new T.Vector3();
+  g.add(shaft, head);
+  S.scene.add(g);
+  return {
+    g,
+    set(x, y, z, dx, dy, dz) {
+      const len = Math.hypot(dx, dy, dz);
+      g.visible = len > 0.06;
+      if (!g.visible) return;
+      const tip = Math.min(thick * 5, len * 0.6);
+      g.position.set(x, y, z);
+      g.quaternion.setFromUnitVectors(up, d.set(dx, dy, dz).normalize());
+      shaft.scale.y = len - tip;
+      shaft.position.y = (len - tip) / 2;
+      head.scale.y = tip / (thick * 5);
+      head.position.y = len - tip / 2;
+    },
+  };
+};
+// the path something has taken, as a line that grows: motTrail(S, colour) gives { line, add(x, y, z), clear() }
+const motTrail = (S, color, max = 700) => {
+  const T = S.T,
+    pos = new Float32Array(max * 3),
+    geo = new T.BufferGeometry();
+  geo.setAttribute("position", new T.BufferAttribute(pos, 3));
+  const line = new T.Line(geo, new T.LineBasicMaterial({ color, transparent: true, opacity: 0.95 }));
+  line.frustumCulled = false;
+  S.scene.add(line);
+  let n = 0;
+  geo.setDrawRange(0, 0);
+  return {
+    line,
+    clear() {
+      n = 0;
+      geo.setDrawRange(0, 0);
+    },
+    add(x, y, z) {
+      if (n === max) {
+        pos.copyWithin(0, 3);
+        n--;
+      }
+      pos.set([x, y, z], n * 3);
+      n++;
+      geo.setDrawRange(0, n);
+      geo.attributes.position.needsUpdate = true;
+    },
+  };
+};
+// a thin round rod between two points that can move: motRod(S, radius, material) gives { set(ax, ay, bx, by, z) }
+const motRod = (S, r, mat) => {
+  const m = new S.T.Mesh(new S.T.CylinderGeometry(r, r, 1, 8), mat);
+  S.scene.add(m);
+  return {
+    set(ax, ay, bx, by, z = 0) {
+      m.position.set((ax + bx) / 2, (ay + by) / 2, z);
+      m.scale.y = Math.max(0.001, Math.hypot(bx - ax, by - ay));
+      m.rotation.z = Math.atan2(by - ay, bx - ax) - Math.PI / 2;
+    },
+  };
+};
+// a box at a place, added to a parent
+const motBox = (T, parent, [w, h, d], mat, [x, y, z]) => {
+  const m = new T.Mesh(new T.BoxGeometry(w, h, d), mat);
+  m.position.set(x, y, z);
+  parent.add(m);
+  return m;
+};
+// a back wall and a floor, so things are not floating in the dark
+const motRoom = (S, sky, ground) => {
+  const T = S.T,
+    wall = new T.Mesh(new T.PlaneGeometry(80, 40), new T.MeshBasicMaterial({ color: sky })),
+    floor = new T.Mesh(new T.BoxGeometry(80, 1, 16), mechMat(T, ground, 1));
+  wall.position.set(0, 10, -6);
+  floor.position.set(0, -0.5, 0);
+  S.scene.add(wall, floor);
+  return floor;
+};
+// the clock of a scene: `step` is called once for every MECH_STEP of time that has passed, then `draw` once. A child
+// who asked for less motion gets a button that moves time on by a quarter of a second instead.
+const motClock = (S, step, draw) => {
+  let owed = 0;
+  const run = (dt) => {
+    owed += dt;
+    for (; owed >= MECH_STEP; owed -= MECH_STEP) step(MECH_STEP);
+    draw();
+  };
+  if (S.calm) S.buttons([["Step on ▶", () => run(0.25)]]);
+  S.frame((dt) => run(S.calm ? 0 : dt));
+};
+// a number without a needless ".0": 6, 2.5, -1.3
+const motNum = (v, places = 1) => String(+v.toFixed(places));
+
+/* ---------- Newton's laws ---------- */
+
+// floors a ball can roll on: how hard each one rubs (the fraction of the ball's weight that pushes back on it)
+const MOT_FLOORS = [
+  { name: "Towel", on: "On the towel", rub: 0.25, color: 0x3f7fbf },
+  { name: "Doormat", on: "On the doormat", rub: 0.12, color: 0x8a5a2b },
+  { name: "Floor", on: "On the bare floor", rub: 0.03, color: 0xb9b2a3 },
+  { name: "Ice", on: "On ice", rub: 0.005, color: 0xcfeaf5 },
+  { name: "None", on: "With no friction at all", rub: 0, color: 0xe8e4f4 },
+];
+SIMS["friction-floor"] = {
+  title: "Why does a rolling ball stop?",
+  run(S) {
+    const { T, scene, camera } = S,
+      R = 0.25,
+      V0 = 2, // the ramp gives the ball the same speed every time, in metres per second
+      RAMP = 1; // length of the ramp along the floor, in metres
+    let rub = 0.12,
+      x,
+      v,
+      done,
+      told,
+      started = false,
+      nFlags = 0;
+    const floor = motRoom(S, 0x23345c, 0x8a5a2b),
+      ramp = motBox(T, scene, [1.3, 0.1, 1.6], mechMat(T, 0x9a6a3a), [-RAMP / 2 - 0.12, 0.22, 0]),
+      cv = document.createElement("canvas"),
+      g = cv.getContext("2d");
+    ramp.rotation.z = -Math.atan(0.45);
+    // a ball with two colours, so its rolling can be seen
+    cv.width = 64;
+    cv.height = 32;
+    for (let i = 0; i < 4; i++) {
+      g.fillStyle = i % 2 ? "#f4c542" : "#d6402b";
+      g.fillRect(i * 16, 0, 16, 32);
+    }
+    const ball = new T.Mesh(
+      new T.SphereGeometry(R, 32, 20),
+      new T.MeshStandardMaterial({ map: new T.CanvasTexture(cv), roughness: 0.5 }),
+    );
+    ball.rotation.x = Math.PI / 2;
+    const roller = new T.Group();
+    roller.add(ball);
+    scene.add(roller);
+    // a white line across the floor at every metre, with its number; they hop along with the ball, so the floor has no end
+    const marks = [];
+    for (let i = 0; i < 9; i++) {
+      const line = motBox(T, scene, [0.04, 0.02, 2.6], new T.MeshBasicMaterial({ color: 0xffffff }), [0, 0.01, 0]);
+      marks.push({ line, name: mechText(S, [0, 0.3, 1.5], 0.0085, 1) });
+    }
+    // a flag where each earlier roll stopped, to compare
+    const flags = [0, 1, 2].map(() => {
+      const pole = motBox(T, scene, [0.05, 1, 0.05], new T.MeshBasicMaterial({ color: 0xffffff }), [0, -9, -1]);
+      return { pole, name: mechText(S, [0, -9, -1], 0.0085, 1) };
+    });
+    const hud = mechText(S, [0, 3.2, 0], 0.0085, 2, true);
+    camera.position.set(1, 1.9, 5.4);
+    S.orbit.target.set(1, 0.9, 0);
+    S.orbit.minDistance = 4;
+    S.orbit.maxDistance = 9;
+    S.orbit.maxPolarAngle = Math.PI * 0.52;
+    const kind = () => MOT_FLOORS.find((f) => f.rub === rub),
+      where = () => (kind() ? kind().on : `With friction ${rub}`);
+    const roll = () => {
+      x = -RAMP;
+      v = 0;
+      done = told = false;
+      const f = kind() || MOT_FLOORS.reduce((a, b) => (Math.abs(b.rub - rub) < Math.abs(a.rub - rub) ? b : a));
+      floor.material.color.set(f.color);
+      S.say(
+        rub
+          ? `${where()}: the ramp gives the ball the same speed every time. Watch how far the ball rolls before the floor's rubbing (friction) stops it.`
+          : "No friction at all: nothing rubs on the ball. Watch its speed. (No floor on Earth is like this. It is only a model.)",
+      );
+    };
+    const stopped = () => {
+      const f = flags[nFlags++ % 3],
+        far = motNum(x);
+      const high = 1 + (nFlags % 3) * 0.32; // each flag a little higher than the last, so close names can both be read
+      f.pole.scale.y = high;
+      f.pole.position.set(x, high / 2, -1);
+      f.name.sp.position.set(x, high + 0.2, -1);
+      f.name.set([`${kind() ? kind().name : rub} ${far} m`]);
+      S.say(
+        `${where()} the ball rolled ${far} m. A force stopped the ball: friction, the rubbing of the floor. Less friction, a longer roll: compare the flags. (The ball is drawn big, and the air is left out.)`,
+      );
+    };
+    const step = (dt) => {
+      if (done) return;
+      if (x < 0) {
+        v += (V0 * V0 * dt) / (2 * RAMP); // down the ramp: speeding up steadily to V0 at the bottom
+        x += v * dt;
+        if (x >= 0) v = V0;
+        return;
+      }
+      v -= rub * MECH_G * dt; // on the floor: friction takes the same bit of speed away every moment
+      if (v <= 0) {
+        v = 0;
+        done = true;
+        stopped();
+        return;
+      }
+      x += v * dt;
+      if (!told && x > 12 && rub < 0.01) {
+        told = true;
+        S.say(
+          rub
+            ? "On ice the ball has gone 12 m and has hardly slowed. Very little friction, so very little change. The ball keeps doing what it is doing: that is inertia."
+            : "12 m, and still at the same speed. With no force on the ball, nothing changes: the ball would roll on for ever. Things do not stop by themselves. A force stops them.",
+        );
+      }
+    };
+    const draw = () => {
+      roller.position.set(x, R + (x < 0 ? -x * 0.45 : 0), 0);
+      roller.rotation.z = -x / R;
+      const cx = Math.max(x, 1),
+        dx = cx - S.orbit.target.x,
+        base = Math.max(0, Math.floor(cx) - 3);
+      S.orbit.target.x += dx;
+      camera.position.x += dx;
+      floor.position.x = cx;
+      marks.forEach((m, i) => {
+        m.line.position.x = base + i;
+        m.name.sp.position.x = base + i;
+        m.name.set([`${base + i} m`]);
+      });
+      hud.sp.position.set(cx - 2.2, 3.05, 0);
+      hud.set([`Rolled: ${motNum(Math.max(0, x))} m`, `Speed: ${motNum(v)} m each second`]);
+    };
+    const slider = S.slider("Friction of the floor", [0, 0.3, 0.12, 0.005], "", (val) => {
+      rub = val;
+      if (started) roll();
+    });
+    S.buttons(MOT_FLOORS.map((f) => [f.name, () => slider.set(f.rub)]));
+    S.buttons([["Roll again", roll]]);
+    started = true;
+    roll();
+    motClock(S, step, draw);
+  },
+};
+
+SIMS["bag-cart"] = {
+  title: "The hanging bag cart",
+  run(S) {
+    const { T, scene, camera } = S,
+      K = 3, // drawn units for each metre
+      TOP = 4.5, // height of the table top (1.5 m)
+      X0 = -2.9, // where the cart starts
+      CART = 0.2, // the empty cart, in kilograms
+      cfg = { bag: 0.1, load: 0 };
+    let x, // how far the cart has gone, in metres
+      v,
+      t,
+      done,
+      slow = false,
+      numbers = false,
+      started = false,
+      last = null, // the last run that finished
+      before = null; // the run before the one on screen
+    motRoom(S, 0x2b3a5e, 0x6b5a4a);
+    const wood = mechMat(T, 0x9a6a3a),
+      steel = mechMat(T, 0x9aa3ad, 0.4),
+      dark = new T.MeshBasicMaterial({ color: 0x1d1d1d });
+    motBox(T, scene, [6.4, 0.25, 2.2], wood, [-1.4, TOP - 0.125, 0]);
+    for (const lx of [-4.3, 1.5]) motBox(T, scene, [0.25, TOP - 0.25, 1.8], wood, [lx, (TOP - 0.25) / 2, 0]);
+    motBox(T, scene, [0.2, 0.5, 1.2], mechMat(T, 0xc0392b), [X0 + K + 0.75, TOP + 0.25, 0]); // the book that stops the cart
+    const pulley = new T.Mesh(new T.CylinderGeometry(0.22, 0.22, 0.12, 24), steel);
+    pulley.rotation.x = Math.PI / 2;
+    pulley.position.set(2, TOP + 0.3, 0);
+    scene.add(pulley);
+    motBox(T, scene, [0.5, 0.08, 0.3], steel, [1.8, TOP + 0.05, 0]);
+    // the cart: a board on four wheels, with up to four blocks of load on top
+    const cart = new T.Group();
+    motBox(T, cart, [1.2, 0.16, 0.9], mechMat(T, 0x2f7fbf), [0, 0.3, 0]);
+    for (const [wx, wz] of [
+      [-0.4, 0.5],
+      [0.4, 0.5],
+      [-0.4, -0.5],
+      [0.4, -0.5],
+    ]) {
+      const w = new T.Mesh(new T.CylinderGeometry(0.16, 0.16, 0.1, 16), dark);
+      w.rotation.x = Math.PI / 2;
+      w.position.set(wx, 0.16, wz);
+      cart.add(w);
+    }
+    const blocks = [0, 1, 2, 3].map((i) =>
+      motBox(T, cart, [0.5, 0.3, 0.6], mechMat(T, 0xe0a030), [i % 2 ? 0.28 : -0.28, 0.54 + (i > 1 ? 0.32 : 0), 0]),
+    );
+    scene.add(cart);
+    const bag = new T.Mesh(new T.SphereGeometry(1, 24, 16), mechMat(T, 0x5fb4e8, 0.3)),
+      thread1 = motRod(S, 0.02, dark),
+      thread2 = motRod(S, 0.02, dark),
+      pull = motArrow(S, 0xffd23f, 0.06),
+      pullName = S.label("Pull", [0, 0, 0], 0.5),
+      hud = mechText(S, [-5.5, 7.1, 0.5], 0.0105, 4, true);
+    scene.add(bag);
+    S.label("1 m", [X0 + K / 2 + 0.6, TOP - 0.55, 1.2], 0.55);
+    motBox(T, scene, [K, 0.03, 0.06], new T.MeshBasicMaterial({ color: 0xffffff }), [X0 + K / 2 + 0.6, TOP + 0.02, 1]);
+    camera.position.set(-0.9, 3.9, 9.2);
+    S.orbit.target.set(-0.9, 3.5, 0);
+    S.orbit.minDistance = 7;
+    S.orbit.maxDistance = 16;
+    S.orbit.maxPolarAngle = Math.PI * 0.6;
+    const mass = () => CART + cfg.load,
+      speedUp = () => (cfg.bag * MECH_G) / (mass() + cfg.bag), // the bag's weight has to move the cart and the bag
+      grams = (kg) => `${Math.round(kg * 1000)} g`;
+    const go = () => {
+      x = v = t = 0;
+      done = false;
+      before = last;
+      blocks.forEach((b, i) => (b.visible = cfg.load > i * 0.2 + 0.01));
+      bag.scale.setScalar(0.42 * Math.cbrt(cfg.bag / 0.1));
+      S.say(
+        `A ${grams(cfg.bag)} bag of water pulls a cart of ${grams(mass())} by a thread. Time the cart over 1 m, then change one thing only. (A model: the thread has no weight and the wheels have no friction.)`,
+      );
+    };
+    const finished = () => {
+      const a = speedUp(),
+        alone = Math.sqrt(2 / MECH_G),
+        was = last;
+      last = { t, bag: cfg.bag, load: cfg.load };
+      let why = "";
+      if (was && was.bag !== cfg.bag && was.load === cfg.load)
+        why = ` Before it took ${was.t.toFixed(2)} s. ${cfg.bag > was.bag ? "A bigger pull on the same cart changes its speed faster." : "A smaller pull on the same cart changes its speed more slowly."}`;
+      else if (was && was.load !== cfg.load && was.bag === cfg.bag)
+        why = ` Before it took ${was.t.toFixed(2)} s. ${cfg.load > was.load ? "The same pull on more mass changes its speed more slowly." : "The same pull on less mass changes its speed faster."}`;
+      S.say(
+        `The cart crossed 1 m in ${t.toFixed(2)} s.${why} The cart holds the bag back too: dropped alone, the bag would fall 1 m in ${alone.toFixed(2)} s.${numbers ? ` The cart's speed grew by ${motNum(a)} m each second, every second.` : ""}`,
+      );
+    };
+    const step = (dt) => {
+      if (done) return;
+      v += speedUp() * dt;
+      x += v * dt;
+      t += dt;
+      if (x >= 1) {
+        t -= (x - 1) / v; // the moment it crossed the line, inside this step
+        x = 1;
+        done = true;
+        finished();
+      }
+    };
+    const draw = () => {
+      const cx = X0 + x * K,
+        by = TOP - 0.2 - x * K,
+        force = mass() * speedUp(); // the pull of the thread on the cart, in newtons
+      cart.position.set(cx, TOP, 0);
+      bag.position.set(2.22, by - bag.scale.x, 0);
+      thread1.set(cx + 0.6, TOP + 0.5, 2, TOP + 0.52);
+      thread2.set(2.22, TOP + 0.3, 2.22, by);
+      pull.set(cx + 0.6, TOP + 1.25, 0, done ? 0 : force * 1.1, 0, 0);
+      pullName.position.set(cx + 0.9, TOP + 1.65, 0);
+      pullName.visible = !done;
+      hud.set(
+        [`Time: ${t.toFixed(2)} s`]
+          .concat(before ? [`Last time: ${before.t.toFixed(2)} s`] : [])
+          .concat(numbers ? [`Pull: ${motNum(force, 2)} N`, `Speeds up: ${motNum(speedUp())} m/s each s`] : []),
+      );
+    };
+    const set = (key) => (val) => {
+      cfg[key] = val / 1000;
+      if (started) go();
+    };
+    S.slider("Water in the bag", [50, 400, 100, 50], " g", set("bag"));
+    S.slider("Load on the cart", [0, 800, 0, 200], " g", set("load"));
+    S.buttons([["Let go again", go]]);
+    S.toggle("Slow motion", false, (on) => (slow = on));
+    S.toggle("Show the numbers", false, (on) => (numbers = on));
+    started = true;
+    go();
+    motClock(S, (dt) => step(slow ? dt / 4 : dt), draw);
+  },
+};
+
+/* ---------- Momentum ---------- */
+
+// two things meet head on, on a line: their speeds after the hit. Total momentum (m × v) is kept whatever the
+// bounciness; bounciness is the speed of moving apart divided by the speed of coming together (0 sticks, 1 is a
+// perfect bounce)
+const motHit = (m1, v1, m2, v2, bounce) => {
+  const total = m1 * v1 + m2 * v2,
+    closing = v1 - v2;
+  return [(total - m2 * bounce * closing) / (m1 + m2), (total + m1 * bounce * closing) / (m1 + m2)];
+};
+// a cart on four wheels that carries one block for each kilogram
+const motCart = (S, color) => {
+  const T = S.T,
+    g = new T.Group(),
+    dark = new T.MeshBasicMaterial({ color: 0x1d1d1d });
+  motBox(T, g, [1.3, 0.2, 0.9], mechMat(T, color), [0, 0.32, 0]);
+  for (const [wx, wz] of [
+    [-0.42, 0.5],
+    [0.42, 0.5],
+    [-0.42, -0.5],
+    [0.42, -0.5],
+  ]) {
+    const w = new T.Mesh(new T.CylinderGeometry(0.17, 0.17, 0.1, 16), dark);
+    w.rotation.x = Math.PI / 2;
+    w.position.set(wx, 0.17, wz);
+    g.add(w);
+  }
+  const blocks = [0, 1, 2, 3, 4].map((i) =>
+    motBox(T, g, [0.52, 0.3, 0.6], mechMat(T, 0xe9e2d0), [
+      i === 4 ? 0 : i % 2 ? 0.3 : -0.3,
+      0.58 + (i > 3 ? 0.64 : i > 1 ? 0.32 : 0),
+      0,
+    ]),
+  );
+  S.scene.add(g);
+  return { g, load: (kg) => blocks.forEach((b, i) => (b.visible = i < kg)) };
+};
+SIMS["collision-lab"] = {
+  title: "Two carts collide",
+  run(S) {
+    const { camera } = S,
+      HALF = 0.65, // half the length of a cart
+      cfg = { mA: 2, vA: 3, mB: 1, vB: 0, bounce: 0 };
+    let a, // the blue cart: { x, v }
+      b,
+      t,
+      hitAt,
+      over,
+      energy = false,
+      started = false;
+    motRoom(S, 0x23345c, 0x55606e);
+    motBox(S.T, S.scene, [30, 0.06, 1.3], mechMat(S.T, 0x2b2f3a), [0, 0.03, 0]);
+    const blue = motCart(S, 0x2f7fbf),
+      red = motCart(S, 0xd6402b),
+      arrowA = motArrow(S, 0x7cc4ff, 0.08),
+      arrowB = motArrow(S, 0xff9a8a, 0.08),
+      nameA = mechText(S, [0, 0, 0.6], 0.0095, 1),
+      nameB = mechText(S, [0, 0, 0.6], 0.0095, 1),
+      hud = mechText(S, [-4.15, 5.3, 0.6], 0.0105, 5, true);
+    camera.position.set(0, 2.4, 8.6);
+    S.orbit.target.set(0, 2, 0);
+    S.orbit.minDistance = 6;
+    S.orbit.maxDistance = 14;
+    S.orbit.maxPolarAngle = Math.PI * 0.55;
+    const mom = (m, v) => m * v,
+      move = (m, v) => 0.5 * m * v * v,
+      plus = (v) => (v < 0 ? `(${motNum(v)})` : motNum(v)),
+      before = () => mom(cfg.mA, cfg.vA) + mom(cfg.mB, cfg.vB);
+    const go = () => {
+      a = { x: -3.6, v: cfg.vA };
+      b = { x: 0.4, v: cfg.vB };
+      t = 0;
+      hitAt = null;
+      over = false;
+      blue.load(cfg.mA);
+      red.load(cfg.mB);
+      S.say(
+        `Momentum is mass × speed, with a direction: right is plus, left is minus (the arrows). Blue has ${cfg.mA} × ${motNum(cfg.vA)} = ${motNum(mom(cfg.mA, cfg.vA))}. Red has ${cfg.mB} × ${plus(cfg.vB)} = ${motNum(mom(cfg.mB, cfg.vB))}. Watch the total.`,
+      );
+    };
+    const result = () => {
+      const now = mom(cfg.mA, a.v) + mom(cfg.mB, b.v),
+        lost = move(cfg.mA, cfg.vA) + move(cfg.mB, cfg.vB) - move(cfg.mA, a.v) - move(cfg.mB, b.v),
+        how =
+          cfg.bounce === 0
+            ? "The carts stuck together."
+            : cfg.bounce === 1
+              ? "A perfect bounce (no real bounce is quite perfect)."
+              : "The carts bounced apart, but more slowly than they came together.";
+      S.say(
+        `${how} Total momentum before: ${motNum(before())}. After: ${motNum(now)}. The same. Each cart pushed the other just as hard, so what one lost the other gained.${
+          energy
+            ? lost > 0.05
+              ? ` Movement energy is different: ${motNum(lost)} of it turned into heat and sound. (The heat is only counted here, not drawn.)`
+              : " Movement energy was kept too, because the bounce was perfect."
+            : ""
+        }`,
+      );
+    };
+    const step = (dt) => {
+      if (over) return;
+      t += dt;
+      a.x += a.v * dt;
+      b.x += b.v * dt;
+      if (hitAt === null && b.x - a.x <= 2 * HALF && a.v > b.v) {
+        [a.v, b.v] = motHit(cfg.mA, a.v, cfg.mB, b.v, cfg.bounce);
+        hitAt = t;
+        result();
+      }
+      if (hitAt !== null ? t > hitAt + 2 || Math.abs(a.x) > 3.5 || Math.abs(b.x) > 3.5 : t > 4 || b.x > 5 || a.x < -5) {
+        over = true;
+        if (hitAt === null)
+          S.say(
+            "The carts never met, so nothing changed: each kept its own momentum. Make the red cart slower, or send it to the left (a minus speed).",
+          );
+      }
+    };
+    const draw = () => {
+      const pA = mom(cfg.mA, a.v),
+        pB = mom(cfg.mB, b.v),
+        lines = [
+          "Momentum (+ is to the right)",
+          `Before: ${motNum(mom(cfg.mA, cfg.vA))} + ${plus(mom(cfg.mB, cfg.vB))} = ${motNum(before())}`,
+          `Now: ${motNum(pA)} + ${plus(+pB.toFixed(1))} = ${motNum(pA + pB)}`,
+          `Bounciness: ${cfg.bounce.toFixed(1)}`,
+        ];
+      if (energy) {
+        const was = move(cfg.mA, cfg.vA) + move(cfg.mB, cfg.vB),
+          now = move(cfg.mA, a.v) + move(cfg.mB, b.v);
+        lines.push(`Movement energy: ${motNum(was)} → ${motNum(now)}`, `Heat and sound: ${motNum(was - now)}`);
+      }
+      hud.set(lines);
+      [
+        [blue, a, cfg.mA, arrowA, nameA, pA],
+        [red, b, cfg.mB, arrowB, nameB, pB],
+      ].forEach(([cart, c, m, arrow, name, p]) => {
+        const top = m > 4 ? 2 : m > 2 ? 1.7 : 1.4;
+        cart.g.position.x = c.x;
+        arrow.set(c.x - p * 0.06, top + 0.1, 0, p * 0.12, 0, 0);
+        name.sp.position.set(
+          Math.max(-3, Math.min(3, c.x)),
+          cart === red ? -0.3 : top + 0.55,
+          cart === red ? 1.4 : 0.6,
+        ); // red's name below the track, so the two never overlap
+        name.set([`${m} kg · ${motNum(c.v)} m/s`]);
+      });
+    };
+    const set = (key) => (v) => {
+      cfg[key] = v;
+      if (started) go();
+    };
+    S.slider("Blue cart: mass", [1, 5, 2, 1], " kg", set("mA"));
+    S.slider("Blue cart: speed", [0.5, 4, 3, 0.5], " m/s", set("vA"));
+    S.slider("Red cart: mass", [1, 5, 1, 1], " kg", set("mB"));
+    S.slider("Red cart: speed (minus is leftwards)", [-3, 3, 0, 0.5], " m/s", set("vB"));
+    S.slider("Bounciness (0 sticks, 1 bounces fully)", [0, 1, 0, 0.1], "", set("bounce"));
+    S.buttons([["Go again", go]]);
+    S.toggle("Show the energy too", false, (on) => (energy = on));
+    started = true;
+    go();
+    motClock(S, step, draw);
+  },
+};
+
+// a flat round disc lying on a board, at height y
+const motDisc = (S, r, color, y) => {
+  const m = new S.T.Mesh(new S.T.CylinderGeometry(r, r, 0.12, 32), mechMat(S.T, color, 0.5));
+  m.position.y = y;
+  S.scene.add(m);
+  return m;
+};
+SIMS["carrom-corner"] = {
+  title: "A glancing hit on the carrom board",
+  run(S) {
+    const { T, scene, camera } = S,
+      B = 2.5, // half the board
+      BX = 1.1, // the board sits a little to the right, to leave room for the arrow sum on the left
+      RC = 0.3, // the coin
+      SPEED = 3.2,
+      SLIDE = 1.1, // how fast the powdered board slows a sliding disc
+      cfg = { aim: 0.5, mass: 1 };
+    let s, // the striker { x, y, vx, vy, m, r }
+      c, // the coin
+      hit, // what was true at the hit: momentum before, and after for each
+      still,
+      started = false;
+    S.ambient.intensity = 1.5;
+    motBox(T, scene, [2 * B + 0.5, 0.2, 2 * B + 0.5], mechMat(T, 0x4a2c17), [BX, -0.11, 0]);
+    motBox(T, scene, [2 * B, 0.05, 2 * B], mechMat(T, 0xe3c088, 0.6), [BX, 0.0, 0]);
+    for (const [px, pz] of [
+      [-1, -1],
+      [1, -1],
+      [-1, 1],
+      [1, 1],
+    ]) {
+      const pocket = new T.Mesh(new T.CircleGeometry(0.3, 24), new T.MeshBasicMaterial({ color: 0x1a120c }));
+      pocket.rotation.x = -Math.PI / 2;
+      pocket.position.set(BX + px * (B - 0.3), 0.03, pz * (B - 0.3));
+      scene.add(pocket);
+    }
+    const striker = motDisc(S, 1, 0xf2f2f2, 0.09),
+      coin = motDisc(S, RC, 0x1f1f1f, 0.09),
+      trailS = motTrail(S, 0xffffff),
+      trailC = motTrail(S, 0x202020),
+      sum = [0xffffff, 0x5fb4e8, 0xffb000].map((col) => motArrow(S, col, 0.06)),
+      angle = mechText(S, [0, 0.4, 0], 0.011, 1);
+    S.label("Before", [-3, 0.3, 1.6], 0.5);
+    const sumNames = ["striker", "coin"].map((n) => S.label(n, [0, 0, 0], 0.42)),
+      nameS = S.label("Striker", [0, 0, 0], 0.5),
+      nameC = S.label("Coin", [0, 0, 0], 0.5);
+    camera.position.set(0, 7.9, 2);
+    S.orbit.target.set(0, 0, 0.05);
+    S.orbit.minDistance = 5;
+    S.orbit.maxDistance = 14;
+    S.orbit.maxPolarAngle = Math.PI * 0.45;
+    const flick = () => {
+      const r = RC * Math.cbrt(cfg.mass) * 1.15;
+      s = { x: cfg.aim * (r + RC), y: -1.9, vx: 0, vy: SPEED, m: cfg.mass, r };
+      c = { x: 0, y: 0.2, vx: 0, vy: 0, m: 1, r: RC };
+      hit = null;
+      still = false;
+      striker.scale.set(r, 1, r);
+      trailS.clear();
+      trailC.clear();
+      angle.set([]);
+      sum.forEach((a) => (a.g.visible = false));
+      sumNames.forEach((n) => (n.visible = false));
+      S.say(
+        `The white striker${cfg.mass > 1 ? `, ${motNum(cfg.mass)} times as heavy as the coin,` : ", as heavy as the coin,"} is flicked straight up the board. It will hit the black coin ${cfg.aim === 0 ? "in the middle" : "on one side"}. Which way will each one go?`,
+      );
+    };
+    const explain = () => {
+      const deg = Math.round((Math.acos(hit.cos) * 180) / Math.PI),
+        apart = hit.stopped
+          ? "The striker hit the coin in the middle, stopped dead, and gave the coin all its momentum."
+          : cfg.mass === 1
+            ? `The two went off at a right angle to each other (${deg}°). That happens when both are equally heavy and the bounce is perfect.`
+            : `The striker is heavier, so it ploughs on: the angle between the two is ${deg}°, less than a right angle.`;
+      S.say(
+        `${apart} On the left, the blue arrow (striker) and the orange arrow (coin), tip to tail, reach the tip of the white arrow (before): the total momentum is kept, direction and all. (A model: a perfect bounce, no spin, discs drawn big.)`,
+      );
+    };
+    const slide = (d, dt) => {
+      const v = Math.hypot(d.vx, d.vy);
+      if (!v) return;
+      const k = Math.max(0, v - SLIDE * dt) / v; // the board's rubbing takes speed away, never direction
+      d.vx *= k;
+      d.vy *= k;
+      d.x += d.vx * dt;
+      d.y += d.vy * dt;
+      for (const [p, q] of [
+        ["x", "vx"],
+        ["y", "vy"],
+      ])
+        if (Math.abs(d[p]) > B - d.r) {
+          d[p] = Math.sign(d[p]) * (B - d.r);
+          d[q] *= -0.6; // the cushion takes some of the motion
+        }
+    };
+    const step = (dt) => {
+      if (still) return;
+      slide(s, dt);
+      slide(c, dt);
+      const dx = c.x - s.x,
+        dy = c.y - s.y,
+        gap = Math.hypot(dx, dy),
+        nx = dx / gap,
+        ny = dy / gap,
+        closing = (s.vx - c.vx) * nx + (s.vy - c.vy) * ny;
+      if (gap <= s.r + c.r && closing > 0) {
+        // a perfect bounce of two smooth discs: they push each other only along the line joining their centres
+        const push = (2 * closing) / (1 / s.m + 1 / c.m),
+          was = [s.m * s.vx + c.m * c.vx, s.m * s.vy + c.m * c.vy];
+        s.vx -= (push / s.m) * nx;
+        s.vy -= (push / s.m) * ny;
+        c.vx += (push / c.m) * nx;
+        c.vy += (push / c.m) * ny;
+        if (!hit) {
+          const vs = Math.hypot(s.vx, s.vy),
+            vc = Math.hypot(c.vx, c.vy);
+          hit = {
+            was,
+            s: [s.m * s.vx, s.m * s.vy],
+            c: [c.m * c.vx, c.m * c.vy],
+            at: [(s.x + c.x) / 2, (s.y + c.y) / 2],
+            stopped: vs < 0.02,
+            cos: vs < 0.02 ? 0 : (s.vx * c.vx + s.vy * c.vy) / (vs * vc),
+          };
+          // the sum of arrows: before (white), and from the same start the striker (blue) then the coin (orange), tip to tail
+          const k = 1.9 / Math.hypot(...was),
+            [x0, z0] = [-3, 1.2],
+            mid = [x0 + (hit.s[0] * k) / 2, z0 - (hit.s[1] * k) / 2],
+            end = [x0 + hit.s[0] * k + (hit.c[0] * k) / 2, z0 - hit.s[1] * k - (hit.c[1] * k) / 2],
+            side = Math.sign(hit.s[0]) || 1; // names go on the outside of the triangle
+          sum[0].set(x0 - side * 0.1, 0.1, z0, was[0] * k, 0, -was[1] * k);
+          sum[1].set(x0, 0.1, z0, hit.s[0] * k, 0, -hit.s[1] * k);
+          sum[2].set(x0 + hit.s[0] * k, 0.1, z0 - hit.s[1] * k, hit.c[0] * k, 0, -hit.c[1] * k);
+          sumNames[0].position.set(mid[0] + side * 0.5, 0.3, mid[1] + 0.2);
+          sumNames[1].position.set(end[0] + side * 0.45, 0.3, end[1] - 0.15);
+          sumNames[0].visible = !hit.stopped;
+          sumNames[1].visible = true;
+          if (!hit.stopped) {
+            angle.sp.position.set(BX + hit.at[0], 0.5, -hit.at[1] - 0.45);
+            angle.set([`${Math.round((Math.acos(hit.cos) * 180) / Math.PI)}°`]);
+          }
+          explain();
+        }
+      }
+      if (hit && !s.vx && !s.vy && !c.vx && !c.vy) still = true;
+      if (!hit && !s.vx && !s.vy) still = true;
+    };
+    let drawn = 0;
+    const draw = () => {
+      striker.position.set(BX + s.x, 0.09, -s.y);
+      coin.position.set(BX + c.x, 0.09, -c.y);
+      nameS.position.set(BX + s.x, 0.5, -s.y + 0.55);
+      nameC.position.set(BX + c.x, 0.5, -c.y - 0.5);
+      nameS.visible = nameC.visible = !hit; // after the hit the names would sit on top of the angle
+      if (!still && drawn++ % 2 === 0) {
+        trailS.add(BX + s.x, 0.06, -s.y);
+        trailC.add(BX + c.x, 0.06, -c.y);
+      }
+    };
+    const set = (key) => (v) => {
+      cfg[key] = v;
+      if (started) flick();
+    };
+    S.slider("Aim: middle of the coin, or to one side", [-0.9, 0.9, 0.5, 0.1], "", set("aim"));
+    S.slider("Striker's weight (coins)", [1, 3, 1, 0.5], "", set("mass"));
+    S.buttons([["Flick again", flick]]);
+    started = true;
+    flick();
+    motClock(S, step, draw);
+  },
+};
+
+/* ---------- Spinning ---------- */
+
+// A top whose tip stays on one spot (the "heavy symmetric top" of mechanics). Its state: th the lean from upright and
+// thd how fast the lean changes; ph where the lean points round the compass and phd how fast that circles
+// (precession); w the spin about its own axis; psi how far it has turned about that axis. p holds i3 and i1 (how hard
+// the top is to turn about its axis, and to tip about its tip), mgl (weight × height of its middle) and rub (the
+// turning force of friction at the tip, which only slows the spin). These are Euler's equations for the top.
+const motTopRates = (s, p) => {
+  const sin = Math.max(Math.sin(s.th), 0.01),
+    cos = Math.cos(s.th),
+    k = (p.i3 / p.i1) * s.w;
+  return {
+    th: s.thd,
+    thd: s.phd * s.phd * sin * cos - k * s.phd * sin + (p.mgl / p.i1) * sin,
+    ph: s.phd,
+    phd: (k * s.thd - 2 * s.phd * s.thd * cos) / sin,
+    w: s.w > 0 ? -p.rub / p.i3 : 0,
+    psi: s.w - s.phd * cos,
+  };
+};
+// one step of time for the top, by the fourth-order Runge-Kutta rule (four looks at the rates, blended)
+const motTopStep = (s, p, dt) => {
+  const keys = ["th", "thd", "ph", "phd", "w", "psi"],
+    at = (r, h) => Object.fromEntries(keys.map((k) => [k, s[k] + r[k] * h])),
+    r1 = motTopRates(s, p),
+    r2 = motTopRates(at(r1, dt / 2), p),
+    r3 = motTopRates(at(r2, dt / 2), p),
+    r4 = motTopRates(at(r3, dt), p);
+  for (const k of keys) s[k] += ((r1[k] + 2 * r2[k] + 2 * r3[k] + r4[k]) * dt) / 6;
+  s.w = Math.max(0, s.w);
+};
+// the top of this scene: a 30 g wooden disc of radius 4 cm, 3 cm above the tip, with four coins (20 g in all) that
+// slide between the middle (0) and the edge (1)
+const motTopBuild = (edge, rub) => {
+  const r = 0.004 + 0.034 * edge,
+    i3 = 0.5 * 0.03 * 0.04 ** 2 + 0.02 * r * r;
+  return { i3, i1: i3 / 2 + 0.05 * 0.03 ** 2, mgl: 0.05 * MECH_G * 0.03, rub };
+};
+const MOT_TOP_FLOORS = [
+  { name: "Steel plate", on: "a smooth steel plate", rub: 0.00007, color: 0xaab4c0 },
+  { name: "Floor", on: "the floor", rub: 0.00015, color: 0xb08d63 },
+  { name: "Towel", on: "a towel", rub: 0.002, color: 0x3f7fbf },
+];
+const MOT_TOP_LEAN = 0.14; // the lean it is let go with (8°)
+const MOT_TOP_DOWN = Math.atan(1.5 / 2); // the lean at which the rim of the disc touches the floor
+SIMS["spinning-top"] = {
+  title: "Why a spinning top stays up",
+  run(S) {
+    const { T, scene, camera } = S,
+      cfg = { spin: 20, edge: 1, floor: 1 };
+    let s,
+      p,
+      t,
+      fell,
+      steps,
+      last = null,
+      started = false;
+    motRoom(S, 0x23345c, 0x4a4f5c);
+    const patch = new T.Mesh(new T.CylinderGeometry(4.6, 4.6, 0.08, 48), mechMat(T, 0xb08d63, 0.7));
+    patch.position.y = 0.04;
+    scene.add(patch);
+    // the top: its tip is at the middle of the patch, and its axis is the group's y
+    const top = new T.Group(),
+      wood = mechMat(T, 0xc0392b, 0.5),
+      tipCone = new T.Mesh(new T.ConeGeometry(0.5, 1.2, 20), mechMat(T, 0x8a929c, 0.3)),
+      disc = new T.Mesh(new T.CylinderGeometry(2, 2, 0.3, 40), wood),
+      stem = new T.Mesh(new T.CylinderGeometry(0.13, 0.13, 2.2, 12), mechMat(T, 0xe9e2d0)),
+      coins = [0, 1, 2, 3].map(() => new T.Mesh(new T.CylinderGeometry(0.3, 0.3, 0.14, 20), mechMat(T, 0xf4c542, 0.3)));
+    tipCone.rotation.x = Math.PI;
+    tipCone.position.y = 0.6;
+    disc.position.y = 1.5;
+    stem.position.y = 2.3;
+    motBox(T, top, [3.9, 0.05, 0.22], mechMat(T, 0xffffff), [0, 1.66, 0]); // a white stripe, so the spin can be seen
+    top.add(tipCone, disc, stem, ...coins);
+    top.position.y = 0.08;
+    scene.add(top);
+    const axis = motArrow(S, 0xffe14d, 0.07),
+      axisName = S.label("Axis", [0, 0, 0], 0.6),
+      path = motTrail(S, 0xffffff),
+      hud = mechText(S, [-4.4, 6.5, 0], 0.0105, 2, true),
+      qTilt = new T.Quaternion(),
+      qTurn = new T.Quaternion(),
+      Y = new T.Vector3(0, 1, 0),
+      Z = new T.Vector3(0, 0, 1);
+    camera.position.set(0, 6.2, 10.2);
+    S.orbit.target.set(0, 2.6, 0);
+    S.orbit.minDistance = 7;
+    S.orbit.maxDistance = 18;
+    S.orbit.maxPolarAngle = Math.PI * 0.5;
+    const floorNow = () => MOT_TOP_FLOORS[cfg.floor],
+      weights = () => (cfg.edge > 0.66 ? "at the edge" : cfg.edge < 0.34 ? "near the middle" : "halfway out");
+    const launch = () => {
+      p = motTopBuild(cfg.edge, floorNow().rub);
+      s = { th: MOT_TOP_LEAN, thd: 0, ph: 0, phd: 0, w: cfg.spin * 2 * Math.PI, psi: 0 };
+      t = steps = 0;
+      fell = false;
+      path.clear();
+      patch.material.color.set(floorNow().color);
+      coins.forEach((c, i) => {
+        const r = (0.004 + 0.034 * cfg.edge) * 50 - 0.05;
+        c.position.set(
+          Math.cos((i * Math.PI) / 2) * r,
+          1.72 + (cfg.edge < 0.15 ? i * 0.15 : 0),
+          Math.sin((i * Math.PI) / 2) * r,
+        );
+      });
+      S.say(
+        cfg.spin
+          ? `The top spins ${cfg.spin} times each second on ${floorNow().on}, coins ${weights()}. Gravity pulls on the leaning top, but the fast spin will not let the axis tip: the lean circles slowly instead (precession, the white line). Rubbing at the tip slowly takes the spin away.`
+          : "No spin. The top leans a tiny bit, gravity pulls it further over, and nothing stops the fall.",
+      );
+    };
+    const fallen = () => {
+      const was = last;
+      last = { t, key: `${cfg.spin}|${cfg.edge}|${cfg.floor}` };
+      S.say(
+        cfg.spin
+          ? `The top stood for ${motNum(t)} seconds${was && was.key !== last.key ? ` (last time: ${motNum(was.t)})` : ""}. As the spin got slow, the wobble grew and gravity won. Coins ${weights()}: ${cfg.edge > 0.66 ? "weight far from the axis holds more spin, so the rubbing needs longer to use it up." : "move the coins to the edge and it will hold more spin and stand longer."} (A simple model: the tip stays on one spot, and the stripe is drawn turning slower than the real spin.)`
+          : `It fell in ${motNum(t)} seconds. A top that is not spinning cannot stand on its point. Give it some spin and try again.`,
+      );
+    };
+    const step = (dt) => {
+      if (fell) return;
+      motTopStep(s, p, dt / 2);
+      motTopStep(s, p, dt / 2);
+      t += dt;
+      if (steps++ % 3 === 0) {
+        // where the top of the axis is now: sin(lean) out from the middle, round by ph, and cos(lean) up
+        const out = Math.sin(s.th) * 5.1;
+        path.add(out * Math.cos(s.ph), 0.08 + Math.cos(s.th) * 5.1, -out * Math.sin(s.ph));
+      }
+      if (s.th >= MOT_TOP_DOWN) {
+        s.th = MOT_TOP_DOWN;
+        s.w = 0;
+        fell = true;
+        fallen();
+      }
+    };
+    const draw = () => {
+      qTurn.setFromAxisAngle(Y, s.ph);
+      qTilt.setFromAxisAngle(Z, -s.th);
+      top.quaternion
+        .copy(qTurn)
+        .multiply(qTilt)
+        .multiply(qTurn.clone().setFromAxisAngle(Y, s.psi / 8));
+      const a = Y.clone().applyQuaternion(top.quaternion);
+      axis.set(a.x * 3.4, 0.08 + a.y * 3.4, a.z * 3.4, a.x * 1.7, a.y * 1.7, a.z * 1.7);
+      axisName.position.set(a.x * 4.3 + 1, a.y * 4.3, a.z * 4.3); // beside the arrow, clear of the numbers at the top left
+      hud.set([
+        `Spin: ${motNum(s.w / (2 * Math.PI), s.w < 30 ? 1 : 0)} turns a second`,
+        `${fell ? "Stood" : "Standing"} for: ${motNum(t)} s`,
+      ]);
+    };
+    const set = (key) => (v) => {
+      cfg[key] = v;
+      if (started) launch();
+    };
+    S.slider("Spin (turns each second)", [0, 30, 20, 1], "", set("spin"));
+    S.slider("Coins: middle (0) to edge (1)", [0, 1, 1, 0.1], "", set("edge"));
+    S.buttons(MOT_TOP_FLOORS.map((f, i) => [f.name, () => set("floor")(i)]));
+    S.buttons([["Spin it again", launch]]);
+    started = true;
+    launch();
+    motClock(S, step, draw);
+  },
+};
+
+SIMS["spin-stool"] = {
+  title: "The spin stool: pull in and speed up",
+  run(S) {
+    const { T, scene, camera } = S,
+      BODY = 2.2, // how hard the child and the stool are to turn, in kg m²
+      WEIGHT = 3, // each weight, in kilograms
+      spread = (r) => BODY + 2 * WEIGHT * r * r; // how hard everything is to turn with the weights r metres out
+    let reach = 0.85,
+      amount = spread(0.85) * 2 * Math.PI * 0.4, // the amount of spin (angular momentum): it changes only with a push
+      turned = 0,
+      numbers = false,
+      started = false;
+    motRoom(S, 0x2b3a5e, 0x6b5a4a);
+    const all = new T.Group(),
+      who = new T.Group(),
+      steel = mechMat(T, 0x8a929c, 0.4),
+      skin = mechMat(T, 0xb9764a),
+      shirt = mechMat(T, 0x2a9d8f),
+      trousers = mechMat(T, 0x33415c),
+      dark = mechMat(T, 0x1a1a1a),
+      add = (geo, mat, x, y, z, parent = who) => {
+        const m = new T.Mesh(geo, mat);
+        m.position.set(x, y, z);
+        parent.add(m);
+        return m;
+      };
+    // the stool: a foot, a pole and a seat that turns
+    add(new T.CylinderGeometry(0.28, 0.3, 0.04, 24), steel, 0, 0.02, 0, all);
+    add(new T.CylinderGeometry(0.03, 0.03, 0.5, 10), steel, 0, 0.27, 0, all);
+    add(new T.CylinderGeometry(0.2, 0.2, 0.06, 24), mechMat(T, 0xc0392b), 0, 0.53, 0);
+    // the child: body, head, hair, eyes, and legs out in front
+    add(new T.CapsuleGeometry(0.14, 0.32, 4, 12), shirt, 0, 0.86, 0);
+    add(new T.SphereGeometry(0.12, 20, 14), skin, 0, 1.3, 0.01);
+    add(new T.SphereGeometry(0.128, 20, 14), dark, 0, 1.33, -0.02).scale.set(1, 0.9, 1);
+    for (const x of [-0.05, 0.05]) add(new T.SphereGeometry(0.015, 8, 6), dark, x, 1.31, 0.125);
+    for (const x of [-0.09, 0.09]) {
+      add(new T.CapsuleGeometry(0.055, 0.26, 4, 8), trousers, x, 0.6, 0.2).rotation.x = Math.PI / 2;
+      add(new T.CapsuleGeometry(0.05, 0.3, 4, 8), trousers, x, 0.4, 0.38);
+    }
+    // two arms that reach out sideways, each holding a weight (one orange, one blue, so the turning can be followed)
+    const arms = [-1, 1].map((side) => {
+      const arm = add(new T.CylinderGeometry(0.04, 0.04, 1, 8), skin, 0, 1.06, 0),
+        ball = add(new T.SphereGeometry(0.09, 16, 12), mechMat(T, side < 0 ? 0xffb000 : 0x5fb4e8, 0.3), 0, 1.06, 0);
+      arm.rotation.z = Math.PI / 2;
+      return { arm, ball, side };
+    });
+    all.add(who);
+    all.scale.setScalar(2.4);
+    scene.add(all);
+    const hud = mechText(S, [-3.55, 4.85, 0], 0.0098, 3, true);
+    camera.position.set(0, 3.6, 7.6);
+    S.orbit.target.set(0, 2, 0);
+    S.orbit.minDistance = 5;
+    S.orbit.maxDistance = 13;
+    S.orbit.maxPolarAngle = Math.PI * 0.52;
+    const turns = () => amount / spread(reach) / (2 * Math.PI); // turns each second
+    const explain = (how) => {
+      const n = turns().toFixed(2),
+        tail = " (Friction is switched off here. A real stool slows down.)";
+      S.say(
+        how === "push"
+          ? `A push from outside adds spin: now ${n} turns each second. Only a push or a brake from outside can change the amount of spin.${tail}`
+          : !amount
+            ? "The stool is still. Moving the weights cannot start a spin: there is no spin to share out. Press Push."
+            : how === "in"
+              ? `Weights pulled in: ${n} turns each second, faster than before. Nobody pushed! The amount of spin (angular momentum) is the same. With the mass close to the axis, the same amount of spin means a faster turn.${tail}`
+              : how === "out"
+                ? `Weights pushed out: ${n} turns each second, slower than before. The amount of spin is the same, but mass far from the axis is harder to turn, so the turn is slower.${tail}`
+                : `The child turns ${n} times each second, holding two weights far out. Pull the weights in with the slider, and watch the speed of the turn.${tail}`,
+      );
+    };
+    const draw = () => {
+      who.rotation.y = turned;
+      for (const { arm, ball, side } of arms) {
+        arm.scale.y = reach - 0.12;
+        arm.position.x = (side * (reach + 0.12)) / 2;
+        ball.position.x = side * reach;
+      }
+      hud.set(
+        [`Turns each second: ${turns().toFixed(2)}`].concat(
+          numbers ? [`Hard to turn: ${motNum(spread(reach))}`, `Amount of spin: ${motNum(amount)} (kept)`] : [],
+        ),
+      );
+    };
+    S.slider("Weights: pulled in, or held out", [0.25, 0.85, 0.85, 0.05], " m", (v) => {
+      const how = v < reach ? "in" : "out";
+      reach = v;
+      if (started) explain(how);
+    });
+    S.buttons([
+      [
+        "Push",
+        () => {
+          amount += 6;
+          explain("push");
+        },
+      ],
+      [
+        "Stop",
+        () => {
+          amount = 0;
+          explain("stop");
+        },
+      ],
+    ]);
+    S.toggle("Show the numbers", false, (on) => (numbers = on));
+    started = true;
+    explain("");
+    motClock(S, (dt) => (turned += (amount / spread(reach)) * dt), draw);
+  },
+};
+
+/* ---------- Flight ---------- */
+
+/* The flow of air past a wing, from the sums aeroplane designers used for a hundred years (Joukowski's wing, in a
+   stream with no stickiness): the flow round a circle, with just enough swirl added that the air leaves the sharp back
+   edge smoothly, is bent into the flow round a wing shape by z = ζ + 1/ζ. The dots are moved in the circle's plane
+   (ζ = X + iY) and drawn in the wing's plane. The wing's chord runs from -2 to 2. Speeds are in units of the wind. */
+// the circle that becomes the wing: thin and flat, or thicker and curved (its middle moved back and up)
+const motWingShape = (curved) => {
+  const mx = curved ? -0.1 : -0.04,
+    my = curved ? 0.12 : 0;
+  return { mx, my, a: Math.hypot(1 - mx, my), lean: Math.atan2(my, 1 - mx) };
+};
+// the swirl that makes the air leave the back edge smoothly, for a wing tilted by `tilt` radians: lift is this swirl
+// times the wind speed times the thickness of the air
+const motWingSwirl = (w, tilt) => 4 * Math.PI * w.a * Math.sin(tilt + w.lean);
+// the air at a place in the circle's plane: how fast a dot there moves in that plane [0, 1], and its true velocity in
+// the wing's plane [2, 3] (wind speed 1, arriving `tilt` above the chord line)
+const motWingFlow = (w, cos, sin, swirl, X, Y) => {
+  const dx = X - w.mx,
+    dy = Y - w.my,
+    r2 = dx * dx + dy * dy,
+    A = (dx * dx - dy * dy) / (r2 * r2),
+    B = (-2 * dx * dy) / (r2 * r2),
+    g = swirl / (2 * Math.PI * r2),
+    wr = cos - w.a * w.a * (cos * A - sin * B) + g * dy,
+    wi = -sin - w.a * w.a * (cos * B + sin * A) + g * dx,
+    R4 = (X * X + Y * Y) ** 2,
+    dr = 1 - (X * X - Y * Y) / R4,
+    di = (2 * X * Y) / R4,
+    d2 = Math.max(dr * dr + di * di, 0.03); // the bending is endless at the sharp back edge: keep it finite
+  return [wr / d2, -wi / d2, (wr * dr + wi * di) / d2, (wr * di - wi * dr) / d2];
+};
+// from a place in the wing's plane back to the circle's plane (the root of ζ² - zζ + 1 = 0 that lies outside the circle)
+const motWingBack = (w, zx, zy) => {
+  const p = zx * zx - zy * zy - 4,
+    q = 2 * zx * zy,
+    r = Math.hypot(p, q);
+  let sr = Math.sqrt((r + p) / 2),
+    si = Math.sign(q || 1) * Math.sqrt((r - p) / 2);
+  if (sr * zx + si * zy < 0) [sr, si] = [-sr, -si];
+  let X = (zx + sr) / 2,
+    Y = (zy + si) / 2;
+  const d = Math.hypot(X - w.mx, Y - w.my);
+  if (d < w.a * 1.01) {
+    X = w.mx + ((X - w.mx) / d) * w.a * 1.01;
+    Y = w.my + ((Y - w.my) / d) * w.a * 1.01;
+  }
+  return [X, Y];
+};
+const MOT_WING_ROWS = 19;
+const MOT_WING_COLS = 20;
+const MOT_WING_STALL = 15; // the tilt, in degrees, beyond which the air stops following the top of the wing (a rough figure)
+SIMS["wing-in-air"] = {
+  title: "A wing in the air",
+  run(S) {
+    const { T, scene, camera } = S,
+      N = MOT_WING_ROWS * MOT_WING_COLS,
+      X = new Float32Array(N),
+      Y = new Float32Array(N),
+      live = new Uint8Array(N),
+      pos = new Float32Array(N * 3).fill(999),
+      col = new Float32Array(N * 3),
+      cfg = { tilt: 5, speed: 110, curved: false };
+    let w,
+      cos,
+      sin,
+      swirl,
+      column,
+      owed,
+      wingMesh = null,
+      numbers = false,
+      started = false;
+    S.ambient.intensity = 1.6;
+    const geo = new T.BufferGeometry();
+    geo.setAttribute("position", new T.BufferAttribute(pos, 3));
+    geo.setAttribute("color", new T.BufferAttribute(col, 3));
+    const dots = new T.Points(geo, new T.PointsMaterial({ size: 0.3, vertexColors: true }));
+    dots.frustumCulled = false;
+    scene.add(dots);
+    const wing = new T.Group(),
+      lift = motArrow(S, 0x6fe08a, 0.08),
+      weight = motArrow(S, 0xff7b6b, 0.08),
+      drag = motArrow(S, 0xffd23f, 0.08),
+      leaves = motArrow(S, 0xffffff, 0.06),
+      wind = motArrow(S, 0xffffff, 0.06),
+      liftName = S.label("Lift", [0, 0, 0.2], 0.6),
+      weightName = S.label("Weight", [0, 0, 0.2], 0.6),
+      dragName = S.label("Drag", [0, 0, 0.2], 0.55),
+      leavesName = S.label("Air goes down", [0, 0, 0.2], 0.55),
+      low = S.label("Lower pressure", [-2.9, 1.5, 0.2], 0.55),
+      high = S.label("Higher pressure", [-2.9, -1.5, 0.2], 0.55),
+      hud = mechText(S, [-6, 4.5, 0.2], 0.0125, 3, true);
+    scene.add(wing);
+    wind.set(-5.9, -4, 0.2, 1.9, 0, 0);
+    S.label("Wind", [-5, -3.5, 0.2], 0.55);
+    camera.position.set(0, 0, 11.4);
+    S.orbit.target.set(0, 0, 0);
+    S.orbit.minDistance = 7;
+    S.orbit.maxDistance = 18;
+    S.orbit.minAzimuthAngle = -0.7;
+    S.orbit.maxAzimuthAngle = 0.7;
+    S.orbit.minPolarAngle = Math.PI * 0.3;
+    S.orbit.maxPolarAngle = Math.PI * 0.7;
+    const rad = () => (cfg.tilt * Math.PI) / 180,
+      // how much of the smooth-flow lift is left: all of it up to the stall, then less and less
+      grip = () => 1 - 0.55 * Math.min(1, Math.max(0, cfg.tilt - MOT_WING_STALL) / 8),
+      stall = () => Math.min(1, Math.max(0, cfg.tilt - MOT_WING_STALL) / 6),
+      // lift as a share of the plane's weight: it grows with the turning of the air and with speed × speed. The
+      // weight is chosen so that a flat wing tilted 5° just carries the plane at 110 km/h.
+      liftShare = () => ((cfg.speed / 110) ** 2 * Math.sin(rad() + w.lean) * grip()) / Math.sin((5 * Math.PI) / 180),
+      dragShare = () => {
+        const cl = 2 * Math.PI * Math.sin(rad() + w.lean) * grip();
+        return (
+          ((cfg.speed / 110) ** 2 * (0.02 + 0.06 * cl * cl + 1.2 * stall() * Math.sin(rad()) ** 2)) /
+          (2 * Math.PI * Math.sin((5 * Math.PI) / 180))
+        );
+      };
+    // a place in the picture (wind level, wing tilted) to the wing's own plane and back
+    const toWing = (x, y) => [x * cos - y * sin, x * sin + y * cos],
+      toPicture = (x, y) => [x * cos + y * sin, -x * sin + y * cos];
+    const emit = () => {
+      for (let k = 0; k < MOT_WING_ROWS; k++) {
+        const i = (column % MOT_WING_COLS) * MOT_WING_ROWS + k;
+        [X[i], Y[i]] = motWingBack(w, ...toWing(-6.3, (k - (MOT_WING_ROWS - 1) / 2) * 0.46));
+        live[i] = 1;
+      }
+      column++;
+    };
+    const step = (dt) => {
+      const mess = stall() * 0.035;
+      for (let i = 0; i < N; i++) {
+        if (!live[i]) continue;
+        // midpoint rule: look at the flow here, then at the flow half a step on, and move by that
+        const a = motWingFlow(w, cos, sin, swirl, X[i], Y[i]),
+          b = motWingFlow(w, cos, sin, swirl, X[i] + (a[0] * dt) / 2, Y[i] + (a[1] * dt) / 2);
+        X[i] += b[0] * dt;
+        Y[i] += b[1] * dt;
+        if (mess) {
+          // a stalled wing: the air above and behind the top of the wing tumbles (drawn as jiggling, not worked out)
+          const r2 = X[i] * X[i] + Y[i] * Y[i],
+            zx = X[i] * (1 + 1 / r2),
+            zy = Y[i] * (1 - 1 / r2);
+          if (zx > -1.2 && zx < 5 && zy > -0.1 && zy < 0.5 + (zx + 1.2) * 0.5) {
+            X[i] += (Math.random() - 0.5) * mess;
+            Y[i] += (Math.random() - 0.5) * mess;
+          }
+        }
+        const d = Math.hypot(X[i] - w.mx, Y[i] - w.my);
+        if (d < w.a * 1.004) {
+          X[i] = w.mx + ((X[i] - w.mx) / d) * w.a * 1.004;
+          Y[i] = w.my + ((Y[i] - w.my) / d) * w.a * 1.004;
+        }
+      }
+      owed += dt;
+      if (owed >= 0.64) {
+        owed -= 0.64;
+        emit();
+      }
+    };
+    // set the wing and the flow for the tilt and shape now; dots already in the air stay where they are in the picture
+    const setFlow = (keep) => {
+      const old = keep
+        ? Array.from(X, (x, i) =>
+            toPicture(x * (1 + 1 / (x * x + Y[i] * Y[i])), Y[i] * (1 - 1 / (x * x + Y[i] * Y[i]))),
+          )
+        : null;
+      w = motWingShape(cfg.curved);
+      cos = Math.cos(rad());
+      sin = Math.sin(rad());
+      swirl = motWingSwirl(w, rad()) * grip();
+      if (old) old.forEach(([px, py], i) => live[i] && ([X[i], Y[i]] = motWingBack(w, ...toWing(px, py))));
+      wing.rotation.z = -rad();
+    };
+    const buildWing = () => {
+      const shape = new T.Shape();
+      for (let k = 0; k <= 80; k++) {
+        const t = (k / 80) * 2 * Math.PI,
+          zx = w.mx + w.a * Math.cos(t),
+          zy = w.my + w.a * Math.sin(t),
+          r2 = zx * zx + zy * zy,
+          [x, y] = [zx * (1 + 1 / r2), zy * (1 - 1 / r2)];
+        if (k) shape.lineTo(x, y);
+        else shape.moveTo(x, y);
+      }
+      if (wingMesh) {
+        wing.remove(wingMesh);
+        wingMesh.geometry.dispose();
+      }
+      wingMesh = new T.Mesh(new T.ExtrudeGeometry(shape, { depth: 3, bevelEnabled: false }), mechMat(T, 0xf4a938, 0.4));
+      wingMesh.position.z = -3.02;
+      wing.add(wingMesh);
+    };
+    const flying = () => {
+      const share = liftShare();
+      return share > 1.08
+        ? "Lift is now bigger than the weight, so the plane climbs."
+        : share < 0.92
+          ? "Lift is now smaller than the weight, so the plane sinks."
+          : "Lift now matches the weight, so the plane flies level.";
+    };
+    const explain = (what, was) => {
+      const share = liftShare(),
+        model = " (A simple model, slowed down. A real wing has ends, and lifts a little less.)";
+      let t;
+      if (stall() > 0)
+        t = `Tilted ${cfg.tilt}°: too steep. The air cannot follow the top of the wing and breaks into swirls. The wing loses much of its lift and the drag grows. This is a stall. ${flying()}`;
+      else if (Math.abs(share) < 0.04)
+        t =
+          "The air is not turned up or down, the pressure above and below is the same, and there is no lift. Tilt the front of the wing up.";
+      else if (share < 0)
+        t =
+          "The front of the wing points down, so the wing turns the air upward and the air pushes the wing down. This is lift the wrong way.";
+      else if (what === "speed")
+        t = `At ${cfg.speed} km/h the wing turns ${cfg.speed > was ? "more" : "less"} air every second, and throws it down ${cfg.speed > was ? "harder" : "more gently"}. Twice the speed gives four times the lift. ${flying()}`;
+      else if (what === "curved")
+        t = cfg.curved
+          ? `A curved wing turns the air downward even with no tilt, so it lifts more than a flat one. ${flying()}`
+          : `A flat wing lifts too, as long as it is tilted: a paper plane's wing is flat. ${flying()}`;
+      else if (what === "tilt")
+        t = `Tilt ${cfg.tilt}°: ${cfg.tilt > was ? "more tilt turns the air further down, so there is more lift" : "less tilt turns the air less, so there is less lift"}. Above the wing the pressure is lower (blue dots), below it is higher (orange dots). ${flying()}`;
+      else
+        t =
+          "The wing turns the air: behind the wing the dots head downward. The wing pushes air down, so the air pushes the wing up. You can see the same push as pressure: lower above (blue dots), higher below (orange dots). Dots that go over the top get ahead of their column, and never meet their partners again.";
+      S.say(t + model);
+    };
+    const draw = () => {
+      for (let i = 0; i < N; i++) {
+        if (!live[i]) continue;
+        const r2 = X[i] * X[i] + Y[i] * Y[i],
+          [px, py] = toPicture(X[i] * (1 + 1 / r2), Y[i] * (1 - 1 / r2));
+        if (px > 6.5) {
+          live[i] = 0;
+          pos[i * 3 + 1] = 999;
+          continue;
+        }
+        const f = motWingFlow(w, cos, sin, swirl, X[i], Y[i]),
+          cp = Math.max(-1, Math.min(1, 1 - f[2] * f[2] - f[3] * f[3])), // Bernoulli: faster air, lower pressure
+          k = Math.min(1, Math.abs(cp) * 2.2);
+        pos.set([px, py, 0.05], i * 3);
+        col.set(cp < 0 ? [1 - 0.75 * k, 1 - 0.4 * k, 1] : [1, 1 - 0.45 * k, 1 - 0.9 * k], i * 3);
+      }
+      geo.attributes.position.needsUpdate = geo.attributes.color.needsUpdate = true;
+      const share = liftShare(),
+        up = Math.max(-3.9, Math.min(3.9, share * 1.3)),
+        back = Math.min(3.5, dragShare() * 1.3),
+        [ex, ey] = toPicture(2, 0), // the back edge of the wing
+        out = motWingFlow(w, cos, sin, swirl, ...motWingBack(w, ...toWing(ex + 0.6, ey - 0.1))),
+        [ux, uy] = toPicture(out[2], out[3]),
+        sp = Math.hypot(ux, uy);
+      lift.set(-0.4, 0, 0.2, 0, up, 0);
+      liftName.position.set(up < 0 ? -1.1 : up < 3.4 ? -0.4 : 0.5, Math.min(3.7, up + Math.sign(up || 1) * 0.35), 0.2);
+      weight.set(0.4, 0, 0.2, 0, -1.3, 0);
+      weightName.position.set(0.4, -1.7, 0.2);
+      drag.set(ex + 0.2, ey + 0.8, 0.2, back, 0, 0);
+      dragName.position.set(ex + 0.7, ey + 1.25, 0.2);
+      leaves.set(ex + 0.6, ey - 0.1, 0.2, (ux / sp) * 1.9, (uy / sp) * 1.9, 0);
+      leavesName.position.set(ex + 2, ey - 0.6 + Math.min(0, (uy / sp) * 1.9), 0.2);
+      leavesName.userData.set(Math.abs(uy / sp) < 0.03 ? "Air goes level" : uy < 0 ? "Air goes down" : "Air goes up");
+      low.visible = high.visible = Math.abs(share) > 0.04 && !stall();
+      leaves.g.visible = leavesName.visible = !stall(); // in a stall the air behind the wing has no one direction
+      low.position.y = share > 0 ? 1.5 : -1.5;
+      high.position.y = share > 0 ? -1.5 : 1.5;
+      hud.set(
+        numbers
+          ? [
+              `Lift: ${Math.round(share * 300) * 10} N`,
+              "Weight: 3000 N",
+              `Drag: ${Math.round(dragShare() * 300) * 10} N`,
+            ]
+          : [],
+      );
+    };
+    const change = (key) => (v) => {
+      const was = cfg[key];
+      cfg[key] = v;
+      if (!started) return;
+      setFlow(true);
+      if (key === "curved") buildWing();
+      explain(key, was);
+    };
+    S.slider("Tilt of the wing", [-5, 25, 5, 1], "°", change("tilt"));
+    S.slider("Speed of the air", [40, 180, 110, 10], " km/h", change("speed"));
+    S.toggle("Curved wing", false, change("curved"));
+    S.toggle("Show the numbers (a small glider)", false, (on) => (numbers = on));
+    setFlow(false);
+    buildWing();
+    column = owed = 0;
+    emit();
+    for (let i = 0; i < 1300; i++) step(1 / 80); // let the air fill the picture before the child sees it
+    started = true;
+    explain("");
+    motClock(S, (dt) => step(dt * (1.2 + cfg.speed / 60)), draw);
+  },
+};
+
+/* A paper plane seen from the side, as glider designers work it out: the air's push on the wing depends on the angle
+   between the wing and the path (lift across the path, drag along it), and it acts half way along the plane. If the
+   balance point is in front of that, the plane steadies itself; the bent-up back edges hold the nose up. Sizes are of an
+   A4 paper dart: 28 cm long, 4.5 g of paper and a 1.5 g clip. */
+const MOT_PLANE = { len: 0.28, area: 0.017, turn: 0.000038, stall: 0.24 };
+// lift and drag numbers of the paper wing at an angle to the air (radians): they grow with the angle up to the stall,
+// then the lift falls away and the drag jumps
+const motPlaneAir = (angle) => {
+  const a = Math.abs(angle),
+    st = MOT_PLANE.stall,
+    cl =
+      a <= st ? 3 * a : (3 * st * (1 - 0.35 * Math.min(1, (a - st) / 0.15)) * Math.max(0, Math.cos(a))) / Math.cos(st),
+    cd = 0.04 + 0.35 * cl * cl + (a > st ? 1.2 * (Math.sin(a) ** 2 - Math.sin(st) ** 2) : 0);
+  return [Math.sign(angle) * cl, cd];
+};
+// one step of time for the plane p { x, y, vx, vy, th (nose up), q (how fast the nose turns) }. k is how it was made:
+// m its mass, h its balance point as a share of its length from the nose, flap the nose-up push of the bent back edges.
+// Gives back the angle to the air and the forces, for the arrows.
+const motPlaneStep = (p, k, dt) => {
+  const v = Math.hypot(p.vx, p.vy),
+    path = Math.atan2(p.vy, p.vx),
+    angle = Math.atan2(Math.sin(p.th - path), Math.cos(p.th - path)),
+    [cl, cd] = motPlaneAir(angle),
+    push = 0.5 * 1.2 * v * v * MOT_PLANE.area, // air of 1.2 kg in each cubic metre
+    lift = push * cl,
+    drag = push * cd,
+    across = cl * Math.cos(angle) + cd * Math.sin(angle),
+    turn =
+      push * MOT_PLANE.len * (k.flap + across * (k.h - 0.5) - (2.5 * MOT_PLANE.len * p.q) / (2 * Math.max(v, 0.5)));
+  p.vx += ((-drag * Math.cos(path) - lift * Math.sin(path)) / k.m) * dt;
+  p.vy += ((-drag * Math.sin(path) + lift * Math.cos(path)) / k.m - MECH_G) * dt;
+  p.x += p.vx * dt;
+  p.y += p.vy * dt;
+  p.q += (turn / MOT_PLANE.turn) * dt;
+  p.th += p.q * dt;
+  return { angle, lift, drag, path };
+};
+SIMS["paper-plane-lab"] = {
+  title: "Paper plane lab",
+  run(S) {
+    const { T, scene, camera } = S,
+      cfg = { clip: 2, flap: 8, throw: 4.5, heavy: false },
+      flights = {}; // how each kind of plane flew last time: distance and time
+    let p,
+      k,
+      now, // the angle and forces at this moment
+      t,
+      landed,
+      stalled,
+      flipped,
+      forces = false,
+      started = false,
+      steps;
+    motRoom(S, 0x2b3a5e, 0x6b5a4a);
+    for (let m = 0; m <= 10; m += 2) {
+      motBox(T, scene, [0.04, 0.02, 2.4], new T.MeshBasicMaterial({ color: 0xffffff }), [m, 0.01, 0]);
+      S.label(`${m} m`, [m, 0.3, 1.5], 0.5);
+    }
+    // the plane, drawn three times its real size: a flat wing, a keel under it, a clip, and a red mark at the balance point
+    const plane = new T.Group(),
+      paper = new T.MeshStandardMaterial({ color: 0xffffff, roughness: 0.8, side: T.DoubleSide }),
+      sheet = (pts, mat) => {
+        const g = new T.BufferGeometry();
+        g.setAttribute("position", new T.Float32BufferAttribute(pts, 3));
+        g.computeVertexNormals();
+        const m = new T.Mesh(g, mat);
+        plane.add(m);
+        return m;
+      };
+    sheet([0.42, 0, 0, -0.42, 0, 0.3, -0.42, 0, -0.3], paper);
+    sheet(
+      [0.42, 0, 0, -0.42, 0, 0, -0.42, -0.13, 0],
+      new T.MeshStandardMaterial({ color: 0xbcd7f5, roughness: 0.8, side: T.DoubleSide }),
+    );
+    const flaps = [-1, 1].map((side) => {
+        const f = new T.Group();
+        motBox(T, f, [0.12, 0.012, 0.16], mechMat(T, 0xffd23f), [-0.06, 0, 0]);
+        f.position.set(-0.42, 0, side * 0.18);
+        plane.add(f);
+        return f;
+      }),
+      clip = motBox(T, plane, [0.09, 0.05, 0.03], mechMat(T, 0x9aa3ad, 0.3), [0, -0.035, 0]),
+      mark = new T.Mesh(new T.ConeGeometry(0.045, 0.1, 10), new T.MeshBasicMaterial({ color: 0xff3b30 })),
+      extra = motBox(T, plane, [0.1, 0.07, 0.05], mechMat(T, 0x6b7280, 0.3), [0, -0.06, 0]);
+    plane.add(mark);
+    scene.add(plane);
+    const trails = [motTrail(S, 0xffffff), motTrail(S, 0xffffff)],
+      arrows = [0x6fe08a, 0xff7b6b, 0xffd23f].map((c) => motArrow(S, c, 0.04)),
+      names = ["Lift", "Weight", "Drag"].map((n) => S.label(n, [0, 0, 0], 0.42)),
+      hud = mechText(S, [-0.3, 6, 0], 0.0118, 3, true);
+    let cur = 0;
+    camera.position.set(5.1, 2.7, 10.3);
+    S.orbit.target.set(5.1, 2.5, 0);
+    S.orbit.minDistance = 6;
+    S.orbit.maxDistance = 16;
+    S.orbit.maxPolarAngle = Math.PI * 0.52;
+    const make = () => {
+      const at = 0.04 + 0.076 * cfg.clip, // where the clip sits, as a share of the length from the nose
+        h = (4.5 * 0.48 + 1.5 * at) / 6; // the balance point of paper and clip together
+      k = { m: cfg.heavy ? 0.012 : 0.006, h, flap: 0.004 * cfg.flap };
+      clip.position.x = 0.42 - at * 0.84;
+      mark.position.set(0.42 - h * 0.84, -0.2, 0);
+      extra.position.x = 0.42 - h * 0.84;
+      extra.visible = cfg.heavy;
+      flaps.forEach((f) => (f.rotation.z = (-cfg.flap * Math.PI) / 180));
+    };
+    const fly = () => {
+      make();
+      p = { x: 0.2, y: 2, vx: cfg.throw, vy: 0, th: 0.05, q: 0 }; // thrown level from 2 m up
+      now = { angle: 0.05, lift: 0, drag: 0, path: 0 };
+      t = steps = 0;
+      landed = stalled = flipped = false;
+      trails[cur].line.material.opacity = 0.3; // the last flight stays as a faint line, to compare
+      cur = 1 - cur;
+      trails[cur].clear();
+      trails[cur].line.material.opacity = 0.95;
+      S.say(
+        `Your arm gives the push (thrust) for a moment only. After that the plane glides: weight pulls down, the wings' lift holds up, drag slows. The red mark is the balance point: it moves when you slide the clip.`,
+      );
+    };
+    const report = (out) => {
+      const far = motNum(p.x),
+        secs = motNum(t),
+        key = `${cfg.clip}|${cfg.flap}|${cfg.throw}|`,
+        other = flights[key + !cfg.heavy], // the same plane and throw with the other weight, if it has flown
+        tale = flipped
+          ? "The balance point was too far back, so the plane could not hold its nose steady and tumbled. Slide the clip towards the nose."
+          : stalled
+            ? "The plane swooped up, lost its speed and stalled, then dropped. That happens when the nose is too light, the back edges are bent too much, or the throw is too hard."
+            : -p.vy > 0.45 * p.vx
+              ? "The plane dived: nothing held its nose up. Bend the back edges up more, or slide the clip back a little."
+              : "A steady glide: the plane sinks a little all the time, and that sinking keeps it moving forward.",
+        [light, heavy] = cfg.heavy ? [other, { x: p.x, t }] : [{ x: p.x, t }, other],
+        weighty = other
+          ? ` The ${cfg.heavy ? "light" : "heavy"} plane went ${motNum(other.x)} m in ${motNum(other.t)} s. A heavy plane needs more lift to stay up, so it has to fly faster${heavy.x <= light.x + 0.2 ? ": faster, not further" : ""}.`
+          : "";
+      flights[key + cfg.heavy] = { x: p.x, t };
+      S.say(
+        `${out ? `The plane flew out of the picture after ${secs} s.` : `The plane flew ${far} m in ${secs} s.`} ${tale}${weighty} (A simple model, and the plane is drawn three times too big. Real paper planes are fussier.)`,
+      );
+    };
+    const step = (dt) => {
+      if (landed) return;
+      now = motPlaneStep(p, k, dt);
+      t += dt;
+      if (t > 0.15 && Math.abs(now.angle) > MOT_PLANE.stall + 0.03) stalled = true;
+      if (Math.abs(p.th) > 1.7) flipped = true;
+      if (steps++ % 4 === 0) trails[cur].add(p.x, p.y, 0);
+      if (p.y <= 0.06 || p.x > 10.6 || p.x < -0.6 || t > 12) {
+        landed = true;
+        report(p.y > 0.06);
+      }
+    };
+    const draw = () => {
+      plane.position.set(p.x, Math.max(p.y, 0.06) + 0.1, 0);
+      plane.rotation.z = p.th;
+      hud.set([`Distance: ${motNum(p.x)} m`, `Time: ${motNum(t)} s`, `Speed: ${motNum(Math.hypot(p.vx, p.vy))} m/s`]);
+      // the three forces, all to one scale (the light plane's weight is 0.8 long)
+      const unit = 0.8 / (0.006 * MECH_G),
+        y = p.y + 0.1,
+        show = forces && !landed,
+        list = [
+          [-Math.sin(now.path) * now.lift, Math.cos(now.path) * now.lift],
+          [0, -k.m * MECH_G],
+          [-Math.cos(now.path) * now.drag, -Math.sin(now.path) * now.drag],
+        ];
+      list.forEach(([fx, fy], i) => {
+        arrows[i].set(p.x, y, 0.35, show ? fx * unit : 0, show ? fy * unit : 0, 0);
+        names[i].visible = show && Math.hypot(fx, fy) * unit > 0.25;
+        names[i].position.set(p.x + fx * unit + (i === 2 ? -0.3 : 0.45), y + fy * unit, 0.35);
+      });
+    };
+    const set = (key) => (v) => {
+      cfg[key] = v;
+      if (started) fly();
+    };
+    S.slider("Clip: nose (0) to tail (10)", [0, 10, 2, 1], "", set("clip"));
+    S.slider("Back edges bent up", [0, 15, 8, 1], "°", set("flap"));
+    S.slider("Throw", [3, 8, 4.5, 0.5], " m/s", set("throw"));
+    S.buttons([["Throw again", fly]]);
+    S.toggle("Heavy plane (more clips at the balance point)", false, set("heavy"));
+    S.toggle("Show the forces", false, (on) => (forces = on));
+    started = true;
+    fly();
+    motClock(S, step, draw);
+  },
+};
+
+/* 3D scenes about pushes in pairs and about describing motion (list: app/content/3d_sims/batch07.md): two skaters
+   pushing apart, a cannon on a cart, a rocket in space, a race to find speed, a bus trip (speedometer and average
+   speed) and walking to draw a distance-time graph. Engine and the way a scene is written: 12-sim-engine.js. The sums
+   run in fixed steps of MECH_STEP through motClock (12-sims-motion.js); the small pieces it reuses (motArrow, motRod,
+   motBox, motRoom, motNum) and the text panel (mechText) come from there. Every scene says what is drawn too big,
+   too short or too fast. */
+
+// a person standing with their feet on y = 0, facing the right: { g, legs: [two legs that can swing] }. `fat` widens the body
+const mo2Person = (T, shirt, fat = 1) => {
+  const g = new T.Group(),
+    legs = [-1, 1].map((side) => {
+      const hip = new T.Group(),
+        leg = new T.Mesh(new T.CapsuleGeometry(0.075, 0.42, 4, 8), mechMat(T, 0x24303f));
+      hip.position.set(0, 0.56, side * 0.1 * fat);
+      leg.position.y = -0.28;
+      hip.add(leg);
+      g.add(hip);
+      return hip;
+    }),
+    body = new T.Mesh(new T.CapsuleGeometry(0.2, 0.42, 4, 12), mechMat(T, shirt)),
+    head = new T.Mesh(new T.SphereGeometry(0.17, 18, 12), mechMat(T, 0xc98b5a)),
+    hair = new T.Mesh(new T.SphereGeometry(0.18, 18, 12), mechMat(T, 0x1c1410));
+  body.position.y = 0.98;
+  body.scale.set(fat, 1, fat);
+  head.position.y = 1.52;
+  hair.position.set(-0.03, 1.55, 0);
+  hair.scale.set(1, 0.85, 1);
+  g.add(body, head, hair);
+  return { g, legs };
+};
+// a stopwatch-style number: 3.46 → "3.5"
+const mo2Sec = (t) => motNum(t, 1);
+// dots in a row that grow one at a time (a graph drawn point by point): { mesh, add(x, y, z), clear() }
+const mo2Dots = (S, color, max, radius = 0.075) => {
+  const T = S.T,
+    mesh = new T.InstancedMesh(new T.SphereGeometry(radius, 10, 8), new T.MeshBasicMaterial({ color }), max),
+    m = new T.Matrix4();
+  mesh.count = 0;
+  mesh.frustumCulled = false;
+  S.scene.add(mesh);
+  return {
+    mesh,
+    clear() {
+      mesh.count = 0;
+    },
+    add(x, y, z) {
+      if (mesh.count === max) return;
+      mesh.setMatrixAt(mesh.count++, m.makeTranslation(x, y, z));
+      mesh.instanceMatrix.needsUpdate = true;
+    },
+  };
+};
+
+/* ---------- Newton's third law ---------- */
+
+SIMS["pair-pushers"] = {
+  title: "Two skaters push each other",
+  run(S) {
+    const { T, camera } = S,
+      PUSH = 0.5, // how long the hands push, in seconds (shown slowed down)
+      cfg = { m1: 40, m2: 60, F: 100 };
+    let s1, // Asha: { x, v }
+      s2,
+      t,
+      numbers = false;
+    motRoom(S, 0x1d2c4f, 0xcfe6f2);
+    motBox(T, S.scene, [14, 0.04, 2.4], mechMat(T, 0xe6f4fb, 0.3), [0, 0.02, 0]);
+    const a = mo2Person(T, 0xe0662f),
+      b = mo2Person(T, 0x2f8f8f),
+      arm1 = motRod(S, 0.07, mechMat(T, 0xe0662f)),
+      arm2 = motRod(S, 0.07, mechMat(T, 0x2f8f8f)),
+      on1 = motArrow(S, 0xffb27a, 0.07),
+      on2 = motArrow(S, 0x7fe0e0, 0.07),
+      name1 = S.label("Asha", [0, 2.35, 0.3], 0.5),
+      name2 = S.label("Ravi", [0, 2.35, 0.3], 0.5),
+      hud = mechText(S, [-2.7, 3.4, 0.6], 0.0095, 3, true);
+    b.g.rotation.y = Math.PI;
+    S.scene.add(a.g, b.g);
+    camera.position.set(0, 2.0, 5.8);
+    S.orbit.target.set(0, 1.4, 0);
+    S.orbit.minDistance = 5.5;
+    S.orbit.maxDistance = 12;
+    S.orbit.maxPolarAngle = Math.PI * 0.55;
+    const pushing = () => t < PUSH,
+      say = () => {
+        const v1 = (cfg.F * PUSH) / cfg.m1,
+          v2 = (cfg.F * PUSH) / cfg.m2,
+          who =
+            cfg.m1 === cfg.m2
+              ? "Both move at the same speed."
+              : cfg.m1 < cfg.m2
+                ? "Asha is lighter, so she moves faster."
+                : "Ravi is lighter, so he moves faster.";
+        S.say(
+          pushing()
+            ? `Asha and Ravi push each other. Each push is ${cfg.F} newtons. The two pushes are on two different people, so they never cancel.`
+            : `Same push, same time. Asha (${cfg.m1} kg) now moves at ${motNum(v1)} m/s one way, Ravi (${cfg.m2} kg) at ${motNum(v2)} m/s the other. ${who}`,
+        );
+      };
+    const go = () => {
+      s1 = { x: -0.5, v: 0 };
+      s2 = { x: 0.5, v: 0 };
+      t = 0;
+      say();
+    };
+    let wasPushing = true;
+    const step = (dt) => {
+      if (Math.abs(s1.x) > 2.9 || Math.abs(s2.x) > 2.9) return;
+      const slow = pushing() ? 0.3 : 1; // the push is shown in slow motion; the gliding afterwards at full speed
+      if (pushing()) {
+        s1.v -= (cfg.F / cfg.m1) * dt * slow;
+        s2.v += (cfg.F / cfg.m2) * dt * slow;
+      }
+      s1.x += s1.v * dt * slow;
+      s2.x += s2.v * dt * slow;
+      t += dt * slow;
+    };
+    const draw = () => {
+      const on = pushing(),
+        mid = (s1.x + s2.x) / 2,
+        len = cfg.F * 0.013;
+      if (on !== wasPushing) {
+        wasPushing = on;
+        say();
+      }
+      a.g.position.x = s1.x;
+      b.g.position.x = s2.x;
+      a.g.scale.set(0.8 + cfg.m1 / 150, 1, 0.8 + cfg.m1 / 150);
+      b.g.scale.set(0.8 + cfg.m2 / 150, 1, 0.8 + cfg.m2 / 150);
+      // the arms are only out while the hands touch; afterwards they are put away below the ice
+      arm1.set(s1.x + 0.1, on ? 1.15 : -9, mid, on ? 1.15 : -9, 0.1);
+      arm2.set(s2.x - 0.1, on ? 1.15 : -9, mid, on ? 1.15 : -9, -0.1);
+      // both arrows are on at the same moments, drawn at the touching hands: each acts on a different skater
+      on1.set(mid, 1.15, 0.45, on ? -len : 0, 0, 0);
+      on2.set(mid, 1.15, -0.45, on ? len : 0, 0, 0);
+      name1.position.set(s1.x - 0.5, 2.35, 0.3);
+      name2.position.set(s2.x + 0.5, 2.35, 0.3);
+      name1.userData.set(`Asha ${cfg.m1} kg`);
+      name2.userData.set(`Ravi ${cfg.m2} kg`);
+      hud.set(
+        on
+          ? [`On Asha: ${cfg.F} N to the left`, `On Ravi: ${cfg.F} N to the right`]
+          : numbers
+            ? [
+                `Asha: ${cfg.F} × ${PUSH} ÷ ${cfg.m1} = ${motNum(Math.abs(s1.v))} m/s`,
+                `Ravi: ${cfg.F} × ${PUSH} ÷ ${cfg.m2} = ${motNum(s2.v)} m/s`,
+              ]
+            : ["The pushes are over:", "no hands touching."],
+      );
+    };
+    const set = (key) => (v) => {
+      cfg[key] = v;
+      if (s1) go();
+    };
+    S.slider("Asha's mass", [20, 80, 40, 10], " kg", set("m1"));
+    S.slider("Ravi's mass", [20, 80, 60, 10], " kg", set("m2"));
+    S.slider("Push strength", [40, 200, 100, 20], " N", set("F"));
+    S.buttons([["Push again", go]]);
+    S.toggle("Show the numbers", false, (on) => (numbers = on));
+    go();
+    motClock(S, step, draw);
+  },
+};
+
+// a cannon on a cart that fires a ball: the ball goes one way, the cart rolls the other
+SIMS["cart-cannon"] = {
+  title: "A cannon on a cart",
+  run(S) {
+    const { T, camera } = S,
+      PUSH = 0.3, // how long the spring pushes, in seconds (shown slowed down)
+      cfg = { J: 3, m: 1, load: 1 };
+    let cart, // { x, v }
+      ball,
+      t,
+      numbers = false;
+    motRoom(S, 0x23345c, 0x55606e);
+    for (let x = -5; x <= 5; x++) motBox(T, S.scene, [0.05, 0.02, 1.1], mechMat(T, 0xdfe3ea), [x, 0.011, 0]); // one metre apart
+    const car = motCart(S, 0x2f7fbf),
+      tube = new T.Mesh(new T.CylinderGeometry(0.17, 0.17, 1, 14), mechMat(T, 0x3d4350)),
+      spring = new T.Mesh(new T.CylinderGeometry(0.2, 0.2, 1, 12), mechMat(T, 0xe9b44c, 0.4)),
+      shot = new T.Mesh(new T.SphereGeometry(0.17, 16, 12), mechMat(T, 0xe9b44c)),
+      onBall = motArrow(S, 0xffe08a, 0.07),
+      onCart = motArrow(S, 0x7cc4ff, 0.07),
+      nameBall = S.label("Ball", [0, 2.4, 0.3], 0.5),
+      nameCart = S.label("Cart", [0, 2.2, 0.3], 0.5),
+      hud = mechText(S, [-3.5, 4.2, 0.6], 0.0105, 3, true);
+    tube.rotation.z = spring.rotation.z = Math.PI / 2;
+    tube.scale.y = 0.9;
+    car.g.add(tube, spring);
+    S.scene.add(shot);
+    camera.position.set(0, 2.4, 6.8);
+    S.orbit.target.set(0, 1.7, 0);
+    S.orbit.minDistance = 5.5;
+    S.orbit.maxDistance = 12;
+    S.orbit.maxPolarAngle = Math.PI * 0.55;
+    const mass = () => 5 + cfg.load,
+      CH = () => [0.42, 0.73, 0.73, 1.05, 1.05, 1.37][cfg.load] + 0.2, // the cannon sits on top of the load
+      F = () => cfg.J / PUSH,
+      say = () => {
+        const vb = cfg.J / cfg.m,
+          vc = cfg.J / mass();
+        S.say(
+          t < PUSH + 0.5
+            ? `The spring pushes the ball forward, and the same spring pushes the cart back, with the same ${motNum(F(), 0)} newtons. Two pushes, on two different things.`
+            : `The ball (${cfg.m} kg) flies off at ${motNum(vb)} m/s. The cart (${mass()} kg) rolls back at ${motNum(vc)} m/s. The heavier one moves less. (The ball is drawn flying level; the floor is slippery.)`,
+        );
+      };
+    const go = () => {
+      cart = { x: 1.6, v: 0 };
+      ball = { x: 2.3, v: 0 };
+      t = -0.6; // a moment to look, then it fires
+      car.load(cfg.load);
+      tube.position.set(0.1, CH(), 0);
+      say();
+    };
+    let said = 0;
+    const step = (dt) => {
+      if (cart.x < -4.6) return;
+      const push = t >= 0 && t < PUSH,
+        slow = push ? 0.3 : 1;
+      if (push) {
+        ball.v += (F() / cfg.m) * dt * slow;
+        cart.v -= (F() / mass()) * dt * slow;
+      }
+      if (t >= 0) {
+        ball.x += ball.v * dt * slow;
+        cart.x += cart.v * dt * slow;
+      }
+      t += dt * slow;
+      const stage = t < 0 ? 0 : t < PUSH ? 1 : 2;
+      if (stage !== said) {
+        said = stage;
+        say();
+      }
+    };
+    const draw = () => {
+      const push = t >= 0 && t < PUSH,
+        len = F() * 0.1;
+      car.g.position.x = cart.x;
+      shot.position.set(ball.x, CH(), 0);
+      shot.visible = ball.x < 5.4;
+      const squash = t < 0 ? 0.62 - 0.08 * cfg.J : 0.62; // a stronger spring is pressed in further before it is let go
+      spring.scale.y = squash;
+      spring.position.set(-0.4 + squash / 2, CH(), 0);
+      onBall.set(cart.x + 0.7, CH(), 0.35, push ? len : 0, 0, 0);
+      onCart.set(cart.x - 0.3, CH(), 0.35, push ? -len : 0, 0, 0);
+      nameBall.visible = shot.visible;
+      nameBall.position.set(Math.min(ball.x, 3.4), 2.4, 0.3);
+      nameCart.position.set(cart.x - 0.2, 3.0, 0.3);
+      nameBall.userData.set(`Ball ${cfg.m} kg`);
+      nameCart.userData.set(`Cart ${mass()} kg`);
+      hud.set(
+        push
+          ? [`Push on ball: ${motNum(F(), 0)} N`, `Push on cart: ${motNum(F(), 0)} N`]
+          : numbers
+            ? [
+                `Ball: ${cfg.m} × ${motNum(ball.v)} = ${motNum(cfg.m * ball.v)}`,
+                `Cart: ${mass()} × ${motNum(-cart.v)} = ${motNum(-mass() * cart.v)}`,
+                "(mass × speed, opposite ways)",
+              ]
+            : [`Ball speed: ${motNum(ball.v)} m/s`, `Cart speed: ${motNum(-cart.v)} m/s`],
+      );
+    };
+    const set = (key) => (v) => {
+      cfg[key] = v;
+      if (cart) go();
+    };
+    S.slider("Ball's mass", [0.5, 3, 1, 0.5], " kg", set("m"));
+    S.slider("Load on the cart", [0, 5, 1, 1], " kg", set("load"));
+    S.slider("Spring push", [1, 6, 3, 0.5], "", set("J"));
+    S.buttons([["Fire again", go]]);
+    S.toggle("Show the numbers", false, (on) => (numbers = on));
+    go();
+    motClock(S, step, draw);
+  },
+};
+
+// a rocket in empty space throwing gas backward
+SIMS["rocket-gas"] = {
+  title: "A rocket needs no air to push on",
+  run(S) {
+    const { T, camera } = S,
+      POOL = 140,
+      PERIOD = 14,
+      cfg = { u: 6, rate: 1, dry: 4 },
+      FUEL = 4;
+    let X, // how far the rocket has gone (m)
+      v,
+      fuel,
+      t,
+      next, // which gas dot to use next
+      owed, // gas dots still to let out
+      air = false;
+    const gas = Array.from({ length: POOL }, () => ({ x: 0, y: 0, vx: 0, vy: 0, age: 9 })),
+      sky = new T.Mesh(new T.PlaneGeometry(80, 40), new T.MeshBasicMaterial({ color: 0x050816 })),
+      stars = new T.Group(),
+      airDots = new T.Group(),
+      rocket = new T.Group(),
+      white = new T.MeshBasicMaterial({ color: 0xffffff }),
+      m = new T.Matrix4(),
+      puffs = new T.InstancedMesh(new T.SphereGeometry(0.1, 8, 6), new T.MeshBasicMaterial({ color: 0xffb35c }), POOL),
+      thrust = motArrow(S, 0xffe08a, 0.07),
+      onGas = motArrow(S, 0xff8a7a, 0.07),
+      nameR = S.label("Rocket", [0, 1.9, 0.3], 0.5),
+      nameG = S.label("Gas", [-3.2, 0.2, 0.3], 0.5),
+      hud = mechText(S, [-3.6, 4.3, 0.6], 0.0105, 3, true);
+    sky.position.set(0, 10, -6);
+    S.scene.add(sky, stars, airDots, rocket, puffs);
+    puffs.frustumCulled = false;
+    const rnd = (() => {
+      let s = 7;
+      return () => (s = (s * 16807) % 2147483647) / 2147483647;
+    })();
+    for (let i = 0; i < 70; i++) {
+      const p = new T.Mesh(new T.SphereGeometry(0.04 + rnd() * 0.04, 6, 4), white);
+      p.position.set(-PERIOD + rnd() * PERIOD * 3, 0.4 + rnd() * 4.8, -3 + rnd() * 2);
+      stars.add(p);
+    }
+    const blue = new T.MeshBasicMaterial({ color: 0x7fb8ff });
+    for (let i = 0; i < 60; i++) {
+      const p = new T.Mesh(new T.SphereGeometry(0.06, 6, 4), blue);
+      p.position.set(-PERIOD + rnd() * PERIOD * 3, 0.4 + rnd() * 4.8, -0.8 + rnd() * 1.6);
+      airDots.add(p);
+    }
+    const hull = new T.Mesh(new T.CylinderGeometry(0.32, 0.32, 1.5, 16), mechMat(T, 0xe8e6df, 0.4)),
+      nose = new T.Mesh(new T.ConeGeometry(0.32, 0.7, 16), mechMat(T, 0xd6402b)),
+      tank = new T.Mesh(new T.CylinderGeometry(0.33, 0.33, 0.5, 16), mechMat(T, 0x2f8f8f));
+    hull.rotation.z = nose.rotation.z = tank.rotation.z = -Math.PI / 2;
+    nose.position.x = 1.1;
+    tank.position.x = 0.25;
+    for (const s of [-1, 1]) {
+      const fin = motBox(T, rocket, [0.5, 0.05, 0.4], mechMat(T, 0xd6402b), [-0.65, 0, s * 0.4]);
+      fin.rotation.x = s * 0.4;
+    }
+    rocket.add(hull, nose, tank);
+    camera.position.set(0, 2.0, 7.0);
+    S.orbit.target.set(0, 2.0, 0);
+    S.orbit.minDistance = 5.5;
+    S.orbit.maxDistance = 12;
+    const fuelNow = () => Math.max(0, fuel),
+      spent = () => fuel <= 0.001,
+      say = () => {
+        S.say(
+          spent()
+            ? "The fuel is gone, so the push has stopped. The rocket keeps its speed: nothing pushes it and nothing slows it."
+            : air
+              ? "The rocket throws gas back, and the gas pushes the rocket forward. It does not push on the air: the blue dots only slow it a little."
+              : "The rocket throws gas back, and the gas pushes the rocket forward. There is no air in space to push on. (Far from any planet, so no gravity here.)",
+        );
+      };
+    const go = () => {
+      X = 0;
+      v = 0;
+      fuel = FUEL;
+      t = 0;
+      next = 0;
+      owed = 0;
+      gas.forEach((p) => (p.age = 9));
+      say();
+    };
+    let wasSpent = false;
+    const step = (dt) => {
+      if (t > 13) return;
+      t += dt;
+      const burn = Math.min(cfg.rate * dt, fuelNow());
+      if (burn > 0) {
+        v += (cfg.u * burn) / (cfg.dry + fuel);
+        fuel -= burn;
+        owed += burn * 45;
+      }
+      if (air) v -= 0.05 * v * dt;
+      X += v * dt;
+      for (; owed >= 1; owed--) {
+        const p = gas[next++ % POOL];
+        Object.assign(p, {
+          x: X - 1.0,
+          y: (rnd() - 0.5) * 0.3,
+          vx: v - cfg.u * (0.8 + rnd() * 0.4),
+          vy: (rnd() - 0.5) * 0.8,
+          age: 0,
+        });
+      }
+      for (const p of gas) {
+        p.x += p.vx * dt;
+        p.y += p.vy * dt;
+        p.age += dt;
+      }
+    };
+    const draw = () => {
+      const hold = (fuelNow() > 0 ? cfg.rate : 0) * cfg.u,
+        len = hold * 0.1;
+      if (spent() !== wasSpent) {
+        wasSpent = spent();
+        say();
+      }
+      rocket.position.set(-1.5, 1.5, 0);
+      stars.position.x = -((X * 0.5) % PERIOD); // far stars slide slowly
+      airDots.position.x = -(X % PERIOD);
+      airDots.visible = air;
+      gas.forEach((p, i) => {
+        const k = Math.max(0.001, 1 - p.age / 2.2);
+        m.makeScale(k, k, k).setPosition(-1.5 + p.x - X, 1.5 + p.y, 0); // the gas stays where it left, while the rocket moves on
+        puffs.setMatrixAt(i, m);
+      });
+      puffs.instanceMatrix.needsUpdate = true;
+      thrust.set(-1.5 + 0.9, 1.5, 0.5, len, 0, 0);
+      onGas.set(-1.5 - 1.0, 1.5, -0.5, -len, 0, 0);
+      nameR.position.set(-0.8, 2.3, 0.3);
+      nameG.position.set(-3.4, 0.7, 0.3);
+      hud.set([
+        `Speed: ${motNum(v)} m/s`,
+        `Fuel left: ${motNum(fuelNow())} kg`,
+        `Push on rocket: ${motNum(hold, 0)} N`,
+      ]);
+    };
+    S.slider("Gas speed", [3, 9, 6, 1], " m/s", (x) => (cfg.u = x));
+    S.slider("Burn rate", [0.5, 2, 1, 0.25], " kg/s", (x) => (cfg.rate = x));
+    S.slider("Load carried", [2, 10, 4, 1], " kg", (x) => (cfg.dry = x));
+    S.buttons([["Fire again", go]]);
+    S.toggle("Put air around it", false, (on) => {
+      air = on;
+      if (t !== undefined) say();
+    });
+    go();
+    motClock(S, step, draw);
+  },
+};
+
+/* ---------- Describing motion ---------- */
+
+// two runners on a track, to find speed = distance ÷ time
+SIMS["runner-speed"] = {
+  title: "How fast is a runner?",
+  run(S) {
+    const { T, camera } = S,
+      LEN = 40, // the track, in metres
+      U = 6, // metres to one unit of the picture (people are drawn far too big, so they can be seen)
+      cfg = { v1: 4, v2: 6 };
+    let d1, // how far each has run (m)
+      d2,
+      t,
+      sum = false;
+    motRoom(S, 0x2a4a73, 0x4f7a3f);
+    motBox(T, S.scene, [LEN / U + 3, 0.05, 2.6], mechMat(T, 0xb4573c), [0, 0.03, 0]);
+    motBox(T, S.scene, [0.16, 0.08, 2.6], mechMat(T, 0xd6402b), [LEN / U / 2, 0.07, 0]); // the finish line
+    for (let m = 0; m <= LEN; m += 10) {
+      motBox(T, S.scene, [0.08, 0.06, 2.6], mechMat(T, 0xffffff), [m / U - LEN / U / 2, 0.06, 0]);
+      S.label(`${m} m`, [m / U - LEN / U / 2, 0.4, 1.0], 0.45);
+    }
+    const r1 = mo2Person(T, 0xe0662f),
+      r2 = mo2Person(T, 0x2f8f8f),
+      hud = mechText(S, [-3.4, 3.8, 0.6], 0.0105, 4, true);
+    r1.g.scale.setScalar(0.8);
+    r2.g.scale.setScalar(0.8);
+    r1.g.position.z = 0.55;
+    r2.g.position.z = -0.55;
+    S.scene.add(r1.g, r2.g);
+    const nameA = S.label("Asha", [0, 1.5, 0.55], 0.5),
+      nameB = S.label("Ravi", [0, 2.1, -0.55], 0.5);
+    camera.position.set(0, 2.2, 7.4);
+    S.orbit.target.set(0, 0.9, 0);
+    S.orbit.minDistance = 6;
+    S.orbit.maxDistance = 13;
+    S.orbit.maxPolarAngle = Math.PI * 0.55;
+    const over = () => Math.max(d1, d2) >= LEN,
+      px = (d) => d / U - LEN / U / 2,
+      say = () =>
+        S.say(
+          over()
+            ? `Time is up at ${mo2Sec(t)} s. Asha ran ${motNum(d1)} m and Ravi ran ${motNum(d2)} m in the same time. Speed is how far you go in each second: distance ÷ time.`
+            : "Two runners, each at a steady speed, to the red finish line. Speed is how far you go in one second. The runners are drawn much bigger than the track, so you can see them.",
+        );
+    const go = () => {
+      d1 = d2 = t = 0;
+      say();
+    };
+    let wasOver = false;
+    const step = (dt) => {
+      if (over()) return;
+      t += dt;
+      d1 = Math.min(LEN, d1 + cfg.v1 * dt);
+      d2 = Math.min(LEN, d2 + cfg.v2 * dt);
+    };
+    const draw = () => {
+      if (over() !== wasOver) {
+        wasOver = over();
+        say();
+      }
+      [
+        [r1, d1, nameA, 0.55, 1.5],
+        [r2, d2, nameB, -0.55, 2.1],
+      ].forEach(([r, d, name, z, h]) => {
+        r.g.position.x = px(d);
+        r.legs[0].rotation.z = Math.sin(d * 1.6) * 0.8;
+        r.legs[1].rotation.z = -Math.sin(d * 1.6) * 0.8;
+        name.position.set(px(d), h, z);
+      });
+      const row = (who, d, v) =>
+        sum && t > 0.2 ? `${who} ${motNum(d)} ÷ ${mo2Sec(t)} = ${motNum(d / t)} m/s` : `${who} has run ${motNum(d)} m`;
+      hud.set([`Stopwatch: ${mo2Sec(t)} s`, row("Asha", d1, cfg.v1), row("Ravi", d2, cfg.v2)]);
+    };
+    S.slider("Asha's speed", [2, 8, 4, 1], " m/s", (v) => {
+      cfg.v1 = v;
+      if (t !== undefined) go();
+    });
+    S.slider("Ravi's speed", [2, 8, 6, 1], " m/s", (v) => {
+      cfg.v2 = v;
+      if (t !== undefined) go();
+    });
+    S.buttons([["Run again", go]]);
+    S.toggle("Show distance ÷ time", false, (on) => (sum = on));
+    go();
+    motClock(S, step, draw);
+  },
+};
+
+// a bus trip in three stretches: the needle (speed now) against the average speed of the whole trip
+SIMS["speedo-average"] = {
+  title: "Speedometer and average speed",
+  run(S) {
+    const { T, camera } = S,
+      STRETCH = [
+        { name: "the town", short: "Town", km: 2, key: "a" },
+        { name: "the highway", short: "Highway", km: 6, key: "b" },
+        { name: "the hill road", short: "Hill road", km: 2, key: "c" },
+      ],
+      U = 0.5, // km to one unit of the picture (the whole trip is drawn short)
+      FAST = 60, // one second on the screen is one minute of the trip
+      TOTAL = 10,
+      cfg = { a: 30, b: 80, c: 20 };
+    let km, // how far the bus has gone
+      v, // the needle now (km/h)
+      hours,
+      middle = false,
+      lastSay = "";
+    motRoom(S, 0x7aa9d6, 0x6d9a52);
+    const world = new T.Group();
+    S.scene.add(world);
+    [
+      [-6, 4, 0x4a4f59],
+      [4, 16, 0x2f333b],
+      [16, 26, 0x4a4540],
+    ].forEach(([a, b, color]) => motBox(T, world, [b - a, 0.06, 1.7], mechMat(T, color), [(a + b) / 2, 0.03, 0]));
+    for (let x = -5.5; x < 25; x += 1.2) motBox(T, world, [0.5, 0.07, 0.07], mechMat(T, 0xf2f2f2), [x, 0.07, 0]);
+    for (let i = 0; i < 6; i++) {
+      const h = motBox(T, world, [0.9, 0.9 + (i % 3) * 0.3, 0.8], mechMat(T, [0xe9b44c, 0xd9726a, 0x9fc5e8][i % 3]), [
+        -4.2 + i * 1.1,
+        0.5 + (i % 3) * 0.15,
+        -1.6,
+      ]);
+      h.rotation.y = 0.1 * i;
+    }
+    for (let i = 0; i < 7; i++) {
+      const hill = new T.Mesh(new T.ConeGeometry(1.1, 1.8 + (i % 2) * 0.6, 12), mechMat(T, 0x4f7a3f));
+      hill.position.set(16.3 + i * 0.6, 0.9, -1.8 - (i % 2) * 0.6);
+      world.add(hill);
+    }
+    for (let i = 0; i < 6; i++) {
+      const tree = new T.Mesh(new T.ConeGeometry(0.28, 0.9, 8), mechMat(T, 0x2f6b34));
+      tree.position.set(5 + i * 2, 0.5, -1.4);
+      world.add(tree);
+    }
+    const bus = new T.Group();
+    motBox(T, bus, [2.0, 0.7, 0.8], mechMat(T, 0xd6402b), [0, 0.6, 0]);
+    motBox(T, bus, [1.8, 0.3, 0.82], mechMat(T, 0x1f2c3f), [0, 0.8, 0]);
+    for (const x of [-0.6, 0.6]) {
+      const w = new T.Mesh(new T.CylinderGeometry(0.2, 0.2, 0.9, 14), mechMat(T, 0x1d1d1d));
+      w.rotation.x = Math.PI / 2;
+      w.position.set(x, 0.2, 0);
+      bus.add(w);
+    }
+    S.scene.add(bus);
+    bus.scale.setScalar(1.2);
+    bus.position.set(-1.6, 0, 0.5);
+    const dial = document.createElement("canvas"),
+      g = dial.getContext("2d"),
+      map = new T.CanvasTexture(dial),
+      face = new T.Sprite(new T.SpriteMaterial({ map, depthTest: false, transparent: true })),
+      hud = mechText(S, [-3.6, 4.2, 0.6], 0.0105, 5, true),
+      signs = STRETCH.map((s) => S.label(s.short, [0, 1.8, 0.2], 0.5));
+    dial.width = dial.height = 256;
+    face.scale.set(2.1, 2.1, 1);
+    face.position.set(2.1, 3.2, 0.5);
+    face.renderOrder = 9;
+    face.layers.set(1);
+    S.scene.add(face);
+    camera.position.set(0, 2.2, 8.2);
+    S.orbit.target.set(0, 1.6, 0);
+    S.orbit.minDistance = 6;
+    S.orbit.maxDistance = 13;
+    S.orbit.maxPolarAngle = Math.PI * 0.55;
+    const stretch = () => (km < 2 ? 0 : km < 8 ? 1 : 2),
+      aim = () => cfg[STRETCH[stretch()].key],
+      avg = () => (hours > 0.0005 ? km / hours : 0),
+      done = () => km >= TOTAL,
+      needle = (kmh) => {
+        g.clearRect(0, 0, 256, 256);
+        g.fillStyle = "rgba(8,14,32,.85)";
+        g.beginPath();
+        g.arc(128, 128, 120, 0, Math.PI * 2);
+        g.fill();
+        g.strokeStyle = "#fff";
+        g.fillStyle = "#fff";
+        g.font = "600 24px sans-serif";
+        g.textAlign = "center";
+        g.textBaseline = "middle";
+        g.lineWidth = 3;
+        for (let k = 0; k <= 120; k += 20) {
+          const a = Math.PI * 0.75 + (k / 120) * Math.PI * 1.5,
+            c = Math.cos(a),
+            s = Math.sin(a);
+          g.beginPath();
+          g.moveTo(128 + c * 98, 128 + s * 98);
+          g.lineTo(128 + c * 112, 128 + s * 112);
+          g.stroke();
+          g.fillText(k, 128 + c * 80, 128 + s * 80);
+        }
+        const a = Math.PI * 0.75 + (Math.min(kmh, 120) / 120) * Math.PI * 1.5;
+        g.strokeStyle = "#ff6b4a";
+        g.lineWidth = 7;
+        g.beginPath();
+        g.moveTo(128, 128);
+        g.lineTo(128 + Math.cos(a) * 88, 128 + Math.sin(a) * 88);
+        g.stroke();
+        g.fillStyle = "#fff";
+        g.font = "700 32px sans-serif";
+        g.fillText(`${Math.round(kmh)} km/h`, 128, 190);
+        map.needsUpdate = true;
+      },
+      say = () => {
+        const time = hours * 60,
+          mid = (cfg.a + cfg.b + cfg.c) / 3;
+        const text = done()
+          ? `The trip took ${motNum(time)} minutes for ${TOTAL} km. Average speed = all the distance ÷ all the time = ${motNum(avg(), 0)} km/h.${middle ? ` Not the same as the middle of the three speeds (${motNum(mid, 0)}), because the bus spends more time going slowly.` : ""}`
+          : `The needle shows the speed right now: ${Math.round(v)} km/h in ${STRETCH[stretch()].name}. The average so far is ${Math.round(avg())} km/h. The trip is drawn short and runs 60 times too fast.`;
+        if (text !== lastSay) S.say((lastSay = text));
+      };
+    const go = () => {
+      km = 0;
+      v = 0;
+      hours = 0;
+      lastSay = "";
+      say();
+    };
+    const step = (dt) => {
+      if (done()) return;
+      const dh = (dt * FAST) / 3600,
+        want = aim();
+      v += Math.max(-4800 * dh, Math.min(4800 * dh, want - v)); // the needle swings to the speed of the stretch, about 80 km/h in a minute
+      km = Math.min(TOTAL, km + v * dh);
+      hours += dh;
+    };
+    const draw = () => {
+      world.position.x = -1.6 - km / U; // the bus stays where it is on the screen and the road slides by
+      bus.rotation.z = 0;
+      const first = [0, 2, 8];
+      signs.forEach((sp, i) => {
+        const x = first[i] / U + world.position.x + 0.2;
+        sp.visible = Math.abs(x) < 4.4;
+        sp.position.set(Math.max(-4.4, Math.min(4.4, x)), 1.9, -0.4);
+        sp.userData.set(`${STRETCH[i].short} ${cfg[STRETCH[i].key]}`);
+      });
+      needle(v);
+      hud.set([
+        `Time: ${motNum(hours * 60)} min`,
+        `Distance: ${motNum(km)} km of ${TOTAL}`,
+        `Average speed: ${Math.round(avg())} km/h`,
+        `Stretch speeds: ${cfg.a}, ${cfg.b}, ${cfg.c}`,
+        ...(middle ? [`Middle of 3 speeds: ${motNum((cfg.a + cfg.b + cfg.c) / 3, 0)}`] : []),
+      ]);
+      say();
+    };
+    const set = (key) => (x) => {
+      cfg[key] = x;
+      if (km !== undefined) go();
+    };
+    S.slider("Speed in town", [10, 60, 30, 10], " km/h", set("a"));
+    S.slider("Speed on highway", [40, 100, 80, 10], " km/h", set("b"));
+    S.slider("Speed on hill road", [10, 60, 20, 10], " km/h", set("c"));
+    S.buttons([["Drive again", go]]);
+    S.toggle("Compare with the middle", false, (on) => (middle = on));
+    go();
+    motClock(S, step, draw);
+  },
+};
+
+// walking along a track while a graph of distance against time is drawn point by point
+SIMS["walk-graph"] = {
+  title: "Draw a distance-time graph by walking",
+  run(S) {
+    const { T, camera } = S,
+      TIME = 12, // the whole walk, in seconds
+      TRACK = 10, // metres
+      GX = -3.5, // the graph's left edge, and its width in the picture
+      GW = 7,
+      GY = 2.4, // the graph's bottom, and its height
+      GH = 2.8,
+      target = [
+        [0, 0],
+        [2, 0],
+        [7, 5],
+        [9, 5],
+        [12, 2],
+      ], // a walk to copy: wait, walk on, wait, walk back a little
+      tx = (s) => GX + (s / TIME) * GW,
+      ty = (m) => GY + (m / TRACK) * GH;
+    let d,
+      t,
+      speed = 1,
+      nextDot,
+      lastSay = "";
+    motRoom(S, 0x1d2c4f, 0x4f6a3a);
+    motBox(T, S.scene, [GW + 0.4, 0.05, 1.4], mechMat(T, 0xb4573c), [0, 0.03, 0]);
+    motBox(T, S.scene, [GW + 0.3, GH + 0.3, 0.05], mechMat(T, 0x0b1124), [GX + GW / 2, GY + GH / 2, -0.05]);
+    const lines = [];
+    for (let s = 0; s <= TIME; s += 2) lines.push(tx(s), GY, 0, tx(s), GY + GH, 0);
+    for (let m = 0; m <= TRACK; m += 2) lines.push(GX, ty(m), 0, GX + GW, ty(m), 0);
+    const grid = new T.LineSegments(new T.BufferGeometry(), new T.LineBasicMaterial({ color: 0x6f7fa6 }));
+    grid.geometry.setAttribute("position", new T.Float32BufferAttribute(lines, 3));
+    S.scene.add(grid);
+    const walker = mo2Person(T, 0xe0662f),
+      dots = mo2Dots(S, 0xffd166, 130, 0.07),
+      copy = mo2Dots(S, 0x9fb4e0, 60, 0.06),
+      hud = mechText(S, [-3.3, -0.05, 0.6], 0.0105, 1, true);
+    for (let s = 0; s <= TIME; s += 0.2) {
+      const i = target.findIndex(([a]) => a >= s),
+        [a0, b0] = target[Math.max(0, i - 1)],
+        [a1, b1] = target[Math.max(i, 1)];
+      copy.add(tx(s), ty(b0 + ((b1 - b0) * (s - a0)) / (a1 - a0 || 1)), 0);
+    }
+    walker.g.scale.setScalar(1);
+    S.scene.add(walker.g);
+    S.label("Distance (m)", [GX - 0.2, GY + GH + 0.5, 0.1], 0.5);
+    S.label("Time (s)", [GX + GW / 2, GY - 0.45, 0.1], 0.5);
+    S.label("0", [GX - 0.3, GY, 0.1], 0.5);
+    S.label("10 m", [GX - 0.55, GY + GH, 0.1], 0.5);
+    S.label("12 s", [GX + GW, GY - 0.45, 0.1], 0.5);
+    S.label("start", [GX, 0.3, 1.0], 0.5);
+    S.label("10 m", [GX + GW, 0.3, 1.0], 0.5);
+    camera.position.set(0, 2.5, 8.6);
+    S.orbit.target.set(0, 2.55, 0);
+    S.orbit.minDistance = 7;
+    S.orbit.maxDistance = 14;
+    S.orbit.maxPolarAngle = Math.PI * 0.55;
+    const over = () => t >= TIME,
+      say = () => {
+        const text = over()
+          ? "The walk is over. Where the line was flat you stood still. Where it climbed you walked on, and where it fell you walked back."
+          : Math.abs(speed) < 0.05
+            ? "You are standing still, so the line goes flat. The distance does not change while time goes on."
+            : speed > 0
+              ? `You walk on at ${motNum(speed)} m/s. The line climbs. The steeper it is, the faster you walk.`
+              : `You walk back at ${motNum(-speed)} m/s. The line goes down. The graph shows where you are, not how far you have walked.`;
+        if (text !== lastSay) S.say((lastSay = text));
+      };
+    const go = () => {
+      d = 0;
+      t = 0;
+      nextDot = 0;
+      dots.clear();
+      lastSay = "";
+      say();
+    };
+    const step = (dt) => {
+      if (over()) return;
+      d = Math.max(0, Math.min(TRACK, d + speed * dt));
+      t += dt;
+      if (t >= nextDot) {
+        dots.add(tx(Math.min(t, TIME)), ty(d), 0.02);
+        nextDot += 0.1;
+      }
+    };
+    const draw = () => {
+      const x = (d / TRACK) * GW + GX;
+      walker.g.position.set(x, 0, 0.2);
+      const swing = Math.abs(speed) > 0.05 && !over() ? Math.sin(d * 5) * 0.7 : 0;
+      walker.g.rotation.y = speed < -0.05 ? Math.PI : 0;
+      walker.legs[0].rotation.z = swing;
+      walker.legs[1].rotation.z = -swing;
+      hud.set([`Time ${mo2Sec(Math.min(t, TIME))} s · Distance ${motNum(d)} m`]);
+      say();
+    };
+    const slide = S.slider("Walking speed (minus is back)", [-3, 3, 1, 0.5], " m/s", (v) => (speed = v));
+    S.buttons([
+      ["Stand still", () => slide.set(0)],
+      ["Walk again", go],
+    ]);
+    S.toggle("Show a graph to copy", false, (on) => (copy.mesh.visible = on));
+    go();
+    motClock(S, step, draw);
   },
 };
 
@@ -26538,6 +35308,3498 @@ SIMS["moon-phases"] = {
   },
 };
 
+/* 3D scenes about stars, galaxies, black holes, the expanding universe, comets and the birth of the solar system
+   (list: app/content/3d_sims/MASTER.md, batches 8 and 9). Engine: 12-sim-engine.js. DEG comes from 12-sims-seasons.js
+   and the planets' distances, years and colours (ORRERY_PLANETS) from 12-sims-earth.js. */
+
+// ---- Pieces every scene here shares ------------------------------------------------------------------------------------
+// a dice that gives the same throws every time, so a scene looks the same each time it starts
+const spaceDice = (seed) => () => ((seed = (seed * 1664525 + 1013904223) >>> 0), seed / 4294967296);
+// a throw that is mostly near 0 and seldom far from it (spread about 0.58)
+const spaceBell = (dice) => dice() + dice() + dice() + dice() - 2;
+// a round picture that fades from the middle outwards: stops are [how far out 0 to 1, colour]
+const SPACE_SOFT = [
+  [0, "rgba(255,255,255,1)"],
+  [0.3, "rgba(255,255,255,.55)"],
+  [1, "rgba(255,255,255,0)"],
+];
+const SPACE_RIM = [
+  [0, "rgba(255,255,255,0)"],
+  [0.5, "rgba(120,160,255,.0)"],
+  [0.62, "rgba(150,185,255,.75)"],
+  [1, "rgba(120,160,255,0)"],
+];
+// a thin glowing shell of gas, seen as a ring
+const SPACE_SHELL = [
+  [0, "rgba(255,255,255,.1)"],
+  [0.6, "rgba(255,255,255,.14)"],
+  [0.82, "rgba(255,255,255,.8)"],
+  [1, "rgba(255,255,255,0)"],
+];
+const spaceSkin = (T, stops) => {
+  const c = document.createElement("canvas"),
+    g = c.getContext("2d");
+  c.width = c.height = 64;
+  const fade = g.createRadialGradient(32, 32, 0, 32, 32, 32);
+  for (const [at, colour] of stops) fade.addColorStop(at, colour);
+  g.fillStyle = fade;
+  g.fillRect(0, 0, 64, 64);
+  return new T.CanvasTexture(c);
+};
+// a soft glow that always faces the child
+const spaceGlow = (T, color, size, stops = SPACE_SOFT) => {
+  const sp = new T.Sprite(
+    new T.SpriteMaterial({
+      map: spaceSkin(T, stops),
+      color,
+      blending: T.AdditiveBlending,
+      depthWrite: false,
+      transparent: true,
+    }),
+  );
+  sp.scale.setScalar(size);
+  return sp;
+};
+// many small soft dots: pos is a flat list of x, y, z; col (optional) a flat list of red, green, blue for each dot
+const spaceDots = (T, pos, size, color, col) => {
+  const geo = new T.BufferGeometry();
+  geo.setAttribute("position", new T.BufferAttribute(new Float32Array(pos), 3));
+  if (col) geo.setAttribute("color", new T.BufferAttribute(new Float32Array(col), 3));
+  return new T.Points(
+    geo,
+    new T.PointsMaterial({
+      map: spaceSkin(T, SPACE_SOFT),
+      size,
+      color,
+      vertexColors: !!col,
+      blending: T.AdditiveBlending,
+      depthWrite: false,
+      transparent: true,
+    }),
+  );
+};
+// far stars all round, so that black things can be seen against them
+const spaceStars = (T, far) => {
+  const dice = spaceDice(7),
+    pos = [];
+  for (let i = 0; i < 320; i++) {
+    const u = dice() * 2 - 1,
+      a = dice() * 6.2832,
+      s = Math.sqrt(1 - u * u);
+    pos.push(Math.cos(a) * s * far, u * far, Math.sin(a) * s * far);
+  }
+  return spaceDots(T, pos, far * 0.012, 0xdfe6ff);
+};
+// a thin flat circle of radius r, lying level
+const spaceRing = (T, r, color, opacity) => {
+  const pts = [];
+  for (let i = 0; i < 128; i++)
+    pts.push(new T.Vector3(Math.cos((i / 128) * 6.2832) * r, 0, Math.sin((i / 128) * 6.2832) * r));
+  return new T.LineLoop(
+    new T.BufferGeometry().setFromPoints(pts),
+    new T.LineBasicMaterial({ color, transparent: true, opacity }),
+  );
+};
+// the value at x on a line drawn through the points of a table [[x, value], …]; a value may be a number or a list
+const spaceAt = (table, x) => {
+  let i = 1;
+  while (i < table.length - 1 && table[i][0] < x) i++;
+  const [x0, a] = table[i - 1],
+    [x1, b] = table[i],
+    k = Math.max(0, Math.min(1, (x - x0) / (x1 - x0))),
+    mix = (p, q) => p + (q - p) * k;
+  return Array.isArray(a) ? a.map((p, j) => mix(p, b[j])) : mix(a, b);
+};
+// a Play and Pause button; gives { on }, which the scene reads every frame
+const spacePlay = (S, on) => {
+  const st = { on: on && !S.calm },
+    words = () => (st.on ? "⏸ Pause" : "▶ Play");
+  S.buttons([
+    [
+      words(),
+      (bt) => {
+        st.on = !st.on;
+        bt.textContent = words();
+      },
+    ],
+  ]);
+  return st;
+};
+// a long stretch of years in Indian counting: lakh (1,00,000) and crore (1,00,00,000)
+const spaceYears = (y) =>
+  y >= 1e7
+    ? `${(+(y / 1e7).toPrecision(2)).toLocaleString("en-IN")} crore years`
+    : `${+(y / 1e5).toPrecision(2)} lakh years`;
+
+// ---- A star's life ------------------------------------------------------------------------------------------------------
+// mass in Suns against: the surface temperature (kelvin) of a steady star, and how long it shines steadily (years, as
+// a power of ten). Rounded from the usual tables; real stars of one mass differ a little.
+const STAR_TEMP = [
+  [0.1, 2800],
+  [0.2, 3200],
+  [0.5, 3800],
+  [1, 5800],
+  [2, 9000],
+  [5, 15000],
+  [10, 22000],
+  [20, 31000],
+  [30, 36000],
+];
+const STAR_LIFE = [
+  [0.1, 12.8],
+  [0.2, 12],
+  [0.5, 11],
+  [1, 10],
+  [2, 9.1],
+  [5, 8],
+  [10, 7.4],
+  [20, 6.95],
+  [30, 6.8],
+];
+// the colour a glowing body shows at a temperature (kelvin)
+const STAR_COLOUR = [
+  [2500, [1, 0.22, 0.1]],
+  [3500, [1, 0.38, 0.18]],
+  [5000, [1, 0.8, 0.5]],
+  [5800, [1, 0.93, 0.72]],
+  [8000, [1, 1, 1]],
+  [12000, [0.78, 0.86, 1]],
+  [30000, [0.58, 0.7, 1]],
+];
+const starColourName = (k) =>
+  k < 4000 ? "red, the coolest" : k < 5200 ? "orange" : k < 7000 ? "yellow-white" : k < 11000 ? "white" : "blue-white";
+// how a star of this mass ends (the lines between them are not sharp in life)
+const starEnding = (m) => (m < 0.5 ? "small" : m < 8 ? "dwarf" : m < 20 ? "neutron" : "hole");
+// which part of its life a star is in at `life` per cent of the story, and how far through that part (0 to 1)
+const starStage = (life, m) => {
+  const part = (a, b) => (life - a) / (b - a);
+  if (life < 12) return ["cloud", part(0, 12)];
+  if (life < 65 || starEnding(m) === "small") return ["steady", part(12, 65)];
+  if (life < 82) return ["giant", part(65, 82)];
+  if (life < 90) return ["end", part(82, 90)];
+  return ["left", part(90, 100)];
+};
+const starSay = (stage, m, numbers, arrows) => {
+  const kelvin = spaceAt(STAR_TEMP, m),
+    lasts = spaceYears(10 ** spaceAt(STAR_LIFE, m)),
+    heavy = m >= 8,
+    end = starEnding(m);
+  if (stage === "cloud")
+    return "A cold cloud of gas and dust. Gravity pulls a clump together, and the squeeze heats its middle until a star lights up.";
+  if (stage === "steady")
+    return (
+      `A steady star, ${m} times the Sun's mass. Its colour shows how hot it is: ${starColourName(kelvin)}. It shines for roughly ${lasts}: heavier stars burn out faster.` +
+      (end === "small" ? " No star this small has ended yet: the universe is too young." : "") +
+      (arrows ? " Gravity pulls in, hot gas pushes out, and the two balance." : "") +
+      (numbers ? ` Surface: about ${(Math.round((kelvin - 273) / 100) * 100).toLocaleString("en-IN")} °C.` : "")
+    );
+  if (stage === "giant")
+    return (
+      `The fuel in the middle has run out. The star swells into a red ${heavy ? "supergiant" : "giant"}: its outside spreads, cools and turns red.` +
+      (arrows ? " The balance is breaking." : "") +
+      (numbers ? ` A real one is about ${heavy ? "a thousand" : "a hundred"} times as wide as the Sun.` : "")
+    );
+  if (stage === "end")
+    return heavy
+      ? "Supernova! The middle falls in and the rest is blasted out. Atoms made in the star fly off into space: many atoms in your body were made this way."
+      : "The giant puffs its outer layers away as a glowing shell. Only the bare, hot middle is left.";
+  if (end === "dwarf")
+    return "A white dwarf is left: a dead star as small as the Earth. In 1930 Subrahmanyan Chandrasekhar, aged 19, found that one heavier than about 1.4 Suns cannot hold itself up.";
+  if (end === "neutron")
+    return "The middle was heavier than about 1.4 Suns, the limit Subrahmanyan Chandrasekhar found in 1930. So it was crushed into a neutron star: a ball as wide as a city.";
+  return "The middle was too heavy for anything to hold up. It became a black hole, which no light can leave. Chandrasekhar's sums of 1930 first showed that gravity can win. Which stars end this way is still being worked out.";
+};
+SIMS["star-life"] = {
+  title: "A star's life",
+  run(S) {
+    const { T, scene, camera } = S,
+      dice = spaceDice(11),
+      cloudPos = [],
+      burstPos = [];
+    for (let i = 0; i < 700; i++) {
+      cloudPos.push(spaceBell(dice) * 3.4, spaceBell(dice) * 2.4, spaceBell(dice) * 2.6);
+      const u = dice() * 2 - 1,
+        a = dice() * 6.2832,
+        s = Math.sqrt(1 - u * u),
+        r = 0.6 + dice() * 0.4;
+      burstPos.push(Math.cos(a) * s * r, u * r, Math.sin(a) * s * r);
+    }
+    const cloud = spaceDots(T, cloudPos, 0.22, 0x9fb4e8),
+      burst = spaceDots(T, burstPos, 0.2, 0xffd9a0),
+      star = new T.Mesh(new T.SphereGeometry(1, 48, 24), new T.MeshBasicMaterial({ color: 0xffffff })),
+      glow = spaceGlow(T, 0xffffff, 1),
+      shell = spaceGlow(T, 0x6fe0cf, 1, SPACE_SHELL),
+      hole = new T.Mesh(new T.SphereGeometry(0.13, 24, 12), new T.MeshBasicMaterial({ color: 0x000000 })),
+      rim = spaceGlow(T, 0xffffff, 0.62, SPACE_RIM),
+      name = S.label("", [0, 3.1, 0], 0.95),
+      pushes = new T.Group(),
+      pullIn = [],
+      pushOut = [],
+      pullName = S.label("Gravity pulls in", [0, 0, 0], 0.62),
+      pushName = S.label("Hot gas pushes out", [0, 0, 0], 0.62);
+    for (let i = 0; i < 4; i++) {
+      const a = (i * 90 + 20) * DEG,
+        b = a + 45 * DEG,
+        inDir = new T.Vector3(Math.cos(a), Math.sin(a), 0),
+        outDir = new T.Vector3(Math.cos(b), Math.sin(b), 0);
+      pullIn.push(new T.ArrowHelper(inDir.clone().negate(), inDir, 0.9, 0x6aa8ff, 0.3, 0.22));
+      pushOut.push(new T.ArrowHelper(outDir, outDir, 0.9, 0xffa040, 0.3, 0.22));
+    }
+    pushes.add(...pullIn, ...pushOut);
+    scene.add(spaceStars(T, 40), cloud, burst, star, glow, shell, hole, rim, pushes);
+    S.sun.intensity = 0;
+    camera.position.set(0, 1.2, 9.5);
+    S.orbit.minDistance = 4;
+    S.orbit.maxDistance = 20;
+    let mass = 1,
+      life = 35,
+      numbers = false,
+      arrows = false;
+    const draw = () => {
+      const [stage, k] = starStage(life, mass),
+        end = starEnding(mass),
+        kelvin = spaceAt(STAR_TEMP, mass),
+        steadyR = 0.6 * mass ** 0.33,
+        giant = stage === "giant" ? k : 0,
+        shown = stage === "steady" || stage === "giant" || stage === "cloud",
+        heavy = mass >= 8,
+        left = stage === "left" || (stage === "end" && !heavy),
+        // the star's size: growing out of the cloud, steady, then swelling
+        r = stage === "cloud" ? steadyR * k * k : steadyR + ((heavy ? 2.5 : 2.1) - steadyR) * giant,
+        colour = spaceAt(STAR_COLOUR, kelvin + (3000 - kelvin) * Math.min(1, giant * 2.5));
+      cloud.visible = stage === "cloud";
+      cloud.scale.setScalar(1 - 0.8 * k);
+      cloud.material.opacity = 0.9 - 0.6 * k;
+      star.visible = shown && r > 0.02;
+      star.scale.setScalar(Math.max(r, 0.02));
+      star.material.color.setRGB(...colour, T.SRGBColorSpace);
+      glow.visible = star.visible || stage === "end" || (left && end !== "hole");
+      glow.material.color.setRGB(
+        ...(shown ? colour : end === "neutron" && left ? [0.7, 0.8, 1] : [1, 1, 1]),
+        T.SRGBColorSpace,
+      );
+      glow.material.opacity = stage === "end" && heavy ? 1 - k * 0.7 : 0.8;
+      glow.scale.setScalar(
+        shown ? r * 4.2 : stage === "end" && heavy ? 3 + 9 * Math.sin(k * 3.1416) : end === "neutron" ? 0.5 : 0.8,
+      );
+      // the puffed-off shell of a Sun-like star, and the blast of a heavy one, keep spreading and fading
+      shell.visible = !shown && !heavy;
+      shell.scale.setScalar(stage === "end" ? 4 + 2.4 * k : 6.4 + k);
+      shell.material.opacity = stage === "end" ? 0.9 - 0.3 * k : 0.6 - 0.35 * k;
+      burst.visible = !shown && heavy;
+      burst.scale.setScalar(stage === "end" ? 0.5 + 3.2 * k : 3.7 + 1.2 * k);
+      burst.material.opacity = stage === "end" ? 1 : 0.6 - 0.35 * k;
+      hole.visible = rim.visible = stage === "left" && end === "hole";
+      pushes.visible = pullName.visible = pushName.visible = arrows && (stage === "steady" || stage === "giant");
+      pullIn.forEach((ar, i) => {
+        const a = (i * 90 + 20) * DEG;
+        ar.position.set(Math.cos(a) * (r + 1), Math.sin(a) * (r + 1), 0);
+        const b = a + 45 * DEG;
+        pushOut[i].position.set(Math.cos(b) * (r + 0.08), Math.sin(b) * (r + 0.08), 0);
+      });
+      pullName.position.set(-(r + 1.5), r + 1.35, 0);
+      pushName.position.set(r + 1.5, -(r + 1.35), 0);
+      name.userData.set(
+        stage === "cloud"
+          ? "A cloud of gas and dust"
+          : stage === "steady"
+            ? "A steady star"
+            : stage === "giant"
+              ? heavy
+                ? "Red supergiant"
+                : "Red giant"
+              : stage === "end"
+                ? heavy
+                  ? "Supernova"
+                  : "A glowing shell"
+                : end === "dwarf"
+                  ? "White dwarf"
+                  : end === "neutron"
+                    ? "Neutron star"
+                    : "Black hole",
+      );
+      S.say(`${starSay(stage, mass, numbers, arrows)} (Sizes and times are squeezed to fit.)`);
+    };
+    const massS = S.slider("Mass (Suns)", [0.2, 30, mass, 0.1], "", (v) => {
+      mass = v;
+      draw();
+    });
+    S.buttons([
+      ["Small: 0.2", () => massS.set(0.2)],
+      ["Sun: 1", () => massS.set(1)],
+      ["Sirius: 2", () => massS.set(2)],
+      ["Heavy: 20", () => massS.set(20)],
+    ]);
+    const lifeS = S.slider("Its life", [0, 100, life, 0.5], "%", (v) => {
+      life = v;
+      draw();
+    });
+    const play = spacePlay(S, false);
+    S.toggle("Show the two pushes", false, (on) => {
+      arrows = on;
+      draw();
+    });
+    S.toggle("Show numbers", false, (on) => {
+      numbers = on;
+      draw();
+    });
+    S.frame((dt) => {
+      if (play.on && !S.calm) lifeS.set((life + dt * 5) % 100);
+    });
+  },
+};
+
+// ---- Galaxies -----------------------------------------------------------------------------------------------------------
+// The dots of a galaxy 5 units from middle to edge, lying flat: kind is "spiral", "barred", "elliptical" or "irregular".
+// Old stars are yellow, young ones blue-white, and star nurseries pink. Gives [positions, colours] for spaceDots.
+const galaxyStars = (kind, n, arms, seed) => {
+  const dice = spaceDice(seed),
+    pos = [],
+    col = [],
+    OLD = [1, 0.7, 0.34],
+    YOUNG = [0.42, 0.6, 1],
+    PINK = [1, 0.45, 0.6],
+    put = (x, y, z, c, dim = 1) => {
+      const b = (0.55 + 0.45 * dice()) * dim;
+      pos.push(x, y, z);
+      col.push(...c.map((v) => (v * b) ** 2.2)); // the colours above are as the eye sees them; the dots want them as light
+    };
+  if (kind === "elliptical") {
+    for (let i = 0; i < n; i++) {
+      const squeeze = dice() < 0.5 ? 0.45 : 1; // more stars near the middle
+      put(spaceBell(dice) * 3 * squeeze, spaceBell(dice) * 1.9 * squeeze, spaceBell(dice) * 2.2 * squeeze, OLD);
+    }
+    return [pos, col];
+  }
+  if (kind === "irregular") {
+    const clumps = [];
+    for (let i = 0; i < 6; i++)
+      clumps.push([spaceBell(dice) * 2.6, spaceBell(dice) * 0.9, spaceBell(dice) * 2.2, 0.6 + dice() * 1.3]);
+    for (let i = 0; i < n; i++) {
+      const [x, y, z, s] = clumps[Math.floor(dice() * 6)];
+      put(x + spaceBell(dice) * s, y + spaceBell(dice) * s * 0.5, z + spaceBell(dice) * s, dice() < 0.2 ? PINK : YOUNG);
+    }
+    return [pos, col];
+  }
+  const bar = kind === "barred",
+    armStart = bar ? 1.3 : 0.5;
+  for (let i = 0; i < n; i++) {
+    if (dice() < 0.22) {
+      // the old stars of the middle: a ball, or a bar across it
+      if (bar) put(spaceBell(dice) * 2, spaceBell(dice) * 0.4, spaceBell(dice) * 0.55, OLD);
+      else put(spaceBell(dice) * 0.95, spaceBell(dice) * 0.65, spaceBell(dice) * 0.95, OLD);
+      continue;
+    }
+    const r = armStart - 1.4 * Math.log(1 - 0.9 * dice()),
+      inArm = dice() < 0.72,
+      a = inArm
+        ? (Math.floor(dice() * arms) * 6.2832) / arms + 2.5 * Math.log(r / armStart) + spaceBell(dice) * 0.42
+        : dice() * 6.2832;
+    put(
+      Math.cos(a) * r,
+      spaceBell(dice) * 0.07,
+      -Math.sin(a) * r,
+      inArm ? (dice() < 0.12 ? PINK : YOUNG) : OLD,
+      inArm ? 1 : 0.6,
+    );
+  }
+  return [pos, col];
+};
+const MILKY_LAP = 23; // crore years for the Sun to go once round the middle of the galaxy
+const MILKY_SUN = 2.6; // the Sun is 26,000 light-years from the middle; one unit of the picture is 10,000 light-years
+SIMS["milky-way"] = {
+  title: "Our galaxy, from outside and from inside",
+  run(S) {
+    const { T, scene, camera } = S,
+      [starPos, starCol] = galaxyStars("barred", 7000, 4, 3),
+      stars = spaceDots(T, starPos, 0.13, 0xffffff, starCol),
+      sun = new T.Group(),
+      sunName = S.label("Sun: we are here", [0, 0, 0], 0.7),
+      middle = S.label("Centre", [0, 1.1, 0], 0.7);
+    const mark = new T.Mesh(
+      new T.RingGeometry(0.2, 0.27, 32),
+      new T.MeshBasicMaterial({ color: 0xffe36a, side: T.DoubleSide, depthTest: false, transparent: true }),
+    );
+    mark.rotation.x = -Math.PI / 2;
+    sun.add(new T.Mesh(new T.SphereGeometry(0.07, 16, 8), new T.MeshBasicMaterial({ color: 0xffe36a })), mark);
+    const bulge = spaceGlow(T, 0xffd9a0, 1.5);
+    scene.add(stars, sun, bulge);
+    S.sun.intensity = 0;
+    let crore = 0,
+      inside = false;
+    const sunSpot = () => {
+      const a = (crore / MILKY_LAP) * 6.2832 + 0.9;
+      return new T.Vector3(Math.cos(a) * MILKY_SUN, 0, -Math.sin(a) * MILKY_SUN);
+    };
+    const put = () => {
+      const p = sunSpot();
+      sun.position.copy(p);
+      sunName.position.set(p.x, 0.75, p.z);
+      if (inside) {
+        // stand at the Sun's place, looking to the middle of the galaxy; dragging looks round
+        S.orbit.target.copy(p);
+        camera.position.copy(p).multiplyScalar(1.008).setY(0.003);
+      }
+      S.say(
+        inside
+          ? "You are at the Sun, inside the disc. Along the disc you see so many far stars that they blur into a pale band: the Milky Way of our sky. Up and down you see few. The bright bulge is the centre, towards the stars Jyeshtha and Mula. Drag to look round. (Dark dust clouds are left out.)"
+          : `Our galaxy, the Milky Way, as a map: a flat disc of stars with a bar and curling arms. The Sun is about halfway out${crore ? ` and has gone ${+(crore / MILKY_LAP).toFixed(2)} of a lap` : "; one lap takes it about 23 crore years"}. Nobody has seen our galaxy from outside: the map is worked out from inside. (Each dot stands for crores of stars. Only the Sun is moved; really every star goes round.)`,
+      );
+    };
+    S.slider("Crore years on", [0, 30, 0, 0.5], "", (v) => {
+      crore = v;
+      put();
+    });
+    S.toggle("Look from the Sun", false, (on) => {
+      inside = on;
+      sun.visible = sunName.visible = !on;
+      middle.position.y = on ? 0.55 : 1.1;
+      middle.scale.set(on ? 2.4 : 5.6, on ? 0.3 : 0.7, 1);
+      bulge.scale.setScalar(on ? 0.9 : 1.5);
+      // from inside, every star is a dot of one size, as in the sky; on the map, near dots are drawn bigger
+      Object.assign(stars.material, { sizeAttenuation: !on, size: on ? 2 : 0.13, needsUpdate: true });
+      camera.fov = on ? 75 : 45;
+      camera.updateProjectionMatrix();
+      S.orbit.minDistance = on ? 0.02 : 4;
+      S.orbit.maxDistance = on ? 0.03 : 30;
+      if (!on) {
+        S.orbit.target.set(0, 0, 0);
+        camera.position.set(0, 8.2, 8);
+      }
+      put();
+    });
+  },
+};
+
+const GALAXY_KINDS = [
+  {
+    kind: "spiral",
+    name: "Spiral",
+    say: "A spiral galaxy: a flat, turning disc with curling arms. New stars are born in the blue arms; old stars fill the yellow middle. Edge-on, the arms hide. Andromeda, our big neighbour, is a spiral.",
+  },
+  {
+    kind: "barred",
+    name: "Barred spiral",
+    say: "A barred spiral: the arms start from the two ends of a bar of stars across the middle. Our own Milky Way is one. Edge-on, it looks like any other spiral.",
+  },
+  {
+    kind: "elliptical",
+    name: "Elliptical",
+    say: "An elliptical galaxy: a smooth ball or egg of mostly old, yellow-red stars, with no disc and no arms. It looks much the same from every side. The giant galaxy M87 is one.",
+  },
+  {
+    kind: "irregular",
+    name: "Irregular",
+    say: "An irregular galaxy: no clear shape. Many are small and busy making new stars. The Large Magellanic Cloud, a small neighbour of ours, is often counted as one.",
+  },
+];
+// the mystery galaxies, in the order they come: [which kind, tilt in degrees]
+const GALAXY_MYSTERY = [
+  [1, 75],
+  [2, 40],
+  [0, 90],
+  [3, 20],
+  [0, 55],
+  [1, 10],
+];
+SIMS["galaxy-shapes"] = {
+  title: "Tilt a galaxy",
+  run(S) {
+    const { T, scene, camera } = S,
+      turn = new T.Group(),
+      name = S.label("", [0, 4.3, 0], 0.95);
+    scene.add(turn, spaceStars(T, 60));
+    S.sun.intensity = 0;
+    camera.position.set(0, 0, 12.5);
+    S.orbit.minDistance = 6;
+    S.orbit.maxDistance = 30;
+    let kind = 0,
+      tilt = 35,
+      mystery = -1, // which mystery galaxy is being guessed; -1 when its name is showing
+      asked = -1,
+      guess = "",
+      more = false,
+      dots = null;
+    const say = () => {
+      const g = GALAXY_KINDS[kind];
+      name.userData.set(mystery < 0 ? g.name : "Mystery galaxy");
+      S.say(
+        mystery >= 0
+          ? `${guess || "A mystery galaxy, seen from one side only, as astronomers see every galaxy."} Which shape is it? Tap its name. You may tilt it to check: astronomers cannot!`
+          : `${guess}${g.say} (Each dot stands for crores of stars.)${more ? " Edwin Hubble sorted galaxies by shape in 1926, and volunteers still sort them on Galaxy Zoo. His chart is not a life story: a galaxy does not grow from one shape into the next." : ""}`,
+      );
+    };
+    const build = () => {
+      if (dots) {
+        turn.remove(dots);
+        dots.geometry.dispose();
+        dots.material.map.dispose();
+        dots.material.dispose();
+      }
+      const [pos, col] = galaxyStars(GALAXY_KINDS[kind].kind, 5000, 2, 5 + kind);
+      dots = spaceDots(T, pos, 0.16, 0xffffff, col);
+      turn.add(dots);
+    };
+    const tiltS = S.slider("Tilt", [0, 90, tilt, 1], "°", (v) => {
+      tilt = v;
+      turn.rotation.x = (90 - v) * DEG;
+      say();
+    });
+    S.buttons([
+      ...GALAXY_KINDS.map((g, i) => [
+        g.name,
+        () => {
+          if (mystery >= 0 && i !== kind) {
+            guess = `Not ${g.name.toLowerCase()} this time. Look again.`;
+            return say();
+          }
+          guess = mystery >= 0 ? "Yes! " : "";
+          mystery = -1;
+          if (kind !== i) {
+            kind = i;
+            build();
+          }
+          say();
+        },
+      ]),
+      [
+        "❓ Mystery",
+        () => {
+          asked = (asked + 1) % GALAXY_MYSTERY.length;
+          mystery = asked;
+          guess = "";
+          kind = GALAXY_MYSTERY[asked][0];
+          build();
+          tiltS.set(GALAXY_MYSTERY[asked][1]);
+        },
+      ],
+    ]);
+    S.toggle("Tell me more", false, (on) => {
+      more = on;
+      say();
+    });
+    build();
+    say();
+    S.frame((dt) => {
+      if (!S.calm) dots.rotation.y += dt * 0.05;
+    });
+  },
+};
+
+// ---- Black holes --------------------------------------------------------------------------------------------------------
+const SUN_KM = 1392000; // how wide the Sun is
+const HOLE_KM = 6; // how wide the Sun would be as a black hole: 3 km from the middle to the edge for each Sun of mass
+SIMS["black-hole-swap"] = {
+  title: "Squeeze the Sun into a black hole",
+  run(S) {
+    const { T, scene, camera } = S,
+      AU = 3.2, // the Earth's distance in the picture; the four paths are at their true distances from one another
+      lamp = new T.PointLight(0xffffff, 6, 0, 0),
+      ball = new T.Mesh(new T.SphereGeometry(1, 40, 20), new T.MeshBasicMaterial({ color: 0xffc83d })),
+      glow = spaceGlow(T, 0xffb040, 1),
+      rim = spaceGlow(T, 0xffffff, 0.6, SPACE_RIM),
+      middle = S.label("Sun", [0, 1.1, 0], 0.8),
+      pull = new T.ArrowHelper(new T.Vector3(1, 0, 0), new T.Vector3(), 1.1, 0x6aa8ff, 0.32, 0.24),
+      pullName = S.label("The Sun's pull", [0, 0, 0], 0.6),
+      planets = ORRERY_PLANETS.slice(0, 4).map((p, i) => {
+        const body = new T.Mesh(
+          new T.SphereGeometry(p.size * 1.25, 24, 12),
+          new T.MeshStandardMaterial({ color: p.color, roughness: 0.9 }),
+        );
+        scene.add(body, spaceRing(T, p.a * AU, 0x8aa0d0, 0.45));
+        return { ...p, body, start: i * 1.7 + 0.3, label: S.label(p.name, [0, 0, 0], 0.55) };
+      });
+    scene.add(spaceStars(T, 45), lamp, ball, glow, rim, pull);
+    S.sun.intensity = 0;
+    camera.position.set(0, 9.8, 6.8);
+    S.orbit.minDistance = 4;
+    S.orbit.maxDistance = 26;
+    let squeeze = 0,
+      years = 0,
+      arrow = false;
+    const draw = () => {
+      const k = squeeze / 100,
+        black = k === 1,
+        km = SUN_KM * (HOLE_KM / SUN_KM) ** k,
+        r = 0.55 * (0.07 / 0.55) ** k,
+        wide =
+          km >= 1e5 ? `${+(km / 1e5).toPrecision(2)} lakh km` : `${(+km.toPrecision(2)).toLocaleString("en-IN")} km`;
+      ball.scale.setScalar(r);
+      ball.material.color.set(black ? 0x000000 : 0xffc83d);
+      glow.visible = !black;
+      glow.scale.setScalar(r * 3.6);
+      rim.visible = black;
+      lamp.intensity = black ? 0 : 6;
+      S.ambient.intensity = black ? 0.3 : 0.5;
+      middle.userData.set(black ? "Black hole" : "Sun");
+      middle.position.y = r + 0.6;
+      for (const p of planets) {
+        const a = p.start + (6.2832 * years) / p.yr;
+        p.body.position.set(Math.cos(a) * p.a * AU, 0, -Math.sin(a) * p.a * AU);
+        p.label.position.set(p.body.position.x, 0.5, p.body.position.z);
+      }
+      const earth = planets[2].body.position;
+      pull.visible = pullName.visible = arrow;
+      pull.position.copy(earth);
+      pull.setDirection(earth.clone().negate().normalize());
+      pullName.userData.set(black ? "The same pull" : "The Sun's pull");
+      pullName.position.set(earth.x * 0.72, 1.2, earth.z * 0.72);
+      S.say(
+        (black
+          ? "At 6 km wide the Sun would be a black hole: no light could leave it. Yet the Earth goes round just as before! A black hole does not suck things in from far away. It would only be dark and cold here."
+          : k
+            ? `The Sun is squeezed to ${wide} wide. All its matter is still there, so it pulls the Earth just as hard as before.`
+            : `The Sun is ${wide} wide. Its pull holds the planets on their paths. Squeeze it, and watch the Earth.`) +
+          " (The real Sun is too light ever to become a black hole. The Sun and planets are drawn far too big.)",
+      );
+    };
+    S.slider("Squeeze the Sun", [0, 100, 0, 1], "%", (v) => {
+      squeeze = v;
+      draw();
+    });
+    const yearS = S.slider("Years gone by", [0, 4, 0, 0.01], "", (v) => {
+      years = v;
+      draw();
+    });
+    const play = spacePlay(S, true);
+    S.toggle("Show the pull on Earth", false, (on) => {
+      arrow = on;
+      draw();
+    });
+    S.frame((dt) => {
+      if (play.on && !S.calm) yearS.set((years + dt * 0.25) % 4);
+    });
+  },
+};
+
+// A probe near a black hole that does not spin. Lengths are counted in edges (the distance from the middle to the event
+// horizon) and the pull is the Paczyński–Wiita one, GM / (r − 1)²: simple sums that copy two true things from
+// Einstein's: nothing steady circles closer than 3 edges, and what crosses the edge does not come out.
+const HOLE_GM = 0.5;
+const HOLE_FAR = 30; // a probe this far out and still leaving has got away
+const holeCircleSpeed = (r) => Math.sqrt(HOLE_GM * r) / (r - 1);
+// the path of a probe set going sideways at `pct` per cent of the speed for a circle, from r0 edges out, with the
+// smallest nudge inwards: gives the points [x, z] at even steps of time and how it ends ("in", "away" or "round")
+const holePath = (r0, pct) => {
+  const v0 = (holeCircleSpeed(r0) * pct) / 100,
+    s = [r0, 0, -0.002 * holeCircleSpeed(r0), v0],
+    pts = [[r0, 0]],
+    pullAt = ([x, z, vx, vz]) => {
+      const r = Math.hypot(x, z),
+        g = -HOLE_GM / ((r - 1) * (r - 1) * r);
+      return [vx, vz, g * x, g * z];
+    },
+    add = (a, b, k) => a.map((v, i) => v + b[i] * k);
+  for (let n = 0; n < 2400; n++) {
+    let left = 0.3;
+    while (left > 1e-9) {
+      const r = Math.hypot(s[0], s[1]);
+      if (r < 1.03) return { pts, ends: "in" };
+      if (r > HOLE_FAR) return { pts, ends: "away" };
+      // smaller steps of time close to the edge, where the pull changes fast (Runge–Kutta, 4 looks ahead)
+      const h = Math.min(left, 0.04 * (r - 1) ** 1.5),
+        k1 = pullAt(s),
+        k2 = pullAt(add(s, k1, h / 2)),
+        k3 = pullAt(add(s, k2, h / 2)),
+        k4 = pullAt(add(s, k3, h));
+      for (let i = 0; i < 4; i++) s[i] += (h / 6) * (k1[i] + 2 * k2[i] + 2 * k3[i] + k4[i]);
+      left -= h;
+    }
+    pts.push([s[0], s[1]]);
+  }
+  return { pts, ends: "round" };
+};
+// how far the curved-sheet model dips at r edges from the middle (the true shape of a flat slice through the space
+// round a black hole, called Flamm's paraboloid, drawn at half depth)
+const holeDip = (r) => Math.sqrt(Math.max(r, 1) - 1) - Math.sqrt(11);
+SIMS["black-hole-orbit"] = {
+  title: "Round a black hole",
+  run(S) {
+    const { T, scene, camera } = S,
+      hole = new T.Mesh(new T.SphereGeometry(1, 40, 20), new T.MeshBasicMaterial({ color: 0x000000 })),
+      floor = new T.Mesh(new T.CircleGeometry(1, 48), new T.MeshBasicMaterial({ color: 0x000000, side: T.DoubleSide })),
+      haze = spaceGlow(T, 0x5f86ff, 4.4),
+      edge = spaceRing(T, 1.02, 0xffffff, 0.95),
+      last = spaceRing(T, 3, 0xffa040, 0.7),
+      edgeName = S.label("Edge: event horizon", [0, 0, 0], 1.25),
+      lastName = S.label("No steady circle inside", [0, 0, 0], 1.05),
+      probe = new T.Mesh(new T.SphereGeometry(0.26, 16, 8), new T.MeshBasicMaterial({ color: 0x7dffb0 })),
+      probeName = S.label("Probe", [0, 0, 0], 1),
+      line = new T.Line(
+        new T.BufferGeometry(),
+        new T.LineBasicMaterial({ color: 0x7dffb0, transparent: true, opacity: 0.7 }),
+      ),
+      sheetPts = [];
+    line.geometry.setAttribute("position", new T.BufferAttribute(new Float32Array(2401 * 3), 3));
+    line.frustumCulled = false;
+    // the curved sheet: rings and spokes
+    for (const r of [1, 1.5, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12])
+      for (let i = 0; i < 48; i++)
+        for (const a of [i, i + 1])
+          sheetPts.push(new T.Vector3(Math.cos((a / 48) * 6.2832) * r, holeDip(r), Math.sin((a / 48) * 6.2832) * r));
+    for (let i = 0; i < 16; i++)
+      for (let r = 1; r < 12; r += 0.5)
+        for (const q of [r, r + 0.5])
+          sheetPts.push(new T.Vector3(Math.cos((i / 16) * 6.2832) * q, holeDip(q), Math.sin((i / 16) * 6.2832) * q));
+    const sheet = new T.LineSegments(
+      new T.BufferGeometry().setFromPoints(sheetPts),
+      new T.LineBasicMaterial({ color: 0x6f8fd8, transparent: true, opacity: 0.4 }),
+    );
+    floor.rotation.x = -Math.PI / 2;
+    scene.add(spaceStars(T, 70), haze, hole, floor, edge, last, probe, line, sheet);
+    S.sun.intensity = 0;
+    camera.position.set(0, 11.5, 13);
+    S.orbit.minDistance = 6;
+    S.orbit.maxDistance = 45;
+    let far = 6,
+      pct = 100,
+      along = 0,
+      alongS = null, // the slider for how far along its path the probe is (made after the two it depends on)
+      curved = false,
+      numbers = false,
+      path = holePath(far, pct);
+    const dip = (r) => (curved ? holeDip(r) : 0),
+      say = () => {
+        const gone = path.ends === "in" && along >= 99.5,
+          words =
+            path.ends === "in"
+              ? gone
+                ? "The probe has crossed the edge, the event horizon. Nothing that crosses can come back, not even light, so no message from the probe will reach us."
+                : pct === 100
+                  ? "Closer than 3 times the edge, no circle is steady: the smallest nudge sends the probe in."
+                  : "Too slow: the path dips too close and ends at the edge, the event horizon."
+              : path.ends === "away"
+                ? "Too fast for the pull to hold: the probe flies away. Outside the edge, anything fast enough can still leave."
+                : `The probe goes round and round. A black hole does not suck things in: from far off it pulls like any star of the same mass.${pct === 100 ? "" : " The path turns like the petals of a flower."}`;
+        S.say(
+          `${words}${curved ? " The sheet is only a model: real space bends in every direction, time bends too, and there is no 'down' to roll into." : ""}${numbers ? ` For a black hole of 10 Suns the edge is 30 km from the middle, so the probe started ${far * 30} km out.` : ""} (A simple model of the pull of a black hole that does not spin.)`,
+        );
+      },
+      move = () => {
+        const i = Math.min(path.pts.length - 1, Math.round((along / 100) * (path.pts.length - 1))),
+          [x, z] = path.pts[i],
+          y = dip(Math.hypot(x, z));
+        probe.position.set(x, y, z);
+        probe.visible = probeName.visible = !(path.ends === "in" && along >= 99.5) && Math.hypot(x, z) < 14;
+        probeName.position.set(x, y + 0.9, z);
+        say();
+      },
+      draw = () => {
+        const at = line.geometry.attributes.position;
+        path.pts.forEach(([x, z], i) => at.setXYZ(i, x, dip(Math.hypot(x, z)), z));
+        at.needsUpdate = true;
+        line.geometry.setDrawRange(0, path.pts.length);
+        sheet.visible = floor.visible = curved;
+        hole.visible = haze.visible = !curved;
+        edge.position.y = floor.position.y = dip(1);
+        last.position.y = dip(3);
+        edgeName.position.set(0, dip(1) + (curved ? 1 : 1.9), 0);
+        lastName.position.set(0, dip(3), 3.7);
+        move();
+      },
+      launch = () => {
+        path = holePath(far, pct);
+        along = 0;
+        alongS?.set(0);
+        draw();
+      };
+    S.slider("Start distance", [2.5, 8, far, 0.5], " edges", (v) => {
+      far = v;
+      launch();
+    });
+    S.slider("Sideways speed", [0, 120, pct, 5], "%", (v) => {
+      pct = v;
+      launch();
+    });
+    alongS = S.slider("Along the path", [0, 100, 0, 0.1], "%", (v) => {
+      along = v;
+      move();
+    });
+    const play = spacePlay(S, true);
+    S.toggle("Curved sheet model", false, (on) => {
+      curved = on;
+      draw();
+    });
+    S.toggle("Show numbers", false, (on) => {
+      numbers = on;
+      say();
+    });
+    let rest = 0;
+    S.frame((dt) => {
+      if (!play.on || S.calm) return;
+      // long paths are walked at one pace; at its end the probe waits a moment, then sets off again
+      if (along >= 100) {
+        rest += dt;
+        if (rest > 2) {
+          rest = 0;
+          alongS.set(0);
+        }
+      } else alongS.set(Math.min(100, along + dt * Math.min(4000 / path.pts.length, 33))); // even a short fall takes 3 seconds
+    });
+  },
+};
+
+// ---- Space stretching ---------------------------------------------------------------------------------------------------
+const AGE_NOW = 1380; // crore years since the hot, packed beginning
+const WEB_BOX = 4.6; // half the width of the window of space that is drawn
+const WEB_STEP = 2.2; // the gap between neighbour galaxies today, standing for 100 crore light-years
+const WEB_MOST = 15; // the most galaxies drawn each side of home, along a line
+// where galaxy (i, j, k) of the endless pattern sits, in steps of the pattern: a little off its even place, always the
+// same for the same galaxy
+const webSpot = (i, j, k) => {
+  const dice = spaceDice(((i * 73856093) ^ (j * 19349663) ^ (k * 83492791)) >>> 0);
+  dice();
+  return [i + (dice() - 0.5) * 0.56, j + (dice() - 0.5) * 0.56, k + (dice() - 0.5) * 0.56];
+};
+// the galaxies you stand on in turn (the first is the Milky Way)
+const WEB_HOMES = [
+  [0, 0, 0],
+  [1, 0, 0],
+  [-1, 1, 0],
+  [0, -1, 1],
+];
+SIMS["expanding-space"] = {
+  title: "Space is stretching",
+  run(S) {
+    const { T, scene, camera } = S,
+      most = (2 * WEB_MOST + 1) ** 3,
+      dots = spaceDots(T, new Array(most * 3).fill(0), 0.42, 0xcfdcff),
+      home = spaceGlow(T, 0xffe36a, 1),
+      milky = spaceGlow(T, 0x7dffb0, 0.9),
+      homeName = S.label("You are here", [0, -0.85, 0], 0.85),
+      milkyName = S.label("Milky Way", [0, 0, 0], 0.85),
+      box = new T.LineSegments(
+        new T.EdgesGeometry(new T.BoxGeometry(2 * WEB_BOX, 2 * WEB_BOX, 2 * WEB_BOX)),
+        new T.LineBasicMaterial({ color: 0x8aa0d0, transparent: true, opacity: 0.35 }),
+      ),
+      // two galaxies to measure, one and two steps from home, with arrows for how fast they move off
+      marks = ["A", "B"].map((n, i) => ({
+        step: i + 1,
+        arrow: new T.ArrowHelper(new T.Vector3(1, 0, 0), new T.Vector3(), 1, 0xffa040, 0.3, 0.22),
+        name: S.label(n, [0, 0, 0], 0.8),
+      }));
+    dots.frustumCulled = false;
+    scene.add(dots, home, milky, box, ...marks.map((m) => m.arrow));
+    S.sun.intensity = 0;
+    camera.position.set(9, 5.5, 12.5);
+    S.orbit.minDistance = 5;
+    S.orbit.maxDistance = 30;
+    let age = AGE_NOW,
+      at = 0, // which of WEB_HOMES you stand on
+      speeds = false;
+    const draw = () => {
+      const a = age / AGE_NOW, // how stretched space is, with today as 1
+        gap = WEB_STEP * a,
+        [hi, hj, hk] = WEB_HOMES[at],
+        [hx, hy, hz] = webSpot(hi, hj, hk),
+        n = Math.min(WEB_MOST, Math.ceil(WEB_BOX / gap + 0.3)),
+        pos = dots.geometry.attributes.position,
+        // where a galaxy is drawn, with home in the middle of the window
+        spot = (i, j, k) => {
+          const [x, y, z] = webSpot(i, j, k);
+          return [(x - hx) * gap, (y - hy) * gap, (z - hz) * gap];
+        };
+      let count = 0;
+      for (let i = -n; i <= n; i++)
+        for (let j = -n; j <= n; j++)
+          for (let k = -n; k <= n; k++) {
+            const p = spot(hi + i, hj + j, hk + k);
+            if (Math.max(Math.abs(p[0]), Math.abs(p[1]), Math.abs(p[2])) <= WEB_BOX) pos.setXYZ(count++, ...p);
+          }
+      pos.needsUpdate = true;
+      dots.geometry.setDrawRange(0, count);
+      dots.material.opacity = Math.min(1, 0.2 + a); // fainter when crowded, so the dots can still be told apart
+      const m = spot(0, 0, 0),
+        seen = at > 0 && Math.max(...m.map(Math.abs)) <= WEB_BOX;
+      milky.visible = milkyName.visible = seen;
+      milky.position.set(...m);
+      milkyName.position.set(m[0], m[1] + 0.7, m[2]);
+      homeName.userData.set(at ? "You are here" : "Milky Way: home");
+      const facts = marks.map((mk) => {
+        const p = new T.Vector3(...spot(hi + mk.step, hj, hk)),
+          d = p.length(),
+          lightYears = (d / WEB_STEP) * 100; // crore light-years
+        mk.arrow.visible = mk.name.visible = speeds && d < WEB_BOX * 1.6;
+        mk.arrow.position.copy(p);
+        mk.arrow.setDirection(p.clone().normalize());
+        // the arrow is as long as the galaxy's speed: distance ÷ age
+        mk.arrow.setLength(Math.max(0.35, (d / a) * 0.32), 0.3, 0.22);
+        mk.name.position.set(p.x, p.y + 0.75, p.z);
+        return [Math.round(lightYears), Math.round(((lightYears / age) * 299792) / 100) * 100];
+      });
+      S.say(
+        (age < 300
+          ? `${age} crore years after the beginning. Everything was packed closer and hotter, everywhere at once, not at one spot. The very first instant: nobody knows.`
+          : `The universe is ${age.toLocaleString("en-IN")} crore years old here. Space itself stretches, so from ${at ? "this galaxy too" : "our galaxy"} every other galaxy moves away${at ? ", even the Milky Way" : ""}. There is no middle and no edge: the box is only your window.`) +
+          (speeds
+            ? ` A is ${facts[0][0]} crore light-years away, leaving at ${facts[0][1].toLocaleString("en-IN")} km a second. B is ${facts[1][0]} crore light-years away, at ${facts[1][1].toLocaleString("en-IN")} km a second: farther, so faster. For both, distance ÷ speed = ${age.toLocaleString("en-IN")} crore years.`
+            : " The galaxies do not grow; the gaps do.") +
+          " (A model, like raisins in rising dough, except that space has no edge or middle. The stretching is drawn steady; really its speed has changed.)",
+      );
+    };
+    const ageS = S.slider("Age of universe", [200, AGE_NOW, age, 10], " crore y", (v) => {
+      age = v;
+      draw();
+    });
+    const play = spacePlay(S, false);
+    S.buttons([
+      [
+        "Stand on another galaxy",
+        () => {
+          at = (at + 1) % WEB_HOMES.length;
+          draw();
+        },
+      ],
+    ]);
+    S.toggle("Show speeds", false, (on) => {
+      speeds = on;
+      draw();
+    });
+    S.frame((dt) => {
+      if (play.on && !S.calm) ageS.set(age >= AGE_NOW ? 200 : Math.min(AGE_NOW, age + dt * 120));
+    });
+  },
+};
+
+// ---- A comet's tails ----------------------------------------------------------------------------------------------------
+const COMET_A = 3.5; // half the long width of the comet's path, in Earth–Sun distances; one lap then takes 6.5 years
+const COMET_ICE = 3.2; // nearer the Sun than this (in Earth–Sun distances), the comet's ice turns to gas
+// where the comet is at part `lap` (0 to 1, nearest the Sun at 0.5) of its lap, on a path stretched by e (0 a circle,
+// nearly 1 very long). Kepler's rule: it sweeps equal areas in equal times, so it is fastest near the Sun.
+// Gives [x, z, which way it is moving x, z].
+const cometSpot = (lap, e) => {
+  const M = 6.2832 * (lap - 0.5);
+  let E = M;
+  for (let i = 0; i < 30; i++) E -= (E - e * Math.sin(E) - M) / (1 - e * Math.cos(E));
+  const b = Math.sqrt(1 - e * e),
+    v = Math.hypot(Math.sin(E), b * Math.cos(E));
+  return [COMET_A * (Math.cos(E) - e), -COMET_A * b * Math.sin(E), -Math.sin(E) / v, (-b * Math.cos(E)) / v];
+};
+SIMS["comet-tail"] = {
+  title: "A comet's two tails",
+  run(S) {
+    const { T, scene, camera } = S,
+      dice = spaceDice(23),
+      GAS = 220,
+      DUST = 340,
+      // each speck of a tail: how far along the tail it is (0 to 1) and how far off to each side
+      specks = Array.from({ length: GAS + DUST }, () => [dice() ** 0.7, spaceBell(dice), spaceBell(dice)]),
+      gas = spaceDots(T, new Array(GAS * 3).fill(0), 0.22, 0x86b8ff),
+      dust = spaceDots(T, new Array(DUST * 3).fill(0), 0.22, 0xfff0c8),
+      lump = new T.Mesh(
+        new T.SphereGeometry(0.11, 12, 8),
+        new T.MeshStandardMaterial({ color: 0x8a8378, roughness: 1 }),
+      ),
+      coma = spaceGlow(T, 0xcfe6ff, 1),
+      going = new T.ArrowHelper(new T.Vector3(1, 0, 0), new T.Vector3(), 1.2, 0x7dffb0, 0.34, 0.24),
+      path = new T.LineLoop(
+        new T.BufferGeometry(),
+        new T.LineBasicMaterial({ color: 0xcfd8f0, transparent: true, opacity: 0.6 }),
+      ),
+      cometName = S.label("Comet", [0, 0, 0], 0.7),
+      gasName = S.label("Gas tail", [0, 0, 0], 0.6),
+      dustName = S.label("Dust tail", [0, 0, 0], 0.6),
+      [earth, jupiter] = [ORRERY_PLANETS[2], ORRERY_PLANETS[4]];
+    path.geometry.setAttribute("position", new T.BufferAttribute(new Float32Array(200 * 3), 3));
+    path.frustumCulled = gas.frustumCulled = dust.frustumCulled = false;
+    scene.add(
+      spaceStars(T, 60),
+      new T.PointLight(0xffffff, 8, 0, 0),
+      new T.Mesh(new T.SphereGeometry(0.3, 32, 16), new T.MeshBasicMaterial({ color: 0xffc83d })),
+      spaceGlow(T, 0xffb040, 1.4),
+      spaceRing(T, earth.a, earth.color, 0.8),
+      spaceRing(T, jupiter.a, jupiter.color, 0.6),
+      gas,
+      dust,
+      lump,
+      coma,
+      going,
+      path,
+    );
+    S.sun.intensity = 0;
+    S.label("Sun", [0, 0, -0.75], 0.7);
+    S.label("Earth's path", [-1.25, 0, 1.25], 0.5);
+    S.label("Jupiter's path", [-3.9, 0, 4.4], 0.5);
+    S.orbit.target.set(-0.6, 0, 0);
+    camera.position.set(-0.6, 12.5, 7);
+    S.orbit.minDistance = 5;
+    S.orbit.maxDistance = 30;
+    let lap = 0.47,
+      e = 0.8,
+      more = false,
+      arrow = true;
+    const draw = () => {
+      const [x, z, vx, vz] = cometSpot(lap, e),
+        r = Math.hypot(x, z),
+        [ax, az] = [x / r, z / r], // the way that points away from the Sun
+        warm = Math.max(0, Math.min(1, (COMET_ICE - r) / (COMET_ICE - 0.6))),
+        len = 0.5 + 3.4 * warm,
+        gasAt = gas.geometry.attributes.position,
+        dustAt = dust.geometry.attributes.position;
+      specks.forEach(([s, p, q], i) => {
+        if (i < GAS)
+          // the gas tail: straight away from the Sun, narrow
+          gasAt.setXYZ(
+            i,
+            x + ax * s * len - az * p * 0.09 * s * len,
+            q * 0.09 * s * len,
+            z + az * s * len + ax * p * 0.09 * s * len,
+          );
+        else {
+          // the dust tail: away from the Sun too, but the dust lags behind on the comet's path, so the tail curves; wider
+          const d = len * 0.8,
+            lag = s * s * d * 0.75;
+          dustAt.setXYZ(
+            i - GAS,
+            x + ax * s * d - vx * lag - az * p * 0.22 * s * d,
+            q * 0.16 * s * d,
+            z + az * s * d - vz * lag + ax * p * 0.22 * s * d,
+          );
+        }
+      });
+      gasAt.needsUpdate = dustAt.needsUpdate = true;
+      gas.visible = dust.visible = coma.visible = warm > 0;
+      gas.material.opacity = dust.material.opacity = 0.35 + 0.65 * warm;
+      coma.scale.setScalar(0.5 + 1.1 * warm);
+      coma.position.set(x, 0, z);
+      lump.position.set(x, 0, z);
+      going.visible = arrow;
+      going.position.set(x, 0.02, z);
+      going.setDirection(new T.Vector3(vx, 0, vz));
+      cometName.visible = r > 1.3; // near the Sun the tails name it, and the word would hide the Sun
+      cometName.position.set(x - ax * 0.75, 0.2, z - az * 0.75);
+      gasName.visible = dustName.visible = warm > 0.35;
+      gasName.position.set(x + ax * (len + 0.5), 0.3, z + az * (len + 0.5));
+      dustName.position.set(x + ax * len * 0.55 - vx * len * 0.75, 0.3, z + az * len * 0.55 - vz * len * 0.75);
+      const speed = 29.8 * Math.sqrt(2 / r - 1 / COMET_A);
+      S.say(
+        `The comet is ${r.toFixed(1)} times as far from the Sun as the Earth is${more ? `, moving at ${Math.round(speed)} km a second` : ""}. ${
+          warm > 0
+            ? `The Sun's warmth turns its ice to gas, which carries dust away. Both tails point away from the Sun, whichever way the comet moves${lap > 0.5 ? ": now it is leaving, tails first" : ""}.${more ? " The Sun's wind blows the gas tail straight; sunlight pushes the dust more gently, so that tail curves." : ""}`
+            : "Out here it is a dark, frozen lump of ice, dust and rock with no tail."
+        } It moves fastest near the Sun.${more ? " One lap takes about six and a half years." : ""} (The Sun and comet are drawn far too big.)`,
+      );
+    };
+    const shape = () => {
+      const at = path.geometry.attributes.position;
+      for (let i = 0; i < 200; i++) {
+        const E = (i / 200) * 6.2832;
+        at.setXYZ(i, COMET_A * (Math.cos(E) - e), 0, -COMET_A * Math.sqrt(1 - e * e) * Math.sin(E));
+      }
+      at.needsUpdate = true;
+      draw();
+    };
+    const lapS = S.slider("Time on its path", [0, 100, lap * 100, 0.1], "%", (v) => {
+      lap = v / 100;
+      draw();
+    });
+    const play = spacePlay(S, true);
+    S.slider("Stretch the path", [0.3, 0.9, e, 0.05], "", (v) => {
+      e = v;
+      shape();
+    });
+    S.toggle("Arrow: the way it moves", true, (on) => {
+      arrow = on;
+      draw();
+    });
+    S.toggle("Tell me more", false, (on) => {
+      more = on;
+      draw();
+    });
+    S.frame((dt) => {
+      if (play.on && !S.calm) lapS.set((lap * 100 + dt * 5) % 100);
+    });
+  },
+};
+
+// ---- The cloud that spun faster -----------------------------------------------------------------------------------------
+const CLOUD_R = 3.6; // how far out the cloud reaches at the start
+SIMS["spinning-cloud"] = {
+  title: "The cloud that spun faster",
+  run(S) {
+    const { T, scene, camera } = S,
+      dice = spaceDice(31),
+      N = 1800,
+      // each speck: how far out it is (0 to 1), how far round, how far up or down (−1 to 1), and how far it has turned
+      specks = Array.from({ length: N }, () => {
+        const out = 0.12 + 0.88 * dice() ** 0.6;
+        return [out, dice() * 6.2832, (dice() * 2 - 1) * Math.sqrt(1 - out * out * 0.6), 0];
+      }),
+      cloud = spaceDots(T, new Array(N * 3).fill(0), 0.16, 0xbfd0ff),
+      heart = spaceGlow(T, 0xffc060, 1),
+      heartName = S.label("The young Sun", [0, 1.3, 0], 0.75),
+      spin = new T.ArrowHelper(new T.Vector3(0, 1, 0), new T.Vector3(0, -3.2, 0), 6.4, 0x7dffb0, 0.4, 0.26),
+      paths = new T.Group();
+    for (const r of [0.6, 0.95, 1.3, 1.65]) paths.add(spaceRing(T, r, 0xff8a3d, 1));
+    cloud.frustumCulled = false;
+    scene.add(spaceStars(T, 60), cloud, heart, spin, paths);
+    S.label("Spin line", [0.9, 3.3, 0], 0.6);
+    S.sun.intensity = 0;
+    camera.position.set(0, 3.8, 9.3);
+    S.orbit.minDistance = 4;
+    S.orbit.maxDistance = 26;
+    let shrink = 30,
+      rings = false;
+    // how wide the cloud is now, as a part of its first width
+    const width = () => 1 - 0.5 * (shrink / 100),
+      draw = () => {
+        const k = shrink / 100,
+          w = width(),
+          flat = (1 - k) ** 1.6 * 0.96 + 0.04, // along the spin line nothing holds the cloud out, so it falls in most
+          at = cloud.geometry.attributes.position;
+        specks.forEach(([out, round, up, turned], i) =>
+          at.setXYZ(
+            i,
+            Math.cos(round + turned) * out * CLOUD_R * w,
+            up * CLOUD_R * flat,
+            -Math.sin(round + turned) * out * CLOUD_R * w,
+          ),
+        );
+        at.needsUpdate = true;
+        heart.scale.setScalar(0.4 + 1.5 * k);
+        heart.material.opacity = 0.15 + 0.85 * k;
+        heartName.visible = k > 0.75;
+        paths.visible = rings;
+        const faster = 1 / (w * w);
+        S.say(
+          (k < 0.15
+            ? "A huge, cold cloud of gas and dust, turning very slowly. Its own gravity pulls it inwards."
+            : k < 0.75
+              ? "As the cloud shrinks it spins faster, like a skater pulling in her arms. Along the spin line the gas falls in freely; sideways, the spin holds it out. So the cloud goes flat."
+              : "A flat, spinning disc with a hot middle, where the Sun lights up. The planets grew in this disc, so they all go round the same way, in nearly one plane.") +
+            (faster < 1.05
+              ? ""
+              : ` Now ${+(1 / w).toFixed(1)} times narrower, it turns ${+faster.toFixed(1)} times as fast.`) +
+            (rings
+              ? " The orange rings stand for planets' paths today. A puzzle still studied: the Sun holds nearly all the matter, yet spins slowly."
+              : "") +
+            " (The real cloud shrank thousands of times, over lakhs of years.)",
+        );
+      };
+    S.slider("Shrink the cloud", [0, 100, shrink, 1], "%", (v) => {
+      shrink = v;
+      draw();
+    });
+    const play = spacePlay(S, true);
+    S.toggle("Planets' paths today", false, (on) => {
+      rings = on;
+      draw();
+    });
+    S.frame((dt) => {
+      if (!play.on || S.calm) return;
+      // each speck keeps its own turning: pulled to a third of the distance, it goes round nine times as fast
+      const w = width();
+      for (const s of specks) s[3] += (dt * 0.15) / (w * w * Math.max(s[0], 0.3) ** 1.5);
+      draw();
+    });
+  },
+};
+
+/* 3D scenes about the Sun and the sky above us: its path and shadows through the day and year, the Sun seen from the
+   ground and from space, noon and clock time across India, the Pole Star, the Saptarishi from the side, the cut-open
+   Sun, and a torch, a toy and a wall (list: app/content/3d_sims/MASTER.md, batches 3, 6, 8 and 9). Engine:
+   12-sim-engine.js. The Earth's skin (earthSkin), where a place sits on it (onEarth), daylight and dateName come from
+   12-sims-seasons.js; earthClock from 12-sims-earth.js.
+   On the ground the scenes use one frame: x points east, y up, z south (north is -z). */
+
+// ---- Shared pieces -----------------------------------------------------------------------------------------------
+const SUN_PLACES = [
+  { name: "Srinagar", lat: 34.1, lon: 74.8 },
+  { name: "Delhi", lat: 28.6, lon: 77.2 },
+  { name: "Chennai", lat: 13.1, lon: 80.3 },
+  { name: "Kanyakumari", lat: 8.1, lon: 77.5 },
+];
+const SUN_TILT = 23.44; // how far the Earth leans, in degrees
+const SUN_COMPASS = ["north", "north-east", "east", "south-east", "south", "south-west", "west", "north-west"];
+// how far north of the equator the Sun is over on a day of the year (0 = 1 January)
+const sunDecl = (day) => SUN_TILT * Math.sin(((day - 80) / 365) * 2 * Math.PI);
+// the way to a star or the Sun, as [east, up, south], from the latitude, how far north of the equator it is (dec), and
+// the hours since it was highest in the sky (hrs; negative before)
+const skyDir = (lat, dec, hrs) => {
+  const [l, d, h] = [lat * DEG, dec * DEG, hrs * 15 * DEG],
+    north = Math.sin(d) * Math.cos(l) - Math.cos(d) * Math.cos(h) * Math.sin(l);
+  return [-Math.cos(d) * Math.sin(h), Math.sin(l) * Math.sin(d) + Math.cos(l) * Math.cos(d) * Math.cos(h), -north];
+};
+// the compass word for a direction on the ground (the way a star or the Sun lies)
+const sunBearing = ([x, , z]) => SUN_COMPASS[(Math.round(Math.atan2(x, -z) / (Math.PI / 4)) + 8) % 8];
+const sunOpposite = (word) => SUN_COMPASS[(SUN_COMPASS.indexOf(word) + 4) % 8];
+const sunHeightWord = (alt) => (alt < 25 ? "low" : alt < 55 ? "halfway up" : "high");
+// the colour of the sky behind the picture for the sine of the Sun's height: night, a glow at the edge, then blue
+const sunSky = (T, s) => {
+  const mix = (a, b, t) => new T.Color(a).lerp(new T.Color(b), Math.max(0, Math.min(1, t)));
+  return (s < 0 ? mix(0x070b1f, 0xd9743a, (s + 0.18) / 0.18) : mix(0xd9743a, 0x78b9ee, s / 0.3)).getStyle();
+};
+// a slider whose number is shown the way you choose (the engine's slider shows only plain numbers)
+const sunSlider = (S, label, range, text, fn) => {
+  const ctl = S.gl.domElement.closest(".fxsim").querySelector(".simctl");
+  let out;
+  return S.slider(label, range, "", (v) => {
+    out ??= ctl.lastElementChild.querySelector("b");
+    out.textContent = text(v);
+    fn(v);
+  });
+};
+const sunDaySlider = (S, label, start, fn) => sunSlider(S, label, [0, 364, start, 1], dateName, fn);
+const sunClockSlider = (S, label, [lo, hi, start], fn) => sunSlider(S, label, [lo, hi, start, 0.05], earthClock, fn);
+// a soft round dot for stars
+const skyDot = (T) => {
+  const c = document.createElement("canvas"),
+    g = c.getContext("2d"),
+    grad = g.createRadialGradient(16, 16, 0, 16, 16, 16);
+  c.width = c.height = 32;
+  grad.addColorStop(0, "rgba(255,255,255,1)");
+  grad.addColorStop(0.35, "rgba(255,255,255,.85)");
+  grad.addColorStop(1, "rgba(255,255,255,0)");
+  g.fillStyle = grad;
+  g.fillRect(0, 0, 32, 32);
+  return new T.CanvasTexture(c);
+};
+// turn a globe drawn with earthSkin so that the place (lat, lon) is on top and north points to -z, as on the ground
+const earthPlaceOnTop = (T, globe, lat, lon) => {
+  const n = onEarth(T, Math.min(lat, 89.5), lon, 1).normalize(),
+    north = new T.Vector3(0, 1, 0).addScaledVector(n, -n.y).normalize(),
+    east = north.clone().cross(n);
+  globe.quaternion.setFromRotationMatrix(
+    new T.Matrix4().set(east.x, east.y, east.z, 0, n.x, n.y, n.z, 0, -north.x, -north.y, -north.z, 0, 0, 0, 0, 1),
+  );
+};
+// the ground you stand on, with a stick, optionally a house, the Sun's marker and its path across the sky. put() sets
+// the Sun for a latitude, a day and a time, and gives back how high it is and how long the stick's shadow is.
+const SUN_AWAY = 5.4; // how far the Sun's marker is drawn from the stick
+function sunGround(S, { house, stickH }) {
+  const { T, scene } = S,
+    mat = (color, o = {}) => new T.MeshStandardMaterial({ color, roughness: 1, ...o }),
+    shadowed = (mesh) => ((mesh.castShadow = mesh.receiveShadow = true), mesh),
+    arc = (pts, color, opacity) =>
+      new T.Line(
+        new T.BufferGeometry().setFromPoints(pts),
+        new T.LineBasicMaterial({ color, transparent: true, opacity }),
+      ),
+    ground = new T.Mesh(new T.CircleGeometry(6.2, 64), mat(0x6c8f4e)),
+    stick = shadowed(new T.Mesh(new T.CylinderGeometry(0.05, 0.05, stickH, 12), mat(0xb5532e))),
+    knob = shadowed(new T.Mesh(new T.SphereGeometry(0.1, 12, 8), mat(0xb5532e))),
+    sunBall = new T.Mesh(new T.SphereGeometry(0.35, 24, 12), new T.MeshBasicMaterial({ color: 0xffc83d })),
+    glow = new T.Mesh(
+      new T.SphereGeometry(0.6, 24, 12),
+      new T.MeshBasicMaterial({ color: 0xffc83d, transparent: true, opacity: 0.25 }),
+    ),
+    trail = arc([], 0xffc83d, 0.95),
+    half = (f) => Array.from({ length: 49 }, (_, i) => f((i / 48) * Math.PI)),
+    compass = [
+      ["North", 0, -1],
+      ["South", 0, 1],
+      ["East", 1, 0],
+      ["West", -1, 0],
+    ].map(([name, x, z]) => S.label(name, [x * 5.9, 0.3, z * 5.9], 0.6));
+  S.gl.shadowMap.enabled = true;
+  S.sun.castShadow = true;
+  S.sun.shadow.mapSize.set(2048, 2048);
+  Object.assign(S.sun.shadow.camera, { left: -8, right: 8, top: 8, bottom: -8, near: 1, far: 40 });
+  S.sun.shadow.bias = -0.0005;
+  ground.rotation.x = -Math.PI / 2;
+  ground.receiveShadow = true;
+  stick.position.y = stickH / 2;
+  knob.position.y = stickH;
+  trail.frustumCulled = false; // its points change after the first drawing
+  sunBall.add(glow);
+  scene.add(
+    ground,
+    stick,
+    knob,
+    sunBall,
+    trail,
+    // the sky's two main half-circles: south to north over the top, and east to west
+    arc(
+      half((a) => new T.Vector3(0, Math.sin(a) * SUN_AWAY, -Math.cos(a) * SUN_AWAY)),
+      0xffffff,
+      0.45,
+    ),
+    arc(
+      half((a) => new T.Vector3(Math.cos(a) * SUN_AWAY, Math.sin(a) * SUN_AWAY, 0)),
+      0xffffff,
+      0.45,
+    ),
+  );
+  if (house) {
+    const home = new T.Group(),
+      walls = shadowed(new T.Mesh(new T.BoxGeometry(1.7, 1.1, 1.3), mat(0xe9d9b8))),
+      roof = shadowed(new T.Mesh(new T.ConeGeometry(1.45, 0.7, 4), mat(0xb4523a)));
+    walls.position.y = 0.55;
+    roof.position.y = 1.45;
+    roof.rotation.y = Math.PI / 4;
+    home.add(walls, roof);
+    home.position.set(2.6, 0, 1.2);
+    scene.add(home);
+  }
+  return {
+    compass,
+    trail,
+    // the Sun at a latitude, a day's lean (dec) and a time (hours after noon): its height, and the shadow's length in
+    // sticks (Infinity when it is down), and where the shadow's tip lies
+    put(lat, dec, hrs) {
+      const [x, y, z] = skyDir(lat, dec, hrs),
+        up = y > 0,
+        len = y > 0.005 ? Math.sqrt(1 - y * y) / y : Infinity;
+      sunBall.position.set(x * SUN_AWAY, y * SUN_AWAY, z * SUN_AWAY);
+      sunBall.visible = y > -0.02;
+      S.sun.position.set(x * 14, y * 14, z * 14);
+      S.sun.intensity = up ? 2.6 * Math.min(1, y * 5) : 0;
+      S.ambient.intensity = 0.3 + 0.8 * Math.max(0, Math.min(1, y * 4));
+      S.gl.domElement.parentNode.style.background = sunSky(T, y);
+      return { dir: [x, y, z], alt: Math.asin(y) / DEG, len, tip: [(-x / y) * stickH, 0, (-z / y) * stickH] };
+    },
+    // draw the Sun's whole path for a day: from where it comes up to where it goes down
+    path(lat, dec) {
+      const hl = daylight(lat, dec) / 2;
+      trail.geometry.dispose();
+      trail.geometry = new T.BufferGeometry().setFromPoints(
+        Array.from({ length: 61 }, (_, i) => {
+          const [x, y, z] = skyDir(lat, dec, -hl + (2 * hl * i) / 60);
+          return new T.Vector3(x * SUN_AWAY, Math.max(y, 0) * SUN_AWAY, z * SUN_AWAY);
+        }),
+      );
+    },
+  };
+}
+// the standing words about the Sun's lean for a day: south of straight overhead, or north of it
+const sunLean = (lat, dec) =>
+  dec < lat
+    ? "The Sun's path leans towards the south."
+    : "The Sun is north of straight overhead now, so its path leans towards the north.";
+// a Play and Pause button; playing() says whether it is running (never when the child asked for less motion)
+const sunPlay = (S, label) => {
+  let on = false;
+  return {
+    button: [
+      `▶ ${label}`,
+      (bt) => {
+        on = !on;
+        bt.textContent = on ? "⏸ Pause" : `▶ ${label}`;
+      },
+    ],
+    playing: () => on && !S.calm,
+  };
+};
+
+// ---- The Sun's path and a shadow ---------------------------------------------------------------------------------
+SIMS["sun-path-shadow"] = {
+  title: "The Sun's path and a shadow",
+  run(S) {
+    const g = sunGround(S, { house: true, stickH: 1.8 }),
+      play = sunPlay(S, "Play the day");
+    let place = SUN_PLACES[1],
+      day = 354,
+      hrs = 9;
+    const sync = () => {
+        const dec = sunDecl(day),
+          r = g.put(place.lat, dec, hrs - 12),
+          sky = sunBearing(r.dir);
+        g.path(place.lat, dec);
+        const lead = `${place.name}, ${dateName(day)}, ${earthClock(hrs)} by the Sun. `;
+        S.say(
+          r.alt <= 0
+            ? `${lead}The Sun is under the ground, because the Earth has turned away from it. No Sun, no shadow. ${sunLean(place.lat, dec)}`
+            : `${lead}The Sun is ${sunHeightWord(r.alt)} in the ${sky}, so the shadow is ${r.len > 1.5 ? "long" : r.len > 0.7 ? "medium" : "short"} and points ${sunOpposite(sky)}. ${sunLean(place.lat, dec)} The Sun is not really moving: the Earth is turning. Never look at the Sun.`,
+        );
+      },
+      time = sunClockSlider(S, "Time by the Sun", [4.5, 19.5, hrs], (v) => ((hrs = v), sync()));
+    S.buttons(SUN_PLACES.map((p) => [p.name, () => ((place = p), sync())]));
+    S.buttons(
+      [
+        ["21 Dec", 354],
+        ["21 Mar", 79],
+        ["21 Jun", 171],
+      ].map(([name, d]) => [name, () => ((day = d), sync())]),
+    );
+    S.toggle("Show the Sun's path", true, (on) => (g.trail.visible = on));
+    S.toggle("Show north, south, east, west", true, (on) => g.compass.forEach((l) => (l.visible = on)));
+    S.buttons([play.button]);
+    S.orbit.target.set(0, 2.4, 0);
+    S.camera.position.set(4, 5.6, 10.4);
+    S.camera.fov = 34;
+    S.orbit.minDistance = 5;
+    S.orbit.maxDistance = 22;
+    S.orbit.maxPolarAngle = Math.PI / 2 - 0.03;
+    S.frame((dt) => play.playing() && time.set(hrs + dt * 1.2 > 19.5 ? 4.5 : hrs + dt * 1.2));
+  },
+};
+
+// ---- The Sun's height and the shadow's length --------------------------------------------------------------------
+const SUN_STICK = 2; // the stick in this scene is 2 units tall, so a shadow's length is a number of sticks
+SIMS["sun-height-shadow"] = {
+  title: "The Sun's height and the shadow's length",
+  run(S) {
+    const { T, scene } = S,
+      g = sunGround(S, { house: false, stickH: SUN_STICK }),
+      home = new T.Vector3(0, -60, 0), // a small lit Earth, hidden far below the ground, for the corner view
+      globe = new T.Mesh(
+        new T.SphereGeometry(1.2, 48, 32),
+        new T.MeshStandardMaterial({ map: earthSkin(T), roughness: 1 }),
+      ),
+      ray = new T.Line(new T.BufferGeometry(), new T.LineBasicMaterial({ color: 0xffc83d })),
+      tri = new T.LineLoop(new T.BufferGeometry(), new T.LineBasicMaterial({ color: 0xffffff })),
+      rim = new T.Mesh(
+        new T.RingGeometry(0.55, 0.6, 48),
+        new T.MeshBasicMaterial({ color: 0xffffff, side: T.DoubleSide }),
+      ),
+      you = new T.Mesh(new T.SphereGeometry(0.1, 12, 8), new T.MeshBasicMaterial({ color: 0xff3b6b })),
+      angle = S.label("", [0, 0, 0], 0.5),
+      side = new T.PerspectiveCamera(32, 1, 0.1, 100);
+    let lat = 28.6,
+      day = 354,
+      hrs = 12,
+      numbers = false,
+      showTri = true;
+    globe.position.copy(home);
+    rim.rotation.x = -Math.PI / 2;
+    rim.position.set(0, 1.2, 0).add(home);
+    you.position.copy(rim.position);
+    scene.add(globe, ray, tri, rim, you);
+    side.position.set(8, -59.4, 0);
+    side.lookAt(home.x, home.y + 0.2, home.z);
+    S.inset(side, "You are the red dot", [0.67, 0.5, 0.3]);
+    const pts = (...p) => p.map((v) => new T.Vector3(...v)),
+      redraw = () => {
+        const dec = sunDecl(day),
+          r = g.put(lat, dec, hrs - 12),
+          sky = sunBearing(r.dir),
+          close = r.alt > 3 && r.len < 14,
+          top = [0, SUN_STICK, 0],
+          sunAt = r.dir.map((v) => v * SUN_AWAY);
+        g.path(lat, dec);
+        // the little Earth turned so that you are on top, lit by the very same Sun
+        earthPlaceOnTop(T, globe, lat, 77);
+        ray.visible = tri.visible = angle.visible = showTri && close;
+        if (close) {
+          ray.geometry.dispose();
+          ray.geometry = new T.BufferGeometry().setFromPoints(pts(sunAt, r.tip));
+          tri.geometry.dispose();
+          tri.geometry = new T.BufferGeometry().setFromPoints(pts(top, [0, 0, 0], r.tip));
+          angle.position.set(r.tip[0], 0.5, r.tip[2]);
+          angle.userData.set(r.alt > 88.5 ? "Sun straight overhead" : `Sun height ${Math.round(r.alt)}°`);
+        }
+        const place = `${dateName(day)}, ${earthClock(hrs)} by the Sun, latitude ${lat.toFixed(1)}° N. `,
+          why =
+            "A high Sun makes a short shadow; a low Sun makes a long one. The Sun's height changes because the Earth leans, not because the Sun comes nearer. Never look at the Sun.";
+        S.say(
+          r.alt <= 0
+            ? `${place}The Sun is under the ground, so there is no shadow. ${why}`
+            : r.alt > 88.5
+              ? `${place}The Sun is straight overhead, so the stick has almost no shadow: a Zero Shadow Day! This happens only between the Tropics. ${why}`
+              : `${place}The Sun is ${Math.round(r.alt)}° above the ground, in the ${sky}. The shadow points ${sunOpposite(sky)}${numbers ? ` and is ${r.len > 30 ? "very long" : r.len.toFixed(1) + " sticks long"}` : ""}. ${why}`,
+        );
+      },
+      latS = sunSlider(
+        S,
+        "Latitude",
+        [5, 38, lat, 0.1],
+        (v) => `${v.toFixed(1)}° N`,
+        (v) => ((lat = v), redraw()),
+      ),
+      dayS = sunDaySlider(S, "Day of the year", day, (v) => ((day = v), redraw()));
+    sunClockSlider(S, "Time by the Sun", [4.5, 19.5, hrs], (v) => ((hrs = v), redraw()));
+    S.buttons(SUN_PLACES.map((p) => [p.name, () => latS.set(p.lat)]));
+    S.buttons([
+      [
+        "Zero Shadow Day",
+        () => {
+          latS.set(13.1);
+          dayS.set(114);
+        },
+      ],
+    ]);
+    S.toggle("Show the triangle", true, (on) => ((showTri = on), redraw()));
+    S.toggle("Show numbers", false, (on) => ((numbers = on), redraw()));
+    S.orbit.target.set(0, 2.4, 0);
+    S.camera.position.set(4, 5.6, 10.4);
+    S.camera.fov = 34;
+    S.orbit.minDistance = 5;
+    S.orbit.maxDistance = 22;
+    S.orbit.maxPolarAngle = Math.PI / 2 - 0.03;
+  },
+};
+
+// ---- Is the Sun moving, or is the Earth? -------------------------------------------------------------------------
+// put a thing at a place in the scene
+const at = (obj, x, y, z) => (obj.position.set(x, y, z), obj);
+// the arrow round the north pole that shows which way the Earth turns (anticlockwise seen from above)
+const sunSpinArrow = (T, r, y) => {
+  const arrow = new T.Group(),
+    mat = new T.MeshBasicMaterial({ color: 0x7be07b }),
+    end = 1.5 * Math.PI,
+    head = new T.Mesh(new T.ConeGeometry(0.1, 0.25, 12), mat),
+    ring = new T.Mesh(new T.TorusGeometry(r, 0.025, 8, 48, end), mat);
+  ring.rotation.x = -Math.PI / 2;
+  head.position.set(r * Math.cos(end), 0, -r * Math.sin(end));
+  head.quaternion.setFromUnitVectors(new T.Vector3(0, 1, 0), new T.Vector3(-Math.sin(end), 0, -Math.cos(end)));
+  arrow.add(ring, head);
+  arrow.position.y = y;
+  return arrow;
+};
+SIMS["spin-or-sun"] = {
+  title: "Is the Sun moving, or is the Earth?",
+  run(S) {
+    const { T, scene, camera } = S,
+      R = 2,
+      place = SUN_PLACES[1],
+      up = new T.Vector3(0, 1, 0),
+      mat = (color) => new T.MeshBasicMaterial({ color }),
+      onLayer = (obj, n) => obj.traverse((o) => o.layers.set(n)), // layer 2 is seen only in the ground view
+      globe = new T.Group(),
+      kid = new T.Group(),
+      ground = new T.Group(),
+      groundMat = mat(0x4f7a3a),
+      dome = new T.Mesh(new T.SphereGeometry(40, 24, 16), new T.MeshBasicMaterial({ side: T.BackSide })),
+      farSun = new T.Mesh(new T.SphereGeometry(2.4, 24, 12), mat(0xffc83d)),
+      look = new T.PerspectiveCamera(100, 1, 0.1, 100),
+      sunBall = new T.Mesh(new T.SphereGeometry(0.45, 24, 12), mat(0xffc83d)),
+      pole = new T.Line(
+        new T.BufferGeometry().setFromPoints([new T.Vector3(0, -R * 1.3, 0), new T.Vector3(0, R * 1.3, 0)]),
+        new T.LineBasicMaterial({ color: 0xcfd8ff, transparent: true, opacity: 0.6 }),
+      );
+    S.sun.position.set(10, 0, 0);
+    S.sun.intensity = 2.8;
+    S.ambient.intensity = 0.25;
+    globe.add(
+      new T.Mesh(new T.SphereGeometry(R, 64, 40), new T.MeshStandardMaterial({ map: earthSkin(T), roughness: 1 })),
+    );
+    kid.add(
+      at(new T.Mesh(new T.ConeGeometry(0.1, 0.34, 12), new T.MeshStandardMaterial({ color: 0xff3b6b })), 0, 0.17, 0),
+      at(new T.Mesh(new T.SphereGeometry(0.09, 12, 8), new T.MeshStandardMaterial({ color: 0xffd9a8 })), 0, 0.4, 0),
+    );
+    kid.position.copy(onEarth(T, place.lat, place.lon, R));
+    kid.quaternion.setFromUnitVectors(up, kid.position.clone().normalize());
+    globe.add(kid);
+    sunBall.position.set(4.6, 0.8, 0);
+    // what you see standing on the ground in Delhi: flat ground, a stick, a sky that changes colour, and a far Sun
+    dome.rotation.x = Math.PI;
+    const disc = new T.Mesh(new T.CircleGeometry(6, 48), groundMat);
+    disc.rotation.x = -Math.PI / 2;
+    ground.add(disc, dome);
+    // a tree to the east, a tree to the west and a house to the south, so you can tell which way you look
+    for (const [x, z] of [
+      [4, 0],
+      [-4, 0],
+    ])
+      ground.add(
+        at(new T.Mesh(new T.CylinderGeometry(0.12, 0.12, 0.9, 8), mat(0x7a4a2a)), x, 0.45, z),
+        at(new T.Mesh(new T.SphereGeometry(0.7, 16, 12), mat(0x2f7a3a)), x, 1.3, z),
+      );
+    ground.add(
+      at(new T.Mesh(new T.BoxGeometry(1.6, 1, 1.2), mat(0xe9d9b8)), 0, 0.5, 4.5),
+      at(new T.Mesh(new T.ConeGeometry(1.2, 0.6, 4), mat(0xb4523a)), 0, 1.3, 4.5),
+    );
+    onLayer(ground, 2);
+    farSun.layers.set(2);
+    look.layers.set(2);
+    scene.add(globe, sunBall, pole, sunSpinArrow(T, 1.0, R * 1.35), ground, farSun);
+    for (const z of [-0.8, 0, 0.8])
+      scene.add(
+        new T.ArrowHelper(new T.Vector3(-1, 0, 0), new T.Vector3(4.0, 0.8 + z * 0.4, z), 1, 0xffc83d, 0.3, 0.17),
+      );
+    S.label("Sun, far away", [4.3, 1.8, 0], 0.45);
+    S.label("Earth turns this way", [0, R * 1.35 + 0.55, 0], 0.4);
+    const you = S.label(place.name, [0, 0, 0], 0.45);
+    S.inset(look, `You, standing in ${place.name}`, [0.02, 0.03, 0.38]);
+    S.orbit.target.set(0.2, -0.9, 0);
+    camera.position.set(3.6, 2.8, 10);
+    S.orbit.minDistance = 5;
+    S.orbit.maxDistance = 16;
+
+    let hrs = 8,
+      yaw = -90; // which way you look: 0 south, -90 east, 90 west (degrees)
+    const play = sunPlay(S, "Spin"),
+      update = () => {
+        globe.rotation.y = (-place.lon + (hrs - 12) * 15) * DEG;
+        globe.updateMatrixWorld(true);
+        const pos = kid.getWorldPosition(new T.Vector3()),
+          n = pos.clone().normalize(),
+          north = up.clone().addScaledVector(n, -n.y).normalize(),
+          east = north.clone().cross(n),
+          south = north.clone().negate(),
+          s = n.x, // the Sun lies along +x, so this is the sine of its height above your horizon
+          [pitch, turn] = [20 * DEG, yaw * DEG],
+          way = south
+            .clone()
+            .multiplyScalar(Math.cos(turn))
+            .addScaledVector(east, -Math.sin(turn))
+            .multiplyScalar(Math.cos(pitch))
+            .addScaledVector(n, Math.sin(pitch));
+        ground.position.copy(pos);
+        ground.quaternion.setFromRotationMatrix(new T.Matrix4().makeBasis(east, n, south));
+        groundMat.color.setHex(0x4f7a3a).multiplyScalar(0.2 + 0.8 * Math.max(0, Math.min(1, s * 4 + 0.3)));
+        dome.material.color.set(sunSky(T, s));
+        farSun.position.copy(pos).add(new T.Vector3(30, 0, 0));
+        farSun.visible = s > -0.02;
+        look.up.copy(n);
+        look.position.copy(pos).addScaledVector(n, 0.45);
+        look.lookAt(look.position.clone().add(way));
+        you.position.copy(pos).addScaledVector(n, 0.75);
+        you.visible = n.dot(camera.position.clone().normalize()) > 0.2;
+        const alt = Math.asin(s) / DEG,
+          clock = `In ${place.name} it is ${earthClock(hrs)}.`,
+          end =
+            "From space the Sun stays still and the Earth turns, west to east. (Not to scale: the Sun is far bigger and farther away.)";
+        S.say(
+          alt <= 0
+            ? `${clock} It is night: the Earth has turned ${place.name} away from the Sun. ${end}`
+            : `${clock} From the ground the Sun is ${sunHeightWord(alt)} in the ${sunBearing([east.x, 0, south.x])}, and it seems to cross the sky. ${end}`,
+        );
+      },
+      time = sunClockSlider(S, "Time in Delhi", [0, 24, hrs], (v) => ((hrs = v), update()));
+    S.buttons(
+      [
+        ["Look east", -90],
+        ["Look south", 0],
+        ["Look west", 90],
+      ].map(([name, y]) => [name, () => ((yaw = y), update())]),
+    );
+    S.buttons([play.button]);
+    S.frame((dt) => play.playing() && time.set((hrs + dt * 1.5) % 24));
+  },
+};
+
+// ---- Noon travels west ---------------------------------------------------------------------------------------------
+const SUN_IST_LON = 82.5; // the line of longitude that Indian clocks follow
+const SUN_NOON_CITIES = [
+  { name: "Dwarka", lat: 22.2, lon: 69, color: 0x7be07b },
+  { name: "Dibrugarh", lat: 27.5, lon: 94.9, color: 0x4fd8ff },
+];
+SIMS["noon-travels-west"] = {
+  title: "Noon travels west",
+  run(S) {
+    const { T, scene, camera } = S,
+      R = 2,
+      globe = new T.Group(),
+      pins = SUN_NOON_CITIES.map((c) => {
+        const pin = new T.Mesh(new T.SphereGeometry(0.07, 12, 8), new T.MeshBasicMaterial({ color: c.color }));
+        pin.position.copy(onEarth(T, c.lat, c.lon, R * 1.01));
+        globe.add(pin);
+        return { pin, label: S.label("", [0, 0, 0], 0.36) };
+      }),
+      clockLine = new T.Line(
+        new T.BufferGeometry().setFromPoints(
+          Array.from({ length: 31 }, (_, i) => onEarth(T, -10 + (i * 55) / 30, SUN_IST_LON, R * 1.012)),
+        ),
+        new T.LineBasicMaterial({ color: 0xff5fa2 }),
+      ),
+      noonLine = new T.Line(
+        new T.BufferGeometry().setFromPoints(
+          Array.from({ length: 41 }, (_, i) => {
+            const a = ((-85 + (i * 170) / 40) * Math.PI) / 180;
+            return new T.Vector3(R * 1.012 * Math.cos(a), R * 1.012 * Math.sin(a), 0);
+          }),
+        ),
+        new T.LineBasicMaterial({ color: 0xffc83d }),
+      ),
+      sunBall = new T.Mesh(new T.SphereGeometry(0.4, 24, 12), new T.MeshBasicMaterial({ color: 0xffc83d }));
+    S.sun.position.set(10, 0, 0);
+    S.sun.intensity = 2.8;
+    S.ambient.intensity = 0.22;
+    globe.add(
+      new T.Mesh(new T.SphereGeometry(R, 64, 40), new T.MeshStandardMaterial({ map: earthSkin(T), roughness: 1 })),
+      clockLine,
+    );
+    sunBall.position.set(5, 0.5, 0);
+    scene.add(globe, noonLine, sunBall);
+    for (const z of [-0.8, 0, 0.8])
+      scene.add(
+        new T.ArrowHelper(new T.Vector3(-1, 0, 0), new T.Vector3(4.4, 0.5 + z * 0.4, z), 1, 0xffc83d, 0.3, 0.17),
+      );
+    S.label("Sun, far away", [4.7, 1.4, 0], 0.4);
+    S.label("Noon line", [1.1, 2.4, 0], 0.4);
+    S.orbit.target.set(1.2, 0, 0);
+    camera.position.set(2.4, 7.6, 4.4);
+    S.orbit.minDistance = 4;
+    S.orbit.maxDistance = 14;
+
+    let ist = 12;
+    const play = sunPlay(S, "Turn the Earth"),
+      sunTime = (c) => ist + (c.lon - SUN_IST_LON) / 15,
+      update = () => {
+        globe.rotation.y = (-SUN_IST_LON + (ist - 12) * 15) * DEG;
+        globe.updateMatrixWorld(true);
+        const eye = camera.position.clone().normalize(),
+          across = new T.Vector3().setFromMatrixColumn(camera.matrixWorld, 0);
+        SUN_NOON_CITIES.forEach((c, i) => {
+          const { pin, label } = pins[i],
+            n = pin.getWorldPosition(new T.Vector3()).normalize();
+          label.userData.set(`${c.name} ${earthClock(sunTime(c))}`);
+          // each name is moved to its own side of the picture, so the two do not cover each other
+          label.position
+            .copy(n)
+            .multiplyScalar(R * 1.1)
+            .addScaledVector(across, i ? 1.1 : -1.1);
+          label.visible = n.dot(eye) > 0.25;
+        });
+        S.say(
+          `Every clock in India says ${earthClock(ist)}. By the Sun it is ${earthClock(sunTime(SUN_NOON_CITIES[0]))} in Dwarka but ${earthClock(sunTime(SUN_NOON_CITIES[1]))} in Dibrugarh (names show Sun time). The Earth turns 15° each hour, so noon travels west: 4 minutes for each degree. Noon reaches Dibrugarh about 1 hour 44 minutes before Dwarka. Indian clocks follow the pink 82.5° E line, a choice that fits no city exactly. (Earth and Sun are not to scale.)`,
+        );
+      },
+      time = sunClockSlider(S, "Indian clock (IST)", [0, 24, ist], (v) => ((ist = v), update()));
+    S.toggle("Show the line Indian clocks follow", true, (on) => (clockLine.visible = on));
+    S.buttons([play.button]);
+    S.frame((dt) => (play.playing() ? time.set((ist + dt * 1.5) % 24) : update()));
+  },
+};
+
+// ---- The Pole Star and your latitude -------------------------------------------------------------------------------
+// the bright stars, as [name, right ascension in hours, declination in degrees]; they are put in groups below
+const SKY_POLE = ["Dhruva", 2.53, 89.26];
+const SKY_SAPTA = [
+  ["Kratu", 11.06, 61.75],
+  ["Pulaha", 11.03, 56.38],
+  ["Pulastya", 11.9, 53.69],
+  ["Atri", 12.26, 57.03],
+  ["Angira", 12.9, 55.96],
+  ["Vasishtha", 13.4, 54.93],
+  ["Marichi", 13.79, 49.31],
+];
+const SKY_CASS = [
+  ["Caph", 0.15, 59.15],
+  ["Schedar", 0.68, 56.54],
+  ["Gamma", 0.95, 60.72],
+  ["Ruchbah", 1.43, 60.24],
+  ["Segin", 1.91, 63.67],
+];
+const SKY_ORION = [
+  ["Betelgeuse", 5.92, 7.41],
+  ["Bellatrix", 5.42, 6.35],
+  ["Mintaka", 5.53, -0.3],
+  ["Alnilam", 5.6, -1.2],
+  ["Alnitak", 5.68, -1.94],
+  ["Saiph", 5.8, -9.67],
+  ["Rigel", 5.24, -8.2],
+];
+// which stars are joined by a line: numbers count along the list [Dhruva, Saptarishi, Cassiopeia, Orion, Sirius]
+const SKY_LINES = [
+  [1, 2, 2, 3, 3, 4, 4, 1, 4, 5, 5, 6, 6, 7], // the Saptarishi: the bowl, then the handle
+  [8, 9, 9, 10, 10, 11, 11, 12], // Cassiopeia
+  [13, 14, 13, 17, 14, 15, 15, 16, 16, 17, 17, 18, 15, 19], // Orion: shoulders, belt, legs
+];
+SIMS["pole-star-height"] = {
+  title: "The Pole Star and your latitude",
+  run(S) {
+    const { T, scene, camera } = S,
+      DOME = 10,
+      home = new T.Vector3(0, -60, 0), // a small Earth, hidden far below the ground, for the corner view
+      named = [SKY_POLE, ...SKY_SAPTA, ...SKY_CASS, ...SKY_ORION, ["Sirius", 6.75, -16.72]],
+      sirius = named.length - 1,
+      // faint stars: the same every time, from a simple repeating "random" number
+      faint = (() => {
+        let seed = 7;
+        const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+        return Array.from({ length: 260 }, () => ["", rnd() * 24, (Math.asin(rnd() * 2 - 1) * 180) / Math.PI]);
+      })(),
+      dots = (list, size, color) => {
+        const pts = new T.Points(
+          new T.BufferGeometry().setAttribute("position", new T.Float32BufferAttribute(list.length * 3, 3)),
+          new T.PointsMaterial({
+            size,
+            color,
+            map: skyDot(T),
+            transparent: true,
+            depthWrite: false,
+            sizeAttenuation: false,
+            blending: T.AdditiveBlending,
+          }),
+        );
+        pts.frustumCulled = false;
+        scene.add(pts);
+        return pts;
+      },
+      bright = dots(named, 11, 0xfff1c4),
+      dim = dots(faint, 4, 0xaab8e0),
+      lines = new T.LineSegments(
+        new T.BufferGeometry().setAttribute("position", new T.Float32BufferAttribute(SKY_LINES.flat().length * 3, 3)),
+        new T.LineBasicMaterial({ color: 0x9fb4e0, transparent: true, opacity: 0.55 }),
+      ),
+      pointers = new T.LineSegments(
+        new T.BufferGeometry().setAttribute("position", new T.Float32BufferAttribute(4 * 3, 3)),
+        new T.LineBasicMaterial({ color: 0xffc83d }),
+      ),
+      trails = new T.LineSegments(
+        new T.BufferGeometry(),
+        new T.LineBasicMaterial({ color: 0x7fa0ff, transparent: true, opacity: 0.55 }),
+      ),
+      ground = new T.Mesh(new T.CircleGeometry(DOME + 3, 64), new T.MeshBasicMaterial({ color: 0x16241c })),
+      globe = new T.Mesh(new T.SphereGeometry(1.2, 48, 32), new T.MeshBasicMaterial({ map: earthSkin(T) })),
+      rim = new T.Mesh(
+        new T.RingGeometry(0.75, 0.8, 48),
+        new T.MeshBasicMaterial({ color: 0xffffff, side: T.DoubleSide }),
+      ),
+      you = new T.Mesh(new T.SphereGeometry(0.1, 12, 8), new T.MeshBasicMaterial({ color: 0xff3b6b })),
+      toStar = new T.Line(new T.BufferGeometry(), new T.LineBasicMaterial({ color: 0xffc83d })),
+      axis = new T.Line(new T.BufferGeometry(), new T.LineBasicMaterial({ color: 0xffffff })),
+      side = new T.PerspectiveCamera(34, 1, 0.1, 100),
+      names = [
+        ["Pole Star", 0],
+        ["Saptarishi", 4],
+        ["Cassiopeia", 9],
+        ["Orion", 16],
+        ["Sirius", sirius],
+      ].map(([text, i]) => ({ i, label: S.label(text, [0, 0, 0], 0.8) }));
+    let lat = 28.6,
+      hrs = 0,
+      trailsOn = false,
+      focus = true; // turn your head to the Pole Star the next time the picture is drawn
+    S.sun.intensity = 0;
+    S.ambient.intensity = 1;
+    ground.rotation.x = -Math.PI / 2;
+    ground.position.y = 0;
+    const compass = [
+      ["North", 0, -1],
+      ["South", 0, 1],
+      ["East", 1, 0],
+      ["West", -1, 0],
+    ].map(([name, x, z]) => S.label(name, [x * 9.4, 0.6, z * 9.4], 0.6));
+    globe.position.copy(home);
+    rim.rotation.x = -Math.PI / 2;
+    rim.position.set(0, 1.2, 0).add(home);
+    you.position.copy(rim.position);
+    side.position.set(8, home.y + 0.6, 0);
+    side.lookAt(home.x, home.y + 0.3, home.z);
+    scene.add(
+      ground,
+      lines,
+      pointers,
+      trails,
+      globe,
+      rim,
+      you,
+      toStar,
+      axis,
+      new T.LineLoop(
+        new T.BufferGeometry().setFromPoints(
+          Array.from(
+            { length: 96 },
+            (_, i) => new T.Vector3(Math.cos(i / 15.28) * DOME, 0.03, Math.sin(i / 15.28) * DOME),
+          ),
+        ),
+        new T.LineBasicMaterial({ color: 0x6f90b8 }),
+      ),
+    );
+    S.inset(side, "Side view of Earth", [0.7, 0.02, 0.28]);
+    // you stand at the middle of the ground and turn your head: dragging looks around, and does not move you
+    camera.fov = 78;
+    camera.position.set(0, 0.15, 0);
+    S.orbit.enableZoom = false;
+    S.orbit.rotateSpeed = -0.35;
+    const dirOf = ([, ra, dec]) => skyDir(lat, dec, 8 + hrs - ra),
+      at3 = (d, r = DOME - 0.2) => d.map((v) => v * r),
+      setPoints = (obj, flat) => {
+        const a = obj.geometry.attributes.position;
+        a.array.set(flat);
+        a.needsUpdate = true;
+      },
+      drawTrails = () => {
+        const out = [];
+        for (const star of named.filter((_, i) => i < 13 || i === 16 || i === sirius))
+          for (let i = 0; i < 48; i++) {
+            const a = at3(skyDir(lat, star[2], (i / 48) * 24)),
+              b = at3(skyDir(lat, star[2], ((i + 1) / 48) * 24));
+            if (a[1] > 0 && b[1] > 0) out.push(...a, ...b);
+          }
+        trails.geometry.dispose();
+        trails.geometry = new T.BufferGeometry().setAttribute("position", new T.Float32BufferAttribute(out, 3));
+      },
+      update = () => {
+        const where = named.map(dirOf);
+        setPoints(
+          bright,
+          where.flatMap((d) => at3(d)),
+        );
+        setPoints(
+          dim,
+          faint.flatMap((f) => at3(dirOf(f))),
+        );
+        setPoints(
+          lines,
+          SKY_LINES.flat().flatMap((k) => at3(where[k])),
+        );
+        // the two pointer stars, Pulaha and Kratu, point to Dhruva
+        setPoints(pointers, [...at3(where[2]), ...at3(where[1]), ...at3(where[1]), ...at3(where[0])]);
+        names.forEach(({ i, label }) => {
+          const [x, y, z] = at3(where[i], DOME - 0.6);
+          label.position.set(x, y + 0.5, z);
+          label.userData.up = y > 0.3;
+        });
+        // the small Earth: you on top, the Earth's axis pointing up towards the Pole Star
+        earthPlaceOnTop(T, globe, lat, 77);
+        const lean = new T.Vector3(0, Math.sin(lat * DEG), -Math.cos(lat * DEG));
+        axis.geometry.dispose();
+        axis.geometry = new T.BufferGeometry().setFromPoints([
+          home.clone().addScaledVector(lean, -2),
+          home.clone().addScaledVector(lean, 2.6),
+        ]);
+        toStar.geometry.dispose();
+        toStar.geometry = new T.BufferGeometry().setFromPoints([
+          rim.position,
+          rim.position.clone().addScaledVector(lean, 2.2),
+        ]);
+        const [px, pole, pz] = where[0];
+        if (focus) {
+          S.orbit.target.set(px * 0.001, 0.15 + pole * 0.001, pz * 0.001);
+          focus = false;
+        }
+        S.say(
+          `Latitude ${lat.toFixed(1)}° N, ${earthClock(20 + hrs)}. Dhruva, the Pole Star, is ${Math.round(Math.asin(pole) / DEG)}° above the north horizon: about the same number as your latitude. The Earth turns, so the whole sky seems to circle Dhruva, but Dhruva hardly moves. ${lat < 3 ? "At the equator it sits on the horizon. " : ""}South of the equator there is no Pole Star. Drag to look around.`,
+        );
+      },
+      latS = sunSlider(
+        S,
+        "Latitude",
+        [0, 89, lat, 0.1],
+        (v) => `${v.toFixed(1)}° N`,
+        (v) => ((lat = v), (focus = true), update(), drawTrails()),
+      ),
+      play = sunPlay(S, "Turn the sky"),
+      timeS = sunSlider(
+        S,
+        "Night passes",
+        [0, 12, hrs, 0.05],
+        (v) => `${v.toFixed(1)} h`,
+        (v) => ((hrs = v), update()),
+      );
+    S.buttons(SUN_PLACES.map((p) => [p.name, () => latS.set(p.lat)]));
+    S.buttons([["Look at the Pole Star", () => ((focus = true), update())]]);
+    S.toggle("Show star paths", trailsOn, (on) => (trails.visible = on));
+    S.toggle("Join the stars", true, (on) => ((lines.visible = on), (pointers.visible = on)));
+    S.buttons([play.button]);
+    S.frame((dt) => {
+      if (play.playing()) timeS.set((hrs + dt * 1.2) % 12);
+      // a name is shown only while its star is above the horizon and in front of you (not pulled in from the side)
+      const gaze = camera.getWorldDirection(new T.Vector3()),
+        ahead = (label, cone) => label.position.clone().normalize().dot(gaze) > cone;
+      for (const { label } of names) label.visible = label.userData.up && ahead(label, 0.75);
+      for (const label of compass) label.visible = ahead(label, 0.6);
+    });
+    drawTrails();
+  },
+};
+
+// ---- The Saptarishi from the side ---------------------------------------------------------------------------------
+const SKY_SAPTA_LY = [123, 79, 84, 81, 83, 83, 104]; // how far each of the seven is, in light-years (measured by Gaia and Hipparcos)
+SIMS["saptarishi-side"] = {
+  title: "The Saptarishi from the side",
+  run(S) {
+    const { T, scene, camera } = S,
+      field = new T.Group(), // the stars placed by where they lie in the sky and how far they are; turned so north is up
+      spot = ([, ra, dec], i) => {
+        const d = SKY_SAPTA_LY[i] / 20,
+          [a, b] = [ra * 15 * DEG, dec * DEG];
+        return new T.Vector3(d * Math.cos(b) * Math.cos(a), d * Math.cos(b) * Math.sin(a), d * Math.sin(b));
+      },
+      where = SKY_SAPTA.map(spot),
+      pairs = [1, 2, 2, 3, 3, 4, 4, 1, 4, 5, 5, 6, 6, 7].map((k) => where[k - 1]),
+      lines = new T.LineSegments(
+        new T.BufferGeometry().setFromPoints(pairs),
+        new T.LineBasicMaterial({ color: 0x9fb4e0, transparent: true, opacity: 0.8 }),
+      ),
+      toEarth = new T.LineSegments(
+        new T.BufferGeometry().setFromPoints(where.flatMap((p) => [new T.Vector3(), p])),
+        new T.LineBasicMaterial({ color: 0xffc83d, transparent: true, opacity: 0.5 }),
+      ),
+      earth = new T.Mesh(new T.SphereGeometry(0.2, 24, 16), new T.MeshBasicMaterial({ map: earthSkin(T) }));
+    for (const p of where)
+      field.add(
+        at(new T.Mesh(new T.SphereGeometry(0.09, 16, 12), new T.MeshBasicMaterial({ color: 0xffd27a })), p.x, p.y, p.z),
+      );
+    field.add(lines, toEarth);
+    field.rotation.x = -Math.PI / 2; // (x, y, z) -> (x, z, -y): the sky's north pole is up
+    earth.visible = false;
+    scene.add(field, earth);
+    const flat = SKY_SAPTA.map((_, i) => where[i].clone().applyEuler(field.rotation)),
+      mid = flat.reduce((m, p) => m.add(p), new T.Vector3()).multiplyScalar(1 / 7),
+      back = mid.clone().negate(), // from the middle of the seven to Earth
+      across = back
+        .clone()
+        .cross(new T.Vector3(0, 1, 0))
+        .normalize(),
+      // each name sits a little above or below its star, so that names close together do not cover each other
+      lift = [0.38, 0.38, -0.38, 0.75, -0.38, 0.38, -0.38],
+      names = SKY_SAPTA.map(([name], i) =>
+        S.label(
+          name,
+          flat[i]
+            .clone()
+            .add(new T.Vector3(0, lift[i], 0))
+            .toArray(),
+          0.27,
+        ),
+      ),
+      earthName = S.label("Earth (you)", [0, 0.5, 0], 0.4);
+    S.ambient.intensity = 1;
+    S.sun.intensity = 0;
+    S.orbit.target.copy(mid);
+    camera.fov = 38;
+    S.orbit.minDistance = 1.5;
+    S.orbit.maxDistance = 20;
+    // the viewpoint goes round the seven stars on a circle that starts at Earth
+    const fly = (deg) => {
+      const turn = deg * DEG,
+        // the eye goes round, and backs away as it goes so that the seven and the Earth both stay in the picture
+        eye = back
+          .clone()
+          .multiplyScalar(Math.cos(turn))
+          .addScaledVector(across.clone().cross(back), Math.sin(turn))
+          .multiplyScalar(1 + 1.6 * Math.sin(turn));
+      camera.position.copy(mid).add(eye);
+      earth.visible = earthName.visible = deg > 6;
+      S.say(
+        deg < 6
+          ? "From Earth the seven stars look like a ladle on one flat sky. Now fly round them with the slider."
+          : `The stars are at very different distances. Kratu is ${SKY_SAPTA_LY[0]} light-years from Earth, Marichi ${SKY_SAPTA_LY[6]}, and the other five 79 to 84. They look like neighbours only from Earth. (1 light-year is about 9.5 lakh crore km. Stars drawn far bigger than life.)`,
+      );
+    };
+    const flyS = sunSlider(S, "Fly round", [0, 90, 0, 1], (v) => `${v}°`, fly);
+    S.buttons([
+      ["From Earth", () => flyS.set(0)],
+      ["From the side", () => flyS.set(90)],
+    ]);
+    S.toggle("Join the stars", true, (on) => (lines.visible = on));
+    S.toggle("Show how far", false, (on) => (toEarth.visible = on));
+    S.toggle("Show names", true, (on) => names.forEach((n) => (n.visible = on)));
+  },
+};
+
+// ---- The cut-open Sun ----------------------------------------------------------------------------------------------
+const SUN_LAYERS = [
+  {
+    name: "Core",
+    text: "The core is the very middle. It is squeezed and so hot that hydrogen joins to make helium, and that gives the Sun its energy.",
+    num: "About 15 million °C (1.5 crore degrees).",
+  },
+  {
+    name: "Radiative zone",
+    text: "Energy goes outwards here as light, bumping from atom to atom. It takes thousands of years to cross this zone.",
+    num: "From a quarter to seven tenths of the way out. About 2 million °C at its outer edge.",
+  },
+  {
+    name: "Convection zone",
+    text: "Hot gas rises, cools and sinks again, like boiling soup. The tops of these bubbles give the Sun its grainy look.",
+    num: "The outer third of the way to the surface: 2 million °C at the bottom, 5,500 °C at the top.",
+  },
+  {
+    name: "Surface",
+    text: "There is no solid ground. The surface is only where the gas gets thin enough for light to escape. Just above is a thin pink layer, the chromosphere. Dark patches are sunspots: cooler places.",
+    num: "About 5,500 °C. Sunspots are about 3,800 °C.",
+  },
+  {
+    name: "Corona",
+    text: "The Sun's outer air: thin, and hotter than the surface. We see it as a glow when the Moon covers the Sun in a total eclipse (use eclipse glasses, never your eyes).",
+    num: "More than a million °C.",
+  },
+];
+// a pattern of grainy cells and a few dark spots for the Sun's surface
+const sunGrain = (T) => {
+  const c = document.createElement("canvas"),
+    g = c.getContext("2d");
+  let seed = 11;
+  const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  c.width = 512;
+  c.height = 256;
+  g.fillStyle = "#ffcf55";
+  g.fillRect(0, 0, 512, 256);
+  for (let i = 0; i < 1600; i++) {
+    g.fillStyle = rnd() < 0.5 ? "rgba(255,244,170,.45)" : "rgba(230,130,20,.35)";
+    g.beginPath();
+    g.arc(rnd() * 512, rnd() * 256, 3 + rnd() * 6, 0, 7);
+    g.fill();
+  }
+  g.fillStyle = "rgba(90,40,10,.8)";
+  for (const [x, y, r] of [
+    [120, 120, 11],
+    [150, 132, 7],
+    [350, 90, 9],
+  ]) {
+    g.beginPath();
+    g.ellipse(x, y, r * 1.3, r, 0, 0, 7);
+    g.fill();
+  }
+  return new T.CanvasTexture(c);
+};
+// the cut face: the layers as rings out from the middle (a ring is one share of the Sun's radius, which is 1)
+const sunFaceTexture = (T) => {
+  const c = document.createElement("canvas"),
+    g = c.getContext("2d"),
+    k = 512 / 2 / 1.3, // pixels for one share of the Sun's radius
+    disc = (r, fill) => {
+      g.fillStyle = fill;
+      g.beginPath();
+      g.arc(256, 256, r * k, 0, 7);
+      g.fill();
+    };
+  c.width = c.height = 512;
+  const glow = g.createRadialGradient(256, 256, 1.07 * k, 256, 256, 1.3 * k);
+  glow.addColorStop(0, "rgba(255,255,255,.75)");
+  glow.addColorStop(1, "rgba(255,255,255,0)");
+  disc(1.3, glow);
+  disc(1.07, "#ff5e88");
+  disc(1.03, "#fff1a0");
+  disc(1, "#ff7a1a");
+  disc(0.7, "#ffbf45");
+  disc(0.25, "#fff6c8");
+  g.lineWidth = 3;
+  g.strokeStyle = "rgba(120,60,0,.75)";
+  // the radiative zone: light zigzagging outwards
+  for (const a of [0.5, 1.4, 2.3, 3.2, 4.1, 5.0, 5.9]) {
+    g.beginPath();
+    g.moveTo(256 + Math.cos(a) * 0.28 * k, 256 + Math.sin(a) * 0.28 * k);
+    for (let j = 1; j <= 6; j++)
+      g.lineTo(
+        256 + Math.cos(a + (j % 2 ? 0.14 : -0.14)) * (0.28 + j * 0.07) * k,
+        256 + Math.sin(a + (j % 2 ? 0.14 : -0.14)) * (0.28 + j * 0.07) * k,
+      );
+    g.stroke();
+  }
+  // the convection zone: loops of rising and sinking gas
+  g.strokeStyle = "rgba(255,240,170,.95)";
+  for (const a of [0.2, 0.9, 1.6, 2.3, 3.0, 3.7, 4.4, 5.1, 5.8]) {
+    g.beginPath();
+    g.ellipse(256 + Math.cos(a) * 0.85 * k, 256 + Math.sin(a) * 0.85 * k, 0.07 * k, 0.11 * k, a, 0, 7);
+    g.stroke();
+  }
+  return new T.CanvasTexture(c);
+};
+// a soft glow
+const sunGlow = (T) => {
+  const c = document.createElement("canvas"),
+    g = c.getContext("2d"),
+    grad = g.createRadialGradient(128, 128, 0, 128, 128, 128);
+  c.width = c.height = 256;
+  grad.addColorStop(0.3, "rgba(255,200,80,.9)");
+  grad.addColorStop(1, "rgba(255,160,40,0)");
+  g.fillStyle = grad;
+  g.fillRect(0, 0, 256, 256);
+  return new T.CanvasTexture(c);
+};
+SIMS["cut-open-sun"] = {
+  title: "The cut-open Sun",
+  run(S) {
+    const { T, scene } = S,
+      shell = new T.Mesh(
+        new T.SphereGeometry(1, 64, 48),
+        new T.MeshBasicMaterial({ map: sunGrain(T), transparent: true }),
+      ),
+      faceMat = new T.MeshBasicMaterial({ map: sunFaceTexture(T), transparent: true, side: T.DoubleSide }),
+      faces = [0, 1].map(() => {
+        const face = new T.Mesh(new T.CircleGeometry(1.3, 64, -Math.PI / 2, Math.PI), faceMat);
+        scene.add(face);
+        return face;
+      }),
+      haze = new T.Sprite(
+        new T.SpriteMaterial({
+          map: sunGlow(T),
+          transparent: true,
+          opacity: 0.55,
+          depthWrite: false,
+          blending: T.AdditiveBlending,
+        }),
+      ),
+      // for "Where is the edge?": thin layers of fog that fade out, instead of a sharp skin
+      fog = Array.from({ length: 8 }, (_, i) => {
+        const f = new T.Mesh(
+          new T.SphereGeometry(1.02 + i * 0.05, 48, 32),
+          new T.MeshBasicMaterial({ color: 0xffd060, transparent: true, opacity: 0.13 - i * 0.015, depthWrite: false }),
+        );
+        f.visible = false;
+        scene.add(f);
+        return f;
+      }),
+      // where each name sits on the cut face on the right: how far along the face and how high
+      // (each name a little higher than the one inside it, a label's height apart, so no two names touch)
+      spots = [
+        [0.06, -0.5],
+        [0.3, -0.15],
+        [0.55, 0.2],
+        [0.98, 0.55],
+        [1.2, 0.9],
+      ],
+      names = SUN_LAYERS.map((l) => S.label(l.name, [0, 0, 0], 0.32));
+    let open = 100,
+      pick = -1,
+      numbers = false,
+      edge = false;
+    haze.scale.set(4.4, 4.4, 1);
+    scene.add(shell, haze);
+    S.orbit.minDistance = 3;
+    S.orbit.maxDistance = 9;
+    S.camera.position.set(-3.4, 1.8, 4.2);
+    S.camera.fov = 40;
+    const show = () => {
+        const cut = edge ? 0 : open, // looking at the fuzzy edge, the Sun is whole
+          half = (cut / 2) * DEG;
+        shell.geometry.dispose();
+        shell.geometry = new T.SphereGeometry(1, 64, 48, Math.PI / 2 + half, 2 * Math.PI - 2 * half);
+        faces.forEach((f, i) => {
+          f.visible = cut > 0;
+          f.rotation.y = Math.PI + Math.PI / 2 + (i ? -half : half); // the two cut faces, each along its edge of the cut
+        });
+        names.forEach((n, i) => {
+          const [along, up] = spots[i];
+          n.position.set(
+            Math.sin(half) * along + 0.08 * Math.cos(half),
+            up,
+            Math.cos(half) * along - 0.08 * Math.sin(half),
+          );
+          n.visible = cut > 8;
+          n.scale.set(i === pick ? 3 : 2.56, i === pick ? 0.38 : 0.32, 1);
+        });
+        shell.material.opacity = edge ? 0.25 : 1;
+        fog.forEach((f) => (f.visible = edge));
+        const l = SUN_LAYERS[pick];
+        S.say(
+          edge
+            ? "There is no hard edge. The Sun is gas all the way out, and the “surface” is only where the gas becomes thin enough for light to escape. (Fog drawn on purpose; layers not to scale.)"
+            : l
+              ? `${l.name}: ${l.text}${numbers ? ` ${l.num}` : ""}`
+              : `The Sun is a star: a huge ball of gas. It is not a fire; deep inside, hydrogen joins to make helium and gives out energy. Tap a layer to read about it. Layers are not drawn to scale. Never look at the Sun.`,
+        );
+      },
+      slice = S.slider("Cut it open", [0, 120, open, 1], "°", (v) => ((open = v), show()));
+    S.buttons(
+      SUN_LAYERS.slice(0, 3).map((l, i) => [l.name.replace(" zone", ""), () => ((pick = i), (edge = false), show())]),
+    );
+    S.buttons(SUN_LAYERS.slice(3).map((l, i) => [l.name, () => ((pick = i + 3), (edge = false), show())]));
+    S.toggle("Where is the edge?", false, (on) => ((edge = on), show()));
+    S.toggle("Show numbers", false, (on) => ((numbers = on), show()));
+    S.buttons([["Whole Sun", () => slice.set(0)]]);
+  },
+};
+
+// ---- Toy, torch and wall ---------------------------------------------------------------------------------------------
+// card shapes for the toy, as corners [across, up] round the middle of the card
+const SUN_SHAPES = {
+  Star: Array.from({ length: 10 }, (_, i) => {
+    const r = i % 2 ? 0.3 : 0.72,
+      a = Math.PI / 2 + (i * Math.PI) / 5;
+    return [r * Math.cos(a), r * Math.sin(a)];
+  }),
+  House: [
+    [-0.6, -0.5],
+    [0.6, -0.5],
+    [0.6, 0.15],
+    [0, 0.7],
+    [-0.6, 0.15],
+  ],
+  Fish: [
+    [0.7, 0],
+    [0.35, 0.3],
+    [0, 0.38],
+    [-0.3, 0.25],
+    [-0.7, 0.42],
+    [-0.52, 0],
+    [-0.7, -0.42],
+    [-0.3, -0.25],
+    [0, -0.38],
+    [0.35, -0.3],
+  ],
+};
+const sunInside = (poly, [x, y]) =>
+  poly.reduce((inside, [x1, y1], i) => {
+    const [x2, y2] = poly[(i + 1) % poly.length];
+    return y1 > y !== y2 > y && x < ((x2 - x1) * (y - y1)) / (y2 - y1) + x1 ? !inside : inside;
+  }, false);
+const SUN_WALL = 4.5; // where the wall is
+const SUN_TORCH_AT = -5; // where the torch is, and (in "far away" mode) how far back the Sun is
+SIMS["toy-torch-wall"] = {
+  title: "Toy, torch and wall",
+  run(S) {
+    const { T, scene } = S,
+      LAMPS = [
+        [0, 0],
+        [0.9, 1.3],
+      ], // each torch's height and sideways place, away from the middle
+      mat = (color) => new T.MeshStandardMaterial({ color, roughness: 1 }),
+      toy = new T.Mesh(new T.BufferGeometry(), mat(0xff9f1c)),
+      post = new T.Mesh(new T.CylinderGeometry(0.04, 0.04, 1, 8), mat(0x7a4a2a)),
+      lampGroups = LAMPS.map(() => {
+        const g = new T.Group(),
+          bulb = new T.Mesh(new T.SphereGeometry(1, 24, 16), new T.MeshBasicMaterial({ color: 0xfff2b0 })),
+          body = new T.Mesh(new T.CylinderGeometry(0.28, 0.2, 0.9, 16), mat(0x444a5a));
+        body.rotation.z = Math.PI / 2;
+        body.position.x = -0.55;
+        g.add(bulb, body);
+        scene.add(g);
+        return { g, bulb };
+      }),
+      // many tiny shadows, one for each spot on the torch's face: where they all overlap it is dark, and where only
+      // some do it is a half-shadow. That is why a big torch gives a fuzzy edge.
+      SPOTS = [
+        [0, 0],
+        ...Array.from({ length: 12 }, (_, i) => [
+          Math.cos(i * 0.5236) * (i % 2 ? 0.55 : 1),
+          Math.sin(i * 0.5236) * (i % 2 ? 0.55 : 1),
+        ]),
+      ],
+      shadows = LAMPS.map(() =>
+        SPOTS.map(() => {
+          const m = new T.Mesh(
+            new T.BufferGeometry(),
+            new T.MeshBasicMaterial({ color: 0x0e1020, transparent: true, opacity: 0.085, depthWrite: false }),
+          );
+          m.rotation.y = -Math.PI / 2;
+          scene.add(m);
+          return m;
+        }),
+      ),
+      rays = LAMPS.map(
+        () =>
+          new T.LineSegments(
+            new T.BufferGeometry(),
+            new T.LineBasicMaterial({ color: 0xffd860, transparent: true, opacity: 0.35 }),
+          ),
+      ),
+      floor = new T.Mesh(new T.BoxGeometry(14, 0.2, 9), mat(0x9aa7b8)),
+      wall = new T.Mesh(new T.BoxGeometry(0.2, 5.5, 9), new T.MeshBasicMaterial({ color: 0xf4ead6 }));
+    let x = -1.4,
+      size = 0.25,
+      second = false,
+      showRays = true,
+      far = false,
+      shape = "Star";
+    S.sun.intensity = 0.6;
+    S.sun.position.set(-4, 8, 6);
+    S.ambient.intensity = 1.3;
+    floor.position.set(-1, -0.1, 0);
+    wall.position.set(SUN_WALL + 0.1, 2.75, 0);
+    post.scale.y = 1;
+    scene.add(floor, wall, toy, post, ...rays);
+    const torchName = S.label("Torch", [SUN_TORCH_AT, 2.5, 0], 0.55),
+      toyName = S.label("Toy (a card)", [0, 3.0, 0], 0.5);
+    S.label("Wall", [SUN_WALL - 0.2, 4.4, -3], 0.55);
+    S.orbit.target.set(0.5, 1.5, 0);
+    S.camera.position.set(-9.8, 3.6, 5.4);
+    S.camera.fov = 45;
+    S.orbit.minDistance = 5;
+    S.orbit.maxDistance = 22;
+    S.orbit.maxPolarAngle = Math.PI / 2 - 0.03;
+    const draw = () => {
+      const poly = SUN_SHAPES[shape],
+        outline = new T.Shape(poly.map(([a, b]) => new T.Vector2(a, b))),
+        geom = new T.ExtrudeGeometry(outline, { depth: 0.06, bevelEnabled: false }),
+        flat = new T.ExtrudeGeometry(outline, { depth: 0.01, bevelEnabled: false }),
+        lampX = far ? -400 : SUN_TORCH_AT,
+        lit = LAMPS.map((_, k) => k === 0 || second),
+        // a torch sized `size` close by, or the real Sun far away (it looks about half a degree wide)
+        radius = far ? 1.85 : size,
+        scale = (SUN_WALL - lampX) / (x - lampX);
+      toy.geometry.dispose();
+      toy.geometry = geom;
+      toy.rotation.y = -Math.PI / 2;
+      toy.position.set(x + 0.03, 1.5, 0);
+      post.scale.y = 0.95;
+      post.position.set(x, 0.475, 0);
+      toyName.position.set(x, 2.8, 0);
+      torchName.userData.set(far ? "Sun, far away" : "Torch");
+      LAMPS.forEach(([up, side], k) => {
+        const { g, bulb } = lampGroups[k],
+          ly = 1.5 + up,
+          rs = LAMPS.length && rays[k];
+        g.visible = lit[k] && !far;
+        g.position.set(lampX, ly, side);
+        bulb.scale.setScalar(Math.max(size, 0.08));
+        shadows[k].forEach((m, i) => {
+          const [sy, sz] = SPOTS[i],
+            y0 = ly + sy * radius,
+            z0 = side + sz * radius;
+          m.visible = lit[k];
+          m.geometry.dispose();
+          m.geometry = flat;
+          m.scale.set(scale, scale, 1);
+          m.position.set(SUN_WALL - 0.005, y0 * (1 - scale) + scale * 1.5, z0 * (1 - scale));
+        });
+        // light rays through a grid of points on the toy's card: stopped by the card, or going on to the wall
+        const pts = [];
+        for (let a = -0.8; a <= 0.81; a += 0.4)
+          for (let b = -0.8; b <= 0.81; b += 0.4) {
+            const from = far ? [x - 3, 1.5 + b, a + side] : [lampX, ly, side],
+              hit = [x, 1.5 + b, a],
+              blocked = sunInside(poly, [a, b]),
+              end = blocked
+                ? hit
+                : [
+                    SUN_WALL,
+                    from[1] + ((hit[1] - from[1]) * (SUN_WALL - from[0])) / (hit[0] - from[0]),
+                    from[2] + ((hit[2] - from[2]) * (SUN_WALL - from[0])) / (hit[0] - from[0]),
+                  ];
+            pts.push(...from, ...end);
+          }
+        rs.geometry.dispose();
+        rs.geometry = new T.BufferGeometry().setAttribute("position", new T.Float32BufferAttribute(pts, 3));
+        rs.visible = showRays && lit[k];
+      });
+      const near = (x + 3.2) / 6.4;
+      S.say(
+        `A shadow is where the light cannot reach, because the toy is in the way. ${
+          far
+            ? "Sunlight comes from so far away that the shadow is the same size as the toy, wherever the toy stands."
+            : near < 0.4
+              ? "The toy is near the torch, so its shadow is big."
+              : near > 0.7
+                ? "The toy is near the wall, so its shadow is about the size of the toy."
+                : "Slide the toy nearer the torch and the shadow grows."
+        } ${second ? "Two torches make two shadows. " : ""}${!far && size > 0.45 ? "A big torch gives fuzzy edges: part of the torch still lights them." : ""}`,
+      );
+    };
+    sunSlider(
+      S,
+      "Toy: torch to wall",
+      [-3.2, 3.2, x, 0.05],
+      (v) => `${Math.round(((v + 3.2) / 6.4) * 100)}%`,
+      (v) => ((x = v), draw()),
+    );
+    sunSlider(
+      S,
+      "Torch size",
+      [0.03, 0.8, size, 0.01],
+      (v) => (v < 0.15 ? "tiny" : v < 0.45 ? "medium" : "big"),
+      (v) => ((size = v), draw()),
+    );
+    S.buttons(Object.keys(SUN_SHAPES).map((name) => [name, () => ((shape = name), draw())]));
+    S.toggle("Second torch", false, (on) => ((second = on), draw()));
+    S.toggle("Show light rays", true, (on) => ((showRays = on), draw()));
+    S.toggle("Sunlight (far away)", false, (on) => ((far = on), draw()));
+  },
+};
+
+/* 3D scenes about switches, making a circuit, short circuits and storing charge (list: app/content/3d_sims/batch03.md:
+   electricity.switches, electricity.circuits, electricity.storing-charge). They use the circuit builder of
+   12-sims-electric.js (circuitSolve, circuitDraw, circuitTable, circuitPanel). Engine: 12-sim-engine.js. */
+
+const SWITCH_DOTS = "The dots are charge on the move, drawn far too big and far too fast.";
+const SWITCH_MAINS = "Never play with wall sockets: only an electrician works on house wiring.";
+
+// a table and a camera looking down at it from the front
+const switchBench = (S, w, d, eye = [0, 5.4, 5.7], high = 0.75) => {
+  circuitTable(S, w, d);
+  S.orbit.target.set(0, high, 0);
+  S.camera.position.set(...eye);
+  Object.assign(S.orbit, { minDistance: 3, maxDistance: 20, maxPolarAngle: 1.45 });
+};
+const switchWire = (parts, a, b, path) => parts.push({ kind: "wire", a, b, path });
+// one torch cell of 1.5 volts, its − end at the start of the path
+const switchCell = (parts, a, b, path) => parts.push({ kind: "cell", a, b, volts: 1.5, ohms: 0.05, path });
+// a small bulb made to be fully bright on the push it is given (1.5 volts for each cell in the battery)
+const switchBulb = (parts, a, b, path, out = false, volts = 1.5) =>
+  parts.push({ kind: "bulb", a, b, ohms: 5 * (volts / 1.5) ** 2, rated: 0.45, out, path });
+const switchLit = (bench, parts) =>
+  parts.some((p, i) => p.kind === "bulb" && circuitBrightness(p, bench.amps[i]) > 0.15);
+
+SIMS["switch-build"] = {
+  title: "Build a paper clip switch",
+  run(S) {
+    const parts = [];
+    let press = 100,
+      loose = false,
+      wobble = 0;
+    switchBench(S, 5.6, 4.6);
+    switchCell(parts, "minus", "plus", [
+      [-0.5, 1.5],
+      [0.5, 1.5],
+    ]);
+    switchWire(parts, "plus", "bl", [
+      [0.5, 1.5],
+      [2.3, 1.5],
+      [2.3, -1],
+      [1.7, -1],
+    ]);
+    switchBulb(parts, "bl", "br", [
+      [1.7, -1],
+      [0.5, -1],
+    ]);
+    switchWire(parts, "br", "sa", [
+      [0.5, -1],
+      [0, -1],
+    ]);
+    const sw = {
+      kind: "switch",
+      a: "sa",
+      b: "sb",
+      open: false,
+      path: [
+        [0, -1],
+        [-1.2, -1],
+      ],
+    };
+    parts.push(sw);
+    switchWire(parts, "sb", "minus", [
+      [-1.2, -1],
+      [-2.3, -1],
+      [-2.3, 1.5],
+      [-0.5, 1.5],
+    ]);
+    const bench = circuitDraw(S, parts);
+    bench.arrows(S.calm);
+    S.label("Cell", [0, 0.1, 2.2], 0.7);
+    S.label("Bulb", [1.1, 1.7, -1], 0.7);
+    S.label("Moving clip", [-0.6, 1.0, -1], 0.6);
+    S.label("Card: no current", [-0.6, 0.1, -0.2], 0.55);
+    const show = () => {
+      const down = press >= 50;
+      sw.open = !down;
+      bench.update();
+      S.say(
+        !down
+          ? "The clip is lifted off the pin, so there is a gap. Charge cannot go round and the bulb is dark."
+          : loose
+            ? `The pin is loose, so the clip touches it only now and then and the bulb flickers.${S.calm ? " (Flicker is off because you asked for less motion.)" : ""}`
+            : "The clip touches both pins, so the loop is complete and the bulb lights. A switch is a gap that you can close.",
+      );
+    };
+    S.slider("Press the clip", [0, 100, 100, 1], "", (v) => {
+      press = v;
+      show();
+    });
+    S.toggle("Loose pin", false, (v) => {
+      loose = v;
+      show();
+    });
+    S.frame((dt) => {
+      if (!S.calm) bench.step(dt);
+      if (loose && press >= 50 && !S.calm && (wobble -= dt) <= 0) {
+        wobble = 0.05 + Math.random() * 0.15;
+        sw.open = Math.random() < 0.5;
+        bench.update();
+      }
+    });
+  },
+};
+
+SIMS["two-switches-one-bulb"] = {
+  title: "Two switches, one bulb",
+  run(S) {
+    const names = [S.label("", [0, 0, 0], 0.7), S.label("", [0, 0, 0], 0.7)],
+      bulbName = S.label("Bulb", [0, 0, 0], 0.7),
+      board = mechText(S, [-2.7, 3.6, -2.2], 0.0075, 5, true),
+      sw = [{ open: false }, { open: false }];
+    let side = false,
+      shown = false,
+      bench = null,
+      ready = false;
+    switchBench(S, 5.6, 4.6, [0, 6.2, 6], 1.7);
+    S.label("Cell", [0, 0.1, 2.2], 0.7);
+    const bar = (a, b, x0, x1, z, k) => ({
+      kind: "switch",
+      a,
+      b,
+      open: sw[k].open,
+      path: [
+        [x0, z],
+        [x1, z],
+      ],
+    });
+    const build = () => {
+      if (!ready) return;
+      bench?.remove();
+      const parts = [];
+      switchCell(parts, "minus", "plus", [
+        [-0.5, 1.5],
+        [0.5, 1.5],
+      ]);
+      if (side) {
+        // side by side: each switch has its own path from the + end to the bulb
+        switchWire(parts, "plus", "j", [
+          [0.5, 1.5],
+          [2.35, 1.5],
+          [2.35, -0.5],
+          [1.9, -0.5],
+        ]);
+        switchWire(parts, "j", "k", [
+          [2.35, -0.5],
+          [2.35, -1.7],
+          [1.9, -1.7],
+        ]);
+        parts.push(bar("j", "m2", 1.9, 0.9, -0.5, 1), bar("k", "m1", 1.9, 0.9, -1.7, 0));
+        switchWire(parts, "m1", "m", [
+          [0.9, -1.7],
+          [0.2, -1.7],
+          [0.2, -1.1],
+        ]);
+        switchWire(parts, "m2", "m", [
+          [0.9, -0.5],
+          [0.2, -0.5],
+          [0.2, -1.1],
+        ]);
+        switchWire(parts, "m", "bl", [
+          [0.2, -1.1],
+          [-0.1, -1.1],
+        ]);
+        switchBulb(parts, "bl", "br", [
+          [-0.1, -1.1],
+          [-1.2, -1.1],
+        ]);
+        switchWire(parts, "br", "minus", [
+          [-1.2, -1.1],
+          [-2.35, -1.1],
+          [-2.35, 1.5],
+          [-0.5, 1.5],
+        ]);
+      } else {
+        // in a row: one path through both switches and the bulb
+        switchWire(parts, "plus", "s1a", [
+          [0.5, 1.5],
+          [2.35, 1.5],
+          [2.35, -1.2],
+          [1.9, -1.2],
+        ]);
+        parts.push(bar("s1a", "s1b", 1.9, 0.9, -1.2, 0));
+        switchWire(parts, "s1b", "s2a", [
+          [0.9, -1.2],
+          [0.6, -1.2],
+        ]);
+        parts.push(bar("s2a", "s2b", 0.6, -0.4, -1.2, 1));
+        switchWire(parts, "s2b", "bl", [
+          [-0.4, -1.2],
+          [-0.6, -1.2],
+        ]);
+        switchBulb(parts, "bl", "br", [
+          [-0.6, -1.2],
+          [-1.7, -1.2],
+        ]);
+        switchWire(parts, "br", "minus", [
+          [-1.7, -1.2],
+          [-2.35, -1.2],
+          [-2.35, 1.5],
+          [-0.5, 1.5],
+        ]);
+      }
+      bench = circuitDraw(S, parts);
+      bench.arrows(S.calm);
+      const lit = switchLit(bench, parts);
+      names[0].userData.set("Switch 1");
+      names[1].userData.set("Switch 2");
+      names[0].position.set(1.4, 0.95, side ? -1.7 : -1.2);
+      names[1].position.set(side ? 1.4 : 0.1, 0.1, side ? -0.2 : -0.6);
+      bulbName.position.set(side ? -0.65 : -1.15, 1.7, side ? -1.1 : -1.2);
+      const now = (k) => (sw[k].open ? "open" : "closed"),
+        row = (a, b) => `${a ? "closed" : "open"}, ${b ? "closed" : "open"}`;
+      board.sp.visible = shown;
+      board.set(
+        side
+          ? [
+              "Side by side: ONE is enough",
+              ...[
+                [0, 0],
+                [1, 0],
+                [0, 1],
+                [1, 1],
+              ].map(
+                ([a, b]) =>
+                  `${a === +!sw[0].open && b === +!sw[1].open ? "▶ " : ""}${row(a, b)}: ${a || b ? "lit" : "dark"}`,
+              ),
+            ]
+          : [
+              "In a row: BOTH are needed",
+              ...[
+                [0, 0],
+                [1, 0],
+                [0, 1],
+                [1, 1],
+              ].map(
+                ([a, b]) =>
+                  `${a === +!sw[0].open && b === +!sw[1].open ? "▶ " : ""}${row(a, b)}: ${a && b ? "lit" : "dark"}`,
+              ),
+            ],
+      );
+      S.say(
+        side
+          ? `Switch 1 is ${now(0)} and switch 2 is ${now(1)}. Side by side, each switch is its own path to the bulb, so closing one is enough. ${lit ? "The bulb is lit." : "Both paths have a gap, so it is dark."}`
+          : `Switch 1 is ${now(0)} and switch 2 is ${now(1)}. In a row there is only one path, so both switches must be closed. ${lit ? "The bulb is lit." : "A gap anywhere stops the whole loop."}`,
+      );
+    };
+    S.toggle("Switch 1 closed", true, (v) => {
+      sw[0].open = !v;
+      build();
+    });
+    S.toggle("Switch 2 closed", true, (v) => {
+      sw[1].open = !v;
+      build();
+    });
+    S.toggle("Side by side", false, (v) => {
+      side = v;
+      build();
+    });
+    S.toggle("Show the rule", false, (v) => {
+      shown = v;
+      build();
+    });
+    S.slider("Look from", [0, 1, 0, 0.01], "", (v) => S.camera.position.set(v * 5, 5.4 - v * 1.4, 5.7 - v * 0.7));
+    ready = true;
+    build();
+    S.frame((dt) => S.calm || bench.step(dt));
+  },
+};
+
+SIMS["staircase-switches"] = {
+  title: "The staircase puzzle",
+  run(S) {
+    const state = [0, 0], // which path each two-way switch touches: 0 the back path A, 1 the front path B
+      parts = [],
+      levers = [];
+    let bench = null;
+    switchBench(S, 5.8, 4.8, [0, 6.8, 5.2]);
+    const hinge = (n, x) =>
+      [0, 1].forEach((k) => {
+        const p = {
+          kind: "switch",
+          a: `c${n}`,
+          b: `${"ud"[k]}${n}`,
+          open: false,
+          path: [
+            [x, 0],
+            [x + (n === 1 ? 1 : -1), k ? 0.8 : -0.8],
+          ],
+        };
+        levers.push([n - 1, k, p]);
+        parts.push(p);
+      });
+    hinge(1, -1.9);
+    hinge(2, 1.9);
+    switchWire(parts, "u2", "u1", [
+      [0.9, -0.8],
+      [-0.9, -0.8],
+    ]);
+    switchWire(parts, "d2", "d1", [
+      [0.9, 0.8],
+      [-0.9, 0.8],
+    ]);
+    switchWire(parts, "c1", "bl", [
+      [-1.9, 0],
+      [-2.5, 0],
+      [-2.5, -1.9],
+      [-1.6, -1.9],
+    ]);
+    switchBulb(parts, "bl", "br", [
+      [-1.6, -1.9],
+      [-0.4, -1.9],
+    ]);
+    switchWire(parts, "br", "minus", [
+      [-0.4, -1.9],
+      [1.2, -1.9],
+    ]);
+    switchCell(parts, "minus", "plus", [
+      [1.2, -1.9],
+      [2.2, -1.9],
+    ]);
+    switchWire(parts, "plus", "c2", [
+      [2.2, -1.9],
+      [2.5, -1.9],
+      [2.5, 0],
+      [1.9, 0],
+    ]);
+    bench = circuitDraw(S, parts);
+    bench.arrows(S.calm);
+    S.label("Downstairs", [-1.9, 0.1, 1.3], 0.6);
+    S.label("Upstairs", [1.9, 0.1, 1.3], 0.6);
+    S.label("Path A", [0, 0.5, -0.8], 0.6);
+    S.label("Path B", [0, 0.5, 0.8], 0.6);
+    S.label("Bulb", [-1, 1.7, -1.9], 0.7);
+    const draw = () => {
+      levers.forEach(([n, k, p]) => (p.open = state[n] !== k));
+      bench.update();
+      const lit = switchLit(bench, parts),
+        same = state[0] === state[1];
+      S.say(
+        `${same ? "Both switches use the same path, so the loop is complete" : "The switches use different paths, so there is a gap"} and the light is ${lit ? "on" : "off"}. Flip either one and the light changes. ${SWITCH_MAINS}`,
+      );
+    };
+    const down = S.slider("Downstairs: A=0 B=1", [0, 1, 0, 1], "", (v) => ((state[0] = v), draw())),
+      up = S.slider("Upstairs: A=0 B=1", [0, 1, 0, 1], "", (v) => ((state[1] = v), draw()));
+    S.buttons([
+      ["Flip downstairs", () => down.set(1 - state[0])],
+      ["Flip upstairs", () => up.set(1 - state[1])],
+    ]);
+    S.frame((dt) => S.calm || bench.step(dt));
+  },
+};
+
+// the circuit as people draw it: a cell, a bulb and wires, with a gap where the picture has one
+const switchSketch = (g, v, lit) => {
+  const TOP = 84,
+    BOT = 184,
+    MID = 134,
+    line = (...pts) => {
+      g.beginPath();
+      pts.forEach(([x, y], i) => (i ? g.lineTo(x, y) : g.moveTo(x, y)));
+      g.stroke();
+    },
+    note = (text, x, y, align = "center") => {
+      g.textAlign = align;
+      g.fillText(text, x, y);
+    },
+    wavy = [
+      [50, TOP],
+      [110, TOP],
+      [145, TOP - 20],
+      [180, TOP + 20],
+      [215, TOP - 20],
+      [250, TOP],
+      [350, TOP],
+    ];
+  g.clearRect(0, 0, 400, 230);
+  g.fillStyle = "rgba(8,14,32,.9)";
+  g.beginPath();
+  g.roundRect(2, 2, 396, 226, 20);
+  g.fill();
+  g.strokeStyle = g.fillStyle = "#fff";
+  g.lineWidth = 5;
+  g.lineJoin = "round";
+  g.font = "700 28px sans-serif";
+  note("Circuit diagram", 200, 34);
+  g.font = "600 24px sans-serif";
+  // the top wire, with a gap in it when the picture has one, and the bottom wire
+  if (v === 1) {
+    line([50, TOP], [150, TOP]);
+    line([250, TOP], [350, TOP]);
+    note("gap", 200, TOP - 10);
+  } else
+    line(
+      ...(v === 5
+        ? wavy
+        : [
+            [50, TOP],
+            [350, TOP],
+          ]),
+    );
+  if (v === 3) {
+    line([50, BOT], [140, BOT]);
+    note("no wire", 250, BOT - 10);
+  } else line([50, BOT], [350, BOT]);
+  line([50, TOP], [50, MID - 12]);
+  line([50, MID + 12], [50, BOT]);
+  line([350, TOP], [350, MID - 24]);
+  line([350, MID + 24], [350, BOT]);
+  // the cell: the long line is the + end, the short thick line the − end
+  const plusTop = v !== 4,
+    longAt = plusTop ? MID - 12 : MID + 12;
+  line([30, longAt], [70, longAt]);
+  g.lineWidth = 11;
+  line([40, 2 * MID - longAt], [60, 2 * MID - longAt]);
+  g.lineWidth = 5;
+  note(plusTop ? "+" : "−", 82, MID - 14, "left");
+  note(plusTop ? "−" : "+", 82, MID + 30, "left");
+  note("cell", 106, MID + 8, "left");
+  // the bulb: a circle with a cross, filled when it is lit, dashed when it is unscrewed
+  if (lit) {
+    g.fillStyle = "#ffd23d";
+    g.beginPath();
+    g.arc(350, MID, 24, 0, 7);
+    g.fill();
+  }
+  g.setLineDash(v === 2 ? [6, 6] : []);
+  g.beginPath();
+  g.arc(350, MID, 24, 0, 7);
+  g.stroke();
+  g.setLineDash([]);
+  line([333, MID - 17], [367, MID + 17]);
+  line([367, MID - 17], [333, MID + 17]);
+  g.fillStyle = "#fff";
+  note("bulb", 310, MID + 5, "right");
+  g.font = "600 22px sans-serif";
+  g.fillStyle = "#b9c6e6";
+  note(CIRCUIT_FAULTS[v], 200, 216);
+};
+
+const CIRCUIT_FAULTS = [
+  "A complete ring",
+  "A gap in a wire",
+  "The bulb is unscrewed",
+  "Only one wire",
+  "The cell is turned round",
+  "Wavy wires",
+];
+
+SIMS["circuit-faults"] = {
+  title: "Why does the bulb not light?",
+  run(S) {
+    const board = circuitPanel(S, [-2.3, 4.6, -2.3], [400, 230], 0.0115);
+    let bench = null,
+      fault = 0;
+    switchBench(S, 5.6, 4.6, [0, 6.6, 6], 2.5);
+    S.label("Cell", [0, 0.1, 2.2], 0.7);
+    S.label("Bulb", [0, 1.7, -1.2], 0.7);
+    const gapName = S.label("Gap", [-1.7, 0.9, 0.55], 0.7);
+    const build = () => {
+      bench?.remove();
+      const parts = [],
+        back = fault === 4; // the cell the other way round: its + end is on the left
+      switchCell(
+        parts,
+        "minus",
+        "plus",
+        back
+          ? [
+              [0.5, 1.5],
+              [-0.5, 1.5],
+            ]
+          : [
+              [-0.5, 1.5],
+              [0.5, 1.5],
+            ],
+      );
+      switchWire(
+        parts,
+        back ? "minus" : "plus",
+        "bl",
+        fault === 5
+          ? [
+              [0.5, 1.5],
+              [1.3, 1.5],
+              [1.3, 0.7],
+              [2.2, 0.7],
+              [2.2, -0.2],
+              [1.3, -0.2],
+              [1.3, -1.2],
+              [0.6, -1.2],
+            ]
+          : [
+              [0.5, 1.5],
+              [2.2, 1.5],
+              [2.2, -1.2],
+              [0.6, -1.2],
+            ],
+      );
+      switchBulb(
+        parts,
+        "bl",
+        "br",
+        [
+          [0.6, -1.2],
+          [-0.6, -1.2],
+        ],
+        fault === 2,
+      );
+      const left = back ? "plus" : "minus";
+      if (fault === 1) {
+        switchWire(parts, "br", "g1", [
+          [-0.6, -1.2],
+          [-2.2, -1.2],
+          [-2.2, 0.15],
+        ]);
+        switchWire(parts, "g2", left, [
+          [-2.2, 0.95],
+          [-2.2, 1.5],
+          [-0.5, 1.5],
+        ]);
+      } else if (fault === 3) {
+        switchWire(parts, "br", "free", [
+          [-0.6, -1.2],
+          [-1.5, -1.2],
+        ]);
+        switchWire(parts, left, "free2", [
+          [-0.5, 1.5],
+          [-1.5, 1.5],
+        ]);
+      } else
+        switchWire(parts, "br", left, [
+          [-0.6, -1.2],
+          [-2.2, -1.2],
+          [-2.2, 1.5],
+          [-0.5, 1.5],
+        ]);
+      bench = circuitDraw(S, parts);
+      bench.arrows(S.calm);
+      gapName.visible = fault === 1;
+      const lit = switchLit(bench, parts);
+      switchSketch(board.g, fault, lit);
+      board.done();
+      S.say(
+        [
+          "The charge goes out of one end of the cell, through the bulb and back to the other end. The ring has no gaps, so the bulb lights.",
+          "One wire has a gap, so charge cannot get all the way round. The bulb stays dark. The gap can be anywhere in the ring.",
+          "The bulb is out of its holder, so the ring is open at the bulb. Screw it back in and it lights.",
+          "A bulb needs a wire to each end of the cell. With only one wire there is no way back, so it stays dark.",
+          "The bulb still lights. A plain bulb does not mind which way the cell faces: only the ring matters. The dots go the other way round now.",
+          "The wires bend and wave but still make one ring, so the bulb lights as brightly as before. The shape of the wire does not matter.",
+        ][fault] + (fault ? "" : ` ${SWITCH_DOTS}`),
+      );
+    };
+    const tries = S.slider("Try number", [0, 5, 0, 1], "", (v) => {
+      fault = v;
+      build();
+    });
+    S.buttons([["Next try", () => tries.set((fault + 1) % 6)]]);
+    S.frame((dt) => S.calm || bench.step(dt));
+  },
+};
+
+// a soft orange glow, for a wire or cell that is getting hot
+const switchHeat = (S, [x, y, z]) => {
+  const { T } = S,
+    sp = new T.Sprite(
+      new T.SpriteMaterial({
+        map: circuitSkin(T, 64, 64, (c) => {
+          const fade = c.createRadialGradient(32, 32, 2, 32, 32, 32);
+          fade.addColorStop(0, "rgba(255,120,30,1)");
+          fade.addColorStop(1, "rgba(255,60,0,0)");
+          c.fillStyle = fade;
+          c.fillRect(0, 0, 64, 64);
+        }),
+        blending: T.AdditiveBlending,
+        depthWrite: false,
+        transparent: true,
+        opacity: 0,
+      }),
+    );
+  sp.position.set(x, y, z);
+  sp.renderOrder = 6;
+  S.scene.add(sp);
+  return sp;
+};
+
+SIMS["short-circuit-fuse"] = {
+  title: "A short circuit and a fuse",
+  run(S) {
+    const names = {
+        fuse: S.label("Fuse", [1.8, 0.7, -1.5], 0.55),
+        cut: S.label("Short-cut: open", [-1.5, 0.6, -1.9], 0.55),
+        amps: S.label("", [0, 0.1, 2.2], 0.7),
+      },
+      hotCell = [];
+    let limit = 0.5, // the most amperes the fuse can carry
+      shorted = false,
+      fused = true,
+      blown = false,
+      numbers = false,
+      bench = null,
+      ready = false;
+    switchBench(S, 5.6, 4.6);
+    S.label("Bulb", [0, 0.1, 0.25], 0.6);
+    [
+      [0, 0.5, -1.8],
+      [-1.4, 0.5, 1.5],
+      [1.4, 0.5, 1.5],
+    ].forEach((at) => hotCell.push(switchHeat(S, at)));
+    const build = () => {
+      if (!ready) return;
+      bench?.remove();
+      const parts = [],
+        fuse = {
+          kind: "resistor",
+          a: "fa",
+          b: "fb",
+          ohms: 0.05,
+          turns: 3,
+          hot: 0.3,
+          open: blown,
+          path: [
+            [1.9, -0.6],
+            [1.0, -0.6],
+          ],
+        };
+      [0, 1].forEach((c) =>
+        switchCell(parts, c ? "c1" : "minus", c ? "plus" : "c1", [
+          [-0.95 + c * 0.95, 1.5],
+          [c * 0.95, 1.5],
+        ]),
+      );
+      parts.forEach((p) => (p.ohms = 0.1));
+      switchWire(parts, "plus", "fa", [
+        [0.95, 1.5],
+        [2.35, 1.5],
+        [2.35, -0.6],
+        [1.9, -0.6],
+      ]);
+      if (fused) parts.push(fuse);
+      else switchWire(parts, "fa", "fb", fuse.path);
+      switchWire(parts, "fb", "bl", [
+        [1.0, -0.6],
+        [0.6, -0.6],
+      ]);
+      switchBulb(
+        parts,
+        "bl",
+        "br",
+        [
+          [0.6, -0.6],
+          [-0.6, -0.6],
+        ],
+        false,
+        3,
+      );
+      // the short-cut: a switch that joins the two ends of the bulb with nothing to hold the charge back
+      switchWire(parts, "bl", "sa", [
+        [0.6, -0.6],
+        [0.6, -1.8],
+      ]);
+      parts.push({
+        kind: "switch",
+        a: "sa",
+        b: "sb",
+        open: !shorted,
+        path: [
+          [0.6, -1.8],
+          [-0.6, -1.8],
+        ],
+      });
+      switchWire(parts, "sb", "br", [
+        [-0.6, -1.8],
+        [-0.6, -0.6],
+      ]);
+      switchWire(parts, "br", "minus", [
+        [-0.6, -0.6],
+        [-2.35, -0.6],
+        [-2.35, 1.5],
+        [-0.95, 1.5],
+      ]);
+      bench = circuitDraw(S, parts);
+      bench.arrows(S.calm);
+      const at = parts.indexOf(fuse),
+        whole = Math.abs(bench.amps[0]);
+      // a fuse melts when more than its limit goes through it: the loop opens at once and the current stops
+      if (fused && !blown && Math.abs(bench.amps[at]) > limit) {
+        blown = true;
+        fuse.open = true;
+        bench.update();
+      }
+      const now = Math.abs(bench.amps[0]),
+        lit = switchLit(bench, parts);
+      names.fuse.userData.set(blown && fused ? "Fuse: melted" : fused ? "Fuse" : "Plain wire");
+      names.cut.userData.set(shorted ? "Short-cut: closed" : "Short-cut: open");
+      names.amps.userData.set(numbers ? `Battery: ${now.toFixed(2)} A` : "Battery: 2 cells");
+      const heat = fused && blown ? 0 : Math.min(1, (whole * whole) / 100);
+      hotCell.forEach((sp, i) => {
+        sp.material.opacity = heat;
+        sp.scale.setScalar(0.9 + heat * (i ? 1.4 : 1.8));
+      });
+      S.say(
+        blown && fused && !shorted
+          ? `The fuse has melted, so the loop is open and the bulb is dark. A melted fuse must be replaced: press New fuse. A fuse has to carry the bulb's normal current, so pick one that is big enough.`
+          : blown && fused
+            ? `The short-cut let a huge current rush round and the bulb went dark. The thin wire in the fuse got too hot and melted, so the loop is cut and everything stays safe. Open the short-cut and fit a new fuse. ${SWITCH_MAINS}`
+            : shorted
+              ? `The short-cut has nothing to hold the charge back, so a huge current rushes through the wires and the cell, and the bulb goes dark. With no fuse they get very hot and could start a fire. Never short-circuit a real cell.`
+              : `The bulb holds the charge back, so only a small current flows and the bulb is ${lit ? "lit" : "dark"}. A fuse is a thin wire that melts if too much current comes, to keep wires from getting hot. The cell here is a toy picture.`,
+      );
+    };
+    S.slider("Fuse rating", [0.1, 2, 0.5, 0.1], " A", (v) => {
+      limit = v;
+      blown = false;
+      build();
+    });
+    S.toggle("Short-cut switch closed", false, (v) => {
+      shorted = v;
+      build();
+    });
+    S.toggle("Fuse in the loop", true, (v) => {
+      fused = v;
+      blown = false;
+      build();
+    });
+    S.buttons([
+      [
+        "New fuse",
+        () => {
+          blown = false;
+          build();
+        },
+      ],
+    ]);
+    S.toggle("Show the amps", false, (v) => {
+      numbers = v;
+      build();
+    });
+    ready = true;
+    build();
+    S.frame((dt) => S.calm || bench.step(dt));
+  },
+};
+
+// what the capacitor scene uses: the cell's push, the thin wire that makes charging slow, the bulb, and the time
+const CAP_VOLTS = 1.5;
+const CAP_THIN_WIRE = 40; // ohms
+const CAP_BULB = 5; // ohms (switchBulb makes it 5 on 1.5 volts)
+const CAP_SLOTS = 64; // places for a charge on one plate (8 by 8)
+
+SIMS["capacitor-flash"] = {
+  title: "Charge and flash",
+  run(S) {
+    const { T } = S,
+      cap = {
+        kind: "cell",
+        a: "botm",
+        b: "topm",
+        volts: 0,
+        ohms: 0,
+        path: [
+          [0, 0],
+          [0.02, 0],
+        ],
+      },
+      charger = {
+        kind: "switch",
+        a: "rb",
+        b: "top1",
+        open: false,
+        path: [
+          [-2, -0.2],
+          [-2, -1.2],
+        ],
+      },
+      flasher = {
+        kind: "switch",
+        a: "top2",
+        b: "d1",
+        open: true,
+        path: [
+          [2, -1.4],
+          [2, -0.4],
+        ],
+      },
+      parts = [],
+      board = circuitPanel(S, [-1.8, 3.0, -2.2], [500, 250], 0.0072),
+      plates = new T.Group(),
+      steel = lifeMat(T, 0xc9ced6, 1, { metalness: 0.5, roughness: 0.3 }),
+      slab = lifeMat(T, 0xbfe3ff, 0.35, { depthWrite: false }),
+      rodMat = lifeMat(T, 0xd8452e, 1, { roughness: 0.45 }),
+      // a minus for each extra electron on the bottom plate, a plus for each one missing from the top plate
+      marks = [0, 1].map((k) => {
+        const pts = new T.Points(
+          new T.BufferGeometry(),
+          new T.PointsMaterial({
+            size: 0.22,
+            transparent: true,
+            depthTest: false,
+            map: circuitSkin(T, 48, 48, (c) => {
+              c.fillStyle = k ? "#e0463c" : "#3d7be0";
+              c.beginPath();
+              c.arc(24, 24, 22, 0, 7);
+              c.fill();
+              c.fillStyle = "#fff";
+              c.fillRect(11, 21.5, 26, 5);
+              if (k) c.fillRect(21.5, 11, 5, 26);
+            }),
+          }),
+        );
+        pts.geometry.setAttribute("position", new T.BufferAttribute(new Float32Array(CAP_SLOTS * 3), 3));
+        pts.renderOrder = 8;
+        pts.frustumCulled = false;
+        S.scene.add(pts);
+        return pts;
+      }),
+      scatter = Array.from({ length: CAP_SLOTS }, (_, i) => (i * 37) % CAP_SLOTS), // a fixed order, so the plates fill evenly
+      history = [],
+      names = {
+        top: S.label("Top plate", [0, 1.5, -1.0], 0.55),
+        bottom: S.label("Bottom plate", [0, 0.1, 1.15], 0.55),
+        gap: S.label("Gap: insulator", [-1.3, 0.8, 0], 0.5),
+        mode: S.label("", [0, 0.1, 2.25], 0.6),
+      };
+    let side = 0.7, // half the width of a plate
+      gap = 0.4,
+      volts = S.calm ? 0.9 : 0, // the push across the plates
+      mode = "off",
+      slow = S.calm,
+      clock = 0,
+      shown = false,
+      bench = null,
+      layers = [0, 0];
+    const farads = () => (0.05 * (side / 0.7) ** 2) / (gap / 0.4);
+    switchBench(S, 5.8, 4.8, [0, 6, 6.3]);
+    S.scene.add(plates);
+    parts.push(
+      {
+        kind: "cell",
+        a: "bot",
+        b: "ca",
+        volts: CAP_VOLTS,
+        ohms: 0.05,
+        path: [
+          [-2, 1.7],
+          [-2, 0.7],
+        ],
+      },
+      {
+        kind: "resistor",
+        a: "ca",
+        b: "rb",
+        ohms: CAP_THIN_WIRE,
+        turns: 14,
+        path: [
+          [-2, 0.7],
+          [-2, -0.2],
+        ],
+      },
+      charger,
+      flasher,
+      cap,
+    );
+    switchWire(parts, "top1", "topm", [
+      [-2, -1.2],
+      [-2, -1.9],
+      [0, -1.9],
+    ]);
+    switchWire(parts, "topm", "top2", [
+      [0, -1.9],
+      [2, -1.9],
+      [2, -1.4],
+    ]);
+    switchBulb(
+      parts,
+      "d1",
+      "d2",
+      [
+        [2, -0.4],
+        [2, 0.8],
+      ],
+      false,
+      CAP_VOLTS,
+    );
+    switchWire(parts, "d2", "botm", [
+      [2, 0.8],
+      [2, 1.95],
+      [0, 1.95],
+    ]);
+    switchWire(parts, "bot", "botm", [
+      [-2, 1.7],
+      [-2, 1.95],
+      [0, 1.95],
+    ]);
+    S.label("Cell", [-2.2, 0.1, 1.2], 0.55);
+    S.label("Thin wire", [-2.3, 0.1, 0.1], 0.5);
+    S.label("Bulb", [2.1, 1.5, 0.2], 0.55);
+    cap.kind = "wire"; // drawn as a bare point under the plates, but solved as a push equal to the voltage across them
+    bench = circuitDraw(S, parts, { speed: 40 });
+    cap.kind = "cell";
+    bench.arrows(S.calm);
+    // the plates and their wires, drawn again when the plates change
+    const drawPlates = () => {
+      plates.children.forEach((m) => m.geometry.dispose());
+      plates.clear();
+      const y0 = 0.5,
+        y1 = y0 + gap + 0.06,
+        pad = (y) => lifeMesh(T, new T.BoxGeometry(side * 2, 0.06, side * 2), steel, [0, y, 0]);
+      plates.add(
+        pad(y0),
+        pad(y1),
+        lifeMesh(T, new T.BoxGeometry(side * 2 - 0.1, gap, side * 2 - 0.1), slab, [0, y0 + gap / 2 + 0.03, 0]),
+        circuitRod(
+          T,
+          [
+            [0, 0.09, -1.9],
+            [0, y1, -1.9],
+            [0, y1, -side],
+          ],
+          0.05,
+          rodMat,
+        ),
+        circuitRod(
+          T,
+          [
+            [0, 0.09, 1.95],
+            [0, y0, 1.95],
+            [0, y0, side],
+          ],
+          0.05,
+          rodMat,
+        ),
+      );
+      plates.children.forEach((m) => (m.castShadow = true));
+      layers = [y0 + 0.06, y1 - 0.06];
+      names.top.position.y = y1 + 0.5;
+      names.gap.position.y = y0 + gap / 2 + 0.03;
+    };
+    const update = () => {
+      cap.volts = volts;
+      bench.update();
+      // the charges: as many as the plates hold at this push
+      const n = Math.min(CAP_SLOTS, Math.round(((volts * farads()) / (CAP_VOLTS * 0.2)) * CAP_SLOTS)),
+        at = (o) => [(((o % 8) - 3.5) / 3.5) * (side - 0.12), ((Math.floor(o / 8) - 3.5) / 3.5) * (side - 0.12)];
+      marks.forEach((d, k) => {
+        scatter.forEach((o, i) =>
+          d.geometry.attributes.position.set(i < n ? [at(o)[0], layers[k], at(o)[1]] : [0, -99, 0], i * 3),
+        );
+        d.geometry.attributes.position.needsUpdate = true;
+      });
+      names.mode.userData.set(
+        mode === "charge" ? "Cell joined: charging" : mode === "flash" ? "Bulb joined: flashing" : "Nothing joined",
+      );
+      board.sp.visible = shown;
+      const g = board.g,
+        px = (t) => 60 + (t / 6) * 420,
+        py = (v) => 210 - (v / CAP_VOLTS) * 150;
+      g.clearRect(0, 0, 500, 250);
+      if (shown) {
+        g.fillStyle = "rgba(8,14,32,.9)";
+        g.beginPath();
+        g.roundRect(2, 2, 496, 246, 20);
+        g.fill();
+        g.fillStyle = "#fff";
+        g.font = "700 28px sans-serif";
+        g.textAlign = "left";
+        g.fillText(`Plates: ${volts.toFixed(2)} V`, 20, 38);
+        g.fillStyle = "#b9c6e6";
+        g.font = "600 20px sans-serif";
+        g.fillText(`Current ${Math.abs(bench.amps[parts.indexOf(cap)]).toFixed(2)} A`, 300, 38);
+        g.fillText("push across the plates, last 6 seconds", 60, 240);
+        g.strokeStyle = "#b9c6e6";
+        g.lineWidth = 2;
+        g.strokeRect(60, 60, 420, 150);
+        g.strokeStyle = "#7ea6ff";
+        g.lineWidth = 3;
+        g.beginPath();
+        history.forEach(([t, v], i) => (i ? g.lineTo(px(t - clock + 6), py(v)) : g.moveTo(px(t - clock + 6), py(v))));
+        g.stroke();
+      }
+      board.done();
+    };
+    const setMode = (m) => {
+      mode = m;
+      charger.open = m !== "charge";
+      flasher.open = m !== "flash";
+      update();
+      S.say(
+        m === "charge"
+          ? "The cell pushes electrons onto the bottom plate and pulls them off the top plate. The thin wire makes this slow, and slower as the plates fill. Sizes and times are made up so you can watch."
+          : m === "flash"
+            ? "The charge rushes through the bulb in a flash, much faster than it came in. The glow fades as the plates empty. Never open a camera flash: it can still hurt you."
+            : "Nothing is joined, but the plates keep their charge: one has extra electrons, the other is missing the same number. Nothing was added: the charge is separated, not added.",
+      );
+    };
+    // joined to the cell, the cell holds the push and the charge changes; on their own the plates keep their charge and
+    // the push across them changes (pull them apart and it rises)
+    const reshape = (change) => {
+      const held = volts * farads();
+      change();
+      if (mode === "off") volts = Math.min(held / farads(), 4 * CAP_VOLTS);
+      drawPlates();
+      update();
+    };
+    S.slider("Plate size", [0.5, 1, 0.7, 0.05], "", (v) => reshape(() => (side = v)));
+    S.slider("Gap between plates", [0.2, 0.7, 0.4, 0.05], "", (v) => reshape(() => (gap = v)));
+    S.buttons([
+      ["Charge", () => setMode("charge")],
+      ["Disconnect", () => setMode("off")],
+      ["Flash!", () => setMode("flash")],
+    ]);
+    S.toggle("Slow motion", slow, (v) => (slow = v));
+    S.toggle("Show the graph", false, (v) => {
+      shown = v;
+      update();
+    });
+    setMode(S.calm ? "off" : "charge");
+    S.frame((dt) => {
+      if (!S.calm) bench.step(dt);
+      if (mode === "off") return;
+      let left = dt * (slow ? 0.25 : 1);
+      const c = farads(),
+        tau = Math.min(CAP_THIN_WIRE, CAP_BULB) * c;
+      clock += left;
+      while (left > 1e-9) {
+        const h = Math.min(left, tau / 6);
+        cap.volts = volts;
+        volts = Math.max(0, Math.min(CAP_VOLTS, volts - (circuitSolve(parts).amps[parts.indexOf(cap)] * h) / c));
+        left -= h;
+      }
+      history.push([clock, volts]);
+      while (history.length > 1 && history[0][0] < clock - 6) history.shift();
+      update();
+    });
+  },
+};
+
 /* 3D scenes about waves (list: app/content/3d_sims/MASTER.md, batches 6 and 9). Engine and the way a scene is written:
    12-sim-engine.js. The first part of this file is the wave engine: small sums and drawings written to be used again by
    the later scenes about sound, water ripples, light as a wave, standing waves and quantum waves.
@@ -27303,6 +39565,1127 @@ SIMS["two-point-ripples"] = {
         tint,
         calmLines ? 0 : 0.1,
       );
+    });
+  },
+};
+
+/* 3D scenes about things growing with heat, water leaving and landing, clouds and rain, wind and rivers (list:
+   app/content/3d_sims/MASTER.md, batches 9 and 10). Engine and the way a scene is written: 12-sim-engine.js. The
+   helpers `wx*` are shared by the scenes in this file; `heatRand` (12-sims-heat.js) gives the same random numbers at every start. */
+const wxMat = (T, color, o) => new T.MeshStandardMaterial({ color, roughness: 0.75, ...o });
+// a mesh of the given shape and colour put in the scene at [x, y, z]
+const wxAdd = (S, geo, color, [x, y, z], o) => {
+  const m = new S.T.Mesh(geo, wxMat(S.T, color, o));
+  m.position.set(x, y, z);
+  S.scene.add(m);
+  return m;
+};
+// a straight bar (a box one long, one wide, one tall) stretched between the points a and b, w thick (a wire, a rail)
+const wxBar = (m, a, b, w) => {
+  const [dx, dy, dz] = [b[0] - a[0], b[1] - a[1], b[2] - a[2]];
+  m.position.set((a[0] + b[0]) / 2, (a[1] + b[1]) / 2, (a[2] + b[2]) / 2);
+  m.rotation.order = "YZX";
+  m.rotation.set(0, Math.atan2(-dz, dx), Math.atan2(dy, Math.hypot(dx, dz)));
+  m.scale.set(Math.hypot(dx, dy, dz) + 0.02, w, w);
+};
+
+/* states.expanding-when-hot: a block of particles on springs. Heat makes each one jiggle harder, and the spaces between
+   them grow, because the pull between two particles gives way more easily than it pushes back. The growth is drawn
+   hundreds of times too big so that it can be seen. */
+SIMS["expand-jiggle"] = {
+  title: "Jiggle and room",
+  run(S) {
+    const { T, scene, camera } = S,
+      N = 5,
+      SP = 0.5, // gap between middles of neighbours when cold
+      GROW = 0.4, // how much bigger that gap is drawn at 100 °C (in life: about 0.1 % for steel)
+      n = N ** 3,
+      rnd = heatRand(7),
+      ph = Float32Array.from({ length: n * 3 }, () => rnd() * 6.283),
+      fr = Float32Array.from({ length: n * 3 }, () => 5 + rnd() * 5),
+      balls = new T.InstancedMesh(new T.SphereGeometry(0.2, 14, 10), wxMat(T, 0x58b7ff, { roughness: 0.4 }), n),
+      dummy = new T.Object3D(),
+      size0 = (N - 1) * SP + 0.4,
+      plate = wxAdd(S, new T.BoxGeometry(4.6, 0.2, 4.6), 0x555b6e, [1, -0.12, 1]),
+      ghost = new T.LineSegments(
+        new T.EdgesGeometry(new T.BoxGeometry(size0, size0, size0)),
+        new T.LineBasicMaterial({ color: 0xffffff }),
+      ),
+      gaugeBase = wxAdd(S, new T.BoxGeometry(1, 0.1, 0.1), 0x8890a8, [0, -0.7, 3]),
+      gauge = wxAdd(S, new T.BoxGeometry(1, 0.2, 0.2), 0xffc83d, [0, -0.7, 3]),
+      bars = new T.Group(),
+      kinds = [
+        ["steel 12", 12, 0x9aa7bd],
+        ["water 210", 210, 0x4aa3ff],
+        ["air 3,400", 3400, 0xffa24a],
+      ];
+    balls.instanceMatrix.setUsage(T.DynamicDrawUsage);
+    balls.frustumCulled = false;
+    ghost.position.set(1, size0 / 2 - 0.2, 1);
+    gaugeBase.scale.x = size0;
+    gaugeBase.position.x = -0.2 + size0 / 2;
+    scene.add(balls, ghost, bars);
+    kinds.forEach(([name, v, color], i) => {
+      const len = Math.sqrt(v) * 0.06,
+        bar = wxAdd(S, new T.BoxGeometry(len, 0.2, 0.2), color, [-0.2 + len / 2, -1.7 - i * 0.75, 3]);
+      bars.add(bar);
+      bars.add(S.label(name, [0.9, -1.38 - i * 0.75, 3], 0.4));
+    });
+    S.label("size when cold", [1, 3.9, 1], 0.55);
+    S.label("room taken", [1, -0.35, 3], 0.5);
+    plate.material.emissive.set(0xff6a2b);
+    camera.position.set(3, 2.6, 11);
+    S.orbit.target.set(1.2, 0, 1.2);
+    S.orbit.minDistance = 5;
+    S.orbit.maxDistance = 16;
+    let temp = 30,
+      t = 0,
+      numbers = false;
+    const draw = () => {
+      const h = temp / 100,
+        s = SP * (1 + GROW * h),
+        a = 0.01 + 0.11 * Math.sqrt(h);
+      for (let i = 0; i < n; i++) {
+        const [x, y, z] = [i % N, Math.floor(i / N) % N, Math.floor(i / (N * N))];
+        dummy.position.set(
+          x * s + a * Math.sin(fr[i * 3] * t + ph[i * 3]),
+          0.2 + y * s + a * Math.sin(fr[i * 3 + 1] * t + ph[i * 3 + 1]),
+          z * s + a * Math.sin(fr[i * 3 + 2] * t + ph[i * 3 + 2]),
+        );
+        dummy.updateMatrix();
+        balls.setMatrixAt(i, dummy.matrix);
+      }
+      balls.instanceMatrix.needsUpdate = true;
+      plate.material.emissiveIntensity = h * 0.8;
+      const room = (N - 1) * s + 0.4;
+      gauge.scale.x = room;
+      gauge.position.x = -0.2 + room / 2;
+      return room;
+    };
+    const tell = () => {
+      const room = draw(),
+        more = Math.round((room / size0 - 1) * 100),
+        feel =
+          temp < 15
+            ? "Cold: the particles jiggle only a little, and sit close together."
+            : temp < 60
+              ? "Warm: the particles jiggle harder, and each one needs a little more room."
+              : "Hot: the particles jiggle hard and push each other further apart.",
+        real = numbers
+          ? " In life a steel block 1 m long grows about 1.2 mm when warmed by 100 °C. Water grows about 20 times as much, and air about 300 times as much, for the same warming. The bars are squeezed to fit: air's bar would be 300 times longer than steel's."
+          : "";
+      S.say(
+        `${feel} The block is ${more > 0 ? more + " % wider" : "just its cold size"}. The particles do not get bigger.${real} Not to scale: here the block grows hundreds of times more than a real one, so that you can see it.`,
+      );
+    };
+    S.slider("Heat", [0, 100, temp, 1], " °C", (v) => {
+      temp = v;
+      if (S.calm) t += 1.7;
+      tell();
+    });
+    S.toggle("Compare steel, water, air", false, (on) => {
+      numbers = on;
+      bars.visible = on;
+      tell();
+    });
+    S.frame((dt) => {
+      if (S.calm) return;
+      t += dt;
+      draw();
+    });
+  },
+};
+
+/* states.expanding-when-hot: a rail, and a hanging wire, on a slider from a cold night to a hot afternoon. The growth
+   is drawn about 1,500 times too big (a real 13 m rail grows 0.16 mm for each degree). */
+SIMS["expand-rail"] = {
+  title: "Rail and wire in the heat",
+  run(S) {
+    const { T, scene, camera } = S,
+      P = 4, // the room for one rail
+      PER_DEG = 0.0075, // growth of a rail drawn for each degree
+      PIECES = 3,
+      SEG = 10,
+      rail = new T.Group(),
+      wire = new T.Group(),
+      steel = wxMat(T, 0xa9b4c8, { metalness: 0.6, roughness: 0.4 }),
+      segs = [],
+      wires = [],
+      sun = wxAdd(S, new T.SphereGeometry(0.6, 20, 12), 0xffc83d, [-5.8, 3.8, -2], { emissive: 0xffc83d }),
+      when = S.label("", [-5.8, 5, -2], 0.7),
+      gap = S.label("gap", [P / 2, 0.8, 0.9], 0.6);
+    for (let i = 0; i < PIECES; i++)
+      for (const side of [-0.55, 0.55]) {
+        const row = [];
+        for (let k = 0; k < SEG; k++) {
+          const m = new T.Mesh(new T.BoxGeometry(1, 1.5, 1), steel);
+          rail.add(m);
+          row.push(m);
+        }
+        segs.push({ i, side, row });
+      }
+    for (let k = -9; k <= 9; k++) {
+      const sleeper = wxAdd(S, new T.BoxGeometry(0.28, 0.1, 1.9), 0x6b4a2f, [k * 0.62, -0.14, 0]);
+      rail.add(sleeper);
+    }
+    for (const x of [-3.4, 3.4]) {
+      wire.add(wxAdd(S, new T.CylinderGeometry(0.1, 0.14, 4.4, 10), 0x7a5a3a, [x, 1.8, 0]));
+      wire.add(wxAdd(S, new T.BoxGeometry(0.9, 0.1, 0.1), 0x7a5a3a, [x, 3.9, 0]));
+    }
+    for (let k = 0; k < 24; k++) {
+      const m = new T.Mesh(new T.BoxGeometry(1, 1, 1), wxMat(T, 0xe3e6ee));
+      wire.add(m);
+      wires.push(m);
+    }
+    scene.add(rail, wire);
+    camera.position.set(0, 6, 10);
+    S.orbit.target.set(0, 1.3, 0);
+    S.orbit.minDistance = 6;
+    S.orbit.maxDistance = 20;
+    let temp = 38,
+      room = true,
+      mode = "rail",
+      numbers = false;
+    const shape = () => {
+      const buckled = !room && temp > 20,
+        grow = PER_DEG * (temp - 20),
+        len = room ? P - 0.35 + PER_DEG * (temp - 5) : Math.min(P, P + grow), // a rail with room is cut short; one without fits exactly at 20 °C and then has nowhere to grow
+        shut = room ? P - len : 0,
+        // sideways bend when the growth has nowhere to go: the arc length is the length plus a half of the slope squared
+        bend = buckled ? (2 / Math.PI) * Math.sqrt(P * grow) : 0;
+      for (const { i, side, row } of segs) {
+        const mid = (i - (PIECES - 1) / 2) * P,
+          at = (k) => {
+            const u = k / SEG;
+            return [mid + (u - 0.5) * len, 0.1, side + (i % 2 ? -1 : 1) * bend * Math.sin(Math.PI * u)];
+          };
+        row.forEach((m, k) => wxBar(m, at(k), at(k + 1), 0.13));
+      }
+      const pull = !room && temp < 20 ? PER_DEG * (20 - temp) : 0;
+      gap.position.x = P / 2;
+      gap.userData.set(room ? (shut < 0.03 ? "gap shut" : "gap") : pull > 0.03 ? "gap opens" : "no gap");
+      return { shut, bend };
+    };
+    const hang = () => {
+      // a wire hangs lower the longer it is: sag = square root of (3/8 x span x extra length)
+      const span = 6.8,
+        extra = 0.0256 + 0.0055 * (temp + 5),
+        sag = Math.sqrt(0.375 * span * extra),
+        at = (k) => [(k / 24 - 0.5) * span, 3.9 - sag * (1 - (2 * (k / 24) - 1) ** 2), 0];
+      wires.forEach((m, k) => wxBar(m, at(k), at(k + 1), 0.09));
+    };
+    const tell = () => {
+      const hot = temp > 30,
+        look = shape();
+      hang();
+      sun.scale.setScalar(0.5 + Math.max(0, temp) / 50);
+      sun.material.color.set(hot ? 0xffc83d : temp > 12 ? 0xffe9a8 : 0xdde6ff);
+      sun.material.emissive.set(sun.material.color);
+      when.userData.set(temp > 35 ? "hot afternoon" : temp < 12 ? "cold night" : "");
+      let words;
+      if (mode === "wire")
+        words = `A warm wire grows longer, so it hangs lower. A cold wire shrinks and hangs tighter. Wires are hung with some slack, so a cold night does not snap them.`;
+      else if (room)
+        words =
+          look.shut < 0.03
+            ? "The gap has shut: the rails have used up all their room. Any hotter and they would push on each other."
+            : "Each rail has a gap beside it. A hot rail is longer, so the gap gets smaller. Engineers leave the gap so the rail has room to grow.";
+      else if (look.bend > 0)
+        words =
+          "No gaps! The hot rails are longer, but there is nowhere for the extra length to go. They push on each other and bend sideways. This is called buckling, and it is dangerous for trains.";
+      else
+        words =
+          temp < 20
+            ? "No gaps. The cold rails shrink, so small gaps open between them, or the rail is pulled tight. Long real rails are welded and held down hard so they cannot bend."
+            : "No gaps. The rails fit exactly at 20 °C. Hotter than that, and they would have nowhere to grow.";
+      if (numbers)
+        words +=
+          mode === "wire"
+            ? " Steel grows 12 millionths of its length for each degree: a 100 m wire grows about 1.2 mm for each degree, so 36 mm for 30 °C."
+            : ` Steel grows 12 millionths of its length for each degree. A 13 m rail grows 0.16 mm for each degree: for ${temp - 20} °C from a cool day that is ${((temp - 20) * 0.156).toFixed(1)} mm.`;
+      S.say(`${words} Not to scale: the growth is drawn about 1,500 times too big, so you can see it.`);
+    };
+    const pick = (m) => {
+      mode = m;
+      rail.visible = m === "rail";
+      wire.visible = m === "wire";
+      gap.visible = m === "rail";
+      heatShow([spaceControl], m === "rail");
+      tell();
+    };
+    S.buttons([
+      ["Railway", () => pick("rail")],
+      ["Hanging wire", () => pick("wire")],
+    ]);
+    S.slider("Temperature", [-5, 50, temp, 1], " °C", (v) => {
+      temp = v;
+      tell();
+    });
+    S.toggle("Leave gaps", true, (on) => {
+      room = on;
+      tell();
+    });
+    const spaceControl = heatLastControl(S);
+    S.toggle("Show steel numbers", false, (on) => {
+      numbers = on;
+      tell();
+    });
+    pick("rail");
+  },
+};
+
+/* states.expanding-when-hot: two metals stuck together bend when warmed, because one grows more than the other; and a
+   steel lid on a glass jar, where the lid grows more than the glass. Both are drawn with the growth much too big. */
+SIMS["expand-bimetal"] = {
+  title: "Two metals and a stuck lid",
+  run(S) {
+    const { T, scene, camera } = S,
+      N = 20,
+      LONG = 4,
+      BEND = 0.0025, // how much the strip curls for each degree (1 / radius of the curl)
+      TOUCH = 0.1, // the curl at which the tip meets the contact
+      strip = new T.Group(),
+      jar = new T.Group(),
+      brass = [],
+      steel = [],
+      brassMat = wxMat(T, 0xd4a017, { metalness: 0.6, roughness: 0.35 }),
+      steelMat = wxMat(T, 0x8a96a8, { metalness: 0.6, roughness: 0.35 }),
+      lamp = wxAdd(S, new T.SphereGeometry(0.4, 18, 12), 0xffe9a8, [3.3, 0.5, 0]),
+      says = S.label("", [3.1, 1.3, 0], 0.55),
+      ring = wxAdd(S, new T.TorusGeometry(1, 0.07, 10, 40), 0x9aa7bd, [0, 2.2, 0], { metalness: 0.6 }),
+      cap = wxAdd(S, new T.CylinderGeometry(1, 1, 0.12, 40), 0x9aa7bd, [0, 2.4, 0], { metalness: 0.6 }),
+      neck = wxAdd(S, new T.CylinderGeometry(0.9, 0.9, 0.5, 40), 0x9fd6c9, [0, 2.15, 0], {
+        transparent: true,
+        opacity: 0.6,
+      }),
+      gapSay = S.label("", [0, 3.3, 0], 0.55);
+    ring.rotation.x = Math.PI / 2;
+    for (const [list, mat] of [
+      [brass, brassMat],
+      [steel, steelMat],
+    ])
+      for (let k = 0; k < N; k++) {
+        const m = new T.Mesh(new T.BoxGeometry(LONG / N + 0.03, 0.17, 0.7), mat);
+        strip.add(m);
+        list.push(m);
+      }
+    strip.add(
+      wxAdd(S, new T.BoxGeometry(0.5, 1, 1), 0x555b6e, [-2.25, 1.2, 0]),
+      wxAdd(S, new T.BoxGeometry(0.3, 0.8, 0.7), 0xb04a2f, [1.95, -0.1, 0]), // the contact
+      wxAdd(S, new T.BoxGeometry(1.4, 0.06, 0.06), 0x333844, [2.65, 0.2, 0]), // wire to the lamp
+    );
+    jar.add(
+      wxAdd(S, new T.CylinderGeometry(1.3, 1.3, 2, 40), 0x9fd6c9, [0, 1, 0], { transparent: true, opacity: 0.45 }),
+      wxAdd(S, new T.CylinderGeometry(1.15, 1.15, 0.1, 40), 0xe8c070, [0, 0.4, 0]), // jam
+    );
+    jar.add(ring, cap, neck);
+    scene.add(strip, jar);
+    const names = [
+      S.label("brass grows more", [-1.4, 2.2, 0.8], 0.45),
+      S.label("steel grows less", [-1.4, 0.4, 0.8], 0.45),
+      S.label("contact", [1.9, -0.9, 0], 0.45),
+      lamp,
+      says,
+    ];
+    camera.position.set(0, 2.4, 9);
+    S.orbit.target.set(0.6, 1.2, 0);
+    S.orbit.minDistance = 5;
+    S.orbit.maxDistance = 16;
+    let temp = 70,
+      mode = "strip";
+    const bend = () => {
+      const k = -Math.min(BEND * (temp - 20), TOUCH) || -1e-6,
+        at = (u, off) => {
+          const th = k * u;
+          return [-2 + Math.sin(th) / k - Math.sin(th) * off, 1.2 + (1 - Math.cos(th)) / k + Math.cos(th) * off, th];
+        };
+      for (const [list, off] of [
+        [brass, 0.085],
+        [steel, -0.085],
+      ])
+        list.forEach((m, i) => {
+          const [x, y, th] = at(((i + 0.5) / N) * LONG, off);
+          m.position.set(x, y, 0);
+          m.rotation.z = th;
+        });
+      const touching = BEND * (temp - 20) >= TOUCH - 1e-9;
+      lamp.material.emissive.set(touching ? 0xffd25a : 0x000000);
+      lamp.material.color.set(touching ? 0xffe9a8 : 0x6d7280);
+      says.userData.set(touching ? "touching: lamp ON" : "not touching: lamp off");
+    };
+    const lid = () => {
+      const grow = (temp - 20) / 80,
+        loose = 0.1 * Math.max(0, grow);
+      ring.scale.setScalar(0.96 + loose);
+      cap.scale.set(1.04 + loose, 1, 1.04 + loose);
+      neck.scale.set(1 + 0.01 * grow, 1, 1 + 0.01 * grow);
+      gapSay.userData.set(loose > 0.04 ? "lid is loose" : "lid is tight");
+    };
+    const tell = () => {
+      bend();
+      lid();
+      if (mode === "strip")
+        S.say(
+          `Two metals are stuck together. Brass grows more than steel when it warms, so the strip curls towards the steel. When it is cold it curls the other way. At about 60 °C the tip touches the contact and the lamp lights. A thermostat or a fire alarm can work like this. Not to scale: drawn bending much more than a real strip does.`,
+        );
+      else
+        S.say(
+          `A steel lid on a glass jar. Steel grows more than glass when it warms, so hot water makes the lid ring wider than the glass neck. Now the lid turns easily. The glass has not had time to warm up yet. Hot water can burn: ask a grown-up to do this. Not to scale: the gap is drawn much too big.`,
+        );
+    };
+    const pick = (m) => {
+      mode = m;
+      strip.visible = m === "strip";
+      names.forEach((o) => (o.visible = m === "strip"));
+      jar.visible = gapSay.visible = m === "jar";
+      camera.position.set(0, m === "jar" ? 4.2 : 2.4, m === "jar" ? 6.2 : 9);
+      S.orbit.target.set(m === "jar" ? 0 : 0.6, m === "jar" ? 2 : 1.2, 0);
+      tell();
+    };
+    S.buttons([
+      ["Bimetal strip", () => pick("strip")],
+      ["Stuck lid", () => pick("jar")],
+    ]);
+    S.slider("Temperature of the metal", [0, 100, temp, 1], " °C", (v) => {
+      temp = v;
+      tell();
+    });
+    pick("strip");
+  },
+};
+
+/* states.evaporation-and-condensation: a glass of water. Particles leave the surface all the time, and particles from
+   the air land on it all the time. The scene counts both. The dots are drawn so you can see them: real vapour cannot
+   be seen, and each dot here stands for a great many particles. */
+SIMS["evap-leave-land"] = {
+  title: "Water leaves and lands",
+  run(S) {
+    const { T, scene, camera } = S,
+      H = 4.4, // height of the glass
+      VOLUME = 6.3, // the water, as a base area times a depth
+      WATER = 400, // water units at the start
+      MAX = 260,
+      rnd = heatRand(11),
+      px = new Float32Array(MAX),
+      py = new Float32Array(MAX),
+      pz = new Float32Array(MAX),
+      vx = new Float32Array(MAX),
+      vy = new Float32Array(MAX),
+      vz = new Float32Array(MAX),
+      on = new Uint8Array(MAX), // 0 free, 1 left the water, 2 came in from the room
+      dots = new T.InstancedMesh(new T.SphereGeometry(0.1, 8, 6), new T.MeshBasicMaterial({ color: 0xdff1ff }), MAX),
+      dummy = new T.Object3D(),
+      glass = new T.LineSegments(
+        new T.EdgesGeometry(new T.BoxGeometry(1, 1, 1)),
+        new T.LineBasicMaterial({ color: 0xa9c0f0 }),
+      ),
+      water = wxAdd(S, new T.BoxGeometry(1, 1, 1), 0x3d8ef0, [0, 0, 0], { transparent: true, opacity: 0.6 }),
+      lidPlate = wxAdd(S, new T.BoxGeometry(1, 0.1, 1), 0xd8deea, [0, H + 0.05, 0]),
+      table = wxAdd(S, new T.BoxGeometry(9, 0.2, 4), 0x6b4a2f, [1.5, -0.1, 0]),
+      leaveBar = wxAdd(S, new T.BoxGeometry(0.4, 1, 0.4), 0xffa24a, [3, 0, 0]),
+      landBar = wxAdd(S, new T.BoxGeometry(0.4, 1, 0.4), 0x4aa3ff, [3.7, 0, 0]),
+      leaveName = S.label("", [3, -0.5, 0], 0.5),
+      landName = S.label("", [3.7, -0.95, 0], 0.5);
+    dots.frustumCulled = false;
+    dots.instanceMatrix.setUsage(T.DynamicDrawUsage);
+    glass.position.y = H / 2;
+    table.position.x = 1.8;
+    scene.add(dots, glass);
+    camera.position.set(1.8, 3.2, 10.6);
+    S.orbit.target.set(1.8, 2.1, 0);
+    S.orbit.minDistance = 6;
+    S.orbit.maxDistance = 18;
+    let width = 2.2,
+      temp = 25,
+      damp = 30,
+      lid = false,
+      wind = false,
+      water0 = WATER,
+      owed = 0,
+      leaveRate = 0,
+      landRate = 0,
+      ownRate = 0,
+      events = [0, 0, 0],
+      since = 1;
+    const level = () => (VOLUME * (water0 / WATER)) / (width * width),
+      spawn = (kind, x, y, z, ux, uy, uz) => {
+        const i = on.indexOf(0);
+        if (i < 0) return;
+        on[i] = kind;
+        [px[i], py[i], pz[i], vx[i], vy[i], vz[i]] = [x, y, z, ux, uy, uz];
+      },
+      room = () => rnd() * (width - 0.2) - (width - 0.2) / 2,
+      // a short moment: particles leave (and come in from the room if the glass is open), fly, land or fly out
+      step = (dt) => {
+        const lvl = level(),
+          leaving = 5 * (width / 2.2) ** 2 * 1.07 ** (temp - 25);
+        owed += leaving * dt * (0.5 + rnd());
+        for (; owed >= 1; owed--) {
+          if (water0 < 1) break;
+          water0--;
+          spawn(1, room(), lvl, room(), (rnd() - 0.5) * 1.6, 0.5 + rnd() * 1.2, (rnd() - 0.5) * 1.6);
+          events[0]++;
+        }
+        // air from the room lands as often as `damp` per cent of the leaving: air full of vapour (100) gives back as many
+        // as leave, whatever the water's own particles that fall back
+        const inflow = lid ? 0 : Math.max(0, (damp / 100) * leaving * (wind ? 0.35 : 1) - ownRate);
+        if (rnd() < inflow * dt) spawn(2, room(), H, room(), (rnd() - 0.5) * 0.8, -1.4 - rnd(), (rnd() - 0.5) * 0.8);
+        for (let i = 0; i < MAX; i++) {
+          if (!on[i]) continue;
+          px[i] += vx[i] * dt;
+          py[i] += vy[i] * dt;
+          pz[i] += vz[i] * dt;
+          vx[i] += (rnd() - 0.5) * 6 * dt;
+          vz[i] += (rnd() - 0.5) * 6 * dt;
+          const edge = width / 2 - 0.08;
+          if (Math.abs(px[i]) > edge) (px[i] = Math.sign(px[i]) * edge), (vx[i] *= -1);
+          if (Math.abs(pz[i]) > edge) (pz[i] = Math.sign(pz[i]) * edge), (vz[i] *= -1);
+          if (py[i] <= lvl) {
+            events[1]++;
+            if (on[i] === 1) events[2]++;
+            on[i] = 0;
+            water0++;
+          } else if (py[i] >= H - 0.08 && lid) (py[i] = H - 0.08), (vy[i] = -Math.abs(vy[i]));
+          else if (py[i] > H + 0.4 || (wind && py[i] > lvl + 1.2 && rnd() < 0.8 * dt)) on[i] = 0;
+        }
+        // the rates are the counts of the last few seconds, smoothed
+        const k = Math.min(1, dt / 3);
+        leaveRate += (events[0] / dt - leaveRate) * k;
+        landRate += (events[1] / dt - landRate) * k;
+        ownRate += (events[2] / dt - ownRate) * k;
+        events = [0, 0, 0];
+      },
+      draw = () => {
+        const lvl = level();
+        glass.scale.set(width, H, width);
+        water.scale.set(width, Math.max(lvl, 0.001), width);
+        water.position.y = lvl / 2;
+        lidPlate.scale.set(width + 0.1, 1, width + 0.1);
+        lidPlate.visible = lid;
+        for (let i = 0; i < MAX; i++) {
+          dummy.position.set(px[i], py[i], pz[i]);
+          dummy.scale.setScalar(on[i] ? 1 : 0);
+          dummy.updateMatrix();
+          dots.setMatrixAt(i, dummy.matrix);
+        }
+        dots.instanceMatrix.needsUpdate = true;
+        for (const [bar, v] of [
+          [leaveBar, leaveRate],
+          [landBar, landRate],
+        ]) {
+          bar.scale.y = Math.max(0.02, v * 0.2);
+          bar.position.y = bar.scale.y / 2;
+        }
+      },
+      tell = () => {
+        const net = leaveRate - landRate,
+          left = Math.round((water0 / WATER) * 100),
+          first =
+            water0 < 1
+              ? "All the water has gone into the air."
+              : net > 0.15 * leaveRate + 0.4
+                ? "More particles leave than land, so the water level goes down."
+                : net < -0.15 * leaveRate - 0.4
+                  ? "More particles land than leave, so the water level goes up."
+                  : "As many particles land as leave, so the level stays the same. Water is still leaving and landing all the time.";
+        S.say(
+          `${first} Water left: ${left} %. Leaving about ${Math.round(leaveRate)} and landing about ${Math.round(landRate)} each second. ${lid ? "The lid keeps the vapour in, so it lands again. " : ""}Vapour cannot be seen: each dot is drawn so you can, and stands for many particles. The white cloud over a kettle is tiny drops, not vapour.`,
+        );
+      };
+    for (let i = 0; i < 60; i++) step(0.1);
+    water0 = Math.max(water0, 0);
+    draw();
+    S.slider("Warmth of the water", [10, 45, temp, 1], " °C", (v) => ((temp = v), tell()));
+    S.slider("Damp air", [0, 100, damp, 5], " %", (v) => ((damp = v), tell()));
+    S.slider("Wide or narrow", [1.4, 3.2, width, 0.1], "", (v) => {
+      width = v;
+      draw();
+      tell();
+    });
+    S.toggle("Put a lid on", false, (on) => ((lid = on), draw(), tell()));
+    S.toggle("Wind blows", false, (on) => ((wind = on), tell()));
+    if (S.calm)
+      S.buttons([
+        [
+          "Next moment",
+          () => {
+            for (let i = 0; i < 20; i++) step(0.1);
+            draw();
+            tell();
+          },
+        ],
+      ]);
+    S.frame((dt) => {
+      if (!S.calm && dt > 0) {
+        step(Math.min(dt, 0.05));
+        draw();
+        since += dt;
+      }
+      if (since > 0.4) {
+        since = 0;
+        leaveName.userData.set(`leaving ${Math.round(leaveRate)}`);
+        landName.userData.set(`landing ${Math.round(landRate)}`);
+        tell();
+      }
+    });
+  },
+};
+
+// how fast a water drop of width `um` (micrometres) falls through still air, in metres each second: from 0.003 for a
+// cloud drop of 10 µm to about 6.5 for a big raindrop of 2 mm (log-log between known points)
+const WX_FALL = [
+  [10, 0.003],
+  [20, 0.012],
+  [50, 0.07],
+  [100, 0.27],
+  [200, 0.7],
+  [500, 2],
+  [1000, 4],
+  [2000, 6.5],
+];
+const wxFall = (um) => {
+  let k = 1;
+  while (k < WX_FALL.length - 1 && um > WX_FALL[k][0]) k++;
+  const [[x0, y0], [x1, y1]] = [WX_FALL[k - 1], WX_FALL[k]],
+    f = Math.log(um / x0) / Math.log(x1 / x0);
+  return Math.exp(Math.log(y0) + f * (Math.log(y1) - Math.log(y0)));
+};
+const wxWidth = (um) => (um < 100 ? `${Math.round(um)} thousandths of a millimetre` : `${+(um / 1000).toFixed(1)} mm`);
+
+/* weather.clouds-and-rain: drops in rising air. A drop falls through still air at a speed that depends on its size; the
+   air rises at the updraught's speed; the drop's own movement is the difference. Tiny drops fall so slowly that any
+   rising air carries them up: that is why a cloud hangs there. */
+SIMS["cloud-drops"] = {
+  title: "Tiny drops, big drops",
+  run(S) {
+    const { T, scene, camera } = S,
+      n = 70,
+      TOP = 7.2,
+      BASE = 4.4,
+      rnd = heatRand(5),
+      x = Float32Array.from({ length: n }, () => (rnd() - 0.5) * 4),
+      z = Float32Array.from({ length: n }, () => (rnd() - 0.5) * 1.6),
+      y = Float32Array.from({ length: n }, () => BASE + 0.2 + rnd() * (TOP - BASE - 0.4)),
+      drops = new T.InstancedMesh(
+        new T.SphereGeometry(1, 12, 8),
+        new T.MeshStandardMaterial({ color: 0x8fd0ff, roughness: 0.2 }),
+        n,
+      ),
+      dummy = new T.Object3D(),
+      arrows = [-1.6, -0.5, 0.6, 1.7].map((ax) => {
+        const a = new T.ArrowHelper(new T.Vector3(0, 1, 0), new T.Vector3(ax, 0.3, 1.2), 1, 0xffd25a, 0.4, 0.25);
+        scene.add(a);
+        return a;
+      }),
+      cloud = new T.Group();
+    drops.frustumCulled = false;
+    for (const [cx, cy, cs] of [
+      [-1.8, 6.2, 1.1],
+      [-0.6, 6.7, 1.4],
+      [0.8, 6.8, 1.3],
+      [2, 6.3, 1.0],
+      [0.1, 6, 1.5],
+    ])
+      cloud.add(
+        wxAdd(S, new T.SphereGeometry(cs, 16, 12), 0xdfe6f2, [cx, cy + 0.9, -1.6], {
+          transparent: true,
+          opacity: 0.6,
+        }),
+      );
+    wxAdd(S, new T.BoxGeometry(9, 0.2, 4), 0x3f7a4a, [0, -0.1, 0]);
+    scene.add(drops, cloud);
+    S.label("cloud", [-3.2, 6.6, 0], 0.6);
+    S.label("ground", [-3.2, 0.5, 0], 0.5);
+    S.label("rising air", [3, 1.4, 1.2], 0.5);
+    camera.position.set(0, 4, 13);
+    S.orbit.target.set(0, 3.6, 0);
+    S.orbit.minDistance = 7;
+    S.orbit.maxDistance = 20;
+    let um = 22,
+      up = 1,
+      numbers = false;
+    const radius = () => 0.05 + (0.35 * (Math.log10(um) - 1)) / 2.3,
+      draw = () => {
+        const r = radius();
+        for (let i = 0; i < n; i++) {
+          dummy.position.set(x[i], y[i], z[i]);
+          dummy.scale.setScalar(r);
+          dummy.updateMatrix();
+          drops.setMatrixAt(i, dummy.matrix);
+        }
+        drops.instanceMatrix.needsUpdate = true;
+      },
+      tell = () => {
+        const fall = wxFall(um),
+          net = up - fall,
+          speed =
+            fall < 0.5
+              ? `${Math.max(0.1, fall * 100).toFixed(fall < 0.1 ? 1 : 0)} cm each second`
+              : `${fall.toFixed(1)} m each second`,
+          outcome =
+            net > 0.03
+              ? "The air rises faster than the drop falls, so the drop is carried up."
+              : net > -0.03
+                ? "The drop falls about as fast as the air rises, so it hangs where it is."
+                : "The drop falls faster than the air rises, so it falls out of the cloud as rain.";
+        S.say(
+          `A drop ${wxWidth(um)} wide falls through still air at ${speed}. ${outcome} ${numbers ? `Air rising at ${up} m each second takes the drop up at ${(up - fall).toFixed(2)} m each second (negative is down). ` : ""}A cloud is tiny drops of water like this, not vapour. Not to scale: the drops are drawn far too big. A rain drop is really about 200 times wider than a cloud drop, and a hair is about 0.07 mm wide.`,
+        );
+      };
+    S.slider("Drop size (small to big)", [0, 100, 15, 1], "", (v) => {
+      um = 10 * 10 ** ((2.3 * v) / 100);
+      if (S.calm) for (let i = 0; i < n; i++) y[i] += (up - wxFall(um)) * 0.5 * 1.5;
+      draw();
+      tell();
+    });
+    S.slider("Rising air", [0, 10, up, 0.5], " m/s", (v) => {
+      up = v;
+      arrows.forEach((a) => {
+        a.visible = v > 0.05;
+        a.setLength(Math.max(0.9, v * 0.5), 0.4, 0.25);
+      });
+      tell();
+    });
+    S.toggle("Show numbers", false, (on) => ((numbers = on), tell()));
+    S.frame((dt) => {
+      if (S.calm) return;
+      const v = (up - wxFall(um)) * 0.5 * dt;
+      for (let i = 0; i < n; i++) {
+        y[i] += v;
+        if (y[i] > TOP) [y[i], x[i]] = [BASE + 0.1, (rnd() - 0.5) * 4];
+        else if (y[i] < 0.2) [y[i], x[i]] = [BASE + 0.2 + rnd() * (TOP - BASE - 0.4), (rnd() - 0.5) * 4];
+      }
+      draw();
+    });
+  },
+};
+
+/* weather.clouds-and-rain: one drop falls through a cloud of tiny drops and sweeps some of them up. The growth follows
+   the rule for a falling drop: the water it gains for each metre it falls is the water in that metre-wide column of
+   cloud that it catches, so it ends up as big as the cloud is thick and wet, whatever its speed. Small drops catch few
+   (they are pushed aside by the air), so the drop's catching rate is low until it is big. */
+SIMS["growing-raindrop"] = {
+  title: "The growing raindrop",
+  run(S) {
+    const { T, scene, camera } = S,
+      TOP = 8.2,
+      BASE = 3.2,
+      R0 = 40, // radius of the drop at the start, micrometres: a lucky big one
+      n = 240,
+      rnd = heatRand(3),
+      cx = Float32Array.from({ length: n }, () => (rnd() - 0.5) * 3.4),
+      cy = Float32Array.from({ length: n }, () => BASE + 0.2 + rnd() * (TOP - BASE - 0.4)),
+      cz = Float32Array.from({ length: n }, () => (rnd() - 0.5) * 1.4),
+      specks = new T.InstancedMesh(new T.SphereGeometry(0.05, 6, 4), new T.MeshBasicMaterial({ color: 0xffffff }), n),
+      dummy = new T.Object3D(),
+      drop = wxAdd(S, new T.SphereGeometry(1, 20, 14), 0x4aa3ff, [0, TOP, 0.2]),
+      bits = [1, -1].map(() => wxAdd(S, new T.SphereGeometry(1, 14, 10), 0x4aa3ff, [0, 0, 0.2])),
+      sizeName = S.label("", [2.6, TOP, 0.2], 0.55);
+    specks.frustumCulled = false;
+    wxAdd(S, new T.BoxGeometry(4.2, TOP - BASE + 0.4, 2), 0xdfe6f2, [0, (TOP + BASE) / 2, 0], {
+      transparent: true,
+      opacity: 0.25,
+    });
+    wxAdd(S, new T.BoxGeometry(9, 0.2, 4), 0x3f7a4a, [0, -0.1, 0]);
+    scene.add(specks);
+    S.label("cloud of tiny drops", [-2.2, TOP + 0.9, 0], 0.55);
+    S.label("ground", [-3, 0.5, 0], 0.5);
+    camera.position.set(0, 4.8, 13.5);
+    S.orbit.target.set(0, 4.2, 0);
+    S.orbit.minDistance = 7;
+    S.orbit.maxDistance = 22;
+    let thick = 3000,
+      wet = 1,
+      prog = 0, // share of the cloud's thickness fallen through, then on to the ground
+      R = R0,
+      minutes = 0,
+      broke = false;
+    const yAt = () => (prog <= 1 ? TOP - (TOP - BASE) * prog : Math.max(0.4, BASE - 1.6 * (prog - 1) * 3)),
+      restart = () => {
+        [prog, R, minutes, broke] = [0, R0, 0, false];
+        show();
+      },
+      // grow by the part of the fall from `from` to `to` (shares of the cloud's thickness)
+      grow = (to) => {
+        const steps = 40;
+        for (let k = 0; k < steps; k++) {
+          const dz = ((to - prog) * thick) / steps,
+            E = Math.min(1, Math.max(0, (R - 15) / 60));
+          minutes += dz / wxFall(2 * R) / 60;
+          R += E * wet * 0.25 * dz; // µm for each metre: the cloud's water (g/m³ x 0.25 µm) caught by the drop
+          if (R > 3000 && !broke) (broke = true), (R *= 0.6);
+        }
+        prog = to;
+      },
+      show = () => {
+        const y = yAt(),
+          sweep = 0.25 + (R / 3000) * 0.6,
+          r = 0.12 + (R / 3000) * 0.6,
+          bun = 1 - 0.4 * Math.min(1, Math.max(0, (R - 500) / 2500));
+        for (let i = 0; i < n; i++) {
+          const swept = Math.abs(cx[i]) < sweep && cy[i] > y;
+          dummy.position.set(cx[i], cy[i], cz[i]);
+          dummy.scale.setScalar(swept ? 0 : 1);
+          dummy.updateMatrix();
+          specks.setMatrixAt(i, dummy.matrix);
+        }
+        specks.instanceMatrix.needsUpdate = true;
+        drop.position.set(0, y, 0.2);
+        drop.scale.set(r, r * bun, r);
+        bits.forEach((b, k) => {
+          b.visible = broke;
+          b.position.set((k ? -1 : 1) * r * 1.6, y + r * 0.4 * (k ? 1 : -1), 0.2);
+          b.scale.setScalar(r * 0.75);
+        });
+        sizeName.position.y = y + 0.1;
+        sizeName.userData.set(`${wxWidth(2 * R)} wide`);
+        const end = prog >= 1.3,
+          D = (2 * R) / 1000,
+          kind = D < 0.5 ? "a drizzle drop" : D < 2 ? "a rain drop" : "a big rain drop",
+          mins = Math.round(minutes);
+        S.say(
+          `${
+            end
+              ? `It reaches the ground as ${kind}.`
+              : prog < 0.02
+                ? "A drop a little bigger than the rest starts to fall through the cloud."
+                : "As the drop falls it sweeps up the tiny drops in its way, and grows."
+          } It is ${wxWidth(2 * R)} wide now, after about ${mins} minutes. ${broke ? "It grew too big to hold together, so it broke into smaller drops. " : D > 1 ? "Big drops are flat underneath like a bun, not teardrops. " : ""}Try a thicker or wetter cloud. Simplified and sped up: the screen runs much faster than real time. Real clouds also lift a drop up again and again, so it can grow more. The tiny drops are drawn far too big.`,
+        );
+      };
+    S.slider("Cloud thickness", [500, 6000, thick, 250], " m", (v) => ((thick = v), restart()));
+    S.slider("Water in the cloud", [0.1, 2, wet, 0.1], " g/m³", (v) => ((wet = v), restart()));
+    S.buttons([["Drop it again", restart]]);
+    if (S.calm)
+      S.buttons([
+        [
+          "Next moment",
+          () => {
+            grow(Math.min(1.3, prog + 0.1));
+            show();
+          },
+        ],
+      ]);
+    S.frame((dt) => {
+      if (S.calm || prog >= 1.3 || dt <= 0) return;
+      grow(Math.min(1.3, prog + dt * 0.05));
+      show();
+    });
+  },
+};
+
+/* weather.wind-and-air: a coast seen from the side, with the loop of air that a hot land makes in the day and a cool land
+   makes at night. Land warms and cools faster than the sea, so the difference between them swings with the time of day.
+   The loop turns the way the difference says. The air is drawn as dots, coloured by warmth. */
+SIMS["sea-breeze"] = {
+  title: "Sea breeze and land breeze",
+  run(S) {
+    const { T, scene, camera } = S,
+      RINGS = [
+        [0.55, 14],
+        [0.78, 20],
+        [1, 26],
+      ],
+      n = RINGS.reduce((s, [, c]) => s + c, 0),
+      A = 4.4,
+      B = 1.55,
+      MID = 2.3,
+      phi = Float32Array.from({ length: n }, (_, i) => (i * 2.399) % (2 * Math.PI)),
+      ring = Uint8Array.from({ length: n }, (_, i) => (i < RINGS[0][1] ? 0 : i < RINGS[0][1] + RINGS[1][1] ? 1 : 2)),
+      air = new T.InstancedMesh(new T.SphereGeometry(0.11, 10, 8), new T.MeshBasicMaterial(), n),
+      dummy = new T.Object3D(),
+      warm = new T.Color(0xff8a3d),
+      cool = new T.Color(0x8fd0ff),
+      tint = new T.Color(),
+      land = wxAdd(S, new T.BoxGeometry(6.5, 0.8, 3), 0x6aa84f, [3.25, -0.4, 0]),
+      sun = wxAdd(S, new T.SphereGeometry(0.55, 20, 12), 0xffc83d, [0, 5, -1.2], { emissive: 0xffc83d }),
+      moon = wxAdd(S, new T.SphereGeometry(0.4, 20, 12), 0xdde6ff, [0, 5, -1.2], { emissive: 0x8890a8 }),
+      flag = wxAdd(S, new T.BoxGeometry(0.5, 0.25, 0.03), 0xff4a3d, [-3.2, 1.5, 0.6]),
+      name = S.label("", [0, 4.6, 0.5], 0.62),
+      landT = S.label("", [3.3, -0.2, 1.7], 0.5),
+      seaT = S.label("", [-3.3, -0.2, 1.7], 0.5);
+    wxAdd(S, new T.BoxGeometry(6.5, 0.8, 3), 0x2f6fd0, [-3.25, -0.4, 0]); // the sea
+    wxAdd(S, new T.CylinderGeometry(0.04, 0.04, 1.2, 8), 0x333844, [-3.2, 1.0, 0.6]); // the boat's mast
+    air.frustumCulled = false;
+    air.instanceMatrix.setUsage(T.DynamicDrawUsage);
+    scene.add(air);
+    wxAdd(S, new T.BoxGeometry(1.5, 0.3, 0.6), 0x8a5a2f, [-3.2, 0.15, 0.6]); // a fishing boat
+    wxAdd(S, new T.CylinderGeometry(0.12, 0.2, 1.7, 8), 0x7a5a3a, [4.8, 0.85, 0.8]); // a palm
+    for (const k of [0, 1, 2, 3, 4]) {
+      const leaf = wxAdd(S, new T.ConeGeometry(0.12, 1.1, 6), 0x2e8b4f, [4.8, 1.8, 0.8]);
+      leaf.rotation.set(0, k * 1.25, 1.2);
+      leaf.position.set(4.8 + Math.cos(k * 1.25) * 0.45, 1.7, 0.8 - Math.sin(k * 1.25) * 0.45);
+    }
+    S.label("sea", [-5.4, -0.6, 1.7], 0.5);
+    S.label("land", [5.4, -0.6, 1.7], 0.5);
+    camera.position.set(0, 2.6, 13.5);
+    S.orbit.target.set(0, 1.8, 0);
+    S.orbit.minDistance = 7;
+    S.orbit.maxDistance = 22;
+    let hour = 14,
+      flow = 0;
+    const landTemp = () => 28 + 7 * Math.sin(((hour - 9) / 24) * 2 * Math.PI),
+      draw = () => {
+        const diff = landTemp() - 28;
+        for (let i = 0; i < n; i++) {
+          const [s] = RINGS[ring[i]],
+            x = A * s * Math.cos(phi[i]),
+            // the warm air is on the side of the hotter surface
+            hot = (diff >= 0 ? 1 : -1) * x > 0 && Math.abs(diff) > 1.2;
+          dummy.position.set(x, MID + B * s * Math.sin(phi[i]) - 0.2, 0.3 * ((i % 5) - 2));
+          dummy.updateMatrix();
+          air.setMatrixAt(i, dummy.matrix);
+          air.setColorAt(i, tint.copy(hot ? warm : cool));
+        }
+        air.instanceMatrix.needsUpdate = air.instanceColor.needsUpdate = true;
+      },
+      tell = () => {
+        const diff = landTemp() - 28;
+        flow = Math.max(-1, Math.min(1, diff / 5));
+        land.material.color.lerpColors(
+          new T.Color(0x6aa84f),
+          new T.Color(diff > 0 ? 0xd88a3a : 0x3f6b8f),
+          Math.min(1, Math.abs(diff) / 7),
+        );
+        const a = (Math.PI * (((hour - 6 + 24) % 24) % 12)) / 12,
+          day = hour >= 6 && hour < 18;
+        for (const [body, show] of [
+          [sun, day],
+          [moon, !day],
+        ]) {
+          body.visible = show;
+          body.position.set(-5 + 10 * (a / Math.PI), 2.2 + 3.2 * Math.sin(a), -1.2);
+        }
+        flag.scale.x = flow >= 0 ? 1 : -1;
+        flag.position.x = -3.2 + 0.25 * (flow >= 0 ? 1 : -1);
+        landT.userData.set(`land ${Math.round(landTemp())} °C`);
+        seaT.userData.set("sea 28 °C");
+        name.userData.set(flow > 0.15 ? "sea breeze" : flow < -0.15 ? "land breeze" : "hardly any wind");
+        S.say(
+          flow > 0.15
+            ? "The land is hotter than the sea. Air over the hot land warms and gets lighter. The cooler, heavier air from over the sea pushes in under it and lifts it. So near the ground the wind blows from the sea. Up high the air flows back to the sea. Orange dots are warmer air, blue dots cooler air. Wind is just moving air."
+            : flow < -0.15
+              ? "The land has cooled more than the sea. Now the cooler, heavier air over the land pushes out under the warmer air over the sea. So the wind blows from the land to the sea. Many fisherfolk ride the land breeze out in the early hours and the sea breeze home. Wind is just moving air."
+              : "Land and sea are about as warm as each other, so the air hardly moves. Slide the time to the afternoon or to the middle of the night.",
+        );
+      };
+    S.slider("Time of day", [0, 24, hour, 0.5], " h", (v) => {
+      hour = v;
+      tell();
+      draw();
+    });
+    S.frame((dt) => {
+      if (S.calm) return;
+      for (let i = 0; i < n; i++) phi[i] += (flow * 1.1 * dt) / RINGS[ring[i]][0];
+      draw();
+    });
+  },
+};
+
+/* water.rivers: the journey of a river from a mountain stream to its delta, drawn like the Ganga. One long strip of land,
+   mountains on the left and the sea on the right. Height is drawn squeezed (low ground is lifted so that the slope can be
+   seen), the river is far shorter and straighter than the real one, and the delta is a made-up fan. */
+const WX_STAGES = [
+  {
+    name: "Mountain stream",
+    from: 0,
+    carry: "boulders and stones",
+    size: 0.22,
+    color: 0x8c8479,
+    speed: 2.2,
+    says: "Steep and fast. The water cuts down into the rock and makes a V-shaped valley. It is strong enough to roll boulders along.",
+  },
+  {
+    name: "Foothills",
+    from: 0.22,
+    carry: "stones and pebbles",
+    size: 0.14,
+    color: 0xb9ad98,
+    speed: 1.4,
+    says: "The slope is gentler, so the river slows and widens. It can carry only stones and pebbles now, and the big boulders were left behind.",
+  },
+  {
+    name: "Plains",
+    from: 0.4,
+    carry: "sand",
+    size: 0.08,
+    color: 0xd9c08a,
+    speed: 0.7,
+    says: "Very gentle slope. The river swings from side to side in loops called meanders. It cuts the outside of each bend and drops sand on the inside. In a flood the silt it leaves makes farmland rich.",
+  },
+  {
+    name: "Near the sea",
+    from: 0.72,
+    carry: "fine silt",
+    size: 0.045,
+    color: 0x8a6a48,
+    speed: 0.35,
+    says: "Almost flat. The river is wide and slow, and carries only the finest silt.",
+  },
+  {
+    name: "Delta",
+    from: 0.85,
+    carry: "silt that it drops",
+    size: 0.04,
+    color: 0x8a6a48,
+    speed: 0.25,
+    says: "The river meets the sea and slows almost to nothing. It drops its silt and splits into many channels, building new land: a delta, like the Sundarbans.",
+  },
+];
+SIMS["river-journey"] = {
+  title: "A river's journey",
+  run(S) {
+    const { T, scene, camera } = S,
+      X0 = -18,
+      X1 = 18,
+      COAST = 12, // where the river starts to split
+      END = 16.5,
+      BRANCH_Z = [-3.2, -1.1, 1.1, 3.2],
+      smooth = (a, b, x) => {
+        const u = Math.min(1, Math.max(0, (x - a) / (b - a)));
+        return u * u * (3 - 2 * u);
+      },
+      share = (x) => (x - X0) / (X1 - X0),
+      // the real height of the Ganga from its start to the sea (metres) at a share t of its length
+      real = (t) => 3900 * Math.exp(-25 * t) + 300 * (1 - t) ** 2,
+      bed = (x) => 6 * (real(Math.min(1, Math.max(0, share(x)))) / 4200) ** 0.55,
+      mountain = (x) => Math.max(0, 1 - share(x) / 0.3),
+      mid = (x) => {
+        const t = share(x),
+          amp = smooth(0.38, 0.85, t) * (1 - smooth(0.84, 0.92, t)) * 2.8;
+        return amp * Math.sin((2 * Math.PI * x) / 9) + 0.5 * mountain(x) * Math.sin(x * 0.9);
+      },
+      // the water's path: the river itself, then (beyond COAST) the branch of the delta given
+      pathZ = (x, k) => {
+        const z0 = mid(Math.min(x, COAST));
+        return x <= COAST ? z0 : z0 + (BRANCH_Z[k] - z0) * smooth(COAST, END, x);
+      },
+      land = (x, z) => {
+        const d = Math.abs(z - mid(x)),
+          m = mountain(x),
+          b = bed(x);
+        let y = b + Math.min((0.12 + 2 * m) * d ** 1.15, 0.4 + 4.2 * m);
+        y += m * 0.5 * Math.sin(x * 1.3 + z) * Math.sin(z * 1.1) * smooth(0, 3, d);
+        const sea = smooth(COAST, 15.5, x);
+        y = y * (1 - sea) - 0.35 * sea;
+        return y + 0.45 * Math.exp(-(((x - 14.5) / 2.4) ** 2 + (z / 3) ** 2));
+      },
+      colorOf = (y, x, c) =>
+        y < 0.02
+          ? c.set(x > COAST ? 0xd9c9a0 : 0x7a9a5a)
+          : y < 1
+            ? c.set(share(x) > 0.9 ? 0x9bbf6a : 0xb7d46a)
+            : y < 3
+              ? c.set(0x5a8f4a)
+              : y < 5.2
+                ? c.set(0x8c8479)
+                : c.set(0xf4f6fa),
+      NX = 144,
+      NZ = 56,
+      geo = new T.PlaneGeometry(X1 - X0, 14, NX, NZ),
+      pos = geo.attributes.position,
+      col = new Float32Array(pos.count * 3),
+      paint = new T.Color();
+    geo.rotateX(-Math.PI / 2);
+    for (let i = 0; i < pos.count; i++) {
+      const [x, z] = [pos.getX(i), pos.getZ(i)],
+        y = land(x, z);
+      pos.setY(i, y);
+      colorOf(y, x, paint);
+      col.set([paint.r, paint.g, paint.b], i * 3);
+    }
+    geo.setAttribute("color", new T.BufferAttribute(col, 3));
+    geo.computeVertexNormals();
+    scene.add(new T.Mesh(geo, new T.MeshStandardMaterial({ vertexColors: true, roughness: 0.95, flatShading: true })));
+    wxAdd(S, new T.PlaneGeometry(7.5, 14), 0x2f6fd0, [14.25, 0, 0], { transparent: true, opacity: 0.55 }).rotation.x =
+      -Math.PI / 2;
+    // the water: a strip of blue along each path, wider as the river grows
+    const waterY = (x, z) => Math.max(land(x, z), 0.02) + 0.04,
+      strip = (k, from, to, main) => {
+        const steps = Math.round((to - from) / 0.2),
+          verts = [],
+          idx = [];
+        for (let i = 0; i <= steps; i++) {
+          const x = from + (i / steps) * (to - from),
+            z = pathZ(x, k),
+            w = main ? 0.18 + 0.6 * smooth(0.1, 0.8, share(x)) : 0.6 - 0.3 * smooth(COAST, END, x);
+          verts.push(x, waterY(x, z - w), z - w, x, waterY(x, z + w), z + w);
+        }
+        for (let i = 0; i < steps; i++) idx.push(i * 2, i * 2 + 1, i * 2 + 2, i * 2 + 1, i * 2 + 3, i * 2 + 2);
+        const g = new T.BufferGeometry();
+        g.setAttribute("position", new T.Float32BufferAttribute(verts, 3));
+        g.setIndex(idx);
+        g.computeVertexNormals();
+        scene.add(
+          new T.Mesh(g, new T.MeshStandardMaterial({ color: 0x3aa0ff, emissive: 0x1c5fb0, side: T.DoubleSide })),
+        );
+      };
+    strip(0, X0 + 0.5, COAST, true);
+    BRANCH_Z.forEach((_, k) => strip(k, COAST, END, false));
+    const marker = wxAdd(S, new T.SphereGeometry(0.28, 16, 12), 0xffc83d, [0, 0, 0], { emissive: 0xffc83d }),
+      nameTag = S.label("", [0, 0, 0], 0.7),
+      N = 30,
+      rnd = heatRand(9),
+      phase = Float32Array.from({ length: N }, () => rnd() * 3 - 1.5),
+      side = Float32Array.from({ length: N }, () => rnd() * 2 - 1),
+      bits = new T.InstancedMesh(new T.SphereGeometry(1, 8, 6), new T.MeshStandardMaterial({ roughness: 1 }), N),
+      dummy = new T.Object3D(),
+      LEN = END - X0 - 0.5;
+    bits.frustumCulled = false;
+    scene.add(bits);
+    S.orbit.minDistance = 4;
+    S.orbit.maxDistance = 40;
+    let along = 15, // how far along the river, per cent
+      numbers = false,
+      playing = !S.calm,
+      whole = false,
+      stage = WX_STAGES[0],
+      said = "";
+    const place = () => {
+        const x = X0 + 0.5 + (along / 100) * LEN,
+          z = pathZ(x, 1),
+          y = waterY(x, z);
+        stage = [...WX_STAGES].reverse().find((st) => along / 100 >= st.from);
+        marker.position.set(x, y + 0.25, z);
+        nameTag.position.set(x, y + 1.1, z);
+        nameTag.userData.set(stage.name);
+        bits.material.color.set(stage.color);
+        // the camera goes along with the water, unless the whole river is in view
+        const to = new T.Vector3(...(whole ? [0, 1, 0] : [x, y, z]));
+        if (!whole) camera.position.add(to.clone().sub(S.orbit.target));
+        S.orbit.target.copy(to);
+        const t = Math.min(1, along / 100),
+          words = `${stage.says} It carries ${stage.carry}.${numbers ? ` About ${Math.round(real(t))} m above the sea, about ${Math.round(t * 2500)} km from the start, if this were the Ganga.` : ""} Like the Ganga: from the ice at Gangotri, over 2,500 km, to the Sundarbans. A river follows the slope, not the nearest sea. Not to scale: shorter and straighter than a real river, and low land drawn too high.`;
+        if (words !== said) S.say((said = words));
+      },
+      carry = (dt) => {
+        const x0 = X0 + 0.5 + (along / 100) * LEN;
+        for (let i = 0; i < N; i++) {
+          phase[i] += stage.speed * dt * 0.5;
+          if (phase[i] > 1.5) phase[i] -= 3;
+          const x = Math.min(END, Math.max(X0 + 0.5, x0 + phase[i])),
+            z = pathZ(x, 1) + side[i] * 0.25;
+          dummy.position.set(x, waterY(x, z) + stage.size, z);
+          dummy.scale.setScalar(stage.size * (0.8 + 0.2 * (i % 3)));
+          dummy.updateMatrix();
+          bits.setMatrixAt(i, dummy.matrix);
+        }
+        bits.instanceMatrix.needsUpdate = true;
+      },
+      slider = S.slider("Follow the river", [0, 100, along, 0.5], " %", (v) => {
+        along = v;
+        place();
+      });
+    S.buttons([["Play or pause", () => (playing = !playing)]]);
+    S.toggle("See the whole river", false, (on) => {
+      whole = on;
+      camera.position.set(on ? 0 : S.orbit.target.x, on ? 30 : 4.5, on ? 33 : 8.5 + S.orbit.target.z);
+      place();
+    });
+    S.toggle("Show numbers", false, (on) => ((numbers = on), place()));
+    S.frame((dt) => {
+      if (playing && !S.calm) slider.set(along + dt * 3 > 100 ? 0 : along + dt * 3);
+      carry(S.calm ? 0 : dt);
     });
   },
 };

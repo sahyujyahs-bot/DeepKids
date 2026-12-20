@@ -4686,6 +4686,17 @@ input.fxin {
   overflow: hidden;
   background: radial-gradient(ellipse at 50% 30%, #1d2a4a, #0b1226);
 }
+/* on a phone the picture runs the full width of the screen (past the card and page padding), and IAm steps aside so
+   he never covers it */
+@media (max-width: 480px) {
+  .fxsim .sim3d {
+    margin-inline: -46px;
+    border-radius: 0;
+  }
+  body:has(.fxsim .sim3d) .fxfab {
+    display: none;
+  }
+}
 .simcv {
   display: block;
   width: 100%;
@@ -4694,7 +4705,7 @@ input.fxin {
 }
 .simtag {
   position: absolute;
-  margin: 0 0 4px 4px;
+  margin: 0 4px 4px;
   color: #fff;
   font: 600 var(--fs-small) var(--body);
   pointer-events: none;
@@ -9823,9 +9834,9 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   </div>
 </dialog>
 
-<script>window.DK_BUILD="b65f8d7be037f54b50";window.DK_APPV="b65f8d7be0";window.DK_DATAV="37f56623f7";window.DK_ITEMPARTS=4</script>
-<script src="/config.js?v=b65f8d7be037f54b50"></script>
+<script>window.DK_BUILD="a942b47fbb3db24b50";window.DK_APPV="a942b47fbb";window.DK_DATAV="3db226dab7";window.DK_ITEMPARTS=4</script>
+<script src="/config.js?v=a942b47fbb3db24b50"></script>
 <script src="/vendor/supabase-2.118.0.js"></script>
-<script src="/platform.js?v=b65f8d7be037f54b50"></script>
+<script src="/platform.js?v=a942b47fbb3db24b50"></script>
 </body>
 </html>
