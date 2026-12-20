@@ -50804,12 +50804,20 @@ const tutShowIds = (str, now) =>
     .map(Number)
     .filter((n) => FXALL[n] && tutShowable(FXALL[n]) && !TUT.chat.some((m, k) => k !== now && m.show?.includes(n)))
     .slice(0, 2);
-const tutPicHtml = (n) =>
-  tutIsPic(FXALL[n])
-    ? FXALL[n].html.replace(/<button[\s\S]*?<\/button>/g, "")
+// what is drawn in the chat: only the picture (with its credit), drawing, table or chart of the card, never the card's words; or just its equations
+const tutPicHtml = (n) => {
+  const box = document.createElement("div");
+  box.innerHTML = FXALL[n].html;
+  const seen = [...box.querySelectorAll("figure, .fximg, table, svg")].filter(
+      (el) => !el.parentElement.closest("figure, .fximg, table, svg"),
+    ),
+    shape = (el) => el.outerHTML.replace(/<button[\s\S]*?<\/button>/g, "");
+  return seen.length
+    ? seen.map(shape).join("")
     : `<div class="tuteq">${tutEqs(FXALL[n])
         .map((q) => `<b>${esc(q)}</b>`)
         .join("")}</div>`;
+};
 const tutShowing = (text) => String(text).match(/^\s*\W{0,3}SHOW\W{0,3}\s*:\s*(.*)$/im)?.[1];
 const tutText = (id, max = 3000) => tutCards(id).join(" ").slice(0, max);
 // what a part is, in a sentence: its own "what we are doing, and why" line, else its opening words
